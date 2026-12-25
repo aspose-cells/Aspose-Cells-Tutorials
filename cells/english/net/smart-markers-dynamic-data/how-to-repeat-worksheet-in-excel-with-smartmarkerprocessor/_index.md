@@ -253,6 +253,6 @@ Feel free to adapt the code to your own reporting scenarios, and enjoy automatin
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Repeat Worksheets – Complete Guide for Excel Automation]({{< relref "cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation" >}})
-- [Create Worksheet Per Item – How to Repeat Worksheet in C#]({{< relref "cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c" >}})
-- [How to expand array in Excel and populate a template]({{< relref "cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template" >}})
+- [How to Repeat Worksheets – Complete Guide for Excel Automation](../how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+- [Create Worksheet Per Item – How to Repeat Worksheet in C#](../../worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
+- [How to expand array in Excel and populate a template](../../templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)

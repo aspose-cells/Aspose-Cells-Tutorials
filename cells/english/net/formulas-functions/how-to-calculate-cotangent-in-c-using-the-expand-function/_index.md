@@ -230,6 +230,6 @@ Feel free to experiment with other mathematical functions (`SIN`, `COS`, `TAN`, 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Calculate Cotangent in Excel with C# – Step‑by‑Step Guide]({{< relref "cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid.md" >}})
-- [How to Evaluate Formulas in C# – Complete Aspose.Cells Guide]({{< relref "cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide.md" >}})
-- [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide]({{< relref "cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid.md" >}})
+- [How to Calculate Cotangent in Excel with C# – Step‑by‑Step Guide](../../excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
+- [How to Evaluate Formulas in C# – Complete Aspose.Cells Guide](../../calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
+- [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](../../excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

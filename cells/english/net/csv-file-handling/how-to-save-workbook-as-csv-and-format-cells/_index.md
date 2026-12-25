@@ -256,5 +256,5 @@ Feel free to experiment with these techniques in your own projects, and share yo
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to save workbook as CSV with precise formatting using Aspose.Cells]({{< relref "cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as" >}})
-- [How to export Excel workbook to CSV with Aspose.Cells in C#]({{< relref "cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c" >}})
+- [How to save workbook as CSV with precise formatting using Aspose.Cells](../how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [How to export Excel workbook to CSV with Aspose.Cells in C#](../how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)

@@ -92,7 +92,7 @@ Learn how to expand arrays in Excel and populate templates using Aspose.Cells fo
 ### [Convert dataset to Excel and populate an Excel template](convert-dataset-to-excel-and-populate-an-excel-template/)
 Learn how to convert a dataset to Excel and fill an Excel template using Aspose.Cells for .NET.
 
-### [How to create Excel from template and generate repeated sheets]({{< relref "how-to-create-excel-from-template-and-generate-repeated-sheets" >}})
+### [How to create Excel from template and generate repeated sheets](how-to-create-excel-from-template-and-generate-repeated-shee/)
 Learn how to generate an Excel workbook from a template and automatically create repeated sheets using Aspose.Cells for .NET.
 
 ### [How to generate Excel from template with C# and Aspose.Cells](how-to-generate-excel-from-template-with-c-and-aspose-cells/)

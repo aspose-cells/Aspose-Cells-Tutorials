@@ -269,6 +269,6 @@ Feel free to experiment with different fonts, larger worksheets, or multi‑shee
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to embed fonts when exporting Excel to HTML with C#]({{< relref "cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/" >}})
-- [How to embed fonts when exporting Excel to HTML – Complete C# Guide]({{< relref "cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/" >}})
-- [How to use wrapcols and embed fonts saving Excel to HTML]({{< relref "cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/" >}})
+- [How to embed fonts when exporting Excel to HTML with C#](../how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
+- [How to embed fonts when exporting Excel to HTML – Complete C# Guide](../how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
+- [How to use wrapcols and embed fonts saving Excel to HTML](../how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)

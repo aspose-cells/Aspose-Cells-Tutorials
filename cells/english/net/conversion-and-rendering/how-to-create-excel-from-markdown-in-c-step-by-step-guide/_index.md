@@ -293,6 +293,6 @@ Feel free to experiment with custom worksheets, conditional formatting, or even 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Convert markdown to Excel – Complete C# Guide]({{< relref "convert-markdown-to-excel-complete-c-guide/_index.md" >}})
-- [How to Load Markdown into Excel – Complete C# Guide]({{< relref "how-to-load-markdown-into-excel-complete-c-guide/_index.md" >}})
-- [How to Load Markdown into Excel – Import Markdown File with Aspose.Cells]({{< relref "../data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/_index.md" >}})
+- [Convert markdown to Excel – Complete C# Guide](../convert-markdown-to-excel-complete-c-guide/)
+- [How to Load Markdown into Excel – Complete C# Guide](../how-to-load-markdown-into-excel-complete-c-guide/)
+- [How to Load Markdown into Excel – Import Markdown File with Aspose.Cells](../../data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)

@@ -235,6 +235,6 @@ Feel free to experiment with multiple tables, different worksheets, or alternati
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Read Excel File C# – How to Load Excel Workbook C# Efficiently]({{< relref "../loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/_index.md" >}})
-- [How to delete rows from an Excel table and change its name in C#]({{< relref "../tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/_index.md" >}})
-- [How to Rename Table in Excel with C# – Step‑by‑Step Guide]({{< relref "../tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/_index.md" >}})
+- [Read Excel File C# – How to Load Excel Workbook C# Efficiently](../../loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
+- [How to delete rows from an Excel table and change its name in C#](../how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
+- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](../how-to-rename-table-in-excel-with-c-step-by-step-guide/)
