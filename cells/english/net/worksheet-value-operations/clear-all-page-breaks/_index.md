@@ -23,7 +23,9 @@ To start using Aspose.Cells, ensure that you’ve added the required namespaces 
 using System.IO;
 using Aspose.Cells;
 using System;
-```Let’s break down each step in detail to help you clear all page breaks in your worksheet.
+```
+
+Let’s break down each step in detail to help you clear all page breaks in your worksheet.
 ## Step 1: Set Up Your Document Directory
 The first thing you need to do is set up the path for your document directory. This is where your Excel files will be stored, and where the output files will be saved after processing.
 ```csharp

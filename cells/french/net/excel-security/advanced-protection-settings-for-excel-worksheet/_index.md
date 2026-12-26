@@ -89,19 +89,25 @@ Et maintenant, la partie amusante ! Limitons certaines actions aux utilisateurs
 ```csharp
 worksheet.Protection.AllowDeletingColumn = false;
 worksheet.Protection.AllowDeletingRow = false;
-```These settings prevent users from deleting any columns or rows in the worksheet, which helps maintain the structure of your data.
+```
+
+These settings prevent users from deleting any columns or rows in the worksheet, which helps maintain the structure of your data.
 
 - Restrict Editing Contents and Objects
 ```csharp
 worksheet.Protection.AllowEditingContent = false;
 worksheet.Protection.AllowEditingObject = false;
-```Here, we're disabling the ability to edit the content of the worksheet and any objects (like charts), thus securing the integrity of your data.
+```
+
+Here, we're disabling the ability to edit the content of the worksheet and any objects (like charts), thus securing the integrity of your data.
 
 - Restrict Editing Scenarios and Filtering
 ```csharp
 worksheet.Protection.AllowEditingScenario = false;
 worksheet.Protection.AllowFiltering = false;
-```Scenarios and filtering are also restricted. This is particularly important if you have sensitive data or specific scenarios that should remain unchanged.
+```
+
+Scenarios and filtering are also restricted. This is particularly important if you have sensitive data or specific scenarios that should remain unchanged.
 
 - Allow Certain Formatting and Inserting Options
 ```csharp
@@ -110,7 +116,9 @@ worksheet.Protection.AllowFormattingRow = true;
 worksheet.Protection.AllowFormattingColumn = true;
 worksheet.Protection.AllowInsertingHyperlink = true;
 worksheet.Protection.AllowInsertingRow = true;
-```Users can format cells, rows, and columns, while they can also insert hyperlinks and rows. This balance allows some level of interaction while maintaining overall security.
+```
+
+Users can format cells, rows, and columns, while they can also insert hyperlinks and rows. This balance allows some level of interaction while maintaining overall security.
 
 - Allow Selecting and Sorting
 ```csharp
@@ -118,7 +126,9 @@ worksheet.Protection.AllowSelectingLockedCell = true;
 worksheet.Protection.AllowSelectingUnlockedCell = true;
 worksheet.Protection.AllowSorting = true;
 worksheet.Protection.AllowUsingPivotTable = true;
-```Users can select both locked and unlocked cells, sort data, and use pivot tables. This ensures that they can still interact with the data effectively without compromising security.
+```
+
+Users can select both locked and unlocked cells, sort data, and use pivot tables. This ensures that they can still interact with the data effectively without compromising security.
 
 ## Step 5: Save the Modified Excel File
 
