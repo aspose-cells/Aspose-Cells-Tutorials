@@ -119,16 +119,22 @@ Door deze tutorial te volgen, heb je geleerd hoe je klassen in Java kunt uitbrei
 - Experimenteer met verschillende Java IDE's om uw workflow te optimaliseren.
 Probeer deze concepten vandaag nog in uw projecten toe te passen en verdiep u verder met behulp van de beschikbare bronnen!
 ## FAQ-sectie
-**V1: Wat is OOP in Java?**
+
+**V1: Wat is OOP in Java?**  
 A1: Met objectgeoriënteerd programmeren (OOP) in Java kunt u modulaire programma's maken met herbruikbare componenten, zoals klassen en objecten.
-**V2: Hoe ga ik om met meerdere afhankelijkheden in Maven/Gradle?**
+
+**V2: Hoe ga ik om met meerdere afhankelijkheden in Maven/Gradle?**  
 A2: Zorg ervoor dat alle vereiste afhankelijkheden correct in uw `pom.xml` of `build.gradle`.
-**V3: Wat is een superklasseconstructoraanroep?**
+
+**V3: Wat is een superklasseconstructoraanroep?**  
 A3: Het is een initialisatie van de bovenliggende klasse (`Person`) vanuit zijn subklasse (`Individual`).
-**V4: Hoe optimaliseer ik Java-geheugenbeheer met Aspose.Cells?**
+
+**V4: Hoe optimaliseer ik Java-geheugenbeheer met Aspose.Cells?**  
 A4: Gebruik efficiënte datastructuren en beheer grote datasets verstandig om het geheugengebruik te minimaliseren.
-**V5: Kan ik Aspose.Cells zonder aankooplicentie gebruiken voor commerciële doeleinden?**
+
+**V5: Kan ik Aspose.Cells zonder aankooplicentie gebruiken voor commerciële doeleinden?**  
 A5: U kunt beginnen met een gratis proefperiode, maar u moet een geldige licentie aanschaffen voor commercieel gebruik.
+
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)
 - **Download**: [Aspose.Cells Java-releases](https://releases.aspose.com/cells/java/)

@@ -166,11 +166,15 @@ Cell foundCell = worksheet.Cells.Find(20, null, options); // 搜尋值 20
 - 嘗試將 Aspose.Cells 整合到您現有的 .NET 應用程式中。
 - 如果您發現此工具不可或缺，請考慮購買生產使用許可證。
 ## 常見問題部分
-**問題1：如何在我的專案中安裝 Aspose.Cells？**
-A1：使用 `.NET CLI` 或者 `Package Manager Console` 指令將 Aspose.Cells 新增為 .NET 專案中的相依性。
-**問題 2：我可以使用 Aspose.Cells 透過公式自訂儲存格格式嗎？**
-A2：是的，您可以同時套用自訂樣式並使用公式來獲得所需的結果。
-**Q3：如何在具有自訂格式的儲存格中搜尋值？**
-A3：使用 `FindOptions` 與 `LookInType = LookInType.OriginalValues` 根據原始內容來定位值的選項。
-**問題 4：處理大型 Excel 檔案時，有哪些最佳做法可以優化效能？**
-A4：利用高效率的記憶體管理技術，盡量減少不必要的重新運算，並利用 Aspose.Cells 的方法處理大數據。
+
+**如何在我的專案中安裝 Aspose.Cells？**  
+A: 使用 `.NET CLI` 或者 `Package Manager Console` 指令將 Aspose.Cells 新增為 .NET 專案中的相依性。
+
+**我可以使用 Aspose.Cells 透過公式自訂儲存格格式嗎？**  
+A: 是的，您可以同時套用自訂樣式並使用公式來獲得所需的結果。
+
+**如何在具有自訂格式的儲存格中搜尋值？**  
+A: 使用 `FindOptions` 與 `LookInType = LookInType.OriginalValues` 根據原始內容來定位值的選項。
+
+**處理大型 Excel 檔案時，有哪些最佳做法可以優化效能？**  
+A: 利用高效率的記憶體管理技術，盡量減少不必要的重新運算，並利用 Aspose.Cells 的方法處理大數據。

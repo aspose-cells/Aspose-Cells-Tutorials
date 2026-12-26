@@ -98,16 +98,22 @@ När du arbetar med omfattande Excel-filer, överväg dessa tips för prestandao
 Du har nu bemästrat hur man visar rader och kolumner med Aspose.Cells för .NET, vilket förbättrar dina möjligheter att hantera Excel-filer. Med denna kunskap kan du effektivt hantera dolda data i kalkylblad och effektivisera arbetsflöden i olika applikationer.
 Redo att ta det vidare? Utforska ytterligare funktioner i Aspose.Cells genom att dyka ner i [officiell dokumentation](https://reference.aspose.com/cells/net/).
 ## FAQ-sektion
-**F: Kan jag visa flera rader eller kolumner samtidigt?**
+
+**F: Kan jag visa flera rader eller kolumner samtidigt?**  
 A: Ja, du kan loopa igenom index och anropa `UnhideRow` eller `UnhideColumn` för var och en.
-**F: Är det möjligt att använda Aspose.Cells utan en betald licens?**
+
+**F: Är det möjligt att använda Aspose.Cells utan en betald licens?**  
 A: Du kan använda den kostnadsfria provperioden för teständamål med vissa begränsningar.
-**F: Vilka filformat stöder Aspose.Cells?**
+
+**F: Vilka filformat stöder Aspose.Cells?**  
 A: Den stöder olika format, inklusive XLS, XLSX och CSV.
-**F: Hur hanterar jag stora Excel-filer effektivt?**
+
+**F: Hur hanterar jag stora Excel-filer effektivt?**  
 A: Överväg att dela upp uppgifter i mindre operationer och optimera resursanvändningen genom korrekt hantering av strömmar och objekt.
-**F: Var kan jag hitta mer avancerade exempel på Aspose.Cells-funktioner?**
+
+**F: Var kan jag hitta mer avancerade exempel på Aspose.Cells-funktioner?**  
 A: Utforska [Aspose.Cells GitHub-arkiv](https://github.com/aspose-cells) för omfattande kodexempel.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)
 - **Ladda ner**: [Hämta Aspose.Cells](https://releases.aspose.com/cells/net/)

@@ -102,16 +102,22 @@ Seguendo questa guida, hai imparato a collegare celle di Excel a elementi di map
 - Scopri come automatizzare interi flussi di lavoro con Aspose.Cells e .NET.
 Pronti a fare il passo successivo? Provate a implementare questa soluzione nei vostri progetti oggi stesso!
 ## Sezione FAQ
-**D: A cosa serve Aspose.Cells per .NET?**
-R: È una libreria per creare, modificare e gestire file Excel a livello di programmazione nelle applicazioni .NET.
-**D: Come faccio a collegare più elementi XML a celle diverse?**
-A: Usa il `LinkToXmlMap` metodo con coordinate di cella specifiche e percorsi XML per ciascun elemento.
-**D: Posso utilizzare Aspose.Cells per progetti commerciali?**
-R: Sì, dopo aver acquistato una licenza o ottenuto un'adeguata licenza temporanea.
-**D: Cosa devo fare se il mio percorso XML non è corretto?**
-A: Controlla attentamente la struttura XML e assicurati che il percorso la rifletta accuratamente.
-**D: Come posso ottimizzare le prestazioni con set di dati di grandi dimensioni?**
-A: Utilizzare pratiche efficienti di gestione della memoria e semplificare le routine di elaborazione dei dati.
+
+**D: A cosa serve Aspose.Cells per .NET?**  
+È una libreria per creare, modificare e gestire file Excel a livello di programmazione nelle applicazioni .NET.
+
+**D: Come faccio a collegare più elementi XML a celle diverse?**  
+Usa il `LinkToXmlMap` metodo con coordinate di cella specifiche e percorsi XML per ciascun elemento.
+
+**D: Posso utilizzare Aspose.Cells per progetti commerciali?**  
+Sì, dopo aver acquistato una licenza o ottenuto un'adeguata licenza temporanea.
+
+**D: Cosa devo fare se il mio percorso XML non è corretto?**  
+Controlla attentamente la struttura XML e assicurati che il percorso la rifletta accuratamente.
+
+**D: Come posso ottimizzare le prestazioni con set di dati di grandi dimensioni?**  
+Utilizzare pratiche efficienti di gestione della memoria e semplificare le routine di elaborazione dei dati.
+
 ## Risorse
 - **Documentazione**: [Riferimento API .NET di Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Scaricamento**: [Aspose.Cells rilascia per .NET](https://releases.aspose.com/cells/net/)

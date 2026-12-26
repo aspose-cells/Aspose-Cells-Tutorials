@@ -136,16 +136,22 @@ You've now mastered dynamic and powerful conditional formatting in Excel using A
 - Integrate these techniques into larger projects or workflows.
 - Explore further customization options within Aspose.Cells.
 ## FAQ Section
-**1. What is Aspose.Cells for .NET?**
+
+**1. What is Aspose.Cells for .NET?**  
 Aspose.Cells for .NET is a library that allows developers to create, manipulate, and render Excel spreadsheets programmatically using C#.
-**2. How can I apply conditional formatting to multiple sheets at once?**
+
+**2. How can I apply conditional formatting to multiple sheets at once?**  
 Iterate over each worksheet in the workbook and apply your desired conditional formats individually.
-**3. Can I customize icon sets beyond predefined options?**
+
+**3. Can I customize icon sets beyond predefined options?**  
 Currently, Aspose.Cells offers a set of predefined icons; however, you can simulate custom icons by combining other features creatively.
-**4. Is there support for .NET Core or .NET 6+?**
+
+**4. Is there support for .NET Core or .NET 6+?**  
 Yes, Aspose.Cells is compatible with all modern .NET frameworks including .NET Core and .NET 6+.
-**5. Where can I find more advanced examples of using Aspose.Cells?**
+
+**5. Where can I find more advanced examples of using Aspose.Cells?**  
 Visit the [Aspose.Cells GitHub repository](https://github.com/aspose-cells) for a comprehensive collection of code samples and use cases.
+
 ## Resources
 - **Documentation**: [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)
 - **Download**: [Aspose.Cells Downloads](https://releases.aspose.com/cells/net/)

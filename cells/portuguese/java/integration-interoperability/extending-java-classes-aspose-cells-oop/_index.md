@@ -119,16 +119,22 @@ Seguindo este tutorial, você aprendeu como estender classes em Java usando prin
 - Experimente diferentes IDEs Java para otimizar seu fluxo de trabalho.
 Tente implementar esses conceitos em seus projetos hoje mesmo e explore mais por meio dos recursos fornecidos!
 ## Seção de perguntas frequentes
-**T1: O que é POO em Java?**
-A1: A Programação Orientada a Objetos (POO) em Java permite criar programas modulares com componentes reutilizáveis, como classes e objetos.
-**P2: Como lidar com múltiplas dependências no Maven/Gradle?**
-A2: Certifique-se de que todas as dependências necessárias estejam listadas corretamente em seu `pom.xml` ou `build.gradle`.
-**Q3: O que é uma chamada de construtor de superclasse?**
-A3: É uma inicialização da classe pai (`Person`) de dentro de sua subclasse (`Individual`).
-**T4: Como otimizo o gerenciamento de memória Java com Aspose.Cells?**
-A4: Use estruturas de dados eficientes e gerencie grandes conjuntos de dados com sabedoria para minimizar o uso de memória.
-**P5: Posso usar o Aspose.Cells sem uma licença de compra para fins comerciais?**
-R5: Você pode começar com um teste gratuito, mas precisa adquirir uma licença adequada para uso comercial.
+
+**O que é POO em Java?**  
+A Programação Orientada a Objetos (POO) em Java permite criar programas modulares com componentes reutilizáveis, como classes e objetos.
+
+**Como lidar com múltiplas dependências no Maven/Gradle?**  
+Certifique-se de que todas as dependências necessárias estejam listadas corretamente em seu `pom.xml` ou `build.gradle`.
+
+**O que é uma chamada de construtor de superclasse?**  
+É uma inicialização da classe pai (`Person`) de dentro de sua subclasse (`Individual`).
+
+**Como otimizo o gerenciamento de memória Java com Aspose.Cells?**  
+Use estruturas de dados eficientes e gerencie grandes conjuntos de dados com sabedoria para minimizar o uso de memória.
+
+**Posso usar o Aspose.Cells sem uma licença de compra para fins comerciais?**  
+Você pode começar com um teste gratuito, mas precisa adquirir uma licença adequada para uso comercial.
+
 ## Recursos
 - **Documentação**: [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Download**: [Versões Java do Aspose.Cells](https://releases.aspose.com/cells/java/)

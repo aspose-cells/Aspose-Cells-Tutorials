@@ -155,16 +155,21 @@ Nauczyłeś się, jak tworzyć skoroszyty programu Excel, wypełniać je danymi 
 W kolejnych krokach zbadaj dalsze funkcjonalności Aspose.Cells, takie jak tworzenie wykresów lub zaawansowane opcje formatowania. Eksperymentuj z tymi funkcjami, aby w pełni wykorzystać potencjał integracji Excela w swoich aplikacjach.
 
 ## Sekcja FAQ
-**1. Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Zoptymalizuj wykorzystanie pamięci poprzez zarządzanie cyklami życia obiektów i rozważ podzielenie zadań na mniejsze części.
-**2. Czy mogę używać Aspose.Cells for Java w aplikacji internetowej?**
-   - Tak, można go bezproblemowo zintegrować z aplikacjami internetowymi w celu dynamicznego generowania raportów Excela.
-**3. Czy są obsługiwane inne formaty plików oprócz Excela?**
-   - Aspose.Cells obsługuje wiele formatów arkuszy kalkulacyjnych, w tym CSV i PDF.
-**4. Jak zastosować niestandardowe formatowanie do komórek w Aspose.Cells?**
-   - Użyj `Style` Klasa umożliwiająca dostosowanie wyglądu komórki, np. rozmiaru czcionki, koloru i obramowania.
-**5. Co powinienem zrobić, jeśli podczas tworzenia tabeli przestawnej wystąpią błędy?**
-   - Upewnij się, że zakres danych jest poprawnie zdefiniowany i sprawdź, czy nie występują rozbieżności w konfiguracjach pól.
+
+**1. Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Zoptymalizuj wykorzystanie pamięci poprzez zarządzanie cyklami życia obiektów i rozważ podzielenie zadań na mniejsze części.
+
+**2. Czy mogę używać Aspose.Cells for Java w aplikacji internetowej?**  
+Tak, można go bezproblemowo zintegrować z aplikacjami internetowymi w celu dynamicznego generowania raportów Excela.
+
+**3. Czy są obsługiwane inne formaty plików oprócz Excela?**  
+Aspose.Cells obsługuje wiele formatów arkuszy kalkulacyjnych, w tym CSV i PDF.
+
+**4. Jak zastosować niestandardowe formatowanie do komórek w Aspose.Cells?**  
+Użyj `Style` Klasa umożliwiająca dostosowanie wyglądu komórki, np. rozmiaru czcionki, koloru i obramowania.
+
+**5. Co powinienem zrobić, jeśli podczas tworzenia tabeli przestawnej wystąpią błędy?**  
+Upewnij się, że zakres danych jest poprawnie zdefiniowany i sprawdź, czy nie występują rozbieżności w konfiguracjach pól.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

@@ -106,16 +106,22 @@ workbook.save(outDir + "/MoveWorksheet_out.xls");
 ### 행동 촉구
 다음 프로젝트에 이러한 솔루션을 구현해 보고 Aspose.Cells가 Java 애플리케이션에서 Excel 처리를 얼마나 간소화하는지 직접 확인해 보세요. 지금 바로 시작하세요!
 ## FAQ 섹션
-**질문 1: Aspose.Cells를 사용하여 대용량 Excel 파일을 처리하려면 어떻게 해야 하나요?**
-A1: 리소스 관리에 대한 모범 사례를 따라 메모리 사용을 최적화하고, 일괄 작업을 사용하여 성능을 개선하는 것을 고려하세요.
-**질문 2: 여러 개의 워크시트를 동시에 이동할 수 있나요?**
-A2: 여러 시트를 동시에 직접 이동할 수는 없지만, 여러 워크시트를 반복하면서 개별적으로 위치를 변경할 수 있습니다.
-**Q3: 다른 라이브러리에 비해 Aspose.Cells for Java를 사용하면 어떤 이점이 있나요?**
-A3: Aspose.Cells는 높은 성능과 안정성을 바탕으로 Excel 파일을 조작할 수 있는 포괄적인 기능을 제공하므로 기업용 애플리케이션에 이상적입니다.
-**Q4: Maven/Gradle이 아닌 프로젝트에 Aspose.Cells를 어떻게 설치합니까?**
-A4: JAR을 다운로드하세요 [Aspose 웹사이트](https://releases.aspose.com/cells/java/) 프로젝트의 클래스 경로에 수동으로 추가하세요.
-**질문 5: Aspose.Cells에서 문제가 발생하면 지원을 받을 수 있나요?**
-A5: 예, 다음을 통해 지원에 액세스할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 또는 고객 서비스에 문의하여 도움을 받으세요.
+
+**Aspose.Cells를 사용하여 대용량 Excel 파일을 처리하려면 어떻게 해야 하나요?**  
+A: 리소스 관리에 대한 모범 사례를 따라 메모리 사용을 최적화하고, 일괄 작업을 사용하여 성능을 개선하는 것을 고려하세요.
+
+**여러 개의 워크시트를 동시에 이동할 수 있나요?**  
+A: 여러 시트를 동시에 직접 이동할 수는 없지만, 여러 워크시트를 반복하면서 개별적으로 위치를 변경할 수 있습니다.
+
+**다른 라이브러리에 비해 Aspose.Cells for Java를 사용하면 어떤 이점이 있나요?**  
+A: Aspose.Cells는 높은 성능과 안정성을 바탕으로 Excel 파일을 조작할 수 있는 포괄적인 기능을 제공하므로 기업용 애플리케이션에 이상적입니다.
+
+**Maven/Gradle이 아닌 프로젝트에 Aspose.Cells를 어떻게 설치합니까?**  
+A: JAR을 다운로드하세요 [Aspose 웹사이트](https://releases.aspose.com/cells/java/) 프로젝트의 클래스 경로에 수동으로 추가하세요.
+
+**Aspose.Cells에서 문제가 발생하면 지원을 받을 수 있나요?**  
+A: 예, 다음을 통해 지원에 액세스할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 또는 고객 서비스에 문의하여 도움을 받으세요.
+
 ## 자원
 - **선적 서류 비치:** [Aspose.Cells에 대해 자세히 알아보세요](https://reference.aspose.com/cells/java/)
 - **다운로드:** Aspose.Cells의 최신 버전을 받으세요 [여기](https://releases.aspose.com/cells/java/)

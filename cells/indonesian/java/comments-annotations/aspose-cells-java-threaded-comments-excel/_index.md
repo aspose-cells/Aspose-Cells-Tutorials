@@ -152,9 +152,12 @@ Anda kini telah menguasai dasar-dasar penambahan dan pengelolaan komentar beruli
 Untuk terus mengeksplorasi kemampuan Aspose.Cells, pertimbangkan untuk mendalami fitur yang lebih canggih seperti manipulasi data dan pembuatan bagan.
 Siap untuk menerapkan solusi ini? Kunjungi [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk sumber belajar dan contoh lebih lanjut.
 ## GYIK szekció
-**Q1: Apa itu Aspose.Cells untuk Java?**
+
+**Q1: Apa itu Aspose.Cells untuk Java?**  
 A1: Ini adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengelola file Excel secara terprogram dalam aplikasi Java.
-**Q2: Bagaimana cara menginstal Aspose.Cells untuk proyek saya?**
+
+**Q2: Bagaimana cara menginstal Aspose.Cells untuk proyek saya?**  
 A2: Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan sebelumnya, dan pastikan Anda memiliki pengaturan JDK yang tepat.
-**Q3: Dapatkah saya menambahkan beberapa penulis untuk komentar?**
+
+**Q3: Dapatkah saya menambahkan beberapa penulis untuk komentar?**  
 A3: Ya, Anda dapat menambahkan beberapa penulis untuk menangani berbagai pemberi komentar di buku kerja Excel Anda.

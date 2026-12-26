@@ -152,16 +152,22 @@ Ebben az oktatóanyagban megtanultad, hogyan kezelheted a munkafüzetek verziói
 - Fedezze fel az Aspose.Cells speciális funkcióit.
 Nyugodtan próbáld ki ezeket a megoldásokat a projektjeidben, és nézd meg, hogyan javíthatják az adatkezelési munkafolyamataidat!
 ## GYIK szekció
-**1. kérdés: Hogyan tudom lekérni az Aspose.Cells for Java verzióját?**
-A1: Használat `CellsHelper.getVersion()` az aktuális könyvtárverzió lekéréséhez, ezzel is biztosítva a kompatibilitást a különböző környezetek között.
-**2. kérdés: Mit jelent az ISO 29500-2008 szabványnak való megfelelés Excel fájlokban?**
-A2: Ez a szabvány biztosítja, hogy az Excel-munkafüzetek szigorúan megfeleljenek az Open XML specifikációinak, ezáltal javítva az interoperabilitást és a konzisztenciát.
-**3. kérdés: Hogyan adhatok hozzá adatokat egy adott cellához az Aspose.Cells for Java használatával?**
-A3: A kívánt cellához férhet hozzá a következőn keresztül: `sheet.getCells().get("CellAddress")` és használja `putValue()` hogy beillessze az adatait.
-**4. kérdés: Vannak-e teljesítménybeli szempontok nagyméretű Excel-fájlok kezelésekor?**
-V4: Igen, az optimális teljesítmény érdekében érdemes memóriakezelési technikákat alkalmazni, és az adatokat darabokban feldolgozni.
-**5. kérdés: Hol találok további forrásokat az Aspose.Cells for Java-ról?**
-A5: Látogassa meg a hivatalos dokumentációt a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és fedezze fel az alább felsorolt további forrásokat.
+
+**1. kérdés: Hogyan tudom lekérni az Aspose.Cells for Java verzióját?**  
+Használat `CellsHelper.getVersion()` az aktuális könyvtárverzió lekéréséhez, ezzel is biztosítva a kompatibilitást a különböző környezetek között.
+
+**2. kérdés: Mit jelent az ISO 29500-2008 szabványnak való megfelelés Excel fájlokban?**  
+Ez a szabvány biztosítja, hogy az Excel-munkafüzetek szigorúan megfeleljenek az Open XML specifikációinak, ezáltal javítva az interoperabilitást és a konzisztenciát.
+
+**3. kérdés: Hogyan adhatok hozzá adatokat egy adott cellához az Aspose.Cells for Java használatával?**  
+A kívánt cellához férhet hozzá a következőn keresztül: `sheet.getCells().get("CellAddress")` és használja `putValue()` hogy beillessze az adatait.
+
+**4. kérdés: Vannak-e teljesítménybeli szempontok nagyméretű Excel-fájlok kezelésekor?**  
+Igen, az optimális teljesítmény érdekében érdemes memóriakezelési technikákat alkalmazni, és az adatokat darabokban feldolgozni.
+
+**5. kérdés: Hol találok további forrásokat az Aspose.Cells for Java-ról?**  
+Látogassa meg a hivatalos dokumentációt a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és fedezze fel az alább felsorolt további forrásokat.
+
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatókat és API-referenciákat itt tekinthet meg: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 - **Letöltés**: Az Aspose.Cells legújabb Java verziójának elérése innen: [Letöltések oldal](https://releases.aspose.com/cells/java/)

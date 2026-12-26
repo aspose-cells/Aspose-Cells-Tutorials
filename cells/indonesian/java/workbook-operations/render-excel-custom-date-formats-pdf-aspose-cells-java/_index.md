@@ -114,16 +114,22 @@ Selamat! Anda telah mempelajari cara menggunakan Aspose.Cells untuk Java untuk m
 - Bereksperimenlah dengan fitur Aspose.Cells lainnya seperti konversi bagan atau manipulasi lembar kerja.
 - Jelajahi pustaka tambahan yang mungkin melengkapi alur kerja Anda.
 ## GYIK szekció
-**Q1: Bagaimana cara menangani format tanggal yang berbeda di berbagai lembar Excel?**
+
+**Q1: Bagaimana cara menangani format tanggal yang berbeda di berbagai lembar Excel?**  
 A1: Pastikan konsistensi dalam pengaturan format tanggal sebelum menyimpan buku kerja ke PDF. Sesuaikan format tanggal menggunakan konfigurasi gaya sel.
-**Q2: Bagaimana jika hasil PDF saya terlihat berbeda dari berkas Excel?**
+
+**Q2: Bagaimana jika hasil PDF saya terlihat berbeda dari berkas Excel?**  
 A2: Verifikasi bahwa format tanggal kustom diterapkan dengan benar dan periksa opsi rendering Aspose.Cells untuk mengetahui adanya perbedaan.
-**Q3: Dapatkah saya mengonversi beberapa file Excel sekaligus?**
+
+**Q3: Dapatkah saya mengonversi beberapa file Excel sekaligus?**  
 A3: Ya, lakukan pengulangan melalui kumpulan file Excel dan terapkan proses konversi secara individual pada masing-masing file.
-**Q4: Apakah mungkin untuk mengotomatiskan konversi ini dalam proses batch?**
+
+**Q4: Apakah mungkin untuk mengotomatiskan konversi ini dalam proses batch?**  
 A4: Tentu saja. Integrasikan kode Java ini ke dalam sistem pemrosesan batch yang lebih besar menggunakan penjadwal atau alat otomatisasi tugas.
-**Q5: Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**
+
+**Q5: Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**  
 A5: Kunjungi forum Aspose untuk bantuan komunitas, atau hubungi dukungan pelanggan mereka secara langsung melalui tautan halaman pembelian yang disediakan dalam sumber daya.
+
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells letöltése](https://releases.aspose.com/cells/java/)

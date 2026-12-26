@@ -106,16 +106,22 @@ När du arbetar med Aspose.Cells för .NET, tänk på dessa prestandatips:
 Nu har du verktygen och kunskapen för att hantera Excel-arbetsböcker med Aspose.Cells för .NET. Den här guiden behandlade hur du konfigurerar din miljö, öppnar och ändrar arbetsböcker och hanterar filsökvägar effektivt. Fortsätt utforska Aspose.Cells funktioner och överväg att integrera dessa färdigheter i större projekt eller arbetsflöden.
 **Nästa steg**Försök att implementera olika manipulationer i arbetsboken, som att uppdatera cellvärden eller lägga till formler, för att fördjupa din förståelse.
 ## FAQ-sektion
-**1. Kan jag använda Aspose.Cells med .NET Core?**
+
+**1. Kan jag använda Aspose.Cells med .NET Core?**  
 Ja, Aspose.Cells stöder både .NET Framework- och .NET Core-applikationer.
-**2. Hur hanterar jag stora Excel-filer effektivt?**
+
+**2. Hur hanterar jag stora Excel-filer effektivt?**  
 Överväg att använda minnesoptimeringsfunktioner som tillhandahålls av Aspose.Cells, till exempel strömmande databehandling.
-**3. Vad händer om min licens löper ut under en provperiod?**
+
+**3. Vad händer om min licens löper ut under en provperiod?**  
 Du kan fortsätta använda testversionen med vissa begränsningar eller begära en förlängning för utvärderingsändamål.
-**4. Kan jag hantera flera kalkylblad samtidigt?**
+
+**4. Kan jag hantera flera kalkylblad samtidigt?**  
 Absolut! Använd loopar för att iterera genom ark och tillämpa ändringar på dem.
-**5. Finns det några begränsningar när man infogar rader i stora datamängder?**
+
+**5. Finns det några begränsningar när man infogar rader i stora datamängder?**  
 Prestandan kan variera beroende på datamängden; testning i din specifika miljö rekommenderas.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)
 - **Ladda ner**: [Hämta Aspose.Cells för .NET](https://releases.aspose.com/cells/net/)

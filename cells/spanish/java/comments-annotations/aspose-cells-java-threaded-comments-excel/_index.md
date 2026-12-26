@@ -152,9 +152,12 @@ Ya domina los conceptos básicos para agregar y administrar comentarios encadena
 Para continuar explorando las capacidades de Aspose.Cells, considere profundizar en funciones más avanzadas como la manipulación de datos y la generación de gráficos.
 ¿Listo para implementar esta solución? Visita [Documentación de Aspose](https://reference.aspose.com/cells/java/) Para obtener más recursos de aprendizaje y ejemplos.
 ## Sección de preguntas frecuentes
-**P1: ¿Qué es Aspose.Cells para Java?**
+
+**P1: ¿Qué es Aspose.Cells para Java?**  
 A1: Es una biblioteca que permite a los desarrolladores crear, modificar y administrar archivos de Excel mediante programación en aplicaciones Java.
-**P2: ¿Cómo instalo Aspose.Cells para mi proyecto?**
+
+**P2: ¿Cómo instalo Aspose.Cells para mi proyecto?**  
 A2: Utilice las dependencias de Maven o Gradle como se mostró anteriormente y asegúrese de tener la configuración JDK adecuada.
-**P3: ¿Puedo agregar varios autores para comentarios?**
+
+**P3: ¿Puedo agregar varios autores para comentarios?**  
 A3: Sí, puedes agregar varios autores para gestionar distintos comentaristas en tu libro de Excel.

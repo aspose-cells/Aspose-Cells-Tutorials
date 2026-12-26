@@ -138,16 +138,22 @@ Mit dieser Anleitung verfügen Sie nun über eine solide Grundlage für die Behe
 - Entdecken Sie zusätzliche Funktionen wie Diagrammerstellung oder erweiterte Formatierung.
 Bereit, die Excel-Dateiverwaltung zu meistern? Testen Sie Aspose.Cells für .NET noch heute!
 ## FAQ-Bereich
-**F: Kann ich Aspose.Cells für .NET ohne Lizenz verwenden?**
+
+**F: Kann ich Aspose.Cells für .NET ohne Lizenz verwenden?**  
 A: Ja, allerdings mit Einschränkungen. Der Erwerb einer temporären oder Volllizenz hebt die Einschränkungen auf und schaltet alle Funktionen frei.
-**F: Wie gehe ich mit Kompatibilitätsproblemen zwischen verschiedenen Excel-Versionen um?**
+
+**F: Wie gehe ich mit Kompatibilitätsproblemen zwischen verschiedenen Excel-Versionen um?**  
 A: Verwenden Sie die `IsExcel2003Compatible` Eigenschaft zum Verwalten der Datenverarbeitung über verschiedene Excel-Versionen hinweg.
-**F: Gibt es Unterstützung für das Erstellen von Diagrammen in Aspose.Cells?**
+
+**F: Gibt es Unterstützung für das Erstellen von Diagrammen in Aspose.Cells?**  
 A: Ja, es unterstützt eine große Bandbreite an Diagrammtypen und Anpassungsoptionen.
-**F: Was passiert, wenn bei langen Textzeichenfolgen Fehler auftreten?**
+
+**F: Was passiert, wenn bei langen Textzeichenfolgen Fehler auftreten?**  
 A: Überprüfen Sie die `IsExcel2003Compatible` Einstellung; sie bestimmt, ob Text abgeschnitten wird oder nicht.
-**F: Kann ich Zellen in Excel-Dateien mit Aspose.Cells formatieren?**
+
+**F: Kann ich Zellen in Excel-Dateien mit Aspose.Cells formatieren?**  
 A: Ja, Sie können Stile wie Schriftgröße und Farbe anpassen und Textumbruch anwenden, um die Lesbarkeit zu verbessern.
+
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)
 - [Laden Sie Aspose.Cells für .NET herunter](https://releases.aspose.com/cells/net/)

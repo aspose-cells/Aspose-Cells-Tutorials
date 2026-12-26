@@ -106,16 +106,22 @@ Pour des performances optimales :
 Ce tutoriel explique comment exporter des valeurs de chaîne HTML depuis des cellules Excel vers un DataTable à l'aide d'Aspose.Cells pour .NET. Cet outil simplifie l'intégration des données Excel avec les applications web, améliorant ainsi la gestion dynamique des informations.
 Pour une exploration plus approfondie, envisagez d’autres fonctionnalités telles que le style et le formatage des fichiers Excel par programmation.
 ## Section FAQ
-**Q1 : Puis-je exporter des chaînes HTML à partir de plusieurs feuilles ?**
+
+**Q1: Puis-je exporter des chaînes HTML à partir de plusieurs feuilles ?**  
 Oui, parcourez chaque feuille de calcul du classeur et appliquez les `ExportDataTable` méthode avec plages ajustées.
-**Q2 : Comment gérer efficacement les fichiers Excel volumineux ?**
+
+**Q2: Comment gérer efficacement les fichiers Excel volumineux ?**  
 Traitez les données par blocs ou utilisez les capacités de streaming d'Aspose.Cells pour gérer efficacement l'utilisation de la mémoire.
-**Q3 : Que faire si mon fichier Excel contient des formules ?**
+
+**Q3: Que faire si mon fichier Excel contient des formules ?**  
 Aspose.Cells évalue les formules et exporte les résultats sous forme de chaînes HTML, garantissant ainsi que les valeurs réelles sont exportées.
-**Q4 : Existe-t-il des limitations sur la taille des plages de cellules pour l’exportation ?**
+
+**Q4: Existe-t-il des limitations sur la taille des plages de cellules pour l’exportation ?**  
 Bien qu'Aspose.Cells prenne en charge de grands ensembles de données, optimisez les plages de données en fonction des besoins et des ressources de l'application.
-**Q5 : Comment personnaliser davantage la sortie de la chaîne HTML ?**
+
+**Q5: Comment personnaliser davantage la sortie de la chaîne HTML ?**  
 Explorez davantage `ExportTableOptions` paramètres permettant d'adapter la sortie à des exigences spécifiques telles que le style des cellules ou la préservation du format.
+
 ## Ressources
 - **Documentation**: [Référence Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)
 - **Télécharger**: [Page des communiqués](https://releases.aspose.com/cells/net/)

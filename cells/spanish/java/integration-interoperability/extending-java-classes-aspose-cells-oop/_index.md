@@ -119,16 +119,22 @@ Siguiendo este tutorial, aprendiste a extender clases en Java usando principios 
 - Experimente con diferentes IDE de Java para optimizar su flujo de trabajo.
 ¡Intenta implementar estos conceptos en tus proyectos hoy y explora más a través de los recursos proporcionados!
 ## Sección de preguntas frecuentes
-**Q1: ¿Qué es OOP en Java?**
-A1: La Programación Orientada a Objetos (OOP) en Java le permite crear programas modulares con componentes reutilizables como clases y objetos.
-**P2: ¿Cómo manejo múltiples dependencias en Maven/Gradle?**
-A2: Asegúrese de que todas las dependencias requeridas estén correctamente enumeradas en su `pom.xml` o `build.gradle`.
-**P3: ¿Qué es una llamada a un constructor de superclase?**
-A3: Es una inicialización de la clase padre (`Person`) desde dentro de su subclase (`Individual`).
-**P4: ¿Cómo puedo optimizar la gestión de la memoria de Java con Aspose.Cells?**
-A4: Utilice estructuras de datos eficientes y administre grandes conjuntos de datos de manera inteligente para minimizar el uso de memoria.
-**Q5: ¿Puedo utilizar Aspose.Cells sin una licencia de compra para fines comerciales?**
-A5: Puedes comenzar con una prueba gratuita pero debes adquirir una licencia adecuada para uso comercial.
+
+**¿Qué es OOP en Java?**  
+A: La Programación Orientada a Objetos (OOP) en Java le permite crear programas modulares con componentes reutilizables como clases y objetos.
+
+**¿Cómo manejo múltiples dependencias en Maven/Gradle?**  
+A: Asegúrese de que todas las dependencias requeridas estén correctamente enumeradas en su `pom.xml` o `build.gradle`.
+
+**¿Qué es una llamada a un constructor de superclase?**  
+A: Es una inicialización de la clase padre (`Person`) desde dentro de su subclase (`Individual`).
+
+**¿Cómo puedo optimizar la gestión de la memoria de Java con Aspose.Cells?**  
+A: Utilice estructuras de datos eficientes y administre grandes conjuntos de datos de manera inteligente para minimizar el uso de memoria.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia de compra para fines comerciales?**  
+A: Puedes comenzar con una prueba gratuita pero debes adquirir una licencia adecuada para uso comercial.
+
 ## Recursos
 - **Documentación**: [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Descargar**: [Versiones de Java de Aspose.Cells](https://releases.aspose.com/cells/java/)

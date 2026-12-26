@@ -138,16 +138,22 @@ En suivant ce guide, vous disposez désormais de bases solides pour gérer les p
 - Découvrez des fonctionnalités supplémentaires telles que la création de graphiques ou le formatage avancé.
 Prêt à maîtriser la gestion de fichiers Excel ? Essayez Aspose.Cells pour .NET dès aujourd'hui !
 ## Section FAQ
-**Q : Puis-je utiliser Aspose.Cells pour .NET sans licence ?**
-R : Oui, mais avec certaines limitations. L'acquisition d'une licence temporaire ou complète supprime les restrictions et débloque toutes les fonctionnalités.
-**Q : Comment gérer les problèmes de compatibilité entre les différentes versions d’Excel ?**
-A : Utilisez le `IsExcel2003Compatible` propriété permettant de gérer la gestion des données dans différentes versions d'Excel.
-**Q : Existe-t-il un support pour la création de graphiques dans Aspose.Cells ?**
-R : Oui, il prend en charge une large gamme de types de graphiques et d’options de personnalisation.
-**Q : Que se passe-t-il si je rencontre des erreurs avec de longues chaînes de texte ?**
-A : Vérifiez le `IsExcel2003Compatible` paramètre ; il détermine si le texte sera tronqué ou non.
-**Q : Puis-je formater des cellules dans des fichiers Excel à l’aide d’Aspose.Cells ?**
-R : Oui, vous pouvez ajuster les styles comme la taille de la police, la couleur et appliquer un habillage du texte pour améliorer la lisibilité.
+
+**Q: Puis-je utiliser Aspose.Cells pour .NET sans licence ?**  
+Oui, mais avec certaines limitations. L'acquisition d'une licence temporaire ou complète supprime les restrictions et débloque toutes les fonctionnalités.
+
+**Q: Comment gérer les problèmes de compatibilité entre les différentes versions d’Excel ?**  
+Utilisez le `IsExcel2003Compatible` propriété permettant de gérer la gestion des données dans différentes versions d'Excel.
+
+**Q: Existe-t-il un support pour la création de graphiques dans Aspose.Cells ?**  
+Oui, il prend en charge une large gamme de types de graphiques et d’options de personnalisation.
+
+**Q: Que se passe-t-il si je rencontre des erreurs avec de longues chaînes de texte ?**  
+Vérifiez le `IsExcel2003Compatible` paramètre ; il détermine si le texte sera tronqué ou non.
+
+**Q: Puis-je formater des cellules dans des fichiers Excel à l’aide d’Aspose.Cells ?**  
+Oui, vous pouvez ajuster les styles comme la taille de la police, la couleur et appliquer un habillage du texte pour améliorer la lisibilité.
+
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Télécharger Aspose.Cells pour .NET](https://releases.aspose.com/cells/net/)

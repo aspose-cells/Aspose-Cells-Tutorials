@@ -118,16 +118,22 @@ Maintenant que vous savez convertir des fichiers Excel en images PNG avec Aspose
 - Explorez la documentation complète sur [Documentation Aspose](https://reference.aspose.com/cells/java/).
 Prêt à convertir vos fichiers Excel ? Implémentez cette solution dans votre prochain projet et découvrez comment elle optimise le partage de données !
 ## Section FAQ
-**Q1 : Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-A1 : Oui, avec une gestion appropriée de la mémoire et un traitement par lots, Aspose.Cells peut gérer efficacement les fichiers volumineux.
-**Q2 : Existe-t-il une limite au nombre d'images que je peux générer à partir d'une seule feuille de calcul ?**
-A2 : La limite dépend des ressources de votre système ; cependant, Aspose.Cells peut restituer des feuilles de calcul étendues dans plusieurs PNG selon les besoins.
-**Q3 : Comment ajuster la résolution de l’image lors de la conversion de feuilles Excel ?**
-A3 : Utilisation `ImageOrPrintOptions.setResolution()` pour définir le DPI souhaité pour vos images.
-**Q4 : Cette méthode peut-elle convertir toutes les feuilles de calcul d’un classeur à la fois ?**
-A4 : Vous pouvez parcourir chaque feuille de calcul en utilisant `book.getWorksheets().get(i)` et appliquer le même processus de rendu.
-**Q5 : Que faire si je souhaite enregistrer dans des formats autres que PNG ?**
-A5 : Aspose.Cells prend en charge divers formats comme JPEG, BMP ou TIFF. Ajuster `setImageType()` par conséquent.
+
+**Q1: Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+A1: Oui, avec une gestion appropriée de la mémoire et un traitement par lots, Aspose.Cells peut gérer efficacement les fichiers volumineux.
+
+**Q2: Existe-t-il une limite au nombre d'images que je peux générer à partir d'une seule feuille de calcul ?**  
+A2: La limite dépend des ressources de votre système ; cependant, Aspose.Cells peut restituer des feuilles de calcul étendues dans plusieurs PNG selon les besoins.
+
+**Q3: Comment ajuster la résolution de l’image lors de la conversion de feuilles Excel ?**  
+A3: Utilisation `ImageOrPrintOptions.setResolution()` pour définir le DPI souhaité pour vos images.
+
+**Q4: Cette méthode peut-elle convertir toutes les feuilles de calcul d’un classeur à la fois ?**  
+A4: Vous pouvez parcourir chaque feuille de calcul en utilisant `book.getWorksheets().get(i)` et appliquer le même processus de rendu.
+
+**Q5: Que faire si je souhaite enregistrer dans des formats autres que PNG ?**  
+A5: Aspose.Cells prend en charge divers formats comme JPEG, BMP ou TIFF. Ajuster `setImageType()` par conséquent.
+
 ## Ressources
 - **Documentation**: [Documentation des cellules Aspose](https://reference.aspose.com/cells/java/)
 - **Télécharger**: [Sorties d'Aspose](https://releases.aspose.com/cells/java/)

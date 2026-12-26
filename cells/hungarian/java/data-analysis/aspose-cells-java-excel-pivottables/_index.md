@@ -155,16 +155,21 @@ Megtanultad, hogyan hozhatsz létre Excel-munkafüzeteket, hogyan töltheted fel
 Következő lépésként fedezze fel az Aspose.Cells további funkcióit, például a diagramkészítést vagy a speciális formázási lehetőségeket. Kísérletezzen ezekkel a funkciókkal, hogy teljes mértékben kihasználhassa az Excel alkalmazásaiban rejlő lehetőségeket.
 
 ## GYIK szekció
-**1. Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalizálja a memóriahasználatot az objektumok életciklusainak kezelésével, és fontolja meg a feladatok kisebb részekre bontását.
-**2. Használhatom az Aspose.Cells for Java-t egy webes alkalmazásban?**
-   - Igen, zökkenőmentesen integrálható webes alkalmazásokba, dinamikusan generálva Excel-jelentéseket.
-**3. Az Excelen kívül más fájlformátumok is támogatottak?**
-   - Az Aspose.Cells számos táblázatkezelő formátumot támogat, beleértve a CSV-t és a PDF-et.
-**4. Hogyan alkalmazhatok egyéni formázást a cellákra az Aspose.Cells-ben?**
-   - Használd a `Style` osztály a cella megjelenésének testreszabásához, például a betűmérethez, színhez és szegélyekhez.
-**5. Mit tegyek, ha hibákat tapasztalok a kimutatástábla létrehozása során?**
-   - Győződjön meg arról, hogy az adattartomány helyesen van definiálva, és ellenőrizze a mezőkonfigurációk esetleges eltéréseit.
+
+**1. Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalizálja a memóriahasználatot az objektumok életciklusainak kezelésével, és fontolja meg a feladatok kisebb részekre bontását.
+
+**2. Használhatom az Aspose.Cells for Java-t egy webes alkalmazásban?**  
+Igen, zökkenőmentesen integrálható webes alkalmazásokba, dinamikusan generálva Excel-jelentéseket.
+
+**3. Az Excelen kívül más fájlformátumok is támogatottak?**  
+Az Aspose.Cells számos táblázatkezelő formátumot támogat, beleértve a CSV-t és a PDF-et.
+
+**4. Hogyan alkalmazhatok egyéni formázást a cellákra az Aspose.Cells-ben?**  
+Használd a `Style` osztály a cella megjelenésének testreszabásához, például a betűmérethez, színhez és szegélyekhez.
+
+**5. Mit tegyek, ha hibákat tapasztalok a kimutatástábla létrehozása során?**  
+Győződjön meg arról, hogy az adattartomány helyesen van definiálva, és ellenőrizze a mezőkonfigurációk esetleges eltéréseit.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

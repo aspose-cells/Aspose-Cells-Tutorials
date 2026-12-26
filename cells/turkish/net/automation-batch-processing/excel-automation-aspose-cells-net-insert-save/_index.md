@@ -106,16 +106,22 @@ string outputFilePath = outputDir + "/output.out.xls";
 Artık Aspose.Cells for .NET kullanarak Excel çalışma kitaplarını düzenlemek için gereken araçlara ve bilgiye sahipsiniz. Bu kılavuz, ortamınızı kurmayı, çalışma kitaplarını açmayı ve değiştirmeyi ve dosya yollarını verimli bir şekilde yönetmeyi ele aldı. Aspose.Cells yeteneklerini keşfetmeye devam edin ve bu becerileri daha büyük projelere veya iş akışlarına entegre etmeyi düşünün.
 **Sonraki Adımlar**: Anlayışınızı derinleştirmek için hücre değerlerini güncellemek veya formüller eklemek gibi farklı çalışma kitabı işlemlerini uygulamayı deneyin.
 ## SSS Bölümü
-**1. Aspose.Cells'i .NET Core ile kullanabilir miyim?**
+
+**1. Aspose.Cells'i .NET Core ile kullanabilir miyim?**  
 Evet, Aspose.Cells hem .NET Framework hem de .NET Core uygulamalarını destekler.
-**2. Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
+
+**2. Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
 Aspose.Cells tarafından sağlanan veri akışı işleme gibi bellek optimizasyon özelliklerini kullanmayı düşünün.
-**3. Deneme süresi içerisinde lisansım sona ererse ne olur?**
+
+**3. Deneme süresi içerisinde lisansım sona ererse ne olur?**  
 Deneme sürümünü bazı kısıtlamalarla kullanmaya devam edebilir veya değerlendirme amaçlı uzatma talebinde bulunabilirsiniz.
-**4. Birden fazla çalışma sayfasını aynı anda yönetebilir miyim?**
+
+**4. Birden fazla çalışma sayfasını aynı anda yönetebilir miyim?**  
 Kesinlikle! Sayfalar arasında yineleme yapmak ve değişiklikleri uygulamak için döngüleri kullanın.
-**5. Büyük veri kümelerine satır eklerken herhangi bir sınırlama var mıdır?**
+
+**5. Büyük veri kümelerine satır eklerken herhangi bir sınırlama var mıdır?**  
 Performans, veri kümesinin boyutuna göre değişebilir; kendi ortamınızda test yapmanız önerilir.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)
 - **İndirmek**: [.NET için Aspose.Cells'i edinin](https://releases.aspose.com/cells/net/)

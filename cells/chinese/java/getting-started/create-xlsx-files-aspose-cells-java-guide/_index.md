@@ -121,16 +121,21 @@ System.out.println("Worksheets are saved successfully.");
 为了进一步探索 Aspose.Cells 的功能，您可以尝试更高级的功能，例如数据处理和图表创建。不妨在您的下一个项目中尝试运用这些技巧。
 
 ## 常见问题解答部分
-**1. 如何使用 Aspose.Cells 更新现有的 XLSX 文件？**
-   - 加载工作簿 `Workbook workbook = new Workbook("existingFile.xlsx");` 然后根据需要进行修改。
-**2. 我可以使用 Aspose.Cells Java 在 Excel 文件中创建图表吗？**
-   - 是的，Aspose.Cells 支持以编程方式创建各种类型的图表。
-**3. 是否可以使用 Aspose.Cells for Java 对单元格应用格式？**
-   - 当然！您可以设置单元格格式，包括字体样式和单元格边框。
-**4. 如果在使用 Aspose.Cells 保存文件时遇到错误怎么办？**
-   - 检查您的文件路径权限并确保所有依赖项都已正确配置。
-**5. Aspose.Cells 能有效处理非常大的 Excel 文件吗？**
-   - 是的，使用流式 API 可以帮助有效地管理大文件的内存使用情况。
+
+**1. 如何使用 Aspose.Cells 更新现有的 XLSX 文件？**  
+加载工作簿 `Workbook workbook = new Workbook("existingFile.xlsx");` 然后根据需要进行修改。
+
+**2. 我可以使用 Aspose.Cells Java 在 Excel 文件中创建图表吗？**  
+是的，Aspose.Cells 支持以编程方式创建各种类型的图表。
+
+**3. 是否可以使用 Aspose.Cells for Java 对单元格应用格式？**  
+当然！您可以设置单元格格式，包括字体样式和单元格边框。
+
+**4. 如果在使用 Aspose.Cells 保存文件时遇到错误怎么办？**  
+检查您的文件路径权限并确保所有依赖项都已正确配置。
+
+**5. Aspose.Cells 能有效处理非常大的 Excel 文件吗？**  
+是的，使用流式 API 可以帮助有效地管理大文件的内存使用情况。
 
 ## 资源
 - **文档：** [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)

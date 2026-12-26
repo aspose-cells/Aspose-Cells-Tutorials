@@ -131,16 +131,22 @@ Anda kini telah menguasai pemformatan bersyarat yang dinamis dan canggih di Exce
 - Integrasikan teknik ini ke dalam proyek atau alur kerja yang lebih besar.
 - Jelajahi pilihan penyesuaian lebih lanjut dalam Aspose.Cells.
 ## GYIK szekció
-**1. Mi az Aspose.Cells .NET-hez?**
+
+**1. Mi az Aspose.Cells .NET-hez?**  
 Aspose.Cells untuk .NET adalah pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan merender lembar kerja Excel secara terprogram menggunakan C#.
-**2. Bagaimana cara menerapkan pemformatan bersyarat ke beberapa lembar sekaligus?**
+
+**2. Bagaimana cara menerapkan pemformatan bersyarat ke beberapa lembar sekaligus?**  
 Ulangi setiap lembar kerja dalam buku kerja dan terapkan format kondisional yang Anda inginkan satu per satu.
-**3. Dapatkah saya menyesuaikan rangkaian ikon di luar opsi yang telah ditetapkan sebelumnya?**
+
+**3. Dapatkah saya menyesuaikan rangkaian ikon di luar opsi yang telah ditetapkan sebelumnya?**  
 Saat ini, Aspose.Cells menawarkan serangkaian ikon yang telah ditentukan sebelumnya; namun, Anda dapat mensimulasikan ikon khusus dengan menggabungkan fitur lain secara kreatif.
-**4. Apakah ada dukungan untuk .NET Core atau .NET 6+?**
+
+**4. Apakah ada dukungan untuk .NET Core atau .NET 6+?**  
 Ya, Aspose.Cells kompatibel dengan semua kerangka kerja .NET modern termasuk .NET Core dan .NET 6+.
-**5. Di mana saya dapat menemukan contoh penggunaan Aspose.Cells yang lebih canggih?**
+
+**5. Di mana saya dapat menemukan contoh penggunaan Aspose.Cells yang lebih canggih?**  
 Látogassa meg a [Repositori GitHub Aspose.Cells](https://github.com/aspose-cells) untuk koleksi lengkap contoh kode dan kasus penggunaan.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Aspose.Cells letöltések](https://releases.aspose.com/cells/net/)

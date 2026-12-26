@@ -114,16 +114,22 @@ When working with Aspose.Cells in Java, consider the following for optimal perfo
 You now have a solid understanding of how to remove worksheets from an Excel workbook using Aspose.Cells for Java. By following this guide, you can automate and streamline your data management processes effectively.
 For further exploration, consider delving into other features offered by Aspose.Cells, such as creating charts or applying styles programmatically.
 ## FAQ Section
-**Q: How do I remove multiple worksheets at once?**
+
+**Q: How do I remove multiple worksheets at once?**  
 A: Iterate through indices in a loop to call `removeAt()` for each sheet you want to delete.
-**Q: Can I use Aspose.Cells with other programming languages?**
+
+**Q: Can I use Aspose.Cells with other programming languages?**  
 A: Yes, Aspose provides libraries for .NET, C++, Python, and more. Check the [Aspose website](https://reference.aspose.com/cells/java/) for details.
-**Q: What if my file is in a different format (e.g., XLSX)?**
+
+**Q: What if my file is in a different format (e.g., XLSX)?**  
 A: Aspose.Cells supports various Excel formats, including `.xlsx`. Simply adjust your file paths accordingly.
-**Q: How do I handle exceptions during workbook operations?**
+
+**Q: How do I handle exceptions during workbook operations?**  
 A: Use try-catch blocks to manage exceptions and ensure streams are closed in the `finally` block for cleanup.
-**Q: Is there a limit on the number of worksheets I can remove at once?**
+
+**Q: Is there a limit on the number of worksheets I can remove at once?**  
 A: No, but be mindful of performance implications when dealing with very large workbooks.
+
 ## Resources
 For more comprehensive guides and documentation:
 - **Documentation**: [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

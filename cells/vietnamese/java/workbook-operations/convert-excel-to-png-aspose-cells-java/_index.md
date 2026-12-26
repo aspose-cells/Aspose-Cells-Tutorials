@@ -118,16 +118,22 @@ Bây giờ bạn đã biết cách chuyển đổi tệp Excel thành hình ản
 - Khám phá tài liệu đầy đủ tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
 Sẵn sàng bắt đầu chuyển đổi các tệp Excel của bạn? Triển khai giải pháp này trong dự án tiếp theo của bạn và xem cách nó cải thiện việc chia sẻ dữ liệu!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-A1: Có, với khả năng quản lý bộ nhớ và xử lý hàng loạt phù hợp, Aspose.Cells có thể xử lý các tệp lớn một cách hiệu quả.
-**Câu hỏi 2: Có giới hạn số lượng hình ảnh tôi có thể tạo từ một bảng tính không?**
-A2: Giới hạn phụ thuộc vào tài nguyên hệ thống của bạn; tuy nhiên, Aspose.Cells có thể kết xuất các bảng tính mở rộng thành nhiều tệp PNG khi cần.
-**Câu hỏi 3: Làm thế nào để điều chỉnh độ phân giải hình ảnh khi chuyển đổi bảng tính Excel?**
-A3: Sử dụng `ImageOrPrintOptions.setResolution()` để xác định DPI mong muốn cho hình ảnh của bạn.
-**Câu hỏi 4: Phương pháp này có thể chuyển đổi tất cả các trang tính trong một bảng tính cùng một lúc không?**
-A4: Bạn có thể lặp qua từng trang tính bằng cách sử dụng `book.getWorksheets().get(i)` và áp dụng quy trình kết xuất tương tự.
-**Câu hỏi 5: Tôi phải làm sao nếu muốn lưu ở định dạng khác ngoài PNG?**
-A5: Aspose.Cells hỗ trợ nhiều định dạng khác nhau như JPEG, BMP hoặc TIFF. Điều chỉnh `setImageType()` theo đó.
+
+**Câu hỏi 1: Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+A: Có, với khả năng quản lý bộ nhớ và xử lý hàng loạt phù hợp, Aspose.Cells có thể xử lý các tệp lớn một cách hiệu quả.
+
+**Câu hỏi 2: Có giới hạn số lượng hình ảnh tôi có thể tạo từ một bảng tính không?**  
+A: Giới hạn phụ thuộc vào tài nguyên hệ thống của bạn; tuy nhiên, Aspose.Cells có thể kết xuất các bảng tính mở rộng thành nhiều tệp PNG khi cần.
+
+**Câu hỏi 3: Làm thế nào để điều chỉnh độ phân giải hình ảnh khi chuyển đổi bảng tính Excel?**  
+A: Sử dụng `ImageOrPrintOptions.setResolution()` để xác định DPI mong muốn cho hình ảnh của bạn.
+
+**Câu hỏi 4: Phương pháp này có thể chuyển đổi tất cả các trang tính trong một bảng tính cùng một lúc không?**  
+A: Bạn có thể lặp qua từng trang tính bằng cách sử dụng `book.getWorksheets().get(i)` và áp dụng quy trình kết xuất tương tự.
+
+**Câu hỏi 5: Tôi phải làm sao nếu muốn lưu ở định dạng khác ngoài PNG?**  
+A: Aspose.Cells hỗ trợ nhiều định dạng khác nhau như JPEG, BMP hoặc TIFF. Điều chỉnh `setImageType()` theo đó.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu về Aspose Cells](https://reference.aspose.com/cells/java/)
 - **Tải về**: [Aspose phát hành](https://releases.aspose.com/cells/java/)

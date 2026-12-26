@@ -109,16 +109,22 @@ Amikor Java-ban az Aspose.Cells-szel dolgozol, az optimális teljesítmény érd
 Most már alaposan ismeri a munkalapok eltávolítását egy Excel-munkafüzetből az Aspose.Cells for Java segítségével. Ezt az útmutatót követve hatékonyan automatizálhatja és egyszerűsítheti adatkezelési folyamatait.
 További felfedezéshez érdemes lehet megfontolni az Aspose.Cells által kínált egyéb funkciókat, például diagramok létrehozását vagy stílusok programozott alkalmazását.
 ## GYIK szekció
-**K: Hogyan távolíthatok el egyszerre több munkalapot?**
-A: Indexeken keresztül haladva hívható egy ciklus `removeAt()` minden törölni kívánt munkalaphoz.
-**K: Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-V: Igen, az Aspose biztosít könyvtárakat .NET, C++, Python és más nyelvekhez. Ellenőrizze a [Aspose weboldal](https://reference.aspose.com/cells/java/) a részletekért.
-**K: Mi van, ha a fájlom más formátumú (pl. XLSX)?**
-A: Az Aspose.Cells számos Excel formátumot támogat, beleértve a következőket: `.xlsx`Egyszerűen módosítsa a fájlelérési utakat ennek megfelelően.
-**K: Hogyan kezelhetem a kivételeket a munkafüzet-műveletek során?**
-A: Használjon try-catch blokkokat a kivételek kezelésére és a streamek lezárásának biztosítására a `finally` blokk a tisztításhoz.
-**K: Van-e korlátja annak, hogy egyszerre hány munkalapot távolíthatok el?**
-V: Nem, de nagyon nagy munkafüzetek kezelésekor vegye figyelembe a teljesítményre gyakorolt hatásokat.
+
+**K: Hogyan távolíthatok el egyszerre több munkalapot?**  
+Indexeken keresztül haladva hívható egy ciklus `removeAt()` minden törölni kívánt munkalaphoz.
+
+**K: Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, az Aspose biztosít könyvtárakat .NET, C++, Python és más nyelvekhez. Ellenőrizze a [Aspose weboldal](https://reference.aspose.com/cells/java/) a részletekért.
+
+**K: Mi van, ha a fájlom más formátumú (pl. XLSX)?**  
+Az Aspose.Cells számos Excel formátumot támogat, beleértve a következőket: `.xlsx`Egyszerűen módosítsa a fájlelérési utakat ennek megfelelően.
+
+**K: Hogyan kezelhetem a kivételeket a munkafüzet-műveletek során?**  
+Használjon try-catch blokkokat a kivételek kezelésére és a streamek lezárásának biztosítására a `finally` blokk a tisztításhoz.
+
+**K: Van-e korlátja annak, hogy egyszerre hány munkalapot távolíthatok el?**  
+Nem, de nagyon nagy munkafüzetek kezelésekor vegye figyelembe a teljesítményre gyakorolt hatásokat.
+
 ## Erőforrás
 Részletesebb útmutatókért és dokumentációkért:
 - **Dokumentáció**: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

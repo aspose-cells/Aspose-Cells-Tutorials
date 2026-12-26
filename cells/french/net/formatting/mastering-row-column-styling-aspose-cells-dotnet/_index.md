@@ -137,16 +137,22 @@ Vous savez maintenant comment styliser les lignes et les colonnes d'un fichier E
 - Intégrez cette fonctionnalité dans des applications de traitement Excel plus volumineuses.
 Prêt à vous lancer ? Essayez la solution et découvrez comment elle transforme votre flux de travail !
 ## Section FAQ
-**Q1 : À quoi sert Aspose.Cells pour .NET ?**
-A1 : Il s'agit d'une bibliothèque permettant de travailler avec des fichiers Excel en C#, vous permettant de créer, de modifier et de styliser des classeurs par programmation.
-**Q2 : Comment modifier la taille de la police à l’aide d’Aspose.Cells ?**
-A2 : Utilisation `style.Font.Size` propriété permettant de définir la taille de police souhaitée avant de l'appliquer aux cellules ou aux lignes.
-**Q3 : Puis-je appliquer plusieurs styles à différentes parties d’une ligne simultanément ?**
-A3 : Oui, créez et appliquez des styles individuels selon vos besoins pour des plages de cellules spécifiques dans une ligne.
-**Q4 : Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**
-A4 : Il prend en charge divers formats de fichiers Excel, notamment XLSX, XLS, CSV, etc.
-**Q5 : Comment gérer efficacement de grands ensembles de données dans Aspose.Cells ?**
-A5 : Utilisez les capacités de traitement de données d’Aspose, telles que les opérations en masse et la mise en cache, pour gérer efficacement de grands ensembles de données.
+
+**Q1: À quoi sert Aspose.Cells pour .NET ?**  
+A1: Il s'agit d'une bibliothèque permettant de travailler avec des fichiers Excel en C#, vous permettant de créer, de modifier et de styliser des classeurs par programmation.
+
+**Q2: Comment modifier la taille de la police à l’aide d’Aspose.Cells ?**  
+A2: Utilisation `style.Font.Size` propriété permettant de définir la taille de police souhaitée avant de l'appliquer aux cellules ou aux lignes.
+
+**Q3: Puis-je appliquer plusieurs styles à différentes parties d’une ligne simultanément ?**  
+A3: Oui, créez et appliquez des styles individuels selon vos besoins pour des plages de cellules spécifiques dans une ligne.
+
+**Q4: Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**  
+A4: Il prend en charge divers formats de fichiers Excel, notamment XLSX, XLS, CSV, etc.
+
+**Q5: Comment gérer efficacement de grands ensembles de données dans Aspose.Cells ?**  
+A5: Utilisez les capacités de traitement de données d’Aspose, telles que les opérations en masse et la mise en cache, pour gérer efficacement de grands ensembles de données.
+
 ## Ressources
 - **Documentation**: [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Télécharger**: [Téléchargements d'Aspose.Cells pour .NET](https://releases.aspose.com/cells/net/)

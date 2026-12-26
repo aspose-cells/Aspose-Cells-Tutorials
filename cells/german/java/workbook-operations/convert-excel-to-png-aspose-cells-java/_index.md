@@ -118,16 +118,22 @@ Nachdem Sie gelernt haben, wie Sie Excel-Dateien mit Aspose.Cells in PNG-Bilder 
 - Die vollständige Dokumentation finden Sie unter [Aspose-Dokumentation](https://reference.aspose.com/cells/java/).
 Bereit für die Konvertierung Ihrer Excel-Dateien? Implementieren Sie diese Lösung in Ihrem nächsten Projekt und überzeugen Sie sich selbst, wie sie den Datenaustausch verbessert!
 ## FAQ-Bereich
-**F1: Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
+
+**F1: Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
 A1: Ja, mit der richtigen Speicherverwaltung und Stapelverarbeitung kann Aspose.Cells große Dateien effektiv verarbeiten.
-**F2: Gibt es eine Begrenzung für die Anzahl der Bilder, die ich aus einem einzelnen Arbeitsblatt generieren kann?**
+
+**F2: Gibt es eine Begrenzung für die Anzahl der Bilder, die ich aus einem einzelnen Arbeitsblatt generieren kann?**  
 A2: Die Begrenzung hängt von den Ressourcen Ihres Systems ab. Aspose.Cells kann jedoch umfangreiche Arbeitsblätter nach Bedarf in mehrere PNGs rendern.
-**F3: Wie passe ich die Bildauflösung beim Konvertieren von Excel-Tabellen an?**
+
+**F3: Wie passe ich die Bildauflösung beim Konvertieren von Excel-Tabellen an?**  
 A3: Verwendung `ImageOrPrintOptions.setResolution()` um die gewünschte DPI für Ihre Bilder festzulegen.
-**F4: Kann diese Methode alle Arbeitsblätter in einer Arbeitsmappe auf einmal konvertieren?**
+
+**F4: Kann diese Methode alle Arbeitsblätter in einer Arbeitsmappe auf einmal konvertieren?**  
 A4: Sie können jedes Arbeitsblatt durchlaufen, indem Sie `book.getWorksheets().get(i)` und wenden Sie denselben Rendering-Prozess an.
-**F5: Was ist, wenn ich in anderen Formaten als PNG speichern möchte?**
+
+**F5: Was ist, wenn ich in anderen Formaten als PNG speichern möchte?**  
 A5: Aspose.Cells unterstützt verschiedene Formate wie JPEG, BMP oder TIFF. Anpassen `setImageType()` entsprechend.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose Cells Dokumentation](https://reference.aspose.com/cells/java/)
 - **Herunterladen**: [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/java/)

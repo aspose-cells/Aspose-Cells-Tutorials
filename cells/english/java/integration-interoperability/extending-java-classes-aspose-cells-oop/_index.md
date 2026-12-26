@@ -124,16 +124,22 @@ By following this tutorial, you've learned how to extend classes in Java using O
 - Experiment with different Java IDEs to optimize your workflow.
 Try implementing these concepts in your projects today, and explore further through the resources provided!
 ## FAQ Section
-**Q1: What is OOP in Java?**
+
+**Q1: What is OOP in Java?**  
 A1: Object-Oriented Programming (OOP) in Java allows you to create modular programs with reusable components like classes and objects.
-**Q2: How do I handle multiple dependencies in Maven/Gradle?**
+
+**Q2: How do I handle multiple dependencies in Maven/Gradle?**  
 A2: Ensure all required dependencies are correctly listed within your `pom.xml` or `build.gradle`.
-**Q3: What is a superclass constructor call?**
+
+**Q3: What is a superclass constructor call?**  
 A3: It's an initialization of the parent class (`Person`) from within its subclass (`Individual`).
-**Q4: How do I optimize Java memory management with Aspose.Cells?**
+
+**Q4: How do I optimize Java memory management with Aspose.Cells?**  
 A4: Use efficient data structures and manage large datasets wisely to minimize memory usage.
-**Q5: Can I use Aspose.Cells without a purchase license for commercial purposes?**
+
+**Q5: Can I use Aspose.Cells without a purchase license for commercial purposes?**  
 A5: You can start with a free trial but must acquire a proper license for commercial use.
+
 ## Resources
 - **Documentation**: [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)
 - **Download**: [Aspose.Cells Java Releases](https://releases.aspose.com/cells/java/)

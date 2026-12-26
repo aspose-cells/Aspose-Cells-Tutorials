@@ -177,16 +177,21 @@ Kini Anda memiliki dasar yang kuat untuk mendesain file Excel secara terprogram 
 Untuk terus meningkatkan keterampilan Anda, jelajahi fungsi tambahan di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)Cobalah menerapkan teknik ini dalam proyek Anda untuk melihat dampaknya secara langsung.
 
 ## GYIK szekció
-**1. Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan Maven atau Gradle seperti yang ditunjukkan di atas dan sertakan dependensi dalam berkas konfigurasi proyek Anda.
-**2. Dapatkah saya menerapkan gaya yang berbeda dalam buku kerja yang sama?**
-   - Ya, Anda dapat membuat beberapa gaya dengan atribut unik dan menerapkannya ke berbagai sel atau rentang.
-**3. Bagaimana jika saya ingin mengubah format angka gaya sel nanti?**
-   - Ubah atribut objek gaya menggunakan metode seperti `setNumber()` lalu memperbaruinya di semua referensi.
-**4. Bagaimana cara menangani buku kerja besar secara efisien dengan Aspose.Cells?**
-   - Muat hanya lembar yang diperlukan, terapkan gaya secara bertahap, dan buang objek yang tidak diperlukan untuk mengosongkan memori.
-**5. Apakah ada batasan jumlah gaya yang dapat saya tentukan?**
-   - Meskipun Aspose.Cells mendukung beragam gaya, sebaiknya gaya-gaya tersebut tetap terorganisasi dan diberi nama agar mudah dikelola.
+
+**1. Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan Maven atau Gradle seperti yang ditunjukkan di atas dan sertakan dependensi dalam berkas konfigurasi proyek Anda.
+
+**2. Dapatkah saya menerapkan gaya yang berbeda dalam buku kerja yang sama?**  
+Ya, Anda dapat membuat beberapa gaya dengan atribut unik dan menerapkannya ke berbagai sel atau rentang.
+
+**3. Bagaimana jika saya ingin mengubah format angka gaya sel nanti?**  
+Ubah atribut objek gaya menggunakan metode seperti `setNumber()` lalu memperbaruinya di semua referensi.
+
+**4. Bagaimana cara menangani buku kerja besar secara efisien dengan Aspose.Cells?**  
+Muat hanya lembar yang diperlukan, terapkan gaya secara bertahap, dan buang objek yang tidak diperlukan untuk mengosongkan memori.
+
+**5. Apakah ada batasan jumlah gaya yang dapat saya tentukan?**  
+Meskipun Aspose.Cells mendukung beragam gaya, sebaiknya gaya-gaya tersebut tetap terorganisasi dan diberi nama agar mudah dikelola.
 
 ## Erőforrás
 - **Dokumentáció:** [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

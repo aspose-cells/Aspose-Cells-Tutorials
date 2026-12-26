@@ -99,16 +99,22 @@ Aspose.Cells for .NET 可用于各种实际场景：
 探索 Aspose.Cells 的更多功能，例如数据验证、条件格式和图表操作，以增强您的 Excel 自动化功能。
 我们鼓励您尝试实施这些解决方案并在您的项目中探索 Aspose.Cells for .NET 的全部潜力。
 ## 常见问题解答部分
-**Q1：什么是命名范围？**
+
+**什么是命名范围？**  
 命名范围允许您为特定范围的单元格分配易于记忆的名称，从而简化公式或宏内的引用。
-**Q2：我可以同时操作多个工作表吗？**
+
+**我可以同时操作多个工作表吗？**  
 是的，Aspose.Cells 支持对多个工作表进行操作，让您可以有效地管理不同工作表上的数据。
-**问题 3：如何使用 Aspose.Cells 处理大型 Excel 文件？**
+
+**如何使用 Aspose.Cells 处理大型 Excel 文件？**  
 利用流式传输功能，并通过在使用后释放对象来优化内存使用。考虑将任务分解成更小的块。
-**Q4：除了 XLSX 之外，还支持其他文件格式吗？**
+
+**除了 XLSX 之外，还支持其他文件格式吗？**  
 Aspose.Cells 支持多种电子表格格式，包括 CSV、ODS 等。
-**Q5：如何处理 Aspose.Cells 操作中的异常？**
+
+**如何处理 Aspose.Cells 操作中的异常？**  
 在代码周围实现 try-catch 块，以便优雅地管理潜在错误并将其记录下来以供调试目的。
+
 ## 资源
 - **文档：** [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/)
 - **下载：** [发布页面](https://releases.aspose.com/cells/net/)

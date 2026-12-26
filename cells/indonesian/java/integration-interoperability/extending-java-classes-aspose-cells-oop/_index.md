@@ -119,16 +119,22 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara memperluas kelas di J
 - Bereksperimenlah dengan berbagai IDE Java untuk mengoptimalkan alur kerja Anda.
 Cobalah menerapkan konsep ini dalam proyek Anda hari ini, dan jelajahi lebih lanjut melalui sumber daya yang disediakan!
 ## GYIK szekció
-**Q1: Apa itu OOP di Java?**
+
+**Q1: Apa itu OOP di Java?**  
 A1: Pemrograman Berorientasi Objek (OOP) di Java memungkinkan Anda membuat program modular dengan komponen yang dapat digunakan kembali seperti kelas dan objek.
-**Q2: Bagaimana cara menangani banyak dependensi di Maven/Gradle?**
+
+**Q2: Bagaimana cara menangani banyak dependensi di Maven/Gradle?**  
 A2: Pastikan semua dependensi yang diperlukan tercantum dengan benar dalam `pom.xml` vagy `build.gradle`.
-**Q3: Apa itu pemanggilan konstruktor superclass?**
+
+**Q3: Apa itu pemanggilan konstruktor superclass?**  
 A3: Ini adalah inisialisasi kelas induk (`Person`) dari dalam subkelasnya (`Individual`).
-**Q4: Bagaimana cara mengoptimalkan manajemen memori Java dengan Aspose.Cells?**
+
+**Q4: Bagaimana cara mengoptimalkan manajemen memori Java dengan Aspose.Cells?**  
 A4: Gunakan struktur data yang efisien dan kelola kumpulan data besar secara bijak untuk meminimalkan penggunaan memori.
-**Q5: Dapatkah saya menggunakan Aspose.Cells tanpa lisensi pembelian untuk tujuan komersial?**
+
+**Q5: Dapatkah saya menggunakan Aspose.Cells tanpa lisensi pembelian untuk tujuan komersial?**  
 A5: Anda dapat memulai dengan uji coba gratis tetapi harus memperoleh lisensi yang tepat untuk penggunaan komersial.
+
 ## Erőforrás
 - **Dokumentáció**: [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Letöltés**: [Rilis Java Aspose.Cells](https://releases.aspose.com/cells/java/)

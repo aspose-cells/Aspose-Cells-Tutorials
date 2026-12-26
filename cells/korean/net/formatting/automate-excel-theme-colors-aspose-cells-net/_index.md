@@ -108,16 +108,22 @@ workbook.Save(outputDir + outputFileName);
 이 튜토리얼에서는 Aspose.Cells for .NET을 활용하여 Excel 통합 문서의 테마 색상을 효율적으로 조정하는 방법을 알아보았습니다. 이러한 기술을 활용하면 반복적인 작업을 자동화하고 문서 전체의 일관성을 유지할 수 있습니다. 다음 단계에서는 Aspose.Cells의 추가 기능을 살펴보거나 대규모 데이터 처리 파이프라인에 통합하는 방법을 알아보겠습니다.
 **행동 촉구**: 오늘 여러분의 프로젝트에 이 솔루션을 직접 구현해 보세요!
 ## FAQ 섹션
-**1. Aspose.Cells for .NET이란 무엇인가요?**
+
+**1. Aspose.Cells for .NET이란 무엇인가요?**  
 Aspose.Cells for .NET은 개발자가 Microsoft Office를 설치하지 않고도 Excel 파일을 프로그래밍 방식으로 만들고, 조작하고, 변환할 수 있는 라이브러리입니다.
-**2. 내 프로젝트에 Aspose.Cells를 어떻게 설치하나요?**
+
+**2. 내 프로젝트에 Aspose.Cells를 어떻게 설치하나요?**  
 위에 표시된 것처럼 .NET CLI나 패키지 관리자를 사용하여 Aspose.Cells를 추가할 수 있습니다.
-**3. Aspose.Cells를 무료로 사용할 수 있나요?**
+
+**3. Aspose.Cells를 무료로 사용할 수 있나요?**  
 네, 제한 없이 모든 기능을 사용할 수 있는 임시 라이선스로 시작할 수 있습니다.
-**4. Excel의 테마 색상은 무엇인가요?**
+
+**4. Excel의 테마 색상은 무엇인가요?**  
 테마 색상은 Excel 통합 문서 내에서 정의된 색상 집합을 말하며, 균일성을 위해 차트와 표 전체에서 일관되게 사용됩니다.
-**5. Aspose.Cells를 사용할 때 오류를 어떻게 처리하나요?**
+
+**5. Aspose.Cells를 사용할 때 오류를 어떻게 처리하나요?**  
 파일 작업이나 데이터 조작 작업 중에 발생할 수 있는 예외를 관리하기 위해 try-catch 블록을 구현합니다.
+
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)
 - **다운로드**: [최신 릴리스](https://releases.aspose.com/cells/net/)

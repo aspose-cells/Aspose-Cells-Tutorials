@@ -119,16 +119,22 @@ Bu öğreticiyi takip ederek, Java'da OOP prensiplerini kullanarak sınıfları 
 - İş akışınızı optimize etmek için farklı Java IDE'lerini deneyin.
 Bu kavramları bugün projelerinize uygulamaya çalışın ve sağlanan kaynaklar aracılığıyla daha fazlasını keşfedin!
 ## SSS Bölümü
-**S1: Java'da OOP nedir?**
-A1: Java'daki Nesne Yönelimli Programlama (OOP), sınıflar ve nesneler gibi yeniden kullanılabilir bileşenlerle modüler programlar oluşturmanıza olanak tanır.
-**S2: Maven/Gradle'da birden fazla bağımlılığı nasıl idare edebilirim?**
-A2: Gerekli tüm bağımlılıkların doğru bir şekilde listelendiğinden emin olun. `pom.xml` veya `build.gradle`.
-**S3: Üst sınıf oluşturucu çağrısı nedir?**
-A3: Bu, ana sınıfın başlatılmasıdır (`Person`) alt sınıfının içinden (`Individual`).
-**S4: Aspose.Cells ile Java bellek yönetimini nasıl optimize edebilirim?**
-C4: Bellek kullanımını en aza indirmek için verimli veri yapıları kullanın ve büyük veri kümelerini akıllıca yönetin.
-**S5: Aspose.Cells'i satın alma lisansı olmadan ticari amaçlarla kullanabilir miyim?**
-C5: Ücretsiz denemeyle başlayabilirsiniz ancak ticari kullanım için uygun bir lisans edinmeniz gerekir.
+
+**S1: Java'da OOP nedir?**  
+Java'daki Nesne Yönelimli Programlama (OOP), sınıflar ve nesneler gibi yeniden kullanılabilir bileşenlerle modüler programlar oluşturmanıza olanak tanır.
+
+**S2: Maven/Gradle'da birden fazla bağımlılığı nasıl idare edebilirim?**  
+Gerekli tüm bağımlılıkların doğru bir şekilde listelendiğinden emin olun. `pom.xml` veya `build.gradle`.
+
+**S3: Üst sınıf oluşturucu çağrısı nedir?**  
+Bu, ana sınıfın başlatılmasıdır (`Person`) alt sınıfının içinden (`Individual`).
+
+**S4: Aspose.Cells ile Java bellek yönetimini nasıl optimize edebilirim?**  
+Bellek kullanımını en aza indirmek için verimli veri yapıları kullanın ve büyük veri kümelerini akıllıca yönetin.
+
+**S5: Aspose.Cells'i satın alma lisansı olmadan ticari amaçlarla kullanabilir miyim?**  
+Ücretsiz denemeyle başlayabilirsiniz ancak ticari kullanım için uygun bir lisans edinmeniz gerekir.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)
 - **İndirmek**: [Aspose.Cells Java Sürümleri](https://releases.aspose.com/cells/java/)

@@ -118,16 +118,22 @@ Teraz, gdy nauczyłeś się konwertować pliki Excela na obrazy PNG za pomocą A
 - Zapoznaj się z pełną dokumentacją na stronie [Dokumentacja Aspose](https://reference.aspose.com/cells/java/).
 Gotowy, aby zacząć konwertować pliki Excel? Wdróż to rozwiązanie w swoim kolejnym projekcie i zobacz, jak usprawnia ono udostępnianie danych!
 ## Sekcja FAQ
-**P1: Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
+
+**P1: Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
 A1: Tak, przy odpowiednim zarządzaniu pamięcią i przetwarzaniu wsadowym Aspose.Cells może efektywnie obsługiwać duże pliki.
-**P2: Czy istnieje ograniczenie liczby obrazów, które mogę wygenerować z jednego arkusza kalkulacyjnego?**
+
+**P2: Czy istnieje ograniczenie liczby obrazów, które mogę wygenerować z jednego arkusza kalkulacyjnego?**  
 A2: Limit ten zależy od zasobów systemu. Jednak Aspose.Cells może w razie potrzeby renderować rozległe arkusze kalkulacyjne do wielu plików PNG.
-**P3: Jak dostosować rozdzielczość obrazu podczas konwersji arkuszy Excela?**
+
+**P3: Jak dostosować rozdzielczość obrazu podczas konwersji arkuszy Excela?**  
 A3: Użyj `ImageOrPrintOptions.setResolution()` aby określić pożądaną rozdzielczość DPI dla swoich obrazów.
-**P4: Czy ta metoda umożliwia jednoczesną konwersję wszystkich arkuszy w skoroszycie?**
+
+**P4: Czy ta metoda umożliwia jednoczesną konwersję wszystkich arkuszy w skoroszycie?**  
 A4: Możesz przechodzić przez każdy arkusz roboczy za pomocą pętli `book.getWorksheets().get(i)` i zastosować ten sam proces renderowania.
-**P5: Co zrobić, jeśli chcę zapisać plik w innym formacie niż PNG?**
+
+**P5: Co zrobić, jeśli chcę zapisać plik w innym formacie niż PNG?**  
 A5: Aspose.Cells obsługuje różne formaty, takie jak JPEG, BMP lub TIFF. Dostosuj `setImageType()` odpowiednio.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Cells](https://reference.aspose.com/cells/java/)
 - **Pobierać**: [Wydania Aspose](https://releases.aspose.com/cells/java/)

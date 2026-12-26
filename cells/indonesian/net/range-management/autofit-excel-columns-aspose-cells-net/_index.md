@@ -96,16 +96,22 @@ Nagyméretű Excel-fájlokkal való munka során:
 Dalam tutorial ini, Anda telah mempelajari cara menyesuaikan kolom secara otomatis menggunakan Aspose.Cells untuk .NET. Hal ini tidak hanya menghemat waktu tetapi juga memastikan pemformatan yang konsisten di seluruh dokumen Excel Anda. Pertimbangkan untuk menjelajahi fitur Aspose.Cells lainnya untuk lebih meningkatkan kemampuan pengelolaan data Anda.
 Siap untuk mencobanya? Terapkan solusinya di proyek Anda berikutnya dan rasakan pemrosesan Excel yang lebih efisien!
 ## GYIK szekció
-**Q1: Bagaimana saya dapat memastikan kolom saya memuat semua data dengan sempurna?**
+
+**Q1: Bagaimana saya dapat memastikan kolom saya memuat semua data dengan sempurna?**  
 A1: Penggunaan `AutoFitColumn()` untuk rentang tertentu. Sesuaikan indeks awal dan akhir berdasarkan kebutuhan Anda.
-**Q2: Bagaimana jika Aspose.Cells tidak sesuai dengan lebar kolom saya seperti yang diharapkan?**
+
+**Q2: Bagaimana jika Aspose.Cells tidak sesuai dengan lebar kolom saya seperti yang diharapkan?**  
 A2: Pastikan tidak ada gaya khusus atau sel yang digabungkan yang mengganggu proses penyesuaian otomatis.
-**Q3: Apakah ada batasan berapa banyak kolom yang dapat saya sesuaikan secara otomatis sekaligus?**
+
+**Q3: Apakah ada batasan berapa banyak kolom yang dapat saya sesuaikan secara otomatis sekaligus?**  
 A3: Meskipun tidak ada batasan yang pasti, performa dapat menurun jika kumpulan data sangat besar.
-**Q4: Dapatkah Aspose.Cells menangani berbagai format Excel seperti .xls dan .xlsx?**
+
+**Q4: Dapatkah Aspose.Cells menangani berbagai format Excel seperti .xls dan .xlsx?**  
 A4: Ya, aplikasi ini mendukung berbagai format file Excel dengan lancar.
-**Q5: Bagaimana cara memecahkan masalah dengan Aspose.Cells?**
+
+**Q5: Bagaimana cara memecahkan masalah dengan Aspose.Cells?**  
 A5: Periksa kesalahan umum pada jalur file atau izin. Gunakan forum dukungan mereka jika perlu.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Aspose.Cells kiadások](https://releases.aspose.com/cells/net/)

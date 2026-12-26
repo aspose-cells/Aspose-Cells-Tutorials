@@ -118,16 +118,22 @@ Most, hogy megtanultad, hogyan konvertálhatsz Excel-fájlokat PNG-képekké az 
 - A teljes dokumentációt itt tekintheti meg: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 Készen állsz az Excel-fájljaid konvertálására? Alkalmazd ezt a megoldást a következő projektedben, és nézd meg, hogyan javítja az adatmegosztást!
 ## GYIK szekció
-**1. kérdés: Az Aspose.Cells hatékonyan tudja kezelni a nagyméretű Excel fájlokat?**
-V1: Igen, megfelelő memóriakezeléssel és kötegelt feldolgozással az Aspose.Cells hatékonyan tudja kezelni a nagy fájlokat.
-**2. kérdés: Van-e korlátja annak, hogy hány képet generálhatok egyetlen munkalapról?**
-A2: A korlát a rendszer erőforrásaitól függ; azonban az Aspose.Cells szükség esetén képes kiterjedt munkalapokat több PNG formátumba renderelni.
-**3. kérdés: Hogyan állíthatom be a képfelbontást Excel-táblázatok konvertálásakor?**
-A3: Használat `ImageOrPrintOptions.setResolution()` a képek kívánt DPI-értékének meghatározásához.
-**4. kérdés: Ez a módszer képes egyszerre konvertálni egy munkafüzet összes munkalapját?**
-A4: Az egyes munkalapokon végigmehet a következővel: `book.getWorksheets().get(i)` és ugyanazt a renderelési folyamatot alkalmazza.
-**5. kérdés: Mi van, ha nem PNG formátumban szeretném menteni?**
-A5: Az Aspose.Cells különféle formátumokat támogat, például JPEG, BMP vagy TIFF. Állítsa be `setImageType()` ennek megfelelően.
+
+**1. kérdés: Az Aspose.Cells hatékonyan tudja kezelni a nagyméretű Excel fájlokat?**  
+Igen, megfelelő memóriakezeléssel és kötegelt feldolgozással az Aspose.Cells hatékonyan tudja kezelni a nagy fájlokat.
+
+**2. kérdés: Van-e korlátja annak, hogy hány képet generálhatok egyetlen munkalapról?**  
+A korlát a rendszer erőforrásaitól függ; azonban az Aspose.Cells szükség esetén képes kiterjedt munkalapokat több PNG formátumba renderelni.
+
+**3. kérdés: Hogyan állíthatom be a képfelbontást Excel-táblázatok konvertálásakor?**  
+Használat `ImageOrPrintOptions.setResolution()` a képek kívánt DPI-értékének meghatározásához.
+
+**4. kérdés: Ez a módszer képes egyszerre konvertálni egy munkafüzet összes munkalapját?**  
+Az egyes munkalapokon végigmehet a következővel: `book.getWorksheets().get(i)` és ugyanazt a renderelési folyamatot alkalmazza.
+
+**5. kérdés: Mi van, ha nem PNG formátumban szeretném menteni?**  
+Az Aspose.Cells különféle formátumokat támogat, például JPEG, BMP vagy TIFF. Állítsa be `setImageType()` ennek megfelelően.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - **Letöltés**: [Aspose kiadások](https://releases.aspose.com/cells/java/)

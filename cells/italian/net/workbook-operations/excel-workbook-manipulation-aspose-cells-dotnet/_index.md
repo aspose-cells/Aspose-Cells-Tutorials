@@ -120,16 +120,22 @@ Per ottimizzare le prestazioni quando si utilizza Aspose.Cells:
 Seguendo questa guida, hai imparato a caricare, manipolare e salvare cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET. Queste competenze sono essenziali per automatizzare le attività, migliorare l'efficienza e garantire l'integrità dei dati in diverse applicazioni.
 Come passo successivo, esplora le funzionalità più avanzate di Aspose.Cells, come la manipolazione di grafici o il calcolo di formule. Buona programmazione!
 ## Sezione FAQ
-**D1: Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**
-R1: Per i file di grandi dimensioni, valuta la possibilità di elaborarli in blocchi più piccoli e assicurati un utilizzo efficiente della memoria eliminando tempestivamente gli oggetti.
-**D2: Posso formattare le celle quando rimuovo la protezione da un foglio di lavoro?**
-R2: Sì, la formattazione delle celle può essere applicata una volta che il foglio di lavoro è stato rimosso dalla protezione utilizzando le ampie funzionalità di stile di Aspose.Cells.
-**D3: Aspose.Cells è compatibile con tutte le versioni di Excel?**
-A3: Supporta la maggior parte dei formati più comuni (.xls, .xlsx), ma verificare la compatibilità per le versioni specifiche.
-**D4: Come posso applicare una licenza temporanea al mio progetto?**
-A4: Posizionare il file di licenza nella directory del progetto e configurarlo in fase di esecuzione utilizzando `License.SetLicense("Aspose.Cells.lic")`.
-**D5: Quali sono le procedure consigliate per salvare le cartelle di lavoro in modo sicuro?**
-A5: Salvare sempre le cartelle di lavoro in directory attendibili e, se necessario, utilizzare metodi di crittografia o di trasferimento sicuro.
+
+**D1: Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Per i file di grandi dimensioni, valuta la possibilità di elaborarli in blocchi più piccoli e assicurati un utilizzo efficiente della memoria eliminando tempestivamente gli oggetti.
+
+**D2: Posso formattare le celle quando rimuovo la protezione da un foglio di lavoro?**  
+Sì, la formattazione delle celle può essere applicata una volta che il foglio di lavoro è stato rimosso dalla protezione utilizzando le ampie funzionalità di stile di Aspose.Cells.
+
+**D3: Aspose.Cells è compatibile con tutte le versioni di Excel?**  
+Supporta la maggior parte dei formati più comuni (.xls, .xlsx), ma verificare la compatibilità per le versioni specifiche.
+
+**D4: Come posso applicare una licenza temporanea al mio progetto?**  
+Posizionare il file di licenza nella directory del progetto e configurarlo in fase di esecuzione utilizzando `License.SetLicense("Aspose.Cells.lic")`.
+
+**D5: Quali sono le procedure consigliate per salvare le cartelle di lavoro in modo sicuro?**  
+Salvare sempre le cartelle di lavoro in directory attendibili e, se necessario, utilizzare metodi di crittografia o di trasferimento sicuro.
+
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Scaricamento**: [Rilasci di Aspose.Cells](https://releases.aspose.com/cells/net/)

@@ -121,16 +121,21 @@ Artık Java'da Aspose.Cells kullanarak XLSX dosyalarının nasıl oluşturulaca�
 Aspose.Cells yeteneklerini daha fazla keşfetmek için veri işleme ve grafik oluşturma gibi daha gelişmiş özelliklere dalmayı düşünün. Bu teknikleri bir sonraki projenizde uygulamaya neden çalışmıyorsunuz?
 
 ## SSS Bölümü
-**1. Aspose.Cells kullanarak mevcut bir XLSX dosyasını nasıl güncellerim?**
-   - Çalışma kitabını yükleyin `Workbook workbook = new Workbook("existingFile.xlsx");` daha sonra gerektiği gibi değiştirin.
-**2. Aspose.Cells Java ile Excel dosyalarında grafik oluşturabilir miyim?**
-   - Evet, Aspose.Cells çeşitli grafik türlerinin programlı olarak oluşturulmasını destekler.
-**3. Aspose.Cells for Java kullanarak hücrelere biçimlendirme uygulamak mümkün müdür?**
-   - Kesinlikle! Hücreleri biçimlendirebilir, yazı tipi stilleri ve hücre kenarlıkları da dahil olmak üzere ayarlayabilirsiniz.
-**4. Aspose.Cells ile dosya kaydederken hatalarla karşılaşırsam ne olur?**
-   - Dosya yolu izinlerinizi kontrol edin ve tüm bağımlılıkların doğru şekilde yapılandırıldığından emin olun.
-**5. Aspose.Cells çok büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, akış API'lerini kullanmak büyük dosyalar için bellek kullanımını etkili bir şekilde yönetmenize yardımcı olabilir.
+
+**1. Aspose.Cells kullanarak mevcut bir XLSX dosyasını nasıl güncellerim?**  
+Çalışma kitabını yükleyin `Workbook workbook = new Workbook("existingFile.xlsx");` daha sonra gerektiği gibi değiştirin.
+
+**2. Aspose.Cells Java ile Excel dosyalarında grafik oluşturabilir miyim?**  
+Evet, Aspose.Cells çeşitli grafik türlerinin programlı olarak oluşturulmasını destekler.
+
+**3. Aspose.Cells for Java kullanarak hücrelere biçimlendirme uygulamak mümkün müdür?**  
+Kesinlikle! Hücreleri biçimlendirebilir, yazı tipi stilleri ve hücre kenarlıkları da dahil olmak üzere ayarlayabilirsiniz.
+
+**4. Aspose.Cells ile dosya kaydederken hatalarla karşılaşırsam ne olur?**  
+Dosya yolu izinlerinizi kontrol edin ve tüm bağımlılıkların doğru şekilde yapılandırıldığından emin olun.
+
+**5. Aspose.Cells çok büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, akış API'lerini kullanmak büyük dosyalar için bellek kullanımını etkili bir şekilde yönetmenize yardımcı olabilir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

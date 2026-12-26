@@ -121,16 +121,22 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 ## Conclusão
 Você aprendeu a renderizar planilhas do Excel como imagens usando Aspose.Cells em Java. Desde a criação de uma `BufferedImage` para salvá-lo como PNG, agora você está equipado com técnicas poderosas para representação visual de dados. Continue explorando as funcionalidades do Aspose.Cells e integre-as aos seus projetos para uma visualização de dados perfeita.
 ## Seção de perguntas frequentes
-**1. Qual é a melhor maneira de lidar com arquivos grandes do Excel?**
-   - Use APIs de streaming disponíveis em versões mais recentes do Aspose.Cells para processamento com eficiência de memória.
-**2. Posso renderizar intervalos de células específicos em vez de planilhas inteiras?**
-   - Sim, personalize `SheetRender` opções para especificar intervalos de células.
-**3. Como altero o formato de saída da imagem?**
-   - Modificar o `ImageIO.write()` segundo parâmetro do método para formatos como "jpg" ou "bmp".
-**4. E se minhas imagens renderizadas estiverem desfocadas?**
-   - Ajuste as configurações de DPI em `ImageOrPrintOptions` para saídas de resolução mais alta.
-**5. Como posso solucionar problemas de renderização com o Aspose.Cells?**
-   - Verifique os logs, garanta a compatibilidade correta da versão e consulte o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9).
+
+**1. Qual é a melhor maneira de lidar com arquivos grandes do Excel?**  
+Use APIs de streaming disponíveis em versões mais recentes do Aspose.Cells para processamento com eficiência de memória.
+
+**2. Posso renderizar intervalos de células específicos em vez de planilhas inteiras?**  
+Sim, personalize `SheetRender` opções para especificar intervalos de células.
+
+**3. Como altero o formato de saída da imagem?**  
+Modificar o `ImageIO.write()` segundo parâmetro do método para formatos como "jpg" ou "bmp".
+
+**4. E se minhas imagens renderizadas estiverem desfocadas?**  
+Ajuste as configurações de DPI em `ImageOrPrintOptions` para saídas de resolução mais alta.
+
+**5. Como posso solucionar problemas de renderização com o Aspose.Cells?**  
+Verifique os logs, garanta a compatibilidade correta da versão e consulte o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9).
+
 ## Recursos
 - **Documentação:** [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Download:** [Página de Lançamentos](https://releases.aspose.com/cells/java/)

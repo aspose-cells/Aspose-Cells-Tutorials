@@ -106,16 +106,22 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara memuat, mengakses, me
 ### Cselekvésre ösztönzés
 Cobalah menerapkan solusi ini dalam proyek Anda berikutnya dan saksikan bagaimana Aspose.Cells dapat menyederhanakan penanganan Excel dalam aplikasi Java. Mulailah hari ini!
 ## GYIK szekció
-**1. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-A1: Optimalkan penggunaan memori dengan mengikuti praktik terbaik untuk manajemen sumber daya dan pertimbangkan penggunaan operasi batch untuk meningkatkan kinerja.
-**Q2: Dapatkah saya memindahkan beberapa lembar kerja sekaligus?**
-A2: Meskipun Anda tidak dapat langsung memindahkan beberapa lembar secara bersamaan, Anda dapat mengulangi kumpulan lembar kerja dan memposisikan ulang masing-masing lembar secara individual.
-**Q3: Apa keuntungan menggunakan Aspose.Cells untuk Java dibandingkan pustaka lain?**
-A3: Aspose.Cells menawarkan fitur komprehensif untuk manipulasi file Excel dengan kinerja dan keandalan tinggi, menjadikannya ideal untuk aplikasi perusahaan.
-**Q4: Bagaimana cara menginstal Aspose.Cells dalam proyek non-Maven/Gradle?**
-A4: Unduh JAR dari [Aspose weboldal](https://releases.aspose.com/cells/java/) dan menambahkannya ke classpath proyek Anda secara manual.
-**Q5: Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.Cells?**
-A5: Ya, Anda dapat mengakses dukungan melalui [Aspose fórum](https://forum.aspose.com/c/cells/9) atau hubungi layanan pelanggan mereka untuk bantuan.
+
+**1. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+A: Optimalkan penggunaan memori dengan mengikuti praktik terbaik untuk manajemen sumber daya dan pertimbangkan penggunaan operasi batch untuk meningkatkan kinerja.
+
+**Dapatkah saya memindahkan beberapa lembar kerja sekaligus?**  
+A: Meskipun Anda tidak dapat langsung memindahkan beberapa lembar secara bersamaan, Anda dapat mengulangi kumpulan lembar kerja dan memposisikan ulang masing-masing lembar secara individual.
+
+**Apa keuntungan menggunakan Aspose.Cells untuk Java dibandingkan pustaka lain?**  
+A: Aspose.Cells menawarkan fitur komprehensif untuk manipulasi file Excel dengan kinerja dan keandalan tinggi, menjadikannya ideal untuk aplikasi perusahaan.
+
+**Bagaimana cara menginstal Aspose.Cells dalam proyek non-Maven/Gradle?**  
+A: Unduh JAR dari [Aspose weboldal](https://releases.aspose.com/cells/java/) dan menambahkannya ke classpath proyek Anda secara manual.
+
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.Cells?**  
+A: Ya, Anda dapat mengakses dukungan melalui [Aspose fórum](https://forum.aspose.com/c/cells/9) atau hubungi layanan pelanggan mereka untuk bantuan.
+
 ## Erőforrás
 - **Dokumentáció:** [Pelajari lebih lanjut tentang Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Letöltés:** Dapatkan versi terbaru Aspose.Cells [itt](https://releases.aspose.com/cells/java/)

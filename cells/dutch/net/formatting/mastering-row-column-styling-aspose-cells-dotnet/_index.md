@@ -137,16 +137,22 @@ Je hebt nu geleerd hoe je rijen en kolommen in een Excel-bestand kunt opmaken me
 - Integreer deze functionaliteit in grotere Excel-verwerkingsapplicaties.
 Klaar om aan de slag te gaan? Probeer de oplossing eens uit en zie hoe het je workflow transformeert!
 ## FAQ-sectie
-**V1: Waarvoor wordt Aspose.Cells voor .NET gebruikt?**
+
+**V1: Waarvoor wordt Aspose.Cells voor .NET gebruikt?**  
 A1: Het is een bibliotheek voor het werken met Excel-bestanden in C#, waarmee u programmatisch werkmappen kunt maken, wijzigen en vormgeven.
-**V2: Hoe verander ik de lettergrootte met Aspose.Cells?**
+
+**V2: Hoe verander ik de lettergrootte met Aspose.Cells?**  
 A2: Gebruik `style.Font.Size` eigenschap om de gewenste lettergrootte in te stellen voordat u deze op cellen of rijen toepast.
-**V3: Kan ik meerdere stijlen tegelijkertijd op verschillende delen van een rij toepassen?**
+
+**V3: Kan ik meerdere stijlen tegelijkertijd op verschillende delen van een rij toepassen?**  
 A3: Ja, u kunt indien nodig afzonderlijke stijlen maken en toepassen voor specifieke celbereiken binnen een rij.
-**V4: Is Aspose.Cells compatibel met alle versies van Excel?**
+
+**V4: Is Aspose.Cells compatibel met alle versies van Excel?**  
 A4: Het ondersteunt verschillende Excel-bestandsformaten, waaronder XLSX, XLS, CSV en meer.
-**V5: Hoe kan ik grote datasets efficiënt verwerken in Aspose.Cells?**
+
+**V5: Hoe kan ik grote datasets efficiënt verwerken in Aspose.Cells?**  
 A5: Gebruik de gegevensverwerkingsmogelijkheden van Aspose, zoals bulkbewerkingen en caching, om grote datasets effectief te beheren.
+
 ## Bronnen
 - **Documentatie**: [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)
 - **Download**: [Aspose.Cells voor .NET-downloads](https://releases.aspose.com/cells/net/)

@@ -193,36 +193,43 @@ Aspose.Cells で Excel DB 接続を管理すると、**動的 Excel ダッシュ
 
 **Q: What is a temporary license for Aspose.Cells?**  
 A: A temporary license lets you evaluate the full feature set of Aspose.Cells without restrictions for a limited period.  
+
 **Q: Aspose.Cells のテンポラリライセンスとは？**  
 A: 限定期間中、機能制限なしで Aspose.Cells の全機能を評価できるライセンスです。
 
 **Q: Can I modify the connection string at runtime?**  
 A: Yes, you can update parameters via `ConnectionParameter.setValue()` and then save the workbook.  
+
 **Q: 実行時に接続文字列を変更できますか？**  
 A: はい、`ConnectionParameter.setValue()` でパラメータを更新し、ブックを保存すれば変更が反映されます。
 
 **Q: Does Aspose.Cells support encrypted Excel files?**  
 A: Absolutely – simply provide the password when loading the workbook: `new Workbook(path, password)`.  
+
 **Q: Aspose.Cells は暗号化された Excel ファイルをサポートしていますか？**  
 A: 完全にサポートしています。ブック読み込み時にパスワードを渡すだけです：`new Workbook(path, password)`。
 
 **Q: How do I handle connections that use Windows authentication?**  
 A: Set the `IntegratedSecurity` property on the `DBConnection` object or adjust the relevant parameter accordingly.  
+
 **Q: Windows 認証を使用する接続はどう扱いますか？**  
 A: `DBConnection` オブジェクトの `IntegratedSecurity` プロパティを設定するか、該当パラメータを調整してください。
 
 **Q: Is it possible to remove a DB connection from a workbook?**  
 A: Yes, call `connections.remove(index)` after locating the target connection.  
+
 **Q: ブックから DB 接続を削除できますか？**  
 A: はい、対象接続を特定した後に `connections.remove(index)` を呼び出します。
 
 **Q: How can I automate excel data reporting using this API?**  
 A: Combine the connection‑listing logic with scheduled Java jobs (e.g., using Quartz) to refresh data and save the workbook on a regular cadence.  
+
 **Q: この API を使って Excel データレポートを自動化するには？**  
 A: 接続一覧取得ロジックと Quartz などのスケジュールジョブを組み合わせ、定期的にデータをリフレッシュしてブックを保存します。
 
 **Q: What if I need to change the SQL command for a specific connection?**  
 A: Use `dbConn.setCommand("NEW SQL QUERY")` and then save the workbook to apply the change.  
+
 **Q: 特定の接続の SQL コマンドを変更したい場合は？**  
 A: `dbConn.setCommand("NEW SQL QUERY")` を呼び出し、ブックを保存すれば変更が適用されます。
 

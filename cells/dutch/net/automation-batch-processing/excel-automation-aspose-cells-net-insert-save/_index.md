@@ -106,16 +106,22 @@ Wanneer u met Aspose.Cells voor .NET werkt, kunt u het beste rekening houden met
 U beschikt nu over de tools en kennis om Excel-werkmappen te bewerken met Aspose.Cells voor .NET. Deze handleiding behandelt het instellen van uw omgeving, het openen en wijzigen van werkmappen en het efficiënt beheren van bestandspaden. Ga verder met het verkennen van de mogelijkheden van Aspose.Cells en overweeg deze vaardigheden te integreren in grotere projecten of workflows.
 **Volgende stappen**: Probeer verschillende werkmapmanipulaties uit, zoals het bijwerken van celwaarden of het toevoegen van formules, om uw begrip te verdiepen.
 ## FAQ-sectie
-**1. Kan ik Aspose.Cells gebruiken met .NET Core?**
+
+**1. Kan ik Aspose.Cells gebruiken met .NET Core?**  
 Ja, Aspose.Cells ondersteunt zowel .NET Framework- als .NET Core-toepassingen.
-**2. Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
+
+**2. Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
 Overweeg het gebruik van de geheugenoptimalisatiefuncties van Aspose.Cells, zoals streaminggegevensverwerking.
-**3. Wat als mijn licentie verloopt tijdens een proefperiode?**
+
+**3. Wat als mijn licentie verloopt tijdens een proefperiode?**  
 U kunt de proefversie blijven gebruiken met enkele beperkingen, of een verlenging aanvragen voor evaluatiedoeleinden.
-**4. Kan ik meerdere werkbladen tegelijk bewerken?**
+
+**4. Kan ik meerdere werkbladen tegelijk bewerken?**  
 Absoluut! Gebruik lussen om door werkbladen te itereren en wijzigingen erop toe te passen.
-**5. Zijn er beperkingen bij het invoegen van rijen in grote datasets?**
+
+**5. Zijn er beperkingen bij het invoegen van rijen in grote datasets?**  
 Prestaties kunnen variëren afhankelijk van de grootte van de dataset. Testen in uw specifieke omgeving wordt aanbevolen.
+
 ## Bronnen
 - **Documentatie**: [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)
 - **Download**: [Aspose.Cells voor .NET downloaden](https://releases.aspose.com/cells/net/)

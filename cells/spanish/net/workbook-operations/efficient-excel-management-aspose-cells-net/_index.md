@@ -99,16 +99,22 @@ Siguiendo esta guía, ha aprendido a inicializar libros y hojas de cálculo, est
 Explore más funciones de Aspose.Cells, como validación de datos, formato condicional y manipulación de gráficos, para mejorar sus capacidades de automatización de Excel.
 Le recomendamos que pruebe a implementar estas soluciones y explore todo el potencial de Aspose.Cells para .NET en sus proyectos.
 ## Sección de preguntas frecuentes
-**P1: ¿Qué es un rango con nombre?**
+
+**¿Qué es un rango con nombre?**  
 Un rango con nombre le permite asignar un nombre fácil de recordar a un rango específico de celdas, simplificando las referencias dentro de fórmulas o macros.
-**P2: ¿Puedo manipular varias hojas de trabajo a la vez?**
+
+**¿Puedo manipular varias hojas de trabajo a la vez?**  
 Sí, Aspose.Cells admite operaciones en múltiples hojas de cálculo, lo que le permite administrar datos en diferentes hojas de manera eficiente.
-**P3: ¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
+
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
 Utilice las funciones de streaming y optimice el uso de la memoria eliminando objetos después de usarlos. Considere dividir las tareas en partes más pequeñas.
-**P4: ¿Hay soporte para otros formatos de archivos además de XLSX?**
+
+**¿Hay soporte para otros formatos de archivos además de XLSX?**  
 Aspose.Cells admite una amplia gama de formatos de hojas de cálculo, incluidos CSV, ODS y más.
-**Q5: ¿Cómo manejo las excepciones en las operaciones de Aspose.Cells?**
+
+**¿Cómo manejo las excepciones en las operaciones de Aspose.Cells?**  
 Implemente bloques try-catch alrededor de su código para administrar errores potenciales de manera elegante y registrarlos para fines de depuración.
+
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Descargar:** [Página de lanzamientos](https://releases.aspose.com/cells/net/)

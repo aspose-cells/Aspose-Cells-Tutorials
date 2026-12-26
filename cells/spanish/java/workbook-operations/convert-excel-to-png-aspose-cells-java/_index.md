@@ -118,16 +118,22 @@ Ahora que ya aprendió a convertir archivos de Excel a imágenes PNG con Aspose.
 - Explora la documentación completa en [Documentación de Aspose](https://reference.aspose.com/cells/java/).
 ¿Listo para empezar a convertir tus archivos de Excel? ¡Implementa esta solución en tu próximo proyecto y descubre cómo mejora el intercambio de datos!
 ## Sección de preguntas frecuentes
-**P1: ¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**
+
+**P1: ¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
 A1: Sí, con una gestión de memoria y un procesamiento por lotes adecuados, Aspose.Cells puede gestionar archivos grandes de forma eficaz.
-**P2: ¿Existe un límite en la cantidad de imágenes que puedo generar desde una sola hoja de trabajo?**
+
+**P2: ¿Existe un límite en la cantidad de imágenes que puedo generar desde una sola hoja de trabajo?**  
 A2: El límite depende de los recursos de su sistema; sin embargo, Aspose.Cells puede convertir hojas de trabajo extensas en múltiples PNG según sea necesario.
-**P3: ¿Cómo ajusto la resolución de la imagen al convertir hojas de Excel?**
+
+**P3: ¿Cómo ajusto la resolución de la imagen al convertir hojas de Excel?**  
 A3: Uso `ImageOrPrintOptions.setResolution()` para definir el DPI deseado para sus imágenes.
-**P4: ¿Puede este método convertir todas las hojas de trabajo de un libro a la vez?**
+
+**P4: ¿Puede este método convertir todas las hojas de trabajo de un libro a la vez?**  
 A4: Puede recorrer cada hoja de trabajo usando `book.getWorksheets().get(i)` y aplicar el mismo proceso de renderizado.
-**P5: ¿Qué pasa si quiero guardar en formatos distintos a PNG?**
+
+**P5: ¿Qué pasa si quiero guardar en formatos distintos a PNG?**  
 A5: Aspose.Cells admite varios formatos como JPEG, BMP o TIFF. Ajuste `setImageType()` respectivamente.
+
 ## Recursos
 - **Documentación**: [Documentación de Aspose Cells](https://reference.aspose.com/cells/java/)
 - **Descargar**: [Lanzamientos de Aspose](https://releases.aspose.com/cells/java/)

@@ -138,16 +138,22 @@ Postępując zgodnie z tym przewodnikiem, masz teraz solidne podstawy do zarząd
 - Odkryj dodatkowe możliwości, takie jak tworzenie wykresów i zaawansowane formatowanie.
 Gotowy na opanowanie zarządzania plikami Excel? Wypróbuj Aspose.Cells dla .NET już dziś!
 ## Sekcja FAQ
-**P: Czy mogę używać Aspose.Cells dla .NET bez licencji?**
-A: Tak, ale z ograniczeniami. Uzyskanie tymczasowej lub pełnej licencji usuwa ograniczenia i odblokowuje wszystkie funkcje.
-**P: Jak rozwiązać problemy ze zgodnością między różnymi wersjami programu Excel?**
-A: Użyj `IsExcel2003Compatible` właściwość umożliwiająca zarządzanie przetwarzaniem danych w różnych wersjach programu Excel.
-**P: Czy Aspose.Cells umożliwia tworzenie wykresów?**
-O: Tak, obsługuje szeroką gamę typów wykresów i opcji dostosowywania.
-**P: Co zrobić, jeśli napotkam błędy w długich ciągach tekstowych?**
-A: Sprawdź `IsExcel2003Compatible` ustawienie określające, czy tekst zostanie obcięty, czy nie.
-**P: Czy mogę formatować komórki w plikach Excela za pomocą Aspose.Cells?**
-O: Tak, możesz dostosować styl, taki jak rozmiar czcionki i kolor, a także zastosować zawijanie tekstu, aby poprawić czytelność.
+
+**P: Czy mogę używać Aspose.Cells dla .NET bez licencji?**  
+Tak, ale z ograniczeniami. Uzyskanie tymczasowej lub pełnej licencji usuwa ograniczenia i odblokowuje wszystkie funkcje.
+
+**P: Jak rozwiązać problemy ze zgodnością między różnymi wersjami programu Excel?**  
+Użyj `IsExcel2003Compatible` właściwość umożliwiająca zarządzanie przetwarzaniem danych w różnych wersjach programu Excel.
+
+**P: Czy Aspose.Cells umożliwia tworzenie wykresów?**  
+Tak, obsługuje szeroką gamę typów wykresów i opcji dostosowywania.
+
+**P: Co zrobić, jeśli napotkam błędy w długich ciągach tekstowych?**  
+Sprawdź `IsExcel2003Compatible` ustawienie określające, czy tekst zostanie obcięty, czy nie.
+
+**P: Czy mogę formatować komórki w plikach Excela za pomocą Aspose.Cells?**  
+Tak, możesz dostosować styl, taki jak rozmiar czcionki i kolor, a także zastosować zawijanie tekstu, aby poprawić czytelność.
+
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Pobierz Aspose.Cells dla .NET](https://releases.aspose.com/cells/net/)

@@ -211,14 +211,17 @@ Jeśli zakres źródłowy **nie** zawiera tabeli przestawnej, `copyRows` zachowu
 
 ## Najczęściej zadawane pytania
 
-**P: Czy `copyRows` również kopiuje style komórek?**  
-**O: Tak. Domyślnie Aspose.Cells kopiuje wartości, formuły, formaty i scalone komórki. Użyj `CopyOptions`, aby zmienić to zachowanie.**
+**Czy `copyRows` również kopiuje style komórek?**
 
-**P: Czy mogę skopiować wiersze do innego arkusza?**  
-**O: Nie bezpośrednio przy użyciu `copyRows`. Zamiast tego skopiuj zakres do obiektu `Range`, a następnie użyj `range.copy(anotherWorksheet.getCells())`.**
+**Tak. Domyślnie Aspose.Cells kopiuje wartości, formuły, formaty i scalone komórki. Użyj `CopyOptions`, aby zmienić to zachowanie.**
 
-**P: Co jeśli docelowy wiersz już zawiera dane?**  
-**O: Metoda nadpisuje istniejące wiersze zaczynając od indeksu docelowego. Wyczyść najpierw wiersze docelowe, jeśli chcesz je zachować.**
+**Czy mogę skopiować wiersze do innego arkusza?**
+
+**Nie bezpośrednio przy użyciu `copyRows`. Zamiast tego skopiuj zakres do obiektu `Range`, a następnie użyj `range.copy(anotherWorksheet.getCells())`.**
+
+**Co jeśli docelowy wiersz już zawiera dane?**
+
+**Metoda nadpisuje istniejące wiersze zaczynając od indeksu docelowego. Wyczyść najpierw wiersze docelowe, jeśli chcesz je zachować.**
 
 ## Podsumowanie
 

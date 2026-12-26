@@ -109,16 +109,22 @@ Saat bekerja dengan Aspose.Cells di Java, pertimbangkan hal berikut untuk kinerj
 Kini Anda memiliki pemahaman yang kuat tentang cara menghapus lembar kerja dari buku kerja Excel menggunakan Aspose.Cells untuk Java. Dengan mengikuti panduan ini, Anda dapat mengotomatiskan dan menyederhanakan proses pengelolaan data secara efektif.
 Untuk penjelajahan lebih lanjut, pertimbangkan untuk mempelajari fitur lain yang ditawarkan oleh Aspose.Cells, seperti membuat bagan atau menerapkan gaya secara terprogram.
 ## GYIK szekció
-**T: Bagaimana cara menghapus beberapa lembar kerja sekaligus?**
+
+**T: Bagaimana cara menghapus beberapa lembar kerja sekaligus?**  
 A: Ulangi melalui indeks dalam satu loop untuk memanggil `removeAt()` untuk setiap lembar yang ingin Anda hapus.
-**T: Dapatkah saya menggunakan Aspose.Cells dengan bahasa pemrograman lain?**
+
+**T: Dapatkah saya menggunakan Aspose.Cells dengan bahasa pemrograman lain?**  
 A: Ya, Aspose menyediakan pustaka untuk .NET, C++, Python, dan lainnya. Periksa [Aspose weboldal](https://reference.aspose.com/cells/java/) a részletekért.
-**T: Bagaimana jika berkas saya dalam format berbeda (misalnya, XLSX)?**
+
+**T: Bagaimana jika berkas saya dalam format berbeda (misalnya, XLSX)?**  
 A: Aspose.Cells mendukung berbagai format Excel, termasuk `.xlsx`Sesuaikan saja jalur berkas Anda sebagaimana mestinya.
-**T: Bagaimana cara menangani pengecualian selama operasi buku kerja?**
+
+**T: Bagaimana cara menangani pengecualian selama operasi buku kerja?**  
 A: Gunakan blok try-catch untuk mengelola pengecualian dan memastikan aliran ditutup di `finally` blok untuk pembersihan.
-**T: Apakah ada batasan jumlah lembar kerja yang dapat saya hapus sekaligus?**
+
+**T: Apakah ada batasan jumlah lembar kerja yang dapat saya hapus sekaligus?**  
 A: Tidak, tetapi perhatikan implikasi kinerja saat menangani buku kerja yang sangat besar.
+
 ## Erőforrás
 Untuk panduan dan dokumentasi yang lebih lengkap:
 - **Dokumentáció**: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

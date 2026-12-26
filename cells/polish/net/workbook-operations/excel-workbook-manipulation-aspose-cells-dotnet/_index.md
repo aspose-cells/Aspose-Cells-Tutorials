@@ -120,16 +120,22 @@ Aby zoptymalizować wydajność podczas korzystania z Aspose.Cells:
 Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak ładować, manipulować i zapisywać skoroszyty programu Excel przy użyciu Aspose.Cells dla .NET. Te umiejętności są niezbędne do automatyzacji zadań, poprawy wydajności i zapewnienia integralności danych w różnych aplikacjach.
 W kolejnych krokach poznaj bardziej zaawansowane funkcje Aspose.Cells, takie jak manipulacja wykresami lub obliczanie formuł. Miłego kodowania!
 ## Sekcja FAQ
-**P1: Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
+
+**P1: Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
 A1: W przypadku dużych plików należy rozważyć przetwarzanie ich w mniejszych fragmentach i zapewnić efektywne wykorzystanie pamięci poprzez szybkie usuwanie obiektów.
-**P2: Czy mogę sformatować komórki po wyłączeniu ochrony arkusza kalkulacyjnego?**
+
+**P2: Czy mogę sformatować komórki po wyłączeniu ochrony arkusza kalkulacyjnego?**  
 A2: Tak, formatowanie komórek można zastosować po odblokowaniu arkusza kalkulacyjnego, korzystając z rozbudowanych funkcji stylizacji Aspose.Cells.
-**P3: Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**
+
+**P3: Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**  
 A3: Obsługuje większość popularnych formatów (.xls, .xlsx), ale należy sprawdzić zgodność z konkretnymi wersjami.
-**P4: Jak zastosować tymczasową licencję w swoim projekcie?**
+
+**P4: Jak zastosować tymczasową licencję w swoim projekcie?**  
 A4: Umieść plik licencji w katalogu projektu i skonfiguruj go w czasie wykonywania za pomocą `License.SetLicense("Aspose.Cells.lic")`.
-**P5: Jakie są najlepsze praktyki bezpiecznego zapisywania skoroszytów?**
+
+**P5: Jakie są najlepsze praktyki bezpiecznego zapisywania skoroszytów?**  
 A5: Zawsze zapisuj skoroszyty w zaufanych katalogach i w razie potrzeby korzystaj z szyfrowania lub bezpiecznych metod przesyłania danych.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Pobierać**: [Wydania Aspose.Cells](https://releases.aspose.com/cells/net/)

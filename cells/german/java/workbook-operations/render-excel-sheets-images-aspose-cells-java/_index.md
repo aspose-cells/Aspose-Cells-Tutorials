@@ -121,16 +121,22 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 ## Abschluss
 Sie haben gelernt, wie Sie Excel-Tabellen mit Aspose.Cells in Java als Bilder rendern. Von der Erstellung eines `BufferedImage` Vom Speichern als PNG verfügen Sie nun über leistungsstarke Techniken zur visuellen Datendarstellung. Entdecken Sie die Funktionen von Aspose.Cells weiter und integrieren Sie sie in Ihre Projekte für eine nahtlose Datenvisualisierung.
 ## FAQ-Bereich
-**1. Wie gehe ich am besten mit großen Excel-Dateien um?**
-   - Verwenden Sie Streaming-APIs, die in neueren Versionen von Aspose.Cells verfügbar sind, für eine speichereffiziente Verarbeitung.
-**2. Kann ich bestimmte Zellbereiche statt ganzer Arbeitsblätter rendern?**
-   - Ja, anpassen `SheetRender` Optionen zum Festlegen von Zellbereichen.
-**3. Wie ändere ich das Bildausgabeformat?**
-   - Ändern Sie die `ImageIO.write()` den zweiten Parameter der Methode auf Formate wie „jpg“ oder „bmp“.
-**4. Was ist, wenn meine gerenderten Bilder unscharf sind?**
-   - Passen Sie die DPI-Einstellungen an in `ImageOrPrintOptions` für Ausgaben mit höherer Auflösung.
-**5. Wie kann ich Rendering-Probleme mit Aspose.Cells beheben?**
-   - Überprüfen Sie die Protokolle, stellen Sie die korrekte Versionskompatibilität sicher und konsultieren Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
+
+**1. Wie gehe ich am besten mit großen Excel-Dateien um?**  
+Verwenden Sie Streaming-APIs, die in neueren Versionen von Aspose.Cells verfügbar sind, für eine speichereffiziente Verarbeitung.
+
+**2. Kann ich bestimmte Zellbereiche statt ganzer Arbeitsblätter rendern?**  
+Ja, anpassen `SheetRender` Optionen zum Festlegen von Zellbereichen.
+
+**3. Wie ändere ich das Bildausgabeformat?**  
+Ändern Sie die `ImageIO.write()` den zweiten Parameter der Methode auf Formate wie „jpg“ oder „bmp“.
+
+**4. Was ist, wenn meine gerenderten Bilder unscharf sind?**  
+Passen Sie die DPI-Einstellungen an in `ImageOrPrintOptions` für Ausgaben mit höherer Auflösung.
+
+**5. Wie kann ich Rendering-Probleme mit Aspose.Cells beheben?**  
+Überprüfen Sie die Protokolle, stellen Sie die korrekte Versionskompatibilität sicher und konsultieren Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
+
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)
 - **Herunterladen:** [Seite „Veröffentlichungen“](https://releases.aspose.com/cells/java/)

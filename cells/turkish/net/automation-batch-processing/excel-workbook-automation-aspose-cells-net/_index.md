@@ -166,11 +166,15 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET'i etkili bir şekilde kullanara
 - Mevcut .NET uygulamalarınıza Aspose.Cells'i entegre etmeyi deneyin.
 - Bu aracı vazgeçilmez buluyorsanız, üretim amaçlı kullanım için bir lisans satın almayı düşünün.
 ## SSS Bölümü
-**S1: Aspose.Cells'i projeme nasıl yüklerim?**
-A1: Şunu kullanın: `.NET CLI` veya `Package Manager Console` .NET projenize Aspose.Cells'i bağımlılık olarak eklemek için komutlar.
-**S2: Aspose.Cells'i kullanarak formüllerle hücre biçimlendirmesini özelleştirebilir miyim?**
-C2: Evet, istediğiniz sonuçları elde etmek için özel stiller uygulayabilir ve formülleri aynı anda kullanabilirsiniz.
-**S3: Özel biçimlendirmeye sahip hücrelerdeki değerleri nasıl ararım?**
-A3: Kullanım `FindOptions` ile `LookInType = LookInType.OriginalValues` Değerleri orijinal içeriklerine göre bulma seçeneği.
-**S4: Büyük Excel dosyalarıyla çalışırken performansı optimize etmek için en iyi uygulamalar nelerdir?**
-C4: Verimli bellek yönetimi tekniklerini kullanın, gereksiz yeniden hesaplamaları en aza indirin ve büyük verileri işlemek için Aspose.Cells'in yöntemlerinden yararlanın.
+
+**S1: Aspose.Cells'i projeme nasıl yüklerim?**  
+Şunu kullanın: `.NET CLI` veya `Package Manager Console` .NET projenize Aspose.Cells'i bağımlılık olarak eklemek için komutlar.
+
+**S2: Aspose.Cells'i kullanarak formüllerle hücre biçimlendirmesini özelleştirebilir miyim?**  
+Evet, istediğiniz sonuçları elde etmek için özel stiller uygulayabilir ve formülleri aynı anda kullanabilirsiniz.
+
+**S3: Özel biçimlendirmeye sahip hücrelerdeki değerleri nasıl ararım?**  
+Kullanım `FindOptions` ile `LookInType = LookInType.OriginalValues` Değerleri orijinal içeriklerine göre bulma seçeneği.
+
+**S4: Büyük Excel dosyalarıyla çalışırken performansı optimize etmek için en iyi uygulamalar nelerdir?**  
+Verimli bellek yönetimi tekniklerini kullanın, gereksiz yeniden hesaplamaları en aza indirin ve büyük verileri işlemek için Aspose.Cells'in yöntemlerinden yararlanın.

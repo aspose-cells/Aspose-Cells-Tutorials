@@ -109,16 +109,22 @@ Quando si lavora con Aspose.Cells in Java, per ottenere prestazioni ottimali, te
 Ora hai una solida conoscenza su come rimuovere fogli di lavoro da una cartella di lavoro di Excel utilizzando Aspose.Cells per Java. Seguendo questa guida, puoi automatizzare e semplificare efficacemente i tuoi processi di gestione dei dati.
 Per approfondire ulteriormente, prendi in considerazione l'idea di approfondire altre funzionalità offerte da Aspose.Cells, come la creazione di grafici o l'applicazione di stili a livello di programmazione.
 ## Sezione FAQ
-**D: Come faccio a rimuovere più fogli di lavoro contemporaneamente?**
-A: scorrere gli indici in un ciclo per chiamare `removeAt()` per ogni foglio che vuoi eliminare.
-**D: Posso usare Aspose.Cells con altri linguaggi di programmazione?**
-R: Sì, Aspose fornisce librerie per .NET, C++, Python e altro ancora. Controlla [Sito web di Aspose](https://reference.aspose.com/cells/java/) per maggiori dettagli.
-**D: Cosa succede se il mio file è in un formato diverso (ad esempio XLSX)?**
-A: Aspose.Cells supporta vari formati Excel, tra cui `.xlsx`Basta semplicemente adattare i percorsi dei file di conseguenza.
-**D: Come gestisco le eccezioni durante le operazioni sulla cartella di lavoro?**
-A: Utilizzare blocchi try-catch per gestire le eccezioni e garantire che i flussi siano chiusi nel `finally` blocco per la pulizia.
-**D: Esiste un limite al numero di fogli di lavoro che posso rimuovere contemporaneamente?**
-R: No, ma bisogna tenere presente le implicazioni sulle prestazioni quando si gestiscono cartelle di lavoro di grandi dimensioni.
+
+**D: Come faccio a rimuovere più fogli di lavoro contemporaneamente?**  
+scorrere gli indici in un ciclo per chiamare `removeAt()` per ogni foglio che vuoi eliminare.
+
+**D: Posso usare Aspose.Cells con altri linguaggi di programmazione?**  
+Sì, Aspose fornisce librerie per .NET, C++, Python e altro ancora. Controlla [Sito web di Aspose](https://reference.aspose.com/cells/java/) per maggiori dettagli.
+
+**D: Cosa succede se il mio file è in un formato diverso (ad esempio XLSX)?**  
+Aspose.Cells supporta vari formati Excel, tra cui `.xlsx`Basta semplicemente adattare i percorsi dei file di conseguenza.
+
+**D: Come gestisco le eccezioni durante le operazioni sulla cartella di lavoro?**  
+Utilizzare blocchi try-catch per gestire le eccezioni e garantire che i flussi siano chiusi nel `finally` blocco per la pulizia.
+
+**D: Esiste un limite al numero di fogli di lavoro che posso rimuovere contemporaneamente?**  
+No, ma bisogna tenere presente le implicazioni sulle prestazioni quando si gestiscono cartelle di lavoro di grandi dimensioni.
+
 ## Risorse
 Per guide e documentazione più complete:
 - **Documentazione**: [Riferimento Java per Aspose.Cells](https://reference.aspose.com/cells/java/)

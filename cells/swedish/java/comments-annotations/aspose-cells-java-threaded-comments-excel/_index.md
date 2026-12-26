@@ -152,9 +152,12 @@ Du har nu bemästrat grunderna i att lägga till och hantera trådade kommentare
 För att fortsätta utforska Aspose.Cells möjligheter, överväg att dyka in i mer avancerade funktioner som datamanipulation och diagramgenerering.
 Redo att implementera den här lösningen? Gå till [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för ytterligare lärresurser och exempel.
 ## FAQ-sektion
-**F1: Vad är Aspose.Cells för Java?**
+
+**F1: Vad är Aspose.Cells för Java?**  
 A1: Det är ett bibliotek som låter utvecklare skapa, modifiera och hantera Excel-filer programmatiskt i Java-applikationer.
-**F2: Hur installerar jag Aspose.Cells för mitt projekt?**
+
+**F2: Hur installerar jag Aspose.Cells för mitt projekt?**  
 A2: Använd Maven- eller Gradle-beroenden som visats tidigare och se till att du har rätt JDK-konfiguration.
-**F3: Kan jag lägga till flera författare för kommentarer?**
+
+**F3: Kan jag lägga till flera författare för kommentarer?**  
 A3: Ja, du kan lägga till flera författare för att hantera olika kommentatorer i din Excel-arbetsbok.

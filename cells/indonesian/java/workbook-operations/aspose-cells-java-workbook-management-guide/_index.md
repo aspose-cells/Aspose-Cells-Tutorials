@@ -152,16 +152,22 @@ Dalam tutorial ini, Anda telah mempelajari cara mengelola versi dan format buku 
 - Fedezze fel az Aspose.Cells speciális funkcióit.
 Jangan ragu untuk mencoba menerapkan solusi ini dalam proyek Anda dan lihat bagaimana solusi ini dapat meningkatkan alur kerja manajemen data Anda!
 ## GYIK szekció
-**Q1: Bagaimana cara mengambil versi Aspose.Cells untuk Java?**
+
+**Q1: Bagaimana cara mengambil versi Aspose.Cells untuk Java?**  
 A1: Penggunaan `CellsHelper.getVersion()` untuk mengambil versi pustaka saat ini, membantu memastikan kompatibilitas di berbagai lingkungan.
-**Q2: Apa kepatuhan ISO 29500-2008 dalam file Excel?**
+
+**Q2: Apa kepatuhan ISO 29500-2008 dalam file Excel?**  
 A2: Standar ini memastikan bahwa buku kerja Excel Anda mematuhi secara ketat spesifikasi Open XML, meningkatkan interoperabilitas dan konsistensi.
-**Q3: Bagaimana cara menambahkan data ke sel tertentu menggunakan Aspose.Cells untuk Java?**
+
+**Q3: Bagaimana cara menambahkan data ke sel tertentu menggunakan Aspose.Cells untuk Java?**  
 A3: Akses sel yang diinginkan melalui `sheet.getCells().get("CellAddress")` dan gunakan `putValue()` untuk memasukkan data Anda.
-**Q4: Apakah ada pertimbangan kinerja saat menangani file Excel berukuran besar?**
+
+**Q4: Apakah ada pertimbangan kinerja saat menangani file Excel berukuran besar?**  
 A4: Ya, pertimbangkan teknik manajemen memori dan proses data dalam potongan-potongan untuk kinerja optimal.
-**Q5: Di mana saya dapat menemukan sumber daya lebih lanjut tentang Aspose.Cells untuk Java?**
+
+**Q5: Di mana saya dapat menemukan sumber daya lebih lanjut tentang Aspose.Cells untuk Java?**  
 A5: Kunjungi dokumentasi resmi di [Aspose dokumentáció](https://reference.aspose.com/cells/java/) dan jelajahi sumber daya tambahan yang tercantum di bawah ini.
+
 ## Erőforrás
 - **Dokumentáció**:Jelajahi panduan lengkap dan referensi API di [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 - **Letöltés**:Akses versi terbaru Aspose.Cells untuk Java dari [Halaman Unduhan](https://releases.aspose.com/cells/java/)

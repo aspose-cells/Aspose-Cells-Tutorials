@@ -120,16 +120,22 @@ Pour optimiser les performances lors de l'utilisation d'Aspose.Cells :
 En suivant ce guide, vous avez appris à charger, manipuler et enregistrer des classeurs Excel avec Aspose.Cells pour .NET. Ces compétences sont essentielles pour automatiser les tâches, améliorer l'efficacité et garantir l'intégrité des données dans diverses applications.
 Pour les prochaines étapes, explorez des fonctionnalités plus avancées d'Aspose.Cells, comme la manipulation de graphiques ou le calcul de formules. Bon codage !
 ## Section FAQ
-**Q1 : Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-A1 : Pour les fichiers volumineux, envisagez de les traiter en morceaux plus petits et assurez une utilisation efficace de la mémoire en supprimant rapidement les objets.
-**Q2 : Puis-je formater des cellules lorsque je déprotège une feuille de calcul ?**
-A2 : Oui, la mise en forme des cellules peut être appliquée une fois que la feuille de calcul n'est plus protégée à l'aide des fonctionnalités de style étendues d'Aspose.Cells.
-**Q3 : Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**
-A3 : Il prend en charge la plupart des formats courants (.xls, .xlsx), mais vérifiez la compatibilité pour des versions spécifiques.
-**Q4 : Comment appliquer une licence temporaire dans mon projet ?**
-A4 : Placez le fichier de licence dans le répertoire de votre projet et configurez-le au moment de l’exécution à l’aide de `License.SetLicense("Aspose.Cells.lic")`.
-**Q5 : Quelles sont les meilleures pratiques pour enregistrer des classeurs en toute sécurité ?**
-A5 : Enregistrez toujours les classeurs dans des répertoires approuvés et utilisez des méthodes de cryptage ou de transfert sécurisé si nécessaire.
+
+**Q1: Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+A1: Pour les fichiers volumineux, envisagez de les traiter en morceaux plus petits et assurez une utilisation efficace de la mémoire en supprimant rapidement les objets.
+
+**Q2: Puis-je formater des cellules lorsque je déprotège une feuille de calcul ?**  
+A2: Oui, la mise en forme des cellules peut être appliquée une fois que la feuille de calcul n'est plus protégée à l'aide des fonctionnalités de style étendues d'Aspose.Cells.
+
+**Q3: Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**  
+A3: Il prend en charge la plupart des formats courants (.xls, .xlsx), mais vérifiez la compatibilité pour des versions spécifiques.
+
+**Q4: Comment appliquer une licence temporaire dans mon projet ?**  
+A4: Placez le fichier de licence dans le répertoire de votre projet et configurez-le au moment de l’exécution à l’aide de `License.SetLicense("Aspose.Cells.lic")`.
+
+**Q5: Quelles sont les meilleures pratiques pour enregistrer des classeurs en toute sécurité ?**  
+A5: Enregistrez toujours les classeurs dans des répertoires approuvés et utilisez des méthodes de cryptage ou de transfert sécurisé si nécessaire.
+
 ## Ressources
 - **Documentation**: [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Télécharger**: [Aspose.Cells publie](https://releases.aspose.com/cells/net/)

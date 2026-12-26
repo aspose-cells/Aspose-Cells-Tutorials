@@ -131,16 +131,22 @@ Ya domina el formato condicional dinámico y potente en Excel con Aspose.Cells p
 - Integre estas técnicas en proyectos o flujos de trabajo más grandes.
 - Explore más opciones de personalización dentro de Aspose.Cells.
 ## Sección de preguntas frecuentes
-**1. ¿Qué es Aspose.Cells para .NET?**
+
+**1. ¿Qué es Aspose.Cells para .NET?**  
 Aspose.Cells para .NET es una biblioteca que permite a los desarrolladores crear, manipular y renderizar hojas de cálculo de Excel mediante programación utilizando C#.
-**2. ¿Cómo puedo aplicar formato condicional a varias hojas a la vez?**
+
+**2. ¿Cómo puedo aplicar formato condicional a varias hojas a la vez?**  
 Itere sobre cada hoja de trabajo del libro y aplique los formatos condicionales deseados individualmente.
-**3. ¿Puedo personalizar conjuntos de iconos más allá de las opciones predefinidas?**
+
+**3. ¿Puedo personalizar conjuntos de iconos más allá de las opciones predefinidas?**  
 Actualmente, Aspose.Cells ofrece un conjunto de iconos predefinidos; sin embargo, puedes simular iconos personalizados combinando otras características de forma creativa.
-**4. ¿Hay soporte para .NET Core o .NET 6+?**
+
+**4. ¿Hay soporte para .NET Core o .NET 6+?**  
 Sí, Aspose.Cells es compatible con todos los marcos .NET modernos, incluidos .NET Core y .NET 6+.
-**5. ¿Dónde puedo encontrar ejemplos más avanzados del uso de Aspose.Cells?**
+
+**5. ¿Dónde puedo encontrar ejemplos más avanzados del uso de Aspose.Cells?**  
 Visita el [Repositorio de GitHub de Aspose.Cells](https://github.com/aspose-cells) para una colección completa de ejemplos de código y casos de uso.
+
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Descargar**: [Descargas de Aspose.Cells](https://releases.aspose.com/cells/net/)

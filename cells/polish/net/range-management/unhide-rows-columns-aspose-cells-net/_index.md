@@ -98,16 +98,22 @@ Pracując z dużymi plikami Excela, należy wziąć pod uwagę poniższe wskazó
 Opanowałeś już, jak odkrywać wiersze i kolumny za pomocą Aspose.Cells dla .NET, co zwiększa możliwości manipulacji plikami Excel. Dzięki tej wiedzy możesz sprawnie zarządzać ukrytymi danymi w arkuszach kalkulacyjnych, usprawniając przepływy pracy w różnych aplikacjach.
 Gotowy, aby pójść dalej? Odkryj dodatkowe funkcje Aspose.Cells, zagłębiając się w [oficjalna dokumentacja](https://reference.aspose.com/cells/net/).
 ## Sekcja FAQ
-**P: Czy mogę pokazać wiele wierszy lub kolumn jednocześnie?**
+
+**P: Czy mogę pokazać wiele wierszy lub kolumn jednocześnie?**  
 A: Tak, możesz przechodzić przez indeksy i wywoływać `UnhideRow` Lub `UnhideColumn` dla każdego.
-**P: Czy można używać Aspose.Cells bez płatnej licencji?**
+
+**P: Czy można używać Aspose.Cells bez płatnej licencji?**  
 A: Z bezpłatnej wersji próbnej można skorzystać w celach testowych, jednak obowiązują pewne ograniczenia.
-**P: Jakie formaty plików obsługuje Aspose.Cells?**
+
+**P: Jakie formaty plików obsługuje Aspose.Cells?**  
 A: Obsługuje różne formaty, w tym XLS, XLSX i CSV.
-**P: Jak wydajnie obsługiwać duże pliki Excela?**
+
+**P: Jak wydajnie obsługiwać duże pliki Excela?**  
 A: Warto rozważyć podzielenie zadań na mniejsze operacje i zoptymalizować wykorzystanie zasobów poprzez odpowiednie zarządzanie strumieniami i obiektami.
-**P: Gdzie mogę znaleźć bardziej zaawansowane przykłady funkcji Aspose.Cells?**
+
+**P: Gdzie mogę znaleźć bardziej zaawansowane przykłady funkcji Aspose.Cells?**  
 A: Odkryj [Repozytorium Aspose.Cells GitHub](https://github.com/aspose-cells) aby uzyskać szczegółowe przykłady kodu.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Pobierać**: [Pobierz Aspose.Cells](https://releases.aspose.com/cells/net/)

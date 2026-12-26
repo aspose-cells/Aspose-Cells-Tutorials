@@ -119,16 +119,22 @@ In diesem Tutorial haben Sie gelernt, wie Sie Klassen in Java mithilfe von OOP-P
 - Experimentieren Sie mit verschiedenen Java-IDEs, um Ihren Arbeitsablauf zu optimieren.
 Versuchen Sie noch heute, diese Konzepte in Ihren Projekten umzusetzen, und erkunden Sie die bereitgestellten Ressourcen noch weiter!
 ## FAQ-Bereich
-**F1: Was ist OOP in Java?**
+
+**F1: Was ist OOP in Java?**  
 A1: Mit der objektorientierten Programmierung (OOP) in Java können Sie modulare Programme mit wiederverwendbaren Komponenten wie Klassen und Objekten erstellen.
-**F2: Wie gehe ich mit mehreren Abhängigkeiten in Maven/Gradle um?**
+
+**F2: Wie gehe ich mit mehreren Abhängigkeiten in Maven/Gradle um?**  
 A2: Stellen Sie sicher, dass alle erforderlichen Abhängigkeiten in Ihrem `pom.xml` oder `build.gradle`.
-**F3: Was ist ein Superklassenkonstruktoraufruf?**
+
+**F3: Was ist ein Superklassenkonstruktoraufruf?**  
 A3: Es handelt sich um eine Initialisierung der übergeordneten Klasse (`Person`) innerhalb seiner Unterklasse (`Individual`).
-**F4: Wie optimiere ich die Java-Speicherverwaltung mit Aspose.Cells?**
+
+**F4: Wie optimiere ich die Java-Speicherverwaltung mit Aspose.Cells?**  
 A4: Verwenden Sie effiziente Datenstrukturen und verwalten Sie große Datensätze mit Bedacht, um den Speicherverbrauch zu minimieren.
-**F5: Kann ich Aspose.Cells ohne Kauflizenz für kommerzielle Zwecke verwenden?**
+
+**F5: Kann ich Aspose.Cells ohne Kauflizenz für kommerzielle Zwecke verwenden?**  
 A5: Sie können mit einer kostenlosen Testversion beginnen, müssen aber für die kommerzielle Nutzung eine entsprechende Lizenz erwerben.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)
 - **Herunterladen**: [Aspose.Cells Java-Versionen](https://releases.aspose.com/cells/java/)

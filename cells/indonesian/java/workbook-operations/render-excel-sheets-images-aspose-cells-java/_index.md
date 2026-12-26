@@ -121,16 +121,22 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 ## Következtetés
 Anda telah mempelajari cara merender lembar Excel sebagai gambar menggunakan Aspose.Cells di Java. Dari membuat `BufferedImage` untuk menyimpannya sebagai PNG, Anda kini dilengkapi dengan teknik-teknik canggih untuk representasi data visual. Terus jelajahi fungsi-fungsi Aspose.Cells dan integrasikan ke dalam proyek-proyek Anda untuk visualisasi data yang lancar.
 ## GYIK szekció
-**1. Apa cara terbaik untuk menangani file Excel berukuran besar?**
-   - Gunakan API streaming yang tersedia di versi Aspose.Cells terbaru untuk pemrosesan yang hemat memori.
-**2. Bisakah saya menampilkan rentang sel tertentu, bukan seluruh lembar kerja?**
-   - Ya, sesuaikan `SheetRender` opsi untuk menentukan rentang sel.
-**3. Bagaimana cara mengubah format keluaran gambar?**
-   - Ubah `ImageIO.write()` parameter kedua metode untuk format seperti "jpg" atau "bmp".
-**4. Bagaimana jika gambar yang saya render buram?**
-   - Sesuaikan pengaturan DPI di `ImageOrPrintOptions` untuk keluaran resolusi yang lebih tinggi.
-**5. Bagaimana saya dapat memecahkan masalah rendering dengan Aspose.Cells?**
-   - Periksa log, pastikan kompatibilitas versi yang benar, dan konsultasikan [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
+
+**1. Apa cara terbaik untuk menangani file Excel berukuran besar?**  
+Gunakan API streaming yang tersedia di versi Aspose.Cells terbaru untuk pemrosesan yang hemat memori.
+
+**2. Bisakah saya menampilkan rentang sel tertentu, bukan seluruh lembar kerja?**  
+Ya, sesuaikan `SheetRender` opsi untuk menentukan rentang sel.
+
+**3. Bagaimana cara mengubah format keluaran gambar?**  
+Ubah `ImageIO.write()` parameter kedua metode untuk format seperti "jpg" atau "bmp".
+
+**4. Bagaimana jika gambar yang saya render buram?**  
+Sesuaikan pengaturan DPI di `ImageOrPrintOptions` untuk keluaran resolusi yang lebih tinggi.
+
+**5. Bagaimana saya dapat memecahkan masalah rendering dengan Aspose.Cells?**  
+Periksa log, pastikan kompatibilitas versi yang benar, dan konsultasikan [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
+
 ## Erőforrás
 - **Dokumentáció:** [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Letöltés:** [Kiadások oldala](https://releases.aspose.com/cells/java/)

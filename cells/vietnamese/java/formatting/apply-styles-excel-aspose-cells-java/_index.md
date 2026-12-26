@@ -177,16 +177,21 @@ Bây giờ bạn đã có nền tảng vững chắc để định dạng tệp 
 Để tiếp tục nâng cao kỹ năng của bạn, hãy khám phá các chức năng bổ sung trong [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/). Hãy thử áp dụng những kỹ thuật này vào dự án của bạn để thấy tận mắt tác động của chúng.
 
 ## Phần Câu hỏi thường gặp
-**1. Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng Maven hoặc Gradle như được hiển thị ở trên và bao gồm phần phụ thuộc vào tệp cấu hình dự án của bạn.
-**2. Tôi có thể áp dụng nhiều kiểu khác nhau trong cùng một bảng tính không?**
-   - Có, bạn có thể tạo nhiều kiểu với các thuộc tính riêng biệt và áp dụng chúng cho nhiều ô hoặc phạm vi khác nhau.
-**3. Nếu sau này tôi muốn thay đổi định dạng số của kiểu ô thì sao?**
-   - Sửa đổi các thuộc tính của đối tượng kiểu bằng các phương pháp như `setNumber()` và sau đó cập nhật nó trên tất cả các tài liệu tham khảo.
-**4. Làm thế nào để xử lý hiệu quả các bảng tính lớn bằng Aspose.Cells?**
-   - Chỉ tải những trang tính cần thiết, áp dụng kiểu theo từng đợt và loại bỏ những đối tượng không cần thiết để giải phóng bộ nhớ.
-**5. Có giới hạn nào về số lượng kiểu tôi có thể xác định không?**
-   - Mặc dù Aspose.Cells hỗ trợ nhiều kiểu khác nhau, nhưng tốt nhất bạn nên sắp xếp và đặt tên chúng để dễ quản lý.
+
+**1. Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng Maven hoặc Gradle như được hiển thị ở trên và bao gồm phần phụ thuộc vào tệp cấu hình dự án của bạn.
+
+**2. Tôi có thể áp dụng nhiều kiểu khác nhau trong cùng một bảng tính không?**  
+Có, bạn có thể tạo nhiều kiểu với các thuộc tính riêng biệt và áp dụng chúng cho nhiều ô hoặc phạm vi khác nhau.
+
+**3. Nếu sau này tôi muốn thay đổi định dạng số của kiểu ô thì sao?**  
+Sửa đổi các thuộc tính của đối tượng kiểu bằng các phương pháp như `setNumber()` và sau đó cập nhật nó trên tất cả các tài liệu tham khảo.
+
+**4. Làm thế nào để xử lý hiệu quả các bảng tính lớn bằng Aspose.Cells?**  
+Chỉ tải những trang tính cần thiết, áp dụng kiểu theo từng đợt và loại bỏ những đối tượng không cần thiết để giải phóng bộ nhớ.
+
+**5. Có giới hạn nào về số lượng kiểu tôi có thể xác định không?**  
+Mặc dù Aspose.Cells hỗ trợ nhiều kiểu khác nhau, nhưng tốt nhất bạn nên sắp xếp và đặt tên chúng để dễ quản lý.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

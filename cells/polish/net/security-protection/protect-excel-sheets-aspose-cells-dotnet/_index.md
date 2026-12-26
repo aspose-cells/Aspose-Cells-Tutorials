@@ -113,16 +113,22 @@ W tym samouczku dowiesz się, jak skonfigurować ustawienia ochrony arkusza kalk
 - Poznaj dodatkowe funkcje Aspose.Cells, aby udoskonalić swoje aplikacje.
 Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoim kolejnym projekcie i zobacz, jak Aspose.Cells zwiększa możliwości ochrony danych!
 ## Sekcja FAQ
-**P1: W jaki sposób mogę dostosować, które działania są dozwolone, a które niedozwolone?**
+
+**P1: W jaki sposób mogę dostosować, które działania są dozwolone, a które niedozwolone?**  
 A1: Dostosuj uprawnienia za pomocą `Worksheet.Protection` właściwości takie jak `AllowFormattingCell`, `AllowDeletingRow`itd.
-**P2: Czy mogę zastosować te ustawienia do wszystkich arkuszy w skoroszycie?**
+
+**P2: Czy mogę zastosować te ustawienia do wszystkich arkuszy w skoroszycie?**  
 A2: Tak, przejrzyj każdy arkusz i ustaw ochronę w razie potrzeby.
-**P3: Co się stanie, jeśli później będę chciał usunąć ochronę arkusza?**
+
+**P3: Co się stanie, jeśli później będę chciał usunąć ochronę arkusza?**  
 A3: Użyj `Unprotect` metodę na obiekcie arkusza kalkulacyjnego.
-**P4: Czy bezpłatna wersja próbna Aspose.Cells ma jakieś ograniczenia?**
+
+**P4: Czy bezpłatna wersja próbna Aspose.Cells ma jakieś ograniczenia?**  
 A4: Wersja próbna może mieć ograniczenia użytkowania lub znaki wodne.
-**P5: Jak radzić sobie z błędami podczas zapisywania plików?**
+
+**P5: Jak radzić sobie z błędami podczas zapisywania plików?**  
 A5: Wdrożenie bloków try-catch wokół operacji na plikach w celu płynnego zarządzania wyjątkami.
+
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla .NET](https://reference.aspose.com/cells/net/)
 - [Pobierz Aspose.Cells](https://releases.aspose.com/cells/net/)

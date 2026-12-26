@@ -106,16 +106,22 @@ Việc xuất chuỗi HTML từ Excel có thể có lợi trong các trường h
 Hướng dẫn này bao gồm việc xuất các giá trị chuỗi HTML từ các ô Excel vào DataTable bằng Aspose.Cells cho .NET. Công cụ này có thể hợp lý hóa việc tích hợp dữ liệu Excel với các ứng dụng web, nâng cao khả năng quản lý thông tin động.
 Để khám phá sâu hơn, hãy xem xét các tính năng khác như tạo kiểu và định dạng tệp Excel theo chương trình.
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể xuất chuỗi HTML từ nhiều trang tính không?**
+
+**Câu hỏi 1: Tôi có thể xuất chuỗi HTML từ nhiều trang tính không?**  
 Có, lặp lại từng trang tính trong sổ làm việc và áp dụng `ExportDataTable` phương pháp có phạm vi điều chỉnh.
-**Câu hỏi 2: Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
+
+**Câu hỏi 2: Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
 Xử lý dữ liệu theo từng phần hoặc sử dụng khả năng phát trực tuyến của Aspose.Cells để quản lý việc sử dụng bộ nhớ hiệu quả.
-**Câu hỏi 3: Nếu tệp Excel của tôi chứa công thức thì sao?**
+
+**Câu hỏi 3: Nếu tệp Excel của tôi chứa công thức thì sao?**  
 Aspose.Cells đánh giá các công thức và xuất kết quả dưới dạng chuỗi HTML, đảm bảo xuất các giá trị thực tế.
-**Câu hỏi 4: Có giới hạn nào về kích thước phạm vi ô khi xuất không?**
+
+**Câu hỏi 4: Có giới hạn nào về kích thước phạm vi ô khi xuất không?**  
 Trong khi Aspose.Cells hỗ trợ các tập dữ liệu lớn, hãy tối ưu hóa phạm vi dữ liệu dựa trên nhu cầu và tài nguyên của ứng dụng.
-**Câu hỏi 5: Làm thế nào để tùy chỉnh thêm đầu ra chuỗi HTML?**
+
+**Câu hỏi 5: Làm thế nào để tùy chỉnh thêm đầu ra chuỗi HTML?**  
 Khám phá thêm `ExportTableOptions` thiết lập để điều chỉnh đầu ra theo các yêu cầu cụ thể như định dạng ô hoặc giữ nguyên định dạng.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)
 - **Tải về**: [Trang phát hành](https://releases.aspose.com/cells/net/)

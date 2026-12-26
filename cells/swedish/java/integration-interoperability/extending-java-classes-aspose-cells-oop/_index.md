@@ -119,16 +119,22 @@ Genom att följa den här handledningen har du lärt dig hur du utökar klasser 
 - Experimentera med olika Java IDE:er för att optimera ditt arbetsflöde.
 Försök att implementera dessa koncept i dina projekt idag och utforska vidare med hjälp av de resurser som tillhandahålls!
 ## FAQ-sektion
-**F1: Vad är OOP i Java?**
+
+**F1: Vad är OOP i Java?**  
 A1: Objektorienterad programmering (OOP) i Java låter dig skapa modulära program med återanvändbara komponenter som klasser och objekt.
-**F2: Hur hanterar jag flera beroenden i Maven/Gradle?**
+
+**F2: Hur hanterar jag flera beroenden i Maven/Gradle?**  
 A2: Se till att alla nödvändiga beroenden är korrekt listade i din `pom.xml` eller `build.gradle`.
-**F3: Vad är ett anrop av en superklasskonstruktor?**
+
+**F3: Vad är ett anrop av en superklasskonstruktor?**  
 A3: Det är en initialisering av förälderklassen (`Person`) inifrån sin underklass (`Individual`).
-**F4: Hur optimerar jag Java-minneshantering med Aspose.Cells?**
+
+**F4: Hur optimerar jag Java-minneshantering med Aspose.Cells?**  
 A4: Använd effektiva datastrukturer och hantera stora datamängder klokt för att minimera minnesanvändningen.
-**F5: Kan jag använda Aspose.Cells utan en köplicens för kommersiella ändamål?**
+
+**F5: Kan jag använda Aspose.Cells utan en köplicens för kommersiella ändamål?**  
 A5: Du kan börja med en gratis provperiod men måste skaffa en korrekt licens för kommersiellt bruk.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)
 - **Ladda ner**: [Aspose.Cells Java-utgåvor](https://releases.aspose.com/cells/java/)

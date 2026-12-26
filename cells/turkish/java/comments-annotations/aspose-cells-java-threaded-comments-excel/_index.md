@@ -152,9 +152,12 @@ Artık Aspose.Cells for Java kullanarak Excel çalışma kitaplarında dizili yo
 Aspose.Cells'in yeteneklerini keşfetmeye devam etmek için veri işleme ve grafik oluşturma gibi daha gelişmiş özelliklere göz atmayı düşünebilirsiniz.
 Bu çözümü uygulamaya hazır mısınız? Şuraya gidin: [Aspose belgeleri](https://reference.aspose.com/cells/java/) Daha fazla öğrenme kaynağı ve örnek için.
 ## SSS Bölümü
-**S1: Java için Aspose.Cells nedir?**
+
+**S1: Java için Aspose.Cells nedir?**  
 C1: Geliştiricilerin Java uygulamalarında Excel dosyalarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve yönetmelerine olanak sağlayan bir kütüphanedir.
-**S2: Projem için Aspose.Cells'i nasıl kurarım?**
+
+**S2: Projem için Aspose.Cells'i nasıl kurarım?**  
 C2: Daha önce gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanın ve uygun JDK kurulumunuz olduğundan emin olun.
-**S3: Yorumlara birden fazla yazar ekleyebilir miyim?**
+
+**S3: Yorumlara birden fazla yazar ekleyebilir miyim?**  
 C3: Evet, Excel çalışma kitabınızdaki çeşitli yorumcuları yönetmek için birden fazla yazar ekleyebilirsiniz.

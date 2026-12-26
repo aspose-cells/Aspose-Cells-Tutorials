@@ -99,16 +99,22 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für .NET Arbeit
 Entdecken Sie weitere Funktionen von Aspose.Cells wie Datenvalidierung, bedingte Formatierung und Diagrammbearbeitung, um Ihre Excel-Automatisierungsfunktionen zu verbessern.
 Wir empfehlen Ihnen, die Implementierung dieser Lösungen auszuprobieren und das volle Potenzial von Aspose.Cells für .NET in Ihren Projekten zu erkunden.
 ## FAQ-Bereich
-**F1: Was ist ein benannter Bereich?**
+
+**F1: Was ist ein benannter Bereich?**  
 Mit einem benannten Bereich können Sie einem bestimmten Zellbereich einen leicht zu merkenden Namen zuweisen und so Verweise innerhalb von Formeln oder Makros vereinfachen.
-**F2: Kann ich mehrere Arbeitsblätter gleichzeitig bearbeiten?**
+
+**F2: Kann ich mehrere Arbeitsblätter gleichzeitig bearbeiten?**  
 Ja, Aspose.Cells unterstützt Vorgänge auf mehreren Arbeitsblättern, sodass Sie Daten effizient über verschiedene Blätter hinweg verwalten können.
-**F3: Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
+
+**F3: Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
 Nutzen Sie Streaming-Funktionen und optimieren Sie die Speichernutzung, indem Sie Objekte nach der Verwendung entsorgen. Erwägen Sie, Aufgaben in kleinere Abschnitte aufzuteilen.
-**F4: Werden neben XLSX auch andere Dateiformate unterstützt?**
+
+**F4: Werden neben XLSX auch andere Dateiformate unterstützt?**  
 Aspose.Cells unterstützt eine Vielzahl von Tabellenkalkulationsformaten, darunter CSV, ODS und mehr.
-**F5: Wie behandle ich Ausnahmen in Aspose.Cells-Operationen?**
+
+**F5: Wie behandle ich Ausnahmen in Aspose.Cells-Operationen?**  
 Implementieren Sie Try-Catch-Blöcke um Ihren Code, um potenzielle Fehler elegant zu verwalten und sie zu Debugzwecken zu protokollieren.
+
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)
 - **Herunterladen:** [Seite „Veröffentlichungen“](https://releases.aspose.com/cells/net/)

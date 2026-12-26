@@ -106,16 +106,22 @@ Per prestazioni ottimali:
 Questo tutorial ha illustrato come esportare valori stringa HTML da celle di Excel in una tabella dati utilizzando Aspose.Cells per .NET. Questo strumento semplifica l'integrazione dei dati Excel con le applicazioni web, migliorando la gestione dinamica delle informazioni.
 Per approfondire ulteriormente, prendi in considerazione altre funzionalità, come l'applicazione di stili e la formattazione dei file Excel a livello di programmazione.
 ## Sezione FAQ
-**D1: Posso esportare stringhe HTML da più fogli?**
+
+**D1: Posso esportare stringhe HTML da più fogli?**  
 Sì, itera su ogni foglio di lavoro nella cartella di lavoro e applica il `ExportDataTable` metodo con intervalli modificati.
-**D2: Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
+
+**D2: Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
 Elabora i dati in blocchi o sfrutta le funzionalità di streaming di Aspose.Cells per gestire in modo efficace l'utilizzo della memoria.
-**D3: Cosa succede se il mio file Excel contiene delle formule?**
+
+**D3: Cosa succede se il mio file Excel contiene delle formule?**  
 Aspose.Cells valuta le formule ed esporta i risultati come stringhe HTML, garantendo che vengano esportati i valori effettivi.
-**D4: Esistono limitazioni per le dimensioni degli intervalli di celle da esportare?**
+
+**D4: Esistono limitazioni per le dimensioni degli intervalli di celle da esportare?**  
 Sebbene Aspose.Cells supporti grandi set di dati, è consigliabile ottimizzare gli intervalli di dati in base alle esigenze e alle risorse dell'applicazione.
-**D5: Come posso personalizzare ulteriormente l'output della stringa HTML?**
+
+**D5: Come posso personalizzare ulteriormente l'output della stringa HTML?**  
 Esplora ulteriori `ExportTableOptions` impostazioni per adattare l'output a requisiti specifici come lo stile delle celle o la conservazione del formato.
+
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.Cells per .NET](https://reference.aspose.com/cells/net/)
 - **Scaricamento**: [Pagina delle versioni](https://releases.aspose.com/cells/net/)

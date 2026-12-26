@@ -106,16 +106,22 @@ Voor optimale prestaties:
 Deze tutorial behandelde het exporteren van HTML-tekenreekswaarden uit Excel-cellen naar een DataTable met Aspose.Cells voor .NET. Deze tool kan de integratie van Excel-gegevens met webapplicaties stroomlijnen en zo dynamisch informatiebeheer verbeteren.
 Voor verdere verkenning kunt u ook andere functies overwegen, zoals het programmatisch opmaken en stylen van Excel-bestanden.
 ## FAQ-sectie
-**V1: Kan ik HTML-strings uit meerdere werkbladen exporteren?**
+
+**Kan ik HTML-strings uit meerdere werkbladen exporteren?**  
 Ja, herhaal elk werkblad in de werkmap en pas de `ExportDataTable` methode met aangepaste bereiken.
-**Vraag 2: Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
 Verwerk gegevens in delen of gebruik de streamingmogelijkheden van Aspose.Cells om het geheugengebruik effectief te beheren.
-**V3: Wat als mijn Excel-bestand formules bevat?**
+
+**Wat als mijn Excel-bestand formules bevat?**  
 Aspose.Cells evalueert formules en exporteert de resultaten als HTML-tekenreeksen, zodat de werkelijke waarden worden geëxporteerd.
-**V4: Zijn er beperkingen aan de celbereikgroottes bij het exporteren?**
+
+**Zijn er beperkingen aan de celbereikgroottes bij het exporteren?**  
 Aspose.Cells ondersteunt grote datasets, maar u kunt gegevensbereiken ook optimaliseren op basis van de toepassingsbehoeften en bronnen.
-**V5: Hoe kan ik de HTML-tekenreeksuitvoer verder aanpassen?**
+
+**Hoe kan ik de HTML-tekenreeksuitvoer verder aanpassen?**  
 Ontdek meer `ExportTableOptions` instellingen om de uitvoer aan te passen aan specifieke vereisten, zoals celopmaak of behoud van opmaak.
+
 ## Bronnen
 - **Documentatie**: [Aspose.Cells voor .NET-referentie](https://reference.aspose.com/cells/net/)
 - **Download**: [Releases-pagina](https://releases.aspose.com/cells/net/)

@@ -138,16 +138,22 @@ Door deze handleiding te volgen, beschikt u nu over een solide basis voor het op
 - Ontdek extra mogelijkheden, zoals het maken van grafieken of geavanceerde opmaak.
 Klaar om Excel-bestandsbeheer onder de knie te krijgen? Probeer Aspose.Cells voor .NET vandaag nog!
 ## FAQ-sectie
-**V: Kan ik Aspose.Cells voor .NET gebruiken zonder licentie?**
+
+**V: Kan ik Aspose.Cells voor .NET gebruiken zonder licentie?**  
 A: Ja, maar met beperkingen. Door een tijdelijke of volledige licentie aan te schaffen, worden de beperkingen opgeheven en krijgt u toegang tot alle functies.
-**V: Hoe ga ik om met compatibiliteitsproblemen tussen verschillende Excel-versies?**
+
+**V: Hoe ga ik om met compatibiliteitsproblemen tussen verschillende Excel-versies?**  
 A: Gebruik de `IsExcel2003Compatible` eigenschap om de gegevensverwerking in verschillende Excel-versies te beheren.
-**V: Is er ondersteuning voor het maken van grafieken in Aspose.Cells?**
+
+**V: Is er ondersteuning voor het maken van grafieken in Aspose.Cells?**  
 A: Ja, het ondersteunt een breed scala aan grafiektypen en aanpassingsopties.
-**V: Wat moet ik doen als er fouten optreden bij lange tekstreeksen?**
+
+**V: Wat moet ik doen als er fouten optreden bij lange tekstreeksen?**  
 A: Controleer de `IsExcel2003Compatible` instelling; hiermee wordt bepaald of tekst wordt afgekapt of niet.
-**V: Kan ik cellen in Excel-bestanden opmaken met Aspose.Cells?**
+
+**V: Kan ik cellen in Excel-bestanden opmaken met Aspose.Cells?**  
 A: Ja, u kunt stijlen zoals lettergrootte en kleur aanpassen en tekstomloop toepassen om de leesbaarheid te verbeteren.
+
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)
 - [Download Aspose.Cells voor .NET](https://releases.aspose.com/cells/net/)

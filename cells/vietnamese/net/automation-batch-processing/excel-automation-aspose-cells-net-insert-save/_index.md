@@ -106,16 +106,22 @@ Khi làm việc với Aspose.Cells cho .NET, hãy cân nhắc những mẹo về
 Bây giờ bạn đã có các công cụ và kiến thức để thao tác sổ làm việc Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập môi trường của bạn, mở và sửa đổi sổ làm việc và quản lý đường dẫn tệp hiệu quả. Tiếp tục khám phá các khả năng của Aspose.Cells và cân nhắc tích hợp các kỹ năng này vào các dự án hoặc quy trình làm việc lớn hơn.
 **Các bước tiếp theo**:Hãy thử thực hiện các thao tác khác nhau trên bảng tính như cập nhật giá trị ô hoặc thêm công thức để hiểu sâu hơn.
 ## Phần Câu hỏi thường gặp
-**1. Tôi có thể sử dụng Aspose.Cells với .NET Core không?**
+
+**1. Tôi có thể sử dụng Aspose.Cells với .NET Core không?**  
 Có, Aspose.Cells hỗ trợ cả ứng dụng .NET Framework và .NET Core.
-**2. Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
+
+**2. Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
 Hãy cân nhắc sử dụng các tính năng tối ưu hóa bộ nhớ do Aspose.Cells cung cấp, chẳng hạn như xử lý dữ liệu trực tuyến.
-**3. Nếu giấy phép của tôi hết hạn trong thời gian dùng thử thì sao?**
+
+**3. Nếu giấy phép của tôi hết hạn trong thời gian dùng thử thì sao?**  
 Bạn có thể tiếp tục sử dụng phiên bản dùng thử với một số hạn chế hoặc yêu cầu gia hạn để đánh giá.
-**4. Tôi có thể thao tác nhiều trang tính cùng một lúc không?**
+
+**4. Tôi có thể thao tác nhiều trang tính cùng một lúc không?**  
 Chắc chắn rồi! Sử dụng vòng lặp để lặp qua các trang tính và áp dụng các sửa đổi trên chúng.
-**5. Có bất kỳ hạn chế nào khi chèn hàng vào tập dữ liệu lớn không?**
+
+**5. Có bất kỳ hạn chế nào khi chèn hàng vào tập dữ liệu lớn không?**  
 Hiệu suất có thể thay đổi tùy theo kích thước tập dữ liệu; nên thử nghiệm trong môi trường cụ thể của bạn.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Tải về**: [Nhận Aspose.Cells cho .NET](https://releases.aspose.com/cells/net/)

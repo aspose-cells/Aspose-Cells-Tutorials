@@ -166,11 +166,15 @@ Ao seguir este guia, você se equipará com o conhecimento necessário para mani
 - Experimente integrar o Aspose.Cells em seus aplicativos .NET existentes.
 - Considere comprar uma licença para uso em produção se você achar esta ferramenta indispensável.
 ## Seção de perguntas frequentes
-**P1: Como instalo o Aspose.Cells no meu projeto?**
-A1: Use o `.NET CLI` ou `Package Manager Console` comandos para adicionar Aspose.Cells como uma dependência no seu projeto .NET.
-**P2: Posso personalizar a formatação de células com fórmulas usando o Aspose.Cells?**
-R2: Sim, você pode aplicar estilos personalizados e usar fórmulas simultaneamente para alcançar os resultados desejados.
-**T3: Como faço para pesquisar valores em células que têm formatação personalizada?**
-A3: Uso `FindOptions` com o `LookInType = LookInType.OriginalValues` opção para localizar valores com base em seu conteúdo original.
-**T4: Quais são algumas práticas recomendadas para otimizar o desempenho ao trabalhar com arquivos grandes do Excel?**
-A4: Utilize técnicas eficientes de gerenciamento de memória, minimize recálculos desnecessários e aproveite os métodos do Aspose.Cells para lidar com big data.
+
+**Como instalo o Aspose.Cells no meu projeto?**  
+Use o `.NET CLI` ou `Package Manager Console` comandos para adicionar Aspose.Cells como uma dependência no seu projeto .NET.
+
+**Posso personalizar a formatação de células com fórmulas usando o Aspose.Cells?**  
+Sim, você pode aplicar estilos personalizados e usar fórmulas simultaneamente para alcançar os resultados desejados.
+
+**Como faço para pesquisar valores em células que têm formatação personalizada?**  
+Uso `FindOptions` com o `LookInType = LookInType.OriginalValues` opção para localizar valores com base em seu conteúdo original.
+
+**Quais são algumas práticas recomendadas para otimizar o desempenho ao trabalhar com arquivos grandes do Excel?**  
+Utilize técnicas eficientes de gerenciamento de memória, minimize recálculos desnecessários e aproveite os métodos do Aspose.Cells para lidar com big data.

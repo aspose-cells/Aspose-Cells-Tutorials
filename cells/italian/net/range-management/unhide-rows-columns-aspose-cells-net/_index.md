@@ -98,16 +98,22 @@ Quando si lavora con file Excel di grandi dimensioni, è opportuno tenere in con
 Ora hai imparato a visualizzare righe e colonne nascoste utilizzando Aspose.Cells per .NET, migliorando le tue capacità di manipolazione dei file Excel. Grazie a queste conoscenze, puoi gestire in modo efficiente i dati nascosti nei fogli di calcolo, semplificando i flussi di lavoro tra diverse applicazioni.
 Pronti ad andare oltre? Esplorate le funzionalità aggiuntive di Aspose.Cells immergendovi in [documentazione ufficiale](https://reference.aspose.com/cells/net/).
 ## Sezione FAQ
-**D: Posso visualizzare più righe o colonne contemporaneamente?**
-A: Sì, puoi scorrere gli indici e chiamare `UnhideRow` O `UnhideColumn` per ciascuno.
-**D: È possibile utilizzare Aspose.Cells senza una licenza a pagamento?**
-R: È possibile utilizzare la versione di prova gratuita a scopo di test, con alcune limitazioni.
-**D: Quali formati di file supporta Aspose.Cells?**
-R: Supporta vari formati, tra cui XLS, XLSX e CSV.
-**D: Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-R: Valutare la possibilità di suddividere le attività in operazioni più piccole e ottimizzare l'utilizzo delle risorse tramite una gestione adeguata di flussi e oggetti.
-**D: Dove posso trovare esempi più avanzati delle funzionalità di Aspose.Cells?**
-A: Esplora il [Repository GitHub di Aspose.Cells](https://github.com/aspose-cells) per esempi di codice completi.
+
+**D: Posso visualizzare più righe o colonne contemporaneamente?**  
+Sì, puoi scorrere gli indici e chiamare `UnhideRow` O `UnhideColumn` per ciascuno.
+
+**D: È possibile utilizzare Aspose.Cells senza una licenza a pagamento?**  
+È possibile utilizzare la versione di prova gratuita a scopo di test, con alcune limitazioni.
+
+**D: Quali formati di file supporta Aspose.Cells?**  
+Supporta vari formati, tra cui XLS, XLSX e CSV.
+
+**D: Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Valutare la possibilità di suddividere le attività in operazioni più piccole e ottimizzare l'utilizzo delle risorse tramite una gestione adeguata di flussi e oggetti.
+
+**D: Dove posso trovare esempi più avanzati delle funzionalità di Aspose.Cells?**  
+Esplora il [Repository GitHub di Aspose.Cells](https://github.com/aspose-cells) per esempi di codice completi.
+
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Scaricamento**: [Ottieni Aspose.Cells](https://releases.aspose.com/cells/net/)

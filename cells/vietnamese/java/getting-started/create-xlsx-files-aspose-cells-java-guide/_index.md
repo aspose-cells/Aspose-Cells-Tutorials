@@ -121,16 +121,21 @@ Bây giờ bạn đã học cách tạo tệp XLSX bằng Aspose.Cells trong Jav
 Để khám phá thêm các khả năng của Aspose.Cells, hãy cân nhắc tìm hiểu sâu hơn về các tính năng nâng cao hơn như thao tác dữ liệu và tạo biểu đồ. Tại sao không thử triển khai các kỹ thuật này trong dự án tiếp theo của bạn?
 
 ## Phần Câu hỏi thường gặp
-**1. Làm thế nào để cập nhật tệp XLSX hiện có bằng Aspose.Cells?**
-   - Tải sổ làm việc với `Workbook workbook = new Workbook("existingFile.xlsx");` sau đó sửa đổi nếu cần thiết.
-**2. Tôi có thể tạo biểu đồ trong tệp Excel bằng Aspose.Cells Java không?**
-   - Có, Aspose.Cells hỗ trợ việc tạo nhiều loại biểu đồ khác nhau theo chương trình.
-**3. Có thể áp dụng định dạng cho ô bằng Aspose.Cells cho Java không?**
-   - Hoàn toàn có thể! Bạn có thể định dạng ô, bao gồm cài đặt kiểu phông chữ và đường viền ô.
-**4. Tôi phải làm gì nếu gặp lỗi khi lưu file bằng Aspose.Cells?**
-   - Kiểm tra quyền đường dẫn tệp của bạn và đảm bảo mọi phụ thuộc đều được cấu hình đúng.
-**5. Aspose.Cells có thể xử lý hiệu quả các tệp Excel rất lớn không?**
-   - Có, sử dụng API phát trực tuyến có thể giúp quản lý hiệu quả việc sử dụng bộ nhớ cho các tệp lớn.
+
+**1. Làm thế nào để cập nhật tệp XLSX hiện có bằng Aspose.Cells?**  
+Tải sổ làm việc với `Workbook workbook = new Workbook("existingFile.xlsx");` sau đó sửa đổi nếu cần thiết.
+
+**2. Tôi có thể tạo biểu đồ trong tệp Excel bằng Aspose.Cells Java không?**  
+Có, Aspose.Cells hỗ trợ việc tạo nhiều loại biểu đồ khác nhau theo chương trình.
+
+**3. Có thể áp dụng định dạng cho ô bằng Aspose.Cells cho Java không?**  
+Hoàn toàn có thể! Bạn có thể định dạng ô, bao gồm cài đặt kiểu phông chữ và đường viền ô.
+
+**4. Tôi phải làm gì nếu gặp lỗi khi lưu file bằng Aspose.Cells?**  
+Kiểm tra quyền đường dẫn tệp của bạn và đảm bảo mọi phụ thuộc đều được cấu hình đúng.
+
+**5. Aspose.Cells có thể xử lý hiệu quả các tệp Excel rất lớn không?**  
+Có, sử dụng API phát trực tuyến có thể giúp quản lý hiệu quả việc sử dụng bộ nhớ cho các tệp lớn.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

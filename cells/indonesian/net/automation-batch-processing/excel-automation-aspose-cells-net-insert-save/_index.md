@@ -106,16 +106,22 @@ Saat bekerja dengan Aspose.Cells untuk .NET, pertimbangkan kiat kinerja berikut:
 Kini Anda memiliki alat dan pengetahuan untuk memanipulasi buku kerja Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pengaturan lingkungan, pembukaan dan modifikasi buku kerja, serta pengelolaan jalur file secara efisien. Terus jelajahi kemampuan Aspose.Cells dan pertimbangkan untuk mengintegrasikan keterampilan ini ke dalam proyek atau alur kerja yang lebih besar.
 **Következő lépések**Cobalah menerapkan manipulasi buku kerja yang berbeda seperti memperbarui nilai sel atau menambahkan rumus untuk memperdalam pemahaman Anda.
 ## GYIK szekció
-**1. Dapatkah saya menggunakan Aspose.Cells dengan .NET Core?**
+
+**1. Dapatkah saya menggunakan Aspose.Cells dengan .NET Core?**  
 Ya, Aspose.Cells mendukung aplikasi .NET Framework dan .NET Core.
-**2. Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**
+
+**2. Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**  
 Pertimbangkan untuk menggunakan fitur pengoptimalan memori yang disediakan oleh Aspose.Cells, seperti pemrosesan data streaming.
-**3. Bagaimana jika lisensi saya habis masa berlakunya selama masa percobaan?**
+
+**3. Bagaimana jika lisensi saya habis masa berlakunya selama masa percobaan?**  
 Anda dapat terus menggunakan versi uji coba dengan beberapa batasan atau meminta perpanjangan untuk tujuan evaluasi.
-**4. Dapatkah saya memanipulasi beberapa lembar kerja sekaligus?**
+
+**4. Dapatkah saya memanipulasi beberapa lembar kerja sekaligus?**  
 Tentu saja! Gunakan loop untuk mengulang lembar kerja dan menerapkan modifikasi di seluruh lembar kerja.
-**5. Apakah ada batasan saat menyisipkan baris dalam kumpulan data besar?**
+
+**5. Apakah ada batasan saat menyisipkan baris dalam kumpulan data besar?**  
 Kinerja dapat bervariasi berdasarkan ukuran kumpulan data; pengujian di lingkungan spesifik Anda disarankan.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Szerezd meg az Aspose.Cells-t .NET-hez](https://releases.aspose.com/cells/net/)

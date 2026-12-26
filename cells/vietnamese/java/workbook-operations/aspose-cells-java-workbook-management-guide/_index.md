@@ -152,16 +152,22 @@ Trong hướng dẫn này, bạn đã học cách quản lý các phiên bản v
 - Khám phá các tính năng nâng cao của Aspose.Cells.
 Hãy thử triển khai các giải pháp này vào dự án của bạn và xem chúng có thể cải thiện quy trình quản lý dữ liệu của bạn như thế nào!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để lấy phiên bản Aspose.Cells cho Java?**
-A1: Sử dụng `CellsHelper.getVersion()` để lấy phiên bản thư viện hiện tại, giúp đảm bảo khả năng tương thích giữa các môi trường khác nhau.
-**Câu hỏi 2: Tuân thủ ISO 29500-2008 trong tệp Excel là gì?**
-A2: Tiêu chuẩn này đảm bảo rằng sổ làm việc Excel của bạn tuân thủ chặt chẽ các thông số kỹ thuật Open XML, tăng cường khả năng tương tác và tính nhất quán.
-**Câu hỏi 3: Làm thế nào tôi có thể thêm dữ liệu vào một ô cụ thể bằng Aspose.Cells cho Java?**
-A3: Truy cập vào ô mong muốn thông qua `sheet.getCells().get("CellAddress")` và sử dụng `putValue()` để chèn dữ liệu của bạn.
-**Câu hỏi 4: Có cân nhắc nào về hiệu suất khi xử lý các tệp Excel lớn không?**
-A4: Có, hãy cân nhắc các kỹ thuật quản lý bộ nhớ và xử lý dữ liệu theo từng phần để có hiệu suất tối ưu.
-**Câu hỏi 5: Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**
-A5: Truy cập tài liệu chính thức tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và khám phá thêm các tài nguyên được liệt kê bên dưới.
+
+**Câu hỏi 1: Làm thế nào để lấy phiên bản Aspose.Cells cho Java?**  
+A: Sử dụng `CellsHelper.getVersion()` để lấy phiên bản thư viện hiện tại, giúp đảm bảo khả năng tương thích giữa các môi trường khác nhau.
+
+**Câu hỏi 2: Tuân thủ ISO 29500-2008 trong tệp Excel là gì?**  
+A: Tiêu chuẩn này đảm bảo rằng sổ làm việc Excel của bạn tuân thủ chặt chẽ các thông số kỹ thuật Open XML, tăng cường khả năng tương tác và tính nhất quán.
+
+**Câu hỏi 3: Làm thế nào tôi có thể thêm dữ liệu vào một ô cụ thể bằng Aspose.Cells cho Java?**  
+A: Truy cập vào ô mong muốn thông qua `sheet.getCells().get("CellAddress")` và sử dụng `putValue()` để chèn dữ liệu của bạn.
+
+**Câu hỏi 4: Có cân nhắc nào về hiệu suất khi xử lý các tệp Excel lớn không?**  
+A: Có, hãy cân nhắc các kỹ thuật quản lý bộ nhớ và xử lý dữ liệu theo từng phần để có hiệu suất tối ưu.
+
+**Câu hỏi 5: Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**  
+A: Truy cập tài liệu chính thức tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và khám phá thêm các tài nguyên được liệt kê bên dưới.
+
 ## Tài nguyên
 - **Tài liệu**: Khám phá các hướng dẫn toàn diện và tài liệu tham khảo API tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
 - **Tải về**: Truy cập phiên bản mới nhất của Aspose.Cells cho Java từ [Trang tải xuống](https://releases.aspose.com/cells/java/)

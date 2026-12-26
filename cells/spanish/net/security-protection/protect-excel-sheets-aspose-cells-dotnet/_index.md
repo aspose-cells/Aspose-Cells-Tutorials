@@ -113,16 +113,22 @@ En este tutorial, aprendió a configurar la protección de la hoja de cálculo m
 - Explore características adicionales de Aspose.Cells para mejorar sus aplicaciones.
 ¿Listo para probarlo? ¡Implementa la solución en tu próximo proyecto y descubre cómo Aspose.Cells mejora tus capacidades de protección de datos!
 ## Sección de preguntas frecuentes
-**P1: ¿Cómo personalizo qué acciones están permitidas o no?**
-A1: Personalizar permisos usando `Worksheet.Protection` propiedades tales como `AllowFormattingCell`, `AllowDeletingRow`, etc.
-**P2: ¿Puedo aplicar estas configuraciones a todas las hojas de trabajo de un libro?**
-A2: Sí, itere sobre cada hoja de trabajo y configure la protección según sea necesario.
-**P3: ¿Qué pasa si deseo desproteger una hoja más tarde?**
-A3: Utilice el `Unprotect` método en el objeto de la hoja de trabajo.
-**P4: ¿Existe alguna limitación con la prueba gratuita de Aspose.Cells?**
-A4: La versión de prueba puede tener límites de uso o marcas de agua.
-**Q5: ¿Cómo manejo los errores al guardar archivos?**
-A5: Implemente bloques try-catch alrededor de las operaciones de archivos para administrar las excepciones de manera elegante.
+
+**¿Cómo personalizo qué acciones están permitidas o no?**  
+A: Personalizar permisos usando `Worksheet.Protection` propiedades tales como `AllowFormattingCell`, `AllowDeletingRow`, etc.
+
+**¿Puedo aplicar estas configuraciones a todas las hojas de trabajo de un libro?**  
+A: Sí, itere sobre cada hoja de trabajo y configure la protección según sea necesario.
+
+**¿Qué pasa si deseo desproteger una hoja más tarde?**  
+A: Utilice el `Unprotect` método en el objeto de la hoja de trabajo.
+
+**¿Existe alguna limitación con la prueba gratuita de Aspose.Cells?**  
+A: La versión de prueba puede tener límites de uso o marcas de agua.
+
+**¿Cómo manejo los errores al guardar archivos?**  
+A: Implemente bloques try-catch alrededor de las operaciones de archivos para administrar las excepciones de manera elegante.
+
 ## Recursos
 - [Documentación de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)
 - [Descargar Aspose.Cells](https://releases.aspose.com/cells/net/)

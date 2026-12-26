@@ -119,16 +119,22 @@ public class Main {
 - 尝试不同的 Java IDE 来优化您的工作流程。
 今天就尝试在您的项目中实现这些概念，并通过提供的资源进一步探索！
 ## 常见问题解答部分
-**Q1：Java 中的 OOP 是什么？**
-A1：Java 中的面向对象编程 (OOP) 允许您使用可重用组件（如类和对象）创建模块化程序。
-**Q2：如何在 Maven/Gradle 中处理多个依赖项？**
-A2：确保所有必需的依赖项都正确列在您的 `pom.xml` 或者 `build。gradle`.
-**Q3：什么是超类构造函数调用？**
-A3：这是父类的初始化（`Person`) 在其子类中 (`Individual`）。
-**Q4：如何使用 Aspose.Cells 优化 Java 内存管理？**
-A4：使用高效的数据结构并明智地管理大型数据集以最大限度地减少内存使用。
-**问题5：我可以将没有购买许可证的 Aspose.Cells 用于商业用途吗？**
-A5：您可以先免费试用，但必须获得适当的商业使用许可。
+
+**Java 中的 OOP 是什么？**  
+A: Java 中的面向对象编程 (OOP) 允许您使用可重用组件（如类和对象）创建模块化程序。
+
+**如何在 Maven/Gradle 中处理多个依赖项？**  
+A: 确保所有必需的依赖项都正确列在您的 `pom.xml` 或者 `build。gradle`.
+
+**什么是超类构造函数调用？**  
+A: 这是父类的初始化（`Person`) 在其子类中 (`Individual`）。
+
+**如何使用 Aspose.Cells 优化 Java 内存管理？**  
+A: 使用高效的数据结构并明智地管理大型数据集以最大限度地减少内存使用。
+
+**我可以将没有购买许可证的 Aspose.Cells 用于商业用途吗？**  
+A: 您可以先免费试用，但必须获得适当的商业使用许可。
+
 ## 资源
 - **文档**： [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)
 - **下载**： [Aspose.Cells Java版本](https://releases.aspose.com/cells/java/)

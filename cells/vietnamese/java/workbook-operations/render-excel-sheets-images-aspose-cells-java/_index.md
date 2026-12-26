@@ -121,16 +121,22 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 ## Phần kết luận
 Bạn đã học cách hiển thị các trang tính Excel dưới dạng hình ảnh bằng cách sử dụng Aspose.Cells trong Java. Từ việc tạo `BufferedImage` để lưu dưới dạng PNG, giờ đây bạn đã được trang bị các kỹ thuật mạnh mẽ để biểu diễn dữ liệu trực quan. Tiếp tục khám phá các chức năng của Aspose.Cells và tích hợp chúng vào các dự án của bạn để trực quan hóa dữ liệu liền mạch.
 ## Phần Câu hỏi thường gặp
-**1. Cách tốt nhất để xử lý các tệp Excel lớn là gì?**
-   - Sử dụng API phát trực tuyến có sẵn trong các phiên bản Aspose.Cells mới hơn để xử lý tiết kiệm bộ nhớ.
-**2. Tôi có thể hiển thị các phạm vi ô cụ thể thay vì toàn bộ bảng tính không?**
-   - Có, tùy chỉnh `SheetRender` tùy chọn để chỉ định phạm vi ô.
-**3. Làm thế nào để thay đổi định dạng hình ảnh đầu ra?**
-   - Sửa đổi `ImageIO.write()` tham số thứ hai của phương thức cho các định dạng như "jpg" hoặc "bmp".
-**4. Nếu hình ảnh được kết xuất của tôi bị mờ thì sao?**
-   - Điều chỉnh cài đặt DPI trong `ImageOrPrintOptions` để có đầu ra có độ phân giải cao hơn.
-**5. Làm thế nào để tôi có thể khắc phục sự cố kết xuất với Aspose.Cells?**
-   - Kiểm tra nhật ký, đảm bảo khả năng tương thích phiên bản chính xác và tham khảo [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
+
+**1. Cách tốt nhất để xử lý các tệp Excel lớn là gì?**  
+Sử dụng API phát trực tuyến có sẵn trong các phiên bản Aspose.Cells mới hơn để xử lý tiết kiệm bộ nhớ.
+
+**2. Tôi có thể hiển thị các phạm vi ô cụ thể thay vì toàn bộ bảng tính không?**  
+Có, tùy chỉnh `SheetRender` tùy chọn để chỉ định phạm vi ô.
+
+**3. Làm thế nào để thay đổi định dạng hình ảnh đầu ra?**  
+Sửa đổi `ImageIO.write()` tham số thứ hai của phương thức cho các định dạng như "jpg" hoặc "bmp".
+
+**4. Nếu hình ảnh được kết xuất của tôi bị mờ thì sao?**  
+Điều chỉnh cài đặt DPI trong `ImageOrPrintOptions` để có đầu ra có độ phân giải cao hơn.
+
+**5. Làm thế nào để tôi có thể khắc phục sự cố kết xuất với Aspose.Cells?**  
+Kiểm tra nhật ký, đảm bảo khả năng tương thích phiên bản chính xác và tham khảo [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Tải xuống:** [Trang phát hành](https://releases.aspose.com/cells/java/)

@@ -137,16 +137,22 @@ Ya aprendió a aplicar estilos a filas y columnas en un archivo de Excel con Asp
 - Integre esta funcionalidad en aplicaciones de procesamiento de Excel más grandes.
 ¿Listo para empezar? ¡Prueba la solución y descubre cómo transforma tu flujo de trabajo!
 ## Sección de preguntas frecuentes
-**P1: ¿Para qué se utiliza Aspose.Cells para .NET?**
+
+**P1: ¿Para qué se utiliza Aspose.Cells para .NET?**  
 A1: Es una biblioteca para trabajar con archivos de Excel en C#, que le permite crear, modificar y dar estilo a libros de trabajo mediante programación.
-**P2: ¿Cómo puedo cambiar el tamaño de fuente usando Aspose.Cells?**
+
+**P2: ¿Cómo puedo cambiar el tamaño de fuente usando Aspose.Cells?**  
 A2: Uso `style.Font.Size` propiedad para establecer el tamaño de fuente deseado antes de aplicarlo a celdas o filas.
-**P3: ¿Puedo aplicar varios estilos a diferentes partes de una fila simultáneamente?**
+
+**P3: ¿Puedo aplicar varios estilos a diferentes partes de una fila simultáneamente?**  
 A3: Sí, cree y aplique estilos individuales según sea necesario para rangos de celdas específicos dentro de una fila.
-**P4: ¿Aspose.Cells es compatible con todas las versiones de Excel?**
+
+**P4: ¿Aspose.Cells es compatible con todas las versiones de Excel?**  
 A4: Admite varios formatos de archivos Excel, incluidos XLSX, XLS, CSV y más.
-**P5: ¿Cómo puedo manejar conjuntos de datos grandes de manera eficiente en Aspose.Cells?**
+
+**P5: ¿Cómo puedo manejar conjuntos de datos grandes de manera eficiente en Aspose.Cells?**  
 A5: Utilice las capacidades de procesamiento de datos de Aspose, como operaciones masivas y almacenamiento en caché, para administrar grandes conjuntos de datos de manera eficaz.
+
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Descargar**: [Descargas de Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)

@@ -276,21 +276,25 @@ namespace MarkdownToExcelDemo
 
 **Q: Does this work with GitHub‑flavored markdown tables?**  
 A: Absolutely. Aspose.Cells follows the CommonMark spec, which includes GitHub‑style tables. Just make sure each row is separated by a pipe (`|`) and the header line contains hyphens (`---`).  
+
 **Q: Does this work with GitHub‑flavored markdown tables?**  
 A: 絶対に対応しています。Aspose.Cells は CommonMark 仕様に準拠しており、GitHub スタイルのテーブルもサポートします。各行がパイプ (`|`) で区切られ、ヘッダー行にハイフン (`---`) が含まれていることを確認してください。
 
 **Q: Can I import inline images from the markdown?**  
 A: Not directly. Images are ignored during the load because Excel cells can’t embed markdown‑style images. You’d need to post‑process the workbook and insert pictures via `Worksheet.Pictures.Add`.  
+
 **Q: Can I import inline images from the markdown?**  
 A: 直接はできません。ロード時に画像は無視されます。Excel のセルは Markdown 形式の画像を埋め込めないため、ロード後に `Worksheet.Pictures.Add` で画像を手動で挿入する必要があります。
 
 **Q: What if my markdown uses tabs instead of pipes?**  
 A: Set `loadOptions.Delimiter = '\t'` before loading. This tells the parser to treat tabs as column separators.  
+
 **Q: What if my markdown uses tabs instead of pipes?**  
 A: ロード前に `loadOptions.Delimiter = '\t'` を設定してください。これにより、タブが列区切り文字として扱われます。
 
 **Q: Is there a way to export the workbook back to markdown?**  
 A: Aspose.Cells currently offers only import, not export. You could iterate over cells and write your own serializer if you need a round‑trip.  
+
 **Q: Is there a way to export the workbook back to markdown?**  
 A: 現在のところ Aspose.Cells はインポートのみでエクスポートは提供していません。往復が必要な場合は、セルを走査して独自のシリアライザを書き込むことで実装できます。
 

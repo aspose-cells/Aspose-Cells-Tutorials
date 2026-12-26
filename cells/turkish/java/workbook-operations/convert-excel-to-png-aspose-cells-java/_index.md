@@ -118,16 +118,22 @@ Artık Aspose.Cells kullanarak Excel dosyalarını PNG görüntülerine nasıl d
 - Tüm belgeleri şu adreste keşfedin: [Aspose Belgeleri](https://reference.aspose.com/cells/java/).
 Excel dosyalarınızı dönüştürmeye başlamaya hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve veri paylaşımını nasıl geliştirdiğini görün!
 ## SSS Bölümü
-**S1: Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-C1: Evet, uygun bellek yönetimi ve toplu işleme ile Aspose.Cells büyük dosyaları etkili bir şekilde işleyebilir.
-**S2: Tek bir çalışma sayfasından üretebileceğim görsel sayısında bir sınır var mı?**
-C2: Sınır, sisteminizin kaynaklarına bağlıdır; ancak Aspose.Cells, gerektiğinde kapsamlı çalışma sayfalarını birden fazla PNG'ye dönüştürebilir.
-**S3: Excel sayfalarını dönüştürürken görüntü çözünürlüğünü nasıl ayarlarım?**
-A3: Kullanım `ImageOrPrintOptions.setResolution()` Resimleriniz için istediğiniz DPI değerini tanımlamak için.
-**S4: Bu yöntem bir çalışma kitabındaki tüm çalışma sayfalarını aynı anda dönüştürebilir mi?**
-A4: Her çalışma sayfasında şunları kullanarak dolaşabilirsiniz: `book.getWorksheets().get(i)` ve aynı işleme sürecini uygulayın.
-**S5: PNG dışındaki formatlarda kaydetmek istersem ne olur?**
-A5: Aspose.Cells, JPEG, BMP veya TIFF gibi çeşitli formatları destekler. Ayarla `setImageType()` buna göre.
+
+**S1: Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, uygun bellek yönetimi ve toplu işleme ile Aspose.Cells büyük dosyaları etkili bir şekilde işleyebilir.
+
+**S2: Tek bir çalışma sayfasından üretebileceğim görsel sayısında bir sınır var mı?**  
+Sınır, sisteminizin kaynaklarına bağlıdır; ancak Aspose.Cells, gerektiğinde kapsamlı çalışma sayfalarını birden fazla PNG'ye dönüştürebilir.
+
+**S3: Excel sayfalarını dönüştürürken görüntü çözünürlüğünü nasıl ayarlarım?**  
+Kullanım `ImageOrPrintOptions.setResolution()` Resimleriniz için istediğiniz DPI değerini tanımlamak için.
+
+**S4: Bu yöntem bir çalışma kitabındaki tüm çalışma sayfalarını aynı anda dönüştürebilir mi?**  
+Her çalışma sayfasında şunları kullanarak dolaşabilirsiniz: `book.getWorksheets().get(i)` ve aynı işleme sürecini uygulayın.
+
+**S5: PNG dışındaki formatlarda kaydetmek istersem ne olur?**  
+Aspose.Cells, JPEG, BMP veya TIFF gibi çeşitli formatları destekler. Ayarla `setImageType()` buna göre.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose Hücreleri Belgeleri](https://reference.aspose.com/cells/java/)
 - **İndirmek**: [Aspose Sürümleri](https://releases.aspose.com/cells/java/)

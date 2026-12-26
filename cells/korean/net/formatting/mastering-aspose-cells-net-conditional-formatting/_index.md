@@ -131,16 +131,22 @@ workbook.Save("IconSetConditionalFormatting.xlsx");
 - 이러한 기술을 대규모 프로젝트나 워크플로에 통합합니다.
 - Aspose.Cells에서 추가적인 사용자 정의 옵션을 살펴보세요.
 ## FAQ 섹션
-**1. Aspose.Cells for .NET이란 무엇인가요?**
+
+**1. Aspose.Cells for .NET이란 무엇인가요?**  
 Aspose.Cells for .NET은 개발자가 C#을 사용하여 Excel 스프레드시트를 프로그래밍 방식으로 만들고, 조작하고, 렌더링할 수 있는 라이브러리입니다.
-**2. 여러 시트에 조건부 서식을 한 번에 적용하려면 어떻게 해야 하나요?**
+
+**2. 여러 시트에 조건부 서식을 한 번에 적용하려면 어떻게 해야 하나요?**  
 통합 문서의 각 워크시트를 반복하면서 원하는 조건부 서식을 개별적으로 적용합니다.
-**3. 미리 정의된 옵션 외에 아이콘 세트를 사용자 정의할 수 있나요?**
+
+**3. 미리 정의된 옵션 외에 아이콘 세트를 사용자 정의할 수 있나요?**  
 현재 Aspose.Cells는 미리 정의된 아이콘 세트를 제공하지만, 다른 기능을 창의적으로 결합하여 사용자 정의 아이콘을 시뮬레이션할 수 있습니다.
-**4. .NET Core 또는 .NET 6+에 대한 지원이 있나요?**
+
+**4. .NET Core 또는 .NET 6+에 대한 지원이 있나요?**  
 네, Aspose.Cells는 .NET Core 및 .NET 6+를 포함한 모든 최신 .NET 프레임워크와 호환됩니다.
-**5. Aspose.Cells를 사용하는 더 고급 예제는 어디에서 찾을 수 있나요?**
+
+**5. Aspose.Cells를 사용하는 더 고급 예제는 어디에서 찾을 수 있나요?**  
 방문하세요 [Aspose.Cells GitHub 저장소](https://github.com/aspose-cells) 포괄적인 코드 샘플과 사용 사례 모음입니다.
+
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)
 - **다운로드**: [Aspose.Cells 다운로드](https://releases.aspose.com/cells/net/)

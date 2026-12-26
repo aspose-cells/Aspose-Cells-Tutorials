@@ -109,16 +109,22 @@ Khi làm việc với Aspose.Cells trong Java, hãy cân nhắc những điều 
 Bây giờ bạn đã hiểu rõ cách xóa các trang tính khỏi sổ làm việc Excel bằng Aspose.Cells for Java. Bằng cách làm theo hướng dẫn này, bạn có thể tự động hóa và hợp lý hóa quy trình quản lý dữ liệu của mình một cách hiệu quả.
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu các tính năng khác do Aspose.Cells cung cấp, chẳng hạn như tạo biểu đồ hoặc áp dụng kiểu theo chương trình.
 ## Phần Câu hỏi thường gặp
-**H: Làm thế nào để xóa nhiều trang tính cùng một lúc?**
+
+**H: Làm thế nào để xóa nhiều trang tính cùng một lúc?**  
 A: Lặp lại qua các chỉ mục trong một vòng lặp để gọi `removeAt()` cho mỗi trang tính bạn muốn xóa.
-**H: Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
+
+**H: Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
 A: Có, Aspose cung cấp các thư viện cho .NET, C++, Python và nhiều hơn nữa. Kiểm tra [Trang web Aspose](https://reference.aspose.com/cells/java/) để biết thêm chi tiết.
-**H: Nếu tệp của tôi có định dạng khác (ví dụ: XLSX) thì sao?**
+
+**H: Nếu tệp của tôi có định dạng khác (ví dụ: XLSX) thì sao?**  
 A: Aspose.Cells hỗ trợ nhiều định dạng Excel khác nhau, bao gồm `.xlsx`. Chỉ cần điều chỉnh đường dẫn tệp của bạn cho phù hợp.
-**H: Tôi phải xử lý các ngoại lệ trong quá trình vận hành sổ làm việc như thế nào?**
+
+**H: Tôi phải xử lý các ngoại lệ trong quá trình vận hành sổ làm việc như thế nào?**  
 A: Sử dụng các khối try-catch để quản lý các ngoại lệ và đảm bảo các luồng được đóng trong `finally` khối để dọn dẹp.
-**H: Có giới hạn số lượng trang tính tôi có thể xóa cùng lúc không?**
+
+**H: Có giới hạn số lượng trang tính tôi có thể xóa cùng lúc không?**  
 A: Không, nhưng hãy lưu ý đến tác động về hiệu suất khi xử lý các bảng tính rất lớn.
+
 ## Tài nguyên
 Để biết hướng dẫn và tài liệu đầy đủ hơn:
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -109,16 +109,22 @@ Podczas pracy z Aspose.Cells w Javie, aby uzyskać optymalną wydajność, nale�
 Teraz masz solidne zrozumienie, jak usuwać arkusze kalkulacyjne z skoroszytu programu Excel za pomocą Aspose.Cells dla języka Java. Postępując zgodnie z tym przewodnikiem, możesz skutecznie zautomatyzować i usprawnić procesy zarządzania danymi.
 Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z innymi funkcjami oferowanymi przez Aspose.Cells, takimi jak tworzenie wykresów lub programowe stosowanie stylów.
 ## Sekcja FAQ
-**P: Jak usunąć wiele arkuszy kalkulacyjnych jednocześnie?**
-A: Przechodź przez indeksy w pętli, aby wywołać `removeAt()` dla każdego arkusza, który chcesz usunąć.
-**P: Czy mogę używać Aspose.Cells z innymi językami programowania?**
-A: Tak, Aspose udostępnia biblioteki dla .NET, C++, Python i innych. Sprawdź [Strona internetowa Aspose](https://reference.aspose.com/cells/java/) Więcej szczegółów.
-**P: Co zrobić, jeśli mój plik ma inny format (np. XLSX)?**
-A: Aspose.Cells obsługuje różne formaty Excela, w tym: `.xlsx`. Po prostu odpowiednio dostosuj ścieżki plików.
-**P: Jak obsługiwać wyjątki podczas operacji na skoroszycie?**
-A: Użyj bloków try-catch, aby zarządzać wyjątkami i upewnić się, że strumienie są zamykane w `finally` blok do oczyszczenia.
-**P: Czy istnieje limit liczby arkuszy, które mogę usunąć jednocześnie?**
-O: Nie, ale należy pamiętać o wpływie na wydajność podczas pracy z bardzo dużymi skoroszytami.
+
+**P: Jak usunąć wiele arkuszy kalkulacyjnych jednocześnie?**  
+Przechodź przez indeksy w pętli, aby wywołać `removeAt()` dla każdego arkusza, który chcesz usunąć.
+
+**P: Czy mogę używać Aspose.Cells z innymi językami programowania?**  
+Tak, Aspose udostępnia biblioteki dla .NET, C++, Python i innych. Sprawdź [Strona internetowa Aspose](https://reference.aspose.com/cells/java/) Więcej szczegółów.
+
+**P: Co zrobić, jeśli mój plik ma inny format (np. XLSX)?**  
+Aspose.Cells obsługuje różne formaty Excela, w tym: `.xlsx`. Po prostu odpowiednio dostosuj ścieżki plików.
+
+**P: Jak obsługiwać wyjątki podczas operacji na skoroszycie?**  
+Użyj bloków try-catch, aby zarządzać wyjątkami i upewnić się, że strumienie są zamykane w `finally` blok do oczyszczenia.
+
+**P: Czy istnieje limit liczby arkuszy, które mogę usunąć jednocześnie?**  
+Nie, ale należy pamiętać o wpływie na wydajność podczas pracy z bardzo dużymi skoroszytami.
+
 ## Zasoby
 Aby uzyskać bardziej szczegółowe przewodniki i dokumentację:
 - **Dokumentacja**: [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)

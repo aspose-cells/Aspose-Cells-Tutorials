@@ -118,16 +118,22 @@ Untuk lebih meningkatkan keterampilan Anda:
 - Pertimbangkan integrasi dengan sistem lain untuk solusi komprehensif.
 Cobalah menerapkan teknik ini dalam proyek Anda untuk melihat manfaatnya secara langsung!
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
-A1: Gunakan .NET CLI atau NuGet Package Manager seperti yang diuraikan di atas. [Letöltés itt](https://releases.aspose.com/cells/net/).
-**Q2: Apa itu penanda pintar di Aspose.Cells?**
-A2: Penanda pintar adalah tempat penampung yang menyisipkan data secara dinamis selama pemrosesan.
-**Q3: Dapatkah saya memproses kumpulan data besar dengan Aspose.Cells?**
-A3: Ya, tetapi optimalkan penggunaan memori dan pemrosesan batch untuk kinerja terbaik.
-**Q4: Di mana saya bisa mendapatkan bantuan jika saya menemui masalah?**
-A4: Kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
-**Q5: Apakah ada batasan dengan Aspose.Cells untuk .NET?**
-A5: Meskipun serbaguna, mungkin ada batasan berdasarkan kompatibilitas versi Excel. Periksa dokumentasi untuk detailnya.
+
+**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
+A: Gunakan .NET CLI atau NuGet Package Manager seperti yang diuraikan di atas. [Letöltés itt](https://releases.aspose.com/cells/net/).
+
+**Apa itu penanda pintar di Aspose.Cells?**  
+A: Penanda pintar adalah tempat penampung yang menyisipkan data secara dinamis selama pemrosesan.
+
+**Dapatkah saya memproses kumpulan data besar dengan Aspose.Cells?**  
+A: Ya, tetapi optimalkan penggunaan memori dan pemrosesan batch untuk kinerja terbaik.
+
+**Di mana saya bisa mendapatkan bantuan jika saya menemui masalah?**  
+A: Kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
+
+**Apakah ada batasan dengan Aspose.Cells untuk .NET?**  
+A: Meskipun serbaguna, mungkin ada batasan berdasarkan kompatibilitas versi Excel. Periksa dokumentasi untuk detailnya.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells .NET referencia](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Legújabb kiadások](https://releases.aspose.com/cells/net/)

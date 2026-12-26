@@ -137,16 +137,22 @@ workbook.Save(Path.Combine(dataDir, "StyledExcelFile.xlsx"));
 - 将此功能集成到更大的 Excel 处理应用程序中。
 准备好开始了吗？尝试实施该解决方案，看看它如何改变您的工作流程！
 ## 常见问题解答部分
-**问题1：Aspose.Cells for .NET 用于什么？**
-A1：它是一个使用 C# 处理 Excel 文件的库，允许您以编程方式创建、修改和设置工作簿的样式。
-**Q2：如何使用 Aspose.Cells 更改字体大小？**
-A2：使用 `style.Font.Size` 属性在将字体应用到单元格或行之前设置所需的字体大小。
-**问题 3：我可以同时对一行的不同部分应用多种样式吗？**
-A3：是的，根据需要为行内的特定单元格范围创建并应用单独的样式。
-**Q4：Aspose.Cells 与所有版本的 Excel 兼容吗？**
-A4：它支持各种 Excel 文件格式，包括 XLSX、XLS、CSV 等。
-**Q5：如何在 Aspose.Cells 中有效处理大型数据集？**
-A5：使用 Aspose 的数据处理功能（如批量操作和缓存）来有效地管理大型数据集。
+
+**Aspose.Cells for .NET 用于什么？**  
+A: 它是一个使用 C# 处理 Excel 文件的库，允许您以编程方式创建、修改和设置工作簿的样式。
+
+**如何使用 Aspose.Cells 更改字体大小？**  
+A: 使用 `style.Font.Size` 属性在将字体应用到单元格或行之前设置所需的字体大小。
+
+**我可以同时对一行的不同部分应用多种样式吗？**  
+A: 是的，根据需要为行内的特定单元格范围创建并应用单独的样式。
+
+**Aspose.Cells 与所有版本的 Excel 兼容吗？**  
+A: 它支持各种 Excel 文件格式，包括 XLSX、XLS、CSV 等。
+
+**如何在 Aspose.Cells 中有效处理大型数据集？**  
+A: 使用 Aspose 的数据处理功能（如批量操作和缓存）来有效地管理大型数据集。
+
 ## 资源
 - **文档**： [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/)
 - **下载**： [Aspose.Cells for .NET 下载](https://releases.aspose.com/cells/net/)

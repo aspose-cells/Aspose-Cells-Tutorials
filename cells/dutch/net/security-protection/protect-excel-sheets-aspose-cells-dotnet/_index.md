@@ -113,16 +113,22 @@ In deze tutorial heb je geleerd hoe je de instellingen voor werkbladbeveiliging 
 - Ontdek de extra functies van Aspose.Cells om uw toepassingen te verbeteren.
 Klaar om het uit te proberen? Implementeer de oplossing in uw volgende project en ontdek hoe Aspose.Cells uw mogelijkheden voor gegevensbescherming verbetert!
 ## FAQ-sectie
-**V1: Hoe kan ik aanpassen welke acties zijn toegestaan of niet zijn toegestaan?**
+
+**V1: Hoe kan ik aanpassen welke acties zijn toegestaan of niet zijn toegestaan?**  
 A1: Pas machtigingen aan met behulp van `Worksheet.Protection` eigenschappen zoals `AllowFormattingCell`, `AllowDeletingRow`, enz.
-**V2: Kan ik deze instellingen toepassen op alle werkbladen in een werkmap?**
+
+**V2: Kan ik deze instellingen toepassen op alle werkbladen in een werkmap?**  
 A2: Ja, herhaal de procedure voor elk werkblad en stel indien nodig beveiliging in.
-**V3: Wat als ik later de bescherming van een blad wil opheffen?**
+
+**V3: Wat als ik later de bescherming van een blad wil opheffen?**  
 A3: Gebruik de `Unprotect` methode op het werkbladobject.
-**V4: Zijn er beperkingen aan de gratis proefperiode van Aspose.Cells?**
+
+**V4: Zijn er beperkingen aan de gratis proefperiode van Aspose.Cells?**  
 A4: De proefversie kan gebruiksbeperkingen of watermerken hebben.
-**V5: Hoe ga ik om met fouten bij het opslaan van bestanden?**
+
+**V5: Hoe ga ik om met fouten bij het opslaan van bestanden?**  
 A5: Implementeer try-catch-blokken rondom bestandsbewerkingen om uitzonderingen op een elegante manier te beheren.
+
 ## Bronnen
 - [Aspose.Cells voor .NET-documentatie](https://reference.aspose.com/cells/net/)
 - [Download Aspose.Cellen](https://releases.aspose.com/cells/net/)

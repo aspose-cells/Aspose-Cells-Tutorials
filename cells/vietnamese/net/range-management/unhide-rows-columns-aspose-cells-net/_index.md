@@ -98,16 +98,22 @@ Khi làm việc với các tệp Excel lớn, hãy cân nhắc các mẹo tối 
 Bây giờ bạn đã thành thạo cách bỏ ẩn hàng và cột bằng Aspose.Cells for .NET, nâng cao khả năng thao tác tệp Excel của bạn. Với kiến thức này, bạn có thể quản lý hiệu quả dữ liệu ẩn trong bảng tính, hợp lý hóa quy trình làm việc trên nhiều ứng dụng khác nhau.
 Sẵn sàng để đưa nó đi xa hơn? Khám phá các tính năng bổ sung của Aspose.Cells bằng cách khám phá [tài liệu chính thức](https://reference.aspose.com/cells/net/).
 ## Phần Câu hỏi thường gặp
-**H: Tôi có thể bỏ ẩn nhiều hàng hoặc cột cùng lúc không?**
+
+**H: Tôi có thể bỏ ẩn nhiều hàng hoặc cột cùng lúc không?**  
 A: Có, bạn có thể lặp qua các chỉ mục và gọi `UnhideRow` hoặc `UnhideColumn` cho mỗi người.
-**H: Tôi có thể sử dụng Aspose.Cells mà không cần trả phí không?**
+
+**H: Tôi có thể sử dụng Aspose.Cells mà không cần trả phí không?**  
 A: Bạn có thể sử dụng bản dùng thử miễn phí để kiểm tra với một số hạn chế.
-**H: Aspose.Cells hỗ trợ những định dạng tệp nào?**
+
+**H: Aspose.Cells hỗ trợ những định dạng tệp nào?**  
 A: Nó hỗ trợ nhiều định dạng khác nhau, bao gồm XLS, XLSX và CSV.
-**H: Làm sao để xử lý các tệp Excel lớn một cách hiệu quả?**
+
+**H: Làm sao để xử lý các tệp Excel lớn một cách hiệu quả?**  
 A: Hãy cân nhắc việc chia nhỏ các tác vụ thành các hoạt động nhỏ hơn và tối ưu hóa việc sử dụng tài nguyên bằng cách quản lý hợp lý các luồng và đối tượng.
-**H: Tôi có thể tìm thêm các ví dụ nâng cao về tính năng của Aspose.Cells ở đâu?**
+
+**H: Tôi có thể tìm thêm các ví dụ nâng cao về tính năng của Aspose.Cells ở đâu?**  
 A: Khám phá [Kho lưu trữ GitHub Aspose.Cells](https://github.com/aspose-cells) để có các mẫu mã đầy đủ.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Tải về**: [Nhận Aspose.Cells](https://releases.aspose.com/cells/net/)

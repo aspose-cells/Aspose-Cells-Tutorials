@@ -121,16 +121,22 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 ## Çözüm
 Java'da Aspose.Cells kullanarak Excel sayfalarını resim olarak nasıl oluşturacağınızı öğrendiniz. `BufferedImage` PNG olarak kaydetmeye, artık görsel veri sunumu için güçlü tekniklerle donatılmışsınız. Aspose.Cells işlevlerini keşfetmeye devam edin ve bunları sorunsuz veri görselleştirmesi için projelerinize entegre edin.
 ## SSS Bölümü
-**1. Büyük Excel dosyalarını yönetmenin en iyi yolu nedir?**
-   - Belleği verimli kullanan işlemler için Aspose.Cells'in yeni sürümlerinde bulunan akış API'lerini kullanın.
-**2. Tüm çalışma sayfaları yerine belirli hücre aralıklarını görüntüleyebilir miyim?**
-   - Evet, özelleştir `SheetRender` hücre aralıklarını belirtme seçenekleri.
-**3. Görüntü çıktı formatını nasıl değiştirebilirim?**
-   - Değiştir `ImageIO.write()` "jpg" veya "bmp" gibi formatlara yönelik yöntemin ikinci parametresi.
-**4. Oluşturduğum görseller bulanıksa ne olur?**
-   - DPI ayarlarını düzenleyin `ImageOrPrintOptions` daha yüksek çözünürlüklü çıktılar için.
-**5. Aspose.Cells ile ilgili işleme sorunlarını nasıl giderebilirim?**
-   - Günlükleri kontrol edin, doğru sürüm uyumluluğunu sağlayın ve danışın [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
+
+**1. Büyük Excel dosyalarını yönetmenin en iyi yolu nedir?**  
+Belleği verimli kullanan işlemler için Aspose.Cells'in yeni sürümlerinde bulunan akış API'lerini kullanın.
+
+**2. Tüm çalışma sayfaları yerine belirli hücre aralıklarını görüntüleyebilir miyim?**  
+Evet, özelleştir `SheetRender` hücre aralıklarını belirtme seçenekleri.
+
+**3. Görüntü çıktı formatını nasıl değiştirebilirim?**  
+Değiştir `ImageIO.write()` "jpg" veya "bmp" gibi formatlara yönelik yöntemin ikinci parametresi.
+
+**4. Oluşturduğum görseller bulanıksa ne olur?**  
+DPI ayarlarını düzenleyin `ImageOrPrintOptions` daha yüksek çözünürlüklü çıktılar için.
+
+**5. Aspose.Cells ile ilgili işleme sorunlarını nasıl giderebilirim?**  
+Günlükleri kontrol edin, doğru sürüm uyumluluğunu sağlayın ve danışın [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
+
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)
 - **İndirmek:** [Bültenler Sayfası](https://releases.aspose.com/cells/java/)

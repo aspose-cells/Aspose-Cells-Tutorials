@@ -155,16 +155,21 @@ Aprendió a crear libros de Excel, a rellenarlos con datos y a aprovechar las ta
 A continuación, explore otras funcionalidades de Aspose.Cells, como la creación de gráficos o las opciones de formato avanzadas. Experimente con estas funciones para aprovechar al máximo el potencial de la integración de Excel en sus aplicaciones.
 
 ## Sección de preguntas frecuentes
-**1. ¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**
-   - Optimice el uso de la memoria administrando los ciclos de vida de los objetos y considere dividir las tareas en partes más pequeñas.
-**2. ¿Puedo usar Aspose.Cells para Java en una aplicación web?**
-   - Sí, se puede integrar perfectamente en aplicaciones web para generar dinámicamente informes de Excel.
-**3. ¿Hay soporte para otros formatos de archivos además de Excel?**
-   - Aspose.Cells admite una variedad de formatos de hojas de cálculo, incluidos CSV y PDF.
-**4. ¿Cómo aplico formato personalizado a las celdas en Aspose.Cells?**
-   - Utilice el `Style` Clase para personalizar la apariencia de la celda, como el tamaño de fuente, el color y los bordes.
-**5. ¿Qué debo hacer si encuentro errores durante la creación de una tabla dinámica?**
-   - Asegúrese de que su rango de datos esté definido correctamente y verifique si hay discrepancias en las configuraciones de campo.
+
+**1. ¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**  
+Optimice el uso de la memoria administrando los ciclos de vida de los objetos y considere dividir las tareas en partes más pequeñas.
+
+**2. ¿Puedo usar Aspose.Cells para Java en una aplicación web?**  
+Sí, se puede integrar perfectamente en aplicaciones web para generar dinámicamente informes de Excel.
+
+**3. ¿Hay soporte para otros formatos de archivos además de Excel?**  
+Aspose.Cells admite una variedad de formatos de hojas de cálculo, incluidos CSV y PDF.
+
+**4. ¿Cómo aplico formato personalizado a las celdas en Aspose.Cells?**  
+Utilice el `Style` Clase para personalizar la apariencia de la celda, como el tamaño de fuente, el color y los bordes.
+
+**5. ¿Qué debo hacer si encuentro errores durante la creación de una tabla dinámica?**  
+Asegúrese de que su rango de datos esté definido correctamente y verifique si hay discrepancias en las configuraciones de campo.
 
 ## Recursos
 - **Documentación:** [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

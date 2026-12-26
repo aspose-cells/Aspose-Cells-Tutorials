@@ -155,16 +155,21 @@ Anda telah mempelajari cara membuat buku kerja Excel, mengisinya dengan data, da
 Sebagai langkah selanjutnya, jelajahi lebih lanjut fungsi Aspose.Cells seperti pembuatan bagan atau opsi pemformatan tingkat lanjut. Bereksperimenlah dengan fitur-fitur ini untuk memanfaatkan sepenuhnya potensi integrasi Excel dalam aplikasi Anda.
 
 ## GYIK szekció
-**1. Bagaimana cara menangani kumpulan data besar dengan Aspose.Cells?**
-   - Optimalkan penggunaan memori dengan mengelola siklus hidup objek dan pertimbangkan untuk memecah tugas menjadi bagian-bagian yang lebih kecil.
-**2. Dapatkah saya menggunakan Aspose.Cells untuk Java dalam aplikasi web?**
-   - Ya, dapat diintegrasikan secara mulus dalam aplikasi web untuk menghasilkan laporan Excel secara dinamis.
-**3. Apakah ada dukungan untuk format file lain selain Excel?**
-   - Aspose.Cells mendukung berbagai format spreadsheet termasuk CSV dan PDF.
-**4. Bagaimana cara menerapkan pemformatan khusus ke sel di Aspose.Cells?**
-   - Használd a `Style` kelas untuk menyesuaikan tampilan sel, seperti ukuran font, warna, dan batas.
-**5. Apa yang harus saya lakukan jika saya menemukan kesalahan saat membuat PivotTable?**
-   - Pastikan rentang data Anda ditentukan dengan benar dan periksa adanya perbedaan dalam konfigurasi bidang.
+
+**1. Bagaimana cara menangani kumpulan data besar dengan Aspose.Cells?**  
+Optimalkan penggunaan memori dengan mengelola siklus hidup objek dan pertimbangkan untuk memecah tugas menjadi bagian-bagian yang lebih kecil.
+
+**2. Dapatkah saya menggunakan Aspose.Cells untuk Java dalam aplikasi web?**  
+Ya, dapat diintegrasikan secara mulus dalam aplikasi web untuk menghasilkan laporan Excel secara dinamis.
+
+**3. Apakah ada dukungan untuk format file lain selain Excel?**  
+Aspose.Cells mendukung berbagai format spreadsheet termasuk CSV dan PDF.
+
+**4. Bagaimana cara menerapkan pemformatan khusus ke sel di Aspose.Cells?**  
+Használd a `Style` kelas untuk menyesuaikan tampilan sel, seperti ukuran font, warna, dan batas.
+
+**5. Apa yang harus saya lakukan jika saya menemukan kesalahan saat membuat PivotTable?**  
+Pastikan rentang data Anda ditentukan dengan benar dan periksa adanya perbedaan dalam konfigurasi bidang.
 
 ## Erőforrás
 - **Dokumentáció:** [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

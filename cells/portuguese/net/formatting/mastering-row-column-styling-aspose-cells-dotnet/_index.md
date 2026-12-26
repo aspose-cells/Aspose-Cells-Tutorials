@@ -137,16 +137,22 @@ Agora você aprendeu a estilizar linhas e colunas em um arquivo Excel usando o A
 - Integre essa funcionalidade em aplicativos maiores de processamento do Excel.
 Pronto para começar? Experimente implementar a solução e veja como ela transforma seu fluxo de trabalho!
 ## Seção de perguntas frequentes
-**T1: Para que é usado o Aspose.Cells for .NET?**
-R1: É uma biblioteca para trabalhar com arquivos do Excel em C#, permitindo que você crie, modifique e estilize pastas de trabalho programaticamente.
-**P2: Como altero o tamanho da fonte usando o Aspose.Cells?**
-A2: Uso `style.Font.Size` propriedade para definir o tamanho de fonte desejado antes de aplicá-lo a células ou linhas.
-**P3: Posso aplicar vários estilos a diferentes partes de uma linha simultaneamente?**
-R3: Sim, crie e aplique estilos individuais conforme necessário para intervalos de células específicos dentro de uma linha.
-**T4: O Aspose.Cells é compatível com todas as versões do Excel?**
-R4: Ele suporta vários formatos de arquivo do Excel, incluindo XLSX, XLS, CSV e mais.
-**P5: Como lidar com grandes conjuntos de dados de forma eficiente no Aspose.Cells?**
-R5: Use os recursos de processamento de dados do Aspose, como operações em massa e armazenamento em cache, para gerenciar grandes conjuntos de dados de forma eficaz.
+
+**Para que é usado o Aspose.Cells for .NET?**  
+É uma biblioteca para trabalhar com arquivos do Excel em C#, permitindo que você crie, modifique e estilize pastas de trabalho programaticamente.
+
+**Como altero o tamanho da fonte usando o Aspose.Cells?**  
+Uso `style.Font.Size` propriedade para definir o tamanho de fonte desejado antes de aplicá-lo a células ou linhas.
+
+**Posso aplicar vários estilos a diferentes partes de uma linha simultaneamente?**  
+Sim, crie e aplique estilos individuais conforme necessário para intervalos de células específicos dentro de uma linha.
+
+**O Aspose.Cells é compatível com todas as versões do Excel?**  
+Ele suporta vários formatos de arquivo do Excel, incluindo XLSX, XLS, CSV e mais.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente no Aspose.Cells?**  
+Use os recursos de processamento de dados do Aspose, como operações em massa e armazenamento em cache, para gerenciar grandes conjuntos de dados de forma eficaz.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Download**: [Downloads do Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)

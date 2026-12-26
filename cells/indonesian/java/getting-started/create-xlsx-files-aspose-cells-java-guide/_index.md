@@ -121,16 +121,21 @@ Anda kini telah mempelajari cara membuat file XLSX menggunakan Aspose.Cells di J
 Untuk lebih mengeksplorasi kemampuan Aspose.Cells, pertimbangkan untuk mendalami fitur yang lebih canggih seperti manipulasi data dan pembuatan bagan. Mengapa tidak mencoba menerapkan teknik ini dalam proyek Anda berikutnya?
 
 ## GYIK szekció
-**1. Bagaimana cara memperbarui file XLSX yang ada menggunakan Aspose.Cells?**
-   - Muat buku kerja dengan `Workbook workbook = new Workbook("existingFile.xlsx");` lalu modifikasi seperlunya.
-**2. Dapatkah saya membuat bagan dalam file Excel dengan Aspose.Cells Java?**
-   - Ya, Aspose.Cells mendukung pembuatan berbagai jenis grafik secara terprogram.
-**3. Apakah mungkin untuk menerapkan pemformatan ke sel menggunakan Aspose.Cells untuk Java?**
-   - Tentu saja! Anda dapat memformat sel, termasuk mengatur gaya font dan batas sel.
-**4. Bagaimana jika saya mengalami kesalahan saat menyimpan file dengan Aspose.Cells?**
-   - Periksa izin jalur file Anda dan pastikan semua dependensi dikonfigurasi dengan benar.
-**5. Dapatkah Aspose.Cells menangani file Excel yang sangat besar secara efisien?**
-   - Ya, penggunaan API streaming dapat membantu mengelola penggunaan memori secara efektif untuk file besar.
+
+**1. Bagaimana cara memperbarui file XLSX yang ada menggunakan Aspose.Cells?**  
+Muat buku kerja dengan `Workbook workbook = new Workbook("existingFile.xlsx");` lalu modifikasi seperlunya.
+
+**2. Dapatkah saya membuat bagan dalam file Excel dengan Aspose.Cells Java?**  
+Ya, Aspose.Cells mendukung pembuatan berbagai jenis grafik secara terprogram.
+
+**3. Apakah mungkin untuk menerapkan pemformatan ke sel menggunakan Aspose.Cells untuk Java?**  
+Tentu saja! Anda dapat memformat sel, termasuk mengatur gaya font dan batas sel.
+
+**4. Bagaimana jika saya mengalami kesalahan saat menyimpan file dengan Aspose.Cells?**  
+Periksa izin jalur file Anda dan pastikan semua dependensi dikonfigurasi dengan benar.
+
+**5. Dapatkah Aspose.Cells menangani file Excel yang sangat besar secara efisien?**  
+Ya, penggunaan API streaming dapat membantu mengelola penggunaan memori secara efektif untuk file besar.
 
 ## Erőforrás
 - **Dokumentáció:** [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -118,16 +118,22 @@ Agora que você aprendeu a converter arquivos do Excel em imagens PNG usando o A
 - Explore a documentação completa em [Documentação Aspose](https://reference.aspose.com/cells/java/).
 Pronto para começar a converter seus arquivos do Excel? Implemente esta solução no seu próximo projeto e veja como ela aprimora o compartilhamento de dados!
 ## Seção de perguntas frequentes
-**T1: O Aspose.Cells pode lidar com arquivos grandes do Excel com eficiência?**
-R1: Sim, com gerenciamento de memória adequado e processamento em lote, o Aspose.Cells pode lidar com arquivos grandes de forma eficaz.
-**P2: Existe um limite para o número de imagens que posso gerar a partir de uma única planilha?**
-R2: O limite depende dos recursos do seu sistema; no entanto, o Aspose.Cells pode renderizar planilhas extensas em vários PNGs, conforme necessário.
-**T3: Como ajusto a resolução da imagem ao converter planilhas do Excel?**
-A3: Uso `ImageOrPrintOptions.setResolution()` para definir o DPI desejado para suas imagens.
-**P4: Este método pode converter todas as planilhas em uma pasta de trabalho de uma só vez?**
-A4: Você pode percorrer cada planilha usando `book.getWorksheets().get(i)` e aplicar o mesmo processo de renderização.
-**P5: E se eu quiser salvar em formatos diferentes de PNG?**
-R5: O Aspose.Cells suporta vários formatos, como JPEG, BMP ou TIFF. Ajuste `setImageType()` de acordo.
+
+**O Aspose.Cells pode lidar com arquivos grandes do Excel com eficiência?**  
+Sim, com gerenciamento de memória adequado e processamento em lote, o Aspose.Cells pode lidar com arquivos grandes de forma eficaz.
+
+**Existe um limite para o número de imagens que posso gerar a partir de uma única planilha?**  
+O limite depende dos recursos do seu sistema; no entanto, o Aspose.Cells pode renderizar planilhas extensas em vários PNGs, conforme necessário.
+
+**Como ajusto a resolução da imagem ao converter planilhas do Excel?**  
+Uso `ImageOrPrintOptions.setResolution()` para definir o DPI desejado para suas imagens.
+
+**Este método pode converter todas as planilhas em uma pasta de trabalho de uma só vez?**  
+Você pode percorrer cada planilha usando `book.getWorksheets().get(i)` e aplicar o mesmo processo de renderização.
+
+**E se eu quiser salvar em formatos diferentes de PNG?**  
+O Aspose.Cells suporta vários formatos, como JPEG, BMP ou TIFF. Ajuste `setImageType()` de acordo.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose Cells](https://reference.aspose.com/cells/java/)
 - **Download**: [Lançamentos Aspose](https://releases.aspose.com/cells/java/)

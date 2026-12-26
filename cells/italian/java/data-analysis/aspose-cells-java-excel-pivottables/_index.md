@@ -155,16 +155,21 @@ Hai imparato a creare cartelle di lavoro di Excel, a popolarle con dati e a sfru
 Come passaggi successivi, esplorate ulteriori funzionalità di Aspose.Cells, come la creazione di grafici o le opzioni di formattazione avanzate. Sperimentate queste funzionalità per sfruttare appieno il potenziale dell'integrazione di Excel nelle vostre applicazioni.
 
 ## Sezione FAQ
-**1. Come posso gestire set di dati di grandi dimensioni con Aspose.Cells?**
-   - Ottimizza l'utilizzo della memoria gestendo i cicli di vita degli oggetti e prendi in considerazione la suddivisione delle attività in parti più piccole.
-**2. Posso utilizzare Aspose.Cells per Java in un'applicazione web?**
-   - Sì, può essere integrato perfettamente nelle applicazioni web per generare dinamicamente report Excel.
-**3. Sono supportati anche altri formati di file oltre a Excel?**
-   - Aspose.Cells supporta vari formati di fogli di calcolo, tra cui CSV e PDF.
-**4. Come applico una formattazione personalizzata alle celle in Aspose.Cells?**
-   - Utilizzare il `Style` classe per personalizzare l'aspetto delle celle, ad esempio dimensione del carattere, colore e bordi.
-**5. Cosa devo fare se riscontro errori durante la creazione della tabella pivot?**
-   - Assicurati che l'intervallo di dati sia definito correttamente e controlla eventuali discrepanze nelle configurazioni dei campi.
+
+**1. Come posso gestire set di dati di grandi dimensioni con Aspose.Cells?**  
+Ottimizza l'utilizzo della memoria gestendo i cicli di vita degli oggetti e prendi in considerazione la suddivisione delle attività in parti più piccole.
+
+**2. Posso utilizzare Aspose.Cells per Java in un'applicazione web?**  
+Sì, può essere integrato perfettamente nelle applicazioni web per generare dinamicamente report Excel.
+
+**3. Sono supportati anche altri formati di file oltre a Excel?**  
+Aspose.Cells supporta vari formati di fogli di calcolo, tra cui CSV e PDF.
+
+**4. Come applico una formattazione personalizzata alle celle in Aspose.Cells?**  
+Utilizzare il `Style` classe per personalizzare l'aspetto delle celle, ad esempio dimensione del carattere, colore e bordi.
+
+**5. Cosa devo fare se riscontro errori durante la creazione della tabella pivot?**  
+Assicurati che l'intervallo di dati sia definito correttamente e controlla eventuali discrepanze nelle configurazioni dei campi.
 
 ## Risorse
 - **Documentazione:** [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

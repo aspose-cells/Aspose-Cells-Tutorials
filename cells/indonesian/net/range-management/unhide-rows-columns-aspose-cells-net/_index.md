@@ -98,16 +98,22 @@ Saat bekerja dengan file Excel yang besar, pertimbangkan kiat pengoptimalan kine
 Anda kini telah menguasai cara menampilkan kembali baris dan kolom menggunakan Aspose.Cells for .NET, yang akan meningkatkan kemampuan manipulasi file Excel Anda. Dengan pengetahuan ini, Anda dapat mengelola data tersembunyi dalam spreadsheet secara efisien, sehingga menyederhanakan alur kerja di berbagai aplikasi.
 Siap untuk melangkah lebih jauh? Jelajahi fitur tambahan Aspose.Cells dengan menyelami [hivatalos dokumentáció](https://reference.aspose.com/cells/net/).
 ## GYIK szekció
-**T: Bisakah saya menampilkan kembali beberapa baris atau kolom sekaligus?**
+
+**Bisakah saya menampilkan kembali beberapa baris atau kolom sekaligus?**  
 A: Ya, Anda dapat melakukan pengulangan melalui indeks dan panggilan `UnhideRow` vagy `UnhideColumn` mindegyikért.
-**T: Apakah mungkin menggunakan Aspose.Cells tanpa lisensi berbayar?**
+
+**Apakah mungkin menggunakan Aspose.Cells tanpa lisensi berbayar?**  
 A: Anda dapat memanfaatkan uji coba gratis untuk tujuan pengujian dengan beberapa batasan.
-**T: Format file apa yang didukung Aspose.Cells?**
+
+**Format file apa yang didukung Aspose.Cells?**  
 A: Mendukung berbagai format, termasuk XLS, XLSX, dan CSV.
-**K: Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**
+
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**  
 A: Pertimbangkan untuk memecah tugas menjadi operasi yang lebih kecil dan mengoptimalkan penggunaan sumber daya melalui manajemen aliran dan objek yang tepat.
-**T: Di mana saya dapat menemukan contoh fitur Aspose.Cells yang lebih canggih?**
+
+**Di mana saya dapat menemukan contoh fitur Aspose.Cells yang lebih canggih?**  
 A: Jelajahi [Repositori GitHub Aspose.Cells](https://github.com/aspose-cells) untuk contoh kode yang lengkap.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Dapatkan Aspose.Cells](https://releases.aspose.com/cells/net/)

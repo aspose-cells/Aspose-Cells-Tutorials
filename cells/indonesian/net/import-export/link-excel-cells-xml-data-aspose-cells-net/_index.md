@@ -102,16 +102,22 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menautkan sel Excel ke
 - Jelajahi otomatisasi seluruh alur kerja dengan Aspose.Cells dan .NET.
 Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 ## GYIK szekció
-**T: Untuk apa Aspose.Cells for .NET digunakan?**
-A: Ini adalah pustaka untuk membuat, memodifikasi, dan mengelola file Excel secara terprogram dalam aplikasi .NET.
-**T: Bagaimana cara menautkan beberapa elemen XML ke sel yang berbeda?**
-V: Használja a `LinkToXmlMap` metode dengan koordinat sel tertentu dan jalur XML untuk setiap elemen.
-**T: Dapatkah saya menggunakan Aspose.Cells untuk proyek komersial?**
-A: Ya, setelah membeli lisensi atau memperoleh lisensi sementara yang sesuai.
-**T: Apa yang harus saya lakukan jika jalur XML saya salah?**
-A: Periksa ulang struktur XML dan pastikan jalur Anda mencerminkannya secara akurat.
-**T: Bagaimana saya dapat mengoptimalkan kinerja dengan kumpulan data yang besar?**
-A: Memanfaatkan praktik manajemen memori yang efisien dan menyederhanakan rutinitas pemrosesan data.
+
+**T: Untuk apa Aspose.Cells for .NET digunakan?**  
+Ini adalah pustaka untuk membuat, memodifikasi, dan mengelola file Excel secara terprogram dalam aplikasi .NET.
+
+**T: Bagaimana cara menautkan beberapa elemen XML ke sel yang berbeda?**  
+Használja a `LinkToXmlMap` metode dengan koordinat sel tertentu dan jalur XML untuk setiap elemen.
+
+**T: Dapatkah saya menggunakan Aspose.Cells untuk proyek komersial?**  
+Ya, setelah membeli lisensi atau memperoleh lisensi sementara yang sesuai.
+
+**T: Apa yang harus saya lakukan jika jalur XML saya salah?**  
+Periksa ulang struktur XML dan pastikan jalur Anda mencerminkannya secara akurat.
+
+**T: Bagaimana saya dapat mengoptimalkan kinerja dengan kumpulan data yang besar?**  
+Memanfaatkan praktik manajemen memori yang efisien dan menyederhanakan rutinitas pemrosesan data.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET API referencia](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Aspose.Cells kiadások .NET-hez](https://releases.aspose.com/cells/net/)

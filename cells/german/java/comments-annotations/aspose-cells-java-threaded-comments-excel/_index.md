@@ -152,9 +152,12 @@ Sie beherrschen nun die Grundlagen zum Hinzufügen und Verwalten von Thread-Komm
 Um die Möglichkeiten von Aspose.Cells weiter zu erkunden, sollten Sie sich mit erweiterten Funktionen wie der Datenmanipulation und Diagrammerstellung befassen.
 Bereit für die Implementierung dieser Lösung? Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für weitere Lernressourcen und Beispiele.
 ## FAQ-Bereich
-**F1: Was ist Aspose.Cells für Java?**
+
+**F1: Was ist Aspose.Cells für Java?**  
 A1: Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert in Java-Anwendungen zu erstellen, zu ändern und zu verwalten.
-**F2: Wie installiere ich Aspose.Cells für mein Projekt?**
+
+**F2: Wie installiere ich Aspose.Cells für mein Projekt?**  
 A2: Verwenden Sie Maven- oder Gradle-Abhängigkeiten wie zuvor gezeigt und stellen Sie sicher, dass Sie über das entsprechende JDK-Setup verfügen.
-**F3: Kann ich mehrere Autoren für Kommentare hinzufügen?**
+
+**F3: Kann ich mehrere Autoren für Kommentare hinzufügen?**  
 A3: Ja, Sie können mehrere Autoren hinzufügen, um verschiedene Kommentatoren in Ihrer Excel-Arbeitsmappe zu verwalten.

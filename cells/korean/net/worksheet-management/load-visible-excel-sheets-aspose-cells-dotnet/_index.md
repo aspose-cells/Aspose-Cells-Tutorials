@@ -106,16 +106,22 @@ Aspose.Cells를 사용할 때 최적의 성능을 위해 다음 팁을 고려하
 Aspose.Cells for .NET을 사용하여 Excel 파일에서 보이는 시트만 로드하는 방법을 성공적으로 익혀 효율성과 성능을 모두 향상시켰습니다. 더 자세한 내용을 알아보려면 Aspose.Cells 라이브러리의 추가 기능을 살펴보고 Excel 파일 처리의 다른 측면을 간소화하세요.
 다음 단계로는 이 솔루션을 대규모 애플리케이션에 통합하거나 Aspose.Cells를 사용하여 고급 데이터 조작 기술을 탐색하는 것이 포함될 수 있습니다.
 ## FAQ 섹션
-**1. Aspose.Cells를 상업용 프로젝트에서 사용할 수 있나요?**
+
+**1. Aspose.Cells를 상업용 프로젝트에서 사용할 수 있나요?**  
 네, 상업적 용도로 라이선스를 구매하시면 제한 없이 모든 기능을 사용하실 수 있습니다.
-**2. 대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
+
+**2. 대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
 사용 `LoadDataFilterOptions` 필요한 데이터만 로드하고 메모리 사용량을 낮게 유지합니다.
-**3. Aspose.Cells의 시스템 요구 사항은 무엇입니까?**
+
+**3. Aspose.Cells의 시스템 요구 사항은 무엇입니까?**  
 Aspose.Cells는 Windows, Linux, macOS를 포함한 모든 .NET 지원 플랫폼과 호환됩니다.
-**4. Aspose.Cells를 사용하여 Excel 파일을 로드하는 것 외에 다른 방법이 있나요?**
+
+**4. Aspose.Cells를 사용하여 Excel 파일을 로드하는 것 외에 다른 방법이 있나요?**  
 EPPlus나 NPOI와 같은 다른 라이브러리가 Excel 파일을 처리할 수 있는 반면, Aspose.Cells는 더욱 강력한 기능과 복잡한 시나리오에 대한 지원을 제공합니다.
-**5. 임시면허를 받으려면 어떻게 해야 하나요?**
+
+**5. 임시면허를 받으려면 어떻게 해야 하나요?**  
 방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 평가 목적으로 시험 라이센스를 요청합니다.
+
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells 다운로드](https://releases.aspose.com/cells/net/)

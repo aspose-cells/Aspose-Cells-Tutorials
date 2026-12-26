@@ -157,9 +157,12 @@ You have now mastered the basics of adding and managing threaded comments in Exc
 To continue exploring Aspose.Cells' capabilities, consider diving into more advanced features like data manipulation and chart generation.
 Ready to implement this solution? Head over to the [Aspose documentation](https://reference.aspose.com/cells/java/) for further learning resources and examples.
 ## FAQ Section
-**Q1: What is Aspose.Cells for Java?**
+
+**Q1: What is Aspose.Cells for Java?**  
 A1: It's a library that allows developers to create, modify, and manage Excel files programmatically in Java applications.
-**Q2: How do I install Aspose.Cells for my project?**
+
+**Q2: How do I install Aspose.Cells for my project?**  
 A2: Use Maven or Gradle dependencies as shown earlier, and ensure you have the appropriate JDK setup.
-**Q3: Can I add multiple authors for comments?**
+
+**Q3: Can I add multiple authors for comments?**  
 A3: Yes, you can add multiple authors to handle various commenters in your Excel workbook.

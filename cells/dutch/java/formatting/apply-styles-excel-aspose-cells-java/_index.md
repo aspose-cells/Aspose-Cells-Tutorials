@@ -177,16 +177,21 @@ U beschikt nu over een solide basis voor het programmatisch stylen van Excel-bes
 Om uw vaardigheden te blijven verbeteren, kunt u aanvullende functionaliteiten in de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)Probeer deze technieken in uw projecten toe te passen om de impact ervan met eigen ogen te zien.
 
 ## FAQ-sectie
-**1. Hoe installeer ik Aspose.Cells voor Java?**
-   - Gebruik Maven of Gradle zoals hierboven weergegeven en neem de afhankelijkheid op in uw projectconfiguratiebestand.
-**2. Kan ik verschillende stijlen binnen dezelfde werkmap toepassen?**
-   - Ja, u kunt meerdere stijlen met unieke kenmerken maken en deze op verschillende cellen of bereiken toepassen.
-**3. Wat als ik later de getalnotatie van een celstijl wil wijzigen?**
-   - Wijzig de kenmerken van het stijlobject met behulp van methoden zoals `setNumber()` en werk het vervolgens bij voor alle referenties.
-**4. Hoe kan ik grote werkmappen efficiënt verwerken met Aspose.Cells?**
-   - Laad alleen de benodigde werkbladen, pas stijlen batchgewijs toe en verwijder objecten die u niet nodig hebt om geheugen vrij te maken.
-**5. Zijn er beperkingen aan het aantal stijlen dat ik kan definiëren?**
-   - Hoewel Aspose.Cells een breed scala aan stijlen ondersteunt, is het het beste om ze georganiseerd en benoemd te houden voor eenvoudig beheer.
+
+**1. Hoe installeer ik Aspose.Cells voor Java?**  
+Gebruik Maven of Gradle zoals hierboven weergegeven en neem de afhankelijkheid op in uw projectconfiguratiebestand.
+
+**2. Kan ik verschillende stijlen binnen dezelfde werkmap toepassen?**  
+Ja, u kunt meerdere stijlen met unieke kenmerken maken en deze op verschillende cellen of bereiken toepassen.
+
+**3. Wat als ik later de getalnotatie van een celstijl wil wijzigen?**  
+Wijzig de kenmerken van het stijlobject met behulp van methoden zoals `setNumber()` en werk het vervolgens bij voor alle referenties.
+
+**4. Hoe kan ik grote werkmappen efficiënt verwerken met Aspose.Cells?**  
+Laad alleen de benodigde werkbladen, pas stijlen batchgewijs toe en verwijder objecten die u niet nodig hebt om geheugen vrij te maken.
+
+**5. Zijn er beperkingen aan het aantal stijlen dat ik kan definiëren?**  
+Hoewel Aspose.Cells een breed scala aan stijlen ondersteunt, is het het beste om ze georganiseerd en benoemd te houden voor eenvoudig beheer.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

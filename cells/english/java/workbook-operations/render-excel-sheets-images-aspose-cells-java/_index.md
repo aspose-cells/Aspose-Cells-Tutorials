@@ -126,16 +126,22 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 ## Conclusion
 You've learned how to render Excel sheets as images using Aspose.Cells in Java. From creating a `BufferedImage` to saving it as a PNG, you're now equipped with powerful techniques for visual data representation. Continue exploring Aspose.Cells functionalities and integrate them into your projects for seamless data visualization.
 ## FAQ Section
-**1. What is the best way to handle large Excel files?**
-   - Use streaming APIs available in newer versions of Aspose.Cells for memory-efficient processing.
-**2. Can I render specific cell ranges instead of entire worksheets?**
-   - Yes, customize `SheetRender` options to specify cell ranges.
-**3. How do I change the image output format?**
-   - Modify the `ImageIO.write()` method's second parameter to formats like "jpg" or "bmp".
-**4. What if my rendered images are blurry?**
-   - Adjust DPI settings in `ImageOrPrintOptions` for higher resolution outputs.
-**5. How can I troubleshoot rendering issues with Aspose.Cells?**
-   - Check logs, ensure correct version compatibility, and consult the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
+
+**1. What is the best way to handle large Excel files?**  
+Use streaming APIs available in newer versions of Aspose.Cells for memory-efficient processing.
+
+**2. Can I render specific cell ranges instead of entire worksheets?**  
+Yes, customize `SheetRender` options to specify cell ranges.
+
+**3. How do I change the image output format?**  
+Modify the `ImageIO.write()` method's second parameter to formats like "jpg" or "bmp".
+
+**4. What if my rendered images are blurry?**  
+Adjust DPI settings in `ImageOrPrintOptions` for higher resolution outputs.
+
+**5. How can I troubleshoot rendering issues with Aspose.Cells?**  
+Check logs, ensure correct version compatibility, and consult the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
+
 ## Resources
 - **Documentation:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)
 - **Download:** [Releases Page](https://releases.aspose.com/cells/java/)

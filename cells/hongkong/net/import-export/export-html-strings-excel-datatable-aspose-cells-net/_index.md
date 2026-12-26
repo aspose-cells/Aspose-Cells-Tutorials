@@ -106,16 +106,22 @@ Console.WriteLine(dt.Rows[2][1].ToString());
 本教學介紹如何使用 Aspose.Cells for .NET 將 Excel 儲存格中的 HTML 字串值匯出到 DataTable。此工具可簡化Excel資料與網路應用程式的集成，增強動態資訊管理。
 為了進一步探索，請考慮其他功能，例如以程式設計方式設定 Excel 檔案的樣式和格式。
 ## 常見問題部分
-**問題 1：我可以從多張工作表匯出 HTML 字串嗎？**
+
+**我可以從多張工作表匯出 HTML 字串嗎？**  
 是的，遍歷工作簿中的每個工作表並應用 `ExportDataTable` 調整範圍的方法。
-**問題2：如何有效率處理大型Excel檔案？**
+
+**如何有效率處理大型Excel檔案？**  
 分塊處理資料或使用 Aspose.Cells 的串流功能來有效管理記憶體使用量。
-**Q3：如果我的 Excel 檔案包含公式怎麼辦？**
+
+**如果我的 Excel 檔案包含公式怎麼辦？**  
 Aspose.Cells 評估公式並將結果匯出為 HTML 字串，確保導出實際值。
-**問題 4：導出的儲存格範圍大小是否有限制？**
+
+**導出的儲存格範圍大小是否有限制？**  
 雖然 Aspose.Cells 支援大型資料集，但可以根據應用程式需求和資源優化資料範圍。
-**Q5：如何進一步自訂HTML字串輸出？**
+
+**如何進一步自訂HTML字串輸出？**  
 探索更多 `ExportTableOptions` 設定以使輸出滿足特定要求（如儲存格樣式或格式儲存）。
+
 ## 資源
 - **文件**： [Aspose.Cells for .NET參考](https://reference.aspose.com/cells/net/)
 - **下載**： [發布頁面](https://releases.aspose.com/cells/net/)

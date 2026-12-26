@@ -109,16 +109,22 @@ Aspose.Cells for Java 可用于各种场景：
 现在，您已经掌握了如何使用 Aspose.Cells for Java 从 Excel 工作簿中删除工作表。遵循本指南，您可以有效地自动化和简化数据管理流程。
 为了进一步探索，请考虑深入研究 Aspose.Cells 提供的其他功能，例如创建图表或以编程方式应用样式。
 ## 常见问题解答部分
-**问：如何一次删除多个工作表？**
-A：循环遍历索引来调用 `removeAt()` 对于要删除的每张工作表。
-**问：我可以将 Aspose.Cells 与其他编程语言一起使用吗？**
-答：是的，Aspose 提供 .NET、C++、Python 等库。请查看 [Aspose 网站](https://reference.aspose.com/cells/java/) 了解详情。
-**问：如果我的文件是不同的格式（例如 XLSX）怎么办？**
-答：Aspose.Cells 支持多种 Excel 格式，包括 `.xlsx`。只需相应地调整文件路径即可。
-**问：如何处理工作簿操作过程中的异常？**
-答：使用 try-catch 块来管理异常，并确保流在 `finally` 阻止进行清理。
-**问：我一次可以删除的工作表数量有限制吗？**
-答：不会，但是在处理非常大的工作簿时要注意性能影响。
+
+**问: 如何一次删除多个工作表？**  
+循环遍历索引来调用 `removeAt()` 对于要删除的每张工作表。
+
+**问: 我可以将 Aspose.Cells 与其他编程语言一起使用吗？**  
+是的，Aspose 提供 .NET、C++、Python 等库。请查看 [Aspose 网站](https://reference.aspose.com/cells/java/) 了解详情。
+
+**问: 如果我的文件是不同的格式（例如 XLSX）怎么办？**  
+Aspose.Cells 支持多种 Excel 格式，包括 `.xlsx`。只需相应地调整文件路径即可。
+
+**问: 如何处理工作簿操作过程中的异常？**  
+使用 try-catch 块来管理异常，并确保流在 `finally` 阻止进行清理。
+
+**问: 我一次可以删除的工作表数量有限制吗？**  
+不会，但是在处理非常大的工作簿时要注意性能影响。
+
 ## 资源
 更全面的指南和文档：
 - **文档**： [Aspose.Cells Java参考](https://reference.aspose.com/cells/java/)

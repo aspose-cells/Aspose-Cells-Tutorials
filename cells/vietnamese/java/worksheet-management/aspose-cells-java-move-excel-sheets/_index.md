@@ -106,16 +106,22 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải, truy c
 ### Kêu gọi hành động
 Hãy thử triển khai các giải pháp này trong dự án tiếp theo của bạn và chứng kiến cách Aspose.Cells có thể đơn giản hóa việc xử lý Excel trong các ứng dụng Java. Bắt đầu ngay hôm nay!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-A1: Tối ưu hóa việc sử dụng bộ nhớ bằng cách tuân theo các biện pháp tốt nhất để quản lý tài nguyên và cân nhắc sử dụng các hoạt động hàng loạt để cải thiện hiệu suất.
-**Câu hỏi 2: Tôi có thể di chuyển nhiều trang tính cùng lúc không?**
-A2: Mặc dù bạn không thể di chuyển trực tiếp nhiều trang tính cùng lúc, nhưng bạn có thể lặp qua một tập hợp các trang tính và định vị lại từng trang tính một.
-**Câu hỏi 3: Sử dụng Aspose.Cells cho Java có lợi ích gì so với các thư viện khác?**
-A3: Aspose.Cells cung cấp các tính năng toàn diện để xử lý tệp Excel với hiệu suất và độ tin cậy cao, rất lý tưởng cho các ứng dụng doanh nghiệp.
-**Câu hỏi 4: Làm thế nào để cài đặt Aspose.Cells vào một dự án không phải Maven/Gradle?**
-A4: Tải JAR từ [Trang web Aspose](https://releases.aspose.com/cells/java/) và thêm nó vào classpath của dự án theo cách thủ công.
-**Câu hỏi 5: Tôi có được hỗ trợ nếu gặp sự cố với Aspose.Cells không?**
-A5: Có, bạn có thể truy cập hỗ trợ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) hoặc liên hệ với bộ phận chăm sóc khách hàng để được hỗ trợ.
+
+**Câu hỏi 1: Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+A: Tối ưu hóa việc sử dụng bộ nhớ bằng cách tuân theo các biện pháp tốt nhất để quản lý tài nguyên và cân nhắc sử dụng các hoạt động hàng loạt để cải thiện hiệu suất.
+
+**Câu hỏi 2: Tôi có thể di chuyển nhiều trang tính cùng lúc không?**  
+A: Mặc dù bạn không thể di chuyển trực tiếp nhiều trang tính cùng lúc, nhưng bạn có thể lặp qua một tập hợp các trang tính và định vị lại từng trang tính một.
+
+**Câu hỏi 3: Sử dụng Aspose.Cells cho Java có lợi ích gì so với các thư viện khác?**  
+A: Aspose.Cells cung cấp các tính năng toàn diện để xử lý tệp Excel với hiệu suất và độ tin cậy cao, rất lý tưởng cho các ứng dụng doanh nghiệp.
+
+**Câu hỏi 4: Làm thế nào để cài đặt Aspose.Cells vào một dự án không phải Maven/Gradle?**  
+A: Tải JAR từ [Trang web Aspose](https://releases.aspose.com/cells/java/) và thêm nó vào classpath của dự án theo cách thủ công.
+
+**Câu hỏi 5: Tôi có được hỗ trợ nếu gặp sự cố với Aspose.Cells không?**  
+A: Có, bạn có thể truy cập hỗ trợ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) hoặc liên hệ với bộ phận chăm sóc khách hàng để được hỗ trợ.
+
 ## Tài nguyên
 - **Tài liệu:** [Tìm hiểu thêm về Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Tải xuống:** Tải phiên bản mới nhất của Aspose.Cells [đây](https://releases.aspose.com/cells/java/)

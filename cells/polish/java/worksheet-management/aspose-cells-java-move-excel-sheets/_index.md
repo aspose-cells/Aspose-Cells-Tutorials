@@ -106,16 +106,22 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak ładować, uzyskiw
 ### Wezwanie do działania
 Spróbuj wdrożyć te rozwiązania w swoim kolejnym projekcie i zobacz, jak Aspose.Cells może uprościć obsługę Excela w aplikacjach Java. Zacznij już dziś!
 ## Sekcja FAQ
-**P1: Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
+
+**P1: Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
 A1: Zoptymalizuj wykorzystanie pamięci, postępując zgodnie z najlepszymi praktykami zarządzania zasobami, i rozważ użycie operacji wsadowych w celu zwiększenia wydajności.
-**P2: Czy mogę przenieść wiele arkuszy kalkulacyjnych jednocześnie?**
+
+**P2: Czy mogę przenieść wiele arkuszy kalkulacyjnych jednocześnie?**  
 A2: Chociaż nie można przenosić bezpośrednio wielu arkuszy jednocześnie, można przeglądać zbiór arkuszy i zmieniać ich położenie indywidualnie.
-**P3: Jakie są korzyści ze stosowania Aspose.Cells for Java zamiast innych bibliotek?**
+
+**P3: Jakie są korzyści ze stosowania Aspose.Cells for Java zamiast innych bibliotek?**  
 A3: Aspose.Cells oferuje wszechstronne funkcje do edycji plików Excel, a także wysoką wydajność i niezawodność, dzięki czemu idealnie nadaje się do zastosowań korporacyjnych.
-**P4: Jak zainstalować Aspose.Cells w projekcie innym niż Maven/Gradle?**
+
+**P4: Jak zainstalować Aspose.Cells w projekcie innym niż Maven/Gradle?**  
 A4: Pobierz plik JAR z [Strona internetowa Aspose](https://releases.aspose.com/cells/java/) i ręcznie dodaj go do ścieżki klas swojego projektu.
-**P5: Czy istnieje pomoc techniczna, jeśli napotkam problemy z Aspose.Cells?**
+
+**P5: Czy istnieje pomoc techniczna, jeśli napotkam problemy z Aspose.Cells?**  
 A5: Tak, możesz uzyskać dostęp do pomocy technicznej za pośrednictwem [Forum Aspose](https://forum.aspose.com/c/cells/9) lub skontaktuj się z działem obsługi klienta, aby uzyskać pomoc.
+
 ## Zasoby
 - **Dokumentacja:** [Dowiedz się więcej o Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Pobierać:** Pobierz najnowszą wersję Aspose.Cells [Tutaj](https://releases.aspose.com/cells/java/)

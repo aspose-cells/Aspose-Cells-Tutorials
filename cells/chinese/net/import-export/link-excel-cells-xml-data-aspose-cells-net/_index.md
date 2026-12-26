@@ -102,16 +102,22 @@ Console.WriteLine("LinkCellsToXmlMapElements executed successfully.");
 - 探索使用 Aspose.Cells 和 .NET 实现整个工作流程的自动化。
 准备好迈出下一步了吗？立即尝试在您的项目中实施此解决方案！
 ## 常见问题解答部分
-**问：Aspose.Cells for .NET 用于什么？**
-答：它是一个用于在 .NET 应用程序中以编程方式创建、修改和管理 Excel 文件的库。
-**问：如何将多个 XML 元素链接到不同的单元格？**
-答：使用 `LinkToXmlMap` 方法具有针对每个元素的特定单元格坐标和 XML 路径。
-**问：我可以将 Aspose.Cells 用于商业项目吗？**
-答：是的，购买许可证或获得适当的临时许可证后。
-**问：如果我的 XML 路径不正确，该怎么办？**
-答：仔细检查 XML 结构并确保您的路径准确反映它。
-**问：如何优化大型数据集的性能？**
-答：利用高效的内存管理实践并简化数据处理程序。
+
+**问: Aspose.Cells for .NET 用于什么？**  
+答: 它是一个用于在 .NET 应用程序中以编程方式创建、修改和管理 Excel 文件的库。
+
+**问: 如何将多个 XML 元素链接到不同的单元格？**  
+答: 使用 `LinkToXmlMap` 方法具有针对每个元素的特定单元格坐标和 XML 路径。
+
+**问: 我可以将 Aspose.Cells 用于商业项目吗？**  
+答: 是的，购买许可证或获得适当的临时许可证后。
+
+**问: 如果我的 XML 路径不正确，该怎么办？**  
+答: 仔细检查 XML 结构并确保您的路径准确反映它。
+
+**问: 如何优化大型数据集的性能？**  
+答: 利用高效的内存管理实践并简化数据处理程序。
+
 ## 资源
 - **文档**： [Aspose.Cells .NET API参考](https://reference.aspose.com/cells/net/)
 - **下载**： [Aspose.Cells 发布 .NET 版本](https://releases.aspose.com/cells/net/)

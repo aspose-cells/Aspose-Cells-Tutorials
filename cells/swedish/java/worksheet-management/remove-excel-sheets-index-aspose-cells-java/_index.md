@@ -109,16 +109,22 @@ När du arbetar med Aspose.Cells i Java, tänk på följande för optimal presta
 Nu har du en gedigen förståelse för hur man tar bort kalkylblad från en Excel-arbetsbok med hjälp av Aspose.Cells för Java. Genom att följa den här guiden kan du automatisera och effektivisera dina datahanteringsprocesser.
 För vidare utforskning kan du överväga att fördjupa dig i andra funktioner som erbjuds av Aspose.Cells, till exempel att skapa diagram eller tillämpa stilar programmatiskt.
 ## FAQ-sektion
-**F: Hur tar jag bort flera kalkylblad samtidigt?**
+
+**F: Hur tar jag bort flera kalkylblad samtidigt?**  
 A: Iterera genom index i en loop för att anropa `removeAt()` för varje ark du vill ta bort.
-**F: Kan jag använda Aspose.Cells med andra programmeringsspråk?**
+
+**F: Kan jag använda Aspose.Cells med andra programmeringsspråk?**  
 A: Ja, Aspose tillhandahåller bibliotek för .NET, C++, Python med mera. Kontrollera [Aspose webbplats](https://reference.aspose.com/cells/java/) för detaljer.
-**F: Vad händer om min fil har ett annat format (t.ex. XLSX)?**
+
+**F: Vad händer om min fil har ett annat format (t.ex. XLSX)?**  
 A: Aspose.Cells stöder olika Excel-format, inklusive `.xlsx`Justera helt enkelt dina filsökvägar därefter.
-**F: Hur hanterar jag undantag under arbetsboksåtgärder?**
+
+**F: Hur hanterar jag undantag under arbetsboksåtgärder?**  
 A: Använd try-catch-block för att hantera undantag och säkerställa att strömmar är stängda i `finally` block för städning.
-**F: Finns det en gräns för hur många kalkylblad jag kan ta bort samtidigt?**
+
+**F: Finns det en gräns för hur många kalkylblad jag kan ta bort samtidigt?**  
 A: Nej, men var uppmärksam på prestandakonsekvenser när du hanterar mycket stora arbetsböcker.
+
 ## Resurser
 För mer omfattande guider och dokumentation:
 - **Dokumentation**: [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

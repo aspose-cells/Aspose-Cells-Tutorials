@@ -180,25 +180,30 @@ Aspose.Cells for Java 提供進階的 Excel 自動化功能與選項。請在 As
 
 ## 常見問題
 
-**Q: How can I install Aspose.Cells for Java?**  
+**How can I install Aspose.Cells for Java?**
+
 **如何安裝 Aspose.Cells for Java？**  
-A: 從 [here](https://releases.aspose.com/cells/java/) 下載函式庫，並將 JAR 檔案加入 Java 專案的 classpath。
+從 [here](https://releases.aspose.com/cells/java/) 下載函式庫，並將 JAR 檔案加入 Java 專案的 classpath。
 
-**Q: Can I customize the criteria for the COUNTIF function?**  
+**Can I customize the criteria for the COUNTIF function?**
+
 **我可以自訂 COUNTIF 函數的條件嗎？**  
-A: 可以，您可以自訂 COUNTIF 函數的條件，以計算符合特定條件的儲存格，例如值大於某個數字或包含特定文字。
+可以，您可以自訂 COUNTIF 函數的條件，以計算符合特定條件的儲存格，例如值大於某個數字或包含特定文字。
 
-**Q: How do I evaluate a formula in Aspose.Cells for Java?**  
+**How do I evaluate a formula in Aspose.Cells for Java?**
+
 **如何在 Aspose.Cells for Java 中評估公式？**  
-A: 您可以使用 `calculateFormula` 方法並搭配適當的選項，在 Aspose.Cells for Java 中評估公式。
+您可以使用 `calculateFormula` 方法並搭配適當的選項，在 Aspose.Cells for Java 中評估公式。
 
-**Q: What are the best practices for using COUNTIF in Excel?**  
+**What are the best practices for using COUNTIF in Excel?**
+
 **在 Excel 中使用 COUNTIF 有哪些最佳實踐？**  
-A: 最佳實踐包括保持條件清晰、使用儲存格參照作為條件，以及在擴大規模前以樣本資料測試公式。
+最佳實踐包括保持條件清晰、使用儲存格參照作為條件，以及在擴大規模前以樣本資料測試公式。
 
-**Q: Where can I find advanced tutorials for Aspose.Cells for Java?**  
+**Where can I find advanced tutorials for Aspose.Cells for Java?**
+
 **在哪裡可以找到 Aspose.Cells for Java 的進階教學？**  
-A: 您可以在 [here](https://reference.aspose.com/cells/java/) 找到 Aspose.Cells for Java 的進階教學與文件。
+您可以在 [here](https://reference.aspose.com/cells/java/) 找到 Aspose.Cells for Java 的進階教學與文件。
 
 ---
 

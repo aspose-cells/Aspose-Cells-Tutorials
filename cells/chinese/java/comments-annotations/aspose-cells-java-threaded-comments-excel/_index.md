@@ -152,9 +152,12 @@ public class SaveWorkbook {
 要继续探索 Aspose.Cells 的功能，请考虑深入了解更高级的功能，如数据处理和图表生成。
 准备好实施这个解决方案了吗？前往 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获取进一步的学习资源和示例。
 ## 常见问题解答部分
-**问题1：什么是 Aspose.Cells for Java？**
-A1：它是一个允许开发人员在 Java 应用程序中以编程方式创建、修改和管理 Excel 文件的库。
-**问题2：如何为我的项目安装 Aspose.Cells？**
-A2：使用前面所示的 Maven 或 Gradle 依赖项，并确保您具有适当的 JDK 设置。
-**Q3：我可以添加多个评论作者吗？**
-A3：是的，您可以添加多个作者来处理 Excel 工作簿中的各种评论者。
+
+**什么是 Aspose.Cells for Java？**  
+A: 它是一个允许开发人员在 Java 应用程序中以编程方式创建、修改和管理 Excel 文件的库。
+
+**如何为我的项目安装 Aspose.Cells？**  
+A: 使用前面所示的 Maven 或 Gradle 依赖项，并确保您具有适当的 JDK 设置。
+
+**我可以添加多个评论作者吗？**  
+A: 是的，您可以添加多个作者来处理 Excel 工作簿中的各种评论者。

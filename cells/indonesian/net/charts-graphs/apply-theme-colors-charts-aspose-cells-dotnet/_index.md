@@ -107,16 +107,22 @@ Dalam tutorial ini, Anda telah mempelajari cara menerapkan warna tema ke rangkai
 Langkah selanjutnya dapat mencakup penjelajahan opsi penyesuaian bagan tambahan atau mengintegrasikan Aspose.Cells ke dalam alur kerja pemrosesan data yang lebih besar.
 Siap membawa presentasi Excel Anda ke tingkat berikutnya? Coba terapkan solusi ini dan lihat bagaimana solusi ini mengubah visualisasi data Anda!
 ## GYIK szekció
-**Q1: Dapatkah saya menerapkan warna tema ke beberapa bagan dalam satu buku kerja?**
+
+**Q1: Dapatkah saya menerapkan warna tema ke beberapa bagan dalam satu buku kerja?**  
 A1: Ya, Anda dapat melakukan pengulangan pada setiap grafik di `Charts` koleksi untuk menerapkan pengaturan yang serupa.
-**Q2: Bagaimana cara memilih warna tema yang berbeda untuk seri yang berbeda?**
+
+**Q2: Bagaimana cara memilih warna tema yang berbeda untuk seri yang berbeda?**  
 A2: Cukup sesuaikan `ThemeColorType` dan nilai opasitas untuk setiap seri dalam kode Anda.
-**Q3: Apakah mungkin untuk menggunakan warna khusus alih-alih warna tema?**
+
+**Q3: Apakah mungkin untuk menggunakan warna khusus alih-alih warna tema?**  
 A3: Ya, Anda dapat mengatur nilai RGB khusus menggunakan `CellsColor.Color` ingatlan.
-**Q4: Bagaimana jika bagan saya tidak menunjukkan perubahan apa pun setelah menerapkan warna tema?**
+
+**Q4: Bagaimana jika bagan saya tidak menunjukkan perubahan apa pun setelah menerapkan warna tema?**  
 A4: Pastikan indeks seri bagan Anda benar dan jenis isian diatur dengan benar ke padat.
-**Q5: Bagaimana cara memperbarui grafik dalam aplikasi waktu nyata?**
+
+**Q5: Bagaimana cara memperbarui grafik dalam aplikasi waktu nyata?**  
 A5: Untuk pembaruan dinamis, pertimbangkan untuk menyegarkan buku kerja atau bagan tertentu secara terprogram saat data berubah.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Rilis Terbaru Aspose.Cells untuk .NET](https://releases.aspose.com/cells/net/)

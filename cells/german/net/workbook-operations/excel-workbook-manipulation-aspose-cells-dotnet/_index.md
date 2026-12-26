@@ -120,16 +120,22 @@ So optimieren Sie die Leistung bei der Verwendung von Aspose.Cells:
 In dieser Anleitung haben Sie gelernt, wie Sie Excel-Arbeitsmappen mit Aspose.Cells für .NET laden, bearbeiten und speichern. Diese Kenntnisse sind unerlässlich, um Aufgaben zu automatisieren, die Effizienz zu steigern und die Datenintegrität in verschiedenen Anwendungen sicherzustellen.
 Entdecken Sie als Nächstes erweiterte Funktionen von Aspose.Cells, wie z. B. Diagrammbearbeitung oder Formelberechnung. Viel Spaß beim Programmieren!
 ## FAQ-Bereich
-**F1: Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
+
+**F1: Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
 A1: Erwägen Sie bei großen Dateien, diese in kleineren Abschnitten zu verarbeiten und durch die sofortige Entsorgung von Objekten eine effiziente Speichernutzung sicherzustellen.
-**F2: Kann ich Zellen formatieren, wenn ich den Schutz eines Arbeitsblatts aufhebe?**
+
+**F2: Kann ich Zellen formatieren, wenn ich den Schutz eines Arbeitsblatts aufhebe?**  
 A2: Ja, die Zellenformatierung kann angewendet werden, sobald das Arbeitsblatt mithilfe der umfangreichen Stilfunktionen von Aspose.Cells ungeschützt ist.
-**F3: Ist Aspose.Cells mit allen Excel-Versionen kompatibel?**
+
+**F3: Ist Aspose.Cells mit allen Excel-Versionen kompatibel?**  
 A3: Es unterstützt die meisten gängigen Formate (.xls, .xlsx), überprüfen Sie jedoch die Kompatibilität für bestimmte Versionen.
-**F4: Wie wende ich in meinem Projekt eine temporäre Lizenz an?**
+
+**F4: Wie wende ich in meinem Projekt eine temporäre Lizenz an?**  
 A4: Legen Sie die Lizenzdatei in Ihr Projektverzeichnis und richten Sie sie zur Laufzeit ein mit `License.SetLicense("Aspose.Cells.lic")`.
-**F5: Was sind die Best Practices zum sicheren Speichern von Arbeitsmappen?**
+
+**F5: Was sind die Best Practices zum sicheren Speichern von Arbeitsmappen?**  
 A5: Speichern Sie Arbeitsmappen immer in vertrauenswürdigen Verzeichnissen und verwenden Sie bei Bedarf Verschlüsselung oder sichere Übertragungsmethoden.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)
 - **Herunterladen**: [Aspose.Cells-Versionen](https://releases.aspose.com/cells/net/)

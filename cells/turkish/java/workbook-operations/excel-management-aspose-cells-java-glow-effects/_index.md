@@ -105,12 +105,16 @@ Aspose.Cells'in yeteneklerini daha ayrıntılı keşfetmek için:
 - Diğer şekil özelliklerini ve etkilerini daha derinlemesine inceleyin.
 - Excel formatında veri işleme etrafındaki tüm iş akışlarının otomatikleştirilmesini keşfedin.
 ## SSS Bölümü
-**S1: Tek bir şekle birden fazla efekt uygulayabilir miyim?**
+
+**S1: Tek bir şekle birden fazla efekt uygulayabilir miyim?**  
 C1: Evet, Aspose.Cells tarafından sağlanan ilgili yöntemlere erişerek şekillere farklı görsel efektler ekleyebilirsiniz.
-**S2: Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
+
+**S2: Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
 C2: Bellek kullanımını etkili bir şekilde yönetmek için akış API'lerini kullanın veya dosyanın daha küçük bölümlerini toplu olarak işleyin.
-**S3: Excel dışında başka elektronik tablo formatları için destek var mı?**
+
+**S3: Excel dışında başka elektronik tablo formatları için destek var mı?**  
 C3: Evet, Aspose.Cells çok yönlü API'si aracılığıyla CSV, ODS ve daha fazlası gibi çeşitli formatları destekler.
+
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells'i indirin](https://releases.aspose.com/cells/java/)

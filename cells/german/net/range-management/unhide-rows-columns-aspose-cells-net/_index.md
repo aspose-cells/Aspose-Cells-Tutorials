@@ -98,16 +98,22 @@ Beachten Sie beim Arbeiten mit umfangreichen Excel-Dateien die folgenden Tipps z
 Sie beherrschen nun das Einblenden von Zeilen und Spalten mit Aspose.Cells für .NET und verbessern so Ihre Excel-Dateibearbeitungsmöglichkeiten. Mit diesem Wissen können Sie ausgeblendete Daten in Tabellen effizient verwalten und Arbeitsabläufe in verschiedenen Anwendungen optimieren.
 Bereit für den nächsten Schritt? Entdecken Sie zusätzliche Funktionen von Aspose.Cells, indem Sie in die [offizielle Dokumentation](https://reference.aspose.com/cells/net/).
 ## FAQ-Bereich
-**F: Kann ich mehrere Zeilen oder Spalten gleichzeitig einblenden?**
+
+**F: Kann ich mehrere Zeilen oder Spalten gleichzeitig einblenden?**  
 A: Ja, Sie können durch Indizes schleifen und aufrufen `UnhideRow` oder `UnhideColumn` für jeden.
-**F: Ist es möglich, Aspose.Cells ohne kostenpflichtige Lizenz zu verwenden?**
+
+**F: Ist es möglich, Aspose.Cells ohne kostenpflichtige Lizenz zu verwenden?**  
 A: Sie können die kostenlose Testversion mit einigen Einschränkungen zu Testzwecken nutzen.
-**F: Welche Dateiformate unterstützt Aspose.Cells?**
+
+**F: Welche Dateiformate unterstützt Aspose.Cells?**  
 A: Es unterstützt verschiedene Formate, darunter XLS, XLSX und CSV.
-**F: Wie gehe ich effizient mit großen Excel-Dateien um?**
+
+**F: Wie gehe ich effizient mit großen Excel-Dateien um?**  
 A: Erwägen Sie, Aufgaben in kleinere Vorgänge aufzuteilen und die Ressourcennutzung durch die ordnungsgemäße Verwaltung von Streams und Objekten zu optimieren.
-**F: Wo finde ich erweiterte Beispiele für Aspose.Cells-Funktionen?**
+
+**F: Wo finde ich erweiterte Beispiele für Aspose.Cells-Funktionen?**  
 A: Erkunden Sie die [Aspose.Cells GitHub-Repository](https://github.com/aspose-cells) für umfassende Codebeispiele.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)
 - **Herunterladen**: [Holen Sie sich Aspose.Cells](https://releases.aspose.com/cells/net/)

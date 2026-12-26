@@ -121,16 +121,22 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 ## Conclusion
 Vous avez appris à afficher des feuilles Excel sous forme d'images à l'aide d'Aspose.Cells en Java. De la création d'un `BufferedImage` Après l'avoir enregistré au format PNG, vous disposez désormais de puissantes techniques de représentation visuelle des données. Explorez les fonctionnalités d'Aspose.Cells et intégrez-les à vos projets pour une visualisation fluide des données.
 ## Section FAQ
-**1. Quelle est la meilleure façon de gérer des fichiers Excel volumineux ?**
-   - Utilisez les API de streaming disponibles dans les versions plus récentes d'Aspose.Cells pour un traitement économe en mémoire.
-**2. Puis-je afficher des plages de cellules spécifiques au lieu de feuilles de calcul entières ?**
-   - Oui, personnaliser `SheetRender` options pour spécifier des plages de cellules.
-**3. Comment modifier le format de sortie de l'image ?**
-   - Modifier le `ImageIO.write()` deuxième paramètre de la méthode pour des formats tels que « jpg » ou « bmp ».
-**4. Que faire si mes images rendues sont floues ?**
-   - Ajustez les paramètres DPI dans `ImageOrPrintOptions` pour des sorties à plus haute résolution.
-**5. Comment puis-je résoudre les problèmes de rendu avec Aspose.Cells ?**
-   - Vérifiez les journaux, assurez-vous de la compatibilité des versions et consultez les [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
+
+**1. Quelle est la meilleure façon de gérer des fichiers Excel volumineux ?**  
+Utilisez les API de streaming disponibles dans les versions plus récentes d'Aspose.Cells pour un traitement économe en mémoire.
+
+**2. Puis-je afficher des plages de cellules spécifiques au lieu de feuilles de calcul entières ?**  
+Oui, personnaliser `SheetRender` options pour spécifier des plages de cellules.
+
+**3. Comment modifier le format de sortie de l'image ?**  
+Modifier le `ImageIO.write()` deuxième paramètre de la méthode pour des formats tels que « jpg » ou « bmp ».
+
+**4. Que faire si mes images rendues sont floues ?**  
+Ajustez les paramètres DPI dans `ImageOrPrintOptions` pour des sorties à plus haute résolution.
+
+**5. Comment puis-je résoudre les problèmes de rendu avec Aspose.Cells ?**  
+Vérifiez les journaux, assurez-vous de la compatibilité des versions et consultez les [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
+
 ## Ressources
 - **Documentation:** [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Télécharger:** [Page des communiqués](https://releases.aspose.com/cells/java/)

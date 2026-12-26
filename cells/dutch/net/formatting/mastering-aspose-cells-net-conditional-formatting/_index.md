@@ -131,16 +131,22 @@ U beheerst nu dynamische en krachtige voorwaardelijke opmaak in Excel met Aspose
 - Integreer deze technieken in grotere projecten of workflows.
 - Ontdek de verdere aanpassingsopties in Aspose.Cells.
 ## FAQ-sectie
-**1. Wat is Aspose.Cells voor .NET?**
+
+**1. Wat is Aspose.Cells voor .NET?**  
 Aspose.Cells voor .NET is een bibliotheek waarmee ontwikkelaars programmatisch Excel-spreadsheets kunnen maken, bewerken en weergeven met behulp van C#.
-**2. Hoe kan ik voorwaardelijke opmaak op meerdere werkbladen tegelijk toepassen?**
+
+**2. Hoe kan ik voorwaardelijke opmaak op meerdere werkbladen tegelijk toepassen?**  
 Herhaal elk werkblad in de werkmap en pas de gewenste voorwaardelijke opmaak afzonderlijk toe.
-**3. Kan ik pictogrammensets aanpassen buiten de vooraf gedefinieerde opties?**
+
+**3. Kan ik pictogrammensets aanpassen buiten de vooraf gedefinieerde opties?**  
 Momenteel biedt Aspose.Cells een set vooraf gedefinieerde pictogrammen. U kunt echter aangepaste pictogrammen simuleren door andere functies creatief te combineren.
-**4. Is er ondersteuning voor .NET Core of .NET 6+?**
+
+**4. Is er ondersteuning voor .NET Core of .NET 6+?**  
 Ja, Aspose.Cells is compatibel met alle moderne .NET-frameworks, waaronder .NET Core en .NET 6+.
-**5. Waar kan ik meer geavanceerde voorbeelden vinden van het gebruik van Aspose.Cells?**
+
+**5. Waar kan ik meer geavanceerde voorbeelden vinden van het gebruik van Aspose.Cells?**  
 Bezoek de [Aspose.Cells GitHub-repository](https://github.com/aspose-cells) voor een uitgebreide verzameling codevoorbeelden en use cases.
+
 ## Bronnen
 - **Documentatie**: [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)
 - **Download**: [Aspose.Cells-downloads](https://releases.aspose.com/cells/net/)

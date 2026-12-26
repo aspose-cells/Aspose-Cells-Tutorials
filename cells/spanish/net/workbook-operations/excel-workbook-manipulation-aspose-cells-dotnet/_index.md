@@ -120,16 +120,22 @@ Para optimizar el rendimiento al utilizar Aspose.Cells:
 Siguiendo esta guía, ha aprendido a cargar, manipular y guardar libros de Excel con Aspose.Cells para .NET. Estas habilidades son esenciales para automatizar tareas, mejorar la eficiencia y garantizar la integridad de los datos en diversas aplicaciones.
 A continuación, explore funciones más avanzadas de Aspose.Cells, como la manipulación de gráficos o el cálculo de fórmulas. ¡Que disfrute programando!
 ## Sección de preguntas frecuentes
-**P1: ¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-A1: Para archivos grandes, considere procesarlos en fragmentos más pequeños y garantice un uso eficiente de la memoria eliminando los objetos rápidamente.
-**P2: ¿Puedo formatear celdas al desproteger una hoja de cálculo?**
-A2: Sí, se puede aplicar formato de celda una vez que la hoja de cálculo no esté protegida utilizando las amplias funciones de estilo de Aspose.Cells.
-**P3: ¿Aspose.Cells es compatible con todas las versiones de Excel?**
-A3: Admite la mayoría de los formatos comunes (.xls, .xlsx), pero verifique la compatibilidad para versiones específicas.
-**Q4: ¿Cómo aplico una licencia temporal en mi proyecto?**
-A4: Coloque el archivo de licencia en el directorio de su proyecto y configúrelo en tiempo de ejecución usando `License.SetLicense("Aspose.Cells.lic")`.
-**P5: ¿Cuáles son las mejores prácticas para guardar libros de trabajo de forma segura?**
-A5: Guarde siempre los libros de trabajo en directorios confiables y utilice métodos de encriptación o transferencia segura si es necesario.
+
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+A: Para archivos grandes, considere procesarlos en fragmentos más pequeños y garantice un uso eficiente de la memoria eliminando los objetos rápidamente.
+
+**¿Puedo formatear celdas al desproteger una hoja de cálculo?**  
+A: Sí, se puede aplicar formato de celda una vez que la hoja de cálculo no esté protegida utilizando las amplias funciones de estilo de Aspose.Cells.
+
+**¿Aspose.Cells es compatible con todas las versiones de Excel?**  
+A: Admite la mayoría de los formatos comunes (.xls, .xlsx), pero verifique la compatibilidad para versiones específicas.
+
+**¿Cómo aplico una licencia temporal en mi proyecto?**  
+A: Coloque el archivo de licencia en el directorio de su proyecto y configúrelo en tiempo de ejecución usando `License.SetLicense("Aspose.Cells.lic")`.
+
+**¿Cuáles son las mejores prácticas para guardar libros de trabajo de forma segura?**  
+A: Guarde siempre los libros de trabajo en directorios confiables y utilice métodos de encriptación o transferencia segura si es necesario.
+
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Descargar**: [Lanzamientos de Aspose.Cells](https://releases.aspose.com/cells/net/)

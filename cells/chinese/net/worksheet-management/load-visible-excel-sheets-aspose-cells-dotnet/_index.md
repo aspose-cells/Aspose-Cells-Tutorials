@@ -106,16 +106,22 @@ Console.WriteLine("Sheet2: A1: {0}", loadWorkbook.Worksheets["Sheet2"].Cells["A1
 您已成功学习了如何使用 Aspose.Cells for .NET 仅加载 Excel 文件中可见的工作表，从而提高效率和性能。为了进一步扩展，您可以探索 Aspose.Cells 库的其他功能，以简化 Excel 文件处理的其他方面。
 下一步可能包括将该解决方案集成到更大的应用程序中或使用 Aspose.Cells 探索高级数据处理技术。
 ## 常见问题解答部分
-**1. 我可以在商业项目中使用 Aspose.Cells 吗？**
+
+**1. 我可以在商业项目中使用 Aspose.Cells 吗？**  
 是的，您可以购买商业用途许可证，确保不受限制地访问所有功能。
-**2.如何高效处理大型Excel文件？**
+
+**2.如何高效处理大型Excel文件？**  
 使用 `LoadDataFilterOptions` 仅加载必要的数据并保持较低的内存使用率。
-**3. Aspose.Cells 的系统要求是什么？**
+
+**3. Aspose.Cells 的系统要求是什么？**  
 Aspose.Cells 与任何 .NET 支持的平台兼容，包括 Windows、Linux 和 macOS。
-**4. 除了使用 Aspose.Cells 加载 Excel 文件外，还有其他方法吗？**
+
+**4. 除了使用 Aspose.Cells 加载 Excel 文件外，还有其他方法吗？**  
 虽然 EPPlus 或 NPOI 等其他库可以处理 Excel 文件，但 Aspose.Cells 提供了更强大的功能并支持复杂场景。
-**5. 如何开始使用临时许可证？**
+
+**5. 如何开始使用临时许可证？**  
 访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 申请试用许可证以进行评估。
+
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)
 - [下载 Aspose.Cells](https://releases.aspose.com/cells/net/)

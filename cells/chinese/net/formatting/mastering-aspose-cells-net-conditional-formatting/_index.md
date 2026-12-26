@@ -131,16 +131,22 @@ workbook.Save("IconSetConditionalFormatting.xlsx");
 - 将这些技术集成到更大的项目或工作流程中。
 - 探索 Aspose.Cells 中的更多自定义选项。
 ## 常见问题解答部分
-**1.什么是Aspose.Cells for .NET？**
+
+**1.什么是Aspose.Cells for .NET？**  
 Aspose.Cells for .NET 是一个库，允许开发人员使用 C# 以编程方式创建、操作和呈现 Excel 电子表格。
-**2. 如何一次性将条件格式应用于多张工作表？**
+
+**2. 如何一次性将条件格式应用于多张工作表？**  
 遍历工作簿中的每个工作表并单独应用所需的条件格式。
-**3. 除了预定义选项外，我还可以自定义图标集吗？**
+
+**3. 除了预定义选项外，我还可以自定义图标集吗？**  
 目前，Aspose.Cells 提供了一组预定义图标；但是，您可以通过创造性地组合其他功能来模拟自定义图标。
-**4. 是否支持.NET Core 或.NET 6+？**
+
+**4. 是否支持.NET Core 或.NET 6+？**  
 是的，Aspose.Cells 与所有现代 .NET 框架兼容，包括 .NET Core 和 .NET 6+。
-**5. 在哪里可以找到更多使用 Aspose.Cells 的高级示例？**
+
+**5. 在哪里可以找到更多使用 Aspose.Cells 的高级示例？**  
 访问 [Aspose.Cells GitHub 存储库](https://github.com/aspose-cells) 以获得全面的代码示例和用例集合。
+
 ## 资源
 - **文档**： [Aspose.Cells文档](https://reference.aspose.com/cells/net/)
 - **下载**： [Aspose.Cells 下载](https://releases.aspose.com/cells/net/)

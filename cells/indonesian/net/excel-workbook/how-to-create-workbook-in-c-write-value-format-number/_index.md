@@ -203,14 +203,17 @@ range.ApplyStyle(new Style() { Number = 2 });
 
 ## Pertanyaan yang Sering Diajukan
 
-**T: Apakah ini bekerja dengan .NET Core?**  
-**J: Tentu saja. Aspose.Cells mendukung .NET Standard 2.0 dan yang lebih baru, sehingga Anda dapat menargetkan .NET 5, .NET 6, atau .NET 7 tanpa perubahan.**
+**Apakah ini bekerja dengan .NET Core?**
 
-**T: Bagaimana jika saya membutuhkan lebih dari dua tempat desimal?**  
-**J: Ubah properti `Number` ke ID bawaan yang sesuai (misalnya, `3` untuk tiga desimal) atau sesuaikan string format kustom (`"#,##0.000"`).**
+**Tentu saja. Aspose.Cells mendukung .NET Standard 2.0 dan yang lebih baru, sehingga Anda dapat menargetkan .NET 5, .NET 6, atau .NET 7 tanpa perubahan.**
 
-**T: Bisakah saya menerapkan format ke seluruh kolom sekaligus?**  
-**J: Ya. Gunakan `Cells["A:A"]` untuk mendapatkan seluruh kolom lalu `SetStyle`.**
+**Bagaimana jika saya membutuhkan lebih dari dua tempat desimal?**
+
+**Ubah properti `Number` ke ID bawaan yang sesuai (misalnya, `3` untuk tiga desimal) atau sesuaikan string format kustom (`"#,##0.000"`).**
+
+**Bisakah saya menerapkan format ke seluruh kolom sekaligus?**
+
+**Ya. Gunakan `Cells["A:A"]` untuk mendapatkan seluruh kolom lalu `SetStyle`.**
 
 ---
 

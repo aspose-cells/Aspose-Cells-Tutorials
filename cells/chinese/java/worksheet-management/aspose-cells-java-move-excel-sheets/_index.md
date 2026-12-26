@@ -106,16 +106,22 @@ workbook.save(outDir + "/MoveWorksheet_out.xls");
 ### 号召性用语
 尝试在您的下一个项目中实施这些解决方案，并见证 Aspose.Cells 如何简化 Java 应用程序中的 Excel 处理。立即开始！
 ## 常见问题解答部分
-**问题 1：如何使用 Aspose.Cells 处理大型 Excel 文件？**
-A1：按照资源管理的最佳实践来优化内存使用，并考虑使用批量操作来提高性能。
-**Q2：我可以一次移动多个工作表吗？**
-A2：虽然您不能直接同时移动多张工作表，但您可以遍历工作表集合并分别重新定位它们。
-**问题3：与其他库相比，使用 Aspose.Cells for Java 有哪些好处？**
-A3：Aspose.Cells 提供全面的 Excel 文件处理功能，具有高性能和可靠性，使其成为企业应用程序的理想选择。
-**Q4：如何在非Maven/Gradle项目中安装Aspose.Cells？**
-A4：从 [Aspose 网站](https://releases.aspose.com/cells/java/) 并将其手动添加到项目的类路径中。
-**问题 5：如果我遇到 Aspose.Cells 问题，可以获得支持吗？**
-A5：是的，您可以通过以下方式获得支持 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 或联系他们的客户服务寻求帮助。
+
+**如何使用 Aspose.Cells 处理大型 Excel 文件？**  
+A: 按照资源管理的最佳实践来优化内存使用，并考虑使用批量操作来提高性能。
+
+**我可以一次移动多个工作表吗？**  
+A: 虽然您不能直接同时移动多张工作表，但您可以遍历工作表集合并分别重新定位它们。
+
+**与其他库相比，使用 Aspose.Cells for Java 有哪些好处？**  
+A: Aspose.Cells 提供全面的 Excel 文件处理功能，具有高性能和可靠性，使其成为企业应用程序的理想选择。
+
+**如何在非Maven/Gradle项目中安装Aspose.Cells？**  
+A: 从 [Aspose 网站](https://releases.aspose.com/cells/java/) 并将其手动添加到项目的类路径中。
+
+**如果我遇到 Aspose.Cells 问题，可以获得支持吗？**  
+A: 是的，您可以通过以下方式获得支持 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 或联系他们的客户服务寻求帮助。
+
 ## 资源
 - **文档：** [了解有关 Aspose.Cells 的更多信息](https://reference.aspose.com/cells/java/)
 - **下载：** 获取最新版本的 Aspose.Cells [这里](https://releases.aspose.com/cells/java/)

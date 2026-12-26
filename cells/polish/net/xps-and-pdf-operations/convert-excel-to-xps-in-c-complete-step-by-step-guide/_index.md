@@ -180,14 +180,17 @@ Otwórz `out.xps` w wbudowanym XPS Viewer i zobaczysz wierne odwzorowanie orygin
 
 ## Najczęściej zadawane pytania
 
-**P: Czy muszę mieć zainstalowany Microsoft Office na serwerze?**  
-**O: Nie. Aspose.Cells jest czystą biblioteką .NET zarządzaną, więc działa na dowolnym serwerze Windows lub Linux bez Office.**
+**Czy muszę mieć zainstalowany Microsoft Office na serwerze?**
 
-**P: Czy mogę konwertować do PDF zamiast XPS?**  
-**O: Oczywiście — wystarczy zamienić `XpsSaveOptions` na `PdfSaveOptions` i zmienić rozszerzenie pliku. Reszta kodu pozostaje bez zmian.**
+**Nie. Aspose.Cells jest czystą biblioteką .NET zarządzaną, więc działa na dowolnym serwerze Windows lub Linux bez Office.**
 
-**P: Czy format XPS jest nadal istotny?**  
-**O: Choć PDF dominuje, XPS jest nadal używany w niektórych przepływach archiwizacji przedsiębiorstw oraz do drukowania o stałym układzie na platformach Windows.**
+**Czy mogę konwertować do PDF zamiast XPS?**
+
+**Oczywiście — wystarczy zamienić `XpsSaveOptions` na `PdfSaveOptions` i zmienić rozszerzenie pliku. Reszta kodu pozostaje bez zmian.**
+
+**Czy format XPS jest nadal istotny?**
+
+**Choć PDF dominuje, XPS jest nadal używany w niektórych przepływach archiwizacji przedsiębiorstw oraz do drukowania o stałym układzie na platformach Windows.**
 
 ## Kolejne kroki i powiązane tematy
 

@@ -106,16 +106,22 @@ Aby uzyskać optymalną wydajność:
 tym samouczku omówiono eksportowanie wartości ciągu HTML z komórek Excela do DataTable przy użyciu Aspose.Cells dla .NET. To narzędzie może usprawnić integrację danych Excela z aplikacjami internetowymi, zwiększając dynamiczne zarządzanie informacjami.
 W celu dalszego zgłębiania tej funkcji, weź pod uwagę inne funkcje, takie jak programowe stylizowanie i formatowanie plików Excel.
 ## Sekcja FAQ
-**P1: Czy mogę eksportować ciągi HTML z wielu arkuszy?**
+
+**P1: Czy mogę eksportować ciągi HTML z wielu arkuszy?**  
 Tak, powtórz każdy arkusz w skoroszycie i zastosuj `ExportDataTable` metoda z dostosowanymi zakresami.
-**P2: Jak wydajnie obsługiwać duże pliki Excela?**
+
+**P2: Jak wydajnie obsługiwać duże pliki Excela?**  
 Przetwarzaj dane partiami lub wykorzystaj możliwości przesyłania strumieniowego Aspose.Cells, aby efektywnie zarządzać wykorzystaniem pamięci.
-**P3: Co zrobić, jeśli mój plik Excel zawiera formuły?**
+
+**P3: Co zrobić, jeśli mój plik Excel zawiera formuły?**  
 Aspose.Cells ocenia formuły i eksportuje wyniki jako ciągi HTML, zapewniając w ten sposób eksport rzeczywistych wartości.
-**P4: Czy istnieją ograniczenia dotyczące rozmiarów zakresów komórek w przypadku eksportu?**
+
+**P4: Czy istnieją ograniczenia dotyczące rozmiarów zakresów komórek w przypadku eksportu?**  
 Aspose.Cells obsługuje duże zbiory danych i optymalizuje zakresy danych na podstawie potrzeb i zasobów aplikacji.
-**P5: W jaki sposób mogę jeszcze bardziej dostosować wyjściowy ciąg HTML?**
+
+**P5: W jaki sposób mogę jeszcze bardziej dostosować wyjściowy ciąg HTML?**  
 Odkryj więcej `ExportTableOptions` ustawienia umożliwiające dostosowanie wyników do konkretnych wymagań, np. styl komórki lub zachowanie formatu.
+
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells dla .NET Odniesienie](https://reference.aspose.com/cells/net/)
 - **Pobierać**: [Strona wydań](https://releases.aspose.com/cells/net/)

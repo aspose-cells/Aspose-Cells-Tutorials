@@ -98,16 +98,22 @@ Kapsamlı Excel dosyalarıyla çalışırken, şu performans iyileştirme ipuçl
 Artık .NET için Aspose.Cells'i kullanarak satırları ve sütunları nasıl gizleyeceğinizi öğrendiniz ve Excel dosya düzenleme yeteneklerinizi geliştirdiniz. Bu bilgiyle, elektronik tablolardaki gizli verileri verimli bir şekilde yönetebilir ve çeşitli uygulamalardaki iş akışlarını kolaylaştırabilirsiniz.
 Daha ileri gitmeye hazır mısınız? Aspose.Cells'in ek özelliklerini keşfetmek için derinlemesine inceleme yapın [resmi belgeler](https://reference.aspose.com/cells/net/).
 ## SSS Bölümü
-**S: Birden fazla satırı veya sütunu aynı anda gösterebilir miyim?**
-A: Evet, endeksler arasında döngüye girebilir ve çağırabilirsiniz `UnhideRow` veya `UnhideColumn` her biri için.
-**S: Aspose.Cells'i ücretli lisans olmadan kullanmak mümkün mü?**
-C: Ücretsiz denemeyi bazı sınırlamalarla test amaçlı kullanabilirsiniz.
-**S: Aspose.Cells hangi dosya formatlarını destekliyor?**
-A: XLS, XLSX ve CSV gibi çeşitli formatları destekler.
-**S: Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-A: Görevleri daha küçük operasyonlara bölmeyi ve akışların ve nesnelerin uygun şekilde yönetilmesiyle kaynak kullanımını optimize etmeyi düşünün.
-**S: Aspose.Cells özelliklerinin daha gelişmiş örneklerini nerede bulabilirim?**
-A: Keşfedin [Aspose.Cells GitHub deposu](https://github.com/aspose-cells) kapsamlı kod örnekleri için.
+
+**S: Birden fazla satırı veya sütunu aynı anda gösterebilir miyim?**  
+Evet, endeksler arasında döngüye girebilir ve çağırabilirsiniz `UnhideRow` veya `UnhideColumn` her biri için.
+
+**S: Aspose.Cells'i ücretli lisans olmadan kullanmak mümkün mü?**  
+Ücretsiz denemeyi bazı sınırlamalarla test amaçlı kullanabilirsiniz.
+
+**S: Aspose.Cells hangi dosya formatlarını destekliyor?**  
+XLS, XLSX ve CSV gibi çeşitli formatları destekler.
+
+**S: Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Görevleri daha küçük operasyonlara bölmeyi ve akışların ve nesnelerin uygun şekilde yönetilmesiyle kaynak kullanımını optimize etmeyi düşünün.
+
+**S: Aspose.Cells özelliklerinin daha gelişmiş örneklerini nerede bulabilirim?**  
+Keşfedin [Aspose.Cells GitHub deposu](https://github.com/aspose-cells) kapsamlı kod örnekleri için.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)
 - **İndirmek**: [Aspose.Cells'i edinin](https://releases.aspose.com/cells/net/)

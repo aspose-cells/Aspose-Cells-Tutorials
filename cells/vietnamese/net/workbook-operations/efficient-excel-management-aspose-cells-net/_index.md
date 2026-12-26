@@ -99,16 +99,22 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách khởi tạo 
 Khám phá thêm các tính năng của Aspose.Cells như xác thực dữ liệu, định dạng có điều kiện và thao tác biểu đồ để nâng cao khả năng tự động hóa Excel của bạn.
 Chúng tôi khuyến khích bạn thử triển khai các giải pháp này và khám phá toàn bộ tiềm năng của Aspose.Cells cho .NET trong các dự án của bạn.
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Phạm vi được đặt tên là gì?**
+
+**Câu hỏi 1: Phạm vi được đặt tên là gì?**  
 Phạm vi được đặt tên cho phép bạn gán tên dễ nhớ cho một phạm vi ô cụ thể, giúp đơn giản hóa các tham chiếu trong công thức hoặc macro.
-**Câu hỏi 2: Tôi có thể thao tác nhiều trang tính cùng lúc không?**
+
+**Câu hỏi 2: Tôi có thể thao tác nhiều trang tính cùng lúc không?**  
 Có, Aspose.Cells hỗ trợ các thao tác trên nhiều trang tính, cho phép bạn quản lý dữ liệu trên nhiều trang tính khác nhau một cách hiệu quả.
-**Câu hỏi 3: Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
+
+**Câu hỏi 3: Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
 Sử dụng các tính năng phát trực tuyến và tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng sau khi sử dụng. Cân nhắc chia nhỏ các tác vụ thành các phần nhỏ hơn.
-**Câu hỏi 4: Có hỗ trợ các định dạng tệp khác ngoài XLSX không?**
+
+**Câu hỏi 4: Có hỗ trợ các định dạng tệp khác ngoài XLSX không?**  
 Aspose.Cells hỗ trợ nhiều định dạng bảng tính, bao gồm CSV, ODS, v.v.
-**Câu hỏi 5: Tôi xử lý các ngoại lệ trong hoạt động Aspose.Cells như thế nào?**
+
+**Câu hỏi 5: Tôi xử lý các ngoại lệ trong hoạt động Aspose.Cells như thế nào?**  
 Triển khai các khối try-catch xung quanh mã của bạn để quản lý các lỗi tiềm ẩn một cách khéo léo và ghi lại chúng để gỡ lỗi.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Tải xuống:** [Trang phát hành](https://releases.aspose.com/cells/net/)

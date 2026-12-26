@@ -160,16 +160,21 @@ You've learned how to create Excel workbooks, populate them with data, and lever
 As next steps, explore further functionalities of Aspose.Cells such as chart creation or advanced formatting options. Experiment with these features to fully utilize the potential of Excel integration within your applications.
 
 ## FAQ Section
-**1. How do I handle large datasets with Aspose.Cells?**
-   - Optimize memory usage by managing object lifecycles and consider breaking down tasks into smaller chunks.
-**2. Can I use Aspose.Cells for Java in a web application?**
-   - Yes, it can be integrated seamlessly within web applications to dynamically generate Excel reports.
-**3. Is there support for other file formats besides Excel?**
-   - Aspose.Cells supports a variety of spreadsheet formats including CSV and PDF.
-**4. How do I apply custom formatting to cells in Aspose.Cells?**
-   - Use the `Style` class to customize cell appearance, such as font size, color, and borders.
-**5. What should I do if I encounter errors during PivotTable creation?**
-   - Ensure that your data range is correctly defined and check for any discrepancies in field configurations.
+
+**1. How do I handle large datasets with Aspose.Cells?**  
+Optimize memory usage by managing object lifecycles and consider breaking down tasks into smaller chunks.
+
+**2. Can I use Aspose.Cells for Java in a web application?**  
+Yes, it can be integrated seamlessly within web applications to dynamically generate Excel reports.
+
+**3. Is there support for other file formats besides Excel?**  
+Aspose.Cells supports a variety of spreadsheet formats including CSV and PDF.
+
+**4. How do I apply custom formatting to cells in Aspose.Cells?**  
+Use the `Style` class to customize cell appearance, such as font size, color, and borders.
+
+**5. What should I do if I encounter errors during PivotTable creation?**  
+Ensure that your data range is correctly defined and check for any discrepancies in field configurations.
 
 ## Resources
 - **Documentation:** [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

@@ -177,16 +177,21 @@ Sie verfügen nun über eine solide Grundlage für die programmgesteuerte Format
 Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie zusätzliche Funktionen in der [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/). Versuchen Sie, diese Techniken in Ihren Projekten zu implementieren, um ihre Auswirkungen aus erster Hand zu erleben.
 
 ## FAQ-Bereich
-**1. Wie installiere ich Aspose.Cells für Java?**
-   - Verwenden Sie Maven oder Gradle wie oben gezeigt und schließen Sie die Abhängigkeit in Ihre Projektkonfigurationsdatei ein.
-**2. Kann ich innerhalb derselben Arbeitsmappe unterschiedliche Stile anwenden?**
-   - Ja, Sie können mehrere Stile mit eindeutigen Attributen erstellen und sie auf verschiedene Zellen oder Bereiche anwenden.
-**3. Was ist, wenn ich das Zahlenformat eines Zellenstils später ändern möchte?**
-   - Ändern Sie die Attribute des Stilobjekts mit Methoden wie `setNumber()` und aktualisieren Sie es dann über alle Referenzen hinweg.
-**4. Wie verarbeite ich große Arbeitsmappen effizient mit Aspose.Cells?**
-   - Laden Sie nur die erforderlichen Blätter, wenden Sie Stile stapelweise an und entsorgen Sie nicht benötigte Objekte, um Speicher freizugeben.
-**5. Gibt es Einschränkungen hinsichtlich der Anzahl der Stile, die ich definieren kann?**
-   - Obwohl Aspose.Cells eine große Bandbreite an Stilen unterstützt, ist es am besten, sie für eine einfache Verwaltung organisiert und benannt zu halten.
+
+**1. Wie installiere ich Aspose.Cells für Java?**  
+Verwenden Sie Maven oder Gradle wie oben gezeigt und schließen Sie die Abhängigkeit in Ihre Projektkonfigurationsdatei ein.
+
+**2. Kann ich innerhalb derselben Arbeitsmappe unterschiedliche Stile anwenden?**  
+Ja, Sie können mehrere Stile mit eindeutigen Attributen erstellen und sie auf verschiedene Zellen oder Bereiche anwenden.
+
+**3. Was ist, wenn ich das Zahlenformat eines Zellenstils später ändern möchte?**  
+Ändern Sie die Attribute des Stilobjekts mit Methoden wie `setNumber()` und aktualisieren Sie es dann über alle Referenzen hinweg.
+
+**4. Wie verarbeite ich große Arbeitsmappen effizient mit Aspose.Cells?**  
+Laden Sie nur die erforderlichen Blätter, wenden Sie Stile stapelweise an und entsorgen Sie nicht benötigte Objekte, um Speicher freizugeben.
+
+**5. Gibt es Einschränkungen hinsichtlich der Anzahl der Stile, die ich definieren kann?**  
+Obwohl Aspose.Cells eine große Bandbreite an Stilen unterstützt, ist es am besten, sie für eine einfache Verwaltung organisiert und benannt zu halten.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)

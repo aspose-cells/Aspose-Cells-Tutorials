@@ -118,16 +118,22 @@ Aspose.Cells를 사용하여 Excel 파일을 PNG 이미지로 변환하는 방�
 - 전체 문서를 탐색하세요 [Aspose 문서](https://reference.aspose.com/cells/java/).
 Excel 파일 변환을 시작할 준비가 되셨나요? 다음 프로젝트에 이 솔루션을 도입하여 데이터 공유가 얼마나 향상되는지 직접 확인해 보세요!
 ## FAQ 섹션
-**질문 1: Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**
-A1: 네, 적절한 메모리 관리와 일괄 처리를 통해 Aspose.Cells는 대용량 파일을 효과적으로 처리할 수 있습니다.
-**질문 2: 하나의 워크시트에서 생성할 수 있는 이미지 수에 제한이 있나요?**
-A2: 제한은 시스템 리소스에 따라 다릅니다. 그러나 Aspose.Cells는 필요에 따라 방대한 워크시트를 여러 개의 PNG로 렌더링할 수 있습니다.
-**질문 3: Excel 시트를 변환할 때 이미지 해상도를 어떻게 조정합니까?**
-A3: 사용 `ImageOrPrintOptions.setResolution()` 이미지에 원하는 DPI를 정의합니다.
-**질문 4: 이 방법을 사용하면 통합 문서의 모든 워크시트를 한 번에 변환할 수 있나요?**
-A4: 다음을 사용하여 각 워크시트를 반복할 수 있습니다. `book.getWorksheets().get(i)` 동일한 렌더링 프로세스를 적용합니다.
-**Q5: PNG 이외의 형식으로 저장하려면 어떻게 해야 하나요?**
-A5: Aspose.Cells는 JPEG, BMP, TIFF 등 다양한 형식을 지원합니다. `setImageType()` 따라서.
+
+**Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**  
+A: 네, 적절한 메모리 관리와 일괄 처리를 통해 Aspose.Cells는 대용량 파일을 효과적으로 처리할 수 있습니다.
+
+**하나의 워크시트에서 생성할 수 있는 이미지 수에 제한이 있나요?**  
+A: 제한은 시스템 리소스에 따라 다릅니다. 그러나 Aspose.Cells는 필요에 따라 방대한 워크시트를 여러 개의 PNG로 렌더링할 수 있습니다.
+
+**Excel 시트를 변환할 때 이미지 해상도를 어떻게 조정합니까?**  
+A: 사용 `ImageOrPrintOptions.setResolution()` 이미지에 원하는 DPI를 정의합니다.
+
+**이 방법을 사용하면 통합 문서의 모든 워크시트를 한 번에 변환할 수 있나요?**  
+A: 다음을 사용하여 각 워크시트를 반복할 수 있습니다. `book.getWorksheets().get(i)` 동일한 렌더링 프로세스를 적용합니다.
+
+**PNG 이외의 형식으로 저장하려면 어떻게 해야 하나요?**  
+A: Aspose.Cells는 JPEG, BMP, TIFF 등 다양한 형식을 지원합니다. `setImageType()` 따라서.
+
 ## 자원
 - **선적 서류 비치**: [Aspose Cells 문서](https://reference.aspose.com/cells/java/)
 - **다운로드**: [Aspose 릴리스](https://releases.aspose.com/cells/java/)

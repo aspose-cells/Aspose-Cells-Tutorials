@@ -123,16 +123,22 @@ Now that you've learned how to convert Excel files into PNG images using Aspose.
 - Explore the full documentation at [Aspose Documentation](https://reference.aspose.com/cells/java/).
 Ready to start converting your Excel files? Implement this solution in your next project and see how it enhances data sharing!
 ## FAQ Section
-**Q1: Can Aspose.Cells handle large Excel files efficiently?**
+
+**Q1: Can Aspose.Cells handle large Excel files efficiently?**  
 A1: Yes, with proper memory management and batch processing, Aspose.Cells can handle large files effectively.
-**Q2: Is there a limit to the number of images I can generate from a single worksheet?**
+
+**Q2: Is there a limit to the number of images I can generate from a single worksheet?**  
 A2: The limit depends on your system's resources; however, Aspose.Cells can render extensive worksheets into multiple PNGs as required.
-**Q3: How do I adjust image resolution when converting Excel sheets?**
+
+**Q3: How do I adjust image resolution when converting Excel sheets?**  
 A3: Use `ImageOrPrintOptions.setResolution()` to define the desired DPI for your images.
-**Q4: Can this method convert all worksheets in a workbook at once?**
+
+**Q4: Can this method convert all worksheets in a workbook at once?**  
 A4: You can loop through each worksheet using `book.getWorksheets().get(i)` and apply the same rendering process.
-**Q5: What if I want to save in formats other than PNG?**
+
+**Q5: What if I want to save in formats other than PNG?**  
 A5: Aspose.Cells supports various formats like JPEG, BMP, or TIFF. Adjust `setImageType()` accordingly.
+
 ## Resources
 - **Documentation**: [Aspose Cells Documentation](https://reference.aspose.com/cells/java/)
 - **Download**: [Aspose Releases](https://releases.aspose.com/cells/java/)

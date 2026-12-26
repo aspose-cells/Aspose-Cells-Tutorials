@@ -106,16 +106,22 @@ Az optimális teljesítmény érdekében:
 Tutorial ini membahas cara mengekspor nilai string HTML dari sel Excel ke DataTable menggunakan Aspose.Cells for .NET. Alat ini dapat menyederhanakan integrasi data Excel dengan aplikasi web, sehingga meningkatkan manajemen informasi yang dinamis.
 Untuk eksplorasi lebih lanjut, pertimbangkan fitur lain seperti penataan gaya dan pemformatan file Excel secara terprogram.
 ## GYIK szekció
-**Q1: Dapatkah saya mengekspor string HTML dari beberapa lembar?**
+
+**Dapatkah saya mengekspor string HTML dari beberapa lembar?**  
 Ya, ulangi setiap lembar kerja di buku kerja dan terapkan `ExportDataTable` metode dengan rentang yang disesuaikan.
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
+
+**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
 Memproses data dalam potongan atau menggunakan kemampuan streaming Aspose.Cells untuk mengelola penggunaan memori secara efektif.
-**Q3: Bagaimana jika file Excel saya berisi rumus?**
+
+**Bagaimana jika file Excel saya berisi rumus?**  
 Aspose.Cells mengevaluasi rumus dan mengekspor hasilnya sebagai string HTML, memastikan nilai aktual diekspor.
-**Q4: Apakah ada batasan ukuran rentang sel untuk diekspor?**
+
+**Apakah ada batasan ukuran rentang sel untuk diekspor?**  
 Sementara Aspose.Cells mendukung kumpulan data besar, optimalkan rentang data berdasarkan kebutuhan dan sumber daya aplikasi.
-**Q5: Bagaimana cara menyesuaikan output string HTML lebih lanjut?**
+
+**Bagaimana cara menyesuaikan output string HTML lebih lanjut?**  
 Jelajahi lebih lanjut `ExportTableOptions` pengaturan untuk menyesuaikan keluaran dengan persyaratan tertentu seperti gaya sel atau pelestarian format.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET-hez referencia](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Kiadások oldala](https://releases.aspose.com/cells/net/)

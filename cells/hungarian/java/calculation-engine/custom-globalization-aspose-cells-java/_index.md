@@ -232,12 +232,16 @@ Amikor engedélyezi az egyéni globalizációt, az Aspose.Cells továbbra is ugy
 
 **Q: Can I apply the same globalization settings to multiple workbooks at once?**  
 A: Yes. Create a single `RussianGlobalization` instance and pass it to each workbook via `setGlobalizationSettings`.  
+
 **Q: What if I need to support a language that uses right‑to‑left script?**  
 A: Override additional methods such as `getCurrencySymbol` and `getDatePattern` in your subclass to return appropriate RTL symbols.  
+
 **Q: Is a license required for the trial version to use custom globalization?**  
 A: No. The trial version fully supports `GlobalizationSettings`; only evaluation watermarks appear on certain output formats.  
+
 **Q: How do I debug incorrect error strings?**  
 A: Insert `System.out.println` statements inside your overridden methods to verify the input `err` value matches your switch cases.  
+
 **Q: Does this affect formula calculation speed?**  
 A: Negligibly. The library looks up the string only when rendering cell values, not during intermediate calculation steps.
 

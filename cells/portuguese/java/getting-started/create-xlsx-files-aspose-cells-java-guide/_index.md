@@ -121,16 +121,21 @@ Agora você aprendeu a criar arquivos XLSX usando Aspose.Cells em Java. Da confi
 Para explorar ainda mais os recursos do Aspose.Cells, considere explorar recursos mais avançados, como manipulação de dados e criação de gráficos. Que tal tentar implementar essas técnicas no seu próximo projeto?
 
 ## Seção de perguntas frequentes
-**1. Como atualizo um arquivo XLSX existente usando o Aspose.Cells?**
-   - Carregue a pasta de trabalho com `Workbook workbook = new Workbook("existingFile.xlsx");` então modifique conforme necessário.
-**2. Posso criar gráficos em arquivos Excel com o Aspose.Cells Java?**
-   - Sim, o Aspose.Cells suporta a criação de vários tipos de gráficos programaticamente.
-**3. É possível aplicar formatação às células usando o Aspose.Cells para Java?**
-   - Com certeza! Você pode formatar células, incluindo definir estilos de fonte e bordas de células.
-**4. O que acontece se eu encontrar erros ao salvar arquivos com o Aspose.Cells?**
-   - Verifique as permissões do caminho do arquivo e certifique-se de que todas as dependências estejam configuradas corretamente.
-**5. O Aspose.Cells pode manipular arquivos Excel muito grandes com eficiência?**
-   - Sim, usar APIs de streaming pode ajudar a gerenciar o uso de memória de forma eficaz para arquivos grandes.
+
+**1. Como atualizo um arquivo XLSX existente usando o Aspose.Cells?**  
+Carregue a pasta de trabalho com `Workbook workbook = new Workbook("existingFile.xlsx");` então modifique conforme necessário.
+
+**2. Posso criar gráficos em arquivos Excel com o Aspose.Cells Java?**  
+Sim, o Aspose.Cells suporta a criação de vários tipos de gráficos programaticamente.
+
+**3. É possível aplicar formatação às células usando o Aspose.Cells para Java?**  
+Com certeza! Você pode formatar células, incluindo definir estilos de fonte e bordas de células.
+
+**4. O que acontece se eu encontrar erros ao salvar arquivos com o Aspose.Cells?**  
+Verifique as permissões do caminho do arquivo e certifique-se de que todas as dependências estejam configuradas corretamente.
+
+**5. O Aspose.Cells pode manipular arquivos Excel muito grandes com eficiência?**  
+Sim, usar APIs de streaming pode ajudar a gerenciar o uso de memória de forma eficaz para arquivos grandes.
 
 ## Recursos
 - **Documentação:** [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

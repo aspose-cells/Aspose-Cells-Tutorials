@@ -106,16 +106,22 @@ När du använder Aspose.Cells, tänk på följande tips för optimal prestanda:
 Du har framgångsrikt lärt dig hur du endast laddar synliga ark i Excel-filer med Aspose.Cells för .NET, vilket förbättrar både effektivitet och prestanda. För att utöka detta ytterligare kan du utforska ytterligare funktioner i Aspose.Cells-biblioteket för att effektivisera andra aspekter av dina Excel-filhanteringsbehov.
 Nästa steg kan innefatta att integrera denna lösning i större applikationer eller utforska avancerade datamanipulationstekniker med Aspose.Cells.
 ## FAQ-sektion
-**1. Kan jag använda Aspose.Cells i ett kommersiellt projekt?**
+
+**1. Kan jag använda Aspose.Cells i ett kommersiellt projekt?**  
 Ja, du kan köpa en licens för kommersiellt bruk, vilket garanterar åtkomst till alla funktioner utan begränsningar.
-**2. Hur hanterar jag stora Excel-filer effektivt?**
+
+**2. Hur hanterar jag stora Excel-filer effektivt?**  
 Använda `LoadDataFilterOptions` för att endast ladda nödvändig data och hålla minnesanvändningen låg.
-**3. Vilka är systemkraven för Aspose.Cells?**
+
+**3. Vilka är systemkraven för Aspose.Cells?**  
 Aspose.Cells är kompatibel med alla .NET-stödda plattformar, inklusive Windows, Linux och macOS.
-**4. Finns det alternativ till att använda Aspose.Cells för att läsa in Excel-filer?**
+
+**4. Finns det alternativ till att använda Aspose.Cells för att läsa in Excel-filer?**  
 Medan andra bibliotek som EPPlus eller NPOI kan hantera Excel-filer, erbjuder Aspose.Cells mer robusta funktioner och stöd för komplexa scenarier.
-**5. Hur börjar jag med en tillfällig licens?**
+
+**5. Hur börjar jag med en tillfällig licens?**  
 Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) att begära en testlicens för utvärderingsändamål.
+
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)
 - [Ladda ner Aspose.Cells](https://releases.aspose.com/cells/net/)

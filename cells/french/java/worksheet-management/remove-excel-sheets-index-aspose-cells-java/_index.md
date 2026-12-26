@@ -109,16 +109,22 @@ Lorsque vous travaillez avec Aspose.Cells en Java, tenez compte des éléments s
 Vous savez désormais comment supprimer des feuilles de calcul d'un classeur Excel avec Aspose.Cells pour Java. En suivant ce guide, vous pourrez automatiser et rationaliser efficacement vos processus de gestion des données.
 Pour une exploration plus approfondie, envisagez d'explorer d'autres fonctionnalités offertes par Aspose.Cells, telles que la création de graphiques ou l'application de styles par programmation.
 ## Section FAQ
-**Q : Comment supprimer plusieurs feuilles de calcul à la fois ?**
-A : Parcourir les indices dans une boucle pour appeler `removeAt()` pour chaque feuille que vous souhaitez supprimer.
-**Q : Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-R : Oui, Aspose fournit des bibliothèques pour .NET, C++, Python, etc. Consultez le [Site Web d'Aspose](https://reference.aspose.com/cells/java/) pour plus de détails.
-**Q : Que faire si mon fichier est dans un format différent (par exemple, XLSX) ?**
-R : Aspose.Cells prend en charge divers formats Excel, notamment `.xlsx`Ajustez simplement vos chemins de fichiers en conséquence.
-**Q : Comment gérer les exceptions lors des opérations du classeur ?**
-A : Utilisez des blocs try-catch pour gérer les exceptions et garantir que les flux sont fermés dans le `finally` bloc pour le nettoyage.
-**Q : Y a-t-il une limite au nombre de feuilles de calcul que je peux supprimer à la fois ?**
-R : Non, mais soyez attentif aux implications en termes de performances lorsque vous traitez des classeurs très volumineux.
+
+**Q: Comment supprimer plusieurs feuilles de calcul à la fois ?**  
+Parcourir les indices dans une boucle pour appeler `removeAt()` pour chaque feuille que vous souhaitez supprimer.
+
+**Q: Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui, Aspose fournit des bibliothèques pour .NET, C++, Python, etc. Consultez le [Site Web d'Aspose](https://reference.aspose.com/cells/java/) pour plus de détails.
+
+**Q: Que faire si mon fichier est dans un format différent (par exemple, XLSX) ?**  
+Aspose.Cells prend en charge divers formats Excel, notamment `.xlsx`Ajustez simplement vos chemins de fichiers en conséquence.
+
+**Q: Comment gérer les exceptions lors des opérations du classeur ?**  
+Utilisez des blocs try-catch pour gérer les exceptions et garantir que les flux sont fermés dans le `finally` bloc pour le nettoyage.
+
+**Q: Y a-t-il une limite au nombre de feuilles de calcul que je peux supprimer à la fois ?**  
+Non, mais soyez attentif aux implications en termes de performances lorsque vous traitez des classeurs très volumineux.
+
 ## Ressources
 Pour des guides et une documentation plus complets :
 - **Documentation**: [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -138,16 +138,22 @@ Az útmutató követésével szilárd alapot kaphat az Excel pivot tábla kompat
 - Fedezzen fel további funkciókat, például diagramkészítést vagy speciális formázást.
 Készen állsz az Excel fájlkezelés elsajátítására? Próbáld ki az Aspose.Cells for .NET-et még ma!
 ## GYIK szekció
-**K: Használhatom az Aspose.Cells for .NET-et licenc nélkül?**
+
+**K: Használhatom az Aspose.Cells for .NET-et licenc nélkül?**  
 V: Igen, de korlátozásokkal. Egy ideiglenes vagy teljes licenc megszerzése megszünteti a korlátozásokat és feloldja az összes funkciót.
-**K: Hogyan kezelhetem a különböző Excel-verziók közötti kompatibilitási problémákat?**
+
+**K: Hogyan kezelhetem a különböző Excel-verziók közötti kompatibilitási problémákat?**  
 V: Használja a `IsExcel2003Compatible` tulajdonság az adatkezelés kezeléséhez az Excel különböző verziói között.
-**K: Van támogatás diagramok létrehozásához az Aspose.Cells-ben?**
+
+**K: Van támogatás diagramok létrehozásához az Aspose.Cells-ben?**  
 V: Igen, a diagramtípusok és testreszabási lehetőségek széles skáláját támogatja.
-**K: Mi van, ha hosszú szöveges karakterláncokkal kapcsolatos hibákat tapasztalok?**
+
+**K: Mi van, ha hosszú szöveges karakterláncokkal kapcsolatos hibákat tapasztalok?**  
 V: Ellenőrizze a `IsExcel2003Compatible` beállítás; ez határozza meg, hogy a szöveg csonkolva legyen-e vagy sem.
-**K: Formázhatom a cellákat az Excel fájlokban az Aspose.Cells segítségével?**
+
+**K: Formázhatom a cellákat az Excel fájlokban az Aspose.Cells segítségével?**  
 V: Igen, a jobb olvashatóság érdekében módosíthatja a stílusokat, például a betűméretet és a színt, valamint alkalmazhat szövegtördelést.
+
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells letöltése .NET-hez](https://releases.aspose.com/cells/net/)

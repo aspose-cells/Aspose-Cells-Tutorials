@@ -166,11 +166,15 @@ En suivant ce guide, vous maîtriserez les techniques nécessaires pour manipule
 - Expérimentez l’intégration d’Aspose.Cells dans vos applications .NET existantes.
 - Envisagez d’acheter une licence pour une utilisation en production si vous trouvez cet outil indispensable.
 ## Section FAQ
-**Q1 : Comment installer Aspose.Cells sur mon projet ?**
-A1 : Utilisez le `.NET CLI` ou `Package Manager Console` commandes pour ajouter Aspose.Cells en tant que dépendance dans votre projet .NET.
-**Q2 : Puis-je personnaliser la mise en forme des cellules avec des formules à l’aide d’Aspose.Cells ?**
-A2 : Oui, vous pouvez appliquer des styles personnalisés et utiliser des formules simultanément pour obtenir les résultats souhaités.
-**Q3 : Comment rechercher des valeurs dans des cellules ayant une mise en forme personnalisée ?**
-A3 : Utilisation `FindOptions` avec le `LookInType = LookInType.OriginalValues` option permettant de localiser les valeurs en fonction de leur contenu d'origine.
-**Q4 : Quelles sont les meilleures pratiques pour optimiser les performances lorsque vous travaillez avec des fichiers Excel volumineux ?**
-A4 : Utilisez des techniques efficaces de gestion de la mémoire, minimisez les recalculs inutiles et exploitez les méthodes d'Aspose.Cells pour gérer les Big Data.
+
+**Q1: Comment installer Aspose.Cells sur mon projet ?**  
+A1: Utilisez le `.NET CLI` ou `Package Manager Console` commandes pour ajouter Aspose.Cells en tant que dépendance dans votre projet .NET.
+
+**Q2: Puis-je personnaliser la mise en forme des cellules avec des formules à l’aide d’Aspose.Cells ?**  
+A2: Oui, vous pouvez appliquer des styles personnalisés et utiliser des formules simultanément pour obtenir les résultats souhaités.
+
+**Q3: Comment rechercher des valeurs dans des cellules ayant une mise en forme personnalisée ?**  
+A3: Utilisation `FindOptions` avec le `LookInType = LookInType.OriginalValues` option permettant de localiser les valeurs en fonction de leur contenu d'origine.
+
+**Q4: Quelles sont les meilleures pratiques pour optimiser les performances lorsque vous travaillez avec des fichiers Excel volumineux ?**  
+A4: Utilisez des techniques efficaces de gestion de la mémoire, minimisez les recalculs inutiles et exploitez les méthodes d'Aspose.Cells pour gérer les Big Data.

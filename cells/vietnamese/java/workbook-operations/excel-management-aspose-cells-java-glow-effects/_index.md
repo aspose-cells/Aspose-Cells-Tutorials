@@ -105,12 +105,16 @@ Bằng cách tích hợp Aspose.Cells vào các dự án Java của bạn, bạn
 - Đi sâu hơn vào các đặc tính và hiệu ứng hình dạng khác.
 - Khám phá việc tự động hóa toàn bộ quy trình làm việc xung quanh việc xử lý dữ liệu ở định dạng Excel.
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể áp dụng nhiều hiệu ứng cho một hình dạng không?**
-A1: Có, bạn có thể chồng nhiều hiệu ứng hình ảnh khác nhau lên hình dạng bằng cách truy cập vào các phương thức tương ứng do Aspose.Cells cung cấp.
-**Câu hỏi 2: Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-A2: Sử dụng API phát trực tuyến hoặc xử lý hàng loạt các phần nhỏ hơn của tệp để quản lý việc sử dụng bộ nhớ hiệu quả.
-**Câu hỏi 3: Có hỗ trợ các định dạng bảng tính khác ngoài Excel không?**
-A3: Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau như CSV, ODS, v.v. thông qua API đa năng của nó.
+
+**Câu hỏi 1: Tôi có thể áp dụng nhiều hiệu ứng cho một hình dạng không?**  
+A: Có, bạn có thể chồng nhiều hiệu ứng hình ảnh khác nhau lên hình dạng bằng cách truy cập vào các phương thức tương ứng do Aspose.Cells cung cấp.
+
+**Câu hỏi 2: Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+A: Sử dụng API phát trực tuyến hoặc xử lý hàng loạt các phần nhỏ hơn của tệp để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Câu hỏi 3: Có hỗ trợ các định dạng bảng tính khác ngoài Excel không?**  
+A: Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau như CSV, ODS, v.v. thông qua API đa năng của nó.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Tải xuống Aspose.Cells](https://releases.aspose.com/cells/java/)

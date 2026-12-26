@@ -113,16 +113,22 @@ Trong hướng dẫn này, bạn đã học cách thiết lập cài đặt bả
 - Khám phá các tính năng bổ sung của Aspose.Cells để nâng cao ứng dụng của bạn.
 Sẵn sàng dùng thử chưa? Triển khai giải pháp này vào dự án tiếp theo của bạn và xem Aspose.Cells tăng cường khả năng bảo vệ dữ liệu của bạn như thế nào!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để tùy chỉnh những hành động được phép hoặc không được phép?**
-A1: Tùy chỉnh quyền sử dụng `Worksheet.Protection` các thuộc tính như `AllowFormattingCell`, `AllowDeletingRow`, vân vân.
-**Câu hỏi 2: Tôi có thể áp dụng những thiết lập này cho tất cả các trang tính trong một bảng tính không?**
-A2: Có, lặp lại từng bảng tính và thiết lập bảo vệ khi cần.
-**Câu hỏi 3: Nếu sau này tôi muốn bỏ chế độ bảo vệ trang tính thì sao?**
-A3: Sử dụng `Unprotect` phương pháp trên đối tượng bảng tính.
-**Câu hỏi 4: Có hạn chế nào khi dùng thử Aspose.Cells miễn phí không?**
-A4: Phiên bản dùng thử có thể có giới hạn sử dụng hoặc hình mờ.
-**Câu hỏi 5: Tôi phải xử lý lỗi khi lưu tệp như thế nào?**
-A5: Triển khai các khối try-catch xung quanh các hoạt động của tệp để quản lý các ngoại lệ một cách hợp lý.
+
+**Câu hỏi 1: Làm thế nào để tùy chỉnh những hành động được phép hoặc không được phép?**  
+A: Tùy chỉnh quyền sử dụng `Worksheet.Protection` các thuộc tính như `AllowFormattingCell`, `AllowDeletingRow`, vân vân.
+
+**Câu hỏi 2: Tôi có thể áp dụng những thiết lập này cho tất cả các trang tính trong một bảng tính không?**  
+A: Có, lặp lại từng bảng tính và thiết lập bảo vệ khi cần.
+
+**Câu hỏi 3: Nếu sau này tôi muốn bỏ chế độ bảo vệ trang tính thì sao?**  
+A: Sử dụng `Unprotect` phương pháp trên đối tượng bảng tính.
+
+**Câu hỏi 4: Có hạn chế nào khi dùng thử Aspose.Cells miễn phí không?**  
+A: Phiên bản dùng thử có thể có giới hạn sử dụng hoặc hình mờ.
+
+**Câu hỏi 5: Tôi phải xử lý lỗi khi lưu tệp như thế nào?**  
+A: Triển khai các khối try-catch xung quanh các hoạt động của tệp để quản lý các ngoại lệ một cách hợp lý.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)
 - [Tải xuống Aspose.Cells](https://releases.aspose.com/cells/net/)

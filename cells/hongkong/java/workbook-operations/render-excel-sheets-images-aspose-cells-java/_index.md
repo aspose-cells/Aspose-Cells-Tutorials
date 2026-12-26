@@ -121,16 +121,22 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 ## 結論
 您已經了解如何使用 Java 中的 Aspose.Cells 將 Excel 表格呈現為圖像。從創建一個 `BufferedImage` 將其保存為 PNG，您現在就擁有了強大的視覺化資料表示技術。繼續探索 Aspose.Cells 功能並將其整合到您的專案中，以實現無縫資料視覺化。
 ## 常見問題部分
-**1. 處理大型 Excel 檔案的最佳方法是什麼？**
-   - 使用 Aspose.Cells 新版本中提供的串流 API 實現高效率的記憶體處理。
-**2. 我可以渲染特定的儲存格範圍而不是整個工作表嗎？**
-   - 是的，自訂 `SheetRender` 指定單元格範圍的選項。
-**3. 如何更改影像輸出格式？**
-   - 修改 `ImageIO.write()` 方法的第二個參數為“jpg”或“bmp”等格式。
-**4. 如果我的渲染影像模糊怎麼辦？**
-   - 調整 DPI 設定 `ImageOrPrintOptions` 以獲得更高解析度的輸出。
-**5. 如何解決 Aspose.Cells 的渲染問題？**
-   - 檢查日誌，確保正確的版本相容性，並查閱 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
+
+**1. 處理大型 Excel 檔案的最佳方法是什麼？**  
+使用 Aspose.Cells 新版本中提供的串流 API 實現高效率的記憶體處理。
+
+**2. 我可以渲染特定的儲存格範圍而不是整個工作表嗎？**  
+是的，自訂 `SheetRender` 指定單元格範圍的選項。
+
+**3. 如何更改影像輸出格式？**  
+修改 `ImageIO.write()` 方法的第二個參數為“jpg”或“bmp”等格式。
+
+**4. 如果我的渲染影像模糊怎麼辦？**  
+調整 DPI 設定 `ImageOrPrintOptions` 以獲得更高解析度的輸出。
+
+**5. 如何解決 Aspose.Cells 的渲染問題？**  
+檢查日誌，確保正確的版本相容性，並查閱 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
+
 ## 資源
 - **文件:** [Aspose.Cells Java參考](https://reference.aspose.com/cells/java/)
 - **下載：** [發布頁面](https://releases.aspose.com/cells/java/)

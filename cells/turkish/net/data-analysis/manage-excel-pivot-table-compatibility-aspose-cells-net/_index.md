@@ -138,16 +138,22 @@ Bu kılavuzu takip ederek artık Aspose.Cells kullanarak .NET uygulamalarında E
 - Grafik oluşturma veya gelişmiş biçimlendirme gibi ek yetenekleri keşfedin.
 Excel dosya yönetiminde ustalaşmaya hazır mısınız? Bugün Aspose.Cells for .NET'i deneyin!
 ## SSS Bölümü
-**S: Lisans olmadan Aspose.Cells for .NET'i kullanabilir miyim?**
-A: Evet, ancak sınırlamalarla. Geçici veya tam lisans edinmek kısıtlamaları kaldırır ve tüm özelliklerin kilidini açar.
-**S: Farklı Excel sürümleri arasındaki uyumluluk sorunlarını nasıl çözebilirim?**
-A: Şunu kullanın: `IsExcel2003Compatible` Çeşitli Excel versiyonları arasında veri işlemeyi yönetme özelliği.
-**S: Aspose.Cells'te grafik oluşturma desteği var mı?**
-C: Evet, çok çeşitli grafik türlerini ve özelleştirme seçeneklerini destekliyor.
-**S: Uzun metin dizelerinde hatalarla karşılaşırsam ne olur?**
-A: Kontrol edin `IsExcel2003Compatible` Ayar; metnin kesilip kesilmeyeceğini belirler.
-**S: Aspose.Cells kullanarak Excel dosyalarındaki hücreleri biçimlendirebilir miyim?**
-C: Evet, yazı tipi boyutu, rengi gibi stilleri ayarlayabilir ve okunabilirliği artırmak için metin kaydırma uygulayabilirsiniz.
+
+**S: Lisans olmadan Aspose.Cells for .NET'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Geçici veya tam lisans edinmek kısıtlamaları kaldırır ve tüm özelliklerin kilidini açar.
+
+**S: Farklı Excel sürümleri arasındaki uyumluluk sorunlarını nasıl çözebilirim?**  
+Şunu kullanın: `IsExcel2003Compatible` Çeşitli Excel versiyonları arasında veri işlemeyi yönetme özelliği.
+
+**S: Aspose.Cells'te grafik oluşturma desteği var mı?**  
+Evet, çok çeşitli grafik türlerini ve özelleştirme seçeneklerini destekliyor.
+
+**S: Uzun metin dizelerinde hatalarla karşılaşırsam ne olur?**  
+Kontrol edin `IsExcel2003Compatible` Ayar; metnin kesilip kesilmeyeceğini belirler.
+
+**S: Aspose.Cells kullanarak Excel dosyalarındaki hücreleri biçimlendirebilir miyim?**  
+Evet, yazı tipi boyutu, rengi gibi stilleri ayarlayabilir ve okunabilirliği artırmak için metin kaydırma uygulayabilirsiniz.
+
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)
 - [.NET için Aspose.Cells'i indirin](https://releases.aspose.com/cells/net/)

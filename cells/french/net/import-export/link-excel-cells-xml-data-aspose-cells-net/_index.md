@@ -102,16 +102,22 @@ En suivant ce guide, vous avez appris à lier des cellules Excel à des élémen
 - Découvrez l’automatisation de flux de travail entiers avec Aspose.Cells et .NET.
 Prêt à passer à l'étape suivante ? Essayez dès aujourd'hui d'implémenter cette solution dans vos projets !
 ## Section FAQ
-**Q : À quoi sert Aspose.Cells pour .NET ?**
-R : Il s’agit d’une bibliothèque permettant de créer, de modifier et de gérer des fichiers Excel par programmation dans des applications .NET.
-**Q : Comment lier plusieurs éléments XML à différentes cellules ?**
-A : Utilisez le `LinkToXmlMap` méthode avec des coordonnées de cellule spécifiques et des chemins XML pour chaque élément.
-**Q : Puis-je utiliser Aspose.Cells pour des projets commerciaux ?**
-R : Oui, après l’achat d’une licence ou l’obtention d’une licence temporaire appropriée.
-**Q : Que dois-je faire si mon chemin XML est incorrect ?**
-A : Vérifiez à nouveau la structure XML et assurez-vous que votre chemin la reflète avec précision.
-**Q : Comment puis-je optimiser les performances avec de grands ensembles de données ?**
-A : Utilisez des pratiques efficaces de gestion de la mémoire et rationalisez les routines de traitement des données.
+
+**Q: À quoi sert Aspose.Cells pour .NET ?**  
+Il s’agit d’une bibliothèque permettant de créer, de modifier et de gérer des fichiers Excel par programmation dans des applications .NET.
+
+**Q: Comment lier plusieurs éléments XML à différentes cellules ?**  
+Utilisez le `LinkToXmlMap` méthode avec des coordonnées de cellule spécifiques et des chemins XML pour chaque élément.
+
+**Q: Puis-je utiliser Aspose.Cells pour des projets commerciaux ?**  
+Oui, après l’achat d’une licence ou l’obtention d’une licence temporaire appropriée.
+
+**Q: Que dois-je faire si mon chemin XML est incorrect ?**  
+Vérifiez à nouveau la structure XML et assurez-vous que votre chemin la reflète avec précision.
+
+**Q: Comment puis-je optimiser les performances avec de grands ensembles de données ?**  
+Utilisez des pratiques efficaces de gestion de la mémoire et rationalisez les routines de traitement des données.
+
 ## Ressources
 - **Documentation**: [Référence de l'API Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Télécharger**: [Versions d'Aspose.Cells pour .NET](https://releases.aspose.com/cells/net/)

@@ -152,9 +152,12 @@ Most már elsajátítottad a hozzászólásláncok hozzáadásának és kezelés
 Az Aspose.Cells képességeinek további felfedezéséhez érdemes lehet belemerülni a fejlettebb funkciókba, mint például az adatkezelés és a diagramgenerálás.
 Készen áll a megoldás megvalósítására? Látogasson el a következő oldalra: [Aspose dokumentáció](https://reference.aspose.com/cells/java/) további tanulási forrásokért és példákért.
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Cells Java-hoz?**
-A1: Ez egy olyan függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel-fájlokat hozzanak létre, módosítsanak és kezeljenek programozottan Java-alkalmazásokban.
-**2. kérdés: Hogyan telepíthetem az Aspose.Cells-t a projektemhez?**
-A2: Használja a Maven vagy Gradle függőségeket a korábban bemutatott módon, és győződjön meg arról, hogy rendelkezik a megfelelő JDK beállítással.
-**3. kérdés: Hozzáadhatok több szerzőt a megjegyzésekhez?**
-A3: Igen, több szerzőt is hozzáadhat a különböző hozzászólók kezeléséhez az Excel-munkafüzetében.
+
+**1. kérdés: Mi az Aspose.Cells Java-hoz?**  
+A: Ez egy olyan függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel-fájlokat hozzanak létre, módosítsanak és kezeljenek programozottan Java-alkalmazásokban.
+
+**2. kérdés: Hogyan telepíthetem az Aspose.Cells-t a projektemhez?**  
+A: Használja a Maven vagy Gradle függőségeket a korábban bemutatott módon, és győződjön meg arról, hogy rendelkezik a megfelelő JDK beállítással.
+
+**3. kérdés: Hozzáadhatok több szerzőt a megjegyzésekhez?**  
+A: Igen, több szerzőt is hozzáadhat a különböző hozzászólók kezeléséhez az Excel-munkafüzetében.

@@ -105,12 +105,16 @@ Om de mogelijkheden van Aspose.Cells verder te verkennen:
 - Duik dieper in andere vormeigenschappen en effecten.
 - Ontdek hoe u volledige workflows rondom gegevensverwerking in Excel-indelingen kunt automatiseren.
 ## FAQ-sectie
-**V1: Kan ik meerdere effecten op één vorm toepassen?**
-A1: Ja, u kunt verschillende visuele effecten op vormen stapelen door gebruik te maken van de methoden die Aspose.Cells biedt.
-**Vraag 2: Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-A2: Gebruik streaming API's of verwerk batchgewijs kleinere delen van het bestand om het geheugengebruik effectief te beheren.
-**V3: Wordt er ondersteuning geboden voor andere spreadsheetformaten dan Excel?**
-A3: Ja, Aspose.Cells ondersteunt verschillende formaten zoals CSV, ODS en meer via zijn veelzijdige API.
+
+**Kan ik meerdere effecten op één vorm toepassen?**  
+A: Ja, u kunt verschillende visuele effecten op vormen stapelen door gebruik te maken van de methoden die Aspose.Cells biedt.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+A: Gebruik streaming API's of verwerk batchgewijs kleinere delen van het bestand om het geheugengebruik effectief te beheren.
+
+**Wordt er ondersteuning geboden voor andere spreadsheetformaten dan Excel?**  
+A: Ja, Aspose.Cells ondersteunt verschillende formaten zoals CSV, ODS en meer via zijn veelzijdige API.
+
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cellen](https://releases.aspose.com/cells/java/)

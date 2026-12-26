@@ -105,12 +105,16 @@ Aby lepiej poznać możliwości Aspose.Cells:
 - Poznaj bliżej inne właściwości i efekty kształtów.
 - Poznaj możliwości automatyzacji całych przepływów pracy związanych z przetwarzaniem danych w formatach Excel.
 ## Sekcja FAQ
-**P1: Czy mogę zastosować wiele efektów do jednego kształtu?**
+
+**P1: Czy mogę zastosować wiele efektów do jednego kształtu?**  
 A1: Tak, można nakładać na kształty różne efekty wizualne, uzyskując dostęp do odpowiednich metod udostępnianych przez Aspose.Cells.
-**P2: Jak wydajnie obsługiwać duże pliki Excela?**
+
+**P2: Jak wydajnie obsługiwać duże pliki Excela?**  
 A2: Korzystaj z interfejsów API przesyłania strumieniowego lub przetwarzaj wsadowo mniejsze fragmenty pliku, aby skutecznie zarządzać wykorzystaniem pamięci.
-**P3: Czy oprócz Excela są obsługiwane inne formaty arkuszy kalkulacyjnych?**
+
+**P3: Czy oprócz Excela są obsługiwane inne formaty arkuszy kalkulacyjnych?**  
 A3: Tak, Aspose.Cells obsługuje różne formaty, takie jak CSV, ODS i inne, poprzez swój wszechstronny interfejs API.
+
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Pobierz Aspose.Cells](https://releases.aspose.com/cells/java/)

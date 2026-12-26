@@ -177,16 +177,21 @@ Du har nu en solid grund för att formatera Excel-filer programmatiskt med Aspos
 För att fortsätta förbättra dina färdigheter, utforska ytterligare funktioner i [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)Försök att implementera dessa tekniker i dina projekt för att se deras effekt på nära håll.
 
 ## FAQ-sektion
-**1. Hur installerar jag Aspose.Cells för Java?**
-   - Använd Maven eller Gradle som visas ovan och inkludera beroendet i din projektkonfigurationsfil.
-**2. Kan jag använda olika stilar i samma arbetsbok?**
-   - Ja, du kan skapa flera stilar med unika attribut och tillämpa dem på olika celler eller områden.
-**3. Vad händer om jag vill ändra talformatet för en cellstil senare?**
-   - Ändra stilobjektets attribut med metoder som `setNumber()` och sedan uppdatera den i alla referenser.
-**4. Hur hanterar jag stora arbetsböcker effektivt med Aspose.Cells?**
-   - Ladda endast obligatoriska ark, använd stilar i omgångar och kassera objekt som inte behövs för att frigöra minne.
-**5. Finns det några begränsningar för antalet stilar jag kan definiera?**
-   - Även om Aspose.Cells stöder en mängd olika stilar är det bäst att hålla dem organiserade och namngivna för enkel hantering.
+
+**1. Hur installerar jag Aspose.Cells för Java?**  
+Använd Maven eller Gradle som visas ovan och inkludera beroendet i din projektkonfigurationsfil.
+
+**2. Kan jag använda olika stilar i samma arbetsbok?**  
+Ja, du kan skapa flera stilar med unika attribut och tillämpa dem på olika celler eller områden.
+
+**3. Vad händer om jag vill ändra talformatet för en cellstil senare?**  
+Ändra stilobjektets attribut med metoder som `setNumber()` och sedan uppdatera den i alla referenser.
+
+**4. Hur hanterar jag stora arbetsböcker effektivt med Aspose.Cells?**  
+Ladda endast obligatoriska ark, använd stilar i omgångar och kassera objekt som inte behövs för att frigöra minne.
+
+**5. Finns det några begränsningar för antalet stilar jag kan definiera?**  
+Även om Aspose.Cells stöder en mängd olika stilar är det bäst att hålla dem organiserade och namngivna för enkel hantering.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

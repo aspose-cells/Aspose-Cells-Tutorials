@@ -119,16 +119,22 @@ En suivant ce tutoriel, vous avez appris à étendre les classes Java grâce aux
 - Expérimentez différents IDE Java pour optimiser votre flux de travail.
 Essayez de mettre en œuvre ces concepts dans vos projets dès aujourd’hui et explorez-les davantage grâce aux ressources fournies !
 ## Section FAQ
-**Q1 : Qu'est-ce que la POO en Java ?**
-A1 : La programmation orientée objet (POO) en Java vous permet de créer des programmes modulaires avec des composants réutilisables tels que des classes et des objets.
-**Q2 : Comment gérer plusieurs dépendances dans Maven/Gradle ?**
-A2 : Assurez-vous que toutes les dépendances requises sont correctement répertoriées dans votre `pom.xml` ou `build.gradle`.
-**Q3 : Qu'est-ce qu'un appel de constructeur de superclasse ?**
-A3 : C'est une initialisation de la classe parente (`Person`) à partir de sa sous-classe (`Individual`).
-**Q4 : Comment optimiser la gestion de la mémoire Java avec Aspose.Cells ?**
-A4 : Utilisez des structures de données efficaces et gérez judicieusement les grands ensembles de données pour minimiser l’utilisation de la mémoire.
-**Q5 : Puis-je utiliser Aspose.Cells sans licence d'achat à des fins commerciales ?**
-A5 : Vous pouvez commencer avec un essai gratuit, mais vous devez acquérir une licence appropriée pour une utilisation commerciale.
+
+**Q1: Qu'est-ce que la POO en Java ?**  
+A1: La programmation orientée objet (POO) en Java vous permet de créer des programmes modulaires avec des composants réutilisables tels que des classes et des objets.
+
+**Q2: Comment gérer plusieurs dépendances dans Maven/Gradle ?**  
+A2: Assurez-vous que toutes les dépendances requises sont correctement répertoriées dans votre `pom.xml` ou `build.gradle`.
+
+**Q3: Qu'est-ce qu'un appel de constructeur de superclasse ?**  
+A3: C'est une initialisation de la classe parente (`Person`) à partir de sa sous-classe (`Individual`).
+
+**Q4: Comment optimiser la gestion de la mémoire Java avec Aspose.Cells ?**  
+A4: Utilisez des structures de données efficaces et gérez judicieusement les grands ensembles de données pour minimiser l’utilisation de la mémoire.
+
+**Q5: Puis-je utiliser Aspose.Cells sans licence d'achat à des fins commerciales ?**  
+A5: Vous pouvez commencer avec un essai gratuit, mais vous devez acquérir une licence appropriée pour une utilisation commerciale.
+
 ## Ressources
 - **Documentation**: [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Télécharger**: [Versions Java d'Aspose.Cells](https://releases.aspose.com/cells/java/)

@@ -108,16 +108,22 @@ workbook.Save(outputDir + outputFileName);
 Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.Cells for .NET untuk memanipulasi warna tema dalam buku kerja Excel secara efisien. Dengan keterampilan ini, Anda dapat mengotomatiskan tugas berulang dan memastikan konsistensi di seluruh dokumen. Langkah selanjutnya termasuk menjelajahi fitur tambahan Aspose.Cells atau mengintegrasikannya ke dalam alur pemrosesan data yang lebih besar.
 **Cselekvésre ösztönzés**:Coba terapkan solusinya pada proyek Anda sendiri hari ini!
 ## GYIK szekció
-**1. Mi az Aspose.Cells .NET-hez?**
+
+**1. Mi az Aspose.Cells .NET-hez?**  
 Aspose.Cells untuk .NET adalah pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
-**2. Bagaimana cara menginstal Aspose.Cells di proyek saya?**
+
+**2. Bagaimana cara menginstal Aspose.Cells di proyek saya?**  
 Anda dapat menambahkan Aspose.Cells menggunakan .NET CLI atau Package Manager seperti yang ditunjukkan di atas.
-**3. Ingyenesen használhatom az Aspose.Cells-t?**
+
+**3. Ingyenesen használhatom az Aspose.Cells-t?**  
 Ya, Anda dapat memulai dengan lisensi sementara untuk menjelajahi semua fitur tanpa batasan.
-**4. Apa warna tema di Excel?**
+
+**4. Apa warna tema di Excel?**  
 Warna tema merujuk pada serangkaian warna yang ditetapkan dalam buku kerja Excel yang digunakan secara konsisten di seluruh bagan dan tabel demi keseragaman.
-**5. Bagaimana cara menangani kesalahan saat bekerja dengan Aspose.Cells?**
+
+**5. Bagaimana cara menangani kesalahan saat bekerja dengan Aspose.Cells?**  
 Terapkan blok try-catch untuk mengelola pengecualian yang mungkin muncul selama operasi file atau tugas manipulasi data.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Legújabb kiadások](https://releases.aspose.com/cells/net/)

@@ -155,16 +155,21 @@ Excel çalışma kitapları oluşturmayı, bunları verilerle doldurmayı ve Asp
 Sonraki adımlar olarak, grafik oluşturma veya gelişmiş biçimlendirme seçenekleri gibi Aspose.Cells'in diğer işlevlerini keşfedin. Uygulamalarınızda Excel entegrasyonunun potansiyelinden tam olarak yararlanmak için bu özellikleri deneyin.
 
 ## SSS Bölümü
-**1. Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Nesne yaşam döngülerini yöneterek bellek kullanımını optimize edin ve görevleri daha küçük parçalara ayırmayı düşünün.
-**2. Aspose.Cells for Java'yı bir web uygulamasında kullanabilir miyim?**
-   - Evet, Excel raporlarını dinamik olarak oluşturmak için web uygulamalarına sorunsuz bir şekilde entegre edilebilir.
-**3. Excel dışında başka dosya formatları için destek var mı?**
-   - Aspose.Cells, CSV ve PDF dahil olmak üzere çeşitli elektronik tablo formatlarını destekler.
-**4. Aspose.Cells'deki hücrelere özel biçimlendirmeyi nasıl uygularım?**
-   - Kullanın `Style` Hücre görünümünü (yazı tipi boyutu, rengi ve kenarlıklar gibi) özelleştirmek için sınıf.
-**5. PivotTable oluştururken hatalarla karşılaşırsam ne yapmalıyım?**
-   - Veri aralığınızın doğru tanımlandığından emin olun ve alan yapılandırmalarında herhangi bir tutarsızlık olup olmadığını kontrol edin.
+
+**1. Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Nesne yaşam döngülerini yöneterek bellek kullanımını optimize edin ve görevleri daha küçük parçalara ayırmayı düşünün.
+
+**2. Aspose.Cells for Java'yı bir web uygulamasında kullanabilir miyim?**  
+Evet, Excel raporlarını dinamik olarak oluşturmak için web uygulamalarına sorunsuz bir şekilde entegre edilebilir.
+
+**3. Excel dışında başka dosya formatları için destek var mı?**  
+Aspose.Cells, CSV ve PDF dahil olmak üzere çeşitli elektronik tablo formatlarını destekler.
+
+**4. Aspose.Cells'deki hücrelere özel biçimlendirmeyi nasıl uygularım?**  
+Kullanın `Style` Hücre görünümünü (yazı tipi boyutu, rengi ve kenarlıklar gibi) özelleştirmek için sınıf.
+
+**5. PivotTable oluştururken hatalarla karşılaşırsam ne yapmalıyım?**  
+Veri aralığınızın doğru tanımlandığından emin olun ve alan yapılandırmalarında herhangi bir tutarsızlık olup olmadığını kontrol edin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

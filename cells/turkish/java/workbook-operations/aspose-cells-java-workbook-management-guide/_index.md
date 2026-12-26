@@ -152,16 +152,22 @@ Bu eğitimde, Java için Aspose.Cells ile çalışma kitabı sürümlerini ve bi
 - Aspose.Cells'in gelişmiş özelliklerini keşfedin.
 Bu çözümleri projelerinize uygulamayı deneyin ve bunların veri yönetimi iş akışlarınızı nasıl geliştirebileceğini görün!
 ## SSS Bölümü
-**S1: Aspose.Cells'in Java sürümünü nasıl alabilirim?**
-A1: Kullanım `CellsHelper.getVersion()` farklı ortamlarda uyumluluğun sağlanmasına yardımcı olarak güncel kütüphane sürümünü almak.
-**S2: Excel dosyalarında ISO 29500-2008 uyumluluğu nedir?**
-C2: Bu standart, Excel çalışma kitaplarınızın Open XML özelliklerine sıkı sıkıya uymasını sağlayarak, birlikte çalışabilirliği ve tutarlılığı artırır.
-**S3: Java için Aspose.Cells'i kullanarak belirli bir hücreye nasıl veri ekleyebilirim?**
-A3: İstenilen hücreye şu şekilde erişin: `sheet.getCells().get("CellAddress")` ve kullan `putValue()` Verilerinizi eklemek için.
-**S4: Büyük Excel dosyalarını işlerken performans açısından dikkate alınması gereken hususlar var mı?**
-C4: Evet, optimum performans için bellek yönetim tekniklerini göz önünde bulundurun ve verileri parçalar halinde işleyin.
-**S5: Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**
-A5: Resmi belgeleri şu adresten ziyaret edin: [Aspose Belgeleri](https://reference.aspose.com/cells/java/) ve aşağıda listelenen ek kaynakları keşfedin.
+
+**S1: Aspose.Cells'in Java sürümünü nasıl alabilirim?**  
+Kullanım `CellsHelper.getVersion()` farklı ortamlarda uyumluluğun sağlanmasına yardımcı olarak güncel kütüphane sürümünü almak.
+
+**S2: Excel dosyalarında ISO 29500-2008 uyumluluğu nedir?**  
+Bu standart, Excel çalışma kitaplarınızın Open XML özelliklerine sıkı sıkıya uymasını sağlayarak, birlikte çalışabilirliği ve tutarlılığı artırır.
+
+**S3: Java için Aspose.Cells'i kullanarak belirli bir hücreye nasıl veri ekleyebilirim?**  
+İstenilen hücreye şu şekilde erişin: `sheet.getCells().get("CellAddress")` ve kullan `putValue()` Verilerinizi eklemek için.
+
+**S4: Büyük Excel dosyalarını işlerken performans açısından dikkate alınması gereken hususlar var mı?**  
+Evet, optimum performans için bellek yönetim tekniklerini göz önünde bulundurun ve verileri parçalar halinde işleyin.
+
+**S5: Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Resmi belgeleri şu adresten ziyaret edin: [Aspose Belgeleri](https://reference.aspose.com/cells/java/) ve aşağıda listelenen ek kaynakları keşfedin.
+
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları ve API referanslarını şu adreste keşfedin: [Aspose Belgeleri](https://reference.aspose.com/cells/java/).
 - **İndirmek**: Java için Aspose.Cells'in en son sürümüne şuradan erişin: [İndirme Sayfası](https://releases.aspose.com/cells/java/)

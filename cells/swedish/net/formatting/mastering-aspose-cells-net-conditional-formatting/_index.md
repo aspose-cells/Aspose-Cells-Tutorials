@@ -131,16 +131,22 @@ Du har nu bemästrat dynamisk och kraftfull villkorsstyrd formatering i Excel me
 - Integrera dessa tekniker i större projekt eller arbetsflöden.
 - Utforska ytterligare anpassningsalternativ i Aspose.Cells.
 ## FAQ-sektion
-**1. Vad är Aspose.Cells för .NET?**
+
+**1. Vad är Aspose.Cells för .NET?**  
 Aspose.Cells för .NET är ett bibliotek som låter utvecklare skapa, manipulera och rendera Excel-kalkylblad programmatiskt med hjälp av C#.
-**2. Hur kan jag tillämpa villkorsstyrd formatering på flera ark samtidigt?**
+
+**2. Hur kan jag tillämpa villkorsstyrd formatering på flera ark samtidigt?**  
 Iterera över varje kalkylblad i arbetsboken och tillämpa dina önskade villkorsstyrda format individuellt.
-**3. Kan jag anpassa ikonuppsättningar utöver fördefinierade alternativ?**
+
+**3. Kan jag anpassa ikonuppsättningar utöver fördefinierade alternativ?**  
 För närvarande erbjuder Aspose.Cells en uppsättning fördefinierade ikoner; du kan dock simulera anpassade ikoner genom att kombinera andra funktioner kreativt.
-**4. Finns det stöd för .NET Core eller .NET 6+?**
+
+**4. Finns det stöd för .NET Core eller .NET 6+?**  
 Ja, Aspose.Cells är kompatibelt med alla moderna .NET-ramverk inklusive .NET Core och .NET 6+.
-**5. Var kan jag hitta mer avancerade exempel på hur man använder Aspose.Cells?**
+
+**5. Var kan jag hitta mer avancerade exempel på hur man använder Aspose.Cells?**  
 Besök [Aspose.Cells GitHub-arkiv](https://github.com/aspose-cells) för en omfattande samling av kodexempel och användningsfall.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)
 - **Ladda ner**: [Aspose.Cells Nedladdningar](https://releases.aspose.com/cells/net/)

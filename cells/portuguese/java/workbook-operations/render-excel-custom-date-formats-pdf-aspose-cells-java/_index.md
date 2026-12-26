@@ -114,16 +114,22 @@ Parabéns! Você aprendeu a usar o Aspose.Cells para Java para converter arquivo
 - Experimente outros recursos do Aspose.Cells, como conversão de gráficos ou manipulação de planilhas.
 - Explore bibliotecas adicionais que podem complementar seu fluxo de trabalho.
 ## Seção de perguntas frequentes
-**P1: Como lidar com diferentes formatos de data em diferentes planilhas do Excel?**
-R1: Garanta a consistência nas configurações de formato de data antes de salvar a pasta de trabalho em PDF. Personalize os formatos de data usando as configurações de estilo de célula.
-**P2: E se o resultado do meu PDF for diferente do arquivo do Excel?**
-A2: Verifique se os formatos de data personalizados foram aplicados corretamente e verifique se há discrepâncias nas opções de renderização do Aspose.Cells.
-**P3: Posso converter vários arquivos do Excel de uma só vez?**
-R3: Sim, faça um loop em uma coleção de arquivos do Excel e aplique o processo de conversão individualmente a cada um.
-**Q4: É possível automatizar essa conversão em processos em lote?**
-R4: Com certeza. Integre este código Java em sistemas maiores de processamento em lote usando agendadores ou ferramentas de automação de tarefas.
-**P5: Como obtenho suporte se tiver problemas?**
-R5: Visite os fóruns da Aspose para obter assistência da comunidade ou entre em contato com o suporte ao cliente diretamente por meio dos links da página de compra fornecidos nos recursos.
+
+**Como lidar com diferentes formatos de data em diferentes planilhas do Excel?**  
+Garanta a consistência nas configurações de formato de data antes de salvar a pasta de trabalho em PDF. Personalize os formatos de data usando as configurações de estilo de célula.
+
+**E se o resultado do meu PDF for diferente do arquivo do Excel?**  
+Verifique se os formatos de data personalizados foram aplicados corretamente e verifique se há discrepâncias nas opções de renderização do Aspose.Cells.
+
+**Posso converter vários arquivos do Excel de uma só vez?**  
+Sim, faça um loop em uma coleção de arquivos do Excel e aplique o processo de conversão individualmente a cada um.
+
+**É possível automatizar essa conversão em processos em lote?**  
+Com certeza. Integre este código Java em sistemas maiores de processamento em lote usando agendadores ou ferramentas de automação de tarefas.
+
+**Como obtenho suporte se tiver problemas?**  
+Visite os fóruns da Aspose para obter assistência da comunidade ou entre em contato com o suporte ao cliente diretamente por meio dos links da página de compra fornecidos nos recursos.
+
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Baixar Aspose.Cells](https://releases.aspose.com/cells/java/)

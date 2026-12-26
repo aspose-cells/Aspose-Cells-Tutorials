@@ -106,16 +106,22 @@ En iyi performans için:
 Bu eğitim, .NET için Aspose.Cells kullanarak Excel hücrelerinden bir DataTable'a HTML dize değerlerinin aktarılmasını ele aldı. Bu araç, Excel verilerinin web uygulamalarıyla entegrasyonunu kolaylaştırarak dinamik bilgi yönetimini geliştirebilir.
 Daha detaylı araştırma için Excel dosyalarının programlı olarak biçimlendirilmesi ve şekillendirilmesi gibi diğer özellikleri göz önünde bulundurun.
 ## SSS Bölümü
-**S1: Birden fazla sayfadan HTML dizelerini dışa aktarabilir miyim?**
+
+**S1: Birden fazla sayfadan HTML dizelerini dışa aktarabilir miyim?**  
 Evet, çalışma kitabındaki her çalışma sayfasını yineleyin ve uygulayın `ExportDataTable` Ayarlanmış aralıklara sahip yöntem.
-**S2: Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
+
+**S2: Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
 Verileri parçalar halinde işleyin veya bellek kullanımını etkili bir şekilde yönetmek için Aspose.Cells'in akış yeteneklerini kullanın.
-**S3: Excel dosyam formüller içeriyorsa ne olur?**
+
+**S3: Excel dosyam formüller içeriyorsa ne olur?**  
 Aspose.Cells formülleri değerlendirir ve sonuçları HTML dizeleri olarak dışa aktarır; böylece gerçek değerlerin dışa aktarılmasını sağlar.
-**S4: Dışa aktarma için hücre aralığı boyutlarında sınırlama var mı?**
+
+**S4: Dışa aktarma için hücre aralığı boyutlarında sınırlama var mı?**  
 Aspose.Cells büyük veri kümelerini desteklerken, veri aralıklarını uygulama ihtiyaçlarına ve kaynaklarına göre optimize edin.
-**S5: HTML dize çıktısını daha fazla nasıl özelleştirebilirim?**
+
+**S5: HTML dize çıktısını daha fazla nasıl özelleştirebilirim?**  
 Ek keşfedin `ExportTableOptions` Çıktıyı hücre stili veya biçim koruması gibi belirli gereksinimlere göre uyarlamak için ayarlar.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells for .NET Referansı](https://reference.aspose.com/cells/net/)
 - **İndirmek**: [Bültenler Sayfası](https://releases.aspose.com/cells/net/)

@@ -138,16 +138,22 @@ wb.Save("SpecifyCompatibility_out.xlsx", SaveFormat.Xlsx);
 - 发现图表创建或高级格式化等附加功能。
 准备好掌握Excel文件管理了吗？立即试用Aspose.Cells for .NET！
 ## 常见问题解答部分
-**问：我可以在没有许可证的情况下使用 Aspose.Cells for .NET 吗？**
-答：可以，但有限制。获取临时或完整许可证可以解除限制并解锁所有功能。
-**问：如何处理不同 Excel 版本之间的兼容性问题？**
-答：使用 `IsExcel2003Compatible` 属性来管理跨不同 Excel 版本的数据处理。
-**问：Aspose.Cells 是否支持创建图表？**
-答：是的，它支持多种图表类型和自定义选项。
-**问：如果我遇到长文本字符串错误怎么办？**
-答：检查 `IsExcel2003Compatible` 设置；它决定文本是否被截断。
-**问：我可以使用 Aspose.Cells 格式化 Excel 文件中的单元格吗？**
-答：是的，您可以调整字体大小、颜色等样式，并应用文本换行来增强可读性。
+
+**问: 我可以在没有许可证的情况下使用 Aspose.Cells for .NET 吗？**  
+答: 可以，但有限制。获取临时或完整许可证可以解除限制并解锁所有功能。
+
+**问: 如何处理不同 Excel 版本之间的兼容性问题？**  
+答: 使用 `IsExcel2003Compatible` 属性来管理跨不同 Excel 版本的数据处理。
+
+**问: Aspose.Cells 是否支持创建图表？**  
+答: 是的，它支持多种图表类型和自定义选项。
+
+**问: 如果我遇到长文本字符串错误怎么办？**  
+答: 检查 `IsExcel2003Compatible` 设置；它决定文本是否被截断。
+
+**问: 我可以使用 Aspose.Cells 格式化 Excel 文件中的单元格吗？**  
+答: 是的，您可以调整字体大小、颜色等样式，并应用文本换行来增强可读性。
+
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)
 - [下载 Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)

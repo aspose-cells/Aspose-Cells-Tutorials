@@ -155,16 +155,21 @@ Je hebt geleerd hoe je Excel-werkmappen maakt, ze vult met gegevens en draaitabe
 Verken vervolgens de verdere functionaliteiten van Aspose.Cells, zoals het maken van grafieken of geavanceerde opmaakopties. Experimenteer met deze functies om de mogelijkheden van Excel-integratie in uw applicaties optimaal te benutten.
 
 ## FAQ-sectie
-**1. Hoe ga ik om met grote datasets met Aspose.Cells?**
-   - Optimaliseer het geheugengebruik door de levenscycli van objecten te beheren en overweeg om taken op te delen in kleinere stukken.
-**2. Kan ik Aspose.Cells voor Java gebruiken in een webapplicatie?**
-   - Ja, het kan naadloos worden geïntegreerd in webapplicaties om dynamisch Excel-rapporten te genereren.
-**3. Wordt er ondersteuning geboden voor andere bestandsformaten dan Excel?**
-   - Aspose.Cells ondersteunt verschillende spreadsheetformaten, waaronder CSV en PDF.
-**4. Hoe pas ik aangepaste opmaak toe op cellen in Aspose.Cells?**
-   - Gebruik de `Style` klasse om het uiterlijk van cellen aan te passen, zoals lettergrootte, kleur en randen.
-**5. Wat moet ik doen als ik fouten tegenkom tijdens het maken van een draaitabel?**
-   - Zorg ervoor dat uw gegevensbereik correct is gedefinieerd en controleer op eventuele afwijkingen in veldconfiguraties.
+
+**1. Hoe ga ik om met grote datasets met Aspose.Cells?**  
+Optimaliseer het geheugengebruik door de levenscycli van objecten te beheren en overweeg om taken op te delen in kleinere stukken.
+
+**2. Kan ik Aspose.Cells voor Java gebruiken in een webapplicatie?**  
+Ja, het kan naadloos worden geïntegreerd in webapplicaties om dynamisch Excel-rapporten te genereren.
+
+**3. Wordt er ondersteuning geboden voor andere bestandsformaten dan Excel?**  
+Aspose.Cells ondersteunt verschillende spreadsheetformaten, waaronder CSV en PDF.
+
+**4. Hoe pas ik aangepaste opmaak toe op cellen in Aspose.Cells?**  
+Gebruik de `Style` klasse om het uiterlijk van cellen aan te passen, zoals lettergrootte, kleur en randen.
+
+**5. Wat moet ik doen als ik fouten tegenkom tijdens het maken van een draaitabel?**  
+Zorg ervoor dat uw gegevensbereik correct is gedefinieerd en controleer op eventuele afwijkingen in veldconfiguraties.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

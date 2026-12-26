@@ -138,16 +138,22 @@ Siguiendo esta guía, tendrá una base sólida para gestionar problemas de compa
 - Descubra capacidades adicionales como la creación de gráficos o formato avanzado.
 ¿Listo para dominar la gestión de archivos de Excel? ¡Prueba Aspose.Cells para .NET hoy mismo!
 ## Sección de preguntas frecuentes
-**P: ¿Puedo usar Aspose.Cells para .NET sin una licencia?**
-R: Sí, pero con limitaciones. Adquirir una licencia temporal o completa elimina las restricciones y desbloquea todas las funciones.
-**P: ¿Cómo puedo solucionar los problemas de compatibilidad entre diferentes versiones de Excel?**
-A: Utilice el `IsExcel2003Compatible` Propiedad para administrar el manejo de datos en varias versiones de Excel.
-**P: ¿Existe soporte para crear gráficos en Aspose.Cells?**
-R: Sí, admite una amplia gama de tipos de gráficos y opciones de personalización.
-**P: ¿Qué pasa si encuentro errores con cadenas de texto largas?**
-A: Verifique el `IsExcel2003Compatible` configuración; determina si el texto se truncará o no.
-**P: ¿Puedo formatear celdas en archivos de Excel usando Aspose.Cells?**
-R: Sí, puedes ajustar estilos como el tamaño de fuente, el color y aplicar ajuste de texto para mejorar la legibilidad.
+
+**P: ¿Puedo usar Aspose.Cells para .NET sin una licencia?**  
+Sí, pero con limitaciones. Adquirir una licencia temporal o completa elimina las restricciones y desbloquea todas las funciones.
+
+**P: ¿Cómo puedo solucionar los problemas de compatibilidad entre diferentes versiones de Excel?**  
+Utilice el `IsExcel2003Compatible` Propiedad para administrar el manejo de datos en varias versiones de Excel.
+
+**P: ¿Existe soporte para crear gráficos en Aspose.Cells?**  
+Sí, admite una amplia gama de tipos de gráficos y opciones de personalización.
+
+**P: ¿Qué pasa si encuentro errores con cadenas de texto largas?**  
+Verifique el `IsExcel2003Compatible` configuración; determina si el texto se truncará o no.
+
+**P: ¿Puedo formatear celdas en archivos de Excel usando Aspose.Cells?**  
+Sí, puedes ajustar estilos como el tamaño de fuente, el color y aplicar ajuste de texto para mejorar la legibilidad.
+
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Descargar Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)

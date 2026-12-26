@@ -131,16 +131,22 @@ Opanowałeś już dynamiczne i potężne formatowanie warunkowe w programie Exce
 - Zintegruj te techniki w większych projektach lub procesach pracy.
 - Poznaj więcej opcji dostosowywania w Aspose.Cells.
 ## Sekcja FAQ
-**1. Czym jest Aspose.Cells dla .NET?**
+
+**1. Czym jest Aspose.Cells dla .NET?**  
 Aspose.Cells for .NET to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i renderowanie arkuszy kalkulacyjnych programu Excel programowo przy użyciu języka C#.
-**2. Jak mogę zastosować formatowanie warunkowe do wielu arkuszy jednocześnie?**
+
+**2. Jak mogę zastosować formatowanie warunkowe do wielu arkuszy jednocześnie?**  
 Przeanalizuj każdy arkusz w skoroszycie i zastosuj indywidualnie wybrane formaty warunkowe.
-**3. Czy mogę dostosować zestawy ikon poza wstępnie zdefiniowanymi opcjami?**
+
+**3. Czy mogę dostosować zestawy ikon poza wstępnie zdefiniowanymi opcjami?**  
 Obecnie Aspose.Cells oferuje zestaw predefiniowanych ikon. Można jednak symulować ikony niestandardowe, kreatywnie łącząc inne funkcje.
-**4. Czy istnieje wsparcie dla .NET Core lub .NET 6+?**
+
+**4. Czy istnieje wsparcie dla .NET Core lub .NET 6+?**  
 Tak, Aspose.Cells jest kompatybilny ze wszystkimi nowoczesnymi platformami .NET, w tym .NET Core i .NET 6+.
-**5. Gdzie mogę znaleźć bardziej zaawansowane przykłady wykorzystania Aspose.Cells?**
+
+**5. Gdzie mogę znaleźć bardziej zaawansowane przykłady wykorzystania Aspose.Cells?**  
 Odwiedź [Repozytorium Aspose.Cells GitHub](https://github.com/aspose-cells) aby uzyskać kompleksowy zbiór przykładów kodu i przypadków użycia.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Pobierać**: [Pobieranie Aspose.Cells](https://releases.aspose.com/cells/net/)

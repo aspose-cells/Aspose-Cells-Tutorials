@@ -106,16 +106,22 @@ Az Aspose.Cells használatakor az optimális teljesítmény érdekében vegye fi
 Sikeresen megtanultad, hogyan tölthetsz be csak látható munkalapokat az Excel fájlokban az Aspose.Cells for .NET használatával, amivel növelheted a hatékonyságot és a teljesítményt is. A további fejlesztéshez érdemes megismerkedned az Aspose.Cells könyvtár további funkcióival, amelyekkel egyszerűsítheted az Excel fájlkezelési igényeidet.
 A következő lépések magukban foglalhatják a megoldás integrálását nagyobb alkalmazásokba, vagy fejlett adatmanipulációs technikák feltárását az Aspose.Cells segítségével.
 ## GYIK szekció
-**1. Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**
+
+**1. Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**  
 Igen, vásárolhat licencet kereskedelmi használatra, így korlátozások nélkül hozzáférhet a teljes funkciókészlethez.
-**2. Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**
+
+**2. Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**  
 Használat `LoadDataFilterOptions` csak a szükséges adatok betöltése és az alacsony memóriahasználat fenntartása.
-**3. Milyen rendszerkövetelményekkel rendelkezik az Aspose.Cells?**
+
+**3. Milyen rendszerkövetelményekkel rendelkezik az Aspose.Cells?**  
 Az Aspose.Cells kompatibilis bármely .NET-et támogató platformmal, beleértve a Windows, Linux és macOS rendszereket.
-**4. Vannak alternatívái az Aspose.Cells használatának az Excel fájlok betöltésére?**
+
+**4. Vannak alternatívái az Aspose.Cells használatának az Excel fájlok betöltésére?**  
 Míg más könyvtárak, mint például az EPPlus vagy az NPOI, képesek Excel fájlok kezelésére, az Aspose.Cells robusztusabb funkciókat és támogatást kínál az összetett forgatókönyvekhez.
-**5. Hogyan kezdhetek hozzá egy ideiglenes jogosítvány igényléséhez?**
+
+**5. Hogyan kezdhetek hozzá egy ideiglenes jogosítvány igényléséhez?**  
 Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) próbalicenc igénylése értékelési célból.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells letöltése](https://releases.aspose.com/cells/net/)

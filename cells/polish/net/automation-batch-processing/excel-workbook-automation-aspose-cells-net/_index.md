@@ -166,11 +166,15 @@ Postępując zgodnie z tym przewodnikiem, wyposażyłeś się w wiedzę, aby sku
 - Eksperymentuj z integracją Aspose.Cells z istniejącymi aplikacjami .NET.
 - Jeśli uważasz, że to narzędzie jest niezastąpione, rozważ zakup licencji do użytku produkcyjnego.
 ## Sekcja FAQ
-**P1: Jak zainstalować Aspose.Cells w moim projekcie?**
+
+**P1: Jak zainstalować Aspose.Cells w moim projekcie?**  
 A1: Użyj `.NET CLI` Lub `Package Manager Console` polecenia dodania Aspose.Cells jako zależności w projekcie .NET.
-**P2: Czy mogę dostosować formatowanie komórek za pomocą formuł korzystając z Aspose.Cells?**
+
+**P2: Czy mogę dostosować formatowanie komórek za pomocą formuł korzystając z Aspose.Cells?**  
 A2: Tak, możesz jednocześnie stosować niestandardowe style i używać formuł, aby uzyskać pożądane rezultaty.
-**P3: Jak wyszukiwać wartości w komórkach, które mają niestandardowe formatowanie?**
+
+**P3: Jak wyszukiwać wartości w komórkach, które mają niestandardowe formatowanie?**  
 A3: Użyj `FindOptions` z `LookInType = LookInType.OriginalValues` opcja lokalizacji wartości na podstawie ich oryginalnej zawartości.
-**P4: Jakie są najlepsze praktyki optymalizacji wydajności podczas pracy z dużymi plikami programu Excel?**
+
+**P4: Jakie są najlepsze praktyki optymalizacji wydajności podczas pracy z dużymi plikami programu Excel?**  
 A4: Stosuj efektywne techniki zarządzania pamięcią, minimalizuj zbędne przeliczenia i korzystaj z metod Aspose.Cells do obsługi dużych zbiorów danych.

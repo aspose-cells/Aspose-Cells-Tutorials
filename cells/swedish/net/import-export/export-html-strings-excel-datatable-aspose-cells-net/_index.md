@@ -106,16 +106,22 @@ För optimal prestanda:
 Den här handledningen behandlade export av HTML-strängvärden från Excel-celler till en DataTable med hjälp av Aspose.Cells för .NET. Det här verktyget kan effektivisera integrationen av Excel-data med webbapplikationer och förbättra dynamisk informationshantering.
 För vidare utforskning kan du överväga andra funktioner som att utforma och formatera Excel-filer programmatiskt.
 ## FAQ-sektion
-**F1: Kan jag exportera HTML-strängar från flera ark?**
+
+**F1: Kan jag exportera HTML-strängar från flera ark?**  
 Ja, iterera över varje kalkylblad i arbetsboken och tillämpa `ExportDataTable` metod med justerade intervall.
-**F2: Hur hanterar jag stora Excel-filer effektivt?**
+
+**F2: Hur hanterar jag stora Excel-filer effektivt?**  
 Bearbeta data i bitar eller använd Aspose.Cells strömningsfunktioner för att hantera minnesanvändningen effektivt.
-**F3: Vad händer om min Excel-fil innehåller formler?**
+
+**F3: Vad händer om min Excel-fil innehåller formler?**  
 Aspose.Cells utvärderar formler och exporterar resultaten som HTML-strängar, vilket säkerställer att faktiska värden exporteras.
-**F4: Finns det begränsningar för cellintervallstorlekar för export?**
+
+**F4: Finns det begränsningar för cellintervallstorlekar för export?**  
 Även om Aspose.Cells stöder stora datamängder, optimerar du dataintervall baserat på applikationsbehov och resurser.
-**F5: Hur kan jag anpassa HTML-strängens utdata ytterligare?**
+
+**F5: Hur kan jag anpassa HTML-strängens utdata ytterligare?**  
 Utforska ytterligare `ExportTableOptions` inställningar för att skräddarsy utdata till specifika krav som cellformatering eller formatbevarande.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Cells för .NET-referens](https://reference.aspose.com/cells/net/)
 - **Ladda ner**: [Sida med utgåvor](https://releases.aspose.com/cells/net/)

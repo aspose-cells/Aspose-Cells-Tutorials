@@ -118,16 +118,22 @@ Nu je hebt geleerd hoe je Excel-bestanden naar PNG-afbeeldingen kunt converteren
 - Ontdek de volledige documentatie op [Aspose-documentatie](https://reference.aspose.com/cells/java/).
 Klaar om je Excel-bestanden te converteren? Implementeer deze oplossing in je volgende project en zie hoe het de gegevensuitwisseling verbetert!
 ## FAQ-sectie
-**V1: Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
+
+**V1: Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
 A1: Ja, met goed geheugenbeheer en batchverwerking kan Aspose.Cells grote bestanden effectief verwerken.
-**V2: Is er een limiet aan het aantal afbeeldingen dat ik kan genereren vanuit één werkblad?**
+
+**V2: Is er een limiet aan het aantal afbeeldingen dat ik kan genereren vanuit één werkblad?**  
 A2: De limiet is afhankelijk van de bronnen van uw systeem. Aspose.Cells kan echter indien nodig uitgebreide werkbladen in meerdere PNG's weergeven.
-**V3: Hoe pas ik de afbeeldingsresolutie aan bij het converteren van Excel-sheets?**
+
+**V3: Hoe pas ik de afbeeldingsresolutie aan bij het converteren van Excel-sheets?**  
 A3: Gebruik `ImageOrPrintOptions.setResolution()` om de gewenste DPI voor uw afbeeldingen te definiëren.
-**V4: Kan deze methode alle werkbladen in een werkmap in één keer converteren?**
+
+**V4: Kan deze methode alle werkbladen in een werkmap in één keer converteren?**  
 A4: U kunt door elk werkblad heen bladeren met behulp van `book.getWorksheets().get(i)` en hetzelfde renderingproces toepassen.
-**V5: Wat als ik in andere formaten dan PNG wil opslaan?**
+
+**V5: Wat als ik in andere formaten dan PNG wil opslaan?**  
 A5: Aspose.Cells ondersteunt verschillende formaten zoals JPEG, BMP en TIFF. Aanpassen `setImageType()` overeenkomstig.
+
 ## Bronnen
 - **Documentatie**: [Aspose Cells-documentatie](https://reference.aspose.com/cells/java/)
 - **Download**: [Aspose-releases](https://releases.aspose.com/cells/java/)

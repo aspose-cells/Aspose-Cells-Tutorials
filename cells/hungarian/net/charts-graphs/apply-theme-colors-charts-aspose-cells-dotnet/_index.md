@@ -107,16 +107,22 @@ Ebben az oktatóanyagban megtanultad, hogyan alkalmazhatsz témaszíneket diagra
 A következő lépések magukban foglalhatják további diagram-testreszabási lehetőségek feltárását, vagy az Aspose.Cells integrálását nagyobb adatfeldolgozási munkafolyamatokba.
 Készen állsz arra, hogy Excel-prezentációidat a következő szintre emeld? Próbáld ki ezt a megoldást, és nézd meg, hogyan alakítja át az adatvizualizációdat!
 ## GYIK szekció
-**1. kérdés: Alkalmazhatok témaszíneket több diagramra egy munkafüzetben?**
-V1: Igen, végigmehetsz az egyes diagramokon a `Charts` gyűjtemény hasonló beállítások alkalmazásához.
-**2. kérdés: Hogyan választhatok különböző témaszíneket a különböző sorozatokhoz?**
-A2: Egyszerűen állítsa be a `ThemeColorType` és az egyes sorozatok átlátszósági értékeit a kódban.
-**3. kérdés: Lehetséges egyéni színeket használni a témaszínek helyett?**
-V3: Igen, beállíthat egyéni RGB-értékeket a `CellsColor.Color` ingatlan.
-**4. kérdés: Mi van, ha a diagramom nem mutat semmilyen változást a téma színének alkalmazása után?**
-A4: Győződjön meg arról, hogy a diagramsorozat indexe helyes, és hogy a kitöltési típus tömörre van állítva.
-**5. kérdés: Hogyan frissíthetem a diagramokat a valós idejű alkalmazásokban?**
+
+**1. kérdés: Alkalmazhatok témaszíneket több diagramra egy munkafüzetben?**  
+Igen, végigmehetsz az egyes diagramokon a `Charts` gyűjtemény hasonló beállítások alkalmazásához.
+
+**2. kérdés: Hogyan választhatok különböző témaszíneket a különböző sorozatokhoz?**  
+Egyszerűen állítsa be a `ThemeColorType` és az egyes sorozatok átlátszósági értékeit a kódban.
+
+**3. kérdés: Lehetséges egyéni színeket használni a témaszínek helyett?**  
+Igen, beállíthat egyéni RGB-értékeket a `CellsColor.Color` ingatlan.
+
+**4. kérdés: Mi van, ha a diagramom nem mutat semmilyen változást a téma színének alkalmazása után?**  
+Győződjön meg arról, hogy a diagramsorozat indexe helyes, és hogy a kitöltési típus tömörre van állítva.
+
+**5. kérdés: Hogyan frissíthetem a diagramokat a valós idejű alkalmazásokban?**  
 5. válasz: Dinamikus frissítések esetén érdemes lehet a munkafüzetet vagy az egyes diagramokat programozottan frissíteni az adatok változása esetén.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Az Aspose.Cells legújabb kiadásai .NET-hez](https://releases.aspose.com/cells/net/)

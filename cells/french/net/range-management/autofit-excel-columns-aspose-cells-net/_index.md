@@ -96,16 +96,22 @@ Lorsque vous travaillez avec des fichiers Excel volumineux :
 Dans ce tutoriel, vous avez appris à ajuster automatiquement les colonnes avec Aspose.Cells pour .NET. Cela vous permet non seulement de gagner du temps, mais aussi de garantir une mise en forme cohérente dans vos documents Excel. N'hésitez pas à explorer d'autres fonctionnalités d'Aspose.Cells pour améliorer encore vos capacités de gestion des données.
 Prêt à l'essayer ? Implémentez la solution dans votre prochain projet et profitez d'un traitement Excel simplifié !
 ## Section FAQ
-**Q1 : Comment puis-je m’assurer que mes colonnes contiennent parfaitement toutes les données ?**
-A1 : Utilisation `AutoFitColumn()` pour des plages spécifiques. Ajustez les indices de début et de fin selon vos besoins.
-**Q2 : Que se passe-t-il si Aspose.Cells ne correspond pas à la largeur de ma colonne comme prévu ?**
-A2 : Assurez-vous qu’aucun style personnalisé ou cellule fusionnée n’interfère avec le processus d’ajustement automatique.
-**Q3 : Existe-t-il une limite au nombre de colonnes que je peux ajuster automatiquement à la fois ?**
-A3 : Bien qu’il n’y ait pas de limite stricte, les performances peuvent diminuer avec des ensembles de données extrêmement volumineux.
-**Q4 : Aspose.Cells peut-il gérer différents formats Excel comme .xls et .xlsx ?**
-A4 : Oui, il prend en charge plusieurs formats de fichiers Excel de manière transparente.
-**Q5 : Comment résoudre les problèmes avec Aspose.Cells ?**
-A5 : Vérifiez les erreurs courantes dans les chemins d'accès aux fichiers ou les autorisations. Consultez leurs forums d'assistance si nécessaire.
+
+**Q1: Comment puis-je m’assurer que mes colonnes contiennent parfaitement toutes les données ?**  
+A1: Utilisation `AutoFitColumn()` pour des plages spécifiques. Ajustez les indices de début et de fin selon vos besoins.
+
+**Q2: Que se passe-t-il si Aspose.Cells ne correspond pas à la largeur de ma colonne comme prévu ?**  
+A2: Assurez-vous qu’aucun style personnalisé ou cellule fusionnée n’interfère avec le processus d’ajustement automatique.
+
+**Q3: Existe-t-il une limite au nombre de colonnes que je peux ajuster automatiquement à la fois ?**  
+A3: Bien qu’il n’y ait pas de limite stricte, les performances peuvent diminuer avec des ensembles de données extrêmement volumineux.
+
+**Q4: Aspose.Cells peut-il gérer différents formats Excel comme .xls et .xlsx ?**  
+A4: Oui, il prend en charge plusieurs formats de fichiers Excel de manière transparente.
+
+**Q5: Comment résoudre les problèmes avec Aspose.Cells ?**  
+A5: Vérifiez les erreurs courantes dans les chemins d'accès aux fichiers ou les autorisations. Consultez leurs forums d'assistance si nécessaire.
+
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Télécharger**: [Aspose.Cells publie](https://releases.aspose.com/cells/net/)

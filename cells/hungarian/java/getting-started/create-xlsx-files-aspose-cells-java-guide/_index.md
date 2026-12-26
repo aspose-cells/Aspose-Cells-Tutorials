@@ -121,16 +121,21 @@ Most már megtanultad, hogyan hozhatsz létre XLSX fájlokat az Aspose.Cells seg
 Az Aspose.Cells képességeinek további felfedezéséhez érdemes lehet belemerülni a fejlettebb funkciókba, mint például az adatkezelés és a diagramkészítés. Miért ne próbálnád ki ezeket a technikákat a következő projektedben is?
 
 ## GYIK szekció
-**1. Hogyan frissíthetek egy meglévő XLSX fájlt az Aspose.Cells használatával?**
-   - Töltsd be a munkafüzetet a következővel: `Workbook workbook = new Workbook("existingFile.xlsx");` majd szükség szerint módosítsa.
-**2. Létrehozhatok diagramokat Excel fájlokban az Aspose.Cells Java segítségével?**
-   - Igen, az Aspose.Cells támogatja a különféle típusú diagramok programozott létrehozását.
-**3. Lehetséges formázást alkalmazni cellákra az Aspose.Cells for Java használatával?**
-   - Természetesen! A cellákat formázhatod, beleértve a betűtípusok és a cellaszegélyek beállítását is.
-**4. Mi van, ha hibákat tapasztalok az Aspose.Cells fájlmentése során?**
-   - Ellenőrizd a fájlelérési út jogosultságait, és győződj meg arról, hogy minden függőség megfelelően van konfigurálva.
-**5. Az Aspose.Cells hatékonyan tudja kezelni a nagyon nagy Excel fájlokat?**
-   - Igen, a streaming API-k használata segíthet a memóriahasználat hatékony kezelésében nagy fájlok esetén.
+
+**1. Hogyan frissíthetek egy meglévő XLSX fájlt az Aspose.Cells használatával?**  
+Töltsd be a munkafüzetet a következővel: `Workbook workbook = new Workbook("existingFile.xlsx");` majd szükség szerint módosítsa.
+
+**2. Létrehozhatok diagramokat Excel fájlokban az Aspose.Cells Java segítségével?**  
+Igen, az Aspose.Cells támogatja a különféle típusú diagramok programozott létrehozását.
+
+**3. Lehetséges formázást alkalmazni cellákra az Aspose.Cells for Java használatával?**  
+Természetesen! A cellákat formázhatod, beleértve a betűtípusok és a cellaszegélyek beállítását is.
+
+**4. Mi van, ha hibákat tapasztalok az Aspose.Cells fájlmentése során?**  
+Ellenőrizd a fájlelérési út jogosultságait, és győződj meg arról, hogy minden függőség megfelelően van konfigurálva.
+
+**5. Az Aspose.Cells hatékonyan tudja kezelni a nagyon nagy Excel fájlokat?**  
+Igen, a streaming API-k használata segíthet a memóriahasználat hatékony kezelésében nagy fájlok esetén.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

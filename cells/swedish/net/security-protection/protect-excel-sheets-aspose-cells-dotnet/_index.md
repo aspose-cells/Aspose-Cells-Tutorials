@@ -113,16 +113,22 @@ I den här handledningen har du lärt dig hur du ställer in skyddsinställninga
 - Utforska ytterligare funktioner i Aspose.Cells för att förbättra dina applikationer.
 Redo att testa det? Implementera lösningen i ditt nästa projekt och se hur Aspose.Cells förbättrar dina dataskyddsfunktioner!
 ## FAQ-sektion
-**F1: Hur anpassar jag vilka åtgärder som är tillåtna eller otillåtna?**
+
+**F1: Hur anpassar jag vilka åtgärder som är tillåtna eller otillåtna?**  
 A1: Anpassa behörigheter med hjälp av `Worksheet.Protection` egenskaper som `AllowFormattingCell`, `AllowDeletingRow`, etc.
-**F2: Kan jag tillämpa dessa inställningar på alla kalkylblad i en arbetsbok?**
+
+**F2: Kan jag tillämpa dessa inställningar på alla kalkylblad i en arbetsbok?**  
 A2: Ja, iterera över varje kalkylblad och ange skydd efter behov.
-**F3: Vad händer om jag vill avskydda ett ark senare?**
+
+**F3: Vad händer om jag vill avskydda ett ark senare?**  
 A3: Använd `Unprotect` metod på kalkylbladsobjektet.
-**F4: Finns det några begränsningar med den kostnadsfria provperioden för Aspose.Cells?**
+
+**F4: Finns det några begränsningar med den kostnadsfria provperioden för Aspose.Cells?**  
 A4: Testversionen kan ha användningsbegränsningar eller vattenstämplar.
-**F5: Hur hanterar jag fel när jag sparar filer?**
+
+**F5: Hur hanterar jag fel när jag sparar filer?**  
 A5: Implementera try-catch-block runt filoperationer för att hantera undantag på ett smidigt sätt.
+
 ## Resurser
 - [Aspose.Cells för .NET-dokumentation](https://reference.aspose.com/cells/net/)
 - [Ladda ner Aspose.Cells](https://releases.aspose.com/cells/net/)

@@ -102,16 +102,22 @@ Az útmutató követésével megtanultad, hogyan kapcsolhatsz Excel-cellákat XM
 - Fedezze fel a teljes munkafolyamatok automatizálását az Aspose.Cells és a .NET segítségével.
 Készen áll a következő lépésre? Próbálja ki ezt a megoldást a projektjeiben még ma!
 ## GYIK szekció
-**K: Mire használják az Aspose.Cells for .NET-et?**
-V: Ez egy olyan függvénytár, amely Excel-fájlok programozott létrehozásához, módosításához és kezeléséhez használható .NET-alkalmazásokban.
-**K: Hogyan csatolhatok több XML elemet különböző cellákhoz?**
-V: Használja a `LinkToXmlMap` metódus, amely minden elemhez meghatározott cellakoordinátákat és XML elérési utakat tartalmaz.
-**K: Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**
-V: Igen, miután megvásárolta a jogosítványt, vagy beszerezte a megfelelő ideiglenes jogosítványt.
-**K: Mit tegyek, ha az XML elérési út helytelen?**
-A: Ellenőrizze az XML struktúrát, és győződjön meg arról, hogy az elérési út pontosan tükrözi azt.
-**K: Hogyan optimalizálhatom a teljesítményt nagy adathalmazok esetén?**
-A: Hatékony memóriakezelési gyakorlatokat alkalmazzon, és egyszerűsítse az adatfeldolgozási rutinokat.
+
+**K: Mire használják az Aspose.Cells for .NET-et?**  
+Ez egy olyan függvénytár, amely Excel-fájlok programozott létrehozásához, módosításához és kezeléséhez használható .NET-alkalmazásokban.
+
+**K: Hogyan csatolhatok több XML elemet különböző cellákhoz?**  
+Használja a `LinkToXmlMap` metódus, amely minden elemhez meghatározott cellakoordinátákat és XML elérési utakat tartalmaz.
+
+**K: Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**  
+Igen, miután megvásárolta a jogosítványt, vagy beszerezte a megfelelő ideiglenes jogosítványt.
+
+**K: Mit tegyek, ha az XML elérési út helytelen?**  
+Ellenőrizze az XML struktúrát, és győződjön meg arról, hogy az elérési út pontosan tükrözi azt.
+
+**K: Hogyan optimalizálhatom a teljesítményt nagy adathalmazok esetén?**  
+Hatékony memóriakezelési gyakorlatokat alkalmazzon, és egyszerűsítse az adatfeldolgozási rutinokat.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET API referencia](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Aspose.Cells kiadások .NET-hez](https://releases.aspose.com/cells/net/)

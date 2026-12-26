@@ -118,16 +118,22 @@ for (int j = 0; j < sr.getPageCount(); j++) {
 - 探索完整文檔 [Aspose 文檔](https://reference。aspose.com/cells/java/).
 準備好開始轉換您的 Excel 檔案了嗎？在您的下一個專案中實施此解決方案，看看它如何增強資料共享！
 ## 常見問題部分
-**問題1：Aspose.Cells 能有效處理大型 Excel 檔案嗎？**
-A1：是的，透過適當的記憶體管理和批次，Aspose.Cells 可以有效地處理大檔案。
-**問題 2：單一工作表可以產生的圖像數量有限制嗎？**
-A2：限制取決於您的系統資源；但是，Aspose.Cells 可以根據需要將大量工作表渲染為多個 PNG。
-**Q3：轉換Excel表格時如何調整影像解析度？**
-A3：使用 `ImageOrPrintOptions.setResolution()` 定義影像所需的 DPI。
-**Q4：此方法可以一次轉換工作簿中的所有工作表嗎？**
-A4：您可以使用循環來遍歷每個工作表 `book.getWorksheets().get(i)` 並應用相同的渲染過程。
-**Q5：如果我想儲存為 PNG 以外的格式怎麼辦？**
-A5：Aspose.Cells 支援各種格式，如 JPEG、BMP 或 TIFF。調整 `setImageType()` 因此。
+
+**Aspose.Cells 能有效處理大型 Excel 檔案嗎？**  
+A: 是的，透過適當的記憶體管理和批次，Aspose.Cells 可以有效地處理大檔案。
+
+**單一工作表可以產生的圖像數量有限制嗎？**  
+A: 限制取決於您的系統資源；但是，Aspose.Cells 可以根據需要將大量工作表渲染為多個 PNG。
+
+**轉換Excel表格時如何調整影像解析度？**  
+A: 使用 `ImageOrPrintOptions.setResolution()` 定義影像所需的 DPI。
+
+**此方法可以一次轉換工作簿中的所有工作表嗎？**  
+A: 您可以使用循環來遍歷每個工作表 `book.getWorksheets().get(i)` 並應用相同的渲染過程。
+
+**如果我想儲存為 PNG 以外的格式怎麼辦？**  
+A: Aspose.Cells 支援各種格式，如 JPEG、BMP 或 TIFF。調整 `setImageType()` 因此。
+
 ## 資源
 - **文件**： [Aspose Cells 文檔](https://reference.aspose.com/cells/java/)
 - **下載**： [Aspose 版本](https://releases.aspose.com/cells/java/)

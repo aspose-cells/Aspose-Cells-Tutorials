@@ -113,16 +113,22 @@ In diesem Tutorial haben Sie gelernt, wie Sie die Arbeitsblattschutzeinstellunge
 - Entdecken Sie zusätzliche Funktionen von Aspose.Cells, um Ihre Anwendungen zu verbessern.
 Bereit zum Ausprobieren? Implementieren Sie die Lösung in Ihrem nächsten Projekt und sehen Sie, wie Aspose.Cells Ihre Datenschutzfunktionen verbessert!
 ## FAQ-Bereich
-**F1: Wie passe ich an, welche Aktionen erlaubt oder nicht erlaubt sind?**
+
+**F1: Wie passe ich an, welche Aktionen erlaubt oder nicht erlaubt sind?**  
 A1: Passen Sie Berechtigungen an mit `Worksheet.Protection` Eigenschaften wie `AllowFormattingCell`, `AllowDeletingRow`, usw.
-**F2: Kann ich diese Einstellungen auf alle Arbeitsblätter in einer Arbeitsmappe anwenden?**
+
+**F2: Kann ich diese Einstellungen auf alle Arbeitsblätter in einer Arbeitsmappe anwenden?**  
 A2: Ja, durchlaufen Sie jedes Arbeitsblatt und legen Sie den Schutz nach Bedarf fest.
-**F3: Was passiert, wenn ich den Schutz eines Blatts später aufheben möchte?**
+
+**F3: Was passiert, wenn ich den Schutz eines Blatts später aufheben möchte?**  
 A3: Verwenden Sie die `Unprotect` -Methode für das Arbeitsblattobjekt.
-**F4: Gibt es irgendwelche Einschränkungen bei der kostenlosen Testversion von Aspose.Cells?**
+
+**F4: Gibt es irgendwelche Einschränkungen bei der kostenlosen Testversion von Aspose.Cells?**  
 A4: Die Testversion kann Nutzungsbeschränkungen oder Wasserzeichen aufweisen.
-**F5: Wie gehe ich mit Fehlern beim Speichern von Dateien um?**
+
+**F5: Wie gehe ich mit Fehlern beim Speichern von Dateien um?**  
 A5: Implementieren Sie Try-Catch-Blöcke um Dateivorgänge, um Ausnahmen ordnungsgemäß zu verwalten.
+
 ## Ressourcen
 - [Aspose.Cells für .NET-Dokumentation](https://reference.aspose.com/cells/net/)
 - [Laden Sie Aspose.Cells herunter](https://releases.aspose.com/cells/net/)

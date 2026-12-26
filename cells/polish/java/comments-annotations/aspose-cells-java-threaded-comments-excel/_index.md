@@ -152,9 +152,12 @@ Opanowałeś już podstawy dodawania i zarządzania komentarzami wątkowymi w sk
 Aby w dalszym ciągu zgłębiać możliwości Aspose.Cells, rozważ zapoznanie się z bardziej zaawansowanymi funkcjami, takimi jak manipulowanie danymi i generowanie wykresów.
 Gotowy do wdrożenia tego rozwiązania? Przejdź do [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) w celu uzyskania dalszych materiałów edukacyjnych i przykładów.
 ## Sekcja FAQ
-**P1: Czym jest Aspose.Cells dla Java?**
+
+**P1: Czym jest Aspose.Cells dla Java?**  
 A1: Jest to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i zarządzanie plikami Excela programowo w aplikacjach Java.
-**P2: Jak zainstalować Aspose.Cells w moim projekcie?**
+
+**P2: Jak zainstalować Aspose.Cells w moim projekcie?**  
 A2: Użyj zależności Maven lub Gradle, jak pokazano wcześniej, i upewnij się, że masz odpowiednią konfigurację JDK.
-**P3: Czy mogę dodać wielu autorów komentarzy?**
+
+**P3: Czy mogę dodać wielu autorów komentarzy?**  
 A3: Tak, możesz dodać wielu autorów, aby obsługiwać różnych komentujących w skoroszycie programu Excel.

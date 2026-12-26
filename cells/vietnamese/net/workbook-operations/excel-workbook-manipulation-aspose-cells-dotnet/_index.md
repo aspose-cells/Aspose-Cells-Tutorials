@@ -120,16 +120,22 @@ Aspose.Cells có thể được sử dụng trong nhiều tình huống khác nh
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tải, thao tác và lưu sổ làm việc Excel bằng Aspose.Cells cho .NET. Những kỹ năng này rất cần thiết để tự động hóa các tác vụ, cải thiện hiệu quả và đảm bảo tính toàn vẹn của dữ liệu trong nhiều ứng dụng khác nhau.
 Bước tiếp theo, hãy khám phá các tính năng nâng cao hơn của Aspose.Cells, chẳng hạn như thao tác biểu đồ hoặc tính toán công thức. Chúc bạn viết mã vui vẻ!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-A1: Đối với các tệp lớn, hãy cân nhắc xử lý chúng thành các phần nhỏ hơn và đảm bảo sử dụng bộ nhớ hiệu quả bằng cách loại bỏ các đối tượng kịp thời.
-**Câu hỏi 2: Tôi có thể định dạng ô khi bỏ bảo vệ trang tính không?**
-A2: Có, định dạng ô có thể được áp dụng sau khi bảng tính không được bảo vệ bằng các tính năng định dạng mở rộng của Aspose.Cells.
-**Câu hỏi 3: Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**
-A3: Hỗ trợ hầu hết các định dạng phổ biến (.xls, .xlsx), nhưng hãy kiểm tra khả năng tương thích của các phiên bản cụ thể.
-**Câu hỏi 4: Làm thế nào để áp dụng giấy phép tạm thời cho dự án của tôi?**
-A4: Đặt tệp giấy phép vào thư mục dự án của bạn và thiết lập nó khi chạy bằng cách sử dụng `License.SetLicense("Aspose.Cells.lic")`.
-**Câu hỏi 5: Những biện pháp tốt nhất để lưu sổ làm việc một cách an toàn là gì?**
-A5: Luôn lưu sổ làm việc vào các thư mục đáng tin cậy và sử dụng phương pháp mã hóa hoặc truyền dữ liệu an toàn nếu cần.
+
+**Câu hỏi 1: Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+A: Đối với các tệp lớn, hãy cân nhắc xử lý chúng thành các phần nhỏ hơn và đảm bảo sử dụng bộ nhớ hiệu quả bằng cách loại bỏ các đối tượng kịp thời.
+
+**Câu hỏi 2: Tôi có thể định dạng ô khi bỏ bảo vệ trang tính không?**  
+A: Có, định dạng ô có thể được áp dụng sau khi bảng tính không được bảo vệ bằng các tính năng định dạng mở rộng của Aspose.Cells.
+
+**Câu hỏi 3: Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**  
+A: Hỗ trợ hầu hết các định dạng phổ biến (.xls, .xlsx), nhưng hãy kiểm tra khả năng tương thích của các phiên bản cụ thể.
+
+**Câu hỏi 4: Làm thế nào để áp dụng giấy phép tạm thời cho dự án của tôi?**  
+A: Đặt tệp giấy phép vào thư mục dự án của bạn và thiết lập nó khi chạy bằng cách sử dụng `License.SetLicense("Aspose.Cells.lic")`.
+
+**Câu hỏi 5: Những biện pháp tốt nhất để lưu sổ làm việc một cách an toàn là gì?**  
+A: Luôn lưu sổ làm việc vào các thư mục đáng tin cậy và sử dụng phương pháp mã hóa hoặc truyền dữ liệu an toàn nếu cần.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Tải về**: [Aspose.Cells phát hành](https://releases.aspose.com/cells/net/)

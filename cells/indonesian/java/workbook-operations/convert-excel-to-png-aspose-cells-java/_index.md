@@ -118,16 +118,22 @@ Setelah Anda mempelajari cara mengonversi file Excel menjadi gambar PNG mengguna
 - Jelajahi dokumentasi lengkap di [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 Siap untuk mulai mengonversi file Excel Anda? Terapkan solusi ini di proyek Anda berikutnya dan lihat bagaimana solusi ini meningkatkan pembagian data!
 ## GYIK szekció
-**Q1: Bisakah Aspose.Cells menangani file Excel berukuran besar secara efisien?**
+
+**Q1: Bisakah Aspose.Cells menangani file Excel berukuran besar secara efisien?**  
 A1: Ya, dengan manajemen memori dan pemrosesan batch yang tepat, Aspose.Cells dapat menangani file besar secara efektif.
-**Q2: Apakah ada batasan jumlah gambar yang dapat saya hasilkan dari satu lembar kerja?**
+
+**Q2: Apakah ada batasan jumlah gambar yang dapat saya hasilkan dari satu lembar kerja?**  
 A2: Batasannya bergantung pada sumber daya sistem Anda; namun, Aspose.Cells dapat menyajikan lembar kerja yang luas menjadi beberapa PNG sesuai kebutuhan.
-**Q3: Bagaimana cara menyesuaikan resolusi gambar saat mengonversi lembar Excel?**
+
+**Q3: Bagaimana cara menyesuaikan resolusi gambar saat mengonversi lembar Excel?**  
 A3: Használat `ImageOrPrintOptions.setResolution()` untuk menentukan DPI yang diinginkan untuk gambar Anda.
-**Q4: Bisakah metode ini mengonversi semua lembar kerja dalam buku kerja sekaligus?**
+
+**Q4: Bisakah metode ini mengonversi semua lembar kerja dalam buku kerja sekaligus?**  
 A4: Anda dapat mengulang setiap lembar kerja menggunakan `book.getWorksheets().get(i)` dan menerapkan proses rendering yang sama.
-**Q5: Bagaimana jika saya ingin menyimpan dalam format selain PNG?**
+
+**Q5: Bagaimana jika saya ingin menyimpan dalam format selain PNG?**  
 A5: Aspose.Cells mendukung berbagai format seperti JPEG, BMP, atau TIFF. Sesuaikan `setImageType()` ennek megfelelően.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - **Letöltés**: [Aspose kiadások](https://releases.aspose.com/cells/java/)

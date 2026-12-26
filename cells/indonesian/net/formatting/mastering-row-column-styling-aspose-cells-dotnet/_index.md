@@ -137,16 +137,22 @@ Anda kini telah mempelajari cara menata baris dan kolom dalam file Excel menggun
 - Integrasikan fungsi ini ke dalam aplikasi pemrosesan Excel yang lebih besar.
 Siap untuk memulai? Coba terapkan solusinya dan lihat bagaimana solusi tersebut mengubah alur kerja Anda!
 ## GYIK szekció
-**Q1: Untuk apa Aspose.Cells for .NET digunakan?**
+
+**Q1: Untuk apa Aspose.Cells for .NET digunakan?**  
 A1: Ini adalah pustaka untuk bekerja dengan file Excel dalam C#, yang memungkinkan Anda membuat, memodifikasi, dan memberi gaya pada buku kerja secara terprogram.
-**Q2: Bagaimana cara mengubah ukuran font menggunakan Aspose.Cells?**
+
+**Q2: Bagaimana cara mengubah ukuran font menggunakan Aspose.Cells?**  
 A2: Penggunaan `style.Font.Size` properti untuk mengatur ukuran font yang diinginkan sebelum menerapkannya ke sel atau baris.
-**Q3: Dapatkah saya menerapkan beberapa gaya ke bagian berbeda dalam satu baris secara bersamaan?**
+
+**Q3: Dapatkah saya menerapkan beberapa gaya ke bagian berbeda dalam satu baris secara bersamaan?**  
 A3: Ya, buat dan terapkan gaya individual sesuai kebutuhan untuk rentang sel tertentu dalam satu baris.
-**Q4: Apakah Aspose.Cells kompatibel dengan semua versi Excel?**
+
+**Q4: Apakah Aspose.Cells kompatibel dengan semua versi Excel?**  
 A4: Mendukung berbagai format file Excel termasuk XLSX, XLS, CSV, dan banyak lagi.
-**Q5: Bagaimana cara menangani kumpulan data besar secara efisien di Aspose.Cells?**
+
+**Q5: Bagaimana cara menangani kumpulan data besar secara efisien di Aspose.Cells?**  
 A5: Gunakan kemampuan pemrosesan data Aspose seperti operasi massal dan caching untuk mengelola kumpulan data besar secara efektif.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Aspose.Cells .NET-hez letöltések](https://releases.aspose.com/cells/net/)

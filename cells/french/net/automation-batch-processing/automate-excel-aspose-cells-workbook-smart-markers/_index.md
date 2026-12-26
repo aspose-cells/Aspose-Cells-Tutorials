@@ -118,16 +118,22 @@ Pour améliorer davantage vos compétences :
 - Envisagez l’intégration avec d’autres systèmes pour des solutions complètes.
 Essayez de mettre en œuvre ces techniques dans vos projets pour constater les avantages par vous-même !
 ## Section FAQ
-**Q1 : Comment installer Aspose.Cells pour .NET ?**
-A1 : Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages NuGet comme indiqué ci-dessus. [Télécharger ici](https://releases.aspose.com/cells/net/).
-**Q2 : Qu'est-ce qu'un marqueur intelligent dans Aspose.Cells ?**
-A2 : Les marqueurs intelligents sont des espaces réservés qui insèrent dynamiquement des données pendant le traitement.
-**Q3 : Puis-je traiter de grands ensembles de données avec Aspose.Cells ?**
-A3 : Oui, mais optimisez l’utilisation de la mémoire et le traitement par lots pour de meilleures performances.
-**Q4 : Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-A4 : Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
-**Q5 : Existe-t-il des limitations avec Aspose.Cells pour .NET ?**
-A5 : Bien que polyvalent, il peut présenter des contraintes liées à la compatibilité des versions d'Excel. Consultez la documentation pour plus de détails.
+
+**Q1: Comment installer Aspose.Cells pour .NET ?**  
+A1: Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages NuGet comme indiqué ci-dessus. [Télécharger ici](https://releases.aspose.com/cells/net/).
+
+**Q2: Qu'est-ce qu'un marqueur intelligent dans Aspose.Cells ?**  
+A2: Les marqueurs intelligents sont des espaces réservés qui insèrent dynamiquement des données pendant le traitement.
+
+**Q3: Puis-je traiter de grands ensembles de données avec Aspose.Cells ?**  
+A3: Oui, mais optimisez l’utilisation de la mémoire et le traitement par lots pour de meilleures performances.
+
+**Q4: Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+A4: Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
+
+**Q5: Existe-t-il des limitations avec Aspose.Cells pour .NET ?**  
+A5: Bien que polyvalent, il peut présenter des contraintes liées à la compatibilité des versions d'Excel. Consultez la documentation pour plus de détails.
+
 ## Ressources
 - **Documentation**: [Référence Aspose Cells .NET](https://reference.aspose.com/cells/net/)
 - **Télécharger**: [Dernières sorties](https://releases.aspose.com/cells/net/)

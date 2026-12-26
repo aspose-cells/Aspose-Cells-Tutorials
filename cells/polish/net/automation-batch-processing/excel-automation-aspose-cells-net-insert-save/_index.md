@@ -106,16 +106,22 @@ Podczas pracy z Aspose.Cells dla .NET należy wziąć pod uwagę następujące w
 Masz teraz narzędzia i wiedzę, aby manipulować skoroszytami programu Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurowanie środowiska, otwieranie i modyfikowanie skoroszytów oraz efektywne zarządzanie ścieżkami plików. Kontynuuj eksplorację możliwości Aspose.Cells i rozważ integrację tych umiejętności z większymi projektami lub przepływami pracy.
 **Następne kroki**: Aby pogłębić swoją wiedzę, spróbuj zastosować różne manipulacje w skoroszycie, np. aktualizując wartości komórek lub dodając formuły.
 ## Sekcja FAQ
-**1. Czy mogę używać Aspose.Cells z .NET Core?**
+
+**1. Czy mogę używać Aspose.Cells z .NET Core?**  
 Tak, Aspose.Cells obsługuje zarówno aplikacje .NET Framework, jak i .NET Core.
-**2. Jak wydajnie obsługiwać duże pliki Excela?**
+
+**2. Jak wydajnie obsługiwać duże pliki Excela?**  
 Warto rozważyć wykorzystanie funkcji optymalizacji pamięci udostępnianych przez Aspose.Cells, takich jak strumieniowe przetwarzanie danych.
-**3. Co się stanie, jeśli moja licencja straci ważność w trakcie okresu próbnego?**
+
+**3. Co się stanie, jeśli moja licencja straci ważność w trakcie okresu próbnego?**  
 Możesz nadal korzystać z wersji próbnej z pewnymi ograniczeniami lub poprosić o przedłużenie w celu przetestowania wersji próbnej.
-**4. Czy mogę pracować na wielu arkuszach jednocześnie?**
+
+**4. Czy mogę pracować na wielu arkuszach jednocześnie?**  
 Oczywiście! Użyj pętli, aby iterować po arkuszach i stosować modyfikacje w nich.
-**5. Czy istnieją jakieś ograniczenia przy wstawianiu wierszy do dużych zestawów danych?**
+
+**5. Czy istnieją jakieś ograniczenia przy wstawianiu wierszy do dużych zestawów danych?**  
 Wydajność może się różnić w zależności od rozmiaru zestawu danych; zaleca się przeprowadzenie testów w konkretnym środowisku.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Pobierać**: [Pobierz Aspose.Cells dla .NET](https://releases.aspose.com/cells/net/)

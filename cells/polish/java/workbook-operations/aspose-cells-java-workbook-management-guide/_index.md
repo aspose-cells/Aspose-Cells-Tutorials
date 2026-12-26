@@ -152,16 +152,22 @@ tym samouczku nauczyłeś się, jak zarządzać wersjami i formatami skoroszytó
 - Poznaj zaawansowane funkcje Aspose.Cells.
 Zachęcamy do wypróbowania tych rozwiązań w swoich projektach i przekonania się, jak mogą one usprawnić procesy zarządzania danymi!
 ## Sekcja FAQ
-**P1: Jak mogę pobrać wersję Aspose.Cells dla Java?**
+
+**P1: Jak mogę pobrać wersję Aspose.Cells dla Java?**  
 A1: Użyj `CellsHelper.getVersion()` aby pobrać aktualną wersję biblioteki, co pomaga zapewnić kompatybilność w różnych środowiskach.
-**P2: Jak wygląda zgodność plików Excel z normą ISO 29500-2008?**
+
+**P2: Jak wygląda zgodność plików Excel z normą ISO 29500-2008?**  
 A2: Ten standard gwarantuje, że skoroszyty programu Excel będą ściśle zgodne ze specyfikacjami Open XML, co zwiększy interoperacyjność i spójność.
-**P3: W jaki sposób mogę dodać dane do konkretnej komórki, korzystając z Aspose.Cells dla Java?**
+
+**P3: W jaki sposób mogę dodać dane do konkretnej komórki, korzystając z Aspose.Cells dla Java?**  
 A3: Uzyskaj dostęp do żądanej komórki za pomocą `sheet.getCells().get("CellAddress")` i użyj `putValue()` aby wprowadzić swoje dane.
-**P4: Czy przy obsłudze dużych plików Excela istnieją jakieś kwestie związane z wydajnością?**
+
+**P4: Czy przy obsłudze dużych plików Excela istnieją jakieś kwestie związane z wydajnością?**  
 A4: Tak, należy wziąć pod uwagę techniki zarządzania pamięcią i przetwarzać dane w blokach, aby uzyskać optymalną wydajność.
-**P5: Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla Java?**
+
+**P5: Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla Java?**  
 A5: Odwiedź oficjalną dokumentację na stronie [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) i zapoznaj się z dodatkowymi materiałami wymienionymi poniżej.
+
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksowe przewodniki i odniesienia do API na stronie [Dokumentacja Aspose](https://reference.aspose.com/cells/java/).
 - **Pobierać**:Uzyskaj dostęp do najnowszej wersji Aspose.Cells dla Java z [Strona pobierania](https://releases.aspose.com/cells/java/)

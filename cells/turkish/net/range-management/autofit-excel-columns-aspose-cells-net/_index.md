@@ -96,16 +96,22 @@ Büyük Excel dosyalarıyla çalışırken:
 Bu eğitimde, .NET için Aspose.Cells'i kullanarak sütunları otomatik olarak nasıl sığdıracağınızı öğrendiniz. Bu yalnızca zamandan tasarruf sağlamakla kalmaz, aynı zamanda Excel belgeleriniz arasında tutarlı biçimlendirme sağlar. Veri yönetimi yeteneklerinizi daha da geliştirmek için Aspose.Cells'in diğer özelliklerini keşfetmeyi düşünün.
 Denemeye hazır mısınız? Çözümü bir sonraki projenizde uygulayın ve Excel işlemlerinin sorunsuz bir şekilde gerçekleşmesini deneyimleyin!
 ## SSS Bölümü
-**S1: Sütunlarımın tüm verilere mükemmel şekilde uyduğundan nasıl emin olabilirim?**
-A1: Kullanım `AutoFitColumn()` belirli aralıklar için. Başlangıç ve bitiş endekslerini ihtiyaçlarınıza göre ayarlayın.
-**S2: Aspose.Cells sütun genişliğime beklendiği gibi uymazsa ne olur?**
-C2: Otomatik sığdırma işlemini herhangi bir özel stilin veya birleştirilmiş hücrenin engellemediğinden emin olun.
-**S3: Aynı anda otomatik olarak sığdırabileceğim sütun sayısının bir sınırı var mı?**
-C3: Kesin bir sınır olmamakla birlikte, aşırı büyük veri kümelerinde performans düşebilir.
-**S4: Aspose.Cells, .xls ve .xlsx gibi farklı Excel formatlarını işleyebilir mi?**
-C4: Evet, birden fazla Excel dosya formatını sorunsuz bir şekilde destekler.
-**S5: Aspose.Cells ile ilgili sorunları nasıl giderebilirim?**
-A5: Dosya yollarında veya izinlerde yaygın hataları kontrol edin. Gerekirse destek forumlarını kullanın.
+
+**S1: Sütunlarımın tüm verilere mükemmel şekilde uyduğundan nasıl emin olabilirim?**  
+Kullanım `AutoFitColumn()` belirli aralıklar için. Başlangıç ve bitiş endekslerini ihtiyaçlarınıza göre ayarlayın.
+
+**S2: Aspose.Cells sütun genişliğime beklendiği gibi uymazsa ne olur?**  
+Otomatik sığdırma işlemini herhangi bir özel stilin veya birleştirilmiş hücrenin engellemediğinden emin olun.
+
+**S3: Aynı anda otomatik olarak sığdırabileceğim sütun sayısının bir sınırı var mı?**  
+Kesin bir sınır olmamakla birlikte, aşırı büyük veri kümelerinde performans düşebilir.
+
+**S4: Aspose.Cells, .xls ve .xlsx gibi farklı Excel formatlarını işleyebilir mi?**  
+Evet, birden fazla Excel dosya formatını sorunsuz bir şekilde destekler.
+
+**S5: Aspose.Cells ile ilgili sorunları nasıl giderebilirim?**  
+Dosya yollarında veya izinlerde yaygın hataları kontrol edin. Gerekirse destek forumlarını kullanın.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)
 - **İndirmek**: [Aspose.Cells Sürümleri](https://releases.aspose.com/cells/net/)

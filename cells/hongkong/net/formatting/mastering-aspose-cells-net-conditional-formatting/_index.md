@@ -131,16 +131,22 @@ workbook.Save("IconSetConditionalFormatting.xlsx");
 - 將這些技術整合到更大的專案或工作流程中。
 - 探索 Aspose.Cells 中的更多自訂選項。
 ## 常見問題部分
-**1.什麼是Aspose.Cells for .NET？**
+
+**1.什麼是Aspose.Cells for .NET？**  
 Aspose.Cells for .NET 是一個函式庫，讓開發人員可以使用 C# 以程式設計方式建立、操作和呈現 Excel 電子表格。
-**2. 如何一次將條件格式套用至多張工作表？**
+
+**2. 如何一次將條件格式套用至多張工作表？**  
 遍歷工作簿中的每個工作表並單獨套用所需的條件格式。
-**3. 除了預訂選項外，我還可以自訂圖示集嗎？**
+
+**3. 除了預訂選項外，我還可以自訂圖示集嗎？**  
 目前，Aspose.Cells 提供了一組預先定義的圖示；但是，您可以透過創意地組合其他功能來模擬自訂圖示。
-**4. 是否支援.NET Core 或.NET 6+？**
+
+**4. 是否支援.NET Core 或.NET 6+？**  
 是的，Aspose.Cells 與所有現代 .NET 框架相容，包括 .NET Core 和 .NET 6+。
-**5. 在哪裡可以找到更多使用 Aspose.Cells 的進階範例？**
+
+**5. 在哪裡可以找到更多使用 Aspose.Cells 的進階範例？**  
 訪問 [Aspose.Cells GitHub 儲存庫](https://github.com/aspose-cells) 以獲得全面的程式碼範例和用例集合。
+
 ## 資源
 - **文件**： [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)
 - **下載**： [Aspose.Cells 下載](https://releases.aspose.com/cells/net/)

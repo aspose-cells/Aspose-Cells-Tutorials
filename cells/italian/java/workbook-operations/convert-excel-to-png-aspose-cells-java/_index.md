@@ -118,16 +118,22 @@ Ora che hai imparato a convertire i file Excel in immagini PNG utilizzando Aspos
 - Esplora la documentazione completa su [Documentazione di Aspose](https://reference.aspose.com/cells/java/).
 Pronti a iniziare a convertire i vostri file Excel? Implementate questa soluzione nel vostro prossimo progetto e scoprite come migliora la condivisione dei dati!
 ## Sezione FAQ
-**D1: Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**
-R1: Sì, con un'adeguata gestione della memoria e l'elaborazione in batch, Aspose.Cells può gestire efficacemente file di grandi dimensioni.
-**D2: Esiste un limite al numero di immagini che posso generare da un singolo foglio di lavoro?**
-R2: Il limite dipende dalle risorse del sistema; tuttavia, Aspose.Cells può convertire fogli di lavoro estesi in più file PNG, a seconda delle necessità.
-**D3: Come faccio a regolare la risoluzione delle immagini durante la conversione dei fogli Excel?**
-A3: Utilizzare `ImageOrPrintOptions.setResolution()` per definire i DPI desiderati per le tue immagini.
-**D4: Questo metodo può convertire tutti i fogli di lavoro in una cartella di lavoro contemporaneamente?**
-A4: È possibile scorrere ogni foglio di lavoro utilizzando `book.getWorksheets().get(i)` e applicare lo stesso processo di rendering.
-**D5: Cosa succede se voglio salvare in formati diversi da PNG?**
-A5: Aspose.Cells supporta vari formati come JPEG, BMP o TIFF. Regola `setImageType()` di conseguenza.
+
+**D1: Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**  
+Sì, con un'adeguata gestione della memoria e l'elaborazione in batch, Aspose.Cells può gestire efficacemente file di grandi dimensioni.
+
+**D2: Esiste un limite al numero di immagini che posso generare da un singolo foglio di lavoro?**  
+Il limite dipende dalle risorse del sistema; tuttavia, Aspose.Cells può convertire fogli di lavoro estesi in più file PNG, a seconda delle necessità.
+
+**D3: Come faccio a regolare la risoluzione delle immagini durante la conversione dei fogli Excel?**  
+Utilizzare `ImageOrPrintOptions.setResolution()` per definire i DPI desiderati per le tue immagini.
+
+**D4: Questo metodo può convertire tutti i fogli di lavoro in una cartella di lavoro contemporaneamente?**  
+È possibile scorrere ogni foglio di lavoro utilizzando `book.getWorksheets().get(i)` e applicare lo stesso processo di rendering.
+
+**D5: Cosa succede se voglio salvare in formati diversi da PNG?**  
+Aspose.Cells supporta vari formati come JPEG, BMP o TIFF. Regola `setImageType()` di conseguenza.
+
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose Cells](https://reference.aspose.com/cells/java/)
 - **Scaricamento**: [Rilasci di Aspose](https://releases.aspose.com/cells/java/)

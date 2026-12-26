@@ -177,16 +177,21 @@ Most már szilárd alapokkal rendelkezik az Excel-fájlok programozott formázá
 Készségeid további fejlesztéséhez fedezd fel a további funkciókat a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)Próbáld meg alkalmazni ezeket a technikákat a projektjeidben, hogy első kézből lásd a hatásukat.
 
 ## GYIK szekció
-**1. Hogyan telepítsem az Aspose.Cells for Java-t?**
-   - Használj Mavent vagy Gradle-t a fent látható módon, és add meg a függőséget a projekt konfigurációs fájljában.
-**2. Alkalmazhatok különböző stílusokat ugyanazon a munkafüzeten belül?**
-   - Igen, létrehozhat több stílust egyedi attribútumokkal, és alkalmazhatja azokat különböző cellákra vagy tartományokra.
-**3. Mi van, ha később szeretném módosítani egy cellastílus számformátumát?**
-   - Módosítsa a stílusobjektum attribútumait olyan metódusokkal, mint a `setNumber()` és utána frissítse az összes hivatkozásban.
-**4. Hogyan kezelhetek hatékonyan nagy munkafüzeteket az Aspose.Cells segítségével?**
-   - Csak a szükséges lapokat töltse be, stílusokat alkalmazzon kötegekben, és a nem szükséges objektumokat törölje a memória felszabadítása érdekében.
-**5. Vannak-e korlátozások a definiálható stílusok számára vonatkozóan?**
-   - Bár az Aspose.Cells a stílusok széles skáláját támogatja, a könnyű kezelhetőség érdekében érdemes rendszerezni és elnevezni őket.
+
+**1. Hogyan telepítsem az Aspose.Cells for Java-t?**  
+Használj Mavent vagy Gradle-t a fent látható módon, és add meg a függőséget a projekt konfigurációs fájljában.
+
+**2. Alkalmazhatok különböző stílusokat ugyanazon a munkafüzeten belül?**  
+Igen, létrehozhat több stílust egyedi attribútumokkal, és alkalmazhatja azokat különböző cellákra vagy tartományokra.
+
+**3. Mi van, ha később szeretném módosítani egy cellastílus számformátumát?**  
+Módosítsa a stílusobjektum attribútumait olyan metódusokkal, mint a `setNumber()` és utána frissítse az összes hivatkozásban.
+
+**4. Hogyan kezelhetek hatékonyan nagy munkafüzeteket az Aspose.Cells segítségével?**  
+Csak a szükséges lapokat töltse be, stílusokat alkalmazzon kötegekben, és a nem szükséges objektumokat törölje a memória felszabadítása érdekében.
+
+**5. Vannak-e korlátozások a definiálható stílusok számára vonatkozóan?**  
+Bár az Aspose.Cells a stílusok széles skáláját támogatja, a könnyű kezelhetőség érdekében érdemes rendszerezni és elnevezni őket.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

@@ -155,16 +155,21 @@ Vous avez appris à créer des classeurs Excel, à les enrichir de données et �
 Ensuite, explorez les fonctionnalités supplémentaires d'Aspose.Cells, telles que la création de graphiques ou les options de mise en forme avancées. Testez ces fonctionnalités pour exploiter pleinement le potentiel d'intégration d'Excel dans vos applications.
 
 ## Section FAQ
-**1. Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Optimisez l’utilisation de la mémoire en gérant les cycles de vie des objets et envisagez de diviser les tâches en morceaux plus petits.
-**2. Puis-je utiliser Aspose.Cells pour Java dans une application Web ?**
-   - Oui, il peut être intégré de manière transparente dans les applications Web pour générer dynamiquement des rapports Excel.
-**3. Existe-t-il un support pour d’autres formats de fichiers en plus d’Excel ?**
-   - Aspose.Cells prend en charge une variété de formats de feuille de calcul, notamment CSV et PDF.
-**4. Comment appliquer une mise en forme personnalisée aux cellules dans Aspose.Cells ?**
-   - Utilisez le `Style` classe permettant de personnaliser l'apparence des cellules, comme la taille de la police, la couleur et les bordures.
-**5. Que dois-je faire si je rencontre des erreurs lors de la création d’un tableau croisé dynamique ?**
-   - Assurez-vous que votre plage de données est correctement définie et vérifiez toute divergence dans les configurations de champ.
+
+**1. Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Optimisez l’utilisation de la mémoire en gérant les cycles de vie des objets et envisagez de diviser les tâches en morceaux plus petits.
+
+**2. Puis-je utiliser Aspose.Cells pour Java dans une application Web ?**  
+Oui, il peut être intégré de manière transparente dans les applications Web pour générer dynamiquement des rapports Excel.
+
+**3. Existe-t-il un support pour d’autres formats de fichiers en plus d’Excel ?**  
+Aspose.Cells prend en charge une variété de formats de feuille de calcul, notamment CSV et PDF.
+
+**4. Comment appliquer une mise en forme personnalisée aux cellules dans Aspose.Cells ?**  
+Utilisez le `Style` classe permettant de personnaliser l'apparence des cellules, comme la taille de la police, la couleur et les bordures.
+
+**5. Que dois-je faire si je rencontre des erreurs lors de la création d’un tableau croisé dynamique ?**  
+Assurez-vous que votre plage de données est correctement définie et vérifiez toute divergence dans les configurations de champ.
 
 ## Ressources
 - **Documentation:** [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

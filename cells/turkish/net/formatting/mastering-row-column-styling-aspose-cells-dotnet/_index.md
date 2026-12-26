@@ -137,16 +137,22 @@ Artık Aspose.Cells for .NET kullanarak bir Excel dosyasındaki satır ve sütun
 - Bu işlevselliği daha büyük Excel işleme uygulamalarına entegre edin.
 Başlamaya hazır mısınız? Çözümü uygulamaya çalışın ve iş akışınızı nasıl dönüştürdüğünü görün!
 ## SSS Bölümü
-**S1: Aspose.Cells for .NET ne için kullanılır?**
-C1: Excel dosyalarıyla C# dilinde çalışmak için bir kütüphanedir; çalışma kitaplarını programlı olarak oluşturmanıza, değiştirmenize ve biçimlendirmenize olanak tanır.
-**S2: Aspose.Cells'i kullanarak yazı tipi boyutunu nasıl değiştirebilirim?**
-A2: Kullanım `style.Font.Size` Hücrelere veya satırlara uygulamadan önce istenilen yazı tipi boyutunu ayarlama özelliği.
-**S3: Bir satırın farklı kısımlarına aynı anda birden fazla stil uygulayabilir miyim?**
-C3: Evet, bir satırdaki belirli hücre aralıkları için gerektiği şekilde bireysel stiller oluşturun ve uygulayın.
-**S4: Aspose.Cells Excel'in tüm sürümleriyle uyumlu mudur?**
-C4: XLSX, XLS, CSV ve daha fazlası dahil olmak üzere çeşitli Excel dosya formatlarını destekler.
-**S5: Aspose.Cells'te büyük veri kümelerini verimli bir şekilde nasıl işlerim?**
-C5: Büyük veri kümelerini etkili bir şekilde yönetmek için Aspose'un toplu işlemler ve önbelleğe alma gibi veri işleme yeteneklerini kullanın.
+
+**S1: Aspose.Cells for .NET ne için kullanılır?**  
+Excel dosyalarıyla C# dilinde çalışmak için bir kütüphanedir; çalışma kitaplarını programlı olarak oluşturmanıza, değiştirmenize ve biçimlendirmenize olanak tanır.
+
+**S2: Aspose.Cells'i kullanarak yazı tipi boyutunu nasıl değiştirebilirim?**  
+Kullanım `style.Font.Size` Hücrelere veya satırlara uygulamadan önce istenilen yazı tipi boyutunu ayarlama özelliği.
+
+**S3: Bir satırın farklı kısımlarına aynı anda birden fazla stil uygulayabilir miyim?**  
+Evet, bir satırdaki belirli hücre aralıkları için gerektiği şekilde bireysel stiller oluşturun ve uygulayın.
+
+**S4: Aspose.Cells Excel'in tüm sürümleriyle uyumlu mudur?**  
+XLSX, XLS, CSV ve daha fazlası dahil olmak üzere çeşitli Excel dosya formatlarını destekler.
+
+**S5: Aspose.Cells'te büyük veri kümelerini verimli bir şekilde nasıl işlerim?**  
+Büyük veri kümelerini etkili bir şekilde yönetmek için Aspose'un toplu işlemler ve önbelleğe alma gibi veri işleme yeteneklerini kullanın.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)
 - **İndirmek**: [Aspose.Cells for .NET İndirmeleri](https://releases.aspose.com/cells/net/)

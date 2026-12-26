@@ -106,16 +106,22 @@ Console.WriteLine("Sheet2: A1: {0}", loadWorkbook.Worksheets["Sheet2"].Cells["A1
 您已成功了解如何使用 Aspose.Cells for .NET 僅載入 Excel 檔案中的可見工作表，從而提高效率和效能。為了進一步擴展，請探索 Aspose.Cells 庫的其他功能，以簡化 Excel 檔案處理需求的其他方面。
 下一步可能包括將該解決方案整合到更大的應用程式或使用 Aspose.Cells 探索高級資料處理技術。
 ## 常見問題部分
-**1. 我可以在商業專案中使用 Aspose.Cells 嗎？**
+
+**1. 我可以在商業專案中使用 Aspose.Cells 嗎？**  
 是的，您可以購買商業用途許可證，確保不受限制地存取所有功能。
-**2.如何高效處理大型Excel檔案？**
+
+**2.如何高效處理大型Excel檔案？**  
 使用 `LoadDataFilterOptions` 僅載入必要的數據並保持較低的記憶體使用率。
-**3. Aspose.Cells 的系統需求是什麼？**
+
+**3. Aspose.Cells 的系統需求是什麼？**  
 Aspose.Cells 與任何 .NET 支援的平台相容，包括 Windows、Linux 和 macOS。
-**4. 除了使用 Aspose.Cells 載入 Excel 檔案外，還有其他方法嗎？**
+
+**4. 除了使用 Aspose.Cells 載入 Excel 檔案外，還有其他方法嗎？**  
 雖然 EPPlus 或 NPOI 等其他庫可以處理 Excel 文件，但 Aspose.Cells 提供了更強大的功能並支援複雜場景。
-**5. 如何開始使用臨時許可證？**
+
+**5. 如何開始使用臨時許可證？**  
 訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 申請試用許可證以進行評估。
+
 ## 資源
 - [文件](https://reference.aspose.com/cells/net/)
 - [下載 Aspose.Cells](https://releases.aspose.com/cells/net/)

@@ -106,16 +106,22 @@ Az Aspose.Cells for .NET használatakor vegye figyelembe az alábbi teljesítmé
 Most már rendelkezik azokkal az eszközökkel és ismeretekkel, amelyekkel az Aspose.Cells for .NET segítségével Excel-munkafüzeteket kezelhet. Ez az útmutató a környezet beállítását, a munkafüzetek megnyitását és módosítását, valamint a fájlelérési utak hatékony kezelését ismertette. Folytassa az Aspose.Cells képességeinek felfedezését, és fontolja meg ezen készségek integrálását nagyobb projektekbe vagy munkafolyamatokba.
 **Következő lépések**: Próbáljon ki különböző munkafüzet-manipulációkat, például cellaértékek frissítését vagy képletek hozzáadását a megértés elmélyítése érdekében.
 ## GYIK szekció
-**1. Használhatom az Aspose.Cells-t .NET Core-ral?**
+
+**1. Használhatom az Aspose.Cells-t .NET Core-ral?**  
 Igen, az Aspose.Cells támogatja mind a .NET Framework, mind a .NET Core alkalmazásokat.
-**2. Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**
+
+**2. Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**  
 Fontolja meg az Aspose.Cells által biztosított memóriaoptimalizálási funkciók, például a folyamatos adatfeldolgozás használatát.
-**3. Mi van, ha a próbaidőszak alatt lejár a licencem?**
+
+**3. Mi van, ha a próbaidőszak alatt lejár a licencem?**  
 A próbaverziót bizonyos korlátozásokkal továbbra is használhatja, vagy kérhet hosszabbítást kiértékelési célból.
-**4. Kezelhetek több munkalapot egyszerre?**
+
+**4. Kezelhetek több munkalapot egyszerre?**  
 Feltétlenül! Használj ciklusokat a munkalapok közötti iterációhoz és a módosítások alkalmazásához rajtuk.
-**5. Vannak-e korlátozások a sorok nagy adathalmazokba való beszúrásakor?**
+
+**5. Vannak-e korlátozások a sorok nagy adathalmazokba való beszúrásakor?**  
 A teljesítmény az adathalmaz méretétől függően változhat; ajánlott az adott környezetben tesztelni.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Szerezd meg az Aspose.Cells-t .NET-hez](https://releases.aspose.com/cells/net/)

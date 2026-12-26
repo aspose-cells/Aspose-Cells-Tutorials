@@ -137,16 +137,22 @@ Nauczyłeś się już, jak stylizować wiersze i kolumny w pliku Excela za pomoc
 - Zintegruj tę funkcjonalność z większymi aplikacjami do przetwarzania danych w programie Excel.
 Gotowy do rozpoczęcia? Spróbuj wdrożyć rozwiązanie i zobacz, jak przekształca ono Twój przepływ pracy!
 ## Sekcja FAQ
-**P1: Do czego służy Aspose.Cells dla .NET?**
+
+**P1: Do czego służy Aspose.Cells dla .NET?**  
 A1: Jest to biblioteka do pracy z plikami Excela w języku C#, umożliwiająca programowe tworzenie, modyfikowanie i stylizowanie skoroszytów.
-**P2: Jak zmienić rozmiar czcionki za pomocą Aspose.Cells?**
+
+**P2: Jak zmienić rozmiar czcionki za pomocą Aspose.Cells?**  
 A2: Użyj `style.Font.Size` Właściwość umożliwiająca ustawienie pożądanego rozmiaru czcionki przed zastosowaniem jej do komórek lub wierszy.
-**P3: Czy mogę zastosować wiele stylów do różnych części wiersza jednocześnie?**
+
+**P3: Czy mogę zastosować wiele stylów do różnych części wiersza jednocześnie?**  
 A3: Tak, twórz i stosuj indywidualne style według potrzeb dla konkretnych zakresów komórek w wierszu.
-**P4: Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**
+
+**P4: Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**  
 A4: Obsługuje różne formaty plików Excel, w tym XLSX, XLS, CSV i inne.
-**P5: Jak wydajnie obsługiwać duże zbiory danych w Aspose.Cells?**
+
+**P5: Jak wydajnie obsługiwać duże zbiory danych w Aspose.Cells?**  
 A5: Wykorzystaj możliwości przetwarzania danych Aspose, takie jak operacje zbiorcze i buforowanie, aby efektywnie zarządzać dużymi zbiorami danych.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Pobierać**: [Aspose.Cells dla .NET Pobieranie](https://releases.aspose.com/cells/net/)

@@ -152,16 +152,22 @@ public class AddDataAndSave {
 - 探索 Aspose.Cells 的進階功能。
 請隨意嘗試在您的專案中實施這些解決方案，看看它們如何增強您的資料管理工作流程！
 ## 常見問題部分
-**問題1：如何擷取 Aspose.Cells for Java 的版本？**
-A1：使用 `CellsHelper.getVersion()` 取得目前庫版本，幫助確保跨不同環境的兼容性。
-**問題 2：Excel 檔案中的 ISO 29500-2008 合規性是什麼？**
-A2：此標準可確保您的 Excel 工作簿嚴格遵守 Open XML 規範，從而增強互通性和一致性。
-**Q3：如何使用 Aspose.Cells for Java 將資料新增至特定儲存格？**
-A3：透過以下方式存取所需的儲存格 `sheet.getCells().get("CellAddress")` 並使用 `putValue()` 插入您的資料。
-**Q4：處理大型 Excel 檔案時需要考慮哪些效能問題？**
-A4：是的，考慮記憶體管理技術並分塊處理資料以獲得最佳效能。
-**問題5：在哪裡可以找到更多有關 Aspose.Cells for Java 的資源？**
-A5：訪問官方文檔 [Aspose 文檔](https://reference.aspose.com/cells/java/) 並探索下面列出的其他資源。
+
+**如何擷取 Aspose.Cells for Java 的版本？**  
+A: 使用 `CellsHelper.getVersion()` 取得目前庫版本，幫助確保跨不同環境的兼容性。
+
+**Excel 檔案中的 ISO 29500-2008 合規性是什麼？**  
+A: 此標準可確保您的 Excel 工作簿嚴格遵守 Open XML 規範，從而增強互通性和一致性。
+
+**如何使用 Aspose.Cells for Java 將資料新增至特定儲存格？**  
+A: 透過以下方式存取所需的儲存格 `sheet.getCells().get("CellAddress")` 並使用 `putValue()` 插入您的資料。
+
+**處理大型 Excel 檔案時需要考慮哪些效能問題？**  
+A: 是的，考慮記憶體管理技術並分塊處理資料以獲得最佳效能。
+
+**在哪裡可以找到更多有關 Aspose.Cells for Java 的資源？**  
+A: 訪問官方文檔 [Aspose 文檔](https://reference.aspose.com/cells/java/) 並探索下面列出的其他資源。
+
 ## 資源
 - **文件**：探索綜合指南和 API 參考 [Aspose 文檔](https://reference。aspose.com/cells/java/).
 - **下載**：從訪問最新版本的 Aspose.Cells for Java [下載頁面](https://releases.aspose.com/cells/java/)

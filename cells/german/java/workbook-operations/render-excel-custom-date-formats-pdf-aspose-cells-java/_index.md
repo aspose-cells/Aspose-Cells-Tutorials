@@ -114,16 +114,22 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie mit Aspose.Cells für Java E
 - Experimentieren Sie mit anderen Aspose.Cells-Funktionen wie Diagrammkonvertierung oder Arbeitsblattmanipulation.
 - Entdecken Sie zusätzliche Bibliotheken, die Ihren Arbeitsablauf ergänzen könnten.
 ## FAQ-Bereich
-**F1: Wie gehe ich mit unterschiedlichen Datumsformaten in verschiedenen Excel-Tabellen um?**
+
+**F1: Wie gehe ich mit unterschiedlichen Datumsformaten in verschiedenen Excel-Tabellen um?**  
 A1: Stellen Sie vor dem Speichern der Arbeitsmappe als PDF sicher, dass die Datumsformateinstellungen konsistent sind. Passen Sie die Datumsformate mithilfe der Zellenstilkonfigurationen an.
-**F2: Was ist, wenn meine PDF-Ausgabe anders aussieht als die Excel-Datei?**
+
+**F2: Was ist, wenn meine PDF-Ausgabe anders aussieht als die Excel-Datei?**  
 A2: Überprüfen Sie, ob benutzerdefinierte Datumsformate korrekt angewendet werden, und prüfen Sie die Rendering-Optionen von Aspose.Cells auf Abweichungen.
-**F3: Kann ich mehrere Excel-Dateien gleichzeitig konvertieren?**
+
+**F3: Kann ich mehrere Excel-Dateien gleichzeitig konvertieren?**  
 A3: Ja, durchlaufen Sie eine Sammlung von Excel-Dateien und wenden Sie den Konvertierungsprozess einzeln auf jede einzelne an.
-**F4: Ist es möglich, diese Konvertierung in Stapelprozessen zu automatisieren?**
+
+**F4: Ist es möglich, diese Konvertierung in Stapelprozessen zu automatisieren?**  
 A4: Absolut. Integrieren Sie diesen Java-Code mithilfe von Schedulern oder Tools zur Aufgabenautomatisierung in größere Batchverarbeitungssysteme.
-**F5: Wie erhalte ich Unterstützung, wenn Probleme auftreten?**
+
+**F5: Wie erhalte ich Unterstützung, wenn Probleme auftreten?**  
 A5: Besuchen Sie die Aspose-Foren für Community-Unterstützung oder wenden Sie sich direkt über die in den Ressourcen bereitgestellten Links zur Kaufseite an den Kundensupport.
+
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)
 - [Laden Sie Aspose.Cells herunter](https://releases.aspose.com/cells/java/)

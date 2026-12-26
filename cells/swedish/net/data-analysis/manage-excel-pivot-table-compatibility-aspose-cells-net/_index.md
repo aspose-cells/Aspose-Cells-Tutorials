@@ -138,16 +138,22 @@ Genom att följa den här guiden har du nu en solid grund för att hantera kompa
 - Upptäck ytterligare funktioner som att skapa diagram eller avancerad formatering.
 Redo att bemästra Excel-filhantering? Testa Aspose.Cells för .NET idag!
 ## FAQ-sektion
-**F: Kan jag använda Aspose.Cells för .NET utan licens?**
+
+**F: Kan jag använda Aspose.Cells för .NET utan licens?**  
 A: Ja, men med begränsningar. Att skaffa en tillfällig eller fullständig licens tar bort begränsningar och låser upp alla funktioner.
-**F: Hur hanterar jag kompatibilitetsproblem mellan olika Excel-versioner?**
+
+**F: Hur hanterar jag kompatibilitetsproblem mellan olika Excel-versioner?**  
 A: Använd `IsExcel2003Compatible` egenskap för att hantera datahantering i olika Excel-versioner.
-**F: Finns det stöd för att skapa diagram i Aspose.Cells?**
+
+**F: Finns det stöd för att skapa diagram i Aspose.Cells?**  
 A: Ja, den stöder ett brett utbud av diagramtyper och anpassningsalternativ.
-**F: Vad händer om jag stöter på fel med långa textsträngar?**
+
+**F: Vad händer om jag stöter på fel med långa textsträngar?**  
 A: Kontrollera `IsExcel2003Compatible` inställning; den avgör om texten ska avkortas eller inte.
-**F: Kan jag formatera celler i Excel-filer med Aspose.Cells?**
+
+**F: Kan jag formatera celler i Excel-filer med Aspose.Cells?**  
 A: Ja, du kan justera stilar som teckenstorlek, färg och använda radbrytning för att förbättra läsbarheten.
+
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)
 - [Ladda ner Aspose.Cells för .NET](https://releases.aspose.com/cells/net/)

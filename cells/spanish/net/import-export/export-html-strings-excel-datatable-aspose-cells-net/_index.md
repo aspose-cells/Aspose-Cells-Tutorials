@@ -106,16 +106,22 @@ Para un rendimiento óptimo:
 Este tutorial abordó la exportación de valores de cadena HTML desde celdas de Excel a una DataTable mediante Aspose.Cells para .NET. Esta herramienta optimiza la integración de datos de Excel con aplicaciones web, mejorando así la gestión dinámica de la información.
 Para una exploración más profunda, considere otras características como diseñar y formatear archivos de Excel mediante programación.
 ## Sección de preguntas frecuentes
-**P1: ¿Puedo exportar cadenas HTML desde varias hojas?**
+
+**¿Puedo exportar cadenas HTML desde varias hojas?**  
 Sí, itere sobre cada hoja de trabajo en el libro y aplique la `ExportDataTable` método con rangos ajustados.
-**P2: ¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
 Procese datos en fragmentos o utilice las capacidades de transmisión de Aspose.Cells para administrar el uso de la memoria de manera efectiva.
-**P3: ¿Qué pasa si mi archivo de Excel contiene fórmulas?**
+
+**¿Qué pasa si mi archivo de Excel contiene fórmulas?**  
 Aspose.Cells evalúa fórmulas y exporta los resultados como cadenas HTML, garantizando que se exporten los valores reales.
-**P4: ¿Existen limitaciones en el tamaño del rango de celdas para exportar?**
+
+**¿Existen limitaciones en el tamaño del rango de celdas para exportar?**  
 Si bien Aspose.Cells admite grandes conjuntos de datos, optimice los rangos de datos según las necesidades y los recursos de la aplicación.
-**Q5: ¿Cómo puedo personalizar aún más la salida de la cadena HTML?**
+
+**¿Cómo puedo personalizar aún más la salida de la cadena HTML?**  
 Explorar más `ExportTableOptions` configuraciones para adaptar la salida a requisitos específicos, como el estilo de celda o la conservación del formato.
+
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)
 - **Descargar**: [Página de lanzamientos](https://releases.aspose.com/cells/net/)

@@ -113,16 +113,22 @@ fstream.Close();
 - 探索 Aspose.Cells 的其他功能以增强您的应用程序。
 准备好尝试了吗？在您的下一个项目中实施该解决方案，看看Aspose.Cells如何增强您的数据保护功能！
 ## 常见问题解答部分
-**问题 1：如何自定义允许或不允许的操作？**
-A1：使用自定义权限 `Worksheet.Protection` 属性，例如 `AllowFormattingCell`， `AllowDeletingRow`， ETC。
-**问题 2：我可以将这些设置应用于工作簿中的所有工作表吗？**
-A2：是的，遍历每个工作表并根据需要设置保护。
-**问题 3：如果我稍后想取消对工作表的保护怎么办？**
-A3：使用 `Unprotect` 工作表对象上的方法。
-**问题 4：Aspose.Cells 免费试用版有什么限制吗？**
-A4：试用版可能有使用限制或水印。
-**Q5：保存文件时出现错误如何处理？**
-A5：围绕文件操作实现 try-catch 块，以优雅地管理异常。
+
+**如何自定义允许或不允许的操作？**  
+A: 使用自定义权限 `Worksheet.Protection` 属性，例如 `AllowFormattingCell`， `AllowDeletingRow`， ETC。
+
+**我可以将这些设置应用于工作簿中的所有工作表吗？**  
+A: 是的，遍历每个工作表并根据需要设置保护。
+
+**如果我稍后想取消对工作表的保护怎么办？**  
+A: 使用 `Unprotect` 工作表对象上的方法。
+
+**Aspose.Cells 免费试用版有什么限制吗？**  
+A: 试用版可能有使用限制或水印。
+
+**保存文件时出现错误如何处理？**  
+A: 围绕文件操作实现 try-catch 块，以优雅地管理异常。
+
 ## 资源
 - [Aspose.Cells for .NET文档](https://reference.aspose.com/cells/net/)
 - [下载 Aspose.Cells](https://releases.aspose.com/cells/net/)

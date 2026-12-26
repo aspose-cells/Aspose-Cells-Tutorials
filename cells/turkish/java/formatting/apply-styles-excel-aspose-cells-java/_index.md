@@ -177,16 +177,21 @@ Artık Aspose.Cells for Java kullanarak Excel dosyalarını programatik olarak b
 Becerilerinizi geliştirmeye devam etmek için, ek işlevleri keşfedin. [Aspose.Cells belgeleri](https://reference.aspose.com/cells/java/)Bu teknikleri projelerinizde uygulamaya çalışın ve etkilerini ilk elden görün.
 
 ## SSS Bölümü
-**1. Java için Aspose.Cells'i nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi Maven veya Gradle kullanın ve bağımlılığı proje yapılandırma dosyanıza ekleyin.
-**2. Aynı çalışma kitabında farklı stiller uygulayabilir miyim?**
-   - Evet, benzersiz niteliklere sahip birden fazla stil oluşturabilir ve bunları çeşitli hücrelere veya aralıklara uygulayabilirsiniz.
-**3. Daha sonra bir hücre stilinin sayı biçimini değiştirmek istersem ne olur?**
-   - Stil nesnesinin niteliklerini şu gibi yöntemleri kullanarak değiştirin: `setNumber()` ve sonra bunu tüm referanslarda güncelleyin.
-**4. Aspose.Cells ile büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**
-   - Yalnızca gerekli sayfaları yükleyin, stilleri toplu olarak uygulayın ve belleği boşaltmak için ihtiyaç duyulmayan nesneleri atın.
-**5. Tanımlayabileceğim stil sayısında herhangi bir sınırlama var mı?**
-   - Aspose.Cells geniş yelpazede stilleri desteklese de, kolay yönetim için bunları düzenli ve isimlendirilmiş tutmak en iyisidir.
+
+**1. Java için Aspose.Cells'i nasıl yüklerim?**  
+Yukarıda gösterildiği gibi Maven veya Gradle kullanın ve bağımlılığı proje yapılandırma dosyanıza ekleyin.
+
+**2. Aynı çalışma kitabında farklı stiller uygulayabilir miyim?**  
+Evet, benzersiz niteliklere sahip birden fazla stil oluşturabilir ve bunları çeşitli hücrelere veya aralıklara uygulayabilirsiniz.
+
+**3. Daha sonra bir hücre stilinin sayı biçimini değiştirmek istersem ne olur?**  
+Stil nesnesinin niteliklerini şu gibi yöntemleri kullanarak değiştirin: `setNumber()` ve sonra bunu tüm referanslarda güncelleyin.
+
+**4. Aspose.Cells ile büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**  
+Yalnızca gerekli sayfaları yükleyin, stilleri toplu olarak uygulayın ve belleği boşaltmak için ihtiyaç duyulmayan nesneleri atın.
+
+**5. Tanımlayabileceğim stil sayısında herhangi bir sınırlama var mı?**  
+Aspose.Cells geniş yelpazede stilleri desteklese de, kolay yönetim için bunları düzenli ve isimlendirilmiş tutmak en iyisidir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

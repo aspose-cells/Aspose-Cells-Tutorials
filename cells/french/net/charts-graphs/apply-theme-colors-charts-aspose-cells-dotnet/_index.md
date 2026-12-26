@@ -107,16 +107,22 @@ Dans ce tutoriel, vous avez appris à appliquer des couleurs de thème à des s�
 Les prochaines étapes pourraient inclure l’exploration d’options de personnalisation de graphiques supplémentaires ou l’intégration d’Aspose.Cells dans des flux de travail de traitement de données plus volumineux.
 Prêt à donner une nouvelle dimension à vos présentations Excel ? Essayez cette solution et découvrez comment elle transforme la visualisation de vos données !
 ## Section FAQ
-**Q1 : Puis-je appliquer des couleurs de thème à plusieurs graphiques dans un classeur ?**
-A1 : Oui, vous pouvez parcourir chaque graphique dans le `Charts` collection pour appliquer des paramètres similaires.
-**Q2 : Comment choisir différentes couleurs de thème pour différentes séries ?**
-A2 : Ajustez simplement le `ThemeColorType` et les valeurs d'opacité pour chaque série dans votre code.
-**Q3 : Est-il possible d'utiliser des couleurs personnalisées au lieu des couleurs du thème ?**
-A3 : Oui, vous pouvez définir des valeurs RVB personnalisées à l’aide du `CellsColor.Color` propriété.
-**Q4 : Que se passe-t-il si mon graphique ne montre aucun changement après l’application de la couleur du thème ?**
-A4 : Assurez-vous que l’index de votre série de graphiques est correct et que le type de remplissage est correctement défini sur solide.
-**Q5 : Comment mettre à jour les graphiques dans les applications en temps réel ?**
-A5 : Pour les mises à jour dynamiques, pensez à actualiser le classeur ou des graphiques spécifiques par programmation lorsque les données changent.
+
+**Q1: Puis-je appliquer des couleurs de thème à plusieurs graphiques dans un classeur ?**  
+A1: Oui, vous pouvez parcourir chaque graphique dans le `Charts` collection pour appliquer des paramètres similaires.
+
+**Q2: Comment choisir différentes couleurs de thème pour différentes séries ?**  
+A2: Ajustez simplement le `ThemeColorType` et les valeurs d'opacité pour chaque série dans votre code.
+
+**Q3: Est-il possible d'utiliser des couleurs personnalisées au lieu des couleurs du thème ?**  
+A3: Oui, vous pouvez définir des valeurs RVB personnalisées à l’aide du `CellsColor.Color` propriété.
+
+**Q4: Que se passe-t-il si mon graphique ne montre aucun changement après l’application de la couleur du thème ?**  
+A4: Assurez-vous que l’index de votre série de graphiques est correct et que le type de remplissage est correctement défini sur solide.
+
+**Q5: Comment mettre à jour les graphiques dans les applications en temps réel ?**  
+A5: Pour les mises à jour dynamiques, pensez à actualiser le classeur ou des graphiques spécifiques par programmation lorsque les données changent.
+
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)
 - **Télécharger**: [Dernières versions d'Aspose.Cells pour .NET](https://releases.aspose.com/cells/net/)

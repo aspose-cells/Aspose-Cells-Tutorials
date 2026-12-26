@@ -113,16 +113,22 @@ fstream.Close();
 - 探索 Aspose.Cells 的其他功能以增強您的應用程式。
 準備好嘗試了嗎？在您的下一個專案中實施該解決方案，看看 Aspose.Cells 如何增強您的資料保護能力！
 ## 常見問題部分
-**問題 1：如何自訂允許或不允許的操作？**
-A1：使用自訂權限 `Worksheet.Protection` 屬性，例如 `AllowFormattingCell`， `AllowDeletingRow`， ETC。
-**問題 2：我可以將這些設定套用到工作簿中的所有工作表嗎？**
-A2：是的，遍歷每個工作表並根據需要設定保護。
-**問題 3：如果我稍後想取消對工作表的保護怎麼辦？**
-A3：使用 `Unprotect` 工作表物件上的方法。
-**問題 4：Aspose.Cells 免費試用版有什麼限制嗎？**
-A4：試用版可能有使用限製或浮水印。
-**Q5：儲存檔案時發生錯誤如何處理？**
-A5：圍繞檔案操作實作 try-catch 區塊，以優雅地管理異常。
+
+**如何自訂允許或不允許的操作？**  
+A: 使用自訂權限 `Worksheet.Protection` 屬性，例如 `AllowFormattingCell`， `AllowDeletingRow`， ETC。
+
+**我可以將這些設定套用到工作簿中的所有工作表嗎？**  
+A: 是的，遍歷每個工作表並根據需要設定保護。
+
+**如果我稍後想取消對工作表的保護怎麼辦？**  
+A: 使用 `Unprotect` 工作表物件上的方法。
+
+**Aspose.Cells 免費試用版有什麼限制嗎？**  
+A: 試用版可能有使用限製或浮水印。
+
+**儲存檔案時發生錯誤如何處理？**  
+A: 圍繞檔案操作實作 try-catch 區塊，以優雅地管理異常。
+
 ## 資源
 - [Aspose.Cells for .NET文檔](https://reference.aspose.com/cells/net/)
 - [下載 Aspose.Cells](https://releases.aspose.com/cells/net/)

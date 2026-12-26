@@ -245,15 +245,18 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 
 **Q: How do I handle multiple charts in a single workbook?**  
 A: Iterate over `worksheet.getCharts()` and apply the same axis‑checking logic to each `Chart` object.  
+
 **Q: What if a chart lacks a category or value axis?**  
 A: You can create missing axes programmatically using the `Chart.getCategoryAxis()` or `Chart.getValueAxis()` methods and then configure them as needed.  
+
 **Q: Does Aspose.Cells support older Excel formats like `.xls` or macro‑enabled `.xlsm`?**  
 A: Yes—Aspose.Cells works with `.xls`, `.xlsx`, `.xlsm`, and many other spreadsheet formats.  
+
 **Q: How can I update an existing chart’s axes after verification?**  
 A: Modify axis properties (e.g., `setMaximum`, `setMinimum`, `setTitle`) via the `Axis` objects and then call `chart.updateChartData()` to apply changes.  
+
 **Q: What if my application processes very large workbooks?**  
 A: Use `WorkbookSettings` to enable memory‑optimized loading, and consider processing sheets in parallel with Java’s `ExecutorService`.  
-
 **Last Updated:** 2026-10-17  
 **Tested With:** Aspose.Cells 24.12 for Java  
 **Author:** Aspose

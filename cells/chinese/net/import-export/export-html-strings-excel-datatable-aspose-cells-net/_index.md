@@ -106,16 +106,22 @@ Console.WriteLine(dt.Rows[2][1].ToString());
 本教程介绍了如何使用 Aspose.Cells for .NET 将 Excel 单元格中的 HTML 字符串值导出到 DataTable。此工具可以简化 Excel 数据与 Web 应用程序的集成，从而增强动态信息管理。
 为了进一步探索，请考虑其他功能，例如以编程方式设置 Excel 文件的样式和格式。
 ## 常见问题解答部分
-**问题 1：我可以从多张工作表导出 HTML 字符串吗？**
+
+**我可以从多张工作表导出 HTML 字符串吗？**  
 是的，遍历工作簿中的每个工作表并应用 `ExportDataTable` 调整范围的方法。
-**问题2：如何高效处理大型Excel文件？**
+
+**如何高效处理大型Excel文件？**  
 分块处理数据或使用 Aspose.Cells 的流式传输功能来有效管理内存使用情况。
-**问题 3：如果我的 Excel 文件包含公式怎么办？**
+
+**如果我的 Excel 文件包含公式怎么办？**  
 Aspose.Cells 评估公式并将结果导出为 HTML 字符串，确保导出实际值。
-**问题 4：导出的单元格范围大小是否有限制？**
+
+**导出的单元格范围大小是否有限制？**  
 虽然 Aspose.Cells 支持大型数据集，但可以根据应用程序需求和资源优化数据范围。
-**Q5：如何进一步自定义HTML字符串输出？**
+
+**如何进一步自定义HTML字符串输出？**  
 探索更多 `ExportTableOptions` 设置以使输出满足特定要求（如单元格样式或格式保存）。
+
 ## 资源
 - **文档**： [Aspose.Cells for .NET参考](https://reference.aspose.com/cells/net/)
 - **下载**： [发布页面](https://releases.aspose.com/cells/net/)

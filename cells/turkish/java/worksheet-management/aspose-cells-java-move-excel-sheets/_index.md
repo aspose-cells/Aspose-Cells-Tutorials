@@ -106,16 +106,22 @@ Bu öğreticiyi takip ederek, Aspose.Cells for Java kullanarak Excel çalışma 
 ### Harekete Geçirici Mesaj
 Bu çözümleri bir sonraki projenizde uygulamaya çalışın ve Aspose.Cells'in Java uygulamaları içinde Excel kullanımını nasıl basitleştirebildiğine tanık olun. Bugün başlayın!
 ## SSS Bölümü
-**S1: Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-C1: Kaynak yönetimi için en iyi uygulamaları izleyerek bellek kullanımını optimize edin ve performansı artırmak için toplu işlemleri kullanmayı düşünün.
-**S2: Birden fazla çalışma sayfasını aynı anda taşıyabilir miyim?**
-C2: Birden fazla sayfayı aynı anda doğrudan taşıyamazsınız ancak bir dizi çalışma sayfası arasında gezinebilir ve bunları tek tek yeniden konumlandırabilirsiniz.
-**S3: Java için Aspose.Cells'i diğer kütüphanelere göre kullanmanın avantajları nelerdir?**
-C3: Aspose.Cells, Excel dosyalarının işlenmesi için yüksek performans ve güvenilirlikle kapsamlı özellikler sunar ve bu da onu kurumsal uygulamalar için ideal hale getirir.
-**S4: Aspose.Cells'i Maven/Gradle olmayan bir projeye nasıl yüklerim?**
-A4: JAR'ı şu adresten indirin: [Aspose web sitesi](https://releases.aspose.com/cells/java/) ve bunu projenizin sınıf yoluna manuel olarak ekleyin.
-**S5: Aspose.Cells ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**
-A5: Evet, şu adresten desteğe erişebilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9) veya yardım için müşteri hizmetleriyle iletişime geçin.
+
+**S1: Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Kaynak yönetimi için en iyi uygulamaları izleyerek bellek kullanımını optimize edin ve performansı artırmak için toplu işlemleri kullanmayı düşünün.
+
+**S2: Birden fazla çalışma sayfasını aynı anda taşıyabilir miyim?**  
+Birden fazla sayfayı aynı anda doğrudan taşıyamazsınız ancak bir dizi çalışma sayfası arasında gezinebilir ve bunları tek tek yeniden konumlandırabilirsiniz.
+
+**S3: Java için Aspose.Cells'i diğer kütüphanelere göre kullanmanın avantajları nelerdir?**  
+Aspose.Cells, Excel dosyalarının işlenmesi için yüksek performans ve güvenilirlikle kapsamlı özellikler sunar ve bu da onu kurumsal uygulamalar için ideal hale getirir.
+
+**S4: Aspose.Cells'i Maven/Gradle olmayan bir projeye nasıl yüklerim?**  
+JAR'ı şu adresten indirin: [Aspose web sitesi](https://releases.aspose.com/cells/java/) ve bunu projenizin sınıf yoluna manuel olarak ekleyin.
+
+**S5: Aspose.Cells ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, şu adresten desteğe erişebilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9) veya yardım için müşteri hizmetleriyle iletişime geçin.
+
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells hakkında daha fazla bilgi edinin](https://reference.aspose.com/cells/java/)
 - **İndirmek:** Aspose.Cells'in en son sürümünü edinin [Burada](https://releases.aspose.com/cells/java/)

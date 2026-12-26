@@ -166,11 +166,15 @@ Dengan mengikuti panduan ini, Anda telah membekali diri dengan pengetahuan untuk
 - Bereksperimenlah dengan mengintegrasikan Aspose.Cells ke dalam aplikasi .NET Anda yang sudah ada.
 - Pertimbangkan untuk membeli lisensi untuk penggunaan produksi jika Anda merasa alat ini sangat diperlukan.
 ## GYIK szekció
-**Q1: Bagaimana cara menginstal Aspose.Cells di proyek saya?**
+
+**Q1: Bagaimana cara menginstal Aspose.Cells di proyek saya?**  
 A1: Gunakan `.NET CLI` vagy `Package Manager Console` perintah untuk menambahkan Aspose.Cells sebagai dependensi dalam proyek .NET Anda.
-**Q2: Dapatkah saya menyesuaikan pemformatan sel dengan rumus menggunakan Aspose.Cells?**
+
+**Q2: Dapatkah saya menyesuaikan pemformatan sel dengan rumus menggunakan Aspose.Cells?**  
 A2: Ya, Anda dapat menerapkan gaya khusus dan menggunakan rumus secara bersamaan untuk mencapai hasil yang diinginkan.
-**Q3: Bagaimana cara mencari nilai dalam sel yang memiliki format khusus?**
+
+**Q3: Bagaimana cara mencari nilai dalam sel yang memiliki format khusus?**  
 A3: Használat `FindOptions` a `LookInType = LookInType.OriginalValues` opsi untuk menemukan nilai berdasarkan konten aslinya.
-**Q4: Apa saja praktik terbaik untuk mengoptimalkan kinerja saat bekerja dengan file Excel berukuran besar?**
+
+**Q4: Apa saja praktik terbaik untuk mengoptimalkan kinerja saat bekerja dengan file Excel berukuran besar?**  
 A4: Manfaatkan teknik manajemen memori yang efisien, minimalkan perhitungan ulang yang tidak perlu, dan manfaatkan metode Aspose.Cells untuk menangani data besar.

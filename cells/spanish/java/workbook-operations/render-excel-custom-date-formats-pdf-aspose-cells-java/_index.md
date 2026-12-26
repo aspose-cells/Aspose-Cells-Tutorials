@@ -114,16 +114,22 @@ Al manejar grandes conjuntos de datos o conversiones de gran volumen:
 - Experimente con otras funciones de Aspose.Cells como la conversión de gráficos o la manipulación de hojas de trabajo.
 - Explore bibliotecas adicionales que puedan complementar su flujo de trabajo.
 ## Sección de preguntas frecuentes
-**P1: ¿Cómo puedo manejar diferentes formatos de fecha en varias hojas de Excel?**
+
+**P1: ¿Cómo puedo manejar diferentes formatos de fecha en varias hojas de Excel?**  
 A1: Asegúrese de que la configuración del formato de fecha sea coherente antes de guardar el libro como PDF. Personalice los formatos de fecha mediante la configuración de estilos de celda.
-**P2: ¿Qué pasa si el resultado de mi PDF se ve diferente del archivo Excel?**
+
+**P2: ¿Qué pasa si el resultado de mi PDF se ve diferente del archivo Excel?**  
 A2: Verifique que los formatos de fecha personalizados se apliquen correctamente y verifique las opciones de representación de Aspose.Cells para detectar discrepancias.
-**P3: ¿Puedo convertir varios archivos de Excel a la vez?**
+
+**P3: ¿Puedo convertir varios archivos de Excel a la vez?**  
 A3: Sí, recorra una colección de archivos de Excel y aplique el proceso de conversión individualmente a cada uno.
-**P4: ¿Es posible automatizar esta conversión en procesos por lotes?**
+
+**P4: ¿Es posible automatizar esta conversión en procesos por lotes?**  
 A4: Por supuesto. Integre este código Java en sistemas de procesamiento por lotes más grandes mediante programadores o herramientas de automatización de tareas.
-**P5: ¿Cómo puedo obtener ayuda si encuentro problemas?**
+
+**P5: ¿Cómo puedo obtener ayuda si encuentro problemas?**  
 A5: Visite los foros de Aspose para obtener asistencia de la comunidad o comuníquese directamente con el servicio de atención al cliente a través de los enlaces de la página de compra que se encuentran en los recursos.
+
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Descargar Aspose.Cells](https://releases.aspose.com/cells/java/)

@@ -109,16 +109,22 @@ Al trabajar con Aspose.Cells en Java, tenga en cuenta lo siguiente para obtener 
 Ahora ya comprende cómo eliminar hojas de cálculo de un libro de Excel con Aspose.Cells para Java. Siguiendo esta guía, podrá automatizar y optimizar eficazmente sus procesos de gestión de datos.
 Para una mayor exploración, considere profundizar en otras características que ofrece Aspose.Cells, como la creación de gráficos o la aplicación de estilos mediante programación.
 ## Sección de preguntas frecuentes
-**P: ¿Cómo puedo eliminar varias hojas de trabajo a la vez?**
-A: Iterar a través de índices en un bucle para llamar `removeAt()` para cada hoja que desee eliminar.
-**P: ¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**
-R: Sí, Aspose ofrece bibliotecas para .NET, C++, Python y más. Consulta la [Sitio web de Aspose](https://reference.aspose.com/cells/java/) Para más detalles.
-**P: ¿Qué pasa si mi archivo está en un formato diferente (por ejemplo, XLSX)?**
-A: Aspose.Cells admite varios formatos de Excel, incluidos `.xlsx`Simplemente ajuste las rutas de sus archivos según corresponda.
-**P: ¿Cómo puedo manejar las excepciones durante las operaciones del libro de trabajo?**
-A: Use bloques try-catch para administrar excepciones y garantizar que los flujos se cierren en el `finally` Bloque para limpieza.
-**P: ¿Existe un límite en la cantidad de hojas de trabajo que puedo eliminar a la vez?**
-R: No, pero tenga en cuenta las implicaciones en el rendimiento al trabajar con libros de trabajo muy grandes.
+
+**P: ¿Cómo puedo eliminar varias hojas de trabajo a la vez?**  
+Iterar a través de índices en un bucle para llamar `removeAt()` para cada hoja que desee eliminar.
+
+**P: ¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**  
+Sí, Aspose ofrece bibliotecas para .NET, C++, Python y más. Consulta la [Sitio web de Aspose](https://reference.aspose.com/cells/java/) Para más detalles.
+
+**P: ¿Qué pasa si mi archivo está en un formato diferente (por ejemplo, XLSX)?**  
+Aspose.Cells admite varios formatos de Excel, incluidos `.xlsx`Simplemente ajuste las rutas de sus archivos según corresponda.
+
+**P: ¿Cómo puedo manejar las excepciones durante las operaciones del libro de trabajo?**  
+Use bloques try-catch para administrar excepciones y garantizar que los flujos se cierren en el `finally` Bloque para limpieza.
+
+**P: ¿Existe un límite en la cantidad de hojas de trabajo que puedo eliminar a la vez?**  
+No, pero tenga en cuenta las implicaciones en el rendimiento al trabajar con libros de trabajo muy grandes.
+
 ## Recursos
 Para obtener guías y documentación más completas:
 - **Documentación**: [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -107,16 +107,22 @@ Neste tutorial, você aprendeu a aplicar cores de tema a séries de gráficos no
 Os próximos passos podem incluir explorar opções adicionais de personalização de gráficos ou integrar o Aspose.Cells em fluxos de trabalho maiores de processamento de dados.
 Pronto para levar suas apresentações do Excel para o próximo nível? Experimente implementar esta solução e veja como ela transforma sua visualização de dados!
 ## Seção de perguntas frequentes
-**P1: Posso aplicar cores de tema a vários gráficos em uma pasta de trabalho?**
-A1: Sim, você pode percorrer cada gráfico no `Charts` coleção para aplicar configurações semelhantes.
-**P2: Como posso escolher cores de tema diferentes para séries diferentes?**
-A2: Basta ajustar o `ThemeColorType` e valores de opacidade para cada série dentro do seu código.
-**P3: É possível usar cores personalizadas em vez de cores temáticas?**
-R3: Sim, você pode definir valores RGB personalizados usando o `CellsColor.Color` propriedade.
-**P4: E se meu gráfico não mostrar nenhuma alteração depois de aplicar a cor do tema?**
-R4: Certifique-se de que o índice da série do seu gráfico esteja correto e que o tipo de preenchimento esteja definido corretamente como sólido.
-**P5: Como atualizo gráficos em aplicativos em tempo real?**
-R5: Para atualizações dinâmicas, considere atualizar a pasta de trabalho ou gráficos específicos programaticamente conforme os dados mudam.
+
+**P1: Posso aplicar cores de tema a vários gráficos em uma pasta de trabalho?**  
+Sim, você pode percorrer cada gráfico no `Charts` coleção para aplicar configurações semelhantes.
+
+**P2: Como posso escolher cores de tema diferentes para séries diferentes?**  
+Basta ajustar o `ThemeColorType` e valores de opacidade para cada série dentro do seu código.
+
+**P3: É possível usar cores personalizadas em vez de cores temáticas?**  
+Sim, você pode definir valores RGB personalizados usando o `CellsColor.Color` propriedade.
+
+**P4: E se meu gráfico não mostrar nenhuma alteração depois de aplicar a cor do tema?**  
+Certifique-se de que o índice da série do seu gráfico esteja correto e que o tipo de preenchimento esteja definido corretamente como sólido.
+
+**P5: Como atualizo gráficos em aplicativos em tempo real?**  
+Para atualizações dinâmicas, considere atualizar a pasta de trabalho ou gráficos específicos programaticamente conforme os dados mudam.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)
 - **Download**: [Últimos lançamentos do Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)

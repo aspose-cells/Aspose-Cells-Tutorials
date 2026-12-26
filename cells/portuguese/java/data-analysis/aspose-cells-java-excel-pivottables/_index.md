@@ -155,16 +155,21 @@ Você aprendeu a criar pastas de trabalho do Excel, preenchê-las com dados e ap
 Como próximos passos, explore outras funcionalidades do Aspose.Cells, como a criação de gráficos ou opções avançadas de formatação. Experimente esses recursos para aproveitar ao máximo o potencial da integração do Excel com seus aplicativos.
 
 ## Seção de perguntas frequentes
-**1. Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Otimize o uso da memória gerenciando os ciclos de vida dos objetos e considere dividir as tarefas em partes menores.
-**2. Posso usar o Aspose.Cells para Java em um aplicativo web?**
-   - Sim, ele pode ser integrado perfeitamente em aplicativos da web para gerar relatórios do Excel dinamicamente.
-**3. Há suporte para outros formatos de arquivo além do Excel?**
-   - O Aspose.Cells suporta uma variedade de formatos de planilha, incluindo CSV e PDF.
-**4. Como aplico formatação personalizada às células no Aspose.Cells?**
-   - Use o `Style` classe para personalizar a aparência da célula, como tamanho da fonte, cor e bordas.
-**5. O que devo fazer se encontrar erros durante a criação da Tabela Dinâmica?**
-   - Certifique-se de que seu intervalo de dados esteja definido corretamente e verifique se há discrepâncias nas configurações de campo.
+
+**1. Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Otimize o uso da memória gerenciando os ciclos de vida dos objetos e considere dividir as tarefas em partes menores.
+
+**2. Posso usar o Aspose.Cells para Java em um aplicativo web?**  
+Sim, ele pode ser integrado perfeitamente em aplicativos da web para gerar relatórios do Excel dinamicamente.
+
+**3. Há suporte para outros formatos de arquivo além do Excel?**  
+O Aspose.Cells suporta uma variedade de formatos de planilha, incluindo CSV e PDF.
+
+**4. Como aplico formatação personalizada às células no Aspose.Cells?**  
+Use o `Style` classe para personalizar a aparência da célula, como tamanho da fonte, cor e bordas.
+
+**5. O que devo fazer se encontrar erros durante a criação da Tabela Dinâmica?**  
+Certifique-se de que seu intervalo de dados esteja definido corretamente e verifique se há discrepâncias nas configurações de campo.
 
 ## Recursos
 - **Documentação:** [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

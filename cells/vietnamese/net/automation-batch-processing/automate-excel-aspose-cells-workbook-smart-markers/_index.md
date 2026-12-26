@@ -118,16 +118,22 @@ Bây giờ bạn đã có thể thoải mái thiết lập và sử dụng Aspos
 - Hãy cân nhắc việc tích hợp với các hệ thống khác để có giải pháp toàn diện.
 Hãy thử áp dụng những kỹ thuật này vào dự án của bạn để tận mắt chứng kiến lợi ích!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-A1: Sử dụng .NET CLI hoặc NuGet Package Manager như đã nêu ở trên. [Tải xuống tại đây](https://releases.aspose.com/cells/net/).
-**Câu hỏi 2: Đánh dấu thông minh trong Aspose.Cells là gì?**
-A2: Đánh dấu thông minh là trình giữ chỗ tự động chèn dữ liệu trong quá trình xử lý.
-**Câu hỏi 3: Tôi có thể xử lý các tập dữ liệu lớn bằng Aspose.Cells không?**
-A3: Có, nhưng hãy tối ưu hóa việc sử dụng bộ nhớ và xử lý hàng loạt để có hiệu suất tốt nhất.
-**Câu hỏi 4: Tôi có thể nhận trợ giúp ở đâu nếu gặp vấn đề?**
-A4: Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
-**Câu hỏi 5: Aspose.Cells dành cho .NET có hạn chế nào không?**
-A5: Mặc dù đa năng, nhưng nó có thể có những hạn chế dựa trên khả năng tương thích của phiên bản Excel. Kiểm tra tài liệu để biết chi tiết.
+
+**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+A: Sử dụng .NET CLI hoặc NuGet Package Manager như đã nêu ở trên. [Tải xuống tại đây](https://releases.aspose.com/cells/net/).
+
+**Câu hỏi 2: Đánh dấu thông minh trong Aspose.Cells là gì?**  
+A: Đánh dấu thông minh là trình giữ chỗ tự động chèn dữ liệu trong quá trình xử lý.
+
+**Câu hỏi 3: Tôi có thể xử lý các tập dữ liệu lớn bằng Aspose.Cells không?**  
+A: Có, nhưng hãy tối ưu hóa việc sử dụng bộ nhớ và xử lý hàng loạt để có hiệu suất tốt nhất.
+
+**Câu hỏi 4: Tôi có thể nhận trợ giúp ở đâu nếu gặp vấn đề?**  
+A: Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
+
+**Câu hỏi 5: Aspose.Cells dành cho .NET có hạn chế nào không?**  
+A: Mặc dù đa năng, nhưng nó có thể có những hạn chế dựa trên khả năng tương thích của phiên bản Excel. Kiểm tra tài liệu để biết chi tiết.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose Cells .NET](https://reference.aspose.com/cells/net/)
 - **Tải về**: [Bản phát hành mới nhất](https://releases.aspose.com/cells/net/)

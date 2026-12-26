@@ -166,11 +166,15 @@ Bằng cách làm theo hướng dẫn này, bạn đã trang bị cho mình ki�
 - Thử nghiệm tích hợp Aspose.Cells vào các ứng dụng .NET hiện có của bạn.
 - Hãy cân nhắc mua giấy phép sử dụng cho mục đích sản xuất nếu bạn thấy công cụ này là cần thiết.
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**
-A1: Sử dụng `.NET CLI` hoặc `Package Manager Console` lệnh để thêm Aspose.Cells làm thành phần phụ thuộc trong dự án .NET của bạn.
-**Câu hỏi 2: Tôi có thể tùy chỉnh định dạng ô bằng công thức bằng Aspose.Cells không?**
-A2: Có, bạn có thể áp dụng các kiểu tùy chỉnh và sử dụng công thức đồng thời để đạt được kết quả mong muốn.
-**Câu hỏi 3: Làm thế nào để tìm kiếm giá trị trong các ô có định dạng tùy chỉnh?**
-A3: Sử dụng `FindOptions` với `LookInType = LookInType.OriginalValues` tùy chọn xác định giá trị dựa trên nội dung gốc của chúng.
-**Câu hỏi 4: Một số biện pháp tốt nhất để tối ưu hóa hiệu suất khi làm việc với các tệp Excel lớn là gì?**
-A4: Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả, giảm thiểu các tính toán lại không cần thiết và tận dụng các phương pháp của Aspose.Cells để xử lý dữ liệu lớn.
+
+**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
+A: Sử dụng `.NET CLI` hoặc `Package Manager Console` lệnh để thêm Aspose.Cells làm thành phần phụ thuộc trong dự án .NET của bạn.
+
+**Câu hỏi 2: Tôi có thể tùy chỉnh định dạng ô bằng công thức bằng Aspose.Cells không?**  
+A: Có, bạn có thể áp dụng các kiểu tùy chỉnh và sử dụng công thức đồng thời để đạt được kết quả mong muốn.
+
+**Câu hỏi 3: Làm thế nào để tìm kiếm giá trị trong các ô có định dạng tùy chỉnh?**  
+A: Sử dụng `FindOptions` với `LookInType = LookInType.OriginalValues` tùy chọn xác định giá trị dựa trên nội dung gốc của chúng.
+
+**Câu hỏi 4: Một số biện pháp tốt nhất để tối ưu hóa hiệu suất khi làm việc với các tệp Excel lớn là gì?**  
+A: Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả, giảm thiểu các tính toán lại không cần thiết và tận dụng các phương pháp của Aspose.Cells để xử lý dữ liệu lớn.

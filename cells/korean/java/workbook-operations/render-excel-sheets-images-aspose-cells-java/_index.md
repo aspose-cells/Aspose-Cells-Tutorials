@@ -121,16 +121,22 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 ## 결론
 Java에서 Aspose.Cells를 사용하여 Excel 시트를 이미지로 렌더링하는 방법을 배웠습니다. `BufferedImage` PNG로 저장하면 이제 강력한 시각적 데이터 표현 기술을 갖추게 됩니다. Aspose.Cells 기능을 계속 탐색하고 프로젝트에 통합하여 원활한 데이터 시각화를 구현하세요.
 ## FAQ 섹션
-**1. 대용량 Excel 파일을 처리하는 가장 좋은 방법은 무엇입니까?**
-   - 메모리 효율적인 처리를 위해 최신 버전의 Aspose.Cells에서 제공되는 스트리밍 API를 활용하세요.
-**2. 전체 워크시트 대신 특정 셀 범위만 렌더링할 수 있나요?**
-   - 네, 맞춤설정 가능합니다 `SheetRender` 셀 범위를 지정하는 옵션입니다.
-**3. 이미지 출력 형식을 어떻게 변경합니까?**
-   - 수정하다 `ImageIO.write()` 이 메서드의 두 번째 매개변수는 "jpg"나 "bmp"와 같은 형식을 지정합니다.
-**4. 렌더링된 이미지가 흐릿하면 어떻게 해야 하나요?**
-   - DPI 설정 조정 `ImageOrPrintOptions` 더 높은 해상도의 출력을 위해.
-**5. Aspose.Cells의 렌더링 문제를 어떻게 해결할 수 있나요?**
-   - 로그를 확인하고 올바른 버전 호환성을 확인하고 다음을 참조하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
+
+**1. 대용량 Excel 파일을 처리하는 가장 좋은 방법은 무엇입니까?**  
+메모리 효율적인 처리를 위해 최신 버전의 Aspose.Cells에서 제공되는 스트리밍 API를 활용하세요.
+
+**2. 전체 워크시트 대신 특정 셀 범위만 렌더링할 수 있나요?**  
+네, 맞춤설정 가능합니다 `SheetRender` 셀 범위를 지정하는 옵션입니다.
+
+**3. 이미지 출력 형식을 어떻게 변경합니까?**  
+수정하다 `ImageIO.write()` 이 메서드의 두 번째 매개변수는 "jpg"나 "bmp"와 같은 형식을 지정합니다.
+
+**4. 렌더링된 이미지가 흐릿하면 어떻게 해야 하나요?**  
+DPI 설정 조정 `ImageOrPrintOptions` 더 높은 해상도의 출력을 위해.
+
+**5. Aspose.Cells의 렌더링 문제를 어떻게 해결할 수 있나요?**  
+로그를 확인하고 올바른 버전 호환성을 확인하고 다음을 참조하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
+
 ## 자원
 - **선적 서류 비치:** [Aspose.Cells Java 참조](https://reference.aspose.com/cells/java/)
 - **다운로드:** [출시 페이지](https://releases.aspose.com/cells/java/)

@@ -107,16 +107,22 @@ Trong hướng dẫn này, bạn đã học cách áp dụng màu chủ đề ch
 Các bước tiếp theo có thể bao gồm khám phá các tùy chọn tùy chỉnh biểu đồ bổ sung hoặc tích hợp Aspose.Cells vào quy trình xử lý dữ liệu lớn hơn.
 Bạn đã sẵn sàng đưa bài thuyết trình Excel của mình lên một tầm cao mới chưa? Hãy thử triển khai giải pháp này và xem nó biến đổi hình ảnh dữ liệu của bạn như thế nào!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể áp dụng màu chủ đề cho nhiều biểu đồ trong một bảng tính không?**
-A1: Có, bạn có thể lặp qua từng biểu đồ trong `Charts` bộ sưu tập để áp dụng các thiết lập tương tự.
-**Câu hỏi 2: Làm thế nào để chọn màu chủ đề khác nhau cho các series khác nhau?**
-A2: Chỉ cần điều chỉnh `ThemeColorType` và giá trị độ mờ đục cho mỗi chuỗi trong mã của bạn.
-**Câu hỏi 3: Có thể sử dụng màu tùy chỉnh thay cho màu chủ đề không?**
-A3: Có, bạn có thể thiết lập các giá trị RGB tùy chỉnh bằng cách sử dụng `CellsColor.Color` tài sản.
-**Câu hỏi 4: Tôi phải làm sao nếu biểu đồ của tôi không hiển thị bất kỳ thay đổi nào sau khi áp dụng màu chủ đề?**
-A4: Đảm bảo rằng chỉ mục chuỗi biểu đồ của bạn là chính xác và kiểu tô được đặt đúng thành dạng đặc.
-**Câu hỏi 5: Làm thế nào để cập nhật biểu đồ trong các ứng dụng thời gian thực?**
-A5: Đối với các cập nhật động, hãy cân nhắc làm mới sổ làm việc hoặc biểu đồ cụ thể theo chương trình khi dữ liệu thay đổi.
+
+**Câu hỏi 1: Tôi có thể áp dụng màu chủ đề cho nhiều biểu đồ trong một bảng tính không?**  
+A: Có, bạn có thể lặp qua từng biểu đồ trong `Charts` bộ sưu tập để áp dụng các thiết lập tương tự.
+
+**Câu hỏi 2: Làm thế nào để chọn màu chủ đề khác nhau cho các series khác nhau?**  
+A: Chỉ cần điều chỉnh `ThemeColorType` và giá trị độ mờ đục cho mỗi chuỗi trong mã của bạn.
+
+**Câu hỏi 3: Có thể sử dụng màu tùy chỉnh thay cho màu chủ đề không?**  
+A: Có, bạn có thể thiết lập các giá trị RGB tùy chỉnh bằng cách sử dụng `CellsColor.Color` tài sản.
+
+**Câu hỏi 4: Tôi phải làm sao nếu biểu đồ của tôi không hiển thị bất kỳ thay đổi nào sau khi áp dụng màu chủ đề?**  
+A: Đảm bảo rằng chỉ mục chuỗi biểu đồ của bạn là chính xác và kiểu tô được đặt đúng thành dạng đặc.
+
+**Câu hỏi 5: Làm thế nào để cập nhật biểu đồ trong các ứng dụng thời gian thực?**  
+A: Đối với các cập nhật động, hãy cân nhắc làm mới sổ làm việc hoặc biểu đồ cụ thể theo chương trình khi dữ liệu thay đổi.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)
 - **Tải về**: [Phiên bản mới nhất của Aspose.Cells cho .NET](https://releases.aspose.com/cells/net/)

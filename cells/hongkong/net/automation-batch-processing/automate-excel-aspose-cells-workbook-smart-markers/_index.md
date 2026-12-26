@@ -118,16 +118,22 @@ Aspose.Cells for .NET 可以在各種實際場景中使用：
 - 考慮與其他系統整合以獲得全面的解決方案。
 嘗試在您的專案中實施這些技術，親眼見證其好處！
 ## 常見問題部分
-**問題1：如何安裝 Aspose.Cells for .NET？**
-A1：使用上面概述的 .NET CLI 或 NuGet 套件管理器。 [點此下載](https://releases。aspose.com/cells/net/).
-**Q2：Aspose.Cells 中的智慧標記是什麼？**
-A2：智慧標記是在處理過程中動態插入資料的佔位符。
-**問題3：我可以使用 Aspose.Cells 處理大型資料集嗎？**
-A3：是的，但要優化記憶體使用和批次以獲得最佳效能。
-**Q4：如果我遇到問題，我可以在哪裡獲得協助？**
-A4：參觀 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
-**問題5：Aspose.Cells for .NET 有限制嗎？**
-A5：雖然功能多樣，但可能受到基於 Excel 版本相容性的限制。請查看文件以了解詳細資訊。
+
+**如何安裝 Aspose.Cells for .NET？**  
+A: 使用上面概述的 .NET CLI 或 NuGet 套件管理器。 [點此下載](https://releases。aspose.com/cells/net/).
+
+**Aspose.Cells 中的智慧標記是什麼？**  
+A: 智慧標記是在處理過程中動態插入資料的佔位符。
+
+**我可以使用 Aspose.Cells 處理大型資料集嗎？**  
+A: 是的，但要優化記憶體使用和批次以獲得最佳效能。
+
+**如果我遇到問題，我可以在哪裡獲得協助？**  
+A: 參觀 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
+
+**Aspose.Cells for .NET 有限制嗎？**  
+A: 雖然功能多樣，但可能受到基於 Excel 版本相容性的限制。請查看文件以了解詳細資訊。
+
 ## 資源
 - **文件**： [Aspose Cells .NET 參考](https://reference.aspose.com/cells/net/)
 - **下載**： [最新發布](https://releases.aspose.com/cells/net/)

@@ -114,16 +114,22 @@ Congratulazioni! Hai imparato a usare Aspose.Cells per Java per convertire in mo
 - Sperimenta altre funzionalità di Aspose.Cells come la conversione di grafici o la manipolazione di fogli di lavoro.
 - Esplora librerie aggiuntive che potrebbero integrare il tuo flusso di lavoro.
 ## Sezione FAQ
-**D1: Come posso gestire i diversi formati di data nei vari fogli Excel?**
+
+**D1: Come posso gestire i diversi formati di data nei vari fogli Excel?**  
 A1: Assicurarsi che le impostazioni del formato della data siano coerenti prima di salvare la cartella di lavoro in PDF. Personalizzare i formati della data utilizzando le configurazioni degli stili di cella.
-**D2: Cosa succede se il mio output PDF appare diverso dal file Excel?**
+
+**D2: Cosa succede se il mio output PDF appare diverso dal file Excel?**  
 A2: Verificare che i formati data personalizzati siano applicati correttamente e controllare le opzioni di rendering di Aspose.Cells per eventuali discrepanze.
-**D3: Posso convertire più file Excel contemporaneamente?**
+
+**D3: Posso convertire più file Excel contemporaneamente?**  
 A3: Sì, esegui un ciclo su una raccolta di file Excel e applica il processo di conversione individualmente a ciascuno di essi.
-**D4: È possibile automatizzare questa conversione nei processi batch?**
+
+**D4: È possibile automatizzare questa conversione nei processi batch?**  
 A4: Assolutamente. Integrare questo codice Java in sistemi di elaborazione batch più ampi utilizzando scheduler o strumenti di automazione delle attività.
-**D5: Come posso ottenere assistenza se riscontro problemi?**
+
+**D5: Come posso ottenere assistenza se riscontro problemi?**  
 A5: Visita i forum di Aspose per ricevere assistenza dalla community oppure contatta direttamente l'assistenza clienti tramite i link alla pagina di acquisto forniti nelle risorse.
+
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Scarica Aspose.Cells](https://releases.aspose.com/cells/java/)

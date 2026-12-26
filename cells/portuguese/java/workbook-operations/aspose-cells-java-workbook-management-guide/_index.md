@@ -152,16 +152,22 @@ Neste tutorial, você aprendeu a gerenciar versões e formatos de pastas de trab
 - Explore recursos avançados do Aspose.Cells.
 Sinta-se à vontade para tentar implementar essas soluções em seus projetos e veja como elas podem aprimorar seus fluxos de trabalho de gerenciamento de dados!
 ## Seção de perguntas frequentes
-**T1: Como faço para recuperar a versão do Aspose.Cells para Java?**
-A1: Usar `CellsHelper.getVersion()` para buscar a versão atual da biblioteca, ajudando a garantir a compatibilidade entre diferentes ambientes.
-**P2: O que é conformidade com a ISO 29500-2008 em arquivos do Excel?**
-R2: Este padrão garante que suas pastas de trabalho do Excel estejam em estrita conformidade com as especificações do Open XML, melhorando a interoperabilidade e a consistência.
-**T3: Como posso adicionar dados a uma célula específica usando o Aspose.Cells para Java?**
-A3: Acesse a célula desejada via `sheet.getCells().get("CellAddress")` e usar `putValue()` para inserir seus dados.
-**T4: Há alguma consideração de desempenho ao lidar com arquivos grandes do Excel?**
-R4: Sim, considere técnicas de gerenciamento de memória e processe dados em blocos para obter um desempenho ideal.
-**P5: Onde posso encontrar mais recursos sobre o Aspose.Cells para Java?**
-A5: Visite a documentação oficial em [Documentação Aspose](https://reference.aspose.com/cells/java/) e explore recursos adicionais listados abaixo.
+
+**Como faço para recuperar a versão do Aspose.Cells para Java?**  
+Usar `CellsHelper.getVersion()` para buscar a versão atual da biblioteca, ajudando a garantir a compatibilidade entre diferentes ambientes.
+
+**O que é conformidade com a ISO 29500-2008 em arquivos do Excel?**  
+Este padrão garante que suas pastas de trabalho do Excel estejam em estrita conformidade com as especificações do Open XML, melhorando a interoperabilidade e a consistência.
+
+**Como posso adicionar dados a uma célula específica usando o Aspose.Cells para Java?**  
+Acesse a célula desejada via `sheet.getCells().get("CellAddress")` e usar `putValue()` para inserir seus dados.
+
+**Há alguma consideração de desempenho ao lidar com arquivos grandes do Excel?**  
+Sim, considere técnicas de gerenciamento de memória e processe dados em blocos para obter um desempenho ideal.
+
+**Onde posso encontrar mais recursos sobre o Aspose.Cells para Java?**  
+Visite a documentação oficial em [Documentação Aspose](https://reference.aspose.com/cells/java/) e explore recursos adicionais listados abaixo.
+
 ## Recursos
 - **Documentação**: Explore guias abrangentes e referências de API em [Documentação Aspose](https://reference.aspose.com/cells/java/).
 - **Download**: Acesse a versão mais recente do Aspose.Cells para Java em [Página de downloads](https://releases.aspose.com/cells/java/)

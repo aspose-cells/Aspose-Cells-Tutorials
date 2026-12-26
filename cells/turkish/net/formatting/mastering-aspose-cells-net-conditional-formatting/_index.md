@@ -131,16 +131,22 @@ Artık Aspose.Cells for .NET kullanarak Excel'de dinamik ve güçlü koşullu bi
 - Bu teknikleri daha büyük projelere veya iş akışlarına entegre edin.
 - Aspose.Cells içindeki diğer özelleştirme seçeneklerini keşfedin.
 ## SSS Bölümü
-**1. Aspose.Cells for .NET nedir?**
+
+**1. Aspose.Cells for .NET nedir?**  
 Aspose.Cells for .NET, geliştiricilerin C# kullanarak Excel elektronik tablolarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve işlemelerine olanak tanıyan bir kütüphanedir.
-**2. Koşullu biçimlendirmeyi birden fazla sayfaya aynı anda nasıl uygulayabilirim?**
+
+**2. Koşullu biçimlendirmeyi birden fazla sayfaya aynı anda nasıl uygulayabilirim?**  
 Çalışma kitabındaki her çalışma sayfasını yineleyin ve istediğiniz koşullu biçimleri ayrı ayrı uygulayın.
-**3. Önceden tanımlanmış seçeneklerin ötesinde simge setlerini özelleştirebilir miyim?**
+
+**3. Önceden tanımlanmış seçeneklerin ötesinde simge setlerini özelleştirebilir miyim?**  
 Aspose.Cells şu anda önceden tanımlanmış bir simge seti sunuyor; ancak diğer özellikleri yaratıcı bir şekilde birleştirerek özel simgeler de simüle edebilirsiniz.
-**4. .NET Core veya .NET 6+ desteği var mı?**
+
+**4. .NET Core veya .NET 6+ desteği var mı?**  
 Evet, Aspose.Cells .NET Core ve .NET 6+ dahil olmak üzere tüm modern .NET framework'leriyle uyumludur.
-**5. Aspose.Cells'in daha gelişmiş kullanım örneklerini nerede bulabilirim?**
+
+**5. Aspose.Cells'in daha gelişmiş kullanım örneklerini nerede bulabilirim?**  
 Ziyaret edin [Aspose.Cells GitHub deposu](https://github.com/aspose-cells) Kapsamlı bir kod örnekleri ve kullanım örnekleri koleksiyonu için.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)
 - **İndirmek**: [Aspose.Cells İndirmeleri](https://releases.aspose.com/cells/net/)

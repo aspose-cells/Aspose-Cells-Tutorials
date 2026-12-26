@@ -98,16 +98,22 @@ workbook.Save(dir + "output.xls");
 现在，您已经掌握了如何使用 Aspose.Cells for .NET 取消隐藏行和列，从而增强您的 Excel 文件操作能力。掌握这些知识后，您可以高效地管理电子表格中的隐藏数据，从而简化跨应用程序的工作流程。
 准备好进一步了解吗？探索 Aspose.Cells 的更多功能，深入了解 [官方文档](https://reference。aspose.com/cells/net/).
 ## 常见问题解答部分
-**问：我可以一次取消隐藏多行或多列吗？**
-答：是的，您可以循环索引并调用 `UnhideRow` 或者 `UnhideColumn` 每一个。
-**问：没有付费许可证可以使用 Aspose.Cells 吗？**
-答：您可以利用免费试用版进行测试，但有一些限制。
-**问：Aspose.Cells 支持哪些文件格式？**
-答：它支持多种格式，包括XLS，XLSX和CSV。
-**问：如何高效地处理大型 Excel 文件？**
-答：考虑将任务分解为更小的操作，并通过适当管理流和对象来优化资源使用。
-**问：在哪里可以找到 Aspose.Cells 功能的更多高级示例？**
-答：探索 [Aspose.Cells GitHub 存储库](https://github.com/aspose-cells) 以获得全面的代码示例。
+
+**问: 我可以一次取消隐藏多行或多列吗？**  
+答: 是的，您可以循环索引并调用 `UnhideRow` 或者 `UnhideColumn` 每一个。
+
+**问: 没有付费许可证可以使用 Aspose.Cells 吗？**  
+答: 您可以利用免费试用版进行测试，但有一些限制。
+
+**问: Aspose.Cells 支持哪些文件格式？**  
+答: 它支持多种格式，包括XLS，XLSX和CSV。
+
+**问: 如何高效地处理大型 Excel 文件？**  
+答: 考虑将任务分解为更小的操作，并通过适当管理流和对象来优化资源使用。
+
+**问: 在哪里可以找到 Aspose.Cells 功能的更多高级示例？**  
+答: 探索 [Aspose.Cells GitHub 存储库](https://github.com/aspose-cells) 以获得全面的代码示例。
+
 ## 资源
 - **文档**： [Aspose.Cells文档](https://reference.aspose.com/cells/net/)
 - **下载**： [获取 Aspose.Cells](https://releases.aspose.com/cells/net/)

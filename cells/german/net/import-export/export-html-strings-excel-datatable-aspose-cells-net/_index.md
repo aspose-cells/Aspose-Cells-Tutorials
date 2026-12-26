@@ -106,16 +106,22 @@ Für optimale Leistung:
 Dieses Tutorial behandelte den Export von HTML-String-Werten aus Excel-Zellen in eine DataTable mit Aspose.Cells für .NET. Dieses Tool vereinfacht die Integration von Excel-Daten in Webanwendungen und verbessert so das dynamische Informationsmanagement.
 Berücksichtigen Sie zur weiteren Erkundung auch andere Funktionen wie das programmgesteuerte Gestalten und Formatieren von Excel-Dateien.
 ## FAQ-Bereich
-**F1: Kann ich HTML-Strings aus mehreren Blättern exportieren?**
+
+**F1: Kann ich HTML-Strings aus mehreren Blättern exportieren?**  
 Ja, iterieren Sie über jedes Arbeitsblatt in der Arbeitsmappe und wenden Sie die `ExportDataTable` Methode mit angepassten Bereichen.
-**F2: Wie gehe ich effizient mit großen Excel-Dateien um?**
+
+**F2: Wie gehe ich effizient mit großen Excel-Dateien um?**  
 Verarbeiten Sie Daten in Blöcken oder verwenden Sie die Streaming-Funktionen von Aspose.Cells, um die Speichernutzung effektiv zu verwalten.
-**F3: Was ist, wenn meine Excel-Datei Formeln enthält?**
+
+**F3: Was ist, wenn meine Excel-Datei Formeln enthält?**  
 Aspose.Cells wertet Formeln aus und exportiert die Ergebnisse als HTML-Strings, um sicherzustellen, dass tatsächliche Werte exportiert werden.
-**F4: Gibt es Einschränkungen hinsichtlich der Zellbereichsgröße für den Export?**
+
+**F4: Gibt es Einschränkungen hinsichtlich der Zellbereichsgröße für den Export?**  
 Während Aspose.Cells große Datensätze unterstützt, optimieren Sie Datenbereiche basierend auf Anwendungsanforderungen und Ressourcen.
-**F5: Wie passe ich die HTML-String-Ausgabe weiter an?**
+
+**F5: Wie passe ich die HTML-String-Ausgabe weiter an?**  
 Entdecken Sie weitere `ExportTableOptions` Einstellungen, um die Ausgabe an bestimmte Anforderungen wie Zellenstil oder Formaterhaltung anzupassen.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells für .NET-Referenz](https://reference.aspose.com/cells/net/)
 - **Herunterladen**: [Seite „Veröffentlichungen“](https://releases.aspose.com/cells/net/)

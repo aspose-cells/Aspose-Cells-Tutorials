@@ -121,16 +121,22 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 ## Következtetés
 Megtanultad, hogyan jeleníthetsz meg Excel-táblázatokat képként az Aspose.Cells segítségével Java-ban. Egy ... létrehozásától kezdve `BufferedImage` A PNG formátumban történő mentéssel most már hatékony vizuális adatábrázolási technikákkal rendelkezel. Folytasd az Aspose.Cells funkcióinak felfedezését, és integráld őket projektjeidbe a zökkenőmentes adatvizualizáció érdekében.
 ## GYIK szekció
-**1. Mi a legjobb módja a nagy Excel fájlok kezelésének?**
-   - Használja az Aspose.Cells újabb verzióiban elérhető streaming API-kat a memóriahatékony feldolgozáshoz.
-**2. Megjeleníthetek adott cellatartományokat teljes munkalapok helyett?**
-   - Igen, testreszabás `SheetRender` cellatartományok megadására szolgáló beállítások.
-**3. Hogyan tudom megváltoztatni a kép kimeneti formátumát?**
-   - Módosítsa a `ImageIO.write()` a metódus második paraméterét olyan formátumokra, mint a "jpg" vagy a "bmp".
-**4. Mi van, ha a renderelt képeim elmosódottak?**
-   - DPI-beállítások módosítása itt: `ImageOrPrintOptions` nagyobb felbontású kimenetekhez.
-**5. Hogyan tudom elhárítani a renderelési problémákat az Aspose.Cells használatával?**
-   - Ellenőrizze a naplókat, biztosítsa a megfelelő verziókompatibilitást, és konzultáljon a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
+
+**1. Mi a legjobb módja a nagy Excel fájlok kezelésének?**  
+Használja az Aspose.Cells újabb verzióiban elérhető streaming API-kat a memóriahatékony feldolgozáshoz.
+
+**2. Megjeleníthetek adott cellatartományokat teljes munkalapok helyett?**  
+Igen, testreszabás `SheetRender` cellatartományok megadására szolgáló beállítások.
+
+**3. Hogyan tudom megváltoztatni a kép kimeneti formátumát?**  
+Módosítsa a `ImageIO.write()` a metódus második paraméterét olyan formátumokra, mint a "jpg" vagy a "bmp".
+
+**4. Mi van, ha a renderelt képeim elmosódottak?**  
+DPI-beállítások módosítása itt: `ImageOrPrintOptions` nagyobb felbontású kimenetekhez.
+
+**5. Hogyan tudom elhárítani a renderelési problémákat az Aspose.Cells használatával?**  
+Ellenőrizze a naplókat, biztosítsa a megfelelő verziókompatibilitást, és konzultáljon a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)
 - **Letöltés:** [Kiadások oldala](https://releases.aspose.com/cells/java/)

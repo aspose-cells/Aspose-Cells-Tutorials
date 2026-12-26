@@ -152,9 +152,12 @@ Bây giờ bạn đã nắm vững những điều cơ bản về cách thêm v�
 Để tiếp tục khám phá các khả năng của Aspose.Cells, hãy cân nhắc tìm hiểu sâu hơn về các tính năng nâng cao hơn như thao tác dữ liệu và tạo biểu đồ.
 Sẵn sàng để thực hiện giải pháp này? Hãy đến [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết thêm tài liệu học tập và ví dụ.
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Aspose.Cells dành cho Java là gì?**
-A1: Đây là thư viện cho phép các nhà phát triển tạo, sửa đổi và quản lý các tệp Excel theo cách lập trình trong các ứng dụng Java.
-**Câu hỏi 2: Làm thế nào để cài đặt Aspose.Cells cho dự án của tôi?**
-A2: Sử dụng các phụ thuộc Maven hoặc Gradle như đã trình bày trước đó và đảm bảo bạn có thiết lập JDK phù hợp.
-**Câu hỏi 3: Tôi có thể thêm nhiều tác giả để bình luận không?**
-A3: Có, bạn có thể thêm nhiều tác giả để xử lý nhiều người bình luận khác nhau trong bảng tính Excel của mình.
+
+**Câu hỏi 1: Aspose.Cells dành cho Java là gì?**  
+A: Đây là thư viện cho phép các nhà phát triển tạo, sửa đổi và quản lý các tệp Excel theo cách lập trình trong các ứng dụng Java.
+
+**Câu hỏi 2: Làm thế nào để cài đặt Aspose.Cells cho dự án của tôi?**  
+A: Sử dụng các phụ thuộc Maven hoặc Gradle như đã trình bày trước đó và đảm bảo bạn có thiết lập JDK phù hợp.
+
+**Câu hỏi 3: Tôi có thể thêm nhiều tác giả để bình luận không?**  
+A: Có, bạn có thể thêm nhiều tác giả để xử lý nhiều người bình luận khác nhau trong bảng tính Excel của mình.

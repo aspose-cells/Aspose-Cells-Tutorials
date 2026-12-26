@@ -98,16 +98,22 @@ Nagy kiterjedésű Excel-fájlok kezelésekor vegye figyelembe az alábbi teljes
 Most már elsajátítottad, hogyan jelenítheted meg a sorok és oszlopok rejtett változatát az Aspose.Cells for .NET segítségével, amivel bővítheted Excel fájlkezelési képességeidet. Ezzel a tudással hatékonyan kezelheted a táblázatokban található rejtett adatokat, és egyszerűsítheted a munkafolyamatokat a különböző alkalmazások között.
 Készen állsz a továbblépésre? Fedezd fel az Aspose.Cells további funkcióit a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/).
 ## GYIK szekció
-**K: Felfedhetek egyszerre több sort vagy oszlopot?**
-V: Igen, végigmehetsz az indexeken, és meghívhatod a `UnhideRow` vagy `UnhideColumn` mindegyikért.
-**K: Lehetséges az Aspose.Cells fizetős licenc nélkül használni?**
-V: Az ingyenes próbaverziót tesztelési célokra használhatja, bizonyos korlátozásokkal.
-**K: Milyen fájlformátumokat támogat az Aspose.Cells?**
-A: Különböző formátumokat támogat, beleértve az XLS, XLSX és CSV formátumokat.
-**K: Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**
-V: Fontolja meg a feladatok kisebb műveletekre bontását, és optimalizálja az erőforrás-felhasználást a streamek és objektumok megfelelő kezelésével.
-**K: Hol találok az Aspose.Cells funkcióinak további, haladóbb példáit?**
-A: Fedezze fel a [Aspose.Cells GitHub adattár](https://github.com/aspose-cells) átfogó kódpéldákért.
+
+**K: Felfedhetek egyszerre több sort vagy oszlopot?**  
+Igen, végigmehetsz az indexeken, és meghívhatod a `UnhideRow` vagy `UnhideColumn` mindegyikért.
+
+**K: Lehetséges az Aspose.Cells fizetős licenc nélkül használni?**  
+Az ingyenes próbaverziót tesztelési célokra használhatja, bizonyos korlátozásokkal.
+
+**K: Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Különböző formátumokat támogat, beleértve az XLS, XLSX és CSV formátumokat.
+
+**K: Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**  
+Fontolja meg a feladatok kisebb műveletekre bontását, és optimalizálja az erőforrás-felhasználást a streamek és objektumok megfelelő kezelésével.
+
+**K: Hol találok az Aspose.Cells funkcióinak további, haladóbb példáit?**  
+Fedezze fel a [Aspose.Cells GitHub adattár](https://github.com/aspose-cells) átfogó kódpéldákért.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Aspose.Cells letöltése](https://releases.aspose.com/cells/net/)

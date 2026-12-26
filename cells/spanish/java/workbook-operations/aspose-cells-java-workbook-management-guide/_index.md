@@ -152,16 +152,22 @@ En este tutorial, aprendió a administrar versiones y formatos de libros de trab
 - Explora las funciones avanzadas de Aspose.Cells.
 ¡Siéntase libre de intentar implementar estas soluciones en sus proyectos y ver cómo pueden mejorar sus flujos de trabajo de gestión de datos!
 ## Sección de preguntas frecuentes
-**P1: ¿Cómo puedo recuperar la versión de Aspose.Cells para Java?**
+
+**P1: ¿Cómo puedo recuperar la versión de Aspose.Cells para Java?**  
 A1: Uso `CellsHelper.getVersion()` para obtener la versión actual de la biblioteca, lo que ayuda a garantizar la compatibilidad entre diferentes entornos.
-**P2: ¿Qué es la conformidad con la norma ISO 29500-2008 en archivos Excel?**
+
+**P2: ¿Qué es la conformidad con la norma ISO 29500-2008 en archivos Excel?**  
 A2: Este estándar garantiza que sus libros de Excel se adhieran estrictamente a las especificaciones Open XML, mejorando la interoperabilidad y la consistencia.
-**P3: ¿Cómo puedo agregar datos a una celda específica usando Aspose.Cells para Java?**
+
+**P3: ¿Cómo puedo agregar datos a una celda específica usando Aspose.Cells para Java?**  
 A3: Acceda a la celda deseada mediante `sheet.getCells().get("CellAddress")` y uso `putValue()` para insertar sus datos.
-**P4: ¿Existen consideraciones de rendimiento al manejar archivos grandes de Excel?**
+
+**P4: ¿Existen consideraciones de rendimiento al manejar archivos grandes de Excel?**  
 A4: Sí, considere técnicas de administración de memoria y procese los datos en fragmentos para obtener un rendimiento óptimo.
-**P5: ¿Dónde puedo encontrar más recursos sobre Aspose.Cells para Java?**
+
+**P5: ¿Dónde puedo encontrar más recursos sobre Aspose.Cells para Java?**  
 A5: Visita la documentación oficial en [Documentación de Aspose](https://reference.aspose.com/cells/java/) y explorar recursos adicionales que se enumeran a continuación.
+
 ## Recursos
 - **Documentación**:Explore guías completas y referencias de API en [Documentación de Aspose](https://reference.aspose.com/cells/java/).
 - **Descargar**:Acceda a la última versión de Aspose.Cells para Java desde [Página de descargas](https://releases.aspose.com/cells/java/)

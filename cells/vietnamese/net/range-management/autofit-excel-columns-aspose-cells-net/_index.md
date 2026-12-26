@@ -96,16 +96,22 @@ Khi làm việc với các tệp Excel lớn:
 Trong hướng dẫn này, bạn đã học cách tự động điều chỉnh các cột bằng Aspose.Cells cho .NET. Điều này không chỉ tiết kiệm thời gian mà còn đảm bảo định dạng nhất quán trên các tài liệu Excel của bạn. Hãy cân nhắc khám phá các tính năng khác của Aspose.Cells để nâng cao hơn nữa khả năng quản lý dữ liệu của bạn.
 Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp theo của bạn và trải nghiệm quy trình xử lý Excel hợp lý!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm sao tôi có thể đảm bảo các cột của mình phù hợp hoàn hảo với tất cả dữ liệu?**
-A1: Sử dụng `AutoFitColumn()` cho các phạm vi cụ thể. Điều chỉnh chỉ số bắt đầu và kết thúc dựa trên nhu cầu của bạn.
-**Câu hỏi 2: Phải làm sao nếu Aspose.Cells không vừa với chiều rộng cột của tôi như mong đợi?**
-A2: Đảm bảo không có kiểu tùy chỉnh hoặc ô được hợp nhất nào can thiệp vào quá trình tự động điều chỉnh.
-**Câu hỏi 3: Có giới hạn số lượng cột tôi có thể tự động điều chỉnh cùng một lúc không?**
-A3: Mặc dù không có giới hạn cứng, hiệu suất có thể giảm khi bộ dữ liệu cực lớn.
-**Câu hỏi 4: Aspose.Cells có thể xử lý các định dạng Excel khác nhau như .xls và .xlsx không?**
-A4: Có, nó hỗ trợ nhiều định dạng tệp Excel một cách liền mạch.
-**Câu hỏi 5: Làm thế nào để khắc phục sự cố với Aspose.Cells?**
-A5: Kiểm tra các lỗi thường gặp trong đường dẫn tệp hoặc quyền. Sử dụng diễn đàn hỗ trợ của họ nếu cần.
+
+**Câu hỏi 1: Làm sao tôi có thể đảm bảo các cột của mình phù hợp hoàn hảo với tất cả dữ liệu?**  
+A: Sử dụng `AutoFitColumn()` cho các phạm vi cụ thể. Điều chỉnh chỉ số bắt đầu và kết thúc dựa trên nhu cầu của bạn.
+
+**Câu hỏi 2: Phải làm sao nếu Aspose.Cells không vừa với chiều rộng cột của tôi như mong đợi?**  
+A: Đảm bảo không có kiểu tùy chỉnh hoặc ô được hợp nhất nào can thiệp vào quá trình tự động điều chỉnh.
+
+**Câu hỏi 3: Có giới hạn số lượng cột tôi có thể tự động điều chỉnh cùng một lúc không?**  
+A: Mặc dù không có giới hạn cứng, hiệu suất có thể giảm khi bộ dữ liệu cực lớn.
+
+**Câu hỏi 4: Aspose.Cells có thể xử lý các định dạng Excel khác nhau như .xls và .xlsx không?**  
+A: Có, nó hỗ trợ nhiều định dạng tệp Excel một cách liền mạch.
+
+**Câu hỏi 5: Làm thế nào để khắc phục sự cố với Aspose.Cells?**  
+A: Kiểm tra các lỗi thường gặp trong đường dẫn tệp hoặc quyền. Sử dụng diễn đàn hỗ trợ của họ nếu cần.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Tải về**: [Aspose.Cells phát hành](https://releases.aspose.com/cells/net/)

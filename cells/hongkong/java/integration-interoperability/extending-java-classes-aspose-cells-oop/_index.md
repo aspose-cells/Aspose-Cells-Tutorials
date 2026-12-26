@@ -119,16 +119,22 @@ public class Main {
 - 嘗試不同的 Java IDE 來優化您的工作流程。
 今天就嘗試在您的專案中實現這些概念，並透過提供的資源進一步探索！
 ## 常見問題部分
-**Q1：Java 中的 OOP 是什麼？**
-A1：Java 中的物件導向程式設計 (OOP) 可讓您使用可重複使用元件（如類別和物件）建立模組化程式。
-**Q2：如何在 Maven/Gradle 中處理多個相依性？**
-A2：確保所有必需的依賴項都正確列在您的 `pom.xml` 或者 `build。gradle`.
-**Q3：什麼是超類別建構函式呼叫？**
-A3：這是父類別的初始化（`Person`) 在其子類別中 (`Individual`）。
-**Q4：如何使用 Aspose.Cells 優化 Java 記憶體管理？**
-A4：使用高效的資料結構並明智地管理大型資料集以最大限度地減少記憶體使用。
-**問題5：我可以將沒有購買許可證的 Aspose.Cells 用於商業用途嗎？**
-A5：您可以先免費試用，但必須獲得適當的商業使用許可。
+
+**Java 中的 OOP 是什麼？**  
+A: Java 中的物件導向程式設計 (OOP) 可讓您使用可重複使用元件（如類別和物件）建立模組化程式。
+
+**如何在 Maven/Gradle 中處理多個相依性？**  
+A: 確保所有必需的依賴項都正確列在您的 `pom.xml` 或者 `build。gradle`.
+
+**什麼是超類別建構函式呼叫？**  
+A: 這是父類別的初始化（`Person`) 在其子類別中 (`Individual`）。
+
+**如何使用 Aspose.Cells 優化 Java 記憶體管理？**  
+A: 使用高效的資料結構並明智地管理大型資料集以最大限度地減少記憶體使用。
+
+**我可以將沒有購買許可證的 Aspose.Cells 用於商業用途嗎？**  
+A: 您可以先免費試用，但必須獲得適當的商業使用許可。
+
 ## 資源
 - **文件**： [Aspose.Cells Java文檔](https://reference.aspose.com/cells/java/)
 - **下載**： [Aspose.Cells Java版本](https://releases.aspose.com/cells/java/)

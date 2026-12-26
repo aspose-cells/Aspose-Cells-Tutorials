@@ -107,16 +107,22 @@ W tym samouczku nauczyłeś się, jak stosować kolory motywu do serii wykresów
 Kolejne kroki mogą obejmować zbadanie dodatkowych opcji dostosowywania wykresów lub integrację Aspose.Cells z większymi procesami przetwarzania danych.
 Gotowy, aby przenieść swoje prezentacje Excela na wyższy poziom? Spróbuj wdrożyć to rozwiązanie i zobacz, jak przekształca ono Twoją wizualizację danych!
 ## Sekcja FAQ
-**P1: Czy mogę zastosować kolory motywu do wielu wykresów w skoroszycie?**
+
+**P1: Czy mogę zastosować kolory motywu do wielu wykresów w skoroszycie?**  
 A1: Tak, możesz przeglądać każdy wykres w pętli `Charts` kolekcja umożliwiająca zastosowanie podobnych ustawień.
-**P2: Jak wybrać różne kolory tematyczne dla różnych serii?**
+
+**P2: Jak wybrać różne kolory tematyczne dla różnych serii?**  
 A2: Wystarczy dostosować `ThemeColorType` i wartości krycia dla każdej serii w kodzie.
-**P3: Czy można używać kolorów niestandardowych zamiast kolorów motywu?**
+
+**P3: Czy można używać kolorów niestandardowych zamiast kolorów motywu?**  
 A3: Tak, możesz ustawić niestandardowe wartości RGB za pomocą `CellsColor.Color` nieruchomość.
-**P4: Co zrobić, jeśli po zastosowaniu koloru motywu mój wykres nie wykaże żadnych zmian?**
+
+**P4: Co zrobić, jeśli po zastosowaniu koloru motywu mój wykres nie wykaże żadnych zmian?**  
 A4: Upewnij się, że indeks serii wykresu jest poprawny i że typ wypełnienia jest właściwie ustawiony na pełny.
-**P5: Jak aktualizować wykresy w aplikacjach czasu rzeczywistego?**
+
+**P5: Jak aktualizować wykresy w aplikacjach czasu rzeczywistego?**  
 A5: W przypadku dynamicznych aktualizacji należy rozważyć odświeżenie skoroszytu lub określonych wykresów programowo w miarę zmiany danych.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells dla .NET](https://reference.aspose.com/cells/net/)
 - **Pobierać**: [Najnowsze wersje Aspose.Cells dla .NET](https://releases.aspose.com/cells/net/)

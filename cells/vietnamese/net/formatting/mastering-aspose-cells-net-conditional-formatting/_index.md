@@ -131,16 +131,22 @@ Bây giờ bạn đã thành thạo định dạng có điều kiện động v�
 - Tích hợp các kỹ thuật này vào các dự án hoặc quy trình làm việc lớn hơn.
 - Khám phá thêm các tùy chọn tùy chỉnh trong Aspose.Cells.
 ## Phần Câu hỏi thường gặp
-**1. Aspose.Cells dành cho .NET là gì?**
+
+**1. Aspose.Cells dành cho .NET là gì?**  
 Aspose.Cells for .NET là một thư viện cho phép các nhà phát triển tạo, thao tác và hiển thị bảng tính Excel theo chương trình bằng C#.
-**2. Làm thế nào tôi có thể áp dụng định dạng có điều kiện cho nhiều trang tính cùng một lúc?**
+
+**2. Làm thế nào tôi có thể áp dụng định dạng có điều kiện cho nhiều trang tính cùng một lúc?**  
 Lặp lại từng trang tính trong sổ làm việc và áp dụng từng định dạng có điều kiện mong muốn.
-**3. Tôi có thể tùy chỉnh bộ biểu tượng ngoài các tùy chọn được xác định trước không?**
+
+**3. Tôi có thể tùy chỉnh bộ biểu tượng ngoài các tùy chọn được xác định trước không?**  
 Hiện tại, Aspose.Cells cung cấp một bộ biểu tượng được xác định trước; tuy nhiên, bạn có thể mô phỏng các biểu tượng tùy chỉnh bằng cách kết hợp các tính năng khác một cách sáng tạo.
-**4. Có hỗ trợ cho .NET Core hoặc .NET 6+ không?**
+
+**4. Có hỗ trợ cho .NET Core hoặc .NET 6+ không?**  
 Có, Aspose.Cells tương thích với tất cả các nền tảng .NET hiện đại bao gồm .NET Core và .NET 6+.
-**5. Tôi có thể tìm thêm các ví dụ nâng cao về cách sử dụng Aspose.Cells ở đâu?**
+
+**5. Tôi có thể tìm thêm các ví dụ nâng cao về cách sử dụng Aspose.Cells ở đâu?**  
 Ghé thăm [Kho lưu trữ GitHub Aspose.Cells](https://github.com/aspose-cells) để có bộ sưu tập toàn diện các mẫu mã và trường hợp sử dụng.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Tải về**: [Tải xuống Aspose.Cells](https://releases.aspose.com/cells/net/)

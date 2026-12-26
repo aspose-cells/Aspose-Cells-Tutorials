@@ -114,16 +114,22 @@ Tebrikler! Aspose.Cells for Java'yı kullanarak Excel dosyalarını özel tarih 
 - Grafik dönüştürme veya çalışma sayfası düzenleme gibi diğer Aspose.Cells özelliklerini deneyin.
 - İş akışınızı tamamlayabilecek ek kütüphaneleri keşfedin.
 ## SSS Bölümü
-**S1: Farklı Excel sayfalarındaki farklı tarih biçimlerini nasıl işlerim?**
-A1: Çalışma kitabını PDF'e kaydetmeden önce tarih biçimi ayarlarında tutarlılığı sağlayın. Hücre stili yapılandırmalarını kullanarak tarih biçimlerini özelleştirin.
-**S2: PDF çıktım Excel dosyasından farklı görünüyorsa ne olur?**
-A2: Özel tarih biçimlerinin doğru bir şekilde uygulandığını doğrulayın ve Aspose.Cells'in işleme seçeneklerinde tutarsızlık olup olmadığını kontrol edin.
-**S3: Birden fazla Excel dosyasını aynı anda dönüştürebilir miyim?**
-C3: Evet, bir dizi Excel dosyası arasında geçiş yapın ve dönüştürme işlemini her birine ayrı ayrı uygulayın.
-**S4: Bu dönüşümü toplu işlemlerde otomatikleştirmek mümkün müdür?**
-C4: Kesinlikle. Bu Java kodunu zamanlayıcılar veya görev otomasyon araçlarını kullanarak daha büyük toplu işleme sistemlerine entegre edin.
-**S5: Sorunla karşılaşırsam nasıl destek alabilirim?**
-C5: Topluluk desteği için Aspose forumlarını ziyaret edin veya kaynaklarda sağlanan satın alma sayfası bağlantıları aracılığıyla doğrudan müşteri desteğiyle iletişime geçin.
+
+**S1: Farklı Excel sayfalarındaki farklı tarih biçimlerini nasıl işlerim?**  
+Çalışma kitabını PDF'e kaydetmeden önce tarih biçimi ayarlarında tutarlılığı sağlayın. Hücre stili yapılandırmalarını kullanarak tarih biçimlerini özelleştirin.
+
+**S2: PDF çıktım Excel dosyasından farklı görünüyorsa ne olur?**  
+Özel tarih biçimlerinin doğru bir şekilde uygulandığını doğrulayın ve Aspose.Cells'in işleme seçeneklerinde tutarsızlık olup olmadığını kontrol edin.
+
+**S3: Birden fazla Excel dosyasını aynı anda dönüştürebilir miyim?**  
+Evet, bir dizi Excel dosyası arasında geçiş yapın ve dönüştürme işlemini her birine ayrı ayrı uygulayın.
+
+**S4: Bu dönüşümü toplu işlemlerde otomatikleştirmek mümkün müdür?**  
+Kesinlikle. Bu Java kodunu zamanlayıcılar veya görev otomasyon araçlarını kullanarak daha büyük toplu işleme sistemlerine entegre edin.
+
+**S5: Sorunla karşılaşırsam nasıl destek alabilirim?**  
+Topluluk desteği için Aspose forumlarını ziyaret edin veya kaynaklarda sağlanan satın alma sayfası bağlantıları aracılığıyla doğrudan müşteri desteğiyle iletişime geçin.
+
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells'i indirin](https://releases.aspose.com/cells/java/)

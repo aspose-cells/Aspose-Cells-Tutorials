@@ -105,12 +105,16 @@ Per esplorare ulteriormente le funzionalità di Aspose.Cells:
 - Approfondisci le proprietà e gli effetti delle altre forme.
 - Esplora l'automazione di interi flussi di lavoro relativi all'elaborazione dei dati in formati Excel.
 ## Sezione FAQ
-**D1: Posso applicare più effetti a una singola forma?**
-R1: Sì, è possibile sovrapporre diversi effetti visivi sulle forme accedendo ai rispettivi metodi forniti da Aspose.Cells.
-**D2: Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-A2: Utilizzare API di streaming o elaborare in batch porzioni più piccole del file per gestire in modo efficace l'utilizzo della memoria.
-**D3: Sono supportati anche altri formati di fogli di calcolo oltre a Excel?**
-R3: Sì, Aspose.Cells supporta vari formati come CSV, ODS e altri ancora tramite la sua versatile API.
+
+**D1: Posso applicare più effetti a una singola forma?**  
+Sì, è possibile sovrapporre diversi effetti visivi sulle forme accedendo ai rispettivi metodi forniti da Aspose.Cells.
+
+**D2: Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizzare API di streaming o elaborare in batch porzioni più piccole del file per gestire in modo efficace l'utilizzo della memoria.
+
+**D3: Sono supportati anche altri formati di fogli di calcolo oltre a Excel?**  
+Sì, Aspose.Cells supporta vari formati come CSV, ODS e altri ancora tramite la sua versatile API.
+
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Scarica Aspose.Cells](https://releases.aspose.com/cells/java/)

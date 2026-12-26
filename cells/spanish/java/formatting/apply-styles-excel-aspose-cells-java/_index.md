@@ -177,16 +177,21 @@ Ahora cuenta con una base sólida para aplicar estilos a archivos de Excel media
 Para seguir mejorando sus habilidades, explore funcionalidades adicionales en el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)Intente implementar estas técnicas en sus proyectos para ver su impacto de primera mano.
 
 ## Sección de preguntas frecuentes
-**1. ¿Cómo instalo Aspose.Cells para Java?**
-   - Utilice Maven o Gradle como se muestra arriba e incluya la dependencia en el archivo de configuración de su proyecto.
-**2. ¿Puedo aplicar diferentes estilos dentro del mismo libro de trabajo?**
-   - Sí, puede crear múltiples estilos con atributos únicos y aplicarlos a varias celdas o rangos.
-**3. ¿Qué pasa si deseo cambiar el formato de número de un estilo de celda más adelante?**
-   - Modifique los atributos del objeto de estilo utilizando métodos como `setNumber()` y luego actualizarlo en todas las referencias.
-**4. ¿Cómo puedo manejar libros grandes de manera eficiente con Aspose.Cells?**
-   - Cargue únicamente las hojas necesarias, aplique estilos en lotes y descarte los objetos que no necesite para liberar memoria.
-**5. ¿Existe alguna limitación en la cantidad de estilos que puedo definir?**
-   - Si bien Aspose.Cells admite una amplia gama de estilos, es mejor mantenerlos organizados y nombrados para facilitar su administración.
+
+**1. ¿Cómo instalo Aspose.Cells para Java?**  
+Utilice Maven o Gradle como se muestra arriba e incluya la dependencia en el archivo de configuración de su proyecto.
+
+**2. ¿Puedo aplicar diferentes estilos dentro del mismo libro de trabajo?**  
+Sí, puede crear múltiples estilos con atributos únicos y aplicarlos a varias celdas o rangos.
+
+**3. ¿Qué pasa si deseo cambiar el formato de número de un estilo de celda más adelante?**  
+Modifique los atributos del objeto de estilo utilizando métodos como `setNumber()` y luego actualizarlo en todas las referencias.
+
+**4. ¿Cómo puedo manejar libros grandes de manera eficiente con Aspose.Cells?**  
+Cargue únicamente las hojas necesarias, aplique estilos en lotes y descarte los objetos que no necesite para liberar memoria.
+
+**5. ¿Existe alguna limitación en la cantidad de estilos que puedo definir?**  
+Si bien Aspose.Cells admite una amplia gama de estilos, es mejor mantenerlos organizados y nombrados para facilitar su administración.
 
 ## Recursos
 - **Documentación:** [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

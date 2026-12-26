@@ -99,16 +99,22 @@ Dzięki temu przewodnikowi nauczyłeś się, jak inicjować skoroszyty i arkusze
 Poznaj inne funkcje Aspose.Cells, takie jak sprawdzanie poprawności danych, formatowanie warunkowe i manipulowanie wykresami, aby zwiększyć możliwości automatyzacji w programie Excel.
 Zachęcamy do wypróbowania tych rozwiązań i odkrycia pełnego potencjału Aspose.Cells for .NET w swoich projektach.
 ## Sekcja FAQ
-**P1: Czym jest zakres nazwany?**
+
+**P1: Czym jest zakres nazwany?**  
 Zakres nazwany umożliwia nadanie łatwej do zapamiętania nazwy określonemu zakresowi komórek, co upraszcza odwoływanie się do formuł i makr.
-**P2: Czy mogę pracować na wielu arkuszach kalkulacyjnych jednocześnie?**
+
+**P2: Czy mogę pracować na wielu arkuszach kalkulacyjnych jednocześnie?**  
 Tak, Aspose.Cells obsługuje operacje na wielu arkuszach kalkulacyjnych, co pozwala na efektywne zarządzanie danymi w różnych arkuszach.
-**P3: Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
+
+**P3: Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
 Wykorzystaj funkcje przesyłania strumieniowego i zoptymalizuj wykorzystanie pamięci, usuwając obiekty po użyciu. Rozważ podzielenie zadań na mniejsze fragmenty.
-**P4: Czy są obsługiwane inne formaty plików poza XLSX?**
+
+**P4: Czy są obsługiwane inne formaty plików poza XLSX?**  
 Aspose.Cells obsługuje szeroką gamę formatów arkuszy kalkulacyjnych, w tym CSV, ODS i inne.
-**P5: Jak obsługiwać wyjątki w operacjach Aspose.Cells?**
+
+**P5: Jak obsługiwać wyjątki w operacjach Aspose.Cells?**  
 Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać potencjalnymi błędami i rejestrować je w celach debugowania.
+
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Pobierać:** [Strona wydań](https://releases.aspose.com/cells/net/)

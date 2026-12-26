@@ -121,16 +121,22 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 ## Slutsats
 Du har lärt dig hur man renderar Excel-ark som bilder med hjälp av Aspose.Cells i Java. Från att skapa en `BufferedImage` Genom att spara den som en PNG-fil har du nu tillgång till kraftfulla tekniker för visuell datarepresentation. Fortsätt utforska Aspose.Cells funktioner och integrera dem i dina projekt för sömlös datavisualisering.
 ## FAQ-sektion
-**1. Vilket är det bästa sättet att hantera stora Excel-filer?**
-   - Använd strömmande API:er som finns i nyare versioner av Aspose.Cells för minneseffektiv bearbetning.
-**2. Kan jag rendera specifika cellområden istället för hela kalkylblad?**
-   - Ja, anpassa `SheetRender` alternativ för att ange cellintervall.
-**3. Hur ändrar jag bildens utdataformat?**
-   - Ändra `ImageIO.write()` metodens andra parameter till format som "jpg" eller "bmp".
-**4. Vad händer om mina renderade bilder är suddiga?**
-   - Justera DPI-inställningarna i `ImageOrPrintOptions` för utgångar med högre upplösning.
-**5. Hur kan jag felsöka renderingsproblem med Aspose.Cells?**
-   - Kontrollera loggarna, säkerställ korrekt versionskompatibilitet och konsultera [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
+
+**1. Vilket är det bästa sättet att hantera stora Excel-filer?**  
+Använd strömmande API:er som finns i nyare versioner av Aspose.Cells för minneseffektiv bearbetning.
+
+**2. Kan jag rendera specifika cellområden istället för hela kalkylblad?**  
+Ja, anpassa `SheetRender` alternativ för att ange cellintervall.
+
+**3. Hur ändrar jag bildens utdataformat?**  
+Ändra `ImageIO.write()` metodens andra parameter till format som "jpg" eller "bmp".
+
+**4. Vad händer om mina renderade bilder är suddiga?**  
+Justera DPI-inställningarna i `ImageOrPrintOptions` för utgångar med högre upplösning.
+
+**5. Hur kan jag felsöka renderingsproblem med Aspose.Cells?**  
+Kontrollera loggarna, säkerställ korrekt versionskompatibilitet och konsultera [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
+
 ## Resurser
 - **Dokumentation:** [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)
 - **Ladda ner:** [Sida med utgåvor](https://releases.aspose.com/cells/java/)

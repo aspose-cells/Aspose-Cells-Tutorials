@@ -113,16 +113,22 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatod be a munkalap védelmi
 - Fedezze fel az Aspose.Cells további funkcióit alkalmazásai fejlesztéséhez.
 Készen állsz kipróbálni? Implementáld a megoldást a következő projektedbe, és nézd meg, hogyan javítja az Aspose.Cells az adatvédelmi képességeidet!
 ## GYIK szekció
-**1. kérdés: Hogyan szabhatom testre, hogy mely műveletek engedélyezettek vagy tiltottak?**
-A1: Engedélyek testreszabása a következővel: `Worksheet.Protection` olyan tulajdonságok, mint `AllowFormattingCell`, `AllowDeletingRow`, stb.
-**2. kérdés: Alkalmazhatom ezeket a beállításokat egy munkafüzet összes munkalapjára?**
-A2: Igen, minden munkalapon végig kell menni, és szükség szerint be kell állítani a védelmet.
-**3. kérdés: Mi van, ha később szeretném feloldani egy munkalap védelmét?**
-A3: Használja a `Unprotect` metódus a munkalap objektumon.
-**4. kérdés: Vannak-e korlátozások az Aspose.Cells ingyenes próbaverziójának?**
+
+**1. kérdés: Hogyan szabhatom testre, hogy mely műveletek engedélyezettek vagy tiltottak?**  
+Engedélyek testreszabása a következővel: `Worksheet.Protection` olyan tulajdonságok, mint `AllowFormattingCell`, `AllowDeletingRow`, stb.
+
+**2. kérdés: Alkalmazhatom ezeket a beállításokat egy munkafüzet összes munkalapjára?**  
+Igen, minden munkalapon végig kell menni, és szükség szerint be kell állítani a védelmet.
+
+**3. kérdés: Mi van, ha később szeretném feloldani egy munkalap védelmét?**  
+Használja a `Unprotect` metódus a munkalap objektumon.
+
+**4. kérdés: Vannak-e korlátozások az Aspose.Cells ingyenes próbaverziójának?**  
 4. válasz: A próbaverzió rendelkezhet használati korlátozásokkal vagy vízjelekkel.
-**5. kérdés: Hogyan kezeljem a fájlok mentésekor fellépő hibákat?**
-V5: Implementáljon try-catch blokkokat a fájlműveletek köré a kivételek szabályos kezelése érdekében.
+
+**5. kérdés: Hogyan kezeljem a fájlok mentésekor fellépő hibákat?**  
+Implementáljon try-catch blokkokat a fájlműveletek köré a kivételek szabályos kezelése érdekében.
+
 ## Erőforrás
 - [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells letöltése](https://releases.aspose.com/cells/net/)

@@ -96,16 +96,22 @@ Podczas pracy z dużymi plikami Excela:
 tym samouczku nauczyłeś się, jak automatycznie dopasowywać kolumny za pomocą Aspose.Cells dla .NET. To nie tylko oszczędza czas, ale także zapewnia spójne formatowanie w dokumentach Excela. Rozważ zapoznanie się z innymi funkcjami Aspose.Cells, aby jeszcze bardziej udoskonalić swoje możliwości zarządzania danymi.
 Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoim kolejnym projekcie i doświadcz usprawnionego przetwarzania w programie Excel!
 ## Sekcja FAQ
-**P1: Jak mogę mieć pewność, że moje kolumny będą idealnie pasować do wszystkich danych?**
+
+**P1: Jak mogę mieć pewność, że moje kolumny będą idealnie pasować do wszystkich danych?**  
 A1: Użyj `AutoFitColumn()` dla określonych zakresów. Dostosuj indeksy początkowe i końcowe w zależności od potrzeb.
-**P2: Co zrobić, jeśli Aspose.Cells nie dopasowuje się do oczekiwanej szerokości kolumny?**
+
+**P2: Co zrobić, jeśli Aspose.Cells nie dopasowuje się do oczekiwanej szerokości kolumny?**  
 A2: Upewnij się, że żadne niestandardowe style ani scalone komórki nie zakłócają procesu automatycznego dopasowywania.
-**P3: Czy istnieje limit liczby kolumn, które mogę dopasować automatycznie jednocześnie?**
+
+**P3: Czy istnieje limit liczby kolumn, które mogę dopasować automatycznie jednocześnie?**  
 A3: Mimo że nie ma sztywnego limitu, wydajność może się pogorszyć w przypadku bardzo dużych zbiorów danych.
-**P4: Czy Aspose.Cells obsługuje różne formaty plików Excel, takie jak .xls i .xlsx?**
+
+**P4: Czy Aspose.Cells obsługuje różne formaty plików Excel, takie jak .xls i .xlsx?**  
 A4: Tak, obsługuje wiele formatów plików Excel bezproblemowo.
-**P5: Jak rozwiązywać problemy z Aspose.Cells?**
+
+**P5: Jak rozwiązywać problemy z Aspose.Cells?**  
 A5: Sprawdź typowe błędy w ścieżkach plików lub uprawnieniach. W razie potrzeby skorzystaj z ich forów wsparcia.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Pobierać**: [Wydania Aspose.Cells](https://releases.aspose.com/cells/net/)

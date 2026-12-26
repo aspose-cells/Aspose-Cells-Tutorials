@@ -106,16 +106,22 @@ Aspose.Cells'i kullanırken optimum performans için aşağıdaki ipuçlarını 
 Aspose.Cells for .NET kullanarak Excel dosyalarına yalnızca görünür sayfaları yüklemeyi başarıyla öğrendiniz, hem verimliliği hem de performansı artırdınız. Daha da genişletmek için, Excel dosya işleme ihtiyaçlarınızın diğer yönlerini kolaylaştırmak için Aspose.Cells kitaplığının ek özelliklerini keşfedin.
 Sonraki adımlar arasında bu çözümün daha büyük uygulamalara entegre edilmesi veya Aspose.Cells ile gelişmiş veri işleme tekniklerinin araştırılması yer alabilir.
 ## SSS Bölümü
-**1. Aspose.Cells'i ticari bir projede kullanabilir miyim?**
+
+**1. Aspose.Cells'i ticari bir projede kullanabilir miyim?**  
 Evet, ticari kullanım için lisans satın alabilir, sınırlama olmaksızın tüm özelliklere erişebilirsiniz.
-**2. Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
+
+**2. Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
 Kullanmak `LoadDataFilterOptions` sadece gerekli verileri yüklemek ve bellek kullanımını düşük tutmak.
-**3. Aspose.Cells için sistem gereksinimleri nelerdir?**
+
+**3. Aspose.Cells için sistem gereksinimleri nelerdir?**  
 Aspose.Cells, Windows, Linux ve macOS dahil olmak üzere .NET destekli tüm platformlarla uyumludur.
-**4. Excel dosyalarını yüklemek için Aspose.Cells kullanmaya alternatifler var mı?**
+
+**4. Excel dosyalarını yüklemek için Aspose.Cells kullanmaya alternatifler var mı?**  
 EPPlus veya NPOI gibi diğer kütüphaneler Excel dosyalarını işleyebilirken, Aspose.Cells daha sağlam özellikler ve karmaşık senaryolar için destek sunuyor.
-**5. Geçici lisans almaya nasıl başlayabilirim?**
+
+**5. Geçici lisans almaya nasıl başlayabilirim?**  
 Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Değerlendirme amaçlı deneme lisansı talebinde bulunmak.
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells'i indirin](https://releases.aspose.com/cells/net/)

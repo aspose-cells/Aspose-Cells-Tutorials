@@ -118,16 +118,22 @@ A készségeid további fejlesztéséhez:
 - Átfogó megoldások érdekében érdemes lehet más rendszerekkel integrálni.
 Próbáld meg alkalmazni ezeket a technikákat a projektjeidben, hogy első kézből tapasztald meg az előnyöket!
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
+
+**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
 1. válasz: Használja a .NET CLI-t vagy a NuGet csomagkezelőt a fent leírtak szerint. [Letöltés itt](https://releases.aspose.com/cells/net/).
-**2. kérdés: Mi az az intelligens jelölő az Aspose.Cells-ben?**
-A2: Az intelligens jelölők olyan helyőrzők, amelyek dinamikusan szúrnak be adatokat a feldolgozás során.
-**3. kérdés: Feldolgozhatok nagy adathalmazokat az Aspose.Cells segítségével?**
-A3: Igen, de a legjobb teljesítmény érdekében optimalizálja a memóriahasználatot és a kötegelt feldolgozást.
-**4. kérdés: Hol kaphatok segítséget, ha problémákba ütközöm?**
-A4: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
-**5. kérdés: Vannak-e korlátozások az Aspose.Cells for .NET használatában?**
-V5: Bár sokoldalú, az Excel verziókompatibilitása miatt korlátozások vonatkozhatnak rá. A részletekért lásd a dokumentációt.
+
+**2. kérdés: Mi az az intelligens jelölő az Aspose.Cells-ben?**  
+Az intelligens jelölők olyan helyőrzők, amelyek dinamikusan szúrnak be adatokat a feldolgozás során.
+
+**3. kérdés: Feldolgozhatok nagy adathalmazokat az Aspose.Cells segítségével?**  
+Igen, de a legjobb teljesítmény érdekében optimalizálja a memóriahasználatot és a kötegelt feldolgozást.
+
+**4. kérdés: Hol kaphatok segítséget, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
+
+**5. kérdés: Vannak-e korlátozások az Aspose.Cells for .NET használatában?**  
+Bár sokoldalú, az Excel verziókompatibilitása miatt korlátozások vonatkozhatnak rá. A részletekért lásd a dokumentációt.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells .NET referencia](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Legújabb kiadások](https://releases.aspose.com/cells/net/)

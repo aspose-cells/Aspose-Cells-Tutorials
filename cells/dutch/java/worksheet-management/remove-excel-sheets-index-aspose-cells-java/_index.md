@@ -109,16 +109,22 @@ Wanneer u met Aspose.Cells in Java werkt, dient u rekening te houden met het vol
 Je hebt nu een goed begrip van hoe je werkbladen uit een Excel-werkmap verwijdert met Aspose.Cells voor Java. Door deze handleiding te volgen, kun je je gegevensbeheerprocessen effectief automatiseren en stroomlijnen.
 Voor verdere verkenning kunt u ook kijken naar andere functies die Aspose.Cells biedt, zoals het maken van grafieken of het programmatisch toepassen van stijlen.
 ## FAQ-sectie
-**V: Hoe verwijder ik meerdere werkbladen tegelijk?**
+
+**V: Hoe verwijder ik meerdere werkbladen tegelijk?**  
 A: Loop door indices in een lus om aan te roepen `removeAt()` voor elk blad dat u wilt verwijderen.
-**V: Kan ik Aspose.Cells gebruiken met andere programmeertalen?**
+
+**V: Kan ik Aspose.Cells gebruiken met andere programmeertalen?**  
 A: Ja, Aspose biedt bibliotheken voor .NET, C++, Python en meer. Bekijk de [Aspose-website](https://reference.aspose.com/cells/java/) voor meer informatie.
-**V: Wat als mijn bestand een ander formaat heeft (bijvoorbeeld XLSX)?**
+
+**V: Wat als mijn bestand een ander formaat heeft (bijvoorbeeld XLSX)?**  
 A: Aspose.Cells ondersteunt verschillende Excel-formaten, waaronder `.xlsx`Pas eenvoudig uw bestandspaden dienovereenkomstig aan.
-**V: Hoe ga ik om met uitzonderingen tijdens werkmapbewerkingen?**
+
+**V: Hoe ga ik om met uitzonderingen tijdens werkmapbewerkingen?**  
 A: Gebruik try-catch-blokken om uitzonderingen te beheren en ervoor te zorgen dat stromen gesloten zijn in de `finally` blok voor opruiming.
-**V: Zit er een limiet aan het aantal werkbladen dat ik tegelijk kan verwijderen?**
+
+**V: Zit er een limiet aan het aantal werkbladen dat ik tegelijk kan verwijderen?**  
 A: Nee, maar houd rekening met prestatieproblemen als u met zeer grote werkmappen werkt.
+
 ## Bronnen
 Voor uitgebreidere handleidingen en documentatie:
 - **Documentatie**: [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

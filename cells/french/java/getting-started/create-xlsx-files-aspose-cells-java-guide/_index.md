@@ -121,16 +121,21 @@ Vous savez maintenant comment créer des fichiers XLSX avec Aspose.Cells en Java
 Pour explorer davantage les fonctionnalités d'Aspose.Cells, envisagez de vous plonger dans des fonctionnalités plus avancées comme la manipulation de données et la création de graphiques. Pourquoi ne pas essayer d'implémenter ces techniques dans votre prochain projet ?
 
 ## Section FAQ
-**1. Comment mettre à jour un fichier XLSX existant à l'aide d'Aspose.Cells ?**
-   - Chargez le classeur avec `Workbook workbook = new Workbook("existingFile.xlsx");` puis modifiez-le selon vos besoins.
-**2. Puis-je créer des graphiques dans des fichiers Excel avec Aspose.Cells Java ?**
-   - Oui, Aspose.Cells prend en charge la création de différents types de graphiques par programmation.
-**3. Est-il possible d'appliquer une mise en forme aux cellules à l'aide d'Aspose.Cells pour Java ?**
-   - Absolument ! Vous pouvez formater les cellules, y compris définir les styles de police et les bordures.
-**4. Que faire si je rencontre des erreurs lors de l'enregistrement d'un fichier avec Aspose.Cells ?**
-   - Vérifiez les autorisations de votre chemin de fichier et assurez-vous que toutes les dépendances sont correctement configurées.
-**5. Aspose.Cells peut-il gérer efficacement des fichiers Excel très volumineux ?**
-   - Oui, l’utilisation d’API de streaming peut aider à gérer efficacement l’utilisation de la mémoire pour les fichiers volumineux.
+
+**1. Comment mettre à jour un fichier XLSX existant à l'aide d'Aspose.Cells ?**  
+Chargez le classeur avec `Workbook workbook = new Workbook("existingFile.xlsx");` puis modifiez-le selon vos besoins.
+
+**2. Puis-je créer des graphiques dans des fichiers Excel avec Aspose.Cells Java ?**  
+Oui, Aspose.Cells prend en charge la création de différents types de graphiques par programmation.
+
+**3. Est-il possible d'appliquer une mise en forme aux cellules à l'aide d'Aspose.Cells pour Java ?**  
+Absolument ! Vous pouvez formater les cellules, y compris définir les styles de police et les bordures.
+
+**4. Que faire si je rencontre des erreurs lors de l'enregistrement d'un fichier avec Aspose.Cells ?**  
+Vérifiez les autorisations de votre chemin de fichier et assurez-vous que toutes les dépendances sont correctement configurées.
+
+**5. Aspose.Cells peut-il gérer efficacement des fichiers Excel très volumineux ?**  
+Oui, l’utilisation d’API de streaming peut aider à gérer efficacement l’utilisation de la mémoire pour les fichiers volumineux.
 
 ## Ressources
 - **Documentation:** [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

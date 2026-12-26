@@ -137,16 +137,22 @@ Most már megtanultad, hogyan formázhatod a sorokat és oszlopokat egy Excel-f�
 - Integrálja ezt a funkciót nagyobb Excel-feldolgozó alkalmazásokba.
 Készen állsz az indulásra? Próbáld ki a megoldás megvalósítását, és nézd meg, hogyan alakítja át a munkafolyamatodat!
 ## GYIK szekció
-**1. kérdés: Mire használják az Aspose.Cells for .NET-et?**
-A1: Ez egy könyvtár, amely Excel-fájlokkal való C#-os munkához használható, lehetővé téve a munkafüzetek programozott létrehozását, módosítását és formázását.
-**2. kérdés: Hogyan tudom megváltoztatni a betűméretet az Aspose.Cells használatával?**
-A2: Használat `style.Font.Size` tulajdonsággal beállíthatja a kívánt betűméretet, mielőtt azt a cellákra vagy sorokra alkalmazná.
-**3. kérdés: Alkalmazhatok egyszerre több stílust egy sor különböző részeire?**
+
+**1. kérdés: Mire használják az Aspose.Cells for .NET-et?**  
+Ez egy könyvtár, amely Excel-fájlokkal való C#-os munkához használható, lehetővé téve a munkafüzetek programozott létrehozását, módosítását és formázását.
+
+**2. kérdés: Hogyan tudom megváltoztatni a betűméretet az Aspose.Cells használatával?**  
+Használat `style.Font.Size` tulajdonsággal beállíthatja a kívánt betűméretet, mielőtt azt a cellákra vagy sorokra alkalmazná.
+
+**3. kérdés: Alkalmazhatok egyszerre több stílust egy sor különböző részeire?**  
 3. válasz: Igen, szükség szerint hozhatok létre és alkalmazhatok egyedi stílusokat egy soron belüli adott cellatartományokhoz.
-**4. kérdés: Az Aspose.Cells kompatibilis az Excel összes verziójával?**
-A4: Különböző Excel fájlformátumokat támogat, beleértve az XLSX, XLS, CSV és egyebeket.
-**5. kérdés: Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells-ben?**
-A5: Használja az Aspose adatfeldolgozási képességeit, például a tömeges műveleteket és a gyorsítótárazást a nagy adathalmazok hatékony kezeléséhez.
+
+**4. kérdés: Az Aspose.Cells kompatibilis az Excel összes verziójával?**  
+Különböző Excel fájlformátumokat támogat, beleértve az XLSX, XLS, CSV és egyebeket.
+
+**5. kérdés: Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells-ben?**  
+Használja az Aspose adatfeldolgozási képességeit, például a tömeges műveleteket és a gyorsítótárazást a nagy adathalmazok hatékony kezeléséhez.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Aspose.Cells .NET-hez letöltések](https://releases.aspose.com/cells/net/)

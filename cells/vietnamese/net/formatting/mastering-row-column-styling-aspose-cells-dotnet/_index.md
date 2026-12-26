@@ -137,16 +137,22 @@ Bây giờ bạn đã học cách định dạng hàng và cột trong tệp Exc
 - Tích hợp chức năng này vào các ứng dụng xử lý Excel lớn hơn.
 Sẵn sàng bắt đầu chưa? Hãy thử triển khai giải pháp và xem nó biến đổi quy trình làm việc của bạn như thế nào!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Aspose.Cells for .NET được sử dụng để làm gì?**
-A1: Đây là thư viện để làm việc với các tệp Excel trong C#, cho phép bạn tạo, sửa đổi và định dạng sổ làm việc theo cách lập trình.
-**Câu hỏi 2: Làm thế nào để thay đổi kích thước phông chữ bằng Aspose.Cells?**
-A2: Sử dụng `style.Font.Size` thuộc tính để thiết lập kích thước phông chữ mong muốn trước khi áp dụng vào ô hoặc hàng.
-**Câu hỏi 3: Tôi có thể áp dụng nhiều kiểu cho các phần khác nhau của một hàng cùng lúc không?**
-A3: Có, tạo và áp dụng các kiểu riêng lẻ khi cần cho các phạm vi ô cụ thể trong một hàng.
-**Câu hỏi 4: Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**
-A4: Hỗ trợ nhiều định dạng tệp Excel khác nhau bao gồm XLSX, XLS, CSV, v.v.
-**Câu hỏi 5: Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn trong Aspose.Cells?**
-A5: Sử dụng các khả năng xử lý dữ liệu của Aspose như xử lý hàng loạt và lưu trữ đệm để quản lý các tập dữ liệu lớn một cách hiệu quả.
+
+**Câu hỏi 1: Aspose.Cells for .NET được sử dụng để làm gì?**  
+A: Đây là thư viện để làm việc với các tệp Excel trong C#, cho phép bạn tạo, sửa đổi và định dạng sổ làm việc theo cách lập trình.
+
+**Câu hỏi 2: Làm thế nào để thay đổi kích thước phông chữ bằng Aspose.Cells?**  
+A: Sử dụng `style.Font.Size` thuộc tính để thiết lập kích thước phông chữ mong muốn trước khi áp dụng vào ô hoặc hàng.
+
+**Câu hỏi 3: Tôi có thể áp dụng nhiều kiểu cho các phần khác nhau của một hàng cùng lúc không?**  
+A: Có, tạo và áp dụng các kiểu riêng lẻ khi cần cho các phạm vi ô cụ thể trong một hàng.
+
+**Câu hỏi 4: Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**  
+A: Hỗ trợ nhiều định dạng tệp Excel khác nhau bao gồm XLSX, XLS, CSV, v.v.
+
+**Câu hỏi 5: Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn trong Aspose.Cells?**  
+A: Sử dụng các khả năng xử lý dữ liệu của Aspose như xử lý hàng loạt và lưu trữ đệm để quản lý các tập dữ liệu lớn một cách hiệu quả.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Tải về**: [Tải xuống Aspose.Cells cho .NET](https://releases.aspose.com/cells/net/)

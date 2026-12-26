@@ -155,16 +155,21 @@ Sie haben gelernt, wie Sie Excel-Arbeitsmappen erstellen, mit Daten füllen und 
 Entdecken Sie im nächsten Schritt weitere Funktionen von Aspose.Cells, wie die Diagrammerstellung oder erweiterte Formatierungsoptionen. Experimentieren Sie mit diesen Funktionen, um das Potenzial der Excel-Integration in Ihren Anwendungen voll auszuschöpfen.
 
 ## FAQ-Bereich
-**1. Wie verarbeite ich große Datensätze mit Aspose.Cells?**
-   - Optimieren Sie die Speichernutzung, indem Sie die Lebenszyklen von Objekten verwalten und erwägen Sie, Aufgaben in kleinere Teile aufzuteilen.
-**2. Kann ich Aspose.Cells für Java in einer Webanwendung verwenden?**
-   - Ja, es kann nahtlos in Webanwendungen integriert werden, um Excel-Berichte dynamisch zu generieren.
-**3. Gibt es Unterstützung für andere Dateiformate außer Excel?**
-   - Aspose.Cells unterstützt eine Vielzahl von Tabellenkalkulationsformaten, darunter CSV und PDF.
-**4. Wie wende ich eine benutzerdefinierte Formatierung auf Zellen in Aspose.Cells an?**
-   - Verwenden Sie die `Style` Klasse zum Anpassen des Zellerscheinungsbilds, beispielsweise der Schriftgröße, Farbe und Ränder.
-**5. Was soll ich tun, wenn beim Erstellen der PivotTable Fehler auftreten?**
-   - Stellen Sie sicher, dass Ihr Datenbereich richtig definiert ist, und prüfen Sie, ob es Abweichungen in den Feldkonfigurationen gibt.
+
+**1. Wie verarbeite ich große Datensätze mit Aspose.Cells?**  
+Optimieren Sie die Speichernutzung, indem Sie die Lebenszyklen von Objekten verwalten und erwägen Sie, Aufgaben in kleinere Teile aufzuteilen.
+
+**2. Kann ich Aspose.Cells für Java in einer Webanwendung verwenden?**  
+Ja, es kann nahtlos in Webanwendungen integriert werden, um Excel-Berichte dynamisch zu generieren.
+
+**3. Gibt es Unterstützung für andere Dateiformate außer Excel?**  
+Aspose.Cells unterstützt eine Vielzahl von Tabellenkalkulationsformaten, darunter CSV und PDF.
+
+**4. Wie wende ich eine benutzerdefinierte Formatierung auf Zellen in Aspose.Cells an?**  
+Verwenden Sie die `Style` Klasse zum Anpassen des Zellerscheinungsbilds, beispielsweise der Schriftgröße, Farbe und Ränder.
+
+**5. Was soll ich tun, wenn beim Erstellen der PivotTable Fehler auftreten?**  
+Stellen Sie sicher, dass Ihr Datenbereich richtig definiert ist, und prüfen Sie, ob es Abweichungen in den Feldkonfigurationen gibt.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

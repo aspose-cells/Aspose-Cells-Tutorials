@@ -109,16 +109,22 @@ Java'da Aspose.Cells ile çalışırken, optimum performans için aşağıdakile
 Artık Aspose.Cells for Java kullanarak bir Excel çalışma kitabından çalışma sayfalarını nasıl kaldıracağınız konusunda sağlam bir anlayışa sahipsiniz. Bu kılavuzu izleyerek, veri yönetimi süreçlerinizi etkili bir şekilde otomatikleştirebilir ve düzene koyabilirsiniz.
 Daha fazla araştırma için Aspose.Cells tarafından sunulan grafik oluşturma veya stilleri program aracılığıyla uygulama gibi diğer özellikleri incelemeyi düşünebilirsiniz.
 ## SSS Bölümü
-**S: Birden fazla çalışma sayfasını aynı anda nasıl kaldırabilirim?**
-A: Bir döngüde dizinler arasında dolaşarak çağırın `removeAt()` silmek istediğiniz her sayfa için.
-**S: Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-A: Evet, Aspose .NET, C++, Python ve daha fazlası için kütüphaneler sağlar. Kontrol edin [Aspose web sitesi](https://reference.aspose.com/cells/java/) Ayrıntılar için.
-**S: Dosyam farklı bir formattaysa (örneğin XLSX) ne olur?**
-A: Aspose.Cells, aşağıdakiler de dahil olmak üzere çeşitli Excel biçimlerini destekler: `.xlsx`. Dosya yollarınızı buna göre ayarlamanız yeterlidir.
-**S: Çalışma kitabı işlemleri sırasında istisnaları nasıl ele alabilirim?**
-A: İstisnaları yönetmek ve akışların kapalı olduğundan emin olmak için try-catch bloklarını kullanın `finally` temizlik için blok.
-**S: Aynı anda kaldırabileceğim çalışma sayfası sayısında bir sınırlama var mı?**
-C: Hayır, ancak çok büyük çalışma kitaplarıyla uğraşırken performans etkilerini göz önünde bulundurun.
+
+**S: Birden fazla çalışma sayfasını aynı anda nasıl kaldırabilirim?**  
+Bir döngüde dizinler arasında dolaşarak çağırın `removeAt()` silmek istediğiniz her sayfa için.
+
+**S: Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose .NET, C++, Python ve daha fazlası için kütüphaneler sağlar. Kontrol edin [Aspose web sitesi](https://reference.aspose.com/cells/java/) Ayrıntılar için.
+
+**S: Dosyam farklı bir formattaysa (örneğin XLSX) ne olur?**  
+Aspose.Cells, aşağıdakiler de dahil olmak üzere çeşitli Excel biçimlerini destekler: `.xlsx`. Dosya yollarınızı buna göre ayarlamanız yeterlidir.
+
+**S: Çalışma kitabı işlemleri sırasında istisnaları nasıl ele alabilirim?**  
+İstisnaları yönetmek ve akışların kapalı olduğundan emin olmak için try-catch bloklarını kullanın `finally` temizlik için blok.
+
+**S: Aynı anda kaldırabileceğim çalışma sayfası sayısında bir sınırlama var mı?**  
+Hayır, ancak çok büyük çalışma kitaplarıyla uğraşırken performans etkilerini göz önünde bulundurun.
+
 ## Kaynaklar
 Daha kapsamlı kılavuzlar ve belgeler için:
 - **Belgeleme**: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

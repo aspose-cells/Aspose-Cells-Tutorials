@@ -113,16 +113,22 @@ Dans ce didacticiel, vous avez appris à définir les paramètres de protection 
 - Découvrez des fonctionnalités supplémentaires d'Aspose.Cells pour améliorer vos applications.
 Prêt à l'essayer ? Implémentez la solution dans votre prochain projet et découvrez comment Aspose.Cells améliore vos capacités de protection des données !
 ## Section FAQ
-**Q1 : Comment personnaliser les actions autorisées ou interdites ?**
-A1 : Personnaliser les autorisations à l’aide de `Worksheet.Protection` des propriétés telles que `AllowFormattingCell`, `AllowDeletingRow`, etc.
-**Q2 : Puis-je appliquer ces paramètres à toutes les feuilles de calcul d’un classeur ?**
-A2 : Oui, parcourez chaque feuille de calcul et définissez la protection selon vos besoins.
-**Q3 : Que faire si je souhaite déprotéger une feuille plus tard ?**
-A3 : Utilisez le `Unprotect` méthode sur l'objet de feuille de calcul.
-**Q4 : Existe-t-il des limitations avec l’essai gratuit d’Aspose.Cells ?**
-A4 : La version d’essai peut avoir des limites d’utilisation ou des filigranes.
-**Q5 : Comment gérer les erreurs lors de l’enregistrement des fichiers ?**
-A5 : Implémentez des blocs try-catch autour des opérations de fichiers pour gérer les exceptions avec élégance.
+
+**Q1: Comment personnaliser les actions autorisées ou interdites ?**  
+A1: Personnaliser les autorisations à l’aide de `Worksheet.Protection` des propriétés telles que `AllowFormattingCell`, `AllowDeletingRow`, etc.
+
+**Q2: Puis-je appliquer ces paramètres à toutes les feuilles de calcul d’un classeur ?**  
+A2: Oui, parcourez chaque feuille de calcul et définissez la protection selon vos besoins.
+
+**Q3: Que faire si je souhaite déprotéger une feuille plus tard ?**  
+A3: Utilisez le `Unprotect` méthode sur l'objet de feuille de calcul.
+
+**Q4: Existe-t-il des limitations avec l’essai gratuit d’Aspose.Cells ?**  
+A4: La version d’essai peut avoir des limites d’utilisation ou des filigranes.
+
+**Q5: Comment gérer les erreurs lors de l’enregistrement des fichiers ?**  
+A5: Implémentez des blocs try-catch autour des opérations de fichiers pour gérer les exceptions avec élégance.
+
 ## Ressources
 - [Documentation d'Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)
 - [Télécharger Aspose.Cells](https://releases.aspose.com/cells/net/)

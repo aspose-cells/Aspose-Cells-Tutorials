@@ -99,16 +99,22 @@ Seguindo este guia, você aprendeu a inicializar pastas de trabalho e planilhas,
 Explore outros recursos do Aspose.Cells, como validação de dados, formatação condicional e manipulação de gráficos para aprimorar seus recursos de automação do Excel.
 Incentivamos você a tentar implementar essas soluções e explorar todo o potencial do Aspose.Cells para .NET em seus projetos.
 ## Seção de perguntas frequentes
-**P1: O que é um intervalo nomeado?**
+
+**O que é um intervalo nomeado?**  
 Um intervalo nomeado permite que você atribua um nome fácil de lembrar a um intervalo específico de células, simplificando referências em fórmulas ou macros.
-**P2: Posso manipular várias planilhas ao mesmo tempo?**
+
+**Posso manipular várias planilhas ao mesmo tempo?**  
 Sim, o Aspose.Cells suporta operações em várias planilhas, permitindo que você gerencie dados em diferentes planilhas com eficiência.
-**T3: Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
+
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
 Utilize recursos de streaming e otimize o uso da memória descartando objetos após o uso. Considere dividir as tarefas em partes menores.
-**P4: Há suporte para outros formatos de arquivo além do XLSX?**
+
+**Há suporte para outros formatos de arquivo além do XLSX?**  
 O Aspose.Cells suporta uma ampla variedade de formatos de planilhas, incluindo CSV, ODS e muito mais.
-**P5: Como lidar com exceções em operações Aspose.Cells?**
+
+**Como lidar com exceções em operações Aspose.Cells?**  
 Implemente blocos try-catch em seu código para gerenciar possíveis erros com elegância e registrá-los para fins de depuração.
+
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Download:** [Página de Lançamentos](https://releases.aspose.com/cells/net/)

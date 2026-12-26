@@ -138,16 +138,22 @@ Dengan mengikuti panduan ini, Anda kini memiliki dasar yang kuat untuk mengelola
 - Temukan kemampuan tambahan seperti pembuatan bagan atau pemformatan lanjutan.
 Siap menguasai manajemen berkas Excel? Coba Aspose.Cells untuk .NET hari ini!
 ## GYIK szekció
-**T: Dapatkah saya menggunakan Aspose.Cells untuk .NET tanpa lisensi?**
-A: Ya, tetapi ada batasannya. Memperoleh lisensi sementara atau penuh akan menghilangkan batasan dan membuka semua fitur.
-**T: Bagaimana cara menangani masalah kompatibilitas antara versi Excel yang berbeda?**
-V: Használja a `IsExcel2003Compatible` properti untuk mengelola penanganan data di berbagai versi Excel.
-**T: Apakah ada dukungan untuk membuat bagan di Aspose.Cells?**
-A: Ya, mendukung berbagai jenis grafik dan opsi penyesuaian.
-**T: Bagaimana jika saya menemukan kesalahan dengan string teks yang panjang?**
-A: Periksa `IsExcel2003Compatible` pengaturan; menentukan apakah teks akan terpotong atau tidak.
-**T: Dapatkah saya memformat sel dalam file Excel menggunakan Aspose.Cells?**
-A: Ya, Anda dapat menyesuaikan gaya seperti ukuran font, warna, dan menerapkan pembungkusan teks untuk meningkatkan keterbacaan.
+
+**T: Dapatkah saya menggunakan Aspose.Cells untuk .NET tanpa lisensi?**  
+Ya, tetapi ada batasannya. Memperoleh lisensi sementara atau penuh akan menghilangkan batasan dan membuka semua fitur.
+
+**T: Bagaimana cara menangani masalah kompatibilitas antara versi Excel yang berbeda?**  
+Használja a `IsExcel2003Compatible` properti untuk mengelola penanganan data di berbagai versi Excel.
+
+**T: Apakah ada dukungan untuk membuat bagan di Aspose.Cells?**  
+Ya, mendukung berbagai jenis grafik dan opsi penyesuaian.
+
+**T: Bagaimana jika saya menemukan kesalahan dengan string teks yang panjang?**  
+Periksa `IsExcel2003Compatible` pengaturan; menentukan apakah teks akan terpotong atau tidak.
+
+**T: Dapatkah saya memformat sel dalam file Excel menggunakan Aspose.Cells?**  
+Ya, Anda dapat menyesuaikan gaya seperti ukuran font, warna, dan menerapkan pembungkusan teks untuk meningkatkan keterbacaan.
+
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells letöltése .NET-hez](https://releases.aspose.com/cells/net/)

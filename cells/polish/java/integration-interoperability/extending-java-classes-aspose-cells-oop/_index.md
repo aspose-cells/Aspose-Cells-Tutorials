@@ -119,16 +119,22 @@ Dzięki temu samouczkowi nauczyłeś się rozszerzać klasy w Javie, korzystają
 - Eksperymentuj z różnymi środowiskami IDE Java, aby zoptymalizować swój przepływ pracy.
 Spróbuj już dziś wdrożyć te koncepcje w swoich projektach i poznaj je dokładniej, korzystając z udostępnionych materiałów!
 ## Sekcja FAQ
-**P1: Czym jest OOP w Javie?**
+
+**P1: Czym jest OOP w Javie?**  
 A1: Programowanie obiektowe (OOP) w Javie umożliwia tworzenie programów modułowych z wielokrotnego użytku komponentami, takimi jak klasy i obiekty.
-**P2: Jak poradzić sobie z wieloma zależnościami w Maven/Gradle?**
+
+**P2: Jak poradzić sobie z wieloma zależnościami w Maven/Gradle?**  
 A2: Upewnij się, że wszystkie wymagane zależności są poprawnie wymienione w Twoim `pom.xml` Lub `build.gradle`.
-**P3: Czym jest wywołanie konstruktora superklasy?**
+
+**P3: Czym jest wywołanie konstruktora superklasy?**  
 A3: To inicjalizacja klasy nadrzędnej (`Person`) z jej podklasy (`Individual`).
-**P4: Jak zoptymalizować zarządzanie pamięcią Java za pomocą Aspose.Cells?**
+
+**P4: Jak zoptymalizować zarządzanie pamięcią Java za pomocą Aspose.Cells?**  
 A4: Używaj wydajnych struktur danych i zarządzaj mądrze dużymi zbiorami danych, aby zminimalizować wykorzystanie pamięci.
-**P5: Czy mogę używać Aspose.Cells bez licencji zakupu w celach komercyjnych?**
+
+**P5: Czy mogę używać Aspose.Cells bez licencji zakupu w celach komercyjnych?**  
 A5: Możesz zacząć od bezpłatnego okresu próbnego, ale musisz nabyć odpowiednią licencję do użytku komercyjnego.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)
 - **Pobierać**: [Wydania Aspose.Cells Java](https://releases.aspose.com/cells/java/)

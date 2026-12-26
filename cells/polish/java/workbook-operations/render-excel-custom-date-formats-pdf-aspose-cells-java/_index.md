@@ -114,16 +114,22 @@ Gratulacje! Nauczyłeś się, jak używać Aspose.Cells for Java do wydajnej kon
 - Eksperymentuj z innymi funkcjami Aspose.Cells, takimi jak konwersja wykresów lub manipulowanie arkuszami kalkulacyjnymi.
 - Poznaj dodatkowe biblioteki, które mogą uzupełnić Twój proces pracy.
 ## Sekcja FAQ
-**P1: Jak radzić sobie z różnymi formatami dat w różnych arkuszach programu Excel?**
+
+**P1: Jak radzić sobie z różnymi formatami dat w różnych arkuszach programu Excel?**  
 A1: Zapewnij spójność ustawień formatu daty przed zapisaniem skoroszytu w formacie PDF. Dostosuj formaty daty za pomocą konfiguracji stylu komórki.
-**P2: Co zrobić, jeśli mój plik PDF wygląda inaczej niż plik Excel?**
+
+**P2: Co zrobić, jeśli mój plik PDF wygląda inaczej niż plik Excel?**  
 A2: Sprawdź, czy niestandardowe formaty dat są prawidłowo stosowane i sprawdź, czy w opcjach renderowania Aspose.Cells nie ma rozbieżności.
-**P3: Czy mogę przekonwertować wiele plików Excela jednocześnie?**
+
+**P3: Czy mogę przekonwertować wiele plików Excela jednocześnie?**  
 A3: Tak, przejrzyj zbiór plików Excela i zastosuj proces konwersji do każdego z nich osobno.
-**P4: Czy można zautomatyzować tę konwersję w procesach wsadowych?**
+
+**P4: Czy można zautomatyzować tę konwersję w procesach wsadowych?**  
 A4: Absolutnie. Zintegruj ten kod Java z większymi systemami przetwarzania wsadowego za pomocą harmonogramów lub narzędzi automatyzacji zadań.
-**P5: Jak uzyskać pomoc w przypadku problemów?**
+
+**P5: Jak uzyskać pomoc w przypadku problemów?**  
 A5: Odwiedź fora Aspose, aby uzyskać pomoc społeczności, lub skontaktuj się bezpośrednio z działem obsługi klienta, korzystając z łączy do stron zakupu podanych w zasobach.
+
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Pobierz Aspose.Cells](https://releases.aspose.com/cells/java/)

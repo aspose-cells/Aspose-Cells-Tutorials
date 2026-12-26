@@ -102,16 +102,22 @@ Seguindo este guia, você aprendeu a vincular células do Excel a elementos de m
 - Explore a automação de fluxos de trabalho inteiros com Aspose.Cells e .NET.
 Pronto para dar o próximo passo? Experimente implementar esta solução em seus projetos hoje mesmo!
 ## Seção de perguntas frequentes
-**P: Para que é usado o Aspose.Cells for .NET?**
-R: É uma biblioteca para criar, modificar e gerenciar arquivos do Excel programaticamente em aplicativos .NET.
-**P: Como posso vincular vários elementos XML a células diferentes?**
-A: Use o `LinkToXmlMap` método com coordenadas de célula específicas e caminhos XML para cada elemento.
-**P: Posso usar o Aspose.Cells para projetos comerciais?**
-R: Sim, após comprar uma licença ou obter uma licença temporária apropriada.
-**P: O que devo fazer se meu caminho XML estiver incorreto?**
-R: Verifique novamente a estrutura XML e certifique-se de que seu caminho a reflita com precisão.
-**P: Como posso otimizar o desempenho com grandes conjuntos de dados?**
-R: Utilize práticas eficientes de gerenciamento de memória e simplifique as rotinas de processamento de dados.
+
+**P: Para que é usado o Aspose.Cells for .NET?**  
+É uma biblioteca para criar, modificar e gerenciar arquivos do Excel programaticamente em aplicativos .NET.
+
+**P: Como posso vincular vários elementos XML a células diferentes?**  
+Use o `LinkToXmlMap` método com coordenadas de célula específicas e caminhos XML para cada elemento.
+
+**P: Posso usar o Aspose.Cells para projetos comerciais?**  
+Sim, após comprar uma licença ou obter uma licença temporária apropriada.
+
+**P: O que devo fazer se meu caminho XML estiver incorreto?**  
+Verifique novamente a estrutura XML e certifique-se de que seu caminho a reflita com precisão.
+
+**P: Como posso otimizar o desempenho com grandes conjuntos de dados?**  
+Utilize práticas eficientes de gerenciamento de memória e simplifique as rotinas de processamento de dados.
+
 ## Recursos
 - **Documentação**: [Referência da API Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Download**: [Lançamentos do Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)

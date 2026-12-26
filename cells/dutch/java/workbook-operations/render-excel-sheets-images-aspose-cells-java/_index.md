@@ -121,16 +121,22 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 ## Conclusie
 Je hebt geleerd hoe je Excel-sheets als afbeeldingen kunt weergeven met Aspose.Cells in Java. Van het maken van een `BufferedImage` Door het op te slaan als PNG, beschikt u nu over krachtige technieken voor visuele datarepresentatie. Ontdek verder de functionaliteiten van Aspose.Cells en integreer ze in uw projecten voor naadloze datavisualisatie.
 ## FAQ-sectie
-**1. Wat is de beste manier om grote Excel-bestanden te verwerken?**
-   - Gebruik streaming-API's die beschikbaar zijn in nieuwere versies van Aspose.Cells voor geheugenefficiënte verwerking.
-**2. Kan ik specifieke celbereiken weergeven in plaats van hele werkbladen?**
-   - Ja, aanpassen `SheetRender` opties om celbereiken te specificeren.
-**3. Hoe verander ik het uitvoerformaat van de afbeelding?**
-   - Wijzig de `ImageIO.write()` de tweede parameter van de methode toe aan formaten zoals "jpg" of "bmp".
-**4. Wat als mijn gerenderde afbeeldingen wazig zijn?**
-   - Pas DPI-instellingen aan in `ImageOrPrintOptions` voor uitvoer met een hogere resolutie.
-**5. Hoe kan ik problemen met de weergave van Aspose.Cells oplossen?**
-   - Controleer de logs, zorg voor de juiste versiecompatibiliteit en raadpleeg de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
+
+**1. Wat is de beste manier om grote Excel-bestanden te verwerken?**  
+Gebruik streaming-API's die beschikbaar zijn in nieuwere versies van Aspose.Cells voor geheugenefficiënte verwerking.
+
+**2. Kan ik specifieke celbereiken weergeven in plaats van hele werkbladen?**  
+Ja, aanpassen `SheetRender` opties om celbereiken te specificeren.
+
+**3. Hoe verander ik het uitvoerformaat van de afbeelding?**  
+Wijzig de `ImageIO.write()` de tweede parameter van de methode toe aan formaten zoals "jpg" of "bmp".
+
+**4. Wat als mijn gerenderde afbeeldingen wazig zijn?**  
+Pas DPI-instellingen aan in `ImageOrPrintOptions` voor uitvoer met een hogere resolutie.
+
+**5. Hoe kan ik problemen met de weergave van Aspose.Cells oplossen?**  
+Controleer de logs, zorg voor de juiste versiecompatibiliteit en raadpleeg de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
+
 ## Bronnen
 - **Documentatie:** [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)
 - **Downloaden:** [Releases-pagina](https://releases.aspose.com/cells/java/)

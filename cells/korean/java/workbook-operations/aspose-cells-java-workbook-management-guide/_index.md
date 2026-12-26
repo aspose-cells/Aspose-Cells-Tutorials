@@ -152,16 +152,22 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면:
 - Aspose.Cells의 고급 기능을 살펴보세요.
 여러분의 프로젝트에 이러한 솔루션을 구현해 보고 데이터 관리 워크플로를 어떻게 향상시킬 수 있는지 확인해 보세요!
 ## FAQ 섹션
-**질문 1: Java용 Aspose.Cells의 버전을 어떻게 검색합니까?**
+
+**질문 1: Java용 Aspose.Cells의 버전을 어떻게 검색합니까?**  
 A1: 사용 `CellsHelper.getVersion()` 현재 라이브러리 버전을 가져와서 다양한 환경 간 호환성을 보장하는 데 도움이 됩니다.
-**질문 2: Excel 파일에서 ISO 29500-2008 준수란 무엇입니까?**
+
+**질문 2: Excel 파일에서 ISO 29500-2008 준수란 무엇입니까?**  
 A2: 이 표준은 Excel 통합 문서가 Open XML 사양을 엄격히 준수하도록 보장하여 상호 운용성과 일관성을 향상시킵니다.
-**질문 3: Aspose.Cells for Java를 사용하여 특정 셀에 데이터를 추가하려면 어떻게 해야 하나요?**
+
+**질문 3: Aspose.Cells for Java를 사용하여 특정 셀에 데이터를 추가하려면 어떻게 해야 하나요?**  
 A3: 원하는 셀에 접근하려면 다음을 수행하세요. `sheet.getCells().get("CellAddress")` 그리고 사용하다 `putValue()` 데이터를 삽입하세요.
-**질문 4: 대용량 Excel 파일을 처리할 때 성능에 대해 고려해야 할 사항이 있나요?**
+
+**질문 4: 대용량 Excel 파일을 처리할 때 성능에 대해 고려해야 할 사항이 있나요?**  
 A4: 네, 최적의 성능을 위해 메모리 관리 기술을 고려하고 데이터를 청크로 처리하세요.
-**질문 5: Java용 Aspose.Cells에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
+
+**질문 5: Java용 Aspose.Cells에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
 A5: 공식 문서를 방문하세요. [Aspose 문서](https://reference.aspose.com/cells/java/) 아래에 나열된 추가 리소스를 탐색해 보세요.
+
 ## 자원
 - **선적 서류 비치**: 포괄적인 가이드와 API 참조를 탐색하세요. [Aspose 문서](https://reference.aspose.com/cells/java/).
 - **다운로드**: Java용 Aspose.Cells의 최신 버전에 액세스하세요. [다운로드 페이지](https://releases.aspose.com/cells/java/)

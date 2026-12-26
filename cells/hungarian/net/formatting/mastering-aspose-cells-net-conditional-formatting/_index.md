@@ -131,16 +131,22 @@ Most már elsajátítottad a dinamikus és hatékony feltételes formázást az 
 - Integrálja ezeket a technikákat nagyobb projektekbe vagy munkafolyamatokba.
 - Fedezzen fel további testreszabási lehetőségeket az Aspose.Cells-en belül.
 ## GYIK szekció
-**1. Mi az Aspose.Cells .NET-hez?**
+
+**1. Mi az Aspose.Cells .NET-hez?**  
 Az Aspose.Cells for .NET egy olyan függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel-táblázatokat hozzanak létre, manipuláljanak és rendereljenek programozottan C# használatával.
-**2. Hogyan alkalmazhatok feltételes formázást egyszerre több munkalapra?**
+
+**2. Hogyan alkalmazhatok feltételes formázást egyszerre több munkalapra?**  
 Menjen végig a munkafüzet minden egyes munkalapján, és alkalmazza a kívánt feltételes formázásokat egyenként.
-**3. Testreszabhatom az ikonkészleteket az előre definiált beállításokon túl is?**
+
+**3. Testreszabhatom az ikonkészleteket az előre definiált beállításokon túl is?**  
 Az Aspose.Cells jelenleg előre definiált ikonokat kínál; azonban egyéni ikonokat is szimulálhat más funkciók kreatív kombinálásával.
-**4. Van támogatás a .NET Core-hoz vagy a .NET 6+-hoz?**
+
+**4. Van támogatás a .NET Core-hoz vagy a .NET 6+-hoz?**  
 Igen, az Aspose.Cells kompatibilis az összes modern .NET keretrendszerrel, beleértve a .NET Core-t és a .NET 6+-t is.
-**5. Hol találok haladóbb példákat az Aspose.Cells használatára?**
+
+**5. Hol találok haladóbb példákat az Aspose.Cells használatára?**  
 Látogassa meg a [Aspose.Cells GitHub adattár](https://github.com/aspose-cells) kódminták és használati esetek átfogó gyűjteményéhez.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Aspose.Cells letöltések](https://releases.aspose.com/cells/net/)

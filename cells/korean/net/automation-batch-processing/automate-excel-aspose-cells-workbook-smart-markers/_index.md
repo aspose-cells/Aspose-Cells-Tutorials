@@ -118,16 +118,22 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면 다음 사항을 고�
 - 포괄적인 솔루션을 위해 다른 시스템과의 통합을 고려하세요.
 이러한 기술을 여러분의 프로젝트에 구현하여 직접 그 효과를 확인해 보세요!
 ## FAQ 섹션
-**질문 1: Aspose.Cells for .NET을 어떻게 설치하나요?**
-A1: 위에 설명한 대로 .NET CLI 또는 NuGet 패키지 관리자를 사용하세요. [여기에서 다운로드하세요](https://releases.aspose.com/cells/net/).
-**Q2: Aspose.Cells의 스마트 마커는 무엇인가요?**
-A2: 스마트 마커는 처리 중에 동적으로 데이터를 삽입하는 플레이스홀더입니다.
-**질문 3: Aspose.Cells로 대용량 데이터 세트를 처리할 수 있나요?**
-A3: 네, 하지만 최상의 성능을 위해 메모리 사용과 일괄 처리를 최적화하세요.
-**질문 4: 문제가 발생하면 어디에서 도움을 받을 수 있나요?**
-A4: 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 도움이 필요하면.
-**Q5: Aspose.Cells for .NET에는 제한 사항이 있나요?**
-A5: 다재다능하지만 Excel 버전 호환성에 따라 제약이 있을 수 있습니다. 자세한 내용은 설명서를 참조하세요.
+
+**Aspose.Cells for .NET을 어떻게 설치하나요?**  
+A: 위에 설명한 대로 .NET CLI 또는 NuGet 패키지 관리자를 사용하세요. [여기에서 다운로드하세요](https://releases.aspose.com/cells/net/).
+
+**Aspose.Cells의 스마트 마커는 무엇인가요?**  
+A: 스마트 마커는 처리 중에 동적으로 데이터를 삽입하는 플레이스홀더입니다.
+
+**Aspose.Cells로 대용량 데이터 세트를 처리할 수 있나요?**  
+A: 네, 하지만 최상의 성능을 위해 메모리 사용과 일괄 처리를 최적화하세요.
+
+**문제가 발생하면 어디에서 도움을 받을 수 있나요?**  
+A: 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 도움이 필요하면.
+
+**Aspose.Cells for .NET에는 제한 사항이 있나요?**  
+A: 다재다능하지만 Excel 버전 호환성에 따라 제약이 있을 수 있습니다. 자세한 내용은 설명서를 참조하세요.
+
 ## 자원
 - **선적 서류 비치**: [Aspose Cells .NET 참조](https://reference.aspose.com/cells/net/)
 - **다운로드**: [최신 릴리스](https://releases.aspose.com/cells/net/)

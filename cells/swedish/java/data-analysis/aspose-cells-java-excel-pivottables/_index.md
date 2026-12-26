@@ -155,16 +155,21 @@ Du har lärt dig hur du skapar Excel-arbetsböcker, fyller dem med data och anv�
 Som nästa steg, utforska ytterligare funktioner i Aspose.Cells, såsom att skapa diagram eller avancerade formateringsalternativ. Experimentera med dessa funktioner för att fullt ut utnyttja potentialen hos Excel-integration i dina applikationer.
 
 ## FAQ-sektion
-**1. Hur hanterar jag stora datamängder med Aspose.Cells?**
-   - Optimera minnesanvändningen genom att hantera objektlivscykler och överväg att dela upp uppgifter i mindre bitar.
-**2. Kan jag använda Aspose.Cells för Java i en webbapplikation?**
-   - Ja, det kan integreras sömlöst i webbapplikationer för att dynamiskt generera Excel-rapporter.
-**3. Finns det stöd för andra filformat förutom Excel?**
-   - Aspose.Cells stöder en mängd olika kalkylbladsformat, inklusive CSV och PDF.
-**4. Hur använder jag anpassad formatering på celler i Aspose.Cells?**
-   - Använd `Style` -klassen för att anpassa cellens utseende, såsom teckenstorlek, färg och kantlinjer.
-**5. Vad ska jag göra om jag stöter på fel när jag skapar en pivottabell?**
-   - Se till att ditt dataintervall är korrekt definierat och kontrollera om det finns några avvikelser i fältkonfigurationerna.
+
+**1. Hur hanterar jag stora datamängder med Aspose.Cells?**  
+Optimera minnesanvändningen genom att hantera objektlivscykler och överväg att dela upp uppgifter i mindre bitar.
+
+**2. Kan jag använda Aspose.Cells för Java i en webbapplikation?**  
+Ja, det kan integreras sömlöst i webbapplikationer för att dynamiskt generera Excel-rapporter.
+
+**3. Finns det stöd för andra filformat förutom Excel?**  
+Aspose.Cells stöder en mängd olika kalkylbladsformat, inklusive CSV och PDF.
+
+**4. Hur använder jag anpassad formatering på celler i Aspose.Cells?**  
+Använd `Style` -klassen för att anpassa cellens utseende, såsom teckenstorlek, färg och kantlinjer.
+
+**5. Vad ska jag göra om jag stöter på fel när jag skapar en pivottabell?**  
+Se till att ditt dataintervall är korrekt definierat och kontrollera om det finns några avvikelser i fältkonfigurationerna.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

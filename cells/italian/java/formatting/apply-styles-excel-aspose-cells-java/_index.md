@@ -177,16 +177,21 @@ Ora disponi di solide basi per la formattazione dei file Excel a livello di codi
 Per continuare a migliorare le tue competenze, esplora funzionalità aggiuntive in [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)Prova a implementare queste tecniche nei tuoi progetti per vederne l'impatto in prima persona.
 
 ## Sezione FAQ
-**1. Come faccio a installare Aspose.Cells per Java?**
-   - Utilizzare Maven o Gradle come mostrato sopra e includere la dipendenza nel file di configurazione del progetto.
-**2. Posso applicare stili diversi all'interno della stessa cartella di lavoro?**
-   - Sì, puoi creare più stili con attributi univoci e applicarli a diverse celle o intervalli.
-**3. Cosa succede se in un secondo momento volessi modificare il formato numerico di uno stile di cella?**
-   - Modificare gli attributi dell'oggetto stile utilizzando metodi come `setNumber()` e quindi aggiornarlo per tutti i riferimenti.
-**4. Come posso gestire in modo efficiente cartelle di lavoro di grandi dimensioni con Aspose.Cells?**
-   - Carica solo i fogli necessari, applica gli stili in batch ed elimina gli oggetti non necessari per liberare memoria.
-**5. Ci sono limitazioni al numero di stili che posso definire?**
-   - Sebbene Aspose.Cells supporti un'ampia gamma di stili, è meglio tenerli organizzati e denominarli per facilitarne la gestione.
+
+**1. Come faccio a installare Aspose.Cells per Java?**  
+Utilizzare Maven o Gradle come mostrato sopra e includere la dipendenza nel file di configurazione del progetto.
+
+**2. Posso applicare stili diversi all'interno della stessa cartella di lavoro?**  
+Sì, puoi creare più stili con attributi univoci e applicarli a diverse celle o intervalli.
+
+**3. Cosa succede se in un secondo momento volessi modificare il formato numerico di uno stile di cella?**  
+Modificare gli attributi dell'oggetto stile utilizzando metodi come `setNumber()` e quindi aggiornarlo per tutti i riferimenti.
+
+**4. Come posso gestire in modo efficiente cartelle di lavoro di grandi dimensioni con Aspose.Cells?**  
+Carica solo i fogli necessari, applica gli stili in batch ed elimina gli oggetti non necessari per liberare memoria.
+
+**5. Ci sono limitazioni al numero di stili che posso definire?**  
+Sebbene Aspose.Cells supporti un'ampia gamma di stili, è meglio tenerli organizzati e denominarli per facilitarne la gestione.
 
 ## Risorse
 - **Documentazione:** [Riferimento Java per Aspose.Cells](https://reference.aspose.com/cells/java/)

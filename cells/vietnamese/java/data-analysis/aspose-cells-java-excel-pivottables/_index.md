@@ -155,16 +155,21 @@ Bạn đã học cách tạo sổ làm việc Excel, điền dữ liệu vào đ
 Các bước tiếp theo, hãy khám phá thêm các chức năng của Aspose.Cells như tạo biểu đồ hoặc tùy chọn định dạng nâng cao. Thử nghiệm các tính năng này để tận dụng tối đa tiềm năng tích hợp Excel trong các ứng dụng của bạn.
 
 ## Phần Câu hỏi thường gặp
-**1. Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách quản lý vòng đời của đối tượng và cân nhắc chia nhỏ các tác vụ thành các phần nhỏ hơn.
-**2. Tôi có thể sử dụng Aspose.Cells cho Java trong ứng dụng web không?**
-   - Có, nó có thể được tích hợp liền mạch vào các ứng dụng web để tạo báo cáo Excel một cách linh hoạt.
-**3. Có hỗ trợ các định dạng tệp khác ngoài Excel không?**
-   - Aspose.Cells hỗ trợ nhiều định dạng bảng tính bao gồm CSV và PDF.
-**4. Làm thế nào để áp dụng định dạng tùy chỉnh cho các ô trong Aspose.Cells?**
-   - Sử dụng `Style` lớp để tùy chỉnh giao diện của ô, chẳng hạn như kích thước phông chữ, màu sắc và đường viền.
-**5. Tôi phải làm gì nếu gặp lỗi trong quá trình tạo PivotTable?**
-   - Đảm bảo rằng phạm vi dữ liệu của bạn được xác định chính xác và kiểm tra xem có bất kỳ sự khác biệt nào trong cấu hình trường không.
+
+**1. Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách quản lý vòng đời của đối tượng và cân nhắc chia nhỏ các tác vụ thành các phần nhỏ hơn.
+
+**2. Tôi có thể sử dụng Aspose.Cells cho Java trong ứng dụng web không?**  
+Có, nó có thể được tích hợp liền mạch vào các ứng dụng web để tạo báo cáo Excel một cách linh hoạt.
+
+**3. Có hỗ trợ các định dạng tệp khác ngoài Excel không?**  
+Aspose.Cells hỗ trợ nhiều định dạng bảng tính bao gồm CSV và PDF.
+
+**4. Làm thế nào để áp dụng định dạng tùy chỉnh cho các ô trong Aspose.Cells?**  
+Sử dụng `Style` lớp để tùy chỉnh giao diện của ô, chẳng hạn như kích thước phông chữ, màu sắc và đường viền.
+
+**5. Tôi phải làm gì nếu gặp lỗi trong quá trình tạo PivotTable?**  
+Đảm bảo rằng phạm vi dữ liệu của bạn được xác định chính xác và kiểm tra xem có bất kỳ sự khác biệt nào trong cấu hình trường không.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

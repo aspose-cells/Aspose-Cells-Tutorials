@@ -109,16 +109,22 @@ Beachten Sie beim Arbeiten mit Aspose.Cells in Java Folgendes, um eine optimale 
 Sie haben nun ein solides Verständnis dafür, wie Sie mit Aspose.Cells für Java Arbeitsblätter aus einer Excel-Arbeitsmappe entfernen. Mit dieser Anleitung können Sie Ihre Datenverwaltungsprozesse effektiv automatisieren und optimieren.
 Um die Funktionen weiter zu erkunden, können Sie sich auch mit den anderen von Aspose.Cells angebotenen Funktionen befassen, beispielsweise mit der Erstellung von Diagrammen oder der programmgesteuerten Anwendung von Stilen.
 ## FAQ-Bereich
-**F: Wie entferne ich mehrere Arbeitsblätter gleichzeitig?**
+
+**F: Wie entferne ich mehrere Arbeitsblätter gleichzeitig?**  
 A: Durchlaufen Sie die Indizes in einer Schleife, um `removeAt()` für jedes Blatt, das Sie löschen möchten.
-**F: Kann ich Aspose.Cells mit anderen Programmiersprachen verwenden?**
+
+**F: Kann ich Aspose.Cells mit anderen Programmiersprachen verwenden?**  
 A: Ja, Aspose bietet Bibliotheken für .NET, C++, Python und mehr. Überprüfen Sie die [Aspose-Website](https://reference.aspose.com/cells/java/) für Details.
-**F: Was ist, wenn meine Datei in einem anderen Format vorliegt (z. B. XLSX)?**
+
+**F: Was ist, wenn meine Datei in einem anderen Format vorliegt (z. B. XLSX)?**  
 A: Aspose.Cells unterstützt verschiedene Excel-Formate, darunter `.xlsx`. Passen Sie einfach Ihre Dateipfade entsprechend an.
-**F: Wie gehe ich bei Arbeitsmappenvorgängen mit Ausnahmen um?**
+
+**F: Wie gehe ich bei Arbeitsmappenvorgängen mit Ausnahmen um?**  
 A: Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten und sicherzustellen, dass Streams in der `finally` Block zum Aufräumen.
-**F: Gibt es eine Begrenzung für die Anzahl der Arbeitsblätter, die ich auf einmal entfernen kann?**
+
+**F: Gibt es eine Begrenzung für die Anzahl der Arbeitsblätter, die ich auf einmal entfernen kann?**  
 A: Nein, aber bedenken Sie die Auswirkungen auf die Leistung, wenn Sie mit sehr großen Arbeitsmappen arbeiten.
+
 ## Ressourcen
 Ausführlichere Anleitungen und Dokumentationen:
 - **Dokumentation**: [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)

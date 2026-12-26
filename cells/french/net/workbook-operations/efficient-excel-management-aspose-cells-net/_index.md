@@ -99,16 +99,22 @@ En suivant ce guide, vous avez appris à initialiser des classeurs et des feuill
 Explorez d'autres fonctionnalités d'Aspose.Cells telles que la validation des données, la mise en forme conditionnelle et la manipulation de graphiques pour améliorer vos capacités d'automatisation Excel.
 Nous vous encourageons à essayer de mettre en œuvre ces solutions et à explorer tout le potentiel d’Aspose.Cells pour .NET dans vos projets.
 ## Section FAQ
-**Q1 : Qu'est-ce qu'une plage nommée ?**
+
+**Q1: Qu'est-ce qu'une plage nommée ?**  
 Une plage nommée vous permet d'attribuer un nom facile à retenir à une plage spécifique de cellules, simplifiant ainsi les références dans les formules ou les macros.
-**Q2 : Puis-je manipuler plusieurs feuilles de calcul à la fois ?**
+
+**Q2: Puis-je manipuler plusieurs feuilles de calcul à la fois ?**  
 Oui, Aspose.Cells prend en charge les opérations sur plusieurs feuilles de calcul, vous permettant de gérer efficacement les données sur différentes feuilles.
-**Q3 : Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
+
+**Q3: Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
 Utilisez les fonctionnalités de streaming et optimisez l'utilisation de la mémoire en supprimant les objets après utilisation. Pensez à décomposer les tâches en plus petites parties.
-**Q4 : Existe-t-il un support pour d’autres formats de fichiers en plus de XLSX ?**
+
+**Q4: Existe-t-il un support pour d’autres formats de fichiers en plus de XLSX ?**  
 Aspose.Cells prend en charge une large gamme de formats de feuilles de calcul, notamment CSV, ODS, etc.
-**Q5 : Comment gérer les exceptions dans les opérations Aspose.Cells ?**
+
+**Q5: Comment gérer les exceptions dans les opérations Aspose.Cells ?**  
 Implémentez des blocs try-catch autour de votre code pour gérer les erreurs potentielles avec élégance et les enregistrer à des fins de débogage.
+
 ## Ressources
 - **Documentation:** [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Télécharger:** [Page des communiqués](https://releases.aspose.com/cells/net/)

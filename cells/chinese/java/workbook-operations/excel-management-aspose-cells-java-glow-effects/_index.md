@@ -105,12 +105,16 @@ ge.setTransparency(0.4); // 设置透明度级别。
 - 深入了解其他形状的属性和效果。
 - 探索围绕 Excel 格式的数据处理实现整个工作流程的自动化。
 ## 常见问题解答部分
-**问题 1：我可以对单个形状应用多种效果吗？**
-A1：是的，您可以通过访问 Aspose.Cells 提供的相应方法在形状上堆叠不同的视觉效果。
-**问题2：如何高效处理大型Excel文件？**
-A2：使用流式 API 或批量处理文件的较小部分以有效管理内存使用情况。
-**问题 3：除了 Excel 之外，是否支持其他电子表格格式？**
-A3：是的，Aspose.Cells 通过其多功能 API 支持各种格式，如 CSV、ODS 等。
+
+**问题 1: 我可以对单个形状应用多种效果吗？**  
+A1: 是的，您可以通过访问 Aspose.Cells 提供的相应方法在形状上堆叠不同的视觉效果。
+
+**问题 2: 如何高效处理大型Excel文件？**  
+A2: 使用流式 API 或批量处理文件的较小部分以有效管理内存使用情况。
+
+**问题 3: 除了 Excel 之外，是否支持其他电子表格格式？**  
+A3: 是的，Aspose.Cells 通过其多功能 API 支持各种格式，如 CSV、ODS 等。
+
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)
 - [下载 Aspose.Cells](https://releases.aspose.com/cells/java/)

@@ -131,16 +131,22 @@ Sie beherrschen nun die dynamische und leistungsstarke bedingte Formatierung in 
 - Integrieren Sie diese Techniken in größere Projekte oder Arbeitsabläufe.
 - Entdecken Sie weitere Anpassungsoptionen in Aspose.Cells.
 ## FAQ-Bereich
-**1. Was ist Aspose.Cells für .NET?**
+
+**1. Was ist Aspose.Cells für .NET?**  
 Aspose.Cells für .NET ist eine Bibliothek, die es Entwicklern ermöglicht, Excel-Tabellen programmgesteuert mit C# zu erstellen, zu bearbeiten und zu rendern.
-**2. Wie kann ich eine bedingte Formatierung auf mehrere Blätter gleichzeitig anwenden?**
+
+**2. Wie kann ich eine bedingte Formatierung auf mehrere Blätter gleichzeitig anwenden?**  
 Durchlaufen Sie jedes Arbeitsblatt in der Arbeitsmappe und wenden Sie die gewünschten bedingten Formate einzeln an.
-**3. Kann ich Symbolsätze über vordefinierte Optionen hinaus anpassen?**
+
+**3. Kann ich Symbolsätze über vordefinierte Optionen hinaus anpassen?**  
 Derzeit bietet Aspose.Cells eine Reihe vordefinierter Symbole. Sie können jedoch benutzerdefinierte Symbole simulieren, indem Sie andere Funktionen kreativ kombinieren.
-**4. Gibt es Unterstützung für .NET Core oder .NET 6+?**
+
+**4. Gibt es Unterstützung für .NET Core oder .NET 6+?**  
 Ja, Aspose.Cells ist mit allen modernen .NET-Frameworks kompatibel, einschließlich .NET Core und .NET 6+.
-**5. Wo finde ich fortgeschrittenere Beispiele zur Verwendung von Aspose.Cells?**
+
+**5. Wo finde ich fortgeschrittenere Beispiele zur Verwendung von Aspose.Cells?**  
 Besuchen Sie die [Aspose.Cells GitHub-Repository](https://github.com/aspose-cells) für eine umfassende Sammlung von Codebeispielen und Anwendungsfällen.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)
 - **Herunterladen**: [Aspose.Cells Downloads](https://releases.aspose.com/cells/net/)

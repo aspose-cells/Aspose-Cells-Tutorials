@@ -114,16 +114,22 @@ Xin chúc mừng! Bạn đã học cách sử dụng Aspose.Cells for Java để
 - Thử nghiệm với các tính năng khác của Aspose.Cells như chuyển đổi biểu đồ hoặc thao tác bảng tính.
 - Khám phá các thư viện bổ sung có thể hỗ trợ cho quy trình làm việc của bạn.
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để xử lý các định dạng ngày tháng khác nhau trên nhiều trang tính Excel?**
-A1: Đảm bảo tính nhất quán trong cài đặt định dạng ngày trước khi lưu sổ làm việc thành PDF. Tùy chỉnh định dạng ngày bằng cách sử dụng cấu hình kiểu ô.
-**Câu hỏi 2: Phải làm sao nếu đầu ra PDF của tôi trông khác so với tệp Excel?**
-A2: Xác minh rằng định dạng ngày tùy chỉnh được áp dụng đúng và kiểm tra các tùy chọn hiển thị của Aspose.Cells để tìm sự khác biệt.
-**Câu hỏi 3: Tôi có thể chuyển đổi nhiều tệp Excel cùng lúc không?**
-A3: Có, hãy lặp qua một tập hợp các tệp Excel và áp dụng quy trình chuyển đổi riêng cho từng tệp.
-**Câu hỏi 4: Có thể tự động hóa quá trình chuyển đổi này trong các quy trình hàng loạt không?**
-A4: Hoàn toàn đúng. Tích hợp mã Java này vào các hệ thống xử lý hàng loạt lớn hơn bằng cách sử dụng trình lập lịch hoặc công cụ tự động hóa tác vụ.
-**Câu hỏi 5: Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
-A5: Truy cập diễn đàn Aspose để được cộng đồng hỗ trợ hoặc liên hệ trực tiếp với bộ phận hỗ trợ khách hàng thông qua liên kết trang mua hàng được cung cấp trong phần tài nguyên.
+
+**Câu hỏi 1: Làm thế nào để xử lý các định dạng ngày tháng khác nhau trên nhiều trang tính Excel?**  
+A: Đảm bảo tính nhất quán trong cài đặt định dạng ngày trước khi lưu sổ làm việc thành PDF. Tùy chỉnh định dạng ngày bằng cách sử dụng cấu hình kiểu ô.
+
+**Câu hỏi 2: Phải làm sao nếu đầu ra PDF của tôi trông khác so với tệp Excel?**  
+A: Xác minh rằng định dạng ngày tùy chỉnh được áp dụng đúng và kiểm tra các tùy chọn hiển thị của Aspose.Cells để tìm sự khác biệt.
+
+**Câu hỏi 3: Tôi có thể chuyển đổi nhiều tệp Excel cùng lúc không?**  
+A: Có, hãy lặp qua một tập hợp các tệp Excel và áp dụng quy trình chuyển đổi riêng cho từng tệp.
+
+**Câu hỏi 4: Có thể tự động hóa quá trình chuyển đổi này trong các quy trình hàng loạt không?**  
+A: Hoàn toàn đúng. Tích hợp mã Java này vào các hệ thống xử lý hàng loạt lớn hơn bằng cách sử dụng trình lập lịch hoặc công cụ tự động hóa tác vụ.
+
+**Câu hỏi 5: Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**  
+A: Truy cập diễn đàn Aspose để được cộng đồng hỗ trợ hoặc liên hệ trực tiếp với bộ phận hỗ trợ khách hàng thông qua liên kết trang mua hàng được cung cấp trong phần tài nguyên.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Tải xuống Aspose.Cells](https://releases.aspose.com/cells/java/)

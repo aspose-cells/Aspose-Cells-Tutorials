@@ -113,16 +113,22 @@ Neste tutorial, você aprendeu como definir as configurações de proteção da 
 - Explore recursos adicionais do Aspose.Cells para aprimorar seus aplicativos.
 Pronto para experimentar? Implemente a solução no seu próximo projeto e veja como o Aspose.Cells aprimora seus recursos de proteção de dados!
 ## Seção de perguntas frequentes
-**T1: Como posso personalizar quais ações são permitidas ou não?**
-A1: Personalize as permissões usando `Worksheet.Protection` propriedades como `AllowFormattingCell`, `AllowDeletingRow`, etc.
-**P2: Posso aplicar essas configurações a todas as planilhas de uma pasta de trabalho?**
-R2: Sim, itere em cada planilha e defina a proteção conforme necessário.
-**P3: E se eu quiser desproteger uma planilha mais tarde?**
-A3: Use o `Unprotect` método no objeto de planilha.
-**P4: Há alguma limitação no teste gratuito do Aspose.Cells?**
-R4: A versão de teste pode ter limites de uso ou marcas d'água.
-**P5: Como lidar com erros ao salvar arquivos?**
-A5: Implemente blocos try-catch em torno de operações de arquivo para gerenciar exceções com elegância.
+
+**Como posso personalizar quais ações são permitidas ou não?**  
+Personalize as permissões usando `Worksheet.Protection` propriedades como `AllowFormattingCell`, `AllowDeletingRow`, etc.
+
+**Posso aplicar essas configurações a todas as planilhas de uma pasta de trabalho?**  
+Sim, itere em cada planilha e defina a proteção conforme necessário.
+
+**E se eu quiser desproteger uma planilha mais tarde?**  
+Use o `Unprotect` método no objeto de planilha.
+
+**Há alguma limitação no teste gratuito do Aspose.Cells?**  
+A versão de teste pode ter limites de uso ou marcas d'água.
+
+**Como lidar com erros ao salvar arquivos?**  
+Implemente blocos try-catch em torno de operações de arquivo para gerenciar exceções com elegância.
+
 ## Recursos
 - [Documentação do Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)
 - [Baixar Aspose.Cells](https://releases.aspose.com/cells/net/)

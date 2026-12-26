@@ -98,16 +98,22 @@ workbook.Save(dir + "output.xls");
 이제 Aspose.Cells for .NET을 사용하여 행과 열을 숨기지 않고 표시하는 방법을 익혀 Excel 파일 조작 능력을 향상시키세요. 이 지식을 바탕으로 스프레드시트 내의 숨겨진 데이터를 효율적으로 관리하고 다양한 애플리케이션의 워크플로를 간소화할 수 있습니다.
 더 깊이 파고들 준비가 되셨나요? Aspose.Cells의 추가 기능을 살펴보세요. [공식 문서](https://reference.aspose.com/cells/net/).
 ## FAQ 섹션
-**질문: 여러 행이나 열을 동시에 숨김 해제할 수 있나요?**
-A: 네, 인덱스를 반복하고 호출할 수 있습니다. `UnhideRow` 또는 `UnhideColumn` 각각에 대하여.
-**질문: 유료 라이선스 없이 Aspose.Cells를 사용할 수 있나요?**
-답변: 무료 체험판은 일부 제한 사항이 적용되나 테스트 목적으로 활용할 수 있습니다.
-**질문: Aspose.Cells는 어떤 파일 형식을 지원하나요?**
-A: XLS, XLSX, CSV 등 다양한 형식을 지원합니다.
-**질문: 대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-A: 작업을 더 작은 단위로 분할하고 스트림과 객체를 적절히 관리하여 리소스 사용을 최적화하는 것을 고려하세요.
-**질문: Aspose.Cells 기능에 대한 더욱 고급 예제는 어디에서 찾을 수 있나요?**
-A: 탐색하다 [Aspose.Cells GitHub 저장소](https://github.com/aspose-cells) 포괄적인 코드 샘플을 보려면 클릭하세요.
+
+**질문: 여러 행이나 열을 동시에 숨김 해제할 수 있나요?**  
+네, 인덱스를 반복하고 호출할 수 있습니다. `UnhideRow` 또는 `UnhideColumn` 각각에 대하여.
+
+**질문: 유료 라이선스 없이 Aspose.Cells를 사용할 수 있나요?**  
+무료 체험판은 일부 제한 사항이 적용되나 테스트 목적으로 활용할 수 있습니다.
+
+**질문: Aspose.Cells는 어떤 파일 형식을 지원하나요?**  
+XLS, XLSX, CSV 등 다양한 형식을 지원합니다.
+
+**질문: 대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+작업을 더 작은 단위로 분할하고 스트림과 객체를 적절히 관리하여 리소스 사용을 최적화하는 것을 고려하세요.
+
+**질문: Aspose.Cells 기능에 대한 더욱 고급 예제는 어디에서 찾을 수 있나요?**  
+탐색하다 [Aspose.Cells GitHub 저장소](https://github.com/aspose-cells) 포괄적인 코드 샘플을 보려면 클릭하세요.
+
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)
 - **다운로드**: [Aspose.Cells 가져오기](https://releases.aspose.com/cells/net/)

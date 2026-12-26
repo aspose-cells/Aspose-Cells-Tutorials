@@ -120,16 +120,22 @@ Para otimizar o desempenho ao usar Aspose.Cells:
 Seguindo este guia, você aprendeu a carregar, manipular e salvar pastas de trabalho do Excel usando o Aspose.Cells para .NET. Essas habilidades são essenciais para automatizar tarefas, melhorar a eficiência e garantir a integridade dos dados em diversos aplicativos.
 Como próximos passos, explore recursos mais avançados do Aspose.Cells, como manipulação de gráficos ou cálculo de fórmulas. Boa programação!
 ## Seção de perguntas frequentes
-**P1: Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-R1: Para arquivos grandes, considere processá-los em pedaços menores e garanta o uso eficiente da memória descartando os objetos imediatamente.
-**P2: Posso formatar células ao desproteger uma planilha?**
-R2: Sim, a formatação de células pode ser aplicada quando a planilha estiver desprotegida usando os amplos recursos de estilo do Aspose.Cells.
-**T3: O Aspose.Cells é compatível com todas as versões do Excel?**
-R3: Ele suporta a maioria dos formatos comuns (.xls, .xlsx), mas verifique a compatibilidade para versões específicas.
-**T4: Como aplico uma licença temporária no meu projeto?**
-A4: Coloque o arquivo de licença no diretório do seu projeto e configure-o em tempo de execução usando `License.SetLicense("Aspose.Cells.lic")`.
-**P5: Quais são as melhores práticas para salvar pastas de trabalho com segurança?**
-R5: Sempre salve as pastas de trabalho em diretórios confiáveis e use criptografia ou métodos de transferência seguros, se necessário.
+
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Para arquivos grandes, considere processá-los em pedaços menores e garanta o uso eficiente da memória descartando os objetos imediatamente.
+
+**Posso formatar células ao desproteger uma planilha?**  
+Sim, a formatação de células pode ser aplicada quando a planilha estiver desprotegida usando os amplos recursos de estilo do Aspose.Cells.
+
+**O Aspose.Cells é compatível com todas as versões do Excel?**  
+Ele suporta a maioria dos formatos comuns (.xls, .xlsx), mas verifique a compatibilidade para versões específicas.
+
+**Como aplico uma licença temporária no meu projeto?**  
+Coloque o arquivo de licença no diretório do seu projeto e configure-o em tempo de execução usando `License.SetLicense("Aspose.Cells.lic")`.
+
+**Quais são as melhores práticas para salvar pastas de trabalho com segurança?**  
+Sempre salve as pastas de trabalho em diretórios confiáveis e use criptografia ou métodos de transferência seguros, se necessário.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Download**: [Lançamentos do Aspose.Cells](https://releases.aspose.com/cells/net/)

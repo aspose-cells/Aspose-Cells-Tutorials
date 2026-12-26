@@ -96,16 +96,22 @@ Ao trabalhar com arquivos grandes do Excel:
 Neste tutorial, você aprendeu a ajustar colunas automaticamente usando o Aspose.Cells para .NET. Isso não só economiza tempo, como também garante uma formatação consistente em todos os seus documentos do Excel. Considere explorar outros recursos do Aspose.Cells para aprimorar ainda mais suas capacidades de gerenciamento de dados.
 Pronto para experimentar? Implemente a solução no seu próximo projeto e experimente um processamento otimizado no Excel!
 ## Seção de perguntas frequentes
-**T1: Como posso garantir que minhas colunas se ajustem perfeitamente a todos os dados?**
-A1: Usar `AutoFitColumn()` para intervalos específicos. Ajuste os índices inicial e final de acordo com suas necessidades.
-**P2: E se o Aspose.Cells não se ajustar à largura da minha coluna conforme o esperado?**
-A2: Certifique-se de que nenhum estilo personalizado ou células mescladas interfiram no processo de ajuste automático.
-**P3: Existe um limite para quantas colunas posso ajustar automaticamente ao mesmo tempo?**
-R3: Embora não haja um limite rígido, o desempenho pode diminuir com conjuntos de dados extremamente grandes.
-**T4: O Aspose.Cells pode lidar com diferentes formatos do Excel, como .xls e .xlsx?**
-R4: Sim, ele suporta vários formatos de arquivo do Excel perfeitamente.
-**P5: Como posso solucionar problemas com o Aspose.Cells?**
-R5: Verifique se há erros comuns em caminhos de arquivo ou permissões. Use os fóruns de suporte, se necessário.
+
+**Como posso garantir que minhas colunas se ajustem perfeitamente a todos os dados?**  
+Usar `AutoFitColumn()` para intervalos específicos. Ajuste os índices inicial e final de acordo com suas necessidades.
+
+**E se o Aspose.Cells não se ajustar à largura da minha coluna conforme o esperado?**  
+Certifique-se de que nenhum estilo personalizado ou células mescladas interfiram no processo de ajuste automático.
+
+**Existe um limite para quantas colunas posso ajustar automaticamente ao mesmo tempo?**  
+Embora não haja um limite rígido, o desempenho pode diminuir com conjuntos de dados extremamente grandes.
+
+**O Aspose.Cells pode lidar com diferentes formatos do Excel, como .xls e .xlsx?**  
+Sim, ele suporta vários formatos de arquivo do Excel perfeitamente.
+
+**Como posso solucionar problemas com o Aspose.Cells?**  
+Verifique se há erros comuns em caminhos de arquivo ou permissões. Use os fóruns de suporte, se necessário.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Download**: [Lançamentos do Aspose.Cells](https://releases.aspose.com/cells/net/)

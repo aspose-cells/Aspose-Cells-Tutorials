@@ -106,16 +106,22 @@ Ao seguir este tutorial, você aprendeu a carregar, acessar, mover e salvar plan
 ### Chamada para ação
 Experimente implementar essas soluções em seu próximo projeto e veja como o Aspose.Cells pode simplificar o processamento do Excel em aplicativos Java. Comece hoje mesmo!
 ## Seção de perguntas frequentes
-**P1: Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-A1: Otimize o uso de memória seguindo as práticas recomendadas para gerenciamento de recursos e considere usar operações em lote para melhorar o desempenho.
-**P2: Posso mover várias planilhas de uma vez?**
-R2: Embora não seja possível mover várias planilhas simultaneamente, você pode iterar por uma coleção de planilhas e reposicioná-las individualmente.
-**Q3: Quais são os benefícios de usar Aspose.Cells para Java em relação a outras bibliotecas?**
-A3: O Aspose.Cells oferece recursos abrangentes para manipulação de arquivos do Excel com alto desempenho e confiabilidade, tornando-o ideal para aplicativos corporativos.
-**T4: Como instalo o Aspose.Cells em um projeto que não seja Maven/Gradle?**
-A4: Baixe o JAR do [Site Aspose](https://releases.aspose.com/cells/java/) e adicione-o manualmente ao classpath do seu projeto.
-**P5: Há suporte disponível se eu tiver problemas com o Aspose.Cells?**
-R5: Sim, você pode acessar o suporte através do [Fórum Aspose](https://forum.aspose.com/c/cells/9) ou entre em contato com o serviço de atendimento ao cliente para obter assistência.
+
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Otimize o uso de memória seguindo as práticas recomendadas para gerenciamento de recursos e considere usar operações em lote para melhorar o desempenho.
+
+**Posso mover várias planilhas de uma vez?**  
+Embora não seja possível mover várias planilhas simultaneamente, você pode iterar por uma coleção de planilhas e reposicioná-las individualmente.
+
+**Quais são os benefícios de usar Aspose.Cells para Java em relação a outras bibliotecas?**  
+O Aspose.Cells oferece recursos abrangentes para manipulação de arquivos do Excel com alto desempenho e confiabilidade, tornando-o ideal para aplicativos corporativos.
+
+**Como instalo o Aspose.Cells em um projeto que não seja Maven/Gradle?**  
+Baixe o JAR do [Site Aspose](https://releases.aspose.com/cells/java/) e adicione-o manualmente ao classpath do seu projeto.
+
+**Há suporte disponível se eu tiver problemas com o Aspose.Cells?**  
+Sim, você pode acessar o suporte através do [Fórum Aspose](https://forum.aspose.com/c/cells/9) ou entre em contato com o serviço de atendimento ao cliente para obter assistência.
+
 ## Recursos
 - **Documentação:** [Saiba mais sobre Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Download:** Obtenha a versão mais recente do Aspose.Cells [aqui](https://releases.aspose.com/cells/java/)

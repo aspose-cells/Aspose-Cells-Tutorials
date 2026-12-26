@@ -108,16 +108,22 @@ workbook.Save(outputDir + outputFileName);
 在本教學中，您學習如何利用 Aspose.Cells for .NET 有效地操作 Excel 工作簿中的主題顏色。有了這些技能，您可以自動執行重複性任務並確保文件之間的一致性。下一步包括探索 Aspose.Cells 的附加功能或將其整合到更大的資料處理管道中。
 **號召性用語**：立即嘗試在您自己的專案中實施該解決方案！
 ## 常見問題部分
-**1.什麼是Aspose.Cells for .NET？**
+
+**1.什麼是Aspose.Cells for .NET？**  
 Aspose.Cells for .NET 是一個函式庫，可讓開發人員以程式設計方式建立、操作和轉換 Excel 文件，而無需安裝 Microsoft Office。
-**2. 如何在我的專案中安裝 Aspose.Cells？**
+
+**2. 如何在我的專案中安裝 Aspose.Cells？**  
 您可以使用 .NET CLI 或套件管理器新增 Aspose.Cells，如上所示。
-**3. 我可以免費使用 Aspose.Cells 嗎？**
+
+**3. 我可以免費使用 Aspose.Cells 嗎？**  
 是的，您可以從臨時許可證開始，無限制地探索所有功能。
-**4. Excel 中的主題顏色是什麼？**
+
+**4. Excel 中的主題顏色是什麼？**  
 主題顏色是指在 Excel 工作簿中定義的一組顏色，在圖表和表格中一致使用以保持一致性。
-**5. 使用 Aspose.Cells 時如何處理錯誤？**
+
+**5. 使用 Aspose.Cells 時如何處理錯誤？**  
 實作 try-catch 區塊來管理檔案操作或資料操作任務期間可能出現的異常。
+
 ## 資源
 - **文件**： [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)
 - **下載**： [最新發布](https://releases.aspose.com/cells/net/)

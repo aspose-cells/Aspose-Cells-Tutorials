@@ -109,16 +109,22 @@ Ao trabalhar com Aspose.Cells em Java, considere o seguinte para um desempenho i
 Agora você tem uma sólida compreensão de como remover planilhas de uma pasta de trabalho do Excel usando o Aspose.Cells para Java. Seguindo este guia, você poderá automatizar e otimizar seus processos de gerenciamento de dados de forma eficaz.
 Para uma exploração mais aprofundada, considere explorar outros recursos oferecidos pelo Aspose.Cells, como criar gráficos ou aplicar estilos programaticamente.
 ## Seção de perguntas frequentes
-**P: Como faço para remover várias planilhas de uma só vez?**
-A: Iterar pelos índices em um loop para chamar `removeAt()` para cada planilha que você deseja excluir.
-**P: Posso usar o Aspose.Cells com outras linguagens de programação?**
-R: Sim, a Aspose fornece bibliotecas para .NET, C++, Python e muito mais. Confira [Site Aspose](https://reference.aspose.com/cells/java/) para mais detalhes.
-**P: E se meu arquivo estiver em um formato diferente (por exemplo, XLSX)?**
-R: Aspose.Cells suporta vários formatos do Excel, incluindo `.xlsx`. Basta ajustar os caminhos dos arquivos adequadamente.
-**P: Como lidar com exceções durante operações de pasta de trabalho?**
-A: Use blocos try-catch para gerenciar exceções e garantir que os fluxos sejam fechados no `finally` bloco para limpeza.
-**P: Existe um limite para o número de planilhas que posso remover de uma vez?**
-R: Não, mas tenha em mente as implicações de desempenho ao lidar com pastas de trabalho muito grandes.
+
+**P: Como faço para remover várias planilhas de uma só vez?**  
+Iterar pelos índices em um loop para chamar `removeAt()` para cada planilha que você deseja excluir.
+
+**P: Posso usar o Aspose.Cells com outras linguagens de programação?**  
+Sim, a Aspose fornece bibliotecas para .NET, C++, Python e muito mais. Confira [Site Aspose](https://reference.aspose.com/cells/java/) para mais detalhes.
+
+**P: E se meu arquivo estiver em um formato diferente (por exemplo, XLSX)?**  
+Aspose.Cells suporta vários formatos do Excel, incluindo `.xlsx`. Basta ajustar os caminhos dos arquivos adequadamente.
+
+**P: Como lidar com exceções durante operações de pasta de trabalho?**  
+Use blocos try-catch para gerenciar exceções e garantir que os fluxos sejam fechados no `finally` bloco para limpeza.
+
+**P: Existe um limite para o número de planilhas que posso remover de uma vez?**  
+Não, mas tenha em mente as implicações de desempenho ao lidar com pastas de trabalho muito grandes.
+
 ## Recursos
 Para guias e documentação mais abrangentes:
 - **Documentação**: [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

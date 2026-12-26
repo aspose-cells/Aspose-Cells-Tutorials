@@ -119,16 +119,22 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách mở rộng c
 - Thử nghiệm với các IDE Java khác nhau để tối ưu hóa quy trình làm việc của bạn.
 Hãy thử áp dụng những khái niệm này vào dự án của bạn ngay hôm nay và khám phá sâu hơn thông qua các tài nguyên được cung cấp!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: OOP trong Java là gì?**
-A1: Lập trình hướng đối tượng (OOP) trong Java cho phép bạn tạo các chương trình mô-đun với các thành phần có thể tái sử dụng như lớp và đối tượng.
-**Câu hỏi 2: Làm thế nào để xử lý nhiều phụ thuộc trong Maven/Gradle?**
-A2: Đảm bảo tất cả các phụ thuộc bắt buộc được liệt kê chính xác trong `pom.xml` hoặc `build.gradle`.
-**Câu hỏi 3: Lệnh gọi hàm tạo siêu lớp là gì?**
-A3: Đây là khởi tạo của lớp cha (`Person`) từ bên trong lớp con của nó (`Individual`).
-**Câu hỏi 4: Làm thế nào để tối ưu hóa việc quản lý bộ nhớ Java bằng Aspose.Cells?**
-A4: Sử dụng cấu trúc dữ liệu hiệu quả và quản lý tập dữ liệu lớn một cách khôn ngoan để giảm thiểu việc sử dụng bộ nhớ.
-**Câu hỏi 5: Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép mua cho mục đích thương mại không?**
-A5: Bạn có thể bắt đầu bằng bản dùng thử miễn phí nhưng phải có giấy phép phù hợp để sử dụng cho mục đích thương mại.
+
+**Câu hỏi 1: OOP trong Java là gì?**  
+A: Lập trình hướng đối tượng (OOP) trong Java cho phép bạn tạo các chương trình mô-đun với các thành phần có thể tái sử dụng như lớp và đối tượng.
+
+**Câu hỏi 2: Làm thế nào để xử lý nhiều phụ thuộc trong Maven/Gradle?**  
+A: Đảm bảo tất cả các phụ thuộc bắt buộc được liệt kê chính xác trong `pom.xml` hoặc `build.gradle`.
+
+**Câu hỏi 3: Lệnh gọi hàm tạo siêu lớp là gì?**  
+A: Đây là khởi tạo của lớp cha (`Person`) từ bên trong lớp con của nó (`Individual`).
+
+**Câu hỏi 4: Làm thế nào để tối ưu hóa việc quản lý bộ nhớ Java bằng Aspose.Cells?**  
+A: Sử dụng cấu trúc dữ liệu hiệu quả và quản lý tập dữ liệu lớn một cách khôn ngoan để giảm thiểu việc sử dụng bộ nhớ.
+
+**Câu hỏi 5: Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép mua cho mục đích thương mại không?**  
+A: Bạn có thể bắt đầu bằng bản dùng thử miễn phí nhưng phải có giấy phép phù hợp để sử dụng cho mục đích thương mại.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Tải về**: [Bản phát hành Java của Aspose.Cells](https://releases.aspose.com/cells/java/)

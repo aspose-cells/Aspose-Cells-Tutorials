@@ -138,16 +138,22 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có nền t�
 - Khám phá các khả năng bổ sung như tạo biểu đồ hoặc định dạng nâng cao.
 Sẵn sàng để làm chủ việc quản lý tệp Excel? Hãy thử Aspose.Cells cho .NET ngay hôm nay!
 ## Phần Câu hỏi thường gặp
-**H: Tôi có thể sử dụng Aspose.Cells cho .NET mà không cần giấy phép không?**
+
+**H: Tôi có thể sử dụng Aspose.Cells cho .NET mà không cần giấy phép không?**  
 A: Có, nhưng có giới hạn. Việc mua giấy phép tạm thời hoặc đầy đủ sẽ loại bỏ các hạn chế và mở khóa tất cả các tính năng.
-**H: Tôi phải xử lý các vấn đề về khả năng tương thích giữa các phiên bản Excel khác nhau như thế nào?**
+
+**H: Tôi phải xử lý các vấn đề về khả năng tương thích giữa các phiên bản Excel khác nhau như thế nào?**  
 A: Sử dụng `IsExcel2003Compatible` thuộc tính để quản lý việc xử lý dữ liệu trên nhiều phiên bản Excel khác nhau.
-**H: Aspose.Cells có hỗ trợ tạo biểu đồ không?**
+
+**H: Aspose.Cells có hỗ trợ tạo biểu đồ không?**  
 A: Có, nó hỗ trợ nhiều loại biểu đồ và tùy chọn tùy chỉnh.
-**H: Tôi phải làm sao nếu gặp lỗi với chuỗi văn bản dài?**
+
+**H: Tôi phải làm sao nếu gặp lỗi với chuỗi văn bản dài?**  
 A: Kiểm tra `IsExcel2003Compatible` thiết lập; nó quyết định liệu văn bản có bị cắt bớt hay không.
-**H: Tôi có thể định dạng ô trong tệp Excel bằng Aspose.Cells không?**
+
+**H: Tôi có thể định dạng ô trong tệp Excel bằng Aspose.Cells không?**  
 A: Có, bạn có thể điều chỉnh các kiểu như cỡ chữ, màu sắc và áp dụng chức năng ngắt dòng để tăng khả năng đọc.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Tải xuống Aspose.Cells cho .NET](https://releases.aspose.com/cells/net/)

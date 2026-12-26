@@ -108,16 +108,22 @@ workbook.Save(outputDir + outputFileName);
 Trong hướng dẫn này, bạn đã học cách tận dụng Aspose.Cells cho .NET để thao tác màu chủ đề trong sổ làm việc Excel một cách hiệu quả. Với những kỹ năng này, bạn có thể tự động hóa các tác vụ lặp lại và đảm bảo tính nhất quán trên các tài liệu. Các bước tiếp theo bao gồm khám phá các tính năng bổ sung của Aspose.Cells hoặc tích hợp nó vào các đường ống xử lý dữ liệu lớn hơn.
 **Kêu gọi hành động**: Hãy thử áp dụng giải pháp này vào dự án của bạn ngay hôm nay!
 ## Phần Câu hỏi thường gặp
-**1. Aspose.Cells dành cho .NET là gì?**
+
+**1. Aspose.Cells dành cho .NET là gì?**  
 Aspose.Cells for .NET là thư viện cho phép các nhà phát triển tạo, thao tác và chuyển đổi các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
-**2. Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**
+
+**2. Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
 Bạn có thể thêm Aspose.Cells bằng .NET CLI hoặc Package Manager như minh họa ở trên.
-**3. Tôi có thể sử dụng Aspose.Cells miễn phí không?**
+
+**3. Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
 Có, bạn có thể bắt đầu với giấy phép tạm thời để khám phá tất cả các tính năng mà không có giới hạn.
-**4. Màu chủ đề trong Excel là gì?**
+
+**4. Màu chủ đề trong Excel là gì?**  
 Màu chủ đề là một tập hợp các màu được xác định trong bảng tính Excel được sử dụng thống nhất trên các biểu đồ và bảng để đảm bảo tính đồng nhất.
-**5. Tôi phải xử lý lỗi như thế nào khi làm việc với Aspose.Cells?**
+
+**5. Tôi phải xử lý lỗi như thế nào khi làm việc với Aspose.Cells?**  
 Triển khai các khối try-catch để quản lý các ngoại lệ có thể phát sinh trong quá trình xử lý tệp hoặc thao tác dữ liệu.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Tải về**: [Bản phát hành mới nhất](https://releases.aspose.com/cells/net/)
