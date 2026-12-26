@@ -138,20 +138,20 @@ Aspose.Cells'i kullanarak Excel çalışma sayfalarında grafik oluşturma veya 
 
 ## SSS Bölümü
 
-**S1: Java için Aspose.Cells'i nasıl yüklerim?**
-- Bağımlılığı eklemek için ön koşullar bölümünde ayrıntılı olarak açıklandığı gibi Maven veya Gradle'ı kullanın.
+**S1: Java için Aspose.Cells'i nasıl yüklerim?**  
+Bağımlılığı eklemek için ön koşullar bölümünde ayrıntılı olarak açıklandığı gibi Maven veya Gradle'ı kullanın.
 
-**S2: Bu kütüphaneyi diğer programlama dilleriyle birlikte kullanabilir miyim?**
-- Evet, Aspose .NET, C++ ve daha fazlası için benzer kütüphaneler sunuyor. Belgelerine bakın.
+**S2: Bu kütüphaneyi diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose .NET, C++ ve daha fazlası için benzer kütüphaneler sunuyor. Belgelerine bakın.
 
-**S3: Hücreleri şekillendirirken karşılaşılan yaygın sorunlar nelerdir?**
-- Değişikliklerin üzerine yazılmasını önlemek için hücre değerleri ayarlandıktan sonra stillerin uygulandığından emin olun.
+**S3: Hücreleri şekillendirirken karşılaşılan yaygın sorunlar nelerdir?**  
+Değişikliklerin üzerine yazılmasını önlemek için hücre değerleri ayarlandıktan sonra stillerin uygulandığından emin olun.
 
-**S4: Excel raporlarını Java ile nasıl otomatikleştirebilirim?**
-- Veritabanlarından veya API'lerden veri okumak, biçimlendirmek ve Excel'e çıktı almak için Aspose.Cells'i kullanın.
+**S4: Excel raporlarını Java ile nasıl otomatikleştirebilirim?**  
+Veritabanlarından veya API'lerden veri okumak, biçimlendirmek ve Excel'e çıktı almak için Aspose.Cells'i kullanın.
 
-**S5: Aspose.Cells'in daha gelişmiş özelliklerini nerede bulabilirim?**
-- Resmi ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) Ayrıntılı kılavuzlar ve API referansları için.
+**S5: Aspose.Cells'in daha gelişmiş özelliklerini nerede bulabilirim?**  
+Resmi ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 Daha fazla bilgi ve kaynak için şuraya göz atın:

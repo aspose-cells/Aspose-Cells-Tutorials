@@ -141,20 +141,21 @@ Vous avez appris à automatiser la modification des styles nommés dans Excel av
 Découvrez d'autres fonctionnalités d'Aspose.Cells, comme la création de graphiques ou la gestion de données complexes, pour optimiser vos applications. Essayez cette solution dès aujourd'hui et découvrez comment elle peut simplifier vos tâches Excel !
 
 ## Section FAQ
-**1. Quelle est la version minimale du JDK requise pour utiliser Aspose.Cells ?**
-- Vous avez besoin de JDK 8 ou version ultérieure.
 
-**2. Puis-je modifier les styles dans les fichiers Excel sans les ouvrir manuellement ?**
-- Oui, Aspose.Cells permet des modifications programmatiques directement dans les applications Java.
+**1. Quelle est la version minimale du JDK requise pour utiliser Aspose.Cells ?**  
+Vous avez besoin de JDK 8 ou version ultérieure.
 
-**3. Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-- Utilisez des techniques efficaces de traitement des données et tenez compte des meilleures pratiques de gestion de la mémoire.
+**2. Puis-je modifier les styles dans les fichiers Excel sans les ouvrir manuellement ?**  
+Oui, Aspose.Cells permet des modifications programmatiques directement dans les applications Java.
 
-**4. Quel code de format numérique dois-je utiliser pour les valeurs monétaires dans Excel à l'aide d'Aspose.Cells ?**
-- Pour la devise en dollars américains, vous pouvez utiliser le code de format prédéfini `9` (par exemple, `$#,##0.00`).
+**3. Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des techniques efficaces de traitement des données et tenez compte des meilleures pratiques de gestion de la mémoire.
 
-**5. Existe-t-il un moyen d'essayer Aspose.Cells sans l'acheter immédiatement ?**
-- Oui, téléchargez une licence d'essai gratuite ou obtenez une licence temporaire pour évaluation.
+**4. Quel code de format numérique dois-je utiliser pour les valeurs monétaires dans Excel à l'aide d'Aspose.Cells ?**  
+Pour la devise en dollars américains, vous pouvez utiliser le code de format prédéfini `9` (par exemple, `$#,##0.00`).
+
+**5. Existe-t-il un moyen d'essayer Aspose.Cells sans l'acheter immédiatement ?**  
+Oui, téléchargez une licence d'essai gratuite ou obtenez une licence temporaire pour évaluation.
 
 ## Ressources
 Explorez davantage avec ces ressources :

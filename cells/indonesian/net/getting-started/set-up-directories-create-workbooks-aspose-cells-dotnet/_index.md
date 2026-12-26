@@ -212,20 +212,20 @@ Teknik yang dibahas di sini memberikan dasar yang kuat untuk mengembangkan aplik
 
 ## GYIK szekció
 
-**Q1: Dapatkah saya membuat file Excel dalam format lama seperti XLS menggunakan pendekatan ini?**
-- Ya, cukup tentukan formatnya saat menyimpan: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
+**Q1: Dapatkah saya membuat file Excel dalam format lama seperti XLS menggunakan pendekatan ini?**  
+Ya, cukup tentukan formatnya saat menyimpan: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
 
-**Q2: Bagaimana cara menangani pengecualian saat membuat direktori?**
-- Bungkus pembuatan direktori dalam blok try-catch untuk menangani masalah izin atau pengecualian I/O lainnya.
+**Q2: Bagaimana cara menangani pengecualian saat membuat direktori?**  
+Bungkus pembuatan direktori dalam blok try-catch untuk menangani masalah izin atau pengecualian I/O lainnya.
 
-**Q3: Dapatkah saya melindungi file Excel yang dihasilkan dengan kata sandi?**
-- Ya, Aspose.Cells menyediakan fitur perlindungan lembar kerja dan buku kerja melalui kelas Perlindungannya.
+**Q3: Dapatkah saya melindungi file Excel yang dihasilkan dengan kata sandi?**  
+Ya, Aspose.Cells menyediakan fitur perlindungan lembar kerja dan buku kerja melalui kelas Perlindungannya.
 
-**Q4: Bagaimana cara menerapkan pemformatan ke sel di lembar kerja?**
-- Gunakan objek Gaya untuk menerapkan pemformatan: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
+**Q4: Bagaimana cara menerapkan pemformatan ke sel di lembar kerja?**  
+Gunakan objek Gaya untuk menerapkan pemformatan: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
 
-**Q5: Dapatkah saya membuat file Excel di server tanpa Microsoft Office?**
-- Ya, itulah keuntungan utama Aspose.Cells—ia bekerja secara independen dari Microsoft Office.
+**Q5: Dapatkah saya membuat file Excel di server tanpa Microsoft Office?**  
+Ya, itulah keuntungan utama Aspose.Cells—ia bekerja secara independen dari Microsoft Office.
 
 ## Erőforrás
 

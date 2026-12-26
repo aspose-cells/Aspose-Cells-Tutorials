@@ -129,20 +129,21 @@ Bu kılavuzda, Aspose.Cells for .NET kullanarak Excel çalışma kitaplarını n
 Denemeye hazır mısınız? Kendi projelerinizde grafik efsanelerini değiştirmeyi denemeye başlayın!
 
 ## SSS Bölümü
-**S1: Java uygulamalarında .NET için Aspose.Cells kullanmanın temel avantajı nedir?**
-- C1: Aspose.Cells, Excel dosyalarının sorunsuz bir şekilde yönetilmesine olanak tanır ve Excel'in kurulmasına gerek kalmadan kapsamlı özellikler sunar.
 
-**S2: Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-- A2: Verileri parçalar halinde işleyin ve büyük veri kümelerini etkili bir şekilde yönetmek için kütüphanenin verimli bellek yönetimi uygulamalarından yararlanın.
+**S1: Java uygulamalarında .NET için Aspose.Cells kullanmanın temel avantajı nedir?**  
+Aspose.Cells, Excel dosyalarının sorunsuz bir şekilde yönetilmesine olanak tanır ve Excel'in kurulmasına gerek kalmadan kapsamlı özellikler sunar.
 
-**S3: Aspose.Cells ile birden fazla göstergeyi aynı anda değiştirebilir miyim?**
-- C3: Evet, bir grafikteki birden fazla göstergeye değişiklik uygulamak için gösterge girişleri arasında geçiş yapabilirsiniz.
+**S2: Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Verileri parçalar halinde işleyin ve büyük veri kümelerini etkili bir şekilde yönetmek için kütüphanenin verimli bellek yönetimi uygulamalarından yararlanın.
 
-**S4: Aspose.Cells kullanılarak kullanıcı müdahalesi olmadan Excel görevlerinin otomatikleştirilmesi mümkün müdür?**
-- C4: Kesinlikle! Aspose.Cells, veri işleme ve raporlama için tam otomatik işlemleri destekler.
+**S3: Aspose.Cells ile birden fazla göstergeyi aynı anda değiştirebilir miyim?**  
+Evet, bir grafikteki birden fazla göstergeye değişiklik uygulamak için gösterge girişleri arasında geçiş yapabilirsiniz.
 
-**S5: Aspose.Cells ile ilgili sorunlarla karşılaşırsam nasıl destek alabilirim?**
-- A5: Resmi ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluktan rehberlik almak veya doğrudan Aspose desteğiyle iletişime geçmek için.
+**S4: Aspose.Cells kullanılarak kullanıcı müdahalesi olmadan Excel görevlerinin otomatikleştirilmesi mümkün müdür?**  
+Kesinlikle! Aspose.Cells, veri işleme ve raporlama için tam otomatik işlemleri destekler.
+
+**S5: Aspose.Cells ile ilgili sorunlarla karşılaşırsam nasıl destek alabilirim?**  
+Resmi ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluktan rehberlik almak veya doğrudan Aspose desteğiyle iletişime geçmek için.
 
 ## Kaynaklar
 Daha fazla bilgi ve kaynak için şu adresi ziyaret edin:

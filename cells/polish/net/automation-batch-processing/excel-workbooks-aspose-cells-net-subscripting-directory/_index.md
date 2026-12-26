@@ -156,20 +156,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te techniki w swoich projekta
 
 ## Sekcja FAQ
 
-**Pytanie 1:** Jak zastosować pogrubienie w komórkach?
-- **A:** Używać `style.Font.IsBold = true;` przed ustawieniem stylu za pomocą `cell.SetStyle(style);`.
+**Pytanie 1: Jak zastosować pogrubienie w komórkach?**  
+Używać `style.Font.IsBold = true;` przed ustawieniem stylu za pomocą `cell.SetStyle(style);`.
 
-**Pytanie 2:** Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?
-- **A:** Tak, jest zoptymalizowany pod kątem wydajności. Jednak rozważ przetwarzanie danych w blokach dla bardzo dużych zestawów danych.
+**Pytanie 2: Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, jest zoptymalizowany pod kątem wydajności. Jednak rozważ przetwarzanie danych w blokach dla bardzo dużych zestawów danych.
 
-**Pytanie 3:** W jakich formatach mogę zapisać swój skoroszyt?
-- **A:** Możesz zapisać w wielu formatach, w tym: `.xls`, `.xlsx`inne. Zobacz `SaveFormat` opcje.
+**Pytanie 3: W jakich formatach mogę zapisać swój skoroszyt?**  
+Możesz zapisać w wielu formatach, w tym: `.xls`, `.xlsx`inne. Zobacz `SaveFormat` opcje.
 
-**Pytanie 4:** Czy istnieje sposób na zautomatyzowanie pracy w programie Excel bez instalowania pakietu Microsoft Office?
-- **A:** Oczywiście, Aspose.Cells jest przeznaczony dla środowisk serwerowych, w których pakiet Office może nie być zainstalowany.
+**Pytanie 4: Czy istnieje sposób na zautomatyzowanie pracy w programie Excel bez instalowania pakietu Microsoft Office?**  
+Oczywiście, Aspose.Cells jest przeznaczony dla środowisk serwerowych, w których pakiet Office może nie być zainstalowany.
 
-**Pytanie 5:** Jak rozwiązywać typowe błędy związane ze ścieżkami plików?
-- **A:** Upewnij się, że ścieżki katalogów są poprawne i dostępne. Użyj `Path.Combine` aby budować niezawodne ścieżki.
+**Pytanie 5: Jak rozwiązywać typowe błędy związane ze ścieżkami plików?**  
+Upewnij się, że ścieżki katalogów są poprawne i dostępne. Użyj `Path.Combine` aby budować niezawodne ścieżki.
 
 ## Zasoby
 

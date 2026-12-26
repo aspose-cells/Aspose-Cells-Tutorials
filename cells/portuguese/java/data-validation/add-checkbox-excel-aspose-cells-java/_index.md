@@ -205,14 +205,14 @@ Incentivamos você a implementar essas soluções em seus projetos. Boa programa
 
 ## Seção de perguntas frequentes
 
-**P1: Como lidar com várias caixas de seleção?**
-- Adicione várias caixas de seleção chamando o `add` método com posições diferentes para cada caixa de seleção e, em seguida, gerenciá-las por meio de seus índices.
+**Como lidar com várias caixas de seleção?**  
+Adicione várias caixas de seleção chamando o `add` método com posições diferentes para cada caixa de seleção e, em seguida, gerenciá-las por meio de seus índices.
 
-**P2: O Aspose.Cells pode ser usado para arquivos grandes do Excel?**
-- Sim, o Aspose.Cells é otimizado para lidar com pastas de trabalho grandes com eficiência. Use técnicas de streaming e otimização de memória conforme necessário.
+**O Aspose.Cells pode ser usado para arquivos grandes do Excel?**  
+Sim, o Aspose.Cells é otimizado para lidar com pastas de trabalho grandes com eficiência. Use técnicas de streaming e otimização de memória conforme necessário.
 
-**T3: Em quais formatos de arquivo posso salvar minha pasta de trabalho usando o Aspose.Cells?**
-- O Aspose.Cells suporta vários formatos de arquivo do Excel, incluindo XLS, XLSX, CSV, PDF e muito mais.
+**Em quais formatos de arquivo posso salvar minha pasta de trabalho usando o Aspose.Cells?**  
+O Aspose.Cells suporta vários formatos de arquivo do Excel, incluindo XLS, XLSX, CSV, PDF e muito mais.
 
-**T4: Como gerencio caixas de seleção em pastas de trabalho compartilhadas?**
-- Garanta as permissões adequadas e considere bloquear células específicas para evitar alterações não intencionais ao usar caixas de seleção em ambientes compartilhados.
+**Como gerencio caixas de seleção em pastas de trabalho compartilhadas?**  
+Garanta as permissões adequadas e considere bloquear células específicas para evitar alterações não intencionais ao usar caixas de seleção em ambientes compartilhados.

@@ -155,20 +155,20 @@ Zachęcamy do wdrożenia tych rozwiązań w swoich projektach. Poznaj [Dokumenta
 
 ## Sekcja FAQ
 
-**1. Czym jest Aspose.Cells dla .NET?**
-- Jest to biblioteka umożliwiająca programistom programistyczną pracę z plikami Excela, oferująca takie funkcjonalności, jak czytanie, pisanie i manipulowanie arkuszami kalkulacyjnymi.
+**1. Czym jest Aspose.Cells dla .NET?**  
+Jest to biblioteka umożliwiająca programistom programistyczną pracę z plikami Excela, oferująca takie funkcjonalności, jak czytanie, pisanie i manipulowanie arkuszami kalkulacyjnymi.
 
-**2. Czy mogę używać Aspose.Cells bez licencji?**
-- Tak, w trybie próbnym, ale mogą występować ograniczenia dotyczące liczby przetwarzanych arkuszy lub wierszy.
+**2. Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, w trybie próbnym, ale mogą występować ograniczenia dotyczące liczby przetwarzanych arkuszy lub wierszy.
 
-**3. Jak postępować z wieloma arkuszami z różnymi hasłami?**
-- Przejrzyj każdy arkusz roboczy, używając `Worksheets` zbieraj i weryfikuj hasła indywidualnie, jak pokazano powyżej.
+**3. Jak postępować z wieloma arkuszami z różnymi hasłami?**  
+Przejrzyj każdy arkusz roboczy, używając `Worksheets` zbieraj i weryfikuj hasła indywidualnie, jak pokazano powyżej.
 
-**4. Co się stanie, jeśli weryfikacja hasła się nie powiedzie?**
-- Sprawdź, czy hasło jest prawidłowe i ponownie sprawdź ustawienia ochrony w pliku Excel.
+**4. Co się stanie, jeśli weryfikacja hasła się nie powiedzie?**  
+Sprawdź, czy hasło jest prawidłowe i ponownie sprawdź ustawienia ochrony w pliku Excel.
 
-**5. Czy mogę używać Aspose.Cells na platformach innych niż .NET?**
-- Choć ten samouczek skupia się na platformie .NET, Aspose udostępnia biblioteki dla języków Java, Python i innych.
+**5. Czy mogę używać Aspose.Cells na platformach innych niż .NET?**  
+Choć ten samouczek skupia się na platformie .NET, Aspose udostępnia biblioteki dla języków Java, Python i innych.
 
 ## Zasoby
 

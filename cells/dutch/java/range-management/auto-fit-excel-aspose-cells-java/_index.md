@@ -149,20 +149,20 @@ Overweeg als volgende stap om andere functies van Aspose.Cells te verkennen, zoa
 
 ## FAQ-sectie
 
-**V1: Kan ik Aspose.Cells gebruiken met Java 11?**
-- Ja, Aspose.Cells ondersteunt alle recente versies van JDK, inclusief 11 en hoger.
+**V1: Kan ik Aspose.Cells gebruiken met Java 11?**  
+Ja, Aspose.Cells ondersteunt alle recente versies van JDK, inclusief 11 en hoger.
 
-**V2: Wat als mijn HTML afbeeldingen bevat?**
-- Aspose.Cells verwerkt voornamelijk tekstuele gegevens. Overweeg voor complexe HTML preprocessing om alleen tekstinhoud te extraheren.
+**V2: Wat als mijn HTML afbeeldingen bevat?**  
+Aspose.Cells verwerkt voornamelijk tekstuele gegevens. Overweeg voor complexe HTML preprocessing om alleen tekstinhoud te extraheren.
 
-**V3: Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-- Maak gebruik van de geheugenoptimalisatie-instellingen in de bibliotheek om het resourcegebruik effectief te beheren.
+**V3: Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Maak gebruik van de geheugenoptimalisatie-instellingen in de bibliotheek om het resourcegebruik effectief te beheren.
 
-**V4: Zit er een limiet aan het aantal rijen/kolommen dat ik automatisch kan aanpassen?**
-- Ook al bestaan er geen expliciete rij-/kolomlimieten, bij extreem grote tabellen kunnen de prestaties afnemen. 
+**V4: Zit er een limiet aan het aantal rijen/kolommen dat ik automatisch kan aanpassen?**  
+Ook al bestaan er geen expliciete rij-/kolomlimieten, bij extreem grote tabellen kunnen de prestaties afnemen. 
 
-**V5: Kan ik het uiterlijk van cellen verder aanpassen?**
-- Absoluut! Aspose.Cells biedt uitgebreide stylingopties voor lettertypen, kleuren, randen en meer.
+**V5: Kan ik het uiterlijk van cellen verder aanpassen?**  
+Absoluut! Aspose.Cells biedt uitgebreide stylingopties voor lettertypen, kleuren, randen en meer.
 
 ## Bronnen
 

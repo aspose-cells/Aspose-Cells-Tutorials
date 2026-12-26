@@ -114,20 +114,21 @@ Siguiendo esta guía, has aprendido a convertir archivos de Excel a PDF con colu
 Intente experimentar con diferentes configuraciones dentro `PdfSaveOptions` para adaptar la salida a sus necesidades.
 
 ## Sección de preguntas frecuentes
-**P1: ¿Qué pasa si encuentro un error de licencia?**
-- Asegúrese de haber configurado correctamente el archivo de licencia. Descargue una licencia temporal si es necesario. [aquí](https://purchase.aspose.com/temporary-license/).
 
-**P2: ¿Puede este proceso manejar archivos grandes de Excel de manera eficiente?**
-- Sí, pero el rendimiento puede variar según los recursos del sistema. Considere optimizar su libro de trabajo antes de la conversión.
+**P1: ¿Qué pasa si encuentro un error de licencia?**  
+Asegúrese de haber configurado correctamente el archivo de licencia. Descargue una licencia temporal si es necesario. [aquí](https://purchase.aspose.com/temporary-license/).
 
-**P3: ¿Cómo puedo modificar aún más la apariencia del PDF de salida?**
-- Explorar propiedades adicionales en `PdfSaveOptions` para una personalización avanzada, como configurar los márgenes y orientaciones de la página.
+**P2: ¿Puede este proceso manejar archivos grandes de Excel de manera eficiente?**  
+Sí, pero el rendimiento puede variar según los recursos del sistema. Considere optimizar su libro de trabajo antes de la conversión.
 
-**P4: ¿Es posible convertir sólo hojas específicas a PDF?**
-- Sí, puede seleccionar hojas de trabajo específicas accediendo a ellas a través de la colección de hojas del libro de trabajo antes de guardar.
+**P3: ¿Cómo puedo modificar aún más la apariencia del PDF de salida?**  
+Explorar propiedades adicionales en `PdfSaveOptions` para una personalización avanzada, como configurar los márgenes y orientaciones de la página.
 
-**P5: ¿Dónde puedo encontrar documentación más detallada sobre las características de Aspose.Cells?**
-- Visita [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para guías completas y referencias API.
+**P4: ¿Es posible convertir sólo hojas específicas a PDF?**  
+Sí, puede seleccionar hojas de trabajo específicas accediendo a ellas a través de la colección de hojas del libro de trabajo antes de guardar.
+
+**P5: ¿Dónde puedo encontrar documentación más detallada sobre las características de Aspose.Cells?**  
+Visita [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para guías completas y referencias API.
 
 ## Recursos
 - **Documentación**:Explora todas las funciones y métodos en [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).

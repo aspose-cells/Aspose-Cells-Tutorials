@@ -209,17 +209,17 @@ Zu den nächsten Schritten gehört die Erkundung weiterer Funktionen von Aspose.
 
 ## FAQ-Bereich
 
-**F1: Was sind die Voraussetzungen für die Verwendung von Aspose.Cells in meinem Projekt?**
-- Auf Ihrem Computer muss Java installiert sein und für die Abhängigkeitsverwaltung muss Maven oder Gradle eingerichtet sein.
+**F1: Was sind die Voraussetzungen für die Verwendung von Aspose.Cells in meinem Projekt?**  
+Auf Ihrem Computer muss Java installiert sein und für die Abhängigkeitsverwaltung muss Maven oder Gradle eingerichtet sein.
 
-**F2: Wie gehe ich mit mehreren Arbeitsblättern um, wenn ich Zeilen/Spalten einblende?**
-- Verwenden Sie eine Schleife, um alle Arbeitsblätter zu durchlaufen, wenn Sie Änderungen auf mehrere Blätter anwenden möchten.
+**F2: Wie gehe ich mit mehreren Arbeitsblättern um, wenn ich Zeilen/Spalten einblende?**  
+Verwenden Sie eine Schleife, um alle Arbeitsblätter zu durchlaufen, wenn Sie Änderungen auf mehrere Blätter anwenden möchten.
 
-**F3: Kann ich die Zeilenhöhen und Spaltenbreiten weiter anpassen?**
-- Ja, Aspose.Cells bietet Methoden zum dynamischen Anpassen der Abmessungen basierend auf dem Inhalt.
+**F3: Kann ich die Zeilenhöhen und Spaltenbreiten weiter anpassen?**  
+Ja, Aspose.Cells bietet Methoden zum dynamischen Anpassen der Abmessungen basierend auf dem Inhalt.
 
-**F4: Welche Einschränkungen gibt es bei der Verwendung von Aspose.Cells für Java?**
-- Obwohl es über eine hohe Leistungsfähigkeit verfügt, kann es bei extrem großen Excel-Dateien zu Leistungseinschränkungen kommen.
+**F4: Welche Einschränkungen gibt es bei der Verwendung von Aspose.Cells für Java?**  
+Obwohl es über eine hohe Leistungsfähigkeit verfügt, kann es bei extrem großen Excel-Dateien zu Leistungseinschränkungen kommen.
 
-**F5: Wie kann ich häufige Probleme bei der Arbeit mit Aspose.Cells beheben?**
-- Beziehen Sie sich auf ihre [Dokumentation](https://reference.aspose.com/cells/java) und Community-Foren für Unterstützung.
+**F5: Wie kann ich häufige Probleme bei der Arbeit mit Aspose.Cells beheben?**  
+Beziehen Sie sich auf ihre [Dokumentation](https://reference.aspose.com/cells/java) und Community-Foren für Unterstützung.

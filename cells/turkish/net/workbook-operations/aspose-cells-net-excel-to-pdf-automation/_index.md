@@ -144,20 +144,20 @@ Artık Aspose.Cells for .NET kullanarak Excel görevlerini otomatikleştirme bec
 
 ## SSS Bölümü
 
-**S1: Aspose.Cells'i bir web uygulamasında kullanabilir miyim?**
-- **A:** Evet, Aspose.Cells hem masaüstü hem de web uygulamaları için yeterince çok yönlüdür.
+**S1: Aspose.Cells'i bir web uygulamasında kullanabilir miyim?**  
+Evet, Aspose.Cells hem masaüstü hem de web uygulamaları için yeterince çok yönlüdür.
 
-**S2: Çalışma kitabı hesaplamaları sırasında oluşan hataları nasıl çözerim?**
-- **A:** İstisnaları yakalamak ve belirli hesaplama sorunlarını ele almak için hata işleme mantığını uygulayın.
+**S2: Çalışma kitabı hesaplamaları sırasında oluşan hataları nasıl çözerim?**  
+İstisnaları yakalamak ve belirli hesaplama sorunlarını ele almak için hata işleme mantığını uygulayın.
 
-**S3: PDF çıktısını daha da özelleştirmek mümkün mü?**
-- **A:** Evet, Aspose.Cells PDF biçimlendirme ve düzeni için kapsamlı özelleştirme seçenekleri sunar `PdfSaveOptions`.
+**S3: PDF çıktısını daha da özelleştirmek mümkün mü?**  
+Evet, Aspose.Cells PDF biçimlendirme ve düzeni için kapsamlı özelleştirme seçenekleri sunar `PdfSaveOptions`.
 
-**S4: Büyük Excel dosyalarında performans sorunlarıyla karşılaşırsam ne olur?**
-- **A:** Excel formüllerinizi optimize etmeyi veya dosyaları daha küçük gruplar halinde işlemeyi düşünün.
+**S4: Büyük Excel dosyalarında performans sorunlarıyla karşılaşırsam ne olur?**  
+Excel formüllerinizi optimize etmeyi veya dosyaları daha küçük gruplar halinde işlemeyi düşünün.
 
-**S5: Aspose.Cells'in daha gelişmiş kullanım örneklerini nerede bulabilirim?**
-- **A:** The [Aspose belgeleri](https://reference.aspose.com/cells/net/) Ek işlevleri ve kod örneklerini keşfetmek için harika bir kaynaktır.
+**S5: Aspose.Cells'in daha gelişmiş kullanım örneklerini nerede bulabilirim?**  
+The [Aspose belgeleri](https://reference.aspose.com/cells/net/) Ek işlevleri ve kod örneklerini keşfetmek için harika bir kaynaktır.
 
 ## Kaynaklar
 

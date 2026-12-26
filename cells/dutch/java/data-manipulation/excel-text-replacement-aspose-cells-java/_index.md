@@ -100,16 +100,22 @@ Door gebruik te maken van `Aspose.Cells for Java`Met deze functie kunt u tekstve
 - Experimenteer met verschillende zoek-en-vervangscenario's
 Onderneem vandaag nog actie en probeer de oplossing uit om uw Excel-taken te stroomlijnen!
 ## FAQ-sectie
-**Vraag 1:** Hoe ga ik om met hoofdlettergevoeligheid bij het vervangen van tekst?
-- **A:** Aanpassen `opts` instellingen om op te nemen `setCaseSensitive(true)` indien nodig.
-**Vraag 2:** Kan ik meerdere verschillende snaren tegelijk vervangen?
-- **A:** Implementeer aparte lussen voor elke string of pas de logica aan om meerdere vervangingen in één keer te verwerken.
-**Vraag 3:** Wat moet ik doen als mijn Excel-bestand te groot is?
-- **A:** Overweeg om uw bestand in kleinere secties te splitsen of de geheugeninstellingen in Java te optimaliseren.
-**Vraag 4:** Is er een manier om een voorbeeld van de wijzigingen te bekijken voordat ik ze opsla?
-- **A:** Gebruik `workbook.save("temp.xlsx")` om een tijdelijke kopie op te slaan en deze handmatig te bekijken.
-**Vraag 5:** Hoe pas ik deze functie toe op meerdere werkbladen?
-- **A:** Herhaal de opdrachten in de werkmap en pas de logica voor zoeken en vervangen afzonderlijk toe.
+
+**Vraag 1: Hoe ga ik om met hoofdlettergevoeligheid bij het vervangen van tekst?**  
+Aanpassen `opts` instellingen om op te nemen `setCaseSensitive(true)` indien nodig.
+
+**Vraag 2: Kan ik meerdere verschillende snaren tegelijk vervangen?**  
+Implementeer aparte lussen voor elke string of pas de logica aan om meerdere vervangingen in één keer te verwerken.
+
+**Vraag 3: Wat moet ik doen als mijn Excel-bestand te groot is?**  
+Overweeg om uw bestand in kleinere secties te splitsen of de geheugeninstellingen in Java te optimaliseren.
+
+**Vraag 4: Is er een manier om een voorbeeld van de wijzigingen te bekijken voordat ik ze opsla?**  
+Gebruik `workbook.save("temp.xlsx")` om een tijdelijke kopie op te slaan en deze handmatig te bekijken.
+
+**Vraag 5: Hoe pas ik deze functie toe op meerdere werkbladen?**  
+Herhaal de opdrachten in de werkmap en pas de logica voor zoeken en vervangen afzonderlijk toe.
+
 ## Bronnen
 Voor verdere verkenning:
 - [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

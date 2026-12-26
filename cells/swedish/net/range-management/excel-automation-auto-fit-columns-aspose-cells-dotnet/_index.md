@@ -157,20 +157,20 @@ Redo att automatisera mer? Försök att implementera dessa lösningar i dina pro
 
 ## FAQ-sektion
 
-**Fråga 1:** Hur får jag en licens för Aspose.Cells?
-- **A:** Besök [Asposes köpsida](https://purchase.aspose.com/buy) eller begär en tillfällig licens via deras supportportal.
+**Hur får jag en licens för Aspose.Cells?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) eller begär en tillfällig licens via deras supportportal.
 
-**Fråga 2:** Kan jag automatiskt anpassa flera kolumner samtidigt?
-- **A:** Ja, loopa igenom indexen för önskade kolumner med hjälp av `AutoFitColumn`.
+**Kan jag automatiskt anpassa flera kolumner samtidigt?**  
+Ja, loopa igenom indexen för önskade kolumner med hjälp av `AutoFitColumn`.
 
-**Fråga 3:** Är Aspose.Cells kompatibelt med alla .NET-versioner?
-- **A:** Aspose.Cells stöder olika versioner av .NET Framework och .NET Core.
+**Är Aspose.Cells kompatibelt med alla .NET-versioner?**  
+Aspose.Cells stöder olika versioner av .NET Framework och .NET Core.
 
-**F4:** Vad händer om min Excel-fil är lösenordsskyddad?
-- **A:** Du kan öppna en lösenordsskyddad arbetsbok genom att skicka lösenordet till `Workbook` konstruktör.
+**Vad händer om min Excel-fil är lösenordsskyddad?**  
+Du kan öppna en lösenordsskyddad arbetsbok genom att skicka lösenordet till `Workbook` konstruktör.
 
-**Fråga 5:** Hur hanterar jag stora Excel-filer utan prestandaproblem?
-- **A:** Använd Aspose.Cells alternativ för att optimera prestanda, till exempel att endast läsa nödvändig data och minska minnesanvändningen.
+**Hur hanterar jag stora Excel-filer utan prestandaproblem?**  
+Använd Aspose.Cells alternativ för att optimera prestanda, till exempel att endast läsa nödvändig data och minska minnesanvändningen.
 
 ## Resurser
 För vidare lärande och stöd:

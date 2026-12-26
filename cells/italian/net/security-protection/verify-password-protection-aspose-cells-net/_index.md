@@ -155,20 +155,20 @@ Ti invitiamo a implementare queste soluzioni nei tuoi progetti. Esplora [Documen
 
 ## Sezione FAQ
 
-**1. Che cos'è Aspose.Cells per .NET?**
-- Si tratta di una libreria che consente agli sviluppatori di lavorare con file Excel a livello di programmazione, offrendo funzionalità come la lettura, la scrittura e la manipolazione di fogli di calcolo.
+**1. Che cos'è Aspose.Cells per .NET?**  
+Si tratta di una libreria che consente agli sviluppatori di lavorare con file Excel a livello di programmazione, offrendo funzionalità come la lettura, la scrittura e la manipolazione di fogli di calcolo.
 
-**2. Posso usare Aspose.Cells senza licenza?**
-- Sì, in modalità di prova, ma potrebbero esserci delle limitazioni sul numero di fogli di lavoro o righe elaborate.
+**2. Posso usare Aspose.Cells senza licenza?**  
+Sì, in modalità di prova, ma potrebbero esserci delle limitazioni sul numero di fogli di lavoro o righe elaborate.
 
-**3. Come posso gestire più fogli con password diverse?**
-- Eseguire l'iterazione su ogni foglio di lavoro utilizzando `Worksheets` raccolta e verifica delle password singolarmente come mostrato sopra.
+**3. Come posso gestire più fogli con password diverse?**  
+Eseguire l'iterazione su ogni foglio di lavoro utilizzando `Worksheets` raccolta e verifica delle password singolarmente come mostrato sopra.
 
-**4. Cosa succede se la verifica della password fallisce?**
-- Assicurati che la password sia corretta e ricontrolla le impostazioni di protezione del file Excel.
+**4. Cosa succede se la verifica della password fallisce?**  
+Assicurati che la password sia corretta e ricontrolla le impostazioni di protezione del file Excel.
 
-**5. Posso utilizzare Aspose.Cells per piattaforme non .NET?**
-- Sebbene questo tutorial si concentri su .NET, Aspose fornisce librerie per Java, Python e altri linguaggi.
+**5. Posso utilizzare Aspose.Cells per piattaforme non .NET?**  
+Sebbene questo tutorial si concentri su .NET, Aspose fornisce librerie per Java, Python e altri linguaggi.
 
 ## Risorse
 

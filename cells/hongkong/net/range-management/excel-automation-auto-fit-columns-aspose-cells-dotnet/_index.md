@@ -157,20 +157,20 @@ Aspose.Cells for .NET 功能多元。以下是一些實際應用：
 
 ## 常見問題部分
 
-**問題 1：** 如何取得 Aspose.Cells 的授權？
-- **一個：** 訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 或透過其支援入口網站申請臨時許可證。
+**問題 1: 如何取得 Aspose.Cells 的授權？**  
+訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 或透過其支援入口網站申請臨時許可證。
 
-**問題2：** 我可以一次自動調整多個欄位嗎？
-- **一個：** 是的，使用循環遍歷所需列的索引 `AutoFitColumn`。
+**問題 2: 我可以一次自動調整多個欄位嗎？**  
+是的，使用循環遍歷所需列的索引 `AutoFitColumn`。
 
-**問題3：** Aspose.Cells 是否與所有 .NET 版本相容？
-- **一個：** Aspose.Cells 支援各種 .NET Framework 和 .NET Core 版本。
+**問題 3: Aspose.Cells 是否與所有 .NET 版本相容？**  
+Aspose.Cells 支援各種 .NET Framework 和 .NET Core 版本。
 
-**問題4：** 如果我的 Excel 檔案受密碼保護怎麼辦？
-- **一個：** 您可以透過將密碼傳遞給 `Workbook` 構造函數。
+**問題 4: 如果我的 Excel 檔案受密碼保護怎麼辦？**  
+您可以透過將密碼傳遞給 `Workbook` 構造函數。
 
-**問題5：** 如何處理大型 Excel 檔案而不會出現效能問題？
-- **一個：** 使用 Aspose.Cells 的選項來優化效能，例如僅讀取必要的資料並減少記憶體佔用。
+**問題 5: 如何處理大型 Excel 檔案而不會出現效能問題？**  
+使用 Aspose.Cells 的選項來優化效能，例如僅讀取必要的資料並減少記憶體佔用。
 
 ## 資源
 如需進一步學習與支援：

@@ -177,20 +177,20 @@ Genom att implementera funktionerna som tas upp i den här handledningen har du 
 
 ## FAQ-sektion
 
-**F1: Hur hanterar jag stora datamängder i Aspose.Cells?**
-- Använd effektiva minneshanteringsmetoder och optimera formelanvändningen för bättre prestanda.
+**F1: Hur hanterar jag stora datamängder i Aspose.Cells?**  
+Använd effektiva minneshanteringsmetoder och optimera formelanvändningen för bättre prestanda.
 
-**F2: Kan jag använda smarta markörer med flera kalkylblad?**
-- Ja, du kan använda smarta markörer på olika blad i samma arbetsbok genom att ange lämpliga datakällor.
+**F2: Kan jag använda smarta markörer med flera kalkylblad?**  
+Ja, du kan använda smarta markörer på olika blad i samma arbetsbok genom att ange lämpliga datakällor.
 
-**F3: Vilka är några vanliga problem vid bearbetning av smarta markörer?**
-- Felaktig syntax eller namn på datakällor som inte matchar leder ofta till fel. Se till att dina konfigurationer överensstämmer med kraven för Aspose.Cells.
+**F3: Vilka är några vanliga problem vid bearbetning av smarta markörer?**  
+Felaktig syntax eller namn på datakällor som inte matchar leder ofta till fel. Se till att dina konfigurationer överensstämmer med kraven för Aspose.Cells.
 
-**F4: Hur integrerar jag Aspose.Cells i en webbapplikation?**
-- Använd biblioteket i backend-tjänster där Java används, och se till att alla beroenden är korrekt konfigurerade på servern.
+**F4: Hur integrerar jag Aspose.Cells i en webbapplikation?**  
+Använd biblioteket i backend-tjänster där Java används, och se till att alla beroenden är korrekt konfigurerade på servern.
 
-**F5: Finns det stöd för andra kalkylbladsformat förutom Excel?**
-- Aspose.Cells stöder olika format som CSV och ODS. Kontrollera deras dokumentation för formatspecifika funktioner.
+**F5: Finns det stöd för andra kalkylbladsformat förutom Excel?**  
+Aspose.Cells stöder olika format som CSV och ODS. Kontrollera deras dokumentation för formatspecifika funktioner.
 
 ## Resurser
 

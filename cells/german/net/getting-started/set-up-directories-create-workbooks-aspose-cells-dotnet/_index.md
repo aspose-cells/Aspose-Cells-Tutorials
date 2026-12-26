@@ -212,20 +212,20 @@ Die hier behandelten Techniken bieten eine solide Grundlage für die Entwicklung
 
 ## FAQ-Bereich
 
-**F1: Kann ich mit diesem Ansatz Excel-Dateien in älteren Formaten wie XLS erstellen?**
-- Ja, dazu einfach beim Speichern das Format angeben: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
+**F1: Kann ich mit diesem Ansatz Excel-Dateien in älteren Formaten wie XLS erstellen?**  
+Ja, dazu einfach beim Speichern das Format angeben: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
 
-**F2: Wie gehe ich mit Ausnahmen beim Erstellen von Verzeichnissen um?**
-- Umfassen Sie die Verzeichniserstellung in Try-Catch-Blöcken, um Berechtigungsprobleme oder andere E/A-Ausnahmen zu behandeln.
+**F2: Wie gehe ich mit Ausnahmen beim Erstellen von Verzeichnissen um?**  
+Umfassen Sie die Verzeichniserstellung in Try-Catch-Blöcken, um Berechtigungsprobleme oder andere E/A-Ausnahmen zu behandeln.
 
-**F3: Kann ich die generierten Excel-Dateien mit Passwörtern schützen?**
-- Ja, Aspose.Cells bietet über seine Schutzklassen Schutzfunktionen für Arbeitsblätter und Arbeitsmappen.
+**F3: Kann ich die generierten Excel-Dateien mit Passwörtern schützen?**  
+Ja, Aspose.Cells bietet über seine Schutzklassen Schutzfunktionen für Arbeitsblätter und Arbeitsmappen.
 
-**F4: Wie wende ich Formatierungen auf Zellen im Arbeitsblatt an?**
-- Verwenden Sie das Style-Objekt, um die Formatierung anzuwenden: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
+**F4: Wie wende ich Formatierungen auf Zellen im Arbeitsblatt an?**  
+Verwenden Sie das Style-Objekt, um die Formatierung anzuwenden: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
 
-**F5: Kann ich Excel-Dateien auf Servern ohne Microsoft Office erstellen?**
-- Ja, das ist ein entscheidender Vorteil von Aspose.Cells – es funktioniert unabhängig von Microsoft Office.
+**F5: Kann ich Excel-Dateien auf Servern ohne Microsoft Office erstellen?**  
+Ja, das ist ein entscheidender Vorteil von Aspose.Cells – es funktioniert unabhängig von Microsoft Office.
 
 ## Ressourcen
 

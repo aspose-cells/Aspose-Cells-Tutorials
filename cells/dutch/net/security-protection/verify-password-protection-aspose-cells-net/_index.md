@@ -155,20 +155,20 @@ Wij moedigen u aan om deze oplossingen in uw projecten te implementeren. Ontdek 
 
 ## FAQ-sectie
 
-**1. Wat is Aspose.Cells voor .NET?**
-- Het is een bibliotheek waarmee ontwikkelaars programmatisch met Excel-bestanden kunnen werken en functies kunnen bieden als het lezen, schrijven en bewerken van spreadsheets.
+**1. Wat is Aspose.Cells voor .NET?**  
+Het is een bibliotheek waarmee ontwikkelaars programmatisch met Excel-bestanden kunnen werken en functies kunnen bieden als het lezen, schrijven en bewerken van spreadsheets.
 
-**2. Kan ik Aspose.Cells zonder licentie gebruiken?**
-- Ja, in de proefmodus, maar er kunnen beperkingen gelden voor het aantal verwerkte werkbladen of rijen.
+**2. Kan ik Aspose.Cells zonder licentie gebruiken?**  
+Ja, in de proefmodus, maar er kunnen beperkingen gelden voor het aantal verwerkte werkbladen of rijen.
 
-**3. Hoe ga ik om met meerdere werkbladen met verschillende wachtwoorden?**
-- Loop door elk werkblad met behulp van `Worksheets` wachtwoorden individueel verzamelen en verifiëren zoals hierboven weergegeven.
+**3. Hoe ga ik om met meerdere werkbladen met verschillende wachtwoorden?**  
+Loop door elk werkblad met behulp van `Worksheets` wachtwoorden individueel verzamelen en verifiëren zoals hierboven weergegeven.
 
-**4. Wat als de wachtwoordverificatie mislukt?**
-- Zorg ervoor dat het wachtwoord correct is en controleer de beveiligingsinstellingen in uw Excel-bestand opnieuw.
+**4. Wat als de wachtwoordverificatie mislukt?**  
+Zorg ervoor dat het wachtwoord correct is en controleer de beveiligingsinstellingen in uw Excel-bestand opnieuw.
 
-**5. Kan ik Aspose.Cells gebruiken voor niet-.NET-platformen?**
-- Hoewel deze tutorial zich richt op .NET, biedt Aspose bibliotheken voor Java, Python en andere talen.
+**5. Kan ik Aspose.Cells gebruiken voor niet-.NET-platformen?**  
+Hoewel deze tutorial zich richt op .NET, biedt Aspose bibliotheken voor Java, Python en andere talen.
 
 ## Bronnen
 

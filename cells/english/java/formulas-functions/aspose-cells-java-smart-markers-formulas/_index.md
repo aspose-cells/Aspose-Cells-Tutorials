@@ -182,20 +182,20 @@ By implementing the features covered in this tutorial, you have unlocked powerfu
 
 ## FAQ Section
 
-**Q1: How do I handle large datasets in Aspose.Cells?**
-- Use efficient memory management practices and optimize formula usage for better performance.
+**Q1: How do I handle large datasets in Aspose.Cells?**  
+Use efficient memory management practices and optimize formula usage for better performance.
 
-**Q2: Can I use smart markers with multiple worksheets?**
-- Yes, you can apply smart markers across different sheets within the same workbook by setting appropriate data sources.
+**Q2: Can I use smart markers with multiple worksheets?**  
+Yes, you can apply smart markers across different sheets within the same workbook by setting appropriate data sources.
 
-**Q3: What are some common issues when processing smart markers?**
-- Incorrect syntax or mismatched data source names often lead to errors. Ensure your configurations align with Aspose.Cells requirements.
+**Q3: What are some common issues when processing smart markers?**  
+Incorrect syntax or mismatched data source names often lead to errors. Ensure your configurations align with Aspose.Cells requirements.
 
-**Q4: How do I integrate Aspose.Cells into a web application?**
-- Utilize the library in backend services where Java is used, ensuring all dependencies are correctly configured on the server.
+**Q4: How do I integrate Aspose.Cells into a web application?**  
+Utilize the library in backend services where Java is used, ensuring all dependencies are correctly configured on the server.
 
-**Q5: Is there support for other spreadsheet formats besides Excel?**
-- Aspose.Cells supports various formats like CSV and ODS. Check their documentation for format-specific features.
+**Q5: Is there support for other spreadsheet formats besides Excel?**  
+Aspose.Cells supports various formats like CSV and ODS. Check their documentation for format-specific features.
 
 ## Resources
 

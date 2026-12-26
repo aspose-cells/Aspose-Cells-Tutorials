@@ -183,20 +183,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie Ihre Excel-Arbeitsmappen mit Aspo
 
 ## FAQ-Bereich
 
-**F1: Wie stelle ich sicher, dass der Hyperlink bei unterschiedlichen Bildplatzierungen funktioniert?**
-- Stellen Sie sicher, dass `PlacementType` ist richtig eingestellt, um die Hyperlink-Funktionalität unabhängig von der Bildposition aufrechtzuerhalten.
+**F1: Wie stelle ich sicher, dass der Hyperlink bei unterschiedlichen Bildplatzierungen funktioniert?**  
+Stellen Sie sicher, dass `PlacementType` ist richtig eingestellt, um die Hyperlink-Funktionalität unabhängig von der Bildposition aufrechtzuerhalten.
 
-**F2: Kann ich Aspose.Cells für .NET in einer Linux-Umgebung verwenden?**
-- Ja, Aspose.Cells unterstützt die plattformübergreifende Nutzung über .NET Core.
+**F2: Kann ich Aspose.Cells für .NET in einer Linux-Umgebung verwenden?**  
+Ja, Aspose.Cells unterstützt die plattformübergreifende Nutzung über .NET Core.
 
-**F3: Welche Probleme treten häufig beim Hinzufügen von Bildern zu Arbeitsmappen auf?**
-- Häufige Probleme sind falsche Dateipfade oder nicht unterstützte Bildformate. Stellen Sie sicher, dass Ihr Quellverzeichnis und die Bildtypen (z. B. JPEG) gültig sind.
+**F3: Welche Probleme treten häufig beim Hinzufügen von Bildern zu Arbeitsmappen auf?**  
+Häufige Probleme sind falsche Dateipfade oder nicht unterstützte Bildformate. Stellen Sie sicher, dass Ihr Quellverzeichnis und die Bildtypen (z. B. JPEG) gültig sind.
 
-**F4: Wie kann ich die Leistung von Arbeitsmappen bei einer großen Anzahl von Hyperlinks optimieren?**
-- Minimieren Sie die Anzahl der Vorgänge pro Zelle, führen Sie, wenn möglich, Stapelaktualisierungen durch und verwalten Sie die Ressourcennutzung effizient.
+**F4: Wie kann ich die Leistung von Arbeitsmappen bei einer großen Anzahl von Hyperlinks optimieren?**  
+Minimieren Sie die Anzahl der Vorgänge pro Zelle, führen Sie, wenn möglich, Stapelaktualisierungen durch und verwalten Sie die Ressourcennutzung effizient.
 
-**F5: Was soll ich tun, wenn für meinen Hyperlink kein Bildschirmtipp angezeigt wird?**
-- Überprüfen Sie, ob die `ScreenTip` -Eigenschaft richtig eingestellt ist und dass Ihre Aspose.Cells-Bibliotheksversion diese Funktion unterstützt.
+**F5: Was soll ich tun, wenn für meinen Hyperlink kein Bildschirmtipp angezeigt wird?**  
+Überprüfen Sie, ob die `ScreenTip` -Eigenschaft richtig eingestellt ist und dass Ihre Aspose.Cells-Bibliotheksversion diese Funktion unterstützt.
 
 ## Ressourcen
 

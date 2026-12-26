@@ -187,11 +187,12 @@ Következő lépésként érdemes lehet megfontolni az Aspose.Cells fejlettebb f
 Ha bármilyen kérdése van, vagy segítségre van szüksége, látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) útmutatásért és közösségi támogatásért.
 
 ## GYIK szekció
-**1. Hogyan telepítsem az Aspose.Cells for Java-t?**
-- Telepítsd úgy, hogy függőségként adod hozzá a projektedhez Maven vagy Gradle használatával a megadott konfigurációkkal.
 
-**2. Használhatom az Aspose.Cells-t Microsoft Office telepítése nélkül?**
-- Igen, az Aspose.Cells önállóan működik bármely olyan rendszeren, amelyen telepítve van a Java.
+**1. Hogyan telepítsem az Aspose.Cells for Java-t?**  
+Telepítsd úgy, hogy függőségként adod hozzá a projektedhez Maven vagy Gradle használatával a megadott konfigurációkkal.
 
-**3. Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**
-- Optimalizálja a memóriahasználatot és az adatszerkezeteket a teljesítményszempontok részben leírtak szerint.
+**2. Használhatom az Aspose.Cells-t Microsoft Office telepítése nélkül?**  
+Igen, az Aspose.Cells önállóan működik bármely olyan rendszeren, amelyen telepítve van a Java.
+
+**3. Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**  
+Optimalizálja a memóriahasználatot és az adatszerkezeteket a teljesítményszempontok részben leírtak szerint.

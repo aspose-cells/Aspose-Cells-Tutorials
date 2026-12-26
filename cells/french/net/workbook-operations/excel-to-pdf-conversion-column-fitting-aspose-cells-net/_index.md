@@ -114,20 +114,21 @@ En suivant ce guide, vous avez appris à convertir efficacement des fichiers Exc
 Essayez d’expérimenter différentes configurations dans `PdfSaveOptions` pour adapter le résultat à vos besoins.
 
 ## Section FAQ
-**Q1 : Que faire si je rencontre une erreur de licence ?**
-- Assurez-vous d'avoir correctement configuré le fichier de licence. Téléchargez une licence temporaire si nécessaire. [ici](https://purchase.aspose.com/temporary-license/).
 
-**Q2 : Ce processus peut-il gérer efficacement des fichiers Excel volumineux ?**
-- Oui, mais les performances peuvent varier en fonction des ressources système. Pensez à optimiser votre classeur avant la conversion.
+**Q1: Que faire si je rencontre une erreur de licence ?**  
+Assurez-vous d'avoir correctement configuré le fichier de licence. Téléchargez une licence temporaire si nécessaire. [ici](https://purchase.aspose.com/temporary-license/).
 
-**Q3 : Comment puis-je modifier davantage l'apparence du PDF de sortie ?**
-- Explorez d'autres propriétés dans `PdfSaveOptions` pour une personnalisation avancée comme la définition des marges et des orientations des pages.
+**Q2: Ce processus peut-il gérer efficacement des fichiers Excel volumineux ?**  
+Oui, mais les performances peuvent varier en fonction des ressources système. Pensez à optimiser votre classeur avant la conversion.
 
-**Q4 : Est-il possible de convertir uniquement des feuilles spécifiques en PDF ?**
-- Oui, vous pouvez sélectionner des feuilles de calcul particulières en y accédant via la collection de feuilles du classeur avant de les enregistrer.
+**Q3: Comment puis-je modifier davantage l'apparence du PDF de sortie ?**  
+Explorez d'autres propriétés dans `PdfSaveOptions` pour une personnalisation avancée comme la définition des marges et des orientations des pages.
 
-**Q5 : Où puis-je trouver une documentation plus détaillée sur les fonctionnalités d'Aspose.Cells ?**
-- Visite [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour des guides complets et des références API.
+**Q4: Est-il possible de convertir uniquement des feuilles spécifiques en PDF ?**  
+Oui, vous pouvez sélectionner des feuilles de calcul particulières en y accédant via la collection de feuilles du classeur avant de les enregistrer.
+
+**Q5: Où puis-je trouver une documentation plus détaillée sur les fonctionnalités d'Aspose.Cells ?**  
+Visite [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour des guides complets et des références API.
 
 ## Ressources
 - **Documentation**: Explorez toutes les fonctionnalités et méthodes sur [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).

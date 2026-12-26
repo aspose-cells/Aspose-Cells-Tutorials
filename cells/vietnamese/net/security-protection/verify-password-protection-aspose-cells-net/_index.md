@@ -155,20 +155,20 @@ Chúng tôi khuyến khích bạn triển khai các giải pháp này trong các
 
 ## Phần Câu hỏi thường gặp
 
-**1. Aspose.Cells dành cho .NET là gì?**
-- Đây là thư viện cho phép các nhà phát triển làm việc với các tệp Excel theo chương trình, cung cấp các chức năng như đọc, viết và thao tác bảng tính.
+**1. Aspose.Cells dành cho .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển làm việc với các tệp Excel theo chương trình, cung cấp các chức năng như đọc, viết và thao tác bảng tính.
 
-**2. Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-- Có, ở chế độ dùng thử, nhưng có thể có giới hạn về số lượng trang tính hoặc hàng được xử lý.
+**2. Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, ở chế độ dùng thử, nhưng có thể có giới hạn về số lượng trang tính hoặc hàng được xử lý.
 
-**3. Làm thế nào để xử lý nhiều trang tính có mật khẩu khác nhau?**
-- Lặp lại qua từng bảng tính bằng cách sử dụng `Worksheets` thu thập và xác minh mật khẩu riêng lẻ như được hiển thị ở trên.
+**3. Làm thế nào để xử lý nhiều trang tính có mật khẩu khác nhau?**  
+Lặp lại qua từng bảng tính bằng cách sử dụng `Worksheets` thu thập và xác minh mật khẩu riêng lẻ như được hiển thị ở trên.
 
-**4. Nếu xác minh mật khẩu không thành công thì sao?**
-- Đảm bảo mật khẩu chính xác và kiểm tra lại cài đặt bảo vệ trên tệp Excel của bạn.
+**4. Nếu xác minh mật khẩu không thành công thì sao?**  
+Đảm bảo mật khẩu chính xác và kiểm tra lại cài đặt bảo vệ trên tệp Excel của bạn.
 
-**5. Tôi có thể sử dụng Aspose.Cells cho các nền tảng không phải .NET không?**
-- Trong khi hướng dẫn này tập trung vào .NET, Aspose cung cấp các thư viện cho Java, Python và các ngôn ngữ khác.
+**5. Tôi có thể sử dụng Aspose.Cells cho các nền tảng không phải .NET không?**  
+Trong khi hướng dẫn này tập trung vào .NET, Aspose cung cấp các thư viện cho Java, Python và các ngôn ngữ khác.
 
 ## Tài nguyên
 

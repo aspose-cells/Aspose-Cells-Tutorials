@@ -173,20 +173,20 @@ Sẵn sàng bắt đầu triển khai điều này trong các dự án của b�
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-- Sử dụng NuGet Package Manager hoặc lệnh .NET CLI để thêm Aspose.Cells vào dự án của bạn.
+**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng NuGet Package Manager hoặc lệnh .NET CLI để thêm Aspose.Cells vào dự án của bạn.
 
-**Câu hỏi 2: Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-- Có, nhưng bạn sẽ gặp phải một số hạn chế. Hãy cân nhắc việc xin giấy phép tạm thời để có quyền truy cập đầy đủ trong quá trình phát triển.
+**Câu hỏi 2: Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng bạn sẽ gặp phải một số hạn chế. Hãy cân nhắc việc xin giấy phép tạm thời để có quyền truy cập đầy đủ trong quá trình phát triển.
 
-**Câu hỏi 3: Aspose.Cells có thể tạo những loại biểu đồ nào?**
-- Nó hỗ trợ nhiều loại biểu đồ như biểu đồ tròn, biểu đồ thanh, biểu đồ đường, biểu đồ phân tán, v.v., với nhiều tùy chọn tùy chỉnh mở rộng.
+**Câu hỏi 3: Aspose.Cells có thể tạo những loại biểu đồ nào?**  
+Nó hỗ trợ nhiều loại biểu đồ như biểu đồ tròn, biểu đồ thanh, biểu đồ đường, biểu đồ phân tán, v.v., với nhiều tùy chọn tùy chỉnh mở rộng.
 
-**Câu hỏi 4: Làm thế nào để tùy chỉnh giao diện biểu đồ của tôi?**
-- Sử dụng các thuộc tính như `Chart.Style`, `PlotArea.Area.ForegroundColor`và cài đặt đánh dấu dữ liệu để cá nhân hóa biểu đồ của bạn.
+**Câu hỏi 4: Làm thế nào để tùy chỉnh giao diện biểu đồ của tôi?**  
+Sử dụng các thuộc tính như `Chart.Style`, `PlotArea.Area.ForegroundColor`và cài đặt đánh dấu dữ liệu để cá nhân hóa biểu đồ của bạn.
 
-**Câu hỏi 5: Một số vấn đề thường gặp khi sử dụng Aspose.Cells để lập biểu đồ là gì?**
-- Các vấn đề thường gặp bao gồm tham chiếu phạm vi dữ liệu không chính xác hoặc cấu hình sai kiểu. Đảm bảo tất cả các phạm vi và kiểu được đặt đúng trong mã.
+**Câu hỏi 5: Một số vấn đề thường gặp khi sử dụng Aspose.Cells để lập biểu đồ là gì?**  
+Các vấn đề thường gặp bao gồm tham chiếu phạm vi dữ liệu không chính xác hoặc cấu hình sai kiểu. Đảm bảo tất cả các phạm vi và kiểu được đặt đúng trong mã.
 
 ## Tài nguyên
 

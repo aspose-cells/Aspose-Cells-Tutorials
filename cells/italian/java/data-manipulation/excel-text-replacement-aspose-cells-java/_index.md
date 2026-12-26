@@ -100,16 +100,22 @@ Facendo leva `Aspose.Cells for Java`, puoi automatizzare la sostituzione del tes
 - Sperimenta diversi scenari di ricerca e sostituzione
 Agisci oggi stesso provando la soluzione per semplificare le tue attività su Excel!
 ## Sezione FAQ
-**Domanda 1:** Come gestire la distinzione tra maiuscole e minuscole nella sostituzione del testo?
-- **UN:** Regolare `opts` impostazioni da includere `setCaseSensitive(true)` se necessario.
-**D2:** Posso sostituire più stringhe diverse contemporaneamente?
-- **UN:** Implementare cicli separati per ogni stringa o personalizzare la logica per gestire più sostituzioni in un'unica passata.
-**D3:** Cosa devo fare se il mio file Excel è troppo grande?
-- **UN:** Si consiglia di suddividere il file in sezioni più piccole oppure di ottimizzare le impostazioni di memoria in Java.
-**D4:** C'è un modo per visualizzare in anteprima le modifiche prima di salvarle?
-- **UN:** Utilizzo `workbook.save("temp.xlsx")` per salvare una copia temporanea e rivederla manualmente.
-**D5:** Come posso applicare questa funzionalità su più fogli?
-- **UN:** Eseguire l'iterazione sui fogli di lavoro della cartella di lavoro e applicare individualmente la logica di ricerca e sostituzione.
+
+**Come gestire la distinzione tra maiuscole e minuscole nella sostituzione del testo?**  
+Regolare `opts` impostazioni da includere `setCaseSensitive(true)` se necessario.
+
+**Posso sostituire più stringhe diverse contemporaneamente?**  
+Implementare cicli separati per ogni stringa o personalizzare la logica per gestire più sostituzioni in un'unica passata.
+
+**Cosa devo fare se il mio file Excel è troppo grande?**  
+Si consiglia di suddividere il file in sezioni più piccole oppure di ottimizzare le impostazioni di memoria in Java.
+
+**C'è un modo per visualizzare in anteprima le modifiche prima di salvarle?**  
+Utilizzo `workbook.save("temp.xlsx")` per salvare una copia temporanea e rivederla manualmente.
+
+**Come posso applicare questa funzionalità su più fogli?**  
+Eseguire l'iterazione sui fogli di lavoro della cartella di lavoro e applicare individualmente la logica di ricerca e sostituzione.
+
 ## Risorse
 Per ulteriori approfondimenti:
 - [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -175,14 +175,15 @@ workbook.save(outDir + "/TLDValidation_out.xls", SaveFormat.EXCEL_97_TO_2003);
 請隨意探索 Aspose.Cells 的更多功能，例如圖表、資料透視表，甚至與其他基於 Java 的系統整合。編碼愉快！
 
 ## 常見問題部分
-**問題1：什麼是 Aspose.Cells for Java？**
-- Aspose.Cells for Java 是一個功能強大的函式庫，可讓開發人員以程式設計方式建立、修改和操作 Excel 檔案。
 
-**問題2：如何在我的專案中安裝 Aspose.Cells？**
-- 您可以將其作為 Maven 或 Gradle 依賴項包含在內，如本教學前面所示。
+**什麼是 Aspose.Cells for Java？**  
+Aspose.Cells for Java 是一個功能強大的函式庫，可讓開發人員以程式設計方式建立、修改和操作 Excel 檔案。
 
-**Q3：文本長度驗證的一些常見用例是什麼？**
-- 它經常用於表格、調查和庫存系統中，以確保資料的一致性。
+**如何在我的專案中安裝 Aspose.Cells？**  
+您可以將其作為 Maven 或 Gradle 依賴項包含在內，如本教學前面所示。
 
-**問題 4：我可以在一個工作表中套用多種類型的驗證嗎？**
-- 是的，Aspose.Cells 支援各種資料驗證類型，讓您在整個工作簿中實施不同的規則。
+**文本長度驗證的一些常見用例是什麼？**  
+它經常用於表格、調查和庫存系統中，以確保資料的一致性。
+
+**我可以在一個工作表中套用多種類型的驗證嗎？**  
+是的，Aspose.Cells 支援各種資料驗證類型，讓您在整個工作簿中實施不同的規則。

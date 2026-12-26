@@ -156,20 +156,20 @@ A estas alturas, ya deberías tener un conocimiento sólido de cómo crear y con
 
 ## Sección de preguntas frecuentes
 
-**Pregunta 1:** ¿Cómo aplico formato negrita a las celdas?
-- **A:** Usar `style.Font.IsBold = true;` antes de configurar el estilo con `cell.SetStyle(style);`.
+**Pregunta 1: ¿Cómo aplico formato negrita a las celdas?**  
+Usar `style.Font.IsBold = true;` antes de configurar el estilo con `cell.SetStyle(style);`.
 
-**Pregunta 2:** ¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?
-- **A:** Sí, está optimizado para el rendimiento. Sin embargo, considere procesar los datos en fragmentos para conjuntos de datos muy grandes.
+**Pregunta 2: ¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, está optimizado para el rendimiento. Sin embargo, considere procesar los datos en fragmentos para conjuntos de datos muy grandes.
 
-**Pregunta 3:** ¿En qué formatos puedo guardar mi libro de trabajo?
-- **A:** Puede guardar en varios formatos, incluidos `.xls`, `.xlsx`y otros. Consulte `SaveFormat` opciones.
+**Pregunta 3: ¿En qué formatos puedo guardar mi libro de trabajo?**  
+Puede guardar en varios formatos, incluidos `.xls`, `.xlsx`y otros. Consulte `SaveFormat` opciones.
 
-**Pregunta 4:** ¿Hay alguna manera de automatizar Excel sin instalar Microsoft Office?
-- **A:** Por supuesto, Aspose.Cells está diseñado para entornos de servidor donde es posible que no esté instalado Office.
+**Pregunta 4: ¿Hay alguna manera de automatizar Excel sin instalar Microsoft Office?**  
+Por supuesto, Aspose.Cells está diseñado para entornos de servidor donde es posible que no esté instalado Office.
 
-**Pregunta 5:** ¿Cómo puedo solucionar errores comunes con las rutas de archivos?
-- **A:** Asegúrese de que las rutas de su directorio sean correctas y accesibles. Utilice `Path.Combine` para construir caminos confiables.
+**Pregunta 5: ¿Cómo puedo solucionar errores comunes con las rutas de archivos?**  
+Asegúrese de que las rutas de su directorio sean correctas y accesibles. Utilice `Path.Combine` para construir caminos confiables.
 
 ## Recursos
 

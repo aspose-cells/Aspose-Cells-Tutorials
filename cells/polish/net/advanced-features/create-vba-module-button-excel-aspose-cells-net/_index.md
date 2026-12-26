@@ -162,20 +162,20 @@ Rozważ zbadanie bardziej złożonych funkcji makro lub zintegrowanie tych funkc
 
 ## Sekcja FAQ
 
-**P1: Jak rozpocząć korzystanie z Aspose.Cells dla .NET?**
-- Pobierz bibliotekę za pośrednictwem NuGet i postępuj zgodnie z instrukcjami instalacji zawartymi w tym przewodniku.
+**P1: Jak rozpocząć korzystanie z Aspose.Cells dla .NET?**  
+Pobierz bibliotekę za pośrednictwem NuGet i postępuj zgodnie z instrukcjami instalacji zawartymi w tym przewodniku.
 
-**P2: Czy mogę używać Aspose.Cells za darmo?**
-- Tak, możesz zacząć od wersji próbnej, aby poznać jej funkcje. Rozważ uzyskanie tymczasowej licencji na pełną funkcjonalność podczas oceny.
+**P2: Czy mogę używać Aspose.Cells za darmo?**  
+Tak, możesz zacząć od wersji próbnej, aby poznać jej funkcje. Rozważ uzyskanie tymczasowej licencji na pełną funkcjonalność podczas oceny.
 
-**P3: Jakie formaty plików obsługuje Aspose.Cells?**
-- Obsługuje różne formaty plików Excel, w tym XLS, XLSX i XLTM (z obsługą makr).
+**P3: Jakie formaty plików obsługuje Aspose.Cells?**  
+Obsługuje różne formaty plików Excel, w tym XLS, XLSX i XLTM (z obsługą makr).
 
-**P4: Czy można automatyzować zadania w środowiskach innych niż .NET?**
-- Chociaż niniejszy przewodnik skupia się na platformie .NET, Aspose oferuje biblioteki dla innych języków, takich jak Java i Python.
+**P4: Czy można automatyzować zadania w środowiskach innych niż .NET?**  
+Chociaż niniejszy przewodnik skupia się na platformie .NET, Aspose oferuje biblioteki dla innych języków, takich jak Java i Python.
 
-**P5: Jak rozwiązywać problemy z wykonywaniem makr?**
-- Upewnij się, że skoroszyt jest zapisany w formacie obsługującym makra. Sprawdź opcje zabezpieczeń programu Excel, jeśli makra nie działają.
+**P5: Jak rozwiązywać problemy z wykonywaniem makr?**  
+Upewnij się, że skoroszyt jest zapisany w formacie obsługującym makra. Sprawdź opcje zabezpieczeń programu Excel, jeśli makra nie działają.
 
 ## Zasoby
 

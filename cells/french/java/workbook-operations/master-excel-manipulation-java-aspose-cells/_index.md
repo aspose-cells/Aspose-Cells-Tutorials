@@ -188,20 +188,20 @@ Essayez d'implémenter ces solutions dans votre prochain projet et explorez d'au
 
 ## Section FAQ
 
-**Q1 : Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-- Utilisez des méthodes économes en mémoire et supprimez les objets lorsqu’ils ne sont plus nécessaires.
+**Q1: Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des méthodes économes en mémoire et supprimez les objets lorsqu’ils ne sont plus nécessaires.
 
-**Q2 : Puis-je mettre à jour plusieurs contrôles ActiveX à la fois ?**
-- Parcourez les formes pour accéder à chaque contrôle et le modifier selon vos besoins.
+**Q2: Puis-je mettre à jour plusieurs contrôles ActiveX à la fois ?**  
+Parcourez les formes pour accéder à chaque contrôle et le modifier selon vos besoins.
 
-**Q3 : Quels sont les problèmes courants liés au chargement des classeurs ?**
-- Assurez-vous que le chemin du fichier est correct et que le fichier n'est pas corrompu ou en cours d'utilisation.
+**Q3: Quels sont les problèmes courants liés au chargement des classeurs ?**  
+Assurez-vous que le chemin du fichier est correct et que le fichier n'est pas corrompu ou en cours d'utilisation.
 
-**Q4 : Comment garantir la compatibilité entre les différentes versions d’Excel ?**
-- Testez votre classeur sur différentes versions d’Excel pour vérifier le comportement.
+**Q4: Comment garantir la compatibilité entre les différentes versions d’Excel ?**  
+Testez votre classeur sur différentes versions d’Excel pour vérifier le comportement.
 
-**Q5 : Où puis-je trouver d’autres exemples de fonctionnalités d’Aspose.Cells ?**
-- Explorer [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/) pour des guides complets et des extraits de code.
+**Q5: Où puis-je trouver d’autres exemples de fonctionnalités d’Aspose.Cells ?**  
+Explorer [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/) pour des guides complets et des extraits de code.
 
 ## Ressources
 

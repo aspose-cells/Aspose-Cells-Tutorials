@@ -144,20 +144,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak dizinleri nasıl kur
 Başlamaya hazır mısınız? Bugün Aspose.Cells for .NET ile otomatik dosya yönetiminin dünyasına dalın!
 
 ## SSS Bölümü
-**1. Aspose.Cells for .NET'i nasıl kurarım?**
-- Kurulum bölümünde gösterildiği gibi NuGet paket yöneticisini veya .NET CLI'yi kullanın.
 
-**2. Aspose.Cells'i lisans olmadan kullanabilir miyim?**
-- Evet, ücretsiz deneme süresince kısıtlamalarla kullanabilirsiniz.
+**1. Aspose.Cells for .NET'i nasıl kurarım?**  
+Kurulum bölümünde gösterildiği gibi NuGet paket yöneticisini veya .NET CLI'yi kullanın.
 
-**3. Aspose.Cells hangi formatları destekler?**
-- XLS, XLSX ve daha fazlası gibi çeşitli Excel formatlarını destekler.
+**2. Aspose.Cells'i lisans olmadan kullanabilir miyim?**  
+Evet, ücretsiz deneme süresince kısıtlamalarla kullanabilirsiniz.
 
-**4. Excel çalışma sayfasına nasıl resim eklerim?**
-- Kullanın `Pictures.Add` Yöntem kılavuzda gösterildiği şekildedir.
+**3. Aspose.Cells hangi formatları destekler?**  
+XLS, XLSX ve daha fazlası gibi çeşitli Excel formatlarını destekler.
 
-**5. Öğrenme için ek kaynakları nerede bulabilirim?**
-- Ziyaret etmek [Aspose'un belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
+**4. Excel çalışma sayfasına nasıl resim eklerim?**  
+Kullanın `Pictures.Add` Yöntem kılavuzda gösterildiği şekildedir.
+
+**5. Öğrenme için ek kaynakları nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

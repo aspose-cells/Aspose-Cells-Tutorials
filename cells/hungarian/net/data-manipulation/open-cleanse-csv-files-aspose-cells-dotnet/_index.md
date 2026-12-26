@@ -136,20 +136,20 @@ A következő lépések közé tartozik az Aspose.Cells fejlettebb funkcióinak 
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek nagy CSV fájlokat az Aspose.Cells segítségével?**
-- Használat `LoadFilter` csak a szükséges adatokat tölti be, csökkentve a memóriahasználatot.
+**1. kérdés: Hogyan kezelhetek nagy CSV fájlokat az Aspose.Cells segítségével?**  
+Használat `LoadFilter` csak a szükséges adatokat tölti be, csökkentve a memóriahasználatot.
 
-**2. kérdés: Testreszabhatom az elválasztójelek beállításait a különböző CSV-formátumokhoz?**
-- Igen, állítsa be a `Separator` ingatlan `TxtLoadOptions`.
+**2. kérdés: Testreszabhatom az elválasztójelek beállításait a különböző CSV-formátumokhoz?**  
+Igen, állítsa be a `Separator` ingatlan `TxtLoadOptions`.
 
-**3. kérdés: Mi van, ha a CSV-fájlom vegyes elválasztókat tartalmaz?**
-- Szabványosítsa a CSV formátumát, vagy dolgozza fel elő a betöltés előtt.
+**3. kérdés: Mi van, ha a CSV-fájlom vegyes elválasztókat tartalmaz?**  
+Szabványosítsa a CSV formátumát, vagy dolgozza fel elő a betöltés előtt.
 
-**4. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Cellshez?**
-- Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
+**4. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Cellshez?**  
+Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 
-**5. kérdés: Hol találok további példákat és dokumentációt?**
-- Fedezze fel a hivatalos [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
+**5. kérdés: Hol találok további példákat és dokumentációt?**  
+Fedezze fel a hivatalos [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 

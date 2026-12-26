@@ -154,20 +154,21 @@ Bây giờ bạn đã thành thạo việc thiết lập vùng in trong Excel b�
 Sẵn sàng đưa kỹ năng tự động hóa của bạn lên một tầm cao mới? Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể thiết lập nhiều vùng in trong một bảng tính bằng Aspose.Cells Java không?**
-- A1: Có, bạn có thể xác định nhiều vùng in bằng cách thiết lập chúng theo trình tự với các phạm vi khác nhau.
 
-**Câu hỏi 2: Có thể điều chỉnh cài đặt in cho biểu đồ cụ thể không?**
-- A2: Trong khi trọng tâm chính là các bảng tính, Aspose.Cells cho phép tinh chỉnh các thành phần biểu đồ thông qua `PageSetup`.
+**Câu hỏi 1: Tôi có thể thiết lập nhiều vùng in trong một bảng tính bằng Aspose.Cells Java không?**  
+Có, bạn có thể xác định nhiều vùng in bằng cách thiết lập chúng theo trình tự với các phạm vi khác nhau.
 
-**Câu hỏi 3: Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn khi sử dụng Aspose.Cells?**
-- A3: Tải dữ liệu theo từng phần và sử dụng các biện pháp quản lý bộ nhớ như loại bỏ các đối tượng sau khi sử dụng.
+**Câu hỏi 2: Có thể điều chỉnh cài đặt in cho biểu đồ cụ thể không?**  
+Trong khi trọng tâm chính là các bảng tính, Aspose.Cells cho phép tinh chỉnh các thành phần biểu đồ thông qua `PageSetup`.
 
-**Câu hỏi 4: Aspose.Cells có thể được sử dụng cho các ứng dụng Java đa nền tảng không?**
-- A4: Hoàn toàn đúng. Aspose.Cells không phụ thuộc vào nền tảng, do đó rất lý tưởng cho nhiều môi trường khác nhau.
+**Câu hỏi 3: Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn khi sử dụng Aspose.Cells?**  
+Tải dữ liệu theo từng phần và sử dụng các biện pháp quản lý bộ nhớ như loại bỏ các đối tượng sau khi sử dụng.
 
-**Câu hỏi 5: Điều gì xảy ra nếu tôi cố gắng đặt vùng in bên ngoài phạm vi của bảng tính hiện tại?**
-- A5: Hoạt động này sẽ không thành công, do đó hãy đảm bảo phạm vi bạn chỉ định nằm trong giới hạn dữ liệu hiện có.
+**Câu hỏi 4: Aspose.Cells có thể được sử dụng cho các ứng dụng Java đa nền tảng không?**  
+Hoàn toàn đúng. Aspose.Cells không phụ thuộc vào nền tảng, do đó rất lý tưởng cho nhiều môi trường khác nhau.
+
+**Câu hỏi 5: Điều gì xảy ra nếu tôi cố gắng đặt vùng in bên ngoài phạm vi của bảng tính hiện tại?**  
+Hoạt động này sẽ không thành công, do đó hãy đảm bảo phạm vi bạn chỉ định nằm trong giới hạn dữ liệu hiện có.
 
 ## Tài nguyên
 Để đọc thêm và tìm hiểu thêm, hãy khám phá các tài nguyên sau:

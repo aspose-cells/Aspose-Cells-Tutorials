@@ -173,20 +173,20 @@ workbook.Save(outputDir + "/LineWithDataMarkerChart.xlsx", SaveFormat.Xlsx);
 
 ## 常见问题解答部分
 
-**问题1：如何安装 Aspose.Cells for .NET？**
-- 使用 NuGet 包管理器或 .NET CLI 命令将 Aspose.Cells 添加到您的项目中。
+**如何安装 Aspose.Cells for .NET？**  
+使用 NuGet 包管理器或 .NET CLI 命令将 Aspose.Cells 添加到您的项目中。
 
-**问题2：我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-- 是的，但您会遇到一些限制。请考虑申请临时许可证，以便在开发期间获得完全访问权限。
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，但您会遇到一些限制。请考虑申请临时许可证，以便在开发期间获得完全访问权限。
 
-**Q3：Aspose.Cells 可以创建哪些图表类型？**
-- 它支持饼图、条形图、折线图、散点图等各种图表，并具有丰富的自定义选项。
+**Aspose.Cells 可以创建哪些图表类型？**  
+它支持饼图、条形图、折线图、散点图等各种图表，并具有丰富的自定义选项。
 
-**Q4：如何自定义图表的外观？**
-- 使用如下属性 `Chart.Style`， `PlotArea.Area.ForegroundColor`以及数据标记设置来个性化您的图表。
+**如何自定义图表的外观？**  
+使用如下属性 `Chart.Style`， `PlotArea.Area.ForegroundColor`以及数据标记设置来个性化您的图表。
 
-**Q5：使用 Aspose.Cells 绘制图表时有哪些常见问题？**
-- 常见问题包括数据范围引用不正确或样式配置错误。请确保代码中所有范围和样式均已正确设置。
+**使用 Aspose.Cells 绘制图表时有哪些常见问题？**  
+常见问题包括数据范围引用不正确或样式配置错误。请确保代码中所有范围和样式均已正确设置。
 
 ## 资源
 

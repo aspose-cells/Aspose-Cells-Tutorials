@@ -155,20 +155,20 @@ Te animamos a implementar estas soluciones en tus proyectos. Explora las [Docume
 
 ## Sección de preguntas frecuentes
 
-**1. ¿Qué es Aspose.Cells para .NET?**
-- Es una biblioteca que permite a los desarrolladores trabajar con archivos de Excel mediante programación, ofreciendo funcionalidades como leer, escribir y manipular hojas de cálculo.
+**1. ¿Qué es Aspose.Cells para .NET?**  
+Es una biblioteca que permite a los desarrolladores trabajar con archivos de Excel mediante programación, ofreciendo funcionalidades como leer, escribir y manipular hojas de cálculo.
 
-**2. ¿Puedo utilizar Aspose.Cells sin una licencia?**
-- Sí, en modo de prueba, pero puede haber limitaciones en la cantidad de hojas de trabajo o filas procesadas.
+**2. ¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, en modo de prueba, pero puede haber limitaciones en la cantidad de hojas de trabajo o filas procesadas.
 
-**3. ¿Cómo puedo gestionar varias hojas con contraseñas diferentes?**
-- Recorra cada hoja de trabajo iterando usando `Worksheets` Recopilar y verificar contraseñas individualmente como se muestra arriba.
+**3. ¿Cómo puedo gestionar varias hojas con contraseñas diferentes?**  
+Recorra cada hoja de trabajo iterando usando `Worksheets` Recopilar y verificar contraseñas individualmente como se muestra arriba.
 
-**4. ¿Qué pasa si falla la verificación de contraseña?**
-- Asegúrese de que la contraseña sea correcta y vuelva a verificar la configuración de protección en su archivo de Excel.
+**4. ¿Qué pasa si falla la verificación de contraseña?**  
+Asegúrese de que la contraseña sea correcta y vuelva a verificar la configuración de protección en su archivo de Excel.
 
-**5. ¿Puedo usar Aspose.Cells para plataformas que no sean .NET?**
-- Si bien este tutorial se centra en .NET, Aspose proporciona bibliotecas para Java, Python y otros lenguajes.
+**5. ¿Puedo usar Aspose.Cells para plataformas que no sean .NET?**  
+Si bien este tutorial se centra en .NET, Aspose proporciona bibliotecas para Java, Python y otros lenguajes.
 
 ## Recursos
 

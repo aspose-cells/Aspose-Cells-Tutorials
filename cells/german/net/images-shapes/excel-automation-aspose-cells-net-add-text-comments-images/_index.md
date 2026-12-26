@@ -167,20 +167,20 @@ Durch die Integration von Aspose.Cells für .NET in Ihren Workflow können Sie E
 
 ## FAQ-Bereich
 
-**Frage 1:** Wie installiere ich Aspose.Cells für .NET?
-- **A1:** Verwenden Sie die .NET-CLI oder den Paket-Manager, um Aspose.Cells als Paket zu Ihrem Projekt hinzuzufügen.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager, um Aspose.Cells als Paket zu Ihrem Projekt hinzuzufügen.
 
-**Frage 2:** Können Kommentare Bilder enthalten?
-- **A2:** Ja, Sie können mit Aspose.Cells ein Bild als Hintergrund eines Kommentars festlegen.
+**Können Kommentare Bilder enthalten?**  
+Ja, Sie können mit Aspose.Cells ein Bild als Hintergrund eines Kommentars festlegen.
 
-**Frage 3:** Welche Auswirkungen hat das Hinzufügen vieler Kommentare und Bilder auf die Leistung?
-- **A3:** Bei übermäßiger Nutzung kann die Leistung nachlassen. Optimieren Sie sie durch eine effektive Verwaltung der Ressourcennutzung.
+**Welche Auswirkungen hat das Hinzufügen vieler Kommentare und Bilder auf die Leistung?**  
+Bei übermäßiger Nutzung kann die Leistung nachlassen. Optimieren Sie sie durch eine effektive Verwaltung der Ressourcennutzung.
 
-**Frage 4:** Ist es möglich, Schriftarten in Kommentaren anzupassen?
-- **A4:** Ja, Sie können verschiedene Eigenschaften festlegen wie `Font.Name` zur individuellen Anpassung.
+**Ist es möglich, Schriftarten in Kommentaren anzupassen?**  
+Ja, Sie können verschiedene Eigenschaften festlegen wie `Font.Name` zur individuellen Anpassung.
 
-**F5:** Wo finde ich weitere Beispiele für Aspose.Cells-Funktionen?
-- **A5:** Überprüfen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) und Foren für umfangreiche Ressourcen und Community-Support.
+**Wo finde ich weitere Beispiele für Aspose.Cells-Funktionen?**  
+Überprüfen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) und Foren für umfangreiche Ressourcen und Community-Support.
 
 ## Ressourcen
 

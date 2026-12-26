@@ -209,17 +209,17 @@ Các bước tiếp theo bao gồm khám phá thêm nhiều tính năng của As
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Điều kiện tiên quyết để sử dụng Aspose.Cells trong dự án của tôi là gì?**
-- Bạn cần cài đặt Java trên máy của mình, cùng với thiết lập Maven hoặc Gradle để quản lý sự phụ thuộc.
+**Câu hỏi 1: Điều kiện tiên quyết để sử dụng Aspose.Cells trong dự án của tôi là gì?**  
+Bạn cần cài đặt Java trên máy của mình, cùng với thiết lập Maven hoặc Gradle để quản lý sự phụ thuộc.
 
-**Câu hỏi 2: Tôi phải xử lý nhiều trang tính khi bỏ ẩn các hàng/cột như thế nào?**
-- Sử dụng vòng lặp để lặp lại tất cả các trang tính nếu bạn muốn áp dụng thay đổi trên nhiều trang tính.
+**Câu hỏi 2: Tôi phải xử lý nhiều trang tính khi bỏ ẩn các hàng/cột như thế nào?**  
+Sử dụng vòng lặp để lặp lại tất cả các trang tính nếu bạn muốn áp dụng thay đổi trên nhiều trang tính.
 
-**Câu hỏi 3: Tôi có thể tùy chỉnh thêm chiều cao hàng và chiều rộng cột không?**
-- Có, Aspose.Cells cung cấp các phương pháp để điều chỉnh kích thước động dựa trên nội dung.
+**Câu hỏi 3: Tôi có thể tùy chỉnh thêm chiều cao hàng và chiều rộng cột không?**  
+Có, Aspose.Cells cung cấp các phương pháp để điều chỉnh kích thước động dựa trên nội dung.
 
-**Câu hỏi 4: Những hạn chế khi sử dụng Aspose.Cells cho Java là gì?**
-- Mặc dù có khả năng cao, nhưng nó có thể có hạn chế về hiệu suất với các tệp Excel cực lớn.
+**Câu hỏi 4: Những hạn chế khi sử dụng Aspose.Cells cho Java là gì?**  
+Mặc dù có khả năng cao, nhưng nó có thể có hạn chế về hiệu suất với các tệp Excel cực lớn.
 
-**Câu hỏi 5: Làm thế nào để khắc phục những sự cố thường gặp khi làm việc với Aspose.Cells?**
-- Tham khảo của họ [tài liệu](https://reference.aspose.com/cells/java) và diễn đàn cộng đồng để hỗ trợ.
+**Câu hỏi 5: Làm thế nào để khắc phục những sự cố thường gặp khi làm việc với Aspose.Cells?**  
+Tham khảo của họ [tài liệu](https://reference.aspose.com/cells/java) và diễn đàn cộng đồng để hỗ trợ.

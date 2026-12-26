@@ -151,20 +151,20 @@ Essayez d’implémenter la solution dans vos projets dès aujourd’hui et déc
 
 ## Section FAQ
 
-**1. Que se passe-t-il si je n'active pas `CheckCustomNumberFormat`?**
-- Sans ce paramètre activé, les formats non valides peuvent ne pas déclencher d'exceptions, ce qui peut entraîner des incohérences potentielles dans les données.
+**1. Que se passe-t-il si je n'active pas `CheckCustomNumberFormat`?**  
+Sans ce paramètre activé, les formats non valides peuvent ne pas déclencher d'exceptions, ce qui peut entraîner des incohérences potentielles dans les données.
 
-**2. Puis-je utiliser Aspose.Cells gratuitement ?**
-- Oui, une version d'essai est disponible à des fins d'évaluation avec des fonctionnalités limitées.
+**2. Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, une version d'essai est disponible à des fins d'évaluation avec des fonctionnalités limitées.
 
-**3. Comment gérer efficacement les fichiers Excel volumineux ?**
-- Utilisez des pratiques de gestion de la mémoire efficaces et traitez les données en blocs plus petits lorsque cela est possible.
+**3. Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez des pratiques de gestion de la mémoire efficaces et traitez les données en blocs plus petits lorsque cela est possible.
 
-**4. Quels sont les avantages de l’utilisation d’Aspose.Cells par rapport à d’autres bibliothèques ?**
-- Aspose.Cells offre une prise en charge étendue des fonctionnalités avancées d'Excel, des performances robustes et une documentation complète.
+**4. Quels sont les avantages de l’utilisation d’Aspose.Cells par rapport à d’autres bibliothèques ?**  
+Aspose.Cells offre une prise en charge étendue des fonctionnalités avancées d'Excel, des performances robustes et une documentation complète.
 
-**5. Où puis-je trouver plus de ressources sur Aspose.Cells ?**
-- Visitez le [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/) pour des guides détaillés et des exemples.
+**5. Où puis-je trouver plus de ressources sur Aspose.Cells ?**  
+Visitez le [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/) pour des guides détaillés et des exemples.
 
 ## Ressources
 

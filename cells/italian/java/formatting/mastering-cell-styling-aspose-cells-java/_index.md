@@ -138,20 +138,20 @@ Prova a mettere in pratica ciò che hai imparato creando una cartella di lavoro 
 
 ## Sezione FAQ
 
-**D1: Come faccio a installare Aspose.Cells per Java?**
-- Utilizzare Maven o Gradle per aggiungere la dipendenza, come descritto nella sezione dei prerequisiti.
+**D1: Come faccio a installare Aspose.Cells per Java?**  
+Utilizzare Maven o Gradle per aggiungere la dipendenza, come descritto nella sezione dei prerequisiti.
 
-**D2: Posso usare questa libreria con altri linguaggi di programmazione?**
-- Sì, Aspose offre librerie simili per .NET, C++ e altri linguaggi. Consulta la documentazione.
+**D2: Posso usare questa libreria con altri linguaggi di programmazione?**  
+Sì, Aspose offre librerie simili per .NET, C++ e altri linguaggi. Consulta la documentazione.
 
-**D3: Quali sono alcuni problemi comuni durante lo styling delle celle?**
-- Assicurarsi che gli stili vengano applicati dopo aver impostato i valori delle celle per evitare di sovrascrivere le modifiche.
+**D3: Quali sono alcuni problemi comuni durante lo styling delle celle?**  
+Assicurarsi che gli stili vengano applicati dopo aver impostato i valori delle celle per evitare di sovrascrivere le modifiche.
 
-**D4: Come posso automatizzare i report di Excel con Java?**
-- Sfrutta Aspose.Cells per leggere dati da database o API, applicarvi uno stile e inviarli in Excel.
+**D4: Come posso automatizzare i report di Excel con Java?**  
+Sfrutta Aspose.Cells per leggere dati da database o API, applicarvi uno stile e inviarli in Excel.
 
-**D5: Dove posso trovare funzionalità più avanzate di Aspose.Cells?**
-- Visita il sito ufficiale [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per guide dettagliate e riferimenti API.
+**D5: Dove posso trovare funzionalità più avanzate di Aspose.Cells?**  
+Visita il sito ufficiale [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per guide dettagliate e riferimenti API.
 
 ## Risorse
 Per ulteriori letture e risorse, consultare:

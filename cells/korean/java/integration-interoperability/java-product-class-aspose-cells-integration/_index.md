@@ -191,14 +191,14 @@ Java와 Excel 통합 기술을 향상시킬 준비가 되셨나요? 이 기술�
 
 ## FAQ 섹션
 
-**질문 1:** Aspose.Cells를 사용할 때 예외를 어떻게 처리하나요?
-- **A1:** 중요한 작업 주변에는 try-catch 블록을 사용하세요. [Aspose 문서](https://reference.aspose.com/cells/java/) 특정 예외 유형에 대해서.
+**질문 1: Aspose.Cells를 사용할 때 예외를 어떻게 처리하나요?**  
+중요한 작업 주변에는 try-catch 블록을 사용하세요. [Aspose 문서](https://reference.aspose.com/cells/java/) 특정 예외 유형에 대해서.
 
-**질문 2:** Aspose.Cells를 무료로 사용할 수 있나요?
-- **답변2:** 네, 무료 평가판을 다운로드하세요. [무료 체험 페이지](https://releases.aspose.com/cells/java/). 제한 없이 장기간 사용하려면 임시 라이선스나 정식 라이선스를 구매하는 것을 고려해 보세요.
+**질문 2: Aspose.Cells를 무료로 사용할 수 있나요?**  
+네, 무료 평가판을 다운로드하세요. [무료 체험 페이지](https://releases.aspose.com/cells/java/). 제한 없이 장기간 사용하려면 임시 라이선스나 정식 라이선스를 구매하는 것을 고려해 보세요.
 
-**질문 3:** Java를 Aspose.Cells와 통합할 때 흔히 발생하는 문제는 무엇입니까?
-- **A3:** 일반적인 문제로는 잘못된 종속성 버전과 잘못 구성된 라이선스가 있습니다. `pom.xml` 또는 `build.gradle` 파일이 올바르게 설정되었습니다.
+**질문 3: Java를 Aspose.Cells와 통합할 때 흔히 발생하는 문제는 무엇입니까?**  
+일반적인 문제로는 잘못된 종속성 버전과 잘못 구성된 라이선스가 있습니다. `pom.xml` 또는 `build.gradle` 파일이 올바르게 설정되었습니다.
 
-**질문 4:** Aspose.Cells를 사용하여 Excel에서 데이터 출력을 사용자 지정하려면 어떻게 해야 하나요?
-- **A4:** Aspose.Cells가 제공하는 셀 스타일 옵션을 사용하여 숫자, 텍스트 등의 서식을 지정합니다.
+**질문 4: Aspose.Cells를 사용하여 Excel에서 데이터 출력을 사용자 지정하려면 어떻게 해야 하나요?**  
+Aspose.Cells가 제공하는 셀 스타일 옵션을 사용하여 숫자, 텍스트 등의 서식을 지정합니다.

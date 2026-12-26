@@ -212,20 +212,20 @@ Opisane w tej książce techniki stanowią solidną podstawę do tworzenia aplik
 
 ## Sekcja FAQ
 
-**P1: Czy mogę tworzyć pliki Excel w starszych formatach, takich jak XLS, stosując tę metodę?**
-- Tak, wystarczy podać format podczas zapisywania: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
+**P1: Czy mogę tworzyć pliki Excel w starszych formatach, takich jak XLS, stosując tę metodę?**  
+Tak, wystarczy podać format podczas zapisywania: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
 
-**P2: Jak radzić sobie z wyjątkami podczas tworzenia katalogów?**
-- Umieszczaj tworzenie katalogów w blokach try-catch, aby poradzić sobie z problemami uprawnień lub innymi wyjątkami wejścia/wyjścia.
+**P2: Jak radzić sobie z wyjątkami podczas tworzenia katalogów?**  
+Umieszczaj tworzenie katalogów w blokach try-catch, aby poradzić sobie z problemami uprawnień lub innymi wyjątkami wejścia/wyjścia.
 
-**P3: Czy mogę zabezpieczyć wygenerowane pliki Excela hasłami?**
-- Tak, Aspose.Cells zapewnia funkcje ochrony arkuszy kalkulacyjnych i skoroszytów za pośrednictwem swoich klas ochrony.
+**P3: Czy mogę zabezpieczyć wygenerowane pliki Excela hasłami?**  
+Tak, Aspose.Cells zapewnia funkcje ochrony arkuszy kalkulacyjnych i skoroszytów za pośrednictwem swoich klas ochrony.
 
-**P4: Jak zastosować formatowanie do komórek w arkuszu kalkulacyjnym?**
-- Użyj obiektu Style, aby zastosować formatowanie: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
+**P4: Jak zastosować formatowanie do komórek w arkuszu kalkulacyjnym?**  
+Użyj obiektu Style, aby zastosować formatowanie: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
 
-**P5: Czy mogę generować pliki Excel na serwerach bez pakietu Microsoft Office?**
-- Tak, to jest jedna z głównych zalet pakietu Aspose.Cells — działa on niezależnie od pakietu Microsoft Office.
+**P5: Czy mogę generować pliki Excel na serwerach bez pakietu Microsoft Office?**  
+Tak, to jest jedna z głównych zalet pakietu Aspose.Cells — działa on niezależnie od pakietu Microsoft Office.
 
 ## Zasoby
 

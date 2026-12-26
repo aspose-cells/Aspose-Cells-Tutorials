@@ -124,20 +124,20 @@ Als volgende stap kunt u overwegen om de meer geavanceerde functies van Aspose.C
 
 ## FAQ-sectie
 
-**1. Hoe verander ik de kleur van het tekstvak?**
-- Gebruik `textbox0.Font.Color` eigenschap om de gewenste kleur van het lettertype in te stellen.
+**1. Hoe verander ik de kleur van het tekstvak?**  
+Gebruik `textbox0.Font.Color` eigenschap om de gewenste kleur van het lettertype in te stellen.
 
-**2. Kan ik meerdere tekstvakken aan één grafiek toevoegen?**
-- Ja, herhaal het proces met verschillende coördinaten en configuraties voor elk tekstvak.
+**2. Kan ik meerdere tekstvakken aan één grafiek toevoegen?**  
+Ja, herhaal het proces met verschillende coördinaten en configuraties voor elk tekstvak.
 
-**3. Wat als mijn tekstvak overlapt met datapunten?**
-- Pas de coördinaten aan totdat ze goed passen, maar zonder dat belangrijke gegevens worden bedekt.
+**3. Wat als mijn tekstvak overlapt met datapunten?**  
+Pas de coördinaten aan totdat ze goed passen, maar zonder dat belangrijke gegevens worden bedekt.
 
-**4. Hoe kan ik de tekst in het tekstvak uitlijnen?**
-- Gebruik `textbox0.HofizontalAlignment` or `VerticalAlignment` om de gewenste uitlijning in te stellen.
+**4. Hoe kan ik de tekst in het tekstvak uitlijnen?**  
+Gebruik `textbox0.HofizontalAlignment` or `VerticalAlignment` om de gewenste uitlijning in te stellen.
 
-**5. Zijn er beperkingen aan het aantal tekstvakken?**
-- De bibliotheek ondersteunt meerdere tekstvakken, maar houd rekening met de prestaties bij zeer grote aantallen.
+**5. Zijn er beperkingen aan het aantal tekstvakken?**  
+De bibliotheek ondersteunt meerdere tekstvakken, maar houd rekening met de prestaties bij zeer grote aantallen.
 
 ## Bronnen
 

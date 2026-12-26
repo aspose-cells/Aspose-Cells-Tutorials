@@ -147,20 +147,20 @@ Klaar om het zelf te proberen? Ga naar de [Aspose-documentatie](https://referenc
 
 ## FAQ-sectie
 
-**V1: Kan ik een specifiek werkblad exporteren in plaats van een hele werkmap?**
-- Ja, u kunt het gewenste werkblad openen met `wb.Worksheets[index]` en sla het op als HTML.
+**V1: Kan ik een specifiek werkblad exporteren in plaats van een hele werkmap?**  
+Ja, u kunt het gewenste werkblad openen met `wb.Worksheets[index]` en sla het op als HTML.
 
-**V2: Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-- Overweeg om uw gegevensstructuren te optimaliseren of taken op te splitsen om het geheugen efficiënt te beheren.
+**V2: Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Overweeg om uw gegevensstructuren te optimaliseren of taken op te splitsen om het geheugen efficiënt te beheren.
 
-**V3: Is er een limiet aan het aantal rasterlijnen dat kan worden geëxporteerd?**
-- Nee, Aspose.Cells verwerkt elke rasterlijnconfiguratie naadloos in HTML-export.
+**V3: Is er een limiet aan het aantal rasterlijnen dat kan worden geëxporteerd?**  
+Nee, Aspose.Cells verwerkt elke rasterlijnconfiguratie naadloos in HTML-export.
 
-**V4: Kan ik aanpassen hoe cellen in de geëxporteerde HTML worden weergegeven?**
-- Ja, bekijk aanvullende opties in `HtmlSaveOptions` voor aangepaste styling en opmaak.
+**V4: Kan ik aanpassen hoe cellen in de geëxporteerde HTML worden weergegeven?**  
+Ja, bekijk aanvullende opties in `HtmlSaveOptions` voor aangepaste styling en opmaak.
 
-**V5: Hoe los ik problemen op met het exporteren naar HTML?**
-- Controleer de status van uw licentie, zorg dat de bestandspaden correct zijn en raadpleeg de Aspose-forums voor veelvoorkomende oplossingen.
+**V5: Hoe los ik problemen op met het exporteren naar HTML?**  
+Controleer de status van uw licentie, zorg dat de bestandspaden correct zijn en raadpleeg de Aspose-forums voor veelvoorkomende oplossingen.
 
 ## Bronnen
 

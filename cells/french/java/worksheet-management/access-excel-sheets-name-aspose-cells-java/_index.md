@@ -119,20 +119,21 @@ En suivant ce guide, vous avez appris à accéder à des feuilles de calcul spé
 Expérimentez différentes opérations de feuille de calcul pour améliorer vos applications et explorez d'autres fonctionnalités offertes par Aspose.Cells.
 
 ## Section FAQ
-**1. Comment installer Aspose.Cells pour un projet non-Maven ?**
-- Téléchargez les fichiers JAR directement depuis le [Page de téléchargement d'Aspose](https://releases.aspose.com/cells/java/) et ajoutez-les au chemin de construction de votre projet.
 
-**2. Puis-je utiliser Aspose.Cells avec Java 8 ?**
-- Oui, il est compatible avec Java 8 et les versions plus récentes.
+**1. Comment installer Aspose.Cells pour un projet non-Maven ?**  
+Téléchargez les fichiers JAR directement depuis le [Page de téléchargement d'Aspose](https://releases.aspose.com/cells/java/) et ajoutez-les au chemin de construction de votre projet.
 
-**3. Que faire si le nom de ma feuille de calcul contient des espaces ou des caractères spéciaux ?**
-- Assurez-vous que le nom de la feuille dans le code correspond exactement, y compris les espaces ou les caractères spéciaux.
+**2. Puis-je utiliser Aspose.Cells avec Java 8 ?**  
+Oui, il est compatible avec Java 8 et les versions plus récentes.
 
-**4. Comment gérer efficacement les fichiers Excel volumineux ?**
-- Utilisez les fonctionnalités d'Aspose.Cells telles que le chargement sélectif pour travailler uniquement avec les parties nécessaires du classeur à la fois.
+**3. Que faire si le nom de ma feuille de calcul contient des espaces ou des caractères spéciaux ?**  
+Assurez-vous que le nom de la feuille dans le code correspond exactement, y compris les espaces ou les caractères spéciaux.
 
-**5. Existe-t-il un support pour différents formats Excel (par exemple, .xlsx, .xls) ?**
-- Oui, Aspose.Cells prend en charge plusieurs formats de fichiers Excel, notamment .xls et .xlsx.
+**4. Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les fonctionnalités d'Aspose.Cells telles que le chargement sélectif pour travailler uniquement avec les parties nécessaires du classeur à la fois.
+
+**5. Existe-t-il un support pour différents formats Excel (par exemple, .xlsx, .xls) ?**  
+Oui, Aspose.Cells prend en charge plusieurs formats de fichiers Excel, notamment .xls et .xlsx.
 
 ## Ressources
 Pour des informations et une documentation plus détaillées :

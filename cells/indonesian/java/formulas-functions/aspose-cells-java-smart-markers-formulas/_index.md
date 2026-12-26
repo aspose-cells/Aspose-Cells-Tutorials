@@ -177,20 +177,20 @@ Dengan menerapkan fitur-fitur yang dibahas dalam tutorial ini, Anda telah membuk
 
 ## GYIK szekció
 
-**Q1: Bagaimana cara menangani kumpulan data besar di Aspose.Cells?**
-- Gunakan praktik manajemen memori yang efisien dan optimalkan penggunaan rumus untuk kinerja yang lebih baik.
+**Q1: Bagaimana cara menangani kumpulan data besar di Aspose.Cells?**  
+Gunakan praktik manajemen memori yang efisien dan optimalkan penggunaan rumus untuk kinerja yang lebih baik.
 
-**Q2: Dapatkah saya menggunakan penanda pintar dengan beberapa lembar kerja?**
-- Ya, Anda dapat menerapkan penanda pintar di berbagai lembar dalam buku kerja yang sama dengan mengatur sumber data yang sesuai.
+**Q2: Dapatkah saya menggunakan penanda pintar dengan beberapa lembar kerja?**  
+Ya, Anda dapat menerapkan penanda pintar di berbagai lembar dalam buku kerja yang sama dengan mengatur sumber data yang sesuai.
 
-**Q3: Apa saja masalah umum saat memproses penanda pintar?**
-- Sintaksis yang salah atau nama sumber data yang tidak cocok sering kali menyebabkan kesalahan. Pastikan konfigurasi Anda sesuai dengan persyaratan Aspose.Cells.
+**Q3: Apa saja masalah umum saat memproses penanda pintar?**  
+Sintaksis yang salah atau nama sumber data yang tidak cocok sering kali menyebabkan kesalahan. Pastikan konfigurasi Anda sesuai dengan persyaratan Aspose.Cells.
 
-**Q4: Bagaimana cara mengintegrasikan Aspose.Cells ke dalam aplikasi web?**
-- Memanfaatkan pustaka di layanan backend tempat Java digunakan, memastikan semua dependensi dikonfigurasi dengan benar di server.
+**Q4: Bagaimana cara mengintegrasikan Aspose.Cells ke dalam aplikasi web?**  
+Memanfaatkan pustaka di layanan backend tempat Java digunakan, memastikan semua dependensi dikonfigurasi dengan benar di server.
 
-**Q5: Apakah ada dukungan untuk format spreadsheet lain selain Excel?**
-- Aspose.Cells mendukung berbagai format seperti CSV dan ODS. Periksa dokumentasi mereka untuk fitur khusus format.
+**Q5: Apakah ada dukungan untuk format spreadsheet lain selain Excel?**  
+Aspose.Cells mendukung berbagai format seperti CSV dan ODS. Periksa dokumentasi mereka untuk fitur khusus format.
 
 ## Erőforrás
 

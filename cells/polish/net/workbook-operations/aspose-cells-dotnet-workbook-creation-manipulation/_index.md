@@ -138,20 +138,21 @@ Optymalizacja wydajności jest kluczowa przy przetwarzaniu rozległych danych:
 Dzięki temu przewodnikowi nauczyłeś się, jak wykorzystać moc Aspose.Cells dla .NET do bezproblemowego tworzenia i manipulowania skoroszytami programu Excel. Dowiedz się więcej, zagłębiając się w dodatkowe funkcje, takie jak tworzenie wykresów lub tabele przestawne. Aby uzyskać więcej szczegółów, sprawdź [Oficjalna dokumentacja Aspose](https://reference.aspose.com/cells/net/).
 
 ## Sekcja FAQ
-**P1: Jaki jest najlepszy sposób obsługi dużych zbiorów danych w Aspose.Cells?**
-- Stosuj wydajne struktury danych i szybko pozbywaj się obiektów.
 
-**P2: Czy mogę używać Aspose.Cells dla .NET z rozwiązaniami do przechowywania danych w chmurze?**
-- Tak, możliwa jest integracja z różnymi interfejsami API w celu bezpośredniego odczytu/zapisu z/do usług w chmurze.
+**P1: Jaki jest najlepszy sposób obsługi dużych zbiorów danych w Aspose.Cells?**  
+Stosuj wydajne struktury danych i szybko pozbywaj się obiektów.
 
-**P3: Jak stosować style do komórek za pomocą Aspose.Cells?**
-- Wykorzystaj `Style` Właściwość obiektów komórkowych umożliwiająca dostosowanie czcionek i kolorów.
+**P2: Czy mogę używać Aspose.Cells dla .NET z rozwiązaniami do przechowywania danych w chmurze?**  
+Tak, możliwa jest integracja z różnymi interfejsami API w celu bezpośredniego odczytu/zapisu z/do usług w chmurze.
 
-**P4: Czy istnieją jakieś ograniczenia w programowym tworzeniu skoroszytów?**
-- Mimo że funkcje programu Excel są rozbudowane, niektóre złożone funkcje mogą wymagać ręcznych modyfikacji.
+**P3: Jak stosować style do komórek za pomocą Aspose.Cells?**  
+Wykorzystaj `Style` Właściwość obiektów komórkowych umożliwiająca dostosowanie czcionek i kolorów.
 
-**P5: Co powinienem zrobić, jeśli operacje w moim skoroszycie zakończą się niepowodzeniem?**
-- Wdróż niezawodną obsługę błędów, używając bloków try-catch, jak pokazano powyżej.
+**P4: Czy istnieją jakieś ograniczenia w programowym tworzeniu skoroszytów?**  
+Mimo że funkcje programu Excel są rozbudowane, niektóre złożone funkcje mogą wymagać ręcznych modyfikacji.
+
+**P5: Co powinienem zrobić, jeśli operacje w moim skoroszycie zakończą się niepowodzeniem?**  
+Wdróż niezawodną obsługę błędów, używając bloków try-catch, jak pokazano powyżej.
 
 ## Zasoby
 Dowiedz się więcej, korzystając z poniższych zasobów:

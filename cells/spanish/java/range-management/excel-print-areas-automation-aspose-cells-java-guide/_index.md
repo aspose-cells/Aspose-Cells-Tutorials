@@ -154,20 +154,21 @@ Ya domina la configuración de áreas de impresión en Excel con Aspose.Cells pa
 ¿Listo para llevar tus habilidades de automatización al siguiente nivel? ¡Prueba a implementar estas soluciones en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-**P1: ¿Puedo configurar múltiples áreas de impresión en una sola hoja de cálculo usando Aspose.Cells Java?**
-- A1: Sí, puedes definir múltiples áreas de impresión configurándolas secuencialmente con diferentes rangos.
 
-**P2: ¿Es posible ajustar la configuración de impresión para gráficos específicamente?**
-- A2: Si bien el enfoque principal está en las hojas de trabajo, Aspose.Cells permite ajustar los elementos del gráfico a través de `PageSetup`.
+**P1: ¿Puedo configurar múltiples áreas de impresión en una sola hoja de cálculo usando Aspose.Cells Java?**  
+Sí, puedes definir múltiples áreas de impresión configurándolas secuencialmente con diferentes rangos.
 
-**P3: ¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente cuando uso Aspose.Cells?**
-- A3: Cargue datos en fragmentos y utilice prácticas de gestión de memoria como desechar objetos después de su uso.
+**P2: ¿Es posible ajustar la configuración de impresión para gráficos específicamente?**  
+Si bien el enfoque principal está en las hojas de trabajo, Aspose.Cells permite ajustar los elementos del gráfico a través de `PageSetup`.
 
-**P4: ¿Se puede utilizar Aspose.Cells para aplicaciones Java multiplataforma?**
-- A4: Por supuesto. Aspose.Cells es independiente de la plataforma, lo que lo hace ideal para diversos entornos.
+**P3: ¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente cuando uso Aspose.Cells?**  
+Cargue datos en fragmentos y utilice prácticas de gestión de memoria como desechar objetos después de su uso.
 
-**P5: ¿Qué sucede si intento establecer un área de impresión fuera del rango de la hoja de trabajo actual?**
-- A5: La operación fallará, así que asegúrese de que los rangos especificados estén dentro de los límites de datos existentes.
+**P4: ¿Se puede utilizar Aspose.Cells para aplicaciones Java multiplataforma?**  
+Por supuesto. Aspose.Cells es independiente de la plataforma, lo que lo hace ideal para diversos entornos.
+
+**P5: ¿Qué sucede si intento establecer un área de impresión fuera del rango de la hoja de trabajo actual?**  
+La operación fallará, así que asegúrese de que los rangos especificados estén dentro de los límites de datos existentes.
 
 ## Recursos
 Para obtener más información y apoyo, explore estos recursos:

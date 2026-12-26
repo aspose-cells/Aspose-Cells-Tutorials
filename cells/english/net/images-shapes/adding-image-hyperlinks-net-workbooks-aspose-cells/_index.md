@@ -188,20 +188,20 @@ By following this guide, you've learned how to enhance your Excel workbooks usin
 
 ## FAQ Section
 
-**Q1: How do I ensure the hyperlink works with different image placements?**
-- Ensure the `PlacementType` is set correctly to maintain hyperlink functionality regardless of image position.
+**Q1: How do I ensure the hyperlink works with different image placements?**  
+Ensure the `PlacementType` is set correctly to maintain hyperlink functionality regardless of image position.
 
-**Q2: Can I use Aspose.Cells for .NET on a Linux environment?**
-- Yes, Aspose.Cells supports cross-platform usage via .NET Core.
+**Q2: Can I use Aspose.Cells for .NET on a Linux environment?**  
+Yes, Aspose.Cells supports cross-platform usage via .NET Core.
 
-**Q3: What are common issues when adding images to workbooks?**
-- Common problems include incorrect file paths or unsupported image formats. Ensure your source directory and image types (e.g., JPEG) are valid.
+**Q3: What are common issues when adding images to workbooks?**  
+Common problems include incorrect file paths or unsupported image formats. Ensure your source directory and image types (e.g., JPEG) are valid.
 
-**Q4: How can I optimize workbook performance with large numbers of hyperlinks?**
-- Minimize the number of operations per cell, batch updates where possible, and manage resource usage efficiently.
+**Q4: How can I optimize workbook performance with large numbers of hyperlinks?**  
+Minimize the number of operations per cell, batch updates where possible, and manage resource usage efficiently.
 
-**Q5: What should I do if my hyperlink doesn't display a screen tip?**
-- Verify that the `ScreenTip` property is set correctly and that your Aspose.Cells library version supports this feature.
+**Q5: What should I do if my hyperlink doesn't display a screen tip?**  
+Verify that the `ScreenTip` property is set correctly and that your Aspose.Cells library version supports this feature.
 
 ## Resources
 

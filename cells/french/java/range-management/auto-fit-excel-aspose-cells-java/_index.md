@@ -149,20 +149,20 @@ Dans les prochaines étapes, envisagez d’explorer d’autres fonctionnalités 
 
 ## Section FAQ
 
-**Q1 : Puis-je utiliser Aspose.Cells avec Java 11 ?**
-- Oui, Aspose.Cells prend en charge toutes les versions récentes du JDK, y compris 11 et supérieures.
+**Q1: Puis-je utiliser Aspose.Cells avec Java 11 ?**  
+Oui, Aspose.Cells prend en charge toutes les versions récentes du JDK, y compris 11 et supérieures.
 
-**Q2 : Que se passe-t-il si mon code HTML contient des images ?**
-- Aspose.Cells gère principalement les données textuelles. Pour les fichiers HTML complexes, pensez à prétraiter le contenu textuel uniquement.
+**Q2: Que se passe-t-il si mon code HTML contient des images ?**  
+Aspose.Cells gère principalement les données textuelles. Pour les fichiers HTML complexes, pensez à prétraiter le contenu textuel uniquement.
 
-**Q3 : Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-- Utilisez les paramètres d’optimisation de la mémoire disponibles dans la bibliothèque pour gérer efficacement l’utilisation des ressources.
+**Q3: Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez les paramètres d’optimisation de la mémoire disponibles dans la bibliothèque pour gérer efficacement l’utilisation des ressources.
 
-**Q4 : Existe-t-il une limite au nombre de lignes/colonnes que je peux ajuster automatiquement ?**
-- Bien qu'il n'existe aucune limite explicite de ligne/colonne, les performances peuvent se dégrader avec des tables excessivement volumineuses. 
+**Q4: Existe-t-il une limite au nombre de lignes/colonnes que je peux ajuster automatiquement ?**  
+Bien qu'il n'existe aucune limite explicite de ligne/colonne, les performances peuvent se dégrader avec des tables excessivement volumineuses. 
 
-**Q5 : Puis-je personnaliser davantage l’apparence des cellules ?**
-- Absolument ! Aspose.Cells offre de nombreuses options de style pour les polices, les couleurs, les bordures, etc.
+**Q5: Puis-je personnaliser davantage l’apparence des cellules ?**  
+Absolument ! Aspose.Cells offre de nombreuses options de style pour les polices, les couleurs, les bordures, etc.
 
 ## Ressources
 

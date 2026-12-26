@@ -162,20 +162,20 @@ Hãy cân nhắc khám phá các chức năng macro phức tạp hơn hoặc tí
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để bắt đầu sử dụng Aspose.Cells cho .NET?**
-- Tải xuống thư viện qua NuGet và làm theo hướng dẫn thiết lập trong hướng dẫn này.
+**Câu hỏi 1: Làm thế nào để bắt đầu sử dụng Aspose.Cells cho .NET?**  
+Tải xuống thư viện qua NuGet và làm theo hướng dẫn thiết lập trong hướng dẫn này.
 
-**Câu hỏi 2: Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-- Có, bạn có thể bắt đầu với phiên bản dùng thử để khám phá các tính năng của nó. Hãy cân nhắc việc xin giấy phép tạm thời để có đầy đủ chức năng trong quá trình đánh giá.
+**Câu hỏi 2: Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, bạn có thể bắt đầu với phiên bản dùng thử để khám phá các tính năng của nó. Hãy cân nhắc việc xin giấy phép tạm thời để có đầy đủ chức năng trong quá trình đánh giá.
 
-**Câu hỏi 3: Aspose.Cells hỗ trợ những định dạng tệp nào?**
-- Nó hỗ trợ nhiều định dạng Excel khác nhau bao gồm XLS, XLSX và XLTM (có hỗ trợ macro).
+**Câu hỏi 3: Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng Excel khác nhau bao gồm XLS, XLSX và XLTM (có hỗ trợ macro).
 
-**Câu hỏi 4: Có thể tự động hóa các tác vụ trong môi trường không phải .NET không?**
-- Mặc dù hướng dẫn này tập trung vào .NET, Aspose cũng cung cấp các thư viện cho các ngôn ngữ khác như Java và Python.
+**Câu hỏi 4: Có thể tự động hóa các tác vụ trong môi trường không phải .NET không?**  
+Mặc dù hướng dẫn này tập trung vào .NET, Aspose cũng cung cấp các thư viện cho các ngôn ngữ khác như Java và Python.
 
-**Câu hỏi 5: Làm thế nào để khắc phục sự cố khi thực thi macro?**
-- Đảm bảo sổ làm việc của bạn được lưu ở định dạng hỗ trợ macro. Kiểm tra tùy chọn bảo mật của Excel nếu macro không chạy được.
+**Câu hỏi 5: Làm thế nào để khắc phục sự cố khi thực thi macro?**  
+Đảm bảo sổ làm việc của bạn được lưu ở định dạng hỗ trợ macro. Kiểm tra tùy chọn bảo mật của Excel nếu macro không chạy được.
 
 ## Tài nguyên
 

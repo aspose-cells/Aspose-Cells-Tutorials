@@ -175,14 +175,15 @@ Bây giờ bạn đã học cách thiết lập và sử dụng Aspose.Cells for
 Hãy thoải mái khám phá thêm các tính năng của Aspose.Cells, chẳng hạn như biểu đồ, bảng trục hoặc thậm chí tích hợp với các hệ thống dựa trên Java khác. Chúc bạn viết mã vui vẻ!
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Aspose.Cells dành cho Java là gì?**
-- Aspose.Cells for Java là một thư viện mạnh mẽ cho phép các nhà phát triển tạo, sửa đổi và thao tác các tệp Excel theo cách lập trình.
 
-**Câu hỏi 2: Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**
-- Bạn có thể đưa nó vào như một phần phụ thuộc của Maven hoặc Gradle như đã trình bày trước đó trong hướng dẫn này.
+**Câu hỏi 1: Aspose.Cells dành cho Java là gì?**  
+Aspose.Cells for Java là một thư viện mạnh mẽ cho phép các nhà phát triển tạo, sửa đổi và thao tác các tệp Excel theo cách lập trình.
 
-**Câu hỏi 3: Một số trường hợp sử dụng phổ biến để xác thực độ dài văn bản là gì?**
-- Nó thường được sử dụng trong các biểu mẫu, khảo sát và hệ thống kiểm kê để đảm bảo tính nhất quán của dữ liệu.
+**Câu hỏi 2: Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
+Bạn có thể đưa nó vào như một phần phụ thuộc của Maven hoặc Gradle như đã trình bày trước đó trong hướng dẫn này.
 
-**Câu hỏi 4: Tôi có thể áp dụng nhiều loại xác thực trong một bảng tính không?**
-- Có, Aspose.Cells hỗ trợ nhiều loại xác thực dữ liệu khác nhau, cho phép bạn áp dụng nhiều quy tắc khác nhau trên toàn bộ sổ làm việc của mình.
+**Câu hỏi 3: Một số trường hợp sử dụng phổ biến để xác thực độ dài văn bản là gì?**  
+Nó thường được sử dụng trong các biểu mẫu, khảo sát và hệ thống kiểm kê để đảm bảo tính nhất quán của dữ liệu.
+
+**Câu hỏi 4: Tôi có thể áp dụng nhiều loại xác thực trong một bảng tính không?**  
+Có, Aspose.Cells hỗ trợ nhiều loại xác thực dữ liệu khác nhau, cho phép bạn áp dụng nhiều quy tắc khác nhau trên toàn bộ sổ làm việc của mình.

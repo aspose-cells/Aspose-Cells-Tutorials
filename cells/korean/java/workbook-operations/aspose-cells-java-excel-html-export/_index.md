@@ -146,20 +146,21 @@ wb.save(outDir + "/ExcelToHTML_out.html", opts);
 - 더 나은 기능을 위해 이 솔루션을 다른 Java 기반 시스템과 통합해보세요.
 
 ## FAQ 섹션
-**질문 1: Maven에서 Aspose.Cells 버전을 업데이트하려면 어떻게 해야 하나요?**
-- 업데이트 `<version>` 태그에 추가 `pom.xml` Aspose의 최신 버전 번호가 있는 파일입니다.
 
-**질문 2: Aspose.Cells를 사용하여 Excel 파일을 HTML 이외의 다른 형식으로 내보낼 수 있나요?**
-- 네, Aspose.Cells는 PDF, CSV 등 다양한 내보내기 옵션을 지원합니다. [선적 서류 비치](https://reference.aspose.com/cells/java/) 자세한 내용은.
+**질문 1: Maven에서 Aspose.Cells 버전을 업데이트하려면 어떻게 해야 하나요?**  
+업데이트 `<version>` 태그에 추가 `pom.xml` Aspose의 최신 버전 번호가 있는 파일입니다.
 
-**질문 3: 통합 문서에 여러 개의 워크시트가 포함되어 있는 경우 어떻게 처리해야 하나요?**
-- 루프를 통해 할 수 있습니다 `wb.getWorksheets().getCount()` 각 워크시트에 개별적으로 접근합니다.
+**질문 2: Aspose.Cells를 사용하여 Excel 파일을 HTML 이외의 다른 형식으로 내보낼 수 있나요?**  
+네, Aspose.Cells는 PDF, CSV 등 다양한 내보내기 옵션을 지원합니다. [선적 서류 비치](https://reference.aspose.com/cells/java/) 자세한 내용은.
 
-**질문 4: Aspose.Cells를 프로덕션 환경에서 사용하는 데 필요한 라이선스 요구 사항이 있나요?**
-- 네, 무료 체험판이나 임시 라이선스로 시작할 수 있지만, 실제 운영 환경에서 사용하려면 상업용 라이선스가 필요합니다. 자세한 정보 [여기](https://purchase.aspose.com/buy).
+**질문 3: 통합 문서에 여러 개의 워크시트가 포함되어 있는 경우 어떻게 처리해야 하나요?**  
+루프를 통해 할 수 있습니다 `wb.getWorksheets().getCount()` 각 워크시트에 개별적으로 접근합니다.
 
-**질문 5: 메모리 문제 없이 대용량 데이터 세트를 처리하려면 어떻게 해야 하나요?**
-- Java의 효율적인 메모리 관리 기술을 활용하여 관리하기 쉬운 단위로 데이터를 처리합니다.
+**질문 4: Aspose.Cells를 프로덕션 환경에서 사용하는 데 필요한 라이선스 요구 사항이 있나요?**  
+네, 무료 체험판이나 임시 라이선스로 시작할 수 있지만, 실제 운영 환경에서 사용하려면 상업용 라이선스가 필요합니다. 자세한 정보 [여기](https://purchase.aspose.com/buy).
+
+**질문 5: 메모리 문제 없이 대용량 데이터 세트를 처리하려면 어떻게 해야 하나요?**  
+Java의 효율적인 메모리 관리 기술을 활용하여 관리하기 쉬운 단위로 데이터를 처리합니다.
 
 ## 자원
 - **선적 서류 비치:** 자세한 내용은 다음에서 확인하세요. [Aspose.Cells 문서 사이트](https://reference.aspose.com/cells/java/).

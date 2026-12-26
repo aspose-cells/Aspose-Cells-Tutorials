@@ -102,20 +102,21 @@ Bây giờ, bạn đã hiểu cách sử dụng Aspose.Cells cho .NET để xu�
 Để nâng cao hơn nữa kỹ năng của bạn, hãy khám phá các tính năng khác do Aspose.Cells cung cấp hoặc tích hợp nó với các hệ thống phức tạp hơn. Thử nghiệm với các cấu hình khác nhau!
 
 ## Phần Câu hỏi thường gặp (H2)
-**Câu hỏi 1: Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-- A1: Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và sau đó chọn giấy phép tạm thời hoặc giấy phép đầy đủ.
 
-**Câu hỏi 2: Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-- A2: Sử dụng các kỹ thuật tối ưu hóa hiệu suất dành riêng cho .NET, chẳng hạn như các chiến lược quản lý bộ nhớ do Aspose cung cấp.
+**Câu hỏi 1: Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và sau đó chọn giấy phép tạm thời hoặc giấy phép đầy đủ.
 
-**Câu hỏi 3: Có giới hạn nào về định dạng CSV khi sử dụng Aspose.Cells không?**
-- A3: Mặc dù Aspose.Cells hỗ trợ nhiều tính năng, một số chức năng của Excel có thể không chuyển trực tiếp sang CSV do tính chất đơn giản của nó.
+**Câu hỏi 2: Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật tối ưu hóa hiệu suất dành riêng cho .NET, chẳng hạn như các chiến lược quản lý bộ nhớ do Aspose cung cấp.
 
-**Câu hỏi 4: Tôi có thể xuất sang những định dạng nào khác khi sử dụng Aspose.Cells?**
-- A4: Ngoài CSV, bạn có thể xuất sang PDF, HTML và nhiều định dạng hình ảnh khác để có khả năng tương thích rộng hơn.
+**Câu hỏi 3: Có giới hạn nào về định dạng CSV khi sử dụng Aspose.Cells không?**  
+Mặc dù Aspose.Cells hỗ trợ nhiều tính năng, một số chức năng của Excel có thể không chuyển trực tiếp sang CSV do tính chất đơn giản của nó.
 
-**Câu hỏi 5: Tôi phải giải quyết lỗi trong quá trình lưu như thế nào?**
-- A5: Kiểm tra đường dẫn tệp, đảm bảo cấp phép hợp lệ và tham khảo tài liệu của Aspose để biết hướng dẫn khắc phục sự cố.
+**Câu hỏi 4: Tôi có thể xuất sang những định dạng nào khác khi sử dụng Aspose.Cells?**  
+Ngoài CSV, bạn có thể xuất sang PDF, HTML và nhiều định dạng hình ảnh khác để có khả năng tương thích rộng hơn.
+
+**Câu hỏi 5: Tôi phải giải quyết lỗi trong quá trình lưu như thế nào?**  
+Kiểm tra đường dẫn tệp, đảm bảo cấp phép hợp lệ và tham khảo tài liệu của Aspose để biết hướng dẫn khắc phục sự cố.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

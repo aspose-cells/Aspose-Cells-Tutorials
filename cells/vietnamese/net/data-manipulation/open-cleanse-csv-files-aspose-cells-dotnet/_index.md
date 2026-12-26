@@ -136,20 +136,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn c�
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để xử lý các tệp CSV lớn bằng Aspose.Cells?**
-- Sử dụng `LoadFilter` chỉ tải dữ liệu cần thiết, giảm dung lượng bộ nhớ sử dụng.
+**Câu hỏi 1: Làm thế nào để xử lý các tệp CSV lớn bằng Aspose.Cells?**  
+Sử dụng `LoadFilter` chỉ tải dữ liệu cần thiết, giảm dung lượng bộ nhớ sử dụng.
 
-**Câu hỏi 2: Tôi có thể tùy chỉnh cài đặt dấu phân cách cho các định dạng CSV khác nhau không?**
-- Vâng, thiết lập `Separator` tài sản trong `TxtLoadOptions`.
+**Câu hỏi 2: Tôi có thể tùy chỉnh cài đặt dấu phân cách cho các định dạng CSV khác nhau không?**  
+Vâng, thiết lập `Separator` tài sản trong `TxtLoadOptions`.
 
-**Câu hỏi 3: Nếu tệp CSV của tôi có nhiều dấu phân cách thì sao?**
-- Chuẩn hóa định dạng CSV hoặc xử lý trước khi tải.
+**Câu hỏi 3: Nếu tệp CSV của tôi có nhiều dấu phân cách thì sao?**  
+Chuẩn hóa định dạng CSV hoặc xử lý trước khi tải.
 
-**Câu hỏi 4: Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-- Thăm nom [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
+**Câu hỏi 4: Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Thăm nom [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 
-**Câu hỏi 5: Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?**
-- Khám phá chính thức [Tài liệu Aspose](https://reference.aspose.com/cells/net/).
+**Câu hỏi 5: Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?**  
+Khám phá chính thức [Tài liệu Aspose](https://reference.aspose.com/cells/net/).
 
 ## Tài nguyên
 

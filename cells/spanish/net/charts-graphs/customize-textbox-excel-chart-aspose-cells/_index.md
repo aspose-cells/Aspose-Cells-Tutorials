@@ -124,20 +124,20 @@ Como próximos pasos, considere explorar funciones más avanzadas ofrecidas por 
 
 ## Sección de preguntas frecuentes
 
-**1. ¿Cómo cambio el color del cuadro de texto?**
-- Usar `textbox0.Font.Color` Propiedad para establecer el color de fuente deseado.
+**1. ¿Cómo cambio el color del cuadro de texto?**  
+Usar `textbox0.Font.Color` Propiedad para establecer el color de fuente deseado.
 
-**2. ¿Puedo agregar varios cuadros de texto en un gráfico?**
-- Sí, repita el proceso con diferentes coordenadas y configuraciones para cada cuadro de texto.
+**2. ¿Puedo agregar varios cuadros de texto en un gráfico?**  
+Sí, repita el proceso con diferentes coordenadas y configuraciones para cada cuadro de texto.
 
-**3. ¿Qué pasa si mi cuadro de texto se superpone con puntos de datos?**
-- Ajuste las coordenadas hasta que encajen bien sin cubrir datos importantes.
+**3. ¿Qué pasa si mi cuadro de texto se superpone con puntos de datos?**  
+Ajuste las coordenadas hasta que encajen bien sin cubrir datos importantes.
 
-**4. ¿Cómo alineo el texto dentro del cuadro de texto?**
-- Usar `textbox0.HoizontalAlignment` or `VerticalAlignment` para establecer la alineación deseada.
+**4. ¿Cómo alineo el texto dentro del cuadro de texto?**  
+Usar `textbox0.HoizontalAlignment` or `VerticalAlignment` para establecer la alineación deseada.
 
-**5. ¿Existen limitaciones en el número de cuadros de texto?**
-- La biblioteca admite varios cuadros de texto, pero tenga en cuenta el rendimiento con números muy grandes.
+**5. ¿Existen limitaciones en el número de cuadros de texto?**  
+La biblioteca admite varios cuadros de texto, pero tenga en cuenta el rendimiento con números muy grandes.
 
 ## Recursos
 

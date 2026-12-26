@@ -141,20 +141,20 @@ Pronti a mettere a frutto le vostre competenze? Iniziate a sperimentare scenari 
 
 ## Sezione FAQ
 
-**D1: Quali sono i requisiti di sistema per utilizzare Aspose.Cells?**
-- Sono richiesti Java Development Kit (JDK) e un editor di codice adatto.
+**D1: Quali sono i requisiti di sistema per utilizzare Aspose.Cells?**  
+Sono richiesti Java Development Kit (JDK) e un editor di codice adatto.
 
-**D2: Posso convertire più tabelle in una sola volta?**
-- Sì, ripeti `getListObjects()` per elaborare ogni tabella singolarmente.
+**D2: Posso convertire più tabelle in una sola volta?**  
+Sì, ripeti `getListObjects()` per elaborare ogni tabella singolarmente.
 
-**D3: Aspose.Cells per Java ha dei costi?**
-- È disponibile una prova gratuita; per usufruire di tutte le funzionalità è necessario acquistare o ottenere una licenza temporanea.
+**D3: Aspose.Cells per Java ha dei costi?**  
+È disponibile una prova gratuita; per usufruire di tutte le funzionalità è necessario acquistare o ottenere una licenza temporanea.
 
-**D4: Come posso gestire le eccezioni durante la conversione?**
-- Utilizza blocchi try-catch nel tuo codice per gestire efficacemente i potenziali errori.
+**D4: Come posso gestire le eccezioni durante la conversione?**  
+Utilizza blocchi try-catch nel tuo codice per gestire efficacemente i potenziali errori.
 
-**D5: Ci sono limitazioni di prestazioni quando si convertono file Excel di grandi dimensioni?**
-- Le prestazioni sono generalmente elevate, ma per i set di dati più grandi è fondamentale gestire in modo ottimale le risorse e l'utilizzo della memoria.
+**D5: Ci sono limitazioni di prestazioni quando si convertono file Excel di grandi dimensioni?**  
+Le prestazioni sono generalmente elevate, ma per i set di dati più grandi è fondamentale gestire in modo ottimale le risorse e l'utilizzo della memoria.
 
 ## Risorse
 

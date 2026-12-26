@@ -141,20 +141,21 @@ Você aprendeu a automatizar a modificação de estilos nomeados no Excel usando
 Explore outros recursos do Aspose.Cells, como a criação de gráficos ou o processamento de manipulações complexas de dados, para aprimorar ainda mais seus aplicativos. Experimente implementar esta solução hoje mesmo e veja como ela pode otimizar suas tarefas relacionadas ao Excel!
 
 ## Seção de perguntas frequentes
-**1. Qual é a versão mínima do JDK necessária para usar o Aspose.Cells?**
-- Você precisa do JDK 8 ou posterior.
 
-**2. Posso modificar estilos em arquivos do Excel sem abri-los manualmente?**
-- Sim, o Aspose.Cells permite modificações programáticas diretamente em aplicativos Java.
+**1. Qual é a versão mínima do JDK necessária para usar o Aspose.Cells?**  
+Você precisa do JDK 8 ou posterior.
 
-**3. Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-- Use técnicas eficientes de tratamento de dados e considere as melhores práticas de gerenciamento de memória.
+**2. Posso modificar estilos em arquivos do Excel sem abri-los manualmente?**  
+Sim, o Aspose.Cells permite modificações programáticas diretamente em aplicativos Java.
 
-**4. Qual código de formato numérico devo usar para valores de moeda no Excel usando Aspose.Cells?**
-- Para a moeda dólar americano, você pode usar o código de formato predefinido `9` (por exemplo, `$#,##0.00`).
+**3. Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Use técnicas eficientes de tratamento de dados e considere as melhores práticas de gerenciamento de memória.
 
-**5. Existe uma maneira de testar o Aspose.Cells sem comprá-lo imediatamente?**
-- Sim, baixe uma licença de teste gratuita ou obtenha uma licença temporária para avaliação.
+**4. Qual código de formato numérico devo usar para valores de moeda no Excel usando Aspose.Cells?**  
+Para a moeda dólar americano, você pode usar o código de formato predefinido `9` (por exemplo, `$#,##0.00`).
+
+**5. Existe uma maneira de testar o Aspose.Cells sem comprá-lo imediatamente?**  
+Sim, baixe uma licença de teste gratuita ou obtenha uma licença temporária para avaliação.
 
 ## Recursos
 Explore mais com estes recursos:

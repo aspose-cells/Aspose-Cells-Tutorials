@@ -124,20 +124,20 @@ Som nästa steg, överväg att utforska mer avancerade funktioner som erbjuds av
 
 ## FAQ-sektion
 
-**1. Hur ändrar jag färgen på textrutan?**
-- Använda `textbox0.Font.Color` egenskapen för att ställa in önskad teckenfärg.
+**1. Hur ändrar jag färgen på textrutan?**  
+Använda `textbox0.Font.Color` egenskapen för att ställa in önskad teckenfärg.
 
-**2. Kan jag lägga till flera textrutor i ett diagram?**
-- Ja, upprepa processen med olika koordinater och konfigurationer för varje textruta.
+**2. Kan jag lägga till flera textrutor i ett diagram?**  
+Ja, upprepa processen med olika koordinater och konfigurationer för varje textruta.
 
-**3. Vad händer om min textruta överlappar med datapunkter?**
-- Justera koordinaterna tills det passar bra utan att täcka viktiga data.
+**3. Vad händer om min textruta överlappar med datapunkter?**  
+Justera koordinaterna tills det passar bra utan att täcka viktiga data.
 
-**4. Hur justerar jag text i textrutan?**
-- Använda `textbox0.HellerizontalAlignment` or `VerticalAlignment` för att ställa in önskad justering.
+**4. Hur justerar jag text i textrutan?**  
+Använda `textbox0.HellerizontalAlignment` or `VerticalAlignment` för att ställa in önskad justering.
 
-**5. Finns det begränsningar för antalet textrutor?**
-- Biblioteket stöder flera textrutor, men var uppmärksam på prestanda med mycket stora tal.
+**5. Finns det begränsningar för antalet textrutor?**  
+Biblioteket stöder flera textrutor, men var uppmärksam på prestanda med mycket stora tal.
 
 ## Resurser
 

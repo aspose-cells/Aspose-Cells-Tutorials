@@ -156,20 +156,20 @@ Daha derine dalmaya hazır mısınız? Bu teknikleri bugün projelerinizde uygul
 
 ## SSS Bölümü
 
-**S1:** Hücrelere kalın biçimlendirmeyi nasıl uygularım?
-- **A:** Kullanmak `style.Font.IsBold = true;` stili ayarlamadan önce `cell.SetStyle(style);`.
+**S1: Hücrelere kalın biçimlendirmeyi nasıl uygularım?**  
+Kullanmak `style.Font.IsBold = true;` stili ayarlamadan önce `cell.SetStyle(style);`.
 
-**S2:** Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?
-- **A:** Evet, performans için optimize edilmiştir. Ancak, çok büyük veri kümeleri için verileri parçalar halinde işlemeyi düşünün.
+**S2: Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, performans için optimize edilmiştir. Ancak, çok büyük veri kümeleri için verileri parçalar halinde işlemeyi düşünün.
 
-**S3:** Çalışma kitabımı hangi formatlarda kaydedebilirim?
-- **A:** Aşağıdakiler dahil olmak üzere birden fazla biçimde kaydedebilirsiniz: `.xls`, `.xlsx`ve diğerleri. Başvurun `SaveFormat` seçenekler.
+**S3: Çalışma kitabımı hangi formatlarda kaydedebilirim?**  
+Aşağıdakiler dahil olmak üzere birden fazla biçimde kaydedebilirsiniz: `.xls`, `.xlsx`ve diğerleri. Başvurun `SaveFormat` seçenekler.
 
-**S4:** Microsoft Office'i kurmadan Excel'i otomatikleştirmenin bir yolu var mı?
-- **A:** Kesinlikle, Aspose.Cells, Office'in kurulu olmayabileceği sunucu ortamları için tasarlanmıştır.
+**S4: Microsoft Office'i kurmadan Excel'i otomatikleştirmenin bir yolu var mı?**  
+Kesinlikle, Aspose.Cells, Office'in kurulu olmayabileceği sunucu ortamları için tasarlanmıştır.
 
-**S5:** Dosya yollarıyla ilgili yaygın hataları nasıl giderebilirim?
-- **A:** Dizin yollarınızın doğru ve erişilebilir olduğundan emin olun. Kullanın `Path.Combine` güvenilir yollar inşa etmek.
+**S5: Dosya yollarıyla ilgili yaygın hataları nasıl giderebilirim?**  
+Dizin yollarınızın doğru ve erişilebilir olduğundan emin olun. Kullanın `Path.Combine` güvenilir yollar inşa etmek.
 
 ## Kaynaklar
 

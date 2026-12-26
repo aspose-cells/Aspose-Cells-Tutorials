@@ -177,20 +177,20 @@ Dzięki wdrożeniu funkcji omówionych w tym samouczku odblokowałeś potężne 
 
 ## Sekcja FAQ
 
-**P1: Jak obsługiwać duże zbiory danych w Aspose.Cells?**
-- Stosuj efektywne metody zarządzania pamięcią i optymalizuj wykorzystanie formuł, aby uzyskać lepszą wydajność.
+**P1: Jak obsługiwać duże zbiory danych w Aspose.Cells?**  
+Stosuj efektywne metody zarządzania pamięcią i optymalizuj wykorzystanie formuł, aby uzyskać lepszą wydajność.
 
-**P2: Czy mogę używać inteligentnych markerów z wieloma arkuszami kalkulacyjnymi?**
-- Tak, możesz stosować inteligentne znaczniki w różnych arkuszach tego samego skoroszytu, ustawiając odpowiednie źródła danych.
+**P2: Czy mogę używać inteligentnych markerów z wieloma arkuszami kalkulacyjnymi?**  
+Tak, możesz stosować inteligentne znaczniki w różnych arkuszach tego samego skoroszytu, ustawiając odpowiednie źródła danych.
 
-**P3: Jakie są najczęstsze problemy podczas przetwarzania inteligentnych znaczników?**
-- Nieprawidłowa składnia lub niezgodne nazwy źródeł danych często prowadzą do błędów. Upewnij się, że konfiguracje są zgodne z wymaganiami Aspose.Cells.
+**P3: Jakie są najczęstsze problemy podczas przetwarzania inteligentnych znaczników?**  
+Nieprawidłowa składnia lub niezgodne nazwy źródeł danych często prowadzą do błędów. Upewnij się, że konfiguracje są zgodne z wymaganiami Aspose.Cells.
 
-**P4: Jak zintegrować Aspose.Cells z aplikacją internetową?**
-- Wykorzystaj bibliotekę w usługach zaplecza, w których używana jest Java, upewniając się, że wszystkie zależności są poprawnie skonfigurowane na serwerze.
+**P4: Jak zintegrować Aspose.Cells z aplikacją internetową?**  
+Wykorzystaj bibliotekę w usługach zaplecza, w których używana jest Java, upewniając się, że wszystkie zależności są poprawnie skonfigurowane na serwerze.
 
-**P5: Czy oprócz Excela są obsługiwane inne formaty arkuszy kalkulacyjnych?**
-- Aspose.Cells obsługuje różne formaty, takie jak CSV i ODS. Sprawdź ich dokumentację pod kątem funkcji specyficznych dla formatu.
+**P5: Czy oprócz Excela są obsługiwane inne formaty arkuszy kalkulacyjnych?**  
+Aspose.Cells obsługuje różne formaty, takie jak CSV i ODS. Sprawdź ich dokumentację pod kątem funkcji specyficznych dla formatu.
 
 ## Zasoby
 

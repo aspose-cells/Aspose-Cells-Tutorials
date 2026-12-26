@@ -141,20 +141,20 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Farklı senaryoları
 
 ## SSS Bölümü
 
-**S1: Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**
-- Uygun bir kod düzenleyicinin yanı sıra Java Geliştirme Kiti (JDK) gereklidir.
+**S1: Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**  
+Uygun bir kod düzenleyicinin yanı sıra Java Geliştirme Kiti (JDK) gereklidir.
 
-**S2: Birden fazla tabloyu tek seferde dönüştürebilir miyim?**
-- Evet, tekrarla `getListObjects()` her tabloyu ayrı ayrı işlemek için.
+**S2: Birden fazla tabloyu tek seferde dönüştürebilir miyim?**  
+Evet, tekrarla `getListObjects()` her tabloyu ayrı ayrı işlemek için.
 
-**S3: Java için Aspose.Cells'in herhangi bir maliyeti var mı?**
-- Ücretsiz deneme sürümü mevcuttur; tüm özellikleri kullanabilmek için geçici lisans satın almanız veya edinmeniz gerekir.
+**S3: Java için Aspose.Cells'in herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcuttur; tüm özellikleri kullanabilmek için geçici lisans satın almanız veya edinmeniz gerekir.
 
-**S4: Dönüştürme sırasında istisnaları nasıl işleyebilirim?**
-- Olası hataları etkili bir şekilde yönetmek için kodunuzun etrafında try-catch blokları kullanın.
+**S4: Dönüştürme sırasında istisnaları nasıl işleyebilirim?**  
+Olası hataları etkili bir şekilde yönetmek için kodunuzun etrafında try-catch blokları kullanın.
 
-**S5: Büyük Excel dosyalarını dönüştürürken performans sınırlamaları var mı?**
-- Performans genel olarak güçlüdür, ancak daha büyük veri kümeleri için kaynakların ve bellek kullanımının en iyi şekilde yönetilmesi kritik öneme sahiptir.
+**S5: Büyük Excel dosyalarını dönüştürürken performans sınırlamaları var mı?**  
+Performans genel olarak güçlüdür, ancak daha büyük veri kümeleri için kaynakların ve bellek kullanımının en iyi şekilde yönetilmesi kritik öneme sahiptir.
 
 ## Kaynaklar
 

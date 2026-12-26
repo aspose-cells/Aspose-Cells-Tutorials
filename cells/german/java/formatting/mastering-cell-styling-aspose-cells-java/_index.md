@@ -138,20 +138,20 @@ Versuchen Sie, das Gelernte umzusetzen, indem Sie ein auf Ihre Bedürfnisse zuge
 
 ## FAQ-Bereich
 
-**F1: Wie installiere ich Aspose.Cells für Java?**
-- Verwenden Sie Maven oder Gradle, um die Abhängigkeit hinzuzufügen, wie im Abschnitt „Voraussetzungen“ beschrieben.
+**F1: Wie installiere ich Aspose.Cells für Java?**  
+Verwenden Sie Maven oder Gradle, um die Abhängigkeit hinzuzufügen, wie im Abschnitt „Voraussetzungen“ beschrieben.
 
-**F2: Kann ich diese Bibliothek mit anderen Programmiersprachen verwenden?**
-- Ja, Aspose bietet ähnliche Bibliotheken für .NET, C++ und mehr. Lesen Sie die Dokumentation.
+**F2: Kann ich diese Bibliothek mit anderen Programmiersprachen verwenden?**  
+Ja, Aspose bietet ähnliche Bibliotheken für .NET, C++ und mehr. Lesen Sie die Dokumentation.
 
-**F3: Welche Probleme treten häufig beim Formatieren von Zellen auf?**
-- Stellen Sie sicher, dass nach dem Festlegen der Zellenwerte Stile angewendet werden, um das Überschreiben von Änderungen zu verhindern.
+**F3: Welche Probleme treten häufig beim Formatieren von Zellen auf?**  
+Stellen Sie sicher, dass nach dem Festlegen der Zellenwerte Stile angewendet werden, um das Überschreiben von Änderungen zu verhindern.
 
-**F4: Wie kann ich Excel-Berichte mit Java automatisieren?**
-- Nutzen Sie Aspose.Cells, um Daten aus Datenbanken oder APIs zu lesen, zu formatieren und in Excel auszugeben.
+**F4: Wie kann ich Excel-Berichte mit Java automatisieren?**  
+Nutzen Sie Aspose.Cells, um Daten aus Datenbanken oder APIs zu lesen, zu formatieren und in Excel auszugeben.
 
-**F5: Wo finde ich erweiterte Funktionen von Aspose.Cells?**
-- Besuchen Sie die offizielle [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für ausführliche Anleitungen und API-Referenzen.
+**F5: Wo finde ich erweiterte Funktionen von Aspose.Cells?**  
+Besuchen Sie die offizielle [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für ausführliche Anleitungen und API-Referenzen.
 
 ## Ressourcen
 Weitere Informationen und Ressourcen finden Sie unter:

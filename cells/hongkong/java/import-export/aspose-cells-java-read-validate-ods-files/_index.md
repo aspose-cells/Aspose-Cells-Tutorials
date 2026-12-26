@@ -162,20 +162,20 @@ if (cell.getValidation() != null) {
 
 ## 常見問題部分
 
-**問題1：如果不購買許可證，我可以使用 Aspose.Cells for Java 嗎？**
-- 是的，您可以從免費試用許可證開始，無限制地探索所有功能。
+**如果不購買許可證，我可以使用 Aspose.Cells for Java 嗎？**  
+是的，您可以從免費試用許可證開始，無限制地探索所有功能。
 
-**問題2：如何有效處理大型 ODS 檔案？**
-- 使用串流並及時關閉工作簿以有效管理記憶體使用情況。
+**如何有效處理大型 ODS 檔案？**  
+使用串流並及時關閉工作簿以有效管理記憶體使用情況。
 
-**Q3：閱讀完工作表後可以修改嗎？**
-- 絕對地！ Aspose.Cells 允許對電子表格進行讀寫操作。
+**閱讀完工作表後可以修改嗎？**  
+絕對地！ Aspose.Cells 允許對電子表格進行讀寫操作。
 
-**Q4：使用 Aspose.Cells 的系統需求是什麼？**
-- 需要相容的 Java 環境（JDK 8+）。確保您的 IDE 支援 Maven 或 Gradle 建置。
+**使用 Aspose.Cells 的系統需求是什麼？**  
+需要相容的 Java 環境（JDK 8+）。確保您的 IDE 支援 Maven 或 Gradle 建置。
 
-**問題5：在哪裡可以找到更多 Aspose.Cells 的實際範例？**
-- 訪問 [Aspose.Cells GitHub 儲存庫](https://github.com/aspose-cells/Aspose.Cells-for-Java) 用於範例專案和程式碼片段。
+**在哪裡可以找到更多 Aspose.Cells 的實際範例？**  
+訪問 [Aspose.Cells GitHub 儲存庫](https://github.com/aspose-cells/Aspose.Cells-for-Java) 用於範例專案和程式碼片段。
 
 ## 資源
 

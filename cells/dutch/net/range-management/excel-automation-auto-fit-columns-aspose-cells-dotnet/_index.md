@@ -157,20 +157,20 @@ Klaar om meer te automatiseren? Probeer deze oplossingen vandaag nog in uw proje
 
 ## FAQ-sectie
 
-**Vraag 1:** Hoe verkrijg ik een licentie voor Aspose.Cells?
-- **A:** Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) of vraag een tijdelijke licentie aan via hun supportportal.
+**Vraag 1: Hoe verkrijg ik een licentie voor Aspose.Cells?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) of vraag een tijdelijke licentie aan via hun supportportal.
 
-**Vraag 2:** Kan ik meerdere kolommen tegelijk automatisch aanpassen?
-- **A:** Ja, loop door de indexen van de gewenste kolommen met behulp van `AutoFitColumn`.
+**Vraag 2: Kan ik meerdere kolommen tegelijk automatisch aanpassen?**  
+Ja, loop door de indexen van de gewenste kolommen met behulp van `AutoFitColumn`.
 
-**Vraag 3:** Is Aspose.Cells compatibel met alle .NET-versies?
-- **A:** Aspose.Cells ondersteunt verschillende versies van .NET Framework en .NET Core.
+**Vraag 3: Is Aspose.Cells compatibel met alle .NET-versies?**  
+Aspose.Cells ondersteunt verschillende versies van .NET Framework en .NET Core.
 
-**Vraag 4:** Wat als mijn Excel-bestand met een wachtwoord is beveiligd?
-- **A:** U kunt een met een wachtwoord beveiligde werkmap openen door het wachtwoord door te geven aan de `Workbook` constructeur.
+**Vraag 4: Wat als mijn Excel-bestand met een wachtwoord is beveiligd?**  
+U kunt een met een wachtwoord beveiligde werkmap openen door het wachtwoord door te geven aan de `Workbook` constructeur.
 
-**Vraag 5:** Hoe kan ik grote Excel-bestanden verwerken zonder prestatieproblemen?
-- **A:** Gebruik de opties van Aspose.Cells om de prestaties te optimaliseren, bijvoorbeeld door alleen de noodzakelijke gegevens te lezen en het geheugengebruik te beperken.
+**Vraag 5: Hoe kan ik grote Excel-bestanden verwerken zonder prestatieproblemen?**  
+Gebruik de opties van Aspose.Cells om de prestaties te optimaliseren, bijvoorbeeld door alleen de noodzakelijke gegevens te lezen en het geheugengebruik te beperken.
 
 ## Bronnen
 Voor verdere informatie en ondersteuning:

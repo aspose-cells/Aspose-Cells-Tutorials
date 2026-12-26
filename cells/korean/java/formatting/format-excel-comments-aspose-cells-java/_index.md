@@ -187,11 +187,12 @@ Aspose.Cells를 사용하여 Excel에서 대용량 데이터 세트로 작업할
 질문이 있거나 도움이 필요하면 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 지침과 지역 사회 지원을 위해.
 
 ## FAQ 섹션
-**1. Java용 Aspose.Cells를 어떻게 설치하나요?**
-- 제공된 구성으로 Maven이나 Gradle을 사용하여 프로젝트에 종속성으로 추가하여 설치합니다.
 
-**2. Microsoft Office를 설치하지 않고도 Aspose.Cells를 사용할 수 있나요?**
-- 네, Aspose.Cells는 Java가 설치된 모든 시스템에서 독립적으로 작동합니다.
+**1. Java용 Aspose.Cells를 어떻게 설치하나요?**  
+제공된 구성으로 Maven이나 Gradle을 사용하여 프로젝트에 종속성으로 추가하여 설치합니다.
 
-**3. 대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-- 성능 고려 사항 섹션에 설명된 대로 메모리 사용 및 데이터 구조를 최적화합니다.
+**2. Microsoft Office를 설치하지 않고도 Aspose.Cells를 사용할 수 있나요?**  
+네, Aspose.Cells는 Java가 설치된 모든 시스템에서 독립적으로 작동합니다.
+
+**3. 대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+성능 고려 사항 섹션에 설명된 대로 메모리 사용 및 데이터 구조를 최적화합니다.

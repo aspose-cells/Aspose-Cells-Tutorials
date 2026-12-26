@@ -151,20 +151,20 @@ Explore más a fondo experimentando con otras funcionalidades de Aspose.Cells, c
 
 ## Sección de preguntas frecuentes
 
-**1. ¿Qué pasa si no lo habilito? `CheckCustomNumberFormat`?**
-- Sin esta configuración habilitada, es posible que los formatos no válidos no activen excepciones, lo que genera posibles inconsistencias en los datos.
+**1. ¿Qué pasa si no lo habilito? `CheckCustomNumberFormat`?**  
+Sin esta configuración habilitada, es posible que los formatos no válidos no activen excepciones, lo que genera posibles inconsistencias en los datos.
 
-**2. ¿Puedo utilizar Aspose.Cells gratis?**
-- Sí, hay una versión de prueba disponible para fines de evaluación con funcionalidades limitadas.
+**2. ¿Puedo utilizar Aspose.Cells gratis?**  
+Sí, hay una versión de prueba disponible para fines de evaluación con funcionalidades limitadas.
 
-**3. ¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-- Utilice prácticas de gestión de memoria eficientes y procese los datos en fragmentos más pequeños cuando sea posible.
+**3. ¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice prácticas de gestión de memoria eficientes y procese los datos en fragmentos más pequeños cuando sea posible.
 
-**4. ¿Cuáles son los beneficios de utilizar Aspose.Cells sobre otras bibliotecas?**
-- Aspose.Cells ofrece un amplio soporte para funciones avanzadas de Excel, un rendimiento sólido y documentación completa.
+**4. ¿Cuáles son los beneficios de utilizar Aspose.Cells sobre otras bibliotecas?**  
+Aspose.Cells ofrece un amplio soporte para funciones avanzadas de Excel, un rendimiento sólido y documentación completa.
 
-**5. ¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**
-- Visita el [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/) para guías detalladas y ejemplos.
+**5. ¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**  
+Visita el [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/) para guías detalladas y ejemplos.
 
 ## Recursos
 

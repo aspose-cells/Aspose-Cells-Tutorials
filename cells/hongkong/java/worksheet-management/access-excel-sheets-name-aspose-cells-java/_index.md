@@ -119,20 +119,21 @@ Cell cell = worksheet.getCells().get(0, 0); // 訪問第一個單元格（A1）�
 嘗試不同的工作表操作來增強您的應用程式並探索 Aspose.Cells 提供的其他功能。
 
 ## 常見問題部分
-**1. 如何為非Maven專案安裝Aspose.Cells？**
-- 直接從 [Aspose下載頁面](https://releases.aspose.com/cells/java/) 並將它們添加到專案的建置路徑中。
 
-**2. 我可以將 Aspose.Cells 與 Java 8 一起使用嗎？**
-- 是的，它與 Java 8 及更新版本相容。
+**1. 如何為非Maven專案安裝Aspose.Cells？**  
+直接從 [Aspose下載頁面](https://releases.aspose.com/cells/java/) 並將它們添加到專案的建置路徑中。
 
-**3.如果我的工作表名稱包含空格或特殊字元怎麼辦？**
-- 確保代碼中的工作表名稱完全匹配，包括任何空格或特殊字元。
+**2. 我可以將 Aspose.Cells 與 Java 8 一起使用嗎？**  
+是的，它與 Java 8 及更新版本相容。
 
-**4.如何高效處理大型Excel檔案？**
-- 使用 Aspose.Cells 的功能（如選擇性載入）一次僅處理工作簿的必要部分。
+**3.如果我的工作表名稱包含空格或特殊字元怎麼辦？**  
+確保代碼中的工作表名稱完全匹配，包括任何空格或特殊字元。
 
-**5. 是否支援不同的 Excel 格式（例如 .xlsx、.xls）？**
-- 是的，Aspose.Cells 支援多種 Excel 檔案格式，包括 .xls 和 .xlsx。
+**4.如何高效處理大型Excel檔案？**  
+使用 Aspose.Cells 的功能（如選擇性載入）一次僅處理工作簿的必要部分。
+
+**5. 是否支援不同的 Excel 格式（例如 .xlsx、.xls）？**  
+是的，Aspose.Cells 支援多種 Excel 檔案格式，包括 .xls 和 .xlsx。
 
 ## 資源
 如需了解更多詳細資訊和文件：

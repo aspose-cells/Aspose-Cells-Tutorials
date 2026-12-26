@@ -138,20 +138,20 @@ Próbáld meg alkalmazni a tanultakat egy, az igényeidre szabott, stílusos mun
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for Java programot?**
-- A függőség hozzáadásához használja a Mavent vagy a Gradle-t, az előfeltételek részben részletesen leírtak szerint.
+**1. kérdés: Hogyan telepíthetem az Aspose.Cells for Java programot?**  
+A függőség hozzáadásához használja a Mavent vagy a Gradle-t, az előfeltételek részben részletesen leírtak szerint.
 
-**2. kérdés: Használhatom ezt a könyvtárat más programozási nyelvekkel?**
-- Igen, az Aspose hasonló könyvtárakat kínál .NET-hez, C++-hoz és egyebekhez. Nézd meg a dokumentációjukat.
+**2. kérdés: Használhatom ezt a könyvtárat más programozási nyelvekkel?**  
+Igen, az Aspose hasonló könyvtárakat kínál .NET-hez, C++-hoz és egyebekhez. Nézd meg a dokumentációjukat.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel a cellák formázásakor?**
-- A cellaértékek beállítása után ügyeljen a stílusok alkalmazására, hogy elkerülje a módosítások felülírását.
+**3. kérdés: Milyen gyakori problémák merülnek fel a cellák formázásakor?**  
+A cellaértékek beállítása után ügyeljen a stílusok alkalmazására, hogy elkerülje a módosítások felülírását.
 
-**4. kérdés: Hogyan automatizálhatom az Excel-jelentéseket Javával?**
-- Használd az Aspose.Cells-t az adatbázisokból vagy API-kból való adatolvasáshoz, formázáshoz és Excelbe való kimenethez.
+**4. kérdés: Hogyan automatizálhatom az Excel-jelentéseket Javával?**  
+Használd az Aspose.Cells-t az adatbázisokból vagy API-kból való adatolvasáshoz, formázáshoz és Excelbe való kimenethez.
 
-**5. kérdés: Hol találom az Aspose.Cells további fejlett funkcióit?**
-- Látogassa meg a hivatalos [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és API-referenciákért.
+**5. kérdés: Hol találom az Aspose.Cells további fejlett funkcióit?**  
+Látogassa meg a hivatalos [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 További olvasmányokért és forrásokért tekintse meg:

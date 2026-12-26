@@ -209,17 +209,17 @@ Langkah selanjutnya termasuk mengeksplorasi lebih banyak fitur Aspose.Cells dan 
 
 ## GYIK szekció
 
-**Q1: Apa saja prasyarat untuk menggunakan Aspose.Cells di proyek saya?**
-- Anda perlu menginstal Java di komputer Anda, bersama dengan pengaturan Maven atau Gradle untuk manajemen ketergantungan.
+**Q1: Apa saja prasyarat untuk menggunakan Aspose.Cells di proyek saya?**  
+Anda perlu menginstal Java di komputer Anda, bersama dengan pengaturan Maven atau Gradle untuk manajemen ketergantungan.
 
-**Q2: Bagaimana cara menangani beberapa lembar kerja saat menampilkan baris/kolom?**
-- Gunakan loop untuk mengulang semua lembar kerja jika Anda ingin menerapkan perubahan pada beberapa lembar.
+**Q2: Bagaimana cara menangani beberapa lembar kerja saat menampilkan baris/kolom?**  
+Gunakan loop untuk mengulang semua lembar kerja jika Anda ingin menerapkan perubahan pada beberapa lembar.
 
-**Q3: Dapatkah saya menyesuaikan tinggi baris dan lebar kolom lebih lanjut?**
-- Ya, Aspose.Cells menyediakan metode untuk menyesuaikan dimensi secara dinamis berdasarkan konten.
+**Q3: Dapatkah saya menyesuaikan tinggi baris dan lebar kolom lebih lanjut?**  
+Ya, Aspose.Cells menyediakan metode untuk menyesuaikan dimensi secara dinamis berdasarkan konten.
 
-**Q4: Apa saja batasan penggunaan Aspose.Cells untuk Java?**
-- Meskipun sangat mumpuni, mungkin ada kendala kinerja dengan file Excel yang sangat besar.
+**Q4: Apa saja batasan penggunaan Aspose.Cells untuk Java?**  
+Meskipun sangat mumpuni, mungkin ada kendala kinerja dengan file Excel yang sangat besar.
 
-**Q5: Bagaimana saya dapat memecahkan masalah umum saat bekerja dengan Aspose.Cells?**
-- Mengacu pada mereka [dokumentáció](https://reference.aspose.com/cells/java) dan forum komunitas untuk dukungan.
+**Q5: Bagaimana saya dapat memecahkan masalah umum saat bekerja dengan Aspose.Cells?**  
+Mengacu pada mereka [dokumentáció](https://reference.aspose.com/cells/java) dan forum komunitas untuk dukungan.

@@ -156,20 +156,20 @@ Pronto para se aprofundar? Experimente implementar essas técnicas em seus proje
 
 ## Seção de perguntas frequentes
 
-**Q1:** Como aplico formatação em negrito às células?
-- **UM:** Usar `style.Font.IsBold = true;` antes de definir o estilo com `cell.SetStyle(style);`.
+**Como aplico formatação em negrito às células?**  
+Usar `style.Font.IsBold = true;` antes de definir o estilo com `cell.SetStyle(style);`.
 
-**Q2:** O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?
-- **UM:** Sim, ele é otimizado para desempenho. No entanto, considere processar dados em blocos para conjuntos de dados muito grandes.
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, ele é otimizado para desempenho. No entanto, considere processar dados em blocos para conjuntos de dados muito grandes.
 
-**T3:** Em quais formatos posso salvar minha pasta de trabalho?
-- **UM:** Você pode salvar em vários formatos, incluindo `.xls`, `.xlsx`e outros. Consulte `SaveFormat` opções.
+**Em quais formatos posso salvar minha pasta de trabalho?**  
+Você pode salvar em vários formatos, incluindo `.xls`, `.xlsx`e outros. Consulte `SaveFormat` opções.
 
-**T4:** Existe uma maneira de automatizar o Excel sem instalar o Microsoft Office?
-- **UM:** Com certeza, o Aspose.Cells foi projetado para ambientes de servidor onde o Office pode não estar instalado.
+**Existe uma maneira de automatizar o Excel sem instalar o Microsoft Office?**  
+Com certeza, o Aspose.Cells foi projetado para ambientes de servidor onde o Office pode não estar instalado.
 
-**Q5:** Como soluciono erros comuns com caminhos de arquivo?
-- **UM:** Certifique-se de que os caminhos do seu diretório estejam corretos e acessíveis. Use `Path.Combine` para construir caminhos confiáveis.
+**Como soluciono erros comuns com caminhos de arquivo?**  
+Certifique-se de que os caminhos do seu diretório estejam corretos e acessíveis. Use `Path.Combine` para construir caminhos confiáveis.
 
 ## Recursos
 

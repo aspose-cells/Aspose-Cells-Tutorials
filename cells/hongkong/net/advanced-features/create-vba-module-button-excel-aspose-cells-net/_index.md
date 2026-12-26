@@ -162,20 +162,20 @@ workbook.Save(outputDir + "/outputAssignMacroToFormControl.xlsm");
 
 ## 常見問題部分
 
-**問題1：如何開始使用 Aspose.Cells for .NET？**
-- 透過 NuGet 下載庫並按照本指南中的設定說明進行操作。
+**如何開始使用 Aspose.Cells for .NET？**  
+透過 NuGet 下載庫並按照本指南中的設定說明進行操作。
 
-**問題2：我可以免費使用Aspose.Cells嗎？**
-- 是的，您可以從試用版開始探索其功能。考慮在評估期間取得臨時許可證以獲得完整功能。
+**我可以免費使用Aspose.Cells嗎？**  
+是的，您可以從試用版開始探索其功能。考慮在評估期間取得臨時許可證以獲得完整功能。
 
-**問題3：Aspose.Cells 支援哪些文件格式？**
-- 它支援各種 Excel 格式，包括 XLS、XLSX 和 XLTM（啟用巨集）。
+**Aspose.Cells 支援哪些文件格式？**  
+它支援各種 Excel 格式，包括 XLS、XLSX 和 XLTM（啟用巨集）。
 
-**Q4：是否可以在非.NET環境中自動執行任務？**
-- 雖然本指南重點介紹 .NET，但 Aspose 也提供了其他語言（如 Java 和 Python）的函式庫。
+**是否可以在非.NET環境中自動執行任務？**  
+雖然本指南重點介紹 .NET，但 Aspose 也提供了其他語言（如 Java 和 Python）的函式庫。
 
-**問題 5：如何解決巨集執行問題？**
-- 確保您的工作簿儲存為啟用巨集的格式。如果巨集無法執行，請檢查 Excel 的安全性選項。
+**如何解決巨集執行問題？**  
+確保您的工作簿儲存為啟用巨集的格式。如果巨集無法執行，請檢查 Excel 的安全性選項。
 
 ## 資源
 

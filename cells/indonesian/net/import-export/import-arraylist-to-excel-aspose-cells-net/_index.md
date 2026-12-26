@@ -138,20 +138,20 @@ Siap untuk menguji keterampilan baru Anda? Cobalah menerapkan solusi ini pada pr
 
 ## GYIK szekció (H2)
 
-**Q1: Dapatkah saya mengimpor jenis koleksi lain selain `ArrayList` menggunakan Aspose.Cells?**
-- **Egy**:Ya, Aspose.Cells mendukung berbagai jenis koleksi seperti `List<T>`, array, dan lainnya. Lihat dokumentasi untuk metode tertentu.
+**Q1: Dapatkah saya mengimpor jenis koleksi lain selain `ArrayList` menggunakan Aspose.Cells?**  
+**Egy**:Ya, Aspose.Cells mendukung berbagai jenis koleksi seperti `List<T>`, array, dan lainnya. Lihat dokumentasi untuk metode tertentu.
 
-**Q2: Bagaimana jika file Excel saya sudah berisi data di lembar kerja target?**
-- **Egy**A `ImportArrayList` metode ini akan menimpa data yang ada mulai dari baris dan kolom yang Anda tentukan.
+**Q2: Bagaimana jika file Excel saya sudah berisi data di lembar kerja target?**  
+**Egy**A `ImportArrayList` metode ini akan menimpa data yang ada mulai dari baris dan kolom yang Anda tentukan.
 
-**Q3: Bagaimana cara menangani nilai null saat mengimpor `ArrayList`?**
-- **Egy**: Nilai null diimpor sebagai sel kosong. Anda dapat mengelolanya dengan melakukan pra-pemrosesan daftar untuk mengganti null dengan nilai default jika perlu.
+**Q3: Bagaimana cara menangani nilai null saat mengimpor `ArrayList`?**  
+**Egy**: Nilai null diimpor sebagai sel kosong. Anda dapat mengelolanya dengan melakukan pra-pemrosesan daftar untuk mengganti null dengan nilai default jika perlu.
 
-**Q4: Dapatkah saya mengimpor data secara horizontal, bukan vertikal?**
-- **Egy**: Ya, atur parameter terakhir di `ImportArrayList` hogy `false`.
+**Q4: Dapatkah saya mengimpor data secara horizontal, bukan vertikal?**  
+**Egy**: Ya, atur parameter terakhir di `ImportArrayList` hogy `false`.
 
-**Q5: Apa saja praktik terbaik untuk menggunakan Aspose.Cells dalam aplikasi .NET?**
-- **Egy**: Memanfaatkan teknik manajemen memori seperti membuang objek saat selesai dan mengeksplorasi opsi penyetelan kinerja dalam pustaka.
+**Q5: Apa saja praktik terbaik untuk menggunakan Aspose.Cells dalam aplikasi .NET?**  
+**Egy**: Memanfaatkan teknik manajemen memori seperti membuang objek saat selesai dan mengeksplorasi opsi penyetelan kinerja dalam pustaka.
 
 ## Erőforrás
 

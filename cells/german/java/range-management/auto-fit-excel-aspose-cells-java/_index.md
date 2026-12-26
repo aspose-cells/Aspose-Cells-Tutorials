@@ -149,20 +149,20 @@ Erwägen Sie als nächste Schritte, andere Funktionen von Aspose.Cells zu erkund
 
 ## FAQ-Bereich
 
-**F1: Kann ich Aspose.Cells mit Java 11 verwenden?**
-- Ja, Aspose.Cells unterstützt alle aktuellen Versionen von JDK, einschließlich 11 und höher.
+**F1: Kann ich Aspose.Cells mit Java 11 verwenden?**  
+Ja, Aspose.Cells unterstützt alle aktuellen Versionen von JDK, einschließlich 11 und höher.
 
-**F2: Was ist, wenn mein HTML Bilder enthält?**
-- Aspose.Cells verarbeitet hauptsächlich Textdaten. Bei komplexem HTML empfiehlt sich eine Vorverarbeitung, um reine Textinhalte zu extrahieren.
+**F2: Was ist, wenn mein HTML Bilder enthält?**  
+Aspose.Cells verarbeitet hauptsächlich Textdaten. Bei komplexem HTML empfiehlt sich eine Vorverarbeitung, um reine Textinhalte zu extrahieren.
 
-**F3: Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-- Nutzen Sie die in der Bibliothek verfügbaren Einstellungen zur Speicheroptimierung, um die Ressourcennutzung effektiv zu verwalten.
+**F3: Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Nutzen Sie die in der Bibliothek verfügbaren Einstellungen zur Speicheroptimierung, um die Ressourcennutzung effektiv zu verwalten.
 
-**F4: Gibt es eine Begrenzung für die Anzahl der Zeilen/Spalten, die ich automatisch anpassen kann?**
-- Obwohl keine expliziten Zeilen-/Spaltenbeschränkungen bestehen, kann es bei übermäßig großen Tabellen zu Leistungseinbußen kommen. 
+**F4: Gibt es eine Begrenzung für die Anzahl der Zeilen/Spalten, die ich automatisch anpassen kann?**  
+Obwohl keine expliziten Zeilen-/Spaltenbeschränkungen bestehen, kann es bei übermäßig großen Tabellen zu Leistungseinbußen kommen. 
 
-**F5: Kann ich das Erscheinungsbild von Zellen weiter anpassen?**
-- Absolut! Aspose.Cells bietet umfangreiche Gestaltungsmöglichkeiten für Schriftarten, Farben, Rahmen und mehr.
+**F5: Kann ich das Erscheinungsbild von Zellen weiter anpassen?**  
+Absolut! Aspose.Cells bietet umfangreiche Gestaltungsmöglichkeiten für Schriftarten, Farben, Rahmen und mehr.
 
 ## Ressourcen
 

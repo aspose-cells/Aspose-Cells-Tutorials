@@ -119,20 +119,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách truy cập c�
 Thử nghiệm các thao tác bảng tính khác nhau để nâng cao ứng dụng của bạn và khám phá các chức năng khác do Aspose.Cells cung cấp.
 
 ## Phần Câu hỏi thường gặp
-**1. Làm thế nào để cài đặt Aspose.Cells cho một dự án không phải Maven?**
-- Tải xuống các tệp JAR trực tiếp từ [Trang tải xuống Aspose](https://releases.aspose.com/cells/java/) và thêm chúng vào đường dẫn xây dựng dự án của bạn.
 
-**2. Tôi có thể sử dụng Aspose.Cells với Java 8 không?**
-- Có, nó tương thích với Java 8 và các phiên bản mới hơn.
+**1. Làm thế nào để cài đặt Aspose.Cells cho một dự án không phải Maven?**  
+Tải xuống các tệp JAR trực tiếp từ [Trang tải xuống Aspose](https://releases.aspose.com/cells/java/) và thêm chúng vào đường dẫn xây dựng dự án của bạn.
 
-**3. Nếu tên bảng tính của tôi chứa khoảng trắng hoặc ký tự đặc biệt thì sao?**
-- Đảm bảo tên trang tính trong mã phải khớp chính xác, bao gồm cả khoảng trắng hoặc ký tự đặc biệt.
+**2. Tôi có thể sử dụng Aspose.Cells với Java 8 không?**  
+Có, nó tương thích với Java 8 và các phiên bản mới hơn.
 
-**4. Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-- Sử dụng các tính năng của Aspose.Cells như tải chọn lọc để chỉ làm việc với các phần cần thiết của bảng tính tại một thời điểm.
+**3. Nếu tên bảng tính của tôi chứa khoảng trắng hoặc ký tự đặc biệt thì sao?**  
+Đảm bảo tên trang tính trong mã phải khớp chính xác, bao gồm cả khoảng trắng hoặc ký tự đặc biệt.
 
-**5. Có hỗ trợ nhiều định dạng Excel khác nhau không (ví dụ: .xlsx, .xls)?**
-- Có, Aspose.Cells hỗ trợ nhiều định dạng tệp Excel bao gồm .xls và .xlsx.
+**4. Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các tính năng của Aspose.Cells như tải chọn lọc để chỉ làm việc với các phần cần thiết của bảng tính tại một thời điểm.
+
+**5. Có hỗ trợ nhiều định dạng Excel khác nhau không (ví dụ: .xlsx, .xls)?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng tệp Excel bao gồm .xls và .xlsx.
 
 ## Tài nguyên
 Để biết thêm thông tin chi tiết và tài liệu:

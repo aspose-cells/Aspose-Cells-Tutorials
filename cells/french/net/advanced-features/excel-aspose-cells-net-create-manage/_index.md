@@ -114,16 +114,22 @@ Lors du traitement de fichiers Excel volumineux :
 En suivant ce guide, vous avez appris à créer et gérer des fichiers Excel avec Aspose.Cells pour .NET. Ces compétences sont essentielles pour automatiser et rationaliser vos tâches Excel. Pour approfondir votre expertise, explorez les fonctionnalités supplémentaires d'Aspose.Cells, telles que le calcul de formules et la génération de graphiques.
 Les prochaines étapes incluent l’expérimentation de manipulations de données plus complexes ou l’intégration d’Aspose.Cells dans des projets plus vastes pour exploiter pleinement ses capacités.
 ## Section FAQ
-**Q1 : Puis-je utiliser Aspose.Cells pour les fichiers Excel .xls et .xlsx ?**
-- Oui, Aspose.Cells prend en charge les deux formats de manière transparente.
-**Q2 : Existe-t-il une limite au nombre de feuilles de calcul dans un fichier Excel avec Aspose.Cells ?**
-- La bibliothèque peut gérer efficacement un grand nombre de feuilles de calcul ; cependant, les limites pratiques dépendent des ressources du système.
-**Q3 : Comment gérer les erreurs lors de l’enregistrement des fichiers ?**
-- Implémentez des blocs try-catch pour gérer les exceptions lors des opérations sur les fichiers.
-**Q4 : Quels sont les avantages de l’utilisation d’Aspose.Cells par rapport aux bibliothèques Excel intégrées ?**
-- Aspose.Cells offre un ensemble de fonctionnalités plus riche, de meilleures performances et une compatibilité multiplateforme.
-**Q5 : Puis-je modifier des fichiers Excel existants sans les réécrire à partir de zéro ?**
-- Absolument ! Vous pouvez ouvrir un classeur existant et modifier directement son contenu.
+
+**Q1: Puis-je utiliser Aspose.Cells pour les fichiers Excel .xls et .xlsx ?**  
+Oui, Aspose.Cells prend en charge les deux formats de manière transparente.
+
+**Q2: Existe-t-il une limite au nombre de feuilles de calcul dans un fichier Excel avec Aspose.Cells ?**  
+La bibliothèque peut gérer efficacement un grand nombre de feuilles de calcul ; cependant, les limites pratiques dépendent des ressources du système.
+
+**Q3: Comment gérer les erreurs lors de l’enregistrement des fichiers ?**  
+Implémentez des blocs try-catch pour gérer les exceptions lors des opérations sur les fichiers.
+
+**Q4: Quels sont les avantages de l’utilisation d’Aspose.Cells par rapport aux bibliothèques Excel intégrées ?**  
+Aspose.Cells offre un ensemble de fonctionnalités plus riche, de meilleures performances et une compatibilité multiplateforme.
+
+**Q5: Puis-je modifier des fichiers Excel existants sans les réécrire à partir de zéro ?**  
+Absolument ! Vous pouvez ouvrir un classeur existant et modifier directement son contenu.
+
 ## Ressources
 Pour plus d'informations sur Aspose.Cells pour .NET :
 - **Documentation**: [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

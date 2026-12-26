@@ -115,20 +115,21 @@ To optimize the performance of Aspose.Cells:
 By now, you should have a clear understanding of how to read threaded comments in Excel using Aspose.Cells for .NET. This capability can streamline your workflows and enhance collaboration efficiency. For further exploration, consider diving into other features offered by Aspose.Cells or integrating it with other systems like databases or web applications.
 
 ## FAQ Section
-**Q1: What is a threaded comment in Excel?**
-- A threaded comment allows users to engage in discussions on a single cell, providing an organized way to track feedback and suggestions.
 
-**Q2: How do I install Aspose.Cells for .NET?**
-- Install using the .NET CLI or Package Manager as shown above. You can also download it from [Aspose's release page](https://releases.aspose.com/cells/net/).
+**Q1: What is a threaded comment in Excel?**  
+A threaded comment allows users to engage in discussions on a single cell, providing an organized way to track feedback and suggestions.
 
-**Q3: Do I need a license to use Aspose.Cells?**
-- A free trial is available, but for full functionality without limitations, you'll need a temporary or purchased license.
+**Q2: How do I install Aspose.Cells for .NET?**  
+Install using the .NET CLI or Package Manager as shown above. You can also download it from [Aspose's release page](https://releases.aspose.com/cells/net/).
 
-**Q4: Can I read comments from multiple cells simultaneously?**
-- Yes, by iterating over the desired range of cells and fetching threaded comments for each.
+**Q3: Do I need a license to use Aspose.Cells?**  
+A free trial is available, but for full functionality without limitations, you'll need a temporary or purchased license.
 
-**Q5: What are some common issues when reading Excel files with Aspose.Cells?**
-- Ensure the file path is correct and handle exceptions gracefully to manage scenarios where a worksheet or comment might not exist.
+**Q4: Can I read comments from multiple cells simultaneously?**  
+Yes, by iterating over the desired range of cells and fetching threaded comments for each.
+
+**Q5: What are some common issues when reading Excel files with Aspose.Cells?**  
+Ensure the file path is correct and handle exceptions gracefully to manage scenarios where a worksheet or comment might not exist.
 
 ## Resources
 - **Documentation:** [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)

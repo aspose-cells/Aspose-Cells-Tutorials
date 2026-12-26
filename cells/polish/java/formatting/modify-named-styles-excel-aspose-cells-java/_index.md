@@ -141,20 +141,21 @@ Nauczyłeś się, jak automatyzować modyfikowanie nazwanych stylów w programie
 Poznaj inne funkcje Aspose.Cells, takie jak tworzenie wykresów lub obsługa złożonych manipulacji danymi, aby jeszcze bardziej udoskonalić swoje aplikacje. Spróbuj wdrożyć to rozwiązanie już dziś i zobacz, jak może ono usprawnić Twoje zadania związane z programem Excel!
 
 ## Sekcja FAQ
-**1. Jaka jest minimalna wersja JDK wymagana do korzystania z Aspose.Cells?**
-- Potrzebny jest JDK 8 lub nowszy.
 
-**2. Czy mogę modyfikować style w plikach Excela bez konieczności ich ręcznego otwierania?**
-- Tak, Aspose.Cells pozwala na programowe modyfikacje bezpośrednio w aplikacjach Java.
+**1. Jaka jest minimalna wersja JDK wymagana do korzystania z Aspose.Cells?**  
+Potrzebny jest JDK 8 lub nowszy.
 
-**3. Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-- Stosuj efektywne techniki przetwarzania danych i uwzględnij najlepsze praktyki zarządzania pamięcią.
+**2. Czy mogę modyfikować style w plikach Excela bez konieczności ich ręcznego otwierania?**  
+Tak, Aspose.Cells pozwala na programowe modyfikacje bezpośrednio w aplikacjach Java.
 
-**4. Jakiego kodu formatu liczb należy użyć dla wartości walutowych w programie Excel, korzystając z Aspose.Cells?**
-- W przypadku waluty w dolarach amerykańskich można użyć wstępnie zdefiniowanego kodu formatu `9` (np, `$#,##0.00`).
+**3. Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Stosuj efektywne techniki przetwarzania danych i uwzględnij najlepsze praktyki zarządzania pamięcią.
 
-**5. Czy istnieje możliwość wypróbowania Aspose.Cells bez konieczności natychmiastowego zakupu?**
-- Tak, pobierz bezpłatną licencję próbną lub uzyskaj tymczasową licencję w celu oceny.
+**4. Jakiego kodu formatu liczb należy użyć dla wartości walutowych w programie Excel, korzystając z Aspose.Cells?**  
+W przypadku waluty w dolarach amerykańskich można użyć wstępnie zdefiniowanego kodu formatu `9` (np, `$#,##0.00`).
+
+**5. Czy istnieje możliwość wypróbowania Aspose.Cells bez konieczności natychmiastowego zakupu?**  
+Tak, pobierz bezpłatną licencję próbną lub uzyskaj tymczasową licencję w celu oceny.
 
 ## Zasoby
 Dowiedz się więcej, korzystając z poniższych zasobów:

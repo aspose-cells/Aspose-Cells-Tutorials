@@ -138,20 +138,20 @@ Spróbuj zastosować zdobytą wiedzę, tworząc dostosowany do Twoich potrzeb sk
 
 ## Sekcja FAQ
 
-**P1: Jak zainstalować Aspose.Cells dla Java?**
-- Użyj Maven lub Gradle, aby dodać zależność zgodnie ze szczegółowym opisem w sekcji dotyczącej wymagań wstępnych.
+**P1: Jak zainstalować Aspose.Cells dla Java?**  
+Użyj Maven lub Gradle, aby dodać zależność zgodnie ze szczegółowym opisem w sekcji dotyczącej wymagań wstępnych.
 
-**P2: Czy mogę używać tej biblioteki z innymi językami programowania?**
-- Tak, Aspose oferuje podobne biblioteki dla .NET, C++ i innych. Sprawdź ich dokumentację.
+**P2: Czy mogę używać tej biblioteki z innymi językami programowania?**  
+Tak, Aspose oferuje podobne biblioteki dla .NET, C++ i innych. Sprawdź ich dokumentację.
 
-**P3: Jakie są najczęstsze problemy przy stylizowaniu komórek?**
-- Upewnij się, że style zostaną zastosowane po ustawieniu wartości komórek, aby zapobiec nadpisaniu zmian.
+**P3: Jakie są najczęstsze problemy przy stylizowaniu komórek?**  
+Upewnij się, że style zostaną zastosowane po ustawieniu wartości komórek, aby zapobiec nadpisaniu zmian.
 
-**P4: W jaki sposób mogę zautomatyzować raporty programu Excel za pomocą języka Java?**
-- Wykorzystaj Aspose.Cells do odczytywania danych z baz danych lub interfejsów API, nadawania im stylu i przesyłania danych do programu Excel.
+**P4: W jaki sposób mogę zautomatyzować raporty programu Excel za pomocą języka Java?**  
+Wykorzystaj Aspose.Cells do odczytywania danych z baz danych lub interfejsów API, nadawania im stylu i przesyłania danych do programu Excel.
 
-**P5: Gdzie mogę znaleźć bardziej zaawansowane funkcje Aspose.Cells?**
-- Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+**P5: Gdzie mogę znaleźć bardziej zaawansowane funkcje Aspose.Cells?**  
+Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 
 ## Zasoby
 Aby uzyskać dalsze informacje i zasoby, sprawdź:

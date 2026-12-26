@@ -141,20 +141,20 @@ Next steps include exploring more advanced features of Aspose.Cells or integrati
 
 ## FAQ Section
 
-**Q1: How do I handle large CSV files with Aspose.Cells?**
-- Use `LoadFilter` to load only necessary data, reducing memory usage.
+**Q1: How do I handle large CSV files with Aspose.Cells?**  
+Use `LoadFilter` to load only necessary data, reducing memory usage.
 
-**Q2: Can I customize delimiter settings for different CSV formats?**
-- Yes, set the `Separator` property in `TxtLoadOptions`.
+**Q2: Can I customize delimiter settings for different CSV formats?**  
+Yes, set the `Separator` property in `TxtLoadOptions`.
 
-**Q3: What if my CSV file has mixed delimiters?**
-- Standardize your CSV format or preprocess it before loading.
+**Q3: What if my CSV file has mixed delimiters?**  
+Standardize your CSV format or preprocess it before loading.
 
-**Q4: How do I obtain a temporary license for Aspose.Cells?**
-- Visit [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).
+**Q4: How do I obtain a temporary license for Aspose.Cells?**  
+Visit [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).
 
-**Q5: Where can I find more examples and documentation?**
-- Explore the official [Aspose Documentation](https://reference.aspose.com/cells/net/).
+**Q5: Where can I find more examples and documentation?**  
+Explore the official [Aspose Documentation](https://reference.aspose.com/cells/net/).
 
 ## Resources
 

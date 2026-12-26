@@ -138,20 +138,20 @@ Sẵn sàng thử nghiệm các kỹ năng mới của bạn chưa? Hãy thử �
 
 ## Phần Câu hỏi thường gặp (H2)
 
-**Q1: Tôi có thể nhập các loại bộ sưu tập khác ngoài `ArrayList` sử dụng Aspose.Cells?**
-- **MỘT**: Có, Aspose.Cells hỗ trợ nhiều loại bộ sưu tập khác nhau như `List<T>`, mảng và nhiều hơn nữa. Tham khảo tài liệu để biết các phương pháp cụ thể.
+**Tôi có thể nhập các loại bộ sưu tập khác ngoài `ArrayList` sử dụng Aspose.Cells?**  
+**MỘT**: Có, Aspose.Cells hỗ trợ nhiều loại bộ sưu tập khác nhau như `List<T>`, mảng và nhiều hơn nữa. Tham khảo tài liệu để biết các phương pháp cụ thể.
 
-**Câu hỏi 2: Nếu tệp Excel của tôi đã chứa dữ liệu trong bảng tính đích thì sao?**
-- **MỘT**: Các `ImportArrayList` phương pháp này sẽ ghi đè lên dữ liệu hiện có bắt đầu từ hàng và cột bạn chỉ định.
+**Câu hỏi 2: Nếu tệp Excel của tôi đã chứa dữ liệu trong bảng tính đích thì sao?**  
+**MỘT**: Các `ImportArrayList` phương pháp này sẽ ghi đè lên dữ liệu hiện có bắt đầu từ hàng và cột bạn chỉ định.
 
-**Q3: Làm thế nào để xử lý các giá trị null khi nhập một `ArrayList`?**
-- **MỘT**: Giá trị Null được nhập dưới dạng ô trống. Bạn có thể quản lý điều này bằng cách xử lý trước danh sách của mình để thay thế giá trị null bằng giá trị mặc định nếu cần.
+**Làm thế nào để xử lý các giá trị null khi nhập một `ArrayList`?**  
+**MỘT**: Giá trị Null được nhập dưới dạng ô trống. Bạn có thể quản lý điều này bằng cách xử lý trước danh sách của mình để thay thế giá trị null bằng giá trị mặc định nếu cần.
 
-**Câu hỏi 4: Tôi có thể nhập dữ liệu theo chiều ngang thay vì theo chiều dọc không?**
-- **MỘT**: Có, đặt tham số cuối cùng trong `ImportArrayList` ĐẾN `false`.
+**Câu hỏi 4: Tôi có thể nhập dữ liệu theo chiều ngang thay vì theo chiều dọc không?**  
+**MỘT**: Có, đặt tham số cuối cùng trong `ImportArrayList` ĐẾN `false`.
 
-**Câu hỏi 5: Một số biện pháp tốt nhất để sử dụng Aspose.Cells trong các ứng dụng .NET là gì?**
-- **MỘT**:Sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ các đối tượng khi thực hiện xong và khám phá các tùy chọn điều chỉnh hiệu suất trong thư viện.
+**Câu hỏi 5: Một số biện pháp tốt nhất để sử dụng Aspose.Cells trong các ứng dụng .NET là gì?**  
+**MỘT**:Sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ các đối tượng khi thực hiện xong và khám phá các tùy chọn điều chỉnh hiệu suất trong thư viện.
 
 ## Tài nguyên
 

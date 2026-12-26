@@ -205,14 +205,14 @@ Chúng tôi khuyến khích bạn triển khai các giải pháp này vào dự 
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi phải xử lý nhiều hộp kiểm như thế nào?**
-- Thêm nhiều hộp kiểm bằng cách gọi `add` phương pháp với các vị trí khác nhau cho mỗi hộp kiểm, sau đó quản lý chúng thông qua chỉ mục của chúng.
+**Câu hỏi 1: Tôi phải xử lý nhiều hộp kiểm như thế nào?**  
+Thêm nhiều hộp kiểm bằng cách gọi `add` phương pháp với các vị trí khác nhau cho mỗi hộp kiểm, sau đó quản lý chúng thông qua chỉ mục của chúng.
 
-**Câu hỏi 2: Có thể sử dụng Aspose.Cells cho các tệp Excel lớn không?**
-- Có, Aspose.Cells được tối ưu hóa để xử lý hiệu quả các sổ làm việc lớn. Sử dụng các kỹ thuật tối ưu hóa bộ nhớ và luồng khi cần.
+**Câu hỏi 2: Có thể sử dụng Aspose.Cells cho các tệp Excel lớn không?**  
+Có, Aspose.Cells được tối ưu hóa để xử lý hiệu quả các sổ làm việc lớn. Sử dụng các kỹ thuật tối ưu hóa bộ nhớ và luồng khi cần.
 
-**Câu hỏi 3: Tôi có thể lưu sổ làm việc của mình ở định dạng tệp nào khi sử dụng Aspose.Cells?**
-- Aspose.Cells hỗ trợ nhiều định dạng tệp Excel bao gồm XLS, XLSX, CSV, PDF, v.v.
+**Câu hỏi 3: Tôi có thể lưu sổ làm việc của mình ở định dạng tệp nào khi sử dụng Aspose.Cells?**  
+Aspose.Cells hỗ trợ nhiều định dạng tệp Excel bao gồm XLS, XLSX, CSV, PDF, v.v.
 
-**Câu hỏi 4: Làm thế nào để quản lý hộp kiểm trong sổ làm việc được chia sẻ?**
-- Đảm bảo quyền thích hợp và cân nhắc khóa các ô cụ thể để ngăn ngừa những thay đổi không mong muốn khi sử dụng hộp kiểm trong môi trường dùng chung.
+**Câu hỏi 4: Làm thế nào để quản lý hộp kiểm trong sổ làm việc được chia sẻ?**  
+Đảm bảo quyền thích hợp và cân nhắc khóa các ô cụ thể để ngăn ngừa những thay đổi không mong muốn khi sử dụng hộp kiểm trong môi trường dùng chung.

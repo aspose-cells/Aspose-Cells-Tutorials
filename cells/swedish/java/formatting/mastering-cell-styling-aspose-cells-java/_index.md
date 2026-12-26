@@ -138,20 +138,20 @@ Försök att implementera det du har lärt dig genom att skapa en arbetsbok som 
 
 ## FAQ-sektion
 
-**F1: Hur installerar jag Aspose.Cells för Java?**
-- Använd Maven eller Gradle för att lägga till beroendet, enligt beskrivningen i avsnittet om förutsättningar.
+**F1: Hur installerar jag Aspose.Cells för Java?**  
+Använd Maven eller Gradle för att lägga till beroendet, enligt beskrivningen i avsnittet om förutsättningar.
 
-**F2: Kan jag använda det här biblioteket med andra programmeringsspråk?**
-- Ja, Aspose erbjuder liknande bibliotek för .NET, C++ och mer. Kontrollera deras dokumentation.
+**F2: Kan jag använda det här biblioteket med andra programmeringsspråk?**  
+Ja, Aspose erbjuder liknande bibliotek för .NET, C++ och mer. Kontrollera deras dokumentation.
 
-**F3: Vilka är några vanliga problem när man utformar celler?**
-- Se till att stilar tillämpas efter att cellvärden har angetts för att förhindra att ändringar skrivs över.
+**F3: Vilka är några vanliga problem när man utformar celler?**  
+Se till att stilar tillämpas efter att cellvärden har angetts för att förhindra att ändringar skrivs över.
 
-**F4: Hur kan jag automatisera Excel-rapporter med Java?**
-- Använd Aspose.Cells för att läsa data från databaser eller API:er, formatera dem och mata ut dem till Excel.
+**F4: Hur kan jag automatisera Excel-rapporter med Java?**  
+Använd Aspose.Cells för att läsa data från databaser eller API:er, formatera dem och mata ut dem till Excel.
 
-**F5: Var kan jag hitta mer avancerade funktioner i Aspose.Cells?**
-- Besök den officiella [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för detaljerade guider och API-referenser.
+**F5: Var kan jag hitta mer avancerade funktioner i Aspose.Cells?**  
+Besök den officiella [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för detaljerade guider och API-referenser.
 
 ## Resurser
 För ytterligare läsning och resurser, se:

@@ -173,20 +173,20 @@ Gotowy, aby zacząć wdrażać to w swoich projektach? Zanurz się głębiej w d
 
 ## Sekcja FAQ
 
-**P1: Jak zainstalować Aspose.Cells dla .NET?**
-- Aby dodać Aspose.Cells do projektu, użyj Menedżera pakietów NuGet lub poleceń .NET CLI.
+**P1: Jak zainstalować Aspose.Cells dla .NET?**  
+Aby dodać Aspose.Cells do projektu, użyj Menedżera pakietów NuGet lub poleceń .NET CLI.
 
-**P2: Czy mogę używać Aspose.Cells bez licencji?**
-- Tak, ale napotkasz ograniczenia. Rozważ złożenie wniosku o tymczasową licencję na pełny dostęp podczas rozwoju.
+**P2: Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale napotkasz ograniczenia. Rozważ złożenie wniosku o tymczasową licencję na pełny dostęp podczas rozwoju.
 
-**P3: Jakie typy wykresów można utworzyć za pomocą Aspose.Cells?**
-- Obsługuje różne wykresy, takie jak kołowy, słupkowy, liniowy, punktowy itp., z rozbudowanymi opcjami dostosowywania.
+**P3: Jakie typy wykresów można utworzyć za pomocą Aspose.Cells?**  
+Obsługuje różne wykresy, takie jak kołowy, słupkowy, liniowy, punktowy itp., z rozbudowanymi opcjami dostosowywania.
 
-**P4: Jak mogę dostosować wygląd moich wykresów?**
-- Użyj właściwości takich jak `Chart.Style`, `PlotArea.Area.ForegroundColor`i ustawienia znaczników danych, aby spersonalizować wykresy.
+**P4: Jak mogę dostosować wygląd moich wykresów?**  
+Użyj właściwości takich jak `Chart.Style`, `PlotArea.Area.ForegroundColor`i ustawienia znaczników danych, aby spersonalizować wykresy.
 
-**P5: Jakie typowe problemy występują podczas korzystania z Aspose.Cells do tworzenia wykresów?**
-- Typowe problemy obejmują nieprawidłowe odwołania do zakresów danych lub błędne konfiguracje stylów. Upewnij się, że wszystkie zakresy i style są poprawnie ustawione w kodzie.
+**P5: Jakie typowe problemy występują podczas korzystania z Aspose.Cells do tworzenia wykresów?**  
+Typowe problemy obejmują nieprawidłowe odwołania do zakresów danych lub błędne konfiguracje stylów. Upewnij się, że wszystkie zakresy i style są poprawnie ustawione w kodzie.
 
 ## Zasoby
 

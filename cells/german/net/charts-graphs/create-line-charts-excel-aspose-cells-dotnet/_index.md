@@ -173,20 +173,20 @@ Bereit, dies in Ihren Projekten zu implementieren? Tauchen Sie tiefer in die Dok
 
 ## FAQ-Bereich
 
-**F1: Wie installiere ich Aspose.Cells für .NET?**
-- Verwenden Sie den NuGet Package Manager oder .NET CLI-Befehle, um Aspose.Cells zu Ihrem Projekt hinzuzufügen.
+**F1: Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie den NuGet Package Manager oder .NET CLI-Befehle, um Aspose.Cells zu Ihrem Projekt hinzuzufügen.
 
-**F2: Kann ich Aspose.Cells ohne Lizenz verwenden?**
-- Ja, allerdings werden Sie auf Einschränkungen stoßen. Erwägen Sie die Beantragung einer temporären Lizenz für den vollständigen Zugriff während der Entwicklung.
+**F2: Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings werden Sie auf Einschränkungen stoßen. Erwägen Sie die Beantragung einer temporären Lizenz für den vollständigen Zugriff während der Entwicklung.
 
-**F3: Welche Diagrammtypen kann Aspose.Cells erstellen?**
-- Es unterstützt verschiedene Diagramme wie Kreis-, Balken-, Linien-, Streudiagramme usw. mit umfangreichen Anpassungsoptionen.
+**F3: Welche Diagrammtypen kann Aspose.Cells erstellen?**  
+Es unterstützt verschiedene Diagramme wie Kreis-, Balken-, Linien-, Streudiagramme usw. mit umfangreichen Anpassungsoptionen.
 
-**F4: Wie passe ich das Aussehen meiner Diagramme an?**
-- Verwenden Sie Eigenschaften wie `Chart.Style`, `PlotArea.Area.ForegroundColor`, und Datenmarkierungseinstellungen, um Ihre Diagramme zu personalisieren.
+**F4: Wie passe ich das Aussehen meiner Diagramme an?**  
+Verwenden Sie Eigenschaften wie `Chart.Style`, `PlotArea.Area.ForegroundColor`, und Datenmarkierungseinstellungen, um Ihre Diagramme zu personalisieren.
 
-**F5: Welche häufigen Probleme treten bei der Verwendung von Aspose.Cells zur Diagrammerstellung auf?**
-- Häufige Probleme sind falsche Datenbereichsreferenzen oder falsche Stilkonfigurationen. Stellen Sie sicher, dass alle Bereiche und Stile im Code korrekt festgelegt sind.
+**F5: Welche häufigen Probleme treten bei der Verwendung von Aspose.Cells zur Diagrammerstellung auf?**  
+Häufige Probleme sind falsche Datenbereichsreferenzen oder falsche Stilkonfigurationen. Stellen Sie sicher, dass alle Bereiche und Stile im Code korrekt festgelegt sind.
 
 ## Ressourcen
 

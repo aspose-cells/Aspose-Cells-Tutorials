@@ -114,20 +114,21 @@ Seguendo questa guida, hai imparato come convertire in modo efficiente file Exce
 Prova a sperimentare diverse configurazioni all'interno `PdfSaveOptions` per adattare l'output alle tue esigenze.
 
 ## Sezione FAQ
-**D1: Cosa succede se riscontro un errore di licenza?**
-- Assicurati di aver configurato correttamente il file di licenza. Scarica una licenza temporanea se necessario. [Qui](https://purchase.aspose.com/temporary-license/).
 
-**D2: Questo processo è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**
-- Sì, ma le prestazioni possono variare in base alle risorse di sistema. Si consiglia di ottimizzare la cartella di lavoro prima della conversione.
+**D1: Cosa succede se riscontro un errore di licenza?**  
+Assicurati di aver configurato correttamente il file di licenza. Scarica una licenza temporanea se necessario. [Qui](https://purchase.aspose.com/temporary-license/).
 
-**D3: Come posso modificare ulteriormente l'aspetto del PDF di output?**
-- Esplora altre proprietà in `PdfSaveOptions` per personalizzazioni avanzate come l'impostazione dei margini e degli orientamenti della pagina.
+**D2: Questo processo è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**  
+Sì, ma le prestazioni possono variare in base alle risorse di sistema. Si consiglia di ottimizzare la cartella di lavoro prima della conversione.
 
-**D4: È possibile convertire solo fogli specifici in PDF?**
-- Sì, è possibile selezionare fogli di lavoro specifici accedendovi tramite la raccolta di fogli della cartella di lavoro prima di salvare.
+**D3: Come posso modificare ulteriormente l'aspetto del PDF di output?**  
+Esplora altre proprietà in `PdfSaveOptions` per personalizzazioni avanzate come l'impostazione dei margini e degli orientamenti della pagina.
 
-**D5: Dove posso trovare una documentazione più dettagliata sulle funzionalità di Aspose.Cells?**
-- Visita [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per guide complete e riferimenti API.
+**D4: È possibile convertire solo fogli specifici in PDF?**  
+Sì, è possibile selezionare fogli di lavoro specifici accedendovi tramite la raccolta di fogli della cartella di lavoro prima di salvare.
+
+**D5: Dove posso trovare una documentazione più dettagliata sulle funzionalità di Aspose.Cells?**  
+Visita [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per guide complete e riferimenti API.
 
 ## Risorse
 - **Documentazione**: Esplora tutte le funzionalità e i metodi su [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).

@@ -156,20 +156,20 @@ Bereit, tiefer einzutauchen? Versuchen Sie, diese Techniken noch heute in Ihren 
 
 ## FAQ-Bereich
 
-**Frage 1:** Wie wende ich Fettformatierung auf Zellen an?
-- **A:** Verwenden `style.Font.IsBold = true;` bevor Sie den Stil mit `cell.SetStyle(style);`.
+**Wie wende ich Fettformatierung auf Zellen an?**  
+Verwenden `style.Font.IsBold = true;` bevor Sie den Stil mit `cell.SetStyle(style);`.
 
-**Frage 2:** Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?
-- **A:** Ja, es ist auf Leistung optimiert. Bei sehr großen Datensätzen sollten Sie jedoch die Verarbeitung in Blöcken in Betracht ziehen.
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, es ist auf Leistung optimiert. Bei sehr großen Datensätzen sollten Sie jedoch die Verarbeitung in Blöcken in Betracht ziehen.
 
-**Frage 3:** In welchen Formaten kann ich meine Arbeitsmappe speichern?
-- **A:** Sie können in mehreren Formaten speichern, einschließlich `.xls`, `.xlsx`und andere. Siehe `SaveFormat` Optionen.
+**In welchen Formaten kann ich meine Arbeitsmappe speichern?**  
+Sie können in mehreren Formaten speichern, einschließlich `.xls`, `.xlsx`und andere. Siehe `SaveFormat` Optionen.
 
-**Frage 4:** Gibt es eine Möglichkeit, Excel zu automatisieren, ohne Microsoft Office zu installieren?
-- **A:** Absolut, Aspose.Cells ist für Serverumgebungen konzipiert, in denen Office möglicherweise nicht installiert ist.
+**Gibt es eine Möglichkeit, Excel zu automatisieren, ohne Microsoft Office zu installieren?**  
+Absolut, Aspose.Cells ist für Serverumgebungen konzipiert, in denen Office möglicherweise nicht installiert ist.
 
-**F5:** Wie behebe ich häufige Fehler mit Dateipfaden?
-- **A:** Stellen Sie sicher, dass Ihre Verzeichnispfade korrekt und zugänglich sind. Verwenden Sie `Path.Combine` zuverlässige Wege zu konstruieren.
+**Wie behebe ich häufige Fehler mit Dateipfaden?**  
+Stellen Sie sicher, dass Ihre Verzeichnispfade korrekt und zugänglich sind. Verwenden Sie `Path.Combine` zuverlässige Wege zu konstruieren.
 
 ## Ressourcen
 

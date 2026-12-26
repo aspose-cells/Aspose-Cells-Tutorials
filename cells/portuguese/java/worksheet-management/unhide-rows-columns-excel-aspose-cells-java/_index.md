@@ -209,17 +209,17 @@ Os próximos passos incluem explorar mais recursos do Aspose.Cells e integrá-lo
 
 ## Seção de perguntas frequentes
 
-**P1: Quais são os pré-requisitos para usar o Aspose.Cells no meu projeto?**
-- Você precisa ter o Java instalado na sua máquina, juntamente com a configuração do Maven ou Gradle para gerenciamento de dependências.
+**Quais são os pré-requisitos para usar o Aspose.Cells no meu projeto?**  
+Você precisa ter o Java instalado na sua máquina, juntamente com a configuração do Maven ou Gradle para gerenciamento de dependências.
 
-**P2: Como lidar com várias planilhas ao exibir linhas/colunas?**
-- Use um loop para iterar em todas as planilhas se quiser aplicar alterações em várias planilhas.
+**Como lidar com várias planilhas ao exibir linhas/colunas?**  
+Use um loop para iterar em todas as planilhas se quiser aplicar alterações em várias planilhas.
 
-**Q3: Posso personalizar ainda mais as alturas das linhas e as larguras das colunas?**
-- Sim, o Aspose.Cells fornece métodos para ajustar dimensões dinamicamente com base no conteúdo.
+**Posso personalizar ainda mais as alturas das linhas e as larguras das colunas?**  
+Sim, o Aspose.Cells fornece métodos para ajustar dimensões dinamicamente com base no conteúdo.
 
-**T4: Quais são as limitações do uso do Aspose.Cells para Java?**
-- Embora altamente capaz, ele pode ter restrições de desempenho com arquivos Excel extremamente grandes.
+**Quais são as limitações do uso do Aspose.Cells para Java?**  
+Embora altamente capaz, ele pode ter restrições de desempenho com arquivos Excel extremamente grandes.
 
-**P5: Como posso solucionar problemas comuns ao trabalhar com o Aspose.Cells?**
-- Consulte seus [documentação](https://reference.aspose.com/cells/java) e fóruns da comunidade para suporte.
+**Como posso solucionar problemas comuns ao trabalhar com o Aspose.Cells?**  
+Consulte seus [documentação](https://reference.aspose.com/cells/java) e fóruns da comunidade para suporte.

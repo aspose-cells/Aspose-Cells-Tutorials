@@ -162,20 +162,20 @@ Khám phá các tính năng nâng cao hơn của Aspose.Cells bằng cách tìm 
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể sử dụng Aspose.Cells cho Java mà không cần mua giấy phép không?**
-- Có, bạn có thể bắt đầu với giấy phép dùng thử miễn phí để khám phá tất cả các tính năng mà không có giới hạn.
+**Câu hỏi 1: Tôi có thể sử dụng Aspose.Cells cho Java mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu với giấy phép dùng thử miễn phí để khám phá tất cả các tính năng mà không có giới hạn.
 
-**Câu hỏi 2: Làm thế nào để xử lý các tệp ODS lớn một cách hiệu quả?**
-- Sử dụng luồng và đóng sổ làm việc ngay lập tức để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Câu hỏi 2: Làm thế nào để xử lý các tệp ODS lớn một cách hiệu quả?**  
+Sử dụng luồng và đóng sổ làm việc ngay lập tức để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-**Câu hỏi 3: Có thể sửa đổi bài tập sau khi đọc không?**
-- Hoàn toàn có thể! Aspose.Cells cho phép cả thao tác đọc và ghi trên bảng tính.
+**Câu hỏi 3: Có thể sửa đổi bài tập sau khi đọc không?**  
+Hoàn toàn có thể! Aspose.Cells cho phép cả thao tác đọc và ghi trên bảng tính.
 
-**Câu hỏi 4: Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**
-- Yêu cầu môi trường Java tương thích (JDK 8+). Đảm bảo IDE của bạn hỗ trợ bản dựng Maven hoặc Gradle.
+**Câu hỏi 4: Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**  
+Yêu cầu môi trường Java tương thích (JDK 8+). Đảm bảo IDE của bạn hỗ trợ bản dựng Maven hoặc Gradle.
 
-**Câu hỏi 5: Tôi có thể tìm thêm ví dụ về Aspose.Cells đang hoạt động ở đâu?**
-- Ghé thăm [Kho lưu trữ GitHub Aspose.Cells](https://github.com/aspose-cells/Aspose.Cells-for-Java) để có các dự án mẫu và đoạn mã.
+**Câu hỏi 5: Tôi có thể tìm thêm ví dụ về Aspose.Cells đang hoạt động ở đâu?**  
+Ghé thăm [Kho lưu trữ GitHub Aspose.Cells](https://github.com/aspose-cells/Aspose.Cells-for-Java) để có các dự án mẫu và đoạn mã.
 
 ## Tài nguyên
 

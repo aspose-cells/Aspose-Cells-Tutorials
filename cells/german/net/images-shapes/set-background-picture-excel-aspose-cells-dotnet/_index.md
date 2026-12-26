@@ -162,20 +162,20 @@ Bereit, dies in die Tat umzusetzen? Versuchen Sie es in Ihrem nächsten Projekt 
 
 ## FAQ-Bereich
 
-**Frage 1:** Wie füge ich mehreren Blättern ein Hintergrundbild hinzu?
-- Verwenden Sie eine Schleife, um durch die `Worksheets` Sammlung, indem Sie auf jedes Blatt den gleichen Vorgang wie oben anwenden.
+**Wie füge ich mehreren Blättern ein Hintergrundbild hinzu?**  
+Verwenden Sie eine Schleife, um durch die `Worksheets` Sammlung, indem Sie auf jedes Blatt den gleichen Vorgang wie oben anwenden.
 
-**Frage 2:** Kann ich Aspose.Cells kostenlos nutzen?
-- Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz zu Evaluierungszwecken erwerben.
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz zu Evaluierungszwecken erwerben.
 
-**Frage 3:** Welche Formate werden für Hintergrundbilder unterstützt?
-- Gängige Bildformate wie JPEG, PNG und BMP werden unterstützt.
+**Welche Formate werden für Hintergrundbilder unterstützt?**  
+Gängige Bildformate wie JPEG, PNG und BMP werden unterstützt.
 
-**Frage 4:** Ist es möglich, das Hintergrundbild nachträglich zu entfernen?
-- Ja, einfach einstellen `sheet.BackgroundImage` Zu `null`.
+**Ist es möglich, das Hintergrundbild nachträglich zu entfernen?**  
+Ja, einfach einstellen `sheet.BackgroundImage` Zu `null`.
 
-**F5:** Wie kann ich Fehler während der Implementierung beheben?
-- Überprüfen Sie die Dateipfade, stellen Sie sicher, dass die Bibliotheksversionen korrekt sind, und überprüfen Sie die Fehlermeldungen auf Einzelheiten.
+**Wie kann ich Fehler während der Implementierung beheben?**  
+Überprüfen Sie die Dateipfade, stellen Sie sicher, dass die Bibliotheksversionen korrekt sind, und überprüfen Sie die Fehlermeldungen auf Einzelheiten.
 
 ## Ressourcen
 

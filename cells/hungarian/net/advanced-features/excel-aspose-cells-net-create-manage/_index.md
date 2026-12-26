@@ -114,16 +114,22 @@ Nagy Excel fájlok kezelésekor:
 Az útmutató követésével megtanultad, hogyan hozhatsz létre és kezelhetsz Excel-fájlokat az Aspose.Cells for .NET segítségével. Ezek a készségek elengedhetetlenek az Excellel kapcsolatos feladatok automatizálásához és egyszerűsítéséhez. Szakértelmed további bővítéséhez fedezd fel az Aspose.Cells további funkcióit, például a képletszámításokat és a diagramgenerálást.
 következő lépések közé tartozik a bonyolultabb adatmanipulációkkal való kísérletezés, vagy az Aspose.Cells integrálása nagyobb projektekbe a képességeinek teljes kihasználása érdekében.
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Cells-t mind az Excel .xls, mind az .xlsx fájlokhoz?**
-- Igen, az Aspose.Cells mindkét formátumot zökkenőmentesen támogatja.
-**2. kérdés: Van-e korlátozás az Aspose.Cells-t tartalmazó Excel-fájlokban lévő munkalapok számára?**
-- A könyvtár nagyszámú munkalapot képes hatékonyan kezelni; a gyakorlati korlátok azonban a rendszer erőforrásaitól függenek.
-**3. kérdés: Hogyan kezeljem a fájlok mentésekor fellépő hibákat?**
-- Implementáljon try-catch blokkokat a fájlműveletek során előforduló kivételek kezelésére.
-**4. kérdés: Milyen előnyei vannak az Aspose.Cells használatának a beépített Excel-könyvtárakkal szemben?**
-- Az Aspose.Cells gazdagabb funkciókészletet, jobb teljesítményt és platformfüggetlen kompatibilitást kínál.
-**5. kérdés: Szerkeszthetem a meglévő Excel fájlokat anélkül, hogy újra kellene írnom őket a nulláról?**
-- Természetesen! Megnyithat egy meglévő munkafüzetet, és közvetlenül módosíthatja annak tartalmát.
+
+**1. kérdés: Használhatom az Aspose.Cells-t mind az Excel .xls, mind az .xlsx fájlokhoz?**  
+Igen, az Aspose.Cells mindkét formátumot zökkenőmentesen támogatja.
+
+**2. kérdés: Van-e korlátozás az Aspose.Cells-t tartalmazó Excel-fájlokban lévő munkalapok számára?**  
+A könyvtár nagyszámú munkalapot képes hatékonyan kezelni; a gyakorlati korlátok azonban a rendszer erőforrásaitól függenek.
+
+**3. kérdés: Hogyan kezeljem a fájlok mentésekor fellépő hibákat?**  
+Implementáljon try-catch blokkokat a fájlműveletek során előforduló kivételek kezelésére.
+
+**4. kérdés: Milyen előnyei vannak az Aspose.Cells használatának a beépített Excel-könyvtárakkal szemben?**  
+Az Aspose.Cells gazdagabb funkciókészletet, jobb teljesítményt és platformfüggetlen kompatibilitást kínál.
+
+**5. kérdés: Szerkeszthetem a meglévő Excel fájlokat anélkül, hogy újra kellene írnom őket a nulláról?**  
+Természetesen! Megnyithat egy meglévő munkafüzetet, és közvetlenül módosíthatja annak tartalmát.
+
 ## Erőforrás
 További információ az Aspose.Cells for .NET-ről:
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

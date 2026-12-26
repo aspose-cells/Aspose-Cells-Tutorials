@@ -167,20 +167,20 @@ Next steps could include exploring additional features offered by Aspose.Cells o
 
 ## FAQ Section
 
-**Q1: Can I sort pivot table columns as well?**
-- Yes, similar logic applies for sorting columns using the `ColumnFields` property.
+**Q1: Can I sort pivot table columns as well?**  
+Yes, similar logic applies for sorting columns using the `ColumnFields` property.
 
-**Q2: How do I ensure compatibility with different Excel versions?**
-- Aspose.Cells supports a wide range of Excel formats. Always verify with the latest documentation.
+**Q2: How do I ensure compatibility with different Excel versions?**  
+Aspose.Cells supports a wide range of Excel formats. Always verify with the latest documentation.
 
-**Q3: Are there limitations on the size of the workbook?**
-- While large workbooks are supported, performance may vary based on system resources.
+**Q3: Are there limitations on the size of the workbook?**  
+While large workbooks are supported, performance may vary based on system resources.
 
-**Q4: What if I encounter errors during sorting or hiding rows?**
-- Check for common issues such as incorrect field indices or data types that don't match expected formats.
+**Q4: What if I encounter errors during sorting or hiding rows?**  
+Check for common issues such as incorrect field indices or data types that don't match expected formats.
 
-**Q5: How do I handle dynamic datasets where the number of rows changes frequently?**
-- Use robust error handling and validation checks to adapt your code to dynamic conditions.
+**Q5: How do I handle dynamic datasets where the number of rows changes frequently?**  
+Use robust error handling and validation checks to adapt your code to dynamic conditions.
 
 ## Resources
 

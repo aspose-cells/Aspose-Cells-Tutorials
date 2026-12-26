@@ -162,20 +162,20 @@ Pronti a metterlo in pratica? Provate a implementarlo nel vostro prossimo proget
 
 ## Sezione FAQ
 
-**Domanda 1:** Come faccio ad aggiungere un'immagine di sfondo a più fogli?
-- Utilizzare un ciclo per scorrere l' `Worksheets` raccolta, applicando lo stesso procedimento di cui sopra a ciascun foglio.
+**Come faccio ad aggiungere un'immagine di sfondo a più fogli?**  
+Utilizzare un ciclo per scorrere l' `Worksheets` raccolta, applicando lo stesso procedimento di cui sopra a ciascun foglio.
 
-**D2:** Posso usare Aspose.Cells gratuitamente?
-- Sì, puoi iniziare con una prova gratuita o ottenere una licenza temporanea per scopi di valutazione.
+**Posso usare Aspose.Cells gratuitamente?**  
+Sì, puoi iniziare con una prova gratuita o ottenere una licenza temporanea per scopi di valutazione.
 
-**D3:** Quali formati sono supportati per le immagini di sfondo?
-- Sono supportati i formati immagine più comuni, come JPEG, PNG e BMP.
+**Quali formati sono supportati per le immagini di sfondo?**  
+Sono supportati i formati immagine più comuni, come JPEG, PNG e BMP.
 
-**D4:** È possibile rimuovere l'immagine di sfondo in un secondo momento?
-- Sì, basta impostare `sheet.BackgroundImage` A `null`.
+**È possibile rimuovere l'immagine di sfondo in un secondo momento?**  
+Sì, basta impostare `sheet.BackgroundImage` A `null`.
 
-**D5:** Come posso risolvere gli errori durante l'implementazione?
-- Controllare i percorsi dei file, assicurarsi che le versioni delle librerie siano corrette e rivedere i messaggi di errore per i dettagli.
+**Come posso risolvere gli errori durante l'implementazione?**  
+Controllare i percorsi dei file, assicurarsi che le versioni delle librerie siano corrette e rivedere i messaggi di errore per i dettagli.
 
 ## Risorse
 

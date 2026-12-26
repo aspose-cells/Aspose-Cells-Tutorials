@@ -129,20 +129,20 @@ As next steps, consider exploring more advanced features offered by Aspose.Cells
 
 ## FAQ Section
 
-**1. How do I change the textbox color?**
-- Use `textbox0.Font.Color` property to set your desired font color.
+**1. How do I change the textbox color?**  
+Use `textbox0.Font.Color` property to set your desired font color.
 
-**2. Can I add multiple textboxes in one chart?**
-- Yes, repeat the process with different coordinates and configurations for each textbox.
+**2. Can I add multiple textboxes in one chart?**  
+Yes, repeat the process with different coordinates and configurations for each textbox.
 
-**3. What if my textbox overlaps with data points?**
-- Adjust the coordinates until it fits nicely without covering important data.
+**3. What if my textbox overlaps with data points?**  
+Adjust the coordinates until it fits nicely without covering important data.
 
-**4. How do I align text within the textbox?**
-- Use `textbox0.HorizontalAlignment` or `VerticalAlignment` to set the desired alignment.
+**4. How do I align text within the textbox?**  
+Use `textbox0.HorizontalAlignment` or `VerticalAlignment` to set the desired alignment.
 
-**5. Are there limitations on the number of textboxes?**
-- The library supports multiple textboxes, but be mindful of performance with very large numbers.
+**5. Are there limitations on the number of textboxes?**  
+The library supports multiple textboxes, but be mindful of performance with very large numbers.
 
 ## Resources
 

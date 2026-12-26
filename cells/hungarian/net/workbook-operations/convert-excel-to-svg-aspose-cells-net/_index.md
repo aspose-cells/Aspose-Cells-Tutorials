@@ -139,20 +139,21 @@ Most már megtanultad, hogyan konvertálhatsz Excel munkalapokat SVG formátumba
 Készen állsz kipróbálni? Látogass el ide: [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletesebb útmutatókért és oktatóanyagokért!
 
 ## GYIK szekció (H2)
-**1. kérdés: Konvertálhatok több munkalapot egyszerre különálló SVG fájlokká?**
-- Igen, végigmehetsz a `Worksheets` egy munkafüzet gyűjteményét, és mindegyiket külön SVG-fájlként mentheti.
 
-**2. kérdés: Hogyan kezelhetem a nagyméretű Excel-fájlokat az Aspose.Cells for .NET segítségével a memóriaproblémák elkerülése érdekében?**
-- Fontolja meg a stream-alapú feldolgozás használatát, vagy optimalizálja a kódját a már nem szükséges objektumok eltávolításához.
+**1. kérdés: Konvertálhatok több munkalapot egyszerre különálló SVG fájlokká?**  
+Igen, végigmehetsz a `Worksheets` egy munkafüzet gyűjteményét, és mindegyiket külön SVG-fájlként mentheti.
 
-**3. kérdés: Lehetséges az Aspose.Cells SVG kimenetének testreszabása?**
-- Teljesen. Mentés előtt módosíthatja a renderelési beállításokat, például a képminőséget és a méreteket.
+**2. kérdés: Hogyan kezelhetem a nagyméretű Excel-fájlokat az Aspose.Cells for .NET segítségével a memóriaproblémák elkerülése érdekében?**  
+Fontolja meg a stream-alapú feldolgozás használatát, vagy optimalizálja a kódját a már nem szükséges objektumok eltávolításához.
 
-**4. kérdés: Mi van, ha licencelési hibákba ütközöm fejlesztés közben?**
-- Győződjön meg róla, hogy a licencfájl megfelelően van elhelyezve a projektkönyvtárában, vagy ellenőrizze a használt próba-/ideiglenes licenc érvényességét.
+**3. kérdés: Lehetséges az Aspose.Cells SVG kimenetének testreszabása?**  
+Teljesen. Mentés előtt módosíthatja a renderelési beállításokat, például a képminőséget és a méreteket.
 
-**5. kérdés: Az Aspose.Cells for .NET képes kezelni az összetett képleteket tartalmazó Excel fájlokat?**
-- Igen, képes kiszámítani és megőrizni a képletek eredményeit az átalakítási folyamatok során.
+**4. kérdés: Mi van, ha licencelési hibákba ütközöm fejlesztés közben?**  
+Győződjön meg róla, hogy a licencfájl megfelelően van elhelyezve a projektkönyvtárában, vagy ellenőrizze a használt próba-/ideiglenes licenc érvényességét.
+
+**5. kérdés: Az Aspose.Cells for .NET képes kezelni az összetett képleteket tartalmazó Excel fájlokat?**  
+Igen, képes kiszámítani és megőrizni a képletek eredményeit az átalakítási folyamatok során.
 
 ## Erőforrás
 További információért:

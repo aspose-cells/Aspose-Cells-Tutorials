@@ -167,20 +167,20 @@ workbook.Save(outputDir + "outputAddPictureToExcelComment.xlsx", Aspose.Cells.Sa
 
 ## 常见问题解答部分
 
-**问题 1：** 如何安装 Aspose.Cells for .NET？
-- **答案1：** 使用 .NET CLI 或包管理器将 Aspose.Cells 作为包添加到您的项目中。
+**问题 1: 如何安装 Aspose.Cells for .NET？**  
+使用 .NET CLI 或包管理器将 Aspose.Cells 作为包添加到您的项目中。
 
-**问题2：** 评论可以包含图片吗？
-- **答案2：** 是的，您可以使用 Aspose.Cells 将图像设置为评论的背景。
+**问题 2: 评论可以包含图片吗？**  
+是的，您可以使用 Aspose.Cells 将图像设置为评论的背景。
 
-**问题3：** 添加大量评论和图片会对性能产生什么影响？
-- **答案3：** 过度使用可能会降低性能；通过有效管理资源使用情况进行优化。
+**问题 3: 添加大量评论和图片会对性能产生什么影响？**  
+过度使用可能会降低性能；通过有效管理资源使用情况进行优化。
 
-**问题4：** 是否可以自定义评论中的字体样式？
-- **A4：** 是的，您可以设置各种属性，例如 `Font.Name` 进行定制。
+**问题 4: 是否可以自定义评论中的字体样式？**  
+是的，您可以设置各种属性，例如 `Font.Name` 进行定制。
 
-**问题5：** 在哪里可以找到更多 Aspose.Cells 功能的示例？
-- **答案5：** 检查 [Aspose.Cells 文档](https://reference.aspose.com/cells/net/) 以及提供广泛资源和社区支持的论坛。
+**问题 5: 在哪里可以找到更多 Aspose.Cells 功能的示例？**  
+检查 [Aspose.Cells 文档](https://reference.aspose.com/cells/net/) 以及提供广泛资源和社区支持的论坛。
 
 ## 资源
 

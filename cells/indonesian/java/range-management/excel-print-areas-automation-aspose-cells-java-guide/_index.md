@@ -154,20 +154,21 @@ Anda kini telah menguasai pengaturan area cetak di Excel menggunakan Aspose.Cell
 Siap untuk membawa keterampilan otomatisasi Anda ke tingkat berikutnya? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-**Q1: Dapatkah saya mengatur beberapa area cetak dalam satu lembar kerja menggunakan Aspose.Cells Java?**
-- A1: Ya, Anda dapat menentukan beberapa area cetak dengan mengaturnya secara berurutan dengan rentang yang berbeda.
 
-**Q2: Apakah mungkin untuk menyesuaikan pengaturan cetak untuk grafik secara khusus?**
-- A2: Meskipun fokus utamanya adalah pada lembar kerja, Aspose.Cells memungkinkan penyempurnaan elemen bagan melalui `PageSetup`.
+**Dapatkah saya mengatur beberapa area cetak dalam satu lembar kerja menggunakan Aspose.Cells Java?**  
+Ya, Anda dapat menentukan beberapa area cetak dengan mengaturnya secara berurutan dengan rentang yang berbeda.
 
-**Q3: Bagaimana cara menangani kumpulan data besar secara efisien saat menggunakan Aspose.Cells?**
-- A3: Muat data dalam potongan dan gunakan praktik manajemen memori seperti membuang objek setelah digunakan.
+**Apakah mungkin untuk menyesuaikan pengaturan cetak untuk grafik secara khusus?**  
+Meskipun fokus utamanya adalah pada lembar kerja, Aspose.Cells memungkinkan penyempurnaan elemen bagan melalui `PageSetup`.
 
-**Q4: Dapatkah Aspose.Cells digunakan untuk aplikasi Java lintas-platform?**
-- A4: Tentu saja. Aspose.Cells bersifat independen terhadap platform, sehingga ideal untuk berbagai lingkungan.
+**Bagaimana cara menangani kumpulan data besar secara efisien saat menggunakan Aspose.Cells?**  
+Muat data dalam potongan dan gunakan praktik manajemen memori seperti membuang objek setelah digunakan.
 
-**T5: Apa yang terjadi jika saya mencoba mengatur area cetak di luar rentang lembar kerja saat ini?**
-- A5: Operasi akan gagal, jadi pastikan rentang yang Anda tentukan berada dalam batasan data yang ada.
+**Dapatkah Aspose.Cells digunakan untuk aplikasi Java lintas-platform?**  
+Tentu saja. Aspose.Cells bersifat independen terhadap platform, sehingga ideal untuk berbagai lingkungan.
+
+**Apa yang terjadi jika saya mencoba mengatur area cetak di luar rentang lembar kerja saat ini?**  
+Operasi akan gagal, jadi pastikan rentang yang Anda tentukan berada dalam batasan data yang ada.
 
 ## Erőforrás
 Untuk bacaan dan dukungan lebih lanjut, jelajahi sumber daya berikut:

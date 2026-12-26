@@ -209,17 +209,17 @@ I prossimi passi prevedono l'esplorazione di ulteriori funzionalità di Aspose.C
 
 ## Sezione FAQ
 
-**D1: Quali sono i prerequisiti per utilizzare Aspose.Cells nel mio progetto?**
-- È necessario che Java sia installato sul computer, insieme alla configurazione di Maven o Gradle per la gestione delle dipendenze.
+**D1: Quali sono i prerequisiti per utilizzare Aspose.Cells nel mio progetto?**  
+È necessario che Java sia installato sul computer, insieme alla configurazione di Maven o Gradle per la gestione delle dipendenze.
 
-**D2: Come posso gestire più fogli di lavoro quando scopro righe/colonne?**
-- Se vuoi applicare modifiche a più fogli, usa un ciclo per scorrere tutti i fogli di lavoro.
+**D2: Come posso gestire più fogli di lavoro quando scopro righe/colonne?**  
+Se vuoi applicare modifiche a più fogli, usa un ciclo per scorrere tutti i fogli di lavoro.
 
-**D3: Posso personalizzare ulteriormente l'altezza delle righe e la larghezza delle colonne?**
-- Sì, Aspose.Cells fornisce metodi per adattare dinamicamente le dimensioni in base al contenuto.
+**D3: Posso personalizzare ulteriormente l'altezza delle righe e la larghezza delle colonne?**  
+Sì, Aspose.Cells fornisce metodi per adattare dinamicamente le dimensioni in base al contenuto.
 
-**D4: Quali sono i limiti dell'utilizzo di Aspose.Cells per Java?**
-- Sebbene molto potente, potrebbe presentare dei limiti di prestazioni con file Excel di dimensioni molto grandi.
+**D4: Quali sono i limiti dell'utilizzo di Aspose.Cells per Java?**  
+Sebbene molto potente, potrebbe presentare dei limiti di prestazioni con file Excel di dimensioni molto grandi.
 
-**D5: Come posso risolvere i problemi più comuni quando lavoro con Aspose.Cells?**
-- Fare riferimento a loro [documentazione](https://reference.aspose.com/cells/java) e forum della comunità per il supporto.
+**D5: Come posso risolvere i problemi più comuni quando lavoro con Aspose.Cells?**  
+Fare riferimento a loro [documentazione](https://reference.aspose.com/cells/java) e forum della comunità per il supporto.

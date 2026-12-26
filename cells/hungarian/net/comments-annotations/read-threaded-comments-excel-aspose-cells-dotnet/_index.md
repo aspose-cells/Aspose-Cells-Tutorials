@@ -110,20 +110,21 @@ Az Aspose.Cells teljesítményének optimalizálásához:
 Mostanra már tisztában kell lenned azzal, hogyan kell hozzászólásláncokhoz kapcsolódó megjegyzéseket olvasni az Excelben az Aspose.Cells for .NET használatával. Ez a képesség egyszerűsítheti a munkafolyamatokat és növelheti az együttműködés hatékonyságát. További információkért érdemes lehet megfontolni az Aspose.Cells által kínált egyéb funkciók megismerését, vagy integrálni más rendszerekkel, például adatbázisokkal vagy webes alkalmazásokkal.
 
 ## GYIK szekció
-**1. kérdés: Mi az a hozzászólásláncként használt megjegyzés az Excelben?**
-- A hozzászólásláncok lehetővé teszik a felhasználók számára, hogy egyetlen cellában folytassanak beszélgetéseket, így szervezett módon nyomon követhetik a visszajelzéseket és javaslatokat.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
-- Telepítse a .NET CLI vagy a csomagkezelő használatával a fent látható módon. Letöltheti innen is: [Az Aspose kiadási oldala](https://releases.aspose.com/cells/net/).
+**1. kérdés: Mi az a hozzászólásláncként használt megjegyzés az Excelben?**  
+A hozzászólásláncok lehetővé teszik a felhasználók számára, hogy egyetlen cellában folytassanak beszélgetéseket, így szervezett módon nyomon követhetik a visszajelzéseket és javaslatokat.
 
-**3. kérdés: Szükségem van licencre az Aspose.Cells használatához?**
-- Ingyenes próbaverzió érhető el, de a korlátozások nélküli teljes funkcionalitáshoz ideiglenes vagy megvásárolt licencre van szükség.
+**2. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
+Telepítse a .NET CLI vagy a csomagkezelő használatával a fent látható módon. Letöltheti innen is: [Az Aspose kiadási oldala](https://releases.aspose.com/cells/net/).
 
-**4. kérdés: Olvashatok egyszerre több cellából származó megjegyzéseket?**
-- Igen, a kívánt cellatartományon keresztüli iterációval, és mindegyikhez kapcsolódó hozzászólások lekérésével.
+**3. kérdés: Szükségem van licencre az Aspose.Cells használatához?**  
+Ingyenes próbaverzió érhető el, de a korlátozások nélküli teljes funkcionalitáshoz ideiglenes vagy megvásárolt licencre van szükség.
 
-**5. kérdés: Milyen gyakori problémák merülnek fel Excel fájlok Aspose.Cells segítségével történő olvasásakor?**
-- Győződjön meg arról, hogy a fájl elérési útja helyes, és kezelje a kivételeket szabályosan, hogy kezelni tudja azokat a forgatókönyveket, amikor egy munkalap vagy megjegyzés nem létezik.
+**4. kérdés: Olvashatok egyszerre több cellából származó megjegyzéseket?**  
+Igen, a kívánt cellatartományon keresztüli iterációval, és mindegyikhez kapcsolódó hozzászólások lekérésével.
+
+**5. kérdés: Milyen gyakori problémák merülnek fel Excel fájlok Aspose.Cells segítségével történő olvasásakor?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és kezelje a kivételeket szabályosan, hogy kezelni tudja azokat a forgatókönyveket, amikor egy munkalap vagy megjegyzés nem létezik.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

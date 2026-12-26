@@ -141,20 +141,20 @@ Sẵn sàng nâng cao kỹ năng của bạn? Hãy bắt đầu thử nghiệm v
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**
-- Cần có Bộ phát triển Java (JDK) cùng với trình soạn thảo mã phù hợp.
+**Câu hỏi 1: Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**  
+Cần có Bộ phát triển Java (JDK) cùng với trình soạn thảo mã phù hợp.
 
-**Câu hỏi 2: Tôi có thể chuyển đổi nhiều bảng cùng một lúc không?**
-- Vâng, lặp lại `getListObjects()` để xử lý từng bảng riêng lẻ.
+**Câu hỏi 2: Tôi có thể chuyển đổi nhiều bảng cùng một lúc không?**  
+Vâng, lặp lại `getListObjects()` để xử lý từng bảng riêng lẻ.
 
-**Câu hỏi 3: Có bất kỳ chi phí nào liên quan đến Aspose.Cells cho Java không?**
-- Có bản dùng thử miễn phí; để có đầy đủ tính năng, bạn cần mua hoặc xin giấy phép tạm thời.
+**Câu hỏi 3: Có bất kỳ chi phí nào liên quan đến Aspose.Cells cho Java không?**  
+Có bản dùng thử miễn phí; để có đầy đủ tính năng, bạn cần mua hoặc xin giấy phép tạm thời.
 
-**Câu hỏi 4: Tôi có thể xử lý các trường hợp ngoại lệ trong quá trình chuyển đổi như thế nào?**
-- Sử dụng các khối try-catch xung quanh mã của bạn để quản lý các lỗi tiềm ẩn một cách hiệu quả.
+**Câu hỏi 4: Tôi có thể xử lý các trường hợp ngoại lệ trong quá trình chuyển đổi như thế nào?**  
+Sử dụng các khối try-catch xung quanh mã của bạn để quản lý các lỗi tiềm ẩn một cách hiệu quả.
 
-**Câu hỏi 5: Có giới hạn hiệu suất khi chuyển đổi các tệp Excel lớn không?**
-- Hiệu suất nhìn chung là mạnh mẽ, nhưng việc quản lý tài nguyên và sử dụng bộ nhớ một cách tối ưu là rất quan trọng đối với các tập dữ liệu lớn hơn.
+**Câu hỏi 5: Có giới hạn hiệu suất khi chuyển đổi các tệp Excel lớn không?**  
+Hiệu suất nhìn chung là mạnh mẽ, nhưng việc quản lý tài nguyên và sử dụng bộ nhớ một cách tối ưu là rất quan trọng đối với các tập dữ liệu lớn hơn.
 
 ## Tài nguyên
 

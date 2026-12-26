@@ -160,20 +160,20 @@ We encourage you to implement these solutions in your projects. Explore the [Asp
 
 ## FAQ Section
 
-**1. What is Aspose.Cells for .NET?**
-- It's a library enabling developers to work with Excel files programmatically, offering functionalities like reading, writing, and manipulating spreadsheets.
+**1. What is Aspose.Cells for .NET?**  
+It's a library enabling developers to work with Excel files programmatically, offering functionalities like reading, writing, and manipulating spreadsheets.
 
-**2. Can I use Aspose.Cells without a license?**
-- Yes, in trial mode, but there might be limitations on the number of worksheets or rows processed.
+**2. Can I use Aspose.Cells without a license?**  
+Yes, in trial mode, but there might be limitations on the number of worksheets or rows processed.
 
-**3. How do I handle multiple sheets with different passwords?**
-- Iterate through each worksheet using `Worksheets` collection and verify passwords individually as shown above.
+**3. How do I handle multiple sheets with different passwords?**  
+Iterate through each worksheet using `Worksheets` collection and verify passwords individually as shown above.
 
-**4. What if the password verification fails?**
-- Ensure the password is correct and recheck protection settings on your Excel file.
+**4. What if the password verification fails?**  
+Ensure the password is correct and recheck protection settings on your Excel file.
 
-**5. Can I use Aspose.Cells for non-.NET platforms?**
-- While this tutorial focuses on .NET, Aspose provides libraries for Java, Python, and other languages.
+**5. Can I use Aspose.Cells for non-.NET platforms?**  
+While this tutorial focuses on .NET, Aspose provides libraries for Java, Python, and other languages.
 
 ## Resources
 

@@ -152,20 +152,20 @@ Ready to try it yourself? Head over to the [Aspose documentation](https://refere
 
 ## FAQ Section
 
-**Q1: Can I export a specific worksheet instead of an entire workbook?**
-- Yes, access the desired worksheet using `wb.Worksheets[index]` and save it as HTML.
+**Q1: Can I export a specific worksheet instead of an entire workbook?**  
+Yes, access the desired worksheet using `wb.Worksheets[index]` and save it as HTML.
 
-**Q2: How do I handle large Excel files with Aspose.Cells?**
-- Consider optimizing your data structures or breaking down tasks to manage memory efficiently.
+**Q2: How do I handle large Excel files with Aspose.Cells?**  
+Consider optimizing your data structures or breaking down tasks to manage memory efficiently.
 
-**Q3: Is there a limit on the number of grid lines that can be exported?**
-- No, Aspose.Cells handles any grid line configuration seamlessly in HTML export.
+**Q3: Is there a limit on the number of grid lines that can be exported?**  
+No, Aspose.Cells handles any grid line configuration seamlessly in HTML export.
 
-**Q4: Can I customize how cells appear in the exported HTML?**
-- Yes, explore additional options in `HtmlSaveOptions` for custom styling and formatting.
+**Q4: Can I customize how cells appear in the exported HTML?**  
+Yes, explore additional options in `HtmlSaveOptions` for custom styling and formatting.
 
-**Q5: How do I troubleshoot issues with exporting to HTML?**
-- Check your license status, ensure correct file paths, and refer to Aspose forums for common solutions.
+**Q5: How do I troubleshoot issues with exporting to HTML?**  
+Check your license status, ensure correct file paths, and refer to Aspose forums for common solutions.
 
 ## Resources
 

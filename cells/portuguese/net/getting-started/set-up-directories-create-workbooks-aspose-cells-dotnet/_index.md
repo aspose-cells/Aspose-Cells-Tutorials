@@ -212,20 +212,20 @@ As técnicas abordadas aqui fornecem uma base sólida para o desenvolvimento de 
 
 ## Seção de perguntas frequentes
 
-**P1: Posso criar arquivos do Excel em formatos mais antigos, como XLS, usando essa abordagem?**
-- Sim, basta especificar o formato ao salvar: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
+**Posso criar arquivos do Excel em formatos mais antigos, como XLS, usando essa abordagem?**  
+Sim, basta especificar o formato ao salvar: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
 
-**P2: Como lidar com exceções ao criar diretórios?**
-- Envolva a criação de diretórios em blocos try-catch para lidar com problemas de permissão ou outras exceções de E/S.
+**Como lidar com exceções ao criar diretórios?**  
+Envolva a criação de diretórios em blocos try-catch para lidar com problemas de permissão ou outras exceções de E/S.
 
-**P3: Posso proteger os arquivos do Excel gerados com senhas?**
-- Sim, o Aspose.Cells fornece recursos de proteção de planilhas e pastas de trabalho por meio de suas classes de proteção.
+**Posso proteger os arquivos do Excel gerados com senhas?**  
+Sim, o Aspose.Cells fornece recursos de proteção de planilhas e pastas de trabalho por meio de suas classes de proteção.
 
-**T4: Como aplico formatação às células na planilha?**
-- Use o objeto Style para aplicar formatação: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
+**Como aplico formatação às células na planilha?**  
+Use o objeto Style para aplicar formatação: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
 
-**P5: Posso gerar arquivos do Excel em servidores sem o Microsoft Office?**
-- Sim, essa é uma vantagem fundamental do Aspose.Cells: ele funciona independentemente do Microsoft Office.
+**Posso gerar arquivos do Excel em servidores sem o Microsoft Office?**  
+Sim, essa é uma vantagem fundamental do Aspose.Cells: ele funciona independentemente do Microsoft Office.
 
 ## Recursos
 

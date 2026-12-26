@@ -146,20 +146,21 @@ den här handledningen lärde du dig hur du utnyttjar kraften i Aspose.Cells fö
 - Försök att integrera den här lösningen med andra Java-baserade system för förbättrade funktioner.
 
 ## FAQ-sektion
-**F1: Hur uppdaterar jag min Aspose.Cells-version i Maven?**
-- Uppdatera `<version>` tagga in din `pom.xml` filen med det senaste versionsnumret från Aspose.
 
-**F2: Kan jag exportera Excel-filer till andra format än HTML med hjälp av Aspose.Cells?**
-- Ja, Aspose.Cells stöder olika exportalternativ, inklusive PDF, CSV och mer. Kolla in [dokumentation](https://reference.aspose.com/cells/java/) för detaljer.
+**F1: Hur uppdaterar jag min Aspose.Cells-version i Maven?**  
+Uppdatera `<version>` tagga in din `pom.xml` filen med det senaste versionsnumret från Aspose.
 
-**F3: Vad händer om min arbetsbok innehåller flera kalkylblad? Hur hanterar jag dem?**
-- Du kan loopa igenom `wb.getWorksheets().getCount()` för att komma åt varje arbetsblad individuellt.
+**F2: Kan jag exportera Excel-filer till andra format än HTML med hjälp av Aspose.Cells?**  
+Ja, Aspose.Cells stöder olika exportalternativ, inklusive PDF, CSV och mer. Kolla in [dokumentation](https://reference.aspose.com/cells/java/) för detaljer.
 
-**F4: Finns det några licenskrav för att använda Aspose.Cells i produktion?**
-- Ja, även om du kan börja med en gratis provperiod eller en tillfällig licens krävs en kommersiell licens för produktionsanvändning. Mer information [här](https://purchase.aspose.com/buy).
+**F3: Vad händer om min arbetsbok innehåller flera kalkylblad? Hur hanterar jag dem?**  
+Du kan loopa igenom `wb.getWorksheets().getCount()` för att komma åt varje arbetsblad individuellt.
 
-**F5: Hur hanterar jag stora datamängder utan att stöta på minnesproblem?**
-- Använd Javas effektiva minneshanteringstekniker och bearbeta data i hanterbara bitar.
+**F4: Finns det några licenskrav för att använda Aspose.Cells i produktion?**  
+Ja, även om du kan börja med en gratis provperiod eller en tillfällig licens krävs en kommersiell licens för produktionsanvändning. Mer information [här](https://purchase.aspose.com/buy).
+
+**F5: Hur hanterar jag stora datamängder utan att stöta på minnesproblem?**  
+Använd Javas effektiva minneshanteringstekniker och bearbeta data i hanterbara bitar.
 
 ## Resurser
 - **Dokumentation:** Läs mer på [Aspose.Cells dokumentationswebbplats](https://reference.aspose.com/cells/java/).

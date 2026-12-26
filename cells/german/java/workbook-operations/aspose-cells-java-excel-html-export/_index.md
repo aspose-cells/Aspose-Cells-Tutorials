@@ -146,20 +146,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie die Leistungsfähigkeit von Aspose
 - Versuchen Sie, diese Lösung mit anderen Java-basierten Systemen zu integrieren, um die Funktionen zu erweitern.
 
 ## FAQ-Bereich
-**F1: Wie aktualisiere ich meine Aspose.Cells-Version in Maven?**
-- Aktualisieren Sie die `<version>` Tag in Ihrem `pom.xml` Datei mit der neuesten Versionsnummer von Aspose.
 
-**F2: Kann ich Excel-Dateien mit Aspose.Cells in andere Formate als HTML exportieren?**
-- Ja, Aspose.Cells unterstützt verschiedene Exportoptionen, darunter PDF, CSV und mehr. Schauen Sie sich die [Dokumentation](https://reference.aspose.com/cells/java/) für Details.
+**F1: Wie aktualisiere ich meine Aspose.Cells-Version in Maven?**  
+Aktualisieren Sie die `<version>` Tag in Ihrem `pom.xml` Datei mit der neuesten Versionsnummer von Aspose.
 
-**F3: Was passiert, wenn meine Arbeitsmappe mehrere Arbeitsblätter enthält? Wie gehe ich damit um?**
-- Sie können eine Schleife durchlaufen `wb.getWorksheets().getCount()` um auf jedes Arbeitsblatt einzeln zuzugreifen.
+**F2: Kann ich Excel-Dateien mit Aspose.Cells in andere Formate als HTML exportieren?**  
+Ja, Aspose.Cells unterstützt verschiedene Exportoptionen, darunter PDF, CSV und mehr. Schauen Sie sich die [Dokumentation](https://reference.aspose.com/cells/java/) für Details.
 
-**F4: Gibt es Lizenzanforderungen für die Verwendung von Aspose.Cells in der Produktion?**
-- Ja, Sie können zwar mit einer kostenlosen Testversion oder einer temporären Lizenz beginnen, für den produktiven Einsatz ist jedoch eine kommerzielle Lizenz erforderlich. Weitere Informationen [Hier](https://purchase.aspose.com/buy).
+**F3: Was passiert, wenn meine Arbeitsmappe mehrere Arbeitsblätter enthält? Wie gehe ich damit um?**  
+Sie können eine Schleife durchlaufen `wb.getWorksheets().getCount()` um auf jedes Arbeitsblatt einzeln zuzugreifen.
 
-**F5: Wie verarbeite ich große Datensätze, ohne dass es zu Speicherproblemen kommt?**
-- Nutzen Sie die effizienten Speicherverwaltungstechniken von Java und verarbeiten Sie Daten in überschaubaren Blöcken.
+**F4: Gibt es Lizenzanforderungen für die Verwendung von Aspose.Cells in der Produktion?**  
+Ja, Sie können zwar mit einer kostenlosen Testversion oder einer temporären Lizenz beginnen, für den produktiven Einsatz ist jedoch eine kommerzielle Lizenz erforderlich. Weitere Informationen [Hier](https://purchase.aspose.com/buy).
+
+**F5: Wie verarbeite ich große Datensätze, ohne dass es zu Speicherproblemen kommt?**  
+Nutzen Sie die effizienten Speicherverwaltungstechniken von Java und verarbeiten Sie Daten in überschaubaren Blöcken.
 
 ## Ressourcen
 - **Dokumentation:** Erfahren Sie mehr unter [Aspose.Cells-Dokumentationsseite](https://reference.aspose.com/cells/java/).

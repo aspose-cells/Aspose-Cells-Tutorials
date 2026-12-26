@@ -162,20 +162,20 @@ Pertimbangkan untuk mengeksplorasi fungsi makro yang lebih kompleks atau mengint
 
 ## GYIK szekció
 
-**Q1: Bagaimana cara memulai dengan Aspose.Cells untuk .NET?**
-- Unduh pustaka melalui NuGet dan ikuti petunjuk pengaturan dalam panduan ini.
+**Q1: Bagaimana cara memulai dengan Aspose.Cells untuk .NET?**  
+Unduh pustaka melalui NuGet dan ikuti petunjuk pengaturan dalam panduan ini.
 
-**Q2: Dapatkah saya menggunakan Aspose.Cells secara gratis?**
-- Ya, Anda dapat memulai dengan versi uji coba untuk menjelajahi fitur-fiturnya. Pertimbangkan untuk memperoleh lisensi sementara untuk fungsionalitas penuh selama evaluasi.
+**Q2: Dapatkah saya menggunakan Aspose.Cells secara gratis?**  
+Ya, Anda dapat memulai dengan versi uji coba untuk menjelajahi fitur-fiturnya. Pertimbangkan untuk memperoleh lisensi sementara untuk fungsionalitas penuh selama evaluasi.
 
-**Q3: Format file apa yang didukung Aspose.Cells?**
-- Mendukung berbagai format Excel termasuk XLS, XLSX, dan XLTM (dengan dukungan makro).
+**Q3: Format file apa yang didukung Aspose.Cells?**  
+Mendukung berbagai format Excel termasuk XLS, XLSX, dan XLTM (dengan dukungan makro).
 
-**Q4: Apakah mungkin untuk mengotomatisasi tugas di lingkungan non-.NET?**
-- Sementara panduan ini berfokus pada .NET, Aspose menawarkan pustaka untuk bahasa lain seperti Java dan Python.
+**Q4: Apakah mungkin untuk mengotomatisasi tugas di lingkungan non-.NET?**  
+Sementara panduan ini berfokus pada .NET, Aspose menawarkan pustaka untuk bahasa lain seperti Java dan Python.
 
-**Q5: Bagaimana cara memecahkan masalah dengan eksekusi makro?**
-- Pastikan buku kerja Anda disimpan dalam format yang mendukung makro. Periksa opsi keamanan Excel jika makro gagal dijalankan.
+**Q5: Bagaimana cara memecahkan masalah dengan eksekusi makro?**  
+Pastikan buku kerja Anda disimpan dalam format yang mendukung makro. Periksa opsi keamanan Excel jika makro gagal dijalankan.
 
 ## Erőforrás
 

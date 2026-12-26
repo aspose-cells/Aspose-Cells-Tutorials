@@ -150,20 +150,20 @@ Sonraki adımlar arasında Aspose.Cells'in ek özelliklerini keşfetmek veya gel
 
 ## SSS Bölümü
 
-**1. Farklı yazı tiplerini nasıl kullanırım?**
-- Kullanabilirsiniz `tb.TextOptions.FontName` Belirli yazı tiplerine gerek yoksa tüm karakterlere uygulanabilen genel bir yazı tipi stili ayarlamak için.
+**1. Farklı yazı tiplerini nasıl kullanırım?**  
+Kullanabilirsiniz `tb.TextOptions.FontName` Belirli yazı tiplerine gerek yoksa tüm karakterlere uygulanabilen genel bir yazı tipi stili ayarlamak için.
 
-**2. Bu ayarları birden fazla metin kutusuna uygulayabilir miyim?**
-- Evet, üzerinde yineleme yapın `TextBoxes` Her kutu için toplama ve uygulama ayarlarını benzer şekilde yapın.
+**2. Bu ayarları birden fazla metin kutusuna uygulayabilir miyim?**  
+Evet, üzerinde yineleme yapın `TextBoxes` Her kutu için toplama ve uygulama ayarlarını benzer şekilde yapın.
 
-**3. İstediğim fontlar sistemde yoksa ne yapmalıyım?**
-- Uygulama mantığınızda varsayılan bir yazı tipi belirleyerek yedek yazı tiplerini kullanın.
+**3. İstediğim fontlar sistemde yoksa ne yapmalıyım?**  
+Uygulama mantığınızda varsayılan bir yazı tipi belirleyerek yedek yazı tiplerini kullanın.
 
-**4. Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-- Tüm dosyaları belleğe yüklemek yerine, verileri parçalar halinde işlemek için Aspose.Cells'in akış özelliklerini kullanın.
+**4. Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Tüm dosyaları belleğe yüklemek yerine, verileri parçalar halinde işlemek için Aspose.Cells'in akış özelliklerini kullanın.
 
-**5. Uzakdoğu ve Latin alfabelerinin dışında başka diller için destek var mı?**
-- Evet, Aspose.Cells kapsamlı Unicode kullanımı sayesinde çok çeşitli karakter kümelerini destekler.
+**5. Uzakdoğu ve Latin alfabelerinin dışında başka diller için destek var mı?**  
+Evet, Aspose.Cells kapsamlı Unicode kullanımı sayesinde çok çeşitli karakter kümelerini destekler.
 
 ## Kaynaklar
 

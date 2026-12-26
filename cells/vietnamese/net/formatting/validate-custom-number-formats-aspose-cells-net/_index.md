@@ -151,20 +151,20 @@ Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm na
 
 ## Phần Câu hỏi thường gặp
 
-**1. Điều gì xảy ra nếu tôi không kích hoạt `CheckCustomNumberFormat`?**
-- Nếu không bật cài đặt này, các định dạng không hợp lệ có thể không kích hoạt ngoại lệ, dẫn đến khả năng dữ liệu không nhất quán.
+**1. Điều gì xảy ra nếu tôi không kích hoạt `CheckCustomNumberFormat`?**  
+Nếu không bật cài đặt này, các định dạng không hợp lệ có thể không kích hoạt ngoại lệ, dẫn đến khả năng dữ liệu không nhất quán.
 
-**2. Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-- Có, phiên bản dùng thử có sẵn để đánh giá với một số chức năng hạn chế.
+**2. Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, phiên bản dùng thử có sẵn để đánh giá với một số chức năng hạn chế.
 
-**3. Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-- Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và xử lý dữ liệu thành các phần nhỏ hơn khi có thể.
+**3. Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và xử lý dữ liệu thành các phần nhỏ hơn khi có thể.
 
-**4. Lợi ích của việc sử dụng Aspose.Cells so với các thư viện khác là gì?**
-- Aspose.Cells cung cấp hỗ trợ toàn diện cho các tính năng nâng cao của Excel, hiệu suất mạnh mẽ và tài liệu hướng dẫn toàn diện.
+**4. Lợi ích của việc sử dụng Aspose.Cells so với các thư viện khác là gì?**  
+Aspose.Cells cung cấp hỗ trợ toàn diện cho các tính năng nâng cao của Excel, hiệu suất mạnh mẽ và tài liệu hướng dẫn toàn diện.
 
-**5. Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-- Ghé thăm [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và ví dụ.
+**5. Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và ví dụ.
 
 ## Tài nguyên
 

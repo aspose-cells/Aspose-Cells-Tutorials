@@ -136,20 +136,20 @@ Aspose.Cells 讓開啟 CSV 檔案變得無縫。我們將載入具有自訂配�
 
 ## 常見問題部分
 
-**問題 1：如何使用 Aspose.Cells 處理大型 CSV 檔案？**
-- 使用 `LoadFilter` 僅載入必要的數據，減少記憶體使用量。
+**如何使用 Aspose.Cells 處理大型 CSV 檔案？**  
+使用 `LoadFilter` 僅載入必要的數據，減少記憶體使用量。
 
-**問題2：我可以為不同的CSV格式自訂分隔符號設定嗎？**
-- 是的，設定 `Separator` 財產 `TxtLoadOptions`。
+**我可以為不同的CSV格式自訂分隔符號設定嗎？**  
+是的，設定 `Separator` 財產 `TxtLoadOptions`。
 
-**問題 3：如果我的 CSV 檔案包含混合分隔符號怎麼辦？**
-- 標準化您的 CSV 格式或在載入之前對其進行預處理。
+**如果我的 CSV 檔案包含混合分隔符號怎麼辦？**  
+標準化您的 CSV 格式或在載入之前對其進行預處理。
 
-**Q4：如何取得 Aspose.Cells 的臨時授權？**
-- 訪問 [Aspose臨時許可證](https://purchase。aspose.com/temporary-license/).
+**如何取得 Aspose.Cells 的臨時授權？**  
+訪問 [Aspose臨時許可證](https://purchase。aspose.com/temporary-license/).
 
-**Q5：在哪裡可以找到更多範例和文件？**
-- 探索官方 [Aspose 文檔](https://reference。aspose.com/cells/net/).
+**在哪裡可以找到更多範例和文件？**  
+探索官方 [Aspose 文檔](https://reference。aspose.com/cells/net/).
 
 ## 資源
 

@@ -146,20 +146,21 @@ Bu eğitimde, Excel çalışma kitaplarını HTML dosyaları olarak oluşturmak 
 - Gelişmiş yetenekler için bu çözümü diğer Java tabanlı sistemlerle entegre etmeyi deneyin.
 
 ## SSS Bölümü
-**S1: Maven'da Aspose.Cells sürümümü nasıl güncellerim?**
-- Güncelle `<version>` etiketini ekle `pom.xml` Aspose'un en son sürüm numarasına sahip dosya.
 
-**S2: Aspose.Cells kullanarak Excel dosyalarını HTML dışındaki formatlara aktarabilir miyim?**
-- Evet, Aspose.Cells PDF, CSV ve daha fazlası dahil olmak üzere çeşitli dışa aktarma seçeneklerini destekler. Şuraya göz atın: [belgeleme](https://reference.aspose.com/cells/java/) Ayrıntılar için.
+**S1: Maven'da Aspose.Cells sürümümü nasıl güncellerim?**  
+Güncelle `<version>` etiketini ekle `pom.xml` Aspose'un en son sürüm numarasına sahip dosya.
 
-**S3: Çalışma kitabım birden fazla çalışma sayfası içeriyorsa ne olur? Bunları nasıl idare ederim?**
-- Döngüye girebilirsin `wb.getWorksheets().getCount()` Her çalışma sayfasına ayrı ayrı erişmek için.
+**S2: Aspose.Cells kullanarak Excel dosyalarını HTML dışındaki formatlara aktarabilir miyim?**  
+Evet, Aspose.Cells PDF, CSV ve daha fazlası dahil olmak üzere çeşitli dışa aktarma seçeneklerini destekler. Şuraya göz atın: [belgeleme](https://reference.aspose.com/cells/java/) Ayrıntılar için.
 
-**S4: Aspose.Cells'i üretimde kullanmak için herhangi bir lisanslama gereksinimi var mı?**
-- Evet, ücretsiz deneme veya geçici lisansla başlayabilmenize rağmen, üretim kullanımı için ticari lisans gereklidir. Daha fazla bilgi [Burada](https://purchase.aspose.com/buy).
+**S3: Çalışma kitabım birden fazla çalışma sayfası içeriyorsa ne olur? Bunları nasıl idare ederim?**  
+Döngüye girebilirsin `wb.getWorksheets().getCount()` Her çalışma sayfasına ayrı ayrı erişmek için.
 
-**S5: Bellek sorunlarıyla karşılaşmadan büyük veri kümelerini nasıl yönetebilirim?**
-- Java'nın etkili bellek yönetim tekniklerini kullanın ve verileri yönetilebilir parçalar halinde işleyin.
+**S4: Aspose.Cells'i üretimde kullanmak için herhangi bir lisanslama gereksinimi var mı?**  
+Evet, ücretsiz deneme veya geçici lisansla başlayabilmenize rağmen, üretim kullanımı için ticari lisans gereklidir. Daha fazla bilgi [Burada](https://purchase.aspose.com/buy).
+
+**S5: Bellek sorunlarıyla karşılaşmadan büyük veri kümelerini nasıl yönetebilirim?**  
+Java'nın etkili bellek yönetim tekniklerini kullanın ve verileri yönetilebilir parçalar halinde işleyin.
 
 ## Kaynaklar
 - **Belgeler:** Daha fazla bilgi edinmek için [Aspose.Cells dokümantasyon sitesi](https://reference.aspose.com/cells/java/).

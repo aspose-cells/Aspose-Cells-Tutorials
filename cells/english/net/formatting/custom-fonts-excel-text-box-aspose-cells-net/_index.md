@@ -155,20 +155,20 @@ Next steps include exploring additional features of Aspose.Cells or integrating 
 
 ## FAQ Section
 
-**1. How do I handle different font styles?**
-- You can use `tb.TextOptions.FontName` to set a general font style applicable to all characters if specific fonts are not required.
+**1. How do I handle different font styles?**  
+You can use `tb.TextOptions.FontName` to set a general font style applicable to all characters if specific fonts are not required.
 
-**2. Can I apply these settings to multiple text boxes?**
-- Yes, iterate over the `TextBoxes` collection and apply settings similarly for each box.
+**2. Can I apply these settings to multiple text boxes?**  
+Yes, iterate over the `TextBoxes` collection and apply settings similarly for each box.
 
-**3. What if my desired fonts aren't available on the system?**
-- Use fallback fonts by specifying a default in your application logic.
+**3. What if my desired fonts aren't available on the system?**  
+Use fallback fonts by specifying a default in your application logic.
 
-**4. How do I handle large Excel files efficiently?**
-- Utilize streaming features of Aspose.Cells to process data in chunks rather than loading entire files into memory.
+**4. How do I handle large Excel files efficiently?**  
+Utilize streaming features of Aspose.Cells to process data in chunks rather than loading entire files into memory.
 
-**5. Is there support for other languages besides Far East and Latin scripts?**
-- Yes, Aspose.Cells supports a wide range of character sets through its comprehensive Unicode handling.
+**5. Is there support for other languages besides Far East and Latin scripts?**  
+Yes, Aspose.Cells supports a wide range of character sets through its comprehensive Unicode handling.
 
 ## Resources
 

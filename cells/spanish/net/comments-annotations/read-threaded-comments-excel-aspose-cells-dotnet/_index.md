@@ -110,20 +110,21 @@ Para optimizar el rendimiento de Aspose.Cells:
 estas alturas, ya debería tener una comprensión clara de cómo leer comentarios encadenados en Excel con Aspose.Cells para .NET. Esta función puede optimizar sus flujos de trabajo y mejorar la eficiencia de la colaboración. Para una exploración más profunda, considere explorar otras funciones que ofrece Aspose.Cells o integrarlo con otros sistemas, como bases de datos o aplicaciones web.
 
 ## Sección de preguntas frecuentes
-**P1: ¿Qué es un comentario en hilo en Excel?**
-- Un comentario en hilo permite a los usuarios participar en discusiones en una sola celda, lo que proporciona una forma organizada de realizar un seguimiento de los comentarios y las sugerencias.
 
-**P2: ¿Cómo instalo Aspose.Cells para .NET?**
-- Instálelo usando la CLI de .NET o el Administrador de paquetes como se muestra arriba. También puede descargarlo desde [Página de lanzamiento de Aspose](https://releases.aspose.com/cells/net/).
+**P1: ¿Qué es un comentario en hilo en Excel?**  
+Un comentario en hilo permite a los usuarios participar en discusiones en una sola celda, lo que proporciona una forma organizada de realizar un seguimiento de los comentarios y las sugerencias.
 
-**P3: ¿Necesito una licencia para usar Aspose.Cells?**
-- Hay una prueba gratuita disponible, pero para disfrutar de una funcionalidad completa sin limitaciones necesitará una licencia temporal o comprada.
+**P2: ¿Cómo instalo Aspose.Cells para .NET?**  
+Instálelo usando la CLI de .NET o el Administrador de paquetes como se muestra arriba. También puede descargarlo desde [Página de lanzamiento de Aspose](https://releases.aspose.com/cells/net/).
 
-**P4: ¿Puedo leer comentarios de varias celdas simultáneamente?**
-- Sí, iterando sobre el rango deseado de celdas y obteniendo comentarios encadenados para cada una.
+**P3: ¿Necesito una licencia para usar Aspose.Cells?**  
+Hay una prueba gratuita disponible, pero para disfrutar de una funcionalidad completa sin limitaciones necesitará una licencia temporal o comprada.
 
-**P5: ¿Cuáles son algunos problemas comunes al leer archivos de Excel con Aspose.Cells?**
-- Asegúrese de que la ruta del archivo sea correcta y gestione las excepciones con elegancia para administrar escenarios en los que una hoja de cálculo o un comentario podrían no existir.
+**P4: ¿Puedo leer comentarios de varias celdas simultáneamente?**  
+Sí, iterando sobre el rango deseado de celdas y obteniendo comentarios encadenados para cada una.
+
+**P5: ¿Cuáles son algunos problemas comunes al leer archivos de Excel con Aspose.Cells?**  
+Asegúrese de que la ruta del archivo sea correcta y gestione las excepciones con elegancia para administrar escenarios en los que una hoja de cálculo o un comentario podrían no existir.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

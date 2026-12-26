@@ -138,20 +138,20 @@ Explore funciones adicionales como la creación de gráficos o la validación de
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cómo instalo Aspose.Cells para Java?**
-- Utilice Maven o Gradle para agregar la dependencia, como se detalla en la sección de requisitos previos.
+**¿Cómo instalo Aspose.Cells para Java?**  
+Utilice Maven o Gradle para agregar la dependencia, como se detalla en la sección de requisitos previos.
 
-**P2: ¿Puedo utilizar esta biblioteca con otros lenguajes de programación?**
-- Sí, Aspose ofrece bibliotecas similares para .NET, C++ y más. Consulta su documentación.
+**¿Puedo utilizar esta biblioteca con otros lenguajes de programación?**  
+Sí, Aspose ofrece bibliotecas similares para .NET, C++ y más. Consulta su documentación.
 
-**P3: ¿Cuáles son algunos problemas comunes al diseñar celdas?**
-- Asegúrese de que los estilos se apliquen después de configurar los valores de celda para evitar sobrescribir los cambios.
+**¿Cuáles son algunos problemas comunes al diseñar celdas?**  
+Asegúrese de que los estilos se apliquen después de configurar los valores de celda para evitar sobrescribir los cambios.
 
-**Q4: ¿Cómo puedo automatizar informes de Excel con Java?**
-- Aproveche Aspose.Cells para leer datos de bases de datos o API, darles estilo y enviarlos a Excel.
+**¿Cómo puedo automatizar informes de Excel con Java?**  
+Aproveche Aspose.Cells para leer datos de bases de datos o API, darles estilo y enviarlos a Excel.
 
-**P5: ¿Dónde puedo encontrar funciones más avanzadas de Aspose.Cells?**
-- Visita la página oficial [Documentación de Aspose](https://reference.aspose.com/cells/java/) para guías detalladas y referencias API.
+**¿Dónde puedo encontrar funciones más avanzadas de Aspose.Cells?**  
+Visita la página oficial [Documentación de Aspose](https://reference.aspose.com/cells/java/) para guías detalladas y referencias API.
 
 ## Recursos
 Para obtener más información y recursos, consulte:

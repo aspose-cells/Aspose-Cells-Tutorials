@@ -139,20 +139,21 @@ Ora hai imparato a convertire i fogli di lavoro Excel in SVG utilizzando Aspose.
 Pronti a provarlo? Andate su [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per guide e tutorial più dettagliati!
 
 ## Sezione FAQ (H2)
-**D1: Posso convertire più fogli di lavoro in file SVG separati in una sola volta?**
-- Sì, puoi scorrere il `Worksheets` raccolta di una cartella di lavoro e salvare ciascuna come un singolo file SVG.
 
-**D2: Come posso gestire file Excel di grandi dimensioni con Aspose.Cells per .NET per evitare problemi di memoria?**
-- Si consiglia di utilizzare l'elaborazione basata su flussi o di ottimizzare il codice per eliminare gli oggetti che non sono più necessari.
+**D1: Posso convertire più fogli di lavoro in file SVG separati in una sola volta?**  
+Sì, puoi scorrere il `Worksheets` raccolta di una cartella di lavoro e salvare ciascuna come un singolo file SVG.
 
-**D3: È possibile personalizzare l'output SVG da Aspose.Cells?**
-- Assolutamente sì. Puoi regolare le opzioni di rendering, come la qualità e le dimensioni dell'immagine, prima di salvare.
+**D2: Come posso gestire file Excel di grandi dimensioni con Aspose.Cells per .NET per evitare problemi di memoria?**  
+Si consiglia di utilizzare l'elaborazione basata su flussi o di ottimizzare il codice per eliminare gli oggetti che non sono più necessari.
 
-**D4: Cosa succede se riscontro errori di licenza durante lo sviluppo?**
-- Assicurati che il file di licenza sia posizionato correttamente nella directory del progetto oppure controlla la validità della licenza di prova/temporanea che stai utilizzando.
+**D3: È possibile personalizzare l'output SVG da Aspose.Cells?**  
+Assolutamente sì. Puoi regolare le opzioni di rendering, come la qualità e le dimensioni dell'immagine, prima di salvare.
 
-**D5: Aspose.Cells per .NET può gestire file Excel con formule complesse?**
-- Sì, può calcolare e conservare i risultati delle formule durante i processi di conversione.
+**D4: Cosa succede se riscontro errori di licenza durante lo sviluppo?**  
+Assicurati che il file di licenza sia posizionato correttamente nella directory del progetto oppure controlla la validità della licenza di prova/temporanea che stai utilizzando.
+
+**D5: Aspose.Cells per .NET può gestire file Excel con formule complesse?**  
+Sì, può calcolare e conservare i risultati delle formule durante i processi di conversione.
 
 ## Risorse
 Per maggiori informazioni:

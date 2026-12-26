@@ -210,14 +210,14 @@ We encourage you to implement these solutions in your projects. Happy coding!
 
 ## FAQ Section
 
-**Q1: How do I handle multiple checkboxes?**
-- Add multiple checkboxes by calling the `add` method with different positions for each checkbox, then manage them through their indices.
+**Q1: How do I handle multiple checkboxes?**  
+Add multiple checkboxes by calling the `add` method with different positions for each checkbox, then manage them through their indices.
 
-**Q2: Can Aspose.Cells be used for large Excel files?**
-- Yes, Aspose.Cells is optimized to handle large workbooks efficiently. Use streaming and memory optimization techniques as needed.
+**Q2: Can Aspose.Cells be used for large Excel files?**  
+Yes, Aspose.Cells is optimized to handle large workbooks efficiently. Use streaming and memory optimization techniques as needed.
 
-**Q3: What file formats can I save my workbook in using Aspose.Cells?**
-- Aspose.Cells supports various Excel file formats including XLS, XLSX, CSV, PDF, and more.
+**Q3: What file formats can I save my workbook in using Aspose.Cells?**  
+Aspose.Cells supports various Excel file formats including XLS, XLSX, CSV, PDF, and more.
 
-**Q4: How do I manage checkboxes in shared workbooks?**
-- Ensure proper permissions and consider locking specific cells to prevent unintended changes when using checkboxes in shared environments.
+**Q4: How do I manage checkboxes in shared workbooks?**  
+Ensure proper permissions and consider locking specific cells to prevent unintended changes when using checkboxes in shared environments.

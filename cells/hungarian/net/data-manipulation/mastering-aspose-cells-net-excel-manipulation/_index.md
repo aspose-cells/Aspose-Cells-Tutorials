@@ -144,20 +144,21 @@ Az útmutató követésével megtanultad, hogyan állíthatsz be könyvtárakat 
 Készen állsz az indulásra? Merülj el az automatizált fájlkezelés világában az Aspose.Cells for .NET segítségével még ma!
 
 ## GYIK szekció
-**1. Hogyan telepítsem az Aspose.Cells for .NET-et?**
-- Használja a NuGet csomagkezelőt vagy a .NET CLI-t a beállítási szakaszban látható módon.
 
-**2. Használhatom az Aspose.Cells-t licenc nélkül?**
-- Igen, korlátozásokkal használhatod az ingyenes próbaverzió alatt.
+**1. Hogyan telepítsem az Aspose.Cells for .NET-et?**  
+Használja a NuGet csomagkezelőt vagy a .NET CLI-t a beállítási szakaszban látható módon.
 
-**3. Milyen formátumokat támogat az Aspose.Cells?**
-- Különböző Excel formátumokat támogat, például XLS, XLSX és egyebeket.
+**2. Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, korlátozásokkal használhatod az ingyenes próbaverzió alatt.
 
-**4. Hogyan adhatok hozzá képeket egy Excel táblázathoz?**
-- Használd a `Pictures.Add` a kézikönyvben bemutatott módszerrel.
+**3. Milyen formátumokat támogat az Aspose.Cells?**  
+Különböző Excel formátumokat támogat, például XLS, XLSX és egyebeket.
 
-**5. Hol találok további tanulási forrásokat?**
-- Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+**4. Hogyan adhatok hozzá képeket egy Excel táblázathoz?**  
+Használd a `Pictures.Add` a kézikönyvben bemutatott módszerrel.
+
+**5. Hol találok további tanulási forrásokat?**  
+Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

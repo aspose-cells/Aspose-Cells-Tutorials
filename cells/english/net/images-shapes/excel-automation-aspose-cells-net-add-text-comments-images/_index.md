@@ -172,20 +172,20 @@ By integrating Aspose.Cells for .NET into your workflow, you can automate Excel 
 
 ## FAQ Section
 
-**Q1:** How do I install Aspose.Cells for .NET?
-- **A1:** Use the .NET CLI or Package Manager to add Aspose.Cells as a package in your project.
+**Q1: How do I install Aspose.Cells for .NET?**  
+Use the .NET CLI or Package Manager to add Aspose.Cells as a package in your project.
 
-**Q2:** Can comments include images?
-- **A2:** Yes, you can set an image as the background of a comment using Aspose.Cells.
+**Q2: Can comments include images?**  
+Yes, you can set an image as the background of a comment using Aspose.Cells.
 
-**Q3:** What are the performance impacts of adding many comments and images?
-- **A3:** Performance might degrade with excessive use; optimize by managing resource usage effectively.
+**Q3: What are the performance impacts of adding many comments and images?**  
+Performance might degrade with excessive use; optimize by managing resource usage effectively.
 
-**Q4:** Is it possible to customize font styles in comments?
-- **A4:** Yes, you can set various properties like `Font.Name` for customization.
+**Q4: Is it possible to customize font styles in comments?**  
+Yes, you can set various properties like `Font.Name` for customization.
 
-**Q5:** Where can I find more examples of Aspose.Cells features?
-- **A5:** Check the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) and forums for extensive resources and community support.
+**Q5: Where can I find more examples of Aspose.Cells features?**  
+Check the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) and forums for extensive resources and community support.
 
 ## Resources
 

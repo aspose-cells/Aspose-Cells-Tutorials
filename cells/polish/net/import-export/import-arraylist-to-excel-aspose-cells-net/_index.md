@@ -138,20 +138,20 @@ Gotowy, aby przetestować swoje nowe umiejętności? Spróbuj wdrożyć to rozwi
 
 ## Sekcja FAQ (H2)
 
-**P1: Czy mogę importować inne typy kolekcji oprócz `ArrayList` używasz Aspose.Cells?**
-- **A**:Tak, Aspose.Cells obsługuje różne typy kolekcji, takie jak: `List<T>`, tablice i inne. Zapoznaj się z dokumentacją, aby poznać konkretne metody.
+**P1: Czy mogę importować inne typy kolekcji oprócz `ArrayList` używasz Aspose.Cells?**  
+**A**:Tak, Aspose.Cells obsługuje różne typy kolekcji, takie jak: `List<T>`, tablice i inne. Zapoznaj się z dokumentacją, aby poznać konkretne metody.
 
-**P2: Co zrobić, jeśli mój plik Excel zawiera już dane w arkuszu docelowym?**
-- **A**:Ten `ImportArrayList` Metoda nadpisze istniejące dane, zaczynając od określonego wiersza i kolumny.
+**P2: Co zrobić, jeśli mój plik Excel zawiera już dane w arkuszu docelowym?**  
+**A**:Ten `ImportArrayList` Metoda nadpisze istniejące dane, zaczynając od określonego wiersza i kolumny.
 
-**P3: Jak radzić sobie z wartościami null podczas importowania `ArrayList`?**
-- **A**: Wartości null są importowane jako puste komórki. Możesz to zarządzać, wstępnie przetwarzając listę, aby w razie potrzeby zastąpić wartości null wartością domyślną.
+**P3: Jak radzić sobie z wartościami null podczas importowania `ArrayList`?**  
+**A**: Wartości null są importowane jako puste komórki. Możesz to zarządzać, wstępnie przetwarzając listę, aby w razie potrzeby zastąpić wartości null wartością domyślną.
 
-**P4: Czy mogę importować dane poziomo zamiast pionowo?**
-- **A**: Tak, ustaw ostatni parametr w `ImportArrayList` Do `false`.
+**P4: Czy mogę importować dane poziomo zamiast pionowo?**  
+**A**: Tak, ustaw ostatni parametr w `ImportArrayList` Do `false`.
 
-**P5: Jakie są najlepsze praktyki korzystania z Aspose.Cells w aplikacjach .NET?**
-- **A**:Wykorzystaj techniki zarządzania pamięcią, takie jak usuwanie obiektów po zakończeniu pracy, i poznaj opcje dostrajania wydajności w bibliotece.
+**P5: Jakie są najlepsze praktyki korzystania z Aspose.Cells w aplikacjach .NET?**  
+**A**:Wykorzystaj techniki zarządzania pamięcią, takie jak usuwanie obiektów po zakończeniu pracy, i poznaj opcje dostrajania wydajności w bibliotece.
 
 ## Zasoby
 

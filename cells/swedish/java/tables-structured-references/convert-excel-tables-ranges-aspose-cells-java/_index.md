@@ -141,20 +141,20 @@ Redo att ta dina färdigheter vidare? Börja experimentera med olika scenarier o
 
 ## FAQ-sektion
 
-**F1: Vilka systemkrav finns för att använda Aspose.Cells?**
-- Java Development Kit (JDK) krävs, tillsammans med en lämplig kodredigerare.
+**F1: Vilka systemkrav finns för att använda Aspose.Cells?**  
+Java Development Kit (JDK) krävs, tillsammans med en lämplig kodredigerare.
 
-**F2: Kan jag konvertera flera tabeller samtidigt?**
-- Ja, upprepa `getListObjects()` att bearbeta varje tabell individuellt.
+**F2: Kan jag konvertera flera tabeller samtidigt?**  
+Ja, upprepa `getListObjects()` att bearbeta varje tabell individuellt.
 
-**F3: Finns det några kostnader förknippade med Aspose.Cells för Java?**
-- En gratis provperiod finns; alla funktioner kräver köp eller anskaffning av en tillfällig licens.
+**F3: Finns det några kostnader förknippade med Aspose.Cells för Java?**  
+En gratis provperiod finns; alla funktioner kräver köp eller anskaffning av en tillfällig licens.
 
-**F4: Hur kan jag hantera undantag under konvertering?**
-- Använd try-catch-block runt din kod för att hantera potentiella fel effektivt.
+**F4: Hur kan jag hantera undantag under konvertering?**  
+Använd try-catch-block runt din kod för att hantera potentiella fel effektivt.
 
-**F5: Finns det prestandabegränsningar vid konvertering av stora Excel-filer?**
-- Prestandan är generellt sett robust, men att hantera resurser och minnesanvändning optimalt är avgörande för större datamängder.
+**F5: Finns det prestandabegränsningar vid konvertering av stora Excel-filer?**  
+Prestandan är generellt sett robust, men att hantera resurser och minnesanvändning optimalt är avgörande för större datamängder.
 
 ## Resurser
 

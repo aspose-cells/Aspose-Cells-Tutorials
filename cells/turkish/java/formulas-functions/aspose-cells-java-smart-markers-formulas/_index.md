@@ -177,20 +177,20 @@ Bu eğitimde ele alınan özellikleri uygulayarak, Java için Aspose.Cells'in g�
 
 ## SSS Bölümü
 
-**S1: Aspose.Cells'te büyük veri kümelerini nasıl işlerim?**
-- Daha iyi performans için verimli bellek yönetimi uygulamalarını kullanın ve formül kullanımını optimize edin.
+**S1: Aspose.Cells'te büyük veri kümelerini nasıl işlerim?**  
+Daha iyi performans için verimli bellek yönetimi uygulamalarını kullanın ve formül kullanımını optimize edin.
 
-**S2: Akıllı kalemleri birden fazla çalışma sayfasında kullanabilir miyim?**
-- Evet, uygun veri kaynaklarını ayarlayarak aynı çalışma kitabındaki farklı sayfalara akıllı işaretleyiciler uygulayabilirsiniz.
+**S2: Akıllı kalemleri birden fazla çalışma sayfasında kullanabilir miyim?**  
+Evet, uygun veri kaynaklarını ayarlayarak aynı çalışma kitabındaki farklı sayfalara akıllı işaretleyiciler uygulayabilirsiniz.
 
-**S3: Akıllı kalemleri işlerken karşılaşılan yaygın sorunlar nelerdir?**
-- Yanlış sözdizimi veya uyumsuz veri kaynağı adları sıklıkla hatalara yol açar. Yapılandırmalarınızın Aspose.Cells gereksinimleriyle uyumlu olduğundan emin olun.
+**S3: Akıllı kalemleri işlerken karşılaşılan yaygın sorunlar nelerdir?**  
+Yanlış sözdizimi veya uyumsuz veri kaynağı adları sıklıkla hatalara yol açar. Yapılandırmalarınızın Aspose.Cells gereksinimleriyle uyumlu olduğundan emin olun.
 
-**S4: Aspose.Cells'i bir web uygulamasına nasıl entegre edebilirim?**
-- Java'nın kullanıldığı arka uç servislerinde kütüphaneyi kullanın ve sunucudaki tüm bağımlılıkların doğru şekilde yapılandırıldığından emin olun.
+**S4: Aspose.Cells'i bir web uygulamasına nasıl entegre edebilirim?**  
+Java'nın kullanıldığı arka uç servislerinde kütüphaneyi kullanın ve sunucudaki tüm bağımlılıkların doğru şekilde yapılandırıldığından emin olun.
 
-**S5: Excel dışında diğer elektronik tablo formatları için destek var mı?**
-- Aspose.Cells, CSV ve ODS gibi çeşitli formatları destekler. Formata özgü özellikler için belgelerine bakın.
+**S5: Excel dışında diğer elektronik tablo formatları için destek var mı?**  
+Aspose.Cells, CSV ve ODS gibi çeşitli formatları destekler. Formata özgü özellikler için belgelerine bakın.
 
 ## Kaynaklar
 

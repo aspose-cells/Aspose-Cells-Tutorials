@@ -119,20 +119,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u toegang krijgt tot specifi
 Experimenteer met verschillende werkbladbewerkingen om uw toepassingen te verbeteren en ontdek andere functionaliteiten die Aspose.Cells biedt.
 
 ## FAQ-sectie
-**1. Hoe installeer ik Aspose.Cells voor een niet-Maven-project?**
-- Download de JAR-bestanden rechtstreeks van de [Aspose downloadpagina](https://releases.aspose.com/cells/java/) en voeg ze toe aan het buildpad van uw project.
 
-**2. Kan ik Aspose.Cells gebruiken met Java 8?**
-- Ja, het is compatibel met Java 8 en nieuwere versies.
+**1. Hoe installeer ik Aspose.Cells voor een niet-Maven-project?**  
+Download de JAR-bestanden rechtstreeks van de [Aspose downloadpagina](https://releases.aspose.com/cells/java/) en voeg ze toe aan het buildpad van uw project.
 
-**3. Wat moet ik doen als de naam van mijn werkblad spaties of speciale tekens bevat?**
-- Zorg ervoor dat de bladnaam in de code exact overeenkomt, inclusief eventuele spaties of speciale tekens.
+**2. Kan ik Aspose.Cells gebruiken met Java 8?**  
+Ja, het is compatibel met Java 8 en nieuwere versies.
 
-**4. Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-- Gebruik functies van Aspose.Cells zoals selectief laden om alleen met de benodigde delen van de werkmap tegelijk te werken.
+**3. Wat moet ik doen als de naam van mijn werkblad spaties of speciale tekens bevat?**  
+Zorg ervoor dat de bladnaam in de code exact overeenkomt, inclusief eventuele spaties of speciale tekens.
 
-**5. Is er ondersteuning voor verschillende Excel-formaten (bijv. .xlsx, .xls)?**
-- Ja, Aspose.Cells ondersteunt meerdere Excel-bestandsindelingen, waaronder .xls en .xlsx.
+**4. Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Gebruik functies van Aspose.Cells zoals selectief laden om alleen met de benodigde delen van de werkmap tegelijk te werken.
+
+**5. Is er ondersteuning voor verschillende Excel-formaten (bijv. .xlsx, .xls)?**  
+Ja, Aspose.Cells ondersteunt meerdere Excel-bestandsindelingen, waaronder .xls en .xlsx.
 
 ## Bronnen
 Voor meer gedetailleerde informatie en documentatie:

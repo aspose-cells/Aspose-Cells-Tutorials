@@ -136,20 +136,20 @@ Aspose.Cells를 사용하여 최적의 성능을 얻으려면:
 
 ## FAQ 섹션
 
-**질문 1: Aspose.Cells를 사용하여 대용량 CSV 파일을 처리하려면 어떻게 해야 하나요?**
-- 사용 `LoadFilter` 필요한 데이터만 로드하여 메모리 사용량을 줄입니다.
+**질문 1: Aspose.Cells를 사용하여 대용량 CSV 파일을 처리하려면 어떻게 해야 하나요?**  
+사용 `LoadFilter` 필요한 데이터만 로드하여 메모리 사용량을 줄입니다.
 
-**질문 2: 다양한 CSV 형식에 대한 구분 기호 설정을 사용자 정의할 수 있나요?**
-- 네, 설정하세요 `Separator` 에 있는 재산 `TxtLoadOptions`.
+**질문 2: 다양한 CSV 형식에 대한 구분 기호 설정을 사용자 정의할 수 있나요?**  
+네, 설정하세요 `Separator` 에 있는 재산 `TxtLoadOptions`.
 
-**질문 3: CSV 파일에 구분 기호가 섞여 있는 경우는 어떻게 되나요?**
-- CSV 형식을 표준화하거나 로드하기 전에 사전 처리하세요.
+**질문 3: CSV 파일에 구분 기호가 섞여 있는 경우는 어떻게 되나요?**  
+CSV 형식을 표준화하거나 로드하기 전에 사전 처리하세요.
 
-**질문 4: Aspose.Cells에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-- 방문하다 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
+**질문 4: Aspose.Cells에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
 
-**질문 5: 더 많은 예제와 문서는 어디에서 찾을 수 있나요?**
-- 공식을 탐색하세요 [Aspose 문서](https://reference.aspose.com/cells/net/).
+**질문 5: 더 많은 예제와 문서는 어디에서 찾을 수 있나요?**  
+공식을 탐색하세요 [Aspose 문서](https://reference.aspose.com/cells/net/).
 
 ## 자원
 

@@ -162,20 +162,20 @@ Klaar om dit in de praktijk te brengen? Probeer het eens in je volgende project!
 
 ## FAQ-sectie
 
-**Vraag 1:** Hoe voeg ik een achtergrondafbeelding toe aan meerdere bladen?
-- Gebruik een lus om door de `Worksheets` verzameling, waarbij u op elk vel hetzelfde proces als hierboven toepast.
+**Vraag 1: Hoe voeg ik een achtergrondafbeelding toe aan meerdere bladen?**  
+Gebruik een lus om door de `Worksheets` verzameling, waarbij u op elk vel hetzelfde proces als hierboven toepast.
 
-**Vraag 2:** Kan ik Aspose.Cells gratis gebruiken?
-- Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie aanschaffen voor evaluatiedoeleinden.
+**Vraag 2: Kan ik Aspose.Cells gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie aanschaffen voor evaluatiedoeleinden.
 
-**Vraag 3:** Welke formaten worden ondersteund voor achtergrondafbeeldingen?
-- Veelgebruikte afbeeldingformaten zoals JPEG, PNG en BMP worden ondersteund.
+**Vraag 3: Welke formaten worden ondersteund voor achtergrondafbeeldingen?**  
+Veelgebruikte afbeeldingformaten zoals JPEG, PNG en BMP worden ondersteund.
 
-**Vraag 4:** Is het mogelijk om de achtergrondafbeelding later te verwijderen?
-- Ja, gewoon instellen `sheet.BackgroundImage` naar `null`.
+**Vraag 4: Is het mogelijk om de achtergrondafbeelding later te verwijderen?**  
+Ja, gewoon instellen `sheet.BackgroundImage` naar `null`.
 
-**Vraag 5:** Hoe kan ik fouten tijdens de implementatie oplossen?
-- Controleer bestandspaden, zorg dat de bibliotheekversies correct zijn en bekijk foutmeldingen voor specifieke informatie.
+**Vraag 5: Hoe kan ik fouten tijdens de implementatie oplossen?**  
+Controleer bestandspaden, zorg dat de bibliotheekversies correct zijn en bekijk foutmeldingen voor specifieke informatie.
 
 ## Bronnen
 

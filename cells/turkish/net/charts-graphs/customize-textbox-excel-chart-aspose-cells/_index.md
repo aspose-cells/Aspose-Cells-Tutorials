@@ -124,20 +124,20 @@ Bir sonraki adım olarak Aspose.Cells tarafından sunulan daha gelişmiş özell
 
 ## SSS Bölümü
 
-**1. Metin kutusu rengini nasıl değiştirebilirim?**
-- Kullanmak `textbox0.Font.Color` İstediğiniz yazı rengini ayarlama özelliği.
+**1. Metin kutusu rengini nasıl değiştirebilirim?**  
+Kullanmak `textbox0.Font.Color` İstediğiniz yazı rengini ayarlama özelliği.
 
-**2. Bir grafiğe birden fazla metin kutusu ekleyebilir miyim?**
-- Evet, her metin kutusu için farklı koordinatlar ve yapılandırmalarla işlemi tekrarlayın.
+**2. Bir grafiğe birden fazla metin kutusu ekleyebilir miyim?**  
+Evet, her metin kutusu için farklı koordinatlar ve yapılandırmalarla işlemi tekrarlayın.
 
-**3. Metin kutum veri noktalarıyla çakışırsa ne olur?**
-- Önemli verileri örtmeyecek şekilde güzelce sığacak şekilde koordinatları ayarlayın.
+**3. Metin kutum veri noktalarıyla çakışırsa ne olur?**  
+Önemli verileri örtmeyecek şekilde güzelce sığacak şekilde koordinatları ayarlayın.
 
-**4. Metin kutusu içindeki metni nasıl hizalarım?**
-- Kullanmak `textbox0.HveyaizontalAlignment` or `VerticalAlignment` İstenilen hizalamayı ayarlamak için.
+**4. Metin kutusu içindeki metni nasıl hizalarım?**  
+Kullanmak `textbox0.HveyaizontalAlignment` or `VerticalAlignment` İstenilen hizalamayı ayarlamak için.
 
-**5. Metin kutusu sayısında bir sınırlama var mı?**
-- Kütüphane birden fazla metin kutusunu destekler, ancak çok büyük sayılarla performansa dikkat edin.
+**5. Metin kutusu sayısında bir sınırlama var mı?**  
+Kütüphane birden fazla metin kutusunu destekler, ancak çok büyük sayılarla performansa dikkat edin.
 
 ## Kaynaklar
 

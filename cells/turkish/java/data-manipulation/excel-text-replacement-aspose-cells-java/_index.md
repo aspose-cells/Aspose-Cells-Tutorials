@@ -100,16 +100,22 @@ Kaldıraç kullanarak `Aspose.Cells for Java`, Excel'de belirli hücre aralıkla
 - Farklı arama ve değiştirme senaryolarını deneyin
 Excel görevlerinizi kolaylaştıracak çözümü deneyerek bugün harekete geçin!
 ## SSS Bölümü
-**S1:** Metin değiştirmede büyük/küçük harf duyarlılığını nasıl yönetebilirim?
-- **A:** Ayarlamak `opts` dahil edilecek ayarlar `setCaseSensitive(true)` eğer gerekirse.
-**S2:** Birden fazla farklı dizeyi aynı anda değiştirebilir miyim?
-- **A:** Her dize için ayrı döngüler uygulayın veya mantığı tek seferde birden fazla değiştirmeyi işleyecek şekilde özelleştirin.
-**S3:** Excel dosyam çok büyükse ne yapmalıyım?
-- **A:** Dosyanızı daha küçük bölümlere ayırmayı veya Java'da bellek ayarlarını optimize etmeyi düşünün.
-**S4:** Değişiklikleri kaydetmeden önce önizleme yapmanın bir yolu var mı?
-- **A:** Kullanmak `workbook.save("temp.xlsx")` geçici bir kopyasını kaydedip manuel olarak incelemek için.
-**S5:** Bu özelliği birden fazla sayfaya nasıl uygularım?
-- **A:** Çalışma kitabının çalışma sayfaları üzerinde yineleme yapın ve ara-değiştir mantığını ayrı ayrı uygulayın.
+
+**S1: Metin değiştirmede büyük/küçük harf duyarlılığını nasıl yönetebilirim?**  
+Ayarlamak `opts` dahil edilecek ayarlar `setCaseSensitive(true)` eğer gerekirse.
+
+**S2: Birden fazla farklı dizeyi aynı anda değiştirebilir miyim?**  
+Her dize için ayrı döngüler uygulayın veya mantığı tek seferde birden fazla değiştirmeyi işleyecek şekilde özelleştirin.
+
+**S3: Excel dosyam çok büyükse ne yapmalıyım?**  
+Dosyanızı daha küçük bölümlere ayırmayı veya Java'da bellek ayarlarını optimize etmeyi düşünün.
+
+**S4: Değişiklikleri kaydetmeden önce önizleme yapmanın bir yolu var mı?**  
+Kullanmak `workbook.save("temp.xlsx")` geçici bir kopyasını kaydedip manuel olarak incelemek için.
+
+**S5: Bu özelliği birden fazla sayfaya nasıl uygularım?**  
+Çalışma kitabının çalışma sayfaları üzerinde yineleme yapın ve ara-değiştir mantığını ayrı ayrı uygulayın.
+
 ## Kaynaklar
 Daha detaylı bilgi için:
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

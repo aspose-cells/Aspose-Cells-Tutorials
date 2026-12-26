@@ -151,20 +151,20 @@ cell.SetStyle(style);
 
 ## 常见问题解答部分
 
-**1. 如果我不启用 `CheckCustomNumberFormat`？**
-- 如果不启用此设置，无效格式可能不会触发异常，从而导致潜在的数据不一致。
+**1. 如果我不启用 `CheckCustomNumberFormat`？**  
+如果不启用此设置，无效格式可能不会触发异常，从而导致潜在的数据不一致。
 
-**2. 我可以免费使用 Aspose.Cells 吗？**
-- 是的，试用版可用于评估目的，但功能有限。
+**2. 我可以免费使用 Aspose.Cells 吗？**  
+是的，试用版可用于评估目的，但功能有限。
 
-**3.如何高效处理大型Excel文件？**
-- 尽可能使用高效的内存管理方法并以较小的块处理数据。
+**3.如何高效处理大型Excel文件？**  
+尽可能使用高效的内存管理方法并以较小的块处理数据。
 
-**4. 与其他库相比，使用 Aspose.Cells 有哪些好处？**
-- Aspose.Cells 为高级 Excel 功能、强大的性能和全面的文档提供广泛的支持。
+**4. 与其他库相比，使用 Aspose.Cells 有哪些好处？**  
+Aspose.Cells 为高级 Excel 功能、强大的性能和全面的文档提供广泛的支持。
 
-**5. 在哪里可以找到有关 Aspose.Cells 的更多资源？**
-- 访问 [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/) 以获得详细的指南和示例。
+**5. 在哪里可以找到有关 Aspose.Cells 的更多资源？**  
+访问 [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/) 以获得详细的指南和示例。
 
 ## 资源
 

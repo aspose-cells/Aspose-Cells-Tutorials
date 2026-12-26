@@ -151,20 +151,21 @@ In this tutorial, you learned how to harness the power of Aspose.Cells for Java 
 - Try integrating this solution with other Java-based systems for enhanced capabilities.
 
 ## FAQ Section
-**Q1: How do I update my Aspose.Cells version in Maven?**
-- Update the `<version>` tag in your `pom.xml` file with the latest version number from Aspose.
 
-**Q2: Can I export Excel files to formats other than HTML using Aspose.Cells?**
-- Yes, Aspose.Cells supports various export options including PDF, CSV, and more. Check out the [documentation](https://reference.aspose.com/cells/java/) for details.
+**Q1: How do I update my Aspose.Cells version in Maven?**  
+Update the `<version>` tag in your `pom.xml` file with the latest version number from Aspose.
 
-**Q3: What if my workbook contains multiple worksheets? How do I handle them?**
-- You can loop through `wb.getWorksheets().getCount()` to access each worksheet individually.
+**Q2: Can I export Excel files to formats other than HTML using Aspose.Cells?**  
+Yes, Aspose.Cells supports various export options including PDF, CSV, and more. Check out the [documentation](https://reference.aspose.com/cells/java/) for details.
 
-**Q4: Are there any licensing requirements for using Aspose.Cells in production?**
-- Yes, while you can start with a free trial or temporary license, a commercial license is required for production use. More info [here](https://purchase.aspose.com/buy).
+**Q3: What if my workbook contains multiple worksheets? How do I handle them?**  
+You can loop through `wb.getWorksheets().getCount()` to access each worksheet individually.
 
-**Q5: How do I handle large datasets without running into memory issues?**
-- Utilize Java's efficient memory management techniques and process data in manageable chunks.
+**Q4: Are there any licensing requirements for using Aspose.Cells in production?**  
+Yes, while you can start with a free trial or temporary license, a commercial license is required for production use. More info [here](https://purchase.aspose.com/buy).
+
+**Q5: How do I handle large datasets without running into memory issues?**  
+Utilize Java's efficient memory management techniques and process data in manageable chunks.
 
 ## Resources
 - **Documentation:** Learn more at the [Aspose.Cells documentation site](https://reference.aspose.com/cells/java/).

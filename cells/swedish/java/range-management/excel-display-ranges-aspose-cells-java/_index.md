@@ -180,14 +180,14 @@ För vidare utforskning kan du överväga att dyka ner i mer avancerade funktion
 
 ## FAQ-sektion
 
-**F1: Hur konfigurerar jag en tillfällig licens för Aspose.Cells?**
-- Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) och ansöka om ett tillfälligt körkort.
+**F1: Hur konfigurerar jag en tillfällig licens för Aspose.Cells?**  
+Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) och ansöka om ett tillfälligt körkort.
 
-**F2: Vilka systemkrav finns för att använda Aspose.Cells med Java?**
-- En kompatibel JDK-version och en IDE som IntelliJ IDEA eller Eclipse.
+**F2: Vilka systemkrav finns för att använda Aspose.Cells med Java?**  
+En kompatibel JDK-version och en IDE som IntelliJ IDEA eller Eclipse.
 
-**F3: Kan jag använda Aspose.Cells för att manipulera andra filformat förutom Excel?**
-- Ja, Aspose.Cells stöder olika format, inklusive CSV, PDF och mer.
+**F3: Kan jag använda Aspose.Cells för att manipulera andra filformat förutom Excel?**  
+Ja, Aspose.Cells stöder olika format, inklusive CSV, PDF och mer.
 
-**F4: Vad händer om min datauppsättning är för stor för JVM-minnet?**
-- Överväg att använda tekniker som att strömma data eller optimera din kod.
+**F4: Vad händer om min datauppsättning är för stor för JVM-minnet?**  
+Överväg att använda tekniker som att strömma data eller optimera din kod.

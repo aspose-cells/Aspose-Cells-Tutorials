@@ -205,14 +205,14 @@ Vi invitiamo a implementare queste soluzioni nei vostri progetti. Buona programm
 
 ## Sezione FAQ
 
-**D1: Come faccio a gestire più caselle di controllo?**
-- Aggiungere più caselle di controllo chiamando il `add` metodo con posizioni diverse per ogni casella di controllo, quindi gestirle tramite i loro indici.
+**D1: Come faccio a gestire più caselle di controllo?**  
+Aggiungere più caselle di controllo chiamando il `add` metodo con posizioni diverse per ogni casella di controllo, quindi gestirle tramite i loro indici.
 
-**D2: Aspose.Cells può essere utilizzato per file Excel di grandi dimensioni?**
-- Sì, Aspose.Cells è ottimizzato per gestire in modo efficiente cartelle di lavoro di grandi dimensioni. Utilizzare tecniche di streaming e ottimizzazione della memoria secondo necessità.
+**D2: Aspose.Cells può essere utilizzato per file Excel di grandi dimensioni?**  
+Sì, Aspose.Cells è ottimizzato per gestire in modo efficiente cartelle di lavoro di grandi dimensioni. Utilizzare tecniche di streaming e ottimizzazione della memoria secondo necessità.
 
-**D3: In quali formati di file posso salvare la mia cartella di lavoro utilizzando Aspose.Cells?**
-- Aspose.Cells supporta vari formati di file Excel, tra cui XLS, XLSX, CSV, PDF e altri.
+**D3: In quali formati di file posso salvare la mia cartella di lavoro utilizzando Aspose.Cells?**  
+Aspose.Cells supporta vari formati di file Excel, tra cui XLS, XLSX, CSV, PDF e altri.
 
-**D4: Come faccio a gestire le caselle di controllo nelle cartelle di lavoro condivise?**
-- Assicuratevi di avere le autorizzazioni appropriate e valutate la possibilità di bloccare celle specifiche per evitare modifiche indesiderate quando utilizzate caselle di controllo in ambienti condivisi.
+**D4: Come faccio a gestire le caselle di controllo nelle cartelle di lavoro condivise?**  
+Assicuratevi di avere le autorizzazioni appropriate e valutate la possibilità di bloccare celle specifiche per evitare modifiche indesiderate quando utilizzate caselle di controllo in ambienti condivisi.

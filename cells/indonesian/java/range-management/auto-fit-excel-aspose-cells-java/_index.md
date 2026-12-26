@@ -149,20 +149,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur Aspose.Cells 
 
 ## GYIK szekció
 
-**Q1: Dapatkah saya menggunakan Aspose.Cells dengan Java 11?**
-- Ya, Aspose.Cells mendukung semua versi JDK terbaru, termasuk 11 dan di atasnya.
+**Dapatkah saya menggunakan Aspose.Cells dengan Java 11?**  
+Ya, Aspose.Cells mendukung semua versi JDK terbaru, termasuk 11 dan di atasnya.
 
-**Q2: Bagaimana jika HTML saya berisi gambar?**
-- Aspose.Cells terutama menangani data tekstual. Untuk HTML yang kompleks, pertimbangkan praproses untuk mengekstrak konten teks saja.
+**Bagaimana jika HTML saya berisi gambar?**  
+Aspose.Cells terutama menangani data tekstual. Untuk HTML yang kompleks, pertimbangkan praproses untuk mengekstrak konten teks saja.
 
-**3. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-- Memanfaatkan pengaturan pengoptimalan memori yang tersedia di perpustakaan untuk mengelola penggunaan sumber daya secara efektif.
+**3. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+Memanfaatkan pengaturan pengoptimalan memori yang tersedia di perpustakaan untuk mengelola penggunaan sumber daya secara efektif.
 
-**Q4: Apakah ada batasan jumlah baris/kolom yang dapat saya sesuaikan secara otomatis?**
-- Meskipun tidak ada batasan baris/kolom yang jelas, kinerja dapat menurun jika tabel terlalu besar. 
+**Apakah ada batasan jumlah baris/kolom yang dapat saya sesuaikan secara otomatis?**  
+Meskipun tidak ada batasan baris/kolom yang jelas, kinerja dapat menurun jika tabel terlalu besar. 
 
-**Q5: Bisakah saya menyesuaikan tampilan sel lebih lanjut?**
-- Tentu saja! Aspose.Cells menawarkan berbagai pilihan gaya untuk font, warna, border, dan banyak lagi.
+**Bisakah saya menyesuaikan tampilan sel lebih lanjut?**  
+Tentu saja! Aspose.Cells menawarkan berbagai pilihan gaya untuk font, warna, border, dan banyak lagi.
 
 ## Erőforrás
 

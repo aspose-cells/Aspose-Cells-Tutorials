@@ -212,20 +212,20 @@ De hier behandelde technieken vormen een solide basis voor het ontwikkelen van t
 
 ## FAQ-sectie
 
-**V1: Kan ik met deze aanpak Excel-bestanden in oudere formaten zoals XLS maken?**
-- Ja, geef bij het opslaan eenvoudig het formaat aan: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
+**Kan ik met deze aanpak Excel-bestanden in oudere formaten zoals XLS maken?**  
+Ja, geef bij het opslaan eenvoudig het formaat aan: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
 
-**V2: Hoe ga ik om met uitzonderingen bij het aanmaken van mappen?**
-- Verpak het aanmaken van een directory in try-catch-blokken om machtigingsproblemen of andere I/O-uitzonderingen af te handelen.
+**Hoe ga ik om met uitzonderingen bij het aanmaken van mappen?**  
+Verpak het aanmaken van een directory in try-catch-blokken om machtigingsproblemen of andere I/O-uitzonderingen af te handelen.
 
-**V3: Kan ik de gegenereerde Excel-bestanden met een wachtwoord beveiligen?**
-- Ja, Aspose.Cells biedt werkblad- en werkmapbeveiligingsfuncties via de Protection-klassen.
+**Kan ik de gegenereerde Excel-bestanden met een wachtwoord beveiligen?**  
+Ja, Aspose.Cells biedt werkblad- en werkmapbeveiligingsfuncties via de Protection-klassen.
 
-**Vraag 4: Hoe pas ik opmaak toe op cellen in het werkblad?**
-- Gebruik het Style-object om opmaak toe te passen: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
+**Hoe pas ik opmaak toe op cellen in het werkblad?**  
+Gebruik het Style-object om opmaak toe te passen: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
 
-**V5: Kan ik Excel-bestanden genereren op servers zonder Microsoft Office?**
-- Ja, dat is een belangrijk voordeel van Aspose.Cells: het werkt onafhankelijk van Microsoft Office.
+**Kan ik Excel-bestanden genereren op servers zonder Microsoft Office?**  
+Ja, dat is een belangrijk voordeel van Aspose.Cells: het werkt onafhankelijk van Microsoft Office.
 
 ## Bronnen
 

@@ -150,20 +150,20 @@ De volgende stappen zijn het verkennen van aanvullende functies van Aspose.Cells
 
 ## FAQ-sectie
 
-**1. Hoe ga ik om met verschillende lettertypen?**
-- Je kunt gebruiken `tb.TextOptions.FontName` om een algemeen lettertype in te stellen dat op alle tekens wordt toegepast als er geen specifieke lettertypen nodig zijn.
+**1. Hoe ga ik om met verschillende lettertypen?**  
+Je kunt gebruiken `tb.TextOptions.FontName` om een algemeen lettertype in te stellen dat op alle tekens wordt toegepast als er geen specifieke lettertypen nodig zijn.
 
-**2. Kan ik deze instellingen op meerdere tekstvakken toepassen?**
-- Ja, herhaal de `TextBoxes` verzameling en pas de instellingen op dezelfde manier toe voor elk vak.
+**2. Kan ik deze instellingen op meerdere tekstvakken toepassen?**  
+Ja, herhaal de `TextBoxes` verzameling en pas de instellingen op dezelfde manier toe voor elk vak.
 
-**3. Wat als de gewenste lettertypen niet beschikbaar zijn op het systeem?**
-- Gebruik fallback-lettertypen door een standaardlettertype op te geven in de logica van uw toepassing.
+**3. Wat als de gewenste lettertypen niet beschikbaar zijn op het systeem?**  
+Gebruik fallback-lettertypen door een standaardlettertype op te geven in de logica van uw toepassing.
 
-**4. Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-- Maak gebruik van de streamingfuncties van Aspose.Cells om gegevens in delen te verwerken in plaats van hele bestanden in het geheugen te laden.
+**4. Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Maak gebruik van de streamingfuncties van Aspose.Cells om gegevens in delen te verwerken in plaats van hele bestanden in het geheugen te laden.
 
-**5. Wordt er ondersteuning geboden voor andere talen dan het Verre Oosten en Latijnse schrift?**
-- Ja, Aspose.Cells ondersteunt een breed scala aan tekensets dankzij de uitgebreide Unicode-verwerking.
+**5. Wordt er ondersteuning geboden voor andere talen dan het Verre Oosten en Latijnse schrift?**  
+Ja, Aspose.Cells ondersteunt een breed scala aan tekensets dankzij de uitgebreide Unicode-verwerking.
 
 ## Bronnen
 

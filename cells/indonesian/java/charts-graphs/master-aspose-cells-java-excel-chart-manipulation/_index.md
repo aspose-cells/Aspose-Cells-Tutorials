@@ -160,20 +160,20 @@ Siap untuk meningkatkan keterampilan otomatisasi Excel Anda ke tingkat berikutny
 
 ## GYIK szekció
 
-**Q1: Bagaimana cara menangani jenis grafik yang tidak didukung?**
-- Pastikan Anda telah memperbarui pemetaan untuk semua jenis bagan yang ingin Anda gunakan. Konsultasikan [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) untuk daftar lengkap grafik yang didukung.
+**Q1: Bagaimana cara menangani jenis grafik yang tidak didukung?**  
+Pastikan Anda telah memperbarui pemetaan untuk semua jenis bagan yang ingin Anda gunakan. Konsultasikan [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) untuk daftar lengkap grafik yang didukung.
 
-**Q2: Dapatkah saya mengubah aspek lain dari file Excel selain grafik?**
-- Ya, Aspose.Cells menawarkan fungsionalitas yang luas termasuk manipulasi data sel dan perubahan struktur buku kerja.
+**Q2: Dapatkah saya mengubah aspek lain dari file Excel selain grafik?**  
+Ya, Aspose.Cells menawarkan fungsionalitas yang luas termasuk manipulasi data sel dan perubahan struktur buku kerja.
 
-**Q3: Apa saja pilihan lisensi yang tersedia untuk Aspose.Cells?**
-- Anda dapat memulai dengan uji coba gratis atau membeli lisensi penuh. Lisensi sementara juga tersedia untuk tujuan evaluasi.
+**Q3: Apa saja pilihan lisensi yang tersedia untuk Aspose.Cells?**  
+Anda dapat memulai dengan uji coba gratis atau membeli lisensi penuh. Lisensi sementara juga tersedia untuk tujuan evaluasi.
 
-**Q4: Apakah ada dukungan jika saya mengalami masalah?**
-- Igen, a [Aspose fórum](https://forum.aspose.com/c/cells/9) menyediakan dukungan komunitas dan resmi untuk membantu Anda.
+**Q4: Apakah ada dukungan jika saya mengalami masalah?**  
+Igen, a [Aspose fórum](https://forum.aspose.com/c/cells/9) menyediakan dukungan komunitas dan resmi untuk membantu Anda.
 
-**Q5: Bagaimana cara mengintegrasikan Aspose.Cells dengan kerangka kerja Java lainnya?**
-- Aspose.Cells dapat dengan mudah diintegrasikan ke dalam proyek Maven atau Gradle. Untuk opsi integrasi lebih lanjut, lihat [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
+**Q5: Bagaimana cara mengintegrasikan Aspose.Cells dengan kerangka kerja Java lainnya?**  
+Aspose.Cells dapat dengan mudah diintegrasikan ke dalam proyek Maven atau Gradle. Untuk opsi integrasi lebih lanjut, lihat [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## Erőforrás
 

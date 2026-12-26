@@ -146,20 +146,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod ki az Aspose.Cells fo
 - Próbálja meg integrálni ezt a megoldást más Java alapú rendszerekkel a funkciók bővítése érdekében.
 
 ## GYIK szekció
-**1. kérdés: Hogyan frissíthetem az Aspose.Cells verzióját Mavenben?**
-- Frissítse a `<version>` címke a `pom.xml` fájl a legújabb verziószámmal az Aspose-tól.
 
-**2. kérdés: Exportálhatok Excel fájlokat HTML-től eltérő formátumba az Aspose.Cells használatával?**
-- Igen, az Aspose.Cells különféle exportálási lehetőségeket támogat, beleértve a PDF-et, CSV-t és egyebeket. Nézze meg a [dokumentáció](https://reference.aspose.com/cells/java/) a részletekért.
+**1. kérdés: Hogyan frissíthetem az Aspose.Cells verzióját Mavenben?**  
+Frissítse a `<version>` címke a `pom.xml` fájl a legújabb verziószámmal az Aspose-tól.
 
-**3. kérdés: Mi a teendő, ha a munkafüzetem több munkalapot tartalmaz? Hogyan kezeljem őket?**
-- Át lehet hurkolni `wb.getWorksheets().getCount()` hogy minden egyes munkalaphoz külön-külön hozzáférhessen.
+**2. kérdés: Exportálhatok Excel fájlokat HTML-től eltérő formátumba az Aspose.Cells használatával?**  
+Igen, az Aspose.Cells különféle exportálási lehetőségeket támogat, beleértve a PDF-et, CSV-t és egyebeket. Nézze meg a [dokumentáció](https://reference.aspose.com/cells/java/) a részletekért.
 
-**4. kérdés: Vannak-e licenckövetelmények az Aspose.Cells éles környezetben való használatához?**
-- Igen, bár ingyenes próbaverzióval vagy ideiglenes licenccel is elkezdheti, éles használathoz kereskedelmi licenc szükséges. További információ [itt](https://purchase.aspose.com/buy).
+**3. kérdés: Mi a teendő, ha a munkafüzetem több munkalapot tartalmaz? Hogyan kezeljem őket?**  
+Át lehet hurkolni `wb.getWorksheets().getCount()` hogy minden egyes munkalaphoz külön-külön hozzáférhessen.
 
-**5. kérdés: Hogyan kezelhetem a nagy adathalmazokat memóriaproblémák nélkül?**
-- Használja ki a Java hatékony memóriakezelési technikáit, és dolgozza fel az adatokat kezelhető egységekben.
+**4. kérdés: Vannak-e licenckövetelmények az Aspose.Cells éles környezetben való használatához?**  
+Igen, bár ingyenes próbaverzióval vagy ideiglenes licenccel is elkezdheti, éles használathoz kereskedelmi licenc szükséges. További információ [itt](https://purchase.aspose.com/buy).
+
+**5. kérdés: Hogyan kezelhetem a nagy adathalmazokat memóriaproblémák nélkül?**  
+Használja ki a Java hatékony memóriakezelési technikáit, és dolgozza fel az adatokat kezelhető egységekben.
 
 ## Erőforrás
 - **Dokumentáció:** Tudjon meg többet a [Aspose.Cells dokumentációs oldal](https://reference.aspose.com/cells/java/).

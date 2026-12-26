@@ -146,20 +146,21 @@ En este tutorial, aprendiste a aprovechar la potencia de Aspose.Cells para Java 
 - Intente integrar esta solución con otros sistemas basados en Java para obtener capacidades mejoradas.
 
 ## Sección de preguntas frecuentes
-**P1: ¿Cómo actualizo mi versión de Aspose.Cells en Maven?**
-- Actualizar el `<version>` etiqueta en tu `pom.xml` archivo con el último número de versión de Aspose.
 
-**P2: ¿Puedo exportar archivos de Excel a formatos distintos de HTML usando Aspose.Cells?**
-- Sí, Aspose.Cells admite varias opciones de exportación, como PDF, CSV y más. Consulta la [documentación](https://reference.aspose.com/cells/java/) Para más detalles.
+**P1: ¿Cómo actualizo mi versión de Aspose.Cells en Maven?**  
+Actualizar el `<version>` etiqueta en tu `pom.xml` archivo con el último número de versión de Aspose.
 
-**P3: ¿Qué pasa si mi libro contiene varias hojas de cálculo? ¿Cómo las gestiono?**
-- Puedes recorrerlo en bucle `wb.getWorksheets().getCount()` para acceder a cada hoja de trabajo individualmente.
+**P2: ¿Puedo exportar archivos de Excel a formatos distintos de HTML usando Aspose.Cells?**  
+Sí, Aspose.Cells admite varias opciones de exportación, como PDF, CSV y más. Consulta la [documentación](https://reference.aspose.com/cells/java/) Para más detalles.
 
-**P4: ¿Existen requisitos de licencia para utilizar Aspose.Cells en producción?**
-- Sí, aunque puedes empezar con una prueba gratuita o una licencia temporal, se requiere una licencia comercial para el uso en producción. Más información. [aquí](https://purchase.aspose.com/buy).
+**P3: ¿Qué pasa si mi libro contiene varias hojas de cálculo? ¿Cómo las gestiono?**  
+Puedes recorrerlo en bucle `wb.getWorksheets().getCount()` para acceder a cada hoja de trabajo individualmente.
 
-**P5: ¿Cómo puedo manejar grandes conjuntos de datos sin tener problemas de memoria?**
-- Utilice las técnicas de gestión de memoria eficientes de Java y procese los datos en fragmentos manejables.
+**P4: ¿Existen requisitos de licencia para utilizar Aspose.Cells en producción?**  
+Sí, aunque puedes empezar con una prueba gratuita o una licencia temporal, se requiere una licencia comercial para el uso en producción. Más información. [aquí](https://purchase.aspose.com/buy).
+
+**P5: ¿Cómo puedo manejar grandes conjuntos de datos sin tener problemas de memoria?**  
+Utilice las técnicas de gestión de memoria eficientes de Java y procese los datos en fragmentos manejables.
 
 ## Recursos
 - **Documentación:** Obtenga más información en [Sitio de documentación de Aspose.Cells](https://reference.aspose.com/cells/java/).

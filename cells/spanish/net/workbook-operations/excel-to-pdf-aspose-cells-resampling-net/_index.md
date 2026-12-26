@@ -119,20 +119,21 @@ Al trabajar con archivos grandes de Excel:
 Siguiendo este tutorial, ha aprendido a convertir archivos de Excel a PDF con Aspose.Cells para .NET, con una calidad de imagen mejorada mediante el remuestreo. Esta función es fundamental para mantener la calidad profesional de los documentos en diversas aplicaciones. Explore otras funciones de Aspose.Cells o intégrelo en proyectos más grandes para obtener soluciones integrales de gestión de datos.
 
 ## Sección de preguntas frecuentes
-**P1: ¿Cómo manejo archivos grandes de Excel durante la conversión?**
-- Considere dividir el libro de trabajo en secciones más pequeñas antes de convertirlo o aumentar temporalmente los recursos del sistema.
 
-**P2: ¿Puedo ajustar la configuración de calidad de la imagen de forma dinámica según el tipo de contenido?**
-- Sí, modificar `PdfSaveOptions` según las necesidades específicas de la lógica de su aplicación.
+**P1: ¿Cómo manejo archivos grandes de Excel durante la conversión?**  
+Considere dividir el libro de trabajo en secciones más pequeñas antes de convertirlo o aumentar temporalmente los recursos del sistema.
 
-**P3: ¿Qué pasa si el resultado del PDF se ve diferente del archivo Excel?**
-- Verifique que todos los elementos visuales estén configurados correctamente antes de la conversión. Ajuste la configuración de impresión si es necesario.
+**P2: ¿Puedo ajustar la configuración de calidad de la imagen de forma dinámica según el tipo de contenido?**  
+Sí, modificar `PdfSaveOptions` según las necesidades específicas de la lógica de su aplicación.
 
-**P4: ¿Es posible automatizar este proceso para múltiples archivos?**
-- Por supuesto, puedes crear un script por lotes usando bucles de C# u otras herramientas de automatización.
+**P3: ¿Qué pasa si el resultado del PDF se ve diferente del archivo Excel?**  
+Verifique que todos los elementos visuales estén configurados correctamente antes de la conversión. Ajuste la configuración de impresión si es necesario.
 
-**P5: ¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**
-- Visite la documentación oficial y los foros de la comunidad para obtener recursos y soporte adicionales.
+**P4: ¿Es posible automatizar este proceso para múltiples archivos?**  
+Por supuesto, puedes crear un script por lotes usando bucles de C# u otras herramientas de automatización.
+
+**P5: ¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**  
+Visite la documentación oficial y los foros de la comunidad para obtener recursos y soporte adicionales.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -147,20 +147,20 @@ wb.Save("YOUR_OUTPUT_DIRECTORY/outputExportToHTMLWithGridLines.html", opts);
 
 ## 常见问题解答部分
 
-**问题 1：我可以导出特定工作表而不是整个工作簿吗？**
-- 是的，使用 `wb.Worksheets[index]` 并将其保存为 HTML。
+**我可以导出特定工作表而不是整个工作簿吗？**  
+是的，使用 `wb.Worksheets[index]` 并将其保存为 HTML。
 
-**问题2：如何使用 Aspose.Cells 处理大型 Excel 文件？**
-- 考虑优化数据结构或分解任务以有效地管理内存。
+**如何使用 Aspose.Cells 处理大型 Excel 文件？**  
+考虑优化数据结构或分解任务以有效地管理内存。
 
-**Q3：导出的网格线数量有限制吗？**
-- 不，Aspose.Cells 在 HTML 导出中无缝处理任何网格线配置。
+**导出的网格线数量有限制吗？**  
+不，Aspose.Cells 在 HTML 导出中无缝处理任何网格线配置。
 
-**问题 4：我可以自定义单元格在导出的 HTML 中的显示方式吗？**
-- 是的，探索其他选项 `HtmlSaveOptions` 用于自定义样式和格式。
+**我可以自定义单元格在导出的 HTML 中的显示方式吗？**  
+是的，探索其他选项 `HtmlSaveOptions` 用于自定义样式和格式。
 
-**问题 5：如何解决导出为 HTML 的问题？**
-- 检查您的许可证状态，确保文件路径正确，并参考 Aspose 论坛寻找常见的解决方案。
+**如何解决导出为 HTML 的问题？**  
+检查您的许可证状态，确保文件路径正确，并参考 Aspose 论坛寻找常见的解决方案。
 
 ## 资源
 

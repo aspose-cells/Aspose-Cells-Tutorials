@@ -146,20 +146,21 @@ You've learned how to automate modifying named styles in Excel using Aspose.Cell
 Explore other features of Aspose.Cells, such as creating charts or handling complex data manipulations, to further enhance your applications. Try implementing this solution today and see how it can streamline your Excel-related tasks!
 
 ## FAQ Section
-**1. What is the minimum JDK version required for using Aspose.Cells?**
-- You need JDK 8 or later.
 
-**2. Can I modify styles in Excel files without opening them manually?**
-- Yes, Aspose.Cells allows programmatic modifications directly within Java applications.
+**1. What is the minimum JDK version required for using Aspose.Cells?**  
+You need JDK 8 or later.
 
-**3. How do I handle large Excel files with Aspose.Cells?**
-- Use efficient data handling techniques and consider memory management best practices.
+**2. Can I modify styles in Excel files without opening them manually?**  
+Yes, Aspose.Cells allows programmatic modifications directly within Java applications.
 
-**4. What number format code should I use for currency values in Excel using Aspose.Cells?**
-- For US dollar currency, you can use the predefined format code `9` (e.g., `$#,##0.00`).
+**3. How do I handle large Excel files with Aspose.Cells?**  
+Use efficient data handling techniques and consider memory management best practices.
 
-**5. Is there a way to try Aspose.Cells without purchasing it immediately?**
-- Yes, download a free trial license or obtain a temporary license for evaluation.
+**4. What number format code should I use for currency values in Excel using Aspose.Cells?**  
+For US dollar currency, you can use the predefined format code `9` (e.g., `$#,##0.00`).
+
+**5. Is there a way to try Aspose.Cells without purchasing it immediately?**  
+Yes, download a free trial license or obtain a temporary license for evaluation.
 
 ## Resources
 Explore more with these resources:

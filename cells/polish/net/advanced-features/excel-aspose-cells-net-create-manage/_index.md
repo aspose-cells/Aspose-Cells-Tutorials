@@ -114,16 +114,22 @@ W przypadku dużych plików Excela:
 Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak tworzyć i zarządzać plikami Excela za pomocą Aspose.Cells dla .NET. Te umiejętności są niezbędne do automatyzacji i usprawnienia zadań związanych z Excelem. Aby jeszcze bardziej poszerzyć swoją wiedzę, zapoznaj się z dodatkowymi funkcjami Aspose.Cells, takimi jak obliczenia formuł i generowanie wykresów.
 Kolejne kroki obejmują eksperymentowanie z bardziej złożonymi manipulacjami danych lub integrację Aspose.Cells z większymi projektami w celu pełnego wykorzystania jego możliwości.
 ## Sekcja FAQ
-**P1: Czy mogę używać Aspose.Cells zarówno w plikach programu Excel .xls, jak i .xlsx?**
-- Tak, Aspose.Cells bezproblemowo obsługuje oba formaty.
-**P2: Czy istnieje limit liczby arkuszy kalkulacyjnych w pliku Excel z Aspose.Cells?**
-- Biblioteka może wydajnie obsługiwać dużą liczbę arkuszy kalkulacyjnych, jednak praktyczne ograniczenia zależą od zasobów systemowych.
-**P3: Jak radzić sobie z błędami podczas zapisywania plików?**
-- Zaimplementuj bloki try-catch, aby zarządzać wyjątkami podczas operacji na plikach.
-**P4: Jakie są korzyści ze stosowania Aspose.Cells zamiast wbudowanych bibliotek programu Excel?**
-- Aspose.Cells oferuje bogatszy zestaw funkcji, lepszą wydajność i kompatybilność międzyplatformową.
-**P5: Czy mogę edytować istniejące pliki Excela bez konieczności ponownego ich pisania?**
-- Oczywiście! Możesz otworzyć istniejący skoroszyt i bezpośrednio zmodyfikować jego zawartość.
+
+**P1: Czy mogę używać Aspose.Cells zarówno w plikach programu Excel .xls, jak i .xlsx?**  
+Tak, Aspose.Cells bezproblemowo obsługuje oba formaty.
+
+**P2: Czy istnieje limit liczby arkuszy kalkulacyjnych w pliku Excel z Aspose.Cells?**  
+Biblioteka może wydajnie obsługiwać dużą liczbę arkuszy kalkulacyjnych, jednak praktyczne ograniczenia zależą od zasobów systemowych.
+
+**P3: Jak radzić sobie z błędami podczas zapisywania plików?**  
+Zaimplementuj bloki try-catch, aby zarządzać wyjątkami podczas operacji na plikach.
+
+**P4: Jakie są korzyści ze stosowania Aspose.Cells zamiast wbudowanych bibliotek programu Excel?**  
+Aspose.Cells oferuje bogatszy zestaw funkcji, lepszą wydajność i kompatybilność międzyplatformową.
+
+**P5: Czy mogę edytować istniejące pliki Excela bez konieczności ponownego ich pisania?**  
+Oczywiście! Możesz otworzyć istniejący skoroszyt i bezpośrednio zmodyfikować jego zawartość.
+
 ## Zasoby
 Więcej informacji na temat Aspose.Cells dla .NET:
 - **Dokumentacja**: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

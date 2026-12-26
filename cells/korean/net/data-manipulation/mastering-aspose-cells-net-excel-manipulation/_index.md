@@ -144,20 +144,21 @@ workbook.Save(outputPath);
 시작할 준비가 되셨나요? 지금 바로 Aspose.Cells for .NET으로 자동화된 파일 관리의 세계로 뛰어들어 보세요!
 
 ## FAQ 섹션
-**1. Aspose.Cells for .NET을 어떻게 설치하나요?**
-- 설정 섹션에 표시된 대로 NuGet 패키지 관리자나 .NET CLI를 사용하세요.
 
-**2. 라이선스 없이 Aspose.Cells를 사용할 수 있나요?**
-- 네, 무료 체험 기간 동안에는 제한적으로 사용할 수 있습니다.
+**1. Aspose.Cells for .NET을 어떻게 설치하나요?**  
+설정 섹션에 표시된 대로 NuGet 패키지 관리자나 .NET CLI를 사용하세요.
 
-**3. Aspose.Cells는 어떤 형식을 지원하나요?**
-- XLS, XLSX 등 다양한 Excel 형식을 지원합니다.
+**2. 라이선스 없이 Aspose.Cells를 사용할 수 있나요?**  
+네, 무료 체험 기간 동안에는 제한적으로 사용할 수 있습니다.
 
-**4. Excel 시트에 이미지를 추가하려면 어떻게 해야 하나요?**
-- 사용하세요 `Pictures.Add` 가이드에 설명된 방법대로 진행하세요.
+**3. Aspose.Cells는 어떤 형식을 지원하나요?**  
+XLS, XLSX 등 다양한 Excel 형식을 지원합니다.
 
-**5. 학습을 위한 추가 자료는 어디에서 찾을 수 있나요?**
-- 방문하다 [Aspose의 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 예시를 확인하세요.
+**4. Excel 시트에 이미지를 추가하려면 어떻게 해야 하나요?**  
+사용하세요 `Pictures.Add` 가이드에 설명된 방법대로 진행하세요.
+
+**5. 학습을 위한 추가 자료는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose의 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 예시를 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells .NET 설명서](https://reference.aspose.com/cells/net/)

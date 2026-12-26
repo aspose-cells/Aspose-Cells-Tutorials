@@ -139,20 +139,21 @@ Agora você aprendeu com sucesso a converter arquivos XLSB para XLSM usando o As
 Como próximo passo, considere explorar recursos adicionais do Aspose.Cells ou integrá-lo a outros sistemas para obter ainda mais produtividade.
 
 ## Seção de perguntas frequentes
-**1. Qual é o uso principal da conversão de XLSB para XLSM?**
-- Para habilitar funcionalidades de macro em suas pastas de trabalho do Excel.
 
-**2. Posso converter arquivos em lote usando o Aspose.Cells?**
-- Sim, iterando em vários arquivos e aplicando a lógica de conversão sequencialmente.
+**1. Qual é o uso principal da conversão de XLSB para XLSM?**  
+Para habilitar funcionalidades de macro em suas pastas de trabalho do Excel.
 
-**3. Como lidar com conversões de arquivos grandes de forma eficiente?**
-- Otimize o uso de memória e aproveite APIs de streaming para gerenciar recursos de forma eficaz.
+**2. Posso converter arquivos em lote usando o Aspose.Cells?**  
+Sim, iterando em vários arquivos e aplicando a lógica de conversão sequencialmente.
 
-**4. É possível personalizar macros em XLSM pós-conversão?**
-- Com certeza! Após a conversão, você pode editar ou adicionar novas macros conforme necessário usando o editor VBA do Excel.
+**3. Como lidar com conversões de arquivos grandes de forma eficiente?**  
+Otimize o uso de memória e aproveite APIs de streaming para gerenciar recursos de forma eficaz.
 
-**5. O que devo fazer se minha conversão falhar devido a problemas de licenciamento?**
-- Certifique-se de que sua licença esteja configurada corretamente e seja válida para a versão do Aspose.Cells que está sendo usada.
+**4. É possível personalizar macros em XLSM pós-conversão?**  
+Com certeza! Após a conversão, você pode editar ou adicionar novas macros conforme necessário usando o editor VBA do Excel.
+
+**5. O que devo fazer se minha conversão falhar devido a problemas de licenciamento?**  
+Certifique-se de que sua licença esteja configurada corretamente e seja válida para a versão do Aspose.Cells que está sendo usada.
 
 ## Recursos
 Para leitura adicional e recursos:

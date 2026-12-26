@@ -119,20 +119,21 @@ Dzięki temu przewodnikowi dowiedziałeś się, jak uzyskać dostęp do określo
 Eksperymentuj z różnymi operacjami arkusza kalkulacyjnego, aby udoskonalić swoje aplikacje i poznać inne funkcjonalności oferowane przez Aspose.Cells.
 
 ## Sekcja FAQ
-**1. Jak zainstalować Aspose.Cells w projekcie innym niż Maven?**
-- Pobierz pliki JAR bezpośrednio z [Strona pobierania Aspose](https://releases.aspose.com/cells/java/) i dodaj je do ścieżki kompilacji swojego projektu.
 
-**2. Czy mogę używać Aspose.Cells z Java 8?**
-- Tak, jest kompatybilny z Java 8 i nowszymi wersjami.
+**1. Jak zainstalować Aspose.Cells w projekcie innym niż Maven?**  
+Pobierz pliki JAR bezpośrednio z [Strona pobierania Aspose](https://releases.aspose.com/cells/java/) i dodaj je do ścieżki kompilacji swojego projektu.
 
-**3. Co zrobić, jeśli nazwa mojego arkusza kalkulacyjnego zawiera spacje lub znaki specjalne?**
-- Upewnij się, że nazwa arkusza w kodzie jest identyczna, łącznie ze spacjami i znakami specjalnymi.
+**2. Czy mogę używać Aspose.Cells z Java 8?**  
+Tak, jest kompatybilny z Java 8 i nowszymi wersjami.
 
-**4. Jak wydajnie obsługiwać duże pliki Excela?**
-- Użyj funkcji Aspose.Cells, takich jak selektywne ładowanie, aby pracować tylko z niezbędnymi częściami skoroszytu na raz.
+**3. Co zrobić, jeśli nazwa mojego arkusza kalkulacyjnego zawiera spacje lub znaki specjalne?**  
+Upewnij się, że nazwa arkusza w kodzie jest identyczna, łącznie ze spacjami i znakami specjalnymi.
 
-**5. Czy są obsługiwane różne formaty plików Excel (np. .xlsx, .xls)?**
-- Tak, Aspose.Cells obsługuje wiele formatów plików Excel, w tym .xls i .xlsx.
+**4. Jak wydajnie obsługiwać duże pliki Excela?**  
+Użyj funkcji Aspose.Cells, takich jak selektywne ładowanie, aby pracować tylko z niezbędnymi częściami skoroszytu na raz.
+
+**5. Czy są obsługiwane różne formaty plików Excel (np. .xlsx, .xls)?**  
+Tak, Aspose.Cells obsługuje wiele formatów plików Excel, w tym .xls i .xlsx.
 
 ## Zasoby
 Aby uzyskać bardziej szczegółowe informacje i dokumentację:

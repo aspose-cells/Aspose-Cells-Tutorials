@@ -146,20 +146,21 @@ wb.save(outDir + "/ExcelToHTML_out.html", opts);
 - 尝试将此解决方案与其他基于 Java 的系统集成以增强功能。
 
 ## 常见问题解答部分
-**问题1：如何在Maven中更新我的Aspose.Cells版本？**
-- 更新 `<version>` 在你的标签中 `pom.xml` 来自 Aspose 的最新版本号的文件。
 
-**问题2：我可以使用 Aspose.Cells 将 Excel 文件导出为 HTML 以外的格式吗？**
-- 是的，Aspose.Cells 支持多种导出选项，包括 PDF、CSV 等。查看 [文档](https://reference.aspose.com/cells/java/) 了解详情。
+**问题1: 如何在Maven中更新我的Aspose.Cells版本？**  
+更新 `<version>` 在你的标签中 `pom.xml` 来自 Aspose 的最新版本号的文件。
 
-**问题 3：如果我的工作簿包含多个工作表，该怎么办？我该如何处理？**
-- 你可以循环 `wb.getWorksheets().getCount()` 单独访问每个工作表。
+**问题2: 我可以使用 Aspose.Cells 将 Excel 文件导出为 HTML 以外的格式吗？**  
+是的，Aspose.Cells 支持多种导出选项，包括 PDF、CSV 等。查看 [文档](https://reference.aspose.com/cells/java/) 了解详情。
 
-**问题4：在生产中使用Aspose.Cells有任何许可要求吗？**
-- 是的，虽然你可以先免费试用或申请临时许可证，但生产使用需要商业许可证。更多信息 [这里](https://purchase。aspose.com/buy).
+**问题3: 如果我的工作簿包含多个工作表，该怎么办？我该如何处理？**  
+你可以循环 `wb.getWorksheets().getCount()` 单独访问每个工作表。
 
-**问题 5：如何处理大型数据集而不遇到内存问题？**
-- 利用 Java 高效的内存管理技术并以可管理的块形式处理数据。
+**问题4: 在生产中使用Aspose.Cells有任何许可要求吗？**  
+是的，虽然你可以先免费试用或申请临时许可证，但生产使用需要商业许可证。更多信息 [这里](https://purchase。aspose.com/buy).
+
+**问题5: 如何处理大型数据集而不遇到内存问题？**  
+利用 Java 高效的内存管理技术并以可管理的块形式处理数据。
 
 ## 资源
 - **文档：** 了解更多信息，请访问 [Aspose.Cells文档网站](https://reference。aspose.com/cells/java/).

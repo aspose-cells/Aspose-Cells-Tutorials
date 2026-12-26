@@ -124,20 +124,21 @@ By following this guide, you've learned how to access specific worksheets within
 Experiment with different worksheet operations to enhance your applications and explore other functionalities offered by Aspose.Cells.
 
 ## FAQ Section
-**1. How do I install Aspose.Cells for a non-Maven project?**
-- Download the JAR files directly from the [Aspose downloads page](https://releases.aspose.com/cells/java/) and add them to your project's build path.
 
-**2. Can I use Aspose.Cells with Java 8?**
-- Yes, it is compatible with Java 8 and newer versions.
+**1. How do I install Aspose.Cells for a non-Maven project?**  
+Download the JAR files directly from the [Aspose downloads page](https://releases.aspose.com/cells/java/) and add them to your project's build path.
 
-**3. What if my worksheet name contains spaces or special characters?**
-- Ensure that the sheet name in code matches exactly, including any spaces or special characters.
+**2. Can I use Aspose.Cells with Java 8?**  
+Yes, it is compatible with Java 8 and newer versions.
 
-**4. How do I handle large Excel files efficiently?**
-- Use Aspose.Cells’ features like selective loading to work with only necessary parts of the workbook at a time.
+**3. What if my worksheet name contains spaces or special characters?**  
+Ensure that the sheet name in code matches exactly, including any spaces or special characters.
 
-**5. Is there support for different Excel formats (e.g., .xlsx, .xls)?**
-- Yes, Aspose.Cells supports multiple Excel file formats including .xls and .xlsx.
+**4. How do I handle large Excel files efficiently?**  
+Use Aspose.Cells’ features like selective loading to work with only necessary parts of the workbook at a time.
+
+**5. Is there support for different Excel formats (e.g., .xlsx, .xls)?**  
+Yes, Aspose.Cells supports multiple Excel file formats including .xls and .xlsx.
 
 ## Resources
 For more detailed information and documentation:

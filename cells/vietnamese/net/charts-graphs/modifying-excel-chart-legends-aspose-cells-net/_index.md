@@ -129,20 +129,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách mở, sửa đổi 
 Bạn đã sẵn sàng thử chưa? Hãy bắt đầu thử nghiệm bằng cách sửa đổi chú giải biểu đồ trong các dự án của riêng bạn!
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Lợi ích chính của việc sử dụng Aspose.Cells cho .NET trong các ứng dụng Java là gì?**
-- A1: Aspose.Cells cho phép thao tác liền mạch các tệp Excel, cung cấp các tính năng mở rộng mà không cần cài đặt Excel.
 
-**Câu hỏi 2: Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-- A2: Xử lý dữ liệu theo từng phần và tận dụng các biện pháp quản lý bộ nhớ hiệu quả của thư viện để xử lý các tập dữ liệu lớn một cách hiệu quả.
+**Câu hỏi 1: Lợi ích chính của việc sử dụng Aspose.Cells cho .NET trong các ứng dụng Java là gì?**  
+Aspose.Cells cho phép thao tác liền mạch các tệp Excel, cung cấp các tính năng mở rộng mà không cần cài đặt Excel.
 
-**Câu hỏi 3: Tôi có thể sửa đổi nhiều chú thích cùng lúc bằng Aspose.Cells không?**
-- A3: Có, bạn có thể lặp qua các mục chú giải để áp dụng các thay đổi cho nhiều chú giải trong một biểu đồ.
+**Câu hỏi 2: Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Xử lý dữ liệu theo từng phần và tận dụng các biện pháp quản lý bộ nhớ hiệu quả của thư viện để xử lý các tập dữ liệu lớn một cách hiệu quả.
 
-**Câu hỏi 4: Có thể tự động hóa các tác vụ Excel mà không cần sự can thiệp của người dùng bằng Aspose.Cells không?**
-- A4: Hoàn toàn đúng! Aspose.Cells hỗ trợ các hoạt động hoàn toàn tự động để xử lý dữ liệu và báo cáo.
+**Câu hỏi 3: Tôi có thể sửa đổi nhiều chú thích cùng lúc bằng Aspose.Cells không?**  
+Có, bạn có thể lặp qua các mục chú giải để áp dụng các thay đổi cho nhiều chú giải trong một biểu đồ.
 
-**Câu hỏi 5: Tôi phải làm sao để nhận được hỗ trợ nếu gặp sự cố với Aspose.Cells?**
-- A5: Đến thăm chính thức [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để tìm kiếm sự hướng dẫn từ cộng đồng hoặc liên hệ trực tiếp với bộ phận hỗ trợ của Aspose.
+**Câu hỏi 4: Có thể tự động hóa các tác vụ Excel mà không cần sự can thiệp của người dùng bằng Aspose.Cells không?**  
+Hoàn toàn đúng! Aspose.Cells hỗ trợ các hoạt động hoàn toàn tự động để xử lý dữ liệu và báo cáo.
+
+**Câu hỏi 5: Tôi phải làm sao để nhận được hỗ trợ nếu gặp sự cố với Aspose.Cells?**  
+Đến thăm chính thức [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để tìm kiếm sự hướng dẫn từ cộng đồng hoặc liên hệ trực tiếp với bộ phận hỗ trợ của Aspose.
 
 ## Tài nguyên
 Để biết thêm thông tin và tài nguyên, hãy truy cập:

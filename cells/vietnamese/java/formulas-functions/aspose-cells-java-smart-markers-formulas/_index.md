@@ -177,20 +177,20 @@ Bằng cách triển khai các tính năng được đề cập trong hướng d
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để xử lý các tập dữ liệu lớn trong Aspose.Cells?**
-- Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và tối ưu hóa việc sử dụng công thức để có hiệu suất tốt hơn.
+**Câu hỏi 1: Làm thế nào để xử lý các tập dữ liệu lớn trong Aspose.Cells?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và tối ưu hóa việc sử dụng công thức để có hiệu suất tốt hơn.
 
-**Câu hỏi 2: Tôi có thể sử dụng bút đánh dấu thông minh với nhiều bài tập không?**
-- Có, bạn có thể áp dụng các dấu hiệu thông minh trên nhiều trang tính khác nhau trong cùng một sổ làm việc bằng cách thiết lập các nguồn dữ liệu phù hợp.
+**Câu hỏi 2: Tôi có thể sử dụng bút đánh dấu thông minh với nhiều bài tập không?**  
+Có, bạn có thể áp dụng các dấu hiệu thông minh trên nhiều trang tính khác nhau trong cùng một sổ làm việc bằng cách thiết lập các nguồn dữ liệu phù hợp.
 
-**Câu hỏi 3: Một số vấn đề thường gặp khi xử lý điểm đánh dấu thông minh là gì?**
-- Cú pháp không đúng hoặc tên nguồn dữ liệu không khớp thường dẫn đến lỗi. Đảm bảo cấu hình của bạn phù hợp với yêu cầu của Aspose.Cells.
+**Câu hỏi 3: Một số vấn đề thường gặp khi xử lý điểm đánh dấu thông minh là gì?**  
+Cú pháp không đúng hoặc tên nguồn dữ liệu không khớp thường dẫn đến lỗi. Đảm bảo cấu hình của bạn phù hợp với yêu cầu của Aspose.Cells.
 
-**Câu hỏi 4: Làm thế nào để tích hợp Aspose.Cells vào ứng dụng web?**
-- Sử dụng thư viện trong các dịch vụ phụ trợ sử dụng Java, đảm bảo mọi phụ thuộc đều được cấu hình chính xác trên máy chủ.
+**Câu hỏi 4: Làm thế nào để tích hợp Aspose.Cells vào ứng dụng web?**  
+Sử dụng thư viện trong các dịch vụ phụ trợ sử dụng Java, đảm bảo mọi phụ thuộc đều được cấu hình chính xác trên máy chủ.
 
-**Câu hỏi 5: Có hỗ trợ các định dạng bảng tính khác ngoài Excel không?**
-- Aspose.Cells hỗ trợ nhiều định dạng khác nhau như CSV và ODS. Kiểm tra tài liệu của họ để biết các tính năng dành riêng cho từng định dạng.
+**Câu hỏi 5: Có hỗ trợ các định dạng bảng tính khác ngoài Excel không?**  
+Aspose.Cells hỗ trợ nhiều định dạng khác nhau như CSV và ODS. Kiểm tra tài liệu của họ để biết các tính năng dành riêng cho từng định dạng.
 
 ## Tài nguyên
 

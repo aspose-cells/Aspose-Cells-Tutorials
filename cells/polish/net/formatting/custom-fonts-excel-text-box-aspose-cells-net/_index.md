@@ -150,20 +150,20 @@ Kolejne kroki obejmują eksplorację dodatkowych funkcji Aspose.Cells lub integr
 
 ## Sekcja FAQ
 
-**1. Jak radzić sobie z różnymi stylami czcionek?**
-- Możesz użyć `tb.TextOptions.FontName` ustawić ogólny styl czcionki stosowany do wszystkich znaków, jeśli nie są wymagane konkretne czcionki.
+**1. Jak radzić sobie z różnymi stylami czcionek?**  
+Możesz użyć `tb.TextOptions.FontName` ustawić ogólny styl czcionki stosowany do wszystkich znaków, jeśli nie są wymagane konkretne czcionki.
 
-**2. Czy mogę zastosować te ustawienia do wielu pól tekstowych?**
-- Tak, powtórz `TextBoxes` kolekcję i zastosuj ustawienia w podobny sposób dla każdego pola.
+**2. Czy mogę zastosować te ustawienia do wielu pól tekstowych?**  
+Tak, powtórz `TextBoxes` kolekcję i zastosuj ustawienia w podobny sposób dla każdego pola.
 
-**3. Co zrobić, jeśli wybrane przeze mnie czcionki nie są dostępne w systemie?**
-- Użyj czcionek zapasowych, określając czcionkę domyślną w logice aplikacji.
+**3. Co zrobić, jeśli wybrane przeze mnie czcionki nie są dostępne w systemie?**  
+Użyj czcionek zapasowych, określając czcionkę domyślną w logice aplikacji.
 
-**4. Jak wydajnie obsługiwać duże pliki Excela?**
-- Wykorzystaj funkcje przesyłania strumieniowego Aspose.Cells do przetwarzania danych w blokach, zamiast ładować całe pliki do pamięci.
+**4. Jak wydajnie obsługiwać duże pliki Excela?**  
+Wykorzystaj funkcje przesyłania strumieniowego Aspose.Cells do przetwarzania danych w blokach, zamiast ładować całe pliki do pamięci.
 
-**5. Czy są obsługiwane inne języki poza alfabetem dalekowschodnim i łacińskim?**
-- Tak, Aspose.Cells obsługuje szeroką gamę zestawów znaków dzięki kompleksowej obsłudze Unicode.
+**5. Czy są obsługiwane inne języki poza alfabetem dalekowschodnim i łacińskim?**  
+Tak, Aspose.Cells obsługuje szeroką gamę zestawów znaków dzięki kompleksowej obsłudze Unicode.
 
 ## Zasoby
 

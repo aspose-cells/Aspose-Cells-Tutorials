@@ -124,20 +124,20 @@ W kolejnym kroku rozważ zapoznanie się z bardziej zaawansowanymi funkcjami ofe
 
 ## Sekcja FAQ
 
-**1. Jak zmienić kolor pola tekstowego?**
-- Używać `textbox0.Font.Color` Właściwość umożliwiająca ustawienie koloru czcionki.
+**1. Jak zmienić kolor pola tekstowego?**  
+Używać `textbox0.Font.Color` Właściwość umożliwiająca ustawienie koloru czcionki.
 
-**2. Czy mogę dodać wiele pól tekstowych do jednego wykresu?**
-- Tak, powtórz proces z innymi współrzędnymi i konfiguracjami dla każdego pola tekstowego.
+**2. Czy mogę dodać wiele pól tekstowych do jednego wykresu?**  
+Tak, powtórz proces z innymi współrzędnymi i konfiguracjami dla każdego pola tekstowego.
 
-**3. Co się stanie, jeśli moje pole tekstowe będzie nachodzić na punkty danych?**
-- Dopasuj współrzędne tak, aby pasowały, nie zasłaniając ważnych danych.
+**3. Co się stanie, jeśli moje pole tekstowe będzie nachodzić na punkty danych?**  
+Dopasuj współrzędne tak, aby pasowały, nie zasłaniając ważnych danych.
 
-**4. Jak wyrównać tekst w polu tekstowym?**
-- Używać `textbox0.HLubizontalAlignment` or `VerticalAlignment` aby ustawić żądane wyrównanie.
+**4. Jak wyrównać tekst w polu tekstowym?**  
+Używać `textbox0.HLubizontalAlignment` or `VerticalAlignment` aby ustawić żądane wyrównanie.
 
-**5. Czy istnieją ograniczenia co do liczby pól tekstowych?**
-- Biblioteka obsługuje wiele pól tekstowych, należy jednak pamiętać o wydajności przy bardzo dużych liczbach.
+**5. Czy istnieją ograniczenia co do liczby pól tekstowych?**  
+Biblioteka obsługuje wiele pól tekstowych, należy jednak pamiętać o wydajności przy bardzo dużych liczbach.
 
 ## Zasoby
 

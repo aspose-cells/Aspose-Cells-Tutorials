@@ -110,20 +110,21 @@ För att optimera prestandan för Aspose.Cells:
 Vid det här laget bör du ha en tydlig förståelse för hur man läser trådade kommentarer i Excel med hjälp av Aspose.Cells för .NET. Den här funktionen kan effektivisera dina arbetsflöden och förbättra samarbetseffektiviteten. För ytterligare utforskning kan du överväga att dyka in i andra funktioner som erbjuds av Aspose.Cells eller integrera det med andra system som databaser eller webbapplikationer.
 
 ## FAQ-sektion
-**F1: Vad är en trådad kommentar i Excel?**
-- En trådad kommentar låter användare delta i diskussioner i en enda cell, vilket ger ett organiserat sätt att spåra feedback och förslag.
 
-**F2: Hur installerar jag Aspose.Cells för .NET?**
-- Installera med .NET CLI eller pakethanteraren som visas ovan. Du kan också ladda ner det från [Asposes lanseringssida](https://releases.aspose.com/cells/net/).
+**F1: Vad är en trådad kommentar i Excel?**  
+En trådad kommentar låter användare delta i diskussioner i en enda cell, vilket ger ett organiserat sätt att spåra feedback och förslag.
 
-**F3: Behöver jag en licens för att använda Aspose.Cells?**
-- En gratis provperiod är tillgänglig, men för full funktionalitet utan begränsningar behöver du en tillfällig eller köpt licens.
+**F2: Hur installerar jag Aspose.Cells för .NET?**  
+Installera med .NET CLI eller pakethanteraren som visas ovan. Du kan också ladda ner det från [Asposes lanseringssida](https://releases.aspose.com/cells/net/).
 
-**F4: Kan jag läsa kommentarer från flera celler samtidigt?**
-- Ja, genom att iterera över önskat cellområde och hämta trådade kommentarer för varje cell.
+**F3: Behöver jag en licens för att använda Aspose.Cells?**  
+En gratis provperiod är tillgänglig, men för full funktionalitet utan begränsningar behöver du en tillfällig eller köpt licens.
 
-**F5: Vilka är några vanliga problem när man läser Excel-filer med Aspose.Cells?**
-- Se till att filsökvägen är korrekt och hantera undantag på ett smidigt sätt för att hantera scenarier där ett kalkylblad eller en kommentar kanske inte finns.
+**F4: Kan jag läsa kommentarer från flera celler samtidigt?**  
+Ja, genom att iterera över önskat cellområde och hämta trådade kommentarer för varje cell.
+
+**F5: Vilka är några vanliga problem när man läser Excel-filer med Aspose.Cells?**  
+Se till att filsökvägen är korrekt och hantera undantag på ett smidigt sätt för att hantera scenarier där ett kalkylblad eller en kommentar kanske inte finns.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

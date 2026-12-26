@@ -162,20 +162,20 @@ Envisagez d'explorer des fonctionnalités macro plus complexes ou de les intégr
 
 ## Section FAQ
 
-**Q1 : Comment démarrer avec Aspose.Cells pour .NET ?**
-- Téléchargez la bibliothèque via NuGet et suivez les instructions de configuration dans ce guide.
+**Q1: Comment démarrer avec Aspose.Cells pour .NET ?**  
+Téléchargez la bibliothèque via NuGet et suivez les instructions de configuration dans ce guide.
 
-**Q2 : Puis-je utiliser Aspose.Cells gratuitement ?**
-- Oui, vous pouvez commencer avec une version d'essai pour explorer ses fonctionnalités. Envisagez d'obtenir une licence temporaire pour bénéficier de toutes les fonctionnalités pendant la période d'évaluation.
+**Q2: Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, vous pouvez commencer avec une version d'essai pour explorer ses fonctionnalités. Envisagez d'obtenir une licence temporaire pour bénéficier de toutes les fonctionnalités pendant la période d'évaluation.
 
-**Q3 : Quels formats de fichiers Aspose.Cells prend-il en charge ?**
-- Il prend en charge divers formats Excel, notamment XLS, XLSX et XLTM (compatible macro).
+**Q3: Quels formats de fichiers Aspose.Cells prend-il en charge ?**  
+Il prend en charge divers formats Excel, notamment XLS, XLSX et XLTM (compatible macro).
 
-**Q4 : Est-il possible d’automatiser des tâches dans des environnements non .NET ?**
-- Bien que ce guide se concentre sur .NET, Aspose propose des bibliothèques pour d’autres langages comme Java et Python.
+**Q4: Est-il possible d’automatiser des tâches dans des environnements non .NET ?**  
+Bien que ce guide se concentre sur .NET, Aspose propose des bibliothèques pour d’autres langages comme Java et Python.
 
-**Q5 : Comment résoudre les problèmes d’exécution de macro ?**
-- Assurez-vous que votre classeur est enregistré dans un format prenant en charge les macros. Vérifiez les options de sécurité d'Excel si les macros ne s'exécutent pas.
+**Q5: Comment résoudre les problèmes d’exécution de macro ?**  
+Assurez-vous que votre classeur est enregistré dans un format prenant en charge les macros. Vérifiez les options de sécurité d'Excel si les macros ne s'exécutent pas.
 
 ## Ressources
 

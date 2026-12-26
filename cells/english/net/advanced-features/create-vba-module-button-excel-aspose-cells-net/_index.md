@@ -167,20 +167,20 @@ Consider exploring more complex macro functionalities or integrating these featu
 
 ## FAQ Section
 
-**Q1: How do I get started with Aspose.Cells for .NET?**
-- Download the library via NuGet and follow setup instructions in this guide.
+**Q1: How do I get started with Aspose.Cells for .NET?**  
+Download the library via NuGet and follow setup instructions in this guide.
 
-**Q2: Can I use Aspose.Cells for free?**
-- Yes, you can start with a trial version to explore its features. Consider obtaining a temporary license for full functionality during evaluation.
+**Q2: Can I use Aspose.Cells for free?**  
+Yes, you can start with a trial version to explore its features. Consider obtaining a temporary license for full functionality during evaluation.
 
-**Q3: What file formats does Aspose.Cells support?**
-- It supports various Excel formats including XLS, XLSX, and XLTM (macro-enabled).
+**Q3: What file formats does Aspose.Cells support?**  
+It supports various Excel formats including XLS, XLSX, and XLTM (macro-enabled).
 
-**Q4: Is it possible to automate tasks in non-.NET environments?**
-- While this guide focuses on .NET, Aspose offers libraries for other languages like Java and Python.
+**Q4: Is it possible to automate tasks in non-.NET environments?**  
+While this guide focuses on .NET, Aspose offers libraries for other languages like Java and Python.
 
-**Q5: How do I troubleshoot issues with macro execution?**
-- Ensure your workbook is saved as a macro-enabled format. Check Excel's security options if macros fail to run.
+**Q5: How do I troubleshoot issues with macro execution?**  
+Ensure your workbook is saved as a macro-enabled format. Check Excel's security options if macros fail to run.
 
 ## Resources
 

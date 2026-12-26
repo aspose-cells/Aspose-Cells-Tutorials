@@ -141,20 +141,21 @@ Aspose.Cells for Java kullanarak Excel'de adlandırılmış stilleri değiştirm
 Uygulamalarınızı daha da geliştirmek için Aspose.Cells'in grafikler oluşturma veya karmaşık veri manipülasyonlarını yönetme gibi diğer özelliklerini keşfedin. Bu çözümü bugün uygulamaya çalışın ve Excel ile ilgili görevlerinizi nasıl kolaylaştırabileceğini görün!
 
 ## SSS Bölümü
-**1. Aspose.Cells'i kullanmak için gereken minimum JDK sürümü nedir?**
-- JDK 8 veya daha yenisine ihtiyacınız var.
 
-**2. Excel dosyalarındaki stilleri manuel olarak açmadan değiştirebilir miyim?**
-- Evet, Aspose.Cells Java uygulamalarının içerisinde doğrudan programlı değişikliklere izin verir.
+**1. Aspose.Cells'i kullanmak için gereken minimum JDK sürümü nedir?**  
+JDK 8 veya daha yenisine ihtiyacınız var.
 
-**3. Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-- Verimli veri işleme tekniklerini kullanın ve bellek yönetimi konusunda en iyi uygulamaları göz önünde bulundurun.
+**2. Excel dosyalarındaki stilleri manuel olarak açmadan değiştirebilir miyim?**  
+Evet, Aspose.Cells Java uygulamalarının içerisinde doğrudan programlı değişikliklere izin verir.
 
-**4. Aspose.Cells kullanarak Excel'de para birimi değerleri için hangi sayı biçimi kodunu kullanmalıyım?**
-- ABD doları para birimi için önceden tanımlanmış biçim kodunu kullanabilirsiniz `9` (örneğin, `$#,##0.00`).
+**3. Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Verimli veri işleme tekniklerini kullanın ve bellek yönetimi konusunda en iyi uygulamaları göz önünde bulundurun.
 
-**5. Aspose.Cells'i hemen satın almadan denemenin bir yolu var mı?**
-- Evet, ücretsiz deneme lisansını indirin veya değerlendirme için geçici bir lisans edinin.
+**4. Aspose.Cells kullanarak Excel'de para birimi değerleri için hangi sayı biçimi kodunu kullanmalıyım?**  
+ABD doları para birimi için önceden tanımlanmış biçim kodunu kullanabilirsiniz `9` (örneğin, `$#,##0.00`).
+
+**5. Aspose.Cells'i hemen satın almadan denemenin bir yolu var mı?**  
+Evet, ücretsiz deneme lisansını indirin veya değerlendirme için geçici bir lisans edinin.
 
 ## Kaynaklar
 Bu kaynaklarla daha fazlasını keşfedin:

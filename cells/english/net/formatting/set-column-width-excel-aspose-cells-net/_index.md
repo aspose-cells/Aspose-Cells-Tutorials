@@ -132,20 +132,20 @@ Next Steps: Experiment with different configurations and explore additional func
 
 ## FAQ Section
 
-**Q1: What is the minimum column width I can set?**
-- You can set a column width to any positive number; however, setting it too small might make content unreadable.
+**Q1: What is the minimum column width I can set?**  
+You can set a column width to any positive number; however, setting it too small might make content unreadable.
 
-**Q2: How does file stream management impact performance?**
-- Efficient file stream management prevents memory leaks and optimizes application speed.
+**Q2: How does file stream management impact performance?**  
+Efficient file stream management prevents memory leaks and optimizes application speed.
 
-**Q3: Can Aspose.Cells handle large Excel files?**
-- Yes, Aspose.Cells is designed to efficiently manage large datasets while maintaining high performance.
+**Q3: Can Aspose.Cells handle large Excel files?**  
+Yes, Aspose.Cells is designed to efficiently manage large datasets while maintaining high performance.
 
-**Q4: Are there limitations on the number of columns I can modify?**
-- There are no practical limits within the library's capabilities; however, managing very wide spreadsheets might affect readability and usability.
+**Q4: Are there limitations on the number of columns I can modify?**  
+There are no practical limits within the library's capabilities; however, managing very wide spreadsheets might affect readability and usability.
 
-**Q5: How do I ensure compatibility with older Excel versions?**
-- Aspose.Cells supports a range of Excel formats. Always test outputs in your target Excel version to confirm compatibility.
+**Q5: How do I ensure compatibility with older Excel versions?**  
+Aspose.Cells supports a range of Excel formats. Always test outputs in your target Excel version to confirm compatibility.
 
 ## Resources
 

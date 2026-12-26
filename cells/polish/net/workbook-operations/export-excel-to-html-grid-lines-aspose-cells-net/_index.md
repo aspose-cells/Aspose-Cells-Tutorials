@@ -147,20 +147,20 @@ Gotowy, żeby spróbować samemu? Przejdź do [Dokumentacja Aspose](https://refe
 
 ## Sekcja FAQ
 
-**P1: Czy mogę wyeksportować konkretny arkusz kalkulacyjny zamiast całego skoroszytu?**
-- Tak, uzyskaj dostęp do żądanego arkusza kalkulacyjnego za pomocą `wb.Worksheets[index]` i zapisz jako HTML.
+**P1: Czy mogę wyeksportować konkretny arkusz kalkulacyjny zamiast całego skoroszytu?**  
+Tak, uzyskaj dostęp do żądanego arkusza kalkulacyjnego za pomocą `wb.Worksheets[index]` i zapisz jako HTML.
 
-**P2: Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-- Rozważ optymalizację struktur danych lub podzielenie zadań na mniejsze części, aby efektywniej zarządzać pamięcią.
+**P2: Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Rozważ optymalizację struktur danych lub podzielenie zadań na mniejsze części, aby efektywniej zarządzać pamięcią.
 
-**P3: Czy istnieje limit liczby linii siatki, które można wyeksportować?**
-- Nie, Aspose.Cells bezproblemowo obsługuje każdą konfigurację linii siatki podczas eksportu do formatu HTML.
+**P3: Czy istnieje limit liczby linii siatki, które można wyeksportować?**  
+Nie, Aspose.Cells bezproblemowo obsługuje każdą konfigurację linii siatki podczas eksportu do formatu HTML.
 
-**P4: Czy mogę dostosować wygląd komórek w eksportowanym kodzie HTML?**
-- Tak, sprawdź dodatkowe opcje w `HtmlSaveOptions` do niestandardowego stylu i formatowania.
+**P4: Czy mogę dostosować wygląd komórek w eksportowanym kodzie HTML?**  
+Tak, sprawdź dodatkowe opcje w `HtmlSaveOptions` do niestandardowego stylu i formatowania.
 
-**P5: Jak rozwiązywać problemy z eksportowaniem do formatu HTML?**
-- Sprawdź status swojej licencji, upewnij się, że ścieżki plików są prawidłowe i zapoznaj się z forami Aspose, aby znaleźć typowe rozwiązania.
+**P5: Jak rozwiązywać problemy z eksportowaniem do formatu HTML?**  
+Sprawdź status swojej licencji, upewnij się, że ścieżki plików są prawidłowe i zapoznaj się z forami Aspose, aby znaleźć typowe rozwiązania.
 
 ## Zasoby
 

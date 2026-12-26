@@ -162,20 +162,20 @@ Les prochaines étapes pourraient inclure l’exploration de fonctionnalités su
 
 ## Section FAQ
 
-**Q1 : Puis-je également trier les colonnes du tableau croisé dynamique ?**
-- Oui, une logique similaire s'applique au tri des colonnes à l'aide de `ColumnFields` propriété.
+**Q1: Puis-je également trier les colonnes du tableau croisé dynamique ?**  
+Oui, une logique similaire s'applique au tri des colonnes à l'aide de `ColumnFields` propriété.
 
-**Q2 : Comment assurer la compatibilité avec différentes versions d’Excel ?**
-- Aspose.Cells prend en charge un large éventail de formats Excel. Consultez toujours la documentation la plus récente.
+**Q2: Comment assurer la compatibilité avec différentes versions d’Excel ?**  
+Aspose.Cells prend en charge un large éventail de formats Excel. Consultez toujours la documentation la plus récente.
 
-**Q3 : Existe-t-il des limites quant à la taille du classeur ?**
-- Bien que les classeurs volumineux soient pris en charge, les performances peuvent varier en fonction des ressources système.
+**Q3: Existe-t-il des limites quant à la taille du classeur ?**  
+Bien que les classeurs volumineux soient pris en charge, les performances peuvent varier en fonction des ressources système.
 
-**Q4 : Que se passe-t-il si je rencontre des erreurs lors du tri ou du masquage des lignes ?**
-- Recherchez les problèmes courants tels que les index de champ incorrects ou les types de données qui ne correspondent pas aux formats attendus.
+**Q4: Que se passe-t-il si je rencontre des erreurs lors du tri ou du masquage des lignes ?**  
+Recherchez les problèmes courants tels que les index de champ incorrects ou les types de données qui ne correspondent pas aux formats attendus.
 
-**Q5 : Comment gérer les ensembles de données dynamiques dont le nombre de lignes change fréquemment ?**
-- Utilisez une gestion des erreurs et des contrôles de validation robustes pour adapter votre code aux conditions dynamiques.
+**Q5: Comment gérer les ensembles de données dynamiques dont le nombre de lignes change fréquemment ?**  
+Utilisez une gestion des erreurs et des contrôles de validation robustes pour adapter votre code aux conditions dynamiques.
 
 ## Ressources
 

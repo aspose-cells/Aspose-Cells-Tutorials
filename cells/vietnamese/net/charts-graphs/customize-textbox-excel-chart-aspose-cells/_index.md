@@ -124,20 +124,20 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn
 
 ## Phần Câu hỏi thường gặp
 
-**1. Làm thế nào để thay đổi màu hộp văn bản?**
-- Sử dụng `textbox0.Font.Color` thuộc tính để thiết lập màu phông chữ mong muốn.
+**1. Làm thế nào để thay đổi màu hộp văn bản?**  
+Sử dụng `textbox0.Font.Color` thuộc tính để thiết lập màu phông chữ mong muốn.
 
-**2. Tôi có thể thêm nhiều hộp văn bản vào một biểu đồ không?**
-- Có, hãy lặp lại quy trình này với các tọa độ và cấu hình khác nhau cho mỗi hộp văn bản.
+**2. Tôi có thể thêm nhiều hộp văn bản vào một biểu đồ không?**  
+Có, hãy lặp lại quy trình này với các tọa độ và cấu hình khác nhau cho mỗi hộp văn bản.
 
-**3. Nếu hộp văn bản của tôi chồng lên các điểm dữ liệu thì sao?**
-- Điều chỉnh tọa độ cho đến khi vừa vặn mà không che mất dữ liệu quan trọng.
+**3. Nếu hộp văn bản của tôi chồng lên các điểm dữ liệu thì sao?**  
+Điều chỉnh tọa độ cho đến khi vừa vặn mà không che mất dữ liệu quan trọng.
 
-**4. Làm thế nào để căn chỉnh văn bản trong hộp văn bản?**
-- Sử dụng `textbox0.HhoặcizontalAlignment` or `VerticalAlignment` để thiết lập sự căn chỉnh mong muốn.
+**4. Làm thế nào để căn chỉnh văn bản trong hộp văn bản?**  
+Sử dụng `textbox0.HhoặcizontalAlignment` or `VerticalAlignment` để thiết lập sự căn chỉnh mong muốn.
 
-**5. Có giới hạn về số lượng hộp văn bản không?**
-- Thư viện hỗ trợ nhiều hộp văn bản, nhưng hãy lưu ý đến hiệu suất khi sử dụng số lượng quá lớn.
+**5. Có giới hạn về số lượng hộp văn bản không?**  
+Thư viện hỗ trợ nhiều hộp văn bản, nhưng hãy lưu ý đến hiệu suất khi sử dụng số lượng quá lớn.
 
 ## Tài nguyên
 

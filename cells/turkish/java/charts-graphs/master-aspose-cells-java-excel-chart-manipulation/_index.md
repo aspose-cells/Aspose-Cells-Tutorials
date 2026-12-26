@@ -160,20 +160,20 @@ Excel otomasyon becerilerinizi bir üst seviyeye taşımaya hazır mısınız? B
 
 ## SSS Bölümü
 
-**S1: Desteklenmeyen grafik türlerini nasıl idare edebilirim?**
-- Kullanmayı planladığınız tüm grafik türleri için güncellenmiş eşlemelere sahip olduğunuzdan emin olun. [Aspose.Cells belgeleri](https://reference.aspose.com/cells/java/) Desteklenen grafiklerin tam listesi için.
+**S1: Desteklenmeyen grafik türlerini nasıl idare edebilirim?**  
+Kullanmayı planladığınız tüm grafik türleri için güncellenmiş eşlemelere sahip olduğunuzdan emin olun. [Aspose.Cells belgeleri](https://reference.aspose.com/cells/java/) Desteklenen grafiklerin tam listesi için.
 
-**S2: Excel dosyasının grafiklerin yanı sıra diğer kısımlarını da değiştirebilir miyim?**
-- Evet, Aspose.Cells hücre verisi manipülasyonu ve çalışma kitabı yapısı değişiklikleri de dahil olmak üzere kapsamlı işlevler sunar.
+**S2: Excel dosyasının grafiklerin yanı sıra diğer kısımlarını da değiştirebilir miyim?**  
+Evet, Aspose.Cells hücre verisi manipülasyonu ve çalışma kitabı yapısı değişiklikleri de dahil olmak üzere kapsamlı işlevler sunar.
 
-**S3: Aspose.Cells için hangi lisanslama seçenekleri mevcuttur?**
-- Ücretsiz denemeyle başlayabilir veya tam lisans satın alabilirsiniz. Değerlendirme amaçları için geçici bir lisans da mevcuttur.
+**S3: Aspose.Cells için hangi lisanslama seçenekleri mevcuttur?**  
+Ücretsiz denemeyle başlayabilir veya tam lisans satın alabilirsiniz. Değerlendirme amaçları için geçici bir lisans da mevcuttur.
 
-**S4: Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-- Evet, [Aspose forumu](https://forum.aspose.com/c/cells/9) size yardımcı olmak için topluluk ve resmi destek sağlar.
+**S4: Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, [Aspose forumu](https://forum.aspose.com/c/cells/9) size yardımcı olmak için topluluk ve resmi destek sağlar.
 
-**S5: Aspose.Cells'i diğer Java çerçeveleriyle nasıl entegre edebilirim?**
-- Aspose.Cells, Maven veya Gradle projelerine kolayca entegre edilebilir. Daha fazla entegrasyon seçeneği için şuraya bakın: [Aspose belgeleri](https://reference.aspose.com/cells/java/).
+**S5: Aspose.Cells'i diğer Java çerçeveleriyle nasıl entegre edebilirim?**  
+Aspose.Cells, Maven veya Gradle projelerine kolayca entegre edilebilir. Daha fazla entegrasyon seçeneği için şuraya bakın: [Aspose belgeleri](https://reference.aspose.com/cells/java/).
 
 ## Kaynaklar
 

@@ -183,20 +183,20 @@ Siguiendo esta guía, ha aprendido a optimizar sus libros de Excel con Aspose.Ce
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cómo puedo asegurarme de que el hipervínculo funcione con diferentes ubicaciones de imágenes?**
-- Asegúrese de que `PlacementType` está configurado correctamente para mantener la funcionalidad del hipervínculo independientemente de la posición de la imagen.
+**P1: ¿Cómo puedo asegurarme de que el hipervínculo funcione con diferentes ubicaciones de imágenes?**  
+Asegúrese de que `PlacementType` está configurado correctamente para mantener la funcionalidad del hipervínculo independientemente de la posición de la imagen.
 
-**P2: ¿Puedo utilizar Aspose.Cells para .NET en un entorno Linux?**
-- Sí, Aspose.Cells admite el uso multiplataforma a través de .NET Core.
+**P2: ¿Puedo utilizar Aspose.Cells para .NET en un entorno Linux?**  
+Sí, Aspose.Cells admite el uso multiplataforma a través de .NET Core.
 
-**P3: ¿Cuáles son los problemas comunes al agregar imágenes a los libros de trabajo?**
-- Los problemas comunes incluyen rutas de archivo incorrectas o formatos de imagen no compatibles. Asegúrese de que el directorio de origen y los tipos de imagen (p. ej., JPEG) sean válidos.
+**P3: ¿Cuáles son los problemas comunes al agregar imágenes a los libros de trabajo?**  
+Los problemas comunes incluyen rutas de archivo incorrectas o formatos de imagen no compatibles. Asegúrese de que el directorio de origen y los tipos de imagen (p. ej., JPEG) sean válidos.
 
-**P4: ¿Cómo puedo optimizar el rendimiento de un libro de trabajo con una gran cantidad de hipervínculos?**
-- Minimice la cantidad de operaciones por celda, realice actualizaciones por lotes cuando sea posible y administre el uso de recursos de manera eficiente.
+**P4: ¿Cómo puedo optimizar el rendimiento de un libro de trabajo con una gran cantidad de hipervínculos?**  
+Minimice la cantidad de operaciones por celda, realice actualizaciones por lotes cuando sea posible y administre el uso de recursos de manera eficiente.
 
-**P5: ¿Qué debo hacer si mi hipervínculo no muestra una información en pantalla?**
-- Verificar que el `ScreenTip` La propiedad está configurada correctamente y su versión de la biblioteca Aspose.Cells admite esta función.
+**P5: ¿Qué debo hacer si mi hipervínculo no muestra una información en pantalla?**  
+Verificar que el `ScreenTip` La propiedad está configurada correctamente y su versión de la biblioteca Aspose.Cells admite esta función.
 
 ## Recursos
 

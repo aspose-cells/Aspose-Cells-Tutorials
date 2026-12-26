@@ -110,20 +110,21 @@ Aspose.Cells'in performansını optimize etmek için:
 Artık, Aspose.Cells for .NET kullanarak Excel'de iş parçacıklı yorumları nasıl okuyacağınızı net bir şekilde anlamış olmalısınız. Bu yetenek iş akışlarınızı kolaylaştırabilir ve işbirliği verimliliğini artırabilir. Daha fazla araştırma için, Aspose.Cells tarafından sunulan diğer özellikleri incelemeyi veya veritabanları veya web uygulamaları gibi diğer sistemlerle entegre etmeyi düşünün.
 
 ## SSS Bölümü
-**S1: Excel'de dizili yorum nedir?**
-- Konulu yorumlar, kullanıcıların tek bir hücrede tartışmalara katılmasına olanak tanır ve geri bildirimleri ve önerileri takip etmek için düzenli bir yol sağlar.
 
-**S2: Aspose.Cells for .NET'i nasıl yüklerim?**
-- Yukarıda gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanarak yükleyin. Ayrıca şuradan da indirebilirsiniz: [Aspose'un yayın sayfası](https://releases.aspose.com/cells/net/).
+**S1: Excel'de dizili yorum nedir?**  
+Konulu yorumlar, kullanıcıların tek bir hücrede tartışmalara katılmasına olanak tanır ve geri bildirimleri ve önerileri takip etmek için düzenli bir yol sağlar.
 
-**S3: Aspose.Cells'i kullanmak için lisansa ihtiyacım var mı?**
-- Ücretsiz deneme sürümü mevcut, ancak sınırlama olmaksızın tüm işlevlerden yararlanmak için geçici veya satın alınmış bir lisansa ihtiyacınız olacak.
+**S2: Aspose.Cells for .NET'i nasıl yüklerim?**  
+Yukarıda gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanarak yükleyin. Ayrıca şuradan da indirebilirsiniz: [Aspose'un yayın sayfası](https://releases.aspose.com/cells/net/).
 
-**S4: Birden fazla hücredeki yorumları aynı anda okuyabilir miyim?**
-- Evet, istenilen hücre aralığı üzerinde yineleme yaparak ve her biri için iş parçacıklı yorumları alarak.
+**S3: Aspose.Cells'i kullanmak için lisansa ihtiyacım var mı?**  
+Ücretsiz deneme sürümü mevcut, ancak sınırlama olmaksızın tüm işlevlerden yararlanmak için geçici veya satın alınmış bir lisansa ihtiyacınız olacak.
 
-**S5: Aspose.Cells ile Excel dosyalarını okurken karşılaşılan yaygın sorunlar nelerdir?**
-- Dosya yolunun doğru olduğundan emin olun ve çalışma sayfası veya yorumun mevcut olmadığı senaryoları yönetmek için istisnaları zarif bir şekilde işleyin.
+**S4: Birden fazla hücredeki yorumları aynı anda okuyabilir miyim?**  
+Evet, istenilen hücre aralığı üzerinde yineleme yaparak ve her biri için iş parçacıklı yorumları alarak.
+
+**S5: Aspose.Cells ile Excel dosyalarını okurken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yolunun doğru olduğundan emin olun ve çalışma sayfası veya yorumun mevcut olmadığı senaryoları yönetmek için istisnaları zarif bir şekilde işleyin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

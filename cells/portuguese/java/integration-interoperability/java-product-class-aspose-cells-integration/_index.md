@@ -191,14 +191,14 @@ Pronto para aprimorar suas habilidades de integração entre Java e Excel? Exper
 
 ## Seção de perguntas frequentes
 
-**Q1:** Como lidar com exceções ao usar Aspose.Cells?
-- **A1:** Use blocos try-catch em operações críticas. Verifique [Documentação Aspose](https://reference.aspose.com/cells/java/) para tipos específicos de exceção.
+**Como lidar com exceções ao usar Aspose.Cells?**  
+Use blocos try-catch em operações críticas. Verifique [Documentação Aspose](https://reference.aspose.com/cells/java/) para tipos específicos de exceção.
 
-**Q2:** Posso usar o Aspose.Cells gratuitamente?
-- **A2:** Sim, baixe uma versão de teste gratuita do [Página de teste gratuito](https://releases.aspose.com/cells/java/). Para uso prolongado sem limitações, considere adquirir uma licença temporária ou completa.
+**Posso usar o Aspose.Cells gratuitamente?**  
+Sim, baixe uma versão de teste gratuita do [Página de teste gratuito](https://releases.aspose.com/cells/java/). Para uso prolongado sem limitações, considere adquirir uma licença temporária ou completa.
 
-**T3:** Quais são alguns problemas comuns ao integrar Java com Aspose.Cells?
-- **A3:** Problemas comuns incluem versões de dependências incorretas e licenças mal configuradas. Certifique-se de que seu `pom.xml` ou `build.gradle` os arquivos estão configurados corretamente.
+**Quais são alguns problemas comuns ao integrar Java com Aspose.Cells?**  
+Problemas comuns incluem versões de dependências incorretas e licenças mal configuradas. Certifique-se de que seu `pom.xml` ou `build.gradle` os arquivos estão configurados corretamente.
 
-**T4:** Como posso personalizar a saída de dados no Excel usando o Aspose.Cells?
-- **A4:** Use as opções de estilo de célula fornecidas pelo Aspose.Cells para formatar números, texto e muito mais.
+**Como posso personalizar a saída de dados no Excel usando o Aspose.Cells?**  
+Use as opções de estilo de célula fornecidas pelo Aspose.Cells para formatar números, texto e muito mais.

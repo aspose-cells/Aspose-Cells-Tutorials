@@ -102,20 +102,21 @@ U zou nu moeten begrijpen hoe u Aspose.Cells voor .NET kunt gebruiken om Excel-b
 Om je vaardigheden verder te verbeteren, kun je de andere functies van Aspose.Cells verkennen of het integreren met complexere systemen. Experimenteer met verschillende configuraties!
 
 ## FAQ-sectie (H2)
-**V1: Kan ik Aspose.Cells gratis gebruiken?**
-- A1: Ja, u kunt beginnen met een gratis proefperiode en later kiezen voor een tijdelijke of volledige licentie.
 
-**V2: Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-- A2: Gebruik prestatie-optimalisatietechnieken die specifiek zijn voor .NET, zoals geheugenbeheerstrategieën van Aspose.
+**V1: Kan ik Aspose.Cells gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode en later kiezen voor een tijdelijke of volledige licentie.
 
-**V3: Zijn er beperkingen in het CSV-formaat bij het gebruik van Aspose.Cells?**
-- A3: Hoewel Aspose.Cells een breed scala aan functies ondersteunt, kunnen sommige Excel-functionaliteiten mogelijk niet rechtstreeks naar CSV worden vertaald vanwege de eenvoudigere aard ervan.
+**V2: Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Gebruik prestatie-optimalisatietechnieken die specifiek zijn voor .NET, zoals geheugenbeheerstrategieën van Aspose.
 
-**V4: Naar welke andere formaten kan ik exporteren met Aspose.Cells?**
-- A4: Naast CSV kunt u ook exporteren naar PDF, HTML en diverse afbeeldingsformaten voor bredere compatibiliteit.
+**V3: Zijn er beperkingen in het CSV-formaat bij het gebruik van Aspose.Cells?**  
+Hoewel Aspose.Cells een breed scala aan functies ondersteunt, kunnen sommige Excel-functionaliteiten mogelijk niet rechtstreeks naar CSV worden vertaald vanwege de eenvoudigere aard ervan.
 
-**V5: Hoe los ik fouten op tijdens het opslaan?**
-- A5: Controleer de bestandspaden, zorg dat de licenties correct zijn en raadpleeg de documentatie van Aspose voor handleidingen voor probleemoplossing.
+**V4: Naar welke andere formaten kan ik exporteren met Aspose.Cells?**  
+Naast CSV kunt u ook exporteren naar PDF, HTML en diverse afbeeldingsformaten voor bredere compatibiliteit.
+
+**V5: Hoe los ik fouten op tijdens het opslaan?**  
+Controleer de bestandspaden, zorg dat de licenties correct zijn en raadpleeg de documentatie van Aspose voor handleidingen voor probleemoplossing.
 
 ## Bronnen
 - [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

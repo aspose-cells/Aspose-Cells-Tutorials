@@ -154,20 +154,21 @@ Vous maîtrisez désormais la définition des zones d'impression dans Excel grâ
 Prêt à améliorer vos compétences en automatisation ? Essayez dès aujourd'hui d'implémenter ces solutions dans vos projets !
 
 ## Section FAQ
-**Q1 : Puis-je définir plusieurs zones d’impression dans une seule feuille de calcul à l’aide d’Aspose.Cells Java ?**
-- A1 : Oui, vous pouvez définir plusieurs zones d’impression en les définissant séquentiellement avec des plages différentes.
 
-**Q2 : Est-il possible d'ajuster les paramètres d'impression pour les graphiques en particulier ?**
-- A2 : Bien que l’accent soit principalement mis sur les feuilles de calcul, Aspose.Cells permet d’affiner les éléments du graphique via `PageSetup`.
+**Q1: Puis-je définir plusieurs zones d’impression dans une seule feuille de calcul à l’aide d’Aspose.Cells Java ?**  
+Oui, vous pouvez définir plusieurs zones d’impression en les définissant séquentiellement avec des plages différentes.
 
-**Q3 : Comment gérer efficacement de grands ensembles de données lorsque j'utilise Aspose.Cells ?**
-- A3 : Chargez les données par blocs et utilisez des pratiques de gestion de la mémoire telles que la suppression des objets après utilisation.
+**Q2: Est-il possible d'ajuster les paramètres d'impression pour les graphiques en particulier ?**  
+Bien que l’accent soit principalement mis sur les feuilles de calcul, Aspose.Cells permet d’affiner les éléments du graphique via `PageSetup`.
 
-**Q4 : Aspose.Cells peut-il être utilisé pour des applications Java multiplateformes ?**
-- A4 : Absolument. Aspose.Cells est indépendant de la plateforme, ce qui le rend idéal pour divers environnements.
+**Q3: Comment gérer efficacement de grands ensembles de données lorsque j'utilise Aspose.Cells ?**  
+Chargez les données par blocs et utilisez des pratiques de gestion de la mémoire telles que la suppression des objets après utilisation.
 
-**Q5 : Que se passe-t-il si j'essaie de définir une zone d'impression en dehors de la plage de la feuille de calcul actuelle ?**
-- A5 : L’opération échouera, assurez-vous donc que les plages spécifiées se situent dans les limites de données existantes.
+**Q4: Aspose.Cells peut-il être utilisé pour des applications Java multiplateformes ?**  
+Absolument. Aspose.Cells est indépendant de la plateforme, ce qui le rend idéal pour divers environnements.
+
+**Q5: Que se passe-t-il si j'essaie de définir une zone d'impression en dehors de la plage de la feuille de calcul actuelle ?**  
+L’opération échouera, assurez-vous donc que les plages spécifiées se situent dans les limites de données existantes.
 
 ## Ressources
 Pour plus de lecture et de soutien, explorez ces ressources :

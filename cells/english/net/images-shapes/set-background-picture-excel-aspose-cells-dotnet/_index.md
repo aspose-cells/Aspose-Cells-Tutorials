@@ -169,20 +169,20 @@ Ready to put this into action? Try implementing it in your next project!
 
 ## FAQ Section
 
-**Q1:** How do I add a background image to multiple sheets?
-- Use a loop to iterate through the `Worksheets` collection, applying the same process as above to each sheet.
+**Q1: How do I add a background image to multiple sheets?**  
+Use a loop to iterate through the `Worksheets` collection, applying the same process as above to each sheet.
 
-**Q2:** Can I use Aspose.Cells for free?
-- Yes, you can start with a free trial or obtain a temporary license for evaluation purposes.
+**Q2: Can I use Aspose.Cells for free?**  
+Yes, you can start with a free trial or obtain a temporary license for evaluation purposes.
 
-**Q3:** What formats are supported for background images?
-- Common image formats like JPEG, PNG, and BMP are supported.
+**Q3: What formats are supported for background images?**  
+Common image formats like JPEG, PNG, and BMP are supported.
 
-**Q4:** Is it possible to remove the background image later?
-- Yes, simply set `sheet.BackgroundImage` to `null`.
+**Q4: Is it possible to remove the background image later?**  
+Yes, simply set `sheet.BackgroundImage` to `null`.
 
-**Q5:** How can I troubleshoot errors during implementation?
-- Check file paths, ensure correct library versions, and review error messages for specifics.
+**Q5: How can I troubleshoot errors during implementation?**  
+Check file paths, ensure correct library versions, and review error messages for specifics.
 
 ## Resources
 

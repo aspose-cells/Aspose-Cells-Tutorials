@@ -144,20 +144,20 @@ Vous disposez désormais des compétences nécessaires pour automatiser vos tâc
 
 ## Section FAQ
 
-**Q1 : Puis-je utiliser Aspose.Cells dans une application Web ?**
-- **UN:** Oui, Aspose.Cells est suffisamment polyvalent pour les applications de bureau et Web.
+**Q1: Puis-je utiliser Aspose.Cells dans une application Web ?**  
+Oui, Aspose.Cells est suffisamment polyvalent pour les applications de bureau et Web.
 
-**Q2 : Comment gérer les erreurs lors des calculs du classeur ?**
-- **UN:** Implémentez une logique de gestion des erreurs pour détecter les exceptions et résoudre des problèmes de calcul spécifiques.
+**Q2: Comment gérer les erreurs lors des calculs du classeur ?**  
+Implémentez une logique de gestion des erreurs pour détecter les exceptions et résoudre des problèmes de calcul spécifiques.
 
-**Q3 : Est-il possible de personnaliser davantage la sortie PDF ?**
-- **UN:** Oui, Aspose.Cells offre de nombreuses options de personnalisation pour le formatage et la mise en page PDF via `PdfSaveOptions`.
+**Q3: Est-il possible de personnaliser davantage la sortie PDF ?**  
+Oui, Aspose.Cells offre de nombreuses options de personnalisation pour le formatage et la mise en page PDF via `PdfSaveOptions`.
 
-**Q4 : Que se passe-t-il si je rencontre des problèmes de performances avec des fichiers Excel volumineux ?**
-- **UN:** Envisagez d’optimiser vos formules Excel ou de traiter les fichiers par lots plus petits.
+**Q4: Que se passe-t-il si je rencontre des problèmes de performances avec des fichiers Excel volumineux ?**  
+Envisagez d’optimiser vos formules Excel ou de traiter les fichiers par lots plus petits.
 
-**Q5 : Où puis-je trouver des exemples plus avancés d’utilisation d’Aspose.Cells ?**
-- **UN:** Le [Documentation Aspose](https://reference.aspose.com/cells/net/) est une excellente ressource pour explorer des fonctionnalités supplémentaires et des exemples de code.
+**Q5: Où puis-je trouver des exemples plus avancés d’utilisation d’Aspose.Cells ?**  
+Le [Documentation Aspose](https://reference.aspose.com/cells/net/) est une excellente ressource pour explorer des fonctionnalités supplémentaires et des exemples de code.
 
 ## Ressources
 

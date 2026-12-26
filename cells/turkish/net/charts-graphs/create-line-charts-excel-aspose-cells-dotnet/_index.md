@@ -173,20 +173,20 @@ Bunu projelerinizde uygulamaya başlamaya hazır mısınız? Belgelere daha deri
 
 ## SSS Bölümü
 
-**S1: Aspose.Cells for .NET'i nasıl yüklerim?**
-- Aspose.Cells'i projenize eklemek için NuGet Paket Yöneticisi'ni veya .NET CLI komutlarını kullanın.
+**S1: Aspose.Cells for .NET'i nasıl yüklerim?**  
+Aspose.Cells'i projenize eklemek için NuGet Paket Yöneticisi'ni veya .NET CLI komutlarını kullanın.
 
-**S2: Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-- Evet, ancak sınırlamalarla karşılaşacaksınız. Geliştirme sırasında tam erişim için geçici bir lisans başvurusunda bulunmayı düşünün.
+**S2: Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla karşılaşacaksınız. Geliştirme sırasında tam erişim için geçici bir lisans başvurusunda bulunmayı düşünün.
 
-**S3: Aspose.Cells hangi grafik türlerini oluşturabilir?**
-- Pasta, çubuk, çizgi, dağılım gibi çeşitli grafikleri destekler ve kapsamlı özelleştirme seçenekleri sunar.
+**S3: Aspose.Cells hangi grafik türlerini oluşturabilir?**  
+Pasta, çubuk, çizgi, dağılım gibi çeşitli grafikleri destekler ve kapsamlı özelleştirme seçenekleri sunar.
 
-**S4: Grafiklerimin görünümünü nasıl özelleştirebilirim?**
-- Şu gibi özellikleri kullanın: `Chart.Style`, `PlotArea.Area.ForegroundColor`ve grafiklerinizi kişiselleştirmek için veri işaretleyicisi ayarlarını kullanın.
+**S4: Grafiklerimin görünümünü nasıl özelleştirebilirim?**  
+Şu gibi özellikleri kullanın: `Chart.Style`, `PlotArea.Area.ForegroundColor`ve grafiklerinizi kişiselleştirmek için veri işaretleyicisi ayarlarını kullanın.
 
-**S5: Aspose.Cells'i grafik oluşturma amacıyla kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-- Yaygın sorunlar arasında yanlış veri aralığı referansları veya stil yanlış yapılandırmaları bulunur. Tüm aralıkların ve stillerin kodda doğru şekilde ayarlandığından emin olun.
+**S5: Aspose.Cells'i grafik oluşturma amacıyla kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış veri aralığı referansları veya stil yanlış yapılandırmaları bulunur. Tüm aralıkların ve stillerin kodda doğru şekilde ayarlandığından emin olun.
 
 ## Kaynaklar
 

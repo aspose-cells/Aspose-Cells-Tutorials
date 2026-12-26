@@ -155,20 +155,20 @@ Wir empfehlen Ihnen, diese Lösungen in Ihren Projekten zu implementieren. Entde
 
 ## FAQ-Bereich
 
-**1. Was ist Aspose.Cells für .NET?**
-- Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, programmgesteuert mit Excel-Dateien zu arbeiten und Funktionen wie das Lesen, Schreiben und Bearbeiten von Tabellenkalkulationen bietet.
+**1. Was ist Aspose.Cells für .NET?**  
+Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, programmgesteuert mit Excel-Dateien zu arbeiten und Funktionen wie das Lesen, Schreiben und Bearbeiten von Tabellenkalkulationen bietet.
 
-**2. Kann ich Aspose.Cells ohne Lizenz verwenden?**
-- Ja, im Testmodus, aber es kann zu Einschränkungen hinsichtlich der Anzahl der verarbeiteten Arbeitsblätter oder Zeilen kommen.
+**2. Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, im Testmodus, aber es kann zu Einschränkungen hinsichtlich der Anzahl der verarbeiteten Arbeitsblätter oder Zeilen kommen.
 
-**3. Wie gehe ich mit mehreren Blättern mit unterschiedlichen Passwörtern um?**
-- Durchlaufen Sie jedes Arbeitsblatt mit `Worksheets` Sammeln und überprüfen Sie Passwörter einzeln, wie oben gezeigt.
+**3. Wie gehe ich mit mehreren Blättern mit unterschiedlichen Passwörtern um?**  
+Durchlaufen Sie jedes Arbeitsblatt mit `Worksheets` Sammeln und überprüfen Sie Passwörter einzeln, wie oben gezeigt.
 
-**4. Was passiert, wenn die Passwortüberprüfung fehlschlägt?**
-- Stellen Sie sicher, dass das Kennwort korrekt ist, und überprüfen Sie die Schutzeinstellungen Ihrer Excel-Datei erneut.
+**4. Was passiert, wenn die Passwortüberprüfung fehlschlägt?**  
+Stellen Sie sicher, dass das Kennwort korrekt ist, und überprüfen Sie die Schutzeinstellungen Ihrer Excel-Datei erneut.
 
-**5. Kann ich Aspose.Cells für Nicht-.NET-Plattformen verwenden?**
-- Während sich dieses Tutorial auf .NET konzentriert, bietet Aspose Bibliotheken für Java, Python und andere Sprachen.
+**5. Kann ich Aspose.Cells für Nicht-.NET-Plattformen verwenden?**  
+Während sich dieses Tutorial auf .NET konzentriert, bietet Aspose Bibliotheken für Java, Python und andere Sprachen.
 
 ## Ressourcen
 

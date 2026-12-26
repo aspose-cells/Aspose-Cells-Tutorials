@@ -157,20 +157,20 @@ Explore más funciones de Aspose.Cells, como la importación/exportación de dat
 
 ## Sección de preguntas frecuentes
 
-**Pregunta 1:** ¿Cómo obtengo una licencia para Aspose.Cells?
-- **A:** Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) o solicitar una licencia temporal a través de su portal de soporte.
+**Pregunta 1: ¿Cómo obtengo una licencia para Aspose.Cells?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) o solicitar una licencia temporal a través de su portal de soporte.
 
-**Pregunta 2:** ¿Puedo ajustar automáticamente varias columnas a la vez?
-- **A:** Sí, recorra los índices de las columnas deseadas usando `AutoFitColumn`.
+**Pregunta 2: ¿Puedo ajustar automáticamente varias columnas a la vez?**  
+Sí, recorra los índices de las columnas deseadas usando `AutoFitColumn`.
 
-**Pregunta 3:** ¿Aspose.Cells es compatible con todas las versiones .NET?
-- **A:** Aspose.Cells es compatible con varias versiones de .NET Framework y .NET Core.
+**Pregunta 3: ¿Aspose.Cells es compatible con todas las versiones .NET?**  
+Aspose.Cells es compatible con varias versiones de .NET Framework y .NET Core.
 
-**Pregunta 4:** ¿Qué pasa si mi archivo de Excel está protegido con contraseña?
-- **A:** Puede abrir un libro de trabajo protegido con contraseña pasando la contraseña al `Workbook` constructor.
+**Pregunta 4: ¿Qué pasa si mi archivo de Excel está protegido con contraseña?**  
+Puede abrir un libro de trabajo protegido con contraseña pasando la contraseña al `Workbook` constructor.
 
-**Pregunta 5:** ¿Cómo puedo manejar archivos grandes de Excel sin problemas de rendimiento?
-- **A:** Utilice las opciones de Aspose.Cells para optimizar el rendimiento, como leer solo los datos necesarios y reducir el uso de memoria.
+**Pregunta 5: ¿Cómo puedo manejar archivos grandes de Excel sin problemas de rendimiento?**  
+Utilice las opciones de Aspose.Cells para optimizar el rendimiento, como leer solo los datos necesarios y reducir el uso de memoria.
 
 ## Recursos
 Para más aprendizaje y apoyo:

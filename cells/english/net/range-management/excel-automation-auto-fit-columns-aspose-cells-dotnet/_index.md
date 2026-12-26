@@ -162,20 +162,20 @@ Ready to automate more? Try implementing these solutions in your projects today!
 
 ## FAQ Section
 
-**Q1:** How do I obtain a license for Aspose.Cells?
-- **A:** Visit [Aspose's purchase page](https://purchase.aspose.com/buy) or request a temporary license through their support portal.
+**Q1: How do I obtain a license for Aspose.Cells?**  
+Visit [Aspose's purchase page](https://purchase.aspose.com/buy) or request a temporary license through their support portal.
 
-**Q2:** Can I auto-fit multiple columns at once?
-- **A:** Yes, loop through the indices of desired columns using `AutoFitColumn`.
+**Q2: Can I auto-fit multiple columns at once?**  
+Yes, loop through the indices of desired columns using `AutoFitColumn`.
 
-**Q3:** Is Aspose.Cells compatible with all .NET versions?
-- **A:** Aspose.Cells supports various .NET Framework and .NET Core versions.
+**Q3: Is Aspose.Cells compatible with all .NET versions?**  
+Aspose.Cells supports various .NET Framework and .NET Core versions.
 
-**Q4:** What if my Excel file is password protected?
-- **A:** You can open a password-protected workbook by passing the password to the `Workbook` constructor.
+**Q4: What if my Excel file is password protected?**  
+You can open a password-protected workbook by passing the password to the `Workbook` constructor.
 
-**Q5:** How do I handle large Excel files without performance issues?
-- **A:** Use Aspose.Cells' options for optimizing performance, such as reading only necessary data and reducing memory footprint.
+**Q5: How do I handle large Excel files without performance issues?**  
+Use Aspose.Cells' options for optimizing performance, such as reading only necessary data and reducing memory footprint.
 
 ## Resources
 For further learning and support:

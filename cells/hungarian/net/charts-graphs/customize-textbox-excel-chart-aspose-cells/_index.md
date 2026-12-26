@@ -124,20 +124,20 @@ Következő lépésként érdemes lehet megfontolni az Aspose.Cells által kín�
 
 ## GYIK szekció
 
-**1. Hogyan tudom megváltoztatni a szövegdoboz színét?**
-- Használat `textbox0.Font.Color` tulajdonsággal beállíthatja a kívánt betűszínt.
+**1. Hogyan tudom megváltoztatni a szövegdoboz színét?**  
+Használat `textbox0.Font.Color` tulajdonsággal beállíthatja a kívánt betűszínt.
 
-**2. Hozzáadhatok több szövegdobozt egy diagramhoz?**
-- Igen, ismételje meg a folyamatot minden szövegmezőhöz eltérő koordinátákkal és konfigurációkkal.
+**2. Hozzáadhatok több szövegdobozt egy diagramhoz?**  
+Igen, ismételje meg a folyamatot minden szövegmezőhöz eltérő koordinátákkal és konfigurációkkal.
 
-**3. Mi van, ha a szövegdobozom átfedésben van az adatpontokkal?**
-- Módosítsd a koordinátákat, amíg szépen illeszkednek anélkül, hogy fontos adatokat takarnának el.
+**3. Mi van, ha a szövegdobozom átfedésben van az adatpontokkal?**  
+Módosítsd a koordinátákat, amíg szépen illeszkednek anélkül, hogy fontos adatokat takarnának el.
 
-**4. Hogyan igazíthatom a szöveget a szövegmezőben?**
-- Használat `textbox0.HvagyizontalAlignment` or `VerticalAlignment` a kívánt igazítás beállításához.
+**4. Hogyan igazíthatom a szöveget a szövegmezőben?**  
+Használat `textbox0.HvagyizontalAlignment` or `VerticalAlignment` a kívánt igazítás beállításához.
 
-**5. Vannak-e korlátozások a szövegdobozok számára vonatkozóan?**
-- könyvtár több szövegdobozt is támogat, de nagyon nagy számok esetén ügyeljen a teljesítményre.
+**5. Vannak-e korlátozások a szövegdobozok számára vonatkozóan?**  
+könyvtár több szövegdobozt is támogat, de nagyon nagy számok esetén ügyeljen a teljesítményre.
 
 ## Erőforrás
 

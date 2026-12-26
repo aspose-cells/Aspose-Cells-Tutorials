@@ -162,20 +162,20 @@ Pronto para colocar isso em prática? Tente implementar no seu próximo projeto!
 
 ## Seção de perguntas frequentes
 
-**Q1:** Como adiciono uma imagem de fundo a várias planilhas?
-- Use um loop para iterar através do `Worksheets` coleção, aplicando o mesmo processo acima para cada folha.
+**Como adiciono uma imagem de fundo a várias planilhas?**  
+Use um loop para iterar através do `Worksheets` coleção, aplicando o mesmo processo acima para cada folha.
 
-**Q2:** Posso usar o Aspose.Cells gratuitamente?
-- Sim, você pode começar com um teste gratuito ou obter uma licença temporária para fins de avaliação.
+**Posso usar o Aspose.Cells gratuitamente?**  
+Sim, você pode começar com um teste gratuito ou obter uma licença temporária para fins de avaliação.
 
-**T3:** Quais formatos são suportados para imagens de fundo?
-- Formatos de imagem comuns como JPEG, PNG e BMP são suportados.
+**Quais formatos são suportados para imagens de fundo?**  
+Formatos de imagem comuns como JPEG, PNG e BMP são suportados.
 
-**T4:** É possível remover a imagem de fundo depois?
-- Sim, basta definir `sheet.BackgroundImage` para `null`.
+**É possível remover a imagem de fundo depois?**  
+Sim, basta definir `sheet.BackgroundImage` para `null`.
 
-**Q5:** Como posso solucionar erros durante a implementação?
-- Verifique os caminhos dos arquivos, garanta as versões corretas da biblioteca e revise as mensagens de erro para obter detalhes específicos.
+**Como posso solucionar erros durante a implementação?**  
+Verifique os caminhos dos arquivos, garanta as versões corretas da biblioteca e revise as mensagens de erro para obter detalhes específicos.
 
 ## Recursos
 

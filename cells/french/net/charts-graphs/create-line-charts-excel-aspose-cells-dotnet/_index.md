@@ -173,20 +173,20 @@ Prêt à implémenter ceci dans vos projets ? Explorez la documentation à l'ad
 
 ## Section FAQ
 
-**Q1 : Comment installer Aspose.Cells pour .NET ?**
-- Utilisez le gestionnaire de packages NuGet ou les commandes .NET CLI pour ajouter Aspose.Cells à votre projet.
+**Q1: Comment installer Aspose.Cells pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou les commandes .NET CLI pour ajouter Aspose.Cells à votre projet.
 
-**Q2 : Puis-je utiliser Aspose.Cells sans licence ?**
-- Oui, mais vous rencontrerez des limitations. Envisagez de demander une licence temporaire pour un accès complet pendant le développement.
+**Q2: Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais vous rencontrerez des limitations. Envisagez de demander une licence temporaire pour un accès complet pendant le développement.
 
-**Q3 : Quels types de graphiques Aspose.Cells peut-il créer ?**
-- Il prend en charge divers graphiques tels que des graphiques à secteurs, à barres, à lignes, à dispersion, etc., avec de nombreuses options de personnalisation.
+**Q3: Quels types de graphiques Aspose.Cells peut-il créer ?**  
+Il prend en charge divers graphiques tels que des graphiques à secteurs, à barres, à lignes, à dispersion, etc., avec de nombreuses options de personnalisation.
 
-**Q4 : Comment personnaliser l’apparence de mes graphiques ?**
-- Utiliser des propriétés telles que `Chart.Style`, `PlotArea.Area.ForegroundColor`et des paramètres de marqueurs de données pour personnaliser vos graphiques.
+**Q4: Comment personnaliser l’apparence de mes graphiques ?**  
+Utiliser des propriétés telles que `Chart.Style`, `PlotArea.Area.ForegroundColor`et des paramètres de marqueurs de données pour personnaliser vos graphiques.
 
-**Q5 : Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells pour la création de graphiques ?**
-- Les problèmes courants incluent des références de plages de données incorrectes ou des erreurs de configuration de style. Assurez-vous que toutes les plages et tous les styles sont correctement définis dans le code.
+**Q5: Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells pour la création de graphiques ?**  
+Les problèmes courants incluent des références de plages de données incorrectes ou des erreurs de configuration de style. Assurez-vous que toutes les plages et tous les styles sont correctement définis dans le code.
 
 ## Ressources
 

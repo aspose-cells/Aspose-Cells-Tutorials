@@ -119,20 +119,21 @@ Khi làm việc với các tệp Excel lớn:
 Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đổi tệp Excel thành PDF bằng Aspose.Cells cho .NET với chất lượng hình ảnh được cải thiện thông qua việc lấy mẫu lại. Khả năng này vô cùng hữu ích trong việc duy trì các tiêu chuẩn tài liệu chuyên nghiệp trên nhiều ứng dụng khác nhau. Khám phá các tính năng khác của Aspose.Cells hoặc tích hợp vào các dự án lớn hơn để có các giải pháp quản lý dữ liệu toàn diện.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi phải xử lý các tệp Excel lớn như thế nào trong quá trình chuyển đổi?**
-- Hãy cân nhắc việc chia bảng tính thành các phần nhỏ hơn trước khi chuyển đổi hoặc tăng tài nguyên hệ thống tạm thời.
 
-**Câu hỏi 2: Tôi có thể điều chỉnh cài đặt chất lượng hình ảnh một cách linh hoạt dựa trên loại nội dung không?**
-- Có, sửa đổi `PdfSaveOptions` theo nhu cầu cụ thể trong logic ứng dụng của bạn.
+**Câu hỏi 1: Tôi phải xử lý các tệp Excel lớn như thế nào trong quá trình chuyển đổi?**  
+Hãy cân nhắc việc chia bảng tính thành các phần nhỏ hơn trước khi chuyển đổi hoặc tăng tài nguyên hệ thống tạm thời.
 
-**Câu hỏi 3: Nếu kết quả đầu ra của tệp PDF khác với tệp Excel thì sao?**
-- Xác minh rằng tất cả các thành phần trực quan được cấu hình đúng trước khi chuyển đổi. Điều chỉnh cài đặt in nếu cần.
+**Câu hỏi 2: Tôi có thể điều chỉnh cài đặt chất lượng hình ảnh một cách linh hoạt dựa trên loại nội dung không?**  
+Có, sửa đổi `PdfSaveOptions` theo nhu cầu cụ thể trong logic ứng dụng của bạn.
 
-**Câu hỏi 4: Có thể tự động hóa quy trình này cho nhiều tệp không?**
-- Hoàn toàn có thể tạo một tập lệnh hàng loạt bằng cách sử dụng vòng lặp C# hoặc các công cụ tự động hóa khác.
+**Câu hỏi 3: Nếu kết quả đầu ra của tệp PDF khác với tệp Excel thì sao?**  
+Xác minh rằng tất cả các thành phần trực quan được cấu hình đúng trước khi chuyển đổi. Điều chỉnh cài đặt in nếu cần.
 
-**Câu hỏi 5: Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**
-- Truy cập tài liệu chính thức và diễn đàn cộng đồng để biết thêm tài nguyên và hỗ trợ.
+**Câu hỏi 4: Có thể tự động hóa quy trình này cho nhiều tệp không?**  
+Hoàn toàn có thể tạo một tập lệnh hàng loạt bằng cách sử dụng vòng lặp C# hoặc các công cụ tự động hóa khác.
+
+**Câu hỏi 5: Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**  
+Truy cập tài liệu chính thức và diễn đàn cộng đồng để biết thêm tài nguyên và hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

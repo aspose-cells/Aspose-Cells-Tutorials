@@ -183,20 +183,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyempurnakan buku ke
 
 ## GYIK szekció
 
-**Q1: Bagaimana cara memastikan hyperlink berfungsi dengan penempatan gambar yang berbeda?**
-- Biztosítsa a `PlacementType` diatur dengan benar untuk mempertahankan fungsionalitas hyperlink terlepas dari posisi gambar.
+**Q1: Bagaimana cara memastikan hyperlink berfungsi dengan penempatan gambar yang berbeda?**  
+Biztosítsa a `PlacementType` diatur dengan benar untuk mempertahankan fungsionalitas hyperlink terlepas dari posisi gambar.
 
-**Q2: Dapatkah saya menggunakan Aspose.Cells untuk .NET pada lingkungan Linux?**
-- Ya, Aspose.Cells mendukung penggunaan lintas-platform melalui .NET Core.
+**Q2: Dapatkah saya menggunakan Aspose.Cells untuk .NET pada lingkungan Linux?**  
+Ya, Aspose.Cells mendukung penggunaan lintas-platform melalui .NET Core.
 
-**Q3: Apa saja masalah umum saat menambahkan gambar ke buku kerja?**
-- Masalah umum meliputi jalur berkas yang salah atau format gambar yang tidak didukung. Pastikan direktori sumber dan jenis gambar (misalnya, JPEG) valid.
+**Q3: Apa saja masalah umum saat menambahkan gambar ke buku kerja?**  
+Masalah umum meliputi jalur berkas yang salah atau format gambar yang tidak didukung. Pastikan direktori sumber dan jenis gambar (misalnya, JPEG) valid.
 
-**Q4: Bagaimana cara mengoptimalkan kinerja buku kerja dengan sejumlah besar hyperlink?**
-- Minimalkan jumlah operasi per sel, pembaruan batch jika memungkinkan, dan kelola penggunaan sumber daya secara efisien.
+**Q4: Bagaimana cara mengoptimalkan kinerja buku kerja dengan sejumlah besar hyperlink?**  
+Minimalkan jumlah operasi per sel, pembaruan batch jika memungkinkan, dan kelola penggunaan sumber daya secara efisien.
 
-**Q5: Apa yang harus saya lakukan jika hyperlink saya tidak menampilkan petunjuk layar?**
-- Ellenőrizze, hogy a `ScreenTip` properti diatur dengan benar dan versi pustaka Aspose.Cells Anda mendukung fitur ini.
+**Q5: Apa yang harus saya lakukan jika hyperlink saya tidak menampilkan petunjuk layar?**  
+Ellenőrizze, hogy a `ScreenTip` properti diatur dengan benar dan versi pustaka Aspose.Cells Anda mendukung fitur ini.
 
 ## Erőforrás
 

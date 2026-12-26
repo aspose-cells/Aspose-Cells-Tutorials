@@ -141,20 +141,20 @@ Prêt à développer vos compétences ? Commencez à expérimenter différents 
 
 ## Section FAQ
 
-**Q1 : Quelle est la configuration système requise pour utiliser Aspose.Cells ?**
-- Le kit de développement Java (JDK) est requis, ainsi qu'un éditeur de code approprié.
+**Q1: Quelle est la configuration système requise pour utiliser Aspose.Cells ?**  
+Le kit de développement Java (JDK) est requis, ainsi qu'un éditeur de code approprié.
 
-**Q2 : Puis-je convertir plusieurs tableaux en une seule fois ?**
-- Oui, itérer sur `getListObjects()` pour traiter chaque table individuellement.
+**Q2: Puis-je convertir plusieurs tableaux en une seule fois ?**  
+Oui, itérer sur `getListObjects()` pour traiter chaque table individuellement.
 
-**Q3 : Y a-t-il un coût associé à Aspose.Cells pour Java ?**
-- Un essai gratuit existe ; les fonctionnalités complètes nécessitent l'achat ou l'obtention d'une licence temporaire.
+**Q3: Y a-t-il un coût associé à Aspose.Cells pour Java ?**  
+Un essai gratuit existe ; les fonctionnalités complètes nécessitent l'achat ou l'obtention d'une licence temporaire.
 
-**Q4 : Comment puis-je gérer les exceptions lors de la conversion ?**
-- Utilisez des blocs try-catch autour de votre code pour gérer efficacement les erreurs potentielles.
+**Q4: Comment puis-je gérer les exceptions lors de la conversion ?**  
+Utilisez des blocs try-catch autour de votre code pour gérer efficacement les erreurs potentielles.
 
-**Q5 : Existe-t-il des limitations de performances lors de la conversion de fichiers Excel volumineux ?**
-- Les performances sont généralement robustes, mais la gestion optimale des ressources et de l’utilisation de la mémoire est cruciale pour les ensembles de données plus volumineux.
+**Q5: Existe-t-il des limitations de performances lors de la conversion de fichiers Excel volumineux ?**  
+Les performances sont généralement robustes, mais la gestion optimale des ressources et de l’utilisation de la mémoire est cruciale pour les ensembles de données plus volumineux.
 
 ## Ressources
 

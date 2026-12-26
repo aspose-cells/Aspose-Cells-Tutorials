@@ -138,20 +138,21 @@ L'optimisation des performances est essentielle lorsque l'on traite des données
 En suivant ce guide, vous avez appris à exploiter la puissance d'Aspose.Cells pour .NET afin de créer et de manipuler des classeurs Excel en toute simplicité. Explorez davantage de fonctionnalités comme la création de graphiques ou de tableaux croisés dynamiques. Pour plus d'informations, consultez [Documentation officielle d'Aspose](https://reference.aspose.com/cells/net/).
 
 ## Section FAQ
-**Q1 : Quelle est la meilleure façon de gérer de grands ensembles de données dans Aspose.Cells ?**
-- Utilisez des structures de données efficaces et éliminez les objets rapidement.
 
-**Q2 : Puis-je utiliser Aspose.Cells pour .NET avec des solutions de stockage cloud ?**
-- Oui, intégrez diverses API pour lire/écrire directement depuis/vers les services cloud.
+**Q1: Quelle est la meilleure façon de gérer de grands ensembles de données dans Aspose.Cells ?**  
+Utilisez des structures de données efficaces et éliminez les objets rapidement.
 
-**Q3 : Comment appliquer des styles aux cellules à l’aide d’Aspose.Cells ?**
-- Utilisez le `Style` propriété sur les objets de cellule pour personnaliser les polices et les couleurs.
+**Q2: Puis-je utiliser Aspose.Cells pour .NET avec des solutions de stockage cloud ?**  
+Oui, intégrez diverses API pour lire/écrire directement depuis/vers les services cloud.
 
-**Q4 : Existe-t-il des limites à la création de classeurs par programmation ?**
-- Bien que vastes, certaines fonctionnalités Excel complexes peuvent nécessiter des ajustements manuels.
+**Q3: Comment appliquer des styles aux cellules à l’aide d’Aspose.Cells ?**  
+Utilisez le `Style` propriété sur les objets de cellule pour personnaliser les polices et les couleurs.
 
-**Q5 : Que dois-je faire si les opérations de mon classeur échouent ?**
-- Implémentez une gestion des erreurs robuste à l’aide de blocs try-catch comme démontré ci-dessus.
+**Q4: Existe-t-il des limites à la création de classeurs par programmation ?**  
+Bien que vastes, certaines fonctionnalités Excel complexes peuvent nécessiter des ajustements manuels.
+
+**Q5: Que dois-je faire si les opérations de mon classeur échouent ?**  
+Implémentez une gestion des erreurs robuste à l’aide de blocs try-catch comme démontré ci-dessus.
 
 ## Ressources
 Explorez davantage avec ces ressources :

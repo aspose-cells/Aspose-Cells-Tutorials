@@ -167,20 +167,20 @@ Door Aspose.Cells voor .NET in uw workflow te integreren, kunt u Excel-taken eff
 
 ## FAQ-sectie
 
-**Vraag 1:** Hoe installeer ik Aspose.Cells voor .NET?
-- **A1:** Gebruik de .NET CLI of Package Manager om Aspose.Cells als pakket aan uw project toe te voegen.
+**Vraag 1: Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de .NET CLI of Package Manager om Aspose.Cells als pakket aan uw project toe te voegen.
 
-**Vraag 2:** Mogen er afbeeldingen in de reacties staan?
-- **A2:** Ja, u kunt een afbeelding instellen als achtergrond voor een opmerking met behulp van Aspose.Cells.
+**Vraag 2: Mogen er afbeeldingen in de reacties staan?**  
+Ja, u kunt een afbeelding instellen als achtergrond voor een opmerking met behulp van Aspose.Cells.
 
-**Vraag 3:** Wat zijn de gevolgen voor de prestaties als ik veel opmerkingen en afbeeldingen toevoeg?
-- **A3:** De prestaties kunnen afnemen bij overmatig gebruik. Optimaliseer de prestaties door het resourcegebruik effectief te beheren.
+**Vraag 3: Wat zijn de gevolgen voor de prestaties als ik veel opmerkingen en afbeeldingen toevoeg?**  
+De prestaties kunnen afnemen bij overmatig gebruik. Optimaliseer de prestaties door het resourcegebruik effectief te beheren.
 
-**Vraag 4:** Is het mogelijk om het lettertype in opmerkingen aan te passen?
-- **A4:** Ja, u kunt verschillende eigenschappen instellen, zoals `Font.Name` voor maatwerk.
+**Vraag 4: Is het mogelijk om het lettertype in opmerkingen aan te passen?**  
+Ja, u kunt verschillende eigenschappen instellen, zoals `Font.Name` voor maatwerk.
 
-**Vraag 5:** Waar kan ik meer voorbeelden van Aspose.Cells-functies vinden?
-- **A5:** Controleer de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) en forums voor uitgebreide bronnen en community-ondersteuning.
+**Vraag 5: Waar kan ik meer voorbeelden van Aspose.Cells-functies vinden?**  
+Controleer de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) en forums voor uitgebreide bronnen en community-ondersteuning.
 
 ## Bronnen
 

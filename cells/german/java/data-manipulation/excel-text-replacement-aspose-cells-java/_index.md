@@ -100,16 +100,22 @@ Durch die Nutzung `Aspose.Cells for Java`Mit können Sie Textersetzungen in best
 - Experimentieren Sie mit verschiedenen Suchen-und-Ersetzen-Szenarien
 Werden Sie noch heute aktiv und probieren Sie die Lösung zur Optimierung Ihrer Excel-Aufgaben aus!
 ## FAQ-Bereich
-**Frage 1:** Wie gehe ich mit der Groß- und Kleinschreibung beim Textersetzen um?
-- **A:** Anpassen `opts` Einstellungen zum Einschließen `setCaseSensitive(true)` falls erforderlich.
-**Frage 2:** Kann ich mehrere verschiedene Saiten gleichzeitig ersetzen?
-- **A:** Implementieren Sie separate Schleifen für jede Zeichenfolge oder passen Sie die Logik an, um mehrere Ersetzungen in einem Durchgang zu verarbeiten.
-**Frage 3:** Was soll ich tun, wenn meine Excel-Datei zu groß ist?
-- **A:** Erwägen Sie, Ihre Datei in kleinere Abschnitte aufzuteilen oder die Speichereinstellungen in Java zu optimieren.
-**Frage 4:** Gibt es eine Möglichkeit, Änderungen vor dem Speichern in der Vorschau anzuzeigen?
-- **A:** Verwenden `workbook.save("temp.xlsx")` um eine temporäre Kopie zu speichern und sie manuell zu überprüfen.
-**F5:** Wie wende ich diese Funktion auf mehrere Blätter an?
-- **A:** Iterieren Sie über die Arbeitsblätter der Arbeitsmappe und wenden Sie die Suchen-und-Ersetzen-Logik einzeln an.
+
+**Wie gehe ich mit der Groß- und Kleinschreibung beim Textersetzen um?**  
+Anpassen `opts` Einstellungen zum Einschließen `setCaseSensitive(true)` falls erforderlich.
+
+**Kann ich mehrere verschiedene Saiten gleichzeitig ersetzen?**  
+Implementieren Sie separate Schleifen für jede Zeichenfolge oder passen Sie die Logik an, um mehrere Ersetzungen in einem Durchgang zu verarbeiten.
+
+**Was soll ich tun, wenn meine Excel-Datei zu groß ist?**  
+Erwägen Sie, Ihre Datei in kleinere Abschnitte aufzuteilen oder die Speichereinstellungen in Java zu optimieren.
+
+**Gibt es eine Möglichkeit, Änderungen vor dem Speichern in der Vorschau anzuzeigen?**  
+Verwenden `workbook.save("temp.xlsx")` um eine temporäre Kopie zu speichern und sie manuell zu überprüfen.
+
+**Wie wende ich diese Funktion auf mehrere Blätter an?**  
+Iterieren Sie über die Arbeitsblätter der Arbeitsmappe und wenden Sie die Suchen-und-Ersetzen-Logik einzeln an.
+
 ## Ressourcen
 Zur weiteren Erkundung:
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

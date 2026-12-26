@@ -144,20 +144,20 @@ Sie verfügen nun über die erforderlichen Kenntnisse zur Automatisierung von Ex
 
 ## FAQ-Bereich
 
-**F1: Kann ich Aspose.Cells in einer Webanwendung verwenden?**
-- **A:** Ja, Aspose.Cells ist vielseitig genug für Desktop- und Webanwendungen.
+**F1: Kann ich Aspose.Cells in einer Webanwendung verwenden?**  
+Ja, Aspose.Cells ist vielseitig genug für Desktop- und Webanwendungen.
 
-**F2: Wie gehe ich mit Fehlern bei Arbeitsmappenberechnungen um?**
-- **A:** Implementieren Sie eine Fehlerbehandlungslogik, um Ausnahmen abzufangen und bestimmte Berechnungsprobleme zu beheben.
+**F2: Wie gehe ich mit Fehlern bei Arbeitsmappenberechnungen um?**  
+Implementieren Sie eine Fehlerbehandlungslogik, um Ausnahmen abzufangen und bestimmte Berechnungsprobleme zu beheben.
 
-**F3: Ist es möglich, die PDF-Ausgabe weiter anzupassen?**
-- **A:** Ja, Aspose.Cells bietet umfangreiche Anpassungsmöglichkeiten für PDF-Formatierung und Layout durch `PdfSaveOptions`.
+**F3: Ist es möglich, die PDF-Ausgabe weiter anzupassen?**  
+Ja, Aspose.Cells bietet umfangreiche Anpassungsmöglichkeiten für PDF-Formatierung und Layout durch `PdfSaveOptions`.
 
-**F4: Was ist, wenn bei großen Excel-Dateien Leistungsprobleme auftreten?**
-- **A:** Erwägen Sie, Ihre Excel-Formeln zu optimieren oder Dateien in kleineren Stapeln zu verarbeiten.
+**F4: Was ist, wenn bei großen Excel-Dateien Leistungsprobleme auftreten?**  
+Erwägen Sie, Ihre Excel-Formeln zu optimieren oder Dateien in kleineren Stapeln zu verarbeiten.
 
-**F5: Wo finde ich fortgeschrittenere Beispiele zur Verwendung von Aspose.Cells?**
-- **A:** Der [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) ist eine großartige Ressource zum Erkunden zusätzlicher Funktionen und Codebeispiele.
+**F5: Wo finde ich fortgeschrittenere Beispiele zur Verwendung von Aspose.Cells?**  
+Der [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) ist eine großartige Ressource zum Erkunden zusätzlicher Funktionen und Codebeispiele.
 
 ## Ressourcen
 

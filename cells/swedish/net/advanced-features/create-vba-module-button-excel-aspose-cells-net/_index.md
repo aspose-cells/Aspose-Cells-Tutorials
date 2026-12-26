@@ -162,20 +162,20 @@ Genom att följa den här handledningen har du lärt dig hur du skapar och lägg
 
 ## FAQ-sektion
 
-**F1: Hur kommer jag igång med Aspose.Cells för .NET?**
-- Ladda ner biblioteket via NuGet och följ installationsanvisningarna i den här guiden.
+**F1: Hur kommer jag igång med Aspose.Cells för .NET?**  
+Ladda ner biblioteket via NuGet och följ installationsanvisningarna i den här guiden.
 
-**F2: Kan jag använda Aspose.Cells gratis?**
-- Ja, du kan börja med en testversion för att utforska dess funktioner. Överväg att skaffa en tillfällig licens för full funktionalitet under utvärderingen.
+**F2: Kan jag använda Aspose.Cells gratis?**  
+Ja, du kan börja med en testversion för att utforska dess funktioner. Överväg att skaffa en tillfällig licens för full funktionalitet under utvärderingen.
 
-**F3: Vilka filformat stöder Aspose.Cells?**
-- Den stöder olika Excel-format, inklusive XLS, XLSX och XLTM (makroaktiverade).
+**F3: Vilka filformat stöder Aspose.Cells?**  
+Den stöder olika Excel-format, inklusive XLS, XLSX och XLTM (makroaktiverade).
 
-**F4: Är det möjligt att automatisera uppgifter i miljöer som inte använder .NET?**
-- Även om den här guiden fokuserar på .NET, erbjuder Aspose bibliotek för andra språk som Java och Python.
+**F4: Är det möjligt att automatisera uppgifter i miljöer som inte använder .NET?**  
+Även om den här guiden fokuserar på .NET, erbjuder Aspose bibliotek för andra språk som Java och Python.
 
-**F5: Hur felsöker jag problem med makrokörning?**
-- Se till att din arbetsbok är sparad i ett makroaktiverat format. Kontrollera Excels säkerhetsalternativ om makron inte körs.
+**F5: Hur felsöker jag problem med makrokörning?**  
+Se till att din arbetsbok är sparad i ett makroaktiverat format. Kontrollera Excels säkerhetsalternativ om makron inte körs.
 
 ## Resurser
 

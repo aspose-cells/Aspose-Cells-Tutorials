@@ -150,20 +150,20 @@ Les prochaines étapes incluent l’exploration de fonctionnalités supplémenta
 
 ## Section FAQ
 
-**1. Comment gérer les différents styles de police ?**
-- Vous pouvez utiliser `tb.TextOptions.FontName` pour définir un style de police général applicable à tous les caractères si des polices spécifiques ne sont pas requises.
+**1. Comment gérer les différents styles de police ?**  
+Vous pouvez utiliser `tb.TextOptions.FontName` pour définir un style de police général applicable à tous les caractères si des polices spécifiques ne sont pas requises.
 
-**2. Puis-je appliquer ces paramètres à plusieurs zones de texte ?**
-- Oui, itérer sur le `TextBoxes` collectionnez et appliquez les paramètres de la même manière pour chaque case.
+**2. Puis-je appliquer ces paramètres à plusieurs zones de texte ?**  
+Oui, itérer sur le `TextBoxes` collectionnez et appliquez les paramètres de la même manière pour chaque case.
 
-**3. Que faire si les polices souhaitées ne sont pas disponibles sur le système ?**
-- Utilisez des polices de secours en spécifiant une valeur par défaut dans la logique de votre application.
+**3. Que faire si les polices souhaitées ne sont pas disponibles sur le système ?**  
+Utilisez des polices de secours en spécifiant une valeur par défaut dans la logique de votre application.
 
-**4. Comment gérer efficacement les fichiers Excel volumineux ?**
-- Utilisez les fonctionnalités de streaming d'Aspose.Cells pour traiter les données par morceaux plutôt que de charger des fichiers entiers en mémoire.
+**4. Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les fonctionnalités de streaming d'Aspose.Cells pour traiter les données par morceaux plutôt que de charger des fichiers entiers en mémoire.
 
-**5. Existe-t-il un support pour d’autres langues en plus des scripts d’Extrême-Orient et latins ?**
-- Oui, Aspose.Cells prend en charge une large gamme de jeux de caractères grâce à sa gestion Unicode complète.
+**5. Existe-t-il un support pour d’autres langues en plus des scripts d’Extrême-Orient et latins ?**  
+Oui, Aspose.Cells prend en charge une large gamme de jeux de caractères grâce à sa gestion Unicode complète.
 
 ## Ressources
 

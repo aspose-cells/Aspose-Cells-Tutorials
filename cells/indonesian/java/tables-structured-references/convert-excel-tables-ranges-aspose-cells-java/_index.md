@@ -141,20 +141,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Mulailah bereksperimen de
 
 ## GYIK szekció
 
-**Q1: Apa saja persyaratan sistem untuk menggunakan Aspose.Cells?**
-- Java Development Kit (JDK) diperlukan, bersama dengan editor kode yang sesuai.
+**Q1: Apa saja persyaratan sistem untuk menggunakan Aspose.Cells?**  
+Java Development Kit (JDK) diperlukan, bersama dengan editor kode yang sesuai.
 
-**Q2: Bisakah saya mengonversi beberapa tabel sekaligus?**
-- Ya, ulangi lagi `getListObjects()` untuk memproses setiap tabel secara individual.
+**Q2: Bisakah saya mengonversi beberapa tabel sekaligus?**  
+Ya, ulangi lagi `getListObjects()` untuk memproses setiap tabel secara individual.
 
-**Q3: Apakah ada biaya yang terkait dengan Aspose.Cells untuk Java?**
-- Tersedia uji coba gratis; fitur lengkap memerlukan pembelian atau memperoleh lisensi sementara.
+**Q3: Apakah ada biaya yang terkait dengan Aspose.Cells untuk Java?**  
+Tersedia uji coba gratis; fitur lengkap memerlukan pembelian atau memperoleh lisensi sementara.
 
-**Q4: Bagaimana saya dapat menangani pengecualian selama konversi?**
-- Gunakan blok try-catch di sekitar kode Anda untuk mengelola potensi kesalahan secara efektif.
+**Q4: Bagaimana saya dapat menangani pengecualian selama konversi?**  
+Gunakan blok try-catch di sekitar kode Anda untuk mengelola potensi kesalahan secara efektif.
 
-**Q5: Apakah ada batasan kinerja saat mengonversi file Excel berukuran besar?**
-- Kinerjanya secara umum kuat, tetapi pengelolaan sumber daya dan penggunaan memori secara optimal sangat penting untuk kumpulan data yang lebih besar.
+**Q5: Apakah ada batasan kinerja saat mengonversi file Excel berukuran besar?**  
+Kinerjanya secara umum kuat, tetapi pengelolaan sumber daya dan penggunaan memori secara optimal sangat penting untuk kumpulan data yang lebih besar.
 
 ## Erőforrás
 

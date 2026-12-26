@@ -100,16 +100,22 @@ Genom att utnyttja `Aspose.Cells for Java`kan du automatisera textersättning in
 - Experimentera med olika sök-och-ersätt-scenarier
 Agera idag genom att prova lösningen för att effektivisera dina Excel-uppgifter!
 ## FAQ-sektion
-**Fråga 1:** Hur hanterar jag skiftlägeskänslighet vid textersättning?
-- **A:** Justera `opts` inställningar att inkludera `setCaseSensitive(true)` om det behövs.
-**Fråga 2:** Kan jag byta ut flera olika strängar samtidigt?
-- **A:** Implementera separata loopar för varje sträng eller anpassa logiken för att hantera flera ersättningar i ett svep.
-**Fråga 3:** Vad ska jag göra om min Excel-fil är för stor?
-- **A:** Överväg att dela upp din fil i mindre avsnitt eller optimera minnesinställningarna i Java.
-**F4:** Finns det något sätt att förhandsgranska ändringarna innan man sparar dem?
-- **A:** Använda `workbook.save("temp.xlsx")` för att spara en tillfällig kopia och granska den manuellt.
-**Fråga 5:** Hur tillämpar jag den här funktionen på flera ark?
-- **A:** Iterera över arbetsbokens kalkylblad och tillämpa sök-och-ersätt-logiken individuellt.
+
+**Hur hanterar jag skiftlägeskänslighet vid textersättning?**  
+Justera `opts` inställningar att inkludera `setCaseSensitive(true)` om det behövs.
+
+**Kan jag byta ut flera olika strängar samtidigt?**  
+Implementera separata loopar för varje sträng eller anpassa logiken för att hantera flera ersättningar i ett svep.
+
+**Vad ska jag göra om min Excel-fil är för stor?**  
+Överväg att dela upp din fil i mindre avsnitt eller optimera minnesinställningarna i Java.
+
+**Finns det något sätt att förhandsgranska ändringarna innan man sparar dem?**  
+Använda `workbook.save("temp.xlsx")` för att spara en tillfällig kopia och granska den manuellt.
+
+**Hur tillämpar jag den här funktionen på flera ark?**  
+Iterera över arbetsbokens kalkylblad och tillämpa sök-och-ersätt-logiken individuellt.
+
 ## Resurser
 För vidare utforskning:
 - [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

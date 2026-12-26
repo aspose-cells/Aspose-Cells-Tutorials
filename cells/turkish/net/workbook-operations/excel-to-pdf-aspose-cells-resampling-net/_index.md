@@ -119,20 +119,21 @@ Büyük Excel dosyalarıyla çalışırken:
 Bu öğreticiyi takip ederek, yeniden örnekleme yoluyla geliştirilmiş görüntü kalitesiyle Aspose.Cells for .NET kullanarak Excel dosyalarını PDF'lere nasıl dönüştüreceğinizi öğrendiniz. Bu yetenek, çeşitli uygulamalarda profesyonel belge standartlarını korumada paha biçilmezdir. Aspose.Cells'in diğer özelliklerini keşfedin veya kapsamlı veri yönetimi çözümleri için daha büyük projelere entegre edin.
 
 ## SSS Bölümü
-**S1: Dönüştürme sırasında büyük Excel dosyalarını nasıl işlerim?**
-- Sistem kaynaklarını geçici olarak dönüştürmeden veya artırmadan önce çalışma kitabını daha küçük bölümlere ayırmayı düşünün.
 
-**S2: İçerik türüne göre görüntü kalitesi ayarlarını dinamik olarak ayarlayabilir miyim?**
-- Evet, değiştir `PdfSaveOptions` Uygulama mantığınızdaki özel ihtiyaçlara göre.
+**S1: Dönüştürme sırasında büyük Excel dosyalarını nasıl işlerim?**  
+Sistem kaynaklarını geçici olarak dönüştürmeden veya artırmadan önce çalışma kitabını daha küçük bölümlere ayırmayı düşünün.
 
-**S3: PDF çıktısı Excel dosyasından farklı görünüyorsa ne olur?**
-- Dönüştürmeden önce tüm görsel öğelerin doğru şekilde yapılandırıldığını doğrulayın. Gerekirse yazdırma ayarlarını ayarlayın.
+**S2: İçerik türüne göre görüntü kalitesi ayarlarını dinamik olarak ayarlayabilir miyim?**  
+Evet, değiştir `PdfSaveOptions` Uygulama mantığınızdaki özel ihtiyaçlara göre.
 
-**S4: Bu işlemi birden fazla dosya için otomatikleştirmek mümkün müdür?**
-- Elbette, C# döngülerini veya diğer otomasyon araçlarını kullanarak bir toplu iş betiği oluşturabilirsiniz.
+**S3: PDF çıktısı Excel dosyasından farklı görünüyorsa ne olur?**  
+Dönüştürmeden önce tüm görsel öğelerin doğru şekilde yapılandırıldığını doğrulayın. Gerekirse yazdırma ayarlarını ayarlayın.
 
-**S5: Aspose.Cells kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-- Ek kaynaklar ve destek için resmi belgeleri ve topluluk forumlarını ziyaret edin.
+**S4: Bu işlemi birden fazla dosya için otomatikleştirmek mümkün müdür?**  
+Elbette, C# döngülerini veya diğer otomasyon araçlarını kullanarak bir toplu iş betiği oluşturabilirsiniz.
+
+**S5: Aspose.Cells kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+Ek kaynaklar ve destek için resmi belgeleri ve topluluk forumlarını ziyaret edin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

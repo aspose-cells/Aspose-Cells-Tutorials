@@ -141,20 +141,21 @@ Anda telah mempelajari cara mengotomatiskan modifikasi gaya bernama di Excel men
 Jelajahi fitur-fitur Aspose.Cells lainnya, seperti membuat diagram atau menangani manipulasi data yang rumit, untuk lebih menyempurnakan aplikasi Anda. Cobalah menerapkan solusi ini hari ini dan lihat bagaimana solusi ini dapat menyederhanakan tugas-tugas terkait Excel Anda!
 
 ## GYIK szekció
-**1. Berapa versi JDK minimum yang diperlukan untuk menggunakan Aspose.Cells?**
-- Anda membutuhkan JDK 8 atau lebih baru.
 
-**2. Dapatkah saya mengubah gaya dalam file Excel tanpa membukanya secara manual?**
-- Ya, Aspose.Cells memperbolehkan modifikasi program langsung dalam aplikasi Java.
+**1. Berapa versi JDK minimum yang diperlukan untuk menggunakan Aspose.Cells?**  
+Anda membutuhkan JDK 8 atau lebih baru.
 
-**3. Bagaimana cara menangani file Excel besar dengan Aspose.Cells?**
-- Gunakan teknik penanganan data yang efisien dan pertimbangkan praktik terbaik manajemen memori.
+**2. Dapatkah saya mengubah gaya dalam file Excel tanpa membukanya secara manual?**  
+Ya, Aspose.Cells memperbolehkan modifikasi program langsung dalam aplikasi Java.
 
-**4. Kode format angka apa yang harus saya gunakan untuk nilai mata uang di Excel menggunakan Aspose.Cells?**
-- Untuk mata uang dolar AS, Anda dapat menggunakan kode format yang telah ditentukan sebelumnya `9` (misalnya, `$#,##0.00`).
+**3. Bagaimana cara menangani file Excel besar dengan Aspose.Cells?**  
+Gunakan teknik penanganan data yang efisien dan pertimbangkan praktik terbaik manajemen memori.
 
-**5. Apakah ada cara untuk mencoba Aspose.Cells tanpa langsung membelinya?**
-- Ya, unduh lisensi uji coba gratis atau dapatkan lisensi sementara untuk evaluasi.
+**4. Kode format angka apa yang harus saya gunakan untuk nilai mata uang di Excel menggunakan Aspose.Cells?**  
+Untuk mata uang dolar AS, Anda dapat menggunakan kode format yang telah ditentukan sebelumnya `9` (misalnya, `$#,##0.00`).
+
+**5. Apakah ada cara untuk mencoba Aspose.Cells tanpa langsung membelinya?**  
+Ya, unduh lisensi uji coba gratis atau dapatkan lisensi sementara untuk evaluasi.
 
 ## Erőforrás
 Jelajahi lebih lanjut dengan sumber daya berikut:

@@ -139,20 +139,21 @@ Vous avez maintenant appris à convertir des fichiers XLSB en XLSM avec Aspose.C
 Dans une prochaine étape, envisagez d’explorer des fonctionnalités supplémentaires d’Aspose.Cells ou de l’intégrer à d’autres systèmes pour une productivité encore plus grande.
 
 ## Section FAQ
-**1. Quelle est l’utilité principale de la conversion de XLSB en XLSM ?**
-- Pour activer les fonctionnalités macro dans vos classeurs Excel.
 
-**2. Puis-je convertir des fichiers par lots à l'aide d'Aspose.Cells ?**
-- Oui, en parcourant plusieurs fichiers et en appliquant la logique de conversion de manière séquentielle.
+**1. Quelle est l’utilité principale de la conversion de XLSB en XLSM ?**  
+Pour activer les fonctionnalités macro dans vos classeurs Excel.
 
-**3. Comment gérer efficacement les conversions de fichiers volumineux ?**
-- Optimisez l’utilisation de la mémoire et exploitez les API de streaming pour gérer efficacement les ressources.
+**2. Puis-je convertir des fichiers par lots à l'aide d'Aspose.Cells ?**  
+Oui, en parcourant plusieurs fichiers et en appliquant la logique de conversion de manière séquentielle.
 
-**4. Est-il possible de personnaliser les macros dans XLSM après la conversion ?**
-- Absolument ! Une fois converti, vous pouvez modifier ou ajouter de nouvelles macros selon vos besoins grâce à l'éditeur VBA d'Excel.
+**3. Comment gérer efficacement les conversions de fichiers volumineux ?**  
+Optimisez l’utilisation de la mémoire et exploitez les API de streaming pour gérer efficacement les ressources.
 
-**5. Que dois-je faire si ma conversion échoue en raison de problèmes de licence ?**
-- Assurez-vous que votre licence est correctement configurée et valide pour la version d'Aspose.Cells utilisée.
+**4. Est-il possible de personnaliser les macros dans XLSM après la conversion ?**  
+Absolument ! Une fois converti, vous pouvez modifier ou ajouter de nouvelles macros selon vos besoins grâce à l'éditeur VBA d'Excel.
+
+**5. Que dois-je faire si ma conversion échoue en raison de problèmes de licence ?**  
+Assurez-vous que votre licence est correctement configurée et valide pour la version d'Aspose.Cells utilisée.
 
 ## Ressources
 Pour plus de lectures et de ressources :

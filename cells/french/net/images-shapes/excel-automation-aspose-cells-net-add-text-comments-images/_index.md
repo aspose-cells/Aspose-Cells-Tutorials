@@ -167,20 +167,20 @@ En intégrant Aspose.Cells pour .NET à votre workflow, vous pouvez automatiser 
 
 ## Section FAQ
 
-**Q1 :** Comment installer Aspose.Cells pour .NET ?
-- **A1 :** Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages pour ajouter Aspose.Cells en tant que package dans votre projet.
+**Q1: Comment installer Aspose.Cells pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages pour ajouter Aspose.Cells en tant que package dans votre projet.
 
-**Q2 :** Les commentaires peuvent-ils inclure des images ?
-- **A2:** Oui, vous pouvez définir une image comme arrière-plan d'un commentaire à l'aide d'Aspose.Cells.
+**Q2: Les commentaires peuvent-ils inclure des images ?**  
+Oui, vous pouvez définir une image comme arrière-plan d'un commentaire à l'aide d'Aspose.Cells.
 
-**Q3 :** Quels sont les impacts sur les performances de l’ajout de nombreux commentaires et images ?
-- **A3:** Les performances peuvent se dégrader en cas d'utilisation excessive ; optimisez-les en gérant efficacement l'utilisation des ressources.
+**Q3: Quels sont les impacts sur les performances de l’ajout de nombreux commentaires et images ?**  
+Les performances peuvent se dégrader en cas d'utilisation excessive ; optimisez-les en gérant efficacement l'utilisation des ressources.
 
-**Q4 :** Est-il possible de personnaliser les styles de police dans les commentaires ?
-- **A4:** Oui, vous pouvez définir diverses propriétés comme `Font.Name` pour la personnalisation.
+**Q4: Est-il possible de personnaliser les styles de police dans les commentaires ?**  
+Oui, vous pouvez définir diverses propriétés comme `Font.Name` pour la personnalisation.
 
-**Q5 :** Où puis-je trouver plus d’exemples de fonctionnalités d’Aspose.Cells ?
-- **A5:** Vérifiez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) et des forums pour des ressources étendues et un soutien communautaire.
+**Q5: Où puis-je trouver plus d’exemples de fonctionnalités d’Aspose.Cells ?**  
+Vérifiez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) et des forums pour des ressources étendues et un soutien communautaire.
 
 ## Ressources
 

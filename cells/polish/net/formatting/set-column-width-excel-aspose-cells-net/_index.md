@@ -127,20 +127,20 @@ Następne kroki: Eksperymentuj z różnymi konfiguracjami i poznaj dodatkowe fun
 
 ## Sekcja FAQ
 
-**P1: Jaka jest minimalna szerokość kolumny, jaką mogę ustawić?**
-- Szerokość kolumny można ustawić na dowolną liczbę dodatnią, jednak ustawienie zbyt małej wartości może sprawić, że treść będzie nieczytelna.
+**P1: Jaka jest minimalna szerokość kolumny, jaką mogę ustawić?**  
+Szerokość kolumny można ustawić na dowolną liczbę dodatnią, jednak ustawienie zbyt małej wartości może sprawić, że treść będzie nieczytelna.
 
-**P2: Jak zarządzanie strumieniowaniem plików wpływa na wydajność?**
-- Wydajne zarządzanie strumieniowaniem plików zapobiega wyciekom pamięci i optymalizuje szybkość działania aplikacji.
+**P2: Jak zarządzanie strumieniowaniem plików wpływa na wydajność?**  
+Wydajne zarządzanie strumieniowaniem plików zapobiega wyciekom pamięci i optymalizuje szybkość działania aplikacji.
 
-**P3: Czy Aspose.Cells obsługuje duże pliki Excela?**
-- Tak, Aspose.Cells jest narzędziem umożliwiającym wydajne zarządzanie dużymi zbiorami danych przy jednoczesnym zachowaniu wysokiej wydajności.
+**P3: Czy Aspose.Cells obsługuje duże pliki Excela?**  
+Tak, Aspose.Cells jest narzędziem umożliwiającym wydajne zarządzanie dużymi zbiorami danych przy jednoczesnym zachowaniu wysokiej wydajności.
 
-**P4: Czy istnieją ograniczenia dotyczące liczby kolumn, które mogę modyfikować?**
-- Możliwości biblioteki nie są ograniczone praktycznie, jednak zarządzanie bardzo obszernymi arkuszami kalkulacyjnymi może mieć wpływ na czytelność i użyteczność.
+**P4: Czy istnieją ograniczenia dotyczące liczby kolumn, które mogę modyfikować?**  
+Możliwości biblioteki nie są ograniczone praktycznie, jednak zarządzanie bardzo obszernymi arkuszami kalkulacyjnymi może mieć wpływ na czytelność i użyteczność.
 
-**P5: Jak zapewnić zgodność ze starszymi wersjami programu Excel?**
-- Aspose.Cells obsługuje szereg formatów Excela. Zawsze testuj wyniki w docelowej wersji Excela, aby potwierdzić zgodność.
+**P5: Jak zapewnić zgodność ze starszymi wersjami programu Excel?**  
+Aspose.Cells obsługuje szereg formatów Excela. Zawsze testuj wyniki w docelowej wersji Excela, aby potwierdzić zgodność.
 
 ## Zasoby
 

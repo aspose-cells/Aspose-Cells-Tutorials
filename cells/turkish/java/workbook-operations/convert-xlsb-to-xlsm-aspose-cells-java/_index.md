@@ -139,20 +139,21 @@ Artık Aspose.Cells Java kullanarak XLSB dosyalarını XLSM'ye nasıl dönüşt�
 Bir sonraki adım olarak, Aspose.Cells'in ek özelliklerini keşfetmeyi veya daha fazla üretkenlik için diğer sistemlerle entegre etmeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-**1. XLSB'yi XLSM'ye dönüştürmenin temel kullanımı nedir?**
-- Excel çalışma kitaplarınızda makro işlevlerini etkinleştirmek için.
 
-**2. Aspose.Cells kullanarak dosyaları toplu olarak dönüştürebilir miyim?**
-- Evet, birden fazla dosya üzerinde yineleme yaparak ve dönüşüm mantığını sırayla uygulayarak.
+**1. XLSB'yi XLSM'ye dönüştürmenin temel kullanımı nedir?**  
+Excel çalışma kitaplarınızda makro işlevlerini etkinleştirmek için.
 
-**3. Büyük dosya dönüşümlerini nasıl verimli bir şekilde halledebilirim?**
-- Bellek kullanımını optimize edin ve kaynakları etkili bir şekilde yönetmek için akış API'lerinden yararlanın.
+**2. Aspose.Cells kullanarak dosyaları toplu olarak dönüştürebilir miyim?**  
+Evet, birden fazla dosya üzerinde yineleme yaparak ve dönüşüm mantığını sırayla uygulayarak.
 
-**4. XLSM'de dönüştürme sonrası makroları özelleştirmek mümkün müdür?**
-- Kesinlikle! Dönüştürüldükten sonra, Excel'in VBA düzenleyicisini kullanarak ihtiyaç duyduğunuzda yeni makroları düzenleyebilir veya ekleyebilirsiniz.
+**3. Büyük dosya dönüşümlerini nasıl verimli bir şekilde halledebilirim?**  
+Bellek kullanımını optimize edin ve kaynakları etkili bir şekilde yönetmek için akış API'lerinden yararlanın.
 
-**5. Lisanslama sorunları nedeniyle dönüşümüm başarısız olursa ne yapmalıyım?**
-- Lisansınızın doğru şekilde ayarlandığından ve kullanılan Aspose.Cells sürümü için geçerli olduğundan emin olun.
+**4. XLSM'de dönüştürme sonrası makroları özelleştirmek mümkün müdür?**  
+Kesinlikle! Dönüştürüldükten sonra, Excel'in VBA düzenleyicisini kullanarak ihtiyaç duyduğunuzda yeni makroları düzenleyebilir veya ekleyebilirsiniz.
+
+**5. Lisanslama sorunları nedeniyle dönüşümüm başarısız olursa ne yapmalıyım?**  
+Lisansınızın doğru şekilde ayarlandığından ve kullanılan Aspose.Cells sürümü için geçerli olduğundan emin olun.
 
 ## Kaynaklar
 Daha fazla okuma ve kaynak için:

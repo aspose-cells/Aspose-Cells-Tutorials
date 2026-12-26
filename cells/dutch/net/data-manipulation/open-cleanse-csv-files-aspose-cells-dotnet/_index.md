@@ -136,20 +136,20 @@ De volgende stappen omvatten het verkennen van meer geavanceerde functies van As
 
 ## FAQ-sectie
 
-**V1: Hoe verwerk ik grote CSV-bestanden met Aspose.Cells?**
-- Gebruik `LoadFilter` om alleen de noodzakelijke gegevens te laden, waardoor het geheugengebruik wordt verminderd.
+**V1: Hoe verwerk ik grote CSV-bestanden met Aspose.Cells?**  
+Gebruik `LoadFilter` om alleen de noodzakelijke gegevens te laden, waardoor het geheugengebruik wordt verminderd.
 
-**V2: Kan ik de scheidingstekeninstellingen voor verschillende CSV-indelingen aanpassen?**
-- Ja, stel de `Separator` eigendom in `TxtLoadOptions`.
+**V2: Kan ik de scheidingstekeninstellingen voor verschillende CSV-indelingen aanpassen?**  
+Ja, stel de `Separator` eigendom in `TxtLoadOptions`.
 
-**V3: Wat als mijn CSV-bestand gemengde scheidingstekens bevat?**
-- Standaardiseer uw CSV-indeling of verwerk deze voordat u deze laadt.
+**V3: Wat als mijn CSV-bestand gemengde scheidingstekens bevat?**  
+Standaardiseer uw CSV-indeling of verwerk deze voordat u deze laadt.
 
-**V4: Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-- Bezoek [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
+**V4: Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+Bezoek [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 
-**V5: Waar kan ik meer voorbeelden en documentatie vinden?**
-- Ontdek de officiële [Aspose-documentatie](https://reference.aspose.com/cells/net/).
+**V5: Waar kan ik meer voorbeelden en documentatie vinden?**  
+Ontdek de officiële [Aspose-documentatie](https://reference.aspose.com/cells/net/).
 
 ## Bronnen
 

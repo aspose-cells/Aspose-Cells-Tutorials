@@ -173,20 +173,20 @@ Siap untuk mulai menerapkan ini di proyek Anda? Pelajari lebih lanjut dokumentas
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
-- Gunakan perintah NuGet Package Manager atau .NET CLI untuk menambahkan Aspose.Cells ke proyek Anda.
+**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
+Gunakan perintah NuGet Package Manager atau .NET CLI untuk menambahkan Aspose.Cells ke proyek Anda.
 
-**Q2: Dapatkah saya menggunakan Aspose.Cells tanpa lisensi?**
-- Ya, tetapi Anda akan menemui keterbatasan. Pertimbangkan untuk mengajukan lisensi sementara untuk akses penuh selama pengembangan.
+**Dapatkah saya menggunakan Aspose.Cells tanpa lisensi?**  
+Ya, tetapi Anda akan menemui keterbatasan. Pertimbangkan untuk mengajukan lisensi sementara untuk akses penuh selama pengembangan.
 
-**Q3: Jenis bagan apa yang dapat dibuat Aspose.Cells?**
-- Mendukung berbagai grafik seperti pai, batang, garis, sebar, dsb., dengan opsi penyesuaian yang luas.
+**Jenis bagan apa yang dapat dibuat Aspose.Cells?**  
+Mendukung berbagai grafik seperti pai, batang, garis, sebar, dsb., dengan opsi penyesuaian yang luas.
 
-**Q4: Bagaimana cara menyesuaikan tampilan grafik saya?**
-- Gunakan properti seperti `Chart.Style`, `PlotArea.Area.ForegroundColor`, dan pengaturan penanda data untuk mempersonalisasi bagan Anda.
+**Bagaimana cara menyesuaikan tampilan grafik saya?**  
+Gunakan properti seperti `Chart.Style`, `PlotArea.Area.ForegroundColor`, dan pengaturan penanda data untuk mempersonalisasi bagan Anda.
 
-**Q5: Apa saja masalah umum saat menggunakan Aspose.Cells untuk membuat grafik?**
-- Masalah umum meliputi referensi rentang data yang salah atau kesalahan konfigurasi gaya. Pastikan semua rentang dan gaya ditetapkan dengan benar dalam kode.
+**Apa saja masalah umum saat menggunakan Aspose.Cells untuk membuat grafik?**  
+Masalah umum meliputi referensi rentang data yang salah atau kesalahan konfigurasi gaya. Pastikan semua rentang dan gaya ditetapkan dengan benar dalam kode.
 
 ## Erőforrás
 

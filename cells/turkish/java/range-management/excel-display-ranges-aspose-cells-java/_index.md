@@ -180,14 +180,14 @@ Daha fazla araştırma için Aspose.Cells'in daha gelişmiş özelliklerini ince
 
 ## SSS Bölümü
 
-**S1: Aspose.Cells için geçici lisansı nasıl ayarlarım?**
-- Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) ve geçici lisans talebinde bulunabilirsiniz.
+**S1: Aspose.Cells için geçici lisansı nasıl ayarlarım?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) ve geçici lisans talebinde bulunabilirsiniz.
 
-**S2: Aspose.Cells'i Java ile kullanmak için sistem gereksinimleri nelerdir?**
-- Uyumlu bir JDK sürümü ve IntelliJ IDEA veya Eclipse gibi bir IDE.
+**S2: Aspose.Cells'i Java ile kullanmak için sistem gereksinimleri nelerdir?**  
+Uyumlu bir JDK sürümü ve IntelliJ IDEA veya Eclipse gibi bir IDE.
 
-**S3: Aspose.Cells'i Excel dışında başka dosya biçimlerini yönetmek için kullanabilir miyim?**
-- Evet, Aspose.Cells CSV, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+**S3: Aspose.Cells'i Excel dışında başka dosya biçimlerini yönetmek için kullanabilir miyim?**  
+Evet, Aspose.Cells CSV, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
-**S4: Veri setim JVM belleği için çok büyükse ne olur?**
-- Veri akışı veya kodunuzu optimize etme gibi teknikleri kullanmayı düşünün.
+**S4: Veri setim JVM belleği için çok büyükse ne olur?**  
+Veri akışı veya kodunuzu optimize etme gibi teknikleri kullanmayı düşünün.

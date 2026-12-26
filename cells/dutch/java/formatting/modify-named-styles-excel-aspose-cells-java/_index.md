@@ -141,20 +141,21 @@ Je hebt geleerd hoe je het wijzigen van benoemde stijlen in Excel kunt automatis
 Ontdek andere functies van Aspose.Cells, zoals het maken van grafieken of het verwerken van complexe gegevensbewerkingen, om uw applicaties verder te verbeteren. Probeer deze oplossing vandaag nog en ontdek hoe het uw Excel-taken kan stroomlijnen!
 
 ## FAQ-sectie
-**1. Wat is de minimale JDK-versie die vereist is om Aspose.Cells te gebruiken?**
-- hebt JDK 8 of hoger nodig.
 
-**2. Kan ik stijlen in Excel-bestanden wijzigen zonder ze handmatig te openen?**
-- Ja, Aspose.Cells maakt programmatische wijzigingen rechtstreeks in Java-toepassingen mogelijk.
+**1. Wat is de minimale JDK-versie die vereist is om Aspose.Cells te gebruiken?**  
+hebt JDK 8 of hoger nodig.
 
-**3. Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-- Gebruik efficiënte technieken voor gegevensverwerking en houd rekening met best practices voor geheugenbeheer.
+**2. Kan ik stijlen in Excel-bestanden wijzigen zonder ze handmatig te openen?**  
+Ja, Aspose.Cells maakt programmatische wijzigingen rechtstreeks in Java-toepassingen mogelijk.
 
-**4. Welke getalnotatiecode moet ik gebruiken voor valutawaarden in Excel met behulp van Aspose.Cells?**
-- Voor de Amerikaanse dollarvaluta kunt u de vooraf gedefinieerde opmaakcode gebruiken `9` (bijv. `$#,##0.00`).
+**3. Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Gebruik efficiënte technieken voor gegevensverwerking en houd rekening met best practices voor geheugenbeheer.
 
-**5. Is er een manier om Aspose.Cells uit te proberen zonder het meteen te kopen?**
-- Ja, u kunt een gratis proeflicentie downloaden of een tijdelijke licentie aanschaffen om te evalueren.
+**4. Welke getalnotatiecode moet ik gebruiken voor valutawaarden in Excel met behulp van Aspose.Cells?**  
+Voor de Amerikaanse dollarvaluta kunt u de vooraf gedefinieerde opmaakcode gebruiken `9` (bijv. `$#,##0.00`).
+
+**5. Is er een manier om Aspose.Cells uit te proberen zonder het meteen te kopen?**  
+Ja, u kunt een gratis proeflicentie downloaden of een tijdelijke licentie aanschaffen om te evalueren.
 
 ## Bronnen
 Ontdek meer met deze bronnen:

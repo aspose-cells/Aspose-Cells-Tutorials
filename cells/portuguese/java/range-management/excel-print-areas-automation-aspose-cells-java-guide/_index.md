@@ -154,20 +154,21 @@ Agora você domina a configuração de áreas de impressão no Excel usando o As
 Pronto para levar suas habilidades de automação para o próximo nível? Experimente implementar essas soluções em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-**P1: Posso definir várias áreas de impressão em uma única planilha usando o Aspose.Cells Java?**
-- R1: Sim, você pode definir várias áreas de impressão definindo-as sequencialmente com intervalos diferentes.
 
-**P2: É possível ajustar as configurações de impressão especificamente para gráficos?**
-- A2: Embora o foco principal seja nas planilhas, o Aspose.Cells permite o ajuste fino dos elementos do gráfico por meio `PageSetup`.
+**Posso definir várias áreas de impressão em uma única planilha usando o Aspose.Cells Java?**  
+Sim, você pode definir várias áreas de impressão definindo-as sequencialmente com intervalos diferentes.
 
-**T3: Como lidar com grandes conjuntos de dados de forma eficiente ao usar o Aspose.Cells?**
-- A3: Carregue dados em blocos e use práticas de gerenciamento de memória, como descartar objetos após o uso.
+**É possível ajustar as configurações de impressão especificamente para gráficos?**  
+Embora o foco principal seja nas planilhas, o Aspose.Cells permite o ajuste fino dos elementos do gráfico por meio `PageSetup`.
 
-**T4: O Aspose.Cells pode ser usado para aplicativos Java multiplataforma?**
-- R4: Com certeza. O Aspose.Cells é independente de plataforma, o que o torna ideal para ambientes diversos.
+**Como lidar com grandes conjuntos de dados de forma eficiente ao usar o Aspose.Cells?**  
+Carregue dados em blocos e use práticas de gerenciamento de memória, como descartar objetos após o uso.
 
-**P5: O que acontece se eu tentar definir uma área de impressão fora do intervalo da planilha atual?**
-- R5: A operação falhará, portanto, certifique-se de que os intervalos especificados estejam dentro dos limites de dados existentes.
+**O Aspose.Cells pode ser usado para aplicativos Java multiplataforma?**  
+Com certeza. O Aspose.Cells é independente de plataforma, o que o torna ideal para ambientes diversos.
+
+**O que acontece se eu tentar definir uma área de impressão fora do intervalo da planilha atual?**  
+A operação falhará, portanto, certifique-se de que os intervalos especificados estejam dentro dos limites de dados existentes.
 
 ## Recursos
 Para leitura adicional e suporte, explore estes recursos:

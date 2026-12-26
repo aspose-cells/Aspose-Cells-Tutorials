@@ -119,20 +119,21 @@ Genom att följa den här guiden har du lärt dig hur du kommer åt specifika ka
 Experimentera med olika kalkylbladsoperationer för att förbättra dina applikationer och utforska andra funktioner som erbjuds av Aspose.Cells.
 
 ## FAQ-sektion
-**1. Hur installerar jag Aspose.Cells för ett projekt som inte är Maven?**
-- Ladda ner JAR-filerna direkt från [Aspose nedladdningssida](https://releases.aspose.com/cells/java/) och lägg till dem i ditt projekts byggväg.
 
-**2. Kan jag använda Aspose.Cells med Java 8?**
-- Ja, den är kompatibel med Java 8 och senare versioner.
+**1. Hur installerar jag Aspose.Cells för ett projekt som inte är Maven?**  
+Ladda ner JAR-filerna direkt från [Aspose nedladdningssida](https://releases.aspose.com/cells/java/) och lägg till dem i ditt projekts byggväg.
 
-**3. Vad händer om mitt kalkylbladsnamn innehåller mellanslag eller specialtecken?**
-- Se till att arknamnet i koden matchar exakt, inklusive eventuella mellanslag och specialtecken.
+**2. Kan jag använda Aspose.Cells med Java 8?**  
+Ja, den är kompatibel med Java 8 och senare versioner.
 
-**4. Hur hanterar jag stora Excel-filer effektivt?**
-- Använd Aspose.Cells funktioner som selektiv inläsning för att bara arbeta med nödvändiga delar av arbetsboken åt gången.
+**3. Vad händer om mitt kalkylbladsnamn innehåller mellanslag eller specialtecken?**  
+Se till att arknamnet i koden matchar exakt, inklusive eventuella mellanslag och specialtecken.
 
-**5. Finns det stöd för olika Excel-format (t.ex. .xlsx, .xls)?**
-- Ja, Aspose.Cells stöder flera Excel-filformat, inklusive .xls och .xlsx.
+**4. Hur hanterar jag stora Excel-filer effektivt?**  
+Använd Aspose.Cells funktioner som selektiv inläsning för att bara arbeta med nödvändiga delar av arbetsboken åt gången.
+
+**5. Finns det stöd för olika Excel-format (t.ex. .xlsx, .xls)?**  
+Ja, Aspose.Cells stöder flera Excel-filformat, inklusive .xls och .xlsx.
 
 ## Resurser
 För mer detaljerad information och dokumentation:

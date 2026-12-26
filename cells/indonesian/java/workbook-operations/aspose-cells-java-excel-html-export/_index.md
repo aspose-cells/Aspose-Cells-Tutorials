@@ -146,20 +146,21 @@ Dalam tutorial ini, Anda mempelajari cara memanfaatkan kekuatan Aspose.Cells unt
 - Cobalah integrasikan solusi ini dengan sistem berbasis Java lainnya untuk meningkatkan kemampuan.
 
 ## GYIK szekció
-**Q1: Bagaimana cara memperbarui versi Aspose.Cells saya di Maven?**
-- Perbarui `<version>` tag di kamu `pom.xml` file dengan nomor versi terbaru dari Aspose.
 
-**Q2: Dapatkah saya mengekspor file Excel ke format selain HTML menggunakan Aspose.Cells?**
-- Ya, Aspose.Cells mendukung berbagai opsi ekspor termasuk PDF, CSV, dan lainnya. Lihat [dokumentáció](https://reference.aspose.com/cells/java/) a részletekért.
+**Q1: Bagaimana cara memperbarui versi Aspose.Cells saya di Maven?**  
+Perbarui `<version>` tag di kamu `pom.xml` file dengan nomor versi terbaru dari Aspose.
 
-**Q3: Bagaimana jika buku kerja saya berisi beberapa lembar kerja? Bagaimana cara mengatasinya?**
-- Anda dapat mengulangnya `wb.getWorksheets().getCount()` untuk mengakses setiap lembar kerja satu per satu.
+**Q2: Dapatkah saya mengekspor file Excel ke format selain HTML menggunakan Aspose.Cells?**  
+Ya, Aspose.Cells mendukung berbagai opsi ekspor termasuk PDF, CSV, dan lainnya. Lihat [dokumentáció](https://reference.aspose.com/cells/java/) a részletekért.
 
-**Q4: Apakah ada persyaratan lisensi untuk menggunakan Aspose.Cells dalam produksi?**
-- Ya, meskipun Anda dapat memulai dengan uji coba gratis atau lisensi sementara, lisensi komersial diperlukan untuk penggunaan produksi. Info lebih lanjut [itt](https://purchase.aspose.com/buy).
+**Q3: Bagaimana jika buku kerja saya berisi beberapa lembar kerja? Bagaimana cara mengatasinya?**  
+Anda dapat mengulangnya `wb.getWorksheets().getCount()` untuk mengakses setiap lembar kerja satu per satu.
 
-**Q5: Bagaimana cara menangani kumpulan data besar tanpa mengalami masalah memori?**
-- Memanfaatkan teknik manajemen memori Java yang efisien dan memproses data dalam potongan-potongan yang mudah dikelola.
+**Q4: Apakah ada persyaratan lisensi untuk menggunakan Aspose.Cells dalam produksi?**  
+Ya, meskipun Anda dapat memulai dengan uji coba gratis atau lisensi sementara, lisensi komersial diperlukan untuk penggunaan produksi. Info lebih lanjut [itt](https://purchase.aspose.com/buy).
+
+**Q5: Bagaimana cara menangani kumpulan data besar tanpa mengalami masalah memori?**  
+Memanfaatkan teknik manajemen memori Java yang efisien dan memproses data dalam potongan-potongan yang mudah dikelola.
 
 ## Erőforrás
 - **Dokumentáció:** Pelajari lebih lanjut di [Situs dokumentasi Aspose.Cells](https://reference.aspose.com/cells/java/).

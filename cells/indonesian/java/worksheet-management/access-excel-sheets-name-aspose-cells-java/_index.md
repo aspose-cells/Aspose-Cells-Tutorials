@@ -119,20 +119,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengakses lembar kerja
 Bereksperimenlah dengan berbagai operasi lembar kerja untuk menyempurnakan aplikasi Anda dan menjelajahi fungsionalitas lain yang ditawarkan oleh Aspose.Cells.
 
 ## GYIK szekció
-**1. Bagaimana cara menginstal Aspose.Cells untuk proyek non-Maven?**
-- Unduh file JAR langsung dari [Halaman unduhan Aspose](https://releases.aspose.com/cells/java/) dan menambahkannya ke jalur pembuatan proyek Anda.
 
-**2. Dapatkah saya menggunakan Aspose.Cells dengan Java 8?**
-- Ya, ini kompatibel dengan Java 8 dan versi yang lebih baru.
+**1. Bagaimana cara menginstal Aspose.Cells untuk proyek non-Maven?**  
+Unduh file JAR langsung dari [Halaman unduhan Aspose](https://releases.aspose.com/cells/java/) dan menambahkannya ke jalur pembuatan proyek Anda.
 
-**3. Bagaimana jika nama lembar kerja saya mengandung spasi atau karakter khusus?**
-- Pastikan nama lembar dalam kode sama persis, termasuk spasi atau karakter khusus.
+**2. Dapatkah saya menggunakan Aspose.Cells dengan Java 8?**  
+Ya, ini kompatibel dengan Java 8 dan versi yang lebih baru.
 
-**4. Bagaimana cara menangani file Excel berukuran besar secara efisien?**
-- Gunakan fitur Aspose.Cells seperti pemuatan selektif untuk bekerja hanya dengan bagian-bagian buku kerja yang diperlukan dalam satu waktu.
+**3. Bagaimana jika nama lembar kerja saya mengandung spasi atau karakter khusus?**  
+Pastikan nama lembar dalam kode sama persis, termasuk spasi atau karakter khusus.
 
-**5. Apakah ada dukungan untuk format Excel yang berbeda (misalnya, .xlsx, .xls)?**
-- Ya, Aspose.Cells mendukung beberapa format file Excel termasuk .xls dan .xlsx.
+**4. Bagaimana cara menangani file Excel berukuran besar secara efisien?**  
+Gunakan fitur Aspose.Cells seperti pemuatan selektif untuk bekerja hanya dengan bagian-bagian buku kerja yang diperlukan dalam satu waktu.
+
+**5. Apakah ada dukungan untuk format Excel yang berbeda (misalnya, .xlsx, .xls)?**  
+Ya, Aspose.Cells mendukung beberapa format file Excel termasuk .xls dan .xlsx.
 
 ## Erőforrás
 Untuk informasi dan dokumentasi yang lebih rinci:

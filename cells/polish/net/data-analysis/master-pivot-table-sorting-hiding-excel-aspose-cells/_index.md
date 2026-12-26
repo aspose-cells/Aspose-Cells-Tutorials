@@ -162,20 +162,20 @@ Kolejne kroki mogą obejmować eksplorację dodatkowych funkcji oferowanych prze
 
 ## Sekcja FAQ
 
-**P1: Czy mogę sortować również kolumny tabeli przestawnej?**
-- Tak, podobna logika obowiązuje w przypadku sortowania kolumn za pomocą `ColumnFields` nieruchomość.
+**P1: Czy mogę sortować również kolumny tabeli przestawnej?**  
+Tak, podobna logika obowiązuje w przypadku sortowania kolumn za pomocą `ColumnFields` nieruchomość.
 
-**P2: Jak zapewnić zgodność z różnymi wersjami programu Excel?**
-- Aspose.Cells obsługuje szeroki zakres formatów Excela. Zawsze sprawdzaj z najnowszą dokumentacją.
+**P2: Jak zapewnić zgodność z różnymi wersjami programu Excel?**  
+Aspose.Cells obsługuje szeroki zakres formatów Excela. Zawsze sprawdzaj z najnowszą dokumentacją.
 
-**P3: Czy istnieją ograniczenia co do rozmiaru skoroszytu?**
-- Choć obsługiwane są duże skoroszyty, wydajność może się różnić w zależności od zasobów systemowych.
+**P3: Czy istnieją ograniczenia co do rozmiaru skoroszytu?**  
+Choć obsługiwane są duże skoroszyty, wydajność może się różnić w zależności od zasobów systemowych.
 
-**P4: Co zrobić, jeśli podczas sortowania lub ukrywania wierszy wystąpią błędy?**
-- Sprawdź, czy nie występują typowe problemy, takie jak nieprawidłowe indeksy pól lub typy danych niezgodne z oczekiwanymi formatami.
+**P4: Co zrobić, jeśli podczas sortowania lub ukrywania wierszy wystąpią błędy?**  
+Sprawdź, czy nie występują typowe problemy, takie jak nieprawidłowe indeksy pól lub typy danych niezgodne z oczekiwanymi formatami.
 
-**P5: Jak radzić sobie z dynamicznymi zbiorami danych, w których liczba wierszy często się zmienia?**
-- Stosuj solidne mechanizmy obsługi błędów i kontroli poprawności, aby dostosować kod do dynamicznych warunków.
+**P5: Jak radzić sobie z dynamicznymi zbiorami danych, w których liczba wierszy często się zmienia?**  
+Stosuj solidne mechanizmy obsługi błędów i kontroli poprawności, aby dostosować kod do dynamicznych warunków.
 
 ## Zasoby
 

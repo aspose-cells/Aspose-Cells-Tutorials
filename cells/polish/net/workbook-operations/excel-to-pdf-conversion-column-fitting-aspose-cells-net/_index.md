@@ -114,20 +114,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie konwertować pliki E
 Spróbuj poeksperymentować z różnymi konfiguracjami w ramach `PdfSaveOptions` aby dostosować wynik do Twoich potrzeb.
 
 ## Sekcja FAQ
-**P1: Co zrobić, jeśli wystąpi błąd licencjonowania?**
-- Upewnij się, że poprawnie skonfigurowałeś plik licencji. Pobierz tymczasową licencję, jeśli jest to konieczne [Tutaj](https://purchase.aspose.com/temporary-license/).
 
-**P2: Czy ten proces pozwala wydajnie obsługiwać duże pliki Excela?**
-- Tak, ale wydajność może się różnić w zależności od zasobów systemowych. Rozważ optymalizację skoroszytu przed konwersją.
+**P1: Co zrobić, jeśli wystąpi błąd licencjonowania?**  
+Upewnij się, że poprawnie skonfigurowałeś plik licencji. Pobierz tymczasową licencję, jeśli jest to konieczne [Tutaj](https://purchase.aspose.com/temporary-license/).
 
-**P3: W jaki sposób mogę jeszcze bardziej zmodyfikować wygląd wyjściowego pliku PDF?**
-- Odkryj dodatkowe nieruchomości w `PdfSaveOptions` do zaawansowanych personalizacji, np. ustawiania marginesów i orientacji strony.
+**P2: Czy ten proces pozwala wydajnie obsługiwać duże pliki Excela?**  
+Tak, ale wydajność może się różnić w zależności od zasobów systemowych. Rozważ optymalizację skoroszytu przed konwersją.
 
-**P4: Czy można przekonwertować do formatu PDF tylko określone arkusze?**
-- Tak, możesz wybrać konkretne arkusze kalkulacyjne, uzyskując do nich dostęp za pośrednictwem zbioru arkuszy skoroszytu przed zapisaniem.
+**P3: W jaki sposób mogę jeszcze bardziej zmodyfikować wygląd wyjściowego pliku PDF?**  
+Odkryj dodatkowe nieruchomości w `PdfSaveOptions` do zaawansowanych personalizacji, np. ustawiania marginesów i orientacji strony.
 
-**P5: Gdzie znajdę bardziej szczegółową dokumentację dotyczącą funkcji Aspose.Cells?**
-- Odwiedzać [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**P4: Czy można przekonwertować do formatu PDF tylko określone arkusze?**  
+Tak, możesz wybrać konkretne arkusze kalkulacyjne, uzyskując do nich dostęp za pośrednictwem zbioru arkuszy skoroszytu przed zapisaniem.
+
+**P5: Gdzie znajdę bardziej szczegółową dokumentację dotyczącą funkcji Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj wszystkie funkcje i metody na [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).

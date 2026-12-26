@@ -157,20 +157,20 @@ Pronti ad automatizzare di più? Provate a implementare queste soluzioni nei vos
 
 ## Sezione FAQ
 
-**Domanda 1:** Come posso ottenere una licenza per Aspose.Cells?
-- **UN:** Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) oppure richiedi una licenza temporanea tramite il loro portale di supporto.
+**Come posso ottenere una licenza per Aspose.Cells?**  
+Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) oppure richiedi una licenza temporanea tramite il loro portale di supporto.
 
-**D2:** Posso adattare automaticamente più colonne contemporaneamente?
-- **UN:** Sì, esegui un ciclo attraverso gli indici delle colonne desiderate utilizzando `AutoFitColumn`.
+**Posso adattare automaticamente più colonne contemporaneamente?**  
+Sì, esegui un ciclo attraverso gli indici delle colonne desiderate utilizzando `AutoFitColumn`.
 
-**D3:** Aspose.Cells è compatibile con tutte le versioni di .NET?
-- **UN:** Aspose.Cells supporta varie versioni di .NET Framework e .NET Core.
+**Aspose.Cells è compatibile con tutte le versioni di .NET?**  
+Aspose.Cells supporta varie versioni di .NET Framework e .NET Core.
 
-**D4:** Cosa succede se il mio file Excel è protetto da password?
-- **UN:** È possibile aprire una cartella di lavoro protetta da password passando la password al `Workbook` costruttore.
+**Cosa succede se il mio file Excel è protetto da password?**  
+È possibile aprire una cartella di lavoro protetta da password passando la password al `Workbook` costruttore.
 
-**D5:** Come posso gestire file Excel di grandi dimensioni senza problemi di prestazioni?
-- **UN:** Utilizza le opzioni di Aspose.Cells per ottimizzare le prestazioni, ad esempio leggendo solo i dati necessari e riducendo l'occupazione di memoria.
+**Come posso gestire file Excel di grandi dimensioni senza problemi di prestazioni?**  
+Utilizza le opzioni di Aspose.Cells per ottimizzare le prestazioni, ad esempio leggendo solo i dati necessari e riducendo l'occupazione di memoria.
 
 ## Risorse
 Per ulteriori informazioni e supporto:

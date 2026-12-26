@@ -212,20 +212,20 @@ Le tecniche illustrate qui forniscono una solida base per lo sviluppo di applica
 
 ## Sezione FAQ
 
-**D1: Posso creare file Excel in formati più vecchi, come XLS, utilizzando questo approccio?**
-- Sì, è sufficiente specificare il formato al momento del salvataggio: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
+**D1: Posso creare file Excel in formati più vecchi, come XLS, utilizzando questo approccio?**  
+Sì, è sufficiente specificare il formato al momento del salvataggio: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
 
-**D2: Come gestisco le eccezioni durante la creazione delle directory?**
-- Inserire la creazione della directory in blocchi try-catch per gestire problemi di autorizzazione o altre eccezioni I/O.
+**D2: Come gestisco le eccezioni durante la creazione delle directory?**  
+Inserire la creazione della directory in blocchi try-catch per gestire problemi di autorizzazione o altre eccezioni I/O.
 
-**D3: Posso proteggere i file Excel generati con password?**
-- Sì, Aspose.Cells fornisce funzionalità di protezione dei fogli di lavoro e delle cartelle di lavoro tramite le sue classi di protezione.
+**D3: Posso proteggere i file Excel generati con password?**  
+Sì, Aspose.Cells fornisce funzionalità di protezione dei fogli di lavoro e delle cartelle di lavoro tramite le sue classi di protezione.
 
-**D4: Come faccio ad applicare la formattazione alle celle del foglio di lavoro?**
-- Utilizzare l'oggetto Stile per applicare la formattazione: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
+**D4: Come faccio ad applicare la formattazione alle celle del foglio di lavoro?**  
+Utilizzare l'oggetto Stile per applicare la formattazione: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
 
-**D5: Posso generare file Excel su server senza Microsoft Office?**
-- Sì, questo è uno dei vantaggi principali di Aspose.Cells: funziona indipendentemente da Microsoft Office.
+**D5: Posso generare file Excel su server senza Microsoft Office?**  
+Sì, questo è uno dei vantaggi principali di Aspose.Cells: funziona indipendentemente da Microsoft Office.
 
 ## Risorse
 

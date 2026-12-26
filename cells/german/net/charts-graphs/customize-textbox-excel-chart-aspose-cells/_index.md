@@ -124,20 +124,20 @@ Erwägen Sie als nächste Schritte, die erweiterten Funktionen von Aspose.Cells 
 
 ## FAQ-Bereich
 
-**1. Wie ändere ich die Farbe des Textfelds?**
-- Verwenden `textbox0.Font.Color` Eigenschaft, um die gewünschte Schriftfarbe festzulegen.
+**1. Wie ändere ich die Farbe des Textfelds?**  
+Verwenden `textbox0.Font.Color` Eigenschaft, um die gewünschte Schriftfarbe festzulegen.
 
-**2. Kann ich in einem Diagramm mehrere Textfelder hinzufügen?**
-- Ja, wiederholen Sie den Vorgang mit unterschiedlichen Koordinaten und Konfigurationen für jedes Textfeld.
+**2. Kann ich in einem Diagramm mehrere Textfelder hinzufügen?**  
+Ja, wiederholen Sie den Vorgang mit unterschiedlichen Koordinaten und Konfigurationen für jedes Textfeld.
 
-**3. Was passiert, wenn sich mein Textfeld mit Datenpunkten überschneidet?**
-- Passen Sie die Koordinaten an, bis sie gut passen, ohne wichtige Daten zu verdecken.
+**3. Was passiert, wenn sich mein Textfeld mit Datenpunkten überschneidet?**  
+Passen Sie die Koordinaten an, bis sie gut passen, ohne wichtige Daten zu verdecken.
 
-**4. Wie richte ich Text innerhalb des Textfelds aus?**
-- Verwenden `textbox0.HoderizontalAlignment` or `VerticalAlignment` um die gewünschte Ausrichtung einzustellen.
+**4. Wie richte ich Text innerhalb des Textfelds aus?**  
+Verwenden `textbox0.HoderizontalAlignment` or `VerticalAlignment` um die gewünschte Ausrichtung einzustellen.
 
-**5. Gibt es Beschränkungen hinsichtlich der Anzahl der Textfelder?**
-- Die Bibliothek unterstützt mehrere Textfelder, achten Sie jedoch bei sehr großen Zahlen auf die Leistung.
+**5. Gibt es Beschränkungen hinsichtlich der Anzahl der Textfelder?**  
+Die Bibliothek unterstützt mehrere Textfelder, achten Sie jedoch bei sehr großen Zahlen auf die Leistung.
 
 ## Ressourcen
 

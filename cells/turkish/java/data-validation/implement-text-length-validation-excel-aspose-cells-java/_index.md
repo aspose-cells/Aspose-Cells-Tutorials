@@ -175,14 +175,15 @@ Artık Excel çalışma kitabında metin uzunluğu doğrulamalarını uygulamak 
 Grafikler, pivot tablolar veya hatta diğer Java tabanlı sistemlerle entegrasyon gibi Aspose.Cells'in daha fazla özelliğini keşfetmekten çekinmeyin. İyi kodlamalar!
 
 ## SSS Bölümü
-**S1: Java için Aspose.Cells nedir?**
-- Java için Aspose.Cells, geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve yönetmelerine olanak tanıyan güçlü bir kütüphanedir.
 
-**S2: Aspose.Cells'i projeme nasıl yüklerim?**
-- Bunu daha önce bu eğitimde gösterildiği gibi Maven veya Gradle bağımlılığı olarak ekleyebilirsiniz.
+**S1: Java için Aspose.Cells nedir?**  
+Java için Aspose.Cells, geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve yönetmelerine olanak tanıyan güçlü bir kütüphanedir.
 
-**S3: Metin uzunluğu doğrulamasının bazı yaygın kullanım durumları nelerdir?**
-- Veri tutarlılığını sağlamak için sıklıkla formlarda, anketlerde ve envanter sistemlerinde kullanılır.
+**S2: Aspose.Cells'i projeme nasıl yüklerim?**  
+Bunu daha önce bu eğitimde gösterildiği gibi Maven veya Gradle bağımlılığı olarak ekleyebilirsiniz.
 
-**S4: Bir çalışma sayfasında birden fazla doğrulama türü uygulayabilir miyim?**
-- Evet, Aspose.Cells çeşitli veri doğrulama türlerini destekler ve çalışma kitabınız genelinde farklı kurallar uygulamanıza olanak tanır.
+**S3: Metin uzunluğu doğrulamasının bazı yaygın kullanım durumları nelerdir?**  
+Veri tutarlılığını sağlamak için sıklıkla formlarda, anketlerde ve envanter sistemlerinde kullanılır.
+
+**S4: Bir çalışma sayfasında birden fazla doğrulama türü uygulayabilir miyim?**  
+Evet, Aspose.Cells çeşitli veri doğrulama türlerini destekler ve çalışma kitabınız genelinde farklı kurallar uygulamanıza olanak tanır.

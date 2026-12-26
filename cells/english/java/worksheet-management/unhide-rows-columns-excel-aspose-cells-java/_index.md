@@ -214,17 +214,17 @@ Next steps include exploring more features of Aspose.Cells and integrating them 
 
 ## FAQ Section
 
-**Q1: What are the prerequisites to use Aspose.Cells in my project?**
-- You need Java installed on your machine, along with Maven or Gradle setup for dependency management.
+**Q1: What are the prerequisites to use Aspose.Cells in my project?**  
+You need Java installed on your machine, along with Maven or Gradle setup for dependency management.
 
-**Q2: How do I handle multiple worksheets when unhiding rows/columns?**
-- Use a loop to iterate over all worksheets if you want to apply changes across multiple sheets.
+**Q2: How do I handle multiple worksheets when unhiding rows/columns?**  
+Use a loop to iterate over all worksheets if you want to apply changes across multiple sheets.
 
-**Q3: Can I customize row heights and column widths further?**
-- Yes, Aspose.Cells provides methods to dynamically adjust dimensions based on content.
+**Q3: Can I customize row heights and column widths further?**  
+Yes, Aspose.Cells provides methods to dynamically adjust dimensions based on content.
 
-**Q4: What are the limitations of using Aspose.Cells for Java?**
-- While highly capable, it may have performance constraints with extremely large Excel files.
+**Q4: What are the limitations of using Aspose.Cells for Java?**  
+While highly capable, it may have performance constraints with extremely large Excel files.
 
-**Q5: How can I troubleshoot common issues when working with Aspose.Cells?**
-- Refer to their [documentation](https://reference.aspose.com/cells/java) and community forums for support.
+**Q5: How can I troubleshoot common issues when working with Aspose.Cells?**  
+Refer to their [documentation](https://reference.aspose.com/cells/java) and community forums for support.

@@ -138,20 +138,20 @@ Essayez de mettre en œuvre ce que vous avez appris en créant un classeur styli
 
 ## Section FAQ
 
-**Q1 : Comment installer Aspose.Cells pour Java ?**
-- Utilisez Maven ou Gradle pour ajouter la dépendance, comme détaillé dans la section des prérequis.
+**Q1: Comment installer Aspose.Cells pour Java ?**  
+Utilisez Maven ou Gradle pour ajouter la dépendance, comme détaillé dans la section des prérequis.
 
-**Q2 : Puis-je utiliser cette bibliothèque avec d’autres langages de programmation ?**
-- Oui, Aspose propose des bibliothèques similaires pour .NET, C++ et autres. Consultez leur documentation.
+**Q2: Puis-je utiliser cette bibliothèque avec d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques similaires pour .NET, C++ et autres. Consultez leur documentation.
 
-**Q3 : Quels sont les problèmes courants lors du coiffage des cellules ?**
-- Assurez-vous que les styles sont appliqués après avoir défini les valeurs des cellules pour éviter d'écraser les modifications.
+**Q3: Quels sont les problèmes courants lors du coiffage des cellules ?**  
+Assurez-vous que les styles sont appliqués après avoir défini les valeurs des cellules pour éviter d'écraser les modifications.
 
-**Q4 : Comment puis-je automatiser les rapports Excel avec Java ?**
-- Exploitez Aspose.Cells pour lire les données des bases de données ou des API, les styliser et les générer vers Excel.
+**Q4: Comment puis-je automatiser les rapports Excel avec Java ?**  
+Exploitez Aspose.Cells pour lire les données des bases de données ou des API, les styliser et les générer vers Excel.
 
-**Q5 : Où puis-je trouver des fonctionnalités plus avancées d'Aspose.Cells ?**
-- Visitez le site officiel [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides détaillés et des références API.
+**Q5: Où puis-je trouver des fonctionnalités plus avancées d'Aspose.Cells ?**  
+Visitez le site officiel [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides détaillés et des références API.
 
 ## Ressources
 Pour plus de lectures et de ressources, consultez :

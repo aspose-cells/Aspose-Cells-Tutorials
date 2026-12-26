@@ -138,20 +138,20 @@ Siguiendo esta guía, aprendió a aprovechar Aspose.Cells para .NET para importa
 
 ## Sección de preguntas frecuentes (H2)
 
-**P1: ¿Puedo importar otros tipos de colecciones además de... `ArrayList` ¿Utilizando Aspose.Cells?**
-- **A**:Sí, Aspose.Cells admite varios tipos de colecciones como `List<T>`, matrices y más. Consulte la documentación para conocer los métodos específicos.
+**P1: ¿Puedo importar otros tipos de colecciones además de... `ArrayList` ¿Utilizando Aspose.Cells?**  
+**A**:Sí, Aspose.Cells admite varios tipos de colecciones como `List<T>`, matrices y más. Consulte la documentación para conocer los métodos específicos.
 
-**P2: ¿Qué pasa si mi archivo de Excel ya contiene datos en la hoja de cálculo de destino?**
-- **A**: El `ImportArrayList` El método sobrescribirá los datos existentes a partir de la fila y columna especificadas.
+**P2: ¿Qué pasa si mi archivo de Excel ya contiene datos en la hoja de cálculo de destino?**  
+**A**: El `ImportArrayList` El método sobrescribirá los datos existentes a partir de la fila y columna especificadas.
 
-**P3: ¿Cómo manejo los valores nulos al importar un archivo? `ArrayList`?**
-- **A**Los valores nulos se importan como celdas vacías. Puede solucionar esto preprocesando la lista para reemplazar los valores nulos con un valor predeterminado si es necesario.
+**P3: ¿Cómo manejo los valores nulos al importar un archivo? `ArrayList`?**  
+**A**Los valores nulos se importan como celdas vacías. Puede solucionar esto preprocesando la lista para reemplazar los valores nulos con un valor predeterminado si es necesario.
 
-**P4: ¿Puedo importar datos horizontalmente en lugar de verticalmente?**
-- **A**:Sí, configure el último parámetro en `ImportArrayList` a `false`.
+**P4: ¿Puedo importar datos horizontalmente en lugar de verticalmente?**  
+**A**:Sí, configure el último parámetro en `ImportArrayList` a `false`.
 
-**P5: ¿Cuáles son algunas de las mejores prácticas para utilizar Aspose.Cells en aplicaciones .NET?**
-- **A**:Utilice técnicas de administración de memoria, como eliminar objetos cuando haya terminado, y explore las opciones de ajuste del rendimiento dentro de la biblioteca.
+**P5: ¿Cuáles son algunas de las mejores prácticas para utilizar Aspose.Cells en aplicaciones .NET?**  
+**A**:Utilice técnicas de administración de memoria, como eliminar objetos cuando haya terminado, y explore las opciones de ajuste del rendimiento dentro de la biblioteca.
 
 ## Recursos
 

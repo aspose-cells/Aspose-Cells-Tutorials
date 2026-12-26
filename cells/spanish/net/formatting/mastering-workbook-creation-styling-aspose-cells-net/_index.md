@@ -139,20 +139,20 @@ Dominar la creación y el estilo de libros de trabajo con Aspose.Cells para .NET
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Puedo utilizar Aspose.Cells en entornos que no sean .NET?**
-- A1: Sí, Aspose proporciona bibliotecas para Java, C++, Python, entre otros. Consultar [Documentación de Aspose](https://reference.aspose.com/cells/net/) Para más detalles.
+**¿Puedo utilizar Aspose.Cells en entornos que no sean .NET?**  
+Sí, Aspose proporciona bibliotecas para Java, C++, Python, entre otros. Consultar [Documentación de Aspose](https://reference.aspose.com/cells/net/) Para más detalles.
 
-**P2: ¿Cuáles son los problemas más comunes a la hora de diseñar gamas?**
-- A2: Asegúrese de que los atributos de estilo estén configurados correctamente y sean aplicables mediante `StyleFlag`.
+**¿Cuáles son los problemas más comunes a la hora de diseñar gamas?**  
+Asegúrese de que los atributos de estilo estén configurados correctamente y sean aplicables mediante `StyleFlag`.
 
-**P3: ¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**
-- A3: Utilice las API de transmisión proporcionadas por Aspose para administrar el uso de la memoria.
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**  
+Utilice las API de transmisión proporcionadas por Aspose para administrar el uso de la memoria.
 
-**P4: ¿Hay alguna forma de aplicar formato condicional?**
-- A4: Sí, Aspose.Cells admite formatos condicionales complejos. Consulte la documentación para ver ejemplos.
+**¿Hay alguna forma de aplicar formato condicional?**  
+Sí, Aspose.Cells admite formatos condicionales complejos. Consulte la documentación para ver ejemplos.
 
-**Q5: ¿Puedo integrar Aspose.Cells con servicios en la nube?**
-- A5: ¡Por supuesto! Explora [API de Aspose Cloud](https://products.aspose.cloud/cells/family/) para una integración perfecta.
+**¿Puedo integrar Aspose.Cells con servicios en la nube?**  
+¡Por supuesto! Explora [API de Aspose Cloud](https://products.aspose.cloud/cells/family/) para una integración perfecta.
 
 ## Recursos
 

@@ -162,20 +162,20 @@ Overweeg om complexere macrofunctionaliteiten te verkennen of deze functies in g
 
 ## FAQ-sectie
 
-**V1: Hoe ga ik aan de slag met Aspose.Cells voor .NET?**
-- Download de bibliotheek via NuGet en volg de installatie-instructies in deze handleiding.
+**V1: Hoe ga ik aan de slag met Aspose.Cells voor .NET?**  
+Download de bibliotheek via NuGet en volg de installatie-instructies in deze handleiding.
 
-**V2: Kan ik Aspose.Cells gratis gebruiken?**
-- Ja, u kunt beginnen met een proefversie om de functies te verkennen. Overweeg een tijdelijke licentie aan te schaffen voor volledige functionaliteit tijdens de evaluatieperiode.
+**V2: Kan ik Aspose.Cells gratis gebruiken?**  
+Ja, u kunt beginnen met een proefversie om de functies te verkennen. Overweeg een tijdelijke licentie aan te schaffen voor volledige functionaliteit tijdens de evaluatieperiode.
 
-**V3: Welke bestandsformaten ondersteunt Aspose.Cells?**
-- Het ondersteunt verschillende Excel-formaten, waaronder XLS, XLSX en XLTM (macro-enabled).
+**V3: Welke bestandsformaten ondersteunt Aspose.Cells?**  
+Het ondersteunt verschillende Excel-formaten, waaronder XLS, XLSX en XLTM (macro-enabled).
 
-**V4: Is het mogelijk om taken in niet-.NET-omgevingen te automatiseren?**
-- Hoewel deze gids zich richt op .NET, biedt Aspose bibliotheken voor andere talen, zoals Java en Python.
+**V4: Is het mogelijk om taken in niet-.NET-omgevingen te automatiseren?**  
+Hoewel deze gids zich richt op .NET, biedt Aspose bibliotheken voor andere talen, zoals Java en Python.
 
-**V5: Hoe los ik problemen met de uitvoering van macro's op?**
-- Zorg ervoor dat uw werkmap is opgeslagen in een indeling met macro's. Controleer de beveiligingsopties van Excel als macro's niet kunnen worden uitgevoerd.
+**V5: Hoe los ik problemen met de uitvoering van macro's op?**  
+Zorg ervoor dat uw werkmap is opgeslagen in een indeling met macro's. Controleer de beveiligingsopties van Excel als macro's niet kunnen worden uitgevoerd.
 
 ## Bronnen
 

@@ -162,20 +162,20 @@ Fedezze fel az Aspose.Cells fejlettebb funkcióit az átfogó áttekintéssel [d
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells-t Java-ban licenc vásárlása nélkül?**
-- Igen, ingyenes próbalicenccel kezdheted, hogy korlátozás nélkül felfedezhesd az összes funkciót.
+**1. kérdés: Használhatom az Aspose.Cells-t Java-ban licenc vásárlása nélkül?**  
+Igen, ingyenes próbalicenccel kezdheted, hogy korlátozás nélkül felfedezhesd az összes funkciót.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű ODS-fájlokat?**
-- Használjon streameket és zárja be a munkafüzeteket azonnal a memóriahasználat hatékony kezelése érdekében.
+**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű ODS-fájlokat?**  
+Használjon streameket és zárja be a munkafüzeteket azonnal a memóriahasználat hatékony kezelése érdekében.
 
-**3. kérdés: Lehetséges-e a munkalapok módosítása az elolvasásuk után?**
-- Abszolút! Az Aspose.Cells lehetővé teszi mind az olvasási, mind az írási műveleteket a táblázatokon.
+**3. kérdés: Lehetséges-e a munkalapok módosítása az elolvasásuk után?**  
+Abszolút! Az Aspose.Cells lehetővé teszi mind az olvasási, mind az írási műveleteket a táblázatokon.
 
-**4. kérdés: Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**
-- Kompatibilis Java környezet (JDK 8+) szükséges. Győződjön meg róla, hogy az IDE támogatja a Maven vagy Gradle buildeket.
+**4. kérdés: Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**  
+Kompatibilis Java környezet (JDK 8+) szükséges. Győződjön meg róla, hogy az IDE támogatja a Maven vagy Gradle buildeket.
 
-**5. kérdés: Hol találok további példákat az Aspose.Cells működésére?**
-- Látogassa meg a [Aspose.Cells GitHub adattár](https://github.com/aspose-cells/Aspose.Cells-for-Java) mintaprojektekhez és kódrészletekhez.
+**5. kérdés: Hol találok további példákat az Aspose.Cells működésére?**  
+Látogassa meg a [Aspose.Cells GitHub adattár](https://github.com/aspose-cells/Aspose.Cells-for-Java) mintaprojektekhez és kódrészletekhez.
 
 ## Erőforrás
 

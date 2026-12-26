@@ -138,20 +138,20 @@ Pronto para testar suas novas habilidades? Experimente implementar esta soluçã
 
 ## Seção de perguntas frequentes (H2)
 
-**Q1: Posso importar outros tipos de coleção além `ArrayList` usando Aspose.Cells?**
-- **UM**: Sim, o Aspose.Cells oferece suporte a vários tipos de coleção, como `List<T>`, matrizes e muito mais. Consulte a documentação para métodos específicos.
+**Posso importar outros tipos de coleção além `ArrayList` usando Aspose.Cells?**  
+**UM**: Sim, o Aspose.Cells oferece suporte a vários tipos de coleção, como `List<T>`, matrizes e muito mais. Consulte a documentação para métodos específicos.
 
-**P2: E se meu arquivo Excel já contiver dados na planilha de destino?**
-- **UM**: O `ImportArrayList` O método substituirá os dados existentes a partir da linha e coluna especificadas.
+**E se meu arquivo Excel já contiver dados na planilha de destino?**  
+**UM**: O `ImportArrayList` O método substituirá os dados existentes a partir da linha e coluna especificadas.
 
-**Q3: Como lidar com valores nulos ao importar um `ArrayList`?**
-- **UM**: Valores nulos são importados como células vazias. Você pode gerenciar isso pré-processando sua lista para substituir valores nulos por um valor padrão, se necessário.
+**Como lidar com valores nulos ao importar um `ArrayList`?**  
+**UM**: Valores nulos são importados como células vazias. Você pode gerenciar isso pré-processando sua lista para substituir valores nulos por um valor padrão, se necessário.
 
-**T4: Posso importar dados horizontalmente em vez de verticalmente?**
-- **UM**: Sim, defina o último parâmetro em `ImportArrayList` para `false`.
+**Posso importar dados horizontalmente em vez de verticalmente?**  
+**UM**: Sim, defina o último parâmetro em `ImportArrayList` para `false`.
 
-**P5: Quais são algumas práticas recomendadas para usar Aspose.Cells em aplicativos .NET?**
-- **UM**: Utilize técnicas de gerenciamento de memória, como descartar objetos quando terminar, e explore opções de ajuste de desempenho na biblioteca.
+**Quais são algumas práticas recomendadas para usar Aspose.Cells em aplicativos .NET?**  
+**UM**: Utilize técnicas de gerenciamento de memória, como descartar objetos quando terminar, e explore opções de ajuste de desempenho na biblioteca.
 
 ## Recursos
 

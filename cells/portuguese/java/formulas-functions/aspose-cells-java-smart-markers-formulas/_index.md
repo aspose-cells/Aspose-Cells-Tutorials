@@ -177,20 +177,20 @@ Ao implementar os recursos abordados neste tutorial, você desbloqueou recursos 
 
 ## Seção de perguntas frequentes
 
-**T1: Como lidar com grandes conjuntos de dados no Aspose.Cells?**
-- Use práticas eficientes de gerenciamento de memória e otimize o uso de fórmulas para melhor desempenho.
+**Como lidar com grandes conjuntos de dados no Aspose.Cells?**  
+Use práticas eficientes de gerenciamento de memória e otimize o uso de fórmulas para melhor desempenho.
 
-**P2: Posso usar marcadores inteligentes com várias planilhas?**
-- Sim, você pode aplicar marcadores inteligentes em diferentes planilhas dentro da mesma pasta de trabalho definindo fontes de dados apropriadas.
+**Posso usar marcadores inteligentes com várias planilhas?**  
+Sim, você pode aplicar marcadores inteligentes em diferentes planilhas dentro da mesma pasta de trabalho definindo fontes de dados apropriadas.
 
-**P3: Quais são alguns problemas comuns ao processar marcadores inteligentes?**
-- Sintaxe incorreta ou nomes de fontes de dados incompatíveis frequentemente levam a erros. Certifique-se de que suas configurações estejam alinhadas aos requisitos do Aspose.Cells.
+**Quais são alguns problemas comuns ao processar marcadores inteligentes?**  
+Sintaxe incorreta ou nomes de fontes de dados incompatíveis frequentemente levam a erros. Certifique-se de que suas configurações estejam alinhadas aos requisitos do Aspose.Cells.
 
-**T4: Como integro o Aspose.Cells em um aplicativo web?**
-- Utilize a biblioteca em serviços de backend onde o Java é usado, garantindo que todas as dependências estejam configuradas corretamente no servidor.
+**Como integro o Aspose.Cells em um aplicativo web?**  
+Utilize a biblioteca em serviços de backend onde o Java é usado, garantindo que todas as dependências estejam configuradas corretamente no servidor.
 
-**P5: Há suporte para outros formatos de planilha além do Excel?**
-- O Aspose.Cells suporta vários formatos, como CSV e ODS. Consulte a documentação para recursos específicos de cada formato.
+**Há suporte para outros formatos de planilha além do Excel?**  
+O Aspose.Cells suporta vários formatos, como CSV e ODS. Consulte a documentação para recursos específicos de cada formato.
 
 ## Recursos
 

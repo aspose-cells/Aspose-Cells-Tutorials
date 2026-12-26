@@ -154,20 +154,21 @@ Je beheerst nu het instellen van afdrukbereiken in Excel met Aspose.Cells voor J
 Klaar om je automatiseringsvaardigheden naar een hoger niveau te tillen? Probeer deze oplossingen vandaag nog in je projecten te implementeren!
 
 ## FAQ-sectie
-**V1: Kan ik meerdere afdrukbereiken in één werkblad instellen met Aspose.Cells Java?**
-- A1: Ja, u kunt meerdere afdrukgebieden definiëren door ze opeenvolgend in te stellen met verschillende bereiken.
 
-**V2: Is het mogelijk om de afdrukinstellingen specifiek voor grafieken aan te passen?**
-- A2: Hoewel de primaire focus op werkbladen ligt, biedt Aspose.Cells de mogelijkheid om grafiekelementen nauwkeurig af te stemmen door `PageSetup`.
+**V1: Kan ik meerdere afdrukbereiken in één werkblad instellen met Aspose.Cells Java?**  
+Ja, u kunt meerdere afdrukgebieden definiëren door ze opeenvolgend in te stellen met verschillende bereiken.
 
-**V3: Hoe kan ik grote datasets efficiënt verwerken met Aspose.Cells?**
-- A3: Laad gegevens in delen en maak gebruik van geheugenbeheertechnieken, zoals het weggooien van objecten na gebruik.
+**V2: Is het mogelijk om de afdrukinstellingen specifiek voor grafieken aan te passen?**  
+Hoewel de primaire focus op werkbladen ligt, biedt Aspose.Cells de mogelijkheid om grafiekelementen nauwkeurig af te stemmen door `PageSetup`.
 
-**V4: Kan Aspose.Cells gebruikt worden voor platformonafhankelijke Java-applicaties?**
-- A4: Absoluut. Aspose.Cells is platformonafhankelijk, waardoor het ideaal is voor diverse omgevingen.
+**V3: Hoe kan ik grote datasets efficiënt verwerken met Aspose.Cells?**  
+Laad gegevens in delen en maak gebruik van geheugenbeheertechnieken, zoals het weggooien van objecten na gebruik.
 
-**V5: Wat gebeurt er als ik een afdrukgebied buiten het bereik van het huidige werkblad probeer in te stellen?**
-- A5: De bewerking zal mislukken. Zorg er daarom voor dat de door u opgegeven bereiken binnen de bestaande gegevensgrenzen vallen.
+**V4: Kan Aspose.Cells gebruikt worden voor platformonafhankelijke Java-applicaties?**  
+Absoluut. Aspose.Cells is platformonafhankelijk, waardoor het ideaal is voor diverse omgevingen.
+
+**V5: Wat gebeurt er als ik een afdrukgebied buiten het bereik van het huidige werkblad probeer in te stellen?**  
+De bewerking zal mislukken. Zorg er daarom voor dat de door u opgegeven bereiken binnen de bestaande gegevensgrenzen vallen.
 
 ## Bronnen
 Voor meer informatie en ondersteuning kunt u de volgende bronnen raadplegen:

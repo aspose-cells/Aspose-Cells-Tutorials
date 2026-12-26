@@ -162,20 +162,20 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur tambahan yang ditawarkan o
 
 ## GYIK szekció
 
-**Q1: Bisakah saya mengurutkan kolom tabel pivot juga?**
-- Ya, logika serupa berlaku untuk mengurutkan kolom menggunakan `ColumnFields` ingatlan.
+**Q1: Bisakah saya mengurutkan kolom tabel pivot juga?**  
+Ya, logika serupa berlaku untuk mengurutkan kolom menggunakan `ColumnFields` ingatlan.
 
-**Q2: Bagaimana cara memastikan kompatibilitas dengan versi Excel yang berbeda?**
-- Aspose.Cells mendukung berbagai format Excel. Selalu verifikasi dengan dokumentasi terbaru.
+**Q2: Bagaimana cara memastikan kompatibilitas dengan versi Excel yang berbeda?**  
+Aspose.Cells mendukung berbagai format Excel. Selalu verifikasi dengan dokumentasi terbaru.
 
-**Q3: Apakah ada batasan ukuran buku kerja?**
-- Meskipun buku kerja besar didukung, kinerja dapat bervariasi berdasarkan sumber daya sistem.
+**Q3: Apakah ada batasan ukuran buku kerja?**  
+Meskipun buku kerja besar didukung, kinerja dapat bervariasi berdasarkan sumber daya sistem.
 
-**Q4: Bagaimana jika saya menemukan kesalahan saat menyortir atau menyembunyikan baris?**
-- Periksa masalah umum seperti indeks bidang yang salah atau tipe data yang tidak sesuai dengan format yang diharapkan.
+**Q4: Bagaimana jika saya menemukan kesalahan saat menyortir atau menyembunyikan baris?**  
+Periksa masalah umum seperti indeks bidang yang salah atau tipe data yang tidak sesuai dengan format yang diharapkan.
 
-**Q5: Bagaimana cara menangani kumpulan data dinamis yang jumlah barisnya sering berubah?**
-- Gunakan penanganan kesalahan dan pemeriksaan validasi yang kuat untuk menyesuaikan kode Anda dengan kondisi yang dinamis.
+**Q5: Bagaimana cara menangani kumpulan data dinamis yang jumlah barisnya sering berubah?**  
+Gunakan penanganan kesalahan dan pemeriksaan validasi yang kuat untuk menyesuaikan kode Anda dengan kondisi yang dinamis.
 
 ## Erőforrás
 

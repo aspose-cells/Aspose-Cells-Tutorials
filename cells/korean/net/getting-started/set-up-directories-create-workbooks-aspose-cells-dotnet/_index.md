@@ -212,20 +212,20 @@ Aspose.Cells 애플리케이션이 효율적으로 실행되도록 하려면 다
 
 ## FAQ 섹션
 
-**질문 1: 이 방법을 사용하여 XLS와 같은 이전 형식의 Excel 파일을 만들 수 있나요?**
-- 네, 저장할 때 형식을 지정하기만 하면 됩니다. `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
+**질문 1: 이 방법을 사용하여 XLS와 같은 이전 형식의 Excel 파일을 만들 수 있나요?**  
+네, 저장할 때 형식을 지정하기만 하면 됩니다. `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
 
-**질문 2: 디렉토리를 생성할 때 예외를 어떻게 처리하나요?**
-- 디렉토리 생성을 try-catch 블록으로 감싸서 권한 문제나 다른 I/O 예외를 처리합니다.
+**질문 2: 디렉토리를 생성할 때 예외를 어떻게 처리하나요?**  
+디렉토리 생성을 try-catch 블록으로 감싸서 권한 문제나 다른 I/O 예외를 처리합니다.
 
-**질문 3: 생성된 Excel 파일을 비밀번호로 보호할 수 있나요?**
-- 네, Aspose.Cells는 Protection 클래스를 통해 워크시트와 워크북 보호 기능을 제공합니다.
+**질문 3: 생성된 Excel 파일을 비밀번호로 보호할 수 있나요?**  
+네, Aspose.Cells는 Protection 클래스를 통해 워크시트와 워크북 보호 기능을 제공합니다.
 
-**질문 4: 워크시트의 셀에 서식을 적용하려면 어떻게 해야 하나요?**
-- Style 객체를 사용하여 서식을 적용합니다. `worksheet.Cells["A1"].Style.Font.IsBold = true;`
+**질문 4: 워크시트의 셀에 서식을 적용하려면 어떻게 해야 하나요?**  
+Style 객체를 사용하여 서식을 적용합니다. `worksheet.Cells["A1"].Style.Font.IsBold = true;`
 
-**질문 5: Microsoft Office가 없는 서버에서 Excel 파일을 생성할 수 있나요?**
-- 네, Aspose.Cells의 주요 장점은 Microsoft Office와 독립적으로 작동한다는 것입니다.
+**질문 5: Microsoft Office가 없는 서버에서 Excel 파일을 생성할 수 있나요?**  
+네, Aspose.Cells의 주요 장점은 Microsoft Office와 독립적으로 작동한다는 것입니다.
 
 ## 자원
 

@@ -127,20 +127,20 @@ Próximos pasos: Experimente con diferentes configuraciones y explore funcionali
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cuál es el ancho mínimo de columna que puedo configurar?**
-- Puede establecer el ancho de columna en cualquier número positivo; sin embargo, si lo establece demasiado pequeño, el contenido podría resultar ilegible.
+**P1: ¿Cuál es el ancho mínimo de columna que puedo configurar?**  
+Puede establecer el ancho de columna en cualquier número positivo; sin embargo, si lo establece demasiado pequeño, el contenido podría resultar ilegible.
 
-**P2: ¿Cómo afecta la gestión del flujo de archivos al rendimiento?**
-- La gestión eficiente del flujo de archivos evita fugas de memoria y optimiza la velocidad de la aplicación.
+**P2: ¿Cómo afecta la gestión del flujo de archivos al rendimiento?**  
+La gestión eficiente del flujo de archivos evita fugas de memoria y optimiza la velocidad de la aplicación.
 
-**P3: ¿Puede Aspose.Cells manejar archivos Excel grandes?**
-- Sí, Aspose.Cells está diseñado para administrar de manera eficiente grandes conjuntos de datos manteniendo un alto rendimiento.
+**P3: ¿Puede Aspose.Cells manejar archivos Excel grandes?**  
+Sí, Aspose.Cells está diseñado para administrar de manera eficiente grandes conjuntos de datos manteniendo un alto rendimiento.
 
-**P4: ¿Existen limitaciones en la cantidad de columnas que puedo modificar?**
-- No existen límites prácticos dentro de las capacidades de la biblioteca; sin embargo, administrar hojas de cálculo muy anchas podría afectar la legibilidad y la usabilidad.
+**P4: ¿Existen limitaciones en la cantidad de columnas que puedo modificar?**  
+No existen límites prácticos dentro de las capacidades de la biblioteca; sin embargo, administrar hojas de cálculo muy anchas podría afectar la legibilidad y la usabilidad.
 
-**P5: ¿Cómo puedo garantizar la compatibilidad con versiones anteriores de Excel?**
-- Aspose.Cells admite diversos formatos de Excel. Pruebe siempre los resultados en la versión de destino de Excel para confirmar la compatibilidad.
+**P5: ¿Cómo puedo garantizar la compatibilidad con versiones anteriores de Excel?**  
+Aspose.Cells admite diversos formatos de Excel. Pruebe siempre los resultados en la versión de destino de Excel para confirmar la compatibilidad.
 
 ## Recursos
 

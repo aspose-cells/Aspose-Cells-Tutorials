@@ -188,20 +188,20 @@ Experimente implementar essas soluções em seu próximo projeto e explore outra
 
 ## Seção de perguntas frequentes
 
-**P1: Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-- Use métodos que economizem memória e descarte objetos quando não forem mais necessários.
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Use métodos que economizem memória e descarte objetos quando não forem mais necessários.
 
-**P2: Posso atualizar vários controles ActiveX de uma só vez?**
-- Percorra as formas para acessar e modificar cada controle conforme necessário.
+**Posso atualizar vários controles ActiveX de uma só vez?**  
+Percorra as formas para acessar e modificar cada controle conforme necessário.
 
-**P3: Quais são alguns problemas comuns ao carregar pastas de trabalho?**
-- Verifique se o caminho do arquivo está correto e se o arquivo não está corrompido ou em uso.
+**Quais são alguns problemas comuns ao carregar pastas de trabalho?**  
+Verifique se o caminho do arquivo está correto e se o arquivo não está corrompido ou em uso.
 
-**T4: Como posso garantir a compatibilidade entre diferentes versões do Excel?**
-- Teste sua pasta de trabalho em várias versões do Excel para verificar o comportamento.
+**Como posso garantir a compatibilidade entre diferentes versões do Excel?**  
+Teste sua pasta de trabalho em várias versões do Excel para verificar o comportamento.
 
-**P5: Onde posso encontrar mais exemplos de recursos do Aspose.Cells?**
-- Explorar [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/) para guias abrangentes e trechos de código.
+**Onde posso encontrar mais exemplos de recursos do Aspose.Cells?**  
+Explorar [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/) para guias abrangentes e trechos de código.
 
 ## Recursos
 

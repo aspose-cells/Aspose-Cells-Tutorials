@@ -177,20 +177,20 @@ Al implementar las funciones de este tutorial, ha descubierto las potentes funci
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cómo manejo conjuntos de datos grandes en Aspose.Cells?**
-- Utilice prácticas de gestión de memoria eficientes y optimice el uso de fórmulas para obtener un mejor rendimiento.
+**¿Cómo manejo conjuntos de datos grandes en Aspose.Cells?**  
+Utilice prácticas de gestión de memoria eficientes y optimice el uso de fórmulas para obtener un mejor rendimiento.
 
-**P2: ¿Puedo usar marcadores inteligentes con varias hojas de trabajo?**
-- Sí, puede aplicar marcadores inteligentes en diferentes hojas dentro del mismo libro configurando fuentes de datos adecuadas.
+**¿Puedo usar marcadores inteligentes con varias hojas de trabajo?**  
+Sí, puede aplicar marcadores inteligentes en diferentes hojas dentro del mismo libro configurando fuentes de datos adecuadas.
 
-**P3: ¿Cuáles son algunos problemas comunes al procesar marcadores inteligentes?**
-- La sintaxis incorrecta o los nombres de fuentes de datos no coincidentes suelen provocar errores. Asegúrese de que sus configuraciones cumplan con los requisitos de Aspose.Cells.
+**¿Cuáles son algunos problemas comunes al procesar marcadores inteligentes?**  
+La sintaxis incorrecta o los nombres de fuentes de datos no coincidentes suelen provocar errores. Asegúrese de que sus configuraciones cumplan con los requisitos de Aspose.Cells.
 
-**P4: ¿Cómo integro Aspose.Cells en una aplicación web?**
-- Utilice la biblioteca en servicios backend donde se usa Java, asegurándose de que todas las dependencias estén configuradas correctamente en el servidor.
+**¿Cómo integro Aspose.Cells en una aplicación web?**  
+Utilice la biblioteca en servicios backend donde se usa Java, asegurándose de que todas las dependencias estén configuradas correctamente en el servidor.
 
-**Q5: ¿Hay soporte para otros formatos de hojas de cálculo además de Excel?**
-- Aspose.Cells admite varios formatos, como CSV y ODS. Consulte la documentación para conocer las características específicas de cada formato.
+**¿Hay soporte para otros formatos de hojas de cálculo además de Excel?**  
+Aspose.Cells admite varios formatos, como CSV y ODS. Consulte la documentación para conocer las características específicas de cada formato.
 
 ## Recursos
 

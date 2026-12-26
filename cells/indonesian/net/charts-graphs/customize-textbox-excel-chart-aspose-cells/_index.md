@@ -124,20 +124,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur-fitur lebih c
 
 ## GYIK szekció
 
-**1. Bagaimana cara mengubah warna kotak teks?**
-- Használat `textbox0.Font.Color` properti untuk mengatur warna font yang Anda inginkan.
+**1. Bagaimana cara mengubah warna kotak teks?**  
+Használat `textbox0.Font.Color` properti untuk mengatur warna font yang Anda inginkan.
 
-**2. Dapatkah saya menambahkan beberapa kotak teks dalam satu bagan?**
-- Ya, ulangi proses dengan koordinat dan konfigurasi yang berbeda untuk setiap kotak teks.
+**2. Dapatkah saya menambahkan beberapa kotak teks dalam satu bagan?**  
+Ya, ulangi proses dengan koordinat dan konfigurasi yang berbeda untuk setiap kotak teks.
 
-**3. Bagaimana jika kotak teks saya tumpang tindih dengan titik data?**
-- Sesuaikan koordinat hingga pas tanpa menutupi data penting.
+**3. Bagaimana jika kotak teks saya tumpang tindih dengan titik data?**  
+Sesuaikan koordinat hingga pas tanpa menutupi data penting.
 
-**4. Bagaimana cara menyelaraskan teks dalam kotak teks?**
-- Használat `textbox0.HvagyizontalAlignment` or `VerticalAlignment` untuk mengatur perataan yang diinginkan.
+**4. Bagaimana cara menyelaraskan teks dalam kotak teks?**  
+Használat `textbox0.HvagyizontalAlignment` or `VerticalAlignment` untuk mengatur perataan yang diinginkan.
 
-**5. Apakah ada batasan jumlah kotak teks?**
-- Pustaka mendukung beberapa kotak teks, tetapi perhatikan kinerja dengan angka yang sangat besar.
+**5. Apakah ada batasan jumlah kotak teks?**  
+Pustaka mendukung beberapa kotak teks, tetapi perhatikan kinerja dengan angka yang sangat besar.
 
 ## Erőforrás
 

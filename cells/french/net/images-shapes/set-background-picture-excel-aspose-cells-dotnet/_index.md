@@ -162,20 +162,20 @@ Prêt à mettre cela en pratique ? Essayez de l'intégrer à votre prochain pro
 
 ## Section FAQ
 
-**Q1 :** Comment ajouter une image d'arrière-plan à plusieurs feuilles ?
-- Utilisez une boucle pour parcourir le `Worksheets` collection, en appliquant le même processus que ci-dessus à chaque feuille.
+**Q1: Comment ajouter une image d'arrière-plan à plusieurs feuilles ?**  
+Utilisez une boucle pour parcourir le `Worksheets` collection, en appliquant le même processus que ci-dessus à chaque feuille.
 
-**Q2 :** Puis-je utiliser Aspose.Cells gratuitement ?
-- Oui, vous pouvez commencer par un essai gratuit ou obtenir une licence temporaire à des fins d’évaluation.
+**Q2: Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit ou obtenir une licence temporaire à des fins d’évaluation.
 
-**Q3 :** Quels formats sont pris en charge pour les images d’arrière-plan ?
-- Les formats d'image courants tels que JPEG, PNG et BMP sont pris en charge.
+**Q3: Quels formats sont pris en charge pour les images d’arrière-plan ?**  
+Les formats d'image courants tels que JPEG, PNG et BMP sont pris en charge.
 
-**Q4 :** Est-il possible de supprimer l'image d'arrière-plan ultérieurement ?
-- Oui, il suffit de régler `sheet.BackgroundImage` à `null`.
+**Q4: Est-il possible de supprimer l'image d'arrière-plan ultérieurement ?**  
+Oui, il suffit de régler `sheet.BackgroundImage` à `null`.
 
-**Q5 :** Comment puis-je résoudre les erreurs lors de la mise en œuvre ?
-- Vérifiez les chemins d'accès aux fichiers, assurez-vous que les versions de bibliothèque sont correctes et examinez les messages d'erreur pour plus de détails.
+**Q5: Comment puis-je résoudre les erreurs lors de la mise en œuvre ?**  
+Vérifiez les chemins d'accès aux fichiers, assurez-vous que les versions de bibliothèque sont correctes et examinez les messages d'erreur pour plus de détails.
 
 ## Ressources
 

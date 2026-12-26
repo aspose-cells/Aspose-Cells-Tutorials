@@ -100,16 +100,22 @@ Aprovechando `Aspose.Cells for Java`Puede automatizar el reemplazo de texto dent
 - Experimente con diferentes escenarios de búsqueda y reemplazo
 ¡Toma acción hoy probando la solución para optimizar tus tareas de Excel!
 ## Sección de preguntas frecuentes
-**Pregunta 1:** ¿Cómo manejo la distinción entre mayúsculas y minúsculas al reemplazar texto?
-- **A:** Ajustar `opts` configuraciones para incluir `setCaseSensitive(true)` Si es necesario.
-**Pregunta 2:** ¿Puedo reemplazar varias cadenas diferentes a la vez?
-- **A:** Implemente bucles separados para cada cadena o personalice la lógica para manejar múltiples reemplazos en una sola pasada.
-**Pregunta 3:** ¿Qué debo hacer si mi archivo de Excel es demasiado grande?
-- **A:** Considere dividir su archivo en secciones más pequeñas u optimizar la configuración de memoria en Java.
-**Pregunta 4:** ¿Hay alguna forma de obtener una vista previa de los cambios antes de guardarlos?
-- **A:** Usar `workbook.save("temp.xlsx")` para guardar una copia temporal y revisarla manualmente.
-**Pregunta 5:** ¿Cómo aplico esta función en varias hojas?
-- **A:** Itere sobre las hojas de trabajo del libro de trabajo y aplique la lógica de búsqueda y reemplazo individualmente.
+
+**Pregunta 1: ¿Cómo manejo la distinción entre mayúsculas y minúsculas al reemplazar texto?**  
+Ajustar `opts` configuraciones para incluir `setCaseSensitive(true)` Si es necesario.
+
+**Pregunta 2: ¿Puedo reemplazar varias cadenas diferentes a la vez?**  
+Implemente bucles separados para cada cadena o personalice la lógica para manejar múltiples reemplazos en una sola pasada.
+
+**Pregunta 3: ¿Qué debo hacer si mi archivo de Excel es demasiado grande?**  
+Considere dividir su archivo en secciones más pequeñas u optimizar la configuración de memoria en Java.
+
+**Pregunta 4: ¿Hay alguna forma de obtener una vista previa de los cambios antes de guardarlos?**  
+Usar `workbook.save("temp.xlsx")` para guardar una copia temporal y revisarla manualmente.
+
+**Pregunta 5: ¿Cómo aplico esta función en varias hojas?**  
+Itere sobre las hojas de trabajo del libro de trabajo y aplique la lógica de búsqueda y reemplazo individualmente.
+
 ## Recursos
 Para mayor exploración:
 - [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -105,16 +105,22 @@ By leveraging `Aspose.Cells for Java`, you can automate text replacement within 
 - Experiment with different search-and-replace scenarios
 Take action today by trying out the solution to streamline your Excel tasks!
 ## FAQ Section
-**Q1:** How do I handle case sensitivity in text replacement?
-- **A:** Adjust `opts` settings to include `setCaseSensitive(true)` if needed.
-**Q2:** Can I replace multiple different strings at once?
-- **A:** Implement separate loops for each string or customize the logic to handle multiple replacements in one pass.
-**Q3:** What should I do if my Excel file is too large?
-- **A:** Consider splitting your file into smaller sections or optimize memory settings in Java.
-**Q4:** Is there a way to preview changes before saving?
-- **A:** Use `workbook.save("temp.xlsx")` to save a temporary copy and review it manually.
-**Q5:** How do I apply this feature across multiple sheets?
-- **A:** Iterate over the workbook's worksheets and apply the search-and-replace logic individually.
+
+**Q1: How do I handle case sensitivity in text replacement?**  
+Adjust `opts` settings to include `setCaseSensitive(true)` if needed.
+
+**Q2: Can I replace multiple different strings at once?**  
+Implement separate loops for each string or customize the logic to handle multiple replacements in one pass.
+
+**Q3: What should I do if my Excel file is too large?**  
+Consider splitting your file into smaller sections or optimize memory settings in Java.
+
+**Q4: Is there a way to preview changes before saving?**  
+Use `workbook.save("temp.xlsx")` to save a temporary copy and review it manually.
+
+**Q5: How do I apply this feature across multiple sheets?**  
+Iterate over the workbook's worksheets and apply the search-and-replace logic individually.
+
 ## Resources
 For further exploration:
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

@@ -139,20 +139,21 @@ Je hebt nu geleerd hoe je Excel-werkbladen naar SVG kunt converteren met Aspose.
 Klaar om het uit te proberen? Ga naar [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor meer gedetailleerde handleidingen en tutorials!
 
 ## FAQ-sectie (H2)
-**V1: Kan ik meerdere werkbladen in één keer naar afzonderlijke SVG-bestanden converteren?**
-- Ja, u kunt door de `Worksheets` verzameling van een werkmap en sla deze elk op als een afzonderlijk SVG-bestand.
 
-**V2: Hoe kan ik grote Excel-bestanden verwerken met Aspose.Cells voor .NET om geheugenproblemen te voorkomen?**
-- Overweeg het gebruik van stream-gebaseerde verwerking of het optimaliseren van uw code om objecten te verwijderen die niet langer nodig zijn.
+**V1: Kan ik meerdere werkbladen in één keer naar afzonderlijke SVG-bestanden converteren?**  
+Ja, u kunt door de `Worksheets` verzameling van een werkmap en sla deze elk op als een afzonderlijk SVG-bestand.
 
-**V3: Is het mogelijk om de SVG-uitvoer van Aspose.Cells aan te passen?**
-- Absoluut. Je kunt de renderopties, zoals de beeldkwaliteit en afmetingen, aanpassen voordat je de afbeelding opslaat.
+**V2: Hoe kan ik grote Excel-bestanden verwerken met Aspose.Cells voor .NET om geheugenproblemen te voorkomen?**  
+Overweeg het gebruik van stream-gebaseerde verwerking of het optimaliseren van uw code om objecten te verwijderen die niet langer nodig zijn.
 
-**V4: Wat als ik tijdens de ontwikkeling licentiefouten tegenkom?**
-- Zorg ervoor dat uw licentiebestand correct in uw projectmap is geplaatst of controleer de geldigheid van de proef-/tijdelijke licentie die u gebruikt.
+**V3: Is het mogelijk om de SVG-uitvoer van Aspose.Cells aan te passen?**  
+Absoluut. Je kunt de renderopties, zoals de beeldkwaliteit en afmetingen, aanpassen voordat je de afbeelding opslaat.
 
-**V5: Kan Aspose.Cells voor .NET Excel-bestanden met complexe formules verwerken?**
-- Ja, het programma kan formuleresultaten berekenen en opslaan tijdens conversieprocessen.
+**V4: Wat als ik tijdens de ontwikkeling licentiefouten tegenkom?**  
+Zorg ervoor dat uw licentiebestand correct in uw projectmap is geplaatst of controleer de geldigheid van de proef-/tijdelijke licentie die u gebruikt.
+
+**V5: Kan Aspose.Cells voor .NET Excel-bestanden met complexe formules verwerken?**  
+Ja, het programma kan formuleresultaten berekenen en opslaan tijdens conversieprocessen.
 
 ## Bronnen
 Voor meer informatie:

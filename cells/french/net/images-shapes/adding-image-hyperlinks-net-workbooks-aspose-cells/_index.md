@@ -183,20 +183,20 @@ En suivant ce guide, vous avez appris à améliorer vos classeurs Excel avec Asp
 
 ## Section FAQ
 
-**Q1 : Comment puis-je m'assurer que l'hyperlien fonctionne avec différents emplacements d'image ?**
-- Assurer la `PlacementType` est correctement configuré pour maintenir la fonctionnalité d'hyperlien quelle que soit la position de l'image.
+**Q1: Comment puis-je m'assurer que l'hyperlien fonctionne avec différents emplacements d'image ?**  
+Assurer la `PlacementType` est correctement configuré pour maintenir la fonctionnalité d'hyperlien quelle que soit la position de l'image.
 
-**Q2 : Puis-je utiliser Aspose.Cells pour .NET dans un environnement Linux ?**
-- Oui, Aspose.Cells prend en charge l’utilisation multiplateforme via .NET Core.
+**Q2: Puis-je utiliser Aspose.Cells pour .NET dans un environnement Linux ?**  
+Oui, Aspose.Cells prend en charge l’utilisation multiplateforme via .NET Core.
 
-**Q3 : Quels sont les problèmes courants lors de l’ajout d’images à des classeurs ?**
-- Les problèmes courants incluent des chemins d'accès incorrects ou des formats d'image non pris en charge. Assurez-vous que votre répertoire source et les types d'images (par exemple, JPEG) sont valides.
+**Q3: Quels sont les problèmes courants lors de l’ajout d’images à des classeurs ?**  
+Les problèmes courants incluent des chemins d'accès incorrects ou des formats d'image non pris en charge. Assurez-vous que votre répertoire source et les types d'images (par exemple, JPEG) sont valides.
 
-**Q4 : Comment puis-je optimiser les performances d’un classeur avec un grand nombre d’hyperliens ?**
-- Réduisez le nombre d’opérations par cellule, effectuez les mises à jour par lots lorsque cela est possible et gérez efficacement l’utilisation des ressources.
+**Q4: Comment puis-je optimiser les performances d’un classeur avec un grand nombre d’hyperliens ?**  
+Réduisez le nombre d’opérations par cellule, effectuez les mises à jour par lots lorsque cela est possible et gérez efficacement l’utilisation des ressources.
 
-**Q5 : Que dois-je faire si mon lien hypertexte n'affiche pas d'info-bulle ?**
-- Vérifiez que le `ScreenTip` la propriété est correctement définie et que votre version de bibliothèque Aspose.Cells prend en charge cette fonctionnalité.
+**Q5: Que dois-je faire si mon lien hypertexte n'affiche pas d'info-bulle ?**  
+Vérifiez que le `ScreenTip` la propriété est correctement définie et que votre version de bibliothèque Aspose.Cells prend en charge cette fonctionnalité.
 
 ## Ressources
 

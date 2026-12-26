@@ -138,20 +138,20 @@ Hãy thử áp dụng những gì bạn đã học bằng cách tạo một sổ
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Cells cho Java?**
-- Sử dụng Maven hoặc Gradle để thêm phần phụ thuộc, như được nêu chi tiết trong phần điều kiện tiên quyết.
+**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng Maven hoặc Gradle để thêm phần phụ thuộc, như được nêu chi tiết trong phần điều kiện tiên quyết.
 
-**Câu hỏi 2: Tôi có thể sử dụng thư viện này với các ngôn ngữ lập trình khác không?**
-- Có, Aspose cung cấp các thư viện tương tự cho .NET, C++ và nhiều ngôn ngữ khác. Hãy kiểm tra tài liệu của họ.
+**Câu hỏi 2: Tôi có thể sử dụng thư viện này với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp các thư viện tương tự cho .NET, C++ và nhiều ngôn ngữ khác. Hãy kiểm tra tài liệu của họ.
 
-**Câu hỏi 3: Một số vấn đề thường gặp khi tạo kiểu cho ô là gì?**
-- Đảm bảo các kiểu được áp dụng sau khi thiết lập giá trị ô để tránh ghi đè lên các thay đổi.
+**Câu hỏi 3: Một số vấn đề thường gặp khi tạo kiểu cho ô là gì?**  
+Đảm bảo các kiểu được áp dụng sau khi thiết lập giá trị ô để tránh ghi đè lên các thay đổi.
 
-**Câu hỏi 4: Làm thế nào để tự động hóa báo cáo Excel bằng Java?**
-- Sử dụng Aspose.Cells để đọc dữ liệu từ cơ sở dữ liệu hoặc API, định dạng dữ liệu và xuất ra Excel.
+**Câu hỏi 4: Làm thế nào để tự động hóa báo cáo Excel bằng Java?**  
+Sử dụng Aspose.Cells để đọc dữ liệu từ cơ sở dữ liệu hoặc API, định dạng dữ liệu và xuất ra Excel.
 
-**Câu hỏi 5: Tôi có thể tìm thấy các tính năng nâng cao hơn của Aspose.Cells ở đâu?**
-- Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Câu hỏi 5: Tôi có thể tìm thấy các tính năng nâng cao hơn của Aspose.Cells ở đâu?**  
+Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 Để biết thêm thông tin và tài liệu tham khảo, hãy xem:

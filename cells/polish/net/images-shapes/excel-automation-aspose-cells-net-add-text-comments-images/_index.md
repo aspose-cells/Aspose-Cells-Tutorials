@@ -167,20 +167,20 @@ Integrując Aspose.Cells for .NET z przepływem pracy, możesz wydajnie automaty
 
 ## Sekcja FAQ
 
-**Pytanie 1:** Jak zainstalować Aspose.Cells dla .NET?
-- **A1:** Za pomocą interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów dodaj Aspose.Cells jako pakiet do swojego projektu.
+**Pytanie 1: Jak zainstalować Aspose.Cells dla .NET?**  
+Za pomocą interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów dodaj Aspose.Cells jako pakiet do swojego projektu.
 
-**Pytanie 2:** Czy komentarze mogą zawierać obrazy?
-- **A2:** Tak, możesz ustawić obraz jako tło komentarza, używając Aspose.Cells.
+**Pytanie 2: Czy komentarze mogą zawierać obrazy?**  
+Tak, możesz ustawić obraz jako tło komentarza, używając Aspose.Cells.
 
-**Pytanie 3:** Jaki wpływ na wydajność ma dodawanie wielu komentarzy i obrazów?
-- **A3:** Wydajność może się pogorszyć w wyniku intensywnego użytkowania; należy ją zoptymalizować poprzez efektywne zarządzanie wykorzystaniem zasobów.
+**Pytanie 3: Jaki wpływ na wydajność ma dodawanie wielu komentarzy i obrazów?**  
+Wydajność może się pogorszyć w wyniku intensywnego użytkowania; należy ją zoptymalizować poprzez efektywne zarządzanie wykorzystaniem zasobów.
 
-**Pytanie 4:** Czy istnieje możliwość dostosowania stylów czcionek w komentarzach?
-- **A4:** Tak, możesz ustawić różne właściwości, takie jak `Font.Name` w celu personalizacji.
+**Pytanie 4: Czy istnieje możliwość dostosowania stylów czcionek w komentarzach?**  
+Tak, możesz ustawić różne właściwości, takie jak `Font.Name` w celu personalizacji.
 
-**Pytanie 5:** Gdzie mogę znaleźć więcej przykładów funkcji Aspose.Cells?
-- **A5:** Sprawdź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) oraz fora oferujące obszerne zasoby i wsparcie społeczności.
+**Pytanie 5: Gdzie mogę znaleźć więcej przykładów funkcji Aspose.Cells?**  
+Sprawdź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) oraz fora oferujące obszerne zasoby i wsparcie społeczności.
 
 ## Zasoby
 

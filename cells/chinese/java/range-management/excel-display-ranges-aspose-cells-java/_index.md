@@ -180,14 +180,14 @@ public class UsingDisplayRange {
 
 ## 常见问题解答部分
 
-**问题 1：如何为 Aspose.Cells 设置临时许可证？**
-- 访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 并申请临时执照。
+**问题 1: 如何为 Aspose.Cells 设置临时许可证？**  
+访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 并申请临时执照。
 
-**问题2：使用 Aspose.Cells 与 Java 的系统要求是什么？**
-- 兼容的 JDK 版本和类似 IntelliJ IDEA 或 Eclipse 的 IDE。
+**问题 2: 使用 Aspose.Cells 与 Java 的系统要求是什么？**  
+兼容的 JDK 版本和类似 IntelliJ IDEA 或 Eclipse 的 IDE。
 
-**问题3：我可以使用 Aspose.Cells 处理除 Excel 之外的其他文件格式吗？**
-- 是的，Aspose.Cells 支持各种格式，包括 CSV、PDF 等。
+**问题 3: 我可以使用 Aspose.Cells 处理除 Excel 之外的其他文件格式吗？**  
+是的，Aspose.Cells 支持各种格式，包括 CSV、PDF 等。
 
-**问题 4：如果我的数据集对于 JVM 内存来说太大怎么办？**
-- 考虑使用流数据或优化代码等技术。
+**问题 4: 如果我的数据集对于 JVM 内存来说太大怎么办？**  
+考虑使用流数据或优化代码等技术。

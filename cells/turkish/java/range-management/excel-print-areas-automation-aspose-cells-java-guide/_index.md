@@ -154,20 +154,21 @@ Artık Aspose.Cells for Java kullanarak Excel'de yazdırma alanlarını ayarlama
 Otomasyon becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-**S1: Aspose.Cells Java kullanarak tek bir çalışma sayfasında birden fazla yazdırma alanı ayarlayabilir miyim?**
-- C1: Evet, farklı aralıklarla sıralı olarak ayarlayarak birden fazla baskı alanı tanımlayabilirsiniz.
 
-**S2: Grafiklere özel baskı ayarlarını düzenlemek mümkün müdür?**
-- A2: Birincil odak noktası çalışma sayfaları olsa da, Aspose.Cells grafik öğelerinin ince ayarının yapılmasına olanak tanır. `PageSetup`.
+**S1: Aspose.Cells Java kullanarak tek bir çalışma sayfasında birden fazla yazdırma alanı ayarlayabilir miyim?**  
+Evet, farklı aralıklarla sıralı olarak ayarlayarak birden fazla baskı alanı tanımlayabilirsiniz.
 
-**S3: Aspose.Cells kullanırken büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-- C3: Verileri parçalar halinde yükleyin ve nesneleri kullandıktan sonra atmak gibi bellek yönetimi uygulamalarını kullanın.
+**S2: Grafiklere özel baskı ayarlarını düzenlemek mümkün müdür?**  
+Birincil odak noktası çalışma sayfaları olsa da, Aspose.Cells grafik öğelerinin ince ayarının yapılmasına olanak tanır. `PageSetup`.
 
-**S4: Aspose.Cells, platformlar arası Java uygulamaları için kullanılabilir mi?**
-- C4: Kesinlikle. Aspose.Cells platformdan bağımsızdır ve bu da onu çeşitli ortamlar için ideal hale getirir.
+**S3: Aspose.Cells kullanırken büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Verileri parçalar halinde yükleyin ve nesneleri kullandıktan sonra atmak gibi bellek yönetimi uygulamalarını kullanın.
 
-**S5: Geçerli çalışma sayfasının aralığının dışında bir yazdırma alanı ayarlamayı denersem ne olur?**
-- C5: İşlem başarısız olacaktır, bu nedenle belirttiğiniz aralıkların mevcut veri sınırları içerisinde kaldığından emin olun.
+**S4: Aspose.Cells, platformlar arası Java uygulamaları için kullanılabilir mi?**  
+Kesinlikle. Aspose.Cells platformdan bağımsızdır ve bu da onu çeşitli ortamlar için ideal hale getirir.
+
+**S5: Geçerli çalışma sayfasının aralığının dışında bir yazdırma alanı ayarlamayı denersem ne olur?**  
+İşlem başarısız olacaktır, bu nedenle belirttiğiniz aralıkların mevcut veri sınırları içerisinde kaldığından emin olun.
 
 ## Kaynaklar
 Daha fazla bilgi ve destek için şu kaynakları inceleyin:

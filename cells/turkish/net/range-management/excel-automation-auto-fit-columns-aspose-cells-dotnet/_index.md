@@ -157,20 +157,20 @@ Daha fazlasını otomatikleştirmeye hazır mısınız? Bu çözümleri bugün p
 
 ## SSS Bölümü
 
-**S1:** Aspose.Cells için lisans nasıl alabilirim?
-- **A:** Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) veya destek portalı aracılığıyla geçici bir lisans talebinde bulunabilirsiniz.
+**S1: Aspose.Cells için lisans nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) veya destek portalı aracılığıyla geçici bir lisans talebinde bulunabilirsiniz.
 
-**S2:** Birden fazla sütunu aynı anda otomatik olarak sığdırabilir miyim?
-- **A:** Evet, istenen sütunların dizinleri arasında döngü yapın `AutoFitColumn`.
+**S2: Birden fazla sütunu aynı anda otomatik olarak sığdırabilir miyim?**  
+Evet, istenen sütunların dizinleri arasında döngü yapın `AutoFitColumn`.
 
-**S3:** Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?
-- **A:** Aspose.Cells çeşitli .NET Framework ve .NET Core sürümlerini destekler.
+**S3: Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**  
+Aspose.Cells çeşitli .NET Framework ve .NET Core sürümlerini destekler.
 
-**S4:** Excel dosyam şifreyle korunuyorsa ne olur?
-- **A:** Parola korumalı bir çalışma kitabını, parolayı şuna geçirerek açabilirsiniz: `Workbook` inşaatçı.
+**S4: Excel dosyam şifreyle korunuyorsa ne olur?**  
+Parola korumalı bir çalışma kitabını, parolayı şuna geçirerek açabilirsiniz: `Workbook` inşaatçı.
 
-**S5:** Büyük Excel dosyalarını performans sorunları yaşamadan nasıl yönetebilirim?
-- **A:** Performansı en iyi duruma getirmek için Aspose.Cells'in yalnızca gerekli verileri okuma ve bellek ayak izini azaltma gibi seçeneklerini kullanın.
+**S5: Büyük Excel dosyalarını performans sorunları yaşamadan nasıl yönetebilirim?**  
+Performansı en iyi duruma getirmek için Aspose.Cells'in yalnızca gerekli verileri okuma ve bellek ayak izini azaltma gibi seçeneklerini kullanın.
 
 ## Kaynaklar
 Daha fazla bilgi edinmek ve destek almak için:

@@ -162,20 +162,20 @@ Explore funciones más avanzadas de Aspose.Cells sumergiéndose en su completo [
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Puedo usar Aspose.Cells para Java sin comprar una licencia?**
-- Sí, puedes comenzar con una licencia de prueba gratuita para explorar todas las funciones sin limitaciones.
+**P1: ¿Puedo usar Aspose.Cells para Java sin comprar una licencia?**  
+Sí, puedes comenzar con una licencia de prueba gratuita para explorar todas las funciones sin limitaciones.
 
-**P2: ¿Cómo puedo manejar archivos ODS grandes de manera eficiente?**
-- Utilice secuencias y cierre libros de trabajo rápidamente para administrar el uso de memoria de manera eficaz.
+**P2: ¿Cómo puedo manejar archivos ODS grandes de manera eficiente?**  
+Utilice secuencias y cierre libros de trabajo rápidamente para administrar el uso de memoria de manera eficaz.
 
-**P3: ¿Es posible modificar las hojas de trabajo después de leerlas?**
-- ¡Por supuesto! Aspose.Cells permite operaciones de lectura y escritura en hojas de cálculo.
+**P3: ¿Es posible modificar las hojas de trabajo después de leerlas?**  
+¡Por supuesto! Aspose.Cells permite operaciones de lectura y escritura en hojas de cálculo.
 
-**P4: ¿Cuáles son los requisitos del sistema para utilizar Aspose.Cells?**
-- Se requiere un entorno Java compatible (JDK 8 o superior). Asegúrese de que su IDE sea compatible con compilaciones de Maven o Gradle.
+**P4: ¿Cuáles son los requisitos del sistema para utilizar Aspose.Cells?**  
+Se requiere un entorno Java compatible (JDK 8 o superior). Asegúrese de que su IDE sea compatible con compilaciones de Maven o Gradle.
 
-**P5: ¿Dónde puedo encontrar más ejemplos de Aspose.Cells en acción?**
-- Visita el [Repositorio de GitHub de Aspose.Cells](https://github.com/aspose-cells/Aspose.Cells-for-Java) para proyectos de muestra y fragmentos de código.
+**P5: ¿Dónde puedo encontrar más ejemplos de Aspose.Cells en acción?**  
+Visita el [Repositorio de GitHub de Aspose.Cells](https://github.com/aspose-cells/Aspose.Cells-for-Java) para proyectos de muestra y fragmentos de código.
 
 ## Recursos
 

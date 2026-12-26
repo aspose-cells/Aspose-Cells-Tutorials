@@ -191,14 +191,14 @@ Klaar om je Java- en Excel-integratievaardigheden te verbeteren? Probeer deze te
 
 ## FAQ-sectie
 
-**Vraag 1:** Hoe ga ik om met uitzonderingen bij het gebruik van Aspose.Cells?
-- **A1:** Gebruik try-catch-blokken rond kritieke bewerkingen. Controleer [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor specifieke uitzonderingstypen.
+**Vraag 1: Hoe ga ik om met uitzonderingen bij het gebruik van Aspose.Cells?**  
+Gebruik try-catch-blokken rond kritieke bewerkingen. Controleer [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor specifieke uitzonderingstypen.
 
-**Vraag 2:** Kan ik Aspose.Cells gratis gebruiken?
-- **A2:** Ja, download een gratis proefversie van de [Gratis proefpagina](https://releases.aspose.com/cells/java/)Voor langdurig gebruik zonder beperkingen kunt u overwegen een tijdelijke of volledige licentie aan te schaffen.
+**Vraag 2: Kan ik Aspose.Cells gratis gebruiken?**  
+Ja, download een gratis proefversie van de [Gratis proefpagina](https://releases.aspose.com/cells/java/)Voor langdurig gebruik zonder beperkingen kunt u overwegen een tijdelijke of volledige licentie aan te schaffen.
 
-**Vraag 3:** Wat zijn enkele veelvoorkomende problemen bij het integreren van Java met Aspose.Cells?
-- **A3:** Veelvoorkomende problemen zijn onder meer onjuiste afhankelijkheidsversies en verkeerd geconfigureerde licenties. Zorg ervoor dat uw `pom.xml` of `build.gradle` bestanden correct zijn ingesteld.
+**Vraag 3: Wat zijn enkele veelvoorkomende problemen bij het integreren van Java met Aspose.Cells?**  
+Veelvoorkomende problemen zijn onder meer onjuiste afhankelijkheidsversies en verkeerd geconfigureerde licenties. Zorg ervoor dat uw `pom.xml` of `build.gradle` bestanden correct zijn ingesteld.
 
-**Vraag 4:** Hoe pas ik de gegevensuitvoer in Excel aan met Aspose.Cells?
-- **A4:** Gebruik de celopmaakopties van Aspose.Cells om getallen, tekst en meer op te maken.
+**Vraag 4: Hoe pas ik de gegevensuitvoer in Excel aan met Aspose.Cells?**  
+Gebruik de celopmaakopties van Aspose.Cells om getallen, tekst en meer op te maken.

@@ -160,20 +160,20 @@ Klaar om je Excel-automatiseringsvaardigheden naar een hoger niveau te tillen? P
 
 ## FAQ-sectie
 
-**V1: Hoe ga ik om met niet-ondersteunde grafiektypen?**
-- Zorg ervoor dat u de toewijzingen voor alle grafiektypen die u wilt gebruiken, hebt bijgewerkt. Raadpleeg de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/) voor een volledige lijst met ondersteunde grafieken.
+**V1: Hoe ga ik om met niet-ondersteunde grafiektypen?**  
+Zorg ervoor dat u de toewijzingen voor alle grafiektypen die u wilt gebruiken, hebt bijgewerkt. Raadpleeg de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/) voor een volledige lijst met ondersteunde grafieken.
 
-**V2: Kan ik naast grafieken ook andere aspecten van een Excel-bestand wijzigen?**
-- Ja, Aspose.Cells biedt uitgebreide functionaliteit, waaronder het manipuleren van celgegevens en het wijzigen van de structuur van werkmappen.
+**V2: Kan ik naast grafieken ook andere aspecten van een Excel-bestand wijzigen?**  
+Ja, Aspose.Cells biedt uitgebreide functionaliteit, waaronder het manipuleren van celgegevens en het wijzigen van de structuur van werkmappen.
 
-**V3: Welke licentieopties zijn beschikbaar voor Aspose.Cells?**
-- U kunt beginnen met een gratis proefperiode of een volledige licentie aanschaffen. Er is ook een tijdelijke licentie beschikbaar voor evaluatiedoeleinden.
+**V3: Welke licentieopties zijn beschikbaar voor Aspose.Cells?**  
+U kunt beginnen met een gratis proefperiode of een volledige licentie aanschaffen. Er is ook een tijdelijke licentie beschikbaar voor evaluatiedoeleinden.
 
-**V4: Is er ondersteuning als ik problemen tegenkom?**
-- Ja, de [Aspose-forum](https://forum.aspose.com/c/cells/9) biedt ondersteuning vanuit de gemeenschap en van overheidswege om u te helpen.
+**V4: Is er ondersteuning als ik problemen tegenkom?**  
+Ja, de [Aspose-forum](https://forum.aspose.com/c/cells/9) biedt ondersteuning vanuit de gemeenschap en van overheidswege om u te helpen.
 
-**V5: Hoe integreer ik Aspose.Cells met andere Java-frameworks?**
-- Aspose.Cells kan eenvoudig worden geïntegreerd in Maven- of Gradle-projecten. Raadpleeg de [Aspose-documentatie](https://reference.aspose.com/cells/java/).
+**V5: Hoe integreer ik Aspose.Cells met andere Java-frameworks?**  
+Aspose.Cells kan eenvoudig worden geïntegreerd in Maven- of Gradle-projecten. Raadpleeg de [Aspose-documentatie](https://reference.aspose.com/cells/java/).
 
 ## Bronnen
 

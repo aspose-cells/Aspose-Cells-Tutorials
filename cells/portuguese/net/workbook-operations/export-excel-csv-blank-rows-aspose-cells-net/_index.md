@@ -102,20 +102,21 @@ Agora você já deve ter entendido como usar o Aspose.Cells para .NET para expor
 Para aprimorar ainda mais suas habilidades, explore outros recursos oferecidos pelo Aspose.Cells ou integre-o a sistemas mais complexos. Experimente diferentes configurações!
 
 ## Seção de perguntas frequentes (H2)
-**P1: Posso usar o Aspose.Cells gratuitamente?**
-- R1: Sim, você pode começar com uma avaliação gratuita e depois optar por uma licença temporária ou completa.
 
-**P2: Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-- A2: Utilize técnicas de otimização de desempenho específicas do .NET, como estratégias de gerenciamento de memória fornecidas pelo Aspose.
+**Posso usar o Aspose.Cells gratuitamente?**  
+Sim, você pode começar com uma avaliação gratuita e depois optar por uma licença temporária ou completa.
 
-**P3: Há limitações no formato CSV ao usar o Aspose.Cells?**
-- R3: Embora o Aspose.Cells suporte uma ampla variedade de recursos, algumas funcionalidades do Excel podem não ser traduzidas diretamente para CSV devido à sua natureza mais simples.
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Utilize técnicas de otimização de desempenho específicas do .NET, como estratégias de gerenciamento de memória fornecidas pelo Aspose.
 
-**T4: Para quais outros formatos posso exportar usando o Aspose.Cells?**
-- R4: Além de CSV, você pode exportar para PDF, HTML e vários formatos de imagem para maior compatibilidade.
+**Há limitações no formato CSV ao usar o Aspose.Cells?**  
+Embora o Aspose.Cells suporte uma ampla variedade de recursos, algumas funcionalidades do Excel podem não ser traduzidas diretamente para CSV devido à sua natureza mais simples.
 
-**P5: Como resolvo erros durante o processo de salvamento?**
-- R5: Verifique os caminhos dos arquivos, garanta o licenciamento adequado e consulte a documentação do Aspose para obter guias de solução de problemas.
+**Para quais outros formatos posso exportar usando o Aspose.Cells?**  
+Além de CSV, você pode exportar para PDF, HTML e vários formatos de imagem para maior compatibilidade.
+
+**Como resolvo erros durante o processo de salvamento?**  
+Verifique os caminhos dos arquivos, garanta o licenciamento adequado e consulte a documentação do Aspose para obter guias de solução de problemas.
 
 ## Recursos
 - [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

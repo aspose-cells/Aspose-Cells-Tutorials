@@ -114,20 +114,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel dosyalarını 
 Farklı yapılandırmaları denemeyi deneyin `PdfSaveOptions` Çıktıyı ihtiyaçlarınıza göre uyarlamak için.
 
 ## SSS Bölümü
-**S1: Lisanslama hatasıyla karşılaşırsam ne olur?**
-- Lisans dosyasını doğru şekilde ayarladığınızdan emin olun. Gerekirse geçici bir lisans indirin [Burada](https://purchase.aspose.com/temporary-license/).
 
-**S2: Bu işlem büyük Excel dosyalarını verimli bir şekilde işleyebilir mi?**
-- Evet, ancak performans sistem kaynaklarına bağlı olarak değişebilir. Dönüştürmeden önce çalışma kitabınızı optimize etmeyi düşünün.
+**S1: Lisanslama hatasıyla karşılaşırsam ne olur?**  
+Lisans dosyasını doğru şekilde ayarladığınızdan emin olun. Gerekirse geçici bir lisans indirin [Burada](https://purchase.aspose.com/temporary-license/).
 
-**S3: Çıktı PDF'in görünümünü daha fazla nasıl değiştirebilirim?**
-- Ek mülkleri keşfedin `PdfSaveOptions` sayfa kenar boşluklarını ve yönlerini ayarlama gibi gelişmiş özelleştirmeler için.
+**S2: Bu işlem büyük Excel dosyalarını verimli bir şekilde işleyebilir mi?**  
+Evet, ancak performans sistem kaynaklarına bağlı olarak değişebilir. Dönüştürmeden önce çalışma kitabınızı optimize etmeyi düşünün.
 
-**S4: Sadece belirli sayfaları PDF'ye dönüştürmek mümkün mü?**
-- Evet, kaydetmeden önce çalışma kitabının sayfa koleksiyonuna erişerek belirli çalışma sayfalarını seçebilirsiniz.
+**S3: Çıktı PDF'in görünümünü daha fazla nasıl değiştirebilirim?**  
+Ek mülkleri keşfedin `PdfSaveOptions` sayfa kenar boşluklarını ve yönlerini ayarlama gibi gelişmiş özelleştirmeler için.
 
-**S5: Aspose.Cells özellikleri hakkında daha ayrıntılı belgeleri nerede bulabilirim?**
-- Ziyaret etmek [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve API referansları için.
+**S4: Sadece belirli sayfaları PDF'ye dönüştürmek mümkün mü?**  
+Evet, kaydetmeden önce çalışma kitabının sayfa koleksiyonuna erişerek belirli çalışma sayfalarını seçebilirsiniz.
+
+**S5: Aspose.Cells özellikleri hakkında daha ayrıntılı belgeleri nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeleme**: Tüm özellikleri ve yöntemleri keşfedin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).

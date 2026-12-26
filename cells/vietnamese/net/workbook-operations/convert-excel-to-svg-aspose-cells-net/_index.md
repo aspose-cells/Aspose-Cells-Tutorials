@@ -139,20 +139,21 @@ Bây giờ bạn đã học cách chuyển đổi bảng tính Excel thành SVG 
 Sẵn sàng để thử nó? Hãy đến [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết thêm hướng dẫn và bài hướng dẫn chi tiết!
 
 ## Phần Câu hỏi thường gặp (H2)
-**Câu hỏi 1: Tôi có thể chuyển đổi nhiều bảng tính thành các tệp SVG riêng biệt cùng một lúc không?**
-- Có, bạn có thể lặp lại thông qua `Worksheets` tập hợp một bảng tính và lưu từng bảng tính dưới dạng một tệp SVG riêng lẻ.
 
-**Câu hỏi 2: Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells cho .NET để tránh các vấn đề về bộ nhớ?**
-- Hãy cân nhắc sử dụng xử lý theo luồng hoặc tối ưu hóa mã của bạn để loại bỏ các đối tượng không còn cần thiết.
+**Câu hỏi 1: Tôi có thể chuyển đổi nhiều bảng tính thành các tệp SVG riêng biệt cùng một lúc không?**  
+Có, bạn có thể lặp lại thông qua `Worksheets` tập hợp một bảng tính và lưu từng bảng tính dưới dạng một tệp SVG riêng lẻ.
 
-**Câu hỏi 3: Có thể tùy chỉnh đầu ra SVG từ Aspose.Cells không?**
-- Hoàn toàn được. Bạn có thể điều chỉnh các tùy chọn hiển thị, chẳng hạn như chất lượng hình ảnh và kích thước, trước khi lưu.
+**Câu hỏi 2: Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells cho .NET để tránh các vấn đề về bộ nhớ?**  
+Hãy cân nhắc sử dụng xử lý theo luồng hoặc tối ưu hóa mã của bạn để loại bỏ các đối tượng không còn cần thiết.
 
-**Câu hỏi 4: Tôi phải làm gì nếu gặp lỗi cấp phép trong quá trình phát triển?**
-- Đảm bảo tệp giấy phép của bạn được đặt đúng vị trí trong thư mục dự án hoặc kiểm tra tính hợp lệ của giấy phép dùng thử/tạm thời mà bạn đang sử dụng.
+**Câu hỏi 3: Có thể tùy chỉnh đầu ra SVG từ Aspose.Cells không?**  
+Hoàn toàn được. Bạn có thể điều chỉnh các tùy chọn hiển thị, chẳng hạn như chất lượng hình ảnh và kích thước, trước khi lưu.
 
-**Câu hỏi 5: Aspose.Cells for .NET có thể xử lý các tệp Excel có công thức phức tạp không?**
-- Có, công cụ này có thể tính toán và lưu giữ kết quả công thức trong quá trình chuyển đổi.
+**Câu hỏi 4: Tôi phải làm gì nếu gặp lỗi cấp phép trong quá trình phát triển?**  
+Đảm bảo tệp giấy phép của bạn được đặt đúng vị trí trong thư mục dự án hoặc kiểm tra tính hợp lệ của giấy phép dùng thử/tạm thời mà bạn đang sử dụng.
+
+**Câu hỏi 5: Aspose.Cells for .NET có thể xử lý các tệp Excel có công thức phức tạp không?**  
+Có, công cụ này có thể tính toán và lưu giữ kết quả công thức trong quá trình chuyển đổi.
 
 ## Tài nguyên
 Để biết thêm thông tin:

@@ -183,20 +183,20 @@ Seguindo este guia, você aprendeu a aprimorar suas pastas de trabalho do Excel 
 
 ## Seção de perguntas frequentes
 
-**P1: Como posso garantir que o hiperlink funcione com diferentes posicionamentos de imagem?**
-- Garantir a `PlacementType` está definido corretamente para manter a funcionalidade do hiperlink, independentemente da posição da imagem.
+**Como posso garantir que o hiperlink funcione com diferentes posicionamentos de imagem?**  
+Garantir a `PlacementType` está definido corretamente para manter a funcionalidade do hiperlink, independentemente da posição da imagem.
 
-**P2: Posso usar o Aspose.Cells para .NET em um ambiente Linux?**
-- Sim, o Aspose.Cells suporta uso multiplataforma via .NET Core.
+**Posso usar o Aspose.Cells para .NET em um ambiente Linux?**  
+Sim, o Aspose.Cells suporta uso multiplataforma via .NET Core.
 
-**P3: Quais são os problemas comuns ao adicionar imagens às pastas de trabalho?**
-- Problemas comuns incluem caminhos de arquivo incorretos ou formatos de imagem não suportados. Certifique-se de que o diretório de origem e os tipos de imagem (por exemplo, JPEG) sejam válidos.
+**Quais são os problemas comuns ao adicionar imagens às pastas de trabalho?**  
+Problemas comuns incluem caminhos de arquivo incorretos ou formatos de imagem não suportados. Certifique-se de que o diretório de origem e os tipos de imagem (por exemplo, JPEG) sejam válidos.
 
-**T4: Como posso otimizar o desempenho da pasta de trabalho com um grande número de hiperlinks?**
-- Minimize o número de operações por célula, faça atualizações em lote sempre que possível e gerencie o uso de recursos com eficiência.
+**Como posso otimizar o desempenho da pasta de trabalho com um grande número de hiperlinks?**  
+Minimize o número de operações por célula, faça atualizações em lote sempre que possível e gerencie o uso de recursos com eficiência.
 
-**P5: O que devo fazer se meu hiperlink não exibir uma dica de tela?**
-- Verifique se o `ScreenTip` propriedade está definida corretamente e que sua versão da biblioteca Aspose.Cells suporta esse recurso.
+**O que devo fazer se meu hiperlink não exibir uma dica de tela?**  
+Verifique se o `ScreenTip` propriedade está definida corretamente e que sua versão da biblioteca Aspose.Cells suporta esse recurso.
 
 ## Recursos
 

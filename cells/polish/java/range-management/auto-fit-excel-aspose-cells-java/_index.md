@@ -149,20 +149,20 @@ W kolejnym kroku rozważ zapoznanie się z innymi funkcjami pakietu Aspose.Cells
 
 ## Sekcja FAQ
 
-**P1: Czy mogę używać Aspose.Cells z Java 11?**
-- Tak, Aspose.Cells obsługuje wszystkie najnowsze wersje JDK, w tym wersję 11 i nowsze.
+**P1: Czy mogę używać Aspose.Cells z Java 11?**  
+Tak, Aspose.Cells obsługuje wszystkie najnowsze wersje JDK, w tym wersję 11 i nowsze.
 
-**P2: Co zrobić, jeśli mój kod HTML zawiera obrazy?**
-- Aspose.Cells obsługuje głównie dane tekstowe. W przypadku złożonego HTML, rozważ wstępne przetwarzanie w celu wyodrębnienia zawartości zawierającej tylko tekst.
+**P2: Co zrobić, jeśli mój kod HTML zawiera obrazy?**  
+Aspose.Cells obsługuje głównie dane tekstowe. W przypadku złożonego HTML, rozważ wstępne przetwarzanie w celu wyodrębnienia zawartości zawierającej tylko tekst.
 
-**P3: Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-- Wykorzystaj dostępne w bibliotece ustawienia optymalizacji pamięci, aby efektywnie zarządzać wykorzystaniem zasobów.
+**P3: Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Wykorzystaj dostępne w bibliotece ustawienia optymalizacji pamięci, aby efektywnie zarządzać wykorzystaniem zasobów.
 
-**P4: Czy istnieje limit liczby wierszy/kolumn, które mogę dopasować automatycznie?**
-- Mimo że nie istnieją żadne wyraźne ograniczenia dotyczące liczby wierszy/kolumn, wydajność może się pogorszyć w przypadku zbyt dużych tabel. 
+**P4: Czy istnieje limit liczby wierszy/kolumn, które mogę dopasować automatycznie?**  
+Mimo że nie istnieją żadne wyraźne ograniczenia dotyczące liczby wierszy/kolumn, wydajność może się pogorszyć w przypadku zbyt dużych tabel. 
 
-**P5: Czy mogę dodatkowo dostosować wygląd komórek?**
-- Oczywiście! Aspose.Cells oferuje rozbudowane opcje stylizacji czcionek, kolorów, obramowań i nie tylko.
+**P5: Czy mogę dodatkowo dostosować wygląd komórek?**  
+Oczywiście! Aspose.Cells oferuje rozbudowane opcje stylizacji czcionek, kolorów, obramowań i nie tylko.
 
 ## Zasoby
 

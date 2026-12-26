@@ -110,20 +110,21 @@ Pour optimiser les performances d'Aspose.Cells :
 Vous devriez maintenant bien comprendre comment lire les commentaires en fil de discussion dans Excel avec Aspose.Cells pour .NET. Cette fonctionnalité peut optimiser vos flux de travail et améliorer l'efficacité de la collaboration. Pour approfondir vos recherches, n'hésitez pas à explorer d'autres fonctionnalités d'Aspose.Cells ou à l'intégrer à d'autres systèmes, comme des bases de données ou des applications web.
 
 ## Section FAQ
-**Q1 : Qu’est-ce qu’un commentaire fileté dans Excel ?**
-- Un commentaire fileté permet aux utilisateurs de participer à des discussions sur une seule cellule, offrant ainsi un moyen organisé de suivre les commentaires et les suggestions.
 
-**Q2 : Comment installer Aspose.Cells pour .NET ?**
-- Installez-le via la CLI .NET ou le Gestionnaire de paquets, comme indiqué ci-dessus. Vous pouvez également le télécharger depuis [Page de sortie d'Aspose](https://releases.aspose.com/cells/net/).
+**Q1: Qu’est-ce qu’un commentaire fileté dans Excel ?**  
+Un commentaire fileté permet aux utilisateurs de participer à des discussions sur une seule cellule, offrant ainsi un moyen organisé de suivre les commentaires et les suggestions.
 
-**Q3 : Ai-je besoin d'une licence pour utiliser Aspose.Cells ?**
-- Un essai gratuit est disponible, mais pour bénéficier de toutes les fonctionnalités sans limitations, vous aurez besoin d'une licence temporaire ou achetée.
+**Q2: Comment installer Aspose.Cells pour .NET ?**  
+Installez-le via la CLI .NET ou le Gestionnaire de paquets, comme indiqué ci-dessus. Vous pouvez également le télécharger depuis [Page de sortie d'Aspose](https://releases.aspose.com/cells/net/).
 
-**Q4 : Puis-je lire les commentaires de plusieurs cellules simultanément ?**
-- Oui, en parcourant la plage de cellules souhaitée et en récupérant les commentaires threadés pour chacune.
+**Q3: Ai-je besoin d'une licence pour utiliser Aspose.Cells ?**  
+Un essai gratuit est disponible, mais pour bénéficier de toutes les fonctionnalités sans limitations, vous aurez besoin d'une licence temporaire ou achetée.
 
-**Q5 : Quels sont les problèmes courants lors de la lecture de fichiers Excel avec Aspose.Cells ?**
-- Assurez-vous que le chemin du fichier est correct et gérez les exceptions avec élégance pour gérer les scénarios dans lesquels une feuille de calcul ou un commentaire peut ne pas exister.
+**Q4: Puis-je lire les commentaires de plusieurs cellules simultanément ?**  
+Oui, en parcourant la plage de cellules souhaitée et en récupérant les commentaires threadés pour chacune.
+
+**Q5: Quels sont les problèmes courants lors de la lecture de fichiers Excel avec Aspose.Cells ?**  
+Assurez-vous que le chemin du fichier est correct et gérez les exceptions avec élégance pour gérer les scénarios dans lesquels une feuille de calcul ou un commentaire peut ne pas exister.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

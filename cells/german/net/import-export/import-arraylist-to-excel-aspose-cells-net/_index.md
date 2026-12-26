@@ -138,20 +138,20 @@ Sind Sie bereit, Ihre neuen Fähigkeiten auf die Probe zu stellen? Versuchen Sie
 
 ## FAQ-Bereich (H2)
 
-**F1: Kann ich neben `ArrayList` mit Aspose.Cells?**
-- **A**: Ja, Aspose.Cells unterstützt verschiedene Sammlungstypen wie `List<T>`, Arrays und mehr. Informationen zu spezifischen Methoden finden Sie in der Dokumentation.
+**F1: Kann ich neben `ArrayList` mit Aspose.Cells?**  
+**A**: Ja, Aspose.Cells unterstützt verschiedene Sammlungstypen wie `List<T>`, Arrays und mehr. Informationen zu spezifischen Methoden finden Sie in der Dokumentation.
 
-**F2: Was ist, wenn meine Excel-Datei bereits Daten im Zielarbeitsblatt enthält?**
-- **A**: Der `ImportArrayList` Die Methode überschreibt vorhandene Daten ab der von Ihnen angegebenen Zeile und Spalte.
+**F2: Was ist, wenn meine Excel-Datei bereits Daten im Zielarbeitsblatt enthält?**  
+**A**: Der `ImportArrayList` Die Methode überschreibt vorhandene Daten ab der von Ihnen angegebenen Zeile und Spalte.
 
-**F3: Wie gehe ich mit Nullwerten beim Importieren einer `ArrayList`?**
-- **A**: Nullwerte werden als leere Zellen importiert. Sie können dies verwalten, indem Sie Ihre Liste vorverarbeiten und Nullwerte bei Bedarf durch einen Standardwert ersetzen.
+**F3: Wie gehe ich mit Nullwerten beim Importieren einer `ArrayList`?**  
+**A**: Nullwerte werden als leere Zellen importiert. Sie können dies verwalten, indem Sie Ihre Liste vorverarbeiten und Nullwerte bei Bedarf durch einen Standardwert ersetzen.
 
-**F4: Kann ich Daten horizontal statt vertikal importieren?**
-- **A**: Ja, setze den letzten Parameter in `ImportArrayList` Zu `false`.
+**F4: Kann ich Daten horizontal statt vertikal importieren?**  
+**A**: Ja, setze den letzten Parameter in `ImportArrayList` Zu `false`.
 
-**F5: Was sind einige bewährte Methoden für die Verwendung von Aspose.Cells in .NET-Anwendungen?**
-- **A**: Nutzen Sie Speicherverwaltungstechniken wie das Entsorgen von Objekten nach Abschluss und erkunden Sie Leistungsoptimierungsoptionen innerhalb der Bibliothek.
+**F5: Was sind einige bewährte Methoden für die Verwendung von Aspose.Cells in .NET-Anwendungen?**  
+**A**: Nutzen Sie Speicherverwaltungstechniken wie das Entsorgen von Objekten nach Abschluss und erkunden Sie Leistungsoptimierungsoptionen innerhalb der Bibliothek.
 
 ## Ressourcen
 

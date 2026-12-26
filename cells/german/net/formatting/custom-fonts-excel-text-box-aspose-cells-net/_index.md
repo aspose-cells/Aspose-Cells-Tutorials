@@ -150,20 +150,20 @@ Zu den nächsten Schritten gehört das Erkunden zusätzlicher Funktionen von Asp
 
 ## FAQ-Bereich
 
-**1. Wie gehe ich mit unterschiedlichen Schriftarten um?**
-- Sie können `tb.TextOptions.FontName` um einen allgemeinen Schriftstil festzulegen, der für alle Zeichen gilt, wenn keine bestimmten Schriftarten erforderlich sind.
+**1. Wie gehe ich mit unterschiedlichen Schriftarten um?**  
+Sie können `tb.TextOptions.FontName` um einen allgemeinen Schriftstil festzulegen, der für alle Zeichen gilt, wenn keine bestimmten Schriftarten erforderlich sind.
 
-**2. Kann ich diese Einstellungen auf mehrere Textfelder anwenden?**
-- Ja, iterieren Sie über die `TextBoxes` Sammlung und wenden Sie die Einstellungen für jede Box auf ähnliche Weise an.
+**2. Kann ich diese Einstellungen auf mehrere Textfelder anwenden?**  
+Ja, iterieren Sie über die `TextBoxes` Sammlung und wenden Sie die Einstellungen für jede Box auf ähnliche Weise an.
 
-**3. Was passiert, wenn meine gewünschten Schriftarten auf dem System nicht verfügbar sind?**
-- Verwenden Sie Ersatzschriftarten, indem Sie in Ihrer Anwendungslogik einen Standard angeben.
+**3. Was passiert, wenn meine gewünschten Schriftarten auf dem System nicht verfügbar sind?**  
+Verwenden Sie Ersatzschriftarten, indem Sie in Ihrer Anwendungslogik einen Standard angeben.
 
-**4. Wie gehe ich effizient mit großen Excel-Dateien um?**
-- Nutzen Sie die Streaming-Funktionen von Aspose.Cells, um Daten in Blöcken zu verarbeiten, anstatt ganze Dateien in den Speicher zu laden.
+**4. Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Nutzen Sie die Streaming-Funktionen von Aspose.Cells, um Daten in Blöcken zu verarbeiten, anstatt ganze Dateien in den Speicher zu laden.
 
-**5. Gibt es Unterstützung für andere Sprachen außer fernöstlichen und lateinischen Schriften?**
-- Ja, Aspose.Cells unterstützt durch seine umfassende Unicode-Verarbeitung eine große Bandbreite an Zeichensätzen.
+**5. Gibt es Unterstützung für andere Sprachen außer fernöstlichen und lateinischen Schriften?**  
+Ja, Aspose.Cells unterstützt durch seine umfassende Unicode-Verarbeitung eine große Bandbreite an Zeichensätzen.
 
 ## Ressourcen
 

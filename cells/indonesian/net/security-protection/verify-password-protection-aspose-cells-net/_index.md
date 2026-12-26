@@ -155,20 +155,20 @@ Javasoljuk, hogy alkalmazza ezeket a megoldásokat projektjeiben. Fedezze fel a 
 
 ## GYIK szekció
 
-**1. Mi az Aspose.Cells .NET-hez?**
-- Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal, olyan funkciókat kínálva, mint a táblázatok olvasása, írása és kezelése.
+**1. Mi az Aspose.Cells .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal, olyan funkciókat kínálva, mint a táblázatok olvasása, írása és kezelése.
 
-**2. Használhatom az Aspose.Cells-t licenc nélkül?**
-- Igen, próbaverzióban, de korlátozások lehetnek a feldolgozható munkalapok vagy sorok számára vonatkozóan.
+**2. Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, próbaverzióban, de korlátozások lehetnek a feldolgozható munkalapok vagy sorok számára vonatkozóan.
 
-**3. Hogyan kezelhetek több, különböző jelszóval rendelkező munkalapot?**
-- Iterálja végig az egyes munkalapokat a következővel: `Worksheets` gyűjtsön és ellenőrizze a jelszavakat egyenként a fent látható módon.
+**3. Hogyan kezelhetek több, különböző jelszóval rendelkező munkalapot?**  
+Iterálja végig az egyes munkalapokat a következővel: `Worksheets` gyűjtsön és ellenőrizze a jelszavakat egyenként a fent látható módon.
 
-**4. Mi van, ha a jelszó-ellenőrzés sikertelen?**
-- Győződjön meg arról, hogy a jelszó helyes, és ellenőrizze újra az Excel-fájl védelmi beállításait.
+**4. Mi van, ha a jelszó-ellenőrzés sikertelen?**  
+Győződjön meg arról, hogy a jelszó helyes, és ellenőrizze újra az Excel-fájl védelmi beállításait.
 
-**5. Használhatom az Aspose.Cells-t nem .NET platformokon?**
-- Bár ez az oktatóanyag a .NET-re összpontosít, az Aspose Java, Python és más nyelvekhez is biztosít könyvtárakat.
+**5. Használhatom az Aspose.Cells-t nem .NET platformokon?**  
+Bár ez az oktatóanyag a .NET-re összpontosít, az Aspose Java, Python és más nyelvekhez is biztosít könyvtárakat.
 
 ## Erőforrás
 

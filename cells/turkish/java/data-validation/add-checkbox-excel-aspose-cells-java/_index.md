@@ -205,14 +205,14 @@ Bu çözümleri projelerinizde uygulamanızı öneririz. İyi kodlamalar!
 
 ## SSS Bölümü
 
-**S1: Birden fazla onay kutusunu nasıl idare edebilirim?**
-- Çağrı yaparak birden fazla onay kutusu ekleyin `add` Her onay kutusu için farklı konumlara sahip bir yöntemle, bunları kendi dizinleri aracılığıyla yönetin.
+**S1: Birden fazla onay kutusunu nasıl idare edebilirim?**  
+Çağrı yaparak birden fazla onay kutusu ekleyin `add` Her onay kutusu için farklı konumlara sahip bir yöntemle, bunları kendi dizinleri aracılığıyla yönetin.
 
-**S2: Aspose.Cells büyük Excel dosyaları için kullanılabilir mi?**
-- Evet, Aspose.Cells büyük çalışma kitaplarını verimli bir şekilde işlemek için optimize edilmiştir. Gerektiğinde akış ve bellek optimizasyon tekniklerini kullanın.
+**S2: Aspose.Cells büyük Excel dosyaları için kullanılabilir mi?**  
+Evet, Aspose.Cells büyük çalışma kitaplarını verimli bir şekilde işlemek için optimize edilmiştir. Gerektiğinde akış ve bellek optimizasyon tekniklerini kullanın.
 
-**S3: Aspose.Cells'i kullanarak çalışma kitabımı hangi dosya biçimlerinde kaydedebilirim?**
-- Aspose.Cells, XLS, XLSX, CSV, PDF ve daha fazlası dahil olmak üzere çeşitli Excel dosya formatlarını destekler.
+**S3: Aspose.Cells'i kullanarak çalışma kitabımı hangi dosya biçimlerinde kaydedebilirim?**  
+Aspose.Cells, XLS, XLSX, CSV, PDF ve daha fazlası dahil olmak üzere çeşitli Excel dosya formatlarını destekler.
 
-**S4: Paylaşılan çalışma kitaplarındaki onay kutularını nasıl yönetirim?**
-- Paylaşılan ortamlarda onay kutularını kullanırken istenmeyen değişiklikleri önlemek için uygun izinleri sağlayın ve belirli hücreleri kilitlemeyi düşünün.
+**S4: Paylaşılan çalışma kitaplarındaki onay kutularını nasıl yönetirim?**  
+Paylaşılan ortamlarda onay kutularını kullanırken istenmeyen değişiklikleri önlemek için uygun izinleri sağlayın ve belirli hücreleri kilitlemeyi düşünün.

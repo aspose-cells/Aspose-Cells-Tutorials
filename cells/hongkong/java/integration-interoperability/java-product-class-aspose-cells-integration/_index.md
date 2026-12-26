@@ -191,14 +191,14 @@ class Product implements Serializable {
 
 ## 常見問題部分
 
-**問題 1：** 使用 Aspose.Cells 時如何處理異常？
-- **答案1：** 在關鍵操作周圍使用 try-catch 區塊。查看 [Aspose 文檔](https://reference.aspose.com/cells/java/) 針對特定的異常類型。
+**問題 1: 使用 Aspose.Cells 時如何處理異常？**  
+在關鍵操作周圍使用 try-catch 區塊。查看 [Aspose 文檔](https://reference.aspose.com/cells/java/) 針對特定的異常類型。
 
-**問題2：** 我可以免費使用 Aspose.Cells 嗎？
-- **答案2：** 是的，從 [免費試用頁面](https://releases.aspose.com/cells/java/)。為了不受限制地延長使用時間，請考慮取得臨時或完整許可證。
+**問題 2: 我可以免費使用 Aspose.Cells 嗎？**  
+是的，從 [免費試用頁面](https://releases.aspose.com/cells/java/)。為了不受限制地延長使用時間，請考慮取得臨時或完整許可證。
 
-**問題3：** 將 Java 與 Aspose.Cells 整合時有哪些常見問題？
-- **答案3：** 常見問題包括依賴項版本不正確和許可證配置錯誤。確保您的 `pom.xml` 或者 `build.gradle` 文件已正確設定。
+**問題 3: 將 Java 與 Aspose.Cells 整合時有哪些常見問題？**  
+常見問題包括依賴項版本不正確和許可證配置錯誤。確保您的 `pom.xml` 或者 `build.gradle` 文件已正確設定。
 
-**問題4：** 如何使用 Aspose.Cells 自訂 Excel 中的資料輸出？
-- **A4：** 使用 Aspose.Cells 提供的儲存格樣式選項來格式化數字、文字等。
+**問題 4: 如何使用 Aspose.Cells 自訂 Excel 中的資料輸出？**  
+使用 Aspose.Cells 提供的儲存格樣式選項來格式化數字、文字等。

@@ -212,20 +212,20 @@ Các kỹ thuật được trình bày ở đây cung cấp nền tảng vững 
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể tạo các tệp Excel ở định dạng cũ hơn như XLS bằng cách này không?**
-- Có, chỉ cần chỉ định định dạng khi lưu: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
+**Câu hỏi 1: Tôi có thể tạo các tệp Excel ở định dạng cũ hơn như XLS bằng cách này không?**  
+Có, chỉ cần chỉ định định dạng khi lưu: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
 
-**Câu hỏi 2: Tôi phải xử lý ngoại lệ như thế nào khi tạo thư mục?**
-- Gói việc tạo thư mục trong các khối try-catch để xử lý các vấn đề về quyền hoặc các ngoại lệ I/O khác.
+**Câu hỏi 2: Tôi phải xử lý ngoại lệ như thế nào khi tạo thư mục?**  
+Gói việc tạo thư mục trong các khối try-catch để xử lý các vấn đề về quyền hoặc các ngoại lệ I/O khác.
 
-**Câu hỏi 3: Tôi có thể bảo vệ các tệp Excel đã tạo bằng mật khẩu không?**
-- Có, Aspose.Cells cung cấp các tính năng bảo vệ bảng tính và sổ làm việc thông qua các lớp Bảo vệ.
+**Câu hỏi 3: Tôi có thể bảo vệ các tệp Excel đã tạo bằng mật khẩu không?**  
+Có, Aspose.Cells cung cấp các tính năng bảo vệ bảng tính và sổ làm việc thông qua các lớp Bảo vệ.
 
-**Câu hỏi 4: Làm thế nào để áp dụng định dạng cho các ô trong bảng tính?**
-- Sử dụng đối tượng Style để áp dụng định dạng: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
+**Câu hỏi 4: Làm thế nào để áp dụng định dạng cho các ô trong bảng tính?**  
+Sử dụng đối tượng Style để áp dụng định dạng: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
 
-**Câu hỏi 5: Tôi có thể tạo tệp Excel trên máy chủ mà không cần Microsoft Office không?**
-- Đúng vậy, đó là một lợi thế quan trọng của Aspose.Cells—nó hoạt động độc lập với Microsoft Office.
+**Câu hỏi 5: Tôi có thể tạo tệp Excel trên máy chủ mà không cần Microsoft Office không?**  
+Đúng vậy, đó là một lợi thế quan trọng của Aspose.Cells—nó hoạt động độc lập với Microsoft Office.
 
 ## Tài nguyên
 

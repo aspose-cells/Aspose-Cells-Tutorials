@@ -144,20 +144,20 @@ Most már felvértezve van az Excel-feladatok automatizálásának képességeiv
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells függvényt egy webes alkalmazásban?**
-- **V:** Igen, az Aspose.Cells elég sokoldalú mind asztali, mind webes alkalmazásokhoz.
+**1. kérdés: Használhatom az Aspose.Cells függvényt egy webes alkalmazásban?**  
+Igen, az Aspose.Cells elég sokoldalú mind asztali, mind webes alkalmazásokhoz.
 
-**2. kérdés: Hogyan kezeljem a munkafüzetben végrehajtott számítások során fellépő hibákat?**
-- **V:** Hibakezelési logika megvalósítása a kivételek észlelésére és a konkrét számítási problémák kezelésére.
+**2. kérdés: Hogyan kezeljem a munkafüzetben végrehajtott számítások során fellépő hibákat?**  
+Hibakezelési logika megvalósítása a kivételek észlelésére és a konkrét számítási problémák kezelésére.
 
-**3. kérdés: Lehetséges a PDF kimenet további testreszabása?**
-- **V:** Igen, az Aspose.Cells széleskörű testreszabási lehetőségeket kínál a PDF formázásához és elrendezéséhez a következőkön keresztül: `PdfSaveOptions`.
+**3. kérdés: Lehetséges a PDF kimenet további testreszabása?**  
+Igen, az Aspose.Cells széleskörű testreszabási lehetőségeket kínál a PDF formázásához és elrendezéséhez a következőkön keresztül: `PdfSaveOptions`.
 
-**4. kérdés: Mi a teendő, ha teljesítményproblémákat tapasztalok nagyméretű Excel-fájlok esetén?**
-- **V:** Fontolja meg az Excel-képletek optimalizálását vagy a fájlok kisebb kötegekben történő feldolgozását.
+**4. kérdés: Mi a teendő, ha teljesítményproblémákat tapasztalok nagyméretű Excel-fájlok esetén?**  
+Fontolja meg az Excel-képletek optimalizálását vagy a fájlok kisebb kötegekben történő feldolgozását.
 
-**5. kérdés: Hol találok haladóbb példákat az Aspose.Cells használatára?**
-- **V:** A [Aspose dokumentáció](https://reference.aspose.com/cells/net/) nagyszerű forrás további funkciók és kódminták felfedezéséhez.
+**5. kérdés: Hol találok haladóbb példákat az Aspose.Cells használatára?**  
+A [Aspose dokumentáció](https://reference.aspose.com/cells/net/) nagyszerű forrás további funkciók és kódminták felfedezéséhez.
 
 ## Erőforrás
 

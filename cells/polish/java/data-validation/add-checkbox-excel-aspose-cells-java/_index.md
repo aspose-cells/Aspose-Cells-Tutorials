@@ -205,14 +205,14 @@ Zachęcamy do wdrożenia tych rozwiązań w swoich projektach. Miłego kodowania
 
 ## Sekcja FAQ
 
-**P1: Jak obsługiwać wiele pól wyboru?**
-- Dodaj wiele pól wyboru, wywołując `add` metodę z różnymi pozycjami dla każdego pola wyboru, a następnie zarządzaj nimi poprzez ich indeksy.
+**P1: Jak obsługiwać wiele pól wyboru?**  
+Dodaj wiele pól wyboru, wywołując `add` metodę z różnymi pozycjami dla każdego pola wyboru, a następnie zarządzaj nimi poprzez ich indeksy.
 
-**P2: Czy Aspose.Cells można używać do dużych plików Excela?**
-- Tak, Aspose.Cells jest zoptymalizowany do wydajnego obsługiwania dużych skoroszytów. W razie potrzeby użyj technik przesyłania strumieniowego i optymalizacji pamięci.
+**P2: Czy Aspose.Cells można używać do dużych plików Excela?**  
+Tak, Aspose.Cells jest zoptymalizowany do wydajnego obsługiwania dużych skoroszytów. W razie potrzeby użyj technik przesyłania strumieniowego i optymalizacji pamięci.
 
-**P3: W jakich formatach plików mogę zapisać skoroszyt, korzystając z Aspose.Cells?**
-- Aspose.Cells obsługuje różne formaty plików Excel, w tym XLS, XLSX, CSV, PDF i inne.
+**P3: W jakich formatach plików mogę zapisać skoroszyt, korzystając z Aspose.Cells?**  
+Aspose.Cells obsługuje różne formaty plików Excel, w tym XLS, XLSX, CSV, PDF i inne.
 
-**P4: Jak zarządzać polami wyboru w skoroszytach współdzielonych?**
-- Upewnij się, że masz odpowiednie uprawnienia i rozważ zablokowanie konkretnych komórek, aby zapobiec niezamierzonym zmianom podczas korzystania z pól wyboru w środowiskach współdzielonych.
+**P4: Jak zarządzać polami wyboru w skoroszytach współdzielonych?**  
+Upewnij się, że masz odpowiednie uprawnienia i rozważ zablokowanie konkretnych komórek, aby zapobiec niezamierzonym zmianom podczas korzystania z pól wyboru w środowiskach współdzielonych.

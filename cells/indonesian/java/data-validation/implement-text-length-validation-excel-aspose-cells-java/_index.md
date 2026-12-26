@@ -175,14 +175,15 @@ Anda kini telah mempelajari cara menyiapkan dan menggunakan Aspose.Cells untuk J
 Jangan ragu untuk menjelajahi lebih banyak fitur Aspose.Cells, seperti pembuatan bagan, tabel pivot, atau bahkan integrasi dengan sistem berbasis Java lainnya. Selamat membuat kode!
 
 ## GYIK szekció
-**Q1: Apa itu Aspose.Cells untuk Java?**
-- Aspose.Cells untuk Java adalah pustaka hebat yang memungkinkan pengembang untuk membuat, memodifikasi, dan memanipulasi file Excel secara terprogram.
 
-**Q2: Bagaimana cara menginstal Aspose.Cells di proyek saya?**
-- Anda dapat memasukkannya sebagai dependensi Maven atau Gradle seperti yang ditunjukkan sebelumnya dalam tutorial ini.
+**Q1: Apa itu Aspose.Cells untuk Java?**  
+Aspose.Cells untuk Java adalah pustaka hebat yang memungkinkan pengembang untuk membuat, memodifikasi, dan memanipulasi file Excel secara terprogram.
 
-**Q3: Apa saja kasus penggunaan umum untuk validasi panjang teks?**
-- Sering digunakan dalam formulir, survei, dan sistem inventaris untuk memastikan konsistensi data.
+**Q2: Bagaimana cara menginstal Aspose.Cells di proyek saya?**  
+Anda dapat memasukkannya sebagai dependensi Maven atau Gradle seperti yang ditunjukkan sebelumnya dalam tutorial ini.
 
-**Q4: Dapatkah saya menerapkan beberapa jenis validasi dalam satu lembar kerja?**
-- Ya, Aspose.Cells mendukung berbagai jenis validasi data, yang memungkinkan Anda menerapkan aturan yang berbeda di seluruh buku kerja Anda.
+**Q3: Apa saja kasus penggunaan umum untuk validasi panjang teks?**  
+Sering digunakan dalam formulir, survei, dan sistem inventaris untuk memastikan konsistensi data.
+
+**Q4: Dapatkah saya menerapkan beberapa jenis validasi dalam satu lembar kerja?**  
+Ya, Aspose.Cells mendukung berbagai jenis validasi data, yang memungkinkan Anda menerapkan aturan yang berbeda di seluruh buku kerja Anda.

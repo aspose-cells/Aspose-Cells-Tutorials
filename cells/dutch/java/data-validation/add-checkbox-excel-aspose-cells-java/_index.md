@@ -205,14 +205,14 @@ We moedigen u aan om deze oplossingen in uw projecten te implementeren. Veel ple
 
 ## FAQ-sectie
 
-**V1: Hoe ga ik om met meerdere selectievakjes?**
-- Voeg meerdere selectievakjes toe door de `add` methode met verschillende posities voor elk selectievakje en beheer ze vervolgens via hun indices.
+**V1: Hoe ga ik om met meerdere selectievakjes?**  
+Voeg meerdere selectievakjes toe door de `add` methode met verschillende posities voor elk selectievakje en beheer ze vervolgens via hun indices.
 
-**V2: Kan Aspose.Cells gebruikt worden voor grote Excel-bestanden?**
-- Ja, Aspose.Cells is geoptimaliseerd om grote werkmappen efficiënt te verwerken. Gebruik indien nodig streaming- en geheugenoptimalisatietechnieken.
+**V2: Kan Aspose.Cells gebruikt worden voor grote Excel-bestanden?**  
+Ja, Aspose.Cells is geoptimaliseerd om grote werkmappen efficiënt te verwerken. Gebruik indien nodig streaming- en geheugenoptimalisatietechnieken.
 
-**V3: In welke bestandsindelingen kan ik mijn werkmap opslaan met Aspose.Cells?**
-- Aspose.Cells ondersteunt verschillende Excel-bestandsindelingen, waaronder XLS, XLSX, CSV, PDF en meer.
+**V3: In welke bestandsindelingen kan ik mijn werkmap opslaan met Aspose.Cells?**  
+Aspose.Cells ondersteunt verschillende Excel-bestandsindelingen, waaronder XLS, XLSX, CSV, PDF en meer.
 
-**V4: Hoe beheer ik selectievakjes in gedeelde werkmappen?**
-- Zorg voor de juiste machtigingen en overweeg om specifieke cellen te vergrendelen om onbedoelde wijzigingen te voorkomen bij het gebruik van selectievakjes in gedeelde omgevingen.
+**V4: Hoe beheer ik selectievakjes in gedeelde werkmappen?**  
+Zorg voor de juiste machtigingen en overweeg om specifieke cellen te vergrendelen om onbedoelde wijzigingen te voorkomen bij het gebruik van selectievakjes in gedeelde omgevingen.

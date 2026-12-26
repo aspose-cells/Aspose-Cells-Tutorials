@@ -149,20 +149,20 @@ Como próximos pasos, considere explorar otras características de Aspose.Cells,
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Puedo usar Aspose.Cells con Java 11?**
-- Sí, Aspose.Cells es compatible con todas las versiones recientes de JDK, incluidas la 11 y superiores.
+**¿Puedo usar Aspose.Cells con Java 11?**  
+Sí, Aspose.Cells es compatible con todas las versiones recientes de JDK, incluidas la 11 y superiores.
 
-**P2: ¿Qué pasa si mi HTML contiene imágenes?**
-- Aspose.Cells maneja principalmente datos textuales. Para HTML complejo, considere el preprocesamiento para extraer solo el texto.
+**¿Qué pasa si mi HTML contiene imágenes?**  
+Aspose.Cells maneja principalmente datos textuales. Para HTML complejo, considere el preprocesamiento para extraer solo el texto.
 
-**P3: ¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-- Utilice la configuración de optimización de memoria disponible en la biblioteca para administrar el uso de recursos de manera eficaz.
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Utilice la configuración de optimización de memoria disponible en la biblioteca para administrar el uso de recursos de manera eficaz.
 
-**P4: ¿Existe un límite en la cantidad de filas/columnas que puedo ajustar automáticamente?**
-- Si bien no existen límites explícitos de filas/columnas, el rendimiento puede degradarse con tablas excesivamente grandes. 
+**¿Existe un límite en la cantidad de filas/columnas que puedo ajustar automáticamente?**  
+Si bien no existen límites explícitos de filas/columnas, el rendimiento puede degradarse con tablas excesivamente grandes. 
 
-**Q5: ¿Puedo personalizar aún más la apariencia de las celdas?**
-- ¡Por supuesto! Aspose.Cells ofrece amplias opciones de estilo para fuentes, colores, bordes y más.
+**¿Puedo personalizar aún más la apariencia de las celdas?**  
+¡Por supuesto! Aspose.Cells ofrece amplias opciones de estilo para fuentes, colores, bordes y más.
 
 ## Recursos
 

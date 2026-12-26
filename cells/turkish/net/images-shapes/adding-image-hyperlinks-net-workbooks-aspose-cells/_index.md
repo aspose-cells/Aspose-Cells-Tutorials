@@ -183,20 +183,20 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel çalışma kit
 
 ## SSS Bölümü
 
-**S1: Hiperlinkin farklı resim yerleşimleriyle çalışmasını nasıl sağlayabilirim?**
-- Sağlamak `PlacementType` Görüntü konumundan bağımsız olarak köprü metni işlevselliğini koruyacak şekilde doğru şekilde ayarlanmıştır.
+**S1: Hiperlinkin farklı resim yerleşimleriyle çalışmasını nasıl sağlayabilirim?**  
+Sağlamak `PlacementType` Görüntü konumundan bağımsız olarak köprü metni işlevselliğini koruyacak şekilde doğru şekilde ayarlanmıştır.
 
-**S2: Linux ortamında Aspose.Cells for .NET'i kullanabilir miyim?**
-- Evet, Aspose.Cells .NET Core aracılığıyla platformlar arası kullanımı destekler.
+**S2: Linux ortamında Aspose.Cells for .NET'i kullanabilir miyim?**  
+Evet, Aspose.Cells .NET Core aracılığıyla platformlar arası kullanımı destekler.
 
-**S3: Çalışma kitaplarına resim eklerken karşılaşılan yaygın sorunlar nelerdir?**
-- Yaygın sorunlar arasında yanlış dosya yolları veya desteklenmeyen görüntü biçimleri bulunur. Kaynak dizininizin ve görüntü türlerinizin (örneğin, JPEG) geçerli olduğundan emin olun.
+**S3: Çalışma kitaplarına resim eklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları veya desteklenmeyen görüntü biçimleri bulunur. Kaynak dizininizin ve görüntü türlerinizin (örneğin, JPEG) geçerli olduğundan emin olun.
 
-**S4: Çok sayıda köprü metni içeren çalışma kitabının performansını nasıl optimize edebilirim?**
-- Hücre başına işlem sayısını en aza indirin, mümkün olduğunda toplu güncellemeler yapın ve kaynak kullanımını verimli bir şekilde yönetin.
+**S4: Çok sayıda köprü metni içeren çalışma kitabının performansını nasıl optimize edebilirim?**  
+Hücre başına işlem sayısını en aza indirin, mümkün olduğunda toplu güncellemeler yapın ve kaynak kullanımını verimli bir şekilde yönetin.
 
-**S5: Bağlantım ekran ipucunu göstermiyorsa ne yapmalıyım?**
-- Şunu doğrulayın: `ScreenTip` özelliğin doğru ayarlandığından ve Aspose.Cells kütüphane sürümünüzün bu özelliği desteklediğinden emin olun.
+**S5: Bağlantım ekran ipucunu göstermiyorsa ne yapmalıyım?**  
+Şunu doğrulayın: `ScreenTip` özelliğin doğru ayarlandığından ve Aspose.Cells kütüphane sürümünüzün bu özelliği desteklediğinden emin olun.
 
 ## Kaynaklar
 

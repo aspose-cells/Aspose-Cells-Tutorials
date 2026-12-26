@@ -167,20 +167,20 @@ Aspose.Cells for .NET'i iş akışınıza entegre ederek Excel görevlerini veri
 
 ## SSS Bölümü
 
-**S1:** Aspose.Cells for .NET'i nasıl kurarım?
-- **A1:** Aspose.Cells'i projenize paket olarak eklemek için .NET CLI veya Paket Yöneticisini kullanın.
+**S1: Aspose.Cells for .NET'i nasıl kurarım?**  
+Aspose.Cells'i projenize paket olarak eklemek için .NET CLI veya Paket Yöneticisini kullanın.
 
-**S2:** Yorumlara görsel eklenebilir mi?
-- **A2:** Evet, Aspose.Cells kullanarak bir yorumun arka planı olarak bir resim ayarlayabilirsiniz.
+**S2: Yorumlara görsel eklenebilir mi?**  
+Evet, Aspose.Cells kullanarak bir yorumun arka planı olarak bir resim ayarlayabilirsiniz.
 
-**S3:** Çok sayıda yorum ve resim eklemenin performansa etkisi nedir?
-- **A3:** Aşırı kullanımda performans düşebilir; kaynak kullanımını etkin bir şekilde yöneterek optimize edin.
+**S3: Çok sayıda yorum ve resim eklemenin performansa etkisi nedir?**  
+Aşırı kullanımda performans düşebilir; kaynak kullanımını etkin bir şekilde yöneterek optimize edin.
 
-**S4:** Yorumlardaki yazı tiplerini özelleştirmek mümkün mü?
-- **A4:** Evet, aşağıdaki gibi çeşitli özellikler ayarlayabilirsiniz: `Font.Name` özelleştirme için.
+**S4: Yorumlardaki yazı tiplerini özelleştirmek mümkün mü?**  
+Evet, aşağıdaki gibi çeşitli özellikler ayarlayabilirsiniz: `Font.Name` özelleştirme için.
 
-**S5:** Aspose.Cells özelliklerinin daha fazla örneğini nerede bulabilirim?
-- **A5:** Kontrol et [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) ve kapsamlı kaynaklar ve topluluk desteği için forumlar.
+**S5: Aspose.Cells özelliklerinin daha fazla örneğini nerede bulabilirim?**  
+Kontrol et [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) ve kapsamlı kaynaklar ve topluluk desteği için forumlar.
 
 ## Kaynaklar
 

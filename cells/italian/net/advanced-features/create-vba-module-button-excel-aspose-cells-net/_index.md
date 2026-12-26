@@ -162,20 +162,20 @@ Come passo successivo, valuta l'esplorazione di funzionalità macro più comples
 
 ## Sezione FAQ
 
-**D1: Come posso iniziare a usare Aspose.Cells per .NET?**
-- Scarica la libreria tramite NuGet e segui le istruzioni di installazione riportate in questa guida.
+**D1: Come posso iniziare a usare Aspose.Cells per .NET?**  
+Scarica la libreria tramite NuGet e segui le istruzioni di installazione riportate in questa guida.
 
-**D2: Posso utilizzare Aspose.Cells gratuitamente?**
-- Sì, puoi iniziare con una versione di prova per esplorarne le funzionalità. Valuta la possibilità di acquistare una licenza temporanea per usufruire di tutte le funzionalità durante la valutazione.
+**D2: Posso utilizzare Aspose.Cells gratuitamente?**  
+Sì, puoi iniziare con una versione di prova per esplorarne le funzionalità. Valuta la possibilità di acquistare una licenza temporanea per usufruire di tutte le funzionalità durante la valutazione.
 
-**D3: Quali formati di file supporta Aspose.Cells?**
-- Supporta vari formati Excel, tra cui XLS, XLSX e XLTM (con macro abilitate).
+**D3: Quali formati di file supporta Aspose.Cells?**  
+Supporta vari formati Excel, tra cui XLS, XLSX e XLTM (con macro abilitate).
 
-**D4: È possibile automatizzare le attività in ambienti non .NET?**
-- Sebbene questa guida si concentri su .NET, Aspose offre librerie per altri linguaggi come Java e Python.
+**D4: È possibile automatizzare le attività in ambienti non .NET?**  
+Sebbene questa guida si concentri su .NET, Aspose offre librerie per altri linguaggi come Java e Python.
 
-**D5: Come posso risolvere i problemi relativi all'esecuzione delle macro?**
-- Assicurati che la cartella di lavoro sia salvata in un formato con macro abilitate. Controlla le opzioni di sicurezza di Excel se le macro non riescono a essere eseguite.
+**D5: Come posso risolvere i problemi relativi all'esecuzione delle macro?**  
+Assicurati che la cartella di lavoro sia salvata in un formato con macro abilitate. Controlla le opzioni di sicurezza di Excel se le macro non riescono a essere eseguite.
 
 ## Risorse
 

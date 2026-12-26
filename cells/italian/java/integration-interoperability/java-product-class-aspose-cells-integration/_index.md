@@ -191,14 +191,14 @@ Pronti a migliorare le vostre competenze di integrazione tra Java ed Excel? Prov
 
 ## Sezione FAQ
 
-**Domanda 1:** Come gestisco le eccezioni quando utilizzo Aspose.Cells?
-- **Risposta 1:** Utilizzare blocchi try-catch per le operazioni critiche. Controllare [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per tipi di eccezioni specifici.
+**Come gestisco le eccezioni quando utilizzo Aspose.Cells?**  
+Utilizzare blocchi try-catch per le operazioni critiche. Controllare [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per tipi di eccezioni specifici.
 
-**D2:** Posso usare Aspose.Cells gratuitamente?
-- **A2:** Sì, scarica una versione di prova gratuita da [Pagina di prova gratuita](https://releases.aspose.com/cells/java/)Per un utilizzo prolungato senza limitazioni, si consiglia di acquistare una licenza temporanea o completa.
+**Posso usare Aspose.Cells gratuitamente?**  
+Sì, scarica una versione di prova gratuita da [Pagina di prova gratuita](https://releases.aspose.com/cells/java/)Per un utilizzo prolungato senza limitazioni, si consiglia di acquistare una licenza temporanea o completa.
 
-**D3:** Quali sono alcuni problemi comuni durante l'integrazione di Java con Aspose.Cells?
-- **A3:** I problemi più comuni includono versioni di dipendenza errate e licenze non configurate correttamente. Assicurati che il tuo `pom.xml` O `build.gradle` i file siano impostati correttamente.
+**Quali sono alcuni problemi comuni durante l'integrazione di Java con Aspose.Cells?**  
+I problemi più comuni includono versioni di dipendenza errate e licenze non configurate correttamente. Assicurati che il tuo `pom.xml` O `build.gradle` i file siano impostati correttamente.
 
-**D4:** Come posso personalizzare l'output dei dati in Excel utilizzando Aspose.Cells?
-- **A4:** Utilizza le opzioni di stile delle celle fornite da Aspose.Cells per formattare numeri, testo e altro ancora.
+**Come posso personalizzare l'output dei dati in Excel utilizzando Aspose.Cells?**  
+Utilizza le opzioni di stile delle celle fornite da Aspose.Cells per formattare numeri, testo e altro ancora.

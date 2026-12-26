@@ -183,20 +183,20 @@ Dzięki temu przewodnikowi dowiedziałeś się, jak ulepszyć skoroszyty program
 
 ## Sekcja FAQ
 
-**P1: Jak mogę się upewnić, że hiperłącze będzie działać niezależnie od umiejscowienia obrazu?**
-- Zapewnij `PlacementType` jest ustawiony poprawnie, aby zachować funkcjonalność hiperłącza niezależnie od położenia obrazu.
+**P1: Jak mogę się upewnić, że hiperłącze będzie działać niezależnie od umiejscowienia obrazu?**  
+Zapewnij `PlacementType` jest ustawiony poprawnie, aby zachować funkcjonalność hiperłącza niezależnie od położenia obrazu.
 
-**P2: Czy mogę używać Aspose.Cells dla .NET w środowisku Linux?**
-- Tak, Aspose.Cells obsługuje użytkowanie międzyplatformowe za pośrednictwem .NET Core.
+**P2: Czy mogę używać Aspose.Cells dla .NET w środowisku Linux?**  
+Tak, Aspose.Cells obsługuje użytkowanie międzyplatformowe za pośrednictwem .NET Core.
 
-**P3: Jakie są najczęstsze problemy występujące przy dodawaniu obrazów do skoroszytów?**
-- Typowe problemy obejmują nieprawidłowe ścieżki plików lub nieobsługiwane formaty obrazów. Upewnij się, że katalog źródłowy i typy obrazów (np. JPEG) są prawidłowe.
+**P3: Jakie są najczęstsze problemy występujące przy dodawaniu obrazów do skoroszytów?**  
+Typowe problemy obejmują nieprawidłowe ścieżki plików lub nieobsługiwane formaty obrazów. Upewnij się, że katalog źródłowy i typy obrazów (np. JPEG) są prawidłowe.
 
-**P4: Jak mogę zoptymalizować wydajność skoroszytu zawierającego dużą liczbę hiperłączy?**
-- Zminimalizuj liczbę operacji na komórkę, wykonuj aktualizacje wsadowe, gdy to możliwe, i efektywnie zarządzaj wykorzystaniem zasobów.
+**P4: Jak mogę zoptymalizować wydajność skoroszytu zawierającego dużą liczbę hiperłączy?**  
+Zminimalizuj liczbę operacji na komórkę, wykonuj aktualizacje wsadowe, gdy to możliwe, i efektywnie zarządzaj wykorzystaniem zasobów.
 
-**P5: Co powinienem zrobić, jeśli mój hiperłącze nie wyświetla podpowiedzi ekranowej?**
-- Sprawdź, czy `ScreenTip` Właściwość jest ustawiona poprawnie i że Twoja wersja biblioteki Aspose.Cells obsługuje tę funkcję.
+**P5: Co powinienem zrobić, jeśli mój hiperłącze nie wyświetla podpowiedzi ekranowej?**  
+Sprawdź, czy `ScreenTip` Właściwość jest ustawiona poprawnie i że Twoja wersja biblioteki Aspose.Cells obsługuje tę funkcję.
 
 ## Zasoby
 

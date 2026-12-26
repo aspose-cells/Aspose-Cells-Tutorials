@@ -160,20 +160,20 @@ Aspose.Cells for Java 提供了基本圖表操作以外的多種應用程式：
 
 ## 常見問題部分
 
-**問題 1：如何處理不支援的圖表類型？**
-- 確保您已更新所有想要使用的圖表類型的對應。諮詢 [Aspose.Cells 文檔](https://reference.aspose.com/cells/java/) 以取得受支援圖表的完整清單。
+**如何處理不支援的圖表類型？**  
+確保您已更新所有想要使用的圖表類型的對應。諮詢 [Aspose.Cells 文檔](https://reference.aspose.com/cells/java/) 以取得受支援圖表的完整清單。
 
-**問題 2：除了圖表之外，我還可以修改 Excel 檔案的其他方面嗎？**
-- 是的，Aspose.Cells 提供廣泛的功能，包括單元格資料操作和工作簿結構變更。
+**除了圖表之外，我還可以修改 Excel 檔案的其他方面嗎？**  
+是的，Aspose.Cells 提供廣泛的功能，包括單元格資料操作和工作簿結構變更。
 
-**問題 3：Aspose.Cells 有哪些授權選項？**
-- 您可以先免費試用，也可以購買完整許可證。臨時許可證也可用於評估目的。
+**Aspose.Cells 有哪些授權選項？**  
+您可以先免費試用，也可以購買完整許可證。臨時許可證也可用於評估目的。
 
-**問題 4：如果我遇到問題，可以得到支援嗎？**
-- 是的， [Aspose 論壇](https://forum.aspose.com/c/cells/9) 提供社群和官方支援來協助您。
+**如果我遇到問題，可以得到支援嗎？**  
+是的， [Aspose 論壇](https://forum.aspose.com/c/cells/9) 提供社群和官方支援來協助您。
 
-**Q5：如何將 Aspose.Cells 與其他 Java 框架整合？**
-- Aspose.Cells可以輕鬆整合到Maven或Gradle專案中。有關更多整合選項，請參閱 [Aspose 文檔](https://reference。aspose.com/cells/java/).
+**如何將 Aspose.Cells 與其他 Java 框架整合？**  
+Aspose.Cells可以輕鬆整合到Maven或Gradle專案中。有關更多整合選項，請參閱 [Aspose 文檔](https://reference。aspose.com/cells/java/).
 
 ## 資源
 

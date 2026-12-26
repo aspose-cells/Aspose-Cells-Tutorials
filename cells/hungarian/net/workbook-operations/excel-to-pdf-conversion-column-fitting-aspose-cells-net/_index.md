@@ -114,20 +114,21 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz hatékonyan Exc
 Próbáljon ki különböző konfigurációkat a `PdfSaveOptions` hogy a kimenetet az igényeidhez igazítsd.
 
 ## GYIK szekció
-**1. kérdés: Mi van, ha licencelési hibába ütközöm?**
-- Győződjön meg róla, hogy helyesen állította be a licencfájlt. Szükség esetén töltsön le egy ideiglenes licencet. [itt](https://purchase.aspose.com/temporary-license/).
 
-**2. kérdés: Ez a folyamat hatékonyan tudja kezelni a nagyméretű Excel-fájlokat?**
-- Igen, de a teljesítmény a rendszer erőforrásaitól függően változhat. Fontolja meg a munkafüzet optimalizálását a konvertálás előtt.
+**1. kérdés: Mi van, ha licencelési hibába ütközöm?**  
+Győződjön meg róla, hogy helyesen állította be a licencfájlt. Szükség esetén töltsön le egy ideiglenes licencet. [itt](https://purchase.aspose.com/temporary-license/).
 
-**3. kérdés: Hogyan módosíthatom tovább a kimeneti PDF megjelenését?**
-- Fedezzen fel további ingatlanokat itt: `PdfSaveOptions` a speciális testreszabáshoz, például az oldalmargók és a tájolás beállításához.
+**2. kérdés: Ez a folyamat hatékonyan tudja kezelni a nagyméretű Excel-fájlokat?**  
+Igen, de a teljesítmény a rendszer erőforrásaitól függően változhat. Fontolja meg a munkafüzet optimalizálását a konvertálás előtt.
 
-**4. kérdés: Lehetséges csak bizonyos munkalapokat PDF formátumba konvertálni?**
-- Igen, kijelölhet bizonyos munkalapokat a munkafüzet lapgyűjteményén keresztül, mielőtt mentené.
+**3. kérdés: Hogyan módosíthatom tovább a kimeneti PDF megjelenését?**  
+Fedezzen fel további ingatlanokat itt: `PdfSaveOptions` a speciális testreszabáshoz, például az oldalmargók és a tájolás beállításához.
 
-**5. kérdés: Hol találok részletesebb dokumentációt az Aspose.Cells funkcióiról?**
-- Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
+**4. kérdés: Lehetséges csak bizonyos munkalapokat PDF formátumba konvertálni?**  
+Igen, kijelölhet bizonyos munkalapokat a munkafüzet lapgyűjteményén keresztül, mielőtt mentené.
+
+**5. kérdés: Hol találok részletesebb dokumentációt az Aspose.Cells funkcióiról?**  
+Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az összes funkciót és módszert a következő címen: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).

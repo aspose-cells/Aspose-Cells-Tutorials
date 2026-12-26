@@ -177,20 +177,20 @@ Durch die Implementierung der in diesem Tutorial behandelten Funktionen haben Si
 
 ## FAQ-Bereich
 
-**F1: Wie gehe ich mit großen Datensätzen in Aspose.Cells um?**
-- Nutzen Sie effiziente Speicherverwaltungsverfahren und optimieren Sie die Formelnutzung für eine bessere Leistung.
+**F1: Wie gehe ich mit großen Datensätzen in Aspose.Cells um?**  
+Nutzen Sie effiziente Speicherverwaltungsverfahren und optimieren Sie die Formelnutzung für eine bessere Leistung.
 
-**F2: Kann ich Smart Marker mit mehreren Arbeitsblättern verwenden?**
-- Ja, Sie können intelligente Markierungen auf verschiedenen Blättern innerhalb derselben Arbeitsmappe anwenden, indem Sie entsprechende Datenquellen festlegen.
+**F2: Kann ich Smart Marker mit mehreren Arbeitsblättern verwenden?**  
+Ja, Sie können intelligente Markierungen auf verschiedenen Blättern innerhalb derselben Arbeitsmappe anwenden, indem Sie entsprechende Datenquellen festlegen.
 
-**F3: Welche häufigen Probleme treten bei der Verarbeitung von Smartmarkern auf?**
-- Falsche Syntax oder nicht übereinstimmende Datenquellennamen führen häufig zu Fehlern. Stellen Sie sicher, dass Ihre Konfigurationen den Anforderungen von Aspose.Cells entsprechen.
+**F3: Welche häufigen Probleme treten bei der Verarbeitung von Smartmarkern auf?**  
+Falsche Syntax oder nicht übereinstimmende Datenquellennamen führen häufig zu Fehlern. Stellen Sie sicher, dass Ihre Konfigurationen den Anforderungen von Aspose.Cells entsprechen.
 
-**F4: Wie integriere ich Aspose.Cells in eine Webanwendung?**
-- Nutzen Sie die Bibliothek in Backend-Diensten, in denen Java verwendet wird, und stellen Sie sicher, dass alle Abhängigkeiten auf dem Server richtig konfiguriert sind.
+**F4: Wie integriere ich Aspose.Cells in eine Webanwendung?**  
+Nutzen Sie die Bibliothek in Backend-Diensten, in denen Java verwendet wird, und stellen Sie sicher, dass alle Abhängigkeiten auf dem Server richtig konfiguriert sind.
 
-**F5: Gibt es Unterstützung für andere Tabellenkalkulationsformate außer Excel?**
-- Aspose.Cells unterstützt verschiedene Formate wie CSV und ODS. Informationen zu formatspezifischen Funktionen finden Sie in der Dokumentation.
+**F5: Gibt es Unterstützung für andere Tabellenkalkulationsformate außer Excel?**  
+Aspose.Cells unterstützt verschiedene Formate wie CSV und ODS. Informationen zu formatspezifischen Funktionen finden Sie in der Dokumentation.
 
 ## Ressourcen
 

@@ -155,20 +155,20 @@ Vi uppmuntrar dig att implementera dessa lösningar i dina projekt. Utforska [As
 
 ## FAQ-sektion
 
-**1. Vad är Aspose.Cells för .NET?**
-- Det är ett bibliotek som gör det möjligt för utvecklare att arbeta med Excel-filer programmatiskt och erbjuder funktioner som att läsa, skriva och manipulera kalkylblad.
+**1. Vad är Aspose.Cells för .NET?**  
+Det är ett bibliotek som gör det möjligt för utvecklare att arbeta med Excel-filer programmatiskt och erbjuder funktioner som att läsa, skriva och manipulera kalkylblad.
 
-**2. Kan jag använda Aspose.Cells utan licens?**
-- Ja, i testläge, men det kan finnas begränsningar för antalet kalkylblad eller rader som bearbetas.
+**2. Kan jag använda Aspose.Cells utan licens?**  
+Ja, i testläge, men det kan finnas begränsningar för antalet kalkylblad eller rader som bearbetas.
 
-**3. Hur hanterar jag flera ark med olika lösenord?**
-- Iterera igenom varje arbetsblad med hjälp av `Worksheets` insamling och verifiera lösenord individuellt enligt ovan.
+**3. Hur hanterar jag flera ark med olika lösenord?**  
+Iterera igenom varje arbetsblad med hjälp av `Worksheets` insamling och verifiera lösenord individuellt enligt ovan.
 
-**4. Vad händer om lösenordsverifieringen misslyckas?**
-- Kontrollera att lösenordet är korrekt och kontrollera skyddsinställningarna i din Excel-fil igen.
+**4. Vad händer om lösenordsverifieringen misslyckas?**  
+Kontrollera att lösenordet är korrekt och kontrollera skyddsinställningarna i din Excel-fil igen.
 
-**5. Kan jag använda Aspose.Cells för plattformar som inte är .NET?**
-- Även om den här handledningen fokuserar på .NET, tillhandahåller Aspose bibliotek för Java, Python och andra språk.
+**5. Kan jag använda Aspose.Cells för plattformar som inte är .NET?**  
+Även om den här handledningen fokuserar på .NET, tillhandahåller Aspose bibliotek för Java, Python och andra språk.
 
 ## Resurser
 

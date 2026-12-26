@@ -162,20 +162,20 @@ Poznaj bardziej zaawansowane funkcje Aspose.Cells, zagłębiając się w jego ko
 
 ## Sekcja FAQ
 
-**P1: Czy mogę używać Aspose.Cells dla Java bez zakupu licencji?**
-- Tak, możesz zacząć od bezpłatnej licencji próbnej, aby poznać wszystkie funkcje bez ograniczeń.
+**P1: Czy mogę używać Aspose.Cells dla Java bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnej licencji próbnej, aby poznać wszystkie funkcje bez ograniczeń.
 
-**P2: Jak wydajnie obsługiwać duże pliki ODS?**
-- Wykorzystuj strumienie i szybko zamykaj skoroszyty, aby skutecznie zarządzać wykorzystaniem pamięci.
+**P2: Jak wydajnie obsługiwać duże pliki ODS?**  
+Wykorzystuj strumienie i szybko zamykaj skoroszyty, aby skutecznie zarządzać wykorzystaniem pamięci.
 
-**P3: Czy można modyfikować arkusze kalkulacyjne po ich przeczytaniu?**
-- Oczywiście! Aspose.Cells pozwala na operacje odczytu i zapisu w arkuszach kalkulacyjnych.
+**P3: Czy można modyfikować arkusze kalkulacyjne po ich przeczytaniu?**  
+Oczywiście! Aspose.Cells pozwala na operacje odczytu i zapisu w arkuszach kalkulacyjnych.
 
-**P4: Jakie są wymagania systemowe do korzystania z Aspose.Cells?**
-- Wymagane jest zgodne środowisko Java (JDK 8+). Upewnij się, że Twoje IDE obsługuje kompilacje Maven lub Gradle.
+**P4: Jakie są wymagania systemowe do korzystania z Aspose.Cells?**  
+Wymagane jest zgodne środowisko Java (JDK 8+). Upewnij się, że Twoje IDE obsługuje kompilacje Maven lub Gradle.
 
-**P5: Gdzie mogę znaleźć więcej przykładów działania Aspose.Cells?**
-- Odwiedź [Repozytorium Aspose.Cells GitHub](https://github.com/aspose-cells/Aspose.Cells-for-Java) przykładowe projekty i fragmenty kodu.
+**P5: Gdzie mogę znaleźć więcej przykładów działania Aspose.Cells?**  
+Odwiedź [Repozytorium Aspose.Cells GitHub](https://github.com/aspose-cells/Aspose.Cells-for-Java) przykładowe projekty i fragmenty kodu.
 
 ## Zasoby
 

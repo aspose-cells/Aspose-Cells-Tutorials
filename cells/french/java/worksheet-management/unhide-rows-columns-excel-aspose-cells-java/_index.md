@@ -209,17 +209,17 @@ Les prochaines étapes incluent l’exploration de davantage de fonctionnalités
 
 ## Section FAQ
 
-**Q1 : Quelles sont les conditions préalables pour utiliser Aspose.Cells dans mon projet ?**
-- Vous devez installer Java sur votre machine, ainsi que la configuration de Maven ou Gradle pour la gestion des dépendances.
+**Q1: Quelles sont les conditions préalables pour utiliser Aspose.Cells dans mon projet ?**  
+Vous devez installer Java sur votre machine, ainsi que la configuration de Maven ou Gradle pour la gestion des dépendances.
 
-**Q2 : Comment gérer plusieurs feuilles de calcul lors de l’affichage de lignes/colonnes ?**
-- Utilisez une boucle pour parcourir toutes les feuilles de calcul si vous souhaitez appliquer des modifications sur plusieurs feuilles.
+**Q2: Comment gérer plusieurs feuilles de calcul lors de l’affichage de lignes/colonnes ?**  
+Utilisez une boucle pour parcourir toutes les feuilles de calcul si vous souhaitez appliquer des modifications sur plusieurs feuilles.
 
-**Q3 : Puis-je personnaliser davantage les hauteurs de ligne et les largeurs de colonne ?**
-- Oui, Aspose.Cells fournit des méthodes pour ajuster dynamiquement les dimensions en fonction du contenu.
+**Q3: Puis-je personnaliser davantage les hauteurs de ligne et les largeurs de colonne ?**  
+Oui, Aspose.Cells fournit des méthodes pour ajuster dynamiquement les dimensions en fonction du contenu.
 
-**Q4 : Quelles sont les limites de l’utilisation d’Aspose.Cells pour Java ?**
-- Bien que très performant, il peut présenter des contraintes de performances avec des fichiers Excel extrêmement volumineux.
+**Q4: Quelles sont les limites de l’utilisation d’Aspose.Cells pour Java ?**  
+Bien que très performant, il peut présenter des contraintes de performances avec des fichiers Excel extrêmement volumineux.
 
-**Q5 : Comment puis-je résoudre les problèmes courants lorsque je travaille avec Aspose.Cells ?**
-- Reportez-vous à leur [documentation](https://reference.aspose.com/cells/java) et des forums communautaires pour le soutien.
+**Q5: Comment puis-je résoudre les problèmes courants lorsque je travaille avec Aspose.Cells ?**  
+Reportez-vous à leur [documentation](https://reference.aspose.com/cells/java) et des forums communautaires pour le soutien.

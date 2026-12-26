@@ -150,20 +150,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng bổ sung của A
 
 ## Phần Câu hỏi thường gặp
 
-**1. Tôi phải xử lý các kiểu phông chữ khác nhau như thế nào?**
-- Bạn có thể sử dụng `tb.TextOptions.FontName` để thiết lập kiểu phông chữ chung áp dụng cho tất cả các ký tự nếu không yêu cầu phông chữ cụ thể.
+**1. Tôi phải xử lý các kiểu phông chữ khác nhau như thế nào?**  
+Bạn có thể sử dụng `tb.TextOptions.FontName` để thiết lập kiểu phông chữ chung áp dụng cho tất cả các ký tự nếu không yêu cầu phông chữ cụ thể.
 
-**2. Tôi có thể áp dụng những thiết lập này cho nhiều hộp văn bản không?**
-- Vâng, lặp lại `TextBoxes` thu thập và áp dụng các thiết lập tương tự cho mỗi hộp.
+**2. Tôi có thể áp dụng những thiết lập này cho nhiều hộp văn bản không?**  
+Vâng, lặp lại `TextBoxes` thu thập và áp dụng các thiết lập tương tự cho mỗi hộp.
 
-**3. Nếu phông chữ tôi mong muốn không có sẵn trên hệ thống thì sao?**
-- Sử dụng phông chữ dự phòng bằng cách chỉ định phông chữ mặc định trong logic ứng dụng của bạn.
+**3. Nếu phông chữ tôi mong muốn không có sẵn trên hệ thống thì sao?**  
+Sử dụng phông chữ dự phòng bằng cách chỉ định phông chữ mặc định trong logic ứng dụng của bạn.
 
-**4. Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-- Sử dụng tính năng phát trực tuyến của Aspose.Cells để xử lý dữ liệu theo từng phần thay vì tải toàn bộ tệp vào bộ nhớ.
+**4. Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng tính năng phát trực tuyến của Aspose.Cells để xử lý dữ liệu theo từng phần thay vì tải toàn bộ tệp vào bộ nhớ.
 
-**5. Có hỗ trợ các ngôn ngữ khác ngoài chữ viết Viễn Đông và chữ viết La-tinh không?**
-- Có, Aspose.Cells hỗ trợ nhiều bộ ký tự khác nhau thông qua khả năng xử lý Unicode toàn diện của nó.
+**5. Có hỗ trợ các ngôn ngữ khác ngoài chữ viết Viễn Đông và chữ viết La-tinh không?**  
+Có, Aspose.Cells hỗ trợ nhiều bộ ký tự khác nhau thông qua khả năng xử lý Unicode toàn diện của nó.
 
 ## Tài nguyên
 

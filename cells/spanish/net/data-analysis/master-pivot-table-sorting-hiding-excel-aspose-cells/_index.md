@@ -162,20 +162,20 @@ Los próximos pasos podrían incluir explorar características adicionales ofrec
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿También puedo ordenar las columnas de la tabla dinámica?**
-- Sí, se aplica una lógica similar para ordenar columnas utilizando el `ColumnFields` propiedad.
+**P1: ¿También puedo ordenar las columnas de la tabla dinámica?**  
+Sí, se aplica una lógica similar para ordenar columnas utilizando el `ColumnFields` propiedad.
 
-**P2: ¿Cómo puedo garantizar la compatibilidad con diferentes versiones de Excel?**
-- Aspose.Cells admite una amplia gama de formatos de Excel. Consulte siempre la documentación más reciente.
+**P2: ¿Cómo puedo garantizar la compatibilidad con diferentes versiones de Excel?**  
+Aspose.Cells admite una amplia gama de formatos de Excel. Consulte siempre la documentación más reciente.
 
-**P3: ¿Existen limitaciones en el tamaño del libro de trabajo?**
-- Si bien se admiten libros de trabajo grandes, el rendimiento puede variar según los recursos del sistema.
+**P3: ¿Existen limitaciones en el tamaño del libro de trabajo?**  
+Si bien se admiten libros de trabajo grandes, el rendimiento puede variar según los recursos del sistema.
 
-**P4: ¿Qué pasa si encuentro errores al ordenar u ocultar filas?**
-- Compruebe problemas comunes como índices de campo incorrectos o tipos de datos que no coinciden con los formatos esperados.
+**P4: ¿Qué pasa si encuentro errores al ordenar u ocultar filas?**  
+Compruebe problemas comunes como índices de campo incorrectos o tipos de datos que no coinciden con los formatos esperados.
 
-**P5: ¿Cómo manejo conjuntos de datos dinámicos donde el número de filas cambia con frecuencia?**
-- Utilice controles de validación y manejo de errores robustos para adaptar su código a condiciones dinámicas.
+**P5: ¿Cómo manejo conjuntos de datos dinámicos donde el número de filas cambia con frecuencia?**  
+Utilice controles de validación y manejo de errores robustos para adaptar su código a condiciones dinámicas.
 
 ## Recursos
 

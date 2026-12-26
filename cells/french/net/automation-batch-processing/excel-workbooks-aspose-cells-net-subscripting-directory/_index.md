@@ -156,20 +156,20 @@ Prêt à approfondir vos connaissances ? Essayez d'appliquer ces techniques à 
 
 ## Section FAQ
 
-**Q1 :** Comment appliquer une mise en forme en gras aux cellules ?
-- **UN:** Utiliser `style.Font.IsBold = true;` avant de définir le style avec `cell.SetStyle(style);`.
+**Q1: Comment appliquer une mise en forme en gras aux cellules ?**  
+Utiliser `style.Font.IsBold = true;` avant de définir le style avec `cell.SetStyle(style);`.
 
-**Q2 :** Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?
-- **UN:** Oui, il est optimisé pour les performances. Cependant, envisagez de traiter les données par blocs pour les très grands ensembles de données.
+**Q2: Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, il est optimisé pour les performances. Cependant, envisagez de traiter les données par blocs pour les très grands ensembles de données.
 
-**Q3 :** Sous quels formats puis-je enregistrer mon classeur ?
-- **UN:** Vous pouvez enregistrer dans plusieurs formats, notamment `.xls`, `.xlsx`et d'autres. Se référer à `SaveFormat` options.
+**Q3: Sous quels formats puis-je enregistrer mon classeur ?**  
+Vous pouvez enregistrer dans plusieurs formats, notamment `.xls`, `.xlsx`et d'autres. Se référer à `SaveFormat` options.
 
-**Q4 :** Existe-t-il un moyen d’automatiser Excel sans installer Microsoft Office ?
-- **UN:** Absolument, Aspose.Cells est conçu pour les environnements de serveur où Office ne peut pas être installé.
+**Q4: Existe-t-il un moyen d’automatiser Excel sans installer Microsoft Office ?**  
+Absolument, Aspose.Cells est conçu pour les environnements de serveur où Office ne peut pas être installé.
 
-**Q5 :** Comment résoudre les erreurs courantes liées aux chemins de fichiers ?
-- **UN:** Assurez-vous que vos chemins de répertoire sont corrects et accessibles. Utilisez `Path.Combine` pour construire des chemins fiables.
+**Q5: Comment résoudre les erreurs courantes liées aux chemins de fichiers ?**  
+Assurez-vous que vos chemins de répertoire sont corrects et accessibles. Utilisez `Path.Combine` pour construire des chemins fiables.
 
 ## Ressources
 

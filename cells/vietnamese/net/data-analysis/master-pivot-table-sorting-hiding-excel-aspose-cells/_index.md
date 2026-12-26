@@ -162,20 +162,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng bổ su
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể sắp xếp các cột trong bảng trục không?**
-- Có, logic tương tự áp dụng cho việc sắp xếp các cột bằng cách sử dụng `ColumnFields` tài sản.
+**Câu hỏi 1: Tôi có thể sắp xếp các cột trong bảng trục không?**  
+Có, logic tương tự áp dụng cho việc sắp xếp các cột bằng cách sử dụng `ColumnFields` tài sản.
 
-**Câu hỏi 2: Làm thế nào để đảm bảo khả năng tương thích với các phiên bản Excel khác nhau?**
-- Aspose.Cells hỗ trợ nhiều định dạng Excel. Luôn kiểm tra với tài liệu mới nhất.
+**Câu hỏi 2: Làm thế nào để đảm bảo khả năng tương thích với các phiên bản Excel khác nhau?**  
+Aspose.Cells hỗ trợ nhiều định dạng Excel. Luôn kiểm tra với tài liệu mới nhất.
 
-**Câu hỏi 3: Có giới hạn nào về kích thước của bảng tính không?**
-- Mặc dù hỗ trợ các sổ làm việc lớn, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+**Câu hỏi 3: Có giới hạn nào về kích thước của bảng tính không?**  
+Mặc dù hỗ trợ các sổ làm việc lớn, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
 
-**Câu hỏi 4: Tôi phải làm gì nếu gặp lỗi trong khi sắp xếp hoặc ẩn hàng?**
-- Kiểm tra các vấn đề thường gặp như chỉ mục trường không chính xác hoặc kiểu dữ liệu không khớp với định dạng mong đợi.
+**Câu hỏi 4: Tôi phải làm gì nếu gặp lỗi trong khi sắp xếp hoặc ẩn hàng?**  
+Kiểm tra các vấn đề thường gặp như chỉ mục trường không chính xác hoặc kiểu dữ liệu không khớp với định dạng mong đợi.
 
-**Câu hỏi 5: Tôi phải xử lý các tập dữ liệu động có số lượng hàng thay đổi thường xuyên như thế nào?**
-- Sử dụng xử lý lỗi mạnh mẽ và kiểm tra xác thực để điều chỉnh mã của bạn theo các điều kiện động.
+**Câu hỏi 5: Tôi phải xử lý các tập dữ liệu động có số lượng hàng thay đổi thường xuyên như thế nào?**  
+Sử dụng xử lý lỗi mạnh mẽ và kiểm tra xác thực để điều chỉnh mã của bạn theo các điều kiện động.
 
 ## Tài nguyên
 

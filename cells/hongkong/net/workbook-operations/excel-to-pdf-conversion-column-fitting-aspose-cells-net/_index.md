@@ -114,20 +114,21 @@ book.Save(OutputDir + "/" + pdfFileName, saveOptions);
 嘗試在 `PdfSaveOptions` 根據您的需求自訂輸出。
 
 ## 常見問題部分
-**問題 1：如果我遇到許可錯誤怎麼辦？**
-- 確保您已正確設定許可證文件。如果需要，下載臨時許可證 [這裡](https://purchase。aspose.com/temporary-license/).
 
-**Q2：此流程能有效處理大型 Excel 檔案嗎？**
-- 是的，但效能可能會根據系統資源而有所不同。考慮在轉換之前優化您的工作簿。
+**如果我遇到許可錯誤怎麼辦？**  
+確保您已正確設定許可證文件。如果需要，下載臨時許可證 [這裡](https://purchase。aspose.com/temporary-license/).
 
-**Q3：如何進一步修改輸出 PDF 的外觀？**
-- 探索其他房產 `PdfSaveOptions` 用於設定頁邊距和方向等進階自訂。
+**此流程能有效處理大型 Excel 檔案嗎？**  
+是的，但效能可能會根據系統資源而有所不同。考慮在轉換之前優化您的工作簿。
 
-**問題 4：是否可以只將特定工作表轉換為 PDF？**
-- 是的，您可以在儲存之前透過工作簿的工作表集合存取來選擇特定的工作表。
+**如何進一步修改輸出 PDF 的外觀？**  
+探索其他房產 `PdfSaveOptions` 用於設定頁邊距和方向等進階自訂。
 
-**問題5：在哪裡可以找到有關 Aspose.Cells 功能的更詳細文件？**
-- 訪問 [Aspose.Cells文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和 API 參考。
+**是否可以只將特定工作表轉換為 PDF？**  
+是的，您可以在儲存之前透過工作簿的工作表集合存取來選擇特定的工作表。
+
+**在哪裡可以找到有關 Aspose.Cells 功能的更詳細文件？**  
+訪問 [Aspose.Cells文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 - **文件**：探索所有功能和方法 [Aspose.Cells文檔](https://reference。aspose.com/cells/net/).

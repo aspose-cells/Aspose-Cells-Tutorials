@@ -180,14 +180,14 @@ Pour une exploration plus approfondie, envisagez de vous plonger dans des foncti
 
 ## Section FAQ
 
-**Q1 : Comment configurer une licence temporaire pour Aspose.Cells ?**
-- Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) et demander une licence temporaire.
+**Q1: Comment configurer une licence temporaire pour Aspose.Cells ?**  
+Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) et demander une licence temporaire.
 
-**Q2 : Quelle est la configuration système requise pour utiliser Aspose.Cells avec Java ?**
-- Une version JDK compatible et un IDE comme IntelliJ IDEA ou Eclipse.
+**Q2: Quelle est la configuration système requise pour utiliser Aspose.Cells avec Java ?**  
+Une version JDK compatible et un IDE comme IntelliJ IDEA ou Eclipse.
 
-**Q3 : Puis-je utiliser Aspose.Cells pour manipuler d’autres formats de fichiers en plus d’Excel ?**
-- Oui, Aspose.Cells prend en charge divers formats, notamment CSV, PDF, etc.
+**Q3: Puis-je utiliser Aspose.Cells pour manipuler d’autres formats de fichiers en plus d’Excel ?**  
+Oui, Aspose.Cells prend en charge divers formats, notamment CSV, PDF, etc.
 
-**Q4 : Que se passe-t-il si mon ensemble de données est trop volumineux pour la mémoire de la JVM ?**
-- Envisagez d’utiliser des techniques telles que le streaming de données ou l’optimisation de votre code.
+**Q4: Que se passe-t-il si mon ensemble de données est trop volumineux pour la mémoire de la JVM ?**  
+Envisagez d’utiliser des techniques telles que le streaming de données ou l’optimisation de votre code.

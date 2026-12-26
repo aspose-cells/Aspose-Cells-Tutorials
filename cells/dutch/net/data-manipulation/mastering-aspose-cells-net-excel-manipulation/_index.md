@@ -144,20 +144,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u mappen instelt en Excel-we
 Klaar om te beginnen? Duik vandaag nog in de wereld van geautomatiseerd bestandsbeheer met Aspose.Cells voor .NET!
 
 ## FAQ-sectie
-**1. Hoe installeer ik Aspose.Cells voor .NET?**
-- Gebruik de NuGet-pakketbeheerder of .NET CLI zoals beschreven in het installatiegedeelte.
 
-**2. Kan ik Aspose.Cells zonder licentie gebruiken?**
-- Ja, u kunt het met beperkingen gebruiken tijdens de gratis proefperiode.
+**1. Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de NuGet-pakketbeheerder of .NET CLI zoals beschreven in het installatiegedeelte.
 
-**3. Welke formaten ondersteunt Aspose.Cells?**
-- Het ondersteunt verschillende Excel-formaten, zoals XLS, XLSX en meer.
+**2. Kan ik Aspose.Cells zonder licentie gebruiken?**  
+Ja, u kunt het met beperkingen gebruiken tijdens de gratis proefperiode.
 
-**4. Hoe voeg ik afbeeldingen toe aan een Excel-sheet?**
-- Gebruik de `Pictures.Add` methode zoals gedemonstreerd in de gids.
+**3. Welke formaten ondersteunt Aspose.Cells?**  
+Het ondersteunt verschillende Excel-formaten, zoals XLS, XLSX en meer.
 
-**5. Waar kan ik aanvullende leermiddelen vinden?**
-- Bezoek [Aspose's documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
+**4. Hoe voeg ik afbeeldingen toe aan een Excel-sheet?**  
+Gebruik de `Pictures.Add` methode zoals gedemonstreerd in de gids.
+
+**5. Waar kan ik aanvullende leermiddelen vinden?**  
+Bezoek [Aspose's documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

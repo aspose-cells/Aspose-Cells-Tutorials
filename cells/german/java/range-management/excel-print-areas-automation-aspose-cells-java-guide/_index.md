@@ -154,20 +154,21 @@ Sie beherrschen nun das Festlegen von Druckbereichen in Excel mit Aspose.Cells f
 Sind Sie bereit, Ihre Automatisierungskompetenzen auf die nächste Stufe zu heben? Versuchen Sie noch heute, diese Lösungen in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-**F1: Kann ich mit Aspose.Cells Java mehrere Druckbereiche in einem einzelnen Arbeitsblatt festlegen?**
-- A1: Ja, Sie können mehrere Druckbereiche definieren, indem Sie diese nacheinander mit unterschiedlichen Bereichen festlegen.
 
-**F2: Ist es möglich, die Druckeinstellungen speziell für Diagramme anzupassen?**
-- A2: Während der Schwerpunkt auf Arbeitsblättern liegt, ermöglicht Aspose.Cells die Feinabstimmung von Diagrammelementen durch `PageSetup`.
+**F1: Kann ich mit Aspose.Cells Java mehrere Druckbereiche in einem einzelnen Arbeitsblatt festlegen?**  
+Ja, Sie können mehrere Druckbereiche definieren, indem Sie diese nacheinander mit unterschiedlichen Bereichen festlegen.
 
-**F3: Wie verarbeite ich große Datensätze effizient, wenn ich Aspose.Cells verwende?**
-- A3: Laden Sie Daten in Blöcken und verwenden Sie Speicherverwaltungspraktiken wie das Entsorgen von Objekten nach der Verwendung.
+**F2: Ist es möglich, die Druckeinstellungen speziell für Diagramme anzupassen?**  
+Während der Schwerpunkt auf Arbeitsblättern liegt, ermöglicht Aspose.Cells die Feinabstimmung von Diagrammelementen durch `PageSetup`.
 
-**F4: Kann Aspose.Cells für plattformübergreifende Java-Anwendungen verwendet werden?**
-- A4: Absolut. Aspose.Cells ist plattformunabhängig und daher ideal für unterschiedliche Umgebungen.
+**F3: Wie verarbeite ich große Datensätze effizient, wenn ich Aspose.Cells verwende?**  
+Laden Sie Daten in Blöcken und verwenden Sie Speicherverwaltungspraktiken wie das Entsorgen von Objekten nach der Verwendung.
 
-**F5: Was passiert, wenn ich versuche, einen Druckbereich außerhalb des Bereichs des aktuellen Arbeitsblatts festzulegen?**
-- A5: Der Vorgang schlägt fehl. Stellen Sie daher sicher, dass Ihre angegebenen Bereiche innerhalb der vorhandenen Datengrenzen liegen.
+**F4: Kann Aspose.Cells für plattformübergreifende Java-Anwendungen verwendet werden?**  
+Absolut. Aspose.Cells ist plattformunabhängig und daher ideal für unterschiedliche Umgebungen.
+
+**F5: Was passiert, wenn ich versuche, einen Druckbereich außerhalb des Bereichs des aktuellen Arbeitsblatts festzulegen?**  
+Der Vorgang schlägt fehl. Stellen Sie daher sicher, dass Ihre angegebenen Bereiche innerhalb der vorhandenen Datengrenzen liegen.
 
 ## Ressourcen
 Weitere Informationen und Unterstützung finden Sie in den folgenden Ressourcen:

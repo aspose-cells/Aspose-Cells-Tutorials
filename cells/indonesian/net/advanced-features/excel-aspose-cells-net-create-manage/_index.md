@@ -114,16 +114,22 @@ Saat menangani file Excel berukuran besar:
 Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat dan mengelola file Excel menggunakan Aspose.Cells untuk .NET. Keterampilan ini penting untuk mengotomatiskan dan menyederhanakan tugas-tugas terkait Excel. Untuk lebih meningkatkan keahlian Anda, jelajahi fitur-fitur tambahan Aspose.Cells seperti kalkulasi rumus dan pembuatan bagan.
 Langkah selanjutnya termasuk bereksperimen dengan manipulasi data yang lebih kompleks atau mengintegrasikan Aspose.Cells ke dalam proyek yang lebih besar untuk memanfaatkan kemampuannya sepenuhnya.
 ## GYIK szekció
-**Q1: Dapatkah saya menggunakan Aspose.Cells untuk file Excel .xls dan .xlsx?**
-- Ya, Aspose.Cells mendukung kedua format dengan lancar.
-**Q2: Apakah ada batasan jumlah lembar kerja dalam file Excel dengan Aspose.Cells?**
-- Pustaka dapat menangani sejumlah besar lembar kerja secara efisien; namun, batasan praktis bergantung pada sumber daya sistem.
-**Q3: Bagaimana cara menangani kesalahan saat menyimpan file?**
-- Terapkan blok try-catch untuk mengelola pengecualian selama operasi file.
-**Q4: Apa keuntungan menggunakan Aspose.Cells dibandingkan pustaka Excel bawaan?**
-- Aspose.Cells menawarkan serangkaian fitur yang lebih kaya, kinerja yang lebih baik, dan kompatibilitas lintas-platform.
-**Q5: Dapatkah saya mengedit file Excel yang ada tanpa menulis ulang dari awal?**
-- Tentu saja! Anda dapat membuka buku kerja yang sudah ada dan mengubah isinya secara langsung.
+
+**Q1: Dapatkah saya menggunakan Aspose.Cells untuk file Excel .xls dan .xlsx?**  
+Ya, Aspose.Cells mendukung kedua format dengan lancar.
+
+**Q2: Apakah ada batasan jumlah lembar kerja dalam file Excel dengan Aspose.Cells?**  
+Pustaka dapat menangani sejumlah besar lembar kerja secara efisien; namun, batasan praktis bergantung pada sumber daya sistem.
+
+**Q3: Bagaimana cara menangani kesalahan saat menyimpan file?**  
+Terapkan blok try-catch untuk mengelola pengecualian selama operasi file.
+
+**Q4: Apa keuntungan menggunakan Aspose.Cells dibandingkan pustaka Excel bawaan?**  
+Aspose.Cells menawarkan serangkaian fitur yang lebih kaya, kinerja yang lebih baik, dan kompatibilitas lintas-platform.
+
+**Q5: Dapatkah saya mengedit file Excel yang ada tanpa menulis ulang dari awal?**  
+Tentu saja! Anda dapat membuka buku kerja yang sudah ada dan mengubah isinya secara langsung.
+
 ## Erőforrás
 További információ az Aspose.Cells for .NET-ről:
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

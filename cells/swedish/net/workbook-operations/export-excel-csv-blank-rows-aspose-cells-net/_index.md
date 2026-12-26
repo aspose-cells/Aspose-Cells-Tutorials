@@ -102,20 +102,21 @@ Vid det här laget borde du förstå hur man använder Aspose.Cells för .NET f�
 För att ytterligare förbättra dina färdigheter, utforska andra funktioner som erbjuds av Aspose.Cells eller integrera det med mer komplexa system. Experimentera med olika konfigurationer!
 
 ## Vanliga frågor (H2)
-**F1: Kan jag använda Aspose.Cells gratis?**
-- A1: Ja, du kan börja med en gratis provperiod och senare välja en tillfällig eller fullständig licens.
 
-**F2: Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-- A2: Använda prestandaoptimeringstekniker specifika för .NET, såsom minneshanteringsstrategier som tillhandahålls av Aspose.
+**F1: Kan jag använda Aspose.Cells gratis?**  
+Ja, du kan börja med en gratis provperiod och senare välja en tillfällig eller fullständig licens.
 
-**F3: Finns det begränsningar i CSV-formatet när man använder Aspose.Cells?**
-- A3: Även om Aspose.Cells stöder en mängd olika funktioner, kanske vissa Excel-funktioner inte översätts direkt till CSV på grund av dess enklare natur.
+**F2: Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Använda prestandaoptimeringstekniker specifika för .NET, såsom minneshanteringsstrategier som tillhandahålls av Aspose.
 
-**F4: Vilka andra format kan jag exportera till med Aspose.Cells?**
-- A4: Förutom CSV kan du exportera till PDF, HTML och olika bildformat för bredare kompatibilitet.
+**F3: Finns det begränsningar i CSV-formatet när man använder Aspose.Cells?**  
+Även om Aspose.Cells stöder en mängd olika funktioner, kanske vissa Excel-funktioner inte översätts direkt till CSV på grund av dess enklare natur.
 
-**F5: Hur åtgärdar jag fel under sparprocessen?**
-- A5: Kontrollera filsökvägarna, säkerställ korrekt licensering och se Asposes dokumentation för felsökningsguider.
+**F4: Vilka andra format kan jag exportera till med Aspose.Cells?**  
+Förutom CSV kan du exportera till PDF, HTML och olika bildformat för bredare kompatibilitet.
+
+**F5: Hur åtgärdar jag fel under sparprocessen?**  
+Kontrollera filsökvägarna, säkerställ korrekt licensering och se Asposes dokumentation för felsökningsguider.
 
 ## Resurser
 - [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

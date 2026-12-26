@@ -155,20 +155,20 @@ Incentivamos você a implementar essas soluções em seus projetos. Explore o [D
 
 ## Seção de perguntas frequentes
 
-**1. O que é Aspose.Cells para .NET?**
-- É uma biblioteca que permite aos desenvolvedores trabalhar com arquivos do Excel programaticamente, oferecendo funcionalidades como leitura, escrita e manipulação de planilhas.
+**1. O que é Aspose.Cells para .NET?**  
+É uma biblioteca que permite aos desenvolvedores trabalhar com arquivos do Excel programaticamente, oferecendo funcionalidades como leitura, escrita e manipulação de planilhas.
 
-**2. Posso usar o Aspose.Cells sem uma licença?**
-- Sim, no modo de teste, mas pode haver limitações no número de planilhas ou linhas processadas.
+**2. Posso usar o Aspose.Cells sem uma licença?**  
+Sim, no modo de teste, mas pode haver limitações no número de planilhas ou linhas processadas.
 
-**3. Como lidar com várias planilhas com senhas diferentes?**
-- Itere por cada planilha usando `Worksheets` coleta e verifica senhas individualmente, conforme mostrado acima.
+**3. Como lidar com várias planilhas com senhas diferentes?**  
+Itere por cada planilha usando `Worksheets` coleta e verifica senhas individualmente, conforme mostrado acima.
 
-**4. E se a verificação da senha falhar?**
-- Certifique-se de que a senha esteja correta e verifique novamente as configurações de proteção no seu arquivo Excel.
+**4. E se a verificação da senha falhar?**  
+Certifique-se de que a senha esteja correta e verifique novamente as configurações de proteção no seu arquivo Excel.
 
-**5. Posso usar o Aspose.Cells para plataformas não .NET?**
-- Embora este tutorial se concentre no .NET, o Aspose fornece bibliotecas para Java, Python e outras linguagens.
+**5. Posso usar o Aspose.Cells para plataformas não .NET?**  
+Embora este tutorial se concentre no .NET, o Aspose fornece bibliotecas para Java, Python e outras linguagens.
 
 ## Recursos
 

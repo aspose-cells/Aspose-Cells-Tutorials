@@ -141,20 +141,21 @@ Hai imparato come automatizzare la modifica degli stili denominati in Excel util
 Esplora altre funzionalità di Aspose.Cells, come la creazione di grafici o la gestione di complesse manipolazioni di dati, per migliorare ulteriormente le tue applicazioni. Prova a implementare questa soluzione oggi stesso e scopri come può semplificare le tue attività relative a Excel!
 
 ## Sezione FAQ
-**1. Qual è la versione minima del JDK richiesta per utilizzare Aspose.Cells?**
-- È necessario JDK 8 o versione successiva.
 
-**2. Posso modificare gli stili nei file Excel senza aprirli manualmente?**
-- Sì, Aspose.Cells consente modifiche programmatiche direttamente all'interno delle applicazioni Java.
+**1. Qual è la versione minima del JDK richiesta per utilizzare Aspose.Cells?**  
+È necessario JDK 8 o versione successiva.
 
-**3. Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**
-- Utilizzare tecniche efficienti di gestione dei dati e prendere in considerazione le migliori pratiche di gestione della memoria.
+**2. Posso modificare gli stili nei file Excel senza aprirli manualmente?**  
+Sì, Aspose.Cells consente modifiche programmatiche direttamente all'interno delle applicazioni Java.
 
-**4. Quale codice di formato numerico dovrei usare per i valori di valuta in Excel utilizzando Aspose.Cells?**
-- Per la valuta in dollari USA, è possibile utilizzare il codice formato predefinito `9` (per esempio, `$#,##0.00`).
+**3. Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizzare tecniche efficienti di gestione dei dati e prendere in considerazione le migliori pratiche di gestione della memoria.
 
-**5. Esiste un modo per provare Aspose.Cells senza acquistarlo immediatamente?**
-- Sì, scarica una licenza di prova gratuita o ottieni una licenza temporanea per la valutazione.
+**4. Quale codice di formato numerico dovrei usare per i valori di valuta in Excel utilizzando Aspose.Cells?**  
+Per la valuta in dollari USA, è possibile utilizzare il codice formato predefinito `9` (per esempio, `$#,##0.00`).
+
+**5. Esiste un modo per provare Aspose.Cells senza acquistarlo immediatamente?**  
+Sì, scarica una licenza di prova gratuita o ottieni una licenza temporanea per la valutazione.
 
 ## Risorse
 Scopri di più con queste risorse:

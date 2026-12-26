@@ -213,8 +213,8 @@ for (int j = 0; j < workbook.Worksheets.Count; j++)
 **ไตรมาสที่ 4:** ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับฟีเจอร์ Aspose.Cells ได้จากที่ใด
 [เอกสารประกอบ Aspose](https://reference.aspose.com/cells/net/)
 
-**คำถามที่ 5:** มีตัวเลือกการสนับสนุนอะไรบ้างหากฉันประสบปัญหา?
-- เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) หรือติดต่อทีมสนับสนุนของพวกเขา
+**คำถามที่ 1: มีตัวเลือกการสนับสนุนอะไรบ้างหากฉันประสบปัญหา?**  
+เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) หรือติดต่อทีมสนับสนุนของพวกเขา
 
 ## ทรัพยากร
 - **เอกสารประกอบ**- [เอกสารอ้างอิง Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

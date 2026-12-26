@@ -124,20 +124,21 @@ When working with large Excel files:
 By following this tutorial, you've learned how to convert Excel files into PDFs using Aspose.Cells for .NET with enhanced image quality through resampling. This capability is invaluable in maintaining professional document standards across various applications. Explore other features of Aspose.Cells or integrate it into larger projects for comprehensive data management solutions.
 
 ## FAQ Section
-**Q1: How do I handle large Excel files during conversion?**
-- Consider splitting the workbook into smaller sections before converting or increasing system resources temporarily.
 
-**Q2: Can I adjust image quality settings dynamically based on content type?**
-- Yes, modify `PdfSaveOptions` according to specific needs in your application logic.
+**Q1: How do I handle large Excel files during conversion?**  
+Consider splitting the workbook into smaller sections before converting or increasing system resources temporarily.
 
-**Q3: What if the PDF output looks different from the Excel file?**
-- Verify that all visual elements are configured correctly before conversion. Adjust print settings if necessary.
+**Q2: Can I adjust image quality settings dynamically based on content type?**  
+Yes, modify `PdfSaveOptions` according to specific needs in your application logic.
 
-**Q4: Is it possible to automate this process for multiple files?**
-- Absolutely, you can create a batch script using C# loops or other automation tools.
+**Q3: What if the PDF output looks different from the Excel file?**  
+Verify that all visual elements are configured correctly before conversion. Adjust print settings if necessary.
 
-**Q5: Where can I find more examples of Aspose.Cells usage?**
-- Visit the official documentation and community forums for additional resources and support.
+**Q4: Is it possible to automate this process for multiple files?**  
+Absolutely, you can create a batch script using C# loops or other automation tools.
+
+**Q5: Where can I find more examples of Aspose.Cells usage?**  
+Visit the official documentation and community forums for additional resources and support.
 
 ## Resources
 - **Documentation:** [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)

@@ -110,20 +110,21 @@ foreach (ThreadedComment comment in threadedComments)
 現在，您應該清楚地了解如何使用 Aspose.Cells for .NET 讀取 Excel 中的執行緒註解。此功能可簡化您的工作流程並提高協作效率。為了進一步探索，請考慮深入了解 Aspose.Cells 提供的其他功能或將其與資料庫或 Web 應用程式等其他系統整合。
 
 ## 常見問題部分
-**問題 1：Excel 中的執行緒註解是什麼？**
-- 線程評論允許用戶參與單一單元格的討論，從而提供一種有組織的方式來追蹤回饋和建議。
 
-**問題2：如何安裝 Aspose.Cells for .NET？**
-- 使用 .NET CLI 或套件管理器進行安裝，如上所示。您也可以從以下位置下載 [Aspose 的發佈頁面](https://releases。aspose.com/cells/net/).
+**Excel 中的執行緒註解是什麼？**  
+線程評論允許用戶參與單一單元格的討論，從而提供一種有組織的方式來追蹤回饋和建議。
 
-**問題3：我需要許可證才能使用 Aspose.Cells 嗎？**
-- 可以免費試用，但要獲得不受限制的完整功能，您需要臨時或購買許可證。
+**如何安裝 Aspose.Cells for .NET？**  
+使用 .NET CLI 或套件管理器進行安裝，如上所示。您也可以從以下位置下載 [Aspose 的發佈頁面](https://releases。aspose.com/cells/net/).
 
-**Q4：我可以同時讀取多個單元格的評論嗎？**
-- 是的，透過迭代所需的單元格範圍並為每個單元格獲取線程註釋。
+**我需要許可證才能使用 Aspose.Cells 嗎？**  
+可以免費試用，但要獲得不受限制的完整功能，您需要臨時或購買許可證。
 
-**Q5：使用 Aspose.Cells 讀取 Excel 檔案時常見問題有哪些？**
-- 確保檔案路徑正確並妥善處理異常，以管理工作表或註釋可能不存在的情況。
+**我可以同時讀取多個單元格的評論嗎？**  
+是的，透過迭代所需的單元格範圍並為每個單元格獲取線程註釋。
+
+**使用 Aspose.Cells 讀取 Excel 檔案時常見問題有哪些？**  
+確保檔案路徑正確並妥善處理異常，以管理工作表或註釋可能不存在的情況。
 
 ## 資源
 - **文件:** [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)

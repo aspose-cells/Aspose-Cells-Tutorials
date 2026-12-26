@@ -136,20 +136,20 @@ Die nächsten Schritte umfassen die Erkundung erweiterter Funktionen von Aspose.
 
 ## FAQ-Bereich
 
-**F1: Wie verarbeite ich große CSV-Dateien mit Aspose.Cells?**
-- Verwenden `LoadFilter` um nur die notwendigen Daten zu laden und so den Speicherverbrauch zu reduzieren.
+**F1: Wie verarbeite ich große CSV-Dateien mit Aspose.Cells?**  
+Verwenden `LoadFilter` um nur die notwendigen Daten zu laden und so den Speicherverbrauch zu reduzieren.
 
-**F2: Kann ich die Trennzeicheneinstellungen für verschiedene CSV-Formate anpassen?**
-- Ja, stellen Sie die `Separator` Eigentum in `TxtLoadOptions`.
+**F2: Kann ich die Trennzeicheneinstellungen für verschiedene CSV-Formate anpassen?**  
+Ja, stellen Sie die `Separator` Eigentum in `TxtLoadOptions`.
 
-**F3: Was ist, wenn meine CSV-Datei gemischte Trennzeichen enthält?**
-- Standardisieren Sie Ihr CSV-Format oder verarbeiten Sie es vor dem Laden vor.
+**F3: Was ist, wenn meine CSV-Datei gemischte Trennzeichen enthält?**  
+Standardisieren Sie Ihr CSV-Format oder verarbeiten Sie es vor dem Laden vor.
 
-**F4: Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**
-- Besuchen [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
+**F4: Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**  
+Besuchen [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 
-**F5: Wo finde ich weitere Beispiele und Dokumentation?**
-- Entdecken Sie die offizielle [Aspose-Dokumentation](https://reference.aspose.com/cells/net/).
+**F5: Wo finde ich weitere Beispiele und Dokumentation?**  
+Entdecken Sie die offizielle [Aspose-Dokumentation](https://reference.aspose.com/cells/net/).
 
 ## Ressourcen
 

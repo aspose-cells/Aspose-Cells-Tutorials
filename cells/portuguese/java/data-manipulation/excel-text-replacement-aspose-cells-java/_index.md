@@ -100,16 +100,22 @@ Aproveitando `Aspose.Cells for Java`, você pode automatizar a substituição de
 - Experimente diferentes cenários de busca e substituição
 Tome uma atitude hoje mesmo e experimente a solução para otimizar suas tarefas do Excel!
 ## Seção de perguntas frequentes
-**Q1:** Como lidar com a diferenciação de maiúsculas e minúsculas na substituição de texto?
-- **UM:** Ajustar `opts` configurações para incluir `setCaseSensitive(true)` se necessário.
-**Q2:** Posso substituir várias strings diferentes de uma só vez?
-- **UM:** Implemente loops separados para cada string ou personalize a lógica para lidar com múltiplas substituições em uma única passagem.
-**T3:** O que devo fazer se meu arquivo do Excel for muito grande?
-- **UM:** Considere dividir seu arquivo em seções menores ou otimizar as configurações de memória em Java.
-**T4:** Existe uma maneira de visualizar as alterações antes de salvar?
-- **UM:** Usar `workbook.save("temp.xlsx")` para salvar uma cópia temporária e revisá-la manualmente.
-**Q5:** Como aplico esse recurso em várias planilhas?
-- **UM:** Repita as planilhas da pasta de trabalho e aplique a lógica de pesquisa e substituição individualmente.
+
+**Como lidar com a diferenciação de maiúsculas e minúsculas na substituição de texto?**  
+Ajustar `opts` configurações para incluir `setCaseSensitive(true)` se necessário.
+
+**Posso substituir várias strings diferentes de uma só vez?**  
+Implemente loops separados para cada string ou personalize a lógica para lidar com múltiplas substituições em uma única passagem.
+
+**O que devo fazer se meu arquivo do Excel for muito grande?**  
+Considere dividir seu arquivo em seções menores ou otimizar as configurações de memória em Java.
+
+**Existe uma maneira de visualizar as alterações antes de salvar?**  
+Usar `workbook.save("temp.xlsx")` para salvar uma cópia temporária e revisá-la manualmente.
+
+**Como aplico esse recurso em várias planilhas?**  
+Repita as planilhas da pasta de trabalho e aplique a lógica de pesquisa e substituição individualmente.
+
 ## Recursos
 Para mais exploração:
 - [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -139,20 +139,20 @@ Pronto para ir mais longe? Mergulhe em [Documentação do Aspose](https://refere
 
 ## Seção de perguntas frequentes
 
-**P1: Posso usar o Aspose.Cells em ambientes não .NET?**
-- R1: Sim, a Aspose fornece bibliotecas para Java, C++, Python, entre outras. Confira [Documentação Aspose](https://reference.aspose.com/cells/net/) para mais detalhes.
+**Posso usar o Aspose.Cells em ambientes não .NET?**  
+Sim, a Aspose fornece bibliotecas para Java, C++, Python, entre outras. Confira [Documentação Aspose](https://reference.aspose.com/cells/net/) para mais detalhes.
 
-**P2: Quais são os problemas comuns ao estilizar fogões?**
-- A2: Certifique-se de que os atributos de estilo estejam definidos corretamente e sejam aplicáveis usando `StyleFlag`.
+**Quais são os problemas comuns ao estilizar fogões?**  
+Certifique-se de que os atributos de estilo estejam definidos corretamente e sejam aplicáveis usando `StyleFlag`.
 
-**T3: Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**
-- A3: Use APIs de streaming fornecidas pela Aspose para gerenciar o uso de memória.
+**Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**  
+Use APIs de streaming fornecidas pela Aspose para gerenciar o uso de memória.
 
-**T4: Existe uma maneira de aplicar formatação condicional?**
-- R4: Sim, o Aspose.Cells suporta formatos condicionais complexos. Consulte a documentação para obter exemplos.
+**Existe uma maneira de aplicar formatação condicional?**  
+Sim, o Aspose.Cells suporta formatos condicionais complexos. Consulte a documentação para obter exemplos.
 
-**P5: Posso integrar o Aspose.Cells com serviços de nuvem?**
-- A5: Com certeza! Explore [APIs do Aspose Cloud](https://products.aspose.cloud/cells/family/) para integração perfeita.
+**Posso integrar o Aspose.Cells com serviços de nuvem?**  
+Com certeza! Explore [APIs do Aspose Cloud](https://products.aspose.cloud/cells/family/) para integração perfeita.
 
 ## Recursos
 

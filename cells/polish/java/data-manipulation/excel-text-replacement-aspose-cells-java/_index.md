@@ -100,16 +100,22 @@ Wykorzystując `Aspose.Cells for Java`, możesz zautomatyzować zamianę tekstu 
 - Eksperymentuj z różnymi scenariuszami wyszukiwania i zamiany
 Zacznij działać już dziś, wypróbowując rozwiązanie usprawniające zadania w programie Excel!
 ## Sekcja FAQ
-**Pytanie 1:** Jak obsługiwać rozróżnianie wielkości liter podczas zamiany tekstu?
-- **A:** Regulować `opts` ustawienia do uwzględnienia `setCaseSensitive(true)` jeśli to konieczne.
-**Pytanie 2:** Czy mogę wymienić kilka różnych strun jednocześnie?
-- **A:** Zaimplementuj osobne pętle dla każdego ciągu znaków lub dostosuj logikę tak, aby obsługiwała wiele zamian w jednym przebiegu.
-**Pytanie 3:** Co zrobić, jeśli mój plik Excel jest za duży?
-- **A:** Rozważ podzielenie pliku na mniejsze sekcje lub zoptymalizowanie ustawień pamięci w Javie.
-**Pytanie 4:** Czy istnieje możliwość podglądu zmian przed ich zapisaniem?
-- **A:** Używać `workbook.save("temp.xlsx")` aby zapisać tymczasową kopię i przejrzeć ją ręcznie.
-**Pytanie 5:** Jak zastosować tę funkcję w wielu arkuszach?
-- **A:** Przejrzyj arkusze skoroszytu i zastosuj logikę wyszukiwania i zamiany indywidualnie.
+
+**Pytanie 1: Jak obsługiwać rozróżnianie wielkości liter podczas zamiany tekstu?**  
+Regulować `opts` ustawienia do uwzględnienia `setCaseSensitive(true)` jeśli to konieczne.
+
+**Pytanie 2: Czy mogę wymienić kilka różnych strun jednocześnie?**  
+Zaimplementuj osobne pętle dla każdego ciągu znaków lub dostosuj logikę tak, aby obsługiwała wiele zamian w jednym przebiegu.
+
+**Pytanie 3: Co zrobić, jeśli mój plik Excel jest za duży?**  
+Rozważ podzielenie pliku na mniejsze sekcje lub zoptymalizowanie ustawień pamięci w Javie.
+
+**Pytanie 4: Czy istnieje możliwość podglądu zmian przed ich zapisaniem?**  
+Używać `workbook.save("temp.xlsx")` aby zapisać tymczasową kopię i przejrzeć ją ręcznie.
+
+**Pytanie 5: Jak zastosować tę funkcję w wielu arkuszach?**  
+Przejrzyj arkusze skoroszytu i zastosuj logikę wyszukiwania i zamiany indywidualnie.
+
 ## Zasoby
 W celu dalszych eksploracji:
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

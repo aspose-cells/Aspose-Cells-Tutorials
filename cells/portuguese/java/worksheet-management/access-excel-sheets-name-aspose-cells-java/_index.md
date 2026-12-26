@@ -119,20 +119,21 @@ Seguindo este guia, você aprendeu como acessar planilhas específicas em arquiv
 Experimente diferentes operações de planilha para aprimorar seus aplicativos e explorar outras funcionalidades oferecidas pelo Aspose.Cells.
 
 ## Seção de perguntas frequentes
-**1. Como instalo o Aspose.Cells em um projeto não Maven?**
-- Baixe os arquivos JAR diretamente do [Página de downloads do Aspose](https://releases.aspose.com/cells/java/) e adicioná-los ao caminho de construção do seu projeto.
 
-**2. Posso usar Aspose.Cells com Java 8?**
-- Sim, é compatível com Java 8 e versões mais recentes.
+**1. Como instalo o Aspose.Cells em um projeto não Maven?**  
+Baixe os arquivos JAR diretamente do [Página de downloads do Aspose](https://releases.aspose.com/cells/java/) e adicioná-los ao caminho de construção do seu projeto.
 
-**3. E se o nome da minha planilha contiver espaços ou caracteres especiais?**
-- Certifique-se de que o nome da planilha no código corresponda exatamente, incluindo espaços ou caracteres especiais.
+**2. Posso usar Aspose.Cells com Java 8?**  
+Sim, é compatível com Java 8 e versões mais recentes.
 
-**4. Como lidar com arquivos grandes do Excel de forma eficiente?**
-- Use os recursos do Aspose.Cells, como carregamento seletivo, para trabalhar apenas com partes necessárias da pasta de trabalho por vez.
+**3. E se o nome da minha planilha contiver espaços ou caracteres especiais?**  
+Certifique-se de que o nome da planilha no código corresponda exatamente, incluindo espaços ou caracteres especiais.
 
-**5. Há suporte para diferentes formatos do Excel (por exemplo, .xlsx, .xls)?**
-- Sim, o Aspose.Cells suporta vários formatos de arquivo do Excel, incluindo .xls e .xlsx.
+**4. Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Use os recursos do Aspose.Cells, como carregamento seletivo, para trabalhar apenas com partes necessárias da pasta de trabalho por vez.
+
+**5. Há suporte para diferentes formatos do Excel (por exemplo, .xlsx, .xls)?**  
+Sim, o Aspose.Cells suporta vários formatos de arquivo do Excel, incluindo .xls e .xlsx.
 
 ## Recursos
 Para obter informações e documentação mais detalhadas:

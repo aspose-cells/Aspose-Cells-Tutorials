@@ -191,14 +191,14 @@ Gotowy na udoskonalenie swoich umiejętności integracji Java i Excel? Spróbuj 
 
 ## Sekcja FAQ
 
-**Pytanie 1:** Jak obsługiwać wyjątki podczas korzystania z Aspose.Cells?
-- **A1:** Użyj bloków try-catch wokół krytycznych operacji. Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) dla określonych typów wyjątków.
+**Pytanie 1: Jak obsługiwać wyjątki podczas korzystania z Aspose.Cells?**  
+Użyj bloków try-catch wokół krytycznych operacji. Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) dla określonych typów wyjątków.
 
-**Pytanie 2:** Czy mogę używać Aspose.Cells za darmo?
-- **A2:** Tak, pobierz bezpłatną wersję próbną ze strony [Strona bezpłatnej wersji próbnej](https://releases.aspose.com/cells/java/). Aby korzystać z usługi bez ograniczeń przez dłuższy czas, należy rozważyć nabycie licencji tymczasowej lub pełnej.
+**Pytanie 2: Czy mogę używać Aspose.Cells za darmo?**  
+Tak, pobierz bezpłatną wersję próbną ze strony [Strona bezpłatnej wersji próbnej](https://releases.aspose.com/cells/java/). Aby korzystać z usługi bez ograniczeń przez dłuższy czas, należy rozważyć nabycie licencji tymczasowej lub pełnej.
 
-**Pytanie 3:** Jakie są najczęstsze problemy występujące podczas integrowania Javy z Aspose.Cells?
-- **A3:** Typowe problemy obejmują nieprawidłowe wersje zależności i nieprawidłowo skonfigurowane licencje. Upewnij się, że `pom.xml` Lub `build.gradle` pliki są poprawnie skonfigurowane.
+**Pytanie 3: Jakie są najczęstsze problemy występujące podczas integrowania Javy z Aspose.Cells?**  
+Typowe problemy obejmują nieprawidłowe wersje zależności i nieprawidłowo skonfigurowane licencje. Upewnij się, że `pom.xml` Lub `build.gradle` pliki są poprawnie skonfigurowane.
 
-**Pytanie 4:** Jak dostosować dane wyjściowe w programie Excel za pomocą Aspose.Cells?
-- **A4:** Użyj opcji stylizacji komórek udostępnianych przez Aspose.Cells do formatowania liczb, tekstu i innych elementów.
+**Pytanie 4: Jak dostosować dane wyjściowe w programie Excel za pomocą Aspose.Cells?**  
+Użyj opcji stylizacji komórek udostępnianych przez Aspose.Cells do formatowania liczb, tekstu i innych elementów.

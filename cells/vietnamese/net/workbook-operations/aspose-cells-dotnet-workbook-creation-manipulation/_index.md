@@ -138,20 +138,21 @@ Tối ưu hóa hiệu suất là chìa khóa khi xử lý dữ liệu lớn:
 Bằng cách làm theo hướng dẫn này, bạn đã học cách khai thác sức mạnh của Aspose.Cells cho .NET để tạo và thao tác sổ làm việc Excel một cách liền mạch. Khám phá thêm bằng cách tìm hiểu sâu hơn về các tính năng bổ sung như tạo biểu đồ hoặc bảng trục. Để biết thêm chi tiết, hãy xem [Tài liệu chính thức của Aspose](https://reference.aspose.com/cells/net/).
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Cách tốt nhất để xử lý các tập dữ liệu lớn trong Aspose.Cells là gì?**
-- Sử dụng cấu trúc dữ liệu hiệu quả và loại bỏ các đối tượng kịp thời.
 
-**Câu hỏi 2: Tôi có thể sử dụng Aspose.Cells cho .NET với các giải pháp lưu trữ đám mây không?**
-- Có, tích hợp với nhiều API khác nhau để đọc/ghi trực tiếp từ/vào các dịch vụ đám mây.
+**Câu hỏi 1: Cách tốt nhất để xử lý các tập dữ liệu lớn trong Aspose.Cells là gì?**  
+Sử dụng cấu trúc dữ liệu hiệu quả và loại bỏ các đối tượng kịp thời.
 
-**Câu hỏi 3: Làm thế nào để áp dụng kiểu cho ô bằng Aspose.Cells?**
-- Sử dụng `Style` thuộc tính trên các đối tượng ô để tùy chỉnh phông chữ và màu sắc.
+**Câu hỏi 2: Tôi có thể sử dụng Aspose.Cells cho .NET với các giải pháp lưu trữ đám mây không?**  
+Có, tích hợp với nhiều API khác nhau để đọc/ghi trực tiếp từ/vào các dịch vụ đám mây.
 
-**Câu hỏi 4: Có hạn chế nào khi tạo sổ làm việc theo chương trình không?**
-- Mặc dù rất rộng rãi, một số chức năng phức tạp của Excel có thể yêu cầu phải điều chỉnh thủ công.
+**Câu hỏi 3: Làm thế nào để áp dụng kiểu cho ô bằng Aspose.Cells?**  
+Sử dụng `Style` thuộc tính trên các đối tượng ô để tùy chỉnh phông chữ và màu sắc.
 
-**Câu hỏi 5: Tôi phải làm gì nếu thao tác trên bảng tính của tôi không thành công?**
-- Triển khai xử lý lỗi mạnh mẽ bằng cách sử dụng khối try-catch như đã trình bày ở trên.
+**Câu hỏi 4: Có hạn chế nào khi tạo sổ làm việc theo chương trình không?**  
+Mặc dù rất rộng rãi, một số chức năng phức tạp của Excel có thể yêu cầu phải điều chỉnh thủ công.
+
+**Câu hỏi 5: Tôi phải làm gì nếu thao tác trên bảng tính của tôi không thành công?**  
+Triển khai xử lý lỗi mạnh mẽ bằng cách sử dụng khối try-catch như đã trình bày ở trên.
 
 ## Tài nguyên
 Khám phá thêm với các tài nguyên sau:

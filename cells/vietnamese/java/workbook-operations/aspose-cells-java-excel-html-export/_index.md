@@ -146,20 +146,21 @@ Trong hướng dẫn này, bạn đã học cách khai thác sức mạnh của 
 - Hãy thử tích hợp giải pháp này với các hệ thống dựa trên Java khác để nâng cao khả năng.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để cập nhật phiên bản Aspose.Cells của tôi trong Maven?**
-- Cập nhật `<version>` gắn thẻ vào `pom.xml` tệp có số phiên bản mới nhất từ Aspose.
 
-**Câu hỏi 2: Tôi có thể xuất tệp Excel sang các định dạng khác ngoài HTML bằng Aspose.Cells không?**
-- Có, Aspose.Cells hỗ trợ nhiều tùy chọn xuất khác nhau bao gồm PDF, CSV và nhiều hơn nữa. Hãy xem [tài liệu](https://reference.aspose.com/cells/java/) để biết thêm chi tiết.
+**Câu hỏi 1: Làm thế nào để cập nhật phiên bản Aspose.Cells của tôi trong Maven?**  
+Cập nhật `<version>` gắn thẻ vào `pom.xml` tệp có số phiên bản mới nhất từ Aspose.
 
-**Câu hỏi 3: Nếu sổ làm việc của tôi chứa nhiều trang tính thì sao? Tôi phải xử lý chúng như thế nào?**
-- Bạn có thể lặp lại `wb.getWorksheets().getCount()` để truy cập vào từng bảng tính riêng lẻ.
+**Câu hỏi 2: Tôi có thể xuất tệp Excel sang các định dạng khác ngoài HTML bằng Aspose.Cells không?**  
+Có, Aspose.Cells hỗ trợ nhiều tùy chọn xuất khác nhau bao gồm PDF, CSV và nhiều hơn nữa. Hãy xem [tài liệu](https://reference.aspose.com/cells/java/) để biết thêm chi tiết.
 
-**Câu hỏi 4: Có yêu cầu cấp phép nào khi sử dụng Aspose.Cells trong sản xuất không?**
-- Có, mặc dù bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời, nhưng cần có giấy phép thương mại để sử dụng sản xuất. Thông tin thêm [đây](https://purchase.aspose.com/buy).
+**Câu hỏi 3: Nếu sổ làm việc của tôi chứa nhiều trang tính thì sao? Tôi phải xử lý chúng như thế nào?**  
+Bạn có thể lặp lại `wb.getWorksheets().getCount()` để truy cập vào từng bảng tính riêng lẻ.
 
-**Câu hỏi 5: Làm thế nào để xử lý các tập dữ liệu lớn mà không gặp phải vấn đề về bộ nhớ?**
-- Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả của Java và xử lý dữ liệu thành các phần có thể quản lý được.
+**Câu hỏi 4: Có yêu cầu cấp phép nào khi sử dụng Aspose.Cells trong sản xuất không?**  
+Có, mặc dù bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời, nhưng cần có giấy phép thương mại để sử dụng sản xuất. Thông tin thêm [đây](https://purchase.aspose.com/buy).
+
+**Câu hỏi 5: Làm thế nào để xử lý các tập dữ liệu lớn mà không gặp phải vấn đề về bộ nhớ?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả của Java và xử lý dữ liệu thành các phần có thể quản lý được.
 
 ## Tài nguyên
 - **Tài liệu:** Tìm hiểu thêm tại [Trang web tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/).

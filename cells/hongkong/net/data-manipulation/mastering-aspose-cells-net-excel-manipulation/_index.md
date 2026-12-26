@@ -144,20 +144,21 @@ workbook.Save(outputPath);
 準備好開始了嗎？立即使用 Aspose.Cells for .NET 進入自動化文件管理的世界！
 
 ## 常見問題部分
-**1. 如何安裝 Aspose.Cells for .NET？**
-- 使用 NuGet 套件管理器或 .NET CLI，如設定部分所示。
 
-**2. 我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-- 是的，您可以在免費試用期間有限制地使用它。
+**1. 如何安裝 Aspose.Cells for .NET？**  
+使用 NuGet 套件管理器或 .NET CLI，如設定部分所示。
 
-**3. Aspose.Cells 支援哪些格式？**
-- 它支援各種 Excel 格式，如 XLS、XLSX 等。
+**2. 我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，您可以在免費試用期間有限制地使用它。
 
-**4. 如何將影像新增至 Excel 工作表？**
-- 使用 `Pictures.Add` 方法如指南所示。
+**3. Aspose.Cells 支援哪些格式？**  
+它支援各種 Excel 格式，如 XLS、XLSX 等。
 
-**5. 在哪裡可以找到額外的學習資源？**
-- 訪問 [Aspose 的文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和範例。
+**4. 如何將影像新增至 Excel 工作表？**  
+使用 `Pictures.Add` 方法如指南所示。
+
+**5. 在哪裡可以找到額外的學習資源？**  
+訪問 [Aspose 的文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和範例。
 
 ## 資源
 - **文件**： [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)

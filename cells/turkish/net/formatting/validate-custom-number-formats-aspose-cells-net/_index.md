@@ -151,20 +151,20 @@ Formül hesaplamaları veya grafik oluşturma gibi diğer Aspose.Cells işlevler
 
 ## SSS Bölümü
 
-**1. Etkinleştirmezsem ne olur? `CheckCustomNumberFormat`?**
-- Bu ayar etkinleştirilmediğinde, geçersiz biçimler istisnaları tetikleyemeyebilir ve bu da olası veri tutarsızlıklarına yol açabilir.
+**1. Etkinleştirmezsem ne olur? `CheckCustomNumberFormat`?**  
+Bu ayar etkinleştirilmediğinde, geçersiz biçimler istisnaları tetikleyemeyebilir ve bu da olası veri tutarsızlıklarına yol açabilir.
 
-**2. Aspose.Cells'i ücretsiz kullanabilir miyim?**
-- Evet, değerlendirme amaçlı sınırlı işlevlere sahip bir deneme sürümü mevcuttur.
+**2. Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, değerlendirme amaçlı sınırlı işlevlere sahip bir deneme sürümü mevcuttur.
 
-**3. Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-- Mümkün olduğunda verimli bellek yönetimi uygulamalarını kullanın ve verileri daha küçük parçalar halinde işleyin.
+**3. Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Mümkün olduğunda verimli bellek yönetimi uygulamalarını kullanın ve verileri daha küçük parçalar halinde işleyin.
 
-**4. Aspose.Cells'i diğer kütüphanelere göre kullanmanın avantajları nelerdir?**
-- Aspose.Cells, gelişmiş Excel özellikleri, güçlü performans ve kapsamlı belgeler için kapsamlı destek sunar.
+**4. Aspose.Cells'i diğer kütüphanelere göre kullanmanın avantajları nelerdir?**  
+Aspose.Cells, gelişmiş Excel özellikleri, güçlü performans ve kapsamlı belgeler için kapsamlı destek sunar.
 
-**5. Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-- Ziyaret edin [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve örnekler için.
+**5. Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

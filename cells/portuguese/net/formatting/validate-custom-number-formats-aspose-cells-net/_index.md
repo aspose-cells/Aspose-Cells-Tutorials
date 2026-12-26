@@ -151,20 +151,20 @@ Experimente implementar a solução em seus projetos hoje mesmo e veja como o As
 
 ## Seção de perguntas frequentes
 
-**1. O que acontece se eu não habilitar `CheckCustomNumberFormat`?**
-- Sem essa configuração habilitada, formatos inválidos podem não acionar exceções, levando a possíveis inconsistências de dados.
+**1. O que acontece se eu não habilitar `CheckCustomNumberFormat`?**  
+Sem essa configuração habilitada, formatos inválidos podem não acionar exceções, levando a possíveis inconsistências de dados.
 
-**2. Posso usar o Aspose.Cells gratuitamente?**
-- Sim, uma versão de teste está disponível para fins de avaliação com funcionalidades limitadas.
+**2. Posso usar o Aspose.Cells gratuitamente?**  
+Sim, uma versão de teste está disponível para fins de avaliação com funcionalidades limitadas.
 
-**3. Como lidar com arquivos grandes do Excel de forma eficiente?**
-- Use práticas eficientes de gerenciamento de memória e processe dados em pedaços menores sempre que possível.
+**3. Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Use práticas eficientes de gerenciamento de memória e processe dados em pedaços menores sempre que possível.
 
-**4. Quais são os benefícios de usar Aspose.Cells em relação a outras bibliotecas?**
-- O Aspose.Cells oferece amplo suporte para recursos avançados do Excel, desempenho robusto e documentação abrangente.
+**4. Quais são os benefícios de usar Aspose.Cells em relação a outras bibliotecas?**  
+O Aspose.Cells oferece amplo suporte para recursos avançados do Excel, desempenho robusto e documentação abrangente.
 
-**5. Onde posso encontrar mais recursos no Aspose.Cells?**
-- Visite o [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/) para guias e exemplos detalhados.
+**5. Onde posso encontrar mais recursos no Aspose.Cells?**  
+Visite o [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/) para guias e exemplos detalhados.
 
 ## Recursos
 

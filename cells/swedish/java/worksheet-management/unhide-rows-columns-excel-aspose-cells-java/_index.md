@@ -209,17 +209,17 @@ Nästa steg inkluderar att utforska fler funktioner i Aspose.Cells och integrera
 
 ## FAQ-sektion
 
-**F1: Vilka är förutsättningarna för att använda Aspose.Cells i mitt projekt?**
-- Du behöver Java installerat på din maskin, tillsammans med Maven- eller Gradle-inställningar för beroendehantering.
+**F1: Vilka är förutsättningarna för att använda Aspose.Cells i mitt projekt?**  
+Du behöver Java installerat på din maskin, tillsammans med Maven- eller Gradle-inställningar för beroendehantering.
 
-**F2: Hur hanterar jag flera kalkylblad när jag visar rader/kolumner?**
-- Använd en loop för att iterera över alla kalkylblad om du vill tillämpa ändringar på flera ark.
+**F2: Hur hanterar jag flera kalkylblad när jag visar rader/kolumner?**  
+Använd en loop för att iterera över alla kalkylblad om du vill tillämpa ändringar på flera ark.
 
-**F3: Kan jag anpassa radhöjder och kolumnbredder ytterligare?**
-- Ja, Aspose.Cells tillhandahåller metoder för att dynamiskt justera dimensioner baserat på innehåll.
+**F3: Kan jag anpassa radhöjder och kolumnbredder ytterligare?**  
+Ja, Aspose.Cells tillhandahåller metoder för att dynamiskt justera dimensioner baserat på innehåll.
 
-**F4: Vilka är begränsningarna med att använda Aspose.Cells för Java?**
-- Även om den är mycket kapabel kan den ha prestandabegränsningar med extremt stora Excel-filer.
+**F4: Vilka är begränsningarna med att använda Aspose.Cells för Java?**  
+Även om den är mycket kapabel kan den ha prestandabegränsningar med extremt stora Excel-filer.
 
-**F5: Hur kan jag felsöka vanliga problem när jag arbetar med Aspose.Cells?**
-- Hänvisa till deras [dokumentation](https://reference.aspose.com/cells/java) och communityforum för stöd.
+**F5: Hur kan jag felsöka vanliga problem när jag arbetar med Aspose.Cells?**  
+Hänvisa till deras [dokumentation](https://reference.aspose.com/cells/java) och communityforum för stöd.

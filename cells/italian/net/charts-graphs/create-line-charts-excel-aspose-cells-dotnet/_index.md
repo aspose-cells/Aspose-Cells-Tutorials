@@ -173,20 +173,20 @@ Pronti a iniziare a implementarlo nei vostri progetti? Approfondite la documenta
 
 ## Sezione FAQ
 
-**D1: Come faccio a installare Aspose.Cells per .NET?**
-- Utilizza NuGet Package Manager o i comandi .NET CLI per aggiungere Aspose.Cells al tuo progetto.
+**D1: Come faccio a installare Aspose.Cells per .NET?**  
+Utilizza NuGet Package Manager o i comandi .NET CLI per aggiungere Aspose.Cells al tuo progetto.
 
-**D2: Posso usare Aspose.Cells senza licenza?**
-- Sì, ma incontrerai delle limitazioni. Valuta la possibilità di richiedere una licenza temporanea per l'accesso completo durante lo sviluppo.
+**D2: Posso usare Aspose.Cells senza licenza?**  
+Sì, ma incontrerai delle limitazioni. Valuta la possibilità di richiedere una licenza temporanea per l'accesso completo durante lo sviluppo.
 
-**D3: Quali tipi di grafici può creare Aspose.Cells?**
-- Supporta vari tipi di grafici, come quelli a torta, a barre, a linee, a dispersione, ecc., con ampie opzioni di personalizzazione.
+**D3: Quali tipi di grafici può creare Aspose.Cells?**  
+Supporta vari tipi di grafici, come quelli a torta, a barre, a linee, a dispersione, ecc., con ampie opzioni di personalizzazione.
 
-**D4: Come posso personalizzare l'aspetto dei miei grafici?**
-- Utilizzare proprietà come `Chart.Style`, `PlotArea.Area.ForegroundColor`e impostazioni dei marcatori dati per personalizzare i grafici.
+**D4: Come posso personalizzare l'aspetto dei miei grafici?**  
+Utilizzare proprietà come `Chart.Style`, `PlotArea.Area.ForegroundColor`e impostazioni dei marcatori dati per personalizzare i grafici.
 
-**D5: Quali sono alcuni problemi comuni quando si utilizza Aspose.Cells per la creazione di grafici?**
-- Problemi comuni includono riferimenti errati agli intervalli di dati o configurazioni errate degli stili. Assicurarsi che tutti gli intervalli e gli stili siano impostati correttamente nel codice.
+**D5: Quali sono alcuni problemi comuni quando si utilizza Aspose.Cells per la creazione di grafici?**  
+Problemi comuni includono riferimenti errati agli intervalli di dati o configurazioni errate degli stili. Assicurarsi che tutti gli intervalli e gli stili siano impostati correttamente nel codice.
 
 ## Risorse
 

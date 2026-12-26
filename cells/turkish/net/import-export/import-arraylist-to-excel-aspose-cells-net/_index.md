@@ -138,20 +138,20 @@ Yeni becerilerinizi test etmeye hazır mısınız? Bu çözümü bir sonraki pro
 
 ## SSS Bölümü (H2)
 
-**S1: Diğer koleksiyon türlerini içe aktarabilir miyim? `ArrayList` Aspose.Cells'i mi kullanıyorsunuz?**
-- **A**: Evet, Aspose.Cells çeşitli koleksiyon türlerini destekler: `List<T>`, diziler ve daha fazlası. Belirli yöntemler için belgelere bakın.
+**S1: Diğer koleksiyon türlerini içe aktarabilir miyim? `ArrayList` Aspose.Cells'i mi kullanıyorsunuz?**  
+**A**: Evet, Aspose.Cells çeşitli koleksiyon türlerini destekler: `List<T>`, diziler ve daha fazlası. Belirli yöntemler için belgelere bakın.
 
-**S2: Excel dosyam hedef çalışma sayfasında zaten veri içeriyorsa ne olur?**
-- **A**: : `ImportArrayList` yöntemi, belirttiğiniz satır ve sütundan başlayarak mevcut verilerin üzerine yazacaktır.
+**S2: Excel dosyam hedef çalışma sayfasında zaten veri içeriyorsa ne olur?**  
+**A**: : `ImportArrayList` yöntemi, belirttiğiniz satır ve sütundan başlayarak mevcut verilerin üzerine yazacaktır.
 
-**S3: Bir dosyayı içe aktarırken boş değerleri nasıl işlerim? `ArrayList`?**
-- **A**: Boş değerler boş hücreler olarak içe aktarılır. Gerekirse boş değerleri varsayılan bir değerle değiştirmek için listenizi önceden işleyerek bunu yönetebilirsiniz.
+**S3: Bir dosyayı içe aktarırken boş değerleri nasıl işlerim? `ArrayList`?**  
+**A**: Boş değerler boş hücreler olarak içe aktarılır. Gerekirse boş değerleri varsayılan bir değerle değiştirmek için listenizi önceden işleyerek bunu yönetebilirsiniz.
 
-**S4: Verileri dikey yerine yatay olarak içe aktarabilir miyim?**
-- **A**: Evet, son parametreyi ayarlayın `ImportArrayList` ile `false`.
+**S4: Verileri dikey yerine yatay olarak içe aktarabilir miyim?**  
+**A**: Evet, son parametreyi ayarlayın `ImportArrayList` ile `false`.
 
-**S5: .NET uygulamalarında Aspose.Cells'i kullanmak için en iyi uygulamalar nelerdir?**
-- **A**: İşiniz bittiğinde nesneleri elden çıkarmak gibi bellek yönetimi tekniklerini kullanın ve kütüphane içindeki performans ayarlama seçeneklerini keşfedin.
+**S5: .NET uygulamalarında Aspose.Cells'i kullanmak için en iyi uygulamalar nelerdir?**  
+**A**: İşiniz bittiğinde nesneleri elden çıkarmak gibi bellek yönetimi tekniklerini kullanın ve kütüphane içindeki performans ayarlama seçeneklerini keşfedin.
 
 ## Kaynaklar
 

@@ -139,20 +139,21 @@ Artık Aspose.Cells for .NET kullanarak Excel çalışma sayfalarını SVG'ye na
 Denemeye hazır mısınız? Şuraya gidin: [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Daha detaylı rehberler ve eğitimler için!
 
 ## SSS Bölümü (H2)
-**S1: Birden fazla çalışma sayfasını tek seferde ayrı SVG dosyalarına dönüştürebilir miyim?**
-- Evet, yineleme yapabilirsiniz `Worksheets` bir çalışma kitabı koleksiyonu oluşturun ve her birini ayrı bir SVG dosyası olarak kaydedin.
 
-**S2: Bellek sorunlarını önlemek için Aspose.Cells for .NET ile büyük Excel dosyalarını nasıl işleyebilirim?**
-- Artık ihtiyaç duyulmayan nesnelerden kurtulmak için akış tabanlı işlemeyi kullanmayı veya kodunuzu optimize etmeyi düşünün.
+**S1: Birden fazla çalışma sayfasını tek seferde ayrı SVG dosyalarına dönüştürebilir miyim?**  
+Evet, yineleme yapabilirsiniz `Worksheets` bir çalışma kitabı koleksiyonu oluşturun ve her birini ayrı bir SVG dosyası olarak kaydedin.
 
-**S3: Aspose.Cells'den SVG çıktısını özelleştirmek mümkün mü?**
-- Kesinlikle. Kaydetmeden önce görüntü kalitesi ve boyutlar gibi işleme seçeneklerini ayarlayabilirsiniz.
+**S2: Bellek sorunlarını önlemek için Aspose.Cells for .NET ile büyük Excel dosyalarını nasıl işleyebilirim?**  
+Artık ihtiyaç duyulmayan nesnelerden kurtulmak için akış tabanlı işlemeyi kullanmayı veya kodunuzu optimize etmeyi düşünün.
 
-**S4: Geliştirme sırasında lisanslama hatalarıyla karşılaşırsam ne olur?**
-- Lisans dosyanızın proje dizininize doğru şekilde yerleştirildiğinden emin olun veya kullandığınız deneme/geçici lisansın geçerliliğini kontrol edin.
+**S3: Aspose.Cells'den SVG çıktısını özelleştirmek mümkün mü?**  
+Kesinlikle. Kaydetmeden önce görüntü kalitesi ve boyutlar gibi işleme seçeneklerini ayarlayabilirsiniz.
 
-**S5: Aspose.Cells for .NET karmaşık formüller içeren Excel dosyalarını işleyebilir mi?**
-- Evet, dönüştürme işlemleri sırasında formül sonuçlarını hesaplayabilir ve koruyabilir.
+**S4: Geliştirme sırasında lisanslama hatalarıyla karşılaşırsam ne olur?**  
+Lisans dosyanızın proje dizininize doğru şekilde yerleştirildiğinden emin olun veya kullandığınız deneme/geçici lisansın geçerliliğini kontrol edin.
+
+**S5: Aspose.Cells for .NET karmaşık formüller içeren Excel dosyalarını işleyebilir mi?**  
+Evet, dönüştürme işlemleri sırasında formül sonuçlarını hesaplayabilir ve koruyabilir.
 
 ## Kaynaklar
 Daha fazla bilgi için:

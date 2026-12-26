@@ -143,20 +143,20 @@ Try implementing what you've learned by creating a styled workbook tailored to y
 
 ## FAQ Section
 
-**Q1: How do I install Aspose.Cells for Java?**
-- Use Maven or Gradle to add the dependency, as detailed in the prerequisites section.
+**Q1: How do I install Aspose.Cells for Java?**  
+Use Maven or Gradle to add the dependency, as detailed in the prerequisites section.
 
-**Q2: Can I use this library with other programming languages?**
-- Yes, Aspose offers similar libraries for .NET, C++, and more. Check their documentation.
+**Q2: Can I use this library with other programming languages?**  
+Yes, Aspose offers similar libraries for .NET, C++, and more. Check their documentation.
 
-**Q3: What are some common issues when styling cells?**
-- Ensure styles are applied after setting cell values to prevent overwriting changes.
+**Q3: What are some common issues when styling cells?**  
+Ensure styles are applied after setting cell values to prevent overwriting changes.
 
-**Q4: How can I automate Excel reports with Java?**
-- Leverage Aspose.Cells to read data from databases or APIs, style it, and output to Excel.
+**Q4: How can I automate Excel reports with Java?**  
+Leverage Aspose.Cells to read data from databases or APIs, style it, and output to Excel.
 
-**Q5: Where can I find more advanced features of Aspose.Cells?**
-- Visit the official [Aspose documentation](https://reference.aspose.com/cells/java/) for detailed guides and API references.
+**Q5: Where can I find more advanced features of Aspose.Cells?**  
+Visit the official [Aspose documentation](https://reference.aspose.com/cells/java/) for detailed guides and API references.
 
 ## Resources
 For further reading and resources, check out:

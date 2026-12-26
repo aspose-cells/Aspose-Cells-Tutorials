@@ -102,20 +102,21 @@ Artık, boş satır ayırıcılarını koruyarak Excel dosyalarını CSV olarak 
 Becerilerinizi daha da geliştirmek için Aspose.Cells tarafından sunulan diğer özellikleri keşfedin veya daha karmaşık sistemlerle entegre edin. Farklı yapılandırmaları deneyin!
 
 ## SSS Bölümü (H2)
-**S1: Aspose.Cells'i ücretsiz kullanabilir miyim?**
-- C1: Evet, ücretsiz denemeyle başlayabilir ve daha sonra geçici veya tam lisansı tercih edebilirsiniz.
 
-**S2: Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-- C2: Aspose tarafından sağlanan bellek yönetimi stratejileri gibi .NET'e özgü performans optimizasyon tekniklerini kullanın.
+**S1: Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir ve daha sonra geçici veya tam lisansı tercih edebilirsiniz.
 
-**S3: Aspose.Cells kullanırken CSV formatında sınırlamalar var mı?**
-- C3: Aspose.Cells çok çeşitli özellikleri desteklese de, daha basit yapısı nedeniyle bazı Excel işlevleri doğrudan CSV'ye çevrilemeyebilir.
+**S2: Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Aspose tarafından sağlanan bellek yönetimi stratejileri gibi .NET'e özgü performans optimizasyon tekniklerini kullanın.
 
-**S4: Aspose.Cells kullanarak hangi diğer formatlara aktarım yapabilirim?**
-- C4: CSV'nin yanı sıra daha geniş uyumluluk için PDF, HTML ve çeşitli resim formatlarına da aktarabilirsiniz.
+**S3: Aspose.Cells kullanırken CSV formatında sınırlamalar var mı?**  
+Aspose.Cells çok çeşitli özellikleri desteklese de, daha basit yapısı nedeniyle bazı Excel işlevleri doğrudan CSV'ye çevrilemeyebilir.
 
-**S5: Kaydetme işlemi sırasında oluşan hataları nasıl çözebilirim?**
-- C5: Dosya yollarını kontrol edin, uygun lisanslamayı sağlayın ve sorun giderme kılavuzları için Aspose'un belgelerine bakın.
+**S4: Aspose.Cells kullanarak hangi diğer formatlara aktarım yapabilirim?**  
+CSV'nin yanı sıra daha geniş uyumluluk için PDF, HTML ve çeşitli resim formatlarına da aktarabilirsiniz.
+
+**S5: Kaydetme işlemi sırasında oluşan hataları nasıl çözebilirim?**  
+Dosya yollarını kontrol edin, uygun lisanslamayı sağlayın ve sorun giderme kılavuzları için Aspose'un belgelerine bakın.
 
 ## Kaynaklar
 - [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

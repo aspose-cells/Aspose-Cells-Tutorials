@@ -147,20 +147,20 @@ Aprendió a exportar un libro de Excel como archivo HTML con líneas de cuadríc
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Puedo exportar una hoja de trabajo específica en lugar de un libro de trabajo completo?**
-- Sí, acceda a la hoja de trabajo deseada utilizando `wb.Worksheets[index]` y guárdelo como HTML.
+**P1: ¿Puedo exportar una hoja de trabajo específica en lugar de un libro de trabajo completo?**  
+Sí, acceda a la hoja de trabajo deseada utilizando `wb.Worksheets[index]` y guárdelo como HTML.
 
-**P2: ¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-- Considere optimizar sus estructuras de datos o dividir las tareas para administrar la memoria de manera eficiente.
+**P2: ¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Considere optimizar sus estructuras de datos o dividir las tareas para administrar la memoria de manera eficiente.
 
-**P3: ¿Existe un límite en la cantidad de líneas de cuadrícula que se pueden exportar?**
-- No, Aspose.Cells maneja cualquier configuración de línea de cuadrícula sin problemas en la exportación HTML.
+**P3: ¿Existe un límite en la cantidad de líneas de cuadrícula que se pueden exportar?**  
+No, Aspose.Cells maneja cualquier configuración de línea de cuadrícula sin problemas en la exportación HTML.
 
-**P4: ¿Puedo personalizar cómo aparecen las celdas en el HTML exportado?**
-- Sí, explora opciones adicionales en `HtmlSaveOptions` para un estilo y formato personalizados.
+**P4: ¿Puedo personalizar cómo aparecen las celdas en el HTML exportado?**  
+Sí, explora opciones adicionales en `HtmlSaveOptions` para un estilo y formato personalizados.
 
-**P5: ¿Cómo puedo solucionar problemas con la exportación a HTML?**
-- Verifique el estado de su licencia, asegúrese de que las rutas de archivo sean correctas y consulte los foros de Aspose para obtener soluciones comunes.
+**P5: ¿Cómo puedo solucionar problemas con la exportación a HTML?**  
+Verifique el estado de su licencia, asegúrese de que las rutas de archivo sean correctas y consulte los foros de Aspose para obtener soluciones comunes.
 
 ## Recursos
 

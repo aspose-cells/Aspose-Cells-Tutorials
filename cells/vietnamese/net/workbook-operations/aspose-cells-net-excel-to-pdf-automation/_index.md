@@ -144,20 +144,20 @@ Bây giờ bạn đã trang bị cho mình các kỹ năng để tự động h�
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể sử dụng Aspose.Cells trong ứng dụng web không?**
-- **MỘT:** Có, Aspose.Cells đủ linh hoạt cho cả ứng dụng máy tính để bàn và web.
+**Câu hỏi 1: Tôi có thể sử dụng Aspose.Cells trong ứng dụng web không?**  
+Có, Aspose.Cells đủ linh hoạt cho cả ứng dụng máy tính để bàn và web.
 
-**Câu hỏi 2: Tôi phải xử lý lỗi trong quá trình tính toán bảng tính như thế nào?**
-- **MỘT:** Triển khai logic xử lý lỗi để phát hiện ngoại lệ và giải quyết các vấn đề tính toán cụ thể.
+**Câu hỏi 2: Tôi phải xử lý lỗi trong quá trình tính toán bảng tính như thế nào?**  
+Triển khai logic xử lý lỗi để phát hiện ngoại lệ và giải quyết các vấn đề tính toán cụ thể.
 
-**Câu hỏi 3: Có thể tùy chỉnh thêm đầu ra PDF không?**
-- **MỘT:** Có, Aspose.Cells cung cấp các tùy chọn tùy chỉnh mở rộng cho định dạng và bố cục PDF thông qua `PdfSaveOptions`.
+**Câu hỏi 3: Có thể tùy chỉnh thêm đầu ra PDF không?**  
+Có, Aspose.Cells cung cấp các tùy chọn tùy chỉnh mở rộng cho định dạng và bố cục PDF thông qua `PdfSaveOptions`.
 
-**Câu hỏi 4: Tôi phải làm sao nếu gặp phải sự cố về hiệu suất khi xử lý các tệp Excel lớn?**
-- **MỘT:** Hãy cân nhắc việc tối ưu hóa công thức Excel hoặc xử lý tệp theo từng đợt nhỏ hơn.
+**Câu hỏi 4: Tôi phải làm sao nếu gặp phải sự cố về hiệu suất khi xử lý các tệp Excel lớn?**  
+Hãy cân nhắc việc tối ưu hóa công thức Excel hoặc xử lý tệp theo từng đợt nhỏ hơn.
 
-**Câu hỏi 5: Tôi có thể tìm thêm ví dụ nâng cao về cách sử dụng Aspose.Cells ở đâu?**
-- **MỘT:** Các [Tài liệu Aspose](https://reference.aspose.com/cells/net/) là một nguồn tài nguyên tuyệt vời để khám phá các chức năng bổ sung và các mẫu mã.
+**Câu hỏi 5: Tôi có thể tìm thêm ví dụ nâng cao về cách sử dụng Aspose.Cells ở đâu?**  
+Các [Tài liệu Aspose](https://reference.aspose.com/cells/net/) là một nguồn tài nguyên tuyệt vời để khám phá các chức năng bổ sung và các mẫu mã.
 
 ## Tài nguyên
 

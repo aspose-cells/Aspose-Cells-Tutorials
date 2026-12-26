@@ -110,20 +110,21 @@ Untuk mengoptimalkan kinerja Aspose.Cells:
 Sekarang, Anda seharusnya sudah memiliki pemahaman yang jelas tentang cara membaca komentar berulir di Excel menggunakan Aspose.Cells untuk .NET. Kemampuan ini dapat memperlancar alur kerja Anda dan meningkatkan efisiensi kolaborasi. Untuk eksplorasi lebih lanjut, pertimbangkan untuk mempelajari fitur lain yang ditawarkan oleh Aspose.Cells atau mengintegrasikannya dengan sistem lain seperti basis data atau aplikasi web.
 
 ## GYIK szekció
-**Q1: Apa itu komentar berulir di Excel?**
-- Komentar berulir memungkinkan pengguna terlibat dalam diskusi pada satu sel, menyediakan cara terorganisasi untuk melacak umpan balik dan saran.
 
-**Q2: Bagaimana cara menginstal Aspose.Cells untuk .NET?**
-- Instal menggunakan .NET CLI atau Package Manager seperti yang ditunjukkan di atas. Anda juga dapat mengunduhnya dari [Az Aspose kiadási oldala](https://releases.aspose.com/cells/net/).
+**Q1: Apa itu komentar berulir di Excel?**  
+Komentar berulir memungkinkan pengguna terlibat dalam diskusi pada satu sel, menyediakan cara terorganisasi untuk melacak umpan balik dan saran.
 
-**Q3: Apakah saya memerlukan lisensi untuk menggunakan Aspose.Cells?**
-- Uji coba gratis tersedia, tetapi untuk fungsionalitas penuh tanpa batasan, Anda memerlukan lisensi sementara atau yang dibeli.
+**Q2: Bagaimana cara menginstal Aspose.Cells untuk .NET?**  
+Instal menggunakan .NET CLI atau Package Manager seperti yang ditunjukkan di atas. Anda juga dapat mengunduhnya dari [Az Aspose kiadási oldala](https://releases.aspose.com/cells/net/).
 
-**Q4: Dapatkah saya membaca komentar dari beberapa sel secara bersamaan?**
-- Ya, dengan mengulangi rentang sel yang diinginkan dan mengambil komentar berulir untuk masing-masing sel.
+**Q3: Apakah saya memerlukan lisensi untuk menggunakan Aspose.Cells?**  
+Uji coba gratis tersedia, tetapi untuk fungsionalitas penuh tanpa batasan, Anda memerlukan lisensi sementara atau yang dibeli.
 
-**Q5: Apa saja masalah umum saat membaca file Excel dengan Aspose.Cells?**
-- Pastikan jalur berkas sudah benar dan tangani pengecualian dengan baik untuk mengelola skenario di mana lembar kerja atau komentar mungkin tidak ada.
+**Q4: Dapatkah saya membaca komentar dari beberapa sel secara bersamaan?**  
+Ya, dengan mengulangi rentang sel yang diinginkan dan mengambil komentar berulir untuk masing-masing sel.
+
+**Q5: Apa saja masalah umum saat membaca file Excel dengan Aspose.Cells?**  
+Pastikan jalur berkas sudah benar dan tangani pengecualian dengan baik untuk mengelola skenario di mana lembar kerja atau komentar mungkin tidak ada.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

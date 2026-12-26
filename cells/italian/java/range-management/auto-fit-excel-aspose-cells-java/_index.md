@@ -149,20 +149,20 @@ Come passaggi successivi, valuta la possibilità di esplorare altre funzionalit�
 
 ## Sezione FAQ
 
-**D1: Posso usare Aspose.Cells con Java 11?**
-- Sì, Aspose.Cells supporta tutte le versioni recenti di JDK, inclusa la 11 e successive.
+**D1: Posso usare Aspose.Cells con Java 11?**  
+Sì, Aspose.Cells supporta tutte le versioni recenti di JDK, inclusa la 11 e successive.
 
-**D2: Cosa succede se il mio HTML contiene immagini?**
-- Aspose.Cells gestisce principalmente dati testuali. Per codice HTML complesso, si consiglia di pre-elaborare il contenuto per estrarne solo il testo.
+**D2: Cosa succede se il mio HTML contiene immagini?**  
+Aspose.Cells gestisce principalmente dati testuali. Per codice HTML complesso, si consiglia di pre-elaborare il contenuto per estrarne solo il testo.
 
-**D3: Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**
-- Utilizzare le impostazioni di ottimizzazione della memoria disponibili nella libreria per gestire in modo efficace l'utilizzo delle risorse.
+**D3: Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizzare le impostazioni di ottimizzazione della memoria disponibili nella libreria per gestire in modo efficace l'utilizzo delle risorse.
 
-**D4: Esiste un limite al numero di righe/colonne che posso adattare automaticamente?**
-- Sebbene non esistano limiti espliciti per righe/colonne, le prestazioni potrebbero peggiorare con tabelle eccessivamente grandi. 
+**D4: Esiste un limite al numero di righe/colonne che posso adattare automaticamente?**  
+Sebbene non esistano limiti espliciti per righe/colonne, le prestazioni potrebbero peggiorare con tabelle eccessivamente grandi. 
 
-**D5: Posso personalizzare ulteriormente l'aspetto delle celle?**
-- Assolutamente sì! Aspose.Cells offre ampie opzioni di stile per font, colori, bordi e altro ancora.
+**D5: Posso personalizzare ulteriormente l'aspetto delle celle?**  
+Assolutamente sì! Aspose.Cells offre ampie opzioni di stile per font, colori, bordi e altro ancora.
 
 ## Risorse
 

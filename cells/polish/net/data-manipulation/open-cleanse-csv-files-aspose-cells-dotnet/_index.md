@@ -136,20 +136,20 @@ Następne kroki obejmują eksplorację bardziej zaawansowanych funkcji Aspose.Ce
 
 ## Sekcja FAQ
 
-**P1: Jak obsługiwać duże pliki CSV za pomocą Aspose.Cells?**
-- Używać `LoadFilter` aby załadować tylko niezbędne dane, redukując wykorzystanie pamięci.
+**P1: Jak obsługiwać duże pliki CSV za pomocą Aspose.Cells?**  
+Używać `LoadFilter` aby załadować tylko niezbędne dane, redukując wykorzystanie pamięci.
 
-**P2: Czy mogę dostosować ustawienia ograniczników dla różnych formatów CSV?**
-- Tak, ustaw `Separator` nieruchomość w `TxtLoadOptions`.
+**P2: Czy mogę dostosować ustawienia ograniczników dla różnych formatów CSV?**  
+Tak, ustaw `Separator` nieruchomość w `TxtLoadOptions`.
 
-**P3: Co zrobić, jeśli w moim pliku CSV występują pomieszane ograniczniki?**
-- Ustandaryzuj format CSV lub przetwórz go wstępnie przed załadowaniem.
+**P3: Co zrobić, jeśli w moim pliku CSV występują pomieszane ograniczniki?**  
+Ustandaryzuj format CSV lub przetwórz go wstępnie przed załadowaniem.
 
-**P4: Jak uzyskać tymczasową licencję na Aspose.Cells?**
-- Odwiedzać [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
+**P4: Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Odwiedzać [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
 
-**P5: Gdzie mogę znaleźć więcej przykładów i dokumentacji?**
-- Odkryj oficjalne [Dokumentacja Aspose](https://reference.aspose.com/cells/net/).
+**P5: Gdzie mogę znaleźć więcej przykładów i dokumentacji?**  
+Odkryj oficjalne [Dokumentacja Aspose](https://reference.aspose.com/cells/net/).
 
 ## Zasoby
 

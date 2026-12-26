@@ -150,20 +150,20 @@ Los próximos pasos incluyen explorar características adicionales de Aspose.Cel
 
 ## Sección de preguntas frecuentes
 
-**1. ¿Cómo manejo diferentes estilos de fuente?**
-- Puedes utilizar `tb.TextOptions.FontName` para establecer un estilo de fuente general aplicable a todos los caracteres si no se requieren fuentes específicas.
+**1. ¿Cómo manejo diferentes estilos de fuente?**  
+Puedes utilizar `tb.TextOptions.FontName` para establecer un estilo de fuente general aplicable a todos los caracteres si no se requieren fuentes específicas.
 
-**2. ¿Puedo aplicar estas configuraciones a varios cuadros de texto?**
-- Sí, iterar sobre el `TextBoxes` colección y aplicar configuraciones de manera similar para cada cuadro.
+**2. ¿Puedo aplicar estas configuraciones a varios cuadros de texto?**  
+Sí, iterar sobre el `TextBoxes` colección y aplicar configuraciones de manera similar para cada cuadro.
 
-**3. ¿Qué pasa si las fuentes que deseo no están disponibles en el sistema?**
-- Utilice fuentes de respaldo especificando un valor predeterminado en la lógica de su aplicación.
+**3. ¿Qué pasa si las fuentes que deseo no están disponibles en el sistema?**  
+Utilice fuentes de respaldo especificando un valor predeterminado en la lógica de su aplicación.
 
-**4. ¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-- Utilice las funciones de transmisión de Aspose.Cells para procesar datos en fragmentos en lugar de cargar archivos completos en la memoria.
+**4. ¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice las funciones de transmisión de Aspose.Cells para procesar datos en fragmentos en lugar de cargar archivos completos en la memoria.
 
-**5. ¿Hay soporte para otros idiomas además de los alfabetos del Lejano Oriente y el latino?**
-- Sí, Aspose.Cells admite una amplia gama de conjuntos de caracteres a través de su manejo integral de Unicode.
+**5. ¿Hay soporte para otros idiomas además de los alfabetos del Lejano Oriente y el latino?**  
+Sí, Aspose.Cells admite una amplia gama de conjuntos de caracteres a través de su manejo integral de Unicode.
 
 ## Recursos
 

@@ -138,20 +138,21 @@ Optimizar el rendimiento es clave cuando se trabaja con datos extensos:
 Siguiendo esta guía, ha aprendido a aprovechar al máximo el potencial de Aspose.Cells para .NET para crear y manipular libros de Excel sin problemas. Explore más a fondo las funciones adicionales, como la creación de gráficos o tablas dinámicas. Para más detalles, consulte [Documentación oficial de Aspose](https://reference.aspose.com/cells/net/).
 
 ## Sección de preguntas frecuentes
-**P1: ¿Cuál es la mejor manera de manejar grandes conjuntos de datos en Aspose.Cells?**
-- Utilice estructuras de datos eficientes y deseche los objetos rápidamente.
 
-**P2: ¿Puedo usar Aspose.Cells para .NET con soluciones de almacenamiento en la nube?**
-- Sí, se integra con varias API para leer/escribir directamente desde/hacia servicios en la nube.
+**P1: ¿Cuál es la mejor manera de manejar grandes conjuntos de datos en Aspose.Cells?**  
+Utilice estructuras de datos eficientes y deseche los objetos rápidamente.
 
-**P3: ¿Cómo aplico estilos a las celdas usando Aspose.Cells?**
-- Utilice el `Style` Propiedad en objetos de celda para personalizar fuentes y colores.
+**P2: ¿Puedo usar Aspose.Cells para .NET con soluciones de almacenamiento en la nube?**  
+Sí, se integra con varias API para leer/escribir directamente desde/hacia servicios en la nube.
 
-**P4: ¿Existen limitaciones en la creación de libros de trabajo mediante programación?**
-- Si bien son extensas, algunas funcionalidades complejas de Excel pueden requerir ajustes manuales.
+**P3: ¿Cómo aplico estilos a las celdas usando Aspose.Cells?**  
+Utilice el `Style` Propiedad en objetos de celda para personalizar fuentes y colores.
 
-**P5: ¿Qué debo hacer si fallan las operaciones de mi libro de trabajo?**
-- Implemente un manejo robusto de errores utilizando bloques try-catch como se muestra arriba.
+**P4: ¿Existen limitaciones en la creación de libros de trabajo mediante programación?**  
+Si bien son extensas, algunas funcionalidades complejas de Excel pueden requerir ajustes manuales.
+
+**P5: ¿Qué debo hacer si fallan las operaciones de mi libro de trabajo?**  
+Implemente un manejo robusto de errores utilizando bloques try-catch como se muestra arriba.
 
 ## Recursos
 Explore más con estos recursos:

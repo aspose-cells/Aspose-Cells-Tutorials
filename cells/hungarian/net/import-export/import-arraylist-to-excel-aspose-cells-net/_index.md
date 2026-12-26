@@ -138,20 +138,20 @@ Készen állsz, hogy próbára tedd az új készségeidet? Próbáld ki ezt a me
 
 ## GYIK szekció (H2)
 
-**1. kérdés: Importálhatok más gyűjteménytípusokat is amellett, hogy `ArrayList` Aspose.Cells használatával?**
-- **Egy**Igen, az Aspose.Cells különféle gyűjteménytípusokat támogat, például `List<T>`, tömbök és egyebek. A konkrét metódusokért lásd a dokumentációt.
+**1. kérdés: Importálhatok más gyűjteménytípusokat is amellett, hogy `ArrayList` Aspose.Cells használatával?**  
+**Egy**Igen, az Aspose.Cells különféle gyűjteménytípusokat támogat, például `List<T>`, tömbök és egyebek. A konkrét metódusokért lásd a dokumentációt.
 
-**2. kérdés: Mi van, ha az Excel-fájlom már tartalmaz adatokat a célmunkalapon?**
-- **Egy**A `ImportArrayList` metódus felülírja a meglévő adatokat a megadott sortól és oszloptól kezdve.
+**2. kérdés: Mi van, ha az Excel-fájlom már tartalmaz adatokat a célmunkalapon?**  
+**Egy**A `ImportArrayList` metódus felülírja a meglévő adatokat a megadott sortól és oszloptól kezdve.
 
-**3. kérdés: Hogyan kezeljem a null értékeket egy fájl importálásakor? `EgyrrayList`?**
-- **A**: A null értékek üres cellákként lesznek importálva. Ezt úgy kezelheti, hogy előfeldolgozással lecseréli a null értékeket egy alapértelmezett értékre, ha szükséges.
+**3. kérdés: Hogyan kezeljem a null értékeket egy fájl importálásakor? `EgyrrayList`?**  
+**A**: A null értékek üres cellákként lesznek importálva. Ezt úgy kezelheti, hogy előfeldolgozással lecseréli a null értékeket egy alapértelmezett értékre, ha szükséges.
 
-**4. kérdés: Importálhatok adatokat vízszintesen a függőleges helyett?**
-- **Egy**Igen, állítsa be az utolsó paramétert a `ImportArrayList` hogy `false`.
+**4. kérdés: Importálhatok adatokat vízszintesen a függőleges helyett?**  
+**Egy**Igen, állítsa be az utolsó paramétert a `ImportArrayList` hogy `false`.
 
-**5. kérdés: Melyek az Aspose.Cells .NET alkalmazásokban való használatának ajánlott gyakorlati megoldásai?**
-- **Egy**Használjon memóriakezelési technikákat, például az objektumok eltávolítását a munka befejezése után, és fedezze fel a teljesítményhangolási lehetőségeket a könyvtáron belül.
+**5. kérdés: Melyek az Aspose.Cells .NET alkalmazásokban való használatának ajánlott gyakorlati megoldásai?**  
+**Egy**Használjon memóriakezelési technikákat, például az objektumok eltávolítását a munka befejezése után, és fedezze fel a teljesítményhangolási lehetőségeket a könyvtáron belül.
 
 ## Erőforrás
 

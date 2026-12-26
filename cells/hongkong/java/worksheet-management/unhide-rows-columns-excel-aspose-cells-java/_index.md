@@ -209,17 +209,17 @@ public class UnhideRowsColumns {
 
 ## 常見問題部分
 
-**問題1：在我的專案中使用 Aspose.Cells 的先決條件是什麼？**
-- 您需要在您的機器上安裝 Java，並安裝 Maven 或 Gradle 來進行依賴管理。
+**在我的專案中使用 Aspose.Cells 的先決條件是什麼？**  
+您需要在您的機器上安裝 Java，並安裝 Maven 或 Gradle 來進行依賴管理。
 
-**問題 2：取消隱藏行/列時如何處理多個工作表？**
-- 如果您想在多張工作表上套用更改，請使用循環遍歷所有工作表。
+**取消隱藏行/列時如何處理多個工作表？**  
+如果您想在多張工作表上套用更改，請使用循環遍歷所有工作表。
 
-**Q3：我可以進一步自訂行高和列寬嗎？**
-- 是的，Aspose.Cells提供了一種根據內容動態調整尺寸的方法。
+**我可以進一步自訂行高和列寬嗎？**  
+是的，Aspose.Cells提供了一種根據內容動態調整尺寸的方法。
 
-**Q4：使用 Aspose.Cells for Java 有哪些限制？**
-- 儘管功能強大，但在處理極大的 Excel 文件時可能會受到效能限制。
+**使用 Aspose.Cells for Java 有哪些限制？**  
+儘管功能強大，但在處理極大的 Excel 文件時可能會受到效能限制。
 
-**問題5：使用 Aspose.Cells 時如何解決常見問題？**
-- 參考他們的 [文件](https://reference.aspose.com/cells/java) 以及社區論壇以獲得支援。
+**使用 Aspose.Cells 時如何解決常見問題？**  
+參考他們的 [文件](https://reference.aspose.com/cells/java) 以及社區論壇以獲得支援。

@@ -151,20 +151,20 @@ Cobalah menerapkan solusi ini dalam proyek Anda hari ini, dan rasakan bagaimana 
 
 ## GYIK szekció
 
-**1. Apa yang terjadi jika saya tidak mengaktifkannya? `CheckCustomNumberFormat`?**
-- Jika pengaturan ini tidak diaktifkan, format yang tidak valid mungkin tidak memicu pengecualian, yang menyebabkan potensi ketidakkonsistenan data.
+**1. Apa yang terjadi jika saya tidak mengaktifkannya? `CheckCustomNumberFormat`?**  
+Jika pengaturan ini tidak diaktifkan, format yang tidak valid mungkin tidak memicu pengecualian, yang menyebabkan potensi ketidakkonsistenan data.
 
-**2. Dapatkah saya menggunakan Aspose.Cells secara gratis?**
-- Ya, versi uji coba tersedia untuk tujuan evaluasi dengan fungsionalitas terbatas.
+**2. Dapatkah saya menggunakan Aspose.Cells secara gratis?**  
+Ya, versi uji coba tersedia untuk tujuan evaluasi dengan fungsionalitas terbatas.
 
-**3. Bagaimana cara menangani file Excel berukuran besar secara efisien?**
-- Gunakan praktik manajemen memori yang efisien dan proses data dalam potongan yang lebih kecil jika memungkinkan.
+**3. Bagaimana cara menangani file Excel berukuran besar secara efisien?**  
+Gunakan praktik manajemen memori yang efisien dan proses data dalam potongan yang lebih kecil jika memungkinkan.
 
-**4. Apa keuntungan menggunakan Aspose.Cells dibandingkan pustaka lain?**
-- Aspose.Cells menawarkan dukungan luas untuk fitur Excel tingkat lanjut, kinerja tangguh, dan dokumentasi komprehensif.
+**4. Apa keuntungan menggunakan Aspose.Cells dibandingkan pustaka lain?**  
+Aspose.Cells menawarkan dukungan luas untuk fitur Excel tingkat lanjut, kinerja tangguh, dan dokumentasi komprehensif.
 
-**5. Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-- Látogassa meg a [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
+**5. Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 

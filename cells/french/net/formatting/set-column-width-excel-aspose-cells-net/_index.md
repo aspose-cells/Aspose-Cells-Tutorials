@@ -127,20 +127,20 @@ Prochaines étapes : expérimentez différentes configurations et explorez des 
 
 ## Section FAQ
 
-**Q1 : Quelle est la largeur de colonne minimale que je peux définir ?**
-- Vous pouvez définir une largeur de colonne sur n'importe quel nombre positif ; cependant, la définir trop petite peut rendre le contenu illisible.
+**Q1: Quelle est la largeur de colonne minimale que je peux définir ?**  
+Vous pouvez définir une largeur de colonne sur n'importe quel nombre positif ; cependant, la définir trop petite peut rendre le contenu illisible.
 
-**Q2 : Comment la gestion des flux de fichiers impacte-t-elle les performances ?**
-- Une gestion efficace des flux de fichiers empêche les fuites de mémoire et optimise la vitesse des applications.
+**Q2: Comment la gestion des flux de fichiers impacte-t-elle les performances ?**  
+Une gestion efficace des flux de fichiers empêche les fuites de mémoire et optimise la vitesse des applications.
 
-**Q3 : Aspose.Cells peut-il gérer des fichiers Excel volumineux ?**
-- Oui, Aspose.Cells est conçu pour gérer efficacement de grands ensembles de données tout en maintenant des performances élevées.
+**Q3: Aspose.Cells peut-il gérer des fichiers Excel volumineux ?**  
+Oui, Aspose.Cells est conçu pour gérer efficacement de grands ensembles de données tout en maintenant des performances élevées.
 
-**Q4 : Existe-t-il des limites quant au nombre de colonnes que je peux modifier ?**
-- Il n'y a pas de limites pratiques aux capacités de la bibliothèque ; cependant, la gestion de feuilles de calcul très larges peut affecter la lisibilité et la convivialité.
+**Q4: Existe-t-il des limites quant au nombre de colonnes que je peux modifier ?**  
+Il n'y a pas de limites pratiques aux capacités de la bibliothèque ; cependant, la gestion de feuilles de calcul très larges peut affecter la lisibilité et la convivialité.
 
-**Q5 : Comment puis-je garantir la compatibilité avec les anciennes versions d’Excel ?**
-- Aspose.Cells prend en charge de nombreux formats Excel. Testez toujours les résultats dans votre version Excel cible pour vérifier la compatibilité.
+**Q5: Comment puis-je garantir la compatibilité avec les anciennes versions d’Excel ?**  
+Aspose.Cells prend en charge de nombreux formats Excel. Testez toujours les résultats dans votre version Excel cible pour vérifier la compatibilité.
 
 ## Ressources
 

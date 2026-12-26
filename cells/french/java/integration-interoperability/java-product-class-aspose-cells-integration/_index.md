@@ -191,14 +191,14 @@ Prêt à améliorer vos compétences en intégration Java et Excel ? Essayez d'
 
 ## Section FAQ
 
-**Q1 :** Comment gérer les exceptions lors de l'utilisation d'Aspose.Cells ?
-- **A1 :** Utilisez des blocs try-catch autour des opérations critiques. Vérifiez [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des types d'exceptions spécifiques.
+**Q1: Comment gérer les exceptions lors de l'utilisation d'Aspose.Cells ?**  
+Utilisez des blocs try-catch autour des opérations critiques. Vérifiez [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des types d'exceptions spécifiques.
 
-**Q2 :** Puis-je utiliser Aspose.Cells gratuitement ?
-- **A2:** Oui, téléchargez une version d'essai gratuite à partir du [Page d'essai gratuite](https://releases.aspose.com/cells/java/)Pour une utilisation prolongée sans limitations, envisagez d'acquérir une licence temporaire ou complète.
+**Q2: Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, téléchargez une version d'essai gratuite à partir du [Page d'essai gratuite](https://releases.aspose.com/cells/java/)Pour une utilisation prolongée sans limitations, envisagez d'acquérir une licence temporaire ou complète.
 
-**Q3 :** Quels sont les problèmes courants lors de l’intégration de Java avec Aspose.Cells ?
-- **A3:** Les problèmes courants incluent des versions de dépendances incorrectes et des licences mal configurées. Assurez-vous que votre `pom.xml` ou `build.gradle` les fichiers sont correctement configurés.
+**Q3: Quels sont les problèmes courants lors de l’intégration de Java avec Aspose.Cells ?**  
+Les problèmes courants incluent des versions de dépendances incorrectes et des licences mal configurées. Assurez-vous que votre `pom.xml` ou `build.gradle` les fichiers sont correctement configurés.
 
-**Q4 :** Comment personnaliser la sortie des données dans Excel à l’aide d’Aspose.Cells ?
-- **A4:** Utilisez les options de style de cellule fournies par Aspose.Cells pour formater des nombres, du texte et plus encore.
+**Q4: Comment personnaliser la sortie des données dans Excel à l’aide d’Aspose.Cells ?**  
+Utilisez les options de style de cellule fournies par Aspose.Cells pour formater des nombres, du texte et plus encore.

@@ -183,20 +183,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u uw Excel-werkmappen kunt v
 
 ## FAQ-sectie
 
-**V1: Hoe zorg ik ervoor dat de hyperlink werkt met verschillende afbeeldingsplaatsingen?**
-- Zorg ervoor dat de `PlacementType` is correct ingesteld om de hyperlinkfunctionaliteit te behouden, ongeacht de positie van de afbeelding.
+**Hoe zorg ik ervoor dat de hyperlink werkt met verschillende afbeeldingsplaatsingen?**  
+Zorg ervoor dat de `PlacementType` is correct ingesteld om de hyperlinkfunctionaliteit te behouden, ongeacht de positie van de afbeelding.
 
-**V2: Kan ik Aspose.Cells voor .NET gebruiken in een Linux-omgeving?**
-- Ja, Aspose.Cells ondersteunt platformonafhankelijk gebruik via .NET Core.
+**Kan ik Aspose.Cells voor .NET gebruiken in een Linux-omgeving?**  
+Ja, Aspose.Cells ondersteunt platformonafhankelijk gebruik via .NET Core.
 
-**Vraag 3: Wat zijn veelvoorkomende problemen bij het toevoegen van afbeeldingen aan werkmappen?**
-- Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden of niet-ondersteunde afbeeldingsformaten. Zorg ervoor dat uw bronmap en afbeeldingstypen (bijv. JPEG) geldig zijn.
+**Wat zijn veelvoorkomende problemen bij het toevoegen van afbeeldingen aan werkmappen?**  
+Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden of niet-ondersteunde afbeeldingsformaten. Zorg ervoor dat uw bronmap en afbeeldingstypen (bijv. JPEG) geldig zijn.
 
-**Vraag 4: Hoe kan ik de prestaties van een werkmap met een groot aantal hyperlinks optimaliseren?**
-- Minimaliseer het aantal bewerkingen per cel, voer batch-updates uit waar mogelijk en beheer het resourcegebruik efficiënt.
+**Hoe kan ik de prestaties van een werkmap met een groot aantal hyperlinks optimaliseren?**  
+Minimaliseer het aantal bewerkingen per cel, voer batch-updates uit waar mogelijk en beheer het resourcegebruik efficiënt.
 
-**V5: Wat moet ik doen als er geen scherminfo wordt weergegeven bij mijn hyperlink?**
-- Controleer of de `ScreenTip` Controleer of de eigenschap correct is ingesteld en of uw Aspose.Cells-bibliotheekversie deze functie ondersteunt.
+**Wat moet ik doen als er geen scherminfo wordt weergegeven bij mijn hyperlink?**  
+Controleer of de `ScreenTip` Controleer of de eigenschap correct is ingesteld en of uw Aspose.Cells-bibliotheekversie deze functie ondersteunt.
 
 ## Bronnen
 

@@ -151,20 +151,20 @@ Próbáld ki a megoldást a projektjeidben még ma, és tapasztald meg, hogyan e
 
 ## GYIK szekció
 
-**1. Mi történik, ha nem engedélyezem `CheckCustomNumberFormat`?**
-- Ha ez a beállítás nincs engedélyezve, az érvénytelen formátumok nem feltétlenül váltanak ki kivételeket, ami adatinkonzisztenciákhoz vezethet.
+**1. Mi történik, ha nem engedélyezem `CheckCustomNumberFormat`?**  
+Ha ez a beállítás nincs engedélyezve, az érvénytelen formátumok nem feltétlenül váltanak ki kivételeket, ami adatinkonzisztenciákhoz vezethet.
 
-**2. Ingyenesen használhatom az Aspose.Cells-t?**
-- Igen, elérhető egy próbaverzió értékelési célokra, korlátozott funkciókkal.
+**2. Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, elérhető egy próbaverzió értékelési célokra, korlátozott funkciókkal.
 
-**3. Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**
-- Használjon hatékony memóriakezelési gyakorlatokat, és lehetőség szerint kisebb egységekben dolgozza fel az adatokat.
+**3. Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**  
+Használjon hatékony memóriakezelési gyakorlatokat, és lehetőség szerint kisebb egységekben dolgozza fel az adatokat.
 
-**4. Milyen előnyei vannak az Aspose.Cells használatának más könyvtárakkal szemben?**
-- Az Aspose.Cells széleskörű támogatást nyújt a fejlett Excel-funkciókhoz, robusztus teljesítményt és átfogó dokumentációt biztosít.
+**4. Milyen előnyei vannak az Aspose.Cells használatának más könyvtárakkal szemben?**  
+Az Aspose.Cells széleskörű támogatást nyújt a fejlett Excel-funkciókhoz, robusztus teljesítményt és átfogó dokumentációt biztosít.
 
-**5. Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-- Látogassa meg a [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
+**5. Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 

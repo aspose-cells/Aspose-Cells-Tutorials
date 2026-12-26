@@ -160,20 +160,20 @@ Redo att ta dina Excel-automatiseringskunskaper till nästa nivå? Försök att 
 
 ## FAQ-sektion
 
-**F1: Hur hanterar jag diagramtyper som inte stöds?**
-- Se till att du har uppdaterade mappningar för alla diagramtyper du tänker använda. Se [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/) för en fullständig lista över diagram som stöds.
+**F1: Hur hanterar jag diagramtyper som inte stöds?**  
+Se till att du har uppdaterade mappningar för alla diagramtyper du tänker använda. Se [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/) för en fullständig lista över diagram som stöds.
 
-**F2: Kan jag ändra andra aspekter av en Excel-fil förutom diagram?**
-- Ja, Aspose.Cells erbjuder omfattande funktioner, inklusive manipulation av celldata och ändringar av arbetsboksstruktur.
+**F2: Kan jag ändra andra aspekter av en Excel-fil förutom diagram?**  
+Ja, Aspose.Cells erbjuder omfattande funktioner, inklusive manipulation av celldata och ändringar av arbetsboksstruktur.
 
-**F3: Vilka licensalternativ finns tillgängliga för Aspose.Cells?**
-- Du kan börja med en gratis provperiod eller köpa en fullständig licens. En tillfällig licens finns också tillgänglig för utvärderingsändamål.
+**F3: Vilka licensalternativ finns tillgängliga för Aspose.Cells?**  
+Du kan börja med en gratis provperiod eller köpa en fullständig licens. En tillfällig licens finns också tillgänglig för utvärderingsändamål.
 
-**F4: Finns det support om jag stöter på problem?**
-- Ja, den [Aspose-forumet](https://forum.aspose.com/c/cells/9) ger stöd från samhället och myndigheterna för att hjälpa dig.
+**F4: Finns det support om jag stöter på problem?**  
+Ja, den [Aspose-forumet](https://forum.aspose.com/c/cells/9) ger stöd från samhället och myndigheterna för att hjälpa dig.
 
-**F5: Hur integrerar jag Aspose.Cells med andra Java-ramverk?**
-- Aspose.Cells kan enkelt integreras i Maven- eller Gradle-projekt. För fler integrationsalternativ, se [Aspose-dokumentation](https://reference.aspose.com/cells/java/).
+**F5: Hur integrerar jag Aspose.Cells med andra Java-ramverk?**  
+Aspose.Cells kan enkelt integreras i Maven- eller Gradle-projekt. För fler integrationsalternativ, se [Aspose-dokumentation](https://reference.aspose.com/cells/java/).
 
 ## Resurser
 

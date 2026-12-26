@@ -173,20 +173,20 @@ Klaar om dit in uw projecten te implementeren? Duik dieper in de documentatie op
 
 ## FAQ-sectie
 
-**V1: Hoe installeer ik Aspose.Cells voor .NET?**
-- Gebruik NuGet Package Manager of .NET CLI-opdrachten om Aspose.Cells aan uw project toe te voegen.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik NuGet Package Manager of .NET CLI-opdrachten om Aspose.Cells aan uw project toe te voegen.
 
-**V2: Kan ik Aspose.Cells gebruiken zonder licentie?**
-- Ja, maar je zult beperkingen tegenkomen. Overweeg een tijdelijke licentie aan te vragen voor volledige toegang tijdens de ontwikkeling.
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar je zult beperkingen tegenkomen. Overweeg een tijdelijke licentie aan te vragen voor volledige toegang tijdens de ontwikkeling.
 
-**V3: Welke diagramtypen kan Aspose.Cells maken?**
-- Het ondersteunt diverse diagrammen, zoals cirkel-, staaf-, lijn- en spreidingsdiagrammen, met uitgebreide aanpassingsopties.
+**Welke diagramtypen kan Aspose.Cells maken?**  
+Het ondersteunt diverse diagrammen, zoals cirkel-, staaf-, lijn- en spreidingsdiagrammen, met uitgebreide aanpassingsopties.
 
-**Vraag 4: Hoe kan ik het uiterlijk van mijn diagrammen aanpassen?**
-- Gebruik eigenschappen zoals `Chart.Style`, `PlotArea.Area.ForegroundColor`en gegevensmarkeringsinstellingen om uw diagrammen te personaliseren.
+**Hoe kan ik het uiterlijk van mijn diagrammen aanpassen?**  
+Gebruik eigenschappen zoals `Chart.Style`, `PlotArea.Area.ForegroundColor`en gegevensmarkeringsinstellingen om uw diagrammen te personaliseren.
 
-**V5: Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Cells voor het maken van grafieken?**
-- Veelvoorkomende problemen zijn onder andere onjuiste gegevensbereikverwijzingen of verkeerde stijlconfiguraties. Zorg ervoor dat alle bereiken en stijlen correct in de code zijn ingesteld.
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Cells voor het maken van grafieken?**  
+Veelvoorkomende problemen zijn onder andere onjuiste gegevensbereikverwijzingen of verkeerde stijlconfiguraties. Zorg ervoor dat alle bereiken en stijlen correct in de code zijn ingesteld.
 
 ## Bronnen
 

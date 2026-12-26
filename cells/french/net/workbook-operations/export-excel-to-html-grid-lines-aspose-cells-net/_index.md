@@ -147,20 +147,20 @@ Prêt à l'essayer vous-même ? Rendez-vous sur [Documentation Aspose](https://r
 
 ## Section FAQ
 
-**Q1 : Puis-je exporter une feuille de calcul spécifique au lieu d’un classeur entier ?**
-- Oui, accédez à la feuille de calcul souhaitée en utilisant `wb.Worksheets[index]` et enregistrez-le au format HTML.
+**Q1: Puis-je exporter une feuille de calcul spécifique au lieu d’un classeur entier ?**  
+Oui, accédez à la feuille de calcul souhaitée en utilisant `wb.Worksheets[index]` et enregistrez-le au format HTML.
 
-**Q2 : Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-- Envisagez d’optimiser vos structures de données ou de décomposer les tâches pour gérer efficacement la mémoire.
+**Q2: Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Envisagez d’optimiser vos structures de données ou de décomposer les tâches pour gérer efficacement la mémoire.
 
-**Q3 : Existe-t-il une limite au nombre de lignes de grille pouvant être exportées ?**
-- Non, Aspose.Cells gère de manière transparente toute configuration de ligne de grille dans l'exportation HTML.
+**Q3: Existe-t-il une limite au nombre de lignes de grille pouvant être exportées ?**  
+Non, Aspose.Cells gère de manière transparente toute configuration de ligne de grille dans l'exportation HTML.
 
-**Q4 : Puis-je personnaliser l’apparence des cellules dans le code HTML exporté ?**
-- Oui, explorez des options supplémentaires dans `HtmlSaveOptions` pour un style et un formatage personnalisés.
+**Q4: Puis-je personnaliser l’apparence des cellules dans le code HTML exporté ?**  
+Oui, explorez des options supplémentaires dans `HtmlSaveOptions` pour un style et un formatage personnalisés.
 
-**Q5 : Comment résoudre les problèmes d’exportation au format HTML ?**
-- Vérifiez l'état de votre licence, assurez-vous que les chemins de fichiers sont corrects et reportez-vous aux forums Aspose pour les solutions courantes.
+**Q5: Comment résoudre les problèmes d’exportation au format HTML ?**  
+Vérifiez l'état de votre licence, assurez-vous que les chemins de fichiers sont corrects et reportez-vous aux forums Aspose pour les solutions courantes.
 
 ## Ressources
 

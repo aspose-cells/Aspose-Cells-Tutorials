@@ -138,20 +138,20 @@ Redo att testa dina nya färdigheter? Försök att implementera den här lösnin
 
 ## Vanliga frågor (H2)
 
-**F1: Kan jag importera andra samlingstyper förutom `ArrayList` Använder du Aspose.Cells?**
-- **En**Ja, Aspose.Cells stöder olika samlingstyper som t.ex. `List<T>`, arrayer och mer. Se dokumentationen för specifika metoder.
+**F1: Kan jag importera andra samlingstyper förutom `ArrayList` Använder du Aspose.Cells?**  
+**En**Ja, Aspose.Cells stöder olika samlingstyper som t.ex. `List<T>`, arrayer och mer. Se dokumentationen för specifika metoder.
 
-**F2: Vad händer om min Excel-fil redan innehåller data i målarbetsarket?**
-- **En**: Den `ImportArrayList` Metoden kommer att skriva över befintlig data med början från din angivna rad och kolumn.
+**F2: Vad händer om min Excel-fil redan innehåller data i målarbetsarket?**  
+**En**: Den `ImportArrayList` Metoden kommer att skriva över befintlig data med början från din angivna rad och kolumn.
 
-**F3: Hur hanterar jag nullvärden när jag importerar en `ArrayList`?**
-- **En**Nullvärden importeras som tomma celler. Du kan hantera detta genom att förbehandla din lista för att ersätta nullvärden med ett standardvärde om det behövs.
+**F3: Hur hanterar jag nullvärden när jag importerar en `ArrayList`?**  
+**En**Nullvärden importeras som tomma celler. Du kan hantera detta genom att förbehandla din lista för att ersätta nullvärden med ett standardvärde om det behövs.
 
-**F4: Kan jag importera data horisontellt istället för vertikalt?**
-- **En**Ja, ställ in den sista parametern i `ImportArrayList` till `false`.
+**F4: Kan jag importera data horisontellt istället för vertikalt?**  
+**En**Ja, ställ in den sista parametern i `ImportArrayList` till `false`.
 
-**F5: Vilka är några bästa metoder för att använda Aspose.Cells i .NET-applikationer?**
-- **En**Använd minneshanteringstekniker som att kassera objekt när de är klara och utforska prestandajusteringsalternativ i biblioteket.
+**F5: Vilka är några bästa metoder för att använda Aspose.Cells i .NET-applikationer?**  
+**En**Använd minneshanteringstekniker som att kassera objekt när de är klara och utforska prestandajusteringsalternativ i biblioteket.
 
 ## Resurser
 

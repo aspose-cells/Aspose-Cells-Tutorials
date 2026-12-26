@@ -147,20 +147,20 @@ Sẵn sàng để tự mình thử chưa? Hãy đến [Tài liệu Aspose](https
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể xuất một bảng tính cụ thể thay vì toàn bộ bảng tính không?**
-- Có, truy cập vào bảng tính mong muốn bằng cách sử dụng `wb.Worksheets[index]` và lưu dưới dạng HTML.
+**Câu hỏi 1: Tôi có thể xuất một bảng tính cụ thể thay vì toàn bộ bảng tính không?**  
+Có, truy cập vào bảng tính mong muốn bằng cách sử dụng `wb.Worksheets[index]` và lưu dưới dạng HTML.
 
-**Câu hỏi 2: Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-- Hãy cân nhắc việc tối ưu hóa cấu trúc dữ liệu hoặc chia nhỏ các tác vụ để quản lý bộ nhớ hiệu quả.
+**Câu hỏi 2: Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Hãy cân nhắc việc tối ưu hóa cấu trúc dữ liệu hoặc chia nhỏ các tác vụ để quản lý bộ nhớ hiệu quả.
 
-**Câu hỏi 3: Có giới hạn số lượng đường lưới có thể xuất không?**
-- Không, Aspose.Cells xử lý mọi cấu hình đường lưới một cách liền mạch khi xuất HTML.
+**Câu hỏi 3: Có giới hạn số lượng đường lưới có thể xuất không?**  
+Không, Aspose.Cells xử lý mọi cấu hình đường lưới một cách liền mạch khi xuất HTML.
 
-**Câu hỏi 4: Tôi có thể tùy chỉnh cách hiển thị của các ô trong HTML được xuất không?**
-- Có, hãy khám phá các tùy chọn bổ sung trong `HtmlSaveOptions` để tùy chỉnh kiểu dáng và định dạng.
+**Câu hỏi 4: Tôi có thể tùy chỉnh cách hiển thị của các ô trong HTML được xuất không?**  
+Có, hãy khám phá các tùy chọn bổ sung trong `HtmlSaveOptions` để tùy chỉnh kiểu dáng và định dạng.
 
-**Câu hỏi 5: Làm thế nào để khắc phục sự cố khi xuất sang HTML?**
-- Kiểm tra trạng thái giấy phép, đảm bảo đường dẫn tệp chính xác và tham khảo diễn đàn Aspose để biết các giải pháp phổ biến.
+**Câu hỏi 5: Làm thế nào để khắc phục sự cố khi xuất sang HTML?**  
+Kiểm tra trạng thái giấy phép, đảm bảo đường dẫn tệp chính xác và tham khảo diễn đàn Aspose để biết các giải pháp phổ biến.
 
 ## Tài nguyên
 

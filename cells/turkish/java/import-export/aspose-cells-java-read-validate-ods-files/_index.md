@@ -162,20 +162,20 @@ Aspose.Cells'in kapsamlı özelliklerine dalarak daha gelişmiş özelliklerini 
 
 ## SSS Bölümü
 
-**S1: Lisans satın almadan Aspose.Cells for Java'yı kullanabilir miyim?**
-- Evet, tüm özellikleri sınırlama olmaksızın keşfetmek için ücretsiz deneme lisansıyla başlayabilirsiniz.
+**S1: Lisans satın almadan Aspose.Cells for Java'yı kullanabilir miyim?**  
+Evet, tüm özellikleri sınırlama olmaksızın keşfetmek için ücretsiz deneme lisansıyla başlayabilirsiniz.
 
-**S2: Büyük ODS dosyalarını verimli bir şekilde nasıl yönetebilirim?**
-- Bellek kullanımını etkili bir şekilde yönetmek için akışları kullanın ve çalışma kitaplarını hemen kapatın.
+**S2: Büyük ODS dosyalarını verimli bir şekilde nasıl yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için akışları kullanın ve çalışma kitaplarını hemen kapatın.
 
-**S3: Çalışma kağıtlarını okuduktan sonra değiştirmek mümkün müdür?**
-- Kesinlikle! Aspose.Cells, elektronik tablolar üzerinde hem okuma hem de yazma işlemlerine izin verir.
+**S3: Çalışma kağıtlarını okuduktan sonra değiştirmek mümkün müdür?**  
+Kesinlikle! Aspose.Cells, elektronik tablolar üzerinde hem okuma hem de yazma işlemlerine izin verir.
 
-**S4: Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**
-- Uyumlu bir Java ortamı (JDK 8+) gereklidir. IDE'nizin Maven veya Gradle yapılarını desteklediğinden emin olun.
+**S4: Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**  
+Uyumlu bir Java ortamı (JDK 8+) gereklidir. IDE'nizin Maven veya Gradle yapılarını desteklediğinden emin olun.
 
-**S5: Aspose.Cells'in eylem halinde daha fazla örneğini nerede bulabilirim?**
-- Ziyaret edin [Aspose.Cells GitHub deposu](https://github.com/aspose-cells/Aspose.Cells-for-Java) Örnek projeler ve kod parçacıkları için.
+**S5: Aspose.Cells'in eylem halinde daha fazla örneğini nerede bulabilirim?**  
+Ziyaret edin [Aspose.Cells GitHub deposu](https://github.com/aspose-cells/Aspose.Cells-for-Java) Örnek projeler ve kod parçacıkları için.
 
 ## Kaynaklar
 

@@ -150,20 +150,20 @@ Nästa steg inkluderar att utforska ytterligare funktioner i Aspose.Cells eller 
 
 ## FAQ-sektion
 
-**1. Hur hanterar jag olika typsnitt?**
-- Du kan använda `tb.TextOptions.FontName` för att ange ett generellt teckensnitt som gäller för alla tecken om specifika teckensnitt inte krävs.
+**1. Hur hanterar jag olika typsnitt?**  
+Du kan använda `tb.TextOptions.FontName` för att ange ett generellt teckensnitt som gäller för alla tecken om specifika teckensnitt inte krävs.
 
-**2. Kan jag tillämpa dessa inställningar på flera textrutor?**
-- Ja, iterera över `TextBoxes` samling och tillämpa inställningar på liknande sätt för varje ruta.
+**2. Kan jag tillämpa dessa inställningar på flera textrutor?**  
+Ja, iterera över `TextBoxes` samling och tillämpa inställningar på liknande sätt för varje ruta.
 
-**3. Vad händer om mina önskade teckensnitt inte är tillgängliga i systemet?**
-- Använd reservteckensnitt genom att ange en standardinställning i din applikationslogik.
+**3. Vad händer om mina önskade teckensnitt inte är tillgängliga i systemet?**  
+Använd reservteckensnitt genom att ange en standardinställning i din applikationslogik.
 
-**4. Hur hanterar jag stora Excel-filer effektivt?**
-- Använd strömningsfunktionerna i Aspose.Cells för att bearbeta data i bitar istället för att läsa in hela filer i minnet.
+**4. Hur hanterar jag stora Excel-filer effektivt?**  
+Använd strömningsfunktionerna i Aspose.Cells för att bearbeta data i bitar istället för att läsa in hela filer i minnet.
 
-**5. Finns det stöd för andra språk förutom Fjärran Östern och latinska skrifttyper?**
-- Ja, Aspose.Cells stöder ett brett utbud av teckenuppsättningar genom sin omfattande Unicode-hantering.
+**5. Finns det stöd för andra språk förutom Fjärran Östern och latinska skrifttyper?**  
+Ja, Aspose.Cells stöder ett brett utbud av teckenuppsättningar genom sin omfattande Unicode-hantering.
 
 ## Resurser
 

@@ -114,20 +114,21 @@ Seguindo este guia, você aprendeu a converter arquivos do Excel em PDFs com col
 Tente experimentar diferentes configurações dentro `PdfSaveOptions` para adaptar a saída às suas necessidades.
 
 ## Seção de perguntas frequentes
-**P1: O que acontece se eu encontrar um erro de licenciamento?**
-- Certifique-se de ter configurado corretamente o arquivo de licença. Baixe uma licença temporária, se necessário. [aqui](https://purchase.aspose.com/temporary-license/).
 
-**P2: Este processo pode lidar com arquivos grandes do Excel com eficiência?**
-- Sim, mas o desempenho pode variar dependendo dos recursos do sistema. Considere otimizar sua pasta de trabalho antes da conversão.
+**O que acontece se eu encontrar um erro de licenciamento?**  
+Certifique-se de ter configurado corretamente o arquivo de licença. Baixe uma licença temporária, se necessário. [aqui](https://purchase.aspose.com/temporary-license/).
 
-**P3: Como posso modificar ainda mais a aparência do PDF de saída?**
-- Explore propriedades adicionais em `PdfSaveOptions` para personalização avançada, como definir margens e orientações de página.
+**Este processo pode lidar com arquivos grandes do Excel com eficiência?**  
+Sim, mas o desempenho pode variar dependendo dos recursos do sistema. Considere otimizar sua pasta de trabalho antes da conversão.
 
-**Q4: É possível converter apenas planilhas específicas para PDF?**
-- Sim, você pode selecionar planilhas específicas acessando-as por meio da coleção de planilhas da pasta de trabalho antes de salvar.
+**Como posso modificar ainda mais a aparência do PDF de saída?**  
+Explore propriedades adicionais em `PdfSaveOptions` para personalização avançada, como definir margens e orientações de página.
 
-**P5: Onde encontro documentação mais detalhada sobre os recursos do Aspose.Cells?**
-- Visita [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para guias abrangentes e referências de API.
+**É possível converter apenas planilhas específicas para PDF?**  
+Sim, você pode selecionar planilhas específicas acessando-as por meio da coleção de planilhas da pasta de trabalho antes de salvar.
+
+**Onde encontro documentação mais detalhada sobre os recursos do Aspose.Cells?**  
+Visita [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para guias abrangentes e referências de API.
 
 ## Recursos
 - **Documentação**: Explore todos os recursos e métodos em [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/).

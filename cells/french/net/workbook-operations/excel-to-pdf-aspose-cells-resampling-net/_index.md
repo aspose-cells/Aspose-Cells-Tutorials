@@ -119,20 +119,21 @@ Lorsque vous travaillez avec des fichiers Excel volumineux :
 En suivant ce tutoriel, vous avez appris à convertir des fichiers Excel en PDF avec Aspose.Cells pour .NET, avec une qualité d'image améliorée grâce au rééchantillonnage. Cette fonctionnalité est précieuse pour maintenir des normes de documents professionnelles dans diverses applications. Explorez les autres fonctionnalités d'Aspose.Cells ou intégrez-le à des projets plus importants pour des solutions complètes de gestion des données.
 
 ## Section FAQ
-**Q1 : Comment gérer les fichiers Excel volumineux lors de la conversion ?**
-- Envisagez de diviser le classeur en sections plus petites avant de convertir ou d’augmenter temporairement les ressources système.
 
-**Q2 : Puis-je ajuster les paramètres de qualité d’image de manière dynamique en fonction du type de contenu ?**
-- Oui, modifier `PdfSaveOptions` selon les besoins spécifiques de votre logique applicative.
+**Q1: Comment gérer les fichiers Excel volumineux lors de la conversion ?**  
+Envisagez de diviser le classeur en sections plus petites avant de convertir ou d’augmenter temporairement les ressources système.
 
-**Q3 : Que se passe-t-il si la sortie PDF est différente de celle du fichier Excel ?**
-- Vérifiez que tous les éléments visuels sont correctement configurés avant la conversion. Ajustez les paramètres d'impression si nécessaire.
+**Q2: Puis-je ajuster les paramètres de qualité d’image de manière dynamique en fonction du type de contenu ?**  
+Oui, modifier `PdfSaveOptions` selon les besoins spécifiques de votre logique applicative.
 
-**Q4 : Est-il possible d'automatiser ce processus pour plusieurs fichiers ?**
-- Absolument, vous pouvez créer un script batch à l’aide de boucles C# ou d’autres outils d’automatisation.
+**Q3: Que se passe-t-il si la sortie PDF est différente de celle du fichier Excel ?**  
+Vérifiez que tous les éléments visuels sont correctement configurés avant la conversion. Ajustez les paramètres d'impression si nécessaire.
 
-**Q5 : Où puis-je trouver d’autres exemples d’utilisation d’Aspose.Cells ?**
-- Visitez la documentation officielle et les forums communautaires pour des ressources et une assistance supplémentaires.
+**Q4: Est-il possible d'automatiser ce processus pour plusieurs fichiers ?**  
+Absolument, vous pouvez créer un script batch à l’aide de boucles C# ou d’autres outils d’automatisation.
+
+**Q5: Où puis-je trouver d’autres exemples d’utilisation d’Aspose.Cells ?**  
+Visitez la documentation officielle et les forums communautaires pour des ressources et une assistance supplémentaires.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

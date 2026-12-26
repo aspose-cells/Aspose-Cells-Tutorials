@@ -180,14 +180,14 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami fitur-fitur Aspose.
 
 ## GYIK szekció
 
-**Q1: Bagaimana cara mengatur lisensi sementara untuk Aspose.Cells?**
-- Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) és kérjen ideiglenes engedélyt.
+**Q1: Bagaimana cara mengatur lisensi sementara untuk Aspose.Cells?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) és kérjen ideiglenes engedélyt.
 
-**Q2: Apa saja persyaratan sistem untuk menggunakan Aspose.Cells dengan Java?**
-- Versi JDK yang kompatibel dan IDE seperti IntelliJ IDEA atau Eclipse.
+**Q2: Apa saja persyaratan sistem untuk menggunakan Aspose.Cells dengan Java?**  
+Versi JDK yang kompatibel dan IDE seperti IntelliJ IDEA atau Eclipse.
 
-**Q3: Dapatkah saya menggunakan Aspose.Cells untuk memanipulasi format file lain selain Excel?**
-- Ya, Aspose.Cells mendukung berbagai format termasuk CSV, PDF, dan banyak lagi.
+**Q3: Dapatkah saya menggunakan Aspose.Cells untuk memanipulasi format file lain selain Excel?**  
+Ya, Aspose.Cells mendukung berbagai format termasuk CSV, PDF, dan banyak lagi.
 
-**Q4: Bagaimana jika kumpulan data saya terlalu besar untuk memori JVM?**
-- Pertimbangkan untuk menggunakan teknik seperti streaming data atau mengoptimalkan kode Anda.
+**Q4: Bagaimana jika kumpulan data saya terlalu besar untuk memori JVM?**  
+Pertimbangkan untuk menggunakan teknik seperti streaming data atau mengoptimalkan kode Anda.

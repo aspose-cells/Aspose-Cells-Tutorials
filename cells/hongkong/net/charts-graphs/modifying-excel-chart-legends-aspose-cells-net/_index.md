@@ -129,20 +129,21 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/outputChartLegendEntry.xlsx", SaveFormat.XL
 準備好嘗試了嗎？開始嘗試在您自己的專案中修改圖表圖例！
 
 ## 常見問題部分
-**問題1：在 Java 應用程式中使用 Aspose.Cells for .NET 的主要優點是什麼？**
-- A1：Aspose.Cells 允許無縫操作 Excel 文件，無需安裝 Excel 即可提供廣泛的功能。
 
-**問題2：如何使用 Aspose.Cells 高效率處理大型 Excel 檔案？**
-- A2：分塊處理資料並利用庫的高效記憶體管理實踐來有效地處理大型資料集。
+**在 Java 應用程式中使用 Aspose.Cells for .NET 的主要優點是什麼？**  
+Aspose.Cells 允許無縫操作 Excel 文件，無需安裝 Excel 即可提供廣泛的功能。
 
-**Q3：我可以使用 Aspose.Cells 一次修改多個圖例嗎？**
-- A3：是的，您可以循環遍歷圖例條目以將變更套用至圖表中的多個圖例。
+**如何使用 Aspose.Cells 高效率處理大型 Excel 檔案？**  
+分塊處理資料並利用庫的高效記憶體管理實踐來有效地處理大型資料集。
 
-**問題4：使用 Aspose.Cells 是否可以自動執行 Excel 任務而無需使用者乾預？**
-- A4：當然！ Aspose.Cells 支援資料處理和報告的完全自動化操作。
+**我可以使用 Aspose.Cells 一次修改多個圖例嗎？**  
+是的，您可以循環遍歷圖例條目以將變更套用至圖表中的多個圖例。
 
-**問題5：如果我遇到 Aspose.Cells 問題，如何獲得支援？**
-- A5: 訪問官方 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 向社區尋求指導或直接聯繫 Aspose 支援。
+**使用 Aspose.Cells 是否可以自動執行 Excel 任務而無需使用者乾預？**  
+當然！ Aspose.Cells 支援資料處理和報告的完全自動化操作。
+
+**如果我遇到 Aspose.Cells 問題，如何獲得支援？**  
+訪問官方 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 向社區尋求指導或直接聯繫 Aspose 支援。
 
 ## 資源
 如需更多資訊和資源，請造訪：

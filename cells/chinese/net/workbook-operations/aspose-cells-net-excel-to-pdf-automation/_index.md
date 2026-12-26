@@ -144,20 +144,20 @@ workbook.Save(outputDir + "/outputMINIFSAndMAXIFS.pdf", options);
 
 ## 常见问题解答部分
 
-**问题1：我可以在Web应用程序中使用Aspose.Cells吗？**
-- **一个：** 是的，Aspose.Cells 足够灵活，适用于桌面和 Web 应用程序。
+**我可以在Web应用程序中使用Aspose.Cells吗？**  
+是的，Aspose.Cells 足够灵活，适用于桌面和 Web 应用程序。
 
-**问题2：如何处理工作簿计算过程中的错误？**
-- **一个：** 实现错误处理逻辑来捕获异常并解决特定的计算问题。
+**如何处理工作簿计算过程中的错误？**  
+实现错误处理逻辑来捕获异常并解决特定的计算问题。
 
-**Q3：是否可以进一步定制 PDF 输出？**
-- **一个：** 是的，Aspose.Cells 通过以下方式为 PDF 格式和布局提供广泛的自定义选项 `PdfSaveOptions`。
+**是否可以进一步定制 PDF 输出？**  
+是的，Aspose.Cells 通过以下方式为 PDF 格式和布局提供广泛的自定义选项 `PdfSaveOptions`。
 
-**问题 4：如果我遇到大型 Excel 文件的性能问题怎么办？**
-- **一个：** 考虑优化您的 Excel 公式或以较小的批次处理文件。
+**如果我遇到大型 Excel 文件的性能问题怎么办？**  
+考虑优化您的 Excel 公式或以较小的批次处理文件。
 
-**Q5：在哪里可以找到更多使用 Aspose.Cells 的高级示例？**
-- **一个：** 这 [Aspose 文档](https://reference.aspose.com/cells/net/) 是探索附加功能和代码示例的绝佳资源。
+**在哪里可以找到更多使用 Aspose.Cells 的高级示例？**  
+这 [Aspose 文档](https://reference.aspose.com/cells/net/) 是探索附加功能和代码示例的绝佳资源。
 
 ## 资源
 

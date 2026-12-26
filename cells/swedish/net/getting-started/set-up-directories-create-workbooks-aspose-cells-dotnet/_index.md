@@ -212,20 +212,20 @@ Teknikerna som tas upp här ger en solid grund för att utveckla applikationer s
 
 ## FAQ-sektion
 
-**F1: Kan jag skapa Excel-filer i äldre format som XLS med den här metoden?**
-- Ja, ange bara formatet när du sparar: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
+**F1: Kan jag skapa Excel-filer i äldre format som XLS med den här metoden?**  
+Ja, ange bara formatet när du sparar: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
 
-**F2: Hur hanterar jag undantag när jag skapar kataloger?**
-- Slå in skapandet av kataloger i try-catch-block för att hantera behörighetsproblem eller andra I/O-undantag.
+**F2: Hur hanterar jag undantag när jag skapar kataloger?**  
+Slå in skapandet av kataloger i try-catch-block för att hantera behörighetsproblem eller andra I/O-undantag.
 
-**F3: Kan jag skydda de genererade Excel-filerna med lösenord?**
-- Ja, Aspose.Cells tillhandahåller skyddsfunktioner för kalkylblad och arbetsböcker genom sina skyddsklasser.
+**F3: Kan jag skydda de genererade Excel-filerna med lösenord?**  
+Ja, Aspose.Cells tillhandahåller skyddsfunktioner för kalkylblad och arbetsböcker genom sina skyddsklasser.
 
-**F4: Hur formaterar jag celler i kalkylbladet?**
-- Använd Style-objektet för att tillämpa formatering: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
+**F4: Hur formaterar jag celler i kalkylbladet?**  
+Använd Style-objektet för att tillämpa formatering: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
 
-**F5: Kan jag generera Excel-filer på servrar utan Microsoft Office?**
-- Ja, det är en viktig fördel med Aspose.Cells – det fungerar oberoende av Microsoft Office.
+**F5: Kan jag generera Excel-filer på servrar utan Microsoft Office?**  
+Ja, det är en viktig fördel med Aspose.Cells – det fungerar oberoende av Microsoft Office.
 
 ## Resurser
 

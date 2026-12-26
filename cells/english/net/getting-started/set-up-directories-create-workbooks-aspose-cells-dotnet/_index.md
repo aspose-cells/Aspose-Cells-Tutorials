@@ -219,20 +219,20 @@ The techniques covered here provide a solid foundation for developing applicatio
 
 ## FAQ Section
 
-**Q1: Can I create Excel files in older formats like XLS using this approach?**
-- Yes, simply specify the format when saving: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
+**Q1: Can I create Excel files in older formats like XLS using this approach?**  
+Yes, simply specify the format when saving: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
 
-**Q2: How do I handle exceptions when creating directories?**
-- Wrap directory creation in try-catch blocks to handle permission issues or other I/O exceptions.
+**Q2: How do I handle exceptions when creating directories?**  
+Wrap directory creation in try-catch blocks to handle permission issues or other I/O exceptions.
 
-**Q3: Can I protect the generated Excel files with passwords?**
-- Yes, Aspose.Cells provides worksheet and workbook protection features through its Protection classes.
+**Q3: Can I protect the generated Excel files with passwords?**  
+Yes, Aspose.Cells provides worksheet and workbook protection features through its Protection classes.
 
-**Q4: How do I apply formatting to cells in the worksheet?**
-- Use the Style object to apply formatting: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
+**Q4: How do I apply formatting to cells in the worksheet?**  
+Use the Style object to apply formatting: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
 
-**Q5: Can I generate Excel files on servers without Microsoft Office?**
-- Yes, that's a key advantage of Aspose.Cells—it works independently of Microsoft Office.
+**Q5: Can I generate Excel files on servers without Microsoft Office?**  
+Yes, that's a key advantage of Aspose.Cells—it works independently of Microsoft Office.
 
 ## Resources
 

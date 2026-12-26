@@ -138,20 +138,20 @@ Pronti a mettere alla prova le vostre nuove competenze? Provate a implementare q
 
 ## Sezione FAQ (H2)
 
-**D1: Posso importare altri tipi di raccolta oltre a `ArrayList` utilizzando Aspose.Cells?**
-- **UN**: Sì, Aspose.Cells supporta vari tipi di raccolta come `List<T>`, array e altro ancora. Consultare la documentazione per i metodi specifici.
+**D1: Posso importare altri tipi di raccolta oltre a `ArrayList` utilizzando Aspose.Cells?**  
+**UN**: Sì, Aspose.Cells supporta vari tipi di raccolta come `List<T>`, array e altro ancora. Consultare la documentazione per i metodi specifici.
 
-**D2: Cosa succede se il mio file Excel contiene già dati nel foglio di lavoro di destinazione?**
-- **UN**: IL `ImportArrayList` Il metodo sovrascriverà i dati esistenti a partire dalla riga e dalla colonna specificate.
+**D2: Cosa succede se il mio file Excel contiene già dati nel foglio di lavoro di destinazione?**  
+**UN**: IL `ImportArrayList` Il metodo sovrascriverà i dati esistenti a partire dalla riga e dalla colonna specificate.
 
-**D3: Come gestire i valori nulli durante l'importazione di un `ArrayList`?**
-- **UN**: I valori nulli vengono importati come celle vuote. È possibile gestire questa situazione pre-elaborando l'elenco per sostituire i valori nulli con un valore predefinito, se necessario.
+**D3: Come gestire i valori nulli durante l'importazione di un `ArrayList`?**  
+**UN**: I valori nulli vengono importati come celle vuote. È possibile gestire questa situazione pre-elaborando l'elenco per sostituire i valori nulli con un valore predefinito, se necessario.
 
-**D4: Posso importare dati orizzontalmente anziché verticalmente?**
-- **UN**: Sì, imposta l'ultimo parametro in `ImportArrayList` A `false`.
+**D4: Posso importare dati orizzontalmente anziché verticalmente?**  
+**UN**: Sì, imposta l'ultimo parametro in `ImportArrayList` A `false`.
 
-**D5: Quali sono le best practice per l'utilizzo di Aspose.Cells nelle applicazioni .NET?**
-- **UN**: Utilizzare tecniche di gestione della memoria come l'eliminazione degli oggetti al termine dell'operazione ed esplorare le opzioni di ottimizzazione delle prestazioni all'interno della libreria.
+**D5: Quali sono le best practice per l'utilizzo di Aspose.Cells nelle applicazioni .NET?**  
+**UN**: Utilizzare tecniche di gestione della memoria come l'eliminazione degli oggetti al termine dell'operazione ed esplorare le opzioni di ottimizzazione delle prestazioni all'interno della libreria.
 
 ## Risorse
 

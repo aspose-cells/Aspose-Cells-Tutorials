@@ -149,20 +149,20 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của As
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể sử dụng Aspose.Cells với Java 11 không?**
-- Có, Aspose.Cells hỗ trợ tất cả các phiên bản JDK gần đây, bao gồm phiên bản 11 trở lên.
+**Câu hỏi 1: Tôi có thể sử dụng Aspose.Cells với Java 11 không?**  
+Có, Aspose.Cells hỗ trợ tất cả các phiên bản JDK gần đây, bao gồm phiên bản 11 trở lên.
 
-**Câu hỏi 2: Nếu HTML của tôi chứa hình ảnh thì sao?**
-- Aspose.Cells chủ yếu xử lý dữ liệu văn bản. Đối với HTML phức tạp, hãy cân nhắc xử lý trước để trích xuất nội dung chỉ có văn bản.
+**Câu hỏi 2: Nếu HTML của tôi chứa hình ảnh thì sao?**  
+Aspose.Cells chủ yếu xử lý dữ liệu văn bản. Đối với HTML phức tạp, hãy cân nhắc xử lý trước để trích xuất nội dung chỉ có văn bản.
 
-**Câu hỏi 3: Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-- Sử dụng các thiết lập tối ưu hóa bộ nhớ có sẵn trong thư viện để quản lý việc sử dụng tài nguyên một cách hiệu quả.
+**Câu hỏi 3: Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Sử dụng các thiết lập tối ưu hóa bộ nhớ có sẵn trong thư viện để quản lý việc sử dụng tài nguyên một cách hiệu quả.
 
-**Câu hỏi 4: Có giới hạn số hàng/cột mà tôi có thể tự động điều chỉnh không?**
-- Mặc dù không có giới hạn hàng/cột rõ ràng, hiệu suất có thể giảm sút với các bảng quá lớn. 
+**Câu hỏi 4: Có giới hạn số hàng/cột mà tôi có thể tự động điều chỉnh không?**  
+Mặc dù không có giới hạn hàng/cột rõ ràng, hiệu suất có thể giảm sút với các bảng quá lớn. 
 
-**Câu hỏi 5: Tôi có thể tùy chỉnh thêm giao diện của ô không?**
-- Chắc chắn rồi! Aspose.Cells cung cấp nhiều tùy chọn kiểu dáng cho phông chữ, màu sắc, đường viền và nhiều thứ khác.
+**Câu hỏi 5: Tôi có thể tùy chỉnh thêm giao diện của ô không?**  
+Chắc chắn rồi! Aspose.Cells cung cấp nhiều tùy chọn kiểu dáng cho phông chữ, màu sắc, đường viền và nhiều thứ khác.
 
 ## Tài nguyên
 

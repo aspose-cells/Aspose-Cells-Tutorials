@@ -173,20 +173,20 @@ Pronto para começar a implementar isso em seus projetos? Explore a documentaç�
 
 ## Seção de perguntas frequentes
 
-**T1: Como instalo o Aspose.Cells para .NET?**
-- Use o Gerenciador de Pacotes NuGet ou os comandos da CLI do .NET para adicionar Aspose.Cells ao seu projeto.
+**Como instalo o Aspose.Cells para .NET?**  
+Use o Gerenciador de Pacotes NuGet ou os comandos da CLI do .NET para adicionar Aspose.Cells ao seu projeto.
 
-**P2: Posso usar o Aspose.Cells sem uma licença?**
-- Sim, mas você encontrará limitações. Considere solicitar uma licença temporária para acesso total durante o desenvolvimento.
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas você encontrará limitações. Considere solicitar uma licença temporária para acesso total durante o desenvolvimento.
 
-**T3: Que tipos de gráficos o Aspose.Cells pode criar?**
-- Ele suporta vários gráficos como pizza, barras, linhas, dispersão, etc., com amplas opções de personalização.
+**Que tipos de gráficos o Aspose.Cells pode criar?**  
+Ele suporta vários gráficos como pizza, barras, linhas, dispersão, etc., com amplas opções de personalização.
 
-**T4: Como posso personalizar a aparência dos meus gráficos?**
-- Use propriedades como `Chart.Style`, `PlotArea.Area.ForegroundColor`e configurações de marcadores de dados para personalizar seus gráficos.
+**Como posso personalizar a aparência dos meus gráficos?**  
+Use propriedades como `Chart.Style`, `PlotArea.Area.ForegroundColor`e configurações de marcadores de dados para personalizar seus gráficos.
 
-**P5: Quais são alguns problemas comuns ao usar o Aspose.Cells para gráficos?**
-- Problemas comuns incluem referências incorretas de intervalos de dados ou configurações incorretas de estilo. Certifique-se de que todos os intervalos e estilos estejam definidos corretamente no código.
+**Quais são alguns problemas comuns ao usar o Aspose.Cells para gráficos?**  
+Problemas comuns incluem referências incorretas de intervalos de dados ou configurações incorretas de estilo. Certifique-se de que todos os intervalos e estilos estejam definidos corretamente no código.
 
 ## Recursos
 

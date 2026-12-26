@@ -119,20 +119,21 @@ Bu kılavuzu izleyerek Excel dosyalarındaki belirli çalışma sayfalarına nas
 Uygulamalarınızı geliştirmek ve Aspose.Cells tarafından sunulan diğer işlevleri keşfetmek için farklı çalışma sayfası işlemlerini deneyin.
 
 ## SSS Bölümü
-**1. Maven dışındaki bir proje için Aspose.Cells'i nasıl kurarım?**
-- JAR dosyalarını doğrudan şu adresten indirin: [Aspose indirme sayfası](https://releases.aspose.com/cells/java/) ve bunları projenizin yapı yoluna ekleyin.
 
-**2. Aspose.Cells'i Java 8 ile kullanabilir miyim?**
-- Evet, Java 8 ve üzeri sürümlerle uyumludur.
+**1. Maven dışındaki bir proje için Aspose.Cells'i nasıl kurarım?**  
+JAR dosyalarını doğrudan şu adresten indirin: [Aspose indirme sayfası](https://releases.aspose.com/cells/java/) ve bunları projenizin yapı yoluna ekleyin.
 
-**3. Çalışma sayfamın adı boşluk veya özel karakterler içeriyorsa ne yapmalıyım?**
-- Kod içindeki sayfa adının, boşluklar veya özel karakterler dahil olmak üzere tam olarak eşleştiğinden emin olun.
+**2. Aspose.Cells'i Java 8 ile kullanabilir miyim?**  
+Evet, Java 8 ve üzeri sürümlerle uyumludur.
 
-**4. Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-- Çalışma kitabının yalnızca gerekli bölümleriyle çalışmak için Aspose.Cells'in seçici yükleme gibi özelliklerini kullanın.
+**3. Çalışma sayfamın adı boşluk veya özel karakterler içeriyorsa ne yapmalıyım?**  
+Kod içindeki sayfa adının, boşluklar veya özel karakterler dahil olmak üzere tam olarak eşleştiğinden emin olun.
 
-**5. Farklı Excel formatları (örneğin .xlsx, .xls) için destek var mı?**
-- Evet, Aspose.Cells .xls ve .xlsx dahil olmak üzere birden fazla Excel dosya formatını destekler.
+**4. Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Çalışma kitabının yalnızca gerekli bölümleriyle çalışmak için Aspose.Cells'in seçici yükleme gibi özelliklerini kullanın.
+
+**5. Farklı Excel formatları (örneğin .xlsx, .xls) için destek var mı?**  
+Evet, Aspose.Cells .xls ve .xlsx dahil olmak üzere birden fazla Excel dosya formatını destekler.
 
 ## Kaynaklar
 Daha detaylı bilgi ve dokümanlar için:

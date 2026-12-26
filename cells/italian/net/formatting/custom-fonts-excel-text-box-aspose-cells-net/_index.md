@@ -150,20 +150,20 @@ I prossimi passi prevedono l'esplorazione di funzionalità aggiuntive di Aspose.
 
 ## Sezione FAQ
 
-**1. Come gestire i diversi stili di carattere?**
-- Puoi usare `tb.TextOptions.FontName` per impostare uno stile di carattere generale applicabile a tutti i caratteri se non sono necessari caratteri specifici.
+**1. Come gestire i diversi stili di carattere?**  
+Puoi usare `tb.TextOptions.FontName` per impostare uno stile di carattere generale applicabile a tutti i caratteri se non sono necessari caratteri specifici.
 
-**2. Posso applicare queste impostazioni a più caselle di testo?**
-- Sì, iterare su `TextBoxes` raccolta e applicare le impostazioni in modo simile per ogni casella.
+**2. Posso applicare queste impostazioni a più caselle di testo?**  
+Sì, iterare su `TextBoxes` raccolta e applicare le impostazioni in modo simile per ogni casella.
 
-**3. Cosa succede se i font desiderati non sono disponibili nel sistema?**
-- Utilizzare font di fallback specificandone uno predefinito nella logica dell'applicazione.
+**3. Cosa succede se i font desiderati non sono disponibili nel sistema?**  
+Utilizzare font di fallback specificandone uno predefinito nella logica dell'applicazione.
 
-**4. Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-- Utilizzare le funzionalità di streaming di Aspose.Cells per elaborare i dati in blocchi anziché caricare interi file nella memoria.
+**4. Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizzare le funzionalità di streaming di Aspose.Cells per elaborare i dati in blocchi anziché caricare interi file nella memoria.
 
-**5. Sono supportate altre lingue oltre a quelle dell'Estremo Oriente e dell'alfabeto latino?**
-- Sì, Aspose.Cells supporta un'ampia gamma di set di caratteri grazie alla sua completa gestione Unicode.
+**5. Sono supportate altre lingue oltre a quelle dell'Estremo Oriente e dell'alfabeto latino?**  
+Sì, Aspose.Cells supporta un'ampia gamma di set di caratteri grazie alla sua completa gestione Unicode.
 
 ## Risorse
 

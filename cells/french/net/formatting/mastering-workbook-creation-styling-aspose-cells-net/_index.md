@@ -139,20 +139,20 @@ Prêt à aller plus loin ? Plongez dans [Documentation d'Aspose](https://refere
 
 ## Section FAQ
 
-**Q1 : Puis-je utiliser Aspose.Cells dans des environnements non .NET ?**
-- A1 : Oui, Aspose fournit des bibliothèques pour Java, C++, Python, entre autres. Vérifier [Documentation Aspose](https://reference.aspose.com/cells/net/) pour plus de détails.
+**Q1: Puis-je utiliser Aspose.Cells dans des environnements non .NET ?**  
+Oui, Aspose fournit des bibliothèques pour Java, C++, Python, entre autres. Vérifier [Documentation Aspose](https://reference.aspose.com/cells/net/) pour plus de détails.
 
-**Q2 : Quels sont les problèmes courants lors du coiffage des gammes ?**
-- A2 : Assurez-vous que les attributs de style sont correctement définis et applicables en utilisant `StyleFlag`.
+**Q2: Quels sont les problèmes courants lors du coiffage des gammes ?**  
+Assurez-vous que les attributs de style sont correctement définis et applicables en utilisant `StyleFlag`.
 
-**Q3 : Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**
-- A3 : Utilisez les API de streaming fournies par Aspose pour gérer l’utilisation de la mémoire.
+**Q3: Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez les API de streaming fournies par Aspose pour gérer l’utilisation de la mémoire.
 
-**Q4 : Existe-t-il un moyen d’appliquer une mise en forme conditionnelle ?**
-- A4 : Oui, Aspose.Cells prend en charge les formats conditionnels complexes. Consultez la documentation pour des exemples.
+**Q4: Existe-t-il un moyen d’appliquer une mise en forme conditionnelle ?**  
+Oui, Aspose.Cells prend en charge les formats conditionnels complexes. Consultez la documentation pour des exemples.
 
-**Q5 : Puis-je intégrer Aspose.Cells aux services cloud ?**
-- A5 : Absolument ! Explorez [API Aspose Cloud](https://products.aspose.cloud/cells/family/) pour une intégration transparente.
+**Q5: Puis-je intégrer Aspose.Cells aux services cloud ?**  
+Absolument ! Explorez [API Aspose Cloud](https://products.aspose.cloud/cells/family/) pour une intégration transparente.
 
 ## Ressources
 

@@ -144,20 +144,20 @@ Ya cuenta con las habilidades necesarias para automatizar tareas de Excel con As
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Puedo usar Aspose.Cells en una aplicación web?**
-- **A:** Sí, Aspose.Cells es lo suficientemente versátil tanto para aplicaciones de escritorio como web.
+**P1: ¿Puedo usar Aspose.Cells en una aplicación web?**  
+Sí, Aspose.Cells es lo suficientemente versátil tanto para aplicaciones de escritorio como web.
 
-**P2: ¿Cómo puedo manejar los errores durante los cálculos del libro de trabajo?**
-- **A:** Implementar lógica de manejo de errores para detectar excepciones y abordar problemas de cálculo específicos.
+**P2: ¿Cómo puedo manejar los errores durante los cálculos del libro de trabajo?**  
+Implementar lógica de manejo de errores para detectar excepciones y abordar problemas de cálculo específicos.
 
-**P3: ¿Es posible personalizar aún más la salida PDF?**
-- **A:** Sí, Aspose.Cells ofrece amplias opciones de personalización para el formato y diseño de PDF a través de `PdfSaveOptions`.
+**P3: ¿Es posible personalizar aún más la salida PDF?**  
+Sí, Aspose.Cells ofrece amplias opciones de personalización para el formato y diseño de PDF a través de `PdfSaveOptions`.
 
-**P4: ¿Qué pasa si encuentro problemas de rendimiento con archivos grandes de Excel?**
-- **A:** Considere optimizar sus fórmulas de Excel o procesar archivos en lotes más pequeños.
+**P4: ¿Qué pasa si encuentro problemas de rendimiento con archivos grandes de Excel?**  
+Considere optimizar sus fórmulas de Excel o procesar archivos en lotes más pequeños.
 
-**P5: ¿Dónde puedo encontrar ejemplos más avanzados del uso de Aspose.Cells?**
-- **A:** El [Documentación de Aspose](https://reference.aspose.com/cells/net/) Es un gran recurso para explorar funcionalidades adicionales y ejemplos de código.
+**P5: ¿Dónde puedo encontrar ejemplos más avanzados del uso de Aspose.Cells?**  
+El [Documentación de Aspose](https://reference.aspose.com/cells/net/) Es un gran recurso para explorar funcionalidades adicionales y ejemplos de código.
 
 ## Recursos
 

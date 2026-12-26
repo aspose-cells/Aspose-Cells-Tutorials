@@ -144,20 +144,21 @@ You've now learned how to convert Excel worksheets into SVG using Aspose.Cells f
 Ready to try it out? Head over to [Aspose Documentation](https://reference.aspose.com/cells/net/) for more detailed guides and tutorials!
 
 ## FAQ Section (H2)
-**Q1: Can I convert multiple worksheets into separate SVG files in one go?**
-- Yes, you can iterate through the `Worksheets` collection of a workbook and save each as an individual SVG file.
 
-**Q2: How do I handle large Excel files with Aspose.Cells for .NET to prevent memory issues?**
-- Consider using stream-based processing or optimizing your code to dispose of objects that are no longer needed.
+**Q1: Can I convert multiple worksheets into separate SVG files in one go?**  
+Yes, you can iterate through the `Worksheets` collection of a workbook and save each as an individual SVG file.
 
-**Q3: Is it possible to customize the SVG output from Aspose.Cells?**
-- Absolutely. You can adjust rendering options, such as image quality and dimensions, before saving.
+**Q2: How do I handle large Excel files with Aspose.Cells for .NET to prevent memory issues?**  
+Consider using stream-based processing or optimizing your code to dispose of objects that are no longer needed.
 
-**Q4: What if I encounter licensing errors during development?**
-- Ensure your license file is correctly placed in your project directory or check the validity of a trial/temporary license you are using.
+**Q3: Is it possible to customize the SVG output from Aspose.Cells?**  
+Absolutely. You can adjust rendering options, such as image quality and dimensions, before saving.
 
-**Q5: Can Aspose.Cells for .NET handle Excel files with complex formulas?**
-- Yes, it can calculate and preserve formula results during conversion processes.
+**Q4: What if I encounter licensing errors during development?**  
+Ensure your license file is correctly placed in your project directory or check the validity of a trial/temporary license you are using.
+
+**Q5: Can Aspose.Cells for .NET handle Excel files with complex formulas?**  
+Yes, it can calculate and preserve formula results during conversion processes.
 
 ## Resources
 For more information:

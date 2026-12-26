@@ -188,20 +188,20 @@ Prova a implementare queste soluzioni nel tuo prossimo progetto ed esplora ulter
 
 ## Sezione FAQ
 
-**D1: Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**
-- Utilizzare metodi efficienti in termini di memoria ed eliminare gli oggetti quando non sono più necessari.
+**D1: Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizzare metodi efficienti in termini di memoria ed eliminare gli oggetti quando non sono più necessari.
 
-**D2: Posso aggiornare più controlli ActiveX contemporaneamente?**
-- È possibile scorrere le forme per accedere a ciascun controllo e modificarlo in base alle proprie esigenze.
+**D2: Posso aggiornare più controlli ActiveX contemporaneamente?**  
+È possibile scorrere le forme per accedere a ciascun controllo e modificarlo in base alle proprie esigenze.
 
-**D3: Quali sono alcuni problemi comuni nel caricamento delle cartelle di lavoro?**
-- Assicurati che il percorso del file sia corretto e che il file non sia danneggiato o in uso.
+**D3: Quali sono alcuni problemi comuni nel caricamento delle cartelle di lavoro?**  
+Assicurati che il percorso del file sia corretto e che il file non sia danneggiato o in uso.
 
-**D4: Come posso garantire la compatibilità tra le diverse versioni di Excel?**
-- Prova la tua cartella di lavoro su diverse versioni di Excel per verificarne il comportamento.
+**D4: Come posso garantire la compatibilità tra le diverse versioni di Excel?**  
+Prova la tua cartella di lavoro su diverse versioni di Excel per verificarne il comportamento.
 
-**D5: Dove posso trovare altri esempi delle funzionalità di Aspose.Cells?**
-- Esplorare [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/) per guide complete e frammenti di codice.
+**D5: Dove posso trovare altri esempi delle funzionalità di Aspose.Cells?**  
+Esplorare [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/) per guide complete e frammenti di codice.
 
 ## Risorse
 

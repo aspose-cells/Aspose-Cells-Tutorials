@@ -212,20 +212,20 @@ Burada ele alınan teknikler, Microsoft Office kurulumlarına ihtiyaç duymadan 
 
 ## SSS Bölümü
 
-**S1: Bu yaklaşımı kullanarak XLS gibi eski formatlarda Excel dosyaları oluşturabilir miyim?**
-- Evet, kaydederken formatı belirtmeniz yeterli: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
+**S1: Bu yaklaşımı kullanarak XLS gibi eski formatlarda Excel dosyaları oluşturabilir miyim?**  
+Evet, kaydederken formatı belirtmeniz yeterli: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
 
-**S2: Dizin oluştururken istisnaları nasıl ele alabilirim?**
-- İzin sorunlarını veya diğer G/Ç istisnalarını ele almak için dizin oluşturmayı try-catch blokları içine sarın.
+**S2: Dizin oluştururken istisnaları nasıl ele alabilirim?**  
+İzin sorunlarını veya diğer G/Ç istisnalarını ele almak için dizin oluşturmayı try-catch blokları içine sarın.
 
-**S3: Oluşturulan Excel dosyalarını parola ile koruyabilir miyim?**
-- Evet, Aspose.Cells Koruma sınıfları aracılığıyla çalışma sayfası ve çalışma kitabı koruma özellikleri sağlar.
+**S3: Oluşturulan Excel dosyalarını parola ile koruyabilir miyim?**  
+Evet, Aspose.Cells Koruma sınıfları aracılığıyla çalışma sayfası ve çalışma kitabı koruma özellikleri sağlar.
 
-**S4: Çalışma sayfasındaki hücrelere biçimlendirmeyi nasıl uygularım?**
-- Biçimlendirmeyi uygulamak için Stil nesnesini kullanın: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
+**S4: Çalışma sayfasındaki hücrelere biçimlendirmeyi nasıl uygularım?**  
+Biçimlendirmeyi uygulamak için Stil nesnesini kullanın: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
 
-**S5: Microsoft Office olmadan sunucularda Excel dosyaları oluşturabilir miyim?**
-- Evet, Aspose.Cells'in en önemli avantajlarından biri de Microsoft Office'ten bağımsız olarak çalışmasıdır.
+**S5: Microsoft Office olmadan sunucularda Excel dosyaları oluşturabilir miyim?**  
+Evet, Aspose.Cells'in en önemli avantajlarından biri de Microsoft Office'ten bağımsız olarak çalışmasıdır.
 
 ## Kaynaklar
 

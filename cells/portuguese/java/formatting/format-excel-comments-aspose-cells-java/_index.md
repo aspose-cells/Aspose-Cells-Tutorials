@@ -187,11 +187,12 @@ Como próximo passo, considere explorar recursos mais avançados do Aspose.Cells
 Se você tiver alguma dúvida ou precisar de ajuda, visite o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9) para orientação e apoio comunitário.
 
 ## Seção de perguntas frequentes
-**1. Como instalo o Aspose.Cells para Java?**
-- Instale adicionando-o como uma dependência no seu projeto usando Maven ou Gradle com as configurações fornecidas.
 
-**2. Posso usar o Aspose.Cells sem o Microsoft Office instalado?**
-- Sim, o Aspose.Cells opera de forma autônoma em qualquer sistema com Java instalado.
+**1. Como instalo o Aspose.Cells para Java?**  
+Instale adicionando-o como uma dependência no seu projeto usando Maven ou Gradle com as configurações fornecidas.
 
-**3. Como lidar com arquivos grandes do Excel de forma eficiente?**
-- Otimize o uso de memória e as estruturas de dados conforme descrito na seção considerações de desempenho.
+**2. Posso usar o Aspose.Cells sem o Microsoft Office instalado?**  
+Sim, o Aspose.Cells opera de forma autônoma em qualquer sistema com Java instalado.
+
+**3. Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Otimize o uso de memória e as estruturas de dados conforme descrito na seção considerações de desempenho.

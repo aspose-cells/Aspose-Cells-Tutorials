@@ -162,20 +162,20 @@ A következő lépések magukban foglalhatják az Aspose.Cells által kínált t
 
 ## GYIK szekció
 
-**1. kérdés: Rendezhetem a kimutatástábla oszlopait is?**
-- Igen, hasonló logika vonatkozik az oszlopok rendezésére a `ColumnFields` ingatlan.
+**1. kérdés: Rendezhetem a kimutatástábla oszlopait is?**  
+Igen, hasonló logika vonatkozik az oszlopok rendezésére a `ColumnFields` ingatlan.
 
-**2. kérdés: Hogyan biztosíthatom a kompatibilitást a különböző Excel verziókkal?**
-- Az Aspose.Cells számos Excel formátumot támogat. Mindig ellenőrizze a legfrissebb dokumentációt.
+**2. kérdés: Hogyan biztosíthatom a kompatibilitást a különböző Excel verziókkal?**  
+Az Aspose.Cells számos Excel formátumot támogat. Mindig ellenőrizze a legfrissebb dokumentációt.
 
-**3. kérdés: Vannak-e korlátozások a munkafüzet méretére vonatkozóan?**
-- Bár a nagy munkafüzetek támogatottak, a teljesítmény a rendszer erőforrásaitól függően változhat.
+**3. kérdés: Vannak-e korlátozások a munkafüzet méretére vonatkozóan?**  
+Bár a nagy munkafüzetek támogatottak, a teljesítmény a rendszer erőforrásaitól függően változhat.
 
-**4. kérdés: Mi van, ha hibákba ütközöm a sorok rendezése vagy elrejtése során?**
-- Keressen gyakori problémákat, például helytelen mezőindexeket vagy a várt formátumoknak nem megfelelő adattípusokat.
+**4. kérdés: Mi van, ha hibákba ütközöm a sorok rendezése vagy elrejtése során?**  
+Keressen gyakori problémákat, például helytelen mezőindexeket vagy a várt formátumoknak nem megfelelő adattípusokat.
 
-**5. kérdés: Hogyan kezeljem a dinamikus adathalmazokat, ahol a sorok száma gyakran változik?**
-- Használjon robusztus hibakezelést és validációs ellenőrzéseket a kód dinamikus feltételekhez való igazításához.
+**5. kérdés: Hogyan kezeljem a dinamikus adathalmazokat, ahol a sorok száma gyakran változik?**  
+Használjon robusztus hibakezelést és validációs ellenőrzéseket a kód dinamikus feltételekhez való igazításához.
 
 ## Erőforrás
 

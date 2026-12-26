@@ -139,20 +139,20 @@ Bunu daha da ileri götürmeye hazır mısınız? Dalın [Aspose'un belgeleri](h
 
 ## SSS Bölümü
 
-**S1: Aspose.Cells'i .NET dışındaki ortamlarda kullanabilir miyim?**
-- A1: Evet, Aspose, Java, C++, Python ve diğerleri için kütüphaneler sağlar. Kontrol edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Daha detaylı bilgi için.
+**S1: Aspose.Cells'i .NET dışındaki ortamlarda kullanabilir miyim?**  
+Evet, Aspose, Java, C++, Python ve diğerleri için kütüphaneler sağlar. Kontrol edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Daha detaylı bilgi için.
 
-**S2: Aralıkları şekillendirirken karşılaşılan yaygın sorunlar nelerdir?**
-- A2: Stil özniteliklerinin doğru şekilde ayarlandığından ve uygulanabilir olduğundan emin olmak için şunu kullanın: `StyleFlag`.
+**S2: Aralıkları şekillendirirken karşılaşılan yaygın sorunlar nelerdir?**  
+Stil özniteliklerinin doğru şekilde ayarlandığından ve uygulanabilir olduğundan emin olmak için şunu kullanın: `StyleFlag`.
 
-**S3: Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-- C3: Bellek kullanımını yönetmek için Aspose tarafından sağlanan akış API'lerini kullanın.
+**S3: Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Bellek kullanımını yönetmek için Aspose tarafından sağlanan akış API'lerini kullanın.
 
-**S4: Koşullu biçimlendirmeyi uygulamanın bir yolu var mı?**
-- A4: Evet, Aspose.Cells karmaşık koşullu biçimleri destekler. Örnekler için belgelere bakın.
+**S4: Koşullu biçimlendirmeyi uygulamanın bir yolu var mı?**  
+Evet, Aspose.Cells karmaşık koşullu biçimleri destekler. Örnekler için belgelere bakın.
 
-**S5: Aspose.Cells'i bulut hizmetleriyle entegre edebilir miyim?**
-- A5: Kesinlikle! Keşfet [Aspose Bulut API'leri](https://products.aspose.cloud/cells/family/) Kusursuz entegrasyon için.
+**S5: Aspose.Cells'i bulut hizmetleriyle entegre edebilir miyim?**  
+Kesinlikle! Keşfet [Aspose Bulut API'leri](https://products.aspose.cloud/cells/family/) Kusursuz entegrasyon için.
 
 ## Kaynaklar
 

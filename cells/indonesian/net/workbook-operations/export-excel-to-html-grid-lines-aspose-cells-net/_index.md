@@ -147,20 +147,20 @@ Készen állsz, hogy kipróbáld magad? Látogass el a [Aspose dokumentáció](h
 
 ## GYIK szekció
 
-**1. kérdés: Exportálhatok egy adott munkalapot egy teljes munkafüzet helyett?**
-- Igen, a kívánt munkalap eléréséhez használja a `wb.Worksheets[index]` és mentsd el HTML-ként.
+**1. kérdés: Exportálhatok egy adott munkalapot egy teljes munkafüzet helyett?**  
+Igen, a kívánt munkalap eléréséhez használja a `wb.Worksheets[index]` és mentsd el HTML-ként.
 
-**2. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-- Fontolja meg az adatszerkezetek optimalizálását vagy a feladatok lebontását a memória hatékony kezelése érdekében.
+**2. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+Fontolja meg az adatszerkezetek optimalizálását vagy a feladatok lebontását a memória hatékony kezelése érdekében.
 
-**3. kérdés: Van-e korlátozás az exportálható rácsvonalak számára?**
-- Nem, az Aspose.Cells zökkenőmentesen kezeli a rácsvonalak konfigurációját HTML exportálás során.
+**3. kérdés: Van-e korlátozás az exportálható rácsvonalak számára?**  
+Nem, az Aspose.Cells zökkenőmentesen kezeli a rácsvonalak konfigurációját HTML exportálás során.
 
-**4. kérdés: Testreszabhatom a cellák megjelenését az exportált HTML-ben?**
-- Igen, további lehetőségeket keresek itt: `HtmlSaveOptions` egyedi stílusokhoz és formázáshoz.
+**4. kérdés: Testreszabhatom a cellák megjelenését az exportált HTML-ben?**  
+Igen, további lehetőségeket keresek itt: `HtmlSaveOptions` egyedi stílusokhoz és formázáshoz.
 
-**5. kérdés: Hogyan oldhatom meg a HTML-be exportálás problémáit?**
-- Ellenőrizd a licenc állapotát, gondoskodj a fájlelérési utak helyességéről, és az Aspose fórumokon találsz gyakori megoldásokat.
+**5. kérdés: Hogyan oldhatom meg a HTML-be exportálás problémáit?**  
+Ellenőrizd a licenc állapotát, gondoskodj a fájlelérési utak helyességéről, és az Aspose fórumokon találsz gyakori megoldásokat.
 
 ## Erőforrás
 

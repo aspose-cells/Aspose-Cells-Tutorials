@@ -136,20 +136,20 @@ I prossimi passi includono l'esplorazione di funzionalità più avanzate di Aspo
 
 ## Sezione FAQ
 
-**D1: Come posso gestire file CSV di grandi dimensioni con Aspose.Cells?**
-- Utilizzo `LoadFilter` per caricare solo i dati necessari, riducendo l'utilizzo di memoria.
+**D1: Come posso gestire file CSV di grandi dimensioni con Aspose.Cells?**  
+Utilizzo `LoadFilter` per caricare solo i dati necessari, riducendo l'utilizzo di memoria.
 
-**D2: Posso personalizzare le impostazioni dei delimitatori per diversi formati CSV?**
-- Sì, imposta il `Separator` proprietà in `TxtLoadOptions`.
+**D2: Posso personalizzare le impostazioni dei delimitatori per diversi formati CSV?**  
+Sì, imposta il `Separator` proprietà in `TxtLoadOptions`.
 
-**D3: Cosa succede se il mio file CSV ha delimitatori misti?**
-- Standardizza il formato CSV o preelaboralo prima di caricarlo.
+**D3: Cosa succede se il mio file CSV ha delimitatori misti?**  
+Standardizza il formato CSV o preelaboralo prima di caricarlo.
 
-**D4: Come posso ottenere una licenza temporanea per Aspose.Cells?**
-- Visita [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/).
+**D4: Come posso ottenere una licenza temporanea per Aspose.Cells?**  
+Visita [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/).
 
-**D5: Dove posso trovare altri esempi e documentazione?**
-- Esplora l'ufficiale [Documentazione di Aspose](https://reference.aspose.com/cells/net/).
+**D5: Dove posso trovare altri esempi e documentazione?**  
+Esplora l'ufficiale [Documentazione di Aspose](https://reference.aspose.com/cells/net/).
 
 ## Risorse
 

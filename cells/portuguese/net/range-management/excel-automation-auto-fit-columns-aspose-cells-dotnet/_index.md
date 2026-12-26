@@ -157,20 +157,20 @@ Pronto para automatizar ainda mais? Experimente implementar essas soluções em 
 
 ## Seção de perguntas frequentes
 
-**Q1:** Como obtenho uma licença para o Aspose.Cells?
-- **UM:** Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) ou solicitar uma licença temporária através do portal de suporte.
+**Como obtenho uma licença para o Aspose.Cells?**  
+Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) ou solicitar uma licença temporária através do portal de suporte.
 
-**Q2:** Posso ajustar automaticamente várias colunas de uma só vez?
-- **UM:** Sim, percorra os índices das colunas desejadas usando `AutoFitColumn`.
+**Posso ajustar automaticamente várias colunas de uma só vez?**  
+Sim, percorra os índices das colunas desejadas usando `AutoFitColumn`.
 
-**T3:** O Aspose.Cells é compatível com todas as versões do .NET?
-- **UM:** O Aspose.Cells suporta várias versões do .NET Framework e .NET Core.
+**O Aspose.Cells é compatível com todas as versões do .NET?**  
+O Aspose.Cells suporta várias versões do .NET Framework e .NET Core.
 
-**T4:** E se meu arquivo do Excel estiver protegido por senha?
-- **UM:** Você pode abrir uma pasta de trabalho protegida por senha passando a senha para o `Workbook` construtor.
+**E se meu arquivo do Excel estiver protegido por senha?**  
+Você pode abrir uma pasta de trabalho protegida por senha passando a senha para o `Workbook` construtor.
 
-**Q5:** Como lidar com arquivos grandes do Excel sem problemas de desempenho?
-- **UM:** Use as opções do Aspose.Cells para otimizar o desempenho, como ler apenas os dados necessários e reduzir o consumo de memória.
+**Como lidar com arquivos grandes do Excel sem problemas de desempenho?**  
+Use as opções do Aspose.Cells para otimizar o desempenho, como ler apenas os dados necessários e reduzir o consumo de memória.
 
 ## Recursos
 Para mais aprendizado e suporte:

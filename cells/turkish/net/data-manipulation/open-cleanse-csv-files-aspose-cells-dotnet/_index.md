@@ -136,20 +136,20 @@ Sonraki adımlar arasında Aspose.Cells'in daha gelişmiş özelliklerini keşfe
 
 ## SSS Bölümü
 
-**S1: Aspose.Cells ile büyük CSV dosyalarını nasıl işlerim?**
-- Kullanmak `LoadFilter` yalnızca gerekli verileri yüklemek, bellek kullanımını azaltmak.
+**S1: Aspose.Cells ile büyük CSV dosyalarını nasıl işlerim?**  
+Kullanmak `LoadFilter` yalnızca gerekli verileri yüklemek, bellek kullanımını azaltmak.
 
-**S2: Farklı CSV formatları için ayırıcı ayarlarını özelleştirebilir miyim?**
-- Evet, ayarlayın `Separator` mülk `TxtLoadOptions`.
+**S2: Farklı CSV formatları için ayırıcı ayarlarını özelleştirebilir miyim?**  
+Evet, ayarlayın `Separator` mülk `TxtLoadOptions`.
 
-**S3: CSV dosyamda karışık ayraçlar varsa ne olur?**
-- CSV formatınızı standartlaştırın veya yüklemeden önce ön işleme tabi tutun.
+**S3: CSV dosyamda karışık ayraçlar varsa ne olur?**  
+CSV formatınızı standartlaştırın veya yüklemeden önce ön işleme tabi tutun.
 
-**S4: Aspose.Cells için geçici lisansı nasıl alabilirim?**
-- Ziyaret etmek [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
+**S4: Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 
-**S5: Daha fazla örnek ve dokümanı nerede bulabilirim?**
-- Resmi keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/net/).
+**S5: Daha fazla örnek ve dokümanı nerede bulabilirim?**  
+Resmi keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/net/).
 
 ## Kaynaklar
 

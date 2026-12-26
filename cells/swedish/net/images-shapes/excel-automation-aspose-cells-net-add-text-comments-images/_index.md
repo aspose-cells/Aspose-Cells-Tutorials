@@ -167,20 +167,20 @@ Genom att integrera Aspose.Cells för .NET i ditt arbetsflöde kan du automatise
 
 ## FAQ-sektion
 
-**Fråga 1:** Hur installerar jag Aspose.Cells för .NET?
-- **A1:** Använd .NET CLI eller pakethanteraren för att lägga till Aspose.Cells som ett paket i ditt projekt.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd .NET CLI eller pakethanteraren för att lägga till Aspose.Cells som ett paket i ditt projekt.
 
-**Fråga 2:** Kan kommentarer innehålla bilder?
-- **A2:** Ja, du kan ange en bild som bakgrund för en kommentar med hjälp av Aspose.Cells.
+**Kan kommentarer innehålla bilder?**  
+Ja, du kan ange en bild som bakgrund för en kommentar med hjälp av Aspose.Cells.
 
-**Fråga 3:** Vilka är prestandapåverkan av att lägga till många kommentarer och bilder?
-- **A3:** Prestandan kan försämras vid överdriven användning; optimera genom att hantera resursanvändningen effektivt.
+**Vilka är prestandapåverkan av att lägga till många kommentarer och bilder?**  
+Prestandan kan försämras vid överdriven användning; optimera genom att hantera resursanvändningen effektivt.
 
-**F4:** Är det möjligt att anpassa teckensnitt i kommentarer?
-- **A4:** Ja, du kan ställa in olika egenskaper som `Font.Name` för anpassning.
+**Är det möjligt att anpassa teckensnitt i kommentarer?**  
+Ja, du kan ställa in olika egenskaper som `Font.Name` för anpassning.
 
-**Fråga 5:** Var kan jag hitta fler exempel på Aspose.Cells-funktioner?
-- **A5:** Kontrollera [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) och forum för omfattande resurser och stöd från samhället.
+**Var kan jag hitta fler exempel på Aspose.Cells-funktioner?**  
+Kontrollera [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) och forum för omfattande resurser och stöd från samhället.
 
 ## Resurser
 

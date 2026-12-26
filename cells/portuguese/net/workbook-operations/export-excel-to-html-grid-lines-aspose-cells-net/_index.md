@@ -147,20 +147,20 @@ Pronto para experimentar você mesmo? Vá para o [Documentação Aspose](https:/
 
 ## Seção de perguntas frequentes
 
-**P1: Posso exportar uma planilha específica em vez de uma pasta de trabalho inteira?**
-- Sim, acesse a planilha desejada usando `wb.Worksheets[index]` e salve-o como HTML.
+**Posso exportar uma planilha específica em vez de uma pasta de trabalho inteira?**  
+Sim, acesse a planilha desejada usando `wb.Worksheets[index]` e salve-o como HTML.
 
-**P2: Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-- Considere otimizar suas estruturas de dados ou dividir tarefas para gerenciar a memória de forma eficiente.
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Considere otimizar suas estruturas de dados ou dividir tarefas para gerenciar a memória de forma eficiente.
 
-**P3: Existe um limite para o número de linhas de grade que podem ser exportadas?**
-- Não, o Aspose.Cells manipula qualquer configuração de linha de grade perfeitamente na exportação para HTML.
+**Existe um limite para o número de linhas de grade que podem ser exportadas?**  
+Não, o Aspose.Cells manipula qualquer configuração de linha de grade perfeitamente na exportação para HTML.
 
-**T4: Posso personalizar como as células aparecem no HTML exportado?**
-- Sim, explore opções adicionais em `HtmlSaveOptions` para estilo e formatação personalizados.
+**Posso personalizar como as células aparecem no HTML exportado?**  
+Sim, explore opções adicionais em `HtmlSaveOptions` para estilo e formatação personalizados.
 
-**P5: Como soluciono problemas com exportação para HTML?**
-- Verifique o status da sua licença, garanta os caminhos de arquivo corretos e consulte os fóruns do Aspose para soluções comuns.
+**Como soluciono problemas com exportação para HTML?**  
+Verifique o status da sua licença, garanta os caminhos de arquivo corretos e consulte os fóruns do Aspose para soluções comuns.
 
 ## Recursos
 

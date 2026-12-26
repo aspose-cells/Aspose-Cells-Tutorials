@@ -141,20 +141,20 @@ Ya dominas los conceptos básicos de la conversión de tablas de Excel en rangos
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cuáles son los requisitos del sistema para utilizar Aspose.Cells?**
-- Se requiere Java Development Kit (JDK), junto con un editor de código adecuado.
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Cells?**  
+Se requiere Java Development Kit (JDK), junto con un editor de código adecuado.
 
-**P2: ¿Puedo convertir varias tablas a la vez?**
-- Sí, iterar sobre `getListObjects()` para procesar cada tabla individualmente.
+**¿Puedo convertir varias tablas a la vez?**  
+Sí, iterar sobre `getListObjects()` para procesar cada tabla individualmente.
 
-**P3: ¿Hay algún costo asociado con Aspose.Cells para Java?**
-- Existe una prueba gratuita; para disfrutar de todas las funciones es necesario comprar u obtener una licencia temporal.
+**¿Hay algún costo asociado con Aspose.Cells para Java?**  
+Existe una prueba gratuita; para disfrutar de todas las funciones es necesario comprar u obtener una licencia temporal.
 
-**P4: ¿Cómo puedo gestionar las excepciones durante la conversión?**
-- Utilice bloques try-catch alrededor de su código para gestionar errores potenciales de manera efectiva.
+**¿Cómo puedo gestionar las excepciones durante la conversión?**  
+Utilice bloques try-catch alrededor de su código para gestionar errores potenciales de manera efectiva.
 
-**Q5: ¿Existen limitaciones de rendimiento al convertir archivos grandes de Excel?**
-- El rendimiento es generalmente sólido, pero gestionar los recursos y el uso de la memoria de forma óptima es crucial para conjuntos de datos más grandes.
+**¿Existen limitaciones de rendimiento al convertir archivos grandes de Excel?**  
+El rendimiento es generalmente sólido, pero gestionar los recursos y el uso de la memoria de forma óptima es crucial para conjuntos de datos más grandes.
 
 ## Recursos
 

@@ -180,14 +180,14 @@ public class UsingDisplayRange {
 
 ## FAQ 섹션
 
-**질문 1: Aspose.Cells에 대한 임시 라이선스를 어떻게 설정합니까?**
-- 방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 임시면허를 요청하세요.
+**질문 1: Aspose.Cells에 대한 임시 라이선스를 어떻게 설정합니까?**  
+방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 임시면허를 요청하세요.
 
-**질문 2: Java에서 Aspose.Cells를 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-- 호환되는 JDK 버전과 IntelliJ IDEA 또는 Eclipse와 같은 IDE.
+**질문 2: Java에서 Aspose.Cells를 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+호환되는 JDK 버전과 IntelliJ IDEA 또는 Eclipse와 같은 IDE.
 
-**질문 3: Aspose.Cells를 사용하여 Excel 외의 다른 파일 형식을 조작할 수 있나요?**
-- 네, Aspose.Cells는 CSV, PDF 등 다양한 형식을 지원합니다.
+**질문 3: Aspose.Cells를 사용하여 Excel 외의 다른 파일 형식을 조작할 수 있나요?**  
+네, Aspose.Cells는 CSV, PDF 등 다양한 형식을 지원합니다.
 
-**질문 4: 데이터 세트가 JVM 메모리에 비해 너무 큰 경우는 어떻게 되나요?**
-- 스트리밍 데이터나 코드 최적화와 같은 기술을 사용하는 것을 고려해보세요.
+**질문 4: 데이터 세트가 JVM 메모리에 비해 너무 큰 경우는 어떻게 되나요?**  
+스트리밍 데이터나 코드 최적화와 같은 기술을 사용하는 것을 고려해보세요.

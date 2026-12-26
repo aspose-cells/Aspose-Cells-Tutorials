@@ -147,20 +147,20 @@ Kendiniz denemeye hazır mısınız? Şuraya gidin: [Aspose belgeleri](https://r
 
 ## SSS Bölümü
 
-**S1: Tüm çalışma kitabını değil, belirli bir çalışma sayfasını dışa aktarabilir miyim?**
-- Evet, istediğiniz çalışma sayfasına erişmek için şunu kullanın: `wb.Worksheets[index]` ve HTML olarak kaydedin.
+**S1: Tüm çalışma kitabını değil, belirli bir çalışma sayfasını dışa aktarabilir miyim?**  
+Evet, istediğiniz çalışma sayfasına erişmek için şunu kullanın: `wb.Worksheets[index]` ve HTML olarak kaydedin.
 
-**S2: Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-- Belleği verimli bir şekilde yönetmek için veri yapılarınızı optimize etmeyi veya görevleri parçalamayı düşünün.
+**S2: Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Belleği verimli bir şekilde yönetmek için veri yapılarınızı optimize etmeyi veya görevleri parçalamayı düşünün.
 
-**S3: Dışa aktarılabilecek ızgara çizgilerinin sayısında bir sınırlama var mı?**
-- Hayır, Aspose.Cells HTML dışa aktarımında herhangi bir ızgara çizgisi yapılandırmasını sorunsuz bir şekilde işler.
+**S3: Dışa aktarılabilecek ızgara çizgilerinin sayısında bir sınırlama var mı?**  
+Hayır, Aspose.Cells HTML dışa aktarımında herhangi bir ızgara çizgisi yapılandırmasını sorunsuz bir şekilde işler.
 
-**S4: Dışa aktarılan HTML'de hücrelerin nasıl görüneceğini özelleştirebilir miyim?**
-- Evet, ek seçenekleri keşfedin `HtmlSaveOptions` özel stil ve biçimlendirme için.
+**S4: Dışa aktarılan HTML'de hücrelerin nasıl görüneceğini özelleştirebilir miyim?**  
+Evet, ek seçenekleri keşfedin `HtmlSaveOptions` özel stil ve biçimlendirme için.
 
-**S5: HTML'e aktarmayla ilgili sorunları nasıl giderebilirim?**
-- Lisans durumunuzu kontrol edin, doğru dosya yollarından emin olun ve genel çözümler için Aspose forumlarına bakın.
+**S5: HTML'e aktarmayla ilgili sorunları nasıl giderebilirim?**  
+Lisans durumunuzu kontrol edin, doğru dosya yollarından emin olun ve genel çözümler için Aspose forumlarına bakın.
 
 ## Kaynaklar
 

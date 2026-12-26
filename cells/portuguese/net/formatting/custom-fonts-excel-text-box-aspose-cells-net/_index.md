@@ -150,20 +150,20 @@ Os próximos passos incluem explorar recursos adicionais do Aspose.Cells ou inte
 
 ## Seção de perguntas frequentes
 
-**1. Como lidar com diferentes estilos de fonte?**
-- Você pode usar `tb.TextOptions.FontName` para definir um estilo de fonte geral aplicável a todos os caracteres se fontes específicas não forem necessárias.
+**1. Como lidar com diferentes estilos de fonte?**  
+Você pode usar `tb.TextOptions.FontName` para definir um estilo de fonte geral aplicável a todos os caracteres se fontes específicas não forem necessárias.
 
-**2. Posso aplicar essas configurações a várias caixas de texto?**
-- Sim, itere sobre o `TextBoxes` coleção e aplique as configurações de forma semelhante para cada caixa.
+**2. Posso aplicar essas configurações a várias caixas de texto?**  
+Sim, itere sobre o `TextBoxes` coleção e aplique as configurações de forma semelhante para cada caixa.
 
-**3. E se as fontes desejadas não estiverem disponíveis no sistema?**
-- Use fontes alternativas especificando um padrão na lógica do seu aplicativo.
+**3. E se as fontes desejadas não estiverem disponíveis no sistema?**  
+Use fontes alternativas especificando um padrão na lógica do seu aplicativo.
 
-**4. Como lidar com arquivos grandes do Excel de forma eficiente?**
-- Utilize os recursos de streaming do Aspose.Cells para processar dados em blocos em vez de carregar arquivos inteiros na memória.
+**4. Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Utilize os recursos de streaming do Aspose.Cells para processar dados em blocos em vez de carregar arquivos inteiros na memória.
 
-**5. Há suporte para outros idiomas além das escritas do Extremo Oriente e do latim?**
-- Sim, o Aspose.Cells suporta uma ampla gama de conjuntos de caracteres por meio de seu abrangente tratamento Unicode.
+**5. Há suporte para outros idiomas além das escritas do Extremo Oriente e do latim?**  
+Sim, o Aspose.Cells suporta uma ampla gama de conjuntos de caracteres por meio de seu abrangente tratamento Unicode.
 
 ## Recursos
 

@@ -136,20 +136,20 @@ Nästa steg inkluderar att utforska mer avancerade funktioner i Aspose.Cells ell
 
 ## FAQ-sektion
 
-**F1: Hur hanterar jag stora CSV-filer med Aspose.Cells?**
-- Använda `LoadFilter` att endast ladda nödvändig data, vilket minskar minnesanvändningen.
+**F1: Hur hanterar jag stora CSV-filer med Aspose.Cells?**  
+Använda `LoadFilter` att endast ladda nödvändig data, vilket minskar minnesanvändningen.
 
-**F2: Kan jag anpassa avgränsarinställningar för olika CSV-format?**
-- Ja, ställ in `Separator` fastighet i `TxtLoadOptions`.
+**F2: Kan jag anpassa avgränsarinställningar för olika CSV-format?**  
+Ja, ställ in `Separator` fastighet i `TxtLoadOptions`.
 
-**F3: Vad händer om min CSV-fil innehåller blandade avgränsare?**
-- Standardisera ditt CSV-format eller förbearbeta det innan du laddar det.
+**F3: Vad händer om min CSV-fil innehåller blandade avgränsare?**  
+Standardisera ditt CSV-format eller förbearbeta det innan du laddar det.
 
-**F4: Hur får jag en tillfällig licens för Aspose.Cells?**
-- Besök [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
+**F4: Hur får jag en tillfällig licens för Aspose.Cells?**  
+Besök [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 
-**F5: Var kan jag hitta fler exempel och dokumentation?**
-- Utforska den officiella [Aspose-dokumentation](https://reference.aspose.com/cells/net/).
+**F5: Var kan jag hitta fler exempel och dokumentation?**  
+Utforska den officiella [Aspose-dokumentation](https://reference.aspose.com/cells/net/).
 
 ## Resurser
 

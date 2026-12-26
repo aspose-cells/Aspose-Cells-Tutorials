@@ -187,11 +187,12 @@ Bir sonraki adım olarak, Aspose.Cells'in daha gelişmiş özelliklerini keşfet
 Herhangi bir sorunuz varsa veya yardıma ihtiyacınız varsa, şu adresi ziyaret edin: [Aspose destek forumu](https://forum.aspose.com/c/cells/9) rehberlik ve toplum desteği için.
 
 ## SSS Bölümü
-**1. Java için Aspose.Cells'i nasıl yüklerim?**
-- Maven veya Gradle'ı verilen konfigürasyonlarla projenize bağımlılık olarak ekleyerek kurulumunu yapın.
 
-**2. Microsoft Office yüklü olmadan Aspose.Cells'i kullanabilir miyim?**
-- Evet, Aspose.Cells Java yüklü herhangi bir sistemde bağımsız olarak çalışır.
+**1. Java için Aspose.Cells'i nasıl yüklerim?**  
+Maven veya Gradle'ı verilen konfigürasyonlarla projenize bağımlılık olarak ekleyerek kurulumunu yapın.
 
-**3. Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-- Performans değerlendirmeleri bölümünde açıklandığı gibi bellek kullanımını ve veri yapılarını optimize edin.
+**2. Microsoft Office yüklü olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, Aspose.Cells Java yüklü herhangi bir sistemde bağımsız olarak çalışır.
+
+**3. Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Performans değerlendirmeleri bölümünde açıklandığı gibi bellek kullanımını ve veri yapılarını optimize edin.

@@ -144,20 +144,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyiapkan direktori d
 Siap untuk memulai? Terjunlah ke dunia manajemen berkas otomatis dengan Aspose.Cells for .NET hari ini!
 
 ## GYIK szekció
-**1. Bagaimana cara menginstal Aspose.Cells untuk .NET?**
-- Gunakan pengelola paket NuGet atau .NET CLI seperti yang ditunjukkan di bagian pengaturan.
 
-**2. Használhatom az Aspose.Cells-t licenc nélkül?**
-- Ya, Anda dapat menggunakannya dengan batasan selama uji coba gratis.
+**1. Bagaimana cara menginstal Aspose.Cells untuk .NET?**  
+Gunakan pengelola paket NuGet atau .NET CLI seperti yang ditunjukkan di bagian pengaturan.
 
-**3. Format apa yang didukung Aspose.Cells?**
-- Mendukung berbagai format Excel seperti XLS, XLSX, dan banyak lagi.
+**2. Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, Anda dapat menggunakannya dengan batasan selama uji coba gratis.
 
-**4. Bagaimana cara menambahkan gambar ke lembar Excel?**
-- Használd a `Pictures.Add` metode seperti yang diperagakan dalam panduan.
+**3. Format apa yang didukung Aspose.Cells?**  
+Mendukung berbagai format Excel seperti XLS, XLSX, dan banyak lagi.
 
-**5. Di mana saya dapat menemukan sumber daya tambahan untuk belajar?**
-- Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+**4. Bagaimana cara menambahkan gambar ke lembar Excel?**  
+Használd a `Pictures.Add` metode seperti yang diperagakan dalam panduan.
+
+**5. Di mana saya dapat menemukan sumber daya tambahan untuk belajar?**  
+Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

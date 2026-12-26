@@ -183,20 +183,20 @@ Seguendo questa guida, hai imparato a migliorare le tue cartelle di lavoro Excel
 
 ## Sezione FAQ
 
-**D1: Come posso assicurarmi che il collegamento ipertestuale funzioni con diversi posizionamenti delle immagini?**
-- Assicurare il `PlacementType` sia impostato correttamente per mantenere la funzionalità del collegamento ipertestuale indipendentemente dalla posizione dell'immagine.
+**D1: Come posso assicurarmi che il collegamento ipertestuale funzioni con diversi posizionamenti delle immagini?**  
+Assicurare il `PlacementType` sia impostato correttamente per mantenere la funzionalità del collegamento ipertestuale indipendentemente dalla posizione dell'immagine.
 
-**D2: Posso utilizzare Aspose.Cells per .NET in un ambiente Linux?**
-- Sì, Aspose.Cells supporta l'utilizzo multipiattaforma tramite .NET Core.
+**D2: Posso utilizzare Aspose.Cells per .NET in un ambiente Linux?**  
+Sì, Aspose.Cells supporta l'utilizzo multipiattaforma tramite .NET Core.
 
-**D3: Quali sono i problemi più comuni quando si aggiungono immagini alle cartelle di lavoro?**
-- Problemi comuni includono percorsi di file errati o formati di immagine non supportati. Assicurati che la directory di origine e i tipi di immagine (ad esempio, JPEG) siano validi.
+**D3: Quali sono i problemi più comuni quando si aggiungono immagini alle cartelle di lavoro?**  
+Problemi comuni includono percorsi di file errati o formati di immagine non supportati. Assicurati che la directory di origine e i tipi di immagine (ad esempio, JPEG) siano validi.
 
-**D4: Come posso ottimizzare le prestazioni delle cartelle di lavoro con un numero elevato di collegamenti ipertestuali?**
-- Ridurre al minimo il numero di operazioni per cella, eseguire aggiornamenti in batch ove possibile e gestire in modo efficiente l'utilizzo delle risorse.
+**D4: Come posso ottimizzare le prestazioni delle cartelle di lavoro con un numero elevato di collegamenti ipertestuali?**  
+Ridurre al minimo il numero di operazioni per cella, eseguire aggiornamenti in batch ove possibile e gestire in modo efficiente l'utilizzo delle risorse.
 
-**D5: Cosa devo fare se il mio collegamento ipertestuale non visualizza un suggerimento sullo schermo?**
-- Verificare che il `ScreenTip` sia impostata correttamente e che la versione della libreria Aspose.Cells supporti questa funzionalità.
+**D5: Cosa devo fare se il mio collegamento ipertestuale non visualizza un suggerimento sullo schermo?**  
+Verificare che il `ScreenTip` sia impostata correttamente e che la versione della libreria Aspose.Cells supporti questa funzionalità.
 
 ## Risorse
 

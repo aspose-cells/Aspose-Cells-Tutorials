@@ -127,20 +127,20 @@ Sonraki Adımlar: Farklı yapılandırmaları deneyin ve Aspose.Cells içindeki 
 
 ## SSS Bölümü
 
-**S1: Ayarlayabileceğim minimum sütun genişliği nedir?**
-- Sütun genişliğini herhangi bir pozitif sayıya ayarlayabilirsiniz; ancak çok küçük ayarlamak içeriğin okunamamasına neden olabilir.
+**S1: Ayarlayabileceğim minimum sütun genişliği nedir?**  
+Sütun genişliğini herhangi bir pozitif sayıya ayarlayabilirsiniz; ancak çok küçük ayarlamak içeriğin okunamamasına neden olabilir.
 
-**S2: Dosya akışı yönetimi performansı nasıl etkiler?**
-- Verimli dosya akışı yönetimi bellek sızıntılarını önler ve uygulama hızını optimize eder.
+**S2: Dosya akışı yönetimi performansı nasıl etkiler?**  
+Verimli dosya akışı yönetimi bellek sızıntılarını önler ve uygulama hızını optimize eder.
 
-**S3: Aspose.Cells büyük Excel dosyalarını işleyebilir mi?**
-- Evet, Aspose.Cells yüksek performansı korurken büyük veri kümelerini verimli bir şekilde yönetmek için tasarlanmıştır.
+**S3: Aspose.Cells büyük Excel dosyalarını işleyebilir mi?**  
+Evet, Aspose.Cells yüksek performansı korurken büyük veri kümelerini verimli bir şekilde yönetmek için tasarlanmıştır.
 
-**S4: Değiştirebileceğim sütun sayısında bir sınırlama var mı?**
-- Kütüphanenin yeteneklerinde pratik bir sınır yoktur; ancak çok geniş elektronik tabloları yönetmek okunabilirliği ve kullanılabilirliği etkileyebilir.
+**S4: Değiştirebileceğim sütun sayısında bir sınırlama var mı?**  
+Kütüphanenin yeteneklerinde pratik bir sınır yoktur; ancak çok geniş elektronik tabloları yönetmek okunabilirliği ve kullanılabilirliği etkileyebilir.
 
-**S5: Eski Excel sürümleriyle uyumluluğu nasıl sağlayabilirim?**
-- Aspose.Cells bir dizi Excel formatını destekler. Uyumluluğu doğrulamak için çıktıları her zaman hedef Excel sürümünüzde test edin.
+**S5: Eski Excel sürümleriyle uyumluluğu nasıl sağlayabilirim?**  
+Aspose.Cells bir dizi Excel formatını destekler. Uyumluluğu doğrulamak için çıktıları her zaman hedef Excel sürümünüzde test edin.
 
 ## Kaynaklar
 

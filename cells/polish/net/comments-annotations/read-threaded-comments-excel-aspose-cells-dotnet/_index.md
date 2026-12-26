@@ -110,20 +110,21 @@ Aby zoptymalizować wydajność Aspose.Cells:
 Teraz powinieneś mieć jasne zrozumienie, jak czytać komentarze wątkowe w programie Excel przy użyciu Aspose.Cells dla .NET. Ta możliwość może usprawnić Twoje przepływy pracy i zwiększyć wydajność współpracy. Aby uzyskać dalsze informacje, rozważ zanurzenie się w innych funkcjach oferowanych przez Aspose.Cells lub zintegrowanie go z innymi systemami, takimi jak bazy danych lub aplikacje internetowe.
 
 ## Sekcja FAQ
-**P1: Czym jest komentarz wątkowy w programie Excel?**
-- Komentarze wątkowe umożliwiają użytkownikom udział w dyskusjach na temat pojedynczej komórki, zapewniając uporządkowany sposób śledzenia opinii i sugestii.
 
-**P2: Jak zainstalować Aspose.Cells dla .NET?**
-- Zainstaluj za pomocą .NET CLI lub Package Manager, jak pokazano powyżej. Możesz również pobrać go z [Strona wydania Aspose](https://releases.aspose.com/cells/net/).
+**P1: Czym jest komentarz wątkowy w programie Excel?**  
+Komentarze wątkowe umożliwiają użytkownikom udział w dyskusjach na temat pojedynczej komórki, zapewniając uporządkowany sposób śledzenia opinii i sugestii.
 
-**P3: Czy potrzebuję licencji, aby korzystać z Aspose.Cells?**
-- Dostępna jest bezpłatna wersja próbna, jednak aby korzystać z pełnej funkcjonalności bez ograniczeń, potrzebna będzie licencja tymczasowa lub zakupiona.
+**P2: Jak zainstalować Aspose.Cells dla .NET?**  
+Zainstaluj za pomocą .NET CLI lub Package Manager, jak pokazano powyżej. Możesz również pobrać go z [Strona wydania Aspose](https://releases.aspose.com/cells/net/).
 
-**P4: Czy mogę czytać komentarze z wielu komórek jednocześnie?**
-- Tak, poprzez iterowanie po żądanym zakresie komórek i pobieranie wątków komentarzy dla każdej z nich.
+**P3: Czy potrzebuję licencji, aby korzystać z Aspose.Cells?**  
+Dostępna jest bezpłatna wersja próbna, jednak aby korzystać z pełnej funkcjonalności bez ograniczeń, potrzebna będzie licencja tymczasowa lub zakupiona.
 
-**P5: Jakie typowe problemy występują podczas odczytywania plików Excel za pomocą Aspose.Cells?**
-- Upewnij się, że ścieżka do pliku jest prawidłowa i odpowiednio obsługuj wyjątki, aby zarządzać scenariuszami, w których arkusz kalkulacyjny lub komentarz może nie istnieć.
+**P4: Czy mogę czytać komentarze z wielu komórek jednocześnie?**  
+Tak, poprzez iterowanie po żądanym zakresie komórek i pobieranie wątków komentarzy dla każdej z nich.
+
+**P5: Jakie typowe problemy występują podczas odczytywania plików Excel za pomocą Aspose.Cells?**  
+Upewnij się, że ścieżka do pliku jest prawidłowa i odpowiednio obsługuj wyjątki, aby zarządzać scenariuszami, w których arkusz kalkulacyjny lub komentarz może nie istnieć.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

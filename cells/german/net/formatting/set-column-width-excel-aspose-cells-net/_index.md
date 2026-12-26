@@ -127,20 +127,20 @@ Nächste Schritte: Experimentieren Sie mit verschiedenen Konfigurationen und erk
 
 ## FAQ-Bereich
 
-**F1: Welche minimale Spaltenbreite kann ich einstellen?**
-- Sie können die Spaltenbreite auf eine beliebige positive Zahl einstellen. Wenn Sie sie jedoch zu klein einstellen, kann der Inhalt unlesbar werden.
+**F1: Welche minimale Spaltenbreite kann ich einstellen?**  
+Sie können die Spaltenbreite auf eine beliebige positive Zahl einstellen. Wenn Sie sie jedoch zu klein einstellen, kann der Inhalt unlesbar werden.
 
-**F2: Welche Auswirkungen hat die Dateistromverwaltung auf die Leistung?**
-- Effizientes Dateistrommanagement verhindert Speicherlecks und optimiert die Anwendungsgeschwindigkeit.
+**F2: Welche Auswirkungen hat die Dateistromverwaltung auf die Leistung?**  
+Effizientes Dateistrommanagement verhindert Speicherlecks und optimiert die Anwendungsgeschwindigkeit.
 
-**F3: Kann Aspose.Cells große Excel-Dateien verarbeiten?**
-- Ja, Aspose.Cells ist darauf ausgelegt, große Datensätze effizient zu verwalten und gleichzeitig eine hohe Leistung aufrechtzuerhalten.
+**F3: Kann Aspose.Cells große Excel-Dateien verarbeiten?**  
+Ja, Aspose.Cells ist darauf ausgelegt, große Datensätze effizient zu verwalten und gleichzeitig eine hohe Leistung aufrechtzuerhalten.
 
-**F4: Gibt es Beschränkungen hinsichtlich der Anzahl der Spalten, die ich ändern kann?**
-- Es gibt keine praktischen Einschränkungen hinsichtlich der Funktionen der Bibliothek. Allerdings kann die Verwaltung sehr umfangreicher Tabellenkalkulationen die Lesbarkeit und Benutzerfreundlichkeit beeinträchtigen.
+**F4: Gibt es Beschränkungen hinsichtlich der Anzahl der Spalten, die ich ändern kann?**  
+Es gibt keine praktischen Einschränkungen hinsichtlich der Funktionen der Bibliothek. Allerdings kann die Verwaltung sehr umfangreicher Tabellenkalkulationen die Lesbarkeit und Benutzerfreundlichkeit beeinträchtigen.
 
-**F5: Wie stelle ich die Kompatibilität mit älteren Excel-Versionen sicher?**
-- Aspose.Cells unterstützt eine Reihe von Excel-Formaten. Testen Sie die Ausgaben stets in Ihrer Excel-Zielversion, um die Kompatibilität sicherzustellen.
+**F5: Wie stelle ich die Kompatibilität mit älteren Excel-Versionen sicher?**  
+Aspose.Cells unterstützt eine Reihe von Excel-Formaten. Testen Sie die Ausgaben stets in Ihrer Excel-Zielversion, um die Kompatibilität sicherzustellen.
 
 ## Ressourcen
 

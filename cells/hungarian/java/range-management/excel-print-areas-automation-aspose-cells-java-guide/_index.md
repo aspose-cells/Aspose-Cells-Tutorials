@@ -154,20 +154,21 @@ Most már elsajátítottad a nyomtatási területek beállítását az Excelben 
 Készen állsz arra, hogy automatizálási készségeidet a következő szintre emeld? Próbáld ki ezeket a megoldásokat a projektjeidben még ma!
 
 ## GYIK szekció
-**1. kérdés: Beállíthatok több nyomtatási területet egyetlen munkalapon az Aspose.Cells Java használatával?**
-- V1: Igen, több nyomtatási területet is meghatározhat úgy, hogy egymás után különböző tartományokat állít be nekik.
 
-**2. kérdés: Lehetséges-e a diagramok nyomtatási beállításait kifejezetten módosítani?**
-- A2: Míg a fő hangsúly a munkalapokon van, az Aspose.Cells lehetővé teszi a diagramelemek finomhangolását a következők segítségével: `PageSetup`.
+**1. kérdés: Beállíthatok több nyomtatási területet egyetlen munkalapon az Aspose.Cells Java használatával?**  
+Igen, több nyomtatási területet is meghatározhat úgy, hogy egymás után különböző tartományokat állít be nekik.
 
-**3. kérdés: Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells használatával?**
-- A3: Töltsön be adatokat darabokban, és használjon memóriakezelési gyakorlatokat, például az objektumok használat utáni megsemmisítését.
+**2. kérdés: Lehetséges-e a diagramok nyomtatási beállításait kifejezetten módosítani?**  
+Míg a fő hangsúly a munkalapokon van, az Aspose.Cells lehetővé teszi a diagramelemek finomhangolását a következők segítségével: `PageSetup`.
 
-**4. kérdés: Használható az Aspose.Cells többplatformos Java alkalmazásokhoz?**
-- A4: Teljesen egyetértek. Az Aspose.Cells platformfüggetlen, így ideális a változatos környezetekhez.
+**3. kérdés: Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells használatával?**  
+Töltsön be adatokat darabokban, és használjon memóriakezelési gyakorlatokat, például az objektumok használat utáni megsemmisítését.
 
-**5. kérdés: Mi történik, ha a nyomtatási területet az aktuális munkalap tartományán kívülre próbálom beállítani?**
-- A5: A művelet sikertelen lesz, ezért győződjön meg arról, hogy a megadott tartományok a meglévő adatkorlátokon belül esnek.
+**4. kérdés: Használható az Aspose.Cells többplatformos Java alkalmazásokhoz?**  
+Teljesen egyetértek. Az Aspose.Cells platformfüggetlen, így ideális a változatos környezetekhez.
+
+**5. kérdés: Mi történik, ha a nyomtatási területet az aktuális munkalap tartományán kívülre próbálom beállítani?**  
+A művelet sikertelen lesz, ezért győződjön meg arról, hogy a megadott tartományok a meglévő adatkorlátokon belül esnek.
 
 ## Erőforrás
 További olvasmányokért és támogatásért tekintse meg ezeket a forrásokat:

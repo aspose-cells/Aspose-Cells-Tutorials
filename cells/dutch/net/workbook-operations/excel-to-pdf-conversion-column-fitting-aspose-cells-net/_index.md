@@ -114,20 +114,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Excel-bestanden efficiënt
 Experimenteer met verschillende configuraties binnen `PdfSaveOptions` om de uitvoer aan te passen aan uw behoeften.
 
 ## FAQ-sectie
-**V1: Wat moet ik doen als er een licentiefout optreedt?**
-- Zorg ervoor dat u het licentiebestand correct hebt ingesteld. Download indien nodig een tijdelijke licentie. [hier](https://purchase.aspose.com/temporary-license/).
 
-**V2: Kan dit proces grote Excel-bestanden efficiënt verwerken?**
-- Ja, maar de prestaties kunnen variëren afhankelijk van de systeembronnen. Overweeg uw werkmap te optimaliseren vóór de conversie.
+**V1: Wat moet ik doen als er een licentiefout optreedt?**  
+Zorg ervoor dat u het licentiebestand correct hebt ingesteld. Download indien nodig een tijdelijke licentie. [hier](https://purchase.aspose.com/temporary-license/).
 
-**V3: Hoe kan ik het uiterlijk van de PDF-uitvoer verder wijzigen?**
-- Ontdek aanvullende eigendommen in `PdfSaveOptions` voor geavanceerde aanpassingen, zoals het instellen van paginamarges en -oriëntaties.
+**V2: Kan dit proces grote Excel-bestanden efficiënt verwerken?**  
+Ja, maar de prestaties kunnen variëren afhankelijk van de systeembronnen. Overweeg uw werkmap te optimaliseren vóór de conversie.
 
-**V4: Is het mogelijk om alleen specifieke werkbladen naar PDF te converteren?**
-- Ja, u kunt specifieke werkbladen selecteren door ze te openen via de werkbladverzameling van de werkmap voordat u ze opslaat.
+**V3: Hoe kan ik het uiterlijk van de PDF-uitvoer verder wijzigen?**  
+Ontdek aanvullende eigendommen in `PdfSaveOptions` voor geavanceerde aanpassingen, zoals het instellen van paginamarges en -oriëntaties.
 
-**V5: Waar vind ik meer gedetailleerde documentatie over Aspose.Cells-functies?**
-- Bezoek [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en API-referenties.
+**V4: Is het mogelijk om alleen specifieke werkbladen naar PDF te converteren?**  
+Ja, u kunt specifieke werkbladen selecteren door ze te openen via de werkbladverzameling van de werkmap voordat u ze opslaat.
+
+**V5: Waar vind ik meer gedetailleerde documentatie over Aspose.Cells-functies?**  
+Bezoek [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie**: Ontdek alle functies en methoden op [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).

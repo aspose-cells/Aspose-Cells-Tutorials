@@ -188,20 +188,20 @@ Spróbuj wdrożyć te rozwiązania w swoim kolejnym projekcie i poznaj dalsze fu
 
 ## Sekcja FAQ
 
-**P1: Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-- Stosuj metody oszczędzające pamięć i pozbywaj się obiektów, gdy nie są już potrzebne.
+**P1: Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Stosuj metody oszczędzające pamięć i pozbywaj się obiektów, gdy nie są już potrzebne.
 
-**P2: Czy mogę aktualizować wiele kontrolek ActiveX jednocześnie?**
-- Przechodź przez kształty, aby uzyskać dostęp do każdego elementu sterującego i modyfikować go według potrzeb.
+**P2: Czy mogę aktualizować wiele kontrolek ActiveX jednocześnie?**  
+Przechodź przez kształty, aby uzyskać dostęp do każdego elementu sterującego i modyfikować go według potrzeb.
 
-**P3: Jakie są najczęstsze problemy z ładowaniem skoroszytów?**
-- Sprawdź, czy ścieżka do pliku jest prawidłowa i czy plik nie jest uszkodzony lub używany.
+**P3: Jakie są najczęstsze problemy z ładowaniem skoroszytów?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy plik nie jest uszkodzony lub używany.
 
-**P4: Jak zagwarantować kompatybilność różnych wersji programu Excel?**
-- Przetestuj swój skoroszyt w różnych wersjach programu Excel, aby sprawdzić jego zachowanie.
+**P4: Jak zagwarantować kompatybilność różnych wersji programu Excel?**  
+Przetestuj swój skoroszyt w różnych wersjach programu Excel, aby sprawdzić jego zachowanie.
 
-**P5: Gdzie mogę znaleźć więcej przykładów funkcji Aspose.Cells?**
-- Badać [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i fragmenty kodu.
+**P5: Gdzie mogę znaleźć więcej przykładów funkcji Aspose.Cells?**  
+Badać [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i fragmenty kodu.
 
 ## Zasoby
 

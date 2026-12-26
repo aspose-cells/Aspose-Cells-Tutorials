@@ -205,14 +205,14 @@ Kami mendorong Anda untuk menerapkan solusi ini dalam proyek Anda. Selamat membu
 
 ## GYIK szekció
 
-**Q1: Bagaimana cara menangani beberapa kotak centang?**
-- Tambahkan beberapa kotak centang dengan memanggil `add` metode dengan posisi berbeda untuk setiap kotak centang, lalu mengelolanya melalui indeksnya.
+**Q1: Bagaimana cara menangani beberapa kotak centang?**  
+Tambahkan beberapa kotak centang dengan memanggil `add` metode dengan posisi berbeda untuk setiap kotak centang, lalu mengelolanya melalui indeksnya.
 
-**Q2: Dapatkah Aspose.Cells digunakan untuk file Excel berukuran besar?**
-- Ya, Aspose.Cells dioptimalkan untuk menangani buku kerja besar secara efisien. Gunakan teknik streaming dan pengoptimalan memori sesuai kebutuhan.
+**Q2: Dapatkah Aspose.Cells digunakan untuk file Excel berukuran besar?**  
+Ya, Aspose.Cells dioptimalkan untuk menangani buku kerja besar secara efisien. Gunakan teknik streaming dan pengoptimalan memori sesuai kebutuhan.
 
-**Q3: Format file apa yang dapat saya gunakan untuk menyimpan buku kerja saya menggunakan Aspose.Cells?**
-- Aspose.Cells mendukung berbagai format file Excel termasuk XLS, XLSX, CSV, PDF, dan banyak lagi.
+**Q3: Format file apa yang dapat saya gunakan untuk menyimpan buku kerja saya menggunakan Aspose.Cells?**  
+Aspose.Cells mendukung berbagai format file Excel termasuk XLS, XLSX, CSV, PDF, dan banyak lagi.
 
-**Q4: Bagaimana cara mengelola kotak centang di buku kerja bersama?**
-- Pastikan izin yang tepat dan pertimbangkan untuk mengunci sel tertentu untuk mencegah perubahan yang tidak diinginkan saat menggunakan kotak centang di lingkungan bersama.
+**Q4: Bagaimana cara mengelola kotak centang di buku kerja bersama?**  
+Pastikan izin yang tepat dan pertimbangkan untuk mengunci sel tertentu untuk mencegah perubahan yang tidak diinginkan saat menggunakan kotak centang di lingkungan bersama.

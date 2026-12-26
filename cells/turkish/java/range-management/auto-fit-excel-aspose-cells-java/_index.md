@@ -149,20 +149,20 @@ Bir sonraki adım olarak Aspose.Cells'in hücreleri biçimlendirme veya bulut de
 
 ## SSS Bölümü
 
-**S1: Aspose.Cells'i Java 11 ile kullanabilir miyim?**
-- Evet, Aspose.Cells 11 ve üzeri dahil olmak üzere tüm güncel JDK sürümlerini destekler.
+**S1: Aspose.Cells'i Java 11 ile kullanabilir miyim?**  
+Evet, Aspose.Cells 11 ve üzeri dahil olmak üzere tüm güncel JDK sürümlerini destekler.
 
-**S2: HTML'im resim içeriyorsa ne olur?**
-- Aspose.Cells öncelikli olarak metinsel verileri işler. Karmaşık HTML için, yalnızca metinden oluşan içeriği çıkarmak için ön işlemeyi göz önünde bulundurun.
+**S2: HTML'im resim içeriyorsa ne olur?**  
+Aspose.Cells öncelikli olarak metinsel verileri işler. Karmaşık HTML için, yalnızca metinden oluşan içeriği çıkarmak için ön işlemeyi göz önünde bulundurun.
 
-**S3: Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-- Kaynak kullanımını etkin bir şekilde yönetmek için kütüphanede bulunan bellek optimizasyon ayarlarını kullanın.
+**S3: Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Kaynak kullanımını etkin bir şekilde yönetmek için kütüphanede bulunan bellek optimizasyon ayarlarını kullanın.
 
-**S4: Otomatik olarak sığdırabileceğim satır/sütun sayısında bir sınırlama var mı?**
-- Açık bir satır/sütun sınırı bulunmamakla birlikte, aşırı büyük tablolarda performans düşebilir. 
+**S4: Otomatik olarak sığdırabileceğim satır/sütun sayısında bir sınırlama var mı?**  
+Açık bir satır/sütun sınırı bulunmamakla birlikte, aşırı büyük tablolarda performans düşebilir. 
 
-**S5: Hücrelerin görünümünü daha fazla özelleştirebilir miyim?**
-- Kesinlikle! Aspose.Cells, yazı tipleri, renkler, kenarlıklar ve daha fazlası için kapsamlı stil seçenekleri sunar.
+**S5: Hücrelerin görünümünü daha fazla özelleştirebilir miyim?**  
+Kesinlikle! Aspose.Cells, yazı tipleri, renkler, kenarlıklar ve daha fazlası için kapsamlı stil seçenekleri sunar.
 
 ## Kaynaklar
 

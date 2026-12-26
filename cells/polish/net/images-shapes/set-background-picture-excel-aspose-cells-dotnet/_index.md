@@ -162,20 +162,20 @@ Gotowy, aby to wprowadzić w życie? Spróbuj wdrożyć to w swoim następnym pr
 
 ## Sekcja FAQ
 
-**Pytanie 1:** Jak dodać obraz tła do wielu arkuszy?
-- Użyj pętli, aby przejść przez `Worksheets` kolekcję, stosując do każdego arkusza ten sam proces, co powyżej.
+**Pytanie 1: Jak dodać obraz tła do wielu arkuszy?**  
+Użyj pętli, aby przejść przez `Worksheets` kolekcję, stosując do każdego arkusza ten sam proces, co powyżej.
 
-**Pytanie 2:** Czy mogę używać Aspose.Cells za darmo?
-- Tak, możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licencję w celach ewaluacyjnych.
+**Pytanie 2: Czy mogę używać Aspose.Cells za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licencję w celach ewaluacyjnych.
 
-**Pytanie 3:** Jakie formaty są obsługiwane dla obrazów tła?
-- Obsługiwane są popularne formaty obrazów, takie jak JPEG, PNG i BMP.
+**Pytanie 3: Jakie formaty są obsługiwane dla obrazów tła?**  
+Obsługiwane są popularne formaty obrazów, takie jak JPEG, PNG i BMP.
 
-**Pytanie 4:** Czy będzie można później usunąć obraz tła?
-- Tak, po prostu ustaw `sheet.BackgroundImage` Do `null`.
+**Pytanie 4: Czy będzie można później usunąć obraz tła?**  
+Tak, po prostu ustaw `sheet.BackgroundImage` Do `null`.
 
-**Pytanie 5:** Jak mogę rozwiązywać problemy występujące w trakcie wdrażania?
-- Sprawdź ścieżki plików, upewnij się, że wersje bibliotek są poprawne i przejrzyj szczegółowe komunikaty o błędach.
+**Pytanie 5: Jak mogę rozwiązywać problemy występujące w trakcie wdrażania?**  
+Sprawdź ścieżki plików, upewnij się, że wersje bibliotek są poprawne i przejrzyj szczegółowe komunikaty o błędach.
 
 ## Zasoby
 

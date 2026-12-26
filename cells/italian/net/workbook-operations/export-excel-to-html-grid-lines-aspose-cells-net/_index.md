@@ -147,20 +147,20 @@ Pronti a provarlo voi stessi? Andate su [Documentazione di Aspose](https://refer
 
 ## Sezione FAQ
 
-**D1: Posso esportare un foglio di lavoro specifico invece di un'intera cartella di lavoro?**
-- Sì, accedi al foglio di lavoro desiderato utilizzando `wb.Worksheets[index]` e salvarlo come HTML.
+**D1: Posso esportare un foglio di lavoro specifico invece di un'intera cartella di lavoro?**  
+Sì, accedi al foglio di lavoro desiderato utilizzando `wb.Worksheets[index]` e salvarlo come HTML.
 
-**D2: Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**
-- Si consiglia di ottimizzare le strutture dati o di suddividere le attività per gestire la memoria in modo efficiente.
+**D2: Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Si consiglia di ottimizzare le strutture dati o di suddividere le attività per gestire la memoria in modo efficiente.
 
-**D3: Esiste un limite al numero di linee della griglia che possono essere esportate?**
-- No, Aspose.Cells gestisce senza problemi qualsiasi configurazione delle linee della griglia nell'esportazione HTML.
+**D3: Esiste un limite al numero di linee della griglia che possono essere esportate?**  
+No, Aspose.Cells gestisce senza problemi qualsiasi configurazione delle linee della griglia nell'esportazione HTML.
 
-**D4: Posso personalizzare il modo in cui le celle appaiono nell'HTML esportato?**
-- Sì, esplora ulteriori opzioni in `HtmlSaveOptions` per personalizzare stile e formattazione.
+**D4: Posso personalizzare il modo in cui le celle appaiono nell'HTML esportato?**  
+Sì, esplora ulteriori opzioni in `HtmlSaveOptions` per personalizzare stile e formattazione.
 
-**D5: Come posso risolvere i problemi relativi all'esportazione in HTML?**
-- Controlla lo stato della tua licenza, assicurati che i percorsi dei file siano corretti e fai riferimento ai forum di Aspose per soluzioni comuni.
+**D5: Come posso risolvere i problemi relativi all'esportazione in HTML?**  
+Controlla lo stato della tua licenza, assicurati che i percorsi dei file siano corretti e fai riferimento ai forum di Aspose per soluzioni comuni.
 
 ## Risorse
 

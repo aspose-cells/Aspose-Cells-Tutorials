@@ -209,17 +209,17 @@ Sonraki adımlar arasında Aspose.Cells'in daha fazla özelliğini keşfetmek ve
 
 ## SSS Bölümü
 
-**S1: Projemde Aspose.Cells kullanmak için ön koşullar nelerdir?**
-- Makinenizde Java'nın yüklü olması ve bağımlılık yönetimi için Maven veya Gradle kurulumunun yapılmış olması gerekir.
+**S1: Projemde Aspose.Cells kullanmak için ön koşullar nelerdir?**  
+Makinenizde Java'nın yüklü olması ve bağımlılık yönetimi için Maven veya Gradle kurulumunun yapılmış olması gerekir.
 
-**S2: Satırları/sütunları gizlerken birden fazla çalışma sayfasını nasıl idare edebilirim?**
-- Değişiklikleri birden fazla sayfaya uygulamak istiyorsanız, tüm çalışma sayfaları üzerinde yineleme yapmak için bir döngü kullanın.
+**S2: Satırları/sütunları gizlerken birden fazla çalışma sayfasını nasıl idare edebilirim?**  
+Değişiklikleri birden fazla sayfaya uygulamak istiyorsanız, tüm çalışma sayfaları üzerinde yineleme yapmak için bir döngü kullanın.
 
-**S3: Satır yüksekliklerini ve sütun genişliklerini daha fazla özelleştirebilir miyim?**
-- Evet, Aspose.Cells içeriklere göre boyutları dinamik olarak ayarlamak için yöntemler sunar.
+**S3: Satır yüksekliklerini ve sütun genişliklerini daha fazla özelleştirebilir miyim?**  
+Evet, Aspose.Cells içeriklere göre boyutları dinamik olarak ayarlamak için yöntemler sunar.
 
-**S4: Java için Aspose.Cells'i kullanmanın sınırlamaları nelerdir?**
-- Oldukça yetenekli olmasına rağmen, aşırı büyük Excel dosyalarında performans kısıtlamaları olabilir.
+**S4: Java için Aspose.Cells'i kullanmanın sınırlamaları nelerdir?**  
+Oldukça yetenekli olmasına rağmen, aşırı büyük Excel dosyalarında performans kısıtlamaları olabilir.
 
-**S5: Aspose.Cells ile çalışırken karşılaşılan yaygın sorunları nasıl giderebilirim?**
-- Onlara bakın [belgeleme](https://reference.aspose.com/cells/java) ve destek için topluluk forumları.
+**S5: Aspose.Cells ile çalışırken karşılaşılan yaygın sorunları nasıl giderebilirim?**  
+Onlara bakın [belgeleme](https://reference.aspose.com/cells/java) ve destek için topluluk forumları.

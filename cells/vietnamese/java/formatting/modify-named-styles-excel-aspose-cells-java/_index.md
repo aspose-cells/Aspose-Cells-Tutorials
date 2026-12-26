@@ -141,20 +141,21 @@ Bạn đã học cách tự động sửa đổi các kiểu được đặt tê
 Khám phá các tính năng khác của Aspose.Cells, chẳng hạn như tạo biểu đồ hoặc xử lý các thao tác dữ liệu phức tạp, để nâng cao hơn nữa các ứng dụng của bạn. Hãy thử triển khai giải pháp này ngay hôm nay và xem cách nó có thể hợp lý hóa các tác vụ liên quan đến Excel của bạn!
 
 ## Phần Câu hỏi thường gặp
-**1. Phiên bản JDK tối thiểu cần thiết để sử dụng Aspose.Cells là bao nhiêu?**
-- Bạn cần JDK 8 trở lên.
 
-**2. Tôi có thể sửa đổi kiểu trong tệp Excel mà không cần mở chúng theo cách thủ công không?**
-- Có, Aspose.Cells cho phép sửa đổi theo chương trình trực tiếp trong các ứng dụng Java.
+**1. Phiên bản JDK tối thiểu cần thiết để sử dụng Aspose.Cells là bao nhiêu?**  
+Bạn cần JDK 8 trở lên.
 
-**3. Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-- Sử dụng các kỹ thuật xử lý dữ liệu hiệu quả và cân nhắc các biện pháp quản lý bộ nhớ tốt nhất.
+**2. Tôi có thể sửa đổi kiểu trong tệp Excel mà không cần mở chúng theo cách thủ công không?**  
+Có, Aspose.Cells cho phép sửa đổi theo chương trình trực tiếp trong các ứng dụng Java.
 
-**4. Tôi nên sử dụng mã định dạng số nào cho giá trị tiền tệ trong Excel khi sử dụng Aspose.Cells?**
-- Đối với tiền đô la Mỹ, bạn có thể sử dụng mã định dạng được xác định trước `9` (ví dụ, `$#,##0.00`).
+**3. Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật xử lý dữ liệu hiệu quả và cân nhắc các biện pháp quản lý bộ nhớ tốt nhất.
 
-**5. Có cách nào để dùng thử Aspose.Cells mà không cần mua ngay không?**
-- Có, hãy tải xuống giấy phép dùng thử miễn phí hoặc xin giấy phép tạm thời để đánh giá.
+**4. Tôi nên sử dụng mã định dạng số nào cho giá trị tiền tệ trong Excel khi sử dụng Aspose.Cells?**  
+Đối với tiền đô la Mỹ, bạn có thể sử dụng mã định dạng được xác định trước `9` (ví dụ, `$#,##0.00`).
+
+**5. Có cách nào để dùng thử Aspose.Cells mà không cần mua ngay không?**  
+Có, hãy tải xuống giấy phép dùng thử miễn phí hoặc xin giấy phép tạm thời để đánh giá.
 
 ## Tài nguyên
 Khám phá thêm với các tài nguyên sau:

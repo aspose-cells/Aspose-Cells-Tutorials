@@ -188,20 +188,20 @@ Coba terapkan solusi ini di proyek Anda berikutnya, dan jelajahi lebih banyak fu
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-- Gunakan metode yang menghemat memori dan buang benda-benda yang tidak lagi dibutuhkan.
+**1. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+Gunakan metode yang menghemat memori dan buang benda-benda yang tidak lagi dibutuhkan.
 
-**Q2: Dapatkah saya memperbarui beberapa kontrol ActiveX sekaligus?**
-- Ulangi bentuk untuk mengakses dan memodifikasi setiap kontrol sesuai kebutuhan.
+**Dapatkah saya memperbarui beberapa kontrol ActiveX sekaligus?**  
+Ulangi bentuk untuk mengakses dan memodifikasi setiap kontrol sesuai kebutuhan.
 
-**Q3: Apa saja masalah umum saat memuat buku kerja?**
-- Pastikan jalur berkas benar, dan berkas tidak rusak atau sedang digunakan.
+**Apa saja masalah umum saat memuat buku kerja?**  
+Pastikan jalur berkas benar, dan berkas tidak rusak atau sedang digunakan.
 
-**Q4: Bagaimana cara memastikan kompatibilitas di berbagai versi Excel?**
-- Uji buku kerja Anda pada berbagai versi Excel untuk memverifikasi perilaku.
+**Bagaimana cara memastikan kompatibilitas di berbagai versi Excel?**  
+Uji buku kerja Anda pada berbagai versi Excel untuk memverifikasi perilaku.
 
-**Q5: Di mana saya dapat menemukan lebih banyak contoh fitur Aspose.Cells?**
-- Felfedezés [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) untuk panduan lengkap dan cuplikan kode.
+**Di mana saya dapat menemukan lebih banyak contoh fitur Aspose.Cells?**  
+Felfedezés [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) untuk panduan lengkap dan cuplikan kode.
 
 ## Erőforrás
 

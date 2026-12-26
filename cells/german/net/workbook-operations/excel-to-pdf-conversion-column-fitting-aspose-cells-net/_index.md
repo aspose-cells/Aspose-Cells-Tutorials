@@ -114,20 +114,21 @@ In dieser Anleitung erfahren Sie, wie Sie Excel-Dateien mit Aspose.Cells für .N
 Experimentieren Sie mit verschiedenen Konfigurationen innerhalb `PdfSaveOptions` um die Ausgabe an Ihre Bedürfnisse anzupassen.
 
 ## FAQ-Bereich
-**F1: Was passiert, wenn ein Lizenzierungsfehler auftritt?**
-- Stellen Sie sicher, dass Sie die Lizenzdatei korrekt eingerichtet haben. Laden Sie bei Bedarf eine temporäre Lizenz herunter. [Hier](https://purchase.aspose.com/temporary-license/).
 
-**F2: Kann dieser Prozess große Excel-Dateien effizient verarbeiten?**
-- Ja, die Leistung kann jedoch je nach Systemressourcen variieren. Optimieren Sie Ihre Arbeitsmappe vor der Konvertierung.
+**F1: Was passiert, wenn ein Lizenzierungsfehler auftritt?**  
+Stellen Sie sicher, dass Sie die Lizenzdatei korrekt eingerichtet haben. Laden Sie bei Bedarf eine temporäre Lizenz herunter. [Hier](https://purchase.aspose.com/temporary-license/).
 
-**F3: Wie kann ich das Erscheinungsbild der PDF-Ausgabe weiter ändern?**
-- Entdecken Sie weitere Immobilien in `PdfSaveOptions` für erweiterte Anpassungen wie das Festlegen von Seitenrändern und -ausrichtungen.
+**F2: Kann dieser Prozess große Excel-Dateien effizient verarbeiten?**  
+Ja, die Leistung kann jedoch je nach Systemressourcen variieren. Optimieren Sie Ihre Arbeitsmappe vor der Konvertierung.
 
-**F4: Ist es möglich, nur bestimmte Blätter in PDF zu konvertieren?**
-- Ja, Sie können bestimmte Arbeitsblätter auswählen, indem Sie vor dem Speichern über die Blattsammlung der Arbeitsmappe darauf zugreifen.
+**F3: Wie kann ich das Erscheinungsbild der PDF-Ausgabe weiter ändern?**  
+Entdecken Sie weitere Immobilien in `PdfSaveOptions` für erweiterte Anpassungen wie das Festlegen von Seitenrändern und -ausrichtungen.
 
-**F5: Wo finde ich eine ausführlichere Dokumentation zu den Funktionen von Aspose.Cells?**
-- Besuchen [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und API-Referenzen.
+**F4: Ist es möglich, nur bestimmte Blätter in PDF zu konvertieren?**  
+Ja, Sie können bestimmte Arbeitsblätter auswählen, indem Sie vor dem Speichern über die Blattsammlung der Arbeitsmappe darauf zugreifen.
+
+**F5: Wo finde ich eine ausführlichere Dokumentation zu den Funktionen von Aspose.Cells?**  
+Besuchen [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und API-Referenzen.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie alle Funktionen und Methoden unter [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).

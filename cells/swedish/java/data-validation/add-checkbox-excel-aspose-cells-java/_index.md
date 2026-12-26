@@ -205,14 +205,14 @@ Vi uppmuntrar dig att implementera dessa lösningar i dina projekt. Lycka till m
 
 ## FAQ-sektion
 
-**F1: Hur hanterar jag flera kryssrutor?**
-- Lägg till flera kryssrutor genom att anropa `add` metod med olika positioner för varje kryssruta, och hantera dem sedan via deras index.
+**F1: Hur hanterar jag flera kryssrutor?**  
+Lägg till flera kryssrutor genom att anropa `add` metod med olika positioner för varje kryssruta, och hantera dem sedan via deras index.
 
-**F2: Kan Aspose.Cells användas för stora Excel-filer?**
-- Ja, Aspose.Cells är optimerad för att hantera stora arbetsböcker effektivt. Använd tekniker för strömning och minnesoptimering efter behov.
+**F2: Kan Aspose.Cells användas för stora Excel-filer?**  
+Ja, Aspose.Cells är optimerad för att hantera stora arbetsböcker effektivt. Använd tekniker för strömning och minnesoptimering efter behov.
 
-**F3: Vilka filformat kan jag spara min arbetsbok i med Aspose.Cells?**
-- Aspose.Cells stöder olika Excel-filformat, inklusive XLS, XLSX, CSV, PDF och fler.
+**F3: Vilka filformat kan jag spara min arbetsbok i med Aspose.Cells?**  
+Aspose.Cells stöder olika Excel-filformat, inklusive XLS, XLSX, CSV, PDF och fler.
 
-**F4: Hur hanterar jag kryssrutor i delade arbetsböcker?**
-- Säkerställ korrekta behörigheter och överväg att låsa specifika celler för att förhindra oavsiktliga ändringar när du använder kryssrutor i delade miljöer.
+**F4: Hur hanterar jag kryssrutor i delade arbetsböcker?**  
+Säkerställ korrekta behörigheter och överväg att låsa specifika celler för att förhindra oavsiktliga ändringar när du använder kryssrutor i delade miljöer.

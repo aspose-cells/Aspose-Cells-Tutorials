@@ -162,20 +162,20 @@ Jelajahi fitur Aspose.Cells yang lebih canggih dengan menyelami fitur-fiturnya y
 
 ## GYIK szekció
 
-**Q1: Dapatkah saya menggunakan Aspose.Cells untuk Java tanpa membeli lisensi?**
-- Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk menjelajahi semua fitur tanpa batasan.
+**Q1: Dapatkah saya menggunakan Aspose.Cells untuk Java tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk menjelajahi semua fitur tanpa batasan.
 
-**Q2: Bagaimana cara menangani file ODS berukuran besar secara efisien?**
-- Gunakan aliran dan tutup buku kerja segera untuk mengelola penggunaan memori secara efektif.
+**Q2: Bagaimana cara menangani file ODS berukuran besar secara efisien?**  
+Gunakan aliran dan tutup buku kerja segera untuk mengelola penggunaan memori secara efektif.
 
-**Q3: Apakah mungkin untuk mengubah lembar kerja setelah membacanya?**
-- Tentu saja! Aspose.Cells memungkinkan operasi baca dan tulis pada spreadsheet.
+**Q3: Apakah mungkin untuk mengubah lembar kerja setelah membacanya?**  
+Tentu saja! Aspose.Cells memungkinkan operasi baca dan tulis pada spreadsheet.
 
-**Q4: Apa saja persyaratan sistem untuk menggunakan Aspose.Cells?**
-- Diperlukan lingkungan Java yang kompatibel (JDK 8+). Pastikan IDE Anda mendukung build Maven atau Gradle.
+**Q4: Apa saja persyaratan sistem untuk menggunakan Aspose.Cells?**  
+Diperlukan lingkungan Java yang kompatibel (JDK 8+). Pastikan IDE Anda mendukung build Maven atau Gradle.
 
-**Q5: Di mana saya dapat menemukan lebih banyak contoh Aspose.Cells yang sedang beraksi?**
-- Látogassa meg a [Repositori GitHub Aspose.Cells](https://github.com/aspose-cells/Aspose.Cells-for-Java) untuk contoh proyek dan cuplikan kode.
+**Q5: Di mana saya dapat menemukan lebih banyak contoh Aspose.Cells yang sedang beraksi?**  
+Látogassa meg a [Repositori GitHub Aspose.Cells](https://github.com/aspose-cells/Aspose.Cells-for-Java) untuk contoh proyek dan cuplikan kode.
 
 ## Erőforrás
 

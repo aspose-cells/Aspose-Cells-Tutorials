@@ -144,20 +144,20 @@ Agora você já está equipado com as habilidades necessárias para automatizar 
 
 ## Seção de perguntas frequentes
 
-**P1: Posso usar o Aspose.Cells em um aplicativo web?**
-- **UM:** Sim, o Aspose.Cells é versátil o suficiente para aplicativos de desktop e web.
+**Posso usar o Aspose.Cells em um aplicativo web?**  
+Sim, o Aspose.Cells é versátil o suficiente para aplicativos de desktop e web.
 
-**T2: Como lidar com erros durante cálculos na pasta de trabalho?**
-- **UM:** Implemente lógica de tratamento de erros para capturar exceções e resolver problemas específicos de cálculo.
+**Como lidar com erros durante cálculos na pasta de trabalho?**  
+Implemente lógica de tratamento de erros para capturar exceções e resolver problemas específicos de cálculo.
 
-**Q3: É possível personalizar ainda mais a saída do PDF?**
-- **UM:** Sim, o Aspose.Cells oferece amplas opções de personalização para formatação e layout de PDF por meio `PdfSaveOptions`.
+**É possível personalizar ainda mais a saída do PDF?**  
+Sim, o Aspose.Cells oferece amplas opções de personalização para formatação e layout de PDF por meio `PdfSaveOptions`.
 
-**P4: E se eu tiver problemas de desempenho com arquivos grandes do Excel?**
-- **UM:** Considere otimizar suas fórmulas do Excel ou processar arquivos em lotes menores.
+**E se eu tiver problemas de desempenho com arquivos grandes do Excel?**  
+Considere otimizar suas fórmulas do Excel ou processar arquivos em lotes menores.
 
-**P5: Onde posso encontrar exemplos mais avançados de uso do Aspose.Cells?**
-- **UM:** O [Documentação Aspose](https://reference.aspose.com/cells/net/) é um ótimo recurso para explorar funcionalidades adicionais e exemplos de código.
+**Onde posso encontrar exemplos mais avançados de uso do Aspose.Cells?**  
+O [Documentação Aspose](https://reference.aspose.com/cells/net/) é um ótimo recurso para explorar funcionalidades adicionais e exemplos de código.
 
 ## Recursos
 

@@ -188,20 +188,20 @@ Bu çözümleri bir sonraki projenizde uygulamaya çalışın ve daha fazla işl
 
 ## SSS Bölümü
 
-**S1: Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-- Belleği verimli kullanan yöntemler kullanın ve artık ihtiyaç duyulmadığında nesnelerden kurtulun.
+**S1: Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Belleği verimli kullanan yöntemler kullanın ve artık ihtiyaç duyulmadığında nesnelerden kurtulun.
 
-**S2: Birden fazla ActiveX denetimini aynı anda güncelleyebilir miyim?**
-- İhtiyaç duyduğunuzda her bir kontrole erişmek ve bunları değiştirmek için şekiller arasında gezinin.
+**S2: Birden fazla ActiveX denetimini aynı anda güncelleyebilir miyim?**  
+İhtiyaç duyduğunuzda her bir kontrole erişmek ve bunları değiştirmek için şekiller arasında gezinin.
 
-**S3: Çalışma kitaplarını yüklemede karşılaşılan yaygın sorunlar nelerdir?**
-- Dosya yolunun doğru olduğundan ve dosyanın bozuk veya kullanımda olmadığından emin olun.
+**S3: Çalışma kitaplarını yüklemede karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yolunun doğru olduğundan ve dosyanın bozuk veya kullanımda olmadığından emin olun.
 
-**S4: Farklı Excel sürümleri arasında uyumluluğu nasıl sağlayabilirim?**
-- Davranışı doğrulamak için çalışma kitabınızı çeşitli Excel sürümlerinde test edin.
+**S4: Farklı Excel sürümleri arasında uyumluluğu nasıl sağlayabilirim?**  
+Davranışı doğrulamak için çalışma kitabınızı çeşitli Excel sürümlerinde test edin.
 
-**S5: Aspose.Cells özelliklerine ilişkin daha fazla örneği nerede bulabilirim?**
-- Keşfetmek [Aspose.Cells belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve kod parçacıkları için.
+**S5: Aspose.Cells özelliklerine ilişkin daha fazla örneği nerede bulabilirim?**  
+Keşfetmek [Aspose.Cells belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve kod parçacıkları için.
 
 ## Kaynaklar
 

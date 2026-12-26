@@ -144,20 +144,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak skonfigurować k
 Gotowy, aby zacząć? Zanurz się w świecie zautomatyzowanego zarządzania plikami z Aspose.Cells dla .NET już dziś!
 
 ## Sekcja FAQ
-**1. Jak zainstalować Aspose.Cells dla .NET?**
-- Użyj menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak pokazano w sekcji konfiguracji.
 
-**2. Czy mogę używać Aspose.Cells bez licencji?**
-- Tak, możesz korzystać z niego, choć z pewnymi ograniczeniami, w ramach bezpłatnego okresu próbnego.
+**1. Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak pokazano w sekcji konfiguracji.
 
-**3. Jakie formaty obsługuje Aspose.Cells?**
-- Obsługuje różne formaty Excela, takie jak XLS, XLSX i inne.
+**2. Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, możesz korzystać z niego, choć z pewnymi ograniczeniami, w ramach bezpłatnego okresu próbnego.
 
-**4. Jak dodać obrazy do arkusza Excela?**
-- Użyj `Pictures.Add` metodą pokazaną w przewodniku.
+**3. Jakie formaty obsługuje Aspose.Cells?**  
+Obsługuje różne formaty Excela, takie jak XLS, XLSX i inne.
 
-**5. Gdzie mogę znaleźć dodatkowe materiały do nauki?**
-- Odwiedzać [Dokumentacja Aspose'a](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+**4. Jak dodać obrazy do arkusza Excela?**  
+Użyj `Pictures.Add` metodą pokazaną w przewodniku.
+
+**5. Gdzie mogę znaleźć dodatkowe materiały do nauki?**  
+Odwiedzać [Dokumentacja Aspose'a](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -124,20 +124,20 @@ Come passaggi successivi, valuta la possibilità di esplorare le funzionalità p
 
 ## Sezione FAQ
 
-**1. Come faccio a cambiare il colore della casella di testo?**
-- Utilizzo `textbox0.Font.Color` proprietà per impostare il colore del carattere desiderato.
+**1. Come faccio a cambiare il colore della casella di testo?**  
+Utilizzo `textbox0.Font.Color` proprietà per impostare il colore del carattere desiderato.
 
-**2. Posso aggiungere più caselle di testo in un grafico?**
-- Sì, ripeti il processo con coordinate e configurazioni diverse per ogni casella di testo.
+**2. Posso aggiungere più caselle di testo in un grafico?**  
+Sì, ripeti il processo con coordinate e configurazioni diverse per ogni casella di testo.
 
-**3. Cosa succede se la mia casella di testo si sovrappone ai punti dati?**
-- Regolare le coordinate finché non si adattano perfettamente, senza coprire dati importanti.
+**3. Cosa succede se la mia casella di testo si sovrappone ai punti dati?**  
+Regolare le coordinate finché non si adattano perfettamente, senza coprire dati importanti.
 
-**4. Come posso allineare il testo all'interno della casella di testo?**
-- Utilizzo `textbox0.HOizontalAlignment` or `VerticalAlignment` per impostare l'allineamento desiderato.
+**4. Come posso allineare il testo all'interno della casella di testo?**  
+Utilizzo `textbox0.HOizontalAlignment` or `VerticalAlignment` per impostare l'allineamento desiderato.
 
-**5. Ci sono limitazioni al numero di caselle di testo?**
-- La libreria supporta più caselle di testo, ma bisogna fare attenzione alle prestazioni con numeri molto grandi.
+**5. Ci sono limitazioni al numero di caselle di testo?**  
+La libreria supporta più caselle di testo, ma bisogna fare attenzione alle prestazioni con numeri molto grandi.
 
 ## Risorse
 

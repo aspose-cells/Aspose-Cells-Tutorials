@@ -139,20 +139,20 @@ Gotowy, aby pójść dalej? Zanurz się w [Dokumentacja Aspose'a](https://refere
 
 ## Sekcja FAQ
 
-**P1: Czy mogę używać Aspose.Cells w środowiskach innych niż .NET?**
-- A1: Tak, Aspose udostępnia biblioteki dla Javy, C++, Pythona i innych. Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) Aby uzyskać więcej szczegółów.
+**P1: Czy mogę używać Aspose.Cells w środowiskach innych niż .NET?**  
+Tak, Aspose udostępnia biblioteki dla Javy, C++, Pythona i innych. Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) Aby uzyskać więcej szczegółów.
 
-**P2: Jakie są najczęstsze problemy przy stylizacji kuchenek?**
-- A2: Upewnij się, że atrybuty stylu są poprawnie ustawione i mają zastosowanie, używając `StyleFlag`.
+**P2: Jakie są najczęstsze problemy przy stylizacji kuchenek?**  
+Upewnij się, że atrybuty stylu są poprawnie ustawione i mają zastosowanie, używając `StyleFlag`.
 
-**P3: Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-- A3: Użyj interfejsów API przesyłania strumieniowego udostępnianych przez Aspose w celu zarządzania wykorzystaniem pamięci.
+**P3: Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Użyj interfejsów API przesyłania strumieniowego udostępnianych przez Aspose w celu zarządzania wykorzystaniem pamięci.
 
-**P4: Czy istnieje sposób na zastosowanie formatowania warunkowego?**
-- A4: Tak, Aspose.Cells obsługuje złożone formaty warunkowe. Przykłady można znaleźć w dokumentacji.
+**P4: Czy istnieje sposób na zastosowanie formatowania warunkowego?**  
+Tak, Aspose.Cells obsługuje złożone formaty warunkowe. Przykłady można znaleźć w dokumentacji.
 
-**P5: Czy mogę zintegrować Aspose.Cells z usługami w chmurze?**
-- A5: Oczywiście! Eksploruj [Interfejsy API chmury Aspose](https://products.aspose.cloud/cells/family/) dla bezproblemowej integracji.
+**P5: Czy mogę zintegrować Aspose.Cells z usługami w chmurze?**  
+Oczywiście! Eksploruj [Interfejsy API chmury Aspose](https://products.aspose.cloud/cells/family/) dla bezproblemowej integracji.
 
 ## Zasoby
 

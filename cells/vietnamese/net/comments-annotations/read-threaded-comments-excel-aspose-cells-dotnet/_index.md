@@ -110,20 +110,21 @@ Việc tích hợp Aspose.Cells cho .NET vào các dự án của bạn có th�
 Đến bây giờ, bạn hẳn đã hiểu rõ cách đọc chú thích theo luồng trong Excel bằng Aspose.Cells cho .NET. Khả năng này có thể hợp lý hóa quy trình làm việc của bạn và nâng cao hiệu quả cộng tác. Để khám phá thêm, hãy cân nhắc tìm hiểu sâu hơn về các tính năng khác do Aspose.Cells cung cấp hoặc tích hợp nó với các hệ thống khác như cơ sở dữ liệu hoặc ứng dụng web.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Bình luận theo luồng trong Excel là gì?**
-- Bình luận theo chủ đề cho phép người dùng tham gia thảo luận trên một ô duy nhất, cung cấp cách thức có tổ chức để theo dõi phản hồi và đề xuất.
 
-**Câu hỏi 2: Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-- Cài đặt bằng .NET CLI hoặc Package Manager như được hiển thị ở trên. Bạn cũng có thể tải xuống từ [Trang phát hành của Aspose](https://releases.aspose.com/cells/net/).
+**Câu hỏi 1: Bình luận theo luồng trong Excel là gì?**  
+Bình luận theo chủ đề cho phép người dùng tham gia thảo luận trên một ô duy nhất, cung cấp cách thức có tổ chức để theo dõi phản hồi và đề xuất.
 
-**Câu hỏi 3: Tôi có cần giấy phép để sử dụng Aspose.Cells không?**
-- Có bản dùng thử miễn phí, nhưng để có đầy đủ chức năng mà không bị giới hạn, bạn sẽ cần giấy phép tạm thời hoặc mua.
+**Câu hỏi 2: Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Cài đặt bằng .NET CLI hoặc Package Manager như được hiển thị ở trên. Bạn cũng có thể tải xuống từ [Trang phát hành của Aspose](https://releases.aspose.com/cells/net/).
 
-**Câu hỏi 4: Tôi có thể đọc bình luận từ nhiều ô cùng lúc không?**
-- Có, bằng cách lặp lại phạm vi ô mong muốn và lấy các bình luận theo luồng cho từng ô.
+**Câu hỏi 3: Tôi có cần giấy phép để sử dụng Aspose.Cells không?**  
+Có bản dùng thử miễn phí, nhưng để có đầy đủ chức năng mà không bị giới hạn, bạn sẽ cần giấy phép tạm thời hoặc mua.
 
-**Câu hỏi 5: Một số vấn đề thường gặp khi đọc tệp Excel bằng Aspose.Cells là gì?**
-- Đảm bảo đường dẫn tệp chính xác và xử lý ngoại lệ một cách khéo léo để quản lý các tình huống mà bảng tính hoặc bình luận có thể không tồn tại.
+**Câu hỏi 4: Tôi có thể đọc bình luận từ nhiều ô cùng lúc không?**  
+Có, bằng cách lặp lại phạm vi ô mong muốn và lấy các bình luận theo luồng cho từng ô.
+
+**Câu hỏi 5: Một số vấn đề thường gặp khi đọc tệp Excel bằng Aspose.Cells là gì?**  
+Đảm bảo đường dẫn tệp chính xác và xử lý ngoại lệ một cách khéo léo để quản lý các tình huống mà bảng tính hoặc bình luận có thể không tồn tại.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

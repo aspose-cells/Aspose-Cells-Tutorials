@@ -139,20 +139,21 @@ Du har nu lärt dig hur du konverterar Excel-kalkylblad till SVG med hjälp av A
 Redo att prova det? Gå till [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för mer detaljerade guider och handledningar!
 
 ## Vanliga frågor (H2)
-**F1: Kan jag konvertera flera kalkylblad till separata SVG-filer på en gång?**
-- Ja, du kan iterera igenom `Worksheets` samling av en arbetsbok och spara varje som en individuell SVG-fil.
 
-**F2: Hur hanterar jag stora Excel-filer med Aspose.Cells för .NET för att förhindra minnesproblem?**
-- Överväg att använda strömbaserad bearbetning eller optimera din kod för att göra dig av med objekt som inte längre behövs.
+**F1: Kan jag konvertera flera kalkylblad till separata SVG-filer på en gång?**  
+Ja, du kan iterera igenom `Worksheets` samling av en arbetsbok och spara varje som en individuell SVG-fil.
 
-**F3: Är det möjligt att anpassa SVG-utdata från Aspose.Cells?**
-- Absolut. Du kan justera renderingsalternativ, som bildkvalitet och dimensioner, innan du sparar.
+**F2: Hur hanterar jag stora Excel-filer med Aspose.Cells för .NET för att förhindra minnesproblem?**  
+Överväg att använda strömbaserad bearbetning eller optimera din kod för att göra dig av med objekt som inte längre behövs.
 
-**F4: Vad händer om jag stöter på licensfel under utvecklingen?**
-- Se till att din licensfil är korrekt placerad i din projektkatalog eller kontrollera giltigheten på en testlicens/tillfällig licens som du använder.
+**F3: Är det möjligt att anpassa SVG-utdata från Aspose.Cells?**  
+Absolut. Du kan justera renderingsalternativ, som bildkvalitet och dimensioner, innan du sparar.
 
-**F5: Kan Aspose.Cells för .NET hantera Excel-filer med komplexa formler?**
-- Ja, den kan beräkna och bevara formelresultat under konverteringsprocesser.
+**F4: Vad händer om jag stöter på licensfel under utvecklingen?**  
+Se till att din licensfil är korrekt placerad i din projektkatalog eller kontrollera giltigheten på en testlicens/tillfällig licens som du använder.
+
+**F5: Kan Aspose.Cells för .NET hantera Excel-filer med komplexa formler?**  
+Ja, den kan beräkna och bevara formelresultat under konverteringsprocesser.
 
 ## Resurser
 För mer information:

@@ -162,20 +162,20 @@ Esplora le funzionalità più avanzate di Aspose.Cells immergendoti nella sua co
 
 ## Sezione FAQ
 
-**D1: Posso utilizzare Aspose.Cells per Java senza acquistare una licenza?**
-- Sì, puoi iniziare con una licenza di prova gratuita per esplorare tutte le funzionalità senza limitazioni.
+**D1: Posso utilizzare Aspose.Cells per Java senza acquistare una licenza?**  
+Sì, puoi iniziare con una licenza di prova gratuita per esplorare tutte le funzionalità senza limitazioni.
 
-**D2: Come posso gestire in modo efficiente i file ODS di grandi dimensioni?**
-- Utilizzare flussi e chiudere tempestivamente le cartelle di lavoro per gestire in modo efficace l'utilizzo della memoria.
+**D2: Come posso gestire in modo efficiente i file ODS di grandi dimensioni?**  
+Utilizzare flussi e chiudere tempestivamente le cartelle di lavoro per gestire in modo efficace l'utilizzo della memoria.
 
-**D3: È possibile modificare i fogli di lavoro dopo averli letti?**
-- Assolutamente! Aspose.Cells consente sia operazioni di lettura che di scrittura sui fogli di calcolo.
+**D3: È possibile modificare i fogli di lavoro dopo averli letti?**  
+Assolutamente! Aspose.Cells consente sia operazioni di lettura che di scrittura sui fogli di calcolo.
 
-**D4: Quali sono i requisiti di sistema per utilizzare Aspose.Cells?**
-- È richiesto un ambiente Java compatibile (JDK 8+). Assicurati che il tuo IDE supporti le build di Maven o Gradle.
+**D4: Quali sono i requisiti di sistema per utilizzare Aspose.Cells?**  
+È richiesto un ambiente Java compatibile (JDK 8+). Assicurati che il tuo IDE supporti le build di Maven o Gradle.
 
-**D5: Dove posso trovare altri esempi di Aspose.Cells in azione?**
-- Visita il [Repository GitHub di Aspose.Cells](https://github.com/aspose-cells/Aspose.Cells-for-Java) per progetti di esempio e frammenti di codice.
+**D5: Dove posso trovare altri esempi di Aspose.Cells in azione?**  
+Visita il [Repository GitHub di Aspose.Cells](https://github.com/aspose-cells/Aspose.Cells-for-Java) per progetti di esempio e frammenti di codice.
 
 ## Risorse
 

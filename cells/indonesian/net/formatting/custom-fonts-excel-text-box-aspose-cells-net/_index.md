@@ -150,20 +150,20 @@ Langkah selanjutnya termasuk mengeksplorasi fitur tambahan Aspose.Cells atau men
 
 ## GYIK szekció
 
-**1. Bagaimana cara menangani gaya font yang berbeda?**
-- Használhatod `tb.TextOptions.FontName` untuk menetapkan gaya font umum yang berlaku untuk semua karakter jika font tertentu tidak diperlukan.
+**1. Bagaimana cara menangani gaya font yang berbeda?**  
+Használhatod `tb.TextOptions.FontName` untuk menetapkan gaya font umum yang berlaku untuk semua karakter jika font tertentu tidak diperlukan.
 
-**2. Dapatkah saya menerapkan pengaturan ini ke beberapa kotak teks?**
-- Ya, ulangi lagi `TextBoxes` kumpulkan dan terapkan pengaturan yang sama untuk setiap kotak.
+**2. Dapatkah saya menerapkan pengaturan ini ke beberapa kotak teks?**  
+Ya, ulangi lagi `TextBoxes` kumpulkan dan terapkan pengaturan yang sama untuk setiap kotak.
 
-**3. Bagaimana jika font yang saya inginkan tidak tersedia pada sistem?**
-- Gunakan font fallback dengan menentukan default dalam logika aplikasi Anda.
+**3. Bagaimana jika font yang saya inginkan tidak tersedia pada sistem?**  
+Gunakan font fallback dengan menentukan default dalam logika aplikasi Anda.
 
-**4. Bagaimana cara menangani file Excel berukuran besar secara efisien?**
-- Manfaatkan fitur streaming Aspose.Cells untuk memproses data dalam potongan daripada memuat seluruh file ke dalam memori.
+**4. Bagaimana cara menangani file Excel berukuran besar secara efisien?**  
+Manfaatkan fitur streaming Aspose.Cells untuk memproses data dalam potongan daripada memuat seluruh file ke dalam memori.
 
-**5. Apakah ada dukungan untuk bahasa lain selain aksara Timur Jauh dan Latin?**
-- Ya, Aspose.Cells mendukung berbagai set karakter melalui penanganan Unicode yang komprehensif.
+**5. Apakah ada dukungan untuk bahasa lain selain aksara Timur Jauh dan Latin?**  
+Ya, Aspose.Cells mendukung berbagai set karakter melalui penanganan Unicode yang komprehensif.
 
 ## Erőforrás
 

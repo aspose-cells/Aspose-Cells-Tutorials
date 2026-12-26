@@ -114,16 +114,22 @@ Aspose.Cells 可以与数据库或 Web 应用程序等系统集成，以增强�
 通过本指南，您学习了如何使用 Aspose.Cells for .NET 创建和管理 Excel 文件。这些技能对于自动化和简化 Excel 相关任务至关重要。为了进一步提升您的专业知识，您可以探索 Aspose.Cells 的其他功能，例如公式计算和图表生成。
 下一步包括尝试更复杂的数据操作或将 Aspose.Cells 集成到更大的项目中以充分利用其功能。
 ## 常见问题解答部分
-**问题1：我可以对 Excel .xls 和 .xlsx 文件使用 Aspose.Cells 吗？**
-- 是的，Aspose.Cells 无缝支持这两种格式。
-**问题2：使用 Aspose.Cells 的 Excel 文件中的工作表数量有限制吗？**
-- 该库可以有效地处理大量工作表；但是，实际限制取决于系统资源。
-**Q3：保存文件时出现错误如何处理？**
-- 实现 try-catch 块来管理文件操作期间的异常。
-**问题4：与内置 Excel 库相比，使用 Aspose.Cells 有哪些好处？**
-- Aspose.Cells 提供了更丰富的功能、更好的性能和跨平台兼容性。
-**问题 5：我可以编辑现有的 Excel 文件而无需从头开始重写它们吗？**
-- 当然！您可以打开现有工作簿并直接修改其内容。
+
+**我可以对 Excel .xls 和 .xlsx 文件使用 Aspose.Cells 吗？**  
+是的，Aspose.Cells 无缝支持这两种格式。
+
+**使用 Aspose.Cells 的 Excel 文件中的工作表数量有限制吗？**  
+该库可以有效地处理大量工作表；但是，实际限制取决于系统资源。
+
+**保存文件时出现错误如何处理？**  
+实现 try-catch 块来管理文件操作期间的异常。
+
+**与内置 Excel 库相比，使用 Aspose.Cells 有哪些好处？**  
+Aspose.Cells 提供了更丰富的功能、更好的性能和跨平台兼容性。
+
+**我可以编辑现有的 Excel 文件而无需从头开始重写它们吗？**  
+当然！您可以打开现有工作簿并直接修改其内容。
+
 ## 资源
 有关 Aspose.Cells for .NET 的更多信息：
 - **文档**： [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

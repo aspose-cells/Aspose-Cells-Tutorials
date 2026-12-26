@@ -162,20 +162,20 @@ Erwägen Sie als nächsten Schritt die Erforschung komplexerer Makrofunktionen o
 
 ## FAQ-Bereich
 
-**F1: Wie beginne ich mit Aspose.Cells für .NET?**
-- Laden Sie die Bibliothek über NuGet herunter und befolgen Sie die Einrichtungsanweisungen in diesem Handbuch.
+**F1: Wie beginne ich mit Aspose.Cells für .NET?**  
+Laden Sie die Bibliothek über NuGet herunter und befolgen Sie die Einrichtungsanweisungen in diesem Handbuch.
 
-**F2: Kann ich Aspose.Cells kostenlos nutzen?**
-- Ja, Sie können mit einer Testversion beginnen, um die Funktionen kennenzulernen. Erwägen Sie den Erwerb einer temporären Lizenz für den vollen Funktionsumfang während der Evaluierung.
+**F2: Kann ich Aspose.Cells kostenlos nutzen?**  
+Ja, Sie können mit einer Testversion beginnen, um die Funktionen kennenzulernen. Erwägen Sie den Erwerb einer temporären Lizenz für den vollen Funktionsumfang während der Evaluierung.
 
-**F3: Welche Dateiformate unterstützt Aspose.Cells?**
-- Es unterstützt verschiedene Excel-Formate, darunter XLS, XLSX und XLTM (mit Makros).
+**F3: Welche Dateiformate unterstützt Aspose.Cells?**  
+Es unterstützt verschiedene Excel-Formate, darunter XLS, XLSX und XLTM (mit Makros).
 
-**F4: Ist es möglich, Aufgaben in Nicht-.NET-Umgebungen zu automatisieren?**
-- Während sich dieser Leitfaden auf .NET konzentriert, bietet Aspose Bibliotheken für andere Sprachen wie Java und Python.
+**F4: Ist es möglich, Aufgaben in Nicht-.NET-Umgebungen zu automatisieren?**  
+Während sich dieser Leitfaden auf .NET konzentriert, bietet Aspose Bibliotheken für andere Sprachen wie Java und Python.
 
-**F5: Wie behebe ich Probleme mit der Makroausführung?**
-- Stellen Sie sicher, dass Ihre Arbeitsmappe im Makroformat gespeichert ist. Überprüfen Sie die Sicherheitsoptionen von Excel, falls Makros nicht ausgeführt werden können.
+**F5: Wie behebe ich Probleme mit der Makroausführung?**  
+Stellen Sie sicher, dass Ihre Arbeitsmappe im Makroformat gespeichert ist. Überprüfen Sie die Sicherheitsoptionen von Excel, falls Makros nicht ausgeführt werden können.
 
 ## Ressourcen
 

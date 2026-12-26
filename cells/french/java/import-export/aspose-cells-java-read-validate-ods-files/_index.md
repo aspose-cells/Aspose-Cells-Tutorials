@@ -162,20 +162,20 @@ Explorez des fonctionnalités plus avancées d'Aspose.Cells en plongeant dans so
 
 ## Section FAQ
 
-**Q1 : Puis-je utiliser Aspose.Cells pour Java sans acheter de licence ?**
-- Oui, vous pouvez commencer avec une licence d'essai gratuite pour explorer toutes les fonctionnalités sans limitations.
+**Q1: Puis-je utiliser Aspose.Cells pour Java sans acheter de licence ?**  
+Oui, vous pouvez commencer avec une licence d'essai gratuite pour explorer toutes les fonctionnalités sans limitations.
 
-**Q2 : Comment gérer efficacement les fichiers ODS volumineux ?**
-- Utilisez les flux et fermez les classeurs rapidement pour gérer efficacement l’utilisation de la mémoire.
+**Q2: Comment gérer efficacement les fichiers ODS volumineux ?**  
+Utilisez les flux et fermez les classeurs rapidement pour gérer efficacement l’utilisation de la mémoire.
 
-**Q3 : Est-il possible de modifier les feuilles de travail après les avoir lues ?**
-- Absolument ! Aspose.Cells permet les opérations de lecture et d'écriture sur les feuilles de calcul.
+**Q3: Est-il possible de modifier les feuilles de travail après les avoir lues ?**  
+Absolument ! Aspose.Cells permet les opérations de lecture et d'écriture sur les feuilles de calcul.
 
-**Q4 : Quelle est la configuration système requise pour utiliser Aspose.Cells ?**
-- Un environnement Java compatible (JDK 8+) est requis. Assurez-vous que votre IDE prend en charge les builds Maven ou Gradle.
+**Q4: Quelle est la configuration système requise pour utiliser Aspose.Cells ?**  
+Un environnement Java compatible (JDK 8+) est requis. Assurez-vous que votre IDE prend en charge les builds Maven ou Gradle.
 
-**Q5 : Où puis-je trouver plus d'exemples d'Aspose.Cells en action ?**
-- Visitez le [Dépôt GitHub Aspose.Cells](https://github.com/aspose-cells/Aspose.Cells-for-Java) pour des exemples de projets et des extraits de code.
+**Q5: Où puis-je trouver plus d'exemples d'Aspose.Cells en action ?**  
+Visitez le [Dépôt GitHub Aspose.Cells](https://github.com/aspose-cells/Aspose.Cells-for-Java) pour des exemples de projets et des extraits de code.
 
 ## Ressources
 

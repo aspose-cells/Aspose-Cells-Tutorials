@@ -114,20 +114,21 @@ Genom att följa den här guiden har du lärt dig hur du effektivt konverterar E
 Försök att experimentera med olika konfigurationer inom `PdfSaveOptions` för att skräddarsy resultatet efter dina behov.
 
 ## FAQ-sektion
-**F1: Vad händer om jag stöter på ett licensfel?**
-- Se till att du har konfigurerat licensfilen korrekt. Ladda ner en tillfällig licens om det behövs. [här](https://purchase.aspose.com/temporary-license/).
 
-**F2: Kan den här processen hantera stora Excel-filer effektivt?**
-- Ja, men prestandan kan variera beroende på systemresurser. Överväg att optimera din arbetsbok före konvertering.
+**F1: Vad händer om jag stöter på ett licensfel?**  
+Se till att du har konfigurerat licensfilen korrekt. Ladda ner en tillfällig licens om det behövs. [här](https://purchase.aspose.com/temporary-license/).
 
-**F3: Hur kan jag ändra utseendet på den utgående PDF-filen ytterligare?**
-- Utforska ytterligare fastigheter i `PdfSaveOptions` för avancerad anpassning som att ställa in sidmarginaler och orientering.
+**F2: Kan den här processen hantera stora Excel-filer effektivt?**  
+Ja, men prestandan kan variera beroende på systemresurser. Överväg att optimera din arbetsbok före konvertering.
 
-**F4: Är det möjligt att bara konvertera specifika ark till PDF?**
-- Ja, du kan välja specifika kalkylblad genom att komma åt dem via arbetsbokens arksamling innan du sparar.
+**F3: Hur kan jag ändra utseendet på den utgående PDF-filen ytterligare?**  
+Utforska ytterligare fastigheter i `PdfSaveOptions` för avancerad anpassning som att ställa in sidmarginaler och orientering.
 
-**F5: Var hittar jag mer detaljerad dokumentation om Aspose.Cells funktioner?**
-- Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och API-referenser.
+**F4: Är det möjligt att bara konvertera specifika ark till PDF?**  
+Ja, du kan välja specifika kalkylblad genom att komma åt dem via arbetsbokens arksamling innan du sparar.
+
+**F5: Var hittar jag mer detaljerad dokumentation om Aspose.Cells funktioner?**  
+Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och API-referenser.
 
 ## Resurser
 - **Dokumentation**Utforska alla funktioner och metoder på [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).

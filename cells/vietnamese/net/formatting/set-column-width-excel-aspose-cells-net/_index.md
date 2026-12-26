@@ -127,20 +127,20 @@ Các bước tiếp theo: Thử nghiệm các cấu hình khác nhau và khám p
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể thiết lập chiều rộng cột tối thiểu là bao nhiêu?**
-- Bạn có thể đặt chiều rộng cột thành bất kỳ số dương nào; tuy nhiên, đặt chiều rộng cột quá nhỏ có thể khiến nội dung không thể đọc được.
+**Câu hỏi 1: Tôi có thể thiết lập chiều rộng cột tối thiểu là bao nhiêu?**  
+Bạn có thể đặt chiều rộng cột thành bất kỳ số dương nào; tuy nhiên, đặt chiều rộng cột quá nhỏ có thể khiến nội dung không thể đọc được.
 
-**Câu hỏi 2: Quản lý luồng tập tin ảnh hưởng đến hiệu suất như thế nào?**
-- Quản lý luồng tập tin hiệu quả giúp ngăn ngừa rò rỉ bộ nhớ và tối ưu hóa tốc độ ứng dụng.
+**Câu hỏi 2: Quản lý luồng tập tin ảnh hưởng đến hiệu suất như thế nào?**  
+Quản lý luồng tập tin hiệu quả giúp ngăn ngừa rò rỉ bộ nhớ và tối ưu hóa tốc độ ứng dụng.
 
-**Câu hỏi 3: Aspose.Cells có thể xử lý các tệp Excel lớn không?**
-- Có, Aspose.Cells được thiết kế để quản lý hiệu quả các tập dữ liệu lớn trong khi vẫn duy trì hiệu suất cao.
+**Câu hỏi 3: Aspose.Cells có thể xử lý các tệp Excel lớn không?**  
+Có, Aspose.Cells được thiết kế để quản lý hiệu quả các tập dữ liệu lớn trong khi vẫn duy trì hiệu suất cao.
 
-**Câu hỏi 4: Có giới hạn nào về số cột tôi có thể sửa đổi không?**
-- Không có giới hạn thực tế nào trong khả năng của thư viện; tuy nhiên, việc quản lý các bảng tính quá rộng có thể ảnh hưởng đến khả năng đọc và sử dụng.
+**Câu hỏi 4: Có giới hạn nào về số cột tôi có thể sửa đổi không?**  
+Không có giới hạn thực tế nào trong khả năng của thư viện; tuy nhiên, việc quản lý các bảng tính quá rộng có thể ảnh hưởng đến khả năng đọc và sử dụng.
 
-**Câu hỏi 5: Làm thế nào để đảm bảo khả năng tương thích với các phiên bản Excel cũ hơn?**
-- Aspose.Cells hỗ trợ nhiều định dạng Excel. Luôn kiểm tra đầu ra trong phiên bản Excel mục tiêu của bạn để xác nhận khả năng tương thích.
+**Câu hỏi 5: Làm thế nào để đảm bảo khả năng tương thích với các phiên bản Excel cũ hơn?**  
+Aspose.Cells hỗ trợ nhiều định dạng Excel. Luôn kiểm tra đầu ra trong phiên bản Excel mục tiêu của bạn để xác nhận khả năng tương thích.
 
 ## Tài nguyên
 

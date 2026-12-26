@@ -162,20 +162,20 @@ Explore otras funciones proporcionadas por Aspose.Cells para mayores posibilidad
 
 ## Sección de preguntas frecuentes
 
-**Pregunta 1:** ¿Cómo agrego una imagen de fondo a varias hojas?
-- Utilice un bucle para iterar a través de `Worksheets` colección, aplicando el mismo proceso que el anterior a cada hoja.
+**Pregunta 1: ¿Cómo agrego una imagen de fondo a varias hojas?**  
+Utilice un bucle para iterar a través de `Worksheets` colección, aplicando el mismo proceso que el anterior a cada hoja.
 
-**Pregunta 2:** ¿Puedo utilizar Aspose.Cells gratis?
-- Sí, puedes comenzar con una prueba gratuita u obtener una licencia temporal para fines de evaluación.
+**Pregunta 2: ¿Puedo utilizar Aspose.Cells gratis?**  
+Sí, puedes comenzar con una prueba gratuita u obtener una licencia temporal para fines de evaluación.
 
-**Pregunta 3:** ¿Qué formatos son compatibles con las imágenes de fondo?
-- Se admiten formatos de imagen comunes como JPEG, PNG y BMP.
+**Pregunta 3: ¿Qué formatos son compatibles con las imágenes de fondo?**  
+Se admiten formatos de imagen comunes como JPEG, PNG y BMP.
 
-**Pregunta 4:** ¿Es posible eliminar la imagen de fondo más tarde?
-- Sí, simplemente configúrelo `sheet.BackgroundImage` a `null`.
+**Pregunta 4: ¿Es posible eliminar la imagen de fondo más tarde?**  
+Sí, simplemente configúrelo `sheet.BackgroundImage` a `null`.
 
-**Pregunta 5:** ¿Cómo puedo solucionar errores durante la implementación?
-- Verifique las rutas de archivos, asegúrese de que las versiones de la biblioteca sean correctas y revise los mensajes de error para obtener detalles específicos.
+**Pregunta 5: ¿Cómo puedo solucionar errores durante la implementación?**  
+Verifique las rutas de archivos, asegúrese de que las versiones de la biblioteca sean correctas y revise los mensajes de error para obtener detalles específicos.
 
 ## Recursos
 

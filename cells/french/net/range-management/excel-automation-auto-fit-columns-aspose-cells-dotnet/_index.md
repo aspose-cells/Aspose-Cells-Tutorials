@@ -157,20 +157,20 @@ Prêt à automatiser davantage ? Essayez ces solutions dès aujourd'hui dans vo
 
 ## Section FAQ
 
-**Q1 :** Comment obtenir une licence pour Aspose.Cells ?
-- **UN:** Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) ou demandez une licence temporaire via leur portail d'assistance.
+**Q1: Comment obtenir une licence pour Aspose.Cells ?**  
+Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) ou demandez une licence temporaire via leur portail d'assistance.
 
-**Q2 :** Puis-je ajuster automatiquement plusieurs colonnes à la fois ?
-- **UN:** Oui, parcourez les indices des colonnes souhaitées en utilisant `AutoFitColumn`.
+**Q2: Puis-je ajuster automatiquement plusieurs colonnes à la fois ?**  
+Oui, parcourez les indices des colonnes souhaitées en utilisant `AutoFitColumn`.
 
-**Q3 :** Aspose.Cells est-il compatible avec toutes les versions de .NET ?
-- **UN:** Aspose.Cells prend en charge différentes versions de .NET Framework et .NET Core.
+**Q3: Aspose.Cells est-il compatible avec toutes les versions de .NET ?**  
+Aspose.Cells prend en charge différentes versions de .NET Framework et .NET Core.
 
-**Q4 :** Que faire si mon fichier Excel est protégé par mot de passe ?
-- **UN:** Vous pouvez ouvrir un classeur protégé par mot de passe en transmettant le mot de passe à l' `Workbook` constructeur.
+**Q4: Que faire si mon fichier Excel est protégé par mot de passe ?**  
+Vous pouvez ouvrir un classeur protégé par mot de passe en transmettant le mot de passe à l' `Workbook` constructeur.
 
-**Q5 :** Comment gérer des fichiers Excel volumineux sans problèmes de performances ?
-- **UN:** Utilisez les options d'Aspose.Cells pour optimiser les performances, comme la lecture uniquement des données nécessaires et la réduction de l'empreinte mémoire.
+**Q5: Comment gérer des fichiers Excel volumineux sans problèmes de performances ?**  
+Utilisez les options d'Aspose.Cells pour optimiser les performances, comme la lecture uniquement des données nécessaires et la réduction de l'empreinte mémoire.
 
 ## Ressources
 Pour plus d’informations et de soutien :

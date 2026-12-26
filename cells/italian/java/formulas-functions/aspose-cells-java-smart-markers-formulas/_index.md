@@ -177,20 +177,20 @@ Implementando le funzionalità illustrate in questo tutorial, hai sbloccato le p
 
 ## Sezione FAQ
 
-**D1: Come posso gestire set di dati di grandi dimensioni in Aspose.Cells?**
-- Utilizzare pratiche efficienti di gestione della memoria e ottimizzare l'utilizzo delle formule per ottenere prestazioni migliori.
+**D1: Come posso gestire set di dati di grandi dimensioni in Aspose.Cells?**  
+Utilizzare pratiche efficienti di gestione della memoria e ottimizzare l'utilizzo delle formule per ottenere prestazioni migliori.
 
-**D2: Posso usare i pennarelli intelligenti con più fogli di lavoro?**
-- Sì, è possibile applicare marcatori intelligenti su fogli diversi all'interno della stessa cartella di lavoro impostando le origini dati appropriate.
+**D2: Posso usare i pennarelli intelligenti con più fogli di lavoro?**  
+Sì, è possibile applicare marcatori intelligenti su fogli diversi all'interno della stessa cartella di lavoro impostando le origini dati appropriate.
 
-**D3: Quali sono alcuni problemi comuni durante l'elaborazione dei marcatori intelligenti?**
-- Sintassi errata o nomi di origine dati non corrispondenti spesso causano errori. Assicurati che le tue configurazioni siano in linea con i requisiti di Aspose.Cells.
+**D3: Quali sono alcuni problemi comuni durante l'elaborazione dei marcatori intelligenti?**  
+Sintassi errata o nomi di origine dati non corrispondenti spesso causano errori. Assicurati che le tue configurazioni siano in linea con i requisiti di Aspose.Cells.
 
-**D4: Come posso integrare Aspose.Cells in un'applicazione web?**
-- Utilizzare la libreria nei servizi backend in cui viene utilizzato Java, assicurandosi che tutte le dipendenze siano configurate correttamente sul server.
+**D4: Come posso integrare Aspose.Cells in un'applicazione web?**  
+Utilizzare la libreria nei servizi backend in cui viene utilizzato Java, assicurandosi che tutte le dipendenze siano configurate correttamente sul server.
 
-**D5: Oltre a Excel, sono supportati anche altri formati di fogli di calcolo?**
-- Aspose.Cells supporta vari formati come CSV e ODS. Consulta la documentazione per le funzionalità specifiche di ogni formato.
+**D5: Oltre a Excel, sono supportati anche altri formati di fogli di calcolo?**  
+Aspose.Cells supporta vari formati come CSV e ODS. Consulta la documentazione per le funzionalità specifiche di ogni formato.
 
 ## Risorse
 

@@ -155,20 +155,20 @@ Bu çözümleri projelerinizde uygulamanızı öneririz. Keşfedin [Aspose belge
 
 ## SSS Bölümü
 
-**1. Aspose.Cells for .NET nedir?**
-- Geliştiricilerin Excel dosyalarıyla programlı bir şekilde çalışmasını sağlayan, elektronik tabloları okuma, yazma ve düzenleme gibi işlevler sunan bir kütüphanedir.
+**1. Aspose.Cells for .NET nedir?**  
+Geliştiricilerin Excel dosyalarıyla programlı bir şekilde çalışmasını sağlayan, elektronik tabloları okuma, yazma ve düzenleme gibi işlevler sunan bir kütüphanedir.
 
-**2. Aspose.Cells'i lisans olmadan kullanabilir miyim?**
-- Evet, deneme modunda, ancak işlenen çalışma sayfası veya satır sayısında sınırlamalar olabilir.
+**2. Aspose.Cells'i lisans olmadan kullanabilir miyim?**  
+Evet, deneme modunda, ancak işlenen çalışma sayfası veya satır sayısında sınırlamalar olabilir.
 
-**3. Farklı şifrelere sahip birden fazla sayfayı nasıl idare edebilirim?**
-- Her çalışma sayfasını kullanarak yineleyin `Worksheets` Yukarıda gösterildiği gibi şifreleri tek tek toplayın ve doğrulayın.
+**3. Farklı şifrelere sahip birden fazla sayfayı nasıl idare edebilirim?**  
+Her çalışma sayfasını kullanarak yineleyin `Worksheets` Yukarıda gösterildiği gibi şifreleri tek tek toplayın ve doğrulayın.
 
-**4. Şifre doğrulaması başarısız olursa ne olur?**
-- Şifrenizin doğru olduğundan emin olun ve Excel dosyanızdaki koruma ayarlarını tekrar kontrol edin.
+**4. Şifre doğrulaması başarısız olursa ne olur?**  
+Şifrenizin doğru olduğundan emin olun ve Excel dosyanızdaki koruma ayarlarını tekrar kontrol edin.
 
-**5. Aspose.Cells'i .NET dışındaki platformlarda kullanabilir miyim?**
-- Bu eğitim .NET'e odaklansa da Aspose, Java, Python ve diğer diller için de kütüphaneler sunmaktadır.
+**5. Aspose.Cells'i .NET dışındaki platformlarda kullanabilir miyim?**  
+Bu eğitim .NET'e odaklansa da Aspose, Java, Python ve diğer diller için de kütüphaneler sunmaktadır.
 
 ## Kaynaklar
 

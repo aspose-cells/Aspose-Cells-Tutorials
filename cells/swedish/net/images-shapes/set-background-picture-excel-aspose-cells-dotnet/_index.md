@@ -162,20 +162,20 @@ Redo att omsätta detta i praktiken? Försök att implementera det i ditt nästa
 
 ## FAQ-sektion
 
-**Fråga 1:** Hur lägger jag till en bakgrundsbild till flera ark?
-- Använd en loop för att iterera igenom `Worksheets` samling, och tillämpa samma process som ovan på varje ark.
+**Hur lägger jag till en bakgrundsbild till flera ark?**  
+Använd en loop för att iterera igenom `Worksheets` samling, och tillämpa samma process som ovan på varje ark.
 
-**Fråga 2:** Kan jag använda Aspose.Cells gratis?
-- Ja, du kan börja med en gratis provperiod eller skaffa en tillfällig licens för utvärderingsändamål.
+**Kan jag använda Aspose.Cells gratis?**  
+Ja, du kan börja med en gratis provperiod eller skaffa en tillfällig licens för utvärderingsändamål.
 
-**Fråga 3:** Vilka format stöds för bakgrundsbilder?
-- Vanliga bildformat som JPEG, PNG och BMP stöds.
+**Vilka format stöds för bakgrundsbilder?**  
+Vanliga bildformat som JPEG, PNG och BMP stöds.
 
-**F4:** Är det möjligt att ta bort bakgrundsbilden senare?
-- Ja, bara att ställa in `sheet.BackgroundImage` till `null`.
+**Är det möjligt att ta bort bakgrundsbilden senare?**  
+Ja, bara att ställa in `sheet.BackgroundImage` till `null`.
 
-**Fråga 5:** Hur kan jag felsöka fel under implementeringen?
-- Kontrollera filsökvägar, säkerställ korrekta biblioteksversioner och granska felmeddelanden för detaljer.
+**Hur kan jag felsöka fel under implementeringen?**  
+Kontrollera filsökvägar, säkerställ korrekta biblioteksversioner och granska felmeddelanden för detaljer.
 
 ## Resurser
 

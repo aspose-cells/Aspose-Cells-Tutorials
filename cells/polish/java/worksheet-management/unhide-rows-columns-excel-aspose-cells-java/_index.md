@@ -209,17 +209,17 @@ Kolejne kroki obejmują eksplorację większej liczby funkcji pakietu Aspose.Cel
 
 ## Sekcja FAQ
 
-**P1: Jakie wymagania muszę spełnić, aby móc używać Aspose.Cells w moim projekcie?**
-- Na komputerze musi być zainstalowana Java oraz Maven lub Gradle do zarządzania zależnościami.
+**P1: Jakie wymagania muszę spełnić, aby móc używać Aspose.Cells w moim projekcie?**  
+Na komputerze musi być zainstalowana Java oraz Maven lub Gradle do zarządzania zależnościami.
 
-**P2: Jak obsługiwać wiele arkuszy kalkulacyjnych podczas pokazywania wierszy/kolumn?**
-- Jeśli chcesz zastosować zmiany w wielu arkuszach, użyj pętli, aby przejść przez wszystkie arkusze.
+**P2: Jak obsługiwać wiele arkuszy kalkulacyjnych podczas pokazywania wierszy/kolumn?**  
+Jeśli chcesz zastosować zmiany w wielu arkuszach, użyj pętli, aby przejść przez wszystkie arkusze.
 
-**P3: Czy mogę dodatkowo dostosować wysokość wierszy i szerokość kolumn?**
-- Tak, Aspose.Cells udostępnia metody umożliwiające dynamiczne dostosowywanie wymiarów na podstawie zawartości.
+**P3: Czy mogę dodatkowo dostosować wysokość wierszy i szerokość kolumn?**  
+Tak, Aspose.Cells udostępnia metody umożliwiające dynamiczne dostosowywanie wymiarów na podstawie zawartości.
 
-**P4: Jakie są ograniczenia stosowania Aspose.Cells w Javie?**
-- Mimo że program ten ma duże możliwości, może mieć ograniczenia wydajnościowe w przypadku bardzo dużych plików Excela.
+**P4: Jakie są ograniczenia stosowania Aspose.Cells w Javie?**  
+Mimo że program ten ma duże możliwości, może mieć ograniczenia wydajnościowe w przypadku bardzo dużych plików Excela.
 
-**P5: Jak rozwiązywać typowe problemy występujące podczas pracy z Aspose.Cells?**
-- Odnieś się do nich [dokumentacja](https://reference.aspose.com/cells/java) i fora społecznościowe oferujące wsparcie.
+**P5: Jak rozwiązywać typowe problemy występujące podczas pracy z Aspose.Cells?**  
+Odnieś się do nich [dokumentacja](https://reference.aspose.com/cells/java) i fora społecznościowe oferujące wsparcie.

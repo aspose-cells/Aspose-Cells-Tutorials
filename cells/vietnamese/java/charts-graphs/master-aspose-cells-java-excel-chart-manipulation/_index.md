@@ -160,20 +160,20 @@ Sẵn sàng nâng cao kỹ năng tự động hóa Excel của bạn lên một 
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi phải xử lý những loại biểu đồ không được hỗ trợ như thế nào?**
-- Đảm bảo bạn đã cập nhật bản đồ cho tất cả các loại biểu đồ bạn định sử dụng. Tham khảo [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) để biết danh sách đầy đủ các biểu đồ được hỗ trợ.
+**Câu hỏi 1: Tôi phải xử lý những loại biểu đồ không được hỗ trợ như thế nào?**  
+Đảm bảo bạn đã cập nhật bản đồ cho tất cả các loại biểu đồ bạn định sử dụng. Tham khảo [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) để biết danh sách đầy đủ các biểu đồ được hỗ trợ.
 
-**Câu hỏi 2: Tôi có thể sửa đổi những khía cạnh khác của tệp Excel ngoài biểu đồ không?**
-- Có, Aspose.Cells cung cấp chức năng mở rộng bao gồm thao tác dữ liệu ô và thay đổi cấu trúc bảng tính.
+**Câu hỏi 2: Tôi có thể sửa đổi những khía cạnh khác của tệp Excel ngoài biểu đồ không?**  
+Có, Aspose.Cells cung cấp chức năng mở rộng bao gồm thao tác dữ liệu ô và thay đổi cấu trúc bảng tính.
 
-**Câu hỏi 3: Có những tùy chọn cấp phép nào cho Aspose.Cells?**
-- Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép đầy đủ. Giấy phép tạm thời cũng có sẵn cho mục đích đánh giá.
+**Câu hỏi 3: Có những tùy chọn cấp phép nào cho Aspose.Cells?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép đầy đủ. Giấy phép tạm thời cũng có sẵn cho mục đích đánh giá.
 
-**Câu hỏi 4: Có hỗ trợ nào nếu tôi gặp vấn đề không?**
-- Vâng, [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) cung cấp sự hỗ trợ của cộng đồng và chính thức để giúp đỡ bạn.
+**Câu hỏi 4: Có hỗ trợ nào nếu tôi gặp vấn đề không?**  
+Vâng, [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) cung cấp sự hỗ trợ của cộng đồng và chính thức để giúp đỡ bạn.
 
-**Câu hỏi 5: Làm thế nào để tích hợp Aspose.Cells với các framework Java khác?**
-- Aspose.Cells có thể dễ dàng tích hợp vào các dự án Maven hoặc Gradle. Để biết thêm các tùy chọn tích hợp, hãy tham khảo [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
+**Câu hỏi 5: Làm thế nào để tích hợp Aspose.Cells với các framework Java khác?**  
+Aspose.Cells có thể dễ dàng tích hợp vào các dự án Maven hoặc Gradle. Để biết thêm các tùy chọn tích hợp, hãy tham khảo [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
 
 ## Tài nguyên
 

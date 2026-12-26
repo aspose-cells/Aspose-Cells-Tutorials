@@ -177,20 +177,20 @@ En implémentant les fonctionnalités présentées dans ce tutoriel, vous avez d
 
 ## Section FAQ
 
-**Q1 : Comment gérer de grands ensembles de données dans Aspose.Cells ?**
-- Utilisez des pratiques de gestion de la mémoire efficaces et optimisez l’utilisation des formules pour de meilleures performances.
+**Q1: Comment gérer de grands ensembles de données dans Aspose.Cells ?**  
+Utilisez des pratiques de gestion de la mémoire efficaces et optimisez l’utilisation des formules pour de meilleures performances.
 
-**Q2 : Puis-je utiliser des marqueurs intelligents avec plusieurs feuilles de calcul ?**
-- Oui, vous pouvez appliquer des marqueurs intelligents sur différentes feuilles du même classeur en définissant des sources de données appropriées.
+**Q2: Puis-je utiliser des marqueurs intelligents avec plusieurs feuilles de calcul ?**  
+Oui, vous pouvez appliquer des marqueurs intelligents sur différentes feuilles du même classeur en définissant des sources de données appropriées.
 
-**Q3 : Quels sont les problèmes courants lors du traitement des marqueurs intelligents ?**
-- Une syntaxe incorrecte ou des noms de sources de données incompatibles entraînent souvent des erreurs. Assurez-vous que vos configurations sont conformes aux exigences d'Aspose.Cells.
+**Q3: Quels sont les problèmes courants lors du traitement des marqueurs intelligents ?**  
+Une syntaxe incorrecte ou des noms de sources de données incompatibles entraînent souvent des erreurs. Assurez-vous que vos configurations sont conformes aux exigences d'Aspose.Cells.
 
-**Q4 : Comment intégrer Aspose.Cells dans une application Web ?**
-- Utilisez la bibliothèque dans les services backend où Java est utilisé, en vous assurant que toutes les dépendances sont correctement configurées sur le serveur.
+**Q4: Comment intégrer Aspose.Cells dans une application Web ?**  
+Utilisez la bibliothèque dans les services backend où Java est utilisé, en vous assurant que toutes les dépendances sont correctement configurées sur le serveur.
 
-**Q5 : Existe-t-il un support pour d’autres formats de feuille de calcul en plus d’Excel ?**
-- Aspose.Cells prend en charge différents formats, comme CSV et ODS. Consultez leur documentation pour connaître les fonctionnalités spécifiques à chaque format.
+**Q5: Existe-t-il un support pour d’autres formats de feuille de calcul en plus d’Excel ?**  
+Aspose.Cells prend en charge différents formats, comme CSV et ODS. Consultez leur documentation pour connaître les fonctionnalités spécifiques à chaque format.
 
 ## Ressources
 

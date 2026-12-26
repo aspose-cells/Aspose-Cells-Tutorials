@@ -147,20 +147,20 @@ Redo att prova själv? Gå till [Aspose-dokumentation](https://reference.aspose.
 
 ## FAQ-sektion
 
-**F1: Kan jag exportera ett specifikt kalkylblad istället för en hel arbetsbok?**
-- Ja, öppna önskat arbetsblad med hjälp av `wb.Worksheets[index]` och spara den som HTML.
+**F1: Kan jag exportera ett specifikt kalkylblad istället för en hel arbetsbok?**  
+Ja, öppna önskat arbetsblad med hjälp av `wb.Worksheets[index]` och spara den som HTML.
 
-**F2: Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-- Överväg att optimera dina datastrukturer eller bryta ner uppgifter för att hantera minne effektivt.
+**F2: Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Överväg att optimera dina datastrukturer eller bryta ner uppgifter för att hantera minne effektivt.
 
-**F3: Finns det en gräns för antalet rutnätslinjer som kan exporteras?**
-- Nej, Aspose.Cells hanterar alla konfigurationer av rutnätslinjer sömlöst vid HTML-export.
+**F3: Finns det en gräns för antalet rutnätslinjer som kan exporteras?**  
+Nej, Aspose.Cells hanterar alla konfigurationer av rutnätslinjer sömlöst vid HTML-export.
 
-**F4: Kan jag anpassa hur celler visas i den exporterade HTML-koden?**
-- Ja, utforska ytterligare alternativ i `HtmlSaveOptions` för anpassad stil och formatering.
+**F4: Kan jag anpassa hur celler visas i den exporterade HTML-koden?**  
+Ja, utforska ytterligare alternativ i `HtmlSaveOptions` för anpassad stil och formatering.
 
-**F5: Hur felsöker jag problem med export till HTML?**
-- Kontrollera din licensstatus, se till att filsökvägarna är korrekta och se Aspose-forum för vanliga lösningar.
+**F5: Hur felsöker jag problem med export till HTML?**  
+Kontrollera din licensstatus, se till att filsökvägarna är korrekta och se Aspose-forum för vanliga lösningar.
 
 ## Resurser
 

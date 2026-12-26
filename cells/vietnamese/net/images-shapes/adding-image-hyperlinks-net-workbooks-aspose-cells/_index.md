@@ -183,20 +183,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách cải thiệ
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để đảm bảo siêu liên kết hoạt động với các vị trí hình ảnh khác nhau?**
-- Đảm bảo `PlacementType` được thiết lập chính xác để duy trì chức năng siêu liên kết bất kể vị trí hình ảnh.
+**Câu hỏi 1: Làm thế nào để đảm bảo siêu liên kết hoạt động với các vị trí hình ảnh khác nhau?**  
+Đảm bảo `PlacementType` được thiết lập chính xác để duy trì chức năng siêu liên kết bất kể vị trí hình ảnh.
 
-**Câu hỏi 2: Tôi có thể sử dụng Aspose.Cells cho .NET trên môi trường Linux không?**
-- Có, Aspose.Cells hỗ trợ sử dụng đa nền tảng thông qua .NET Core.
+**Câu hỏi 2: Tôi có thể sử dụng Aspose.Cells cho .NET trên môi trường Linux không?**  
+Có, Aspose.Cells hỗ trợ sử dụng đa nền tảng thông qua .NET Core.
 
-**Câu hỏi 3: Những vấn đề thường gặp khi thêm hình ảnh vào bảng tính là gì?**
-- Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng hoặc định dạng hình ảnh không được hỗ trợ. Đảm bảo thư mục nguồn và loại hình ảnh (ví dụ: JPEG) của bạn là hợp lệ.
+**Câu hỏi 3: Những vấn đề thường gặp khi thêm hình ảnh vào bảng tính là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng hoặc định dạng hình ảnh không được hỗ trợ. Đảm bảo thư mục nguồn và loại hình ảnh (ví dụ: JPEG) của bạn là hợp lệ.
 
-**Câu hỏi 4: Làm thế nào để tối ưu hóa hiệu suất của bảng tính có số lượng siêu liên kết lớn?**
-- Giảm thiểu số lượng thao tác trên mỗi ô, cập nhật hàng loạt khi có thể và quản lý việc sử dụng tài nguyên một cách hiệu quả.
+**Câu hỏi 4: Làm thế nào để tối ưu hóa hiệu suất của bảng tính có số lượng siêu liên kết lớn?**  
+Giảm thiểu số lượng thao tác trên mỗi ô, cập nhật hàng loạt khi có thể và quản lý việc sử dụng tài nguyên một cách hiệu quả.
 
-**Câu hỏi 5: Tôi phải làm gì nếu siêu liên kết của tôi không hiển thị mẹo màn hình?**
-- Xác minh rằng `ScreenTip` thuộc tính được thiết lập chính xác và phiên bản thư viện Aspose.Cells của bạn hỗ trợ tính năng này.
+**Câu hỏi 5: Tôi phải làm gì nếu siêu liên kết của tôi không hiển thị mẹo màn hình?**  
+Xác minh rằng `ScreenTip` thuộc tính được thiết lập chính xác và phiên bản thư viện Aspose.Cells của bạn hỗ trợ tính năng này.
 
 ## Tài nguyên
 

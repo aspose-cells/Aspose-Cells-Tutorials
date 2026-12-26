@@ -155,20 +155,20 @@ Nous vous encourageons à mettre en œuvre ces solutions dans vos projets. Explo
 
 ## Section FAQ
 
-**1. Qu'est-ce qu'Aspose.Cells pour .NET ?**
-- Il s'agit d'une bibliothèque permettant aux développeurs de travailler avec des fichiers Excel par programmation, offrant des fonctionnalités telles que la lecture, l'écriture et la manipulation de feuilles de calcul.
+**1. Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque permettant aux développeurs de travailler avec des fichiers Excel par programmation, offrant des fonctionnalités telles que la lecture, l'écriture et la manipulation de feuilles de calcul.
 
-**2. Puis-je utiliser Aspose.Cells sans licence ?**
-- Oui, en mode d'essai, mais il peut y avoir des limitations sur le nombre de feuilles de calcul ou de lignes traitées.
+**2. Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, en mode d'essai, mais il peut y avoir des limitations sur le nombre de feuilles de calcul ou de lignes traitées.
 
-**3. Comment gérer plusieurs feuilles avec des mots de passe différents ?**
-- Parcourez chaque feuille de calcul en utilisant `Worksheets` collectez et vérifiez les mots de passe individuellement comme indiqué ci-dessus.
+**3. Comment gérer plusieurs feuilles avec des mots de passe différents ?**  
+Parcourez chaque feuille de calcul en utilisant `Worksheets` collectez et vérifiez les mots de passe individuellement comme indiqué ci-dessus.
 
-**4. Que se passe-t-il si la vérification du mot de passe échoue ?**
-- Assurez-vous que le mot de passe est correct et revérifiez les paramètres de protection sur votre fichier Excel.
+**4. Que se passe-t-il si la vérification du mot de passe échoue ?**  
+Assurez-vous que le mot de passe est correct et revérifiez les paramètres de protection sur votre fichier Excel.
 
-**5. Puis-je utiliser Aspose.Cells pour des plateformes non .NET ?**
-- Bien que ce didacticiel se concentre sur .NET, Aspose fournit des bibliothèques pour Java, Python et d’autres langages.
+**5. Puis-je utiliser Aspose.Cells pour des plateformes non .NET ?**  
+Bien que ce didacticiel se concentre sur .NET, Aspose fournit des bibliothèques pour Java, Python et d’autres langages.
 
 ## Ressources
 

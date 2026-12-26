@@ -138,20 +138,20 @@ Cobalah menerapkan apa yang telah Anda pelajari dengan membuat buku kerja bergay
 
 ## GYIK szekció
 
-**Q1: Bagaimana cara menginstal Aspose.Cells untuk Java?**
-- Gunakan Maven atau Gradle untuk menambahkan dependensi, seperti yang dijelaskan dalam bagian prasyarat.
+**Q1: Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan Maven atau Gradle untuk menambahkan dependensi, seperti yang dijelaskan dalam bagian prasyarat.
 
-**Q2: Dapatkah saya menggunakan pustaka ini dengan bahasa pemrograman lain?**
-- Ya, Aspose menawarkan pustaka serupa untuk .NET, C++, dan lainnya. Periksa dokumentasinya.
+**Q2: Dapatkah saya menggunakan pustaka ini dengan bahasa pemrograman lain?**  
+Ya, Aspose menawarkan pustaka serupa untuk .NET, C++, dan lainnya. Periksa dokumentasinya.
 
-**Q3: Apa saja masalah umum saat menata sel?**
-- Pastikan gaya diterapkan setelah menetapkan nilai sel untuk mencegah penimpaan perubahan.
+**Q3: Apa saja masalah umum saat menata sel?**  
+Pastikan gaya diterapkan setelah menetapkan nilai sel untuk mencegah penimpaan perubahan.
 
-**Q4: Bagaimana saya dapat mengotomatiskan laporan Excel dengan Java?**
-- Manfaatkan Aspose.Cells untuk membaca data dari database atau API, menatanya, dan mengeluarkannya ke Excel.
+**Q4: Bagaimana saya dapat mengotomatiskan laporan Excel dengan Java?**  
+Manfaatkan Aspose.Cells untuk membaca data dari database atau API, menatanya, dan mengeluarkannya ke Excel.
 
-**Q5: Di mana saya dapat menemukan fitur Aspose.Cells yang lebih canggih?**
-- Kunjungi situs resminya [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és API-referenciákért.
+**Q5: Di mana saya dapat menemukan fitur Aspose.Cells yang lebih canggih?**  
+Kunjungi situs resminya [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 Untuk bacaan dan sumber daya lebih lanjut, lihat:

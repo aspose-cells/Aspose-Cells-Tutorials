@@ -119,20 +119,21 @@ Nagyméretű Excel-fájlokkal való munka során:
 Ezzel az oktatóanyaggal megtanultad, hogyan konvertálhatsz Excel fájlokat PDF formátumba az Aspose.Cells for .NET segítségével, javított képminőséggel az újramintavételezésnek köszönhetően. Ez a képesség felbecsülhetetlen értékű a professzionális dokumentumszabványok fenntartásában a különböző alkalmazásokban. Fedezd fel az Aspose.Cells egyéb funkcióit, vagy integráld nagyobb projektekbe átfogó adatkezelési megoldások érdekében.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezeljem a nagyméretű Excel fájlokat a konvertálás során?**
-- Érdemes lehet a munkafüzetet kisebb részekre osztani, mielőtt ideiglenesen konvertálnánk vagy növelnénk a rendszererőforrásokat.
 
-**2. kérdés: Dinamikusan módosíthatom a képminőségi beállításokat a tartalom típusa alapján?**
-- Igen, módosítás `PdfSaveOptions` az alkalmazáslogikájának konkrét igényei szerint.
+**1. kérdés: Hogyan kezeljem a nagyméretű Excel fájlokat a konvertálás során?**  
+Érdemes lehet a munkafüzetet kisebb részekre osztani, mielőtt ideiglenesen konvertálnánk vagy növelnénk a rendszererőforrásokat.
 
-**3. kérdés: Mi van, ha a PDF kimenet másképp néz ki, mint az Excel fájl?**
-- Konvertálás előtt ellenőrizze, hogy minden vizuális elem megfelelően van-e konfigurálva. Szükség esetén módosítsa a nyomtatási beállításokat.
+**2. kérdés: Dinamikusan módosíthatom a képminőségi beállításokat a tartalom típusa alapján?**  
+Igen, módosítás `PdfSaveOptions` az alkalmazáslogikájának konkrét igényei szerint.
 
-**4. kérdés: Lehetséges ez a folyamat automatizálni több fájl esetében?**
-- Természetesen létrehozhatsz kötegelt szkripteket C# ciklusok vagy más automatizálási eszközök használatával.
+**3. kérdés: Mi van, ha a PDF kimenet másképp néz ki, mint az Excel fájl?**  
+Konvertálás előtt ellenőrizze, hogy minden vizuális elem megfelelően van-e konfigurálva. Szükség esetén módosítsa a nyomtatási beállításokat.
 
-**5. kérdés: Hol találok további példákat az Aspose.Cells használatára?**
-- További forrásokért és támogatásért látogassa meg a hivatalos dokumentációt és a közösségi fórumokat.
+**4. kérdés: Lehetséges ez a folyamat automatizálni több fájl esetében?**  
+Természetesen létrehozhatsz kötegelt szkripteket C# ciklusok vagy más automatizálási eszközök használatával.
+
+**5. kérdés: Hol találok további példákat az Aspose.Cells használatára?**  
+További forrásokért és támogatásért látogassa meg a hivatalos dokumentációt és a közösségi fórumokat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

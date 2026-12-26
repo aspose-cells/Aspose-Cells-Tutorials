@@ -162,20 +162,20 @@ Bunu uygulamaya koymaya hazır mısınız? Bir sonraki projenizde uygulamayı de
 
 ## SSS Bölümü
 
-**S1:** Birden fazla sayfaya arka plan resmi nasıl eklerim?
-- Döngüyü kullanarak yineleme yapın `Worksheets` Yukarıdaki işlemin aynısını her bir yaprağa uygulayarak toplayın.
+**S1: Birden fazla sayfaya arka plan resmi nasıl eklerim?**  
+Döngüyü kullanarak yineleme yapın `Worksheets` Yukarıdaki işlemin aynısını her bir yaprağa uygulayarak toplayın.
 
-**S2:** Aspose.Cells'i ücretsiz kullanabilir miyim?
-- Evet, ücretsiz denemeyle başlayabilir veya değerlendirme amaçlı geçici bir lisans alabilirsiniz.
+**S2: Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir veya değerlendirme amaçlı geçici bir lisans alabilirsiniz.
 
-**S3:** Arka plan görselleri için hangi formatlar destekleniyor?
-- JPEG, PNG ve BMP gibi yaygın resim formatları desteklenmektedir.
+**S3: Arka plan görselleri için hangi formatlar destekleniyor?**  
+JPEG, PNG ve BMP gibi yaygın resim formatları desteklenmektedir.
 
-**S4:** Arkaplan resmini daha sonra kaldırmak mümkün mü?
-- Evet, basitçe ayarlayın `sheet.BackgroundImage` ile `null`.
+**S4: Arkaplan resmini daha sonra kaldırmak mümkün mü?**  
+Evet, basitçe ayarlayın `sheet.BackgroundImage` ile `null`.
 
-**S5:** Uygulama sırasında oluşan hataları nasıl giderebilirim?
-- Dosya yollarını kontrol edin, doğru kitaplık sürümlerinin olduğundan emin olun ve ayrıntılar için hata mesajlarını inceleyin.
+**S5: Uygulama sırasında oluşan hataları nasıl giderebilirim?**  
+Dosya yollarını kontrol edin, doğru kitaplık sürümlerinin olduğundan emin olun ve ayrıntılar için hata mesajlarını inceleyin.
 
 ## Kaynaklar
 

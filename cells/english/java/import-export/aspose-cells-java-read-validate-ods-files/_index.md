@@ -167,20 +167,20 @@ Explore more advanced features of Aspose.Cells by diving into its comprehensive 
 
 ## FAQ Section
 
-**Q1: Can I use Aspose.Cells for Java without purchasing a license?**
-- Yes, you can start with a free trial license to explore all features without limitations.
+**Q1: Can I use Aspose.Cells for Java without purchasing a license?**  
+Yes, you can start with a free trial license to explore all features without limitations.
 
-**Q2: How do I handle large ODS files efficiently?**
-- Use streams and close workbooks promptly to manage memory usage effectively.
+**Q2: How do I handle large ODS files efficiently?**  
+Use streams and close workbooks promptly to manage memory usage effectively.
 
-**Q3: Is it possible to modify worksheets after reading them?**
-- Absolutely! Aspose.Cells allows both read and write operations on spreadsheets.
+**Q3: Is it possible to modify worksheets after reading them?**  
+Absolutely! Aspose.Cells allows both read and write operations on spreadsheets.
 
-**Q4: What are the system requirements for using Aspose.Cells?**
-- A compatible Java environment (JDK 8+) is required. Ensure your IDE supports Maven or Gradle builds.
+**Q4: What are the system requirements for using Aspose.Cells?**  
+A compatible Java environment (JDK 8+) is required. Ensure your IDE supports Maven or Gradle builds.
 
-**Q5: Where can I find more examples of Aspose.Cells in action?**
-- Visit the [Aspose.Cells GitHub repository](https://github.com/aspose-cells/Aspose.Cells-for-Java) for sample projects and code snippets.
+**Q5: Where can I find more examples of Aspose.Cells in action?**  
+Visit the [Aspose.Cells GitHub repository](https://github.com/aspose-cells/Aspose.Cells-for-Java) for sample projects and code snippets.
 
 ## Resources
 

@@ -162,20 +162,20 @@ Entdecken Sie erweiterte Funktionen von Aspose.Cells, indem Sie in die umfassend
 
 ## FAQ-Bereich
 
-**F1: Kann ich Aspose.Cells für Java verwenden, ohne eine Lizenz zu erwerben?**
-- Ja, Sie können mit einer kostenlosen Testlizenz beginnen, um alle Funktionen ohne Einschränkungen zu erkunden.
+**F1: Kann ich Aspose.Cells für Java verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testlizenz beginnen, um alle Funktionen ohne Einschränkungen zu erkunden.
 
-**F2: Wie gehe ich effizient mit großen ODS-Dateien um?**
-- Verwenden Sie Streams und schließen Sie Arbeitsmappen umgehend, um die Speichernutzung effektiv zu verwalten.
+**F2: Wie gehe ich effizient mit großen ODS-Dateien um?**  
+Verwenden Sie Streams und schließen Sie Arbeitsmappen umgehend, um die Speichernutzung effektiv zu verwalten.
 
-**F3: Ist es möglich, Arbeitsblätter nach dem Lesen zu ändern?**
-- Absolut! Aspose.Cells ermöglicht sowohl Lese- als auch Schreibvorgänge in Tabellenkalkulationen.
+**F3: Ist es möglich, Arbeitsblätter nach dem Lesen zu ändern?**  
+Absolut! Aspose.Cells ermöglicht sowohl Lese- als auch Schreibvorgänge in Tabellenkalkulationen.
 
-**F4: Was sind die Systemanforderungen für die Verwendung von Aspose.Cells?**
-- Eine kompatible Java-Umgebung (JDK 8+) ist erforderlich. Stellen Sie sicher, dass Ihre IDE Maven- oder Gradle-Builds unterstützt.
+**F4: Was sind die Systemanforderungen für die Verwendung von Aspose.Cells?**  
+Eine kompatible Java-Umgebung (JDK 8+) ist erforderlich. Stellen Sie sicher, dass Ihre IDE Maven- oder Gradle-Builds unterstützt.
 
-**F5: Wo finde ich weitere Beispiele für Aspose.Cells in Aktion?**
-- Besuchen Sie die [Aspose.Cells GitHub-Repository](https://github.com/aspose-cells/Aspose.Cells-for-Java) für Beispielprojekte und Codeausschnitte.
+**F5: Wo finde ich weitere Beispiele für Aspose.Cells in Aktion?**  
+Besuchen Sie die [Aspose.Cells GitHub-Repository](https://github.com/aspose-cells/Aspose.Cells-for-Java) für Beispielprojekte und Codeausschnitte.
 
 ## Ressourcen
 

@@ -212,20 +212,20 @@ license.SetLicense("path_to_your_license_file");
 
 ## 常見問題部分
 
-**問題 1：我可以使用這種方法來建立 XLS 等舊格式的 Excel 檔案嗎？**
-- 是的，只需在儲存時指定格式： `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
+**我可以使用這種方法來建立 XLS 等舊格式的 Excel 檔案嗎？**  
+是的，只需在儲存時指定格式： `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
 
-**Q2：建立目錄時如何處理異常？**
-- 將目錄建立包裝在 try-catch 區塊中以處理權限問題或其他 I/O 異常。
+**建立目錄時如何處理異常？**  
+將目錄建立包裝在 try-catch 區塊中以處理權限問題或其他 I/O 異常。
 
-**Q3：我可以用密碼保護產生的Excel檔案嗎？**
-- 是的，Aspose.Cells 透過其 Protection 類別提供工作表和工作簿保護功能。
+**我可以用密碼保護產生的Excel檔案嗎？**  
+是的，Aspose.Cells 透過其 Protection 類別提供工作表和工作簿保護功能。
 
-**Q4：如何將格式套用至工作表中的儲存格？**
-- 使用 Style 物件應用格式： `worksheet.Cells["A1"].Style.Font.IsBold = true;`
+**如何將格式套用至工作表中的儲存格？**  
+使用 Style 物件應用格式： `worksheet.Cells["A1"].Style.Font.IsBold = true;`
 
-**Q5：我可以在沒有Microsoft Office的伺服器上產生Excel檔案嗎？**
-- 是的，這是 Aspose.Cells 的一個主要優勢——它獨立於 Microsoft Office 運行。
+**我可以在沒有Microsoft Office的伺服器上產生Excel檔案嗎？**  
+是的，這是 Aspose.Cells 的一個主要優勢——它獨立於 Microsoft Office 運行。
 
 ## 資源
 

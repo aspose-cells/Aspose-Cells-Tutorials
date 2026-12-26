@@ -193,20 +193,20 @@ Try implementing these solutions in your next project, and explore further funct
 
 ## FAQ Section
 
-**Q1: How do I handle large Excel files with Aspose.Cells?**
-- Use memory-efficient methods and dispose of objects when no longer needed.
+**Q1: How do I handle large Excel files with Aspose.Cells?**  
+Use memory-efficient methods and dispose of objects when no longer needed.
 
-**Q2: Can I update multiple ActiveX controls at once?**
-- Iterate through shapes to access and modify each control as needed.
+**Q2: Can I update multiple ActiveX controls at once?**  
+Iterate through shapes to access and modify each control as needed.
 
-**Q3: What are some common issues with loading workbooks?**
-- Ensure the file path is correct, and the file isn't corrupted or in use.
+**Q3: What are some common issues with loading workbooks?**  
+Ensure the file path is correct, and the file isn't corrupted or in use.
 
-**Q4: How do I ensure compatibility across different Excel versions?**
-- Test your workbook on various Excel versions to verify behavior.
+**Q4: How do I ensure compatibility across different Excel versions?**  
+Test your workbook on various Excel versions to verify behavior.
 
-**Q5: Where can I find more examples of Aspose.Cells features?**
-- Explore [Aspose.Cells documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and code snippets.
+**Q5: Where can I find more examples of Aspose.Cells features?**  
+Explore [Aspose.Cells documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and code snippets.
 
 ## Resources
 

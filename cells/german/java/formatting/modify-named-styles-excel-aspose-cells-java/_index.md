@@ -141,20 +141,21 @@ Sie haben gelernt, wie Sie die Bearbeitung benannter Formatvorlagen in Excel mit
 Entdecken Sie weitere Funktionen von Aspose.Cells, wie das Erstellen von Diagrammen oder die Handhabung komplexer Datenmanipulationen, um Ihre Anwendungen weiter zu verbessern. Testen Sie diese Lösung noch heute und überzeugen Sie sich selbst, wie sie Ihre Excel-Aufgaben vereinfacht!
 
 ## FAQ-Bereich
-**1. Welche JDK-Version ist mindestens für die Verwendung von Aspose.Cells erforderlich?**
-- Sie benötigen JDK 8 oder höher.
 
-**2. Kann ich Stile in Excel-Dateien ändern, ohne sie manuell zu öffnen?**
-- Ja, Aspose.Cells ermöglicht programmgesteuerte Änderungen direkt in Java-Anwendungen.
+**1. Welche JDK-Version ist mindestens für die Verwendung von Aspose.Cells erforderlich?**  
+Sie benötigen JDK 8 oder höher.
 
-**3. Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-- Verwenden Sie effiziente Datenhandhabungstechniken und berücksichtigen Sie bewährte Methoden zur Speicherverwaltung.
+**2. Kann ich Stile in Excel-Dateien ändern, ohne sie manuell zu öffnen?**  
+Ja, Aspose.Cells ermöglicht programmgesteuerte Änderungen direkt in Java-Anwendungen.
 
-**4. Welchen Zahlenformatcode sollte ich für Währungswerte in Excel mit Aspose.Cells verwenden?**
-- Für die Währung US-Dollar können Sie den vordefinierten Formatcode verwenden `9` (z.B, `$#,##0.00`).
+**3. Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Verwenden Sie effiziente Datenhandhabungstechniken und berücksichtigen Sie bewährte Methoden zur Speicherverwaltung.
 
-**5. Gibt es eine Möglichkeit, Aspose.Cells auszuprobieren, ohne es sofort zu kaufen?**
-- Ja, laden Sie eine kostenlose Testlizenz herunter oder erwerben Sie eine temporäre Lizenz zur Evaluierung.
+**4. Welchen Zahlenformatcode sollte ich für Währungswerte in Excel mit Aspose.Cells verwenden?**  
+Für die Währung US-Dollar können Sie den vordefinierten Formatcode verwenden `9` (z.B, `$#,##0.00`).
+
+**5. Gibt es eine Möglichkeit, Aspose.Cells auszuprobieren, ohne es sofort zu kaufen?**  
+Ja, laden Sie eine kostenlose Testlizenz herunter oder erwerben Sie eine temporäre Lizenz zur Evaluierung.
 
 ## Ressourcen
 Entdecken Sie mehr mit diesen Ressourcen:

@@ -154,20 +154,21 @@ Opanowałeś już ustawianie obszarów drukowania w programie Excel przy użyciu
 Gotowy, aby przenieść swoje umiejętności automatyzacji na wyższy poziom? Spróbuj wdrożyć te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
-**P1: Czy mogę ustawić wiele obszarów drukowania w jednym arkuszu kalkulacyjnym, używając Aspose.Cells Java?**
-- A1: Tak, można zdefiniować wiele obszarów wydruku, ustawiając je sekwencyjnie, używając różnych zakresów.
 
-**P2: Czy można dostosować ustawienia drukowania specjalnie dla wykresów?**
-- A2: Chociaż główny nacisk położony jest na arkusze kalkulacyjne, Aspose.Cells umożliwia precyzyjne dostrajanie elementów wykresu za pomocą `PageSetup`.
+**P1: Czy mogę ustawić wiele obszarów drukowania w jednym arkuszu kalkulacyjnym, używając Aspose.Cells Java?**  
+Tak, można zdefiniować wiele obszarów wydruku, ustawiając je sekwencyjnie, używając różnych zakresów.
 
-**P3: Jak efektywnie obsługiwać duże zbiory danych, korzystając z Aspose.Cells?**
-- A3: Ładuj dane w blokach i stosuj praktyki zarządzania pamięcią, takie jak usuwanie obiektów po użyciu.
+**P2: Czy można dostosować ustawienia drukowania specjalnie dla wykresów?**  
+Chociaż główny nacisk położony jest na arkusze kalkulacyjne, Aspose.Cells umożliwia precyzyjne dostrajanie elementów wykresu za pomocą `PageSetup`.
 
-**P4: Czy Aspose.Cells można używać w aplikacjach Java działających na wielu platformach?**
-- A4: Zdecydowanie. Aspose.Cells jest niezależny od platformy, co czyni go idealnym dla różnych środowisk.
+**P3: Jak efektywnie obsługiwać duże zbiory danych, korzystając z Aspose.Cells?**  
+Ładuj dane w blokach i stosuj praktyki zarządzania pamięcią, takie jak usuwanie obiektów po użyciu.
 
-**P5: Co się stanie, jeśli spróbuję ustawić obszar wydruku poza zakresem bieżącego arkusza kalkulacyjnego?**
-- A5: Operacja się nie powiedzie, dlatego upewnij się, że określone zakresy mieszczą się w istniejących granicach danych.
+**P4: Czy Aspose.Cells można używać w aplikacjach Java działających na wielu platformach?**  
+Zdecydowanie. Aspose.Cells jest niezależny od platformy, co czyni go idealnym dla różnych środowisk.
+
+**P5: Co się stanie, jeśli spróbuję ustawić obszar wydruku poza zakresem bieżącego arkusza kalkulacyjnego?**  
+Operacja się nie powiedzie, dlatego upewnij się, że określone zakresy mieszczą się w istniejących granicach danych.
 
 ## Zasoby
 Dalsze informacje i wsparcie znajdziesz w następujących zasobach:

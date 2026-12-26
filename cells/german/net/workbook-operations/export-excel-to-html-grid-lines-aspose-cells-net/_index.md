@@ -147,20 +147,20 @@ Bereit, es selbst auszuprobieren? Besuchen Sie die [Aspose-Dokumentation](https:
 
 ## FAQ-Bereich
 
-**F1: Kann ich statt einer ganzen Arbeitsmappe ein bestimmtes Arbeitsblatt exportieren?**
-- Ja, greifen Sie auf das gewünschte Arbeitsblatt zu über `wb.Worksheets[index]` und speichern Sie es als HTML.
+**F1: Kann ich statt einer ganzen Arbeitsmappe ein bestimmtes Arbeitsblatt exportieren?**  
+Ja, greifen Sie auf das gewünschte Arbeitsblatt zu über `wb.Worksheets[index]` und speichern Sie es als HTML.
 
-**F2: Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-- Erwägen Sie die Optimierung Ihrer Datenstrukturen oder die Aufteilung von Aufgaben, um den Speicher effizient zu verwalten.
+**F2: Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Erwägen Sie die Optimierung Ihrer Datenstrukturen oder die Aufteilung von Aufgaben, um den Speicher effizient zu verwalten.
 
-**F3: Gibt es eine Begrenzung für die Anzahl der Rasterlinien, die exportiert werden können?**
-- Nein, Aspose.Cells verarbeitet jede Rasterlinienkonfiguration nahtlos im HTML-Export.
+**F3: Gibt es eine Begrenzung für die Anzahl der Rasterlinien, die exportiert werden können?**  
+Nein, Aspose.Cells verarbeitet jede Rasterlinienkonfiguration nahtlos im HTML-Export.
 
-**F4: Kann ich die Anzeige der Zellen im exportierten HTML anpassen?**
-- Ja, erkunden Sie zusätzliche Optionen in `HtmlSaveOptions` für benutzerdefiniertes Styling und Formatierung.
+**F4: Kann ich die Anzeige der Zellen im exportierten HTML anpassen?**  
+Ja, erkunden Sie zusätzliche Optionen in `HtmlSaveOptions` für benutzerdefiniertes Styling und Formatierung.
 
-**F5: Wie behebe ich Probleme beim Exportieren in HTML?**
-- Überprüfen Sie Ihren Lizenzstatus, stellen Sie die korrekten Dateipfade sicher und suchen Sie in den Aspose-Foren nach allgemeinen Lösungen.
+**F5: Wie behebe ich Probleme beim Exportieren in HTML?**  
+Überprüfen Sie Ihren Lizenzstatus, stellen Sie die korrekten Dateipfade sicher und suchen Sie in den Aspose-Foren nach allgemeinen Lösungen.
 
 ## Ressourcen
 

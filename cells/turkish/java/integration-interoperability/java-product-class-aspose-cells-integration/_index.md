@@ -191,14 +191,14 @@ Java ve Excel entegrasyon becerilerinizi geliştirmeye hazır mısınız? Bu tek
 
 ## SSS Bölümü
 
-**S1:** Aspose.Cells kullanırken istisnaları nasıl ele alırım?
-- **A1:** Kritik işlemler etrafında try-catch bloklarını kullanın. Kontrol edin [Aspose Belgeleri](https://reference.aspose.com/cells/java/) belirli istisna türleri için.
+**S1: Aspose.Cells kullanırken istisnaları nasıl ele alırım?**  
+Kritik işlemler etrafında try-catch bloklarını kullanın. Kontrol edin [Aspose Belgeleri](https://reference.aspose.com/cells/java/) belirli istisna türleri için.
 
-**S2:** Aspose.Cells'i ücretsiz kullanabilir miyim?
-- **A2:** Evet, ücretsiz deneme sürümünü indirin [Ücretsiz Deneme Sayfası](https://releases.aspose.com/cells/java/)Sınırlama olmaksızın uzun süreli kullanım için geçici veya tam lisans edinmeyi düşünebilirsiniz.
+**S2: Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümünü indirin [Ücretsiz Deneme Sayfası](https://releases.aspose.com/cells/java/)Sınırlama olmaksızın uzun süreli kullanım için geçici veya tam lisans edinmeyi düşünebilirsiniz.
 
-**S3:** Java'yı Aspose.Cells ile entegre ederken karşılaşılan yaygın sorunlar nelerdir?
-- **A3:** Yaygın sorunlar arasında yanlış bağımlılık sürümleri ve yanlış yapılandırılmış lisanslar bulunur. `pom.xml` veya `build.gradle` dosyalar doğru şekilde ayarlandı.
+**S3: Java'yı Aspose.Cells ile entegre ederken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış bağımlılık sürümleri ve yanlış yapılandırılmış lisanslar bulunur. `pom.xml` veya `build.gradle` dosyalar doğru şekilde ayarlandı.
 
-**S4:** Aspose.Cells'i kullanarak Excel'de veri çıktısını nasıl özelleştirebilirim?
-- **A4:** Sayıları, metni ve daha fazlasını biçimlendirmek için Aspose.Cells tarafından sağlanan hücre biçimlendirme seçeneklerini kullanın.
+**S4: Aspose.Cells'i kullanarak Excel'de veri çıktısını nasıl özelleştirebilirim?**  
+Sayıları, metni ve daha fazlasını biçimlendirmek için Aspose.Cells tarafından sağlanan hücre biçimlendirme seçeneklerini kullanın.

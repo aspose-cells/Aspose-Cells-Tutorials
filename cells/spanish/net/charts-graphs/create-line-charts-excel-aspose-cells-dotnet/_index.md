@@ -173,20 +173,20 @@ Ha aprendido a usar Aspose.Cells para .NET para crear gráficos de líneas sofis
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cómo instalo Aspose.Cells para .NET?**
-- Utilice el Administrador de paquetes NuGet o los comandos CLI de .NET para agregar Aspose.Cells a su proyecto.
+**P1: ¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice el Administrador de paquetes NuGet o los comandos CLI de .NET para agregar Aspose.Cells a su proyecto.
 
-**P2: ¿Puedo utilizar Aspose.Cells sin una licencia?**
-- Sí, pero encontrarás limitaciones. Considera solicitar una licencia temporal para tener acceso completo durante el desarrollo.
+**P2: ¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero encontrarás limitaciones. Considera solicitar una licencia temporal para tener acceso completo durante el desarrollo.
 
-**P3: ¿Qué tipos de gráficos puede crear Aspose.Cells?**
-- Admite varios gráficos como circulares, de barras, de líneas, de dispersión, etc., con amplias opciones de personalización.
+**P3: ¿Qué tipos de gráficos puede crear Aspose.Cells?**  
+Admite varios gráficos como circulares, de barras, de líneas, de dispersión, etc., con amplias opciones de personalización.
 
-**P4: ¿Cómo personalizo la apariencia de mis gráficos?**
-- Utilice propiedades como `Chart.Style`, `PlotArea.Area.ForegroundColor`y configuraciones de marcadores de datos para personalizar sus gráficos.
+**P4: ¿Cómo personalizo la apariencia de mis gráficos?**  
+Utilice propiedades como `Chart.Style`, `PlotArea.Area.ForegroundColor`y configuraciones de marcadores de datos para personalizar sus gráficos.
 
-**P5: ¿Cuáles son algunos problemas comunes al utilizar Aspose.Cells para crear gráficos?**
-- Los problemas comunes incluyen referencias incorrectas a rangos de datos o configuraciones de estilo incorrectas. Asegúrese de que todos los rangos y estilos estén configurados correctamente en el código.
+**P5: ¿Cuáles son algunos problemas comunes al utilizar Aspose.Cells para crear gráficos?**  
+Los problemas comunes incluyen referencias incorrectas a rangos de datos o configuraciones de estilo incorrectas. Asegúrese de que todos los rangos y estilos estén configurados correctamente en el código.
 
 ## Recursos
 

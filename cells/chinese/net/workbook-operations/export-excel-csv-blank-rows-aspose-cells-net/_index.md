@@ -102,20 +102,21 @@ wb.Save(System.IO.Path.Combine(outputDir, "output.csv"), options);
 为了进一步提升您的技能，您可以探索 Aspose.Cells 提供的其他功能，或将其与更复杂的系统集成。尝试不同的配置！
 
 ## 常见问题解答部分（H2）
-**问题1：我可以免费使用Aspose.Cells吗？**
-- A1：是的，您可以先免费试用，然后再选择临时或完整许可证。
 
-**问题2：如何使用 Aspose.Cells 处理大型 Excel 文件？**
-- A2：利用.NET特有的性能优化技术，例如Aspose提供的内存管理策略。
+**我可以免费使用Aspose.Cells吗？**  
+是的，您可以先免费试用，然后再选择临时或完整许可证。
 
-**问题3：使用Aspose.Cells时CSV格式是否有限制？**
-- A3：虽然 Aspose.Cells 支持广泛的功能，但由于其性质比较简单，某些 Excel 功能可能无法直接转换为 CSV。
+**如何使用 Aspose.Cells 处理大型 Excel 文件？**  
+利用.NET特有的性能优化技术，例如Aspose提供的内存管理策略。
 
-**问题 4：使用 Aspose.Cells 还可以导出哪些其他格式？**
-- A4：除了 CSV，您还可以导出为 PDF、HTML 和各种图像格式，以实现更广泛的兼容性。
+**使用Aspose.Cells时CSV格式是否有限制？**  
+虽然 Aspose.Cells 支持广泛的功能，但由于其性质比较简单，某些 Excel 功能可能无法直接转换为 CSV。
 
-**Q5：保存过程中出现错误该如何解决？**
-- A5：检查文件路径，确保许可正确，并参考 Aspose 的文档以获取故障排除指南。
+**使用 Aspose.Cells 还可以导出哪些其他格式？**  
+除了 CSV，您还可以导出为 PDF、HTML 和各种图像格式，以实现更广泛的兼容性。
+
+**保存过程中出现错误该如何解决？**  
+检查文件路径，确保许可正确，并参考 Aspose 的文档以获取故障排除指南。
 
 ## 资源
 - [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/)

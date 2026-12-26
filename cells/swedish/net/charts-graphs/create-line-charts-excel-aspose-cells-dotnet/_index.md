@@ -173,20 +173,20 @@ Redo att börja implementera detta i dina projekt? Fördjupa dig i dokumentation
 
 ## FAQ-sektion
 
-**F1: Hur installerar jag Aspose.Cells för .NET?**
-- Använd NuGet Package Manager eller .NET CLI-kommandon för att lägga till Aspose.Cells i ditt projekt.
+**F1: Hur installerar jag Aspose.Cells för .NET?**  
+Använd NuGet Package Manager eller .NET CLI-kommandon för att lägga till Aspose.Cells i ditt projekt.
 
-**F2: Kan jag använda Aspose.Cells utan licens?**
-- Ja, men du kommer att stöta på begränsningar. Överväg att ansöka om en tillfällig licens för fullständig åtkomst under utvecklingstiden.
+**F2: Kan jag använda Aspose.Cells utan licens?**  
+Ja, men du kommer att stöta på begränsningar. Överväg att ansöka om en tillfällig licens för fullständig åtkomst under utvecklingstiden.
 
-**F3: Vilka diagramtyper kan Aspose.Cells skapa?**
-- Den stöder olika diagram som cirkeldiagram, stapeldiagram, linjediagram, scatterdiagram etc., med omfattande anpassningsalternativ.
+**F3: Vilka diagramtyper kan Aspose.Cells skapa?**  
+Den stöder olika diagram som cirkeldiagram, stapeldiagram, linjediagram, scatterdiagram etc., med omfattande anpassningsalternativ.
 
-**F4: Hur anpassar jag utseendet på mina diagram?**
-- Använd egenskaper som `Chart.Style`, `PlotArea.Area.ForegroundColor`och inställningar för datamarkörer för att anpassa dina diagram.
+**F4: Hur anpassar jag utseendet på mina diagram?**  
+Använd egenskaper som `Chart.Style`, `PlotArea.Area.ForegroundColor`och inställningar för datamarkörer för att anpassa dina diagram.
 
-**F5: Vilka är några vanliga problem när man använder Aspose.Cells för diagram?**
-- Vanliga problem inkluderar felaktiga dataområdesreferenser eller felaktiga stilkonfigurationer. Se till att alla områden och stilar är korrekt inställda i koden.
+**F5: Vilka är några vanliga problem när man använder Aspose.Cells för diagram?**  
+Vanliga problem inkluderar felaktiga dataområdesreferenser eller felaktiga stilkonfigurationer. Se till att alla områden och stilar är korrekt inställda i koden.
 
 ## Resurser
 

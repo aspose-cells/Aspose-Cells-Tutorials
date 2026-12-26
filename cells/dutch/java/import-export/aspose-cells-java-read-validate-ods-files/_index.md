@@ -162,20 +162,20 @@ Ontdek meer geavanceerde functies van Aspose.Cells door in de uitgebreide [docum
 
 ## FAQ-sectie
 
-**V1: Kan ik Aspose.Cells voor Java gebruiken zonder een licentie aan te schaffen?**
-- Ja, u kunt beginnen met een gratis proeflicentie om alle functies zonder beperkingen te verkennen.
+**V1: Kan ik Aspose.Cells voor Java gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proeflicentie om alle functies zonder beperkingen te verkennen.
 
-**V2: Hoe verwerk ik grote ODS-bestanden efficiënt?**
-- Gebruik streams en sluit werkmappen snel om het geheugengebruik effectief te beheren.
+**V2: Hoe verwerk ik grote ODS-bestanden efficiënt?**  
+Gebruik streams en sluit werkmappen snel om het geheugengebruik effectief te beheren.
 
-**V3: Is het mogelijk om werkbladen aan te passen nadat ik ze heb gelezen?**
-- Absoluut! Aspose.Cells ondersteunt zowel lees- als schrijfbewerkingen in spreadsheets.
+**V3: Is het mogelijk om werkbladen aan te passen nadat ik ze heb gelezen?**  
+Absoluut! Aspose.Cells ondersteunt zowel lees- als schrijfbewerkingen in spreadsheets.
 
-**V4: Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells?**
-- Een compatibele Java-omgeving (JDK 8+) is vereist. Zorg ervoor dat uw IDE Maven- of Gradle-builds ondersteunt.
+**V4: Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells?**  
+Een compatibele Java-omgeving (JDK 8+) is vereist. Zorg ervoor dat uw IDE Maven- of Gradle-builds ondersteunt.
 
-**V5: Waar kan ik meer voorbeelden van Aspose.Cells in actie vinden?**
-- Bezoek de [Aspose.Cells GitHub-repository](https://github.com/aspose-cells/Aspose.Cells-for-Java) voor voorbeeldprojecten en codefragmenten.
+**V5: Waar kan ik meer voorbeelden van Aspose.Cells in actie vinden?**  
+Bezoek de [Aspose.Cells GitHub-repository](https://github.com/aspose-cells/Aspose.Cells-for-Java) voor voorbeeldprojecten en codefragmenten.
 
 ## Bronnen
 

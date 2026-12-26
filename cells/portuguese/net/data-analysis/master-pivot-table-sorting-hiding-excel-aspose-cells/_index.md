@@ -162,20 +162,20 @@ Os próximos passos podem incluir explorar recursos adicionais oferecidos pelo A
 
 ## Seção de perguntas frequentes
 
-**P1: Posso classificar também as colunas da tabela dinâmica?**
-- Sim, uma lógica semelhante se aplica para classificar colunas usando o `ColumnFields` propriedade.
+**P1: Posso classificar também as colunas da tabela dinâmica?**  
+Sim, uma lógica semelhante se aplica para classificar colunas usando o `ColumnFields` propriedade.
 
-**P2: Como posso garantir a compatibilidade com diferentes versões do Excel?**
-- O Aspose.Cells suporta uma ampla variedade de formatos do Excel. Consulte sempre a documentação mais recente.
+**P2: Como posso garantir a compatibilidade com diferentes versões do Excel?**  
+O Aspose.Cells suporta uma ampla variedade de formatos do Excel. Consulte sempre a documentação mais recente.
 
-**P3: Há limitações quanto ao tamanho da pasta de trabalho?**
-- Embora pastas de trabalho grandes sejam suportadas, o desempenho pode variar com base nos recursos do sistema.
+**P3: Há limitações quanto ao tamanho da pasta de trabalho?**  
+Embora pastas de trabalho grandes sejam suportadas, o desempenho pode variar com base nos recursos do sistema.
 
-**P4: O que acontece se eu encontrar erros ao classificar ou ocultar linhas?**
-- Verifique se há problemas comuns, como índices de campo incorretos ou tipos de dados que não correspondem aos formatos esperados.
+**P4: O que acontece se eu encontrar erros ao classificar ou ocultar linhas?**  
+Verifique se há problemas comuns, como índices de campo incorretos ou tipos de dados que não correspondem aos formatos esperados.
 
-**P5: Como lidar com conjuntos de dados dinâmicos em que o número de linhas muda com frequência?**
-- Use tratamento de erros robusto e verificações de validação para adaptar seu código a condições dinâmicas.
+**P5: Como lidar com conjuntos de dados dinâmicos em que o número de linhas muda com frequência?**  
+Use tratamento de erros robusto e verificações de validação para adaptar seu código a condições dinâmicas.
 
 ## Recursos
 

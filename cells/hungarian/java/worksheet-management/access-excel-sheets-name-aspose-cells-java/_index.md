@@ -119,20 +119,21 @@ Az útmutató követésével megtanultad, hogyan férhetsz hozzá bizonyos munka
 Kísérletezzen különböző munkalap-műveletekkel az alkalmazásai fejlesztése érdekében, és fedezze fel az Aspose.Cells által kínált egyéb funkciókat.
 
 ## GYIK szekció
-**1. Hogyan telepíthetem az Aspose.Cells-t egy nem Maven projekthez?**
-- Töltsd le a JAR fájlokat közvetlenül a [Aspose letöltési oldal](https://releases.aspose.com/cells/java/) és add hozzá őket a projekt építési útvonalához.
 
-**2. Használhatom az Aspose.Cells-t Java 8-ban?**
-- Igen, kompatibilis a Java 8-as és újabb verzióival.
+**1. Hogyan telepíthetem az Aspose.Cells-t egy nem Maven projekthez?**  
+Töltsd le a JAR fájlokat közvetlenül a [Aspose letöltési oldal](https://releases.aspose.com/cells/java/) és add hozzá őket a projekt építési útvonalához.
 
-**3. Mi van, ha a munkalapom neve szóközöket vagy speciális karaktereket tartalmaz?**
-- Győződjön meg arról, hogy a kódban szereplő munkalap neve pontosan megegyezik, beleértve a szóközöket és a speciális karaktereket is.
+**2. Használhatom az Aspose.Cells-t Java 8-ban?**  
+Igen, kompatibilis a Java 8-as és újabb verzióival.
 
-**4. Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**
-- Az Aspose.Cells olyan funkcióival, mint a szelektív betöltés, egyszerre csak a munkafüzet szükséges részeivel dolgozhat.
+**3. Mi van, ha a munkalapom neve szóközöket vagy speciális karaktereket tartalmaz?**  
+Győződjön meg arról, hogy a kódban szereplő munkalap neve pontosan megegyezik, beleértve a szóközöket és a speciális karaktereket is.
 
-**5. Támogatja a különböző Excel formátumokat (pl. .xlsx, .xls)?**
-- Igen, az Aspose.Cells több Excel fájlformátumot is támogat, beleértve az .xls és .xlsx fájlokat.
+**4. Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**  
+Az Aspose.Cells olyan funkcióival, mint a szelektív betöltés, egyszerre csak a munkafüzet szükséges részeivel dolgozhat.
+
+**5. Támogatja a különböző Excel formátumokat (pl. .xlsx, .xls)?**  
+Igen, az Aspose.Cells több Excel fájlformátumot is támogat, beleértve az .xls és .xlsx fájlokat.
 
 ## Erőforrás
 Részletesebb információkért és dokumentációért:

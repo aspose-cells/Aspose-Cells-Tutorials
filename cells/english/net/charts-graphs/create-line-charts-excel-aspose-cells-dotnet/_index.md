@@ -178,20 +178,20 @@ Ready to start implementing this in your projects? Dive deeper into the document
 
 ## FAQ Section
 
-**Q1: How do I install Aspose.Cells for .NET?**
-- Use NuGet Package Manager or .NET CLI commands to add Aspose.Cells to your project.
+**Q1: How do I install Aspose.Cells for .NET?**  
+Use NuGet Package Manager or .NET CLI commands to add Aspose.Cells to your project.
 
-**Q2: Can I use Aspose.Cells without a license?**
-- Yes, but you'll encounter limitations. Consider applying for a temporary license for full access during development.
+**Q2: Can I use Aspose.Cells without a license?**  
+Yes, but you'll encounter limitations. Consider applying for a temporary license for full access during development.
 
-**Q3: What chart types can Aspose.Cells create?**
-- It supports various charts like pie, bar, line, scatter, etc., with extensive customization options.
+**Q3: What chart types can Aspose.Cells create?**  
+It supports various charts like pie, bar, line, scatter, etc., with extensive customization options.
 
-**Q4: How do I customize the look of my charts?**
-- Use properties such as `Chart.Style`, `PlotArea.Area.ForegroundColor`, and data marker settings to personalize your charts.
+**Q4: How do I customize the look of my charts?**  
+Use properties such as `Chart.Style`, `PlotArea.Area.ForegroundColor`, and data marker settings to personalize your charts.
 
-**Q5: What are some common issues when using Aspose.Cells for charting?**
-- Common problems include incorrect data range references or style misconfigurations. Ensure all ranges and styles are set correctly in the code.
+**Q5: What are some common issues when using Aspose.Cells for charting?**  
+Common problems include incorrect data range references or style misconfigurations. Ensure all ranges and styles are set correctly in the code.
 
 ## Resources
 

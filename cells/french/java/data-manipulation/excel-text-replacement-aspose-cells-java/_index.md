@@ -100,16 +100,22 @@ En tirant parti `Aspose.Cells for Java`Vous pouvez automatiser le remplacement d
 - Expérimentez différents scénarios de recherche et de remplacement
 Agissez dès aujourd’hui en essayant la solution pour rationaliser vos tâches Excel !
 ## Section FAQ
-**Q1 :** Comment gérer la sensibilité à la casse dans le remplacement de texte ?
-- **UN:** Ajuster `opts` paramètres à inclure `setCaseSensitive(true)` si nécessaire.
-**Q2 :** Puis-je remplacer plusieurs chaînes différentes à la fois ?
-- **UN:** Implémentez des boucles distinctes pour chaque chaîne ou personnalisez la logique pour gérer plusieurs remplacements en un seul passage.
-**Q3 :** Que dois-je faire si mon fichier Excel est trop volumineux ?
-- **UN:** Envisagez de diviser votre fichier en sections plus petites ou d’optimiser les paramètres de mémoire en Java.
-**Q4 :** Existe-t-il un moyen de prévisualiser les modifications avant de les enregistrer ?
-- **UN:** Utiliser `workbook.save("temp.xlsx")` pour enregistrer une copie temporaire et la réviser manuellement.
-**Q5 :** Comment appliquer cette fonctionnalité sur plusieurs feuilles ?
-- **UN:** Parcourez les feuilles de calcul du classeur et appliquez la logique de recherche et de remplacement individuellement.
+
+**Q1: Comment gérer la sensibilité à la casse dans le remplacement de texte ?**  
+Ajuster `opts` paramètres à inclure `setCaseSensitive(true)` si nécessaire.
+
+**Q2: Puis-je remplacer plusieurs chaînes différentes à la fois ?**  
+Implémentez des boucles distinctes pour chaque chaîne ou personnalisez la logique pour gérer plusieurs remplacements en un seul passage.
+
+**Q3: Que dois-je faire si mon fichier Excel est trop volumineux ?**  
+Envisagez de diviser votre fichier en sections plus petites ou d’optimiser les paramètres de mémoire en Java.
+
+**Q4: Existe-t-il un moyen de prévisualiser les modifications avant de les enregistrer ?**  
+Utiliser `workbook.save("temp.xlsx")` pour enregistrer une copie temporaire et la réviser manuellement.
+
+**Q5: Comment appliquer cette fonctionnalité sur plusieurs feuilles ?**  
+Parcourez les feuilles de calcul du classeur et appliquez la logique de recherche et de remplacement individuellement.
+
 ## Ressources
 Pour une exploration plus approfondie :
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

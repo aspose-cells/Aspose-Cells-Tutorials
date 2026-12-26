@@ -129,20 +129,21 @@ In dieser Anleitung haben wir gezeigt, wie Sie Excel-Arbeitsmappen mit Aspose.Ce
 Bereit zum Ausprobieren? Experimentieren Sie mit der Änderung von Diagrammlegenden in Ihren eigenen Projekten!
 
 ## FAQ-Bereich
-**F1: Was ist der Hauptvorteil der Verwendung von Aspose.Cells für .NET in Java-Anwendungen?**
-- A1: Aspose.Cells ermöglicht die nahtlose Bearbeitung von Excel-Dateien und bietet umfangreiche Funktionen, ohne dass Excel installiert sein muss.
 
-**F2: Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-- A2: Verarbeiten Sie Daten in Blöcken und nutzen Sie die effizienten Speicherverwaltungspraktiken der Bibliothek, um große Datensätze effektiv zu verarbeiten.
+**F1: Was ist der Hauptvorteil der Verwendung von Aspose.Cells für .NET in Java-Anwendungen?**  
+Aspose.Cells ermöglicht die nahtlose Bearbeitung von Excel-Dateien und bietet umfangreiche Funktionen, ohne dass Excel installiert sein muss.
 
-**F3: Kann ich mit Aspose.Cells mehrere Legenden gleichzeitig ändern?**
-- A3: Ja, Sie können Legendeneinträge durchlaufen, um Änderungen auf mehrere Legenden innerhalb eines Diagramms anzuwenden.
+**F2: Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Verarbeiten Sie Daten in Blöcken und nutzen Sie die effizienten Speicherverwaltungspraktiken der Bibliothek, um große Datensätze effektiv zu verarbeiten.
 
-**F4: Ist es möglich, Excel-Aufgaben mit Aspose.Cells ohne Benutzereingriff zu automatisieren?**
-- A4: Absolut! Aspose.Cells unterstützt vollautomatische Vorgänge zur Datenmanipulation und -berichterstattung.
+**F3: Kann ich mit Aspose.Cells mehrere Legenden gleichzeitig ändern?**  
+Ja, Sie können Legendeneinträge durchlaufen, um Änderungen auf mehrere Legenden innerhalb eines Diagramms anzuwenden.
 
-**F5: Wie erhalte ich Unterstützung, wenn ich Probleme mit Aspose.Cells habe?**
-- A5: Besuchen Sie die offizielle [Aspose-Forum](https://forum.aspose.com/c/cells/9) um Rat von der Community einzuholen oder sich direkt an den Aspose-Support zu wenden.
+**F4: Ist es möglich, Excel-Aufgaben mit Aspose.Cells ohne Benutzereingriff zu automatisieren?**  
+Absolut! Aspose.Cells unterstützt vollautomatische Vorgänge zur Datenmanipulation und -berichterstattung.
+
+**F5: Wie erhalte ich Unterstützung, wenn ich Probleme mit Aspose.Cells habe?**  
+Besuchen Sie die offizielle [Aspose-Forum](https://forum.aspose.com/c/cells/9) um Rat von der Community einzuholen oder sich direkt an den Aspose-Support zu wenden.
 
 ## Ressourcen
 Weitere Informationen und Ressourcen finden Sie unter:

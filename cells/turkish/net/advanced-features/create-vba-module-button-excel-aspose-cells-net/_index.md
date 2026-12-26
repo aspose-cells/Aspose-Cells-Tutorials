@@ -162,20 +162,20 @@ Daha karmaşık makro işlevlerini keşfetmeyi veya bu özellikleri bir sonraki 
 
 ## SSS Bölümü
 
-**S1: Aspose.Cells for .NET'i kullanmaya nasıl başlarım?**
-- Kütüphaneyi NuGet aracılığıyla indirin ve bu kılavuzdaki kurulum talimatlarını izleyin.
+**S1: Aspose.Cells for .NET'i kullanmaya nasıl başlarım?**  
+Kütüphaneyi NuGet aracılığıyla indirin ve bu kılavuzdaki kurulum talimatlarını izleyin.
 
-**S2: Aspose.Cells'i ücretsiz kullanabilir miyim?**
-- Evet, özelliklerini keşfetmek için deneme sürümüyle başlayabilirsiniz. Değerlendirme sırasında tam işlevsellik için geçici bir lisans edinmeyi düşünün.
+**S2: Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, özelliklerini keşfetmek için deneme sürümüyle başlayabilirsiniz. Değerlendirme sırasında tam işlevsellik için geçici bir lisans edinmeyi düşünün.
 
-**S3: Aspose.Cells hangi dosya formatlarını destekler?**
-- XLS, XLSX ve XLTM (makro etkin) dahil olmak üzere çeşitli Excel formatlarını destekler.
+**S3: Aspose.Cells hangi dosya formatlarını destekler?**  
+XLS, XLSX ve XLTM (makro etkin) dahil olmak üzere çeşitli Excel formatlarını destekler.
 
-**S4: .NET dışı ortamlarda görevlerin otomatikleştirilmesi mümkün müdür?**
-- Bu kılavuz .NET'e odaklansa da Aspose, Java ve Python gibi diğer diller için de kütüphaneler sunmaktadır.
+**S4: .NET dışı ortamlarda görevlerin otomatikleştirilmesi mümkün müdür?**  
+Bu kılavuz .NET'e odaklansa da Aspose, Java ve Python gibi diğer diller için de kütüphaneler sunmaktadır.
 
-**S5: Makro yürütmeyle ilgili sorunları nasıl giderebilirim?**
-- Çalışma kitabınızın makro etkin bir biçimde kaydedildiğinden emin olun. Makrolar çalışmazsa Excel'in güvenlik seçeneklerini kontrol edin.
+**S5: Makro yürütmeyle ilgili sorunları nasıl giderebilirim?**  
+Çalışma kitabınızın makro etkin bir biçimde kaydedildiğinden emin olun. Makrolar çalışmazsa Excel'in güvenlik seçeneklerini kontrol edin.
 
 ## Kaynaklar
 

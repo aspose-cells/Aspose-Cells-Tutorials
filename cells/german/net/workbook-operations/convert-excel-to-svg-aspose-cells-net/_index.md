@@ -139,20 +139,21 @@ Sie haben nun gelernt, wie Sie Excel-Arbeitsblätter mit Aspose.Cells für .NET 
 Bereit, es auszuprobieren? Gehen Sie zu [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für ausführlichere Anleitungen und Tutorials!
 
 ## FAQ-Bereich (H2)
-**F1: Kann ich mehrere Arbeitsblätter auf einmal in separate SVG-Dateien konvertieren?**
-- Ja, Sie können iterieren durch die `Worksheets` Sammlung einer Arbeitsmappe und speichern Sie jede als einzelne SVG-Datei.
 
-**F2: Wie verarbeite ich große Excel-Dateien mit Aspose.Cells für .NET, um Speicherprobleme zu vermeiden?**
-- Erwägen Sie die Verwendung einer streambasierten Verarbeitung oder die Optimierung Ihres Codes, um nicht mehr benötigte Objekte zu entsorgen.
+**F1: Kann ich mehrere Arbeitsblätter auf einmal in separate SVG-Dateien konvertieren?**  
+Ja, Sie können iterieren durch die `Worksheets` Sammlung einer Arbeitsmappe und speichern Sie jede als einzelne SVG-Datei.
 
-**F3: Ist es möglich, die SVG-Ausgabe von Aspose.Cells anzupassen?**
-- Absolut. Sie können die Rendering-Optionen wie Bildqualität und Abmessungen vor dem Speichern anpassen.
+**F2: Wie verarbeite ich große Excel-Dateien mit Aspose.Cells für .NET, um Speicherprobleme zu vermeiden?**  
+Erwägen Sie die Verwendung einer streambasierten Verarbeitung oder die Optimierung Ihres Codes, um nicht mehr benötigte Objekte zu entsorgen.
 
-**F4: Was passiert, wenn während der Entwicklung Lizenzierungsfehler auftreten?**
-- Stellen Sie sicher, dass Ihre Lizenzdatei korrekt in Ihrem Projektverzeichnis abgelegt ist, oder überprüfen Sie die Gültigkeit einer von Ihnen verwendeten Test-/Zeitlizenz.
+**F3: Ist es möglich, die SVG-Ausgabe von Aspose.Cells anzupassen?**  
+Absolut. Sie können die Rendering-Optionen wie Bildqualität und Abmessungen vor dem Speichern anpassen.
 
-**F5: Kann Aspose.Cells für .NET Excel-Dateien mit komplexen Formeln verarbeiten?**
-- Ja, es kann Formelergebnisse während Konvertierungsvorgängen berechnen und beibehalten.
+**F4: Was passiert, wenn während der Entwicklung Lizenzierungsfehler auftreten?**  
+Stellen Sie sicher, dass Ihre Lizenzdatei korrekt in Ihrem Projektverzeichnis abgelegt ist, oder überprüfen Sie die Gültigkeit einer von Ihnen verwendeten Test-/Zeitlizenz.
+
+**F5: Kann Aspose.Cells für .NET Excel-Dateien mit komplexen Formeln verarbeiten?**  
+Ja, es kann Formelergebnisse während Konvertierungsvorgängen berechnen und beibehalten.
 
 ## Ressourcen
 Für weitere Informationen:

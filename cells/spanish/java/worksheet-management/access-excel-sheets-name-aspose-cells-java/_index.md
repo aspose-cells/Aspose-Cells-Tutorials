@@ -119,20 +119,21 @@ Siguiendo esta guía, ha aprendido a acceder a hojas de cálculo específicas de
 Experimente con diferentes operaciones de la hoja de cálculo para mejorar sus aplicaciones y explorar otras funcionalidades que ofrece Aspose.Cells.
 
 ## Sección de preguntas frecuentes
-**1. ¿Cómo instalo Aspose.Cells para un proyecto que no es Maven?**
-- Descargue los archivos JAR directamente desde [Página de descargas de Aspose](https://releases.aspose.com/cells/java/) y agréguelos a la ruta de compilación de su proyecto.
 
-**2. ¿Puedo usar Aspose.Cells con Java 8?**
-- Sí, es compatible con Java 8 y versiones más nuevas.
+**1. ¿Cómo instalo Aspose.Cells para un proyecto que no es Maven?**  
+Descargue los archivos JAR directamente desde [Página de descargas de Aspose](https://releases.aspose.com/cells/java/) y agréguelos a la ruta de compilación de su proyecto.
 
-**3. ¿Qué pasa si el nombre de mi hoja de trabajo contiene espacios o caracteres especiales?**
-- Asegúrese de que el nombre de la hoja en el código coincida exactamente, incluidos los espacios o caracteres especiales.
+**2. ¿Puedo usar Aspose.Cells con Java 8?**  
+Sí, es compatible con Java 8 y versiones más nuevas.
 
-**4. ¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-- Utilice las funciones de Aspose.Cells, como la carga selectiva, para trabajar solo con las partes necesarias del libro a la vez.
+**3. ¿Qué pasa si el nombre de mi hoja de trabajo contiene espacios o caracteres especiales?**  
+Asegúrese de que el nombre de la hoja en el código coincida exactamente, incluidos los espacios o caracteres especiales.
 
-**5. ¿Hay soporte para diferentes formatos de Excel (por ejemplo, .xlsx, .xls)?**
-- Sí, Aspose.Cells admite varios formatos de archivos de Excel, incluidos .xls y .xlsx.
+**4. ¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice las funciones de Aspose.Cells, como la carga selectiva, para trabajar solo con las partes necesarias del libro a la vez.
+
+**5. ¿Hay soporte para diferentes formatos de Excel (por ejemplo, .xlsx, .xls)?**  
+Sí, Aspose.Cells admite varios formatos de archivos de Excel, incluidos .xls y .xlsx.
 
 ## Recursos
 Para obtener información y documentación más detallada:

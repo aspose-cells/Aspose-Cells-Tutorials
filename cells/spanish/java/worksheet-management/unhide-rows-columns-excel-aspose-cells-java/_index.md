@@ -209,17 +209,17 @@ Los próximos pasos incluyen explorar más características de Aspose.Cells e in
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cuáles son los requisitos previos para utilizar Aspose.Cells en mi proyecto?**
-- Necesita tener Java instalado en su máquina, junto con la configuración de Maven o Gradle para la gestión de dependencias.
+**¿Cuáles son los requisitos previos para utilizar Aspose.Cells en mi proyecto?**  
+Necesita tener Java instalado en su máquina, junto con la configuración de Maven o Gradle para la gestión de dependencias.
 
-**P2: ¿Cómo manejo varias hojas de trabajo al mostrar filas/columnas?**
-- Utilice un bucle para iterar sobre todas las hojas de trabajo si desea aplicar cambios en varias hojas.
+**¿Cómo manejo varias hojas de trabajo al mostrar filas/columnas?**  
+Utilice un bucle para iterar sobre todas las hojas de trabajo si desea aplicar cambios en varias hojas.
 
-**P3: ¿Puedo personalizar aún más las alturas de las filas y los anchos de las columnas?**
-- Sí, Aspose.Cells proporciona métodos para ajustar dinámicamente las dimensiones según el contenido.
+**¿Puedo personalizar aún más las alturas de las filas y los anchos de las columnas?**  
+Sí, Aspose.Cells proporciona métodos para ajustar dinámicamente las dimensiones según el contenido.
 
-**P4: ¿Cuáles son las limitaciones del uso de Aspose.Cells para Java?**
-- Si bien es muy capaz, puede tener limitaciones de rendimiento con archivos de Excel extremadamente grandes.
+**¿Cuáles son las limitaciones del uso de Aspose.Cells para Java?**  
+Si bien es muy capaz, puede tener limitaciones de rendimiento con archivos de Excel extremadamente grandes.
 
-**Q5: ¿Cómo puedo solucionar problemas comunes al trabajar con Aspose.Cells?**
-- Consulte sus [documentación](https://reference.aspose.com/cells/java) y foros comunitarios para obtener apoyo.
+**¿Cómo puedo solucionar problemas comunes al trabajar con Aspose.Cells?**  
+Consulte sus [documentación](https://reference.aspose.com/cells/java) y foros comunitarios para obtener apoyo.

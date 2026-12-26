@@ -157,20 +157,20 @@ Bereit für mehr Automatisierung? Versuchen Sie noch heute, diese Lösungen in I
 
 ## FAQ-Bereich
 
-**Frage 1:** Wie erhalte ich eine Lizenz für Aspose.Cells?
-- **A:** Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) oder fordern Sie über das Support-Portal eine temporäre Lizenz an.
+**Wie erhalte ich eine Lizenz für Aspose.Cells?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) oder fordern Sie über das Support-Portal eine temporäre Lizenz an.
 
-**Frage 2:** Kann ich mehrere Spalten gleichzeitig automatisch anpassen?
-- **A:** Ja, durchlaufen Sie die Indizes der gewünschten Spalten mit `AutoFitColumn`.
+**Kann ich mehrere Spalten gleichzeitig automatisch anpassen?**  
+Ja, durchlaufen Sie die Indizes der gewünschten Spalten mit `AutoFitColumn`.
 
-**Frage 3:** Ist Aspose.Cells mit allen .NET-Versionen kompatibel?
-- **A:** Aspose.Cells unterstützt verschiedene .NET Framework- und .NET Core-Versionen.
+**Ist Aspose.Cells mit allen .NET-Versionen kompatibel?**  
+Aspose.Cells unterstützt verschiedene .NET Framework- und .NET Core-Versionen.
 
-**Frage 4:** Was ist, wenn meine Excel-Datei passwortgeschützt ist?
-- **A:** Sie können eine kennwortgeschützte Arbeitsmappe öffnen, indem Sie das Kennwort an den `Workbook` Konstruktor.
+**Was ist, wenn meine Excel-Datei passwortgeschützt ist?**  
+Sie können eine kennwortgeschützte Arbeitsmappe öffnen, indem Sie das Kennwort an den `Workbook` Konstruktor.
 
-**F5:** Wie verarbeite ich große Excel-Dateien ohne Leistungsprobleme?
-- **A:** Verwenden Sie die Optionen von Aspose.Cells zur Leistungsoptimierung, z. B. das Lesen nur der erforderlichen Daten und die Reduzierung des Speicherbedarfs.
+**Wie verarbeite ich große Excel-Dateien ohne Leistungsprobleme?**  
+Verwenden Sie die Optionen von Aspose.Cells zur Leistungsoptimierung, z. B. das Lesen nur der erforderlichen Daten und die Reduzierung des Speicherbedarfs.
 
 ## Ressourcen
 Für weiteres Lernen und Unterstützung:

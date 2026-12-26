@@ -146,20 +146,21 @@ wb.save(outDir + "/ExcelToHTML_out.html", opts);
 - 嘗試將此解決方案與其他基於 Java 的系統整合以增強功能。
 
 ## 常見問題部分
-**問題1：如何在Maven更新我的Aspose.Cells版本？**
-- 更新 `<version>` 在你的標籤中 `pom.xml` 來自 Aspose 的最新版本號的檔案。
 
-**問題2：我可以使用 Aspose.Cells 將 Excel 檔案匯出為 HTML 以外的格式嗎？**
-- 是的，Aspose.Cells 支援各種匯出選項，包括 PDF、CSV 等。查看 [文件](https://reference.aspose.com/cells/java/) 了解詳情。
+**如何在Maven更新我的Aspose.Cells版本？**  
+更新 `<version>` 在你的標籤中 `pom.xml` 來自 Aspose 的最新版本號的檔案。
 
-**Q3：如果我的工作簿包含多個工作表怎麼辦？我該如何處理它們？**
-- 你可以循環 `wb.getWorksheets().getCount()` 單獨存取每個工作表。
+**我可以使用 Aspose.Cells 將 Excel 檔案匯出為 HTML 以外的格式嗎？**  
+是的，Aspose.Cells 支援各種匯出選項，包括 PDF、CSV 等。查看 [文件](https://reference.aspose.com/cells/java/) 了解詳情。
 
-**問題4：在生產中使用Aspose.Cells有任何許可要求嗎？**
-- 是的，雖然您可以從免費試用或臨時許可證開始，但生產使用需要商業許可證。更多資訊 [這裡](https://purchase。aspose.com/buy).
+**如果我的工作簿包含多個工作表怎麼辦？我該如何處理它們？**  
+你可以循環 `wb.getWorksheets().getCount()` 單獨存取每個工作表。
 
-**問題 5：如何處理大型資料集而不遇到記憶體問題？**
-- 利用 Java 高效的記憶體管理技術並以可管理的區塊形式處理資料。
+**在生產中使用Aspose.Cells有任何許可要求嗎？**  
+是的，雖然您可以從免費試用或臨時許可證開始，但生產使用需要商業許可證。更多資訊 [這裡](https://purchase。aspose.com/buy).
+
+**如何處理大型資料集而不遇到記憶體問題？**  
+利用 Java 高效的記憶體管理技術並以可管理的區塊形式處理資料。
 
 ## 資源
 - **文件:** 了解更多信息，請訪問 [Aspose.Cells文件網站](https://reference。aspose.com/cells/java/).

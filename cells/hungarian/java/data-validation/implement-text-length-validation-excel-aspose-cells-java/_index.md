@@ -175,14 +175,15 @@ Most már megtanultad, hogyan állíthatod be és használhatod az Aspose.Cells 
 Fedezd fel nyugodtan az Aspose.Cells további funkcióit, például a diagramkészítést, a pivot táblákat, vagy akár más Java alapú rendszerekkel való integrációt. Jó kódolást!
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Cells Java-hoz?**
-- Az Aspose.Cells for Java egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és manipuláljanak Excel fájlokat.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-- Maven vagy Gradle függőségként is felveheted, ahogy az a bemutató korábbi részében látható.
+**1. kérdés: Mi az Aspose.Cells Java-hoz?**  
+Az Aspose.Cells for Java egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és manipuláljanak Excel fájlokat.
 
-**3. kérdés: Milyen gyakori felhasználási esetei vannak a szöveghossz-érvényesítésnek?**
-- Gyakran használják űrlapokon, felmérésekben és leltározási rendszerekben az adatok konzisztenciájának biztosítása érdekében.
+**2. kérdés: Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Maven vagy Gradle függőségként is felveheted, ahogy az a bemutató korábbi részében látható.
 
-**4. kérdés: Alkalmazhatok több típusú érvényesítést egyetlen munkalapon?**
-- Igen, az Aspose.Cells különféle adatérvényesítési típusokat támogat, lehetővé téve a különböző szabályok érvényesítését a munkafüzetben.
+**3. kérdés: Milyen gyakori felhasználási esetei vannak a szöveghossz-érvényesítésnek?**  
+Gyakran használják űrlapokon, felmérésekben és leltározási rendszerekben az adatok konzisztenciájának biztosítása érdekében.
+
+**4. kérdés: Alkalmazhatok több típusú érvényesítést egyetlen munkalapon?**  
+Igen, az Aspose.Cells különféle adatérvényesítési típusokat támogat, lehetővé téve a különböző szabályok érvényesítését a munkafüzetben.

@@ -187,11 +187,12 @@ Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi fitur Aspose.Cells y
 Jika Anda memiliki pertanyaan atau memerlukan bantuan, kunjungi [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) untuk panduan dan dukungan komunitas.
 
 ## GYIK szekció
-**1. Bagaimana cara menginstal Aspose.Cells untuk Java?**
-- Instal dengan menambahkannya sebagai dependensi dalam proyek Anda menggunakan Maven atau Gradle dengan konfigurasi yang disediakan.
 
-**2. Dapatkah saya menggunakan Aspose.Cells tanpa menginstal Microsoft Office?**
-- Ya, Aspose.Cells beroperasi mandiri pada sistem apa pun dengan Java terinstal.
+**1. Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Instal dengan menambahkannya sebagai dependensi dalam proyek Anda menggunakan Maven atau Gradle dengan konfigurasi yang disediakan.
 
-**3. Bagaimana cara menangani file Excel berukuran besar secara efisien?**
-- Optimalkan penggunaan memori dan struktur data seperti dijelaskan di bagian pertimbangan kinerja.
+**2. Dapatkah saya menggunakan Aspose.Cells tanpa menginstal Microsoft Office?**  
+Ya, Aspose.Cells beroperasi mandiri pada sistem apa pun dengan Java terinstal.
+
+**3. Bagaimana cara menangani file Excel berukuran besar secara efisien?**  
+Optimalkan penggunaan memori dan struktur data seperti dijelaskan di bagian pertimbangan kinerja.

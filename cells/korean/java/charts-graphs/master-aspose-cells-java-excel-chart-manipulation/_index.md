@@ -160,20 +160,20 @@ Excel 자동화 기술을 한 단계 더 발전시킬 준비가 되셨나요? �
 
 ## FAQ 섹션
 
-**질문 1: 지원되지 않는 차트 유형을 어떻게 처리하나요?**
-- 사용하려는 모든 차트 유형에 대한 매핑을 업데이트했는지 확인하세요. [Aspose.Cells 문서](https://reference.aspose.com/cells/java/) 지원되는 차트의 전체 목록을 확인하세요.
+**지원되지 않는 차트 유형을 어떻게 처리하나요?**  
+사용하려는 모든 차트 유형에 대한 매핑을 업데이트했는지 확인하세요. [Aspose.Cells 문서](https://reference.aspose.com/cells/java/) 지원되는 차트의 전체 목록을 확인하세요.
 
-**질문 2: 차트 외에 Excel 파일의 다른 측면을 수정할 수 있나요?**
-- 네, Aspose.Cells는 셀 데이터 조작과 통합 문서 구조 변경을 포함한 광범위한 기능을 제공합니다.
+**차트 외에 Excel 파일의 다른 측면을 수정할 수 있나요?**  
+네, Aspose.Cells는 셀 데이터 조작과 통합 문서 구조 변경을 포함한 광범위한 기능을 제공합니다.
 
-**질문 3: Aspose.Cells에 사용할 수 있는 라이선스 옵션은 무엇입니까?**
-- 무료 체험판으로 시작하거나 정식 라이선스를 구매하실 수 있습니다. 평가 목적으로 임시 라이선스도 이용하실 수 있습니다.
+**Aspose.Cells에 사용할 수 있는 라이선스 옵션은 무엇입니까?**  
+무료 체험판으로 시작하거나 정식 라이선스를 구매하실 수 있습니다. 평가 목적으로 임시 라이선스도 이용하실 수 있습니다.
 
-**질문 4: 문제가 발생하면 지원을 받을 수 있나요?**
-- 네, [Aspose 포럼](https://forum.aspose.com/c/cells/9) 귀하에게 도움이 되는 커뮤니티와 공식 지원을 제공합니다.
+**문제가 발생하면 지원을 받을 수 있나요?**  
+네, [Aspose 포럼](https://forum.aspose.com/c/cells/9) 귀하에게 도움이 되는 커뮤니티와 공식 지원을 제공합니다.
 
-**Q5: Aspose.Cells를 다른 Java 프레임워크와 통합하려면 어떻게 해야 하나요?**
-- Aspose.Cells는 Maven 또는 Gradle 프로젝트에 쉽게 통합할 수 있습니다. 더 많은 통합 옵션은 다음을 참조하세요. [Aspose 문서](https://reference.aspose.com/cells/java/).
+**Aspose.Cells를 다른 Java 프레임워크와 통합하려면 어떻게 해야 하나요?**  
+Aspose.Cells는 Maven 또는 Gradle 프로젝트에 쉽게 통합할 수 있습니다. 더 많은 통합 옵션은 다음을 참조하세요. [Aspose 문서](https://reference.aspose.com/cells/java/).
 
 ## 자원
 

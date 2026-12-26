@@ -127,20 +127,20 @@ Langkah Berikutnya: Bereksperimen dengan konfigurasi berbeda dan jelajahi fungsi
 
 ## GYIK szekció
 
-**Q1: Berapa lebar kolom minimum yang dapat saya atur?**
-- Anda dapat mengatur lebar kolom ke angka positif apa pun; namun, mengaturnya terlalu kecil dapat membuat konten tidak dapat dibaca.
+**Q1: Berapa lebar kolom minimum yang dapat saya atur?**  
+Anda dapat mengatur lebar kolom ke angka positif apa pun; namun, mengaturnya terlalu kecil dapat membuat konten tidak dapat dibaca.
 
-**Q2: Bagaimana manajemen aliran file memengaruhi kinerja?**
-- Manajemen aliran berkas yang efisien mencegah kebocoran memori dan mengoptimalkan kecepatan aplikasi.
+**Q2: Bagaimana manajemen aliran file memengaruhi kinerja?**  
+Manajemen aliran berkas yang efisien mencegah kebocoran memori dan mengoptimalkan kecepatan aplikasi.
 
-**Q3: Bisakah Aspose.Cells menangani file Excel berukuran besar?**
-- Ya, Aspose.Cells dirancang untuk mengelola kumpulan data besar secara efisien sambil mempertahankan kinerja tinggi.
+**Q3: Bisakah Aspose.Cells menangani file Excel berukuran besar?**  
+Ya, Aspose.Cells dirancang untuk mengelola kumpulan data besar secara efisien sambil mempertahankan kinerja tinggi.
 
-**Q4: Apakah ada batasan jumlah kolom yang dapat saya modifikasi?**
-- Tidak ada batasan praktis dalam kemampuan perpustakaan; namun, pengelolaan lembar kerja yang sangat lebar dapat memengaruhi keterbacaan dan kegunaan.
+**Q4: Apakah ada batasan jumlah kolom yang dapat saya modifikasi?**  
+Tidak ada batasan praktis dalam kemampuan perpustakaan; namun, pengelolaan lembar kerja yang sangat lebar dapat memengaruhi keterbacaan dan kegunaan.
 
-**Q5: Bagaimana cara memastikan kompatibilitas dengan versi Excel yang lebih lama?**
-- Aspose.Cells mendukung berbagai format Excel. Selalu uji output dalam versi Excel target Anda untuk memastikan kompatibilitas.
+**Q5: Bagaimana cara memastikan kompatibilitas dengan versi Excel yang lebih lama?**  
+Aspose.Cells mendukung berbagai format Excel. Selalu uji output dalam versi Excel target Anda untuk memastikan kompatibilitas.
 
 ## Erőforrás
 

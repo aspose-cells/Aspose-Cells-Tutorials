@@ -162,20 +162,20 @@ Sonraki adımlar arasında Aspose.Cells tarafından sunulan ek özelliklerin ara
 
 ## SSS Bölümü
 
-**S1: Pivot tablo sütunlarını da sıralayabilir miyim?**
-- Evet, benzer mantık sütunları sıralamak için de geçerlidir `ColumnFields` mülk.
+**S1: Pivot tablo sütunlarını da sıralayabilir miyim?**  
+Evet, benzer mantık sütunları sıralamak için de geçerlidir `ColumnFields` mülk.
 
-**S2: Farklı Excel sürümleriyle uyumluluğu nasıl sağlayabilirim?**
-- Aspose.Cells, çok çeşitli Excel formatlarını destekler. Her zaman en son belgelerle doğrulayın.
+**S2: Farklı Excel sürümleriyle uyumluluğu nasıl sağlayabilirim?**  
+Aspose.Cells, çok çeşitli Excel formatlarını destekler. Her zaman en son belgelerle doğrulayın.
 
-**S3: Çalışma kitabının boyutuyla ilgili herhangi bir sınırlama var mı?**
-- Büyük çalışma kitapları desteklense de performans sistem kaynaklarına bağlı olarak değişebilir.
+**S3: Çalışma kitabının boyutuyla ilgili herhangi bir sınırlama var mı?**  
+Büyük çalışma kitapları desteklense de performans sistem kaynaklarına bağlı olarak değişebilir.
 
-**S4: Satırları sıralarken veya gizlerken hatalarla karşılaşırsam ne olur?**
-- Yanlış alan dizinleri veya beklenen biçimlerle eşleşmeyen veri türleri gibi yaygın sorunları kontrol edin.
+**S4: Satırları sıralarken veya gizlerken hatalarla karşılaşırsam ne olur?**  
+Yanlış alan dizinleri veya beklenen biçimlerle eşleşmeyen veri türleri gibi yaygın sorunları kontrol edin.
 
-**S5: Satır sayısı sıklıkla değişen dinamik veri kümelerini nasıl işlerim?**
-- Kodunuzu dinamik koşullara uyarlamak için sağlam hata işleme ve doğrulama kontrollerini kullanın.
+**S5: Satır sayısı sıklıkla değişen dinamik veri kümelerini nasıl işlerim?**  
+Kodunuzu dinamik koşullara uyarlamak için sağlam hata işleme ve doğrulama kontrollerini kullanın.
 
 ## Kaynaklar
 

@@ -191,14 +191,14 @@ Möchten Sie Ihre Java- und Excel-Integrationsfähigkeiten verbessern? Versuchen
 
 ## FAQ-Bereich
 
-**Frage 1:** Wie behandle ich Ausnahmen bei der Verwendung von Aspose.Cells?
-- **A1:** Verwenden Sie Try-Catch-Blöcke um kritische Operationen. Überprüfen Sie [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für bestimmte Ausnahmetypen.
+**Frage 1: Wie behandle ich Ausnahmen bei der Verwendung von Aspose.Cells?**  
+Verwenden Sie Try-Catch-Blöcke um kritische Operationen. Überprüfen Sie [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für bestimmte Ausnahmetypen.
 
-**Frage 2:** Kann ich Aspose.Cells kostenlos nutzen?
-- **A2:** Ja, laden Sie eine kostenlose Testversion herunter von der [Seite „Kostenlose Testversion“](https://releases.aspose.com/cells/java/)Für eine längere Nutzung ohne Einschränkungen sollten Sie den Erwerb einer temporären oder Volllizenz in Erwägung ziehen.
+**Frage 2: Kann ich Aspose.Cells kostenlos nutzen?**  
+Ja, laden Sie eine kostenlose Testversion herunter von der [Seite „Kostenlose Testversion“](https://releases.aspose.com/cells/java/)Für eine längere Nutzung ohne Einschränkungen sollten Sie den Erwerb einer temporären oder Volllizenz in Erwägung ziehen.
 
-**Frage 3:** Welche häufigen Probleme treten bei der Integration von Java mit Aspose.Cells auf?
-- **A3:** Häufige Probleme sind falsche Abhängigkeitsversionen und falsch konfigurierte Lizenzen. Stellen Sie sicher, dass Ihre `pom.xml` oder `build.gradle` Dateien sind richtig eingerichtet.
+**Frage 3: Welche häufigen Probleme treten bei der Integration von Java mit Aspose.Cells auf?**  
+Häufige Probleme sind falsche Abhängigkeitsversionen und falsch konfigurierte Lizenzen. Stellen Sie sicher, dass Ihre `pom.xml` oder `build.gradle` Dateien sind richtig eingerichtet.
 
-**Frage 4:** Wie passe ich die Datenausgabe in Excel mit Aspose.Cells an?
-- **A4:** Verwenden Sie die von Aspose.Cells bereitgestellten Optionen zur Zellenformatierung, um Zahlen, Text und mehr zu formatieren.
+**Frage 4: Wie passe ich die Datenausgabe in Excel mit Aspose.Cells an?**  
+Verwenden Sie die von Aspose.Cells bereitgestellten Optionen zur Zellenformatierung, um Zahlen, Text und mehr zu formatieren.

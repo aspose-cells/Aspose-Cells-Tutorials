@@ -157,20 +157,20 @@ Gotowy na automatyzację większej ilości? Spróbuj wdrożyć te rozwiązania w
 
 ## Sekcja FAQ
 
-**Pytanie 1:** Jak uzyskać licencję na Aspose.Cells?
-- **A:** Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) lub poproś o tymczasową licencję za pośrednictwem portalu wsparcia.
+**Pytanie 1: Jak uzyskać licencję na Aspose.Cells?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) lub poproś o tymczasową licencję za pośrednictwem portalu wsparcia.
 
-**Pytanie 2:** Czy mogę automatycznie dopasować wiele kolumn jednocześnie?
-- **A:** Tak, przejrzyj indeksy żądanych kolumn za pomocą pętli `AutoFitColumn`.
+**Pytanie 2: Czy mogę automatycznie dopasować wiele kolumn jednocześnie?**  
+Tak, przejrzyj indeksy żądanych kolumn za pomocą pętli `AutoFitColumn`.
 
-**Pytanie 3:** Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?
-- **A:** Aspose.Cells obsługuje różne wersje .NET Framework i .NET Core.
+**Pytanie 3: Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**  
+Aspose.Cells obsługuje różne wersje .NET Framework i .NET Core.
 
-**Pytanie 4:** Co zrobić, jeśli mój plik Excel jest chroniony hasłem?
-- **A:** Możesz otworzyć skoroszyt chroniony hasłem, podając hasło `Workbook` konstruktor.
+**Pytanie 4: Co zrobić, jeśli mój plik Excel jest chroniony hasłem?**  
+Możesz otworzyć skoroszyt chroniony hasłem, podając hasło `Workbook` konstruktor.
 
-**Pytanie 5:** Jak obsługiwać duże pliki Excela bez problemów z wydajnością?
-- **A:** Użyj opcji Aspose.Cells, aby zoptymalizować wydajność, np. odczytując tylko niezbędne dane i zmniejszając wykorzystanie pamięci.
+**Pytanie 5: Jak obsługiwać duże pliki Excela bez problemów z wydajnością?**  
+Użyj opcji Aspose.Cells, aby zoptymalizować wydajność, np. odczytując tylko niezbędne dane i zmniejszając wykorzystanie pamięci.
 
 ## Zasoby
 Aby uzyskać dalszą naukę i wsparcie:

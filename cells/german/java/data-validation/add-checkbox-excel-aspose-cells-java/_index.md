@@ -205,14 +205,14 @@ Wir empfehlen Ihnen, diese Lösungen in Ihren Projekten zu implementieren. Viel 
 
 ## FAQ-Bereich
 
-**F1: Wie gehe ich mit mehreren Kontrollkästchen um?**
-- Fügen Sie mehrere Kontrollkästchen hinzu, indem Sie den `add` Methode mit unterschiedlichen Positionen für jedes Kontrollkästchen, und verwalten Sie sie dann über ihre Indizes.
+**F1: Wie gehe ich mit mehreren Kontrollkästchen um?**  
+Fügen Sie mehrere Kontrollkästchen hinzu, indem Sie den `add` Methode mit unterschiedlichen Positionen für jedes Kontrollkästchen, und verwalten Sie sie dann über ihre Indizes.
 
-**F2: Kann Aspose.Cells für große Excel-Dateien verwendet werden?**
-- Ja, Aspose.Cells ist für die effiziente Verarbeitung großer Arbeitsmappen optimiert. Nutzen Sie bei Bedarf Streaming- und Speicheroptimierungstechniken.
+**F2: Kann Aspose.Cells für große Excel-Dateien verwendet werden?**  
+Ja, Aspose.Cells ist für die effiziente Verarbeitung großer Arbeitsmappen optimiert. Nutzen Sie bei Bedarf Streaming- und Speicheroptimierungstechniken.
 
-**F3: In welchen Dateiformaten kann ich meine Arbeitsmappe mit Aspose.Cells speichern?**
-- Aspose.Cells unterstützt verschiedene Excel-Dateiformate, darunter XLS, XLSX, CSV, PDF und mehr.
+**F3: In welchen Dateiformaten kann ich meine Arbeitsmappe mit Aspose.Cells speichern?**  
+Aspose.Cells unterstützt verschiedene Excel-Dateiformate, darunter XLS, XLSX, CSV, PDF und mehr.
 
-**F4: Wie verwalte ich Kontrollkästchen in freigegebenen Arbeitsmappen?**
-- Stellen Sie die entsprechenden Berechtigungen sicher und erwägen Sie das Sperren bestimmter Zellen, um unbeabsichtigte Änderungen bei der Verwendung von Kontrollkästchen in gemeinsam genutzten Umgebungen zu verhindern.
+**F4: Wie verwalte ich Kontrollkästchen in freigegebenen Arbeitsmappen?**  
+Stellen Sie die entsprechenden Berechtigungen sicher und erwägen Sie das Sperren bestimmter Zellen, um unbeabsichtigte Änderungen bei der Verwendung von Kontrollkästchen in gemeinsam genutzten Umgebungen zu verhindern.

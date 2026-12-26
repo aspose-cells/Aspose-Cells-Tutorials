@@ -205,14 +205,14 @@ Nous vous encourageons à implémenter ces solutions dans vos projets. Bon codag
 
 ## Section FAQ
 
-**Q1 : Comment gérer plusieurs cases à cocher ?**
-- Ajoutez plusieurs cases à cocher en appelant le `add` méthode avec des positions différentes pour chaque case à cocher, puis les gérer via leurs indices.
+**Q1: Comment gérer plusieurs cases à cocher ?**  
+Ajoutez plusieurs cases à cocher en appelant le `add` méthode avec des positions différentes pour chaque case à cocher, puis les gérer via leurs indices.
 
-**Q2 : Aspose.Cells peut-il être utilisé pour les fichiers Excel volumineux ?**
-- Oui, Aspose.Cells est optimisé pour gérer efficacement les classeurs volumineux. Utilisez des techniques de streaming et d'optimisation de la mémoire si nécessaire.
+**Q2: Aspose.Cells peut-il être utilisé pour les fichiers Excel volumineux ?**  
+Oui, Aspose.Cells est optimisé pour gérer efficacement les classeurs volumineux. Utilisez des techniques de streaming et d'optimisation de la mémoire si nécessaire.
 
-**Q3 : Dans quels formats de fichiers puis-je enregistrer mon classeur à l’aide d’Aspose.Cells ?**
-- Aspose.Cells prend en charge divers formats de fichiers Excel, notamment XLS, XLSX, CSV, PDF, etc.
+**Q3: Dans quels formats de fichiers puis-je enregistrer mon classeur à l’aide d’Aspose.Cells ?**  
+Aspose.Cells prend en charge divers formats de fichiers Excel, notamment XLS, XLSX, CSV, PDF, etc.
 
-**Q4 : Comment gérer les cases à cocher dans les classeurs partagés ?**
-- Assurez-vous de disposer des autorisations appropriées et envisagez de verrouiller des cellules spécifiques pour éviter les modifications involontaires lors de l'utilisation de cases à cocher dans des environnements partagés.
+**Q4: Comment gérer les cases à cocher dans les classeurs partagés ?**  
+Assurez-vous de disposer des autorisations appropriées et envisagez de verrouiller des cellules spécifiques pour éviter les modifications involontaires lors de l'utilisation de cases à cocher dans des environnements partagés.

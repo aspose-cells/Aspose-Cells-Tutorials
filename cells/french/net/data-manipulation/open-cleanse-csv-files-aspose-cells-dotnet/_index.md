@@ -136,20 +136,20 @@ Les prochaines étapes incluent l'exploration de fonctionnalités plus avancées
 
 ## Section FAQ
 
-**Q1 : Comment gérer les fichiers CSV volumineux avec Aspose.Cells ?**
-- Utiliser `LoadFilter` pour charger uniquement les données nécessaires, réduisant ainsi l'utilisation de la mémoire.
+**Q1: Comment gérer les fichiers CSV volumineux avec Aspose.Cells ?**  
+Utiliser `LoadFilter` pour charger uniquement les données nécessaires, réduisant ainsi l'utilisation de la mémoire.
 
-**Q2 : Puis-je personnaliser les paramètres de délimiteur pour différents formats CSV ?**
-- Oui, définissez le `Separator` propriété dans `TxtLoadOptions`.
+**Q2: Puis-je personnaliser les paramètres de délimiteur pour différents formats CSV ?**  
+Oui, définissez le `Separator` propriété dans `TxtLoadOptions`.
 
-**Q3 : Que faire si mon fichier CSV comporte des délimiteurs mixtes ?**
-- Standardisez votre format CSV ou prétraitez-le avant le chargement.
+**Q3: Que faire si mon fichier CSV comporte des délimiteurs mixtes ?**  
+Standardisez votre format CSV ou prétraitez-le avant le chargement.
 
-**Q4 : Comment obtenir une licence temporaire pour Aspose.Cells ?**
-- Visite [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/).
+**Q4: Comment obtenir une licence temporaire pour Aspose.Cells ?**  
+Visite [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/).
 
-**Q5 : Où puis-je trouver plus d’exemples et de documentation ?**
-- Explorez le site officiel [Documentation Aspose](https://reference.aspose.com/cells/net/).
+**Q5: Où puis-je trouver plus d’exemples et de documentation ?**  
+Explorez le site officiel [Documentation Aspose](https://reference.aspose.com/cells/net/).
 
 ## Ressources
 

@@ -124,20 +124,20 @@ Dans les prochaines étapes, envisagez d’explorer des fonctionnalités plus av
 
 ## Section FAQ
 
-**1. Comment puis-je changer la couleur de la zone de texte ?**
-- Utiliser `textbox0.Font.Color` propriété pour définir la couleur de police souhaitée.
+**1. Comment puis-je changer la couleur de la zone de texte ?**  
+Utiliser `textbox0.Font.Color` propriété pour définir la couleur de police souhaitée.
 
-**2. Puis-je ajouter plusieurs zones de texte dans un graphique ?**
-- Oui, répétez le processus avec des coordonnées et des configurations différentes pour chaque zone de texte.
+**2. Puis-je ajouter plusieurs zones de texte dans un graphique ?**  
+Oui, répétez le processus avec des coordonnées et des configurations différentes pour chaque zone de texte.
 
-**3. Que se passe-t-il si ma zone de texte chevauche des points de données ?**
-- Ajustez les coordonnées jusqu'à ce qu'elles s'adaptent parfaitement sans couvrir les données importantes.
+**3. Que se passe-t-il si ma zone de texte chevauche des points de données ?**  
+Ajustez les coordonnées jusqu'à ce qu'elles s'adaptent parfaitement sans couvrir les données importantes.
 
-**4. Comment aligner le texte dans la zone de texte ?**
-- Utiliser `textbox0.HouizontalAlignment` or `VerticalAlignment` pour définir l'alignement souhaité.
+**4. Comment aligner le texte dans la zone de texte ?**  
+Utiliser `textbox0.HouizontalAlignment` or `VerticalAlignment` pour définir l'alignement souhaité.
 
-**5. Existe-t-il des limites quant au nombre de zones de texte ?**
-- La bibliothèque prend en charge plusieurs zones de texte, mais soyez attentif aux performances avec de très grands nombres.
+**5. Existe-t-il des limites quant au nombre de zones de texte ?**  
+La bibliothèque prend en charge plusieurs zones de texte, mais soyez attentif aux performances avec de très grands nombres.
 
 ## Ressources
 

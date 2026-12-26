@@ -119,20 +119,21 @@ By following this guide, you've learned how to efficiently convert Excel files t
 Try experimenting with different configurations within `PdfSaveOptions` to tailor the output to your needs.
 
 ## FAQ Section
-**Q1: What if I encounter a licensing error?**
-- Ensure you've correctly set up the license file. Download a temporary license if needed [here](https://purchase.aspose.com/temporary-license/).
 
-**Q2: Can this process handle large Excel files efficiently?**
-- Yes, but performance may vary based on system resources. Consider optimizing your workbook before conversion.
+**Q1: What if I encounter a licensing error?**  
+Ensure you've correctly set up the license file. Download a temporary license if needed [here](https://purchase.aspose.com/temporary-license/).
 
-**Q3: How can I modify the output PDF's appearance further?**
-- Explore additional properties in `PdfSaveOptions` for advanced customization like setting page margins and orientations.
+**Q2: Can this process handle large Excel files efficiently?**  
+Yes, but performance may vary based on system resources. Consider optimizing your workbook before conversion.
 
-**Q4: Is it possible to convert only specific sheets to PDF?**
-- Yes, you can select particular worksheets by accessing them via the workbook's sheet collection before saving.
+**Q3: How can I modify the output PDF's appearance further?**  
+Explore additional properties in `PdfSaveOptions` for advanced customization like setting page margins and orientations.
 
-**Q5: Where do I find more detailed documentation on Aspose.Cells features?**
-- Visit [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and API references.
+**Q4: Is it possible to convert only specific sheets to PDF?**  
+Yes, you can select particular worksheets by accessing them via the workbook's sheet collection before saving.
+
+**Q5: Where do I find more detailed documentation on Aspose.Cells features?**  
+Visit [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and API references.
 
 ## Resources
 - **Documentation**: Explore all features and methods at [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/).

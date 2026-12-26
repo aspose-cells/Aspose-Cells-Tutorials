@@ -139,20 +139,21 @@ Teraz wiesz, jak konwertować arkusze kalkulacyjne programu Excel na format SVG 
 Gotowy, żeby to wypróbować? Przejdź do [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać bardziej szczegółowe przewodniki i samouczki!
 
 ## Sekcja FAQ (H2)
-**P1: Czy mogę przekonwertować wiele arkuszy kalkulacyjnych do osobnych plików SVG na raz?**
-- Tak, możesz iterować przez `Worksheets` zbiór skoroszytów i zapisać każdy jako osobny plik SVG.
 
-**P2: Jak obsługiwać duże pliki programu Excel za pomocą Aspose.Cells dla platformy .NET, aby zapobiec problemom z pamięcią?**
-- Rozważ wykorzystanie przetwarzania strumieniowego lub optymalizację kodu w celu pozbycia się obiektów, które nie są już potrzebne.
+**P1: Czy mogę przekonwertować wiele arkuszy kalkulacyjnych do osobnych plików SVG na raz?**  
+Tak, możesz iterować przez `Worksheets` zbiór skoroszytów i zapisać każdy jako osobny plik SVG.
 
-**P3: Czy można dostosować dane wyjściowe SVG z Aspose.Cells?**
-- Oczywiście. Możesz dostosować opcje renderowania, takie jak jakość obrazu i wymiary, przed zapisaniem.
+**P2: Jak obsługiwać duże pliki programu Excel za pomocą Aspose.Cells dla platformy .NET, aby zapobiec problemom z pamięcią?**  
+Rozważ wykorzystanie przetwarzania strumieniowego lub optymalizację kodu w celu pozbycia się obiektów, które nie są już potrzebne.
 
-**P4: Co zrobić, jeśli w trakcie tworzenia aplikacji natrafię na błędy licencyjne?**
-- Upewnij się, że plik licencji jest prawidłowo umieszczony w katalogu projektu lub sprawdź ważność licencji próbnej/tymczasowej, z której korzystasz.
+**P3: Czy można dostosować dane wyjściowe SVG z Aspose.Cells?**  
+Oczywiście. Możesz dostosować opcje renderowania, takie jak jakość obrazu i wymiary, przed zapisaniem.
 
-**P5: Czy Aspose.Cells dla .NET obsługuje pliki Excela zawierające złożone formuły?**
-- Tak, może obliczać i zachowywać wyniki formuł podczas procesów konwersji.
+**P4: Co zrobić, jeśli w trakcie tworzenia aplikacji natrafię na błędy licencyjne?**  
+Upewnij się, że plik licencji jest prawidłowo umieszczony w katalogu projektu lub sprawdź ważność licencji próbnej/tymczasowej, z której korzystasz.
+
+**P5: Czy Aspose.Cells dla .NET obsługuje pliki Excela zawierające złożone formuły?**  
+Tak, może obliczać i zachowywać wyniki formuł podczas procesów konwersji.
 
 ## Zasoby
 Więcej informacji:

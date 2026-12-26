@@ -151,20 +151,20 @@ Versuchen Sie noch heute, die Lösung in Ihren Projekten zu implementieren, und 
 
 ## FAQ-Bereich
 
-**1. Was passiert, wenn ich nicht aktiviere `CheckCustomNumberFormat`?**
-- Wenn diese Einstellung nicht aktiviert ist, lösen ungültige Formate möglicherweise keine Ausnahmen aus, was zu potenziellen Dateninkonsistenzen führen kann.
+**1. Was passiert, wenn ich nicht aktiviere `CheckCustomNumberFormat`?**  
+Wenn diese Einstellung nicht aktiviert ist, lösen ungültige Formate möglicherweise keine Ausnahmen aus, was zu potenziellen Dateninkonsistenzen führen kann.
 
-**2. Kann ich Aspose.Cells kostenlos nutzen?**
-- Ja, zu Evaluierungszwecken ist eine Testversion mit eingeschränkten Funktionen verfügbar.
+**2. Kann ich Aspose.Cells kostenlos nutzen?**  
+Ja, zu Evaluierungszwecken ist eine Testversion mit eingeschränkten Funktionen verfügbar.
 
-**3. Wie gehe ich effizient mit großen Excel-Dateien um?**
-- Verwenden Sie effiziente Speicherverwaltungsverfahren und verarbeiten Sie Daten nach Möglichkeit in kleineren Blöcken.
+**3. Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Verwenden Sie effiziente Speicherverwaltungsverfahren und verarbeiten Sie Daten nach Möglichkeit in kleineren Blöcken.
 
-**4. Welche Vorteile bietet die Verwendung von Aspose.Cells gegenüber anderen Bibliotheken?**
-- Aspose.Cells bietet umfassende Unterstützung für erweiterte Excel-Funktionen, robuste Leistung und umfassende Dokumentation.
+**4. Welche Vorteile bietet die Verwendung von Aspose.Cells gegenüber anderen Bibliotheken?**  
+Aspose.Cells bietet umfassende Unterstützung für erweiterte Excel-Funktionen, robuste Leistung und umfassende Dokumentation.
 
-**5. Wo finde ich weitere Ressourcen zu Aspose.Cells?**
-- Besuchen Sie die [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/) für detaillierte Anleitungen und Beispiele.
+**5. Wo finde ich weitere Ressourcen zu Aspose.Cells?**  
+Besuchen Sie die [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/) für detaillierte Anleitungen und Beispiele.
 
 ## Ressourcen
 

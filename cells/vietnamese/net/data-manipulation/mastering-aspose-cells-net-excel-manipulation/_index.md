@@ -144,20 +144,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập
 Sẵn sàng bắt đầu chưa? Hãy khám phá thế giới quản lý tệp tự động với Aspose.Cells cho .NET ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-**1. Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-- Sử dụng trình quản lý gói NuGet hoặc .NET CLI như được hiển thị trong phần thiết lập.
 
-**2. Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-- Có, bạn có thể sử dụng nó với một số hạn chế trong thời gian dùng thử miễn phí.
+**1. Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng trình quản lý gói NuGet hoặc .NET CLI như được hiển thị trong phần thiết lập.
 
-**3. Aspose.Cells hỗ trợ những định dạng nào?**
-- Nó hỗ trợ nhiều định dạng Excel như XLS, XLSX, v.v.
+**2. Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, bạn có thể sử dụng nó với một số hạn chế trong thời gian dùng thử miễn phí.
 
-**4. Làm thế nào để thêm hình ảnh vào bảng tính Excel?**
-- Sử dụng `Pictures.Add` phương pháp như được trình bày trong hướng dẫn.
+**3. Aspose.Cells hỗ trợ những định dạng nào?**  
+Nó hỗ trợ nhiều định dạng Excel như XLS, XLSX, v.v.
 
-**5. Tôi có thể tìm thêm tài liệu học tập ở đâu?**
-- Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
+**4. Làm thế nào để thêm hình ảnh vào bảng tính Excel?**  
+Sử dụng `Pictures.Add` phương pháp như được trình bày trong hướng dẫn.
+
+**5. Tôi có thể tìm thêm tài liệu học tập ở đâu?**  
+Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -110,20 +110,21 @@ Om de prestaties van Aspose.Cells te optimaliseren:
 zou nu een goed begrip moeten hebben van hoe u gegroepeerde opmerkingen in Excel kunt lezen met Aspose.Cells voor .NET. Deze functionaliteit kan uw workflows stroomlijnen en de efficiëntie van de samenwerking verbeteren. Overweeg voor verdere verkenning de andere functies van Aspose.Cells te bekijken of het te integreren met andere systemen, zoals databases of webapplicaties.
 
 ## FAQ-sectie
-**V1: Wat is een geneste opmerking in Excel?**
-- Met een discussie in een thread kunnen gebruikers deelnemen aan discussies in één cel. Zo kunnen ze feedback en suggesties overzichtelijk bijhouden.
 
-**V2: Hoe installeer ik Aspose.Cells voor .NET?**
-- Installeer het met behulp van de .NET CLI of Package Manager zoals hierboven weergegeven. U kunt het ook downloaden van [Aspose's releasepagina](https://releases.aspose.com/cells/net/).
+**V1: Wat is een geneste opmerking in Excel?**  
+Met een discussie in een thread kunnen gebruikers deelnemen aan discussies in één cel. Zo kunnen ze feedback en suggesties overzichtelijk bijhouden.
 
-**V3: Heb ik een licentie nodig om Aspose.Cells te gebruiken?**
-- Er is een gratis proefversie beschikbaar, maar voor volledige functionaliteit zonder beperkingen hebt u een tijdelijke of gekochte licentie nodig.
+**V2: Hoe installeer ik Aspose.Cells voor .NET?**  
+Installeer het met behulp van de .NET CLI of Package Manager zoals hierboven weergegeven. U kunt het ook downloaden van [Aspose's releasepagina](https://releases.aspose.com/cells/net/).
 
-**V4: Kan ik opmerkingen uit meerdere cellen tegelijk lezen?**
-- Ja, door over het gewenste celbereik te itereren en voor elk celgeheel de bijbehorende opmerkingen op te halen.
+**V3: Heb ik een licentie nodig om Aspose.Cells te gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar voor volledige functionaliteit zonder beperkingen hebt u een tijdelijke of gekochte licentie nodig.
 
-**V5: Wat zijn enkele veelvoorkomende problemen bij het lezen van Excel-bestanden met Aspose.Cells?**
-- Zorg ervoor dat het bestandspad correct is en dat uitzonderingen correct worden verwerkt in situaties waarin een werkblad of opmerking niet bestaat.
+**V4: Kan ik opmerkingen uit meerdere cellen tegelijk lezen?**  
+Ja, door over het gewenste celbereik te itereren en voor elk celgeheel de bijbehorende opmerkingen op te halen.
+
+**V5: Wat zijn enkele veelvoorkomende problemen bij het lezen van Excel-bestanden met Aspose.Cells?**  
+Zorg ervoor dat het bestandspad correct is en dat uitzonderingen correct worden verwerkt in situaties waarin een werkblad of opmerking niet bestaat.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

@@ -141,20 +141,21 @@ Megtanultad, hogyan automatizálhatod az elnevezett stílusok módosítását Ex
 Fedezze fel az Aspose.Cells további funkcióit, például a diagramok létrehozását vagy az összetett adatkezelések kezelését, hogy továbbfejlessze alkalmazásait. Próbálja ki ezt a megoldást még ma, és nézze meg, hogyan egyszerűsítheti az Excellel kapcsolatos feladatait!
 
 ## GYIK szekció
-**1. Mi a minimális JDK verzió, ami az Aspose.Cells használatához szükséges?**
-- JDK 8-as vagy újabb verzióra van szükséged.
 
-**2. Módosíthatom az Excel fájlok stílusait anélkül, hogy manuálisan megnyitnám őket?**
-- Igen, az Aspose.Cells lehetővé teszi a programozott módosításokat közvetlenül a Java alkalmazásokon belül.
+**1. Mi a minimális JDK verzió, ami az Aspose.Cells használatához szükséges?**  
+JDK 8-as vagy újabb verzióra van szükséged.
 
-**3. Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-- Használjon hatékony adatkezelési technikákat, és vegye figyelembe a memóriakezelés legjobb gyakorlatait.
+**2. Módosíthatom az Excel fájlok stílusait anélkül, hogy manuálisan megnyitnám őket?**  
+Igen, az Aspose.Cells lehetővé teszi a programozott módosításokat közvetlenül a Java alkalmazásokon belül.
 
-**4. Milyen számformátum-kódot kell használnom a pénznemértékekhez az Excelben az Aspose.Cells használatával?**
-- Amerikai dollár esetén használhatja az előre definiált formátumkódot. `9` (például, `$#,##0.00`).
+**3. Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon hatékony adatkezelési technikákat, és vegye figyelembe a memóriakezelés legjobb gyakorlatait.
 
-**5. Van mód kipróbálni az Aspose.Cells-t anélkül, hogy azonnal megvásárolnám?**
-- Igen, töltsön le egy ingyenes próbalicencet, vagy szerezzen be egy ideiglenes licencet az értékeléshez.
+**4. Milyen számformátum-kódot kell használnom a pénznemértékekhez az Excelben az Aspose.Cells használatával?**  
+Amerikai dollár esetén használhatja az előre definiált formátumkódot. `9` (például, `$#,##0.00`).
+
+**5. Van mód kipróbálni az Aspose.Cells-t anélkül, hogy azonnal megvásárolnám?**  
+Igen, töltsön le egy ingyenes próbalicencet, vagy szerezzen be egy ideiglenes licencet az értékeléshez.
 
 ## Erőforrás
 Fedezzen fel többet ezekkel az erőforrásokkal:

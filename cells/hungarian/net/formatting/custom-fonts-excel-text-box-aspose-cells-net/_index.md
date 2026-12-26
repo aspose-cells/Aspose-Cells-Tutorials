@@ -150,20 +150,20 @@ A következő lépések közé tartozik az Aspose.Cells további funkcióinak fe
 
 ## GYIK szekció
 
-**1. Hogyan kezelhetem a különböző betűstílusokat?**
-- Használhatod `tb.TextOptions.FontName` általános betűstílus beállítása minden karakterre, ha nincsenek meghatározott betűtípusok.
+**1. Hogyan kezelhetem a különböző betűstílusokat?**  
+Használhatod `tb.TextOptions.FontName` általános betűstílus beállítása minden karakterre, ha nincsenek meghatározott betűtípusok.
 
-**2. Alkalmazhatom ezeket a beállításokat több szövegdobozra is?**
-- Igen, ismételje meg a `TextBoxes` gyűjteményt, és minden mezőre hasonlóan alkalmazza a beállításokat.
+**2. Alkalmazhatom ezeket a beállításokat több szövegdobozra is?**  
+Igen, ismételje meg a `TextBoxes` gyűjteményt, és minden mezőre hasonlóan alkalmazza a beállításokat.
 
-**3. Mi a teendő, ha a kívánt betűtípusok nem érhetők el a rendszeren?**
-- Tartalék betűtípusokat használhat az alkalmazáslogikában alapértelmezett betűtípusok megadásával.
+**3. Mi a teendő, ha a kívánt betűtípusok nem érhetők el a rendszeren?**  
+Tartalék betűtípusokat használhat az alkalmazáslogikában alapértelmezett betűtípusok megadásával.
 
-**4. Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**
-- Az Aspose.Cells streamelési funkcióinak használatával adatokat dolgozhatsz fel darabokban, ahelyett, hogy teljes fájlokat töltenél be a memóriába.
+**4. Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**  
+Az Aspose.Cells streamelési funkcióinak használatával adatokat dolgozhatsz fel darabokban, ahelyett, hogy teljes fájlokat töltenél be a memóriába.
 
-**5. A távol-keleti és a latin írásmódon kívül más nyelveket is támogatnak?**
-- Igen, az Aspose.Cells átfogó Unicode-kezelésének köszönhetően a karakterkészletek széles skáláját támogatja.
+**5. A távol-keleti és a latin írásmódon kívül más nyelveket is támogatnak?**  
+Igen, az Aspose.Cells átfogó Unicode-kezelésének köszönhetően a karakterkészletek széles skáláját támogatja.
 
 ## Erőforrás
 

@@ -162,20 +162,20 @@ workbook.Save(outputDir + "/outputAssignMacroToFormControl.xlsm");
 
 ## 常见问题解答部分
 
-**问题1：如何开始使用 Aspose.Cells for .NET？**
-- 通过 NuGet 下载库并按照本指南中的设置说明进行操作。
+**如何开始使用 Aspose.Cells for .NET？**  
+通过 NuGet 下载库并按照本指南中的设置说明进行操作。
 
-**问题2：我可以免费使用Aspose.Cells吗？**
-- 是的，您可以先试用试用版，探索其功能。在评估期间，您可以考虑购买临时许可证，以使用完整功能。
+**我可以免费使用Aspose.Cells吗？**  
+是的，您可以先试用试用版，探索其功能。在评估期间，您可以考虑购买临时许可证，以使用完整功能。
 
-**问题3：Aspose.Cells 支持哪些文件格式？**
-- 它支持各种 Excel 格式，包括 XLS、XLSX 和 XLTM（启用宏）。
+**Aspose.Cells 支持哪些文件格式？**  
+它支持各种 Excel 格式，包括 XLS、XLSX 和 XLTM（启用宏）。
 
-**Q4：是否可以在非.NET环境中自动执行任务？**
-- 虽然本指南重点介绍 .NET，但 Aspose 也提供了其他语言（如 Java 和 Python）的库。
+**是否可以在非.NET环境中自动执行任务？**  
+虽然本指南重点介绍 .NET，但 Aspose 也提供了其他语言（如 Java 和 Python）的库。
 
-**问题 5：如何解决宏执行问题？**
-- 确保您的工作簿已保存为启用宏的格式。如果宏无法运行，请检查 Excel 的安全选项。
+**如何解决宏执行问题？**  
+确保您的工作簿已保存为启用宏的格式。如果宏无法运行，请检查 Excel 的安全选项。
 
 ## 资源
 

@@ -188,20 +188,20 @@ Versuchen Sie, diese Lösungen in Ihrem nächsten Projekt zu implementieren, und
 
 ## FAQ-Bereich
 
-**F1: Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-- Verwenden Sie speichereffiziente Methoden und entsorgen Sie Objekte, wenn sie nicht mehr benötigt werden.
+**F1: Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Verwenden Sie speichereffiziente Methoden und entsorgen Sie Objekte, wenn sie nicht mehr benötigt werden.
 
-**F2: Kann ich mehrere ActiveX-Steuerelemente gleichzeitig aktualisieren?**
-- Durchlaufen Sie die Formen, um auf jedes Steuerelement zuzugreifen und es nach Bedarf zu ändern.
+**F2: Kann ich mehrere ActiveX-Steuerelemente gleichzeitig aktualisieren?**  
+Durchlaufen Sie die Formen, um auf jedes Steuerelement zuzugreifen und es nach Bedarf zu ändern.
 
-**F3: Welche Probleme treten häufig beim Laden von Arbeitsmappen auf?**
-- Stellen Sie sicher, dass der Dateipfad korrekt ist und die Datei nicht beschädigt ist oder verwendet wird.
+**F3: Welche Probleme treten häufig beim Laden von Arbeitsmappen auf?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist und die Datei nicht beschädigt ist oder verwendet wird.
 
-**F4: Wie stelle ich die Kompatibilität zwischen verschiedenen Excel-Versionen sicher?**
-- Testen Sie Ihre Arbeitsmappe in verschiedenen Excel-Versionen, um das Verhalten zu überprüfen.
+**F4: Wie stelle ich die Kompatibilität zwischen verschiedenen Excel-Versionen sicher?**  
+Testen Sie Ihre Arbeitsmappe in verschiedenen Excel-Versionen, um das Verhalten zu überprüfen.
 
-**F5: Wo finde ich weitere Beispiele für Aspose.Cells-Funktionen?**
-- Erkunden [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Codeausschnitte.
+**F5: Wo finde ich weitere Beispiele für Aspose.Cells-Funktionen?**  
+Erkunden [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Codeausschnitte.
 
 ## Ressourcen
 

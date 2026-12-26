@@ -127,20 +127,20 @@ Nästa steg: Experimentera med olika konfigurationer och utforska ytterligare fu
 
 ## FAQ-sektion
 
-**F1: Vilken är den minsta kolumnbredden jag kan ställa in?**
-- Du kan ställa in en kolumnbredd på vilket positivt tal som helst; om du ställer in den för liten kan innehållet bli oläsligt.
+**F1: Vilken är den minsta kolumnbredden jag kan ställa in?**  
+Du kan ställa in en kolumnbredd på vilket positivt tal som helst; om du ställer in den för liten kan innehållet bli oläsligt.
 
-**F2: Hur påverkar hantering av filströmmar prestandan?**
-- Effektiv hantering av filströmmar förhindrar minnesläckor och optimerar applikationshastigheten.
+**F2: Hur påverkar hantering av filströmmar prestandan?**  
+Effektiv hantering av filströmmar förhindrar minnesläckor och optimerar applikationshastigheten.
 
-**F3: Kan Aspose.Cells hantera stora Excel-filer?**
-- Ja, Aspose.Cells är utformat för att effektivt hantera stora datamängder samtidigt som hög prestanda bibehålls.
+**F3: Kan Aspose.Cells hantera stora Excel-filer?**  
+Ja, Aspose.Cells är utformat för att effektivt hantera stora datamängder samtidigt som hög prestanda bibehålls.
 
-**F4: Finns det begränsningar för hur många kolumner jag kan ändra?**
-- Det finns inga praktiska begränsningar för bibliotekets möjligheter; hantering av mycket breda kalkylblad kan dock påverka läsbarhet och användbarhet.
+**F4: Finns det begränsningar för hur många kolumner jag kan ändra?**  
+Det finns inga praktiska begränsningar för bibliotekets möjligheter; hantering av mycket breda kalkylblad kan dock påverka läsbarhet och användbarhet.
 
-**F5: Hur säkerställer jag kompatibilitet med äldre Excel-versioner?**
-- Aspose.Cells stöder en rad olika Excel-format. Testa alltid utdata i din målversion av Excel för att bekräfta kompatibilitet.
+**F5: Hur säkerställer jag kompatibilitet med äldre Excel-versioner?**  
+Aspose.Cells stöder en rad olika Excel-format. Testa alltid utdata i din målversion av Excel för att bekräfta kompatibilitet.
 
 ## Resurser
 

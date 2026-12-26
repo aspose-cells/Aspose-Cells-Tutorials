@@ -187,11 +187,12 @@ Aspose.Cells for Java 提供各種實際應用：
 如果您有任何疑問或需要協助，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求指導和社區支持。
 
 ## 常見問題部分
-**1. 如何安裝 Aspose.Cells for Java？**
-- 使用 Maven 或 Gradle 提供的配置將其作為依賴項新增至專案中進行安裝。
 
-**2. 如果沒有安裝Microsoft Office，可以使用Aspose.Cells嗎？**
-- 是的，Aspose.Cells 可以在任何安裝了 Java 的系統上獨立運作。
+**1. 如何安裝 Aspose.Cells for Java？**  
+使用 Maven 或 Gradle 提供的配置將其作為依賴項新增至專案中進行安裝。
 
-**3.如何高效處理大型Excel檔案？**
-- 依照效能考量部分所述優化記憶體使用和資料結構。
+**2. 如果沒有安裝Microsoft Office，可以使用Aspose.Cells嗎？**  
+是的，Aspose.Cells 可以在任何安裝了 Java 的系統上獨立運作。
+
+**3.如何高效處理大型Excel檔案？**  
+依照效能考量部分所述優化記憶體使用和資料結構。

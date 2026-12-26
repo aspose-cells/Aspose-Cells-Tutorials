@@ -134,20 +134,21 @@ In this guide, we've explored how to open, modify, and save Excel workbooks usin
 Ready to try it out? Begin experimenting with modifying chart legends in your own projects!
 
 ## FAQ Section
-**Q1: What is the main advantage of using Aspose.Cells for .NET in Java applications?**
-- A1: Aspose.Cells allows seamless manipulation of Excel files, providing extensive features without needing Excel installed.
 
-**Q2: How do I handle large Excel files efficiently with Aspose.Cells?**
-- A2: Process data in chunks and leverage the library's efficient memory management practices to handle large datasets effectively.
+**Q1: What is the main advantage of using Aspose.Cells for .NET in Java applications?**  
+Aspose.Cells allows seamless manipulation of Excel files, providing extensive features without needing Excel installed.
 
-**Q3: Can I modify multiple legends at once with Aspose.Cells?**
-- A3: Yes, you can loop through legend entries to apply changes across multiple legends within a chart.
+**Q2: How do I handle large Excel files efficiently with Aspose.Cells?**  
+Process data in chunks and leverage the library's efficient memory management practices to handle large datasets effectively.
 
-**Q4: Is it possible to automate Excel tasks without user intervention using Aspose.Cells?**
-- A4: Absolutely! Aspose.Cells supports fully automated operations for data manipulation and reporting.
+**Q3: Can I modify multiple legends at once with Aspose.Cells?**  
+Yes, you can loop through legend entries to apply changes across multiple legends within a chart.
 
-**Q5: How do I obtain support if I encounter issues with Aspose.Cells?**
-- A5: Visit the official [Aspose forum](https://forum.aspose.com/c/cells/9) to seek guidance from the community or contact Aspose support directly.
+**Q4: Is it possible to automate Excel tasks without user intervention using Aspose.Cells?**  
+Absolutely! Aspose.Cells supports fully automated operations for data manipulation and reporting.
+
+**Q5: How do I obtain support if I encounter issues with Aspose.Cells?**  
+Visit the official [Aspose forum](https://forum.aspose.com/c/cells/9) to seek guidance from the community or contact Aspose support directly.
 
 ## Resources
 For further information and resources, visit:

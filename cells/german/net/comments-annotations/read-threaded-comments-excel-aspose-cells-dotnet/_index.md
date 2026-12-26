@@ -110,20 +110,21 @@ So optimieren Sie die Leistung von Aspose.Cells:
 Sie sollten nun wissen, wie Sie Thread-Kommentare in Excel mit Aspose.Cells für .NET lesen. Diese Funktion optimiert Ihre Arbeitsabläufe und verbessert die Effizienz der Zusammenarbeit. Für weitere Informationen können Sie sich mit den anderen Funktionen von Aspose.Cells befassen oder die Lösung in andere Systeme wie Datenbanken oder Webanwendungen integrieren.
 
 ## FAQ-Bereich
-**F1: Was ist ein Thread-Kommentar in Excel?**
-- Ein Thread-Kommentar ermöglicht es Benutzern, sich an Diskussionen in einer einzelnen Zelle zu beteiligen und bietet eine organisierte Möglichkeit, Feedback und Vorschläge zu verfolgen.
 
-**F2: Wie installiere ich Aspose.Cells für .NET?**
-- Die Installation erfolgt über die .NET CLI oder den Paketmanager wie oben beschrieben. Sie können es auch hier herunterladen: [Asposes Release-Seite](https://releases.aspose.com/cells/net/).
+**F1: Was ist ein Thread-Kommentar in Excel?**  
+Ein Thread-Kommentar ermöglicht es Benutzern, sich an Diskussionen in einer einzelnen Zelle zu beteiligen und bietet eine organisierte Möglichkeit, Feedback und Vorschläge zu verfolgen.
 
-**F3: Benötige ich eine Lizenz, um Aspose.Cells zu verwenden?**
-- Eine kostenlose Testversion ist verfügbar, für die volle Funktionalität ohne Einschränkungen benötigen Sie jedoch eine temporäre oder kostenpflichtige Lizenz.
+**F2: Wie installiere ich Aspose.Cells für .NET?**  
+Die Installation erfolgt über die .NET CLI oder den Paketmanager wie oben beschrieben. Sie können es auch hier herunterladen: [Asposes Release-Seite](https://releases.aspose.com/cells/net/).
 
-**F4: Kann ich Kommentare aus mehreren Zellen gleichzeitig lesen?**
-- Ja, indem Sie den gewünschten Zellbereich durchlaufen und für jede Zelle Thread-Kommentare abrufen.
+**F3: Benötige ich eine Lizenz, um Aspose.Cells zu verwenden?**  
+Eine kostenlose Testversion ist verfügbar, für die volle Funktionalität ohne Einschränkungen benötigen Sie jedoch eine temporäre oder kostenpflichtige Lizenz.
 
-**F5: Welche häufigen Probleme treten beim Lesen von Excel-Dateien mit Aspose.Cells auf?**
-- Stellen Sie sicher, dass der Dateipfad korrekt ist, und behandeln Sie Ausnahmen ordnungsgemäß, um Szenarien zu verwalten, in denen ein Arbeitsblatt oder Kommentar möglicherweise nicht vorhanden ist.
+**F4: Kann ich Kommentare aus mehreren Zellen gleichzeitig lesen?**  
+Ja, indem Sie den gewünschten Zellbereich durchlaufen und für jede Zelle Thread-Kommentare abrufen.
+
+**F5: Welche häufigen Probleme treten beim Lesen von Excel-Dateien mit Aspose.Cells auf?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist, und behandeln Sie Ausnahmen ordnungsgemäß, um Szenarien zu verwalten, in denen ein Arbeitsblatt oder Kommentar möglicherweise nicht vorhanden ist.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

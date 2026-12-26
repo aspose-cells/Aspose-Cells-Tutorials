@@ -139,20 +139,21 @@ Anda kini telah berhasil mempelajari cara mengonversi file XLSB ke XLSM mengguna
 Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi fitur tambahan Aspose.Cells atau mengintegrasikannya dengan sistem lain untuk produktivitas yang lebih besar.
 
 ## GYIK szekció
-**1. Apa kegunaan utama mengkonversi XLSB ke XLSM?**
-- Untuk mengaktifkan fungsionalitas makro dalam buku kerja Excel Anda.
 
-**2. Bisakah saya mengonversi file secara batch menggunakan Aspose.Cells?**
-- Ya, dengan mengulangi beberapa file dan menerapkan logika konversi secara berurutan.
+**1. Apa kegunaan utama mengkonversi XLSB ke XLSM?**  
+Untuk mengaktifkan fungsionalitas makro dalam buku kerja Excel Anda.
 
-**3. Bagaimana cara menangani konversi file besar secara efisien?**
-- Optimalkan penggunaan memori dan manfaatkan API streaming untuk mengelola sumber daya secara efektif.
+**2. Bisakah saya mengonversi file secara batch menggunakan Aspose.Cells?**  
+Ya, dengan mengulangi beberapa file dan menerapkan logika konversi secara berurutan.
 
-**4. Apakah mungkin untuk menyesuaikan makro dalam XLSM pasca konversi?**
-- Tentu saja! Setelah dikonversi, Anda dapat mengedit atau menambahkan makro baru sesuai kebutuhan menggunakan editor VBA Excel.
+**3. Bagaimana cara menangani konversi file besar secara efisien?**  
+Optimalkan penggunaan memori dan manfaatkan API streaming untuk mengelola sumber daya secara efektif.
 
-**5. Apa yang harus saya lakukan jika konversi saya gagal karena masalah lisensi?**
-- Pastikan lisensi Anda disiapkan dengan benar dan valid untuk versi Aspose.Cells yang digunakan.
+**4. Apakah mungkin untuk menyesuaikan makro dalam XLSM pasca konversi?**  
+Tentu saja! Setelah dikonversi, Anda dapat mengedit atau menambahkan makro baru sesuai kebutuhan menggunakan editor VBA Excel.
+
+**5. Apa yang harus saya lakukan jika konversi saya gagal karena masalah lisensi?**  
+Pastikan lisensi Anda disiapkan dengan benar dan valid untuk versi Aspose.Cells yang digunakan.
 
 ## Erőforrás
 Untuk bacaan dan sumber daya lebih lanjut:

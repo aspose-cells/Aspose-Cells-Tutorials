@@ -139,20 +139,20 @@ Siap untuk melangkah lebih jauh? Menyelami [Az Aspose dokumentációja](https://
 
 ## GYIK szekció
 
-**Q1: Dapatkah saya menggunakan Aspose.Cells di lingkungan non-.NET?**
-- A1: Ya, Aspose menyediakan pustaka untuk Java, C++, Python, dan lain-lain. Periksa [Aspose dokumentáció](https://reference.aspose.com/cells/net/) további részletekért.
+**Q1: Dapatkah saya menggunakan Aspose.Cells di lingkungan non-.NET?**  
+Ya, Aspose menyediakan pustaka untuk Java, C++, Python, dan lain-lain. Periksa [Aspose dokumentáció](https://reference.aspose.com/cells/net/) további részletekért.
 
-**Q2: Apa saja masalah umum saat menata rentang?**
-- A2: Pastikan atribut gaya diatur dengan benar dan berlaku dengan menggunakan `StyleFlag`.
+**Q2: Apa saja masalah umum saat menata rentang?**  
+Pastikan atribut gaya diatur dengan benar dan berlaku dengan menggunakan `StyleFlag`.
 
-**Q3: Bagaimana cara menangani file Excel besar secara efisien dengan Aspose.Cells?**
-- A3: Gunakan API streaming yang disediakan oleh Aspose untuk mengelola penggunaan memori.
+**Q3: Bagaimana cara menangani file Excel besar secara efisien dengan Aspose.Cells?**  
+Gunakan API streaming yang disediakan oleh Aspose untuk mengelola penggunaan memori.
 
-**Q4: Apakah ada cara untuk menerapkan pemformatan bersyarat?**
-- A4: Ya, Aspose.Cells mendukung format kondisional yang kompleks. Lihat dokumentasi untuk contoh.
+**Q4: Apakah ada cara untuk menerapkan pemformatan bersyarat?**  
+Ya, Aspose.Cells mendukung format kondisional yang kompleks. Lihat dokumentasi untuk contoh.
 
-**Q5: Dapatkah saya mengintegrasikan Aspose.Cells dengan layanan cloud?**
-- A5: Tentu saja! Jelajahi [API Awan Aspose](https://products.aspose.cloud/cells/family/) untuk integrasi yang mulus.
+**Q5: Dapatkah saya mengintegrasikan Aspose.Cells dengan layanan cloud?**  
+Tentu saja! Jelajahi [API Awan Aspose](https://products.aspose.cloud/cells/family/) untuk integrasi yang mulus.
 
 ## Erőforrás
 

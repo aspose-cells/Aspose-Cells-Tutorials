@@ -141,20 +141,21 @@ Du har lärt dig hur du automatiserar ändringar av namngivna stilar i Excel med
 Utforska andra funktioner i Aspose.Cells, som att skapa diagram eller hantera komplexa datamanipulationer, för att ytterligare förbättra dina applikationer. Testa att implementera den här lösningen idag och se hur den kan effektivisera dina Excel-relaterade uppgifter!
 
 ## FAQ-sektion
-**1. Vilken är den lägsta JDK-versionen som krävs för att använda Aspose.Cells?**
-- Du behöver JDK 8 eller senare.
 
-**2. Kan jag ändra stilar i Excel-filer utan att öppna dem manuellt?**
-- Ja, Aspose.Cells tillåter programmatiska modifieringar direkt i Java-applikationer.
+**1. Vilken är den lägsta JDK-versionen som krävs för att använda Aspose.Cells?**  
+Du behöver JDK 8 eller senare.
 
-**3. Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-- Använd effektiva datahanteringstekniker och överväg bästa praxis för minneshantering.
+**2. Kan jag ändra stilar i Excel-filer utan att öppna dem manuellt?**  
+Ja, Aspose.Cells tillåter programmatiska modifieringar direkt i Java-applikationer.
 
-**4. Vilken talformatkod ska jag använda för valutavärden i Excel med Aspose.Cells?**
-- För amerikanska dollar kan du använda den fördefinierade formatkoden `9` (till exempel, `$#,##0.00`).
+**3. Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Använd effektiva datahanteringstekniker och överväg bästa praxis för minneshantering.
 
-**5. Finns det ett sätt att prova Aspose.Cells utan att köpa det direkt?**
-- Ja, ladda ner en gratis testlicens eller skaffa en tillfällig licens för utvärdering.
+**4. Vilken talformatkod ska jag använda för valutavärden i Excel med Aspose.Cells?**  
+För amerikanska dollar kan du använda den fördefinierade formatkoden `9` (till exempel, `$#,##0.00`).
+
+**5. Finns det ett sätt att prova Aspose.Cells utan att köpa det direkt?**  
+Ja, ladda ner en gratis testlicens eller skaffa en tillfällig licens för utvärdering.
 
 ## Resurser
 Utforska mer med dessa resurser:

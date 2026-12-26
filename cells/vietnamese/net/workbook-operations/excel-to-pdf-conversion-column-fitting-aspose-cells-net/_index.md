@@ -114,20 +114,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách chuy
 Hãy thử nghiệm với các cấu hình khác nhau trong `PdfSaveOptions` để điều chỉnh đầu ra theo nhu cầu của bạn.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi phải làm gì nếu gặp lỗi cấp phép?**
-- Đảm bảo bạn đã thiết lập đúng tệp giấy phép. Tải xuống giấy phép tạm thời nếu cần [đây](https://purchase.aspose.com/temporary-license/).
 
-**Câu hỏi 2: Quy trình này có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-- Có, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống. Hãy cân nhắc tối ưu hóa sổ làm việc của bạn trước khi chuyển đổi.
+**Câu hỏi 1: Tôi phải làm gì nếu gặp lỗi cấp phép?**  
+Đảm bảo bạn đã thiết lập đúng tệp giấy phép. Tải xuống giấy phép tạm thời nếu cần [đây](https://purchase.aspose.com/temporary-license/).
 
-**Câu hỏi 3: Làm thế nào tôi có thể chỉnh sửa thêm giao diện của tệp PDF đầu ra?**
-- Khám phá thêm các thuộc tính trong `PdfSaveOptions` để tùy chỉnh nâng cao như thiết lập lề và hướng trang.
+**Câu hỏi 2: Quy trình này có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống. Hãy cân nhắc tối ưu hóa sổ làm việc của bạn trước khi chuyển đổi.
 
-**Câu hỏi 4: Có thể chuyển đổi chỉ một số trang tính cụ thể sang PDF không?**
-- Có, bạn có thể chọn các bảng tính cụ thể bằng cách truy cập chúng thông qua bộ sưu tập bảng tính của sổ làm việc trước khi lưu.
+**Câu hỏi 3: Làm thế nào tôi có thể chỉnh sửa thêm giao diện của tệp PDF đầu ra?**  
+Khám phá thêm các thuộc tính trong `PdfSaveOptions` để tùy chỉnh nâng cao như thiết lập lề và hướng trang.
 
-**Câu hỏi 5: Tôi có thể tìm tài liệu chi tiết hơn về các tính năng của Aspose.Cells ở đâu?**
-- Thăm nom [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Câu hỏi 4: Có thể chuyển đổi chỉ một số trang tính cụ thể sang PDF không?**  
+Có, bạn có thể chọn các bảng tính cụ thể bằng cách truy cập chúng thông qua bộ sưu tập bảng tính của sổ làm việc trước khi lưu.
+
+**Câu hỏi 5: Tôi có thể tìm tài liệu chi tiết hơn về các tính năng của Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá tất cả các tính năng và phương pháp tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).

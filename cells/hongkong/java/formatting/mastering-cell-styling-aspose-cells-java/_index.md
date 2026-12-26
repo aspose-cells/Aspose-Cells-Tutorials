@@ -138,20 +138,20 @@ Aspose.Cells for Java 可用於各種場景：
 
 ## 常見問題部分
 
-**問題1：如何安裝 Aspose.Cells for Java？**
-- 使用 Maven 或 Gradle 新增依賴項，如先決條件部分所述。
+**如何安裝 Aspose.Cells for Java？**  
+使用 Maven 或 Gradle 新增依賴項，如先決條件部分所述。
 
-**問題 2：我可以將此程式庫與其他程式語言一起使用嗎？**
-- 是的，Aspose 為 .NET、C++ 等提供了類似的函式庫。檢查他們的文件。
+**我可以將此程式庫與其他程式語言一起使用嗎？**  
+是的，Aspose 為 .NET、C++ 等提供了類似的函式庫。檢查他們的文件。
 
-**Q3：設計儲存格樣式時有哪些常見問題？**
-- 確保在設定儲存格值後套用樣式以防止覆蓋變更。
+**設計儲存格樣式時有哪些常見問題？**  
+確保在設定儲存格值後套用樣式以防止覆蓋變更。
 
-**Q4：如何使用 Java 自動產生 Excel 報表？**
-- 利用 Aspose.Cells 從資料庫或 API 讀取資料、設定其樣式並輸出到 Excel。
+**如何使用 Java 自動產生 Excel 報表？**  
+利用 Aspose.Cells 從資料庫或 API 讀取資料、設定其樣式並輸出到 Excel。
 
-**Q5：在哪裡可以找到 Aspose.Cells 的更多進階功能？**
-- 訪問官方 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以取得詳細指南和 API 參考。
+**在哪裡可以找到 Aspose.Cells 的更多進階功能？**  
+訪問官方 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以取得詳細指南和 API 參考。
 
 ## 資源
 如需進一步閱讀和取得資源，請查看：

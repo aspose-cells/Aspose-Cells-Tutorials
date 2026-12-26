@@ -136,20 +136,20 @@ Langkah selanjutnya termasuk menjelajahi fitur-fitur Aspose.Cells yang lebih can
 
 ## GYIK szekció
 
-**Q1: Bagaimana cara menangani file CSV besar dengan Aspose.Cells?**
-- Használat `LoadFilter` untuk memuat hanya data yang diperlukan, sehingga mengurangi penggunaan memori.
+**Q1: Bagaimana cara menangani file CSV besar dengan Aspose.Cells?**  
+Használat `LoadFilter` untuk memuat hanya data yang diperlukan, sehingga mengurangi penggunaan memori.
 
-**Q2: Dapatkah saya menyesuaikan pengaturan pembatas untuk format CSV yang berbeda?**
-- Ya, atur `Separator` ingatlan `TxtLoadOptions`.
+**Q2: Dapatkah saya menyesuaikan pengaturan pembatas untuk format CSV yang berbeda?**  
+Ya, atur `Separator` ingatlan `TxtLoadOptions`.
 
-**Q3: Bagaimana jika berkas CSV saya memiliki pembatas campuran?**
-- Standarisasi format CSV Anda atau proses terlebih dahulu sebelum memuat.
+**Q3: Bagaimana jika berkas CSV saya memiliki pembatas campuran?**  
+Standarisasi format CSV Anda atau proses terlebih dahulu sebelum memuat.
 
-**Q4: Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Cells?**
-- Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
+**Q4: Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Cells?**  
+Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 
-**Q5: Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?**
-- Fedezze fel a hivatalos [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
+**Q5: Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?**  
+Fedezze fel a hivatalos [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 

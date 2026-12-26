@@ -162,20 +162,20 @@ Zu den nächsten Schritten könnte die Erkundung zusätzlicher Funktionen von As
 
 ## FAQ-Bereich
 
-**F1: Kann ich auch PivotTable-Spalten sortieren?**
-- Ja, eine ähnliche Logik gilt für das Sortieren von Spalten mit dem `ColumnFields` Eigentum.
+**F1: Kann ich auch PivotTable-Spalten sortieren?**  
+Ja, eine ähnliche Logik gilt für das Sortieren von Spalten mit dem `ColumnFields` Eigentum.
 
-**F2: Wie stelle ich die Kompatibilität mit verschiedenen Excel-Versionen sicher?**
-- Aspose.Cells unterstützt eine Vielzahl von Excel-Formaten. Überprüfen Sie immer die neueste Dokumentation.
+**F2: Wie stelle ich die Kompatibilität mit verschiedenen Excel-Versionen sicher?**  
+Aspose.Cells unterstützt eine Vielzahl von Excel-Formaten. Überprüfen Sie immer die neueste Dokumentation.
 
-**F3: Gibt es Beschränkungen hinsichtlich der Größe der Arbeitsmappe?**
-- Obwohl große Arbeitsmappen unterstützt werden, kann die Leistung je nach Systemressourcen variieren.
+**F3: Gibt es Beschränkungen hinsichtlich der Größe der Arbeitsmappe?**  
+Obwohl große Arbeitsmappen unterstützt werden, kann die Leistung je nach Systemressourcen variieren.
 
-**F4: Was passiert, wenn beim Sortieren oder Ausblenden von Zeilen Fehler auftreten?**
-- Suchen Sie nach häufigen Problemen wie falschen Feldindizes oder Datentypen, die nicht den erwarteten Formaten entsprechen.
+**F4: Was passiert, wenn beim Sortieren oder Ausblenden von Zeilen Fehler auftreten?**  
+Suchen Sie nach häufigen Problemen wie falschen Feldindizes oder Datentypen, die nicht den erwarteten Formaten entsprechen.
 
-**F5: Wie gehe ich mit dynamischen Datensätzen um, bei denen sich die Zeilenanzahl häufig ändert?**
-- Verwenden Sie robuste Fehlerbehandlungs- und Validierungsprüfungen, um Ihren Code an dynamische Bedingungen anzupassen.
+**F5: Wie gehe ich mit dynamischen Datensätzen um, bei denen sich die Zeilenanzahl häufig ändert?**  
+Verwenden Sie robuste Fehlerbehandlungs- und Validierungsprüfungen, um Ihren Code an dynamische Bedingungen anzupassen.
 
 ## Ressourcen
 

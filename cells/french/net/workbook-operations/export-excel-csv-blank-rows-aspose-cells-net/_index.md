@@ -102,20 +102,21 @@ Vous devriez maintenant savoir comment utiliser Aspose.Cells pour .NET pour expo
 Pour améliorer vos compétences, explorez les autres fonctionnalités d'Aspose.Cells ou intégrez-le à des systèmes plus complexes. Expérimentez différentes configurations !
 
 ## Section FAQ (H2)
-**Q1 : Puis-je utiliser Aspose.Cells gratuitement ?**
-- A1 : Oui, vous pouvez commencer par un essai gratuit et opter ultérieurement pour une licence temporaire ou complète.
 
-**Q2 : Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-- A2 : Utiliser des techniques d’optimisation des performances spécifiques à .NET, telles que les stratégies de gestion de la mémoire fournies par Aspose.
+**Q1: Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit et opter ultérieurement pour une licence temporaire ou complète.
 
-**Q3 : Existe-t-il des limitations dans le format CSV lors de l’utilisation d’Aspose.Cells ?**
-- A3 : Bien qu'Aspose.Cells prenne en charge une large gamme de fonctionnalités, certaines fonctionnalités d'Excel peuvent ne pas être directement traduites en CSV en raison de sa nature plus simple.
+**Q2: Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utiliser des techniques d’optimisation des performances spécifiques à .NET, telles que les stratégies de gestion de la mémoire fournies par Aspose.
 
-**Q4 : Vers quels autres formats puis-je exporter à l’aide d’Aspose.Cells ?**
-- A4 : Outre le format CSV, vous pouvez exporter vers des formats PDF, HTML et divers formats d'image pour une compatibilité plus large.
+**Q3: Existe-t-il des limitations dans le format CSV lors de l’utilisation d’Aspose.Cells ?**  
+Bien qu'Aspose.Cells prenne en charge une large gamme de fonctionnalités, certaines fonctionnalités d'Excel peuvent ne pas être directement traduites en CSV en raison de sa nature plus simple.
 
-**Q5 : Comment résoudre les erreurs lors du processus de sauvegarde ?**
-- A5 : Vérifiez les chemins d’accès aux fichiers, assurez-vous que la licence est appropriée et reportez-vous à la documentation d’Aspose pour obtenir des guides de dépannage.
+**Q4: Vers quels autres formats puis-je exporter à l’aide d’Aspose.Cells ?**  
+Outre le format CSV, vous pouvez exporter vers des formats PDF, HTML et divers formats d'image pour une compatibilité plus large.
+
+**Q5: Comment résoudre les erreurs lors du processus de sauvegarde ?**  
+Vérifiez les chemins d’accès aux fichiers, assurez-vous que la licence est appropriée et reportez-vous à la documentation d’Aspose pour obtenir des guides de dépannage.
 
 ## Ressources
 - [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

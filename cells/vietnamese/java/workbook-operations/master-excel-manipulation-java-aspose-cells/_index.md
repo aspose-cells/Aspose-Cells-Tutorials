@@ -188,20 +188,20 @@ Hãy thử triển khai các giải pháp này trong dự án tiếp theo của 
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-- Sử dụng các phương pháp tiết kiệm bộ nhớ và loại bỏ các đối tượng khi không còn cần thiết.
+**Câu hỏi 1: Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Sử dụng các phương pháp tiết kiệm bộ nhớ và loại bỏ các đối tượng khi không còn cần thiết.
 
-**Câu hỏi 2: Tôi có thể cập nhật nhiều điều khiển ActiveX cùng lúc không?**
-- Lặp lại các hình dạng để truy cập và sửa đổi từng điều khiển khi cần.
+**Câu hỏi 2: Tôi có thể cập nhật nhiều điều khiển ActiveX cùng lúc không?**  
+Lặp lại các hình dạng để truy cập và sửa đổi từng điều khiển khi cần.
 
-**Câu hỏi 3: Một số vấn đề thường gặp khi tải bảng tính là gì?**
-- Đảm bảo đường dẫn tệp là chính xác và tệp không bị hỏng hoặc đang được sử dụng.
+**Câu hỏi 3: Một số vấn đề thường gặp khi tải bảng tính là gì?**  
+Đảm bảo đường dẫn tệp là chính xác và tệp không bị hỏng hoặc đang được sử dụng.
 
-**Câu hỏi 4: Làm thế nào để đảm bảo khả năng tương thích giữa các phiên bản Excel khác nhau?**
-- Kiểm tra bảng tính của bạn trên nhiều phiên bản Excel khác nhau để xác minh hành vi.
+**Câu hỏi 4: Làm thế nào để đảm bảo khả năng tương thích giữa các phiên bản Excel khác nhau?**  
+Kiểm tra bảng tính của bạn trên nhiều phiên bản Excel khác nhau để xác minh hành vi.
 
-**Câu hỏi 5: Tôi có thể tìm thêm ví dụ về tính năng của Aspose.Cells ở đâu?**
-- Khám phá [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và đoạn mã.
+**Câu hỏi 5: Tôi có thể tìm thêm ví dụ về tính năng của Aspose.Cells ở đâu?**  
+Khám phá [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và đoạn mã.
 
 ## Tài nguyên
 

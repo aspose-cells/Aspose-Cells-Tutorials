@@ -143,20 +143,20 @@ Ready to put your new skills to the test? Try implementing this solution in your
 
 ## FAQ Section (H2)
 
-**Q1: Can I import other collection types besides `ArrayList` using Aspose.Cells?**
-- **A**: Yes, Aspose.Cells supports various collection types such as `List<T>`, arrays, and more. Refer to the documentation for specific methods.
+**Q1: Can I import other collection types besides `ArrayList` using Aspose.Cells?**  
+**A**: Yes, Aspose.Cells supports various collection types such as `List<T>`, arrays, and more. Refer to the documentation for specific methods.
 
-**Q2: What if my Excel file already contains data in the target worksheet?**
-- **A**: The `ImportArrayList` method will overwrite existing data starting from your specified row and column.
+**Q2: What if my Excel file already contains data in the target worksheet?**  
+**A**: The `ImportArrayList` method will overwrite existing data starting from your specified row and column.
 
-**Q3: How do I handle null values when importing an `ArrayList`?**
-- **A**: Null values are imported as empty cells. You can manage this by pre-processing your list to replace nulls with a default value if necessary.
+**Q3: How do I handle null values when importing an `ArrayList`?**  
+**A**: Null values are imported as empty cells. You can manage this by pre-processing your list to replace nulls with a default value if necessary.
 
-**Q4: Can I import data horizontally instead of vertically?**
-- **A**: Yes, set the last parameter in `ImportArrayList` to `false`.
+**Q4: Can I import data horizontally instead of vertically?**  
+**A**: Yes, set the last parameter in `ImportArrayList` to `false`.
 
-**Q5: What are some best practices for using Aspose.Cells in .NET applications?**
-- **A**: Utilize memory management techniques like disposing objects when done and explore performance tuning options within the library.
+**Q5: What are some best practices for using Aspose.Cells in .NET applications?**  
+**A**: Utilize memory management techniques like disposing objects when done and explore performance tuning options within the library.
 
 ## Resources
 

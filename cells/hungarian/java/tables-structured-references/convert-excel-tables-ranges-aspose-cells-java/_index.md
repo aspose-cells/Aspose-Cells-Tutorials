@@ -141,20 +141,20 @@ Készen állsz arra, hogy továbbfejlesszd a képességeidet? Kísérletezz kül
 
 ## GYIK szekció
 
-**1. kérdés: Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**
-- Java Development Kit (JDK) szükséges, valamint egy megfelelő kódszerkesztő.
+**1. kérdés: Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**  
+Java Development Kit (JDK) szükséges, valamint egy megfelelő kódszerkesztő.
 
-**2. kérdés: Konvertálhatok több táblázatot egyszerre?**
-- Igen, ismételje meg újra `getListObjects()` hogy minden egyes táblát egyenként feldolgozzon.
+**2. kérdés: Konvertálhatok több táblázatot egyszerre?**  
+Igen, ismételje meg újra `getListObjects()` hogy minden egyes táblát egyenként feldolgozzon.
 
-**3. kérdés: Vannak-e költségek az Aspose.Cells for Java használatához?**
-- Ingyenes próbaverzió érhető el; a teljes funkciók használatához ideiglenes licenc vásárlása vagy beszerzése szükséges.
+**3. kérdés: Vannak-e költségek az Aspose.Cells for Java használatához?**  
+Ingyenes próbaverzió érhető el; a teljes funkciók használatához ideiglenes licenc vásárlása vagy beszerzése szükséges.
 
-**4. kérdés: Hogyan kezelhetem a kivételeket az átalakítás során?**
-- Használj try-catch blokkokat a kódod körül a potenciális hibák hatékony kezeléséhez.
+**4. kérdés: Hogyan kezelhetem a kivételeket az átalakítás során?**  
+Használj try-catch blokkokat a kódod körül a potenciális hibák hatékony kezeléséhez.
 
-**5. kérdés: Vannak-e teljesítménykorlátozások nagy Excel-fájlok konvertálásakor?**
-- A teljesítmény általában robusztus, de az erőforrások és a memória optimális kezelése kulcsfontosságú a nagyobb adathalmazok esetében.
+**5. kérdés: Vannak-e teljesítménykorlátozások nagy Excel-fájlok konvertálásakor?**  
+A teljesítmény általában robusztus, de az erőforrások és a memória optimális kezelése kulcsfontosságú a nagyobb adathalmazok esetében.
 
 ## Erőforrás
 

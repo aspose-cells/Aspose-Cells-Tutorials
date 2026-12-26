@@ -129,20 +129,21 @@ Dalam panduan ini, kami telah menjelajahi cara membuka, mengubah, dan menyimpan 
 Siap untuk mencobanya? Mulailah bereksperimen dengan memodifikasi legenda grafik di proyek Anda sendiri!
 
 ## GYIK szekció
-**Q1: Apa keuntungan utama menggunakan Aspose.Cells for .NET dalam aplikasi Java?**
-- A1: Aspose.Cells memungkinkan manipulasi file Excel yang lancar, menyediakan fitur yang luas tanpa perlu menginstal Excel.
 
-**Q2: Bagaimana cara menangani file Excel besar secara efisien dengan Aspose.Cells?**
-- A2: Memproses data dalam potongan-potongan dan memanfaatkan praktik manajemen memori perpustakaan yang efisien untuk menangani kumpulan data besar secara efektif.
+**Q1: Apa keuntungan utama menggunakan Aspose.Cells for .NET dalam aplikasi Java?**  
+Aspose.Cells memungkinkan manipulasi file Excel yang lancar, menyediakan fitur yang luas tanpa perlu menginstal Excel.
 
-**Q3: Dapatkah saya mengubah beberapa legenda sekaligus dengan Aspose.Cells?**
-- A3: Ya, Anda dapat mengulang entri legenda untuk menerapkan perubahan pada beberapa legenda dalam bagan.
+**Q2: Bagaimana cara menangani file Excel besar secara efisien dengan Aspose.Cells?**  
+Memproses data dalam potongan-potongan dan memanfaatkan praktik manajemen memori perpustakaan yang efisien untuk menangani kumpulan data besar secara efektif.
 
-**Q4: Apakah mungkin untuk mengotomatisasi tugas Excel tanpa campur tangan pengguna menggunakan Aspose.Cells?**
-- A4: Tentu saja! Aspose.Cells mendukung operasi yang sepenuhnya otomatis untuk manipulasi dan pelaporan data.
+**Q3: Dapatkah saya mengubah beberapa legenda sekaligus dengan Aspose.Cells?**  
+Ya, Anda dapat mengulang entri legenda untuk menerapkan perubahan pada beberapa legenda dalam bagan.
 
-**Q5: Bagaimana cara mendapatkan dukungan jika saya mengalami masalah dengan Aspose.Cells?**
-- A5: Kunjungi situs resmi [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk mencari panduan dari komunitas atau menghubungi dukungan Aspose secara langsung.
+**Q4: Apakah mungkin untuk mengotomatisasi tugas Excel tanpa campur tangan pengguna menggunakan Aspose.Cells?**  
+Tentu saja! Aspose.Cells mendukung operasi yang sepenuhnya otomatis untuk manipulasi dan pelaporan data.
+
+**Q5: Bagaimana cara mendapatkan dukungan jika saya mengalami masalah dengan Aspose.Cells?**  
+Kunjungi situs resmi [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk mencari panduan dari komunitas atau menghubungi dukungan Aspose secara langsung.
 
 ## Erőforrás
 Untuk informasi dan sumber daya lebih lanjut, kunjungi:

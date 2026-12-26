@@ -124,20 +124,20 @@ Como próximos passos, considere explorar recursos mais avançados oferecidos pe
 
 ## Seção de perguntas frequentes
 
-**1. Como altero a cor da caixa de texto?**
-- Usar `textbox0.Font.Color` propriedade para definir a cor de fonte desejada.
+**1. Como altero a cor da caixa de texto?**  
+Usar `textbox0.Font.Color` propriedade para definir a cor de fonte desejada.
 
-**2. Posso adicionar várias caixas de texto em um gráfico?**
-- Sim, repita o processo com coordenadas e configurações diferentes para cada caixa de texto.
+**2. Posso adicionar várias caixas de texto em um gráfico?**  
+Sim, repita o processo com coordenadas e configurações diferentes para cada caixa de texto.
 
-**3. E se minha caixa de texto se sobrepuser aos pontos de dados?**
-- Ajuste as coordenadas até que elas se encaixem perfeitamente, sem cobrir dados importantes.
+**3. E se minha caixa de texto se sobrepuser aos pontos de dados?**  
+Ajuste as coordenadas até que elas se encaixem perfeitamente, sem cobrir dados importantes.
 
-**4. Como alinho o texto dentro da caixa de texto?**
-- Usar `textbox0.HouizontalAlignment` or `VerticalAlignment` para definir o alinhamento desejado.
+**4. Como alinho o texto dentro da caixa de texto?**  
+Usar `textbox0.HouizontalAlignment` or `VerticalAlignment` para definir o alinhamento desejado.
 
-**5. Há limitações quanto ao número de caixas de texto?**
-- biblioteca suporta várias caixas de texto, mas tenha cuidado com o desempenho com números muito grandes.
+**5. Há limitações quanto ao número de caixas de texto?**  
+biblioteca suporta várias caixas de texto, mas tenha cuidado com o desempenho com números muito grandes.
 
 ## Recursos
 

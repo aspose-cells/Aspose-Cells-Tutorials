@@ -151,20 +151,20 @@ Implementeer de oplossing vandaag nog in uw projecten en ervaar hoe Aspose.Cells
 
 ## FAQ-sectie
 
-**1. Wat gebeurt er als ik dit niet inschakel? `CheckCustomNumberFormat`?**
-- Als u deze instelling niet inschakelt, worden er bij ongeldige indelingen mogelijk geen uitzonderingen gegenereerd, wat kan leiden tot inconsistenties in de gegevens.
+**1. Wat gebeurt er als ik dit niet inschakel? `CheckCustomNumberFormat`?**  
+Als u deze instelling niet inschakelt, worden er bij ongeldige indelingen mogelijk geen uitzonderingen gegenereerd, wat kan leiden tot inconsistenties in de gegevens.
 
-**2. Kan ik Aspose.Cells gratis gebruiken?**
-- Ja, er is een proefversie beschikbaar voor evaluatiedoeleinden met beperkte functionaliteiten.
+**2. Kan ik Aspose.Cells gratis gebruiken?**  
+Ja, er is een proefversie beschikbaar voor evaluatiedoeleinden met beperkte functionaliteiten.
 
-**3. Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-- Maak gebruik van efficiënte geheugenbeheermethoden en verwerk gegevens, indien mogelijk, in kleinere hoeveelheden.
+**3. Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Maak gebruik van efficiënte geheugenbeheermethoden en verwerk gegevens, indien mogelijk, in kleinere hoeveelheden.
 
-**4. Wat zijn de voordelen van Aspose.Cells ten opzichte van andere bibliotheken?**
-- Aspose.Cells biedt uitgebreide ondersteuning voor geavanceerde Excel-functies, robuuste prestaties en uitgebreide documentatie.
+**4. Wat zijn de voordelen van Aspose.Cells ten opzichte van andere bibliotheken?**  
+Aspose.Cells biedt uitgebreide ondersteuning voor geavanceerde Excel-functies, robuuste prestaties en uitgebreide documentatie.
 
-**5. Waar kan ik meer informatie over Aspose.Cells vinden?**
-- Bezoek de [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en voorbeelden.
+**5. Waar kan ik meer informatie over Aspose.Cells vinden?**  
+Bezoek de [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en voorbeelden.
 
 ## Bronnen
 

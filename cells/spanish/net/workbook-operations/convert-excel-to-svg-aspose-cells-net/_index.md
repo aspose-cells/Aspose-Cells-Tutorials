@@ -139,20 +139,21 @@ Ya aprendió a convertir hojas de cálculo de Excel a SVG con Aspose.Cells para 
 ¿Listo para probarlo? Visita [Documentación de Aspose](https://reference.aspose.com/cells/net/) ¡Para guías y tutoriales más detallados!
 
 ## Sección de preguntas frecuentes (H2)
-**P1: ¿Puedo convertir varias hojas de trabajo en archivos SVG separados de una sola vez?**
-- Sí, puedes iterar a través de la `Worksheets` colección de un libro de trabajo y guardar cada uno como un archivo SVG individual.
 
-**P2: ¿Cómo puedo manejar archivos grandes de Excel con Aspose.Cells para .NET para evitar problemas de memoria?**
-- Considere utilizar el procesamiento basado en flujo u optimizar su código para eliminar objetos que ya no sean necesarios.
+**¿Puedo convertir varias hojas de trabajo en archivos SVG separados de una sola vez?**  
+Sí, puedes iterar a través de la `Worksheets` colección de un libro de trabajo y guardar cada uno como un archivo SVG individual.
 
-**P3: ¿Es posible personalizar la salida SVG de Aspose.Cells?**
-- Por supuesto. Puedes ajustar las opciones de renderizado, como la calidad y las dimensiones de la imagen, antes de guardar.
+**¿Cómo puedo manejar archivos grandes de Excel con Aspose.Cells para .NET para evitar problemas de memoria?**  
+Considere utilizar el procesamiento basado en flujo u optimizar su código para eliminar objetos que ya no sean necesarios.
 
-**P4: ¿Qué pasa si encuentro errores de licencia durante el desarrollo?**
-- Asegúrese de que su archivo de licencia esté ubicado correctamente en el directorio de su proyecto o verifique la validez de una licencia de prueba/temporal que esté utilizando.
+**¿Es posible personalizar la salida SVG de Aspose.Cells?**  
+Por supuesto. Puedes ajustar las opciones de renderizado, como la calidad y las dimensiones de la imagen, antes de guardar.
 
-**Q5: ¿Puede Aspose.Cells para .NET manejar archivos Excel con fórmulas complejas?**
-- Sí, puede calcular y conservar los resultados de las fórmulas durante los procesos de conversión.
+**¿Qué pasa si encuentro errores de licencia durante el desarrollo?**  
+Asegúrese de que su archivo de licencia esté ubicado correctamente en el directorio de su proyecto o verifique la validez de una licencia de prueba/temporal que esté utilizando.
+
+**¿Puede Aspose.Cells para .NET manejar archivos Excel con fórmulas complejas?**  
+Sí, puede calcular y conservar los resultados de las fórmulas durante los procesos de conversión.
 
 ## Recursos
 Para más información:

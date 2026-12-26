@@ -177,20 +177,20 @@ Az ebben az oktatóanyagban tárgyalt funkciók megvalósításával feloldotta 
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**
-- Használjon hatékony memóriakezelési gyakorlatokat és optimalizálja a képletek használatát a jobb teljesítmény érdekében.
+**1. kérdés: Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**  
+Használjon hatékony memóriakezelési gyakorlatokat és optimalizálja a képletek használatát a jobb teljesítmény érdekében.
 
-**2. kérdés: Használhatok intelligens jelölőket több munkalappal?**
-- Igen, intelligens jelölőket alkalmazhat ugyanazon munkafüzet különböző lapjain a megfelelő adatforrások beállításával.
+**2. kérdés: Használhatok intelligens jelölőket több munkalappal?**  
+Igen, intelligens jelölőket alkalmazhat ugyanazon munkafüzet különböző lapjain a megfelelő adatforrások beállításával.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel az intelligens jelölők feldolgozása során?**
-- A helytelen szintaxis vagy az eltérő adatforrás-nevek gyakran hibákhoz vezetnek. Győződjön meg arról, hogy a konfigurációi összhangban vannak az Aspose.Cells követelményeivel.
+**3. kérdés: Milyen gyakori problémák merülnek fel az intelligens jelölők feldolgozása során?**  
+A helytelen szintaxis vagy az eltérő adatforrás-nevek gyakran hibákhoz vezetnek. Győződjön meg arról, hogy a konfigurációi összhangban vannak az Aspose.Cells követelményeivel.
 
-**4. kérdés: Hogyan integrálhatom az Aspose.Cells-t egy webes alkalmazásba?**
-- Használja a könyvtárat a Java-t használó háttérszolgáltatásokban, ügyelve arra, hogy minden függőség megfelelően legyen konfigurálva a szerveren.
+**4. kérdés: Hogyan integrálhatom az Aspose.Cells-t egy webes alkalmazásba?**  
+Használja a könyvtárat a Java-t használó háttérszolgáltatásokban, ügyelve arra, hogy minden függőség megfelelően legyen konfigurálva a szerveren.
 
-**5. kérdés: Az Excelen kívül más táblázatformátumok is támogatottak?**
-- Az Aspose.Cells számos formátumot támogat, például a CSV-t és az ODS-t. A formátumspecifikus funkciókért tekintse meg a dokumentációjukat.
+**5. kérdés: Az Excelen kívül más táblázatformátumok is támogatottak?**  
+Az Aspose.Cells számos formátumot támogat, például a CSV-t és az ODS-t. A formátumspecifikus funkciókért tekintse meg a dokumentációjukat.
 
 ## Erőforrás
 

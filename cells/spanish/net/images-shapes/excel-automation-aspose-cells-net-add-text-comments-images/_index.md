@@ -167,20 +167,20 @@ Al integrar Aspose.Cells para .NET en su flujo de trabajo, puede automatizar tar
 
 ## Sección de preguntas frecuentes
 
-**Pregunta 1:** ¿Cómo instalo Aspose.Cells para .NET?
-- **A1:** Utilice la CLI de .NET o el Administrador de paquetes para agregar Aspose.Cells como un paquete en su proyecto.
+**Pregunta 1: ¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice la CLI de .NET o el Administrador de paquetes para agregar Aspose.Cells como un paquete en su proyecto.
 
-**Pregunta 2:** ¿Los comentarios pueden incluir imágenes?
-- **A2:** Sí, puedes establecer una imagen como fondo de un comentario usando Aspose.Cells.
+**Pregunta 2: ¿Los comentarios pueden incluir imágenes?**  
+Sí, puedes establecer una imagen como fondo de un comentario usando Aspose.Cells.
 
-**Pregunta 3:** ¿Cuáles son los impactos en el rendimiento al agregar muchos comentarios e imágenes?
-- **A3:** El rendimiento puede degradarse con el uso excesivo; optimícelo administrando eficazmente el uso de recursos.
+**Pregunta 3: ¿Cuáles son los impactos en el rendimiento al agregar muchos comentarios e imágenes?**  
+El rendimiento puede degradarse con el uso excesivo; optimícelo administrando eficazmente el uso de recursos.
 
-**Pregunta 4:** ¿Es posible personalizar los estilos de fuente en los comentarios?
-- **A4:** Sí, puedes configurar varias propiedades como `Font.Name` Para personalización.
+**Pregunta 4: ¿Es posible personalizar los estilos de fuente en los comentarios?**  
+Sí, puedes configurar varias propiedades como `Font.Name` Para personalización.
 
-**Pregunta 5:** ¿Dónde puedo encontrar más ejemplos de las características de Aspose.Cells?
-- **A5:** Comprueba el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) y foros para obtener amplios recursos y apoyo comunitario.
+**Pregunta 5: ¿Dónde puedo encontrar más ejemplos de las características de Aspose.Cells?**  
+Comprueba el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) y foros para obtener amplios recursos y apoyo comunitario.
 
 ## Recursos
 

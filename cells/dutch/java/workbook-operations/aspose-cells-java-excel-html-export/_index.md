@@ -146,20 +146,21 @@ In deze tutorial heb je geleerd hoe je de kracht van Aspose.Cells voor Java kunt
 - Probeer deze oplossing te integreren met andere Java-gebaseerde systemen voor verbeterde mogelijkheden.
 
 ## FAQ-sectie
-**V1: Hoe werk ik mijn Aspose.Cells-versie bij in Maven?**
-- Werk de `<version>` tag in je `pom.xml` bestand met het laatste versienummer van Aspose.
 
-**V2: Kan ik Excel-bestanden exporteren naar andere formaten dan HTML met Aspose.Cells?**
-- Ja, Aspose.Cells ondersteunt verschillende exportopties, waaronder PDF, CSV en meer. Bekijk de [documentatie](https://reference.aspose.com/cells/java/) voor meer informatie.
+**V1: Hoe werk ik mijn Aspose.Cells-versie bij in Maven?**  
+Werk de `<version>` tag in je `pom.xml` bestand met het laatste versienummer van Aspose.
 
-**V3: Wat als mijn werkmap meerdere werkbladen bevat? Hoe ga ik daarmee om?**
-- Je kunt doorlussen `wb.getWorksheets().getCount()` om toegang te krijgen tot elk werkblad afzonderlijk.
+**V2: Kan ik Excel-bestanden exporteren naar andere formaten dan HTML met Aspose.Cells?**  
+Ja, Aspose.Cells ondersteunt verschillende exportopties, waaronder PDF, CSV en meer. Bekijk de [documentatie](https://reference.aspose.com/cells/java/) voor meer informatie.
 
-**V4: Zijn er licentievereisten voor het gebruik van Aspose.Cells in productie?**
-- Ja, hoewel u kunt beginnen met een gratis proefversie of een tijdelijke licentie, is voor productiegebruik een commerciële licentie vereist. Meer informatie [hier](https://purchase.aspose.com/buy).
+**V3: Wat als mijn werkmap meerdere werkbladen bevat? Hoe ga ik daarmee om?**  
+Je kunt doorlussen `wb.getWorksheets().getCount()` om toegang te krijgen tot elk werkblad afzonderlijk.
 
-**V5: Hoe kan ik grote datasets verwerken zonder dat er geheugenproblemen ontstaan?**
-- Maak gebruik van de efficiënte geheugenbeheertechnieken van Java en verwerk gegevens in beheersbare delen.
+**V4: Zijn er licentievereisten voor het gebruik van Aspose.Cells in productie?**  
+Ja, hoewel u kunt beginnen met een gratis proefversie of een tijdelijke licentie, is voor productiegebruik een commerciële licentie vereist. Meer informatie [hier](https://purchase.aspose.com/buy).
+
+**V5: Hoe kan ik grote datasets verwerken zonder dat er geheugenproblemen ontstaan?**  
+Maak gebruik van de efficiënte geheugenbeheertechnieken van Java en verwerk gegevens in beheersbare delen.
 
 ## Bronnen
 - **Documentatie:** Meer informatie vindt u op de [Aspose.Cells documentatiesite](https://reference.aspose.com/cells/java/).

@@ -180,14 +180,14 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tận dụng sức 
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Cells?**
-- Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) và yêu cầu cấp giấy phép tạm thời.
+**Câu hỏi 1: Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Cells?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) và yêu cầu cấp giấy phép tạm thời.
 
-**Câu hỏi 2: Yêu cầu hệ thống để sử dụng Aspose.Cells với Java là gì?**
-- Phiên bản JDK tương thích và IDE như IntelliJ IDEA hoặc Eclipse.
+**Câu hỏi 2: Yêu cầu hệ thống để sử dụng Aspose.Cells với Java là gì?**  
+Phiên bản JDK tương thích và IDE như IntelliJ IDEA hoặc Eclipse.
 
-**Câu hỏi 3: Tôi có thể sử dụng Aspose.Cells để xử lý các định dạng tệp khác ngoài Excel không?**
-- Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm CSV, PDF, v.v.
+**Câu hỏi 3: Tôi có thể sử dụng Aspose.Cells để xử lý các định dạng tệp khác ngoài Excel không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm CSV, PDF, v.v.
 
-**Câu hỏi 4: Nếu tập dữ liệu của tôi quá lớn so với bộ nhớ JVM thì sao?**
-- Hãy cân nhắc sử dụng các kỹ thuật như truyền dữ liệu trực tuyến hoặc tối ưu hóa mã của bạn.
+**Câu hỏi 4: Nếu tập dữ liệu của tôi quá lớn so với bộ nhớ JVM thì sao?**  
+Hãy cân nhắc sử dụng các kỹ thuật như truyền dữ liệu trực tuyến hoặc tối ưu hóa mã của bạn.

@@ -205,14 +205,14 @@ Los animamos a implementar estas soluciones en sus proyectos. ¡Que disfruten pr
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cómo puedo gestionar varias casillas de verificación?**
-- Agregue varias casillas de verificación llamando al `add` método con diferentes posiciones para cada casilla de verificación, luego administrarlas a través de sus índices.
+**P1: ¿Cómo puedo gestionar varias casillas de verificación?**  
+Agregue varias casillas de verificación llamando al `add` método con diferentes posiciones para cada casilla de verificación, luego administrarlas a través de sus índices.
 
-**P2: ¿Se puede utilizar Aspose.Cells para archivos grandes de Excel?**
-- Sí, Aspose.Cells está optimizado para gestionar libros de trabajo grandes de forma eficiente. Utilice técnicas de streaming y optimización de memoria según sea necesario.
+**P2: ¿Se puede utilizar Aspose.Cells para archivos grandes de Excel?**  
+Sí, Aspose.Cells está optimizado para gestionar libros de trabajo grandes de forma eficiente. Utilice técnicas de streaming y optimización de memoria según sea necesario.
 
-**P3: ¿En qué formatos de archivos puedo guardar mi libro de trabajo usando Aspose.Cells?**
-- Aspose.Cells admite varios formatos de archivos de Excel, incluidos XLS, XLSX, CSV, PDF y más.
+**P3: ¿En qué formatos de archivos puedo guardar mi libro de trabajo usando Aspose.Cells?**  
+Aspose.Cells admite varios formatos de archivos de Excel, incluidos XLS, XLSX, CSV, PDF y más.
 
-**P4: ¿Cómo administro las casillas de verificación en libros compartidos?**
-- Asegúrese de tener los permisos adecuados y considere bloquear celdas específicas para evitar cambios no deseados al usar casillas de verificación en entornos compartidos.
+**P4: ¿Cómo administro las casillas de verificación en libros compartidos?**  
+Asegúrese de tener los permisos adecuados y considere bloquear celdas específicas para evitar cambios no deseados al usar casillas de verificación en entornos compartidos.

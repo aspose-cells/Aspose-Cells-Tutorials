@@ -191,14 +191,14 @@ Redo att förbättra dina kunskaper om integration med Java och Excel? Försök 
 
 ## FAQ-sektion
 
-**Fråga 1:** Hur hanterar jag undantag när jag använder Aspose.Cells?
-- **A1:** Använd try-catch-block runt kritiska operationer. Kontrollera [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för specifika undantagstyper.
+**Hur hanterar jag undantag när jag använder Aspose.Cells?**  
+Använd try-catch-block runt kritiska operationer. Kontrollera [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för specifika undantagstyper.
 
-**Fråga 2:** Kan jag använda Aspose.Cells gratis?
-- **A2:** Ja, ladda ner en gratis provperiod från [Gratis provsida](https://releases.aspose.com/cells/java/)För längre användning utan begränsningar, överväg att skaffa en tillfällig eller fullständig licens.
+**Kan jag använda Aspose.Cells gratis?**  
+Ja, ladda ner en gratis provperiod från [Gratis provsida](https://releases.aspose.com/cells/java/)För längre användning utan begränsningar, överväg att skaffa en tillfällig eller fullständig licens.
 
-**Fråga 3:** Vilka är några vanliga problem vid integration av Java med Aspose.Cells?
-- **A3:** Vanliga problem inkluderar felaktiga beroendeversioner och felkonfigurerade licenser. Se till att dina `pom.xml` eller `build.gradle` filerna är korrekt konfigurerade.
+**Vilka är några vanliga problem vid integration av Java med Aspose.Cells?**  
+Vanliga problem inkluderar felaktiga beroendeversioner och felkonfigurerade licenser. Se till att dina `pom.xml` eller `build.gradle` filerna är korrekt konfigurerade.
 
-**F4:** Hur anpassar jag datautdata i Excel med hjälp av Aspose.Cells?
-- **A4:** Använd cellformateringsalternativen som tillhandahålls av Aspose.Cells för att formatera siffror, text med mera.
+**Hur anpassar jag datautdata i Excel med hjälp av Aspose.Cells?**  
+Använd cellformateringsalternativen som tillhandahålls av Aspose.Cells för att formatera siffror, text med mera.

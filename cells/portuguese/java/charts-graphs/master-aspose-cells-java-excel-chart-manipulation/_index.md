@@ -160,20 +160,20 @@ Pronto para levar suas habilidades de automação do Excel para o próximo níve
 
 ## Seção de perguntas frequentes
 
-**P1: Como lidar com tipos de gráficos não suportados?**
-- Certifique-se de ter mapeamentos atualizados para todos os tipos de gráficos que pretende usar. Consulte o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/) para uma lista completa de gráficos suportados.
+**Como lidar com tipos de gráficos não suportados?**  
+Certifique-se de ter mapeamentos atualizados para todos os tipos de gráficos que pretende usar. Consulte o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/) para uma lista completa de gráficos suportados.
 
-**P2: Posso modificar outros aspectos de um arquivo Excel além de gráficos?**
-- Sim, o Aspose.Cells oferece ampla funcionalidade, incluindo manipulação de dados de células e alterações na estrutura da pasta de trabalho.
+**Posso modificar outros aspectos de um arquivo Excel além de gráficos?**  
+Sim, o Aspose.Cells oferece ampla funcionalidade, incluindo manipulação de dados de células e alterações na estrutura da pasta de trabalho.
 
-**Q3: Quais são as opções de licenciamento disponíveis para o Aspose.Cells?**
-- Você pode começar com um teste gratuito ou adquirir uma licença completa. Uma licença temporária também está disponível para fins de avaliação.
+**Quais são as opções de licenciamento disponíveis para o Aspose.Cells?**  
+Você pode começar com um teste gratuito ou adquirir uma licença completa. Uma licença temporária também está disponível para fins de avaliação.
 
-**Q4: Há suporte caso eu encontre problemas?**
-- Sim, o [Fórum Aspose](https://forum.aspose.com/c/cells/9) fornece suporte comunitário e oficial para ajudar você.
+**Há suporte caso eu encontre problemas?**  
+Sim, o [Fórum Aspose](https://forum.aspose.com/c/cells/9) fornece suporte comunitário e oficial para ajudar você.
 
-**P5: Como integro o Aspose.Cells com outras estruturas Java?**
-- Aspose.Cells pode ser facilmente integrado a projetos Maven ou Gradle. Para mais opções de integração, consulte o [Documentação Aspose](https://reference.aspose.com/cells/java/).
+**Como integro o Aspose.Cells com outras estruturas Java?**  
+Aspose.Cells pode ser facilmente integrado a projetos Maven ou Gradle. Para mais opções de integração, consulte o [Documentação Aspose](https://reference.aspose.com/cells/java/).
 
 ## Recursos
 

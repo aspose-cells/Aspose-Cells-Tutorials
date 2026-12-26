@@ -183,20 +183,20 @@ Genom att följa den här guiden har du lärt dig hur du förbättrar dina Excel
 
 ## FAQ-sektion
 
-**F1: Hur säkerställer jag att hyperlänken fungerar med olika bildplaceringar?**
-- Säkerställ att `PlacementType` är korrekt inställd för att bibehålla hyperlänkfunktionalitet oavsett bildens position.
+**F1: Hur säkerställer jag att hyperlänken fungerar med olika bildplaceringar?**  
+Säkerställ att `PlacementType` är korrekt inställd för att bibehålla hyperlänkfunktionalitet oavsett bildens position.
 
-**F2: Kan jag använda Aspose.Cells för .NET i en Linux-miljö?**
-- Ja, Aspose.Cells stöder användning över flera plattformar via .NET Core.
+**F2: Kan jag använda Aspose.Cells för .NET i en Linux-miljö?**  
+Ja, Aspose.Cells stöder användning över flera plattformar via .NET Core.
 
-**F3: Vilka är vanliga problem när man lägger till bilder i arbetsböcker?**
-- Vanliga problem inkluderar felaktiga sökvägar eller bildformat som inte stöds. Se till att din källkatalog och bildtyper (t.ex. JPEG) är giltiga.
+**F3: Vilka är vanliga problem när man lägger till bilder i arbetsböcker?**  
+Vanliga problem inkluderar felaktiga sökvägar eller bildformat som inte stöds. Se till att din källkatalog och bildtyper (t.ex. JPEG) är giltiga.
 
-**F4: Hur kan jag optimera arbetsboksprestanda med ett stort antal hyperlänkar?**
-- Minimera antalet operationer per cell, genomför batchuppdateringar där det är möjligt och hantera resursanvändningen effektivt.
+**F4: Hur kan jag optimera arbetsboksprestanda med ett stort antal hyperlänkar?**  
+Minimera antalet operationer per cell, genomför batchuppdateringar där det är möjligt och hantera resursanvändningen effektivt.
 
-**F5: Vad ska jag göra om min hyperlänk inte visar ett skärmtips?**
-- Verifiera att `ScreenTip` egenskapen är korrekt inställd och att din Aspose.Cells-biblioteksversion stöder den här funktionen.
+**F5: Vad ska jag göra om min hyperlänk inte visar ett skärmtips?**  
+Verifiera att `ScreenTip` egenskapen är korrekt inställd och att din Aspose.Cells-biblioteksversion stöder den här funktionen.
 
 ## Resurser
 
