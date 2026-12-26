@@ -49,7 +49,7 @@ Bu öğreticide, yalnızca bir çalışma kitabı oluşturan değil, aynı zaman
 ## İhtiyacınız Olanlar
 
 - **Python 3.8+** (kod herhangi bir yeni sürümde çalışır)  
-- **Aspose.Cells for Python via .NET** – `pip install aspose-cells` ile kurun  
+- **Aspose.Cells for Python via .NET** – `pip install aspose-cells-python` ile kurun  
 - Yazma izniniz olan bir klasör (biz `YOUR_DIRECTORY` olarak adlandıracağız)  
 - Python fonksiyonları ve nesneleri hakkında temel bir anlayış (derin Excel bilgisi gerekmez)  
 

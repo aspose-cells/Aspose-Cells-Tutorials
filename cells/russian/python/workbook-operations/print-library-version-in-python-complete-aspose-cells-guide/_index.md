@@ -41,7 +41,7 @@ url: /ru/python/workbook-operations/print-library-version-in-python-complete-asp
 
 - Python 3.8+ (рекомендуется последняя стабильная версия)
 - Действительная лицензия Aspose.Cells for Python via .NET (или бесплатная пробная версия)
-- Доступ в Интернет для установки пакета `aspose-cells` из PyPI
+- Доступ в Интернет для установки пакета `aspose-cells-python` из PyPI
 - Текстовый редактор или IDE по вашему выбору (VS Code, PyCharm и т.д.)
 
 Если что‑то из этого вам незнакомо, не паникуйте — каждый пункт будет подробно объяснён в следующем шаге.
@@ -53,7 +53,7 @@ url: /ru/python/workbook-operations/print-library-version-in-python-complete-asp
 Прежде чем вы сможете **import aspose.cells python**, библиотека должна быть доступна в вашей среде. Откройте терминал и выполните:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Pro tip:** Если вы работаете внутри виртуального окружения (настоятельно рекомендуется), сначала активируйте его. Это сохраняет глобальные site‑packages чистыми и предотвращает конфликты версий позже.
@@ -126,8 +126,8 @@ show_aspose_version("prod")
 
 | Symptom | Likely Cause | Fix |
 |---------|--------------|-----|
-| `ModuleNotFoundError: No module named 'aspose'` | Пакет не установлен или активирована неправильная виртуальная среда | Повторно выполните `pip install aspose-cells` в активной среде |
-| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Используется устаревшая версия Aspose.Cells | Обновите с помощью `pip install -U aspose-cells` |
+| `ModuleNotFoundError: No module named 'aspose'` | Пакет не установлен или активирована неправильная виртуальная среда | Повторно выполните `pip install aspose-cells-python` в активной среде |
+| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Используется устаревшая версия Aspose.Cells | Обновите с помощью `pip install -U aspose-cells-python` |
 | Empty output (just “Aspose.Cells version: ”) | Отсутствует файл лицензии или он повреждён | Поместите действительный `Aspose.Total.lic` в каталог выполнения или задайте лицензию программно |
 
 ---
@@ -151,7 +151,7 @@ jobs:
         with:
           python-version: '3.10'
       - name: Install Aspose.Cells
-        run: pip install aspose-cells
+        run: pip install aspose-cells-python
       - name: Print version
         run: |
           python -c "import aspose.cells as cells; print('Aspose.Cells version:', cells.VersionInfo.get_version())"

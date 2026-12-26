@@ -62,7 +62,7 @@ Temiz bir Flask projesiyle başlayıp birkaç en iyi uygulama ipucu ekleyecek ve
 
 - **Python 3.8+** (kod 3.9, 3.10 ve daha yeni sürümlerde de çalışır)
 - **Flask** (`pip install flask`) – API'mizi besleyen hafif web çerçevesi
-- **Aspose.Cells for Python via .NET** (`pip install aspose-cells`) – XLSX'i okuyup PDF olarak yazan kütüphane
+- **Aspose.Cells for Python via .NET** (`pip install aspose-cells-python`) – XLSX'i okuyup PDF olarak yazan kütüphane
 - HTTP `POST` istekleri hakkında temel bilgi (karmaşık bir şey değil)
 
 Bu bileşenlere zaten sahipseniz harika—hadi başlayalım. Yoksa, “Bağımlılıkları Yükleme” adımı sizi kurulum aşamasına getirecek.
@@ -75,7 +75,7 @@ Bu bileşenlere zaten sahipseniz harika—hadi başlayalım. Yoksa, “Bağıml�
 mkdir flask_excel_pdf && cd flask_excel_pdf
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install flask aspose-cells
+pip install flask aspose-cells-python
 ```
 
 Şimdi `app.py` adlı bir dosya oluşturun. Bu dosya **çalışma kitabını pdf olarak kaydet** mantığını barındıracak.

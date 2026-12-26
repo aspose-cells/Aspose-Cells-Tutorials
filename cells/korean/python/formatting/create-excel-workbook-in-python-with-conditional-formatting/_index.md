@@ -44,7 +44,7 @@ url: /ko/python/formatting/create-excel-workbook-in-python-with-conditional-form
 ## 사전 요구 사항
 
 * Python 3.9+ 설치
-* `aspose-cells` 패키지 (`pip install aspose-cells` 로 설치)
+* `aspose-cells-python` 패키지 (`pip install aspose-cells-python` 로 설치)
 * Python 구문에 대한 기본적인 이해
 * 워크북이 저장될 디렉터리에 대한 쓰기 권한
 

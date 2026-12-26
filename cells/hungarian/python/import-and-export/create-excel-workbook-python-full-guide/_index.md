@@ -83,7 +83,7 @@ Miért fontos ez? A táblázatok automatizálása időt takarít meg, csökkenti
 ## Amire szükséged lesz
 
 - Python 3.9+ (bármely friss verzió)
-- `aspose-cells` csomag telepítve (`pip install aspose-cells`)
+- `aspose-cells-python` csomag telepítve (`pip install aspose-cells-python`)
 - Alapvető Python listák és függvények ismerete
 - Nincs szükség előzetes Excel‑tapasztalatra; a munkafüzet létrehozását mi kezeljük
 

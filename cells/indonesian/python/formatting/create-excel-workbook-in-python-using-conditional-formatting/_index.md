@@ -44,7 +44,7 @@ Bekerja dengan file Excel secara programatik sering berarti mengulangi logika pe
 ## Prerequisites
 
 - Python 3.8+ terinstal  
-- paket `aspose-cells` (`pip install aspose-cells`)  
+- paket `aspose-cells-python` (`pip install aspose-cells-python`)  
 - Familiaritas dasar dengan fungsi Python dan modul datetime  
 
 Tidak ada pustaka tambahan yang diperlukan; Aspose.Cells menangani semua operasi Excel.

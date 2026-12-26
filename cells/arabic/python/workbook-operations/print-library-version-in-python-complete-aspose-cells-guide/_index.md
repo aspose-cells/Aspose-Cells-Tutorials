@@ -40,7 +40,7 @@ url: /ar/python/workbook-operations/print-library-version-in-python-complete-asp
 
 - Python 3.8+ (يفضل أحدث إصدار ثابت)
 - رخصة صالحة لـ Aspose.Cells for Python عبر .NET (أو النسخة التجريبية المجانية)
-- اتصال بالإنترنت لتثبيت حزمة `aspose-cells` من PyPI
+- اتصال بالإنترنت لتثبيت حزمة `aspose-cells-python` من PyPI
 - محرر نصوص أو بيئة تطوير متكاملة حسب اختيارك (VS Code، PyCharm، إلخ)
 
 إذا كان أي من هذه غير مألوف لك، لا تقلق—كل متطلب مشروح في الخطوة التالية.
@@ -52,7 +52,7 @@ url: /ar/python/workbook-operations/print-library-version-in-python-complete-asp
 قبل أن تتمكن من **import aspose.cells python**، يجب أن تكون المكتبة موجودة في بيئتك. افتح الطرفية وشغّل:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **نصيحة محترف:** إذا كنت تعمل داخل بيئة افتراضية (مستحسن جدًا)، فعّلها أولًا. هذا يحافظ على حزم site‑packages العامة نظيفة ويتجنب تعارض الإصدارات لاحقًا.
@@ -125,8 +125,8 @@ show_aspose_version("prod")
 
 | العَرَض | السبب المحتمل | الحل |
 |---------|--------------|-----|
-| `ModuleNotFoundError: No module named 'aspose'` | الحزمة غير مثبتة أو البيئة الافتراضية غير صحيحة | أعد تشغيل `pip install aspose-cells` داخل البيئة النشطة |
-| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | استخدام نسخة قديمة من Aspose.Cells | قم بالترقية باستخدام `pip install -U aspose-cells` |
+| `ModuleNotFoundError: No module named 'aspose'` | الحزمة غير مثبتة أو البيئة الافتراضية غير صحيحة | أعد تشغيل `pip install aspose-cells-python` داخل البيئة النشطة |
+| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | استخدام نسخة قديمة من Aspose.Cells | قم بالترقية باستخدام `pip install -U aspose-cells-python` |
 | Empty output (just “Aspose.Cells version: ”) | ملف الترخيص مفقود أو تالف | ضع ملف `Aspose.Total.lic` صالح في دليل التنفيذ أو اضبط الترخيص برمجياً |
 
 معالجة هذه القضايا مبكرًا توفر عليك فشلًا غامضًا في وقت التشغيل لاحقًا.
@@ -152,7 +152,7 @@ jobs:
         with:
           python-version: '3.10'
       - name: Install Aspose.Cells
-        run: pip install aspose-cells
+        run: pip install aspose-cells-python
       - name: Print version
         run: |
           python -c "import aspose.cells as cells; print('Aspose.Cells version:', cells.VersionInfo.get_version())"

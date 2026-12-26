@@ -79,14 +79,14 @@ Không cần cài đặt Excel bên ngoài—Aspose.Cells for Python via .NET s�
 | Yêu cầu | Lý do quan trọng |
 |-------------|----------------|
 | Python 3.8+ | Cú pháp hiện đại và hỗ trợ type hints |
-| `aspose-cells` package | Thư viện cốt lõi để thao tác workbook |
+| `aspose-cells-python` package | Thư viện cốt lõi để thao tác workbook |
 | `aspose-pydrawing` (được cài đặt cùng Aspose.Cells) | Cung cấp lớp `Color` |
 | Kiến thức cơ bản về các khái niệm Excel (ô, phạm vi, định dạng) | Giúp quá trình học diễn ra suôn sẻ hơn |
 
 Cài đặt thư viện bằng:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -290,7 +290,7 @@ Bạn có thể gọi `apply_custom_style(cell, bold=True)` trong vòng lặp đ
 |---------|--------------|-----|
 | Các ô vẫn trắng mặc dù đã dùng `Color.light_sky_blue` | Kiểu chưa được áp dụng sau khi đặt `foreground_color` | Luôn gọi `cell.set_style(style)` sau khi chỉnh sửa đối tượng style. |
 | Quy tắc có điều kiện không bao giờ kích hoạt | `style.number` chưa được đặt cho ô ngày, vì vậy Excel coi giá trị là chuỗi | Đặt `style.number = 30` (hoặc bất kỳ định dạng ngày nào) trước `cell.put_value(datetime…)`. |
-| Workbook lưu dưới dạng .xls mặc dù đã dùng `SaveFormat.XLSX` | Phiên bản Aspose cũ mặc định lưu ở định dạng legacy | Nâng cấp lên phiên bản mới nhất của gói `aspose-cells`. |
+| Workbook lưu dưới dạng .xls mặc dù đã dùng `SaveFormat.XLSX` | Phiên bản Aspose cũ mặc định lưu ở định dạng legacy | Nâng cấp lên phiên bản mới nhất của gói `aspose-cells-python`. |
 | Phạm vi như `"A1"` gây lỗi chỉ mục | Dùng `cells.get("A1")` trên sheet chưa được khởi tạo | Đảm bảo worksheet tồn tại (nó đã có ngay sau `Workbook()`), hoặc dùng `cells.get(row, col)` với chỉ số bắt đầu từ 0. |
 
 ---

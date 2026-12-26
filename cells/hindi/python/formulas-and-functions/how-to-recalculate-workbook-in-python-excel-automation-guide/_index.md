@@ -63,13 +63,13 @@ url: /hi/python/formulas-and-functions/how-to-recalculate-workbook-in-python-exc
 ## आपको क्या चाहिए
 
 - Python 3.9+ स्थापित होना चाहिए (नवीनतम स्थिर रिलीज़ सबसे अच्छा है)
-- `aspose-cells` Python पैकेज (या कोई भी लाइब्रेरी जो `CalculateFormula` को सपोर्ट करती है; उदाहरण में Aspose.Cells उपयोग किया गया है क्योंकि इसका API आपके कोड के समान है)
+- `aspose-cells-python` Python पैकेज (या कोई भी लाइब्रेरी जो `CalculateFormula` को सपोर्ट करती है; उदाहरण में Aspose.Cells उपयोग किया गया है क्योंकि इसका API आपके कोड के समान है)
 - Excel फ़ॉर्मूलों की उचित समझ—विशेषकर LAMBDA और MAP
 
 आप लाइब्रेरी को इस प्रकार इंस्टॉल कर सकते हैं:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 यदि आप `openpyxl` या `xlwings` को पसंद करते हैं, तो अवधारणाएँ समान रहती हैं; आप केवल उपयुक्त calculate मेथड को कॉल करेंगे।

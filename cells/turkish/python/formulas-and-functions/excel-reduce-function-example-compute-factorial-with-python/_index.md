@@ -40,7 +40,7 @@ Ne kazanacaksınız? **Excel formülünde bir dizi oluşturur**, REDUCE içine y
 ## Gerekenler
 
 * Python 3.8+ yüklü (herhangi bir yeni sürüm çalışır)
-* `aspose-cells` paketi (`pip install aspose-cells`) – Python'un Excel dosyalarını okumasını/yazmasını sağlayan köprüdür.
+* `aspose-cells-python` paketi (`pip install aspose-cells-python`) – Python'un Excel dosyalarını okumasını/yazmasını sağlayan köprüdür.
 * Excel formüllerine temel bir anlayış – eğer `=SUM(A1:A5)` yazdıysanız yeterlidir.
 * Bir IDE veya metin düzenleyici — VS Code, PyCharm veya basit bir Notepad işinizi görecektir.
 
@@ -58,7 +58,7 @@ workbook = cells.Workbook()
 worksheet = workbook.worksheets[0]
 ```
 
-*Neden önemli*: `aspose-cells` Excel'i çalıştırmadan tam özellikli bir Excel motoru sağlar. `Workbook` nesnesi sizin sandbox'ınız; eklediğimiz her şey sadece RAM'de kalır, kaydetmeye karar verene kadar.
+*Neden önemli*: `aspose-cells-python` Excel'i çalıştırmadan tam özellikli bir Excel motoru sağlar. `Workbook` nesnesi sizin sandbox'ınız; eklediğimiz her şey sadece RAM'de kalır, kaydetmeye karar verene kadar.
 
 ## Adım 2: Excel'de SEQUENCE Fonksiyonunu Nasıl Kullanılır
 

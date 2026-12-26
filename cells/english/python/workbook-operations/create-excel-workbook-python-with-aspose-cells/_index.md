@@ -41,7 +41,7 @@ In this tutorial we’ll walk through exactly that: we’ll **create an Excel wo
 ## Prerequisites
 
 - Python 3.8+ installed  
-- `aspose-cells` package (`pip install aspose-cells`)  
+- `aspose-cells-python` package (`pip install aspose-cells-python`)  
 - Basic familiarity with Python loops (nothing fancy)  
 
 If you’ve got those, you’re ready to roll.

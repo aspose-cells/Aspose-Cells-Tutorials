@@ -84,7 +84,7 @@ url: /ko/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-p
 ## 사전 요구 사항
 
 - Python 3.8+이 설치되어 있어야 합니다.  
-- `aspose-cells` 패키지 (`pip install aspose-cells`).  
+- `aspose-cells-python` 패키지 (`pip install aspose-cells-python`).  
 - 여러 행과 열이 있는 샘플 Excel 파일 (`large_data.xlsx`, A‑Z 정도면 충분합니다).  
 - Python 및 Excel 개념에 대한 기본적인 이해.  
 

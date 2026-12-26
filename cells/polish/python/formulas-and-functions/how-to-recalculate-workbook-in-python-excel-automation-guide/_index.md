@@ -65,13 +65,13 @@ Dobre wieści? Kilkoma liniami kodu możesz uruchomić silnik obliczeniowy, zaut
 Before we dive, make sure you have:
 
 - Python 3.9+ zainstalowany (najlepiej najnowsza stabilna wersja)
-- Pakiet Pythona `aspose-cells` (lub dowolna biblioteka obsługująca `CalculateFormula`; przykład używa Aspose.Cells, ponieważ jego API odzwierciedla podany kod)
+- Pakiet Pythona `aspose-cells-python` (lub dowolna biblioteka obsługująca `CalculateFormula`; przykład używa Aspose.Cells, ponieważ jego API odzwierciedla podany kod)
 - Pewna znajomość formuł Excel — szczególnie LAMBDA i MAP
 
 Możesz zainstalować bibliotekę za pomocą:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 Jeśli wolisz `openpyxl` lub `xlwings`, koncepcje pozostają takie same; po prostu wywołasz odpowiednią metodę obliczeniową.

@@ -61,13 +61,13 @@ Werken met datums in spreadsheets is een veelvoorkomende eis voor rapportage, da
 ## Vereisten
 
 * Python 3.8+ geïnstalleerd  
-* `aspose-cells` Python‑pakket (de commerciële bibliotheek die in het voorbeeld wordt gebruikt)  
+* `aspose-cells-python` Python‑pakket (de commerciële bibliotheek die in het voorbeeld wordt gebruikt)  
 * Basiskennis van Python‑functies en object‑georiënteerde code  
 
 Je kunt het Aspose.Cells‑pakket installeren met pip:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Opmerking:** Aspose.Cells biedt een gratis evaluatiemodus die zonder licentie werkt voor testdoeleinden.

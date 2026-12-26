@@ -48,7 +48,7 @@ url: /zh/python/formatting/how-to-create-conditional-formatting-in-excel-with-py
 
 **先决条件**  
 * Python 3.8+  
-* `aspose-cells` Python package (`pip install aspose-cells`)  
+* `aspose-cells-python` Python package (`pip install aspose-cells-python`)  
 * 对 Python 的 `datetime` 模块有基本了解  
 
 ---

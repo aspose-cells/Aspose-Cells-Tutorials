@@ -80,10 +80,10 @@ Python'da Excel çalışma kitabı oluşturun ve sadece birkaç satır kodla ko�
 * Verilerin net görünmesi için sütunları otomatik olarak genişletin.  
 * Çalışma kitabını seçilen bir klasöre kaydedin.
 
-Tek ön koşul, `aspose-cells` ve `aspose-pydrawing` paketlerinin yüklü olduğu çalışan bir Python 3 ortamıdır:
+Tek ön koşul, `aspose-cells-python` ve `aspose-pydrawing` paketlerinin yüklü olduğu çalışan bir Python 3 ortamıdır:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

@@ -45,7 +45,7 @@ Az Excel‑fájlok programozott kezelése gyakran azt jelenti, hogy ugyanazt a f
 ## Előfeltételek
 
 - Python 3.8+ telepítve  
-- `aspose-cells` csomag (`pip install aspose-cells`)  
+- `aspose-cells-python` csomag (`pip install aspose-cells-python`)  
 - Alapvető ismeretek a Python függvényekről és a datetime modulról  
 
 További könyvtárak nem szükségesek; az Aspose.Cells kezeli az összes Excel‑műveletet.

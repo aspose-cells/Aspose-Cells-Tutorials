@@ -86,7 +86,7 @@ Geen externe tools, geen handmatig knippen‑en‑plakken – alleen pure Python
 ## Vereisten
 
 - Python 3.8+ geïnstalleerd.  
-- `aspose-cells`‑pakket (`pip install aspose-cells`).  
+- `aspose-cells-python`‑pakket (`pip install aspose-cells-python`).  
 - Een teksteditor of IDE (VS Code, PyCharm, enz.).  
 - Basiskennis van Excel‑formules (optioneel maar handig).  
 

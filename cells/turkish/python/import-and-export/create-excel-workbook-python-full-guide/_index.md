@@ -82,7 +82,7 @@ Bu neden önemli? Elektronik tabloları otomatikleştirmek zaman kazandırır, i
 ## Gereksinimler
 
 - Python 3.9+ (herhangi bir yeni sürüm yeterli)
-- `aspose-cells` paketi kurulu (`pip install aspose-cells`)
+- `aspose-cells-python` paketi kurulu (`pip install aspose-cells-python`)
 - Python listeleri ve fonksiyonları hakkında temel bilgi
 - Önceden Excel deneyimi gerekmez; çalışma kitabı oluşturmayı sizin yerinize biz halledeceğiz
 

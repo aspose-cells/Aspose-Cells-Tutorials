@@ -39,7 +39,7 @@ url: /zh/python/workbook-operations/create-excel-workbook-python-with-aspose-cel
 ## 前置条件
 
 - 已安装 Python 3.8+  
-- 已安装 `aspose-cells` 包（`pip install aspose-cells`）  
+- 已安装 `aspose-cells-python` 包（`pip install aspose-cells-python`）  
 - 对 Python 循环有基本了解（不需要高级技巧）  
 
 如果你满足以上条件，就可以开始了。

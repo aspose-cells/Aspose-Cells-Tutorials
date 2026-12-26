@@ -40,10 +40,10 @@ url: /zh-hant/python/workbook-operations/create-excel-workbook-python-step-by-st
 
 - 已安裝 Python 3.8+（建議使用最新的穩定版）。
 - 有效的 Aspose.Cells for Python via .NET 授權（或免費評估金鑰）。
-- 在你的虛擬環境中執行 `pip install aspose-cells`。
+- 在你的虛擬環境中執行 `pip install aspose-cells-python`。
 - 具備基本的 Python 語法概念——不需高階，只要會一般的迴圈與函式即可。
 
-> **專業提示：** 若你使用 Windows，於提升權限的命令提示字元執行 `python -m pip install aspose-cells` 可避免權限問題。
+> **專業提示：** 若你使用 Windows，於提升權限的命令提示字元執行 `python -m pip install aspose-cells-python` 可避免權限問題。
 
 ## 步驟 1：安裝與匯入 Aspose.Cells
 
@@ -51,7 +51,7 @@ url: /zh-hant/python/workbook-operations/create-excel-workbook-python-step-by-st
 
 ```python
 # Install via pip (run once):
-# pip install aspose-cells
+# pip install aspose-cells-python
 
 import aspose.cells as cells
 ```

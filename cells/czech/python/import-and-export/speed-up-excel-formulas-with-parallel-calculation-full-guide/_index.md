@@ -75,14 +75,14 @@ Pokud jste někdy sledovali, jak se tabulka zadrhává, zatímco se obrovský se
 | Požadavek | Proč je důležité |
 |-------------|----------------|
 | Python 3.8+ | Příklad používá Python API Aspose.Cells. |
-| `aspose-cells` package | Poskytuje obor názvů `cells` použité níže. |
+| `aspose-cells-python` package | Poskytuje obor názvů `cells` použité níže. |
 | A multi‑core CPU (4 cores+ recommended) | Paralelní výpočet vyniká jen tehdy, když jsou jádra k rozdělení práce. |
 | A large `.xlsx` file (e.g., > 10 MB) | Malé soubory se stejně okamžitě dokončí, takže rozdíl nepoznáte. |
 
 Nainstalujte knihovnu, pokud jste tak ještě neučinili:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---

@@ -86,7 +86,7 @@ Keine externen Tools, kein manuelles Kopieren – nur reines Python.
 ## Voraussetzungen
 
 - Python 3.8+ installiert.
-- `aspose-cells`‑Paket (`pip install aspose-cells`).
+- `aspose-cells-python`‑Paket (`pip install aspose-cells-python`).
 - Ein Text‑Editor oder eine IDE (VS Code, PyCharm usw.).
 - Grundkenntnisse von Excel‑Formeln (optional, aber hilfreich).
 

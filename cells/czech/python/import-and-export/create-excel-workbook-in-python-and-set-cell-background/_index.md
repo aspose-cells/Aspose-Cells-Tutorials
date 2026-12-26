@@ -80,10 +80,10 @@ Dozvíte se, jak:
 * Automaticky přizpůsobit sloupce, aby byla data dobře viditelná.  
 * Uložit sešit do zvoleného adresáře.
 
-Jedinou podmínkou je fungující prostředí Python 3 s nainstalovanými balíčky `aspose-cells` a `aspose-pydrawing`:
+Jedinou podmínkou je fungující prostředí Python 3 s nainstalovanými balíčky `aspose-cells-python` a `aspose-pydrawing`:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

@@ -74,7 +74,7 @@ V mnoha scénářích reportování vizuální náznak barevné buňky umožňuj
 ## Požadavky
 
 - Python 3.8 nebo novější nainstalovaný.  
-- Balíčky `aspose-cells` a `aspose-pydrawing` nainstalované pomocí `pip install aspose-cells aspose-pydrawing`.  
+- Balíčky `aspose-cells-python` a `aspose-pydrawing` nainstalované pomocí `pip install aspose-cells-python aspose-pydrawing`.  
 - Základní znalost syntaxe Pythonu a konceptů Excelu (sešity, listy, buňky).  
 
 > **Pro tip:** Pokud spustíte skript ve virtuálním prostředí, vyhnete se konfliktům verzí s ostatními projekty.

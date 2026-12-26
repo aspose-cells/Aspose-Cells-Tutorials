@@ -61,11 +61,11 @@ url: /el/python/formatting/how-to-create-excel-workbook-in-python-and-format-dat
 ## Προαπαιτούμενα
 
 * Python 3.8+ εγκατεστημένο  
-* `aspose-cells` Python package (η εμπορική βιβλιοθήκη που χρησιμοποιείται στο παράδειγμα)  
+* `aspose-cells-python` Python package (η εμπορική βιβλιοθήκη που χρησιμοποιείται στο παράδειγμα)  
 * Βασική εξοικείωση με συναρτήσεις Python και αντικειμενοστραφή κώδικα  
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Σημείωση:** Η Aspose.Cells προσφέρει μια δωρεάν λειτουργία αξιολόγησης που λειτουργεί χωρίς άδεια για σκοπούς δοκιμής.

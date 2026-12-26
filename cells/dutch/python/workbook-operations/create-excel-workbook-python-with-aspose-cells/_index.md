@@ -41,7 +41,7 @@ In deze tutorial lopen we precies dat door: we **maken een Excel-werkmap in Pyth
 ## Prerequisites
 
 - Python 3.8+ geïnstalleerd  
-- `aspose-cells`‑package (`pip install aspose-cells`)  
+- `aspose-cells-python`‑package (`pip install aspose-cells-python`)  
 - Basiskennis van Python‑loops (niets ingewikkeld)  
 
 Als je dat hebt, ben je klaar om te beginnen.

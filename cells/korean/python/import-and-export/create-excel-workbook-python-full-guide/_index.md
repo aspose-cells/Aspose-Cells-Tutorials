@@ -80,7 +80,7 @@ Excel을 직접 열지 않고 **create excel workbook python**‑스타일로 �
 ## 준비 사항
 
 - Python 3.9+ (최근 버전이면 모두 가능)
-- `aspose-cells` 패키지 설치 (`pip install aspose-cells`)
+- `aspose-cells-python` 패키지 설치 (`pip install aspose-cells-python`)
 - Python 리스트와 함수에 대한 기본 이해
 - Excel 사용 경험은 필요 없습니다; 워크북 생성은 우리가 처리합니다
 

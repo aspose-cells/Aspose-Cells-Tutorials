@@ -43,10 +43,10 @@ Antes de começarmos, certifique‑se de que você tem:
 
 - Python 3.8+ instalado (a versão estável mais recente é a ideal).
 - Uma licença ativa do Aspose.Cells for Python via .NET (ou uma chave de avaliação gratuita).
-- `pip install aspose-cells` executado no seu ambiente virtual.
+- `pip install aspose-cells-python` executado no seu ambiente virtual.
 - Noções básicas de sintaxe Python — nada avançado, apenas loops e funções habituais.
 
-> **Pro tip:** Se você estiver no Windows, executar `python -m pip install aspose-cells` a partir de um prompt de comando elevado evita problemas de permissão.
+> **Pro tip:** Se você estiver no Windows, executar `python -m pip install aspose-cells-python` a partir de um prompt de comando elevado evita problemas de permissão.
 
 ## Step 1: Install and Import Aspose.Cells
 
@@ -54,7 +54,7 @@ Primeiro de tudo — obtenha a biblioteca no seu projeto e importe‑a. Esta eta
 
 ```python
 # Install via pip (run once):
-# pip install aspose-cells
+# pip install aspose-cells-python
 
 import aspose.cells as cells
 ```

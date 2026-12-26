@@ -44,7 +44,7 @@ url: /ar/python/formatting/create-excel-workbook-in-python-with-conditional-form
 ## المتطلبات المسبقة
 
 * تثبيت Python 3.9+  
-* حزمة `aspose-cells` (تثبيت باستخدام `pip install aspose-cells`)  
+* حزمة `aspose-cells-python` (تثبيت باستخدام `pip install aspose-cells-python`)  
 * إلمام أساسي بصياغة Python  
 * صلاحية كتابة في الدليل الذي سيُحفظ فيه المصنف
 

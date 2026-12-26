@@ -76,14 +76,14 @@ Harici araçlar yok, karmaşık hileler yok – sadece bugün kopyalayıp yapı�
 | Gereksinim | Neden Önemlidir |
 |-------------|----------------|
 | Python 3.8+ | Örnek, Aspose.Cells'ın Python API'sını kullanır. |
-| `aspose-cells` paketi | Aşağıda kullanılan `cells` ad alanını sağlar. |
+| `aspose-cells-python` paketi | Aşağıda kullanılan `cells` ad alanını sağlar. |
 | Çok çekirdekli CPU (4 çekirdek+ önerilir) | Paralel hesaplama, işi paylaşacak çekirdek olduğunda etkili olur. |
 | Büyük bir `.xlsx` dosyası (ör. > 10 MB) | Küçük dosyalar zaten anında biter, bu yüzden kazancı fark etmeyeceksiniz. |
 
 Henüz yüklemediyseniz kütüphaneyi kurun:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---

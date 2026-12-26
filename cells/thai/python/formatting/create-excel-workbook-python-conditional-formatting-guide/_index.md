@@ -60,12 +60,12 @@ url: /th/python/formatting/create-excel-workbook-python-conditional-formatting-g
 - การใช้ **aspose cells conditional formatting** เพื่อไฮไลท์วันที่ “เมื่อวาน”  
 - การปรับขนาดคอลัมน์อัตโนมัติและบันทึกไฟล์ลงดิสก์  
 
-ไม่ต้องมีการตั้งค่าเพิ่มเติม—แค่ Python 3 และแพคเกจ Aspose.Cells หากคุณได้ติดตั้ง `aspose-cells` แล้วก็พร้อมใช้งาน; หากยังให้รัน `pip install aspose-cells` เพียงเท่านั้น
+ไม่ต้องมีการตั้งค่าเพิ่มเติม—แค่ Python 3 และแพคเกจ Aspose.Cells หากคุณได้ติดตั้ง `aspose-cells-python` แล้วก็พร้อมใช้งาน; หากยังให้รัน `pip install aspose-cells-python` เพียงเท่านั้น
 
 ## ข้อกำหนดเบื้องต้น
 
 - Python 3.8+ (โค้ดทำงานบน 3.9, 3.10 และรุ่นใหม่กว่า)  
-- Aspose.Cells for Python via .NET (`aspose-cells` NuGet wrapper)  
+- Aspose.Cells for Python via .NET (`aspose-cells-python` NuGet wrapper)  
 - ความคุ้นเคยพื้นฐานกับแนวคิดของ Excel (เซลล์, ช่วง, การจัดรูปแบบ)  
 
 พร้อมหรือยัง? ดีแล้ว—มาเริ่มกันเลย

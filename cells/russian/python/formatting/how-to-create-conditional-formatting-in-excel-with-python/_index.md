@@ -51,7 +51,7 @@ url: /ru/python/formatting/how-to-create-conditional-formatting-in-excel-with-py
 
 **Требования**  
 * Python 3.8+  
-* Пакет `aspose-cells` для Python (`pip install aspose-cells`)  
+* Пакет `aspose-cells-python` для Python (`pip install aspose-cells-python`)  
 * Базовое знакомство с модулем Python `datetime`  
 
 ---

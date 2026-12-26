@@ -45,7 +45,7 @@ Die programmgesteuerte Arbeit mit Excel‑Dateien bedeutet häufig, dieselbe For
 ## Voraussetzungen
 
 - Python 3.8+ installiert  
-- `aspose-cells`‑Paket (`pip install aspose-cells`)  
+- `aspose-cells-python`‑Paket (`pip install aspose-cells-python`)  
 - Grundkenntnisse in Python‑Funktionen und dem `datetime`‑Modul  
 
 Weitere Bibliotheken sind nicht nötig; Aspose.Cells übernimmt alle Excel‑Operationen.

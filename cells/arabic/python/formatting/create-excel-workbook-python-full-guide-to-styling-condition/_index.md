@@ -77,14 +77,14 @@ url: /ar/python/formatting/create-excel-workbook-python-full-guide-to-styling-co
 | المتطلب | لماذا يهم |
 |-------------|----------------|
 | Python 3.8+ | بناء جملة حديث وتلميحات نوع |
-| `aspose-cells` package | المكتبة الأساسية لتعامل مع المصنفات |
+| `aspose-cells-python` package | المكتبة الأساسية لتعامل مع المصنفات |
 | `aspose-pydrawing` (installed with Aspose.Cells) | توفر الفئة `Color` |
 | Familiarity أساسية بمفاهيم Excel (الخلايا، النطاقات، التنسيق) | يجعل سير الدرس أكثر سلاسة |
 
 ثبت المكتبة باستخدام:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -288,7 +288,7 @@ def apply_custom_style(cell, font_name="Calibri", font_size=11, bold=False):
 |---------|--------------|-----|
 | الخلايا تبقى بيضاء رغم `Color.light_sky_blue` | لم يتم تطبيق النمط بعد تعيين `foreground_color` | دائمًا استدعِ `cell.set_style(style)` بعد تعديل كائن النمط. |
 | القاعدة الشرطية لا تُفعَّل أبدًا | `style.number` غير مُعيَّن لخلايا التاريخ، لذا يتعامل Excel مع القيمة كسلسلة | عيّن `style.number = 30` (أو أي تنسيق تاريخ) قبل `cell.put_value(datetime…)`. |
-| المصنف يُحفظ كـ .xls رغم `SaveFormat.XLSX` | إصدار Aspose قديم يفضّل الصيغة القديمة | قم بالترقية إلى أحدث حزمة `aspose-cells`. |
+| المصنف يُحفظ كـ .xls رغم `SaveFormat.XLSX` | إصدار Aspose قديم يفضّل الصيغة القديمة | قم بالترقية إلى أحدث حزمة `aspose-cells-python`. |
 | النطاق مثل `"A1"` يسبب خطأ فهرسة | استخدام `cells.get("A1")` على ورقة لم تُنشأ بعد | تأكد من وجود ورقة العمل (توجد مباشرة بعد `Workbook()`)، أو استخدم `cells.get(row, col)` مع مؤشرات تبدأ من الصفر. |
 
 ---

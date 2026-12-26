@@ -52,14 +52,14 @@ V tomto tutoriálu se podíváme na **podmíněné formátování podle data**, 
 * Použít **automatické přizpůsobení šířky sloupce**, aby byl obsah čitelný.
 * Uložit sešit a ověřit zvýrazněné buňky.
 
-Jedinou podmínkou je fungující prostředí Pythonu s nainstalovaným balíčkem `aspose-cells`.
+Jedinou podmínkou je fungující prostředí Pythonu s nainstalovaným balíčkem `aspose-cells-python`.
 
 ## Požadavky
 
 | Požadavek | Detaily |
 |-------------|---------|
 | Python | 3.8+ |
-| Aspose.Cells for Python via Java | `pip install aspose-cells` |
+| Aspose.Cells for Python via .NET | `pip install aspose-cells-python` |
 | Basic knowledge of Excel concepts | worksheets, cells, formatting |
 | Optional: IDE (VS Code, PyCharm, etc.) | any editor that can run Python scripts |
 

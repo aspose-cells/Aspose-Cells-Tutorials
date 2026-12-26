@@ -79,14 +79,14 @@ Er is geen externe Excel‑installatie vereist—Aspose.Cells voor Python via .N
 | Vereiste | Waarom het belangrijk is |
 |----------|--------------------------|
 | Python 3.8+ | Moderne syntaxis en type‑hints |
-| `aspose-cells` package | Kernbibliotheek voor werkboekmanipulatie |
+| `aspose-cells-python` package | Kernbibliotheek voor werkboekmanipulatie |
 | `aspose-pydrawing` (geïnstalleerd met Aspose.Cells) | Biedt de `Color`‑klasse |
 | Basiskennis van Excel‑concepten (cellen, bereiken, opmaak) | Zorgt voor een soepelere tutorial |
 
 Installeer de bibliotheek met:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -290,7 +290,7 @@ Je zou vervolgens `apply_custom_style(cell, bold=True)` in de lus kunnen aanroep
 |----------|--------------------------|-----------|
 | Cellbladen blijven wit ondanks `Color.light_sky_blue` | De stijl werd niet toegepast na het instellen van `foreground_color` | Roep altijd `cell.set_style(style)` aan na het wijzigen van het stijlobject. |
 | Voorwaardelijke regel wordt nooit geactiveerd | `style.number` niet ingesteld voor datumcellen, waardoor Excel de waarde als een string behandelt | Stel `style.number = 30` (of een ander datumformaat) in vóór `cell.put_value(datetime…)`. |
-| Werkboek wordt opgeslagen als .xls ondanks `SaveFormat.XLSX` | Oudere Aspose‑versie die standaard naar het legacy‑formaat gaat | Upgrade naar het nieuwste `aspose-cells`‑pakket. |
+| Werkboek wordt opgeslagen als .xls ondanks `SaveFormat.XLSX` | Oudere Aspose‑versie die standaard naar het legacy‑formaat gaat | Upgrade naar het nieuwste `aspose-cells-python`‑pakket. |
 | Bereik zoals `"A1"` geeft een index‑fout | Gebruik van `cells.get("A1")` op een blad dat nog niet is geïnitialiseerd | Zorg ervoor dat het werkblad bestaat (het bestaat direct na `Workbook()`), of gebruik `cells.get(row, col)` met nul‑gebaseerde indexen. |
 
 ---

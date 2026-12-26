@@ -61,12 +61,12 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, 
 - Sử dụng **aspose cells conditional formatting** để làm nổi bật các ngày “Yesterday”.  
 - Tự động điều chỉnh độ rộng cột và lưu tệp lên đĩa.  
 
-Không cần cấu hình bên ngoài—chỉ cần Python 3 và gói Aspose.Cells. Nếu bạn đã cài đặt `aspose-cells`, bạn đã sẵn sàng; nếu chưa, chỉ cần chạy `pip install aspose-cells` là xong.
+Không cần cấu hình bên ngoài—chỉ cần Python 3 và gói Aspose.Cells. Nếu bạn đã cài đặt `aspose-cells-python`, bạn đã sẵn sàng; nếu chưa, chỉ cần chạy `pip install aspose-cells-python` là xong.
 
 ## Yêu Cầu Trước
 
 - Python 3.8+ (mã chạy trên 3.9, 3.10 và các phiên bản mới hơn).  
-- Aspose.Cells for Python via .NET (`aspose-cells` NuGet wrapper).  
+- Aspose.Cells for Python via .NET (`aspose-cells-python` NuGet wrapper).  
 - Kiến thức cơ bản về các khái niệm Excel (ô, vùng, định dạng).  
 
 Đã có chưa? Tuyệt—cùng bắt đầu.

@@ -77,14 +77,14 @@ Không cần công cụ bên ngoài, không cần hack lạ – chỉ có mã As
 | Yêu cầu | Lý do |
 |-------------|----------------|
 | Python 3.8+ | Ví dụ sử dụng API Python của Aspose.Cells. |
-| Gói `aspose-cells` | Cung cấp không gian tên `cells` được dùng bên dưới. |
+| Gói `aspose-cells-python` | Cung cấp không gian tên `cells` được dùng bên dưới. |
 | CPU đa nhân (khuyến nghị ≥ 4 lõi) | Tính toán song song chỉ tỏa sáng khi có đủ lõi để chia việc. |
 | Tập tin `.xlsx` lớn (ví dụ: > 10 MB) | Các file nhỏ hoàn thành ngay lập tức, vì vậy bạn sẽ không cảm nhận được lợi ích. |
 
 Cài đặt thư viện nếu bạn chưa làm:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---

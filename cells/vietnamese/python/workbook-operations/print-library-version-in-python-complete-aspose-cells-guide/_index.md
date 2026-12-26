@@ -41,7 +41,7 @@ Chúng ta sẽ bắt đầu với việc cài đặt nhanh, đi qua phần impor
 
 - Python 3.8+ (khuyến nghị sử dụng phiên bản ổn định mới nhất)
 - Giấy phép Aspose.Cells for Python via .NET hợp lệ (hoặc bản dùng thử miễn phí)
-- Kết nối Internet để cài đặt gói `aspose-cells` từ PyPI
+- Kết nối Internet để cài đặt gói `aspose-cells-python` từ PyPI
 - Trình soạn thảo văn bản hoặc IDE mà bạn ưa thích (VS Code, PyCharm, v.v.)
 
 Nếu bất kỳ mục nào trên nghe có vẻ lạ, đừng lo—mỗi yêu cầu sẽ được giải thích trong bước tiếp theo.
@@ -53,7 +53,7 @@ Nếu bất kỳ mục nào trên nghe có vẻ lạ, đừng lo—mỗi yêu c�
 Trước khi bạn có thể **import aspose.cells python**, thư viện phải có trong môi trường của bạn. Mở terminal và chạy:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Mẹo chuyên nghiệp:** Nếu bạn làm việc trong một môi trường ảo (được khuyến nghị mạnh), hãy kích hoạt nó trước. Điều này giúp giữ cho các site‑packages toàn cục sạch sẽ và tránh xung đột phiên bản sau này.
@@ -126,8 +126,8 @@ Nếu bất kỳ môi trường nào báo số khác, bạn đã ngay lập tứ
 
 | Triệu chứng | Nguyên nhân có thể | Cách khắc phục |
 |------------|-------------------|----------------|
-| `ModuleNotFoundError: No module named 'aspose'` | Gói chưa được cài đặt hoặc đang ở sai virtualenv | Chạy lại `pip install aspose-cells` trong môi trường đang hoạt động |
-| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Đang dùng phiên bản Aspose.Cells cũ | Nâng cấp bằng `pip install -U aspose-cells` |
+| `ModuleNotFoundError: No module named 'aspose'` | Gói chưa được cài đặt hoặc đang ở sai virtualenv | Chạy lại `pip install aspose-cells-python` trong môi trường đang hoạt động |
+| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Đang dùng phiên bản Aspose.Cells cũ | Nâng cấp bằng `pip install -U aspose-cells-python` |
 | Kết quả trống (chỉ “Aspose.Cells version: ”) | Thiếu hoặc file giấy phép bị hỏng | Đặt file `Aspose.Total.lic` hợp lệ trong thư mục thực thi hoặc thiết lập giấy phép bằng mã |
 
 Giải quyết những vấn đề này sớm sẽ giúp bạn tránh các lỗi runtime bí ẩn sau này.
@@ -153,7 +153,7 @@ jobs:
         with:
           python-version: '3.10'
       - name: Install Aspose.Cells
-        run: pip install aspose-cells
+        run: pip install aspose-cells-python
       - name: Print version
         run: |
           python -c "import aspose.cells as cells; print('Aspose.Cells version:', cells.VersionInfo.get_version())"

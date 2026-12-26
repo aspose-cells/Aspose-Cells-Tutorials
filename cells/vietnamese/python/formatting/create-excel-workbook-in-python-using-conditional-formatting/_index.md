@@ -44,7 +44,7 @@ Làm việc với các file Excel một cách lập trình thường đồng ngh
 ## Prerequisites
 
 - Python 3.8+ đã được cài đặt  
-- Gói `aspose-cells` (`pip install aspose-cells`)  
+- Gói `aspose-cells-python` (`pip install aspose-cells-python`)  
 - Kiến thức cơ bản về hàm Python và mô-đun datetime  
 
 Không cần thư viện bổ sung nào; Aspose.Cells xử lý mọi thao tác Excel.

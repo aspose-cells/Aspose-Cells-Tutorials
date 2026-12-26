@@ -58,7 +58,7 @@ Excel 수식을 Python으로 자동화할 때 **람다를 어떻게 작성하는
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 - Python 3.8 이상
-- `aspose-cells` 패키지 (`pip install aspose-cells`)
+- `aspose-cells-python` 패키지 (`pip install aspose-cells-python`)
 - Python 리스트와 함수에 대한 기본 이해
 - (선택) 익숙한 IDE 또는 텍스트 편집기
 

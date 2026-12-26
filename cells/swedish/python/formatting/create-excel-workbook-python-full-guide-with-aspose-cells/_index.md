@@ -49,7 +49,7 @@ I den här handledningen går vi igenom ett komplett, körbart exempel som inte 
 ## Vad du behöver
 
 - **Python 3.8+** (koden körs på någon nyare version)  
-- **Aspose.Cells for Python via .NET** – installera med `pip install aspose-cells`  
+- **Aspose.Cells for Python via .NET** – installera med `pip install aspose-cells-python`  
 - En mapp du kan skriva till (vi kallar den `YOUR_DIRECTORY`)  
 - En grundläggande förståelse för Python‑funktioner och objekt (ingen djup Excel‑kunskap krävs)
 

@@ -76,14 +76,14 @@ No external tools, no obscure hacks – just pure Aspose.Cells code you can copy
 | Requirement | Why it matters |
 |-------------|----------------|
 | Python 3.8+ | The example uses the Python API of Aspose.Cells. |
-| `aspose-cells` package | Provides the `cells` namespace used below. |
+| `aspose-cells-python` package | Provides the `cells` namespace used below. |
 | A multi‑core CPU (4 cores+ recommended) | Parallel calculation only shines when there are cores to share the work. |
 | A large `.xlsx` file (e.g., > 10 MB) | Small files finish instantly anyway, so you won’t notice the gain. |
 
 Install the library if you haven’t already:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---

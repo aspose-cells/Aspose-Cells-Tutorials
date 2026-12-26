@@ -41,7 +41,7 @@ VBA 매크로와 씨름하지 않고 깔끔한 **Excel REDUCE 함수 예제**를
 시작하기 전에 다음을 준비하세요:
 
 * Python 3.8+이 설치되어 있어야 합니다 (최근 버전이면 모두 가능)
-* `aspose-cells` 패키지 (`pip install aspose-cells`) – Python이 Excel 파일을 읽고 쓸 수 있게 해 주는 다리 역할을 합니다.
+* `aspose-cells-python` 패키지 (`pip install aspose-cells-python`) – Python이 Excel 파일을 읽고 쓸 수 있게 해 주는 다리 역할을 합니다.
 * Excel 수식에 대한 기본 이해 – `=SUM(A1:A5)` 같은 수식을 입력해 본 적이 있다면 충분합니다.
 * IDE 또는 텍스트 편집기 – VS Code, PyCharm, 혹은 간단한 메모장도 괜찮습니다.
 
@@ -59,7 +59,7 @@ workbook = cells.Workbook()
 worksheet = workbook.worksheets[0]
 ```
 
-*왜 중요한가*: `aspose-cells`는 Excel 자체를 실행하지 않고도 완전한 Excel 엔진을 제공합니다. `Workbook` 객체는 여러분의 샌드박스이며, 우리가 추가하는 모든 내용은 저장하기 전까지 RAM에만 존재합니다.
+*왜 중요한가*: `aspose-cells-python`는 Excel 자체를 실행하지 않고도 완전한 Excel 엔진을 제공합니다. `Workbook` 객체는 여러분의 샌드박스이며, 우리가 추가하는 모든 내용은 저장하기 전까지 RAM에만 존재합니다.
 
 ## Step 2: How to Use SEQUENCE Function in Excel
 

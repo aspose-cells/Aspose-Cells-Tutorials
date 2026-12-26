@@ -41,7 +41,7 @@ Vi börjar med en snabb installation, går igenom importen, hämtar versionsstr�
 
 - Python 3.8+ (den senaste stabila versionen rekommenderas)
 - En giltig Aspose.Cells‑licens för Python via .NET (eller gratis provversion)
-- Internetåtkomst för att installera paketet `aspose-cells` från PyPI
+- Internetåtkomst för att installera paketet `aspose-cells-python` från PyPI
 - En textredigerare eller IDE du föredrar (VS Code, PyCharm, etc.)
 
 Om någon av dessa punkter känns obekanta, panik inte – varje förutsättning förklaras i nästa steg.
@@ -53,7 +53,7 @@ Om någon av dessa punkter känns obekanta, panik inte – varje förutsättning
 Innan du kan **import aspose.cells python**, måste biblioteket finnas i din miljö. Öppna en terminal och kör:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Pro tip:** Om du arbetar i en virtuell miljö (starkt rekommenderat), aktivera den först. Detta håller dina globala site‑packages rena och undviker versionskonflikter senare.
@@ -126,8 +126,8 @@ Om någon miljö rapporterar ett annat nummer har du omedelbart upptäckt en ver
 
 | Symptom | Trolig orsak | Åtgärd |
 |---------|--------------|-----|
-| `ModuleNotFoundError: No module named 'aspose'` | Paketet är inte installerat eller fel virtuell miljö | Kör `pip install aspose-cells` igen i den aktiva miljön |
-| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Använder en föråldrad Aspose.Cells‑version | Uppgradera med `pip install -U aspose-cells` |
+| `ModuleNotFoundError: No module named 'aspose'` | Paketet är inte installerat eller fel virtuell miljö | Kör `pip install aspose-cells-python` igen i den aktiva miljön |
+| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Använder en föråldrad Aspose.Cells‑version | Uppgradera med `pip install -U aspose-cells-python` |
 | Tomt resultat (bara “Aspose.Cells version: ”) | Licensfil saknas eller är korrupt | Placera en giltig `Aspose.Total.lic` i körkatalogen eller ställ in licensen programatiskt |
 
 Att åtgärda dessa problem tidigt sparar dig från mystiska körfel senare.
@@ -153,7 +153,7 @@ jobs:
         with:
           python-version: '3.10'
       - name: Install Aspose.Cells
-        run: pip install aspose-cells
+        run: pip install aspose-cells-python
       - name: Print version
         run: |
           python -c "import aspose.cells as cells; print('Aspose.Cells version:', cells.VersionInfo.get_version())"

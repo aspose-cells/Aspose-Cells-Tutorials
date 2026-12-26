@@ -50,7 +50,7 @@ Dans ce tutoriel, nous passerons en revue un exemple complet et exécutable qui 
 ## Ce dont vous avez besoin
 
 - **Python 3.8+** (le code fonctionne avec n’importe quelle version récente)  
-- **Aspose.Cells for Python via .NET** – à installer avec `pip install aspose-cells`  
+- **Aspose.Cells for Python via .NET** – à installer avec `pip install aspose-cells-python`  
 - Un dossier dans lequel vous pouvez écrire (nous l’appellerons `YOUR_DIRECTORY`)  
 - Une compréhension de base des fonctions et objets Python (pas besoin de connaissances approfondies sur Excel)  
 

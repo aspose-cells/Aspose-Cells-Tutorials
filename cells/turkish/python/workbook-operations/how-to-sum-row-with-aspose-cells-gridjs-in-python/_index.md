@@ -85,7 +85,7 @@ Harici hizmet yok, sihir yok—sadece saf Python ve Aspose.Cells.
 ## Önkoşullar
 
 - Python 3.8+ yüklü.  
-- `aspose-cells` paketi (`pip install aspose-cells`).  
+- `aspose-cells-python` paketi (`pip install aspose-cells-python`).  
 - Birçok satır ve sütun içeren örnek bir Excel dosyası (`large_data.xlsx`) (A‑Z arası yeterli).  
 - Python ve Excel kavramlarına temel aşinalık.  
 

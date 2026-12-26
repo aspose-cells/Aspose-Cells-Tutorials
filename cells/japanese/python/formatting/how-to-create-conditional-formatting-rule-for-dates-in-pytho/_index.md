@@ -47,14 +47,14 @@ url: /ja/python/formatting/how-to-create-conditional-formatting-rule-for-dates-i
 * **列幅を自動調整** してコンテンツを見やすくする方法  
 * ブックを保存し、ハイライトされたセルを確認する手順  
 
-前提条件は、`aspose-cells` パッケージがインストールされた Python 環境が動作していることだけです。
+前提条件は、`aspose-cells-python` パッケージがインストールされた Python 環境が動作していることだけです。
 
 ## 前提条件
 
 | 要件 | 詳細 |
 |------|------|
 | Python | 3.8 以上 |
-| Aspose.Cells for Python via Java | `pip install aspose-cells` |
+| Aspose.Cells for Python via .NET | `pip install aspose-cells-python` |
 | Excel の基本概念の知識 | ワークシート、セル、書式設定 |
 | 任意: IDE (VS Code, PyCharm など) | Python スクリプトを実行できるエディタ |
 

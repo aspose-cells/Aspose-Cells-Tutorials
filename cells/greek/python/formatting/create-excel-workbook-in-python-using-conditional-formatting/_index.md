@@ -45,7 +45,7 @@ url: /el/python/formatting/create-excel-workbook-in-python-using-conditional-for
 ## Προαπαιτούμενα
 
 - Python 3.8+ εγκατεστημένο  
-- Πακέτο `aspose-cells` (`pip install aspose-cells`)  
+- Πακέτο `aspose-cells-python` (`pip install aspose-cells-python`)  
 - Βασική εξοικείωση με συναρτήσεις Python και το module datetime  
 
 Δεν απαιτούνται πρόσθετες βιβλιοθήκες· το Aspose.Cells διαχειρίζεται όλες τις λειτουργίες Excel.

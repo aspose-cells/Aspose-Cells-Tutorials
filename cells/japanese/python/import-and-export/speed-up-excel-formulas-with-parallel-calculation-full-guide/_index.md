@@ -74,14 +74,14 @@ url: /ja/python/import-and-export/speed-up-excel-formulas-with-parallel-calculat
 | 要件 | 重要な理由 |
 |------|------------|
 | Python 3.8+ | 例は Aspose.Cells の Python API を使用しています。 |
-| `aspose-cells` パッケージ | 以下で使用する `cells` 名前空間を提供します。 |
+| `aspose-cells-python` パッケージ | 以下で使用する `cells` 名前空間を提供します。 |
 | マルチコア CPU（4 コア以上推奨） | Parallel 計算はコアが複数あるときに真価を発揮します。 |
 | 大きな `.xlsx` ファイル（例：10 MB 超） | 小さなファイルは即座に処理されるため、効果が目に見えません。 |
 
 まだインストールしていない場合は、以下を実行してください：
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---

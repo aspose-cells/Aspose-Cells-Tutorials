@@ -60,7 +60,7 @@ url: /el/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-t
 
 - **Python 3.8+** (ο κώδικας λειτουργεί σε 3.9, 3.10 και νεότερες εκδόσεις)
 - **Flask** (`pip install flask`) – το ελαφρύ web framework που τροφοδοτεί το API μας
-- **Aspose.Cells for Python via .NET** (`pip install aspose-cells`) – η βιβλιοθήκη που διαβάζει XLSX και γράφει PDF
+- **Aspose.Cells for Python via .NET** (`pip install aspose-cells-python`) – η βιβλιοθήκη που διαβάζει XLSX και γράφει PDF
 - Μια βασική κατανόηση των HTTP `POST` αιτήσεων (τίποτα περίπλοκο)
 
 Αν έχετε ήδη αυτά τα στοιχεία, τέλεια—ας βουτήξουμε. Αν όχι, το βήμα «Install Dependencies» θα σας βοηθήσει να τα εγκαταστήσετε.
@@ -73,7 +73,7 @@ url: /el/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-t
 mkdir flask_excel_pdf && cd flask_excel_pdf
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install flask aspose-cells
+pip install flask aspose-cells-python
 ```
 
 Τώρα δημιουργήστε ένα αρχείο με όνομα `app.py`. Αυτό θα περιέχει ολόκληρη τη λογική **save workbook as pdf**.

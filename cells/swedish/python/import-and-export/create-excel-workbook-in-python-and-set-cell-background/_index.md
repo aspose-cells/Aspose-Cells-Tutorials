@@ -80,10 +80,10 @@ Du kommer att lära dig att:
 * Auto‑anpassa kolumner så att data är tydligt synligt.  
 * Spara arbetsboken i en vald mapp.
 
-Det enda förutsättningen är en fungerande Python 3-miljö med paketen `aspose-cells` och `aspose-pydrawing` installerade:
+Det enda förutsättningen är en fungerande Python 3-miljö med paketen `aspose-cells-python` och `aspose-pydrawing` installerade:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

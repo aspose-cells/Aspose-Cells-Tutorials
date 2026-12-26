@@ -86,7 +86,7 @@ url: /el/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-p
 ## Προαπαιτήσεις
 
 - Python 3.8+ εγκατεστημένο.  
-- Πακέτο `aspose-cells` (`pip install aspose-cells`).  
+- Πακέτο `aspose-cells-python` (`pip install aspose-cells-python`).  
 - Ένα δείγμα αρχείου Excel (`large_data.xlsx`) με πολλές σειρές και στήλες (A‑Z είναι εντάξει).  
 - Βασική εξοικείωση με τις έννοιες του Python και του Excel.  
 

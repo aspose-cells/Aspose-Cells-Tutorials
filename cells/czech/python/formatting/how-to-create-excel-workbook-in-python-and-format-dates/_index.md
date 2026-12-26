@@ -60,13 +60,13 @@ Práce s daty v tabulkách je běžnou požadavkem pro reportování, dashboardy
 ## Požadavky
 
 * Python 3.8+ nainstalován  
-* `aspose-cells` Python balíček (komerční knihovna použitá v příkladu)  
+* `aspose-cells-python` Python balíček (komerční knihovna použitá v příkladu)  
 * Základní znalost Python funkcí a objektově orientovaného kódu  
 
 Můžete nainstalovat balíček Aspose.Cells pomocí pip:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Poznámka:** Aspose.Cells nabízí bezplatný evaluační režim, který funguje bez licence pro testovací účely.

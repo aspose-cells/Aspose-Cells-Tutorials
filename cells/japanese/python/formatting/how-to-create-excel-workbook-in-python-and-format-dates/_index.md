@@ -60,13 +60,13 @@ url: /ja/python/formatting/how-to-create-excel-workbook-in-python-and-format-dat
 開始する前に、以下がインストールされていることを確認してください。
 
 * Python 3.8+ がインストール済み  
-* `aspose-cells` Python パッケージ（サンプルで使用している商用ライブラリ）  
+* `aspose-cells-python` Python パッケージ（サンプルで使用している商用ライブラリ）  
 * Python の関数やオブジェクト指向コードに関する基本的な知識  
 
 pip で Aspose.Cells パッケージをインストールできます:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **注:** Aspose.Cells には、ライセンスなしでもテスト目的で使用できる無料評価モードがあります。

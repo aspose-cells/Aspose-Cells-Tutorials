@@ -52,7 +52,7 @@ Nếu bạn cần **tạo định dạng có điều kiện** trong một tệp 
 
 **Yêu cầu trước**  
 * Python 3.8+  
-* `aspose-cells` gói Python (`pip install aspose-cells`)  
+* `aspose-cells-python` gói Python (`pip install aspose-cells-python`)  
 * Hiểu biết cơ bản về module `datetime` của Python  
 
 ---

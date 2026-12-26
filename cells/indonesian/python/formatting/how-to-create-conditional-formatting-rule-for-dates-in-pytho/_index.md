@@ -52,14 +52,14 @@ Dalam tutorial ini kami akan membahas **pemformatan bersyarat berdasarkan tangga
 * Menerapkan **auto fit column** untuk membuat konten dapat dibaca.  
 * Menyimpan workbook dan memverifikasi sel yang disorot.
 
-Prasyarat satu-satunya adalah lingkungan Python yang berfungsi dengan paket `aspose-cells` terpasang.
+Prasyarat satu-satunya adalah lingkungan Python yang berfungsi dengan paket `aspose-cells-python` terpasang.
 
 ## Prasyarat
 
 | Persyaratan | Detail |
 |-------------|--------|
 | Python | 3.8+ |
-| Aspose.Cells for Python via Java | `pip install aspose-cells` |
+| Aspose.Cells for Python via .NET | `pip install aspose-cells-python` |
 | Pengetahuan dasar tentang konsep Excel | worksheets, cells, formatting |
 | Opsional: IDE (VS Code, PyCharm, dll.) | editor apa pun yang dapat menjalankan skrip Python |
 

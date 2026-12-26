@@ -42,10 +42,10 @@ Ever wondered how to **create Excel workbook python** code that feels as natural
 
 - Python 3.8+ установлен (рекомендована последняя стабильная версия).
 - Действующая лицензия Aspose.Cells for Python via .NET (или бесплатный ключ оценки).
-- `pip install aspose-cells` выполнен в вашем виртуальном окружении.
+- `pip install aspose-cells-python` выполнен в вашем виртуальном окружении.
 - Базовое понимание синтаксиса Python — ничего сложного, только обычные циклы и функции.
 
-> **Pro tip:** Если вы используете Windows, запуск `python -m pip install aspose-cells` из повышенного командного окна избавит от проблем с правами.
+> **Pro tip:** Если вы используете Windows, запуск `python -m pip install aspose-cells-python` из повышенного командного окна избавит от проблем с правами.
 
 ## Шаг 1: Установить и импортировать Aspose.Cells
 
@@ -53,7 +53,7 @@ Ever wondered how to **create Excel workbook python** code that feels as natural
 
 ```python
 # Install via pip (run once):
-# pip install aspose-cells
+# pip install aspose-cells-python
 
 import aspose.cells as cells
 ```

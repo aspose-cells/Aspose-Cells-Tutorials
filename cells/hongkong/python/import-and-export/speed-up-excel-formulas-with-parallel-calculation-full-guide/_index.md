@@ -74,14 +74,14 @@ url: /zh-hant/python/import-and-export/speed-up-excel-formulas-with-parallel-cal
 | 需求 | 為何重要 |
 |-------------|----------------|
 | Python 3.8+ | 此範例使用 Aspose.Cells 的 Python API。 |
-| `aspose-cells` package | 提供下面使用的 `cells` 命名空間。 |
+| `aspose-cells-python` package | 提供下面使用的 `cells` 命名空間。 |
 | 多核心 CPU（建議 4 核心以上） | 平行計算只有在有多核心可分擔工作時才會發揮效益。 |
 | 大型 `.xlsx` 檔案（例如 > 10 MB） | 小檔案本身即時完成，無法感受到效能提升。 |
 
 如果尚未安裝程式庫，請執行：
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---

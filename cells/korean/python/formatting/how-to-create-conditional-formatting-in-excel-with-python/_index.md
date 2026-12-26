@@ -50,7 +50,7 @@ Python으로 작업하면서 Excel 파일에 **조건부 서식**을 **만들어
 
 **Prerequisites**  
 * Python 3.8+  
-* `aspose-cells` Python 패키지 (`pip install aspose-cells`)  
+* `aspose-cells-python` Python 패키지 (`pip install aspose-cells-python`)  
 * Python `datetime` 모듈에 대한 기본 지식  
 
 ---

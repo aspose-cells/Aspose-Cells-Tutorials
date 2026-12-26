@@ -39,7 +39,7 @@ COM オブジェクトと格闘したり CSV ハックに手を出したりせ�
 ## 前提条件
 
 - Python 3.8+ がインストールされていること  
-- `aspose-cells` パッケージ (`pip install aspose-cells`)  
+- `aspose-cells-python` パッケージ (`pip install aspose-cells-python`)  
 - Python のループに関する基本的な知識（特別なことは不要）  
 
 これらが揃っていれば、すぐに始められます。

@@ -62,12 +62,12 @@ Dans ce tutoriel, nous parcourrons un exemple complet et exécutable qui utilise
 - Utilisation de **aspose cells conditional formatting** pour mettre en évidence les dates « Yesterday ».  
 - Ajustement automatique des colonnes et persistance du fichier sur le disque.  
 
-Aucune configuration externe n'est requise — juste Python 3 et le package Aspose.Cells. Si vous avez déjà installé `aspose-cells`, vous êtes prêt ; sinon, un simple `pip install aspose-cells` suffira.
+Aucune configuration externe n'est requise — juste Python 3 et le package Aspose.Cells. Si vous avez déjà installé `aspose-cells-python`, vous êtes prêt ; sinon, un simple `pip install aspose-cells-python` suffira.
 
 ## Prérequis
 
 - Python 3.8+ (le code fonctionne sur 3.9, 3.10 et versions ultérieures).  
-- Aspose.Cells for Python via .NET (`aspose-cells` wrapper NuGet).  
+- Aspose.Cells for Python via .NET (`aspose-cells-python` wrapper NuGet).  
 - Familiarité de base avec les concepts Excel (cellules, plages, mise en forme).  
 
 Vous les avez ? Super — plongeons‑nous.

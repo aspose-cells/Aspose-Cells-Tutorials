@@ -51,7 +51,7 @@ url: /el/python/formatting/create-excel-workbook-python-full-guide-with-aspose-c
 ## Τι Θα Χρειαστεί
 
 - **Python 3.8+** (ο κώδικας εκτελείται σε οποιαδήποτε πρόσφατη έκδοση)  
-- **Aspose.Cells for Python via .NET** – εγκαταστήστε με `pip install aspose-cells`  
+- **Aspose.Cells for Python via .NET** – εγκαταστήστε με `pip install aspose-cells-python`  
 - Ένας φάκελος στον οποίο μπορείτε να γράψετε (θα τον ονομάσουμε `YOUR_DIRECTORY`)  
 - Βασική κατανόηση των συναρτήσεων και αντικειμένων Python (χωρίς ανάγκη βαθιάς γνώσης του Excel)  
 

@@ -55,7 +55,7 @@ url: /ar/python/formatting/create-excel-workbook-python-full-guide-with-conditio
 ## المتطلبات المسبقة
 
 - Python 3.8+ مثبت.  
-- حزمة `aspose-cells` (`pip install aspose-cells`).  
+- حزمة `aspose-cells-python` (`pip install aspose-cells-python`).  
 - إلمام أساسي بدوال Python وكائنات datetime.  
 
 إذا لم تستخدم Aspose.Cells من قبل، فكر فيها كـ API قوي مكتوب بالكامل بلغة Python يحاكي نموذج كائنات Excel. إنها مثالية للتوليد على الخادم حيث لا يتوفر حزمة Office.

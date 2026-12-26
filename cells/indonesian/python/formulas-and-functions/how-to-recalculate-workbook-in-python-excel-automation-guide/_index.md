@@ -65,13 +65,13 @@ Berita baik? Dengan beberapa baris kode Anda dapat memicu engine perhitungan, me
 Sebelum kita mulai, pastikan Anda memiliki:
 
 - Python 3.9+ terinstal (rilis stabil terbaru adalah yang terbaik)
-- Paket Python `aspose-cells` (atau perpustakaan apa pun yang mendukung `CalculateFormula`; contoh menggunakan Aspose.Cells karena API‑nya mencerminkan kode yang Anda posting)
+- Paket Python `aspose-cells-python` (atau perpustakaan apa pun yang mendukung `CalculateFormula`; contoh menggunakan Aspose.Cells karena API‑nya mencerminkan kode yang Anda posting)
 - Sebuah pemahaman dasar tentang formula Excel—khususnya LAMBDA dan MAP
 
 Anda dapat menginstal perpustakaan dengan:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 Jika Anda lebih suka `openpyxl` atau `xlwings`, konsepnya tetap sama; Anda hanya perlu memanggil metode calculate yang sesuai.

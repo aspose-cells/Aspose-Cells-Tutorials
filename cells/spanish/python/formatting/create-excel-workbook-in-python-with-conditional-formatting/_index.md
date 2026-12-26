@@ -46,7 +46,7 @@ El formato condicional es una forma poderosa de llamar la atención sobre datos 
 Antes de comenzar, asegúrate de tener:
 
 * Python 3.9+ instalado
-* Paquete `aspose-cells` (instalar con `pip install aspose-cells`)
+* Paquete `aspose-cells-python` (instalar con `pip install aspose-cells-python`)
 * Familiaridad básica con la sintaxis de Python
 * Permiso de escritura en el directorio donde se guardará el libro de trabajo
 

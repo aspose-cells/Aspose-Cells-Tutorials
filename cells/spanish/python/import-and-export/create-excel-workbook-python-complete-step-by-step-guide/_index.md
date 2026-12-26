@@ -84,7 +84,7 @@ Sin herramientas externas, sin copiar‑pegar manual—solo Python puro.
 ## Requisitos previos
 
 - Python 3.8+ instalado.
-- `aspose-cells` package (`pip install aspose-cells`).
+- `aspose-cells-python` package (`pip install aspose-cells-python`).
 - Un editor de texto o IDE (VS Code, PyCharm, etc.).
 - Familiaridad básica con fórmulas de Excel (opcional pero útil).
 

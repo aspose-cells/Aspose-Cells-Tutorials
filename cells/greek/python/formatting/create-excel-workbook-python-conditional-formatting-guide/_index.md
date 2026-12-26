@@ -62,12 +62,12 @@ url: /el/python/formatting/create-excel-workbook-python-conditional-formatting-g
 - Χρήση του **aspose cells conditional formatting** για να επισημάνετε ημερομηνίες “Yesterday”.  
 - Αυτόματη προσαρμογή στηλών και αποθήκευση του αρχείου στο δίσκο.  
 
-Δεν απαιτείται εξωτερική διαμόρφωση—μόνο Python 3 και το πακέτο Aspose.Cells. Αν έχετε ήδη εγκαταστήσει το `aspose-cells`, είστε έτοιμοι· διαφορετικά, ένα γρήγορο `pip install aspose-cells` αρκεί.
+Δεν απαιτείται εξωτερική διαμόρφωση—μόνο Python 3 και το πακέτο Aspose.Cells. Αν έχετε ήδη εγκαταστήσει το `aspose-cells-python`, είστε έτοιμοι· διαφορετικά, ένα γρήγορο `pip install aspose-cells-python` αρκεί.
 
 ## Προαπαιτούμενα
 
 - Python 3.8+ (ο κώδικας λειτουργεί σε 3.9, 3.10 και νεότερες εκδόσεις).  
-- Aspose.Cells for Python via .NET (`aspose-cells` NuGet wrapper).  
+- Aspose.Cells for Python via .NET (`aspose-cells-python` NuGet wrapper).  
 - Βασική εξοικείωση με τις έννοιες του Excel (cells, ranges, formatting).  
 
 Τα έχετε; Τέλεια—ας βουτήξουμε.

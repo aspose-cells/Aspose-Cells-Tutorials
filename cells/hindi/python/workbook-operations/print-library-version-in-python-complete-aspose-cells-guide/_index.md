@@ -42,7 +42,7 @@ url: /hi/python/workbook-operations/print-library-version-in-python-complete-asp
 
 - Python 3.8+ (नवीनतम स्थिर रिलीज़ की सिफारिश की जाती है)
 - एक वैध Aspose.Cells for Python via .NET लाइसेंस (या फ्री ट्रायल)
-- `aspose-cells` पैकेज को PyPI से इंस्टॉल करने के लिए इंटरनेट एक्सेस
+- `aspose-cells-python` पैकेज को PyPI से इंस्टॉल करने के लिए इंटरनेट एक्सेस
 - आपके पसंद का टेक्स्ट एडिटर या IDE (VS Code, PyCharm, आदि)
 
 यदि इनमें से कोई भी अपरिचित लग रहा है, तो घबराएँ नहीं—प्रत्येक पूर्वापेक्षा अगले चरण में समझाई गई है।
@@ -52,7 +52,7 @@ url: /hi/python/workbook-operations/print-library-version-in-python-complete-asp
 **import aspose.cells python** करने से पहले, लाइब्रेरी आपके वातावरण में मौजूद होनी चाहिए। एक टर्मिनल खोलें और चलाएँ:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Pro tip:** यदि आप वर्चुअल एनवायरनमेंट के अंदर काम कर रहे हैं (बहुत अनुशंसित), पहले इसे सक्रिय करें। यह आपके ग्लोबल site‑packages को साफ रखता है और बाद में संस्करण टकराव से बचाता है।
@@ -117,8 +117,8 @@ show_aspose_version("prod")
 
 | लक्षण | संभावित कारण | समाधान |
 |---------|--------------|-----|
-| `ModuleNotFoundError: No module named 'aspose'` | पैकेज इंस्टॉल नहीं है या गलत वर्चुअल एनवायरनमेंट | सक्रिय वातावरण में `pip install aspose-cells` को फिर से चलाएँ |
-| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | पुराने Aspose.Cells संस्करण का उपयोग | `pip install -U aspose-cells` के साथ अपग्रेड करें |
+| `ModuleNotFoundError: No module named 'aspose'` | पैकेज इंस्टॉल नहीं है या गलत वर्चुअल एनवायरनमेंट | सक्रिय वातावरण में `pip install aspose-cells-python` को फिर से चलाएँ |
+| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | पुराने Aspose.Cells संस्करण का उपयोग | `pip install -U aspose-cells-python` के साथ अपग्रेड करें |
 | Empty output (just “Aspose.Cells version: ”) | लाइसेंस फ़ाइल गायब या भ्रष्ट | एक वैध `Aspose.Total.lic` को निष्पादन डायरेक्टरी में रखें या लाइसेंस को प्रोग्रामेटिकली सेट करें |
 
 इन समस्याओं को जल्दी हल करने से बाद में रहस्यमयी रनटाइम फेल्योर से बचा जा सकता है।
@@ -142,7 +142,7 @@ jobs:
         with:
           python-version: '3.10'
       - name: Install Aspose.Cells
-        run: pip install aspose-cells
+        run: pip install aspose-cells-python
       - name: Print version
         run: |
           python -c "import aspose.cells as cells; print('Aspose.Cells version:', cells.VersionInfo.get_version())"

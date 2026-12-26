@@ -78,14 +78,14 @@ url: /ru/python/formatting/create-excel-workbook-python-full-guide-to-styling-co
 | Требование | Почему это важно |
 |------------|-------------------|
 | Python 3.8+ | Современный синтаксис и подсказки типов |
-| `aspose-cells` package | Основная библиотека для работы с книгой |
+| `aspose-cells-python` package | Основная библиотека для работы с книгой |
 | `aspose-pydrawing` (installed with Aspose.Cells) | Предоставляет класс `Color` |
 | Basic familiarity with Excel concepts (cells, ranges, formatting) | Делает процесс обучения более плавным |
 
 Установите библиотеку с помощью:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ## Шаг 1: Инициализация Workbook и Worksheet
@@ -279,7 +279,7 @@ def apply_custom_style(cell, font_name="Calibri", font_size=11, bold=False):
 |---------|-------------------|---------|
 | Ячейки остаются белыми, несмотря на `Color.light_sky_blue` | Стиль не был применён после установки `foreground_color` | Всегда вызывайте `cell.set_style(style)` после изменения объекта стиля. |
 | Условное правило никогда не срабатывает | `style.number` не установлен для ячеек даты, поэтому Excel воспринимает значение как строку | Установите `style.number = 30` (или любой формат даты) перед `cell.put_value(datetime…)`. |
-| Книга сохраняется как .xls, несмотря на `SaveFormat.XLSX` | Старая версия Aspose, которая по умолчанию использует устаревший формат | Обновите до последней версии пакета `aspose-cells`. |
+| Книга сохраняется как .xls, несмотря на `SaveFormat.XLSX` | Старая версия Aspose, которая по умолчанию использует устаревший формат | Обновите до последней версии пакета `aspose-cells-python`. |
 | Диапазон вроде `"A1"` вызывает ошибку индекса | Использование `cells.get("A1")` на листе, который ещё не инициализирован | Убедитесь, что лист существует (он создаётся сразу после `Workbook()`), или используйте `cells.get(row, col)` с нулевыми индексами. |
 
 ## Полный скрипт для копирования и вставки

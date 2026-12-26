@@ -40,7 +40,7 @@ url: /th/python/workbook-operations/print-library-version-in-python-complete-asp
 
 - Python 3.8+ (แนะนำให้ใช้เวอร์ชันเสถียรล่าสุด)
 - ใบอนุญาต Aspose.Cells for Python via .NET ที่ถูกต้อง (หรือทดลองฟรี)
-- การเชื่อมต่ออินเทอร์เน็ตเพื่อทำการติดตั้งแพคเกจ `aspose-cells` จาก PyPI
+- การเชื่อมต่ออินเทอร์เน็ตเพื่อทำการติดตั้งแพคเกจ `aspose-cells-python` จาก PyPI
 - โปรแกรมแก้ไขข้อความหรือ IDE ที่คุณชอบ (VS Code, PyCharm, ฯลฯ)
 
 หากสิ่งใดเหล่านี้ฟังดูแปลกใหม่ อย่าตื่นตระหนก—แต่ละข้อจำเป็นจะได้รับการอธิบายในขั้นตอนต่อไป
@@ -52,7 +52,7 @@ url: /th/python/workbook-operations/print-library-version-in-python-complete-asp
 ก่อนที่คุณจะ **import aspose.cells python** ไลบรารีต้องอยู่ในสภาพแวดล้อมของคุณ เปิดเทอร์มินัลและรัน:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Pro tip:** หากคุณทำงานภายใน virtual environment (แนะนำอย่างยิ่ง) ให้เปิดใช้งานมันก่อน คำสั่งนี้จะทำให้ site‑packages ระดับ global ของคุณสะอาดและหลีกเลี่ยงการชนกันของเวอร์ชันในภายหลัง
@@ -125,8 +125,8 @@ show_aspose_version("prod")
 
 | อาการ | สาเหตุที่เป็นไปได้ | วิธีแก้ |
 |---------|--------------|-----|
-| `ModuleNotFoundError: No module named 'aspose'` | แพคเกจไม่ได้ติดตั้งหรือ virtualenv ไม่ถูกต้อง | เรียกใช้ `pip install aspose-cells` อีกครั้งภายในสภาพแวดล้อมที่ใช้งานอยู่ |
-| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | ใช้เวอร์ชัน Aspose.Cells ที่ล้าสมัย | อัปเกรดด้วย `pip install -U aspose-cells` |
+| `ModuleNotFoundError: No module named 'aspose'` | แพคเกจไม่ได้ติดตั้งหรือ virtualenv ไม่ถูกต้อง | เรียกใช้ `pip install aspose-cells-python` อีกครั้งภายในสภาพแวดล้อมที่ใช้งานอยู่ |
+| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | ใช้เวอร์ชัน Aspose.Cells ที่ล้าสมัย | อัปเกรดด้วย `pip install -U aspose-cells-python` |
 | Empty output (just “Aspose.Cells version: ”) | ไฟล์ลิขสิทธิ์หายหรือเสียหาย | วางไฟล์ `Aspose.Total.lic` ที่ถูกต้องในไดเรกทอรีการทำงานหรือกำหนดลิขสิทธิ์โดยโปรแกรม |
 
 การจัดการกับปัญหาเหล่านี้ตั้งแต่เนิ่น ๆ จะช่วยคุณหลีกเลี่ยงความล้มเหลวของ runtime ที่ไม่คาดคิดในภายหลัง
@@ -152,7 +152,7 @@ jobs:
         with:
           python-version: '3.10'
       - name: Install Aspose.Cells
-        run: pip install aspose-cells
+        run: pip install aspose-cells-python
       - name: Print version
         run: |
           python -c "import aspose.cells as cells; print('Aspose.Cells version:', cells.VersionInfo.get_version())"

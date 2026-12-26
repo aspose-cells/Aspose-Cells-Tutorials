@@ -39,7 +39,7 @@ Jaký je přínos? Uvidíte kompletní, spustitelný úryvek, který **generates
 ## Co budete potřebovat
 
 * Python 3.8+ nainstalován (jakákoli recentní verze funguje)
-* Balíček `aspose-cells` (`pip install aspose-cells`) – je to most, který umožňuje Pythonu číst/zapisovat Excel soubory.
+* Balíček `aspose-cells-python` (`pip install aspose-cells-python`) – je to most, který umožňuje Pythonu číst/zapisovat Excel soubory.
 * Základní znalost Excelových vzorců – pokud jste někdy zadali `=SUM(A1:A5)`, jste připraveni.
 * IDE nebo textový editor – VS Code, PyCharm nebo i jednoduchý Notepad postačí.
 
@@ -57,7 +57,7 @@ workbook = cells.Workbook()
 worksheet = workbook.worksheets[0]
 ```
 
-*Proč je to důležité*: `aspose-cells` nám poskytuje plnohodnotný Excel engine bez spouštění samotného Excelu. Objekt `Workbook` je vaše pískoviště; vše, co přidáme, existuje jen v RAM, dokud se nerozhodneme jej uložit.
+*Proč je to důležité*: `aspose-cells-python` nám poskytuje plnohodnotný Excel engine bez spouštění samotného Excelu. Objekt `Workbook` je vaše pískoviště; vše, co přidáme, existuje jen v RAM, dokud se nerozhodneme jej uložit.
 
 ## Krok 2: Jak použít funkci SEQUENCE v Excelu
 

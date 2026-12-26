@@ -58,7 +58,7 @@ Vous vous êtes déjà demandé **how to write lambda** dans une formule Excel l
 ## Prérequis
 
 - Python 3.8 ou une version plus récente installé.
-- Le package `aspose-cells` (`pip install aspose-cells`).
+- Le package `aspose-cells-python` (`pip install aspose-cells-python`).
 - Une compréhension de base des listes et fonctions Python.
 - (Optionnel) Un IDE ou éditeur de texte avec lequel vous êtes à l'aise.
 

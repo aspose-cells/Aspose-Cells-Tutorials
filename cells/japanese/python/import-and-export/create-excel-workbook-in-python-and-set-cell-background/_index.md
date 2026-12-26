@@ -78,10 +78,10 @@ PythonでExcelブックを作成し、数行のコードだけで条件付き書
 * データが見やすいように列を自動調整する。  
 * ワークブックを任意のフォルダーに保存する。
 
-唯一の前提条件は、`aspose-cells` と `aspose-pydrawing` パッケージがインストールされた、動作する Python 3 環境です：
+唯一の前提条件は、`aspose-cells-python` と `aspose-pydrawing` パッケージがインストールされた、動作する Python 3 環境です：
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

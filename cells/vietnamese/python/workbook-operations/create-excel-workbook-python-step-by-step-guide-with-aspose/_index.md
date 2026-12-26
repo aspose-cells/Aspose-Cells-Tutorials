@@ -43,10 +43,10 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 - Python 3.8+ được cài đặt (phiên bản ổn định mới nhất là tốt nhất).
 - Giấy phép Aspose.Cells for Python via .NET đang hoạt động (hoặc một khóa dùng thử miễn phí).
-- `pip install aspose-cells` đã được thực thi trong môi trường ảo của bạn.
+- `pip install aspose-cells-python` đã được thực thi trong môi trường ảo của bạn.
 - Kiến thức cơ bản về cú pháp Python—không cần gì phức tạp, chỉ các vòng lặp và hàm thông thường.
 
-> **Pro tip:** Nếu bạn đang dùng Windows, chạy `python -m pip install aspose-cells` từ command prompt được nâng quyền sẽ tránh được các vấn đề về quyền truy cập.
+> **Pro tip:** Nếu bạn đang dùng Windows, chạy `python -m pip install aspose-cells-python` từ command prompt được nâng quyền sẽ tránh được các vấn đề về quyền truy cập.
 
 ## Step 1: Install and Import Aspose.Cells
 
@@ -54,7 +54,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 ```python
 # Install via pip (run once):
-# pip install aspose-cells
+# pip install aspose-cells-python
 
 import aspose.cells as cells
 ```

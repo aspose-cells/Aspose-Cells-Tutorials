@@ -53,7 +53,7 @@ Conditional formatting memungkinkan Anda menandai sel secara visual yang memenuh
 
 **Prasyarat**  
 * Python 3.8+  
-* Paket Python `aspose-cells` (`pip install aspose-cells`)  
+* Paket Python `aspose-cells-python` (`pip install aspose-cells-python`)  
 * Familiaritas dasar dengan modul `datetime` Python  
 
 ---

@@ -86,7 +86,7 @@ Tidak ada layanan eksternal, tidak ada sulap—hanya Python murni dan Aspose.Cel
 ## Prasyarat
 
 - Python 3.8+ terpasang.  
-- Paket `aspose-cells` (`pip install aspose-cells`).  
+- Paket `aspose-cells-python` (`pip install aspose-cells-python`).  
 - File Excel contoh (`large_data.xlsx`) dengan banyak baris dan kolom (A‑Z sudah cukup).  
 - Familiaritas dasar dengan Python dan konsep Excel.  
 

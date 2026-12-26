@@ -74,7 +74,7 @@ Ervaring met Aspose.Cells is niet vereist—alleen een werkende Python 3‑omg
 ## Vereisten
 
 - Python 3.8 of nieuwer geïnstalleerd.  
-- Pakketten `aspose-cells` en `aspose-pydrawing` geïnstalleerd via `pip install aspose-cells aspose-pydrawing`.  
+- Pakketten `aspose-cells-python` en `aspose-pydrawing` geïnstalleerd via `pip install aspose-cells-python aspose-pydrawing`.  
 - Basiskennis van Python‑syntaxis en Excel‑concepten (werkboeken, werkbladen, cellen).  
 
 > **Pro tip:** Als je het script in een virtuele omgeving uitvoert, vermijd je versieconflicten met andere projecten.

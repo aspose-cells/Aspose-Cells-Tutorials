@@ -41,7 +41,7 @@ Dans ce tutoriel, nous allons passer en revue exactement cela : nous allons **
 ## Prérequis
 
 - Python 3.8+ installé  
-- paquet `aspose-cells` (`pip install aspose-cells`)  
+- paquet `aspose-cells-python` (`pip install aspose-cells-python`)  
 - Familiarité de base avec les boucles Python (rien de compliqué)  
 
 Si vous avez tout cela, vous êtes prêt à démarrer.

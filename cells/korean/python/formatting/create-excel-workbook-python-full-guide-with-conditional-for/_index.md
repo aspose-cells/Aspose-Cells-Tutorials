@@ -56,7 +56,7 @@ No external Excel installation is required—Aspose.Cells handles everything in 
 ## 사전 요구 사항
 
 - Python 3.8+이 설치되어 있어야 합니다.  
-- `aspose-cells` 패키지 (`pip install aspose-cells`).  
+- `aspose-cells-python` 패키지 (`pip install aspose-cells-python`).  
 - Python 함수와 datetime 객체에 대한 기본적인 이해.  
 
 Aspose.Cells를 처음 사용한다면, Excel 자체 객체 모델을 모방한 강력한 순수 Python API라고 생각하면 됩니다. Office 제품군을 사용할 수 없는 서버 측 생성에 최적입니다.

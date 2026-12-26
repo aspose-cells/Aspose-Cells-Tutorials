@@ -41,7 +41,7 @@ Neste tutorial vamos percorrer exatamente isso: vamos **criar uma pasta de traba
 ## Pré‑requisitos
 
 - Python 3.8+ instalado  
-- Pacote `aspose-cells` (`pip install aspose-cells`)  
+- Pacote `aspose-cells-python` (`pip install aspose-cells-python`)  
 - Familiaridade básica com loops em Python (nada sofisticado)  
 
 Se você tem isso, está pronto para começar.

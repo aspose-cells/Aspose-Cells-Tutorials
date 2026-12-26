@@ -46,7 +46,7 @@ Formatação condicional é uma maneira poderosa de chamar a atenção para dado
 ## Pré-requisitos
 
 * Python 3.9+ instalado
-* pacote `aspose-cells` (instale com `pip install aspose-cells`)
+* pacote `aspose-cells-python` (instale com `pip install aspose-cells-python`)
 * Familiaridade básica com a sintaxe Python
 * Permissão de escrita no diretório onde a pasta de trabalho será salva
 

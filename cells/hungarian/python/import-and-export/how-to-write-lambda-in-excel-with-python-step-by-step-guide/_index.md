@@ -59,7 +59,7 @@ A útmutató végére lesz egy friss munkafüzeted, egy BYROW képlet, amely egy
 ## Előfeltételek
 
 - Python 3.8 vagy újabb telepítve.
-- `aspose-cells` csomag (`pip install aspose-cells`).
+- `aspose-cells-python` csomag (`pip install aspose-cells-python`).
 - Alapvető ismeretek a Python listákról és függvényekről.
 - (Opcionális) Egy IDE vagy szövegszerkesztő, amivel kényelmesen dolgozol.
 

@@ -42,10 +42,10 @@ In questa guida percorreremo un esempio pratico che non solo mostra **how to cal
 
 - Python 3.8+ installato (l'ultima versione stabile è la migliore).
 - Una licenza attiva di Aspose.Cells per Python via .NET (o una chiave di valutazione gratuita).
-- `pip install aspose-cells` eseguito nel tuo ambiente virtuale.
+- `pip install aspose-cells-python` eseguito nel tuo ambiente virtuale.
 - Una comprensione di base della sintassi Python—nulla di complicato, solo i soliti cicli e funzioni.
 
-> **Suggerimento:** Se sei su Windows, eseguire `python -m pip install aspose-cells` da un prompt dei comandi elevato evita problemi di permessi.
+> **Suggerimento:** Se sei su Windows, eseguire `python -m pip install aspose-cells-python` da un prompt dei comandi elevato evita problemi di permessi.
 
 ## Passo 1: Installare e importare Aspose.Cells
 
@@ -53,7 +53,7 @@ Prima di tutto—ottieni la libreria nel tuo progetto e importala. Questo passo 
 
 ```python
 # Install via pip (run once):
-# pip install aspose-cells
+# pip install aspose-cells-python
 
 import aspose.cells as cells
 ```

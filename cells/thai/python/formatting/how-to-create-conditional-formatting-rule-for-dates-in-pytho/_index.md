@@ -49,14 +49,14 @@ url: /th/python/formatting/how-to-create-conditional-formatting-rule-for-dates-i
 * ใช้ **auto fit column** เพื่อทำให้เนื้อหาอ่านง่าย
 * บันทึก workbook และตรวจสอบเซลล์ที่ถูกไฮไลต์
 
-ข้อกำหนดเบื้องต้นเดียวคือสภาพแวดล้อม Python ที่ทำงานได้พร้อมกับแพคเกจ `aspose-cells` ที่ติดตั้งแล้ว.
+ข้อกำหนดเบื้องต้นเดียวคือสภาพแวดล้อม Python ที่ทำงานได้พร้อมกับแพคเกจ `aspose-cells-python` ที่ติดตั้งแล้ว.
 
 ## ข้อกำหนดเบื้องต้น
 
 | ข้อกำหนด | รายละเอียด |
 |-------------|---------|
 | Python | 3.8+ |
-| Aspose.Cells for Python via Java | `pip install aspose-cells` |
+| Aspose.Cells for Python via .NET | `pip install aspose-cells-python` |
 | ความรู้พื้นฐานเกี่ยวกับแนวคิดของ Excel | worksheets, cells, formatting |
 | ทางเลือก: IDE (VS Code, PyCharm, ฯลฯ) | any editor that can run Python scripts |
 

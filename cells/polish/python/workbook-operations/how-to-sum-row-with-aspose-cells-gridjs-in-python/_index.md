@@ -86,7 +86,7 @@ Bez zewnętrznych usług, bez magii — tylko czysty Python i Aspose.Cells.
 ## Wymagania wstępne
 
 - Zainstalowany Python 3.8+.  
-- Pakiet `aspose-cells` (`pip install aspose-cells`).  
+- Pakiet `aspose-cells-python` (`pip install aspose-cells-python`).  
 - Przykładowy plik Excel (`large_data.xlsx`) z wieloma wierszami i kolumnami (A‑Z wystarczy).  
 - Podstawowa znajomość Pythona i koncepcji Excela.  
 

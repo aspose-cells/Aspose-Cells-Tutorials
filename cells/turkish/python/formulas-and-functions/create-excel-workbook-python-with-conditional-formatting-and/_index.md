@@ -78,7 +78,7 @@ Aspose.Cells ile ilgili önceden bir deneyime gerek yok—sadece çalışan bir 
 ## Önkoşullar
 
 - Python 3.8 veya daha yeni bir sürüm yüklü.  
-- `aspose-cells` ve `aspose-pydrawing` paketleri `pip install aspose-cells aspose-pydrawing` ile kurulu.  
+- `aspose-cells-python` ve `aspose-pydrawing` paketleri `pip install aspose-cells-python aspose-pydrawing` ile kurulu.  
 - Python sözdizimi ve Excel kavramları (çalışma kitapları, çalışma sayfaları, hücreler) hakkında temel bilgi.  
 
 > **Pro ipucu:** Betiği bir sanal ortamda çalıştırırsanız, diğer projelerle sürüm çakışmalarını önlersiniz.

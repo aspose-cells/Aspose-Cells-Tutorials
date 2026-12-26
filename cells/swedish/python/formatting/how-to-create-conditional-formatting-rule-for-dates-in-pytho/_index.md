@@ -51,14 +51,14 @@ I den här handledningen kommer vi att gå igenom **conditional formatting by da
 * Applicera **auto fit column** för att göra innehållet läsbart.
 * Spara arbetsboken och verifiera de markerade cellerna.
 
-Det enda förutsättningen är en fungerande Python‑miljö med paketet `aspose-cells` installerat.
+Det enda förutsättningen är en fungerande Python‑miljö med paketet `aspose-cells-python` installerat.
 
 ## Förutsättningar
 
 | Krav | Detaljer |
 |------|----------|
 | Python | 3.8+ |
-| Aspose.Cells for Python via Java | `pip install aspose-cells` |
+| Aspose.Cells for Python via .NET | `pip install aspose-cells-python` |
 | Grundläggande kunskap om Excel‑koncept | worksheets, cells, formatting |
 | Valfritt: IDE (VS Code, PyCharm, etc.) | any editor that can run Python scripts |
 

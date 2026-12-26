@@ -40,7 +40,7 @@ V tomto tutoriálu projdeme přesně to: **vytvoříme Excel sešit python** pom
 ## Požadavky
 
 - Python 3.8+ nainstalovaný  
-- balíček `aspose-cells` (`pip install aspose-cells`)  
+- balíček `aspose-cells-python` (`pip install aspose-cells-python`)  
 - Základní znalost smyček v Pythonu (nic složitého)  
 
 Pokud máte vše výše, můžete začít.

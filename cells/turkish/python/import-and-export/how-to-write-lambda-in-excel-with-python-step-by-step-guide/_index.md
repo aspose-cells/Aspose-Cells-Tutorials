@@ -60,7 +60,7 @@ Bu rehberin sonunda yeni bir çalışma kitabınız, bir lambda kullanan BYROW f
 İlerlemeye başlamadan önce şunların yüklü olduğundan emin olun:
 
 - Python 3.8 veya daha yeni bir sürüm.
-- `aspose-cells` paketi (`pip install aspose-cells`).
+- `aspose-cells-python` paketi (`pip install aspose-cells-python`).
 - Python listeleri ve fonksiyonları hakkında temel bir anlayış.
 - (Opsiyonel) Kullanımına alışkın olduğunuz bir IDE veya metin editörü.
 

@@ -42,7 +42,7 @@ url: /el/python/workbook-operations/print-library-version-in-python-complete-asp
 
 - Python 3.8+ (συνιστάται η τελευταία σταθερή έκδοση)
 - Έγκυρη άδεια Aspose.Cells for Python via .NET (ή η δωρεάν δοκιμή)
-- Πρόσβαση στο Internet για την εγκατάσταση του πακέτου `aspose-cells` από το PyPI
+- Πρόσβαση στο Internet για την εγκατάσταση του πακέτου `aspose-cells-python` από το PyPI
 - Ένας επεξεργαστής κειμένου ή IDE της επιλογής σας (VS Code, PyCharm, κ.λπ.)
 
 Αν κάποιο από αυτά σας φαίνεται άγνωστο, μην πανικοβληθείτε—κάθε προαπαιτούμενο εξηγείται στο επόμενο βήμα.
@@ -54,7 +54,7 @@ url: /el/python/workbook-operations/print-library-version-in-python-complete-asp
 Before you can **import aspose.cells python**, the library must be present in your environment. Open a terminal and run:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Pro tip:** If you work inside a virtual environment (highly recommended), activate it first. This keeps your global site‑packages clean and avoids version clashes later on.
@@ -127,8 +127,8 @@ If any environment reports a different number, you’ve instantly spotted a vers
 
 | Symptom | Likely Cause | Fix |
 |---------|--------------|-----|
-| `ModuleNotFoundError: No module named 'aspose'` | Package not installed or wrong virtualenv | Re‑run `pip install aspose-cells` inside the active environment |
-| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Using an outdated Aspose.Cells version | Upgrade with `pip install -U aspose-cells` |
+| `ModuleNotFoundError: No module named 'aspose'` | Package not installed or wrong virtualenv | Re‑run `pip install aspose-cells-python` inside the active environment |
+| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Using an outdated Aspose.Cells version | Upgrade with `pip install -U aspose-cells-python` |
 | Empty output (just “Aspose.Cells version: ”) | License file missing or corrupted | Place a valid `Aspose.Total.lic` in the execution directory or set the license programmatically |
 
 Addressing these issues early saves you from mysterious runtime failures later on.
@@ -154,7 +154,7 @@ jobs:
         with:
           python-version: '3.10'
       - name: Install Aspose.Cells
-        run: pip install aspose-cells
+        run: pip install aspose-cells-python
       - name: Print version
         run: |
           python -c "import aspose.cells as cells; print('Aspose.Cells version:', cells.VersionInfo.get_version())"

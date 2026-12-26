@@ -42,10 +42,10 @@ Dalam panduan ini kami akan membahas contoh langsung yang tidak hanya menunjukka
 
 - Python 3.8+ terinstal (rilis stabil terbaru lebih disarankan).
 - Lisensi Aspose.Cells untuk Python via .NET yang aktif (atau kunci evaluasi gratis).
-- `pip install aspose-cells` dijalankan di lingkungan virtual Anda.
+- `pip install aspose-cells-python` dijalankan di lingkungan virtual Anda.
 - Pemahaman dasar tentang sintaks Python—tidak rumit, hanya loop dan fungsi biasa.
 
-> **Pro tip:** Jika Anda menggunakan Windows, menjalankan `python -m pip install aspose-cells` dari command prompt yang dijalankan sebagai administrator menghindari masalah izin.
+> **Pro tip:** Jika Anda menggunakan Windows, menjalankan `python -m pip install aspose-cells-python` dari command prompt yang dijalankan sebagai administrator menghindari masalah izin.
 
 ## Langkah 1: Instal dan Impor Aspose.Cells
 
@@ -53,7 +53,7 @@ Hal pertama yang harus dilakukan—dapatkan pustaka ke dalam proyek Anda dan imp
 
 ```python
 # Install via pip (run once):
-# pip install aspose-cells
+# pip install aspose-cells-python
 
 import aspose.cells as cells
 ```

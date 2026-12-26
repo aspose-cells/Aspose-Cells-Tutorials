@@ -41,7 +41,7 @@ Lợi ích là gì? Bạn sẽ thấy một đoạn mã đầy đủ, có thể 
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 * Python 3.8+ đã được cài đặt (bất kỳ phiên bản gần đây nào cũng được)
-* Gói `aspose-cells` (`pip install aspose-cells`) – đây là cầu nối cho phép Python đọc/ghi file Excel.
+* Gói `aspose-cells-python` (`pip install aspose-cells-python`) – đây là cầu nối cho phép Python đọc/ghi file Excel.
 * Kiến thức cơ bản về công thức Excel—nếu bạn đã từng gõ `=SUM(A1:A5)` thì đã sẵn sàng.
 * Một IDE hoặc trình soạn thảo văn bản—VS Code, PyCharm, hoặc thậm chí Notepad đơn giản cũng đủ.
 
@@ -59,7 +59,7 @@ workbook = cells.Workbook()
 worksheet = workbook.worksheets[0]
 ```
 
-*Lý do quan trọng*: `aspose-cells` cung cấp một engine Excel đầy đủ tính năng mà không cần khởi chạy Excel. Đối tượng `Workbook` là môi trường sandbox của bạn; mọi thứ chúng ta thêm vào chỉ tồn tại trong RAM cho đến khi chúng ta quyết định lưu lại.
+*Lý do quan trọng*: `aspose-cells-python` cung cấp một engine Excel đầy đủ tính năng mà không cần khởi chạy Excel. Đối tượng `Workbook` là môi trường sandbox của bạn; mọi thứ chúng ta thêm vào chỉ tồn tại trong RAM cho đến khi chúng ta quyết định lưu lại.
 
 ## Bước 2: Cách sử dụng hàm SEQUENCE trong Excel
 

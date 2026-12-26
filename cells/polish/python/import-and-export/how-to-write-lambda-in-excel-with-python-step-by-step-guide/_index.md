@@ -60,7 +60,7 @@ Pod koniec tego przewodnika będziesz mieć nowy skoroszyt, formułę BYROW wyko
 Zanim zaczniemy, upewnij się, że masz:
 
 - Python 3.8 lub nowszy zainstalowany.
-- Pakiet `aspose-cells` (`pip install aspose-cells`).
+- Pakiet `aspose-cells-python` (`pip install aspose-cells-python`).
 - Podstawową znajomość list i funkcji w Pythonie.
 - (Opcjonalnie) IDE lub edytor tekstu, w którym czujesz się komfortowo.
 

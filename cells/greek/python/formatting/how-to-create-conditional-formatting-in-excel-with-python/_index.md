@@ -52,7 +52,7 @@ url: /el/python/formatting/how-to-create-conditional-formatting-in-excel-with-py
 
 **Απαιτούμενα**  
 * Python 3.8+  
-* `aspose-cells` Python package (`pip install aspose-cells`)  
+* `aspose-cells-python` Python package (`pip install aspose-cells-python`)  
 * Βασική εξοικείωση με το `datetime` module της Python  
 
 ---

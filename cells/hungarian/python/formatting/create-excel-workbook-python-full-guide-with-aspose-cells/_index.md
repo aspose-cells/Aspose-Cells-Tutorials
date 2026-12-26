@@ -51,7 +51,7 @@ Ebben az útmutatóban egy teljes, futtatható példán keresztül vezetünk vé
 ## Amire szükséged lesz
 
 - **Python 3.8+** (a kód bármely friss verzión fut)  
-- **Aspose.Cells for Python via .NET** – telepítés: `pip install aspose-cells`  
+- **Aspose.Cells for Python via .NET** – telepítés: `pip install aspose-cells-python`  
 - Egy mappa, ahová írhatsz (ezt `YOUR_DIRECTORY`-nek hívjuk)  
 - Alapvető ismeretek a Python függvényekről és objektumokról (mély Excel tudás nem szükséges)
 

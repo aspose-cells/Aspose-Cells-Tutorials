@@ -43,7 +43,7 @@ url: /ar/python/formatting/create-excel-workbook-in-python-using-conditional-for
 ## المتطلبات المسبقة
 
 - Python 3.8+ مثبت  
-- حزمة `aspose-cells` (`pip install aspose-cells`)  
+- حزمة `aspose-cells-python` (`pip install aspose-cells-python`)  
 - إلمام أساسي بدوال Python ووحدة datetime  
 
 لا توجد مكتبات إضافية مطلوبة؛ Aspose.Cells يتعامل مع جميع عمليات Excel.

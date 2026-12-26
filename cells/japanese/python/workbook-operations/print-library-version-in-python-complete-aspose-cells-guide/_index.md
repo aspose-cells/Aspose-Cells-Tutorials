@@ -36,7 +36,7 @@ url: /ja/python/workbook-operations/print-library-version-in-python-complete-asp
 
 - Python 3.8+（最新の安定版を推奨）
 - 有効な Aspose.Cells for Python via .NET ライセンス（または無料トライアル）
-- PyPI から `aspose-cells` パッケージをインストールするためのインターネット接続
+- PyPI から `aspose-cells-python` パッケージをインストールするためのインターネット接続
 - お好みのテキストエディタまたは IDE（VS Code、PyCharm など）
 
 これらのいずれかに心当たりがなくてもパニックになる必要はありません—各前提条件は次のステップで説明します。
@@ -46,7 +46,7 @@ url: /ja/python/workbook-operations/print-library-version-in-python-complete-asp
 **import aspose.cells python** を実行できるようにするには、まずライブラリを環境にインストールする必要があります。ターミナルを開いて次のコマンドを実行してください。
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Pro tip:** 仮想環境内で作業する場合（強く推奨）、まずそれをアクティブにしてください。これによりグローバルの site‑packages がクリーンに保たれ、後でのバージョン衝突を防げます。
@@ -111,8 +111,8 @@ show_aspose_version("prod")
 
 | 症状 | 考えられる原因 | 対処法 |
 |---------|--------------|-----|
-| `ModuleNotFoundError: No module named 'aspose'` | パッケージがインストールされていない、または仮想環境が間違っている | アクティブな環境で `pip install aspose-cells` を再実行 |
-| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | 古い Aspose.Cells バージョンを使用している | `pip install -U aspose-cells` でアップグレード |
+| `ModuleNotFoundError: No module named 'aspose'` | パッケージがインストールされていない、または仮想環境が間違っている | アクティブな環境で `pip install aspose-cells-python` を再実行 |
+| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | 古い Aspose.Cells バージョンを使用している | `pip install -U aspose-cells-python` でアップグレード |
 | Empty output (just “Aspose.Cells version: ”) | ライセンスファイルが欠如または破損している | 実行ディレクトリに有効な `Aspose.Total.lic` を配置するか、プログラムでライセンスを設定 |
 
 これらの問題に早期に対処することで、後々の不明瞭なランタイムエラーを防げます。
@@ -136,7 +136,7 @@ jobs:
         with:
           python-version: '3.10'
       - name: Install Aspose.Cells
-        run: pip install aspose-cells
+        run: pip install aspose-cells-python
       - name: Print version
         run: |
           python -c "import aspose.cells as cells; print('Aspose.Cells version:', cells.VersionInfo.get_version())"

@@ -44,10 +44,10 @@ Bu rehberde, sadece **how to calculate formulas** göstermekle kalmayıp **how t
 
 - Python 3.8+ (en son kararlı sürüm tercih edilir).
 - Aspose.Cells for Python via .NET lisansı (veya ücretsiz değerlendirme anahtarı).
-- Sanal ortamınızda `pip install aspose-cells` komutunu çalıştırın.
+- Sanal ortamınızda `pip install aspose-cells-python` komutunu çalıştırın.
 - Python sözdizimi hakkında temel bir anlayış – döngüler ve fonksiyonlar gibi temel kavramlar yeterli.
 
-> **Pro tip:** Windows kullanıyorsanız, yükseltilmiş bir komut istemcisinden `python -m pip install aspose-cells` çalıştırmak izin sorunlarını önler.
+> **Pro tip:** Windows kullanıyorsanız, yükseltilmiş bir komut istemcisinden `python -m pip install aspose-cells-python` çalıştırmak izin sorunlarını önler.
 
 ## Step 1: Install and Import Aspose.Cells
 
@@ -55,7 +55,7 @@ Bu rehberde, sadece **how to calculate formulas** göstermekle kalmayıp **how t
 
 ```python
 # Install via pip (run once):
-# pip install aspose-cells
+# pip install aspose-cells-python
 
 import aspose.cells as cells
 ```

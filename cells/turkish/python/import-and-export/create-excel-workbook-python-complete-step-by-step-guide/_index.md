@@ -86,7 +86,7 @@ Harici araçlar yok, manuel kopyala‑yapıştır yok—sadece saf Python.
 ## Önkoşullar
 
 - Python 3.8+ yüklü.
-- `aspose-cells` paketi (`pip install aspose-cells`).
+- `aspose-cells-python` paketi (`pip install aspose-cells-python`).
 - Bir metin editörü veya IDE (VS Code, PyCharm vb.).
 - Excel formüllerine temel aşinalık (isteğe bağlı ancak faydalı).
 

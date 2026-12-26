@@ -42,10 +42,10 @@ url: /ja/python/workbook-operations/create-excel-workbook-python-step-by-step-gu
 
 - Python 3.8 以上がインストールされていること（最新の安定版が望ましい）。
 - Aspose.Cells for Python via .NET の有効なライセンス（または無料評価キー）。
-- 仮想環境で `pip install aspose-cells` を実行済み。
+- 仮想環境で `pip install aspose-cells-python` を実行済み。
 - Python の基本構文が理解できていること——特別な知識は不要です。通常のループや関数が書ければ OK です。
 
-> **プロのコツ:** Windows 環境であれば、管理者権限でコマンドプロンプトを開き `python -m pip install aspose-cells` を実行すると、権限に関するトラブルを回避できます。
+> **プロのコツ:** Windows 環境であれば、管理者権限でコマンドプロンプトを開き `python -m pip install aspose-cells-python` を実行すると、権限に関するトラブルを回避できます。
 
 ## 手順 1: Aspose.Cells のインストールとインポート
 
@@ -53,7 +53,7 @@ url: /ja/python/workbook-operations/create-excel-workbook-python-step-by-step-gu
 
 ```python
 # Install via pip (run once):
-# pip install aspose-cells
+# pip install aspose-cells-python
 
 import aspose.cells as cells
 ```

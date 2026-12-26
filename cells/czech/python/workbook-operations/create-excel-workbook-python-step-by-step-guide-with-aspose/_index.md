@@ -42,10 +42,10 @@ V tomto průvodci projdeme praktickým příkladem, který nejen ukazuje **how t
 
 - Python 3.8+ nainstalovaný (nejnovější stabilní verze je nejlepší).
 - Aktivní licence Aspose.Cells for Python via .NET (nebo bezplatný evaluační klíč).
-- `pip install aspose-cells` spuštěný ve vašem virtuálním prostředí.
+- `pip install aspose-cells-python` spuštěný ve vašem virtuálním prostředí.
 - Základní znalost syntaxe Pythonu — nic složitého, jen běžné smyčky a funkce.
 
-> **Pro tip:** Pokud používáte Windows, spuštění `python -m pip install aspose-cells` z administrátorského příkazového řádku vám ušetří problémy s oprávněními.
+> **Pro tip:** Pokud používáte Windows, spuštění `python -m pip install aspose-cells-python` z administrátorského příkazového řádku vám ušetří problémy s oprávněními.
 
 ## Krok 1: Instalace a import Aspose.Cells
 
@@ -53,7 +53,7 @@ Nejprve si přidejte knihovnu do projektu a importujte ji. Tento krok je základ
 
 ```python
 # Install via pip (run once):
-# pip install aspose-cells
+# pip install aspose-cells-python
 
 import aspose.cells as cells
 ```

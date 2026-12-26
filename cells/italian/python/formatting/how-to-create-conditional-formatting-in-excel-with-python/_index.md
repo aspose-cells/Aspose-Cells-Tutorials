@@ -52,7 +52,7 @@ La formattazione condizionale ti consente di evidenziare visivamente le celle ch
 
 **Prerequisiti**  
 * Python 3.8+  
-* `aspose-cells` Python package (`pip install aspose-cells`)  
+* `aspose-cells-python` Python package (`pip install aspose-cells-python`)  
 * Familiarità di base con il modulo `datetime` di Python  
 
 ---

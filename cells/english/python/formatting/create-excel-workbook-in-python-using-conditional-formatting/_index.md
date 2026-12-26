@@ -43,7 +43,7 @@ Working with Excel files programmatically often means repeating the same formatt
 ## Prerequisites
 
 - Python 3.8+ installed  
-- `aspose-cells` package (`pip install aspose-cells`)  
+- `aspose-cells-python` package (`pip install aspose-cells-python`)  
 - Basic familiarity with Python functions and the datetime module  
 
 No additional libraries are required; Aspose.Cells handles all Excel operations.

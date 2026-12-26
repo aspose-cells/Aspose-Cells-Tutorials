@@ -55,7 +55,7 @@ Không cần cài đặt Excel bên ngoài — Aspose.Cells xử lý mọi thứ
 ## Yêu Cầu Trước
 
 - Python 3.8+ đã được cài đặt.  
-- `aspose-cells` package (`pip install aspose-cells`).  
+- `aspose-cells-python` package (`pip install aspose-cells-python`).  
 - Kiến thức cơ bản về hàm Python và các đối tượng datetime.  
 
 Nếu bạn chưa từng dùng Aspose.Cells, hãy nghĩ nó như một API mạnh mẽ, thuần Python mô phỏng mô hình đối tượng của Excel. Nó hoàn hảo cho việc tạo file phía máy chủ khi bộ Office không có sẵn.

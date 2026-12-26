@@ -48,7 +48,7 @@ Pythonで作業しながらExcelファイルに**条件付き書式を作成**�
 
 **Prerequisites**  
 * Python 3.8以上  
-* `aspose-cells` Python パッケージ (`pip install aspose-cells`)  
+* `aspose-cells-python` Python パッケージ (`pip install aspose-cells-python`)  
 * Python の `datetime` モジュールに関する基本的な知識  
 
 ---

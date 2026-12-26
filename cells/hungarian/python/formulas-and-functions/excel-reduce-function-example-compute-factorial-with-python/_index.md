@@ -43,7 +43,7 @@ Mi a nyereség? Látni fogsz egy teljes, futtatható kódrészletet, amely **gen
 Before we dive, make sure you have:
 
 * Python 3.8+ telepítve (bármely friss verzió működik)
-* A `aspose-cells` csomag (`pip install aspose-cells`) – ez a híd, amely lehetővé teszi a Python számára az Excel fájlok olvasását/írását.
+* A `aspose-cells-python` csomag (`pip install aspose-cells-python`) – ez a híd, amely lehetővé teszi a Python számára az Excel fájlok olvasását/írását.
 * Alapvető ismeretek az Excel képletekről – ha már írtál `=SUM(A1:A5)`-öt, akkor készen állsz.
 * IDE vagy szövegszerkesztő – VS Code, PyCharm, vagy akár egy egyszerű Notepad is megfelel.
 
@@ -61,7 +61,7 @@ workbook = cells.Workbook()
 worksheet = workbook.worksheets[0]
 ```
 
-*Miért fontos*: `aspose-cells` egy teljes funkcionalitású Excel motorral lát el, anélkül, hogy elindítaná az Excelt. A `Workbook` objektum a homokozód; minden, amit hozzáadunk, csak a RAM-ban él, amíg el nem döntöd, hogy mented.
+*Miért fontos*: `aspose-cells-python` egy teljes funkcionalitású Excel motorral lát el, anélkül, hogy elindítaná az Excelt. A `Workbook` objektum a homokozód; minden, amit hozzáadunk, csak a RAM-ban él, amíg el nem döntöd, hogy mented.
 
 ## 2. lépés: A SEQUENCE függvény használata Excelben
 

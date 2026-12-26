@@ -45,7 +45,7 @@ Podmíněné formátování je výkonný způsob, jak upoutat pozornost na data,
 ## Požadavky
 
 * Nainstalovaný Python 3.9+
-* Balíček `aspose-cells` (nainstalujte pomocí `pip install aspose-cells`)
+* Balíček `aspose-cells-python` (nainstalujte pomocí `pip install aspose-cells-python`)
 * Základní znalost syntaxe Pythonu
 * Oprávnění k zápisu do adresáře, kde bude sešit uložen
 

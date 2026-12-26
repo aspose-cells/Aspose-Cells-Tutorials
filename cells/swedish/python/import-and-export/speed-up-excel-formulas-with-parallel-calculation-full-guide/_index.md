@@ -77,14 +77,14 @@ Inga externa verktyg, inga kryptiska hack – bara ren Aspose.Cells‑kod som du
 | Krav | Varför det är viktigt |
 |------|-----------------------|
 | Python 3.8+ | Exemplet använder Python‑API:t för Aspose.Cells. |
-| `aspose-cells`‑paketet | Tillhandahåller `cells`‑namnutrymmet som används nedan. |
+| `aspose-cells-python`‑paketet | Tillhandahåller `cells`‑namnutrymmet som används nedan. |
 | En fler‑kärnig CPU (4 kärnor+ rekommenderas) | Parallell beräkning visar sin styrka när det finns kärnor att dela arbetet på. |
 | En stor `.xlsx`‑fil (t.ex. > 10 MB) | Små filer blir färdiga på ett ögonblick ändå, så du märker inte någon förbättring. |
 
 Installera biblioteket om du inte redan gjort det:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---

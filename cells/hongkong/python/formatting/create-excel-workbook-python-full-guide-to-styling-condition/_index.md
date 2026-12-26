@@ -73,14 +73,14 @@ url: /zh-hant/python/formatting/create-excel-workbook-python-full-guide-to-styli
 | 需求 | 為何重要 |
 |------|----------|
 | Python 3.8+ | 現代語法與型別提示 |
-| `aspose-cells` 套件 | 工作簿操作的核心函式庫 |
+| `aspose-cells-python` 套件 | 工作簿操作的核心函式庫 |
 | `aspose-pydrawing`（隨 Aspose.Cells 安裝） | 提供 `Color` 類別 |
 | 基本了解 Excel 概念（儲存格、範圍、格式化） | 讓教學流程更順暢 |
 
 使用以下指令安裝函式庫：
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -284,7 +284,7 @@ def apply_custom_style(cell, font_name="Calibri", font_size=11, bold=False):
 |------|----------|----------|
 | 儲存格仍保持白色，即使使用 `Color.light_sky_blue` | 設定 `foreground_color` 後未套用樣式 | 在修改樣式物件後，務必呼叫 `cell.set_style(style)`。 |
 | 條件規則永不觸發 | 日期儲存格未設定 `style.number`，導致 Excel 將值視為字串 | 在 `cell.put_value(datetime…)` 之前，設定 `style.number = 30`（或任何日期格式）。 |
-| 工作簿仍以 .xls 儲存，即使使用 `SaveFormat.XLSX` | Aspose 版本過舊，預設為舊版格式 | 升級至最新的 `aspose-cells` 套件。 |
+| 工作簿仍以 .xls 儲存，即使使用 `SaveFormat.XLSX` | Aspose 版本過舊，預設為舊版格式 | 升級至最新的 `aspose-cells-python` 套件。 |
 | 像 `"A1"` 這樣的範圍拋出索引錯誤 | 在尚未初始化的工作表上使用 `cells.get("A1")` | 確認工作表已存在（在 `Workbook()` 後即已建立），或使用零基索引的 `cells.get(row, col)`。 |
 
 ---

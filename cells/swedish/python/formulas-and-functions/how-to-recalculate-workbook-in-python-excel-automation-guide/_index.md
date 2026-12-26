@@ -63,13 +63,13 @@ Den goda nyheten? Med ett par kodrader kan du starta beräkningsmotorn, automati
 ## Vad du behöver
 
 - Python 3.9+ installerat (den senaste stabila versionen är bäst)
-- `aspose-cells`‑paketet för Python (eller vilket bibliotek som helst som stödjer `CalculateFormula`; exemplet använder Aspose.Cells eftersom dess API speglar koden du postade)
+- `aspose-cells-python`‑paketet för Python (eller vilket bibliotek som helst som stödjer `CalculateFormula`; exemplet använder Aspose.Cells eftersom dess API speglar koden du postade)
 - En viss förtrogenhet med Excel‑formler — särskilt LAMBDA och MAP
 
 Du kan installera biblioteket med:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 Om du föredrar `openpyxl` eller `xlwings` förblir koncepten desamma; du kommer bara att anropa den lämpliga beräkningsmetoden.

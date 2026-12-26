@@ -86,7 +86,7 @@ Tanpa alat eksternal, tanpa menyalin‑tempel manual—hanya Python murni.
 ## Prasyarat
 
 - Python 3.8+ terpasang.
-- Paket `aspose-cells` (`pip install aspose-cells`).
+- Paket `aspose-cells-python` (`pip install aspose-cells-python`).
 - Editor teks atau IDE (VS Code, PyCharm, dll.).
 - Familiaritas dasar dengan formula Excel (opsional tetapi membantu).
 

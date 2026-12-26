@@ -60,13 +60,13 @@ Praca z datami w arkuszach kalkulacyjnych jest powszechnym wymogiem przy raporto
 ## Wymagania wstępne
 
 * Python 3.8+ zainstalowany  
-* `aspose-cells` pakiet Python (komercyjna biblioteka użyta w przykładzie)  
+* `aspose-cells-python` pakiet Python (komercyjna biblioteka użyta w przykładzie)  
 * Podstawowa znajomość funkcji Pythona i kodu obiektowo‑zorientowanego  
 
 Możesz zainstalować pakiet Aspose.Cells przy użyciu pip:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Uwaga:** Aspose.Cells oferuje darmowy tryb ewaluacji, który działa bez licencji w celach testowych.

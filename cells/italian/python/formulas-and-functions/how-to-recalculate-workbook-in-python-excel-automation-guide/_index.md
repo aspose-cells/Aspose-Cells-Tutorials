@@ -65,13 +65,13 @@ La buona notizia? Con un paio di righe di codice puoi avviare il motore di calco
 ## Cosa ti serve
 
 - Python 3.9+ installato (la versione stabile più recente è consigliata)
-- Il pacchetto Python `aspose-cells` (o qualsiasi libreria che supporti `CalculateFormula`; l'esempio utilizza Aspose.Cells perché la sua API rispecchia il codice che hai mostrato)
+- Il pacchetto Python `aspose-cells-python` (o qualsiasi libreria che supporti `CalculateFormula`; l'esempio utilizza Aspose.Cells perché la sua API rispecchia il codice che hai mostrato)
 - Una discreta familiarità con le formule di Excel — in particolare LAMBDA e MAP
 
 Puoi installare la libreria con:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 Se preferisci `openpyxl` o `xlwings`, i concetti rimangono gli stessi; dovrai semplicemente chiamare il metodo di calcolo appropriato.

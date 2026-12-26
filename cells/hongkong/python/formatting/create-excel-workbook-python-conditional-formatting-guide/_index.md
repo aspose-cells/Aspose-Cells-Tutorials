@@ -58,12 +58,12 @@ url: /zh-hant/python/formatting/create-excel-workbook-python-conditional-formatt
 - 使用 **aspose cells conditional formatting** 來突顯「Yesterday」日期。  
 - 自動調整欄寬並將檔案持久化至磁碟。  
 
-不需要任何外部設定——只要 Python 3 與 Aspose.Cells 套件即可。若你已安裝 `aspose-cells`，即可直接使用；否則只需執行 `pip install aspose-cells` 即可。
+不需要任何外部設定——只要 Python 3 與 Aspose.Cells 套件即可。若你已安裝 `aspose-cells-python`，即可直接使用；否則只需執行 `pip install aspose-cells-python` 即可。
 
 ## 前置條件
 
 - Python 3.8+（程式碼在 3.9、3.10 及更新版本皆可執行）。  
-- Aspose.Cells for Python via .NET（`aspose-cells` NuGet 包裝器）。  
+- Aspose.Cells for Python via .NET（`aspose-cells-python` NuGet 包裝器）。  
 - 具備 Excel 基本概念（儲存格、範圍、格式化）的基礎知識。  
 
 都有了嗎？太好了——讓我們開始吧。

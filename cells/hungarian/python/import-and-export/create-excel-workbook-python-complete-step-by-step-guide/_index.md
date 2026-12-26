@@ -85,7 +85,7 @@ Nincs külső eszköz, nincs kézi másolás‑beillesztés—csak tiszta Python
 ## Előfeltételek
 
 - Python 3.8+ telepítve.
-- `aspose-cells` csomag (`pip install aspose-cells`).
+- `aspose-cells-python` csomag (`pip install aspose-cells-python`).
 - Szövegszerkesztő vagy IDE (VS Code, PyCharm, stb.).
 - Alapvető ismeretek az Excel képletekkel (opcionális, de hasznos).
 

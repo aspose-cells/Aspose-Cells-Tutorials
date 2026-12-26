@@ -45,9 +45,9 @@ Průvodce vás provede každým krokem — od instalace SDK až po uložení
 Než začnete, ujistěte se, že máte:
 
 * Python 3.8 nebo novější nainstalovaný.
-* `aspose-cells` balíček (Python wrapper pro Aspose.Cells). Nainstalujte jej pomocí:
+* `aspose-cells-python` balíček (Python wrapper pro Aspose.Cells). Nainstalujte jej pomocí:
   ```bash
-  pip install aspose-cells
+  pip install aspose-cells-python
   ```
 * Základní znalosti Pythonu a konceptů Excelu, jako jsou listy a styly buněk.
 

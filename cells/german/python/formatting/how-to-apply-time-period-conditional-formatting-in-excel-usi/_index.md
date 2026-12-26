@@ -87,7 +87,7 @@ Bedingte Formatierung ist eine leistungsstarke Methode, um Daten, die einer best
 ## Voraussetzungen
 
 - Python 3.8+ installiert  
-- `aspose-cells` und `aspose-pydrawing` Pakete (`pip install aspose-cells aspose-pydrawing`)  
+- `aspose-cells-python` und `aspose-pydrawing` Pakete (`pip install aspose-cells-python aspose-pydrawing`)  
 - Grundlegende Vertrautheit mit Python‑Syntax  
 
 Keine zusätzliche Office‑Installation ist erforderlich, da Aspose.Cells die Dateigenerierung intern übernimmt.

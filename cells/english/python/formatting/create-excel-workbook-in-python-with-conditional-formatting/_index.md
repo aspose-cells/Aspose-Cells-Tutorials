@@ -46,7 +46,7 @@ Conditional formatting is a powerful way to draw attention to data that meets a 
 Before you start, make sure you have:
 
 * Python 3.9+ installed
-* `aspose-cells` package (install with `pip install aspose-cells`)
+* `aspose-cells-python` package (install with `pip install aspose-cells-python`)
 * Basic familiarity with Python syntax
 * Write permission to the directory where the workbook will be saved
 

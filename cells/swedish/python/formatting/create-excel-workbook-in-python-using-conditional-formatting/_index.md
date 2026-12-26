@@ -43,7 +43,7 @@ Att arbeta med Excel-filer programatiskt innebär ofta att upprepa samma formate
 ## Förutsättningar
 
 - Python 3.8+ installerat  
-- `aspose-cells`-paketet (`pip install aspose-cells`)  
+- `aspose-cells-python`-paketet (`pip install aspose-cells-python`)  
 - Grundläggande kunskap om Python-funktioner och datetime-modulen  
 
 Inga ytterligare bibliotek krävs; Aspose.Cells hanterar alla Excel‑operationer.

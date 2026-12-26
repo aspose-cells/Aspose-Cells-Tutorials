@@ -39,7 +39,7 @@ COM 객체와 씨름하거나 CSV 해킹을 다루지 않고 **create Excel work
 ## Prerequisites
 
 - Python 3.8+ 설치  
-- `aspose-cells` 패키지 (`pip install aspose-cells`)  
+- `aspose-cells-python` 패키지 (`pip install aspose-cells-python`)  
 - Python 루프에 대한 기본 이해 (특별한 지식은 필요 없음)  
 
 위 항목들을 갖추었다면 바로 시작할 수 있습니다.

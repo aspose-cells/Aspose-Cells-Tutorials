@@ -76,14 +76,14 @@ Tidak ada alat eksternal, tidak ada hack yang rumit – hanya kode Aspose.Cells 
 | Persyaratan | Mengapa penting |
 |-------------|----------------|
 | Python 3.8+ | Contoh ini menggunakan Python API dari Aspose.Cells. |
-| `aspose-cells` package | Menyediakan namespace `cells` yang digunakan di bawah. |
+| `aspose-cells-python` package | Menyediakan namespace `cells` yang digunakan di bawah. |
 | CPU multi‑core (disarankan 4 core+ ) | Perhitungan paralel hanya bersinar ketika ada core untuk membagi pekerjaan. |
 | File `.xlsx` besar (mis., > 10 MB) | File kecil selesai seketika, jadi Anda tidak akan merasakan peningkatan. |
 
 Install the library if you haven’t already:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---

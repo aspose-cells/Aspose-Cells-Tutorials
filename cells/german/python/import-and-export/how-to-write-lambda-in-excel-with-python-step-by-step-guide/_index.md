@@ -58,7 +58,7 @@ Am Ende dieses Leitfadens haben Sie eine neue Arbeitsmappe, eine BYROW‑Formel,
 ## Voraussetzungen
 
 - Python 3.8 oder neuer installiert.
-- Das `aspose-cells`‑Paket (`pip install aspose-cells`).
+- Das `aspose-cells-python`‑Paket (`pip install aspose-cells-python`).
 - Grundlegendes Verständnis von Python‑Listen und -Funktionen.
 - (Optional) Eine IDE oder ein Texteditor, mit dem Sie sich wohlfühlen.
 

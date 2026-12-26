@@ -42,7 +42,7 @@ Qual é a vantagem? Você verá um trecho completo e executável que **gera uma 
 Antes de mergulharmos, certifique‑se de que tem:
 
 * Python 3.8+ instalado (qualquer versão recente funciona)
-* O pacote `aspose-cells` (`pip install aspose-cells`) – é a ponte que permite ao Python ler/gravar arquivos Excel.
+* O pacote `aspose-cells-python` (`pip install aspose-cells-python`) – é a ponte que permite ao Python ler/gravar arquivos Excel.
 * Um entendimento básico de fórmulas do Excel — se você já digitou `=SUM(A1:A5)`, está pronto.
 * Uma IDE ou editor de texto — VS Code, PyCharm ou até um simples Bloco de Notas serve.
 
@@ -60,7 +60,7 @@ workbook = cells.Workbook()
 worksheet = workbook.worksheets[0]
 ```
 
-*Por que isso importa*: `aspose-cells` nos fornece um motor Excel completo sem precisar abrir o Excel propriamente dito. O objeto `Workbook` é sua caixa‑de‑areia; tudo o que adicionamos vive apenas na RAM até decidirmos salvá‑lo.
+*Por que isso importa*: `aspose-cells-python` nos fornece um motor Excel completo sem precisar abrir o Excel propriamente dito. O objeto `Workbook` é sua caixa‑de‑areia; tudo o que adicionamos vive apenas na RAM até decidirmos salvá‑lo.
 
 ## Etapa 2: Como Usar a Função SEQUENCE no Excel
 

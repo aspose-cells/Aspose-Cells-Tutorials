@@ -84,7 +84,7 @@ Excel ファイルで **期間条件付き書式** が必要な場合、この�
 ## 前提条件
 
 - Python 3.8+ がインストール済み  
-- `aspose-cells` と `aspose-pydrawing` パッケージ (`pip install aspose-cells aspose-pydrawing`)  
+- `aspose-cells-python` と `aspose-pydrawing` パッケージ (`pip install aspose-cells-python aspose-pydrawing`)  
 - Python 文法の基本的な知識  
 
 Aspose.Cells が内部でファイル生成を行うため、追加の Office インストールは不要です。

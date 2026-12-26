@@ -74,7 +74,7 @@ Ingen tidigare erfarenhet av Aspose.Cells krävs – bara en fungerande Python�
 ## Förutsättningar
 
 - Python 3.8 eller nyare installerat.  
-- `aspose-cells` och `aspose-pydrawing` paket installerade via `pip install aspose-cells aspose-pydrawing`.  
+- `aspose-cells-python` och `aspose-pydrawing` paket installerade via `pip install aspose-cells-python aspose-pydrawing`.  
 - Grundläggande kunskap om Python‑syntax och Excel‑koncept (arbetsböcker, kalkylblad, celler).  
 
 > **Pro tip:** Om du kör skriptet i en virtuell miljö undviker du versionskonflikter med andra projekt.

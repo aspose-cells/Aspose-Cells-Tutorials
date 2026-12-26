@@ -51,14 +51,14 @@ Trong tutorial này, chúng ta sẽ đề cập tới **định dạng có đi�
 * Áp dụng **tự động điều chỉnh độ rộng cột** để nội dung dễ đọc.  
 * Lưu workbook và kiểm tra các ô được tô màu.
 
-Điều kiện tiên quyết duy nhất là môi trường Python hoạt động với gói `aspose-cells` đã được cài đặt.
+Điều kiện tiên quyết duy nhất là môi trường Python hoạt động với gói `aspose-cells-python` đã được cài đặt.
 
 ## Yêu cầu trước
 
 | Yêu cầu | Chi tiết |
 |---------|----------|
 | Python | 3.8+ |
-| Aspose.Cells for Python via Java | `pip install aspose-cells` |
+| Aspose.Cells for Python via .NET | `pip install aspose-cells-python` |
 | Kiến thức cơ bản về Excel | worksheets, cells, formatting |
 | Tùy chọn: IDE (VS Code, PyCharm, v.v.) | bất kỳ trình soạn thảo nào có thể chạy script Python |
 

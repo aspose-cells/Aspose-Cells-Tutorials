@@ -41,7 +41,7 @@ url: /el/python/workbook-operations/create-excel-workbook-python-with-aspose-cel
 ## Προαπαιτούμενα
 
 - Python 3.8+ εγκατεστημένο  
-- Πακέτο `aspose-cells` (`pip install aspose-cells`)  
+- Πακέτο `aspose-cells-python` (`pip install aspose-cells-python`)  
 - Βασική εξοικείωση με βρόχους Python (τίποτα περίπλοκο)  
 
 Αν έχετε όλα αυτά, είστε έτοιμοι να ξεκινήσετε.

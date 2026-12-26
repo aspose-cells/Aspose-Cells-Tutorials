@@ -44,9 +44,9 @@ Le guide parcourt chaque étape — de l’installation du SDK à l’enregistre
 ## Prérequis
 
 * Python 3.8 ou version plus récente installé.
-* `aspose-cells` package (the Python wrapper for Aspose.Cells). Install it with:
+* `aspose-cells-python` package (the Python wrapper for Aspose.Cells). Install it with:
   ```bash
-  pip install aspose-cells
+  pip install aspose-cells-python
   ```
 * Familiarité de base avec Python et les concepts Excel tels que les feuilles de calcul et les styles de cellule.
 

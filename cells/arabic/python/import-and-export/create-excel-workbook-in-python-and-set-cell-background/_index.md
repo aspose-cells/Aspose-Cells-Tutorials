@@ -79,10 +79,10 @@ url: /ar/python/import-and-export/create-excel-workbook-in-python-and-set-cell-b
 * ضبط الأعمدة تلقائيًا بحيث تكون البيانات واضحة الرؤية.  
 * حفظ المصنف في مجلد مختار.
 
-المتطلب الوحيد هو وجود بيئة Python 3 تعمل مع حزم `aspose-cells` و `aspose-pydrawing` مثبتة:
+المتطلب الوحيد هو وجود بيئة Python 3 تعمل مع حزم `aspose-cells-python` و `aspose-pydrawing` مثبتة:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

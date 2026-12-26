@@ -48,7 +48,7 @@ A feltételes formázás hatékony módja annak, hogy felhívjuk a figyelmet azo
 Mielőtt elkezdenéd, győződj meg róla, hogy:
 
 * Python 3.9+ telepítve van
-* `aspose-cells` csomag (telepítsd a `pip install aspose-cells` paranccsal)
+* `aspose-cells-python` csomag (telepítsd a `pip install aspose-cells-python` paranccsal)
 * Alapvető ismeretek a Python szintaxisáról
 * Írási jogosultság a könyvtárban, ahová a munkafüzetet menteni fogod
 

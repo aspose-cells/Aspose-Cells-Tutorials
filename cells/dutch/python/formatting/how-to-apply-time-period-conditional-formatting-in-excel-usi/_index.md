@@ -86,7 +86,7 @@ Voorwaardelijke opmaak is een krachtige manier om aandacht te vestigen op gegeve
 ## Prerequisites
 
 - Python 3.8+ geïnstalleerd  
-- `aspose-cells` en `aspose-pydrawing` pakketten (`pip install aspose-cells aspose-pydrawing`)  
+- `aspose-cells-python` en `aspose-pydrawing` pakketten (`pip install aspose-cells-python aspose-pydrawing`)  
 - Basiskennis van Python‑syntaxis  
 
 Er is geen extra Office‑installatie vereist omdat Aspose.Cells de bestandsgeneratie intern afhandelt.

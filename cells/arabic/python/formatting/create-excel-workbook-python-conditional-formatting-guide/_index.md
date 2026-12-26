@@ -60,12 +60,12 @@ url: /ar/python/formatting/create-excel-workbook-python-conditional-formatting-g
 - استخدام **aspose cells conditional formatting** لتسليط الضوء على تواريخ “الأمس”.  
 - ضبط عرض الأعمدة تلقائيًا وحفظ الملف على القرص.  
 
-لا تحتاج إلى أي إعدادات خارجية—فقط Python 3 وحزمة Aspose.Cells. إذا كنت قد ثبتت `aspose-cells` مسبقًا، فأنت جاهز؛ وإلا فالأمر `pip install aspose-cells` يكفي.
+لا تحتاج إلى أي إعدادات خارجية—فقط Python 3 وحزمة Aspose.Cells. إذا كنت قد ثبتت `aspose-cells-python` مسبقًا، فأنت جاهز؛ وإلا فالأمر `pip install aspose-cells-python` يكفي.
 
 ## المتطلبات المسبقة
 
 - Python 3.8+ (الكود يعمل على 3.9، 3.10، والإصدارات الأحدث).  
-- Aspose.Cells for Python via .NET (غلاف NuGet `aspose-cells`).  
+- Aspose.Cells for Python via .NET (غلاف NuGet `aspose-cells-python`).  
 - معرفة أساسية بمفاهيم إكسل (الخلايا، النطاقات، التنسيق).  
 
 هل لديك كل ذلك؟ رائع—لنبدأ.

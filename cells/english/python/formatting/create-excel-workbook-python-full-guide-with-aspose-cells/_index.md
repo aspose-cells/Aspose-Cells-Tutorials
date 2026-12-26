@@ -48,7 +48,7 @@ In this tutorial we'll walk through a complete, runnable example that not only c
 ## What You’ll Need
 
 - **Python 3.8+** (the code runs on any recent version)  
-- **Aspose.Cells for Python via .NET** – install with `pip install aspose-cells`  
+- **Aspose.Cells for Python via .NET** – install with `pip install aspose-cells-python`  
 - A folder you can write to (we’ll call it `YOUR_DIRECTORY`)  
 - A basic understanding of Python functions and objects (no deep Excel knowledge required)  
 

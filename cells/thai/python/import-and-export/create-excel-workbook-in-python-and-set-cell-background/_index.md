@@ -80,10 +80,10 @@ url: /th/python/import-and-export/create-excel-workbook-in-python-and-set-cell-b
 * ปรับขนาดคอลัมน์ให้พอดีเพื่อให้ข้อมูลมองเห็นชัดเจน  
 * บันทึก workbook ไปยังโฟลเดอร์ที่เลือก
 
-ข้อกำหนดเบื้องต้นเพียงอย่างเดียวคือมีสภาพแวดล้อม Python 3 ที่ทำงานได้พร้อมแพคเกจ `aspose-cells` และ `aspose-pydrawing` ติดตั้งแล้ว:
+ข้อกำหนดเบื้องต้นเพียงอย่างเดียวคือมีสภาพแวดล้อม Python 3 ที่ทำงานได้พร้อมแพคเกจ `aspose-cells-python` และ `aspose-pydrawing` ติดตั้งแล้ว:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

@@ -84,7 +84,7 @@ Apple, Banana, Cherry, Date
 ## 사전 요구 사항
 
 - Python 3.8+ 설치
-- `aspose-cells` 패키지 (`pip install aspose-cells`)
+- `aspose-cells-python` 패키지 (`pip install aspose-cells-python`)
 - 텍스트 편집기 또는 IDE (VS Code, PyCharm 등)
 - Excel 수식에 대한 기본적인 이해 (선택 사항이지만 도움이 됩니다)
 

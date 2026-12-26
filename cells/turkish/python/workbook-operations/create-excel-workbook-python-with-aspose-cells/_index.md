@@ -45,7 +45,7 @@ Bu öğreticide tam olarak bunu adım adım göstereceğiz: Aspose.Cells kütüp
 ## Önkoşullar
 
 - Python 3.8+ yüklü  
-- `aspose-cells` paketi (`pip install aspose-cells`)  
+- `aspose-cells-python` paketi (`pip install aspose-cells-python`)  
 - Python döngüleriyle temel aşinalık (fantezi bir şey yok)  
 
 If you’ve got those, you’re ready to roll.

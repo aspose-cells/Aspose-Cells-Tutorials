@@ -43,10 +43,10 @@ Ebben az útmutatóban egy gyakorlati példán keresztül vezetünk végig, amel
 
 - Python 3.8+ telepítve (a legújabb stabil kiadás a legjobb).
 - Aktív Aspose.Cells for Python via .NET licenc (vagy egy ingyenes értékelő kulcs).
-- `pip install aspose-cells` végrehajtva a virtuális környezetedben.
+- `pip install aspose-cells-python` végrehajtva a virtuális környezetedben.
 - Alapvető Python szintaxis ismeret – semmi különleges, csak a szokásos ciklusok és függvények.
 
-> **Pro tipp:** Ha Windows-t használsz, a `python -m pip install aspose-cells` futtatása emelt jogosultságú parancssorból elkerüli a jogosultsági problémákat.
+> **Pro tipp:** Ha Windows-t használsz, a `python -m pip install aspose-cells-python` futtatása emelt jogosultságú parancssorból elkerüli a jogosultsági problémákat.
 
 ## 1. lépés: Aspose.Cells telepítése és importálása
 
@@ -54,7 +54,7 @@ Először is—szerezd be a könyvtárat a projektedbe, és importáld. Ez a lé
 
 ```python
 # Install via pip (run once):
-# pip install aspose-cells
+# pip install aspose-cells-python
 
 import aspose.cells as cells
 ```

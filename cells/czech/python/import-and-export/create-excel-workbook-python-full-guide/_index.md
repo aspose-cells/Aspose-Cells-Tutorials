@@ -81,7 +81,7 @@ Proč je to důležité? Automatizace tabulek šetří čas, snižuje lidské ch
 ## Co budete potřebovat
 
 - Python 3.9+ (jakákoli recentní verze)
-- balíček `aspose-cells` nainstalovaný (`pip install aspose-cells`)
+- balíček `aspose-cells-python` nainstalovaný (`pip install aspose-cells-python`)
 - Základní znalost Python seznamů a funkcí
 - Žádná předchozí zkušenost s Excelem není nutná; vytvoření sešitu za vás uděláme my
 

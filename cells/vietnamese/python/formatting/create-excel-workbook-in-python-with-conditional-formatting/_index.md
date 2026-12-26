@@ -45,7 +45,7 @@ Nếu bạn cần **create Excel workbook python** cho một nhiệm vụ báo c
 ## Yêu cầu trước
 
 * Cài đặt Python 3.9+
-* Gói `aspose-cells` (cài đặt bằng `pip install aspose-cells`)
+* Gói `aspose-cells-python` (cài đặt bằng `pip install aspose-cells-python`)
 * Kiến thức cơ bản về cú pháp Python
 * Quyền ghi vào thư mục sẽ lưu sổ làm việc
 

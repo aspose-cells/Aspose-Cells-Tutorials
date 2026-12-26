@@ -43,9 +43,9 @@ url: /ko/python/formatting/create-excel-workbook-python-date-conditional-formatt
 ## 전제 조건
 
 * Python 3.8 이상이 설치되어 있어야 합니다.
-* `aspose-cells` 패키지(Aspose.Cells용 Python 래퍼). 다음으로 설치합니다:
+* `aspose-cells-python` 패키지(Aspose.Cells용 Python 래퍼). 다음으로 설치합니다:
   ```bash
-  pip install aspose-cells
+  pip install aspose-cells-python
   ```
 * 워크시트 및 셀 스타일과 같은 Python 및 Excel 개념에 대한 기본적인 이해.
 

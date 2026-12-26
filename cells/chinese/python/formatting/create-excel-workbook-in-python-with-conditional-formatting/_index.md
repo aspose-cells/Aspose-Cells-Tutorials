@@ -42,7 +42,7 @@ url: /zh/python/formatting/create-excel-workbook-in-python-with-conditional-form
 ## 前提条件
 
 * 已安装 Python 3.9+ 
-* `aspose-cells` 包（使用 `pip install aspose-cells` 安装）
+* `aspose-cells-python` 包（使用 `pip install aspose-cells-python` 安装）
 * 对 Python 语法有基本了解
 * 对将保存工作簿的目录拥有写入权限
 

@@ -61,13 +61,13 @@ Travailler avec des dates dans les feuilles de calcul est une exigence courante 
 ## Prérequis
 
 * Python 3.8+ installé  
-* `aspose-cells` Python package (la bibliothèque commerciale utilisée dans l’exemple)  
+* `aspose-cells-python` Python package (la bibliothèque commerciale utilisée dans l’exemple)  
 * Familiarité de base avec les fonctions Python et le code orienté objet  
 
 Vous pouvez installer le package Aspose.Cells avec pip:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Note :** Aspose.Cells propose un mode d’évaluation gratuit qui fonctionne sans licence à des fins de test.

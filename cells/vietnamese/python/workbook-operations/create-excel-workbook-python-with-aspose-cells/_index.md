@@ -41,7 +41,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua từng bước: **tạo một 
 ## Các yêu cầu trước
 
 - Python 3.8+ đã được cài đặt  
-- Gói `aspose-cells` (`pip install aspose-cells`)  
+- Gói `aspose-cells-python` (`pip install aspose-cells-python`)  
 - Kiến thức cơ bản về vòng lặp Python (không cần gì phức tạp)  
 
 Nếu bạn đã có những thứ trên, bạn đã sẵn sàng.

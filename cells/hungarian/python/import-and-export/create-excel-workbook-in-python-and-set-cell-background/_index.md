@@ -81,10 +81,10 @@ Megtanulja, hogyan:
 * Oszlopok automatikus méretezése, hogy az adatok jól láthatóak legyenek.  
 * Munkafüzet mentése egy kiválasztott mappába.
 
-Az egyetlen előfeltétel egy működő Python 3 környezet, a `aspose-cells` és `aspose-pydrawing` csomagok telepítésével:
+Az egyetlen előfeltétel egy működő Python 3 környezet, a `aspose-cells-python` és `aspose-pydrawing` csomagok telepítésével:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

@@ -71,7 +71,7 @@ No prior experience with Aspose.Cells is required—just a working Python 3 en
 ## 前提条件
 
 - Python 3.8 以上がインストールされていること。  
-- `aspose-cells` と `aspose-pydrawing` パッケージを `pip install aspose-cells aspose-pydrawing` でインストール済みであること。  
+- `aspose-cells-python` と `aspose-pydrawing` パッケージを `pip install aspose-cells-python aspose-pydrawing` でインストール済みであること。  
 - Python の構文と Excel の概念（ワークブック、ワークシート、セル）に基本的に慣れていること。  
 
 > **Pro tip:** スクリプトを仮想環境で実行すると、他のプロジェクトとのバージョン競合を回避できます。

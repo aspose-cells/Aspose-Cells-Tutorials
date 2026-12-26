@@ -62,12 +62,12 @@ Dalam tutorial ini kami akan membahas contoh lengkap yang dapat dijalankan yang 
 - Menggunakan **aspose cells conditional formatting** untuk menyorot tanggal “Yesterday”.  
 - Auto‑fitting kolom dan menyimpan file ke disk.  
 
-Tidak diperlukan konfigurasi eksternal—hanya Python 3 dan paket Aspose.Cells. Jika Anda sudah menginstal `aspose-cells`, Anda siap; jika tidak, cukup jalankan `pip install aspose-cells`.
+Tidak diperlukan konfigurasi eksternal—hanya Python 3 dan paket Aspose.Cells. Jika Anda sudah menginstal `aspose-cells-python`, Anda siap; jika tidak, cukup jalankan `pip install aspose-cells-python`.
 
 ## Prasyarat
 
 - Python 3.8+ (kode ini bekerja pada 3.9, 3.10, dan versi lebih baru).  
-- Aspose.Cells untuk Python via .NET (`aspose-cells` pembungkus NuGet).  
+- Aspose.Cells untuk Python via .NET (`aspose-cells-python` pembungkus NuGet).  
 - Pemahaman dasar tentang konsep Excel (sel, rentang, pemformatan).  
 
 Sudah siap? Bagus—mari kita mulai.

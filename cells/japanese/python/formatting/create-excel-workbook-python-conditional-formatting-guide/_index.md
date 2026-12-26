@@ -59,12 +59,12 @@ UI を開かずに、最初から **create Excel workbook Python** を作成し�
 - **aspose cells conditional formatting** を使用して「Yesterday」日付をハイライトする方法。  
 - 列の自動調整とファイルのディスクへの保存。  
 
-外部設定は不要です—Python 3 と Aspose.Cells パッケージだけで動作します。すでに `aspose-cells` をインストール済みならすぐに使用できます。そうでなければ、`pip install aspose-cells` を実行すれば完了です。
+外部設定は不要です—Python 3 と Aspose.Cells パッケージだけで動作します。すでに `aspose-cells-python` をインストール済みならすぐに使用できます。そうでなければ、`pip install aspose-cells-python` を実行すれば完了です。
 
 ## 前提条件
 
 - Python 3.8+（コードは 3.9、3.10 以降でも動作します）。  
-- Aspose.Cells for Python via .NET（`aspose-cells` NuGet ラッパー）。  
+- Aspose.Cells for Python via .NET（`aspose-cells-python` NuGet ラッパー）。  
 - Excel の基本概念（セル、範囲、書式設定）に関する基本的な知識。  
 
 揃いましたか？素晴らしい—それでは始めましょう。

@@ -85,7 +85,7 @@ Không có dịch vụ bên ngoài, không có phép màu—chỉ Python thuần
 ## Yêu cầu trước
 
 - Python 3.8+ đã được cài đặt.  
-- Gói `aspose-cells` (`pip install aspose-cells`).  
+- Gói `aspose-cells-python` (`pip install aspose-cells-python`).  
 - Một file Excel mẫu (`large_data.xlsx`) với nhiều hàng và cột (A‑Z là đủ).  
 - Kiến thức cơ bản về Python và các khái niệm Excel.  
 

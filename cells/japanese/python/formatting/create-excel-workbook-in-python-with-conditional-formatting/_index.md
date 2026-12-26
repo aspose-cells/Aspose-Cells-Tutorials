@@ -42,7 +42,7 @@ Conditional formatting is a powerful way to draw attention to data that meets a 
 ## 前提条件
 
 * Python 3.9+ がインストールされていること
-* `aspose-cells` パッケージ（`pip install aspose-cells` でインストール）
+* `aspose-cells-python` パッケージ（`pip install aspose-cells-python` でインストール）
 * Python の構文に関する基本的な知識
 * ワークブックを保存するディレクトリへの書き込み権限
 

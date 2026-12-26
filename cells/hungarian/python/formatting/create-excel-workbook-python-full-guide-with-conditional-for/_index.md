@@ -60,7 +60,7 @@ Külső Excel telepítés nem szükséges – az Aspose.Cells mindent memóriáb
 ## Előfeltételek
 
 - Python 3.8+ telepítve.  
-- `aspose-cells` csomag (`pip install aspose-cells`).  
+- `aspose-cells-python` csomag (`pip install aspose-cells-python`).  
 - Alapvető ismeretek a Python függvényekkel és datetime objektumokkal.  
 
 Ha még soha nem használtad az Aspose.Cells‑t, tekintsd egy erőteljes, tisztán Python API‑nak, amely az Excel saját objektummodelljét utánozza. Tökéletes szerver‑oldali generáláshoz, ahol az Office csomag nem elérhető.

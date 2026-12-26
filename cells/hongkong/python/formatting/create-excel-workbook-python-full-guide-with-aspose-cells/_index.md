@@ -46,7 +46,7 @@ url: /zh-hant/python/formatting/create-excel-workbook-python-full-guide-with-asp
 ## 您需要的環境
 
 - **Python 3.8+**（程式碼在任何近期版本皆可執行）  
-- **Aspose.Cells for Python via .NET** – 使用 `pip install aspose-cells` 安裝  
+- **Aspose.Cells for Python via .NET** – 使用 `pip install aspose-cells-python` 安裝  
 - 一個可寫入的資料夾（此處稱為 `YOUR_DIRECTORY`）  
 - 基本的 Python 函式與物件概念（不需要深入的 Excel 知識）  
 

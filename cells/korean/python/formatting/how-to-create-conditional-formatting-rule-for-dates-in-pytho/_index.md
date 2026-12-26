@@ -49,14 +49,14 @@ url: /ko/python/formatting/how-to-create-conditional-formatting-rule-for-dates-i
 * **열 자동 맞춤**을 적용해 내용이 읽기 쉽도록 합니다.
 * 워크북을 저장하고 강조된 셀을 확인합니다.
 
-필수 조건은 `aspose-cells` 패키지가 설치된 Python 환경만 있으면 됩니다.
+필수 조건은 `aspose-cells-python` 패키지가 설치된 Python 환경만 있으면 됩니다.
 
 ## 사전 요구 사항
 
 | 요구 사항 | 세부 정보 |
 |-------------|---------|
 | Python | 3.8+ |
-| Aspose.Cells for Python via Java | `pip install aspose-cells` |
+| Aspose.Cells for Python via .NET | `pip install aspose-cells-python` |
 | Excel 기본 개념에 대한 이해 | 워크시트, 셀, 서식 |
 | 선택 사항: IDE (VS Code, PyCharm 등) | Python 스크립트를 실행할 수 있는 편집기 |
 

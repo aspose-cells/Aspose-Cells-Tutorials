@@ -52,7 +52,7 @@ Bedingte Formatierung ermöglicht es Ihnen, Zellen, die bestimmte Kriterien erf�
 
 **Voraussetzungen**  
 * Python 3.8+  
-* `aspose-cells` Python‑Paket (`pip install aspose-cells`)  
+* `aspose-cells-python` Python‑Paket (`pip install aspose-cells-python`)  
 * Grundlegende Kenntnisse des Python‑Moduls `datetime`  
 
 ---

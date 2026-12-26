@@ -81,7 +81,7 @@ Por que isso importa? Automatizar planilhas economiza tempo, reduz erros humanos
 ## O que você vai precisar
 
 - Python 3.9+ (qualquer versão recente serve)
-- Pacote `aspose-cells` instalado (`pip install aspose-cells`)
+- Pacote `aspose-cells-python` instalado (`pip install aspose-cells-python`)
 - Noções básicas de listas e funções em Python
 - Nenhuma experiência prévia com Excel é necessária; nós cuidaremos da criação da pasta de trabalho para você
 

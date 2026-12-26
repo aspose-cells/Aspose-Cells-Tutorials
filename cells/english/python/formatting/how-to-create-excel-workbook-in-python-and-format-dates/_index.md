@@ -61,13 +61,13 @@ Working with dates in spreadsheets is a common requirement for reporting, dashbo
 Before you start, make sure you have:
 
 * Python 3.8+ installed  
-* `aspose-cells` Python package (the commercial library used in the example)  
+* `aspose-cells-python` Python package (the commercial library used in the example)  
 * Basic familiarity with Python functions and object‑oriented code  
 
 You can install the Aspose.Cells package with pip:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Note:** Aspose.Cells offers a free evaluation mode that works without a license for testing purposes.

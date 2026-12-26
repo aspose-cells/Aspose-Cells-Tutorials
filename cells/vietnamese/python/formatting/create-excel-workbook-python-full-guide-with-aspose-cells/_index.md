@@ -49,7 +49,7 @@ Trong tutorial này, chúng ta sẽ đi qua một ví dụ đầy đủ, có th�
 ## Những Điều Cần Chuẩn Bị
 
 - **Python 3.8+** (code chạy trên bất kỳ phiên bản mới nào)  
-- **Aspose.Cells for Python via .NET** – cài đặt bằng `pip install aspose-cells`  
+- **Aspose.Cells for Python via .NET** – cài đặt bằng `pip install aspose-cells-python`  
 - Một thư mục bạn có thể ghi vào (chúng tôi sẽ gọi nó là `YOUR_DIRECTORY`)  
 - Kiến thức cơ bản về hàm và đối tượng Python (không cần hiểu sâu về Excel)
 

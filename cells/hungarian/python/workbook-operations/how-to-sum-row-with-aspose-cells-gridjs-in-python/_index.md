@@ -86,7 +86,7 @@ Nincs külső szolgáltatás, nincs varázslat – csak tiszta Python és Aspose
 ## Előfeltételek
 
 - Python 3.8+ telepítve.  
-- `aspose-cells` csomag (`pip install aspose-cells`).  
+- `aspose-cells-python` csomag (`pip install aspose-cells-python`).  
 - Egy minta Excel fájl (`large_data.xlsx`) sok sorral és oszloppal (A‑Z rendben van).  
 - Alapvető ismeretek Python és Excel fogalmakban.  
 

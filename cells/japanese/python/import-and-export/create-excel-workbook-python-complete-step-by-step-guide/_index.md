@@ -82,7 +82,7 @@ Apple, Banana, Cherry, Date
 ## 前提条件
 
 - Python 3.8+ がインストールされていること。
-- `aspose-cells` パッケージ（`pip install aspose-cells`）。
+- `aspose-cells-python` パッケージ（`pip install aspose-cells-python`）。
 - テキストエディタまたは IDE（VS Code、PyCharm 等）。
 - Excel の数式に関する基本的な知識（任意だが役立つ）。
 

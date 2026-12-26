@@ -51,14 +51,14 @@ En este tutorial cubriremos **formato condicional por fecha**, demostraremos un 
 * Aplicar **ajuste automático de columna** para que el contenido sea legible.  
 * Guardar el libro de trabajo y verificar las celdas resaltadas.
 
-El único requisito previo es un entorno Python funcional con el paquete `aspose-cells` instalado.
+El único requisito previo es un entorno Python funcional con el paquete `aspose-cells-python` instalado.
 
 ## Requisitos previos
 
 | Requisito | Detalles |
 |-----------|----------|
 | Python | 3.8+ |
-| Aspose.Cells for Python via Java | `pip install aspose-cells` |
+| Aspose.Cells for Python via .NET | `pip install aspose-cells-python` |
 | Conocimientos básicos de conceptos de Excel | worksheets, cells, formatting |
 | Opcional: IDE (VS Code, PyCharm, etc.) | any editor that can run Python scripts |
 

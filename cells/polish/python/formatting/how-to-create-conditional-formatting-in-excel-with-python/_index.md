@@ -53,7 +53,7 @@ Formatowanie warunkowe pozwala wizualnie oznaczyć komórki spełniające okreś
 
 **Wymagania wstępne**  
 * Python 3.8+  
-* Pakiet `aspose-cells` dla Pythona (`pip install aspose-cells`)  
+* Pakiet `aspose-cells-python` dla Pythona (`pip install aspose-cells-python`)  
 * Podstawowa znajomość modułu `datetime` w Pythonie  
 
 ---

@@ -81,7 +81,7 @@ Mengapa hal ini penting? Mengotomatisasi spreadsheet menghemat waktu, mengurangi
 ## Apa yang Anda Butuhkan
 
 - Python 3.9+ (versi terbaru apa pun dapat digunakan)
-- Paket `aspose-cells` terpasang (`pip install aspose-cells`)
+- Paket `aspose-cells-python` terpasang (`pip install aspose-cells-python`)
 - Pemahaman dasar tentang list dan fungsi Python
 - Tidak diperlukan pengalaman Excel sebelumnya; kami akan menangani pembuatan workbook untuk Anda
 

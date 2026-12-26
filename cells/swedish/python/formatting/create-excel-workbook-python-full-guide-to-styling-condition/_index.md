@@ -79,14 +79,14 @@ Ingen extern Excel-installation krävs—Aspose.Cells för Python via .NET sköt
 | Krav | Varför det är viktigt |
 |------|-----------------------|
 | Python 3.8+ | Modern syntax och typindikeringar |
-| `aspose-cells` package | Kärnbibliotek för arbetsboksmanipulation |
+| `aspose-cells-python` package | Kärnbibliotek för arbetsboksmanipulation |
 | `aspose-pydrawing` (installed with Aspose.Cells) | Tillhandahåller `Color`-klassen |
 | Basic familiarity with Excel concepts (cells, ranges, formatting) | Gör handledningen smidigare |
 
 Install the library with:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -290,7 +290,7 @@ Du kan då anropa `apply_custom_style(cell, bold=True)` i loopen för att **ange
 |---------|--------------|---------|
 | Celler förblir vita trots `Color.light_sky_blue` | Stilen applicerades inte efter att `foreground_color` satts | Anropa alltid `cell.set_style(style)` efter att stilobjektet har modifierats. |
 | Villkorsregeln aktiveras aldrig | `style.number` är inte satt för datumceller, så Excel behandlar värdet som en sträng | Sätt `style.number = 30` (eller något datumformat) innan `cell.put_value(datetime…)`. |
-| Arbetsboken sparas som .xls trots `SaveFormat.XLSX` | Äldre Aspose-version som standardar till legacy-format | Uppgradera till den senaste `aspose-cells`-paketet. |
+| Arbetsboken sparas som .xls trots `SaveFormat.XLSX` | Äldre Aspose-version som standardar till legacy-format | Uppgradera till den senaste `aspose-cells-python`-paketet. |
 | Område som `"A1"` ger ett indexfel | Använder `cells.get("A1")` på ett blad som inte har initierats | Säkerställ att kalkylbladet finns (det gör det direkt efter `Workbook()`), eller använd `cells.get(row, col)` med nollbaserade index. |
 
 ---

@@ -60,7 +60,7 @@ url: /th/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-t
 
 - **Python 3.8+** (โค้ดทำงานบน 3.9, 3.10 และใหม่กว่า)
 - **Flask** (`pip install flask`) – เว็บเฟรมเวิร์กเบา ๆ ที่ขับเคลื่อน API ของเรา
-- **Aspose.Cells for Python via .NET** (`pip install aspose-cells`) – ไลบรารีที่อ่าน XLSX และเขียน PDF จริง ๆ
+- **Aspose.Cells for Python via .NET** (`pip install aspose-cells-python`) – ไลบรารีที่อ่าน XLSX และเขียน PDF จริง ๆ
 - ความเข้าใจพื้นฐานเกี่ยวกับ HTTP `POST` requests (ไม่มีอะไรซับซ้อน)
 
 ถ้าคุณมีทั้งหมดแล้ว ยอดเยี่ยม—มาเริ่มกันเลย ถ้ายังไม่มี ขั้นตอน “ติดตั้ง Dependencies” จะช่วยให้คุณพร้อมใช้งาน
@@ -73,7 +73,7 @@ url: /th/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-t
 mkdir flask_excel_pdf && cd flask_excel_pdf
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install flask aspose-cells
+pip install flask aspose-cells-python
 ```
 
 จากนั้นสร้างไฟล์ชื่อ `app.py` ซึ่งจะบรรจุตรรกะ **save workbook as pdf** ทั้งหมด

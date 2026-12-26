@@ -62,13 +62,13 @@ Het goede nieuws? Met een paar regels code kun je de berekeningsengine starten, 
 ## Wat je nodig hebt
 
 - Python 3.9+ geïnstalleerd (de nieuwste stabiele release is het beste)
-- Het `aspose-cells` Python‑pakket (of een andere bibliotheek die `CalculateFormula` ondersteunt; het voorbeeld gebruikt Aspose.Cells omdat de API overeenkomt met de code die je plaatste)
+- Het `aspose-cells-python` Python‑pakket (of een andere bibliotheek die `CalculateFormula` ondersteunt; het voorbeeld gebruikt Aspose.Cells omdat de API overeenkomt met de code die je plaatste)
 - Een bescheiden kennis van Excel‑formules — vooral LAMBDA en MAP
 
 Je kunt de bibliotheek installeren met:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 Als je `openpyxl` of `xlwings` verkiest, blijven de concepten hetzelfde; je roept gewoon de juiste berekeningsmethode aan.

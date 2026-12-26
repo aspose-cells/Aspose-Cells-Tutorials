@@ -44,10 +44,10 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 
 - Python 3.8+ geïnstalleerd (de nieuwste stabiele release is het beste).
 - Een actieve Aspose.Cells for Python via .NET‑licentie (of een gratis evaluatiesleutel).
-- `pip install aspose-cells` uitgevoerd in je virtuele omgeving.
+- `pip install aspose-cells-python` uitgevoerd in je virtuele omgeving.
 - Een basisbegrip van Python‑syntaxis — niets ingewikkeld, alleen de gebruikelijke lussen en functies.
 
-> **Pro tip:** Als je Windows gebruikt, voorkomt het uitvoeren van `python -m pip install aspose-cells` vanuit een verhoogde opdrachtprompt permissie‑problemen.
+> **Pro tip:** Als je Windows gebruikt, voorkomt het uitvoeren van `python -m pip install aspose-cells-python` vanuit een verhoogde opdrachtprompt permissie‑problemen.
 
 ## Stap 1: Installeer en importeer Aspose.Cells
 
@@ -55,7 +55,7 @@ Allereerst — haal de bibliotheek in je project en importeer deze. Deze sta
 
 ```python
 # Install via pip (run once):
-# pip install aspose-cells
+# pip install aspose-cells-python
 
 import aspose.cells as cells
 ```

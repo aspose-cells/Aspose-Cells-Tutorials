@@ -46,9 +46,9 @@ url: /hi/python/formatting/create-excel-workbook-python-date-conditional-formatt
 शुरू करने से पहले सुनिश्चित करें कि आपके पास है:
 
 * Python 3.8 या उससे नया संस्करण स्थापित हो।
-* `aspose-cells` पैकेज (Aspose.Cells का Python रैपर)। इसे इस प्रकार इंस्टॉल करें:
+* `aspose-cells-python` पैकेज (Aspose.Cells का Python रैपर)। इसे इस प्रकार इंस्टॉल करें:
   ```bash
-  pip install aspose-cells
+  pip install aspose-cells-python
   ```
 * Python और Excel की बुनियादी अवधारणाओं की समझ, जैसे वर्कशीट्स और सेल स्टाइल्स।
 

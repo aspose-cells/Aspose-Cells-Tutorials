@@ -58,7 +58,7 @@ url: /el/python/import-and-export/how-to-write-lambda-in-excel-with-python-step-
 ## Prerequisites
 
 - Εγκατεστημένο Python 3.8 ή νεότερο.
-- Το πακέτο `aspose-cells` (`pip install aspose-cells`).
+- Το πακέτο `aspose-cells-python` (`pip install aspose-cells-python`).
 - Βασική κατανόηση των λιστών και των συναρτήσεων Python.
 - (Προαιρετικό) Ένα IDE ή κειμενογράφο με το οποίο αισθάνεστε άνετα.
 

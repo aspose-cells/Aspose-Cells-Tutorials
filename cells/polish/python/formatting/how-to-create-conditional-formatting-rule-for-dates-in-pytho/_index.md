@@ -52,14 +52,14 @@ W tym tutorialu omówimy **formatowanie warunkowe według daty**, pokażemy **fo
 * Zastosować **automatyczne dopasowanie kolumn**, aby zawartość była czytelna.  
 * Zapisać skoroszyt i zweryfikować podświetlone komórki.
 
-Jedynym wymogiem wstępnym jest działające środowisko Pythona z zainstalowanym pakietem `aspose-cells`.
+Jedynym wymogiem wstępnym jest działające środowisko Pythona z zainstalowanym pakietem `aspose-cells-python`.
 
 ## Wymagania wstępne
 
 | Wymaganie | Szczegóły |
 |-----------|-----------|
 | Python | 3.8+ |
-| Aspose.Cells for Python via Java | `pip install aspose-cells` |
+| Aspose.Cells for Python via .NET | `pip install aspose-cells-python` |
 | Podstawowa znajomość koncepcji Excela | arkusze, komórki, formatowanie |
 | Opcjonalnie: IDE (VS Code, PyCharm, itp.) | dowolny edytor, który potrafi uruchamiać skrypty Pythona |
 

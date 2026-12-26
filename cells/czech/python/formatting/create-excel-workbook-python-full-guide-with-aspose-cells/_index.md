@@ -49,7 +49,7 @@ V tomto tutoriálu projdeme kompletním, spustitelným příkladem, který nejen
 ## Co budete potřebovat
 
 - **Python 3.8+** (kód běží na jakékoli nedávné verzi)  
-- **Aspose.Cells pro Python via .NET** – nainstalujte pomocí `pip install aspose-cells`  
+- **Aspose.Cells pro Python via .NET** – nainstalujte pomocí `pip install aspose-cells-python`  
 - Složka, do které můžete zapisovat (budeme ji nazývat `YOUR_DIRECTORY`)  
 - Základní pochopení Python funkcí a objektů (nepotřebujete hluboké znalosti Excelu)  
 

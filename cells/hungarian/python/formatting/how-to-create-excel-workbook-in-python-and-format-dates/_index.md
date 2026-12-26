@@ -61,13 +61,13 @@ A dátumok kezelése táblázatokban gyakori követelmény a jelentések, műsze
 ## Előfeltételek
 
 * Python 3.8+ telepítve  
-* `aspose-cells` Python csomag (a példában használt kereskedelmi könyvtár)  
+* `aspose-cells-python` Python csomag (a példában használt kereskedelmi könyvtár)  
 * Alapvető ismeretek a Python függvényekkel és objektum‑orientált kóddal kapcsolatban  
 
 Az Aspose.Cells csomagot pip-pel telepítheted:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Megjegyzés:** Az Aspose.Cells ingyenes értékelő módot kínál, amely licenc nélkül is működik tesztelési célokra.

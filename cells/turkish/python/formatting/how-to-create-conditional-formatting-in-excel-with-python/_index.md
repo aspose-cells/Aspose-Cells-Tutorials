@@ -52,7 +52,7 @@ Koşullu biçimlendirme, belirli kriterleri karşılayan hücreleri görsel olar
 
 **Önkoşullar**  
 * Python 3.8+  
-* `aspose-cells` Python paketi (`pip install aspose-cells`)  
+* `aspose-cells-python` Python paketi (`pip install aspose-cells-python`)  
 * Python’un `datetime` modülüne temel aşinalık  
 
 ---

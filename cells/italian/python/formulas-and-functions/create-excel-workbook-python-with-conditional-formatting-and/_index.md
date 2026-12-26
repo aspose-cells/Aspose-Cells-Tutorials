@@ -75,7 +75,7 @@ Non è necessaria alcuna esperienza pregressa con Aspose.Cells—basta un ambien
 ## Prerequisiti
 
 - Python 3.8 o versioni successive installato.  
-- `aspose-cells` e `aspose-pydrawing` pacchetti installati tramite `pip install aspose-cells aspose-pydrawing`.  
+- `aspose-cells-python` e `aspose-pydrawing` pacchetti installati tramite `pip install aspose-cells-python aspose-pydrawing`.  
 - Familiarità di base con la sintassi Python e i concetti di Excel (cartelle di lavoro, fogli di lavoro, celle).  
 
 > **Pro tip:** Se esegui lo script in un ambiente virtuale, eviti conflitti di versione con altri progetti.

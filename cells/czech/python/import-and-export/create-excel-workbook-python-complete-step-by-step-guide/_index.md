@@ -85,7 +85,7 @@ Apple, Banana, Cherry, Date
 ## Požadavky
 
 - Python 3.8+ nainstalovaný.
-- Balíček `aspose-cells` (`pip install aspose-cells`).
+- Balíček `aspose-cells-python` (`pip install aspose-cells-python`).
 - Textový editor nebo IDE (VS Code, PyCharm, atd.).
 - Základní povědomí o Excel vzorcích (volitelné, ale užitečné).
 

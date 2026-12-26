@@ -62,12 +62,12 @@ Bu öğreticide, Aspose.Cells kullanarak **add conditional formatting python** k
 - **aspose cells conditional formatting** kullanarak “Yesterday” (Dün) tarihlerini vurgulama.  
 - Sütunları otomatik sığdırma ve dosyayı diske kaydetme.  
 
-Harici bir yapılandırma gerekmez—sadece Python 3 ve Aspose.Cells paketi. `aspose-cells` paketini zaten kurduysanız hazırsınız; aksi takdirde hızlı bir `pip install aspose-cells` yeterli olacaktır.
+Harici bir yapılandırma gerekmez—sadece Python 3 ve Aspose.Cells paketi. `aspose-cells-python` paketini zaten kurduysanız hazırsınız; aksi takdirde hızlı bir `pip install aspose-cells-python` yeterli olacaktır.
 
 ## Önkoşullar
 
 - Python 3.8+ (kod 3.9, 3.10 ve daha yeni sürümlerde çalışır).  
-- Aspose.Cells for Python via .NET (`aspose-cells` NuGet sarmalayıcısı).  
+- Aspose.Cells for Python via .NET (`aspose-cells-python` NuGet sarmalayıcısı).  
 - Excel kavramlarına (hücreler, aralıklar, biçimlendirme) temel aşinalık.  
 
 Hazırsanız, başlayalım.

@@ -42,7 +42,7 @@ Hızlı bir kurulumla başlayacağız, import işlemini adım adım göstereceğ
 
 - Python 3.8+ (en son kararlı sürüm önerilir)
 - Geçerli bir Aspose.Cells for Python via .NET lisansı (veya ücretsiz deneme)
-- `aspose-cells` paketini PyPI'dan kurmak için internet erişimi
+- `aspose-cells-python` paketini PyPI'dan kurmak için internet erişimi
 - Tercih ettiğiniz bir metin editörü veya IDE (VS Code, PyCharm vb.)
 
 Eğer bunlardan biri size yabancı geliyorsa panik yapmayın—her ön koşul bir sonraki adımda açıklanmıştır.
@@ -54,7 +54,7 @@ Eğer bunlardan biri size yabancı geliyorsa panik yapmayın—her ön koşul bi
 **import aspose.cells python** yapmadan önce, kütüphanenin ortamınızda bulunması gerekir. Bir terminal açın ve çalıştırın:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Pro tip:** Sanal bir ortam içinde çalışıyorsanız (şiddetle tavsiye edilir), önce onu etkinleştirin. Bu, global site‑paketlerinizi temiz tutar ve ileride sürüm çakışmalarını önler.
@@ -119,8 +119,8 @@ Eğer herhangi bir ortam farklı bir sayı rapor ederse, sürüm kaymasını an�
 
 | Semptom | Muhtemel Neden | Çözüm |
 |---------|----------------|------|
-| `ModuleNotFoundError: No module named 'aspose'` | Paket yüklü değil veya yanlış sanal ortam | Aktif ortam içinde `pip install aspose-cells` komutunu yeniden çalıştırın |
-| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Eski bir Aspose.Cells sürümü kullanılıyor | `pip install -U aspose-cells` ile yükseltin |
+| `ModuleNotFoundError: No module named 'aspose'` | Paket yüklü değil veya yanlış sanal ortam | Aktif ortam içinde `pip install aspose-cells-python` komutunu yeniden çalıştırın |
+| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Eski bir Aspose.Cells sürümü kullanılıyor | `pip install -U aspose-cells-python` ile yükseltin |
 | Boş çıktı (sadece “Aspose.Cells version: ”) | Lisans dosyası eksik veya bozuk | Geçerli bir `Aspose.Total.lic` dosyasını çalışma dizinine koyun veya lisansı programatik olarak ayarlayın |
 
 Bu sorunları erken ele almak, ileride ortaya çıkabilecek gizemli çalışma zamanı hatalarından sizi korur.
@@ -144,7 +144,7 @@ jobs:
         with:
           python-version: '3.10'
       - name: Install Aspose.Cells
-        run: pip install aspose-cells
+        run: pip install aspose-cells-python
       - name: Print version
         run: |
           python -c "import aspose.cells as cells; print('Aspose.Cells version:', cells.VersionInfo.get_version())"

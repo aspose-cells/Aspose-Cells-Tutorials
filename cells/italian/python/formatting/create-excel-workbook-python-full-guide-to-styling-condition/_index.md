@@ -79,14 +79,14 @@ Non è necessaria alcuna installazione esterna di Excel—Aspose.Cells per Pytho
 | Requisito | Perché è importante |
 |-------------|----------------|
 | Python 3.8+ | Sintassi moderna e type hints |
-| `aspose-cells` package | Libreria core per la manipolazione della cartella di lavoro |
+| `aspose-cells-python` package | Libreria core per la manipolazione della cartella di lavoro |
 | `aspose-pydrawing` (installed with Aspose.Cells) | Fornisce la classe `Color` |
 | Familiarità di base con i concetti di Excel (celle, intervalli, formattazione) | Rende il tutorial più fluido |
 
 Installa la libreria con:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -290,7 +290,7 @@ Puoi quindi chiamare `apply_custom_style(cell, bold=True)` all'interno del ciclo
 |---------|----------------|-------------|
 | Le celle rimangono bianche nonostante `Color.light_sky_blue` | Lo stile non è stato applicato dopo aver impostato `foreground_color` | Chiama sempre `cell.set_style(style)` dopo aver modificato l'oggetto stile. |
 | La regola condizionale non si attiva mai | `style.number` non impostato per le celle data, quindi Excel tratta il valore come stringa | Imposta `style.number = 30` (o qualsiasi formato data) prima di `cell.put_value(datetime…)`. |
-| La cartella di lavoro si salva come .xls nonostante `SaveFormat.XLSX` | Versione Aspose più vecchia che usa il formato legacy per impostazione predefinita | Aggiorna all'ultima versione del pacchetto `aspose-cells`. |
+| La cartella di lavoro si salva come .xls nonostante `SaveFormat.XLSX` | Versione Aspose più vecchia che usa il formato legacy per impostazione predefinita | Aggiorna all'ultima versione del pacchetto `aspose-cells-python`. |
 | Intervallo come `"A1"` genera un errore di indice | Uso di `cells.get("A1")` su un foglio non ancora inizializzato | Assicurati che il foglio di lavoro esista (esiste subito dopo `Workbook()`), oppure usa `cells.get(row, col)` con indici a base zero. |
 
 ---

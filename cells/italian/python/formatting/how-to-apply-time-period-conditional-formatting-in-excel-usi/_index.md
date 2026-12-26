@@ -90,7 +90,7 @@ La formattazione condizionale è un modo potente per attirare l'attenzione sui d
 ## Prerequisiti
 
 - Python 3.8+ installato  
-- pacchetti `aspose-cells` e `aspose-pydrawing` (`pip install aspose-cells aspose-pydrawing`)  
+- pacchetti `aspose-cells-python` e `aspose-pydrawing` (`pip install aspose-cells-python aspose-pydrawing`)  
 - Familiarità di base con la sintassi di Python  
 
 Non è necessaria alcuna installazione aggiuntiva di Office perché Aspose.Cells gestisce internamente la generazione del file.

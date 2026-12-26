@@ -43,7 +43,7 @@ url: /ko/python/formatting/create-excel-workbook-in-python-using-conditional-for
 ## 사전 요구 사항
 
 - Python 3.8+ 설치  
-- `aspose-cells` 패키지 (`pip install aspose-cells`)  
+- `aspose-cells-python` 패키지 (`pip install aspose-cells-python`)  
 - Python 함수와 datetime 모듈에 대한 기본적인 이해  
 
 추가 라이브러리는 필요하지 않으며, Aspose.Cells가 모든 Excel 작업을 처리합니다.

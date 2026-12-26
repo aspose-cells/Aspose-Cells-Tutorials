@@ -78,14 +78,14 @@ No se requiere una instalación externa de Excel—Aspose.Cells para Python vía
 | Requisito | Por qué es importante |
 |-------------|------------------------|
 | Python 3.8+ | Sintaxis moderna y anotaciones de tipo |
-| `aspose-cells` package | Biblioteca central para la manipulación de libros de trabajo |
+| `aspose-cells-python` package | Biblioteca central para la manipulación de libros de trabajo |
 | `aspose-pydrawing` (instalado con Aspose.Cells) | Proporciona la clase `Color` |
 | Familiaridad básica con conceptos de Excel (celdas, rangos, formato) | Hace que el tutorial fluya con mayor facilidad |
 
 Instala la biblioteca con:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -289,7 +289,7 @@ Podrías entonces llamar a `apply_custom_style(cell, bold=True)` dentro del bucl
 |---------|----------------|----------|
 | Las celdas permanecen blancas a pesar de `Color.light_sky_blue` | El estilo no se aplicó después de establecer `foreground_color` | Siempre llama a `cell.set_style(style)` después de modificar el objeto de estilo. |
 | La regla condicional nunca se activa | `style.number` no está configurado para celdas de fecha, por lo que Excel trata el valor como una cadena | Establece `style.number = 30` (o cualquier formato de fecha) antes de `cell.put_value(datetime…)`. |
-| El libro se guarda como .xls a pesar de `SaveFormat.XLSX` | Versión antigua de Aspose que por defecto usa el formato legado | Actualiza al último paquete `aspose-cells`. |
+| El libro se guarda como .xls a pesar de `SaveFormat.XLSX` | Versión antigua de Aspose que por defecto usa el formato legado | Actualiza al último paquete `aspose-cells-python`. |
 | Rango como `"A1"` genera un error de índice | Usar `cells.get("A1")` en una hoja que no ha sido inicializada | Asegúrate de que la hoja de cálculo exista (existe justo después de `Workbook()`), o usa `cells.get(row, col)` con índices basados en cero. |
 
 ---

@@ -79,10 +79,10 @@ Python에서 Excel 워크북을 만들고 몇 줄의 코드만으로 조건부 �
 * 데이터를 명확히 볼 수 있도록 열 자동 맞춤하기.  
 * 워크북을 원하는 폴더에 저장하기.
 
-전제 조건은 `aspose-cells`와 `aspose-pydrawing` 패키지가 설치된 Python 3 환경입니다:
+전제 조건은 `aspose-cells-python`와 `aspose-pydrawing` 패키지가 설치된 Python 3 환경입니다:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

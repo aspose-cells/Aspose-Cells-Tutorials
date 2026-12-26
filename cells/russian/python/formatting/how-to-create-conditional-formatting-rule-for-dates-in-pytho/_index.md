@@ -51,14 +51,14 @@ url: /ru/python/formatting/how-to-create-conditional-formatting-rule-for-dates-i
 * Применить **auto fit column**, чтобы содержимое было читаемым.
 * Сохранить рабочую книгу и проверить выделенные ячейки.
 
-Единственное требование — рабочая среда Python с установленным пакетом `aspose-cells`.
+Единственное требование — рабочая среда Python с установленным пакетом `aspose-cells-python`.
 
 ## Предварительные требования
 
 | Требование | Подробности |
 |-------------|-------------|
 | Python | 3.8+ |
-| Aspose.Cells for Python via Java | `pip install aspose-cells` |
+| Aspose.Cells for Python via .NET | `pip install aspose-cells-python` |
 | Базовые знания концепций Excel | worksheets, cells, formatting |
 | Необязательно: IDE (VS Code, PyCharm и др.) | любой редактор, способный запускать скрипты Python |
 

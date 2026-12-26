@@ -83,7 +83,7 @@ url: /el/python/import-and-export/create-excel-workbook-python-full-guide/
 ## Τι Θα Χρειαστεί
 
 - Python 3.9+ (οποιαδήποτε πρόσφατη έκδοση λειτουργεί)
-- Πακέτο `aspose-cells` εγκατεστημένο (`pip install aspose-cells`)
+- Πακέτο `aspose-cells-python` εγκατεστημένο (`pip install aspose-cells-python`)
 - Βασική κατανόηση λιστών και συναρτήσεων Python
 - Δεν απαιτείται προγενέστερη εμπειρία με το Excel· θα αναλάβουμε τη δημιουργία του βιβλίου εργασίας για εσάς
 

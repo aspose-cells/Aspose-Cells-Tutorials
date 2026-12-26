@@ -47,14 +47,14 @@ url: /zh-hant/python/formatting/how-to-create-conditional-formatting-rule-for-da
 * 套用**自動調整欄寬**，使內容易於閱讀。  
 * 儲存活頁簿並驗證已突出顯示的儲存格。
 
-唯一的前置條件是具備可運作的 Python 環境，且已安裝 `aspose-cells` 套件。
+唯一的前置條件是具備可運作的 Python 環境，且已安裝 `aspose-cells-python` 套件。
 
 ## 前置條件
 
 | 需求 | 細節 |
 |------|------|
 | Python | 3.8+ |
-| Aspose.Cells for Python via Java | `pip install aspose-cells` |
+| Aspose.Cells for Python via .NET | `pip install aspose-cells-python` |
 | Basic knowledge of Excel concepts | worksheets, cells, formatting |
 | 可選：IDE (VS Code, PyCharm, etc.) | any editor that can run Python scripts |
 

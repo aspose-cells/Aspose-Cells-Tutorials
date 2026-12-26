@@ -56,7 +56,7 @@ Er is geen externe Excel‑installatie vereist — Aspose.Cells verwerkt alles i
 ## Vereisten
 
 - Python 3.8+ geïnstalleerd.  
-- `aspose-cells`‑pakket (`pip install aspose-cells`).  
+- `aspose-cells-python`‑pakket (`pip install aspose-cells-python`).  
 - Basiskennis van Python‑functies en datetime‑objecten.  
 
 Als je Aspose.Cells nog nooit hebt gebruikt, beschouw het dan als een krachtige, pure‑Python API die het objectmodel van Excel nabootst. Het is perfect voor server‑side generatie waar de Office‑suite niet beschikbaar is.

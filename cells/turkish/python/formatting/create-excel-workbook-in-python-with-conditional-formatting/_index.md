@@ -45,7 +45,7 @@ Koşullu biçimlendirme, belirli bir koşulu karşılayan verilere dikkat çekme
 ## Önkoşullar
 
 * Python 3.9+ yüklü
-* `aspose-cells` paketi (`pip install aspose-cells` ile kurulur)
+* `aspose-cells-python` paketi (`pip install aspose-cells-python` ile kurulur)
 * Python sözdizimi hakkında temel aşinalık
 * Çalışma kitabının kaydedileceği dizine yazma izni
 

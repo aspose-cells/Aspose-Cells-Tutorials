@@ -81,10 +81,10 @@ Vous apprendrez à :
 * Ajuster automatiquement les colonnes afin que les données soient clairement visibles.  
 * Enregistrer le classeur dans le dossier de votre choix.
 
-Le seul prérequis est un environnement Python 3 fonctionnel avec les packages `aspose-cells` et `aspose-pydrawing` installés :
+Le seul prérequis est un environnement Python 3 fonctionnel avec les packages `aspose-cells-python` et `aspose-pydrawing` installés :
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

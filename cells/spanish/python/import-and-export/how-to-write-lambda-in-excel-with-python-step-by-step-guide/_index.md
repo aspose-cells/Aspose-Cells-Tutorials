@@ -57,7 +57,7 @@ Al final de esta guía tendrás un libro de trabajo nuevo, una fórmula BYROW qu
 ## Requisitos previos
 
 - Python 3.8 o superior instalado.
-- El paquete `aspose-cells` (`pip install aspose-cells`).
+- El paquete `aspose-cells-python` (`pip install aspose-cells-python`).
 - Una comprensión básica de listas y funciones de Python.
 - (Opcional) Un IDE o editor de texto con el que te sientas cómodo.
 

@@ -78,10 +78,10 @@ url: /zh/python/import-and-export/create-excel-workbook-in-python-and-set-cell-b
 * 自动调整列宽，使数据清晰可见。  
 * 将工作簿保存到指定文件夹。
 
-唯一的前提是已安装 `aspose-cells` 和 `aspose-pydrawing` 包的可用 Python 3 环境：
+唯一的前提是已安装 `aspose-cells-python` 和 `aspose-pydrawing` 包的可用 Python 3 环境：
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

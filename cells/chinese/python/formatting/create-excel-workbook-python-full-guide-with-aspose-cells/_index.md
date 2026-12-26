@@ -46,7 +46,7 @@ url: /zh/python/formatting/create-excel-workbook-python-full-guide-with-aspose-c
 ## 你需要准备的环境
 
 - **Python 3.8+**（代码在任何近期版本均可运行）  
-- **Aspose.Cells for Python via .NET** – 使用 `pip install aspose-cells` 安装  
+- **Aspose.Cells for Python via .NET** – 使用 `pip install aspose-cells-python` 安装  
 - 一个可写入的文件夹（本文中称为 `YOUR_DIRECTORY`）  
 - 对 Python 函数和对象的基本了解（不需要深入的 Excel 知识）  
 

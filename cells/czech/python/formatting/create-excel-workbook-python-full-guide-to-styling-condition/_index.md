@@ -79,14 +79,14 @@ Není vyžadována žádná externí instalace Excelu – Aspose.Cells pro Pytho
 | Requirement | Why it matters |
 |-------------|----------------|
 | Python 3.8+ | Moderní syntaxe a typové nápovědy |
-| `aspose-cells` package | Základní knihovna pro manipulaci se sešitem |
+| `aspose-cells-python` package | Základní knihovna pro manipulaci se sešitem |
 | `aspose-pydrawing` (installed with Aspose.Cells) | Poskytuje třídu `Color` |
 | Basic familiarity with Excel concepts (cells, ranges, formatting) | Základní znalost konceptů Excelu (buňky, rozsahy, formátování) |
 
 Install the library with:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -290,7 +290,7 @@ Pak byste mohli uvnitř smyčky zavolat `apply_custom_style(cell, bold=True)`, a
 |---------|--------------|-----|
 | Buňky zůstávají bílé i přes `Color.light_sky_blue` | Styl nebyl aplikován po nastavení `foreground_color` | Vždy zavolejte `cell.set_style(style)` po úpravě objektu stylu. |
 | Podmíněné pravidlo se nikdy neaktivuje | `style.number` není nastaven pro datumové buňky, takže Excel hodnotu interpretuje jako řetězec | Nastavte `style.number = 30` (nebo libovolný formát data) před `cell.put_value(datetime…)`. |
-| Sešit se ukládá jako .xls i přes `SaveFormat.XLSX` | Starší verze Aspose, která ve výchozím nastavení používá starý formát | Aktualizujte na nejnovější balíček `aspose-cells`. |
+| Sešit se ukládá jako .xls i přes `SaveFormat.XLSX` | Starší verze Aspose, která ve výchozím nastavení používá starý formát | Aktualizujte na nejnovější balíček `aspose-cells-python`. |
 | Rozsah jako "A1" vyvolá chybu indexu | Použití `cells.get("A1")` na listu, který nebyl inicializován | Ujistěte se, že list existuje (existuje hned po `Workbook()`), nebo použijte `cells.get(row, col)` s nulovým indexováním. |
 
 ---

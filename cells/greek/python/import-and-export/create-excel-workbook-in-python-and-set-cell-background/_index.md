@@ -83,10 +83,10 @@ url: /el/python/import-and-export/create-excel-workbook-in-python-and-set-cell-b
 * Προσαρμόσετε αυτόματα τις στήλες ώστε τα δεδομένα να είναι καθαρά ορατά.  
 * Αποθηκεύσετε το βιβλίο εργασίας σε έναν επιλεγμένο φάκελο.
 
-Η μόνη προαπαιτούμενη προϋπόθεση είναι ένα λειτουργικό περιβάλλον Python 3 με τα πακέτα `aspose-cells` και `aspose-pydrawing` εγκατεστημένα:
+Η μόνη προαπαιτούμενη προϋπόθεση είναι ένα λειτουργικό περιβάλλον Python 3 με τα πακέτα `aspose-cells-python` και `aspose-pydrawing` εγκατεστημένα:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

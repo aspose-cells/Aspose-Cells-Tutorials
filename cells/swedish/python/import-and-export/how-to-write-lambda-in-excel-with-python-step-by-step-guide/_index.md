@@ -59,7 +59,7 @@ När du är klar med guiden har du en ny arbetsbok, en BYROW‑formel som utnytt
 Innan vi dyker ner, se till att du har:
 
 - Python 3.8 eller nyare installerat.
-- `aspose-cells`‑paketet (`pip install aspose-cells`).
+- `aspose-cells-python`‑paketet (`pip install aspose-cells-python`).
 - Grundläggande förståelse för Python‑listor och funktioner.
 - (Valfritt) En IDE eller textredigerare du trivs med.
 

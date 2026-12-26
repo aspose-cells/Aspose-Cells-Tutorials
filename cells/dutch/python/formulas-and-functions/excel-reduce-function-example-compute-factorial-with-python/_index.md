@@ -40,7 +40,7 @@ Wat is het resultaat? Je ziet een volledig, uitvoerbaar fragment dat **generates
 ## Wat je nodig hebt
 
 * Python 3.8+ geïnstalleerd (elke recente versie werkt)
-* Het `aspose-cells` pakket (`pip install aspose-cells`) – het is de brug die Python in staat stelt Excel‑bestanden te lezen/schrijven.
+* Het `aspose-cells-python` pakket (`pip install aspose-cells-python`) – het is de brug die Python in staat stelt Excel‑bestanden te lezen/schrijven.
 * Een basisbegrip van Excel‑formules—als je ooit `=SUM(A1:A5)` hebt getypt, ben je klaar.
 * Een IDE of teksteditor—VS Code, PyCharm, of zelfs een eenvoudige Notepad volstaat.
 
@@ -58,7 +58,7 @@ workbook = cells.Workbook()
 worksheet = workbook.worksheets[0]
 ```
 
-*Waarom dit belangrijk is*: `aspose-cells` biedt ons een volledig uitgeruste Excel‑engine zonder Excel zelf te starten. Het `Workbook`‑object is je sandbox; alles wat we toevoegen bestaat alleen in RAM totdat we besluiten het op te slaan.
+*Waarom dit belangrijk is*: `aspose-cells-python` biedt ons een volledig uitgeruste Excel‑engine zonder Excel zelf te starten. Het `Workbook`‑object is je sandbox; alles wat we toevoegen bestaat alleen in RAM totdat we besluiten het op te slaan.
 
 ## Stap 2: Hoe de SEQUENCE‑functie te gebruiken in Excel
 

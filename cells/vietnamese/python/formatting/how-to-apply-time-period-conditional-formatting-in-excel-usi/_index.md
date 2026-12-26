@@ -88,7 +88,7 @@ Nếu bạn cần **định dạng có điều kiện theo khoảng thời gian*
 ## Yêu cầu trước
 
 - Python 3.8+ đã được cài đặt  
-- `aspose-cells` và `aspose-pydrawing` packages (`pip install aspose-cells aspose-pydrawing`)  
+- `aspose-cells-python` và `aspose-pydrawing` packages (`pip install aspose-cells-python aspose-pydrawing`)  
 - Kiến thức cơ bản về cú pháp Python  
 
 Không cần cài đặt Office bổ sung vì Aspose.Cells xử lý việc tạo tệp nội bộ.

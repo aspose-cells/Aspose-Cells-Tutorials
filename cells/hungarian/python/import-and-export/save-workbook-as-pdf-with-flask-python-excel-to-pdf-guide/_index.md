@@ -60,7 +60,7 @@ Kezdünk egy friss Flask projekttel, belevisszük a legjobb gyakorlatokat, és v
 
 - **Python 3.8+** (a kód működik 3.9, 3.10 és újabb verziókon)
 - **Flask** (`pip install flask`) – a könnyű webkeret, amely az API‑t hajtja
-- **Aspose.Cells for Python via .NET** (`pip install aspose-cells`) – a könyvtár, amely ténylegesen beolvassa az XLSX‑et és PDF‑et ír
+- **Aspose.Cells for Python via .NET** (`pip install aspose-cells-python`) – a könyvtár, amely ténylegesen beolvassa az XLSX‑et és PDF‑et ír
 - Alapvető ismeretek a HTTP `POST` kérésekről (semmi bonyolult)
 
 Ha már megvannak ezek a komponensek, nagyszerű – vágjunk bele. Ha nem, a „Függőségek telepítése” lépés segít beállítani mindent.
@@ -73,7 +73,7 @@ Először hozz létre egy új mappát a projekthez, és indíts egy virtuális k
 mkdir flask_excel_pdf && cd flask_excel_pdf
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install flask aspose-cells
+pip install flask aspose-cells-python
 ```
 
 Ezután hozz létre egy `app.py` nevű fájlt. Ebben lesz a teljes **save workbook as pdf** logika.

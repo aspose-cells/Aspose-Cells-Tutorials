@@ -78,14 +78,14 @@ Nincs külső eszköz, nincs rejtett hack – csak tiszta Aspose.Cells kód, ami
 | Követelmény | Miért fontos |
 |-------------|--------------|
 | Python 3.8+ | A példa az Aspose.Cells Python API-ját használja. |
-| `aspose-cells` csomag | Biztosítja a lent használt `cells` névteret. |
+| `aspose-cells-python` csomag | Biztosítja a lent használt `cells` névteret. |
 | Többmagos CPU (4 mag+ ajánlott) | A párhuzamos számítás csak akkor mutat előnyöket, ha több mag áll rendelkezésre. |
 | Nagy `.xlsx` fájl (pl. > 10 MB) | A kis fájlok már eleve pillanatok alatt elkészülnek, így nem veszed észre a nyereséget. |
 
 Telepítsd a könyvtárat, ha még nem tetted meg:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---

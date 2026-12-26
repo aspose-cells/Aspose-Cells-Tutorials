@@ -51,14 +51,14 @@ Neste tutorial, abordaremos **formatação condicional por data**, demonstraremo
 * Aplicar **auto fit column** para tornar o conteúdo legível.
 * Salvar a workbook e verificar as células destacadas.
 
-O único pré-requisito é um ambiente Python funcional com o pacote `aspose-cells` instalado.
+O único pré-requisito é um ambiente Python funcional com o pacote `aspose-cells-python` instalado.
 
 ## Pré-requisitos
 
 | Requisito | Detalhes |
 |-------------|---------|
 | Python | 3.8+ |
-| Aspose.Cells for Python via Java | `pip install aspose-cells` |
+| Aspose.Cells for Python via .NET | `pip install aspose-cells-python` |
 | Conhecimento básico de conceitos do Excel | worksheets, cells, formatting |
 | Opcional: IDE (VS Code, PyCharm, etc.) | any editor that can run Python scripts |
 

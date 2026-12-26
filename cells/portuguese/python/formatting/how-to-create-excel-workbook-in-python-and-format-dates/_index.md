@@ -62,13 +62,13 @@ Trabalhar com datas em planilhas é uma necessidade comum para relatórios, dash
 Antes de começar, certifique‑se de que você tem:
 
 * Python 3.8+ instalado  
-* Pacote Python `aspose-cells` (a biblioteca comercial usada no exemplo)  
+* Pacote Python `aspose-cells-python` (a biblioteca comercial usada no exemplo)  
 * Familiaridade básica com funções Python e código orientado a objetos  
 
 Você pode instalar o pacote Aspose.Cells com pip:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Nota:** Aspose.Cells oferece um modo de avaliação gratuito que funciona sem licença para fins de teste.

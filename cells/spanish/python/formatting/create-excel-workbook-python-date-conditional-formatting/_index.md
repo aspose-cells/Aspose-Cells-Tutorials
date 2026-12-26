@@ -45,9 +45,9 @@ La guía recorre cada paso—desde la instalación del SDK hasta guardar el arch
 Antes de comenzar, asegúrate de tener:
 
 * Python 3.8 o superior instalado.
-* Paquete `aspose-cells` (el contenedor Python para Aspose.Cells). Instálalo con:
+* Paquete `aspose-cells-python` (el contenedor Python para Aspose.Cells). Instálalo con:
   ```bash
-  pip install aspose-cells
+  pip install aspose-cells-python
   ```
 * Familiaridad básica con Python y conceptos de Excel como hojas de cálculo y estilos de celda.
 

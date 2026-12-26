@@ -63,13 +63,13 @@ Trabajar con fechas en hojas de cálculo es un requisito común para informes, p
 Antes de comenzar, asegúrate de tener:
 
 * Python 3.8+ instalado  
-* Paquete Python `aspose-cells` (la biblioteca comercial usada en el ejemplo)  
+* Paquete Python `aspose-cells-python` (la biblioteca comercial usada en el ejemplo)  
 * Familiaridad básica con funciones de Python y código orientado a objetos  
 
 Puedes instalar el paquete Aspose.Cells con pip:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Nota:** Aspose.Cells ofrece un modo de evaluación gratuito que funciona sin licencia para propósitos de prueba.

@@ -38,7 +38,7 @@ url: /zh-hant/python/workbook-operations/create-excel-workbook-python-with-aspos
 ## 先決條件
 
 - 已安裝 Python 3.8 以上  
-- `aspose-cells` 套件（`pip install aspose-cells`）  
+- `aspose-cells-python` 套件（`pip install aspose-cells-python`）  
 - 具備 Python 迴圈的基本概念（不需進階）  
 
 如果你已具備上述條件，即可開始。

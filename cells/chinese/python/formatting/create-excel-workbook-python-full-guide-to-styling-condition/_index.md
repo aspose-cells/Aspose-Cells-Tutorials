@@ -74,14 +74,14 @@ Ever wondered how to **create Excel workbook Python** from scratch without openi
 | 要求 | 原因 |
 |------|------|
 | Python 3.8+ | 现代语法和类型提示 |
-| `aspose-cells` package | 用于工作簿操作的核心库 |
+| `aspose-cells-python` package | 用于工作簿操作的核心库 |
 | `aspose-pydrawing` (installed with Aspose.Cells) | 提供 `Color` 类 |
 | Basic familiarity with Excel concepts (cells, ranges, formatting) | 熟悉 Excel 概念（单元格、范围、格式化），使教程更流畅 |
 
 Install the library with:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -285,7 +285,7 @@ def apply_custom_style(cell, font_name="Calibri", font_size=11, bold=False):
 |------|----------|----------|
 | 即使使用 `Color.light_sky_blue`，单元格仍保持白色 | 在设置 `foreground_color` 后未应用样式 | 在修改样式对象后始终调用 `cell.set_style(style)`。 |
 | 条件规则从未触发 | `style.number` 未为日期单元格设置，导致 Excel 将值视为字符串 | 在 `cell.put_value(datetime…)` 之前设置 `style.number = 30`（或任意日期格式）。 |
-| 尽管使用 `SaveFormat.XLSX`，工作簿仍保存为 .xls | Aspose 版本较旧，默认使用旧格式 | 升级到最新的 `aspose-cells` 包。 |
+| 尽管使用 `SaveFormat.XLSX`，工作簿仍保存为 .xls | Aspose 版本较旧，默认使用旧格式 | 升级到最新的 `aspose-cells-python` 包。 |
 | 类似 `"A1"` 的范围抛出索引错误 | 在尚未初始化的工作表上使用 `cells.get("A1")` | 确保工作表已存在（在 `Workbook()` 后即已创建），或使用基于零索引的 `cells.get(row, col)`。 |
 
 ---

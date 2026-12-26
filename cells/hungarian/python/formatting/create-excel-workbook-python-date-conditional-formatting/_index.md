@@ -44,9 +44,9 @@ A útmutató minden lépésen végigvezet — a SDK telepítésétől a végső 
 ## Előkövetelmények
 
 * Python 3.8 vagy újabb telepítve.
-* `aspose-cells` csomag (az Aspose.Cells Python csomagja). Telepítsd a következővel:
+* `aspose-cells-python` csomag (az Aspose.Cells Python csomagja). Telepítsd a következővel:
   ```bash
-  pip install aspose-cells
+  pip install aspose-cells-python
   ```
 * Alapvető ismeretek a Pythonról és az Excel koncepciókról, mint például munkalapok és cellastílusok.
 

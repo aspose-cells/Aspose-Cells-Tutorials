@@ -61,13 +61,13 @@ url: /ar/python/formulas-and-functions/how-to-recalculate-workbook-in-python-exc
 ## ما ستحتاجه
 
 - Python 3.9+ مثبت (أفضل نسخة مستقرة هي الأفضل)
-- حزمة Python `aspose-cells` (أو أي مكتبة تدعم `CalculateFormula`؛ المثال يستخدم Aspose.Cells لأن واجهتها تعكس الشيفرة التي شاركتها)
+- حزمة Python `aspose-cells-python` (أو أي مكتبة تدعم `CalculateFormula`؛ المثال يستخدم Aspose.Cells لأن واجهتها تعكس الشيفرة التي شاركتها)
 - قليل من الإلمام بصيغ إكسل—خصوصًا LAMBDA و MAP
 
 يمكنك تثبيت المكتبة باستخدام:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 إذا كنت تفضّل `openpyxl` أو `xlwings`، فإن المفاهيم تبقى نفسها؛ ستستدعي طريقة الحساب المناسبة.

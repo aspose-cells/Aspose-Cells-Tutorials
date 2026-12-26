@@ -62,13 +62,13 @@ Die Arbeit mit Daten in Tabellen ist eine häufige Anforderung für Berichte, Da
 Bevor Sie beginnen, stellen Sie sicher, dass Sie:
 
 * Python 3.8+ installiert  
-* `aspose-cells` Python‑Paket (die kommerzielle Bibliothek, die im Beispiel verwendet wird)  
+* `aspose-cells-python` Python‑Paket (die kommerzielle Bibliothek, die im Beispiel verwendet wird)  
 * Grundlegende Kenntnisse in Python‑Funktionen und objektorientiertem Code  
 
 Sie können das Aspose.Cells‑Paket mit pip installieren:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Hinweis:** Aspose.Cells bietet einen kostenlosen Evaluierungsmodus, der ohne Lizenz für Testzwecke funktioniert.

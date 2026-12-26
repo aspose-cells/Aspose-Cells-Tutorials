@@ -52,7 +52,7 @@ A formatação condicional permite sinalizar visualmente células que atendem a 
 
 **Pré‑requisitos**  
 * Python 3.8+  
-* Pacote Python `aspose-cells` (`pip install aspose-cells`)  
+* Pacote Python `aspose-cells-python` (`pip install aspose-cells-python`)  
 * Familiaridade básica com o módulo `datetime` do Python  
 
 ---

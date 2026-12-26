@@ -61,7 +61,7 @@ Kami akan memulai dengan proyek Flask baru, menambahkan beberapa tips praktik te
 
 - **Python 3.8+** (kode ini bekerja pada 3.9, 3.10, dan yang lebih baru)
 - **Flask** (`pip install flask`) – kerangka kerja web ringan yang menjalankan API kami
-- **Aspose.Cells for Python via .NET** (`pip install aspose-cells`) – pustaka yang benar‑benar membaca XLSX dan menulis PDF
+- **Aspose.Cells for Python via .NET** (`pip install aspose-cells-python`) – pustaka yang benar‑benar membaca XLSX dan menulis PDF
 - Pemahaman dasar tentang permintaan HTTP `POST` (tidak rumit)
 
 Jika Anda sudah memiliki semua ini, bagus—mari kita mulai. Jika belum, langkah “Install Dependencies” akan menyiapkan semuanya.
@@ -74,7 +74,7 @@ Pertama, buat folder baru untuk proyek dan buat lingkungan virtual. Ini menjaga 
 mkdir flask_excel_pdf && cd flask_excel_pdf
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install flask aspose-cells
+pip install flask aspose-cells-python
 ```
 
 Sekarang buat file bernama `app.py`. File ini akan menampung seluruh logika **save workbook as pdf**.

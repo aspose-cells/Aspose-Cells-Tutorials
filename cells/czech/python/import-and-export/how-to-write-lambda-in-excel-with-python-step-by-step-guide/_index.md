@@ -57,7 +57,7 @@ Na konci tohoto průvodce budete mít čerstvou sešit, BYROW vzorec využívaj�
 ## Požadavky
 
 - Nainstalovaný Python 3.8 nebo novější.
-- Balíček `aspose-cells` (`pip install aspose-cells`).
+- Balíček `aspose-cells-python` (`pip install aspose-cells-python`).
 - Základní pochopení seznamů a funkcí v Pythonu.
 - (Volitelné) IDE nebo textový editor, ve kterém se cítíte pohodlně.
 

@@ -41,9 +41,9 @@ url: /zh/python/formatting/create-excel-workbook-python-date-conditional-formatt
 ## 前置条件
 
 * 已安装 Python 3.8 或更高版本。
-* `aspose-cells` 包（Aspose.Cells 的 Python 包装器）。使用以下方式安装：
+* `aspose-cells-python` 包（Aspose.Cells 的 Python 包装器）。使用以下方式安装：
   ```bash
-  pip install aspose-cells
+  pip install aspose-cells-python
   ```
 * 对 Python 和 Excel 概念（如工作表和单元格样式）有基本了解。
 

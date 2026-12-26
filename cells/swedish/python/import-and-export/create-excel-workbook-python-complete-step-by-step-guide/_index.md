@@ -83,7 +83,7 @@ Inga externa verktyg, ingen manuell kopiering‑och‑klistring—bara ren Pytho
 ## Förutsättningar
 
 - Python 3.8+ installerat.
-- `aspose-cells`‑paketet (`pip install aspose-cells`).
+- `aspose-cells-python`‑paketet (`pip install aspose-cells-python`).
 - En textredigerare eller IDE (VS Code, PyCharm, etc.).
 - Grundläggande kunskap om Excel‑formler (valfritt men hjälpsamt).
 

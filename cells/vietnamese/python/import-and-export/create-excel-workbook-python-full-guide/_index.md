@@ -81,7 +81,7 @@ Tại sao lại quan trọng? Tự động hoá bảng tính giúp tiết kiệm
 ## Những gì bạn cần
 
 - Python 3.9+ (bất kỳ phiên bản mới nào cũng được)
-- Gói `aspose-cells` đã được cài đặt (`pip install aspose-cells`)
+- Gói `aspose-cells-python` đã được cài đặt (`pip install aspose-cells-python`)
 - Hiểu biết cơ bản về danh sách và hàm trong Python
 - Không yêu cầu kinh nghiệm Excel trước; chúng tôi sẽ lo phần tạo workbook cho bạn
 

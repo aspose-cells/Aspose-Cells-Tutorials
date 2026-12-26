@@ -61,13 +61,13 @@ url: /ar/python/formatting/how-to-create-excel-workbook-in-python-and-format-dat
 قبل أن تبدأ، تأكد من وجود ما يلي:
 
 * Python 3.8+ مثبت  
-* حزمة `aspose-cells` للـ Python (المكتبة التجارية المستخدمة في المثال)  
+* حزمة `aspose-cells-python` للـ Python (المكتبة التجارية المستخدمة في المثال)  
 * إلمام أساسي بدوال Python والبرمجة الكائنية  
 
 يمكنك تثبيت حزمة Aspose.Cells باستخدام pip:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **ملاحظة:** يقدم Aspose.Cells وضع تقييم مجاني يعمل بدون ترخيص لأغراض الاختبار.

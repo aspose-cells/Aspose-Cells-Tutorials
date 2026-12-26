@@ -86,7 +86,7 @@ Villkorsformatering är ett kraftfullt sätt att uppmärksamma data som uppfylle
 ## Förutsättningar
 
 - Python 3.8+ installerat  
-- `aspose-cells` och `aspose-pydrawing` paket (`pip install aspose-cells aspose-pydrawing`)  
+- `aspose-cells-python` och `aspose-pydrawing` paket (`pip install aspose-cells-python aspose-pydrawing`)  
 - Grundläggande kunskap om Python‑syntax  
 
 Ingen extra Office‑installation krävs eftersom Aspose.Cells hanterar filgenereringen internt.

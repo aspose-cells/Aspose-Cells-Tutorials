@@ -42,10 +42,10 @@ url: /hi/python/workbook-operations/create-excel-workbook-python-step-by-step-gu
 
 - Python 3.8+ स्थापित हो (नवीनतम स्थिर रिलीज़ सबसे अच्छा है)।
 - एक सक्रिय Aspose.Cells for Python via .NET लाइसेंस (या एक मुफ्त मूल्यांकन कुंजी)।
-- `pip install aspose-cells` आपके वर्चुअल एनवायरनमेंट में चलाया गया हो।
+- `pip install aspose-cells-python` आपके वर्चुअल एनवायरनमेंट में चलाया गया हो।
 - Python सिंटैक्स की बुनियादी समझ—कुछ भी जटिल नहीं, बस सामान्य लूप और फ़ंक्शन।
 
-> **Pro tip:** यदि आप Windows पर हैं, तो एक elevated command prompt से `python -m pip install aspose-cells` चलाने से अनुमति संबंधी समस्याओं से बचा जा सकता है।
+> **Pro tip:** यदि आप Windows पर हैं, तो एक elevated command prompt से `python -m pip install aspose-cells-python` चलाने से अनुमति संबंधी समस्याओं से बचा जा सकता है।
 
 ## चरण 1: Aspose.Cells स्थापित और इम्पोर्ट करें
 
@@ -53,7 +53,7 @@ url: /hi/python/workbook-operations/create-excel-workbook-python-step-by-step-gu
 
 ```python
 # Install via pip (run once):
-# pip install aspose-cells
+# pip install aspose-cells-python
 
 import aspose.cells as cells
 ```

@@ -76,14 +76,14 @@ Bez zewnętrznych narzędzi, bez niejasnych hacków – tylko czysty kod Aspose.
 | Wymaganie | Dlaczego jest ważne |
 |-------------|----------------|
 | Python 3.8+ | Przykład używa API Pythona Aspose.Cells. |
-| `aspose-cells` package | Udostępnia przestrzeń nazw `cells` używaną poniżej. |
+| `aspose-cells-python` package | Udostępnia przestrzeń nazw `cells` używaną poniżej. |
 | A multi‑core CPU (4 cores+ recommended) | Równoległe obliczanie naprawdę się wyróżnia, gdy dostępne są rdzenie do podziału pracy. |
 | A large `.xlsx` file (e.g., > 10 MB) | Małe pliki i tak kończą się natychmiast, więc nie zauważysz przyrostu. |
 
 Zainstaluj bibliotekę, jeśli jeszcze tego nie zrobiłeś:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---

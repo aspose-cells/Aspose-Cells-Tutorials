@@ -51,14 +51,14 @@ Ebben az oktatóanyagról **conditional formatting by date**-t fogunk lefedni, b
 * **auto fit column** alkalmazása a tartalom olvashatóvá tételéhez.
 * Mentsd el a munkafüzetet, és ellenőrizd a kiemelt cellákat.
 
-Az egyetlen előfeltétel egy működő Python környezet a `aspose-cells` csomag telepítésével.
+Az egyetlen előfeltétel egy működő Python környezet a `aspose-cells-python` csomag telepítésével.
 
 ## Előfeltételek
 
 | Követelmény | Részletek |
 |-------------|-----------|
 | Python | 3.8+ |
-| Aspose.Cells for Python via Java | `pip install aspose-cells` |
+| Aspose.Cells for Python via .NET | `pip install aspose-cells-python` |
 | Alapvető Excel ismeretek | worksheets, cells, formatting |
 | Opcionális: IDE (VS Code, PyCharm, stb.) | bármely szerkesztő, amely képes Python szkripteket futtatni |
 

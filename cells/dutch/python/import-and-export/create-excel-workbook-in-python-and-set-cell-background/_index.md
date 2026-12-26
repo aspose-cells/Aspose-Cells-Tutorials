@@ -81,10 +81,10 @@ Je leert hoe je:
 * Kolommen automatisch aanpast zodat de gegevens duidelijk zichtbaar zijn.  
 * De werkmap opslaat in een gekozen map.
 
-De enige voorwaarde is een werkende Python 3‑omgeving met de `aspose-cells` en `aspose-pydrawing` pakketten geïnstalleerd:
+De enige voorwaarde is een werkende Python 3‑omgeving met de `aspose-cells-python` en `aspose-pydrawing` pakketten geïnstalleerd:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

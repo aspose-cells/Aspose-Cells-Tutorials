@@ -78,7 +78,7 @@ url: /el/python/formulas-and-functions/create-excel-workbook-python-with-conditi
 ## Prerequisites
 
 - Python 3.8 ή νεότερη εγκατεστημένη.  
-- Πακέτα `aspose-cells` και `aspose-pydrawing` εγκατεστημένα μέσω `pip install aspose-cells aspose-pydrawing`.  
+- Πακέτα `aspose-cells-python` και `aspose-pydrawing` εγκατεστημένα μέσω `pip install aspose-cells-python aspose-pydrawing`.  
 - Βασική εξοικείωση με τη σύνταξη της Python και τις έννοιες του Excel (workbooks, worksheets, cells).  
 
 > **Pro tip:** Αν εκτελείτε το script σε εικονικό περιβάλλον, αποφεύγετε συγκρούσεις εκδόσεων με άλλα έργα.

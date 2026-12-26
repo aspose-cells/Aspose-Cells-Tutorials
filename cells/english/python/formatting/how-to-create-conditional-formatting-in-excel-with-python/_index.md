@@ -51,7 +51,7 @@ Conditional formatting lets you visually flag cells that meet specific criteria�
 
 **Prerequisites**  
 * Python 3.8+  
-* `aspose-cells` Python package (`pip install aspose-cells`)  
+* `aspose-cells-python` Python package (`pip install aspose-cells-python`)  
 * Basic familiarity with Python’s `datetime` module  
 
 ---

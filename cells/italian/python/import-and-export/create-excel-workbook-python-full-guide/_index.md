@@ -81,7 +81,7 @@ Perché è importante? L’automazione dei fogli di calcolo fa risparmiare tempo
 ## Cosa Ti Serve
 
 - Python 3.9+ (qualsiasi versione recente va bene)
-- Pacchetto `aspose-cells` installato (`pip install aspose-cells`)
+- Pacchetto `aspose-cells-python` installato (`pip install aspose-cells-python`)
 - Una conoscenza di base di liste e funzioni Python
 - Nessuna esperienza pregressa con Excel richiesta; noi gestiremo la creazione del workbook per te
 

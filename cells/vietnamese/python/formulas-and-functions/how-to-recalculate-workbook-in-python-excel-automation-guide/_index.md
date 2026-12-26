@@ -64,13 +64,13 @@ Tin tốt? Chỉ với vài dòng code, bạn có thể kích hoạt engine tín
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 - Python 3.9+ đã được cài đặt (phiên bản ổn định mới nhất là tốt nhất)
-- Gói Python `aspose-cells` (hoặc bất kỳ thư viện nào hỗ trợ `CalculateFormula`; ví dụ sử dụng Aspose.Cells vì API của nó giống với code bạn đã đưa)
+- Gói Python `aspose-cells-python` (hoặc bất kỳ thư viện nào hỗ trợ `CalculateFormula`; ví dụ sử dụng Aspose.Cells vì API của nó giống với code bạn đã đưa)
 - Một chút kiến thức về công thức Excel—đặc biệt là LAMBDA và MAP
 
 Bạn có thể cài đặt thư viện bằng:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 Nếu bạn thích `openpyxl` hoặc `xlwings`, các khái niệm vẫn giống nhau; bạn chỉ cần gọi phương thức tính toán tương ứng.

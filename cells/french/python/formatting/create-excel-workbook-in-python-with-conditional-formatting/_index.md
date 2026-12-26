@@ -48,7 +48,7 @@ La mise en forme conditionnelle est un moyen puissant d’attirer l’attention 
 Avant de commencer, assurez‑vous d’avoir :
 
 * Python 3.9+ installé
-* `aspose-cells` package (install with `pip install aspose-cells`)
+* `aspose-cells-python` package (install with `pip install aspose-cells-python`)
 * Familiarité de base avec la syntaxe Python
 * Permission d’écriture dans le répertoire où le classeur sera enregistré
 

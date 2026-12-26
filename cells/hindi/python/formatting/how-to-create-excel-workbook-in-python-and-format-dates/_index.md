@@ -61,11 +61,11 @@ url: /hi/python/formatting/how-to-create-excel-workbook-in-python-and-format-dat
 ## आवश्यकताएँ
 
 * Python 3.8+ स्थापित हो  
-* `aspose-cells` Python पैकेज (उदाहरण में उपयोग किया गया व्यावसायिक लाइब्रेरी)  
+* `aspose-cells-python` Python पैकेज (उदाहरण में उपयोग किया गया व्यावसायिक लाइब्रेरी)  
 * Python फ़ंक्शन्स और ऑब्जेक्ट‑ओरिएंटेड कोड की बुनियादी परिचितता  
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Note:** Aspose.Cells एक मुफ्त मूल्यांकन मोड प्रदान करता है जो परीक्षण उद्देश्यों के लिए लाइसेंस के बिना काम करता है।

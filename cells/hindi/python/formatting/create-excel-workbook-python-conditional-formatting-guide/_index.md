@@ -61,12 +61,12 @@ url: /hi/python/formatting/create-excel-workbook-python-conditional-formatting-g
 - **aspose cells conditional formatting** का उपयोग करके “Yesterday” डेट को हाइलाइट करना।  
 - कॉलम्स को ऑटो‑फ़िट करना और फ़ाइल को डिस्क पर सहेजना।  
 
-कोई बाहरी कॉन्फ़िगरेशन आवश्यक नहीं—सिर्फ Python 3 और Aspose.Cells पैकेज। यदि आपने पहले से `aspose-cells` इंस्टॉल किया है, तो आप तैयार हैं; अन्यथा एक तेज़ `pip install aspose-cells` कर लें।
+कोई बाहरी कॉन्फ़िगरेशन आवश्यक नहीं—सिर्फ Python 3 और Aspose.Cells पैकेज। यदि आपने पहले से `aspose-cells-python` इंस्टॉल किया है, तो आप तैयार हैं; अन्यथा एक तेज़ `pip install aspose-cells-python` कर लें।
 
 ## आवश्यकताएँ
 
 - Python 3.8+ (कोड 3.9, 3.10 और नए संस्करणों पर काम करता है)।  
-- Aspose.Cells for Python via .NET (`aspose-cells` NuGet wrapper)।  
+- Aspose.Cells for Python via .NET (`aspose-cells-python` NuGet wrapper)।  
 - Excel की बुनियादी अवधारणाओं (सेल्स, रेंजेज, फ़ॉर्मेटिंग) की परिचितता।  
 
 इन सबके पास हैं? बढ़िया—चलते हैं आगे।

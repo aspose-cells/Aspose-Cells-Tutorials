@@ -52,7 +52,7 @@ Voorwaardelijke opmaak stelt je in staat om cellen die aan specifieke criteria v
 
 **Vereisten**  
 * Python 3.8+  
-* `aspose-cells` Python‑pakket (`pip install aspose-cells`)  
+* `aspose-cells-python` Python‑pakket (`pip install aspose-cells-python`)  
 * Basiskennis van Python’s `datetime`‑module  
 
 ---

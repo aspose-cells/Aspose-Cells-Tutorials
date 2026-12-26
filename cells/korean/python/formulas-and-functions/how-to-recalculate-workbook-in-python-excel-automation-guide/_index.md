@@ -63,13 +63,13 @@ The good news? 몇 줄의 코드만으로 계산 엔진을 실행하고, 파이�
 시작하기 전에 다음이 설치되어 있는지 확인하세요:
 
 - Python 3.9+ (최신 안정 버전 권장)
-- `aspose-cells` Python 패키지(`CalculateFormula`를 지원하는 라이브러리라면 어느 것이든 가능; 예제는 API가 여러분이 게시한 코드와 유사하기 때문에 Aspose.Cells를 사용)
+- `aspose-cells-python` Python 패키지(`CalculateFormula`를 지원하는 라이브러리라면 어느 것이든 가능; 예제는 API가 여러분이 게시한 코드와 유사하기 때문에 Aspose.Cells를 사용)
 - Excel 수식에 대한 기본적인 이해—특히 LAMBDA와 MAP
 
 You can install the library with:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 `openpyxl` 또는 `xlwings`를 선호한다면 개념은 동일합니다; 해당 라이브러리의 적절한 calculate 메서드를 호출하면 됩니다.

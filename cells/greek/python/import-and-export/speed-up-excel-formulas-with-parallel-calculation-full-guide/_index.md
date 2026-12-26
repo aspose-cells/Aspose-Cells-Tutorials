@@ -78,14 +78,14 @@ url: /el/python/import-and-export/speed-up-excel-formulas-with-parallel-calculat
 | Απαίτηση | Γιατί είναι σημαντικό |
 |-------------|----------------|
 | Python 3.8+ | Το παράδειγμα χρησιμοποιεί το Python API του Aspose.Cells. |
-| `aspose-cells` package | Παρέχει το namespace `cells` που χρησιμοποιείται παρακάτω. |
+| `aspose-cells-python` package | Παρέχει το namespace `cells` που χρησιμοποιείται παρακάτω. |
 | Ένας πολυπύρηνος επεξεργαστής (συνιστάται 4 πυρήνες+ ) | Ο παράλληλος υπολογισμός ξεχωρίζει μόνο όταν υπάρχουν πυρήνες για κατανομή της εργασίας. |
 | Ένα μεγάλο αρχείο `.xlsx` (π.χ., > 10 MB) | Τα μικρά αρχεία ολοκληρώνονται αμέσως, οπότε δεν θα παρατηρήσετε το κέρδος. |
 
 Εγκαταστήστε τη βιβλιοθήκη αν δεν το έχετε κάνει ήδη:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---

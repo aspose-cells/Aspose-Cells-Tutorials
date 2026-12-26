@@ -50,7 +50,7 @@ url: /ar/python/formatting/how-to-create-conditional-formatting-in-excel-with-py
 
 **المتطلبات المسبقة**  
 * Python 3.8+  
-* حزمة `aspose-cells` للـ Python (`pip install aspose-cells`)  
+* حزمة `aspose-cells-python` للـ Python (`pip install aspose-cells-python`)  
 * إلمام أساسي بوحدة `datetime` في Python  
 
 ---

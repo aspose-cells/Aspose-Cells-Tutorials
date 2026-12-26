@@ -79,14 +79,14 @@ url: /el/python/formatting/create-excel-workbook-python-full-guide-to-styling-co
 | Απαίτηση | Γιατί είναι σημαντικό |
 |----------|------------------------|
 | Python 3.8+ | Σύγχρονη σύνταξη και υποδείξεις τύπων |
-| `aspose-cells` package | Κύρια βιβλιοθήκη για τη διαχείριση των workbook |
+| `aspose-cells-python` package | Κύρια βιβλιοθήκη για τη διαχείριση των workbook |
 | `aspose-pydrawing` (installed with Aspose.Cells) | Παρέχει την κλάση `Color` |
 | Basic familiarity with Excel concepts (cells, ranges, formatting) | Κάνει την ροή του οδηγού πιο ομαλή |
 
 Εγκαταστήστε τη βιβλιοθήκη με:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ## Βήμα 1: Αρχικοποίηση του Workbook και του Worksheet
@@ -280,7 +280,7 @@ def apply_custom_style(cell, font_name="Calibri", font_size=11, bold=False):
 |----------|--------------|----------|
 | Τα κελιά παραμένουν λευκά παρόλο που χρησιμοποιείται `Color.light_sky_blue` | Το στυλ δεν εφαρμόστηκε μετά τον ορισμό του `foreground_color` | Πάντα καλέστε `cell.set_style(style)` μετά την τροποποίηση του αντικειμένου στυλ. |
 | Ο κανόνας μορφοποίησης υπό όρους δεν ενεργοποιείται ποτέ | `style.number` δεν έχει οριστεί για τα κελιά ημερομηνίας, έτσι το Excel θεωρεί την τιμή ως συμβολοσειρά | Ορίστε `style.number = 30` (ή οποιαδήποτε μορφή ημερομηνίας) πριν από το `cell.put_value(datetime…)`. |
-| Το workbook αποθηκεύεται ως .xls παρόλο που χρησιμοποιείται `SaveFormat.XLSX` | Παλαιότερη έκδοση του Aspose που προεπιλέγει την παλαιά μορφή | Αναβαθμίστε στην πιο πρόσφατη έκδοση του πακέτου `aspose-cells`. |
+| Το workbook αποθηκεύεται ως .xls παρόλο που χρησιμοποιείται `SaveFormat.XLSX` | Παλαιότερη έκδοση του Aspose που προεπιλέγει την παλαιά μορφή | Αναβαθμίστε στην πιο πρόσφατη έκδοση του πακέτου `aspose-cells-python`. |
 | Η περιοχή όπως `"A1"` προκαλεί σφάλμα δείκτη | Χρήση του `cells.get("A1")` σε φύλλο που δεν έχει αρχικοποιηθεί | Βεβαιωθείτε ότι το worksheet υπάρχει (υπάρχει αμέσως μετά το `Workbook()`), ή χρησιμοποιήστε `cells.get(row, col)` με δείκτες που ξεκινούν από το μηδέν. |
 
 ## Πλήρες Script για Αντιγραφή‑Επικόλληση

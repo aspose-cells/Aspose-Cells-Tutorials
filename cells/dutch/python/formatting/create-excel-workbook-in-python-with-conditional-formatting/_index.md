@@ -48,7 +48,7 @@ Voorwaardelijke opmaak is een krachtige manier om aandacht te vestigen op gegeve
 Voordat je begint, zorg dat je het volgende hebt:
 
 * Python 3.9+ geïnstalleerd
-* `aspose-cells`‑pakket (installeren met `pip install aspose-cells`)
+* `aspose-cells-python`‑pakket (installeren met `pip install aspose-cells-python`)
 * Basiskennis van Python‑syntaxis
 * Schrijfrechten in de map waar de werkmap wordt opgeslagen
 

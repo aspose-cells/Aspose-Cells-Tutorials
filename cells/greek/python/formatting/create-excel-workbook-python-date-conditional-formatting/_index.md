@@ -46,9 +46,9 @@ url: /el/python/formatting/create-excel-workbook-python-date-conditional-formatt
 Πριν ξεκινήσετε, βεβαιωθείτε ότι έχετε:
 
 * Python 3.8 ή νεότερη έκδοση εγκατεστημένη.  
-* Πακέτο `aspose-cells` (το Python wrapper για Aspose.Cells). Εγκαταστήστε το με:
+* Πακέτο `aspose-cells-python` (το Python wrapper για Aspose.Cells). Εγκαταστήστε το με:
   ```bash
-  pip install aspose-cells
+  pip install aspose-cells-python
   ```
 * Βασική εξοικείωση με Python και έννοιες του Excel όπως φύλλα εργασίας και στυλ κελιών.
 

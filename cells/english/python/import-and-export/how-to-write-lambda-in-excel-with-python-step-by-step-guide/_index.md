@@ -58,7 +58,7 @@ By the end of this guide you’ll have a fresh workbook, a BYROW formula that le
 Before we dive in, make sure you have:
 
 - Python 3.8 or newer installed.
-- The `aspose-cells` package (`pip install aspose-cells`).
+- The `aspose-cells-python` package (`pip install aspose-cells-python`).
 - A basic understanding of Python lists and functions.
 - (Optional) An IDE or text editor you’re comfortable with.
 

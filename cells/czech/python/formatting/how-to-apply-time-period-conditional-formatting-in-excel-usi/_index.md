@@ -86,7 +86,7 @@ Podmíněné formátování je výkonný způsob, jak upoutat pozornost na data 
 ## Prerekvizity
 
 - Python 3.8+ nainstalovaný  
-- Balíčky `aspose-cells` a `aspose-pydrawing` (`pip install aspose-cells aspose-pydrawing`)  
+- Balíčky `aspose-cells-python` a `aspose-pydrawing` (`pip install aspose-cells-python aspose-pydrawing`)  
 - Základní znalost syntaxe Pythonu  
 
 Další instalace Office není vyžadována, protože Aspose.Cells interně generuje soubor.

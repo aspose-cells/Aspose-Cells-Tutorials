@@ -81,10 +81,10 @@ Imparerai a:
 * Adattare automaticamente le colonne affinché i dati siano chiaramente visibili.  
 * Salvare la cartella di lavoro in una cartella scelta.
 
-L'unico prerequisito è un ambiente Python 3 funzionante con i pacchetti `aspose-cells` e `aspose-pydrawing` installati:
+L'unico prerequisito è un ambiente Python 3 funzionante con i pacchetti `aspose-cells-python` e `aspose-pydrawing` installati:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

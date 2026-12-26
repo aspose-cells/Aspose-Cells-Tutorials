@@ -45,9 +45,9 @@ The guide walks through every step—from installing the SDK to saving the final
 Before you start, make sure you have:
 
 * Python 3.8 or newer installed.
-* `aspose-cells` package (the Python wrapper for Aspose.Cells). Install it with:
+* `aspose-cells-python` package (the Python wrapper for Aspose.Cells). Install it with:
   ```bash
-  pip install aspose-cells
+  pip install aspose-cells-python
   ```
 * Basic familiarity with Python and Excel concepts such as worksheets and cell styles.
 

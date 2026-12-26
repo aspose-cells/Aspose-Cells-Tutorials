@@ -78,10 +78,10 @@ url: /zh-hant/python/import-and-export/create-excel-workbook-in-python-and-set-c
 * 自動調整欄寬，使資料清晰可見。  
 * 將工作簿儲存至指定資料夾。
 
-唯一的先決條件是已安裝 `aspose-cells` 與 `aspose-pydrawing` 套件的 Python 3 環境：
+唯一的先決條件是已安裝 `aspose-cells-python` 與 `aspose-pydrawing` 套件的 Python 3 環境：
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

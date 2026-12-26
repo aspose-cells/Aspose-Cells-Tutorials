@@ -70,7 +70,7 @@ url: /zh-hant/python/formulas-and-functions/create-excel-workbook-python-with-co
 ## 前置條件
 
 - 已安裝 Python 3.8 或更新版本。  
-- `aspose-cells` 與 `aspose-pydrawing` 套件已透過 `pip install aspose-cells aspose-pydrawing` 安裝。  
+- `aspose-cells-python` 與 `aspose-pydrawing` 套件已透過 `pip install aspose-cells-python aspose-pydrawing` 安裝。  
 - 具備基本的 Python 語法與 Excel 概念（活頁簿、工作表、儲存格）認識。  
 
 > **專業提示：** 若在虛擬環境中執行腳本，可避免與其他專案的版本衝突。

@@ -51,7 +51,7 @@ El formato condicional te permite señalar visualmente celdas que cumplen criter
 
 **Requisitos previos**  
 * Python 3.8+  
-* Paquete Python `aspose-cells` (`pip install aspose-cells`)  
+* Paquete Python `aspose-cells-python` (`pip install aspose-cells-python`)  
 * Familiaridad básica con el módulo `datetime` de Python  
 
 ---

@@ -84,7 +84,7 @@ V tomto tutoriálu projdeme kompletním, spustitelným příkladem, který ukazu
 ## Předpoklady
 
 - Nainstalovaný Python 3.8+.  
-- Balíček `aspose-cells` (`pip install aspose-cells`).  
+- Balíček `aspose-cells-python` (`pip install aspose-cells-python`).  
 - Ukázkový Excel soubor (`large_data.xlsx`) s mnoha řádky a sloupci (A‑Z stačí).  
 - Základní znalost Pythonu a konceptů Excelu.  
 

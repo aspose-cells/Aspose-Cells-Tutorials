@@ -42,7 +42,7 @@ url: /zh-hant/python/formatting/create-excel-workbook-in-python-with-conditional
 ## 前置條件
 
 * 已安裝 Python 3.9+
-* `aspose-cells` 套件（使用 `pip install aspose-cells` 安裝）
+* `aspose-cells-python` 套件（使用 `pip install aspose-cells-python` 安裝）
 * 具備基本的 Python 語法知識
 * 具有寫入活頁簿將儲存之目錄的權限
 

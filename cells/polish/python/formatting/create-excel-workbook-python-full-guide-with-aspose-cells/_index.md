@@ -50,7 +50,7 @@ W tym tutorialu przejdziemy krok po kroku przez kompletny, gotowy do uruchomieni
 ## Co będzie potrzebne
 
 - **Python 3.8+** (kod działa na każdej nowszej wersji)  
-- **Aspose.Cells for Python via .NET** – instalacja poleceniem `pip install aspose-cells`  
+- **Aspose.Cells for Python via .NET** – instalacja poleceniem `pip install aspose-cells-python`  
 - Folder, do którego możesz zapisywać (nazwijmy go `YOUR_DIRECTORY`)  
 - Podstawowa znajomość funkcji i obiektów w Pythonie (głęboka wiedza o Excelu nie jest wymagana)  
 

@@ -53,7 +53,7 @@ url: /zh/python/formatting/create-excel-workbook-python-full-guide-with-conditio
 ## 前置条件
 
 - 已安装 Python 3.8+。  
-- `aspose-cells` 包（`pip install aspose-cells`）。  
+- `aspose-cells-python` 包（`pip install aspose-cells-python`）。  
 - 对 Python 函数和 datetime 对象有基本了解。  
 
 如果你从未使用过 Aspose.Cells，可以把它看作一个强大的纯 Python API，模拟了 Excel 自身的对象模型。它非常适合在服务器端生成文件的场景，因为此时通常没有 Office 套件可用。

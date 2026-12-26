@@ -58,7 +58,7 @@ Aan het einde van deze gids heb je een nieuw werkboek, een BYROW‑formule die e
 ## Vereisten
 
 - Python 3.8 of nieuwer geïnstalleerd.
-- Het `aspose-cells`‑pakket (`pip install aspose-cells`).
+- Het `aspose-cells-python`‑pakket (`pip install aspose-cells-python`).
 - Een basisbegrip van Python‑lijsten en -functies.
 - (Optioneel) Een IDE of teksteditor waar je je prettig bij voelt.
 

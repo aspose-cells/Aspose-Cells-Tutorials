@@ -51,7 +51,7 @@ Podmíněné formátování vám umožní vizuálně označit buňky, které spl
 
 **Předpoklady**  
 * Python 3.8+  
-* Python‑balíček `aspose-cells` (`pip install aspose-cells`)  
+* Python‑balíček `aspose-cells-python` (`pip install aspose-cells-python`)  
 * Základní znalost modulu `datetime` v Pythonu  
 
 ---

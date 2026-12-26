@@ -84,7 +84,7 @@ Inga externa tjänster, ingen magi—bara ren Python och Aspose.Cells.
 ## Förutsättningar
 
 - Python 3.8+ installerat.  
-- `aspose-cells`‑paketet (`pip install aspose-cells`).  
+- `aspose-cells-python`‑paketet (`pip install aspose-cells-python`).  
 - En exempel‑Excel‑fil (`large_data.xlsx`) med många rader och kolumner (A‑Z är okej).  
 - Grundläggande kunskap om Python och Excel‑koncept.  
 

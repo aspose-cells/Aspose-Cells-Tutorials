@@ -45,9 +45,9 @@ The guide walks through every step—from installing the SDK to saving the final
 ## 前提条件
 
 * Python 3.8 以上がインストールされていること。
-* `aspose-cells` パッケージ（Aspose.Cells の Python ラッパー）。以下でインストールします:
+* `aspose-cells-python` パッケージ（Aspose.Cells の Python ラッパー）。以下でインストールします:
   ```bash
-  pip install aspose-cells
+  pip install aspose-cells-python
   ```
 * Python と Excel の基本概念（ワークシートやセルスタイルなど）に慣れていること。
 

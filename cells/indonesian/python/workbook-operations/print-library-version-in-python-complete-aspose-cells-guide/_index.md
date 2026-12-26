@@ -41,7 +41,7 @@ Kami akan memulai dengan instalasi cepat, melangkah melalui impor, mengambil str
 
 - Python 3.8+ (rilisan stabil terbaru disarankan)
 - Lisensi Aspose.Cells untuk Python via .NET yang valid (atau percobaan gratis)
-- Akses internet untuk menginstal paket `aspose-cells` dari PyPI
+- Akses internet untuk menginstal paket `aspose-cells-python` dari PyPI
 - Editor teks atau IDE pilihan Anda (VS Code, PyCharm, dll.)
 
 Jika ada yang terdengar asing, jangan panik—setiap prasyarat dijelaskan pada langkah berikutnya.
@@ -53,7 +53,7 @@ Jika ada yang terdengar asing, jangan panik—setiap prasyarat dijelaskan pada l
 Sebelum Anda dapat **mengimpor aspose.cells python**, perpustakaan harus ada di lingkungan Anda. Buka terminal dan jalankan:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Pro tip:** Jika Anda bekerja di dalam lingkungan virtual (sangat disarankan), aktifkan terlebih dahulu. Ini menjaga site‑packages global Anda tetap bersih dan menghindari benturan versi di kemudian hari.
@@ -126,8 +126,8 @@ Jika ada lingkungan yang melaporkan nomor berbeda, Anda langsung menemukan drift
 
 | Gejala | Penyebab Kemungkinan | Solusi |
 |--------|----------------------|--------|
-| `ModuleNotFoundError: No module named 'aspose'` | Paket tidak terinstal atau virtualenv yang salah | Jalankan kembali `pip install aspose-cells` di dalam lingkungan yang aktif |
-| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Menggunakan versi Aspose.Cells yang usang | Upgrade dengan `pip install -U aspose-cells` |
+| `ModuleNotFoundError: No module named 'aspose'` | Paket tidak terinstal atau virtualenv yang salah | Jalankan kembali `pip install aspose-cells-python` di dalam lingkungan yang aktif |
+| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Menggunakan versi Aspose.Cells yang usang | Upgrade dengan `pip install -U aspose-cells-python` |
 | Output kosong (hanya “Aspose.Cells version: ”) | File lisensi hilang atau rusak | Letakkan `Aspose.Total.lic` yang valid di direktori eksekusi atau atur lisensi secara programatik |
 
 Menangani masalah ini lebih awal menyelamatkan Anda dari kegagalan runtime misterius di kemudian hari.
@@ -153,7 +153,7 @@ jobs:
         with:
           python-version: '3.10'
       - name: Install Aspose.Cells
-        run: pip install aspose-cells
+        run: pip install aspose-cells-python
       - name: Print version
         run: |
           python -c "import aspose.cells as cells; print('Aspose.Cells version:', cells.VersionInfo.get_version())"

@@ -86,7 +86,7 @@ Conditional formatting is a powerful way to draw attention to data that meets a 
 ## Prerequisites
 
 - Python 3.8+ installed  
-- `aspose-cells` and `aspose-pydrawing` packages (`pip install aspose-cells aspose-pydrawing`)  
+- `aspose-cells-python` and `aspose-pydrawing` packages (`pip install aspose-cells-python aspose-pydrawing`)  
 - Basic familiarity with Python syntax  
 
 No additional Office installation is required because Aspose.Cells handles the file generation internally.

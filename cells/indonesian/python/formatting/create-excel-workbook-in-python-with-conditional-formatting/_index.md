@@ -46,7 +46,7 @@ Pemformatan bersyarat adalah cara yang kuat untuk menarik perhatian pada data ya
 ## Prasyarat
 
 * Python 3.9+ terinstal
-* paket `aspose-cells` (pasang dengan `pip install aspose-cells`)
+* paket `aspose-cells-python` (pasang dengan `pip install aspose-cells-python`)
 * Familiaritas dasar dengan sintaks Python
 * Izin menulis ke direktori tempat workbook akan disimpan
 

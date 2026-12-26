@@ -78,14 +78,14 @@ No external Excel installation is required—Aspose.Cells for Python via .NET do
 | Requirement | Why it matters |
 |-------------|----------------|
 | Python 3.8+ | Modern syntax and type hints |
-| `aspose-cells` package | Core library for workbook manipulation |
+| `aspose-cells-python` package | Core library for workbook manipulation |
 | `aspose-pydrawing` (installed with Aspose.Cells) | Provides the `Color` class |
 | Basic familiarity with Excel concepts (cells, ranges, formatting) | Makes the tutorial flow smoother |
 
 Install the library with:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -289,7 +289,7 @@ You could then call `apply_custom_style(cell, bold=True)` inside the loop to **s
 |---------|--------------|-----|
 | Cells stay white despite `Color.light_sky_blue` | The style wasn’t applied after setting `foreground_color` | Always call `cell.set_style(style)` after modifying the style object. |
 | Conditional rule never fires | `style.number` not set for date cells, so Excel treats the value as a string | Set `style.number = 30` (or any date format) before `cell.put_value(datetime…)`. |
-| Workbook saves as .xls despite `SaveFormat.XLSX` | Older Aspose version that defaults to legacy format | Upgrade to the latest `aspose-cells` package. |
+| Workbook saves as .xls despite `SaveFormat.XLSX` | Older Aspose version that defaults to legacy format | Upgrade to the latest `aspose-cells-python` package. |
 | Range like `"A1"` throws an index error | Using `cells.get("A1")` on a sheet that hasn’t been initialized | Ensure the worksheet exists (it does right after `Workbook()`), or use `cells.get(row, col)` with zero‑based indices. |
 
 ---

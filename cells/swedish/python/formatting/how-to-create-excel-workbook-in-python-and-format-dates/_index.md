@@ -61,13 +61,13 @@ Att arbeta med datum i kalkylblad är ett vanligt krav för rapportering, instru
 Innan du börjar, se till att du har:
 
 * Python 3.8+ installerat  
-* `aspose-cells` Python‑paket (det kommersiella biblioteket som används i exemplet)  
+* `aspose-cells-python` Python‑paket (det kommersiella biblioteket som används i exemplet)  
 * Grundläggande kunskap om Python‑funktioner och objekt‑orienterad kod  
 
 Du kan installera Aspose.Cells‑paketet med pip:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Note:** Aspose.Cells erbjuder ett gratis utvärderingsläge som fungerar utan licens för teständamål.

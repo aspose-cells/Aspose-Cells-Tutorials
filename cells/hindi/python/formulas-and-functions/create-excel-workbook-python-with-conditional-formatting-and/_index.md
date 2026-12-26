@@ -74,7 +74,7 @@ Aspose.Cells के साथ कोई पूर्व अनुभव आव�
 ## पूर्वापेक्षाएँ
 
 - Python 3.8 या उससे नया स्थापित हो।  
-- `aspose-cells` और `aspose-pydrawing` पैकेज `pip install aspose-cells aspose-pydrawing` के माध्यम से स्थापित हों।  
+- `aspose-cells-python` और `aspose-pydrawing` पैकेज `pip install aspose-cells-python aspose-pydrawing` के माध्यम से स्थापित हों।  
 - Python सिंटैक्स और Excel अवधारणाओं (workbooks, worksheets, cells) की बुनियादी समझ।  
 
 > **Pro tip:** यदि आप स्क्रिप्ट को वर्चुअल एनवायरनमेंट में चलाते हैं, तो आप अन्य प्रोजेक्ट्स के साथ संस्करण टकराव से बचते हैं।

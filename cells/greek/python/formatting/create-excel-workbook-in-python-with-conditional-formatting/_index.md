@@ -49,7 +49,7 @@ url: /el/python/formatting/create-excel-workbook-in-python-with-conditional-form
 Πριν ξεκινήσετε, βεβαιωθείτε ότι έχετε:
 
 * Python 3.9+ εγκατεστημένο
-* Πακέτο `aspose-cells` (εγκατάσταση με `pip install aspose-cells`)
+* Πακέτο `aspose-cells-python` (εγκατάσταση με `pip install aspose-cells-python`)
 * Βασική εξοικείωση με τη σύνταξη της Python
 * Δικαιώματα εγγραφής στον φάκελο όπου θα αποθηκευτεί το βιβλίο εργασίας
 

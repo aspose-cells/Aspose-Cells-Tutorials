@@ -86,7 +86,7 @@ Bez zewnętrznych narzędzi, bez ręcznego kopiowania‑wklejania — czysty Pyt
 ## Wymagania wstępne
 
 - Python 3.8+ zainstalowany.  
-- Pakiet `aspose-cells` (`pip install aspose-cells`).  
+- Pakiet `aspose-cells-python` (`pip install aspose-cells-python`).  
 - Edytor tekstu lub IDE (VS Code, PyCharm itp.).  
 - Podstawowa znajomość formuł Excel (opcjonalnie, ale przydatna).
 

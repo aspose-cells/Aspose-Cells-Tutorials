@@ -42,7 +42,7 @@ Kezdünk egy gyors telepítéssel, végigvezetünk az importáláson, lekérjük
 
 - Python 3.8+ (ajánlott a legújabb stabil kiadás)
 - Érvényes Aspose.Cells for Python via .NET licenc (vagy a ingyenes próba)
-- Internetkapcsolat a `aspose-cells` csomag PyPI‑ról történő telepítéséhez
+- Internetkapcsolat a `aspose-cells-python` csomag PyPI‑ról történő telepítéséhez
 - Szövegszerkesztő vagy IDE a választásod szerint (VS Code, PyCharm, stb.)
 
 Ha bármelyik ismeretlennek tűnik, ne aggódj – minden előfeltételt a következő lépésben részletezünk.
@@ -54,7 +54,7 @@ Ha bármelyik ismeretlennek tűnik, ne aggódj – minden előfeltételt a kö
 Mielőtt **import aspose.cells python**‑t használhatnád, a könyvtárnak jelen kell lennie a környezetedben. Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Pro tipp:** Ha virtuális környezetben dolgozol (erősen ajánlott), először aktiváld azt. Így a globális site‑packages tiszta marad, és elkerülöd a későbbi verzióütközéseket.
@@ -127,8 +127,8 @@ Ha bármelyik környezet más számot ad, azonnal észreveszed a verzióeltéré
 
 | Symptom | Likely Cause | Fix |
 |---------|--------------|-----|
-| `ModuleNotFoundError: No module named 'aspose'` | A csomag nincs telepítve vagy a rossz virtuális környezet | Futtasd újra a `pip install aspose-cells` parancsot az aktív környezetben |
-| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Elavult Aspose.Cells verzió használata | Frissíts a `pip install -U aspose-cells` paranccsal |
+| `ModuleNotFoundError: No module named 'aspose'` | A csomag nincs telepítve vagy a rossz virtuális környezet | Futtasd újra a `pip install aspose-cells-python` parancsot az aktív környezetben |
+| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Elavult Aspose.Cells verzió használata | Frissíts a `pip install -U aspose-cells-python` paranccsal |
 | Empty output (just “Aspose.Cells version: ”) | Licencfájl hiányzik vagy sérült | Helyezz egy érvényes `Aspose.Total.lic` fájlt a futtatási könyvtárba vagy állítsd be a licencet programozottan |
 
 Ezeknek a problémáknak a korai kezelése megakadályozza a későbbi, rejtélyes futásidejű hibákat.
@@ -154,7 +154,7 @@ jobs:
         with:
           python-version: '3.10'
       - name: Install Aspose.Cells
-        run: pip install aspose-cells
+        run: pip install aspose-cells-python
       - name: Print version
         run: |
           python -c "import aspose.cells as cells; print('Aspose.Cells version:', cells.VersionInfo.get_version())"

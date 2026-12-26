@@ -90,7 +90,7 @@ La mise en forme conditionnelle est un moyen puissant d’attirer l’attention 
 ## Prérequis
 
 - Python 3.8+ installé  
-- Packages `aspose-cells` et `aspose-pydrawing` (`pip install aspose-cells aspose-pydrawing`)  
+- Packages `aspose-cells-python` et `aspose-pydrawing` (`pip install aspose-cells-python aspose-pydrawing`)  
 - Familiarité de base avec la syntaxe Python  
 
 Aucune installation supplémentaire d’Office n’est requise car Aspose.Cells gère la génération du fichier en interne.

@@ -60,12 +60,12 @@ url: /ko/python/formatting/create-excel-workbook-python-conditional-formatting-g
 - **aspose cells 조건부 서식**을 사용해 “어제” 날짜를 강조하는 방법  
 - 열 자동 맞춤 및 파일을 디스크에 저장하는 방법  
 
-외부 설정은 필요 없습니다—Python 3와 Aspose.Cells 패키지만 있으면 됩니다. 이미 `aspose-cells`를 설치했다면 바로 시작할 수 있고, 아직이라면 `pip install aspose-cells` 한 번이면 됩니다.
+외부 설정은 필요 없습니다—Python 3와 Aspose.Cells 패키지만 있으면 됩니다. 이미 `aspose-cells-python`를 설치했다면 바로 시작할 수 있고, 아직이라면 `pip install aspose-cells-python` 한 번이면 됩니다.
 
 ## 사전 요구 사항
 
 - Python 3.8+ (코드는 3.9, 3.10 및 최신 버전에서도 동작합니다)  
-- Aspose.Cells for Python via .NET (`aspose-cells` NuGet 래퍼)  
+- Aspose.Cells for Python via .NET (`aspose-cells-python` NuGet 래퍼)  
 - Excel 개념(셀, 범위, 서식)에 대한 기본 지식  
 
 준비되셨나요? 그럼 바로 시작합니다.

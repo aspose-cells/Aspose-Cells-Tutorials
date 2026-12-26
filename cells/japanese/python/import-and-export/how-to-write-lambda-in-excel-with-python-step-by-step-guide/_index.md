@@ -56,7 +56,7 @@ Ever wondered **how to write lambda** in an Excel formula when you’re automati
 ## 前提条件
 
 - Python 3.8 以上がインストールされていること。
-- The `aspose-cells` package (`pip install aspose-cells`) がインストールされていること。
+- The `aspose-cells-python` package (`pip install aspose-cells-python`) がインストールされていること。
 - Python のリストと関数に関する基本的な理解があること。
 - (任意) 使い慣れた IDE またはテキストエディタ。
 

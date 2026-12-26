@@ -86,7 +86,7 @@ Apple, Banana, Cherry, Date
 ## Требования
 
 - Установлен Python 3.8+.
-- Пакет `aspose-cells` (`pip install aspose-cells`).
+- Пакет `aspose-cells-python` (`pip install aspose-cells-python`).
 - Текстовый редактор или IDE (VS Code, PyCharm и т.д.).
 - Базовое знакомство с формулами Excel (необязательно, но полезно).
 

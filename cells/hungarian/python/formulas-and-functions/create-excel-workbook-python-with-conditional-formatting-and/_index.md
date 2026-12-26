@@ -76,7 +76,7 @@ Az Aspose.Cells előzetes ismerete nem szükséges – csak egy működő Python
 ## Előfeltételek
 
 - Python 3.8 vagy újabb telepítve.  
-- `aspose-cells` és `aspose-pydrawing` csomagok telepítve a `pip install aspose-cells aspose-pydrawing` paranccsal.  
+- `aspose-cells-python` és `aspose-pydrawing` csomagok telepítve a `pip install aspose-cells-python aspose-pydrawing` paranccsal.  
 - Alapvető ismeretek a Python szintaxisról és az Excel fogalmakról (munkafüzetek, munkalapok, cellák).  
 
 > **Pro tip:** Ha a szkriptet virtuális környezetben futtatod, elkerülöd a verzióütközéseket más projektekhez képest.

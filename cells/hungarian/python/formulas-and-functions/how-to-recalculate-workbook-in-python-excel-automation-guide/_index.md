@@ -63,13 +63,13 @@ A jó hír? Néhány kódsorral elindíthatod a számítási motort, automatizá
 ## Amire szükséged lesz
 
 - Python 3.9+ telepítve (a legújabb stabil kiadás a legjobb)
-- A `aspose-cells` Python csomag (vagy bármely könyvtár, amely támogatja a `CalculateFormula`‑t; a példa az Aspose.Cells-et használja, mert az API‑ja tükrözi a megadott kódot)
+- A `aspose-cells-python` Python csomag (vagy bármely könyvtár, amely támogatja a `CalculateFormula`‑t; a példa az Aspose.Cells-et használja, mert az API‑ja tükrözi a megadott kódot)
 - Alapvető ismeretek az Excel képletekről – különösen a LAMBDA és MAP függvényekről
 
 You can install the library with:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 Ha inkább `openpyxl`‑t vagy `xlwings`‑t használsz, a koncepciók ugyanazok maradnak; csak a megfelelő számítási metódust kell meghívnod.

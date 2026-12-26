@@ -41,7 +41,7 @@ Working with Excel files programmatically often means repeating the same formatt
 ## 前提条件
 
 - Python 3.8+ がインストールされていること  
-- `aspose-cells` パッケージ (`pip install aspose-cells`)  
+- `aspose-cells-python` パッケージ (`pip install aspose-cells-python`)  
 - Python の関数と datetime モジュールの基本的な知識  
 
 No additional libraries are required; Aspose.Cells handles all Excel operations.

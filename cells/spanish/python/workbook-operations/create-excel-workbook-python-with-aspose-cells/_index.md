@@ -41,7 +41,7 @@ En este tutorial recorreremos exactamente eso: **create an Excel workbook python
 ## Requisitos previos
 
 - Python 3.8+ instalado  
-- Paquete `aspose-cells` (`pip install aspose-cells`)  
+- Paquete `aspose-cells-python` (`pip install aspose-cells-python`)  
 - Familiaridad básica con bucles de Python (nada complicado)  
 
 Si los tienes, estás listo para comenzar.

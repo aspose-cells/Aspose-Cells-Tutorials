@@ -39,7 +39,7 @@ url: /th/python/workbook-operations/create-excel-workbook-python-with-aspose-cel
 ## ความต้องการเบื้องต้น
 
 - Python 3.8+ ติดตั้งแล้ว  
-- แพคเกจ `aspose-cells` (`pip install aspose-cells`)  
+- แพคเกจ `aspose-cells-python` (`pip install aspose-cells-python`)  
 - ความคุ้นเคยพื้นฐานกับลูปใน Python (ไม่มีอะไรซับซ้อน)  
 
 ถ้าคุณมีทั้งหมดนี้ คุณพร้อมเริ่มแล้ว

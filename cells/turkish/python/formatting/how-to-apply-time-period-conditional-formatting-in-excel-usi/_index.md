@@ -88,7 +88,7 @@ Koşullu biçimlendirme, belirli bir kurala uyan verilere dikkat çekmenin güç
 ## Önkoşullar
 
 - Python 3.8+ yüklü  
-- `aspose-cells` ve `aspose-pydrawing` paketleri (`pip install aspose-cells aspose-pydrawing`)  
+- `aspose-cells-python` ve `aspose-pydrawing` paketleri (`pip install aspose-cells-python aspose-pydrawing`)  
 - Python sözdizimi hakkında temel bilgi  
 
 Aspose.Cells dosya oluşturmayı dahili olarak yönettiği için ek bir Office kurulumu gerekli değildir.

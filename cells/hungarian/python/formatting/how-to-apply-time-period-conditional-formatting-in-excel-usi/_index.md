@@ -88,7 +88,7 @@ A feltételes formázás hatékony módja annak, hogy felhívjuk a figyelmet azo
 ## Előfeltételek
 
 - Python 3.8+ telepítve  
-- `aspose-cells` és `aspose-pydrawing` csomagok (`pip install aspose-cells aspose-pydrawing`)  
+- `aspose-cells-python` és `aspose-pydrawing` csomagok (`pip install aspose-cells-python aspose-pydrawing`)  
 - Alapvető ismeretek a Python szintaxisáról  
 
 További Office‑telepítés nem szükséges, mivel az Aspose.Cells belsőleg kezeli a fájl generálását.

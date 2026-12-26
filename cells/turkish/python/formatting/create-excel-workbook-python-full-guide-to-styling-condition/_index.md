@@ -80,14 +80,14 @@ Harici bir Excel kurulumuna gerek yok—Aspose.Cells for Python via .NET tüm a�
 | Gereksinim | Neden Önemli |
 |-------------|----------------|
 | Python 3.8+ | Modern sözdizimi ve tip ipuçları |
-| `aspose-cells` paketi | Çalışma kitabı manipülasyonu için temel kütüphane |
+| `aspose-cells-python` paketi | Çalışma kitabı manipülasyonu için temel kütüphane |
 | `aspose-pydrawing` (Aspose.Cells ile kurulur) | `Color` sınıfını sağlar |
 | Excel kavramlarına (hücreler, aralıklar, biçimlendirme) temel aşinalık | Öğreticinin akışını sorunsuz hâle getirir |
 
 Install the library with:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -291,7 +291,7 @@ Daha sonra döngü içinde `apply_custom_style(cell, bold=True)` çağırarak bi
 |---------|----------------|-------|
 | Hücreler `Color.light_sky_blue` despite beyaz kalıyor | Stil `foreground_color` ayarlandıktan sonra uygulanmadı | Stil nesnesini değiştirdikten sonra her zaman `cell.set_style(style)` çağırın. |
 | Koşullu kural hiç tetiklenmiyor | Tarih hücreleri için `style.number` ayarlanmamış, bu yüzden Excel değeri string olarak kabul ediyor | `cell.put_value(datetime…)` öncesinde `style.number = 30` (veya herhangi bir tarih formatı) ayarlayın. |
-| `SaveFormat.XLSX` kullanılmasına rağmen çalışma kitabı .xls olarak kaydediliyor | Varsayılan eski formatı kullanan eski Aspose sürümü | En son `aspose-cells` paketine yükseltin. |
+| `SaveFormat.XLSX` kullanılmasına rağmen çalışma kitabı .xls olarak kaydediliyor | Varsayılan eski formatı kullanan eski Aspose sürümü | En son `aspose-cells-python` paketine yükseltin. |
 | `"A1"` gibi bir aralık indeks hatası veriyor | Başlatılmamış bir sayfada `cells.get("A1")` kullanılması | Çalışma sayfasının var olduğundan emin olun (`Workbook()` sonrası vardır), ya da sıfır‑tabanlı indekslerle `cells.get(row, col)` kullanın. |
 
 ---

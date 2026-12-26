@@ -76,14 +76,14 @@ Excel을 직접 열지 않고 **Python으로 Excel 워크북 만들기**가 궁�
 | Requirement | Why it matters |
 |-------------|----------------|
 | Python 3.8+ | 최신 문법 및 타입 힌트 지원 |
-| `aspose-cells` 패키지 | 워크북 조작을 위한 핵심 라이브러리 |
+| `aspose-cells-python` 패키지 | 워크북 조작을 위한 핵심 라이브러리 |
 | `aspose-pydrawing` (Aspose.Cells와 함께 설치) | `Color` 클래스를 제공 |
 | Excel 개념(셀, 범위, 서식)에 대한 기본 지식 | 튜토리얼 진행이 원활해짐 |
 
 라이브러리는 다음과 같이 설치합니다:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -287,7 +287,7 @@ def apply_custom_style(cell, font_name="Calibri", font_size=11, bold=False):
 |---------|--------------|-----|
 | `Color.light_sky_blue`을 지정했는데도 셀이 흰색으로 남음 | `foreground_color` 설정 후 스타일을 적용하지 않음 | 스타일 객체를 수정한 뒤 반드시 `cell.set_style(style)` 호출 |
 | 조건부 규칙이 전혀 작동하지 않음 | 날짜 셀에 `style.number`가 설정되지 않아 Excel이 문자열로 인식 | `cell.put_value(datetime…)` 전에 `style.number = 30`(또는 원하는 날짜 형식) 설정 |
-| `SaveFormat.XLSX`임에도 파일이 .xls로 저장됨 | 오래된 Aspose 버전이 기본 레거시 형식 사용 | 최신 `aspose-cells` 패키지로 업그레이드 |
+| `SaveFormat.XLSX`임에도 파일이 .xls로 저장됨 | 오래된 Aspose 버전이 기본 레거시 형식 사용 | 최신 `aspose-cells-python` 패키지로 업그레이드 |
 | `"A1"` 같은 범위에서 인덱스 오류 발생 | 워크시트가 초기화되지 않은 상태에서 `cells.get("A1")` 호출 | `Workbook()` 직후 워크시트가 존재함을 확인하거나, `cells.get(row, col)`(0 기반) 사용 |
 
 ---

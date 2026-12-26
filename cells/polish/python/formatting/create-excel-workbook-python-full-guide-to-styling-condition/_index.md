@@ -80,14 +80,14 @@ Instalacja Excela nie jest wymagana — Aspose.Cells for Python via .NET wykonuj
 | Wymaganie | Dlaczego to ważne |
 |-------------|----------------|
 | Python 3.8+ | Nowoczesna składnia i podpowiedzi typów |
-| `aspose-cells` package | Podstawowa biblioteka do manipulacji skoroszytem |
+| `aspose-cells-python` package | Podstawowa biblioteka do manipulacji skoroszytem |
 | `aspose-pydrawing` (installed with Aspose.Cells) | Udostępnia klasę `Color` |
 | Basic familiarity with Excel concepts (cells, ranges, formatting) | Podstawowa znajomość koncepcji Excela (komórki, zakresy, formatowanie) |
 
 Zainstaluj bibliotekę za pomocą:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -291,7 +291,7 @@ Możesz wtedy wywołać `apply_custom_style(cell, bold=True)` wewnątrz pętli, 
 |---------|--------------|-----|
 | Komórki pozostają białe pomimo `Color.light_sky_blue` | Styl nie został zastosowany po ustawieniu `foreground_color` | Zawsze wywołuj `cell.set_style(style)` po modyfikacji obiektu stylu. |
 | Reguła warunkowa nigdy się nie uruchamia | `style.number` nie jest ustawiony dla komórek daty, więc Excel traktuje wartość jako ciąg znaków | Ustaw `style.number = 30` (lub dowolny format daty) przed `cell.put_value(datetime…)`. |
-| Skoroszyt zapisuje się jako .xls pomimo `SaveFormat.XLSX` | Starsza wersja Aspose, która domyślnie używa formatu legacy | Uaktualnij do najnowszej paczki `aspose-cells`. |
+| Skoroszyt zapisuje się jako .xls pomimo `SaveFormat.XLSX` | Starsza wersja Aspose, która domyślnie używa formatu legacy | Uaktualnij do najnowszej paczki `aspose-cells-python`. |
 | Zakres taki jak "A1" powoduje błąd indeksu | Używanie `cells.get("A1")` na arkuszu, który nie został zainicjowany | Upewnij się, że arkusz istnieje (istnieje od razu po `Workbook()`), lub użyj `cells.get(row, col)` z indeksami zerowymi. |
 
 ---

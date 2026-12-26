@@ -43,9 +43,9 @@ url: /ar/python/formatting/create-excel-workbook-python-date-conditional-formatt
 ## المتطلبات المسبقة
 
 * Python 3.8 أو أحدث مثبت.
-* `aspose-cells` package (الواجهة البرمجية لـ Python لمكتبة Aspose.Cells). قم بتثبيتها باستخدام:
+* `aspose-cells-python` package (الواجهة البرمجية لـ Python لمكتبة Aspose.Cells). قم بتثبيتها باستخدام:
   ```bash
-  pip install aspose-cells
+  pip install aspose-cells-python
   ```
 * إلمام أساسي بـ Python ومفاهيم Excel مثل أوراق العمل وأنماط الخلايا.
 

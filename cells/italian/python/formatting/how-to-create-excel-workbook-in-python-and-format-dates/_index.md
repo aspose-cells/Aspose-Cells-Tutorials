@@ -61,13 +61,13 @@ Lavorare con le date nei fogli di calcolo è una necessità comune per report, d
 ## Prerequisiti
 
 * Python 3.8+ installato  
-* Pacchetto Python `aspose-cells` (la libreria commerciale usata nell'esempio)  
+* Pacchetto Python `aspose-cells-python` (la libreria commerciale usata nell'esempio)  
 * Familiarità di base con le funzioni Python e il codice orientato agli oggetti  
 
 Puoi installare il pacchetto Aspose.Cells con pip:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Nota:** Aspose.Cells offre una modalità di valutazione gratuita che funziona senza licenza per scopi di test.

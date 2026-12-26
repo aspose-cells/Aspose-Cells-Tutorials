@@ -58,12 +58,12 @@ url: /zh/python/formatting/create-excel-workbook-python-conditional-formatting-g
 - 使用 **aspose cells 条件格式化** 高亮“昨天”日期。  
 - 自动调整列宽并将文件持久化到磁盘。  
 
-无需任何外部配置——只需要 Python 3 和 Aspose.Cells 包。如果你已经安装了 `aspose-cells`，即可直接使用；否则只需执行 `pip install aspose-cells` 即可。
+无需任何外部配置——只需要 Python 3 和 Aspose.Cells 包。如果你已经安装了 `aspose-cells-python`，即可直接使用；否则只需执行 `pip install aspose-cells-python` 即可。
 
 ## 前置条件
 
 - Python 3.8+（代码在 3.9、3.10 以及更高版本均可运行）。  
-- Aspose.Cells for Python via .NET（`aspose-cells` NuGet 包装器）。  
+- Aspose.Cells for Python via .NET（`aspose-cells-python` NuGet 包装器）。  
 - 对 Excel 基础概念（单元格、范围、格式）有基本了解。  
 
 准备好了吗？太好了——让我们开始吧。

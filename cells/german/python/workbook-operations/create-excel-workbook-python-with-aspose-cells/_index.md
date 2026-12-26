@@ -41,7 +41,7 @@ In diesem Tutorial gehen wir genau das durch: Wir werden **create an Excel workb
 ## Voraussetzungen
 
 - Python 3.8+ installiert  
-- `aspose-cells` Paket (`pip install aspose-cells`)  
+- `aspose-cells-python` Paket (`pip install aspose-cells-python`)  
 - Grundlegende Vertrautheit mit Python‑Schleifen (nichts Aufwändiges)  
 
 Wenn Sie das haben, können Sie loslegen.

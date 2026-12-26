@@ -79,7 +79,7 @@ Külső Excel telepítés nem szükséges – az Aspose.Cells for Python via .NE
 | Követelmény | Miért fontos |
 |-------------|----------------|
 | Python 3.8+ | Modern szintaxis és típusjelölések |
-| `aspose-cells` package | Alapkönyvtár a munkafüzet kezeléséhez |
+| `aspose-cells-python` package | Alapkönyvtár a munkafüzet kezeléséhez |
 | `aspose-pydrawing` (installed with Aspose.Cells) | Biztosítja a `Color` osztályt |
 | Basic familiarity with Excel concepts (cells, ranges, formatting) | Alapvető ismeretek az Excel koncepciókról (cellák, tartományok, formázás) |
 | Makes the tutorial flow smoother | Megkönnyíti a tutorial folyamatát |
@@ -87,7 +87,7 @@ Külső Excel telepítés nem szükséges – az Aspose.Cells for Python via .NE
 Install the library with:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -291,7 +291,7 @@ Ezután a ciklusban meghívhatod a `apply_custom_style(cell, bold=True)`‑t, ho
 |---------|--------------|-----|
 | A cellák fehér maradnak a `Color.light_sky_blue` használata után | A stílus nem lett alkalmazva a `foreground_color` beállítása után | Mindig hívd meg a `cell.set_style(style)`‑t a stílusobjektum módosítása után. |
 | A feltételes szabály soha nem aktiválódik | `style.number` nincs beállítva a dátumcellákhoz, ezért az Excel szövegként kezeli az értéket | Állítsd be a `style.number = 30`‑at (vagy bármely dátumformátumot) a `cell.put_value(datetime…)` előtt. |
-| A munkafüzet .xls‑ként mentődik a `SaveFormat.XLSX` ellenére | Régebbi Aspose verzió, amely alapértelmezés szerint a régi formátumot használja | Frissítsd a legújabb `aspose-cells` csomagra. |
+| A munkafüzet .xls‑ként mentődik a `SaveFormat.XLSX` ellenére | Régebbi Aspose verzió, amely alapértelmezés szerint a régi formátumot használja | Frissítsd a legújabb `aspose-cells-python` csomagra. |
 | A `"A1"` tartomány index hibát dob | `cells.get("A1")` használata egy még nem inicializált lapon | Győződj meg róla, hogy a munkalap létezik (a `Workbook()` után már létezik), vagy használd a `cells.get(row, col)`‑t null‑alapú indexekkel. |
 
 ---

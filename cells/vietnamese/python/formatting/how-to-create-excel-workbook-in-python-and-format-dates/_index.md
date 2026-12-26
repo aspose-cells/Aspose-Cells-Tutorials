@@ -62,13 +62,13 @@ Làm việc với ngày tháng trong bảng tính là yêu cầu phổ biến ch
 Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 * Python 3.8+ được cài đặt  
-* Gói Python `aspose-cells` (thư viện thương mại được sử dụng trong ví dụ)  
+* Gói Python `aspose-cells-python` (thư viện thương mại được sử dụng trong ví dụ)  
 * Kiến thức cơ bản về hàm Python và lập trình hướng đối tượng  
 
 Bạn có thể cài đặt gói Aspose.Cells bằng pip:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Lưu ý:** Aspose.Cells cung cấp chế độ đánh giá miễn phí hoạt động mà không cần giấy phép cho mục đích thử nghiệm.

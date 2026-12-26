@@ -81,10 +81,10 @@ Nauczysz się:
 * Automatycznie dopasować kolumny, aby dane były wyraźnie widoczne.  
 * Zapisać skoroszyt w wybranym folderze.
 
-Jedynym wymogiem wstępnym jest działające środowisko Python 3 z zainstalowanymi pakietami `aspose-cells` i `aspose-pydrawing`:
+Jedynym wymogiem wstępnym jest działające środowisko Python 3 z zainstalowanymi pakietami `aspose-cells-python` i `aspose-pydrawing`:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

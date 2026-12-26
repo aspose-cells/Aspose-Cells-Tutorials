@@ -46,7 +46,7 @@ La formattazione condizionale è un modo potente per attirare l'attenzione sui d
 ## Prerequisiti
 
 * Python 3.9+ installato
-* Pacchetto `aspose-cells` (installare con `pip install aspose-cells`)
+* Pacchetto `aspose-cells-python` (installare con `pip install aspose-cells-python`)
 * Familiarità di base con la sintassi Python
 * Permesso di scrittura nella directory in cui verrà salvata la cartella di lavoro
 

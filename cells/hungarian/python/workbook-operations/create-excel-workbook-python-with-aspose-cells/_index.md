@@ -41,7 +41,7 @@ Ebben a bemutatóban pontosan ezt fogjuk végigjárni: **create an Excel workboo
 ## Előfeltételek
 
 - Python 3.8+ telepítve  
-- `aspose-cells` csomag (`pip install aspose-cells`)  
+- `aspose-cells-python` csomag (`pip install aspose-cells-python`)  
 - Alapvető ismeretek a Python ciklusokról (semmi bonyolult)  
 
 Ha ezek megvannak, készen állsz a munkára.

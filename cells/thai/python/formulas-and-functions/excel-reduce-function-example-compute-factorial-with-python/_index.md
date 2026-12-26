@@ -39,7 +39,7 @@ url: /th/python/formulas-and-functions/excel-reduce-function-example-compute-fac
 ## สิ่งที่คุณต้องมี
 
 * Python 3.8+ ที่ติดตั้งแล้ว (เวอร์ชันล่าสุดใดก็ได้ทำงานได้)
-* แพคเกจ `aspose-cells` (`pip install aspose-cells`) – เป็นสะพานที่ทำให้ Python อ่าน/เขียนไฟล์ Excel
+* แพคเกจ `aspose-cells-python` (`pip install aspose-cells-python`) – เป็นสะพานที่ทำให้ Python อ่าน/เขียนไฟล์ Excel
 * ความเข้าใจพื้นฐานเกี่ยวกับสูตร Excel—ถ้าคุณเคยพิมพ์ `=SUM(A1:A5)` ก็พร้อมใช้งาน
 * IDE หรือโปรแกรมแก้ไขข้อความ—VS Code, PyCharm หรือแม้แต่ Notepad ธรรมดาก็ใช้ได้
 
@@ -57,7 +57,7 @@ workbook = cells.Workbook()
 worksheet = workbook.worksheets[0]
 ```
 
-*ทำไมเรื่องนี้สำคัญ*: `aspose-cells` ให้เราเครื่องยนต์ Excel ที่ครบฟีเจอร์โดยไม่ต้องเปิด Excel จริง `Workbook` เป็น sandbox ของคุณ; ทุกอย่างที่เราเพิ่มอยู่ใน RAM เท่านั้นจนกว่าจะบันทึก
+*ทำไมเรื่องนี้สำคัญ*: `aspose-cells-python` ให้เราเครื่องยนต์ Excel ที่ครบฟีเจอร์โดยไม่ต้องเปิด Excel จริง `Workbook` เป็น sandbox ของคุณ; ทุกอย่างที่เราเพิ่มอยู่ใน RAM เท่านั้นจนกว่าจะบันทึก
 
 ## ขั้นตอนที่ 2: วิธีใช้ฟังก์ชัน SEQUENCE ใน Excel
 

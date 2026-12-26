@@ -39,7 +39,7 @@ url: /zh-hant/python/formulas-and-functions/excel-reduce-function-example-comput
 ## 需要的條件
 
 * 已安裝 Python 3.8 以上（任何較新的版本皆可）
-* `aspose-cells` 套件（`pip install aspose-cells`）——它是讓 Python 讀寫 Excel 檔案的橋樑。
+* `aspose-cells-python` 套件（`pip install aspose-cells-python`）——它是讓 Python 讀寫 Excel 檔案的橋樑。
 * 具備基本的 Excel 公式概念——只要曾輸入過 `=SUM(A1:A5)` 即可。
 * 任一 IDE 或文字編輯器——VS Code、PyCharm，甚至簡單的 Notepad 都行。
 
@@ -57,7 +57,7 @@ workbook = cells.Workbook()
 worksheet = workbook.worksheets[0]
 ```
 
-*為什麼這很重要*：`aspose-cells` 為我們提供完整功能的 Excel 引擎，無需啟動 Excel 本身。`Workbook` 物件就是你的沙盒；所有加入的內容都只存在於記憶體中，直到我們決定儲存為止。
+*為什麼這很重要*：`aspose-cells-python` 為我們提供完整功能的 Excel 引擎，無需啟動 Excel 本身。`Workbook` 物件就是你的沙盒；所有加入的內容都只存在於記憶體中，直到我們決定儲存為止。
 
 ## 步驟 2：在 Excel 中使用 SEQUENCE 函數
 

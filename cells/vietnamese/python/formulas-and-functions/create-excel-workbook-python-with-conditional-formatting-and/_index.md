@@ -75,7 +75,7 @@ Không cần kinh nghiệm trước với Aspose.Cells—chỉ cần môi trư�
 ## Yêu cầu trước
 
 - Python 3.8 hoặc mới hơn đã được cài đặt.  
-- `aspose-cells` và `aspose-pydrawing` đã được cài đặt qua `pip install aspose-cells aspose-pydrawing`.  
+- `aspose-cells-python` và `aspose-pydrawing` đã được cài đặt qua `pip install aspose-cells-python aspose-pydrawing`.  
 - Hiểu biết cơ bản về cú pháp Python và các khái niệm Excel (workbooks, worksheets, cells).  
 
 > **Mẹo:** Nếu bạn chạy script trong môi trường ảo, bạn sẽ tránh được xung đột phiên bản với các dự án khác.

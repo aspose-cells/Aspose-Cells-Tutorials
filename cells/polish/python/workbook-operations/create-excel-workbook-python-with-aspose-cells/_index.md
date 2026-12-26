@@ -41,7 +41,7 @@ W tym tutorialu przejdziemy krok po kroku przez to: **create an Excel workbook p
 ## Prerequisites
 
 - Python 3.8+ zainstalowany  
-- pakiet `aspose-cells` (`pip install aspose-cells`)  
+- pakiet `aspose-cells-python` (`pip install aspose-cells-python`)  
 - Podstawowa znajomość pętli w Pythonie (nic skomplikowanego)  
 
 Jeśli masz to wszystko, możesz zaczynać.

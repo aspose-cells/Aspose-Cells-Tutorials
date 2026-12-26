@@ -62,12 +62,12 @@ In diesem Tutorial führen wir Sie durch ein vollständiges, ausführbares Beisp
 - Verwendung von **aspose cells conditional formatting**, um „Yesterday“-Daten hervorzuheben.  
 - Automatisches Anpassen der Spaltenbreite und Speichern der Datei auf dem Datenträger.  
 
-Keine externe Konfiguration ist erforderlich – nur Python 3 und das Aspose.Cells‑Paket. Wenn Sie `aspose-cells` bereits installiert haben, können Sie loslegen; andernfalls reicht ein kurzer `pip install aspose-cells` aus.
+Keine externe Konfiguration ist erforderlich – nur Python 3 und das Aspose.Cells‑Paket. Wenn Sie `aspose-cells-python` bereits installiert haben, können Sie loslegen; andernfalls reicht ein kurzer `pip install aspose-cells-python` aus.
 
 ## Voraussetzungen
 
 - Python 3.8+ (der Code funktioniert mit 3.9, 3.10 und neueren Versionen).  
-- Aspose.Cells für Python via .NET (`aspose-cells` NuGet‑Wrapper).  
+- Aspose.Cells für Python via .NET (`aspose-cells-python` NuGet‑Wrapper).  
 - Grundlegende Kenntnisse der Excel‑Konzepte (Zellen, Bereiche, Formatierung).  
 
 Alles vorhanden? Großartig – lassen Sie uns loslegen.

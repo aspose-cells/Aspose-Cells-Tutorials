@@ -44,7 +44,7 @@ Excel dosyalarıyla programatik olarak çalışmak, genellikle aynı biçimlendi
 ## Önkoşullar
 
 - Python 3.8+ yüklü  
-- `aspose-cells` paketi (`pip install aspose-cells`)  
+- `aspose-cells-python` paketi (`pip install aspose-cells-python`)  
 - Python fonksiyonları ve datetime modülü hakkında temel bilgi  
 
 Ek bir kütüphane gerekmez; Aspose.Cells tüm Excel işlemlerini yönetir.

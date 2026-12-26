@@ -54,7 +54,7 @@ url: /th/python/formatting/create-excel-workbook-python-full-guide-with-conditio
 ## ข้อกำหนดเบื้องต้น
 
 - ติดตั้ง Python 3.8+  
-- แพคเกจ `aspose-cells` (`pip install aspose-cells`)  
+- แพคเกจ `aspose-cells-python` (`pip install aspose-cells-python`)  
 - ความคุ้นเคยพื้นฐานกับฟังก์ชัน Python และอ็อบเจ็กต์ datetime  
 
 หากคุณยังไม่เคยใช้ Aspose.Cells มาก่อน คิดว่าเป็น API ที่ทรงพลังและเป็น Python‑pure ซึ่งจำลองโมเดลอ็อบเจ็กต์ของ Excel เหมือนจริง เหมาะสำหรับการสร้างไฟล์บนเซิร์ฟเวอร์ที่ไม่มีชุด Office

@@ -50,14 +50,14 @@ url: /hi/python/formatting/how-to-create-conditional-formatting-rule-for-dates-i
 * सामग्री को पढ़ने योग्य बनाने के लिए **auto fit column** लागू करें।
 * वर्कबुक को सहेजें और हाइलाइट किए गए सेल्स की पुष्टि करें।
 
-एकमात्र पूर्वापेक्षा यह है कि आपके पास `aspose-cells` पैकेज स्थापित वाला कार्यशील Python वातावरण हो।
+एकमात्र पूर्वापेक्षा यह है कि आपके पास `aspose-cells-python` पैकेज स्थापित वाला कार्यशील Python वातावरण हो।
 
 ## पूर्वापेक्षाएँ
 
 | आवश्यकता | विवरण |
 |----------|-------|
 | Python | 3.8+ |
-| Aspose.Cells for Python via Java | `pip install aspose-cells` |
+| Aspose.Cells for Python via .NET | `pip install aspose-cells-python` |
 | Excel अवधारणाओं का मूल ज्ञान | worksheets, cells, formatting |
 | वैकल्पिक: IDE (VS Code, PyCharm, आदि) | कोई भी एडिटर जो Python स्क्रिप्ट चला सके |
 

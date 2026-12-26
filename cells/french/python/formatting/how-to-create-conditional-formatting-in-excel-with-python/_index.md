@@ -53,7 +53,7 @@ La mise en forme conditionnelle vous permet de signaler visuellement les cellule
 
 **Prérequis**  
 * Python 3.8+  
-* paquet Python `aspose-cells` (`pip install aspose-cells`)  
+* paquet Python `aspose-cells-python` (`pip install aspose-cells-python`)  
 * Familiarité de base avec le module `datetime` de Python  
 
 ---

@@ -81,7 +81,7 @@ Pourquoi est‑ce important ? L’automatisation des feuilles de calcul fait g
 ## Ce dont vous avez besoin
 
 - Python 3.9+ (toute version récente fonctionne)
-- `aspose-cells` package installé (`pip install aspose-cells`)
+- `aspose-cells-python` package installé (`pip install aspose-cells-python`)
 - Une compréhension de base des listes et fonctions Python
 - Aucune expérience préalable d’Excel requise ; nous nous occuperons de la création du classeur pour vous
 

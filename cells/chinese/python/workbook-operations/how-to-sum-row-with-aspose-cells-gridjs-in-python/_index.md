@@ -84,7 +84,7 @@ url: /zh/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-p
 ## 前置条件
 
 - 已安装 Python 3.8+。  
-- `aspose-cells` 包（`pip install aspose-cells`）。  
+- `aspose-cells-python` 包（`pip install aspose-cells-python`）。  
 - 一个示例 Excel 文件（`large_data.xlsx`），包含大量行列（A‑Z 即可）。  
 - 对 Python 和 Excel 概念有基本了解。  
 

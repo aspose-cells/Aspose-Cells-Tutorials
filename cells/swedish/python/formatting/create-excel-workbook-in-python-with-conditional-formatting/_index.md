@@ -45,7 +45,7 @@ Villkorsstyrd formatering är ett kraftfullt sätt att uppmärksamma data som up
 ## Förutsättningar
 
 * Python 3.9+ installerat
-* `aspose-cells`-paket (installera med `pip install aspose-cells`)
+* `aspose-cells-python`-paket (installera med `pip install aspose-cells-python`)
 * Grundläggande kunskap om Python-syntax
 * Skrivbehörighet till den katalog där arbetsboken kommer att sparas
 

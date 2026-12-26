@@ -47,7 +47,7 @@ Pernah bertanya-tanya bagaimana cara **create Excel workbook python** skrip yang
 ## Apa yang Anda Butuhkan
 
 - **Python 3.8+** (kode berjalan pada versi terbaru apa pun)  
-- **Aspose.Cells for Python via .NET** – instal dengan `pip install aspose-cells`  
+- **Aspose.Cells for Python via .NET** – instal dengan `pip install aspose-cells-python`  
 - Sebuah folder yang dapat Anda tulis (kami akan menyebutnya `YOUR_DIRECTORY`)  
 - Pemahaman dasar tentang fungsi dan objek Python (tidak memerlukan pengetahuan Excel yang mendalam)  
 

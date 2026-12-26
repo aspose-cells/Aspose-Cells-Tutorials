@@ -80,10 +80,10 @@ Anda akan belajar cara:
 * Menyesuaikan lebar kolom agar data terlihat jelas.  
 * Menyimpan workbook ke folder yang dipilih.
 
-Satu-satunya prasyarat adalah lingkungan Python 3 yang berfungsi dengan paket `aspose-cells` dan `aspose-pydrawing` terpasang:
+Satu-satunya prasyarat adalah lingkungan Python 3 yang berfungsi dengan paket `aspose-cells-python` dan `aspose-pydrawing` terpasang:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

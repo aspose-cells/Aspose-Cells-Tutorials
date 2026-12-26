@@ -58,7 +58,7 @@ url: /zh/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-t
 
 - **Python 3.8+**（代码在 3.9、3.10 以及更高版本均可运行）
 - **Flask**（`pip install flask`）– 为我们的 API 提供轻量级的 Web 框架
-- **Aspose.Cells for Python via .NET**（`pip install aspose-cells`）– 实际读取 XLSX 并写入 PDF 的库
+- **Aspose.Cells for Python via .NET**（`pip install aspose-cells-python`）– 实际读取 XLSX 并写入 PDF 的库
 - 对 HTTP `POST` 请求的基本了解（不需要高级技巧）
 
 如果你已经具备以上条件，太好了——直接进入下一步。如果没有，“安装依赖”步骤会帮你完成准备工作。
@@ -71,7 +71,7 @@ url: /zh/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-t
 mkdir flask_excel_pdf && cd flask_excel_pdf
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install flask aspose-cells
+pip install flask aspose-cells-python
 ```
 
 随后创建一个名为 `app.py` 的文件。该文件将承载完整的 **save workbook as pdf** 逻辑。

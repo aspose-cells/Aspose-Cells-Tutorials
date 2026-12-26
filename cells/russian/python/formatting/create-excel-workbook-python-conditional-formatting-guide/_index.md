@@ -62,12 +62,12 @@ In this tutorial we’ll walk through a complete, runnable example that uses Asp
 - Using **aspose cells conditional formatting** to highlight “Yesterday” dates.  
 - Auto‑fitting columns and persisting the file to disk.  
 
-No external configuration is required—just Python 3 and the Aspose.Cells package. If you’ve already installed `aspose-cells`, you’re good to go; otherwise a quick `pip install aspose-cells` will do.
+No external configuration is required—just Python 3 and the Aspose.Cells package. If you’ve already installed `aspose-cells-python`, you’re good to go; otherwise a quick `pip install aspose-cells-python` will do.
 
 ## Требования
 
 - Python 3.8+ (the code works on 3.9, 3.10, and newer).  
-- Aspose.Cells for Python via .NET (`aspose-cells` NuGet wrapper).  
+- Aspose.Cells for Python via .NET (`aspose-cells-python` NuGet wrapper).  
 - Basic familiarity with Excel concepts (cells, ranges, formatting).  
 
 Got those? Great—let’s dive in.

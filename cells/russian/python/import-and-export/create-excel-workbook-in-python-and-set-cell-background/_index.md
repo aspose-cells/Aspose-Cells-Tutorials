@@ -81,10 +81,10 @@ url: /ru/python/import-and-export/create-excel-workbook-in-python-and-set-cell-b
 * Автоматически подгонять ширину столбцов, чтобы данные были чётко видны.  
 * Сохранить рабочую книгу в выбранную папку.
 
-Единственное требование — рабочая среда Python 3 с установленными пакетами `aspose-cells` и `aspose-pydrawing`:
+Единственное требование — рабочая среда Python 3 с установленными пакетами `aspose-cells-python` и `aspose-pydrawing`:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

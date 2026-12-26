@@ -78,14 +78,14 @@ url: /hi/python/formatting/create-excel-workbook-python-full-guide-to-styling-co
 | Requirement | Why it matters |
 |-------------|----------------|
 | Python 3.8+ | आधुनिक सिंटैक्स और टाइप हिंट्स |
-| `aspose-cells` package | वर्कबुक मैनिपुलेशन के लिए कोर लाइब्रेरी |
+| `aspose-cells-python` package | वर्कबुक मैनिपुलेशन के लिए कोर लाइब्रेरी |
 | `aspose-pydrawing` (installed with Aspose.Cells) | `Color` क्लास प्रदान करता है |
 | Basic familiarity with Excel concepts (cells, ranges, formatting) | ट्यूटोरियल को सुगमता से फॉलो करने में मदद करता है |
 
 लाइब्रेरी को इस प्रकार इंस्टॉल करें:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -289,7 +289,7 @@ def apply_custom_style(cell, font_name="Calibri", font_size=11, bold=False):
 |---------|--------------|-----|
 | Cells stay white despite `Color.light_sky_blue` | स्टाइल को `foreground_color` सेट करने के बाद लागू नहीं किया गया | स्टाइल ऑब्जेक्ट को मॉडिफ़ाई करने के बाद हमेशा `cell.set_style(style)` कॉल करें। |
 | Conditional rule never fires | डेट सेल्स के लिए `style.number` सेट नहीं है, इसलिए Excel वैल्यू को स्ट्रिंग मानता है | `cell.put_value(datetime…)` से पहले `style.number = 30` (या कोई भी डेट फ़ॉर्मेट) सेट करें। |
-| Workbook saves as .xls despite `SaveFormat.XLSX` | पुराना Aspose संस्करण जो डिफ़ॉल्ट रूप से लेगेसी फ़ॉर्मेट देता है | नवीनतम `aspose-cells` पैकेज में अपग्रेड करें। |
+| Workbook saves as .xls despite `SaveFormat.XLSX` | पुराना Aspose संस्करण जो डिफ़ॉल्ट रूप से लेगेसी फ़ॉर्मेट देता है | नवीनतम `aspose-cells-python` पैकेज में अपग्रेड करें। |
 | Range like `"A1"` throws an index error | शीट को इनिशियलाइज़ नहीं किया गया और `cells.get("A1")` कॉल किया गया | सुनिश्चित करें कि वर्कशीट मौजूद है (`Workbook()` के तुरंत बाद), या ज़ीरो‑बेस्ड इंडेक्स के साथ `cells.get(row, col)` उपयोग करें। |
 
 ---

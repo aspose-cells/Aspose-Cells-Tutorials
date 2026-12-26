@@ -89,7 +89,7 @@ url: /el/python/formatting/how-to-apply-time-period-conditional-formatting-in-ex
 ## Προαπαιτούμενα
 
 - Python 3.8+ εγκατεστημένο  
-- Πακέτα `aspose-cells` και `aspose-pydrawing` (`pip install aspose-cells aspose-pydrawing`)  
+- Πακέτα `aspose-cells-python` και `aspose-pydrawing` (`pip install aspose-cells-python aspose-pydrawing`)  
 - Βασική εξοικείωση με τη σύνταξη της Python  
 
 Δεν απαιτείται πρόσθετη εγκατάσταση του Office επειδή το Aspose.Cells διαχειρίζεται τη δημιουργία του αρχείου εσωτερικά.

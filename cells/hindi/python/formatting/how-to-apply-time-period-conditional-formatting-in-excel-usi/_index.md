@@ -87,7 +87,7 @@ url: /hi/python/formatting/how-to-apply-time-period-conditional-formatting-in-ex
 ## पूर्वापेक्षाएँ
 
 - Python 3.8+ स्थापित हो  
-- `aspose-cells` और `aspose-pydrawing` पैकेज (`pip install aspose-cells aspose-pydrawing`)  
+- `aspose-cells-python` और `aspose-pydrawing` पैकेज (`pip install aspose-cells-python aspose-pydrawing`)  
 - Python सिंटैक्स की बुनियादी परिचितता  
 
 कोई अतिरिक्त Office इंस्टॉलेशन आवश्यक नहीं है क्योंकि Aspose.Cells फ़ाइल जनरेशन को आंतरिक रूप से संभालता है।

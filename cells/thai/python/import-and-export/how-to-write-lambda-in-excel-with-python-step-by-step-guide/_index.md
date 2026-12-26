@@ -58,7 +58,7 @@ url: /th/python/import-and-export/how-to-write-lambda-in-excel-with-python-step-
 ก่อนที่เราจะเริ่มลงมือ, โปรดตรวจสอบว่าคุณมี:
 
 - Python 3.8 หรือใหม่กว่า
-- แพ็กเกจ `aspose-cells` (`pip install aspose-cells`)
+- แพ็กเกจ `aspose-cells-python` (`pip install aspose-cells-python`)
 - ความเข้าใจพื้นฐานเกี่ยวกับลิสต์และฟังก์ชันของ Python
 - (ออปชัน) IDE หรือ text editor ที่คุณถนัด
 

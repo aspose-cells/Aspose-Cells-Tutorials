@@ -74,14 +74,14 @@ Excel を自分で開かずに、最初から **create Excel workbook Python** �
 | Requirement | Why it matters |
 |-------------|----------------|
 | Python 3.8+ | モダンな構文と型ヒント |
-| `aspose-cells` package | ワークブック操作のコアライブラリ |
+| `aspose-cells-python` package | ワークブック操作のコアライブラリ |
 | `aspose-pydrawing` (installed with Aspose.Cells) | `Color` クラスを提供 |
 | Basic familiarity with Excel concepts (cells, ranges, formatting) | チュートリアルがスムーズに進むようになる |
 
 Install the library with:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -285,7 +285,7 @@ def apply_custom_style(cell, font_name="Calibri", font_size=11, bold=False):
 |------|----------------|------|
 | セルが `Color.light_sky_blue` を指定しても白いまま | `foreground_color` を設定した後にスタイルが適用されていない | スタイルオブジェクトを変更した後は必ず `cell.set_style(style)` を呼び出す。 |
 | 条件付きルールが全く発動しない | 日付セルに `style.number` が設定されていないため、Excel が値を文字列として扱う | `cell.put_value(datetime…)` の前に `style.number = 30`（または任意の日付形式）を設定する。 |
-| `SaveFormat.XLSX` を指定しているのにブックが .xls で保存される | 古い Aspose バージョンがデフォルトでレガシーフォーマットになる | 最新の `aspose-cells` パッケージにアップグレードする。 |
+| `SaveFormat.XLSX` を指定しているのにブックが .xls で保存される | 古い Aspose バージョンがデフォルトでレガシーフォーマットになる | 最新の `aspose-cells-python` パッケージにアップグレードする。 |
 | `"A1"` のような範囲でインデックスエラーが発生する | 初期化されていないシートで `cells.get("A1")` を使用している | ワークシートが存在することを確認する（`Workbook()` の直後に存在する）、またはゼロベースのインデックスで `cells.get(row, col)` を使用する。 |
 
 ---

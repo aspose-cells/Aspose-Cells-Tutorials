@@ -79,14 +79,14 @@ Tidak diperlukan instalasi Excel eksternal—Aspose.Cells untuk Python via .NET 
 | Persyaratan | Mengapa penting |
 |-------------|-----------------|
 | Python 3.8+ | Sintaks modern dan petunjuk tipe |
-| `aspose-cells` package | Pustaka inti untuk manipulasi workbook |
+| `aspose-cells-python` package | Pustaka inti untuk manipulasi workbook |
 | `aspose-pydrawing` (diinstal bersama Aspose.Cells) | Menyediakan kelas `Color` |
 | Familiaritas dasar dengan konsep Excel (sel, rentang, pemformatan) | Membuat alur tutorial lebih lancar |
 
 Instal pustaka dengan:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -290,7 +290,7 @@ Anda kemudian dapat memanggil `apply_custom_style(cell, bold=True)` di dalam loo
 |--------|----------------------|--------|
 | Sel tetap putih meskipun `Color.light_sky_blue` | Gaya tidak diterapkan setelah mengatur `foreground_color` | Selalu panggil `cell.set_style(style)` setelah memodifikasi objek gaya. |
 | Aturan bersyarat tidak pernah aktif | `style.number` tidak diatur untuk sel tanggal, sehingga Excel memperlakukan nilai sebagai string | Atur `style.number = 30` (atau format tanggal apa pun) sebelum `cell.put_value(datetime…)`. |
-| Workbook disimpan sebagai .xls meskipun `SaveFormat.XLSX` | Versi Aspose yang lebih lama yang default ke format lama | Tingkatkan ke paket `aspose-cells` terbaru. |
+| Workbook disimpan sebagai .xls meskipun `SaveFormat.XLSX` | Versi Aspose yang lebih lama yang default ke format lama | Tingkatkan ke paket `aspose-cells-python` terbaru. |
 | Rentang seperti `"A1"` menghasilkan error indeks | Menggunakan `cells.get("A1")` pada sheet yang belum diinisialisasi | Pastikan worksheet ada (ada tepat setelah `Workbook()`), atau gunakan `cells.get(row, col)` dengan indeks berbasis nol. |
 
 ---

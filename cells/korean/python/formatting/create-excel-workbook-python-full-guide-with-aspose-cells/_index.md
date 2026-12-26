@@ -47,7 +47,7 @@ Excel을 직접 열지 않고도 깔끔하게 보이는 **create Excel workbook 
 ## 필요 사항
 
 - **Python 3.8+** (코드는 최신 버전에서 모두 실행됩니다)  
-- **Aspose.Cells for Python via .NET** – `pip install aspose-cells` 로 설치  
+- **Aspose.Cells for Python via .NET** – `pip install aspose-cells-python` 로 설치  
 - 쓰기 가능한 폴더 (예: `YOUR_DIRECTORY` 라고 부릅니다)  
 - Python 함수와 객체에 대한 기본 이해 (깊은 Excel 지식은 필요 없음)  
 

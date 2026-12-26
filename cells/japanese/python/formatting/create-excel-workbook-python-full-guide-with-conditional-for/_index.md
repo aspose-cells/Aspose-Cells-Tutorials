@@ -52,7 +52,7 @@ Excel を手動で開かずに、洗練された **create excel workbook python*
 ## 前提条件
 
 - Python 3.8+ がインストールされていること。  
-- `aspose-cells` パッケージ（`pip install aspose-cells`）。  
+- `aspose-cells-python` パッケージ（`pip install aspose-cells-python`）。  
 - Python の関数と datetime オブジェクトに関する基本的な知識。  
 
 Aspose.Cells をまだ使ったことがない場合、Excel のオブジェクトモデルを模倣した強力な純粋 Python API と考えてください。Office スイートが利用できないサーバーサイドの生成に最適です。

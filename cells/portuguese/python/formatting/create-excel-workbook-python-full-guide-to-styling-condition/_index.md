@@ -80,14 +80,14 @@ Nenhuma instalação externa do Excel é necessária — Aspose.Cells for Python
 | Requisito | Por que é importante |
 |-------------|----------------|
 | Python 3.8+ | Sintaxe moderna e dicas de tipo |
-| `aspose-cells` package | Biblioteca central para manipulação de workbooks |
+| `aspose-cells-python` package | Biblioteca central para manipulação de workbooks |
 | `aspose-pydrawing` (instalado com Aspose.Cells) | Fornece a classe `Color` |
 | Familiaridade básica com conceitos do Excel (células, intervalos, formatação) | Facilita o fluxo do tutorial |
 
 Instale a biblioteca com:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -291,7 +291,7 @@ Você poderia então chamar `apply_custom_style(cell, bold=True)` dentro do loop
 |---------|----------------|----------|
 | Células permanecem brancas apesar de `Color.light_sky_blue` | O estilo não foi aplicado após definir `foreground_color` | Sempre chame `cell.set_style(style)` após modificar o objeto de estilo. |
 | Regra condicional nunca dispara | `style.number` não definido para células de data, então o Excel trata o valor como string | Defina `style.number = 30` (ou qualquer formato de data) antes de `cell.put_value(datetime…)`. |
-| Workbook salva como .xls apesar de `SaveFormat.XLSX` | Versão antiga do Aspose que usa o formato legado por padrão | Atualize para o pacote `aspose-cells` mais recente. |
+| Workbook salva como .xls apesar de `SaveFormat.XLSX` | Versão antiga do Aspose que usa o formato legado por padrão | Atualize para o pacote `aspose-cells-python` mais recente. |
 | Intervalo como `"A1"` gera erro de índice | Uso de `cells.get("A1")` em uma planilha que não foi inicializada | Garanta que a planilha exista (ela existe logo após `Workbook()`), ou use `cells.get(row, col)` com índices baseados em zero. |
 
 ---

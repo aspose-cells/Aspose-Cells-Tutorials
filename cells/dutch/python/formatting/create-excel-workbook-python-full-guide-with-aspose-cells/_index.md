@@ -49,7 +49,7 @@ In deze tutorial lopen we stap voor stap door een compleet, uitvoerbaar voorbeel
 ## Wat je nodig hebt
 
 - **Python 3.8+** (de code werkt op elke recente versie)  
-- **Aspose.Cells for Python via .NET** – installeer met `pip install aspose-cells`  
+- **Aspose.Cells for Python via .NET** – installeer met `pip install aspose-cells-python`  
 - Een map waarin je kunt schrijven (we noemen deze `YOUR_DIRECTORY`)  
 - Een basisbegrip van Python‑functies en objecten (geen diepgaande Excel‑kennis vereist)  
 

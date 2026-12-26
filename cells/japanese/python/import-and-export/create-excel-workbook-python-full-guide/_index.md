@@ -79,7 +79,7 @@ Excel を自分で開かずに **create Excel workbook python**‑style で作�
 ## 必要なもの
 
 - Python 3.9+（最近のバージョンならどれでも可）
-- `aspose-cells` パッケージ（`pip install aspose-cells` でインストール）
+- `aspose-cells-python` パッケージ（`pip install aspose-cells-python` でインストール）
 - Python のリストと関数に関する基本的な知識
 - Excel の経験は不要です。ワークブックの作成は本チュートリアルでカバーします
 

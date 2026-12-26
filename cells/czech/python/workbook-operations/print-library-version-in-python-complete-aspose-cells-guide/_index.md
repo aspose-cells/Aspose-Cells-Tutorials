@@ -40,7 +40,7 @@ Začneme rychlou instalací, projdeme import, získáme řetězec verze a zakon�
 
 - Python 3.8+ (doporučuje se nejnovější stabilní verze)
 - Platná licence Aspose.Cells pro Python via .NET (nebo bezplatná zkušební verze)
-- Přístup k internetu pro instalaci balíčku `aspose-cells` z PyPI
+- Přístup k internetu pro instalaci balíčku `aspose-cells-python` z PyPI
 - Textový editor nebo IDE podle vašeho výběru (VS Code, PyCharm, atd.)
 
 Pokud některá z těchto položek zní neznámě, nepanikařte – každý předpoklad je vysvětlen v dalším kroku.
@@ -52,7 +52,7 @@ Pokud některá z těchto položek zní neznámě, nepanikařte – každý 
 Než budete moci **import aspose.cells python**, musí být knihovna přítomna ve vašem prostředí. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Tip:** Pokud pracujete ve virtuálním prostředí (vysoce doporučeno), nejprve jej aktivujte. Tím udržíte své globální site‑packages čisté a později se vyhnete konfliktům verzí.
@@ -125,8 +125,8 @@ Pokud některé prostředí hlásí jiné číslo, okamžitě jste odhalili odch
 
 | Problém | Předpokládaná příčina | Řešení |
 |---------|-----------------------|--------|
-| `ModuleNotFoundError: No module named 'aspose'` | Balíček není nainstalován nebo je aktivní špatné virtuální prostředí | Znovu spusťte `pip install aspose-cells` v aktivním prostředí |
-| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Používáte zastaralou verzi Aspose.Cells | Aktualizujte pomocí `pip install -U aspose-cells` |
+| `ModuleNotFoundError: No module named 'aspose'` | Balíček není nainstalován nebo je aktivní špatné virtuální prostředí | Znovu spusťte `pip install aspose-cells-python` v aktivním prostředí |
+| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Používáte zastaralou verzi Aspose.Cells | Aktualizujte pomocí `pip install -U aspose-cells-python` |
 | Prázdný výstup (jen “Aspose.Cells version: ”) | Chybějící nebo poškozený licenční soubor | Umístěte platný `Aspose.Total.lic` do adresáře skriptu nebo licenci nastavte programově |
 
 Řešení těchto problémů včas vám ušetří záhadné selhání za běhu později.
@@ -152,7 +152,7 @@ jobs:
         with:
           python-version: '3.10'
       - name: Install Aspose.Cells
-        run: pip install aspose-cells
+        run: pip install aspose-cells-python
       - name: Print version
         run: |
           python -c "import aspose.cells as cells; print('Aspose.Cells version:', cells.VersionInfo.get_version())"

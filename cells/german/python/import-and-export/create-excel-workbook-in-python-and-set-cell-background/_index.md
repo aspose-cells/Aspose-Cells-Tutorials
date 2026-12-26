@@ -83,10 +83,10 @@ Sie lernen, wie Sie:
 * Spalten automatisch anpassen, damit die Daten klar sichtbar sind.  
 * Die Arbeitsmappe in einem gewünschten Ordner speichern.
 
-Die einzige Voraussetzung ist eine funktionierende Python 3‑Umgebung mit den Paketen `aspose-cells` und `aspose-pydrawing`, die installiert sind:
+Die einzige Voraussetzung ist eine funktionierende Python 3‑Umgebung mit den Paketen `aspose-cells-python` und `aspose-pydrawing`, die installiert sind:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

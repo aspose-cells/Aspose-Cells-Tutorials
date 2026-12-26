@@ -56,7 +56,7 @@ Harici bir Excel kurulumu gerekmez—Aspose.Cells her şeyi bellek içinde yöne
 ## Önkoşullar
 
 - Python 3.8+ yüklü.  
-- `aspose-cells` paketi (`pip install aspose-cells`).  
+- `aspose-cells-python` paketi (`pip install aspose-cells-python`).  
 - Python fonksiyonları ve datetime nesneleri hakkında temel bilgi.  
 
 Aspose.Cells'i daha önce hiç kullanmadıysanız, Excel'in nesne modelini taklit eden güçlü, saf‑Python API'si olarak düşünün. Office paketi bulunmadığında sunucu‑tarafı oluşturma için mükemmeldir.

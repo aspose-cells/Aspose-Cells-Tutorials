@@ -80,10 +80,10 @@ Python में Excel वर्कबुक बनाएं और कुछ �
 * कॉलम्स को ऑटो‑फ़िट करें ताकि डेटा स्पष्ट रूप से दिखे।  
 * वर्कबुक को चुने हुए फ़ोल्डर में सेव करें।  
 
-एकमात्र पूर्वापेक्षा यह है कि आपके पास एक कार्यशील Python 3 वातावरण हो, जिसमें `aspose-cells` और `aspose-pydrawing` पैकेज स्थापित हों:
+एकमात्र पूर्वापेक्षा यह है कि आपके पास एक कार्यशील Python 3 वातावरण हो, जिसमें `aspose-cells-python` और `aspose-pydrawing` पैकेज स्थापित हों:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

@@ -45,9 +45,9 @@ Kılavuz, SDK’yı kurmaktan son .xlsx dosyasını kaydetmeye kadar her adımı
 Başlamadan önce şunların yüklü olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm.
-* `aspose-cells` paketi (Aspose.Cells için Python sarmalayıcısı). Şu komutla kurun:
+* `aspose-cells-python` paketi (Aspose.Cells için Python sarmalayıcısı). Şu komutla kurun:
   ```bash
-  pip install aspose-cells
+  pip install aspose-cells-python
   ```
 * Python ve Excel kavramları (çalışma sayfaları, hücre stilleri vb.) hakkında temel bilgi.
 

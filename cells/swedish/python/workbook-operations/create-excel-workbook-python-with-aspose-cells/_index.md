@@ -41,7 +41,7 @@ I den här handledningen går vi igenom exakt det: vi **skapar en Excel‑arbets
 ## Förutsättningar
 
 - Python 3.8+ installerat  
-- `aspose-cells`‑paketet (`pip install aspose-cells`)  
+- `aspose-cells-python`‑paketet (`pip install aspose-cells-python`)  
 - Grundläggande kunskap om Python‑loopar (inget avancerat)  
 
 Om du har detta är du redo att köra.

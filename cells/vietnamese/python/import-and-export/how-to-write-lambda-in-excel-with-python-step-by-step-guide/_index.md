@@ -59,7 +59,7 @@ Khi hoàn thành hướng dẫn này, bạn sẽ có một workbook mới, một
 Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 - Python 3.8 hoặc mới hơn được cài đặt.
-- Gói `aspose-cells` (`pip install aspose-cells`).
+- Gói `aspose-cells-python` (`pip install aspose-cells-python`).
 - Kiến thức cơ bản về danh sách và hàm trong Python.
 - (Tùy chọn) Một IDE hoặc trình soạn thảo văn bản mà bạn cảm thấy thoải mái.
 

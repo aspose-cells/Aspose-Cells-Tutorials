@@ -55,7 +55,7 @@ Není vyžadována žádná externí instalace Excelu – Aspose.Cells vše zpra
 ## Požadavky
 
 - Python 3.8+ nainstalován.  
-- `aspose-cells` balíček (`pip install aspose-cells`).  
+- `aspose-cells-python` balíček (`pip install aspose-cells-python`).  
 - Základní znalost Python funkcí a objektů datetime.  
 
 Pokud jste ještě nikdy nepoužili Aspose.Cells, představte si jej jako výkonné, čistě Python API, které napodobuje objektový model Excelu. Je ideální pro generování na serveru, kde není k dispozici balík Office.

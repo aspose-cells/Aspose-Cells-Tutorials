@@ -80,10 +80,10 @@ Bạn sẽ học cách:
 * Tự động điều chỉnh độ rộng cột để dữ liệu hiển thị rõ ràng.  
 * Lưu workbook vào thư mục đã chọn.
 
-Yêu cầu duy nhất là có môi trường Python 3 hoạt động với các gói `aspose-cells` và `aspose-pydrawing` đã được cài đặt:
+Yêu cầu duy nhất là có môi trường Python 3 hoạt động với các gói `aspose-cells-python` và `aspose-pydrawing` đã được cài đặt:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

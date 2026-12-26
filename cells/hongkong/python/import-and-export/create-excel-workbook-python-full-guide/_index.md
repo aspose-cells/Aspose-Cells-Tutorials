@@ -79,7 +79,7 @@ url: /zh-hant/python/import-and-export/create-excel-workbook-python-full-guide/
 ## 你需要的條件
 
 - Python 3.9+（任何較新版本皆可）
-- `aspose-cells` 套件已安裝（`pip install aspose-cells`）
+- `aspose-cells-python` 套件已安裝（`pip install aspose-cells-python`）
 - 對 Python 串列與函式有基本了解
 - 不需要事先的 Excel 經驗；我們會為你處理工作簿的建立
 

@@ -53,7 +53,7 @@ url: /zh-hant/python/formatting/create-excel-workbook-python-full-guide-with-con
 ## 前置條件
 
 - 已安裝 Python 3.8 以上。  
-- `aspose-cells` 套件（`pip install aspose-cells`）。  
+- `aspose-cells-python` 套件（`pip install aspose-cells-python`）。  
 - 具備 Python 函式與 datetime 物件的基本概念。  
 
 如果你從未使用過 Aspose.Cells，可以把它想像成一個功能強大、純 Python 的 API，模擬 Excel 本身的物件模型。它非常適合在沒有 Office 套件的伺服器端產生檔案。

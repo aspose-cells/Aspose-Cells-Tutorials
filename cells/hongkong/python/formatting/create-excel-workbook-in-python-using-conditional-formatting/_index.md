@@ -41,7 +41,7 @@ url: /zh-hant/python/formatting/create-excel-workbook-in-python-using-conditiona
 ## 前置條件
 
 - 已安裝 Python 3.8+  
-- `aspose-cells` 套件（`pip install aspose-cells`）  
+- `aspose-cells-python` 套件（`pip install aspose-cells-python`）  
 - 具備 Python 函式與 datetime 模組的基本概念  
 
 不需要額外的函式庫；Aspose.Cells 會處理所有 Excel 操作。

@@ -81,7 +81,7 @@ Dlaczego to ważne? Automatyzacja arkuszy kalkulacyjnych oszczędza czas, zmniej
 ## Czego będziesz potrzebować
 
 - Python 3.9+ (dowolna nowsza wersja)
-- Pakiet `aspose-cells` zainstalowany (`pip install aspose-cells`)
+- Pakiet `aspose-cells-python` zainstalowany (`pip install aspose-cells-python`)
 - Podstawowa znajomość list i funkcji w Pythonie
 - Nie wymagana wcześniejsza znajomość Excela; my zajmiemy się tworzeniem skoroszytu
 

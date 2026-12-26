@@ -46,7 +46,7 @@ Bedingte Formatierung ist eine leistungsstarke Methode, um Daten hervorzuheben, 
 ## Voraussetzungen
 
 * Python 3.9+ installiert
-* `aspose-cells`‑Paket (installieren mit `pip install aspose-cells`)
+* `aspose-cells-python`‑Paket (installieren mit `pip install aspose-cells-python`)
 * Grundlegende Kenntnisse der Python‑Syntax
 * Schreibberechtigung für das Verzeichnis, in dem die Arbeitsmappe gespeichert wird
 

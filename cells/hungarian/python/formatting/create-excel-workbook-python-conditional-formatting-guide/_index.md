@@ -62,12 +62,12 @@ Ebben az útmutatóban végigvezetünk egy teljes, futtatható példán, amely a
 - **aspose cells conditional formatting** használata a „Yesterday” dátumok kiemeléséhez.  
 - Oszlopok automatikus méretezése és a fájl lemezre mentése.  
 
-Nem szükséges külső konfiguráció – csak Python 3 és az Aspose.Cells csomag. Ha már telepítetted a `aspose-cells`-t, készen állsz; egyébként egy gyors `pip install aspose-cells` megteszi.
+Nem szükséges külső konfiguráció – csak Python 3 és az Aspose.Cells csomag. Ha már telepítetted a `aspose-cells-python`-t, készen állsz; egyébként egy gyors `pip install aspose-cells-python` megteszi.
 
 ## Előfeltételek
 
 - Python 3.8+ (a kód működik 3.9, 3.10 és újabb verziókon).  
-- Aspose.Cells for Python via .NET (`aspose-cells` NuGet wrapper).  
+- Aspose.Cells for Python via .NET (`aspose-cells-python` NuGet wrapper).  
 - Alapvető ismeretek az Excel koncepcióiról (cellák, tartományok, formázás).  
 
 Megvan? Remek – merüljünk el.

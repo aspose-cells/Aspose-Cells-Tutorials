@@ -52,7 +52,7 @@ Villkorsstyrd formatering låter dig visuellt flagga celler som uppfyller specif
 
 **Förutsättningar**  
 * Python 3.8+  
-* `aspose-cells` Python‑paket (`pip install aspose-cells`)  
+* `aspose-cells-python` Python‑paket (`pip install aspose-cells-python`)  
 * Grundläggande kunskap om Pythons `datetime`‑modul  
 
 ---

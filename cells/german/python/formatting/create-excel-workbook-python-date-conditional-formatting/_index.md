@@ -45,9 +45,9 @@ Der Leitfaden führt Sie durch jeden Schritt – von der Installation des SDK bi
 ## Voraussetzungen
 
 * Python 3.8 oder neuer installiert.
-* `aspose-cells`‑Paket (der Python‑Wrapper für Aspose.Cells). Installieren Sie es mit:
+* `aspose-cells-python`‑Paket (der Python‑Wrapper für Aspose.Cells). Installieren Sie es mit:
   ```bash
-  pip install aspose-cells
+  pip install aspose-cells-python
   ```
 * Grundlegende Kenntnisse in Python und Excel‑Konzepten wie Arbeitsblättern und Zellformaten.
 

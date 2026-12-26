@@ -42,7 +42,7 @@ Comenzaremos con una instalación rápida, pasaremos por la importación, obtend
 
 - Python 3.8+ (se recomienda la última versión estable)
 - Una licencia válida de Aspose.Cells for Python via .NET (o la prueba gratuita)
-- Acceso a Internet para instalar el paquete `aspose-cells` desde PyPI
+- Acceso a Internet para instalar el paquete `aspose-cells-python` desde PyPI
 - Un editor de texto o IDE de tu elección (VS Code, PyCharm, etc.)
 
 Si alguno de estos puntos te resulta desconocido, no te alarmes—cada requisito se explica en el siguiente paso.
@@ -54,7 +54,7 @@ Si alguno de estos puntos te resulta desconocido, no te alarmes—cada requisito
 Antes de que puedas **import aspose.cells python**, la biblioteca debe estar presente en tu entorno. Abre una terminal y ejecuta:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Consejo profesional:** Si trabajas dentro de un entorno virtual (altamente recomendado), actívalo primero. Esto mantiene tus site‑packages globales limpios y evita conflictos de versiones más adelante.
@@ -127,8 +127,8 @@ Si algún entorno reporta un número diferente, habrás detectado instantáneame
 
 | Síntoma | Causa probable | Solución |
 |---------|----------------|----------|
-| `ModuleNotFoundError: No module named 'aspose'` | Paquete no instalado o entorno virtual incorrecto | Vuelve a ejecutar `pip install aspose-cells` dentro del entorno activo |
-| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Versión desactualizada de Aspose.Cells | Actualiza con `pip install -U aspose-cells` |
+| `ModuleNotFoundError: No module named 'aspose'` | Paquete no instalado o entorno virtual incorrecto | Vuelve a ejecutar `pip install aspose-cells-python` dentro del entorno activo |
+| `AttributeError: type object 'VersionInfo' has no attribute 'get_version'` | Versión desactualizada de Aspose.Cells | Actualiza con `pip install -U aspose-cells-python` |
 | Salida vacía (solo “Aspose.Cells version: ”) | Archivo de licencia ausente o corrupto | Coloca un `Aspose.Total.lic` válido en el directorio de ejecución o establece la licencia programáticamente |
 
 Abordar estos problemas temprano te ahorra fallos misteriosos en tiempo de ejecución más adelante.
@@ -154,7 +154,7 @@ jobs:
         with:
           python-version: '3.10'
       - name: Install Aspose.Cells
-        run: pip install aspose-cells
+        run: pip install aspose-cells-python
       - name: Print version
         run: |
           python -c "import aspose.cells as cells; print('Aspose.Cells version:', cells.VersionInfo.get_version())"

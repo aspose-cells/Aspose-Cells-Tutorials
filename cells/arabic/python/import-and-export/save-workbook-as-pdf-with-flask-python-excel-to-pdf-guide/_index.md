@@ -59,7 +59,7 @@ url: /ar/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-t
 
 - **Python 3.8+** (الكود يعمل على 3.9، 3.10، والإصدارات الأحدث)
 - **Flask** (`pip install flask`) – إطار عمل الويب الخفيف الذي يشغل API الخاص بنا
-- **Aspose.Cells for Python via .NET** (`pip install aspose-cells`) – المكتبة التي تقرأ XLSX وتكتب PDF فعليًا
+- **Aspose.Cells for Python via .NET** (`pip install aspose-cells-python`) – المكتبة التي تقرأ XLSX وتكتب PDF فعليًا
 - فهم أساسي لطلبات HTTP `POST` (بدون تعقيدات)
 
 إذا كنت تمتلك هذه المكونات بالفعل، عظيم—لنبدأ. إذا لم تكن كذلك، خطوة “تثبيت الاعتماديات” ستجهزك.
@@ -72,7 +72,7 @@ url: /ar/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-t
 mkdir flask_excel_pdf && cd flask_excel_pdf
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install flask aspose-cells
+pip install flask aspose-cells-python
 ```
 
 الآن أنشئ ملفًا باسم `app.py`. سيحتوي هذا الملف على منطق **حفظ دفتر العمل كملف PDF** بالكامل.

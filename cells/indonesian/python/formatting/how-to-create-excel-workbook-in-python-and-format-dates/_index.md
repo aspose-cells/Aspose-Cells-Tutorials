@@ -63,13 +63,13 @@ Bekerja dengan tanggal di spreadsheet adalah kebutuhan umum untuk pelaporan, das
 Sebelum memulai, pastikan Anda memiliki:
 
 * Python 3.8+ terpasang  
-* Paket Python `aspose-cells` (perpustakaan komersial yang digunakan dalam contoh)  
+* Paket Python `aspose-cells-python` (perpustakaan komersial yang digunakan dalam contoh)  
 * Familiaritas dasar dengan fungsi Python dan kode berorientasi objek  
 
 Anda dapat menginstal paket Aspose.Cells dengan pip:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Catatan:** Aspose.Cells menawarkan mode evaluasi gratis yang dapat digunakan tanpa lisensi untuk tujuan pengujian.

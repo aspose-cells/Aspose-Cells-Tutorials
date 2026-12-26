@@ -60,7 +60,7 @@ Comenzaremos con un proyecto Flask nuevo, añadiremos algunos consejos de buenas
 
 - **Python 3.8+** (el código funciona en 3.9, 3.10 y versiones posteriores)
 - **Flask** (`pip install flask`) – el framework web ligero que potencia nuestra API
-- **Aspose.Cells for Python via .NET** (`pip install aspose-cells`) – la biblioteca que realmente lee XLSX y escribe PDF
+- **Aspose.Cells for Python via .NET** (`pip install aspose-cells-python`) – la biblioteca que realmente lee XLSX y escribe PDF
 - Un entendimiento básico de peticiones HTTP `POST` (nada complicado)
 
 Si ya tienes estos componentes, genial—¡vamos al código! Si no, el paso “Instalar dependencias” te pondrá en marcha.
@@ -73,7 +73,7 @@ Primero, crea una nueva carpeta para el proyecto y genera un entorno virtual. Es
 mkdir flask_excel_pdf && cd flask_excel_pdf
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install flask aspose-cells
+pip install flask aspose-cells-python
 ```
 
 Ahora crea un archivo llamado `app.py`. Aquí residirá toda la lógica de **save workbook as pdf**.

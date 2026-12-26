@@ -81,10 +81,10 @@ Você aprenderá a:
 * Ajustar automaticamente as colunas para que os dados fiquem claramente visíveis.  
 * Salvar a workbook na pasta escolhida.
 
-O único pré‑requisito é um ambiente Python 3 funcionando com os pacotes `aspose-cells` e `aspose-pydrawing` instalados:
+O único pré‑requisito é um ambiente Python 3 funcionando com os pacotes `aspose-cells-python` e `aspose-pydrawing` instalados:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

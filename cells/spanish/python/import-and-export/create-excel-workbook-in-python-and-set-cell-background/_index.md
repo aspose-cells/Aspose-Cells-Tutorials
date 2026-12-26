@@ -81,10 +81,10 @@ Aprenderás a:
 * Ajustar automáticamente el ancho de columnas para que los datos se vean claramente.  
 * Guardar el libro de trabajo en una carpeta elegida.
 
-El único requisito previo es un entorno Python 3 funcionando con los paquetes `aspose-cells` y `aspose-pydrawing` instalados:
+El único requisito previo es un entorno Python 3 funcionando con los paquetes `aspose-cells-python` y `aspose-pydrawing` instalados:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

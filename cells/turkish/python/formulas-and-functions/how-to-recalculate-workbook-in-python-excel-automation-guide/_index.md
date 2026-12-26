@@ -65,13 +65,13 @@ Bir formülü bir sayfaya ekledikten sonra **how to recalculate workbook** merak
 Önce başlayalım, şunların yüklü olduğundan emin olun:
 
 - Python 3.9+ kurulmuş (en son stabil sürüm en iyisidir)
-- `aspose-cells` Python paketi (veya `CalculateFormula` destekleyen herhangi bir kütüphane; örnek Aspose.Cells kullanıyor çünkü API'si gönderdiğiniz kodla aynı)
+- `aspose-cells-python` Python paketi (veya `CalculateFormula` destekleyen herhangi bir kütüphane; örnek Aspose.Cells kullanıyor çünkü API'si gönderdiğiniz kodla aynı)
 - Excel formüllerine, özellikle LAMBDA ve MAP'e aşina bir düzey
 
 Kütüphaneyi şu şekilde kurabilirsiniz:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 `openpyxl` veya `xlwings` tercih ederseniz, kavramlar aynı kalır; sadece uygun hesaplama metodunu çağırırsınız.

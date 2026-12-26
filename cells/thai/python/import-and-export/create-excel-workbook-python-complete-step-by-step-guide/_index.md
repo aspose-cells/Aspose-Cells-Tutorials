@@ -83,7 +83,7 @@ Apple, Banana, Cherry, Date
 ## สิ่งที่ต้องเตรียม
 
 - ติดตั้ง Python 3.8+ แล้ว
-- แพคเกจ `aspose-cells` (`pip install aspose-cells`)
+- แพคเกจ `aspose-cells-python` (`pip install aspose-cells-python`)
 - โปรแกรมแก้ไขข้อความหรือ IDE (VS Code, PyCharm, เป็นต้น)
 - ความคุ้นเคยพื้นฐานกับสูตร Excel (ไม่จำเป็นแต่เป็นประโยชน์)
 

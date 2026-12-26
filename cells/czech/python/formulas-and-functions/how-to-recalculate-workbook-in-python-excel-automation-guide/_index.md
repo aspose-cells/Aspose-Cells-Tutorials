@@ -62,13 +62,13 @@ Dobrá zpráva? Několik řádků kódu vám umožní spustit výpočetní engin
 ## Co budete potřebovat
 
 - Python 3.9+ nainstalovaný (nejnovější stabilní verze je nejlepší)
-- Python balíček `aspose-cells` (nebo jakákoli knihovna, která podporuje `CalculateFormula`; příklad používá Aspose.Cells, protože jeho API odpovídá kódu, který jste uvedli)
+- Python balíček `aspose-cells-python` (nebo jakákoli knihovna, která podporuje `CalculateFormula`; příklad používá Aspose.Cells, protože jeho API odpovídá kódu, který jste uvedli)
 - Základní znalost Excelových vzorců – zejména LAMBDA a MAP
 
 Knihovnu můžete nainstalovat pomocí:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 Pokud dáváte přednost `openpyxl` nebo `xlwings`, koncepty zůstávají stejné; jen zavoláte odpovídající metodu pro výpočet.

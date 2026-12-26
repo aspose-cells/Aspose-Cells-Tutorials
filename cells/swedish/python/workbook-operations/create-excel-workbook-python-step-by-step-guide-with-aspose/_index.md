@@ -42,10 +42,10 @@ I den här guiden går vi igenom ett praktiskt exempel som inte bara visar **how
 
 - Python 3.8+ installerat (den senaste stabila versionen är bäst).
 - En aktiv Aspose.Cells för Python via .NET-licens (eller en gratis utvärderingsnyckel).
-- `pip install aspose-cells` körd i din virtuella miljö.
+- `pip install aspose-cells-python` körd i din virtuella miljö.
 - En grundläggande förståelse för Python-syntax — inget avancerat, bara vanliga loopar och funktioner.
 
-> **Proffstips:** Om du använder Windows undviker du behörighetsproblem genom att köra `python -m pip install aspose-cells` från en förhöjd kommandotolk.
+> **Proffstips:** Om du använder Windows undviker du behörighetsproblem genom att köra `python -m pip install aspose-cells-python` från en förhöjd kommandotolk.
 
 ## Steg 1: Installera och importera Aspose.Cells
 
@@ -53,7 +53,7 @@ Först och främst — hämta biblioteket till ditt projekt och importera det. D
 
 ```python
 # Install via pip (run once):
-# pip install aspose-cells
+# pip install aspose-cells-python
 
 import aspose.cells as cells
 ```

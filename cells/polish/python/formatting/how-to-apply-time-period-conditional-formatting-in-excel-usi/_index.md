@@ -87,7 +87,7 @@ Formatowanie warunkowe to potężny sposób na zwrócenie uwagi na dane spełnia
 ## Wymagania wstępne
 
 - Python 3.8+ zainstalowany  
-- pakiety `aspose-cells` i `aspose-pydrawing` (`pip install aspose-cells aspose-pydrawing`)  
+- pakiety `aspose-cells-python` i `aspose-pydrawing` (`pip install aspose-cells-python aspose-pydrawing`)  
 - Podstawowa znajomość składni Pythona  
 
 Nie jest wymagana dodatkowa instalacja Office, ponieważ Aspose.Cells obsługuje generowanie plików wewnętrznie.

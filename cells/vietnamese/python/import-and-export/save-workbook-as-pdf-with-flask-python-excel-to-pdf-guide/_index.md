@@ -61,7 +61,7 @@ Chúng ta sẽ bắt đầu với một dự án Flask mới, thêm một vài m
 
 - **Python 3.8+** (mã chạy được trên 3.9, 3.10 và các phiên bản mới hơn)
 - **Flask** (`pip install flask`) – framework web nhẹ mà chúng ta dùng để xây dựng API
-- **Aspose.Cells for Python via .NET** (`pip install aspose-cells`) – thư viện thực sự đọc XLSX và ghi PDF
+- **Aspose.Cells for Python via .NET** (`pip install aspose-cells-python`) – thư viện thực sự đọc XLSX và ghi PDF
 - Kiến thức cơ bản về các yêu cầu HTTP `POST` (không cần gì phức tạp)
 
 Nếu bạn đã có những thành phần này, tuyệt vời—hãy bắt đầu. Nếu chưa, bước “Cài đặt phụ thuộc” sẽ giúp bạn thiết lập.
@@ -74,7 +74,7 @@ Nếu bạn đã có những thành phần này, tuyệt vời—hãy bắt đ�
 mkdir flask_excel_pdf && cd flask_excel_pdf
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install flask aspose-cells
+pip install flask aspose-cells-python
 ```
 
 Bây giờ tạo một tệp có tên `app.py`. Tệp này sẽ chứa toàn bộ logic **save workbook as pdf**.

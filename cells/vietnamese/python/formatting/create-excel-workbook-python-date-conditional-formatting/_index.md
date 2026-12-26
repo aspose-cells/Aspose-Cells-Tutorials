@@ -46,9 +46,9 @@ Hướng dẫn sẽ đi qua từng bước—từ cài đặt SDK đến lưu t�
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 * Python 3.8 hoặc mới hơn đã được cài đặt.
-* Gói `aspose-cells` (bộ bao bọc Python cho Aspose.Cells). Cài đặt bằng:
+* Gói `aspose-cells-python` (bộ bao bọc Python cho Aspose.Cells). Cài đặt bằng:
   ```bash
-  pip install aspose-cells
+  pip install aspose-cells-python
   ```
 * Kiến thức cơ bản về Python và các khái niệm Excel như worksheet và style ô.
 

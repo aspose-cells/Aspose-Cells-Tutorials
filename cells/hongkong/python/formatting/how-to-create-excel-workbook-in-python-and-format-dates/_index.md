@@ -61,13 +61,13 @@ url: /zh-hant/python/formatting/how-to-create-excel-workbook-in-python-and-forma
 在開始之前，請確保你已具備：
 
 * 已安裝 Python 3.8+  
-* `aspose-cells` Python 套件（本範例使用的商業函式庫）  
+* `aspose-cells-python` Python 套件（本範例使用的商業函式庫）  
 * 具備 Python 函式與物件導向程式碼的基本概念  
 
 你可以使用 pip 安裝 Aspose.Cells 套件：
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 > **Note:** Aspose.Cells 提供免費的評估模式，可在未取得授權的情況下進行測試。

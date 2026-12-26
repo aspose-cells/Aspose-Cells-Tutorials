@@ -46,7 +46,7 @@ Formatowanie warunkowe to potężny sposób na zwrócenie uwagi na dane spełnia
 ## Wymagania wstępne
 
 * Python 3.9+ zainstalowany
-* `aspose-cells` pakiet (zainstaluj za pomocą `pip install aspose-cells`)
+* `aspose-cells-python` pakiet (zainstaluj za pomocą `pip install aspose-cells-python`)
 * Podstawowa znajomość składni Pythona
 * Uprawnienia zapisu do katalogu, w którym zostanie zapisany skoroszyt
 

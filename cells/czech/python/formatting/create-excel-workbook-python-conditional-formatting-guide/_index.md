@@ -61,12 +61,12 @@ V tomto tutoriálu projdeme kompletním, spustitelným příkladem, který použ
 - Použití **aspose cells conditional formatting** k zvýraznění dat „Včera“.  
 - Automatické přizpůsobení sloupců a uložení souboru na disk.  
 
-Žádná externí konfigurace není vyžadována – stačí Python 3 a balíček Aspose.Cells. Pokud už máte nainstalováno `aspose-cells`, můžete rovnou začít; jinak stačí rychle spustit `pip install aspose-cells`.
+Žádná externí konfigurace není vyžadována – stačí Python 3 a balíček Aspose.Cells. Pokud už máte nainstalováno `aspose-cells-python`, můžete rovnou začít; jinak stačí rychle spustit `pip install aspose-cells-python`.
 
 ## Požadavky
 
 - Python 3.8+ (kód funguje na 3.9, 3.10 a novějších).  
-- Aspose.Cells for Python via .NET (`aspose-cells` NuGet wrapper).  
+- Aspose.Cells for Python via .NET (`aspose-cells-python` NuGet wrapper).  
 - Základní znalost konceptů Excelu (buňky, rozsahy, formátování).  
 
 Máte vše? Skvělé – ponořme se do toho.

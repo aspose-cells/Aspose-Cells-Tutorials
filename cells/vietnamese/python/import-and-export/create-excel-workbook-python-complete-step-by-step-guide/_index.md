@@ -84,7 +84,7 @@ Không cần công cụ bên ngoài, không sao chép‑dán thủ công—chỉ
 ## Yêu Cầu Trước
 
 - Python 3.8+ đã được cài đặt.
-- Gói `aspose-cells` (`pip install aspose-cells`).
+- Gói `aspose-cells-python` (`pip install aspose-cells-python`).
 - Một trình soạn thảo văn bản hoặc IDE (VS Code, PyCharm, v.v.).
 - Kiến thức cơ bản về công thức Excel (tùy chọn nhưng hữu ích).
 

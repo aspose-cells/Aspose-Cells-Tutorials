@@ -76,14 +76,14 @@ url: /th/python/formatting/create-excel-workbook-python-full-guide-to-styling-co
 | ข้อกำหนด | เหตุผล |
 |-------------|----------------|
 | Python 3.8+ | ไวยากรณ์สมัยใหม่และ type hints |
-| `aspose-cells` package | ไลบรารีหลักสำหรับการจัดการ workbook |
+| `aspose-cells-python` package | ไลบรารีหลักสำหรับการจัดการ workbook |
 | `aspose-pydrawing` (installed with Aspose.Cells) | ให้คลาส `Color` |
 | ความคุ้นเคยพื้นฐานกับแนวคิดของ Excel (เซลล์, ช่วง, การจัดรูปแบบ) | ทำให้การเรียนรู้บทเรียนเป็นไปอย่างราบรื่น |
 
 ติดตั้งไลบรารีด้วย:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---
@@ -287,7 +287,7 @@ def apply_custom_style(cell, font_name="Calibri", font_size=11, bold=False):
 |---------|--------------|-----|
 | เซลล์ยังคงเป็นสีขาวแม้ใช้ `Color.light_sky_blue` | สไตล์ไม่ได้ถูกนำไปใช้หลังจากตั้งค่า `foreground_color` | ต้องเรียก `cell.set_style(style)` เสมอหลังจากแก้ไขอ็อบเจ็กต์สไตล์ |
 | กฎเงื่อนไขไม่ทำงานเลย | `style.number` ไม่ได้ตั้งค่าสำหรับเซลล์วันที่ ทำให้ Excel ถือค่าดังกล่าวเป็นสตริง | ตั้งค่า `style.number = 30` (หรือรูปแบบวันที่อื่น) ก่อน `cell.put_value(datetime…)` |
-| Workbook บันทึกเป็น .xls แม้ใช้ `SaveFormat.XLSX` | เวอร์ชัน Aspose เก่าที่ตั้งค่าเป็นรูปแบบเก่าโดยอัตโนมัติ | อัปเกรดเป็นแพคเกจ `aspose-cells` เวอร์ชันล่าสุด |
+| Workbook บันทึกเป็น .xls แม้ใช้ `SaveFormat.XLSX` | เวอร์ชัน Aspose เก่าที่ตั้งค่าเป็นรูปแบบเก่าโดยอัตโนมัติ | อัปเกรดเป็นแพคเกจ `aspose-cells-python` เวอร์ชันล่าสุด |
 | ช่วงเช่น `"A1"` ทำให้เกิดข้อผิดพลาด index | ใช้ `cells.get("A1")` บนชีตที่ยังไม่ได้ถูกสร้าง | ตรวจสอบให้แน่ใจว่า worksheet มีอยู่ (จะมีหลังจาก `Workbook()`), หรือใช้ `cells.get(row, col)` พร้อมดัชนีเริ่มจากศูนย์ |
 
 ---

@@ -61,12 +61,12 @@ In deze tutorial lopen we stap voor stap door een volledig, uitvoerbaar voorbeel
 - Het gebruik van **aspose cells conditional formatting** om “Gisteren” datums te markeren.  
 - Kolommen automatisch aanpassen en het bestand opslaan op schijf.  
 
-Er is geen externe configuratie nodig—alleen Python 3 en het Aspose.Cells‑pakket. Als je `aspose-cells` al hebt geïnstalleerd, ben je klaar; anders volstaat een snelle `pip install aspose-cells`.
+Er is geen externe configuratie nodig—alleen Python 3 en het Aspose.Cells‑pakket. Als je `aspose-cells-python` al hebt geïnstalleerd, ben je klaar; anders volstaat een snelle `pip install aspose-cells-python`.
 
 ## Voorvereisten
 
 - Python 3.8+ (de code werkt op 3.9, 3.10 en nieuwer).  
-- Aspose.Cells for Python via .NET (`aspose-cells` NuGet‑wrapper).  
+- Aspose.Cells for Python via .NET (`aspose-cells-python` NuGet‑wrapper).  
 - Basiskennis van Excel‑concepten (cellen, bereiken, opmaak).  
 
 Heb je dit? Geweldig—laten we beginnen.

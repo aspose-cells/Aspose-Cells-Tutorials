@@ -41,7 +41,7 @@ Dalam tutorial ini kami akan membahas langkah demi langkah: kami akan **create a
 ## Prasyarat
 
 - Python 3.8+ terinstal  
-- paket `aspose-cells` (`pip install aspose-cells`)  
+- paket `aspose-cells-python` (`pip install aspose-cells-python`)  
 - Familiaritas dasar dengan loop Python (tidak ada yang rumit)  
 
 Jika Anda sudah memiliki itu, Anda siap memulai.

@@ -40,7 +40,7 @@ Apa keuntungannya? Anda akan melihat potongan kode lengkap yang dapat dijalankan
 ## Apa yang Anda Butuhkan
 
 * Python 3.8+ terinstal (versi terbaru apa pun dapat digunakan)
-* paket `aspose-cells` (`pip install aspose-cells`) – ini adalah jembatan yang memungkinkan Python membaca/menulis file Excel.
+* paket `aspose-cells-python` (`pip install aspose-cells-python`) – ini adalah jembatan yang memungkinkan Python membaca/menulis file Excel.
 * Pemahaman dasar tentang formula Excel—jika Anda pernah mengetik `=SUM(A1:A5)` Anda sudah siap.
 * IDE atau editor teks—VS Code, PyCharm, atau bahkan Notepad sederhana sudah cukup.
 
@@ -58,7 +58,7 @@ workbook = cells.Workbook()
 worksheet = workbook.worksheets[0]
 ```
 
-*Mengapa ini penting*: `aspose-cells` memberi kita mesin Excel lengkap tanpa harus meluncurkan Excel itu sendiri. Objek `Workbook` adalah sandbox Anda; semua yang kita tambahkan hanya berada di RAM sampai kita memutuskan untuk menyimpannya.
+*Mengapa ini penting*: `aspose-cells-python` memberi kita mesin Excel lengkap tanpa harus meluncurkan Excel itu sendiri. Objek `Workbook` adalah sandbox Anda; semua yang kita tambahkan hanya berada di RAM sampai kita memutuskan untuk menyimpannya.
 
 ## Langkah 2: Cara Menggunakan Fungsi SEQUENCE di Excel
 

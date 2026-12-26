@@ -81,7 +81,7 @@ Warum ist das wichtig? Die Automatisierung von Tabellen spart Zeit, reduziert me
 ## Was Sie benötigen
 
 - Python 3.9+ (jede aktuelle Version funktioniert)
-- `aspose-cells`‑Paket installiert (`pip install aspose-cells`)
+- `aspose-cells-python`‑Paket installiert (`pip install aspose-cells-python`)
 - Grundlegendes Verständnis von Python‑Listen und -Funktionen
 - Keine Vorkenntnisse in Excel erforderlich; wir übernehmen die Erstellung der Arbeitsmappe für Sie
 

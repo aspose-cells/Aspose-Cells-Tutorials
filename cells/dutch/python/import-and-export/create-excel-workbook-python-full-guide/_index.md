@@ -81,7 +81,7 @@ Waarom is dit belangrijk? Het automatiseren van spreadsheets bespaart tijd, verm
 ## Wat je nodig hebt
 
 - Python 3.9+ (elke recente versie werkt)
-- `aspose-cells`‑package geïnstalleerd (`pip install aspose-cells`)
+- `aspose-cells-python`‑package geïnstalleerd (`pip install aspose-cells-python`)
 - Een basisbegrip van Python‑lijsten en functies
 - Geen voorafgaande Excel‑ervaring vereist; wij regelen de werkmapcreatie voor je
 

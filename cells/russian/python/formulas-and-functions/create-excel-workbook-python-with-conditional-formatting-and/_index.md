@@ -77,7 +77,7 @@ url: /ru/python/formulas-and-functions/create-excel-workbook-python-with-conditi
 ## Требования
 
 - Установлен Python 3.8 или новее.  
-- Пакеты `aspose-cells` и `aspose-pydrawing`, установленные через `pip install aspose-cells aspose-pydrawing`.  
+- Пакеты `aspose-cells-python` и `aspose-pydrawing`, установленные через `pip install aspose-cells-python aspose-pydrawing`.  
 - Базовое знакомство с синтаксисом Python и концепциями Excel (рабочие книги, листы, ячейки).  
 
 > **Pro tip:** Если запускать скрипт в виртуальном окружении, вы избежите конфликтов версий с другими проектами.

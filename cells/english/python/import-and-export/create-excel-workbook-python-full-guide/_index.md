@@ -81,7 +81,7 @@ Why does this matter? Automating spreadsheets saves time, reduces human error, a
 ## What You’ll Need
 
 - Python 3.9+ (any recent version works)
-- `aspose-cells` package installed (`pip install aspose-cells`)
+- `aspose-cells-python` package installed (`pip install aspose-cells-python`)
 - A basic grasp of Python lists and functions
 - No prior Excel experience required; we’ll handle the workbook creation for you
 

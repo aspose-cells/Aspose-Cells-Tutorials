@@ -80,10 +80,10 @@ You’ll learn how to:
 * Auto‑fit columns so the data is clearly visible.  
 * Save the workbook to a chosen folder.
 
-The only prerequisite is a working Python 3 environment with the `aspose-cells` and `aspose-pydrawing` packages installed:
+The only prerequisite is a working Python 3 environment with the `aspose-cells-python` and `aspose-pydrawing` packages installed:
 
 ```bash
-pip install aspose-cells aspose-pydrawing
+pip install aspose-cells-python aspose-pydrawing
 ```
 
 ---

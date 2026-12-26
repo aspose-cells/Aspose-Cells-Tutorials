@@ -76,14 +76,14 @@ url: /ar/python/import-and-export/speed-up-excel-formulas-with-parallel-calculat
 | المتطلب | لماذا يهم |
 |-------------|----------------|
 | Python 3.8+ | المثال يستخدم واجهة برمجة تطبيقات Python الخاصة بـ Aspose.Cells. |
-| حزمة `aspose-cells` | توفر مساحة الاسم `cells` المستخدمة أدناه. |
+| حزمة `aspose-cells-python` | توفر مساحة الاسم `cells` المستخدمة أدناه. |
 | معالج متعدد النوى (يفضل 4 نوى أو أكثر) | يبرز الحساب المتوازي عندما تكون هناك نوى لتوزيع العمل عليها. |
 | ملف `.xlsx` كبير (مثلاً > 10 ميغابايت) | الملفات الصغيرة تنتهي فورًا على أي حال، لذا لن تلاحظ التحسين. |
 
 ثبت المكتبة إذا لم تقم بذلك بعد:
 
 ```bash
-pip install aspose-cells
+pip install aspose-cells-python
 ```
 
 ---

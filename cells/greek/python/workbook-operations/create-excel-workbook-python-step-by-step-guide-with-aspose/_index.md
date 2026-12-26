@@ -44,10 +44,10 @@ url: /el/python/workbook-operations/create-excel-workbook-python-step-by-step-gu
 
 - Εγκατεστημένο Python 3.8+ (η πιο πρόσφατη σταθερή έκδοση είναι η καλύτερη).
 - Ενεργή άδεια Aspose.Cells for Python via .NET (ή ένα δωρεάν κλειδί αξιολόγησης).
-- Εκτελέσει `pip install aspose-cells` στο εικονικό σας περιβάλλον.
+- Εκτελέσει `pip install aspose-cells-python` στο εικονικό σας περιβάλλον.
 - Βασική κατανόηση της σύνταξης Python—τίποτα περίπλοκο, μόνο οι συνήθεις βρόχοι και συναρτήσεις.
 
-> **Pro tip:** Αν χρησιμοποιείτε Windows, η εκτέλεση του `python -m pip install aspose-cells` από προσαυξημένο command prompt αποφεύγει προβλήματα δικαιωμάτων.
+> **Pro tip:** Αν χρησιμοποιείτε Windows, η εκτέλεση του `python -m pip install aspose-cells-python` από προσαυξημένο command prompt αποφεύγει προβλήματα δικαιωμάτων.
 
 ## Βήμα 1: Εγκατάσταση και Εισαγωγή του Aspose.Cells
 
@@ -55,7 +55,7 @@ url: /el/python/workbook-operations/create-excel-workbook-python-step-by-step-gu
 
 ```python
 # Install via pip (run once):
-# pip install aspose-cells
+# pip install aspose-cells-python
 
 import aspose.cells as cells
 ```

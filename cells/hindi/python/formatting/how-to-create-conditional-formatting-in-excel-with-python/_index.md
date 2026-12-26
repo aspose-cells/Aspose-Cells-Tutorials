@@ -51,7 +51,7 @@ Conditional formatting आपको विशिष्ट मानदंडो�
 
 **Prerequisites**  
 * Python 3.8+  
-* `aspose-cells` Python package (`pip install aspose-cells`)  
+* `aspose-cells-python` Python package (`pip install aspose-cells-python`)  
 * Python के `datetime` मॉड्यूल की बुनियादी परिचितता  
 
 ---

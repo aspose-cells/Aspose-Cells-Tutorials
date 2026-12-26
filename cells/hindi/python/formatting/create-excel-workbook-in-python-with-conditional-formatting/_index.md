@@ -47,7 +47,7 @@ Conditional formatting एक शक्तिशाली तरीका है
 शुरू करने से पहले सुनिश्चित करें कि आपके पास हैं:
 
 * Python 3.9+ स्थापित हो
-* `aspose-cells` पैकेज (`pip install aspose-cells` के साथ स्थापित करें)
+* `aspose-cells-python` पैकेज (`pip install aspose-cells-python` के साथ स्थापित करें)
 * Python सिंटैक्स का बुनियादी परिचय
 * जिस डायरेक्टरी में वर्कबुक सहेजी जाएगी, वहाँ लिखने की अनुमति
 

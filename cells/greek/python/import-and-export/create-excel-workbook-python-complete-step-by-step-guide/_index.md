@@ -86,7 +86,7 @@ Apple, Banana, Cherry, Date
 ## Προαπαιτούμενα
 
 - Python 3.8+ εγκατεστημένο.  
-- Πακέτο `aspose-cells` (`pip install aspose-cells`).  
+- Πακέτο `aspose-cells-python` (`pip install aspose-cells-python`).  
 - Ένας επεξεργαστής κειμένου ή IDE (VS Code, PyCharm κ.λπ.).  
 - Βασική εξοικείωση με τύπους Excel (προαιρετικό αλλά χρήσιμο).
 

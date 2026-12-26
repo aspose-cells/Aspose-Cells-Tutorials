@@ -46,9 +46,9 @@ De gids loopt elke stap door – van het installeren van de SDK tot het opslaan 
 Voordat je begint, zorg dat je het volgende hebt:
 
 * Python 3.8 of nieuwer geïnstalleerd.
-* `aspose-cells`‑pakket (de Python‑wrapper voor Aspose.Cells). Installeer het met:
+* `aspose-cells-python`‑pakket (de Python‑wrapper voor Aspose.Cells). Installeer het met:
   ```bash
-  pip install aspose-cells
+  pip install aspose-cells-python
   ```
 * Basiskennis van Python en Excel‑concepten zoals werkbladen en celstijlen.
 

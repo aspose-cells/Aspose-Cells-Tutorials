@@ -81,7 +81,7 @@ Varför är det viktigt? Automatisering av kalkylblad sparar tid, minskar mänsk
 ## Vad du behöver
 
 - Python 3.9+ (någon nyare version fungerar)
-- `aspose-cells`‑paketet installerat (`pip install aspose-cells`)
+- `aspose-cells-python`‑paketet installerat (`pip install aspose-cells-python`)
 - Grundläggande kunskap om Python‑listor och funktioner
 - Ingen tidigare Excel‑erfarenhet krävs; vi sköter arbetsboks‑skapandet åt dig
 

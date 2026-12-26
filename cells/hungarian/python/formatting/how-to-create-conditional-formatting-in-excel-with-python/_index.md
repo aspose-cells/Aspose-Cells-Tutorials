@@ -53,7 +53,7 @@ A feltételes formázás lehetővé teszi, hogy vizuálisan jelöld meg azokat a
 
 **Előfeltételek**  
 * Python 3.8+  
-* `aspose-cells` Python csomag (`pip install aspose-cells`)  
+* `aspose-cells-python` Python csomag (`pip install aspose-cells-python`)  
 * Alapvető ismeretek a Python `datetime` moduljáról  
 
 ---

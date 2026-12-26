@@ -58,7 +58,7 @@ Pada akhir panduan ini Anda akan memiliki workbook baru, formula BYROW yang mema
 ## Prasyarat
 
 - Python 3.8 atau yang lebih baru terpasang.
-- Paket `aspose-cells` (`pip install aspose-cells`).
+- Paket `aspose-cells-python` (`pip install aspose-cells-python`).
 - Pemahaman dasar tentang list dan fungsi Python.
 - (Opsional) IDE atau editor teks yang Anda nyaman gunakan.
 
