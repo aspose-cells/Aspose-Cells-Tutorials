@@ -81,14 +81,12 @@ Aspose.Cells **50+ इनपुट और आउटपुट फ़ॉर्म�
 `Workbook` Aspose.Cells क्लास है जो पूरी Excel फ़ाइल का प्रतिनिधित्व करता है, वर्कशीट्स, सेल्स, और दस्तावेज‑स्तर की प्रॉपर्टीज़ तक पहुँच प्रदान करता है।  
 अपने वर्कबुक को लोड करने के लिए एक `Workbook` इंस्टेंस बनाएँ जो डिस्क पर स्थित Excel फ़ाइल की ओर इशारा करता हो। यह एकल पंक्ति फ़ाइल को मेमोरी में पढ़ती है, hyperlink हेरफेर के लिए तैयार। एक बार इंस्टैंशिएट होने के बाद, आप उसकी वर्कशीट्स के माध्यम से नेविगेट कर सकते हैं, सेल मान पढ़ सकते हैं, और आवश्यकतानुसार hyperlinks, चार्ट्स, या फ़ॉर्मूले जैसे ऑब्जेक्ट्स को संशोधित कर सकते हैं।
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-cells</artifactId>
     <version>25.3</version>
 </dependency>
-```
 ```
 
 ### परिभाषा एंकर
@@ -98,14 +96,11 @@ Aspose.Cells **50+ इनपुट और आउटपुट फ़ॉर्म�
 समर्थित बिल्ड टूल्स में से एक का उपयोग करके लाइब्रेरी को अपने प्रोजेक्ट में जोड़ें।
 
 **Maven:**
-```text
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```
-```
 
 **Gradle:**
-```text
 ```java
 import com.aspose.cells.Workbook;
 
@@ -120,7 +115,6 @@ public class InitializeAsposeCells {
     }
 }
 ```
-```
 
 ### लाइसेंस प्राप्त करने के चरण
 To use Aspose.Cells, you can start with a free trial or request a temporary license for evaluation purposes:
@@ -129,7 +123,6 @@ To use Aspose.Cells, you can start with a free trial or request a temporary lice
 - **Purchase:** व्यावसायिक उपयोग के लिए, [Aspose खरीदारी](https://purchase.aspose.com/buy) पर लाइसेंस खरीदें।
 
 #### बुनियादी इनिशियलाइज़ेशन और सेटअप
-```text
 ```java
 import com.aspose.cells.Workbook;
 import com.aspose.cells.Worksheet;
@@ -147,13 +140,11 @@ public class LoadWorkbook {
     }
 }
 ```
-```
 
 ## Excel worksheets में hyperlinks को कैसे संपादित करें?
 `Hyperlink` Aspose.Cells ऑब्जेक्ट है जो सेल में क्लिक करने योग्य लिंक का प्रतिनिधित्व करता है, और इसके address को प्राप्त और सेट करने के मेथड्स प्रदान करता है।  
 प्रत्येक वर्कशीट की hyperlink कलेक्शन पर इटररेट करें, `address` प्रॉपर्टी को अपडेट करें, और वैकल्पिक रूप से उन एंट्रीज़ को हटाएँ जो अमान्य URLs की ओर इशारा करती हैं। निम्न पैटर्न एक संक्षिप्त लूप में दोनों कार्यों को संभालता है, यह सुनिश्चित करते हुए कि सभी लिंक लगातार अपडेट हों जबकि अन्य सेल डेटा सुरक्षित रहे।
 
-```text
 ```java
 import com.aspose.cells.Hyperlink;
 
@@ -184,7 +175,6 @@ public class EditHyperlinks {
     }
 }
 ```
-```
 
 ### परिभाषा एंकर
 `Hyperlink` क्लास सेल में क्लिक करने योग्य लिंक का प्रतिनिधित्व करता है; इसका `setAddress(String)` मेथड URL को अपडेट करता है, जबकि `getAddress()` वर्तमान लक्ष्य को प्राप्त करता है।
@@ -197,21 +187,17 @@ public class EditHyperlinks {
 ## टूटे हुए Excel लिंक को कैसे हटाएँ?
 एक टूटे हुए लिंक का पता लगाने के लिए जांचें कि URL `http://` या `https://` से शुरू होता है और एक सरल regex पैटर्न को पूरा करता है। यदि यह वैधता में विफल रहता है, तो वर्कबुक को साफ़ रखने के लिए इसे कलेक्शन से हटा दें। यह तरीका उपयोगकर्ताओं को डेड लिंक से बचाता है और दस्तावेज़ की पेशेवर उपस्थिति बनाए रखता है।
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## अपडेटेड वर्कबुक को सहेजना
 सभी संशोधनों के बाद, वर्कबुक को डिस्क पर वापस सहेजें। Aspose.Cells फ़ाइल को उसी फ़ॉर्मेट में लिखता है जिसमें यह लोड किया गया था, सभी non‑hyperlink डेटा को संरक्षित रखता है।
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## व्यावहारिक अनुप्रयोग

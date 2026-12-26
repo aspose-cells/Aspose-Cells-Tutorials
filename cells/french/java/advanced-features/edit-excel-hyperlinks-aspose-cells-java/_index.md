@@ -80,14 +80,12 @@ Aspose.Cells prend en charge **plus de 50 formats d'entrée et de sortie** — y
 `Workbook` est la classe Aspose.Cells qui représente un fichier Excel complet, offrant l'accès aux feuilles de calcul, aux cellules et aux propriétés au niveau du document.  
 Chargez votre classeur en créant une instance `Workbook` qui pointe vers le fichier Excel sur le disque. Cette ligne unique lit le fichier en mémoire, prêt pour la manipulation des hyperliens. Une fois instancié, vous pouvez parcourir ses feuilles de calcul, lire les valeurs des cellules et modifier des objets tels que les hyperliens, les graphiques ou les formules selon les besoins.
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-cells</artifactId>
     <version>25.3</version>
 </dependency>
-```
 ```
 
 ### Définition d'ancre
@@ -97,14 +95,11 @@ La classe `Workbook` est l'objet central d'Aspose.Cells qui représente un fichi
 Ajoutez la bibliothèque à votre projet en utilisant l'un des outils de construction pris en charge.
 
 **Maven:**
-```text
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```
-```
 
 **Gradle:**
-```text
 ```java
 import com.aspose.cells.Workbook;
 
@@ -119,7 +114,6 @@ public class InitializeAsposeCells {
     }
 }
 ```
-```
 
 ### Étapes d'obtention de licence
 Pour utiliser Aspose.Cells, vous pouvez commencer avec un essai gratuit ou demander une licence temporaire à des fins d'évaluation :
@@ -128,7 +122,6 @@ Pour utiliser Aspose.Cells, vous pouvez commencer avec un essai gratuit ou deman
 - **Achat** : Pour un usage commercial, achetez une licence sur [Aspose Purchase](https://purchase.aspose.com/buy).
 
 #### Initialisation et configuration de base
-```text
 ```java
 import com.aspose.cells.Workbook;
 import com.aspose.cells.Worksheet;
@@ -146,13 +139,11 @@ public class LoadWorkbook {
     }
 }
 ```
-```
 
 ## Comment modifier les hyperliens dans les feuilles de calcul Excel ?
 `Hyperlink` est l'objet Aspose.Cells qui représente un lien cliquable dans une cellule, exposant des méthodes pour obtenir et définir son adresse.  
 Parcourez la collection d'hyperliens de chaque feuille de calcul, mettez à jour la propriété `address` et, éventuellement, supprimez les entrées pointant vers des URL invalides. Le modèle suivant gère les deux tâches dans une boucle concise, garantissant que tous les liens sont mis à jour de manière cohérente tout en préservant les autres données de la cellule.
 
-```text
 ```java
 import com.aspose.cells.Hyperlink;
 
@@ -183,7 +174,6 @@ public class EditHyperlinks {
     }
 }
 ```
-```
 
 ### Définition d'ancre
 La classe `Hyperlink` représente un lien cliquable dans une cellule ; sa méthode `setAddress(String)` met à jour l'URL, tandis que `getAddress()` récupère la cible actuelle.
@@ -196,21 +186,17 @@ La classe `Hyperlink` représente un lien cliquable dans une cellule ; sa mét
 ## Comment supprimer les liens Excel cassés ?
 Détectez un lien cassé en vérifiant si l'URL commence par `http://` ou `https://` et correspond à un simple motif regex. Si la validation échoue, supprimez‑le de la collection pour garder le classeur propre. Cette approche empêche les utilisateurs de rencontrer des liens morts et maintient l'aspect professionnel du document.
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## Enregistrement du classeur mis à jour
 Après toutes les modifications, persistez le classeur sur le disque. Aspose.Cells écrit le fichier dans le même format qu'il a été chargé, préservant toutes les données non liées aux hyperliens.
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## Applications pratiques

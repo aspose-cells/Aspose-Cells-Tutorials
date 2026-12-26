@@ -80,14 +80,12 @@ Aspose.Cells podporuje **více než 50 vstupních a výstupních formátů** –
 `Workbook` je třída Aspose.Cells, která představuje celý soubor Excel a poskytuje přístup k listům, buňkám a vlastnostem na úrovni dokumentu.  
 Načtěte svůj sešit vytvořením instance `Workbook`, která ukazuje na soubor Excel na disku. Tento jediný řádek načte soubor do paměti, připravený pro manipulaci s hypertextovými odkazy. Po vytvoření můžete procházet jeho listy, číst hodnoty buněk a upravovat objekty jako hypertextové odkazy, grafy nebo vzorce podle potřeby.
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-cells</artifactId>
     <version>25.3</version>
 </dependency>
-```
 ```
 
 ### Definiční kotva
@@ -97,14 +95,11 @@ Načtěte svůj sešit vytvořením instance `Workbook`, která ukazuje na soubo
 Přidejte knihovnu do svého projektu pomocí jednoho z podporovaných nástrojů pro sestavení.
 
 **Maven:**
-```text
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```
-```
 
 **Gradle:**
-```text
 ```java
 import com.aspose.cells.Workbook;
 
@@ -119,7 +114,6 @@ public class InitializeAsposeCells {
     }
 }
 ```
-```
 
 ### Kroky získání licence
 Pro použití Aspose.Cells můžete začít s bezplatnou zkušební verzí nebo požádat o dočasnou licenci pro evaluační účely:
@@ -128,7 +122,6 @@ Pro použití Aspose.Cells můžete začít s bezplatnou zkušební verzí nebo 
 - **Koupit:** Pro komerční použití zakupte licenci na [Aspose Purchase](https://purchase.aspose.com/buy).
 
 #### Základní inicializace a nastavení
-```text
 ```java
 import com.aspose.cells.Workbook;
 import com.aspose.cells.Worksheet;
@@ -146,13 +139,11 @@ public class LoadWorkbook {
     }
 }
 ```
-```
 
 ## Jak upravit hypertextové odkazy v listech Excel?
 `Hyperlink` je objekt Aspose.Cells, který představuje klikací odkaz v buňce a poskytuje metody pro získání a nastavení jeho adresy.  
 Procházejte kolekci hypertextových odkazů každého listu, aktualizujte vlastnost `address` a volitelně odstraňte položky, které odkazují na neplatné URL. Následující vzor řeší oba úkoly v stručné smyčce, což zajišťuje, že všechny odkazy jsou konzistentně aktualizovány při zachování ostatních dat buněk.
 
-```text
 ```java
 import com.aspose.cells.Hyperlink;
 
@@ -183,7 +174,6 @@ public class EditHyperlinks {
     }
 }
 ```
-```
 
 ### Definiční kotva
 `Hyperlink` třída představuje klikací odkaz v buňce; její metoda `setAddress(String)` aktualizuje URL, zatímco `getAddress()` získává aktuální cíl.
@@ -196,21 +186,17 @@ public class EditHyperlinks {
 ## Jak odstranit nefunkční odkazy v Excelu?
 Detekujte nefunkční odkaz kontrolou, zda URL začíná `http://` nebo `https://` a splňuje jednoduchý regex vzor. Pokud validaci neprojde, odstraňte jej z kolekce, aby byl sešit čistý. Tento přístup zabraňuje uživatelům narazit na nefunkční odkazy a udržuje profesionální vzhled dokumentu.
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## Uložení aktualizovaného sešitu
 Po všech úpravách uložte sešit zpět na disk. Aspose.Cells zapíše soubor ve stejném formátu, v jakém byl načten, a zachová všechna data, která nejsou hypertextovými odkazy.
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## Praktické aplikace

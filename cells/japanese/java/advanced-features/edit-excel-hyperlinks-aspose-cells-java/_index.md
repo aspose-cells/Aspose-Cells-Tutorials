@@ -79,14 +79,12 @@ Aspose.Cells は **50 以上の入力および出力形式**（XLSX、XLS、CSV�
 ## Excel workbook Java のロード方法
 `Workbook` は Aspose.Cells のクラスで、Excel ファイル全体を表し、ワークシート、セル、ドキュメントレベルのプロパティへのアクセスを提供します。ディスク上の Excel ファイルを指す `Workbook` インスタンスを作成してロードします。この一行でファイルがメモリに読み込まれ、ハイパーリンク操作の準備が整います。インスタンス化後は、ワークシートを巡回したり、セル値を読み取ったり、ハイパーリンク、チャート、数式などのオブジェクトを必要に応じて変更できます。
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-cells</artifactId>
     <version>25.3</version>
 </dependency>
-```
 ```
 
 ### 定義アンカー
@@ -96,14 +94,11 @@ Aspose.Cells は **50 以上の入力および出力形式**（XLSX、XLS、CSV�
 サポートされているビルドツールのいずれかを使用してライブラリをプロジェクトに追加します。
 
 **Maven:**
-```text
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```
-```
 
 **Gradle:**
-```text
 ```java
 import com.aspose.cells.Workbook;
 
@@ -118,7 +113,6 @@ public class InitializeAsposeCells {
     }
 }
 ```
-```
 
 ### ライセンス取得手順
 Aspose.Cells を使用するには、無料トライアルから開始するか、評価目的で一時ライセンスをリクエストできます：
@@ -127,7 +121,6 @@ Aspose.Cells を使用するには、無料トライアルから開始するか�
 - **Purchase:** 商用利用の場合は [Aspose Purchase](https://purchase.aspose.com/buy) でライセンスを購入。
 
 #### 基本的な初期化と設定
-```text
 ```java
 import com.aspose.cells.Workbook;
 import com.aspose.cells.Worksheet;
@@ -145,12 +138,10 @@ public class LoadWorkbook {
     }
 }
 ```
-```
 
 ## Excel ワークシートでハイパーリンクを編集する方法？
 `Hyperlink` はセル内のクリック可能なリンクを表す Aspose.Cells オブジェクトで、アドレスの取得・設定メソッドを提供します。各ワークシートのハイパーリンクコレクションを反復処理し、`address` プロパティを更新し、必要に応じて無効な URL を指すエントリを削除します。以下のパターンは両方のタスクを簡潔なループで処理し、他のセルデータを保持しながらすべてのリンクを一貫して更新します。
 
-```text
 ```java
 import com.aspose.cells.Hyperlink;
 
@@ -181,7 +172,6 @@ public class EditHyperlinks {
     }
 }
 ```
-```
 
 ### 定義アンカー
 `Hyperlink` クラスはセル内のクリック可能なリンクを表し、`setAddress(String)` メソッドで URL を更新し、`getAddress()` で現在のターゲットを取得します。
@@ -194,21 +184,17 @@ public class EditHyperlinks {
 ## 壊れた Excel リンクを削除する方法？
 URL が `http://` または `https://` で始まるか、簡単な正規表現パターンに合致するかをチェックして壊れたリンクを検出します。検証に失敗した場合はコレクションから削除し、ワークブックをクリーンに保ちます。このアプローチにより、ユーザーがデッドリンクに遭遇することを防ぎ、文書のプロフェッショナルな外観を維持できます。
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## 更新されたワークブックの保存
 すべての変更が完了したら、ワークブックをディスクに永続化します。Aspose.Cells はロード時と同じ形式でファイルを書き出し、ハイパーリンク以外のデータはすべて保持します。
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## 実用的な応用例

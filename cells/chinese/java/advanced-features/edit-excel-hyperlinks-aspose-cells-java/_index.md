@@ -80,14 +80,12 @@ Aspose.Cells 支持 **50+ 输入和输出格式**——包括 XLSX、XLS、CSV �
 `Workbook` 是 Aspose.Cells 中表示整个 Excel 文件的类，提供对工作表、单元格和文档级属性的访问。  
 通过创建指向磁盘上 Excel 文件的 `Workbook` 实例来加载工作簿。此单行代码将文件读取到内存中，准备进行超链接操作。实例化后，您可以遍历工作表、读取单元格值，并根据需要修改超链接、图表或公式等对象。
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-cells</artifactId>
     <version>25.3</version>
 </dependency>
-```
 ```
 
 ### 定义锚点
@@ -97,14 +95,11 @@ Aspose.Cells 支持 **50+ 输入和输出格式**——包括 XLSX、XLS、CSV �
 使用支持的构建工具将库添加到项目中。
 
 **Maven:**
-```text
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```
-```
 
 **Gradle:**
-```text
 ```java
 import com.aspose.cells.Workbook;
 
@@ -119,7 +114,6 @@ public class InitializeAsposeCells {
     }
 }
 ```
-```
 
 ### 许可证获取步骤
 要使用 Aspose.Cells，您可以先使用免费试用或申请临时许可证进行评估：
@@ -128,7 +122,6 @@ public class InitializeAsposeCells {
 - **购买：** 商业使用请在 [Aspose Purchase](https://purchase.aspose.com/buy) 购买许可证。
 
 #### 基本初始化和设置
-```text
 ```java
 import com.aspose.cells.Workbook;
 import com.aspose.cells.Worksheet;
@@ -146,13 +139,11 @@ public class LoadWorkbook {
     }
 }
 ```
-```
 
 ## 如何编辑 Excel 工作表中的超链接？
 `Hyperlink` 是 Aspose.Cells 中表示单元格可点击链接的对象，提供获取和设置其地址的方法。  
 遍历每个工作表的超链接集合，更新 `address` 属性，并可选地删除指向无效 URL 的条目。以下模式在简洁的循环中同时处理这两项任务，确保所有链接一致更新，同时保留其他单元格数据。
 
-```text
 ```java
 import com.aspose.cells.Hyperlink;
 
@@ -183,7 +174,6 @@ public class EditHyperlinks {
     }
 }
 ```
-```
 
 ### 定义锚点
 `Hyperlink` 类表示单元格中的可点击链接；其 `setAddress(String)` 方法更新 URL，`getAddress()` 用于获取当前目标。
@@ -196,21 +186,17 @@ public class EditHyperlinks {
 ## 如何删除损坏的 Excel 链接？
 通过检查 URL 是否以 `http://` 或 `https://` 开头并符合简单的正则模式来检测损坏的链接。如果验证失败，则将其从集合中移除，以保持工作簿整洁。此方法可防止用户遇到死链接，保持文档的专业外观。
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## 保存更新后的工作簿
 完成所有修改后，将工作簿持久化回磁盘。Aspose.Cells 会以加载时的相同格式写入文件，保留所有非超链接数据。
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## 实际应用

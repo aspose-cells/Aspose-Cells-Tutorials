@@ -80,14 +80,12 @@ Aspose.Cells 支援 **50 多種輸入與輸出格式**——包括 XLSX、XLS、
 `Workbook` 是 Aspose.Cells 中代表整個 Excel 檔案的類別，可存取工作表、儲存格與文件層級屬性。  
 透過建立指向磁碟上 Excel 檔案的 `Workbook` 實例來載入工作簿。此單行程式碼會將檔案讀入記憶體，準備進行超連結操作。實例化後，您即可在工作表間導航、讀取儲存格值，並依需求修改超連結、圖表或公式等物件。
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-cells</artifactId>
     <version>25.3</version>
 </dependency>
-```
 ```
 
 ### 定義錨點
@@ -97,14 +95,11 @@ Aspose.Cells 支援 **50 多種輸入與輸出格式**——包括 XLSX、XLS、
 使用支援的建置工具將程式庫加入您的專案。
 
 **Maven:**
-```text
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```
-```
 
 **Gradle:**
-```text
 ```java
 import com.aspose.cells.Workbook;
 
@@ -119,7 +114,6 @@ public class InitializeAsposeCells {
     }
 }
 ```
-```
 
 ### 取得授權步驟
 - **免費試用：** 從 [Aspose Releasers](https://releases.aspose.com/cells/java/) 下載。  
@@ -127,7 +121,6 @@ public class InitializeAsposeCells {
 - **購買授權：** 商業使用請於 [Aspose Purchase](https://purchase.aspose.com/buy) 購買授權。
 
 #### 基本初始化與設定
-```text
 ```java
 import com.aspose.cells.Workbook;
 import com.aspose.cells.Worksheet;
@@ -145,13 +138,11 @@ public class LoadWorkbook {
     }
 }
 ```
-```
 
 ## 如何編輯 Excel 工作表中的超連結？
 `Hyperlink` 是 Aspose.Cells 中代表儲存格可點擊連結的物件，提供取得與設定其 address 的方法。  
 遍歷每個工作表的超連結集合，更新 `address` 屬性，並可選擇移除指向無效 URL 的項目。以下範例以簡潔的迴圈同時處理這兩項任務，確保所有連結一致更新，同時保留其他儲存格資料。
 
-```text
 ```java
 import com.aspose.cells.Hyperlink;
 
@@ -182,7 +173,6 @@ public class EditHyperlinks {
     }
 }
 ```
-```
 
 ### 定義錨點
 `Hyperlink` 類別代表儲存格中的可點擊連結；其 `setAddress(String)` 方法可更新 URL，而 `getAddress()` 取得目前的目標位址。
@@ -195,21 +185,17 @@ public class EditHyperlinks {
 ## 如何移除損壞的 Excel 超連結？
 透過檢查 URL 是否以 `http://` 或 `https://` 開頭且符合簡單的正則表達式，即可偵測損壞的連結。若驗證失敗，將其從集合中移除，以保持工作簿的整潔。此方法可防止使用者遇到失效連結，維持文件的專業外觀。
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## 儲存已更新的工作簿
 完成所有修改後，將工作簿寫回磁碟。Aspose.Cells 會以原始載入的相同格式寫入檔案，保留所有非超連結資料。
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## 實務應用

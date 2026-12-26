@@ -80,14 +80,12 @@ Aspose.Cells hỗ trợ **hơn 50 định dạng đầu vào và đầu ra** —
 `Workbook` là lớp của Aspose.Cells đại diện cho một tệp Excel hoàn chỉnh, cung cấp quyền truy cập vào các worksheet, ô và các thuộc tính cấp tài liệu.  
 Tải workbook của bạn bằng cách tạo một thể hiện `Workbook` trỏ tới tệp Excel trên đĩa. Dòng lệnh duy nhất này đọc tệp vào bộ nhớ, sẵn sàng cho việc thao tác siêu liên kết. Khi đã khởi tạo, bạn có thể duyệt các worksheet, đọc giá trị ô và sửa đổi các đối tượng như siêu liên kết, biểu đồ hoặc công thức theo nhu cầu.
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-cells</artifactId>
     <version>25.3</version>
 </dependency>
-```
 ```
 
 ### Định nghĩa Anchor
@@ -97,14 +95,11 @@ Lớp `Workbook` là đối tượng cốt lõi của Aspose.Cells đại diện
 Thêm thư viện vào dự án của bạn bằng một trong các công cụ xây dựng được hỗ trợ.
 
 **Maven:**
-```text
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```
-```
 
 **Gradle:**
-```text
 ```java
 import com.aspose.cells.Workbook;
 
@@ -119,7 +114,6 @@ public class InitializeAsposeCells {
     }
 }
 ```
-```
 
 ### Các bước lấy giấy phép
 Để sử dụng Aspose.Cells, bạn có thể bắt đầu với một bản dùng thử miễn phí hoặc yêu cầu một giấy phép tạm thời để đánh giá:
@@ -128,7 +122,6 @@ public class InitializeAsposeCells {
 - **Mua:** Đối với sử dụng thương mại, mua giấy phép tại [Mua Aspose](https://purchase.aspose.com/buy).
 
 #### Khởi tạo và Cài đặt Cơ bản
-```text
 ```java
 import com.aspose.cells.Workbook;
 import com.aspose.cells.Worksheet;
@@ -146,13 +139,11 @@ public class LoadWorkbook {
     }
 }
 ```
-```
 
 ## Cách chỉnh sửa siêu liên kết trong các worksheet Excel?
 `Hyperlink` là đối tượng của Aspose.Cells đại diện cho một liên kết có thể nhấp vào trong ô, cung cấp các phương thức để lấy và đặt địa chỉ của nó.  
 Lặp qua bộ sưu tập siêu liên kết của mỗi worksheet, cập nhật thuộc tính `address`, và tùy chọn loại bỏ các mục trỏ tới URL không hợp lệ. Mẫu sau xử lý cả hai nhiệm vụ trong một vòng lặp ngắn gọn, đảm bảo tất cả các liên kết được cập nhật đồng nhất trong khi giữ nguyên dữ liệu ô khác.
 
-```text
 ```java
 import com.aspose.cells.Hyperlink;
 
@@ -183,7 +174,6 @@ public class EditHyperlinks {
     }
 }
 ```
-```
 
 ### Định nghĩa Anchor
 Lớp `Hyperlink` đại diện cho một liên kết có thể nhấp vào trong ô; phương thức `setAddress(String)` của nó cập nhật URL, trong khi `getAddress()` trả về đích hiện tại.
@@ -196,21 +186,17 @@ Lớp `Hyperlink` đại diện cho một liên kết có thể nhấp vào tron
 ## Cách loại bỏ các liên kết Excel bị hỏng?
 Phát hiện một liên kết hỏng bằng cách kiểm tra xem URL có bắt đầu bằng `http://` hoặc `https://` và đáp ứng một mẫu regex đơn giản không. Nếu không hợp lệ, loại bỏ nó khỏi bộ sưu tập để giữ workbook sạch sẽ. Cách tiếp cận này ngăn người dùng gặp phải các liên kết chết và duy trì vẻ chuyên nghiệp của tài liệu.
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## Lưu Workbook đã cập nhật
 Sau khi thực hiện mọi thay đổi, lưu workbook trở lại đĩa. Aspose.Cells ghi tệp ở cùng định dạng như khi tải, giữ nguyên tất cả dữ liệu không phải siêu liên kết.
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## Ứng dụng thực tiễn

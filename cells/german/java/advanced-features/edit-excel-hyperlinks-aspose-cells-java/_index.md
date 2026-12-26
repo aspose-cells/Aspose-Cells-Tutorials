@@ -80,14 +80,12 @@ Aspose.Cells unterstützt **mehr als 50 Eingabe‑ und Ausgabeformate** – daru
 `Workbook` ist die Aspose.Cells‑Klasse, die eine komplette Excel‑Datei repräsentiert und Zugriff auf Arbeitsblätter, Zellen und dokumentbezogene Eigenschaften bietet.  
 Laden Sie Ihr Workbook, indem Sie eine `Workbook`‑Instanz erstellen, die auf die Excel‑Datei auf dem Datenträger verweist. Diese eine Zeile liest die Datei in den Speicher, bereit für die Hyperlink‑Manipulation. Sobald sie instanziiert ist, können Sie durch die Arbeitsblätter navigieren, Zellwerte lesen und Objekte wie Hyperlinks, Diagramme oder Formeln nach Bedarf ändern.
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-cells</artifactId>
     <version>25.3</version>
 </dependency>
-```
 ```
 
 ### Definitionsanker
@@ -97,14 +95,11 @@ Die `Workbook`‑Klasse ist das Kernobjekt von Aspose.Cells, das eine komplette 
 Fügen Sie die Bibliothek Ihrem Projekt mit einem der unterstützten Build‑Tools hinzu.
 
 **Maven:**
-```text
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```
-```
 
 **Gradle:**
-```text
 ```java
 import com.aspose.cells.Workbook;
 
@@ -119,7 +114,6 @@ public class InitializeAsposeCells {
     }
 }
 ```
-```
 
 ### Schritte zum Erwerb einer Lizenz
 Um Aspose.Cells zu nutzen, können Sie mit einer kostenlosen Testversion beginnen oder für Evaluierungszwecke eine temporäre Lizenz anfordern:
@@ -128,7 +122,6 @@ Um Aspose.Cells zu nutzen, können Sie mit einer kostenlosen Testversion beginne
 - **Kauf:** Für die kommerzielle Nutzung erwerben Sie eine Lizenz unter [Aspose Purchase](https://purchase.aspose.com/buy).
 
 #### Grundlegende Initialisierung und Einrichtung
-```text
 ```java
 import com.aspose.cells.Workbook;
 import com.aspose.cells.Worksheet;
@@ -146,13 +139,11 @@ public class LoadWorkbook {
     }
 }
 ```
-```
 
 ## Wie bearbeitet man Hyperlinks in Excel‑Arbeitsblättern?
 `Hyperlink` ist das Aspose.Cells‑Objekt, das einen anklickbaren Link in einer Zelle darstellt und Methoden zum Abrufen und Setzen seiner Adresse bereitstellt.  
 Iterieren Sie durch die Hyperlink‑Sammlung jedes Arbeitsblatts, aktualisieren Sie das `address`‑Attribut und entfernen Sie optional Einträge, die auf ungültige URLs verweisen. Das folgende Muster erledigt beide Aufgaben in einer kompakten Schleife und stellt sicher, dass alle Links konsistent aktualisiert werden, während andere Zellen­daten erhalten bleiben.
 
-```text
 ```java
 import com.aspose.cells.Hyperlink;
 
@@ -183,7 +174,6 @@ public class EditHyperlinks {
     }
 }
 ```
-```
 
 ### Definitionsanker
 Die `Hyperlink`‑Klasse stellt einen anklickbaren Link in einer Zelle dar; ihre Methode `setAddress(String)` aktualisiert die URL, während `getAddress()` das aktuelle Ziel zurückgibt.
@@ -196,21 +186,17 @@ Die `Hyperlink`‑Klasse stellt einen anklickbaren Link in einer Zelle dar; ihre
 ## Wie entfernt man defekte Excel‑Links?
 Erkennen Sie einen defekten Link, indem Sie prüfen, ob die URL mit `http://` oder `https://` beginnt und einem einfachen Regex‑Muster entspricht. Scheitert die Validierung, entfernen Sie ihn aus der Sammlung, um die Arbeitsmappe sauber zu halten. Dieser Ansatz verhindert, dass Benutzer auf tote Links stoßen, und bewahrt das professionelle Erscheinungsbild des Dokuments.
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## Aktualisierte Arbeitsmappe speichern
 Nach allen Änderungen wird die Arbeitsmappe wieder auf dem Datenträger gespeichert. Aspose.Cells schreibt die Datei im selben Format, in dem sie geladen wurde, und bewahrt alle nicht‑Hyperlink‑Daten.
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## Praktische Anwendungen

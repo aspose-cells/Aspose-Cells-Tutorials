@@ -80,14 +80,12 @@ weight: 1
 `Workbook` هو الصف في Aspose.Cells الذي يمثل ملف Excel كامل، ويتيح الوصول إلى أوراق العمل، الخلايا، وخصائص المستند على مستوى الوثيقة.  
 حمّل مصنفك بإنشاء كائن `Workbook` يشير إلى ملف Excel على القرص. هذه السطر الواحد يقرأ الملف إلى الذاكرة، جاهزًا لتعديل الروابط التشعبية. بعد الإنشاء، يمكنك التنقل بين أوراق العمل، قراءة قيم الخلايا، وتعديل الكائنات مثل الروابط التشعبية، المخططات، أو الصيغ حسب الحاجة.
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-cells</artifactId>
     <version>25.3</version>
 </dependency>
-```
 ```
 
 ### تعريف العنصر
@@ -97,14 +95,11 @@ weight: 1
 أضف المكتبة إلى مشروعك باستخدام إحدى أدوات البناء المدعومة.
 
 **Maven:**
-```text
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```
-```
 
 **Gradle:**
-```text
 ```java
 import com.aspose.cells.Workbook;
 
@@ -119,7 +114,6 @@ public class InitializeAsposeCells {
     }
 }
 ```
-```
 
 ### خطوات الحصول على الترخيص
 لاستخدام Aspose.Cells، يمكنك البدء بنسخة تجريبية مجانية أو طلب ترخيص مؤقت لأغراض التقييم:
@@ -128,7 +122,6 @@ public class InitializeAsposeCells {
 - **شراء:** للاستخدام التجاري، اشترِ ترخيصًا من [Aspose Purchase](https://purchase.aspose.com/buy).
 
 #### التهيئة الأساسية والإعداد
-```text
 ```java
 import com.aspose.cells.Workbook;
 import com.aspose.cells.Worksheet;
@@ -146,13 +139,11 @@ public class LoadWorkbook {
     }
 }
 ```
-```
 
 ## كيف يتم تحرير الروابط التشعبية في أوراق Excel؟
 `Hyperlink` هو كائن Aspose.Cells الذي يمثل رابطًا قابلًا للنقر في خلية، ويكشف عن طرق للحصول على عنوانه وتعيينه.  
 تكرار عبر مجموعة الروابط التشعبية لكل ورقة عمل، تحديث خاصية `address`، وإزالة الإدخالات التي تشير إلى عناوين URL غير صالحة إذا لزم الأمر. النمط التالي يتعامل مع كلا المهمتين في حلقة مختصرة، مما يضمن تحديث جميع الروابط بشكل متسق مع الحفاظ على بيانات الخلايا الأخرى.
 
-```text
 ```java
 import com.aspose.cells.Hyperlink;
 
@@ -183,7 +174,6 @@ public class EditHyperlinks {
     }
 }
 ```
-```
 
 ### تعريف العنصر
 فئة `Hyperlink` تمثل رابطًا قابلًا للنقر في خلية؛ طريقة `setAddress(String)` تقوم بتحديث URL، بينما `getAddress()` تسترجع الهدف الحالي.
@@ -196,21 +186,17 @@ public class EditHyperlinks {
 ## كيف يتم إزالة الروابط المعطلة في Excel؟
 اكتشف الرابط المعطل بالتحقق مما إذا كان URL يبدأ بـ `http://` أو `https://` ويتوافق مع نمط regex بسيط. إذا فشل التحقق، احذفه من المجموعة للحفاظ على نظافة المصنف. يمنع هذا النهج المستخدمين من مواجهة روابط ميتة ويحافظ على المظهر المهني للمستند.
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## حفظ المصنف المحدث
 بعد جميع التعديلات، احفظ المصنف مرة أخرى على القرص. يكتب Aspose.Cells الملف بنفس الصيغة التي تم تحميله بها، محافظًا على جميع البيانات غير المتعلقة بالروابط.
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## تطبيقات عملية

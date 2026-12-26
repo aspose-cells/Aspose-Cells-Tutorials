@@ -80,14 +80,12 @@ Aspose.Cells รองรับ **รูปแบบการนำเข้า�
 `Workbook` คือคลาสของ Aspose.Cells ที่แสดงไฟล์ Excel ทั้งไฟล์, ให้การเข้าถึง worksheets, cells, และคุณสมบัติระดับเอกสาร.  
 โหลด workbook ของคุณโดยสร้างอินสแตนซ์ `Workbook` ที่ชี้ไปยังไฟล์ Excel บนดิสก์. บรรทัดเดียวนี้จะอ่านไฟล์เข้าสู่หน่วยความจำ, พร้อมสำหรับการจัดการลิงก์. หลังจากสร้างแล้ว, คุณสามารถนำทางผ่าน worksheets, อ่านค่าของเซลล์, และแก้ไขอ็อบเจ็กต์เช่น hyperlinks, charts, หรือ formulas ตามต้องการ.
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-cells</artifactId>
     <version>25.3</version>
 </dependency>
-```
 ```
 
 ### คำอธิบาย Anchor
@@ -97,14 +95,11 @@ Aspose.Cells รองรับ **รูปแบบการนำเข้า�
 เพิ่มไลบรารีลงในโครงการของคุณโดยใช้เครื่องมือ build ที่รองรับหนึ่งในนี้.
 
 **Maven:**
-```text
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```
-```
 
 **Gradle:**
-```text
 ```java
 import com.aspose.cells.Workbook;
 
@@ -119,7 +114,6 @@ public class InitializeAsposeCells {
     }
 }
 ```
-```
 
 ### ขั้นตอนการรับไลเซนส์
 เพื่อใช้ Aspose.Cells, คุณสามารถเริ่มต้นด้วยการทดลองใช้ฟรีหรือขอไลเซนส์ชั่วคราวเพื่อการประเมินผล:
@@ -128,7 +122,6 @@ public class InitializeAsposeCells {
 - **Purchase:** สำหรับการใช้งานเชิงพาณิชย์, ซื้อไลเซนส์ที่ [Aspose Purchase](https://purchase.aspose.com/buy).
 
 #### การเริ่มต้นและตั้งค่าเบื้องต้น
-```text
 ```java
 import com.aspose.cells.Workbook;
 import com.aspose.cells.Worksheet;
@@ -146,13 +139,11 @@ public class LoadWorkbook {
     }
 }
 ```
-```
 
 ## วิธีแก้ไขลิงก์ใน worksheets ของ Excel?
 `Hyperlink` เป็นอ็อบเจ็กต์ของ Aspose.Cells ที่แสดงลิงก์ที่คลิกได้ในเซลล์, เปิดเผยเมธอดเพื่อรับและตั้งค่าที่อยู่ของมัน.  
 วนลูปผ่านคอลเลกชันลิงก์ของแต่ละ worksheet, อัปเดตคุณสมบัติ `address`, และอาจลบรายการที่ชี้ไปยัง URL ที่ไม่ถูกต้อง. รูปแบบต่อไปนี้จัดการทั้งสองงานในลูปสั้น ๆ, ทำให้ลิงก์ทั้งหมดอัปเดตอย่างสม่ำเสมอพร้อมรักษาข้อมูลเซลล์อื่น ๆ ไว้.
 
-```text
 ```java
 import com.aspose.cells.Hyperlink;
 
@@ -183,7 +174,6 @@ public class EditHyperlinks {
     }
 }
 ```
-```
 
 ### คำอธิบายของโค้ดสแนปเพต
 - **Hyperlink Access:** `worksheet.getHyperlinks().get(i)` ดึงอ็อบเจ็กต์ hyperlink แต่ละตัว.  
@@ -193,21 +183,17 @@ public class EditHyperlinks {
 ## วิธีลบลิงก์ Excel ที่เสีย?
 ตรวจจับลิงก์ที่เสียโดยตรวจสอบว่า URL เริ่มต้นด้วย `http://` หรือ `https://` และตรงกับรูปแบบ regex ง่าย ๆ. หากไม่ผ่านการตรวจสอบ, ลบออกจากคอลเลกชันเพื่อให้ workbook สะอาด. วิธีนี้ป้องกันผู้ใช้จากการเจอลิงก์ที่ตายและรักษาลักษณะมืออาชีพของเอกสาร.
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## การบันทึก Workbook ที่อัปเดต
 หลังจากการแก้ไขทั้งหมด, บันทึก workbook กลับไปยังดิสก์. Aspose.Cells จะเขียนไฟล์ในรูปแบบเดียวกับที่โหลด, รักษาข้อมูลที่ไม่ใช่ลิงก์ทั้งหมดไว้.
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## การประยุกต์ใช้งานจริง

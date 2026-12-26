@@ -80,14 +80,12 @@ Aspose.Cells mendukung **lebih dari 50 format input dan output**—termasuk XLSX
 `Workbook` adalah kelas Aspose.Cells yang mewakili seluruh file Excel, memberikan akses ke worksheet, sel, dan properti tingkat dokumen.  
 Muat workbook Anda dengan membuat instance `Workbook` yang menunjuk ke file Excel di disk. Baris tunggal ini membaca file ke memori, siap untuk manipulasi hyperlink. Setelah diinstansiasi, Anda dapat menavigasi worksheet‑nya, membaca nilai sel, dan memodifikasi objek seperti hyperlink, diagram, atau formula sesuai kebutuhan.
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-cells</artifactId>
     <version>25.3</version>
 </dependency>
-```
 ```
 
 ### Definisi Anchor
@@ -97,14 +95,11 @@ Kelas `Workbook` adalah objek inti Aspose.Cells yang mewakili seluruh file Excel
 Tambahkan pustaka ke proyek Anda menggunakan salah satu alat build yang didukung.
 
 **Maven:**
-```text
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```
-```
 
 **Gradle:**
-```text
 ```java
 import com.aspose.cells.Workbook;
 
@@ -119,7 +114,6 @@ public class InitializeAsposeCells {
     }
 }
 ```
-```
 
 ### Langkah Akuisisi Lisensi
 Untuk menggunakan Aspose.Cells, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk tujuan evaluasi:
@@ -128,7 +122,6 @@ Untuk menggunakan Aspose.Cells, Anda dapat memulai dengan uji coba gratis atau m
 - **Pembelian:** Untuk penggunaan komersial, beli lisensi di [Aspose Purchase](https://purchase.aspose.com/buy).
 
 #### Inisialisasi Dasar dan Pengaturan
-```text
 ```java
 import com.aspose.cells.Workbook;
 import com.aspose.cells.Worksheet;
@@ -146,13 +139,11 @@ public class LoadWorkbook {
     }
 }
 ```
-```
 
 ## Cara mengedit hyperlink di lembar kerja Excel?
 `Hyperlink` adalah objek Aspose.Cells yang mewakili tautan yang dapat diklik di dalam sel, menyediakan metode untuk mendapatkan dan mengatur alamatnya.  
 Iterasi melalui koleksi hyperlink setiap worksheet, perbarui properti `address`, dan secara opsional hapus entri yang mengarah ke URL tidak valid. Pola berikut menangani kedua tugas dalam loop singkat, memastikan semua tautan diperbarui secara konsisten sambil mempertahankan data sel lainnya.
 
-```text
 ```java
 import com.aspose.cells.Hyperlink;
 
@@ -183,7 +174,6 @@ public class EditHyperlinks {
     }
 }
 ```
-```
 
 ### Definisi Anchor
 Kelas `Hyperlink` mewakili tautan yang dapat diklik di dalam sel; metode `setAddress(String)` memperbarui URL, sementara `getAddress()` mengambil target saat ini.
@@ -196,21 +186,17 @@ Kelas `Hyperlink` mewakili tautan yang dapat diklik di dalam sel; metode `setAdd
 ## Cara menghapus tautan Excel yang rusak?
 Deteksi tautan rusak dengan memeriksa apakah URL dimulai dengan `http://` atau `https://` dan memenuhi pola regex sederhana. Jika gagal validasi, hapus dari koleksi untuk menjaga workbook tetap bersih. Pendekatan ini mencegah pengguna menemui tautan mati dan mempertahankan tampilan profesional dokumen.
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## Menyimpan Workbook yang Diperbarui
 Setelah semua modifikasi selesai, simpan workbook kembali ke disk. Aspose.Cells menulis file dalam format yang sama dengan yang dimuat, mempertahankan semua data non‑hyperlink.
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## Aplikasi Praktis

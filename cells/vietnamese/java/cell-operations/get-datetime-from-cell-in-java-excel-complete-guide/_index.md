@@ -70,7 +70,6 @@ Aspose.Cells hỗ trợ **hơn 50** định dạng tệp và có thể xử lý 
 
 Nếu bạn chưa có thư viện, tải về từ kho Aspose chính thức:
 
-```java
 ```xml
 <!-- Maven -->
 <dependency>
@@ -80,18 +79,15 @@ Nếu bạn chưa có thư viện, tải về từ kho Aspose chính thức:
     <classifier>jdk17</classifier>
 </dependency>
 ```
-```
 
 ## Cách tạo workbook và truy cập worksheet đầu tiên?
 `Workbook` đại diện cho một tệp Excel được tải vào bộ nhớ. `Worksheet` đại diện cho một sheet duy nhất trong workbook đó.  
 Tạo một đối tượng `Workbook`, sau đó lấy `Worksheet` đầu tiên. Điều này cho bạn quyền kiểm soát đầy đủ trước khi bất kỳ dữ liệu nào chạm vào đĩa. Bằng cách khởi tạo workbook trước, bạn có thể cấu hình các thiết lập—như xử lý lịch—trước khi bất kỳ giá trị ô nào được đọc hoặc ghi.
 
 ```java
-```java
 // Step 1: Initialize workbook and grab the first sheet
 Workbook workbook = new Workbook();                     // creates an empty .xlsx
 Worksheet worksheet = workbook.getWorksheets().get(0); // first (and only) sheet
-```
 ```
 
 ## Cách ghi chuỗi ngày niên hiệu Nhật Bản vào ô A1?
@@ -99,11 +95,9 @@ Worksheet worksheet = workbook.getWorksheets().get(0); // first (and only) sheet
 Chèn chuỗi niên hiệu cũ “Reiwa 3/04/01” vào ô A1. Điều này mô phỏng một giá trị do người dùng nhập mà bạn sẽ chuyển đổi sau. Việc ghi chuỗi trước cho phép bạn trình diễn toàn bộ quy trình chuyển đổi từ văn bản sang đối tượng ngày hợp lệ.
 
 ```java
-```java
 // Step 2: Write the era date string into A1
 Cell cell = worksheet.getCells().get("A1");
 cell.putValue("Reiwa 3/04/01"); // raw string, not yet a date
-```
 ```
 
 ## Cách bật lịch niên hiệu Nhật Bản để phân tích ngày?
@@ -111,11 +105,9 @@ cell.putValue("Reiwa 3/04/01"); // raw string, not yet a date
 Bật cờ lịch để Aspose.Cells biết cách dịch các tên niên hiệu sang năm Gregorian. Khi bật cờ này, engine tính toán sẽ hiểu các chuỗi như “Reiwa” là năm Gregorian tương ứng, điều này rất quan trọng để phân tích ngày chính xác.
 
 ```java
-```java
 // Step 3: Turn on Japanese era calendar support
 WorkbookSettings settings = workbook.getSettings();
 settings.setUseJapaneseEraCalendar(true);
-```
 ```
 
 ## Cách tính lại công thức để chuỗi niên hiệu chuyển thành ngày Gregorian?
@@ -123,11 +115,9 @@ settings.setUseJapaneseEraCalendar(true);
 Chạy engine tính toán một lần; nó sẽ nhận ra mẫu niên hiệu, chuyển đổi và lưu kết quả Gregorian nội bộ. Sau đó, `getDateTime()` trả về một `java.util.Date`, bạn có thể chuyển sang `java.time`. Bước này cần thiết vì chuỗi niên hiệu ban đầu được coi là văn bản cho đến khi công thức được đánh giá.
 
 ```java
-```java
 // Step 4: Force a recalculation to convert the era string
 workbook.calculateFormula(); // processes all cells, including A1
 System.out.println(cell.getDateTime()); // → 2021‑04‑01
-```
 ```
 
 **Kết quả mong đợi**

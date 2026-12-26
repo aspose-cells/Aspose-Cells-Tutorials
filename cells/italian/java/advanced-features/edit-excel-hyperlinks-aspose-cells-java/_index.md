@@ -81,14 +81,12 @@ Aspose.Cells supporta **oltre 50 formati di input e output**—inclusi XLSX, XLS
 `Workbook` è la classe di Aspose.Cells che rappresenta un intero file Excel, fornendo accesso a fogli di lavoro, celle e proprietà a livello di documento.  
 Carica il tuo workbook creando un'istanza `Workbook` che punta al file Excel su disco. Questa singola riga legge il file in memoria, pronto per la manipolazione dei collegamenti ipertestuali. Una volta istanziato, puoi navigare tra i suoi fogli, leggere i valori delle celle e modificare oggetti come collegamenti ipertestuali, grafici o formule secondo necessità.
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-cells</artifactId>
     <version>25.3</version>
 </dependency>
-```
 ```
 
 ### Ancoraggio della definizione
@@ -98,14 +96,11 @@ La classe `Workbook` è l'oggetto principale di Aspose.Cells che rappresenta un 
 Aggiungi la libreria al tuo progetto usando uno degli strumenti di build supportati.
 
 **Maven:**
-```text
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```
-```
 
 **Gradle:**
-```text
 ```java
 import com.aspose.cells.Workbook;
 
@@ -120,7 +115,6 @@ public class InitializeAsposeCells {
     }
 }
 ```
-```
 
 ### Passaggi per l'acquisizione della licenza
 Per utilizzare Aspose.Cells, puoi iniziare con una prova gratuita o richiedere una licenza temporanea per scopi di valutazione:
@@ -129,7 +123,6 @@ Per utilizzare Aspose.Cells, puoi iniziare con una prova gratuita o richiedere u
 - **Purchase:** Per uso commerciale, acquista una licenza su [Aspose Purchase](https://purchase.aspose.com/buy).
 
 #### Inizializzazione e configurazione di base
-```text
 ```java
 import com.aspose.cells.Workbook;
 import com.aspose.cells.Worksheet;
@@ -147,13 +140,11 @@ public class LoadWorkbook {
     }
 }
 ```
-```
 
 ## Come modificare i collegamenti ipertestuali nei fogli Excel?
 `Hyperlink` è l'oggetto di Aspose.Cells che rappresenta un collegamento cliccabile in una cella, esponendo metodi per ottenere e impostare il suo indirizzo.  
 Itera attraverso la collezione di collegamenti ipertestuali di ciascun foglio, aggiorna la proprietà `address` e, facoltativamente, rimuovi le voci che puntano a URL non validi. Il modello seguente gestisce entrambi i compiti in un ciclo conciso, garantendo che tutti i collegamenti siano aggiornati in modo coerente preservando gli altri dati delle celle.
 
-```text
 ```java
 import com.aspose.cells.Hyperlink;
 
@@ -184,7 +175,6 @@ public class EditHyperlinks {
     }
 }
 ```
-```
 
 ### Ancoraggio della definizione
 La classe `Hyperlink` rappresenta un collegamento cliccabile in una cella; il suo metodo `setAddress(String)` aggiorna l'URL, mentre `getAddress()` restituisce la destinazione corrente.
@@ -197,21 +187,17 @@ La classe `Hyperlink` rappresenta un collegamento cliccabile in una cella; il su
 ## Come rimuovere i collegamenti Excel interrotti?
 Rileva un collegamento interrotto verificando se l'URL inizia con `http://` o `https://` e soddisfa un semplice pattern regex. Se non supera la convalida, rimuovilo dalla collezione per mantenere pulita la cartella di lavoro. Questo approccio impedisce agli utenti di incontrare collegamenti morti e mantiene l'aspetto professionale del documento.
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## Salvataggio della cartella di lavoro aggiornata
 Dopo tutte le modifiche, persisti la cartella di lavoro su disco. Aspose.Cells scrive il file nello stesso formato in cui è stato caricato, preservando tutti i dati non‑collegamento ipertestuale.
 
-```text
 ```java
 // Save the updated workbook
 dataDir + "EHOfWorksheet_out.xlsx";
-```
 ```
 
 ## Applicazioni pratiche
