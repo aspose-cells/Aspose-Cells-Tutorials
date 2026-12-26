@@ -138,7 +138,7 @@ A : Utilisez des techniques d’optimisation de la mémoire et traitez par lots 
 R : Oui, Aspose.Cells permet des options de personnalisation via divers paramètres et méthodes.
 
 **Q : Une licence est-elle requise pour utiliser pleinement Aspose.Cells ?**
-: Un essai gratuit est disponible pour l’évaluation ; cependant, une licence peut être nécessaire pour une utilisation commerciale.
+Un essai gratuit est disponible pour l’évaluation ; cependant, une licence peut être nécessaire pour une utilisation commerciale.
 
 **Q : Où puis-je trouver de l’aide si je rencontre des problèmes ?**
 A : Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir l'aide des experts de la communauté et du personnel d'Aspose.

@@ -159,7 +159,7 @@ Essayez d’implémenter ces fonctionnalités dans vos projets dès aujourd’hu
 R : Oui, Aspose.Cells prend en charge la conversion directe des tableaux HTML en feuilles de calcul Excel.
 
 **Q : Comment gérer efficacement les fichiers HTML volumineux ?**
-: Utilisez des techniques de streaming et gérez soigneusement les ressources mémoire lorsque vous traitez du contenu HTML volumineux.
+Utilisez des techniques de streaming et gérez soigneusement les ressources mémoire lorsque vous traitez du contenu HTML volumineux.
 
 **Q : Est-il possible de personnaliser les styles lors de la conversion ?**
 R : Absolument. Vous pouvez appliquer des styles spécifiques grâce aux options de style d'Aspose.Cells pour un rendu soigné.

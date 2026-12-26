@@ -165,7 +165,7 @@ A : Utilisez le `unprotect(String password)` méthode si votre feuille de calcul
 R : Aspose.Cells prend en charge divers formats, notamment XLS, XLSX et CSV.
 
 **Q : Puis-je intégrer cela à d’autres applications Java ?**
-: Absolument ! Aspose.Cells pour Java s'intègre parfaitement à toute application ou infrastructure Java.
+Absolument ! Aspose.Cells pour Java s'intègre parfaitement à toute application ou infrastructure Java.
 
 **Q : Existe-t-il des limites de performances lors du traitement de fichiers volumineux ?**
 R : Bien qu’Aspose.Cells soit optimisé pour l’efficacité, pensez à optimiser l’utilisation des ressources pour les fichiers très volumineux en chargeant des feuilles ou des plages de données spécifiques.

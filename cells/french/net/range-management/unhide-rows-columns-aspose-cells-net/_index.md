@@ -106,7 +106,7 @@ Oui, vous pouvez parcourir les indices et appeler `UnhideRow` ou `UnhideColumn` 
 Vous pouvez utiliser l’essai gratuit à des fins de test avec certaines limitations.
 
 **Q: Quels formats de fichiers Aspose.Cells prend-il en charge ?**  
-: Il prend en charge différents formats, notamment XLS, XLSX et CSV.
+Il prend en charge différents formats, notamment XLS, XLSX et CSV.
 
 **Q: Comment gérer efficacement les fichiers Excel volumineux ?**  
 Envisagez de décomposer les tâches en opérations plus petites et d’optimiser l’utilisation des ressources grâce à une gestion appropriée des flux et des objets.

@@ -143,7 +143,7 @@ En suivant ce guide, vous avez appris à appliquer un effet de barré dans Excel
 R : Vous pouvez modifier diverses propriétés de police telles que le gras, l'italique et le soulignement de la même manière en ajustant les `Font` objet dans le style de cellule.
 
 **Q : Puis-je utiliser cette méthode pour les fichiers Excel volumineux ?**
-: Oui, mais assurez-vous de gérer efficacement la mémoire en libérant les objets inutilisés et envisagez le traitement par lots pour optimiser les performances.
+Oui, mais assurez-vous de gérer efficacement la mémoire en libérant les objets inutilisés et envisagez le traitement par lots pour optimiser les performances.
 
 **Q : Que faire si je rencontre une erreur lors de l’installation ?**
 R : Vérifiez que votre projet cible une version .NET compatible. Vérifiez votre connexion Internet et réessayez d’exécuter la commande d’installation.

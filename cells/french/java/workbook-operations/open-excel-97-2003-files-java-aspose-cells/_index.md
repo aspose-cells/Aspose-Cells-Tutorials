@@ -117,7 +117,7 @@ Ce guide explique comment ouvrir des fichiers Microsoft Excel 97/2003 avec Aspos
 
 ## Section FAQ
 **Q : Quelles versions d’Excel sont prises en charge par Aspose.Cells ?**
-: Il prend en charge divers formats, notamment l'ancien format 97/2003, XLSX, entre autres.
+Il prend en charge divers formats, notamment l'ancien format 97/2003, XLSX, entre autres.
 
 **Q : Comment gérer les erreurs lors de l’ouverture d’un fichier Excel ?**
 A : Utilisez des blocs try-catch pour gérer les exceptions telles que `FileNotFoundException` ou `IOException`.

@@ -153,7 +153,7 @@ R : C'est une bibliothèque qui facilite la manipulation des fichiers Excel, not
 A : Utilisez le `save()` méthode avec le format de sauvegarde approprié (`SaveFormat.HTML`).
 
 **Q : Puis-je personnaliser la sortie HTML exportée ?**
-: Oui, Aspose.Cells permet une personnalisation étendue grâce à ses options API.
+Oui, Aspose.Cells permet une personnalisation étendue grâce à ses options API.
 
 **Q : Quelle est la configuration système requise pour utiliser Aspose.Cells pour Java ?**
 R : Un JDK compatible et un outil de build comme Maven ou Gradle sont requis. Vérifiez la compatibilité des versions spécifiques sur le site. [Site Web d'Aspose](https://reference.aspose.com/cells/java/).

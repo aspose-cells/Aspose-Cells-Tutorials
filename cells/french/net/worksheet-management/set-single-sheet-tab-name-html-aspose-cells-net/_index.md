@@ -122,7 +122,7 @@ Dans les prochaines étapes, envisagez d’explorer des fonctionnalités plus av
 R : Oui, en configurant le `HtmlSaveOptions`, vous pouvez gérer la manière dont plusieurs feuilles sont exportées dans un seul document HTML.
 
 **Q : Comment gérer les licences pour les déploiements à grande échelle à l’aide d’Aspose.Cells ?**
-: Pour les solutions d’entreprise, contactez Aspose directement via leur page d’achat pour discuter des options de licence en volume.
+Pour les solutions d’entreprise, contactez Aspose directement via leur page d’achat pour discuter des options de licence en volume.
 
 **Q : Que se passe-t-il si mon fichier Excel contient des formules ou des macros ? Seront-elles conservées lors de l'exportation HTML ?**
 R : Les formules et le code macro ne peuvent pas être conservés comme éléments exécutables en HTML. Cependant, vous pouvez afficher les résultats des formules dans votre code HTML exporté.

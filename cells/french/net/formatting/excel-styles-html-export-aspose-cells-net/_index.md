@@ -187,7 +187,7 @@ R : Il réduit la taille du fichier en omettant les CSS inutiles, ce qui entraî
 R : Oui, utilisez les meilleures pratiques de gestion de la mémoire et supprimez les objets rapidement pour maintenir les performances.
 
 **Q : Puis-je intégrer Aspose.Cells à d’autres systèmes de données ?**
-: Absolument. Sa polyvalence permet l'intégration à divers workflows automatisés de reporting et d'analyse de données.
+Absolument. Sa polyvalence permet l'intégration à divers workflows automatisés de reporting et d'analyse de données.
 
 ## Ressources
 

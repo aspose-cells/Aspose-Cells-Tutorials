@@ -162,7 +162,7 @@ R : Ajoutez-le en tant que dépendance à l’aide de Maven ou Gradle comme ind
 R : Oui, parcourez votre collection d’images et utilisez `sheet.getPictures().add()` pour chacun.
 
 **Q : Quels formats de fichiers Aspose.Cells prend-il en charge ?**
-: Il prend en charge divers formats Excel tels que XLS, XLSX, CSV, etc.
+Il prend en charge divers formats Excel tels que XLS, XLSX, CSV, etc.
 
 **Q : Y a-t-il une limite au nombre d’images que je peux ajouter ?**
 R : Aucune limite explicite n’est imposée par Aspose.Cells ; cependant, les performances peuvent varier en fonction des ressources système.

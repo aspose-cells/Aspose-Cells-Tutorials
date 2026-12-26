@@ -121,7 +121,7 @@ R : Aspose.Cells ignorera les codes non valides, assurez-vous donc qu'il s'agit
 R : Commencez par l’installer via NuGet et appliquez une licence d’essai gratuite pour explorer ses capacités.
 
 **Q : Cette fonctionnalité peut-elle être utilisée dans le traitement par lots de fichiers Excel ?**
-: Absolument, vous pouvez automatiser la définition des propriétés de langue sur plusieurs fichiers à l’aide de scripts ou d’applications.
+Absolument, vous pouvez automatiser la définition des propriétés de langue sur plusieurs fichiers à l’aide de scripts ou d’applications.
 
 **Q : Quels sont les problèmes courants lors de la définition des propriétés d’un document ?**
 R : Les problèmes courants incluent l'oubli d'enregistrer les modifications ou le référencement incorrect des noms de propriétés. Vérifiez toujours votre code pour détecter ces erreurs potentielles.

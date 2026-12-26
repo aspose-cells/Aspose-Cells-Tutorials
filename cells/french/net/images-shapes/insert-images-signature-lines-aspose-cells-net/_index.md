@@ -123,7 +123,7 @@ Pour perfectionner davantage vos compétences :
 
 ## Section FAQ
 **Q : Ai-je besoin d’une version spécifique de .NET pour Aspose.Cells ?**
-: Il est compatible avec différentes versions de .NET, mais vérifiez toujours les détails de compatibilité dans la documentation officielle.
+Il est compatible avec différentes versions de .NET, mais vérifiez toujours les détails de compatibilité dans la documentation officielle.
 
 **Q : Puis-je modifier des classeurs existants ou simplement en créer de nouveaux ?**
 R : Vous pouvez à la fois modifier les classeurs existants et en créer de nouveaux à l’aide d’Aspose.Cells.

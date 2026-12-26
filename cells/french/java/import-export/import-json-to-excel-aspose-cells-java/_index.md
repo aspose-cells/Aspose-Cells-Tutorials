@@ -160,7 +160,7 @@ R : Vérifiez votre structure JSON et assurez-vous qu'elle ne contient aucune e
 R : Oui, mais vous devrez peut-être ajuster les paramètres JVM ou envisager de traiter les données en segments plus petits pour des performances optimales.
 
 **Q : Est-il possible de reconvertir Excel en JSON à l’aide d’Aspose.Cells ?**
-: Absolument ! Aspose.Cells offre des capacités de conversion bidirectionnelle entre différents formats, dont JSON.
+Absolument ! Aspose.Cells offre des capacités de conversion bidirectionnelle entre différents formats, dont JSON.
 
 **Q : Où puis-je trouver plus d’exemples et de soutien communautaire ?**
 A : Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour des discussions et du soutien.

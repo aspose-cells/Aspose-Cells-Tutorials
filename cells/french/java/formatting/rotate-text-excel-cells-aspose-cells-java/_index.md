@@ -123,7 +123,7 @@ A : Une bibliothèque permettant de travailler par programmation avec des docum
 A : Utilisez le `setRotationAngle()` méthode pour définir n'importe quel angle de -90 à 90 pour l'orientation verticale ou jusqu'à 360 pour l'orientation horizontale.
 
 **Q : Aspose.Cells peut-il être utilisé à des fins commerciales ?**
-: Oui, acquérez une licence appropriée pour les projets commerciaux afin de débloquer toutes les fonctionnalités sans limitations.
+Oui, acquérez une licence appropriée pour les projets commerciaux afin de débloquer toutes les fonctionnalités sans limitations.
 
 **Q : Y a-t-il des problèmes de performances avec Aspose.Cells ?**
 A : Surveillez l’utilisation de la mémoire et optimisez le traitement des données volumineuses pour de meilleures performances.

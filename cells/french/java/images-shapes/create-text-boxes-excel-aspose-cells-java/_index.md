@@ -125,7 +125,7 @@ R : Continuez à ajouter de nouvelles lignes à votre texte. Chaque ligne est a
 R : Aspose.Cells prend en charge Unicode, autorisant différentes langues et caractères spéciaux dans vos zones de texte.
 
 **Q : Puis-je positionner la zone de texte à des coordonnées de cellule spécifiques ?**
-: Oui, ajustez les paramètres dans `addShape` méthode pour définir un positionnement précis en fonction de la structure de la grille d'Excel.
+Oui, ajustez les paramètres dans `addShape` méthode pour définir un positionnement précis en fonction de la structure de la grille d'Excel.
 
 **Q : Existe-t-il des limitations sur la taille des zones de texte avec Aspose.Cells Java ?**
 R : Bien qu'Aspose.Cells permette une certaine flexibilité dans la création de formes, assurez-vous que votre classeur ne dépasse pas les limites maximales de lignes et de colonnes d'Excel lors de l'ajout de nombreux éléments.
