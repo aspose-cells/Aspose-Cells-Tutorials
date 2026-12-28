@@ -109,6 +109,9 @@ Aprenda a converter uma lista em múltiplas colunas usando wrapcols no Aspose.Ce
 ### [Aspose.Cells define fórmula com a função EXPAND – guia completo em Java](./aspose-cells-set-formula-with-expand-function-complete-java/)
 Aprenda a usar a função EXPAND no Aspose.Cells para Java, definindo fórmulas dinâmicas e expandindo intervalos automaticamente.
 
+### [Como definir fórmula do Excel e ler valor da célula em Java](./how-to-set-excel-formula-and-read-cell-value-in-java/)
+Aprenda a definir uma fórmula em uma planilha Excel e ler o valor resultante usando Aspose.Cells para Java.
+
 ## Recursos adicionais
 
 - [Documentação do Aspose.Cells para Java](https://docs.aspose.com/cells/java/)

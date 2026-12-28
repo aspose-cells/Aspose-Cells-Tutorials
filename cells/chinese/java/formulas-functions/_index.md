@@ -106,6 +106,9 @@ Aspose.Words Java 代码教程
 ### [使用 Java 和 Aspose.Cells 在 Excel 中使用 expand 函数](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
 学习如何在 Java 中使用 Aspose.Cells 将 expand 函数应用于 Excel，实现动态数组扩展和自动填充。
 
+### [如何在 Java 中设置 Excel 公式并读取单元格值](./how-to-set-excel-formula-and-read-cell-value-in-java/)
+学习使用 Aspose.Cells for Java 设置公式并读取单元格的值，实现数据提取和计算。
+
 ## 其他资源
 
 - [Aspose.Cells for Java文档](https://docs.aspose.com/cells/java/)

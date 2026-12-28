@@ -106,6 +106,8 @@ Aspose.Cells Java में expand फ़ंक्शन का उपयोग 
 ### [जावा और Aspose.Cells के साथ Excel में Expand फ़ंक्शन का उपयोग कैसे करें](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
 जावा और Aspose.Cells के साथ Excel में Expand फ़ंक्शन को लागू करने का चरण‑दर‑चरण मार्गदर्शक।
 
+### [जावा में Excel फ़ॉर्मूला सेट करें और सेल मान पढ़ें](./how-to-set-excel-formula-and-read-cell-value-in-java/)
+
 ## अतिरिक्त संसाधन
 
 - [Aspose.Cells for Java दस्तावेज़ीकरण](https://docs.aspose.com/cells/java/)

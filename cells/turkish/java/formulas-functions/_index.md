@@ -106,6 +106,8 @@ Java Excel çalışma kitabında SEQUENCE işlevini nasıl kullanacağınızı a
 
 ### [Aspose.Cells ile EXPAND işlevi kullanarak formül ayarlama – tam Java rehberi](./aspose-cells-set-formula-with-expand-function-complete-java/)
 
+### [Java'da Excel formülü ayarlama ve hücre değerini okuma](./how-to-set-excel-formula-and-read-cell-value-in-java/)
+
 ## Ek Kaynaklar
 
 - [Java için Aspose.Cells Belgeleri](https://docs.aspose.com/cells/java/)

@@ -52,6 +52,9 @@
 เรียนรู้วิธีแปลง Workbook เป็นไฟล์ PDF อย่างละเอียดด้วย Aspose.Cells สำหรับ Java พร้อมตัวอย่างโค้ดขั้นตอนครบถ้วน
 ### [วิธีส่งออก Excel ไปยัง PowerPoint – คู่มือทีละขั้นตอน](./how-to-export-excel-to-powerpoint-step-by-step-guide/)
 เรียนรู้วิธีส่งออกไฟล์ Excel ไปยัง PowerPoint อย่างง่ายดายด้วย Aspose.Cells สำหรับ Java พร้อมขั้นตอนและโค้ดตัวอย่าง
+### [วิธีส่งออก Excel ไปยัง PowerPoint – คู่มือ Java ฉบับสมบูรณ์](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
+เรียนรู้วิธีส่งออกไฟล์ Excel ไปยัง PowerPoint ด้วย Java อย่างละเอียดด้วย Aspose.Cells
+
 ### [การส่งออก Excel ไปยัง XML Java](./export-excel-to-xml-java/)
 เรียนรู้วิธีการส่งออก Excel ไปยัง XML ใน Java ด้วย Aspose.Cells สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับสำหรับการแปลงข้อมูลอย่างราบรื่น
 

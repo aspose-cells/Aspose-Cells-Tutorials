@@ -29,6 +29,9 @@ Naše komplexní návody vás provedou složitým procesem importu a exportu z E
 Zvládnutím umění importu a exportu z Excelu s Aspose.Cells pro Javu získáte cenné dovednosti. Ať už potřebujete importovat data pro analýzu, generovat sestavy nebo automatizovat výměnu dat, tyto tutoriály vás vybaví znalostmi, které vám pomohou vyniknout ve vašem úsilí o práci s daty. Ponořte se do našich tutoriálů a začněte zvládat import a export z Excelu s Aspose.Cells pro Javu ještě dnes!
 
 ## Výukové programy pro import a export v Excelu
+### [How to export Excel to PowerPoint – a complete Java guide](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
+
+
 ### [Hromadný import dat z Excelu](./bulk-data-import-excel/)
 Naučte se, jak provádět hromadný import dat z Excelu pomocí rozhraní Aspose.Cells pro Java API. Zjednodušte si zpracování dat s tímto podrobným návodem.
 ### [Metody exportu dat z Excelu](./excel-data-export-methods/)

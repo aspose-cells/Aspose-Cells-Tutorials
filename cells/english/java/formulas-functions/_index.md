@@ -25,6 +25,9 @@ Master Excel's calculation capabilities with our comprehensive Aspose.Cells form
 
 
 ## Available Tutorials
+### [How to set Excel formula and read cell value in Java](./how-to-set-excel-formula-and-read-cell-value-in-java/)
+
+
 
 ### [Master Excel Array Formulas with Aspose.Cells Java&#58; Streamline Calculations and Formatting](./aspose-cells-java-array-formulas-custom-calculations/)
 Learn to set array formulas, apply number styles, customize calculations, and save workbooks efficiently using Aspose.Cells for Java.

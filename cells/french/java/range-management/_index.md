@@ -58,6 +58,9 @@ Apprenez à copier une plage de cellules d'une feuille de calcul Excel en Java a
 ### [Comment copier une plage en Java avec Aspose.Cells](./how-to-copy-range-in-java-with-aspose-cells/)
 Apprenez à copier rapidement des plages de cellules dans Excel en utilisant Aspose.Cells pour Java, avec des exemples de code détaillés.
 
+### [Comment copier une plage en Java avec Aspose.Cells – guide étape par étape](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+Apprenez à copier rapidement des plages de cellules dans Excel en utilisant Aspose.Cells pour Java, avec des exemples de code détaillés.
+
 ### [Créer une plage d'union dans Excel avec Aspose.Cells Java : un guide complet](./create-union-range-excel-aspose-cells-java/)
 Apprenez à utiliser Aspose.Cells pour Java pour créer des plages d’union dans Excel, améliorant ainsi la présentation et la lisibilité des données.
 

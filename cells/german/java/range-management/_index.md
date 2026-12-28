@@ -100,6 +100,10 @@ Erfahren Sie, wie Sie Zellen in Excel-Dateien mit Aspose.Cells für Java effizie
 ### [Neues Arbeitsblatt erstellen und Excel-Bereich mit Aspose.Cells kopieren](./create-new-worksheet-and-copy-excel-range-with-aspose-cells/)
 ### [Wie Sie einen Bereich in Java mit Aspose.Cells kopieren](./how-to-copy-range-in-java-with-aspose-cells/)
 Erfahren Sie, wie Sie mit Aspose.Cells für Java Zellbereiche effizient kopieren und in Excel-Tabellen einfügen.
+
+### [Wie Sie in Java mit Aspose.Cells einen Bereich kopieren – Schritt‑für‑Schritt‑Anleitung](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+Erfahren Sie, wie Sie mit Aspose.Cells für Java einen Zellbereich Schritt für Schritt kopieren.
+
 ### [Wie man die Expand-Funktion in Java-Excel-Verarbeitung verwendet](./how-to-use-expand-function-in-java-excel-processing/)
 Erfahren Sie, wie Sie mit Aspose.Cells für Java die Expand-Funktion nutzen, um Daten in Excel effizient zu erweitern.
 

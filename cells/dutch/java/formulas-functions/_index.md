@@ -103,6 +103,8 @@ Leer hoe u de EXPAND-functie in Aspose.Cells voor Java toepast om dynamische geg
 ### [Hoe de expand-functie te gebruiken in Excel met Java en Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
 Leer hoe u de EXPAND-functie in Excel kunt toepassen via Java met Aspose.Cells, inclusief voorbeeldcode en configuratie.
 
+### [Hoe een Excel-formule in te stellen en celwaarde te lezen in Java](./how-to-set-excel-formula-and-read-cell-value-in-java/)
+
 ## Aanvullende bronnen
 
 - [Aspose.Cells voor Java-documentatie](https://docs.aspose.com/cells/java/)

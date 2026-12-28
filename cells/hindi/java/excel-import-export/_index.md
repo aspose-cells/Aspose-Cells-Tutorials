@@ -50,6 +50,7 @@ Aspose.Cells for Java का उपयोग करके Excel फ़ाइल�
 जावा में Aspose.Cells का उपयोग करके चयनित कोशिकाओं को CSV फ़ाइल में निर्यात करने की पूरी मार्गदर्शिका।
 ### [Excel को PowerPoint में निर्यात कैसे करें – चरण‑दर‑स्टेप गाइड](./how-to-export-excel-to-powerpoint-step-by-step-guide/)
 Aspose.Cells for Java का उपयोग करके Excel को PowerPoint प्रस्तुति में निर्यात करने की प्रक्रिया सीखें। चरण‑दर‑स्टेप मार्गदर्शिका।
+### [Excel को PowerPoint में निर्यात कैसे करें – पूर्ण जावा गाइड](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
 ### [एक्सेल से डेटा आयात करें](./data-import-from-excel/)
 जावा के लिए Aspose.Cells का उपयोग करके Excel से डेटा आयात करना सीखें। निर्बाध डेटा पुनर्प्राप्ति के लिए स्रोत कोड के साथ एक व्यापक गाइड।
 

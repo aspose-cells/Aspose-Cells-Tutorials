@@ -29,6 +29,9 @@
 بإتقانك لفن استيراد وتصدير بيانات Excel باستخدام Aspose.Cells لجافا، ستكتسب مهارات قيّمة. سواءً كنت بحاجة لاستيراد البيانات للتحليل، أو إنشاء التقارير، أو أتمتة تبادل البيانات، فإن هذه الدروس التعليمية تُزودك بالمعرفة اللازمة للتفوق في معالجة البيانات. انضم إلينا اليوم وابدأ بإتقان استيراد وتصدير بيانات Excel باستخدام Aspose.Cells لجافا!
 
 ## دروس الاستيراد والتصدير في Excel
+### [How to export Excel to PowerPoint – a complete Java guide](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
+
+
 ### [How to export txt from Excel using Java and Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
 
 

@@ -112,6 +112,9 @@ Scopri come assegnare un nome a una cella in Excel usando Aspose.Cells per Java 
 ### [Copia intervallo tra cartelle di lavoro in Java – guida passo‑passo](./copy-range-between-workbooks-in-java-step-by-step-guide/)
 Scopri come copiare intervalli di celle da una cartella di lavoro all'altra usando Aspose.Cells per Java.
 
+### [Come copiare un intervallo in Java usando Aspose.Cells – guida passo‑passo](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+Scopri come copiare intervalli di celle in Excel con Aspose.Cells per Java, passo dopo passo, con esempi di codice pratici.
+
 ## Risorse aggiuntive
 
 - [Documentazione di Aspose.Cells per Java](https://docs.aspose.com/cells/java/)

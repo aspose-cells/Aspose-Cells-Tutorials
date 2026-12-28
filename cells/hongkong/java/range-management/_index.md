@@ -82,6 +82,9 @@ Aspose.Words Java 程式碼教程
 ### [如何使用 Aspose.Cells for Java 複製範圍](./how-to-copy-range-in-java-with-aspose-cells/)
 了解如何使用 Aspose.Cells for Java 複製 Excel 工作表中的儲存格範圍，包含程式碼範例與最佳實踐。
 
+### [如何在 Java 中使用 Aspose.Cells 複製範圍 – 步驟指南](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+了解如何使用 Aspose.Cells for Java 複製 Excel 工作表中的儲存格範圍，提供完整步驟與程式碼範例。
+
 ### [使用 Aspose.Cells for Java 將自訂物件匯入合併的 Excel 儲存格：綜合指南](./import-custom-objects-merged-cells-java-aspose-cells/)
 了解如何使用 Aspose.Cells for Java 將自訂物件有效地匯入 Excel 中的合併儲存格。透過本綜合指南掌握資料處理。
 

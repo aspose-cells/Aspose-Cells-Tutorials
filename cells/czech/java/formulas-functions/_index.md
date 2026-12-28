@@ -103,6 +103,9 @@ Naučte se, jak pomocí Aspose.Cells v Javě použít funkci EXPAND pro dynamick
 ### [Aspose.Cells – nastavení vzorce s funkcí EXPAND – kompletní průvodce v Javě](./aspose-cells-set-formula-with-expand-function-complete-java/)
 Naučte se, jak pomocí Aspose.Cells pro Javu nastavit vzorce s funkcí EXPAND a dynamicky rozšiřovat data v sešitu.
 
+### [Jak nastavit vzorec v Excelu a přečíst hodnotu buňky v Javě](./how-to-set-excel-formula-and-read-cell-value-in-java/)
+Naučte se, jak nastavit vzorec v Excelu a získat hodnotu buňky pomocí Aspose.Cells pro Javu.
+
 ## Další zdroje
 
 - [Dokumentace k Aspose.Cells pro Javu](https://docs.aspose.com/cells/java/)

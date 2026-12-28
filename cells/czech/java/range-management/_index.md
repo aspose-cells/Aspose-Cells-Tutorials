@@ -97,6 +97,8 @@ Naučte se, jak efektivně rozdělit buňky v souborech Excelu pomocí Aspose.Ce
 
 ### [Kopírování rozsahu mezi sešity v Javě – průvodce krok za krokem](./copy-range-between-workbooks-in-java-step-by-step-guide/)
 
+### [Jak kopírovat oblast v Javě pomocí Aspose.Cells – krok za krokem](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+
 ### [Vytvoření pojmenovaného rozsahu a detekce duplicitního názvu v Excelu](./create-a-named-range-and-detect-duplicate-name-in-excel/)
 
 ### [Jak použít funkci expand v Javě pro zpracování Excelu](./how-to-use-expand-function-in-java-excel-processing/)

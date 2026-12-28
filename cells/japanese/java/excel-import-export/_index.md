@@ -29,6 +29,9 @@ Aspose.Cells for Javaを使ったExcelのインポートとエクスポートの
 Aspose.Cells for Java で Excel のインポートとエクスポートをマスターすれば、貴重なスキルセットを身につけることができます。分析用のデータのインポート、レポートの作成、データ交換の自動化など、どのような作業でも、これらのチュートリアルを活用すれば、データ処理の取り組みを成功させるための知識を習得できます。チュートリアルを受講して、今日から Aspose.Cells for Java で Excel のインポートとエクスポートをマスターしましょう！
 
 ## Excelインポートエクスポートチュートリアル
+### [How to export Excel to PowerPoint – a complete Java guide](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
+
+
 ### [Excel の一括データインポート](./bulk-data-import-excel/)
 Aspose.Cells for Java APIを使用してExcelから一括データをインポートする方法を学びましょう。このステップバイステップガイドでデータ処理を効率化しましょう。
 

@@ -29,6 +29,9 @@ Unsere umfassenden Tutorials führen Sie durch den komplexen Prozess des Excel-I
 Indem Sie den Excel-Import und -Export mit Aspose.Cells für Java meistern, erwerben Sie wertvolle Fähigkeiten. Ob Sie Daten für Analysen importieren, Berichte erstellen oder den Datenaustausch automatisieren müssen – diese Tutorials vermitteln Ihnen das nötige Wissen für die erfolgreiche Datenverarbeitung. Tauchen Sie ein in unsere Tutorials und meistern Sie noch heute den Excel-Import und -Export mit Aspose.Cells für Java!
 
 ## Tutorials
+### [How to export Excel to PowerPoint – a complete Java guide](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
+
+
 ### [Convert xlsx to pptx with Aspose.Cells – complete Java guide](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
 
  zum Importieren und Exportieren von Excel

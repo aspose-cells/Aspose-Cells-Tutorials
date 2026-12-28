@@ -52,6 +52,8 @@ Aprenda a usar o Aspose.Cells para Java para converter tabelas HTML em arquivos 
 
 ### [Copiar intervalo entre pastas de trabalho em Java – guia passo a passo](./copy-range-between-workbooks-in-java-step-by-step-guide/)
 
+### [Como copiar intervalo em Java usando Aspose.Cells – guia passo a passo](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+
 ### [Copie colunas do Excel com eficiência usando Aspose.Cells para Java: um guia completo](./copy-excel-columns-aspose-cells-java/)
 Aprenda a automatizar a cópia de colunas no Excel com o Aspose.Cells para Java. Simplifique seu fluxo de trabalho e aumente a produtividade com este guia fácil de seguir.
 

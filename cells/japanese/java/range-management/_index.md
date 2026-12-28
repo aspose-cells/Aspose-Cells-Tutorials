@@ -107,6 +107,9 @@ Excel のセル範囲を拡張する手順とコード例を紹介し、デー�
 
 ### [Aspose.Cells を使用した Java で wrapcols の使い方](./how-to-use-wrapcols-in-java-with-aspose-cells/)
 
+### [Aspose.Cells を使用して Java で範囲をコピーする方法 – ステップバイステップ ガイド](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+Aspose.Cells を使って Java でセル範囲をコピーする手順をステップバイステップで解説します。
+
 ## 追加リソース
 
 - [Aspose.Cells for Java ドキュメント](https://docs.aspose.com/cells/java/)

@@ -107,6 +107,9 @@
 ### [Как использовать wrapcols в Java с Aspose.Cells](./how-to-use-wrapcols-in-java-with-aspose-cells/)
 Узнайте, как применять wrapcols в Aspose.Cells для Java при работе с Excel.
 
+### [Как копировать диапазон в Java с помощью Aspose.Cells – пошаговое руководство](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+Узнайте, как пошагово копировать диапазоны в Excel с помощью Aspose.Cells для Java.
+
 ## Дополнительные ресурсы
 
 - [Документация по Aspose.Cells для Java](https://docs.aspose.com/cells/java/)

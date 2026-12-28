@@ -111,6 +111,9 @@ Ismerje meg, hogyan állíthat be képleteket az EXPAND függvénnyel az Aspose.
 ### [Hogyan használjuk az EXPAND függvényt Excelben Java-val és Aspose.Cells-szel](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
 Ismerje meg, hogyan alkalmazhatja az EXPAND függvényt Excelben Java és Aspose.Cells segítségével a dinamikus adatbővítéshez.
 
+### [Hogyan állítsunk be Excel képletet és olvassuk ki a cella értékét Java-ban](./how-to-set-excel-formula-and-read-cell-value-in-java/)
+Tanulja meg, hogyan állíthat be képletet egy Excel cellába, és hogyan olvashatja ki annak értékét Java segítségével az Aspose.Cells használatával.
+
 ## További források
 
 - [Aspose.Cells Java-dokumentációhoz](https://docs.aspose.com/cells/java/)

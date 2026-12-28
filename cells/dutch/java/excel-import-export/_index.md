@@ -29,6 +29,9 @@ Onze uitgebreide tutorials begeleiden je door het complexe proces van importeren
 Door de kunst van het importeren en exporteren in Excel onder de knie te krijgen met Aspose.Cells voor Java, krijgt u waardevolle vaardigheden aangereikt. Of u nu gegevens wilt importeren voor analyse, rapporten wilt genereren of gegevensuitwisseling wilt automatiseren, deze tutorials geven u de kennis om uit te blinken in uw dataverwerking. Duik in onze tutorials en begin vandaag nog met het importeren en exporteren in Excel met Aspose.Cells voor Java!
 
 ## Excel Import Export Tutorials
+### [How to export Excel to PowerPoint – a complete Java guide](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
+
+
 ### [Bulkgegevens importeren Excel](./bulk-data-import-excel/)
 Leer hoe u bulkgegevens importeert vanuit Excel met Aspose.Cells voor Java API. Stroomlijn uw gegevensverwerking met deze stapsgewijze handleiding.
 

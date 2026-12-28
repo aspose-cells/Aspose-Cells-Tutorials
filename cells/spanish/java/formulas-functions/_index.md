@@ -110,6 +110,9 @@ Aprenda a usar la función EXPAND en Aspose.Cells para Java para crear fórmulas
 ### [Cómo usar la función expand en Excel con Java y Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
 Aprenda a usar la función expand en Excel con Java y Aspose.Cells para crear fórmulas dinámicas y gestionar rangos automáticamente.
 
+### [Cómo establecer una fórmula de Excel y leer el valor de una celda en Java](./how-to-set-excel-formula-and-read-cell-value-in-java/)
+Aprenda a establecer fórmulas en Excel y leer valores de celdas usando Aspose.Cells para Java.
+
 ## Recursos adicionales
 
 - [Documentación de Aspose.Cells para Java](https://docs.aspose.com/cells/java/)

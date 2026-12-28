@@ -105,6 +105,9 @@ Hướng dẫn cách sử dụng hàm expand trong Aspose.Cells cho Java để m
 ### [Aspose.Cells đặt công thức với hàm EXPAND – hướng dẫn Java đầy đủ](./aspose-cells-set-formula-with-expand-function-complete-java/)
 Hướng dẫn chi tiết cách sử dụng hàm EXPAND trong công thức Aspose.Cells cho Java để mở rộng dữ liệu động.
 
+### [Cách đặt công thức Excel và đọc giá trị ô trong Java](./how-to-set-excel-formula-and-read-cell-value-in-java/)
+Hướng dẫn cách thiết lập công thức trong Excel và đọc giá trị ô bằng Aspose.Cells cho Java.
+
 ## Tài nguyên bổ sung
 
 - [Tài liệu Aspose.Cells cho Java](https://docs.aspose.com/cells/java/)

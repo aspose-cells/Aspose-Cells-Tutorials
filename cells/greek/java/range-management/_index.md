@@ -105,6 +105,8 @@
 ### [Πώς να χρησιμοποιήσετε τη λειτουργία wrapcols στη Java με το Aspose.Cells](./how-to-use-wrapcols-in-java-with-aspose-cells/)
 Μάθετε πώς να εφαρμόζετε τη μέθοδο wrapcols για αυτόματη αναδίπλωση στηλών σε αρχεία Excel χρησιμοποιώντας το Aspose.Cells για Java.
 
+### [Πώς να αντιγράψετε εύρος σε Java χρησιμοποιώντας Aspose.Cells – οδηγός βήμα‑βήμα](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+
 ## Πρόσθετοι Πόροι
 
 - [Aspose.Cells για τεκμηρίωση Java](https://docs.aspose.com/cells/java/)

@@ -105,6 +105,8 @@ Apprenez à trier les valeurs uniques dans Excel en définissant des formules ma
 
 ### [Comment utiliser la fonction EXPAND dans Excel avec Java et Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
 
+### [Comment définir une formule Excel et lire la valeur d'une cellule en Java](./how-to-set-excel-formula-and-read-cell-value-in-java/)
+
 ## Ressources supplémentaires
 
 - [Documentation d'Aspose.Cells pour Java](https://docs.aspose.com/cells/java/)

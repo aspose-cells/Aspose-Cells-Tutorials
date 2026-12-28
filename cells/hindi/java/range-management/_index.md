@@ -106,6 +106,9 @@ Excel में नामित रेंज बनाना और डुप्
 
 ### [जावा के साथ Excel में रेंज को विस्तारित करने का तरीका](./how-to-expand-range-in-excel-with-java/)
 
+### [जावा में Aspose.Cells का उपयोग करके रेंज कॉपी कैसे करें – चरण‑दर‑चरण गाइड](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+जावा में Aspose.Cells का उपयोग करके Excel रेंज को कॉपी करने की चरण‑दर‑चरण प्रक्रिया सीखें।
+
 ## अतिरिक्त संसाधन
 
 - [Aspose.Cells for Java दस्तावेज़ीकरण](https://docs.aspose.com/cells/java/)

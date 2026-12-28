@@ -198,6 +198,8 @@ Hướng dẫn chi tiết cách xuất dữ liệu Excel sang tệp txt bằng J
 Hướng dẫn chi tiết cách xuất tệp Excel sang PowerPoint bằng Aspose.Cells cho Java. Hướng dẫn chi tiết với mã nguồn để chuyển đổi mượt mà.
 ### [Cách xuất sheet Excel sang PowerPoint bằng Aspose.Cells trong Java](./how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
 Hướng dẫn chi tiết cách xuất sheet Excel sang bản trình chiếu PowerPoint bằng Aspose.Cells cho Java.
+### [Cách xuất Excel sang PowerPoint – hướng dẫn Java đầy đủ](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
+Hướng dẫn chi tiết từng bước để xuất tệp Excel sang PowerPoint bằng Aspose.Cells cho Java, kèm ví dụ mã nguồn thực tế.
 ### [Cách xuất worksheet sang CSV với độ chính xác trong Java](./how-to-export-worksheet-to-csv-with-precision-in-java/)
 Hướng dẫn chi tiết cách xuất worksheet sang CSV với độ chính xác cao trong Java bằng Aspose.Cells.
 ### [Lưu workbook dưới dạng CSV bằng Aspose.Cells cho Java – hướng dẫn từng bước](./save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)

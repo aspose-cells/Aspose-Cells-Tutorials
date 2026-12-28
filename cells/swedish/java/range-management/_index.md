@@ -62,6 +62,9 @@ Lär dig hur du automatiserar kopiering av flera kolumner i ett Excel-ark med hj
 ### [Hur du kopierar ett område i Java med Aspose.Cells](./how-to-copy-range-in-java-with-aspose-cells/)
 Lär dig hur du kopierar cellområden i Excel med Aspose.Cells för Java i denna steg-för-steg-guide.
 
+### [Hur man kopierar område i Java med Aspose.Cells – steg‑för‑steg‑guide](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+Lär dig steg‑för‑steg hur du kopierar cellområden i Excel med Aspose.Cells för Java.
+
 ### [Skapa unionsområde i Excel med Aspose.Cells Java: En omfattande guide](./create-union-range-excel-aspose-cells-java/)
 Lär dig hur du använder Aspose.Cells för Java för att skapa unionsområden i Excel, vilket förbättrar datapresentationen och läsbarheten.
 

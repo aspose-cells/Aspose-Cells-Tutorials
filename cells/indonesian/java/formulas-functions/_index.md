@@ -103,6 +103,8 @@ Pelajari cara menggunakan fungsi EXPAND dalam Aspose.Cells untuk Java untuk memp
 ### [Cara menggunakan fungsi expand di Excel dengan Java dan Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
 Pelajari cara menggunakan fungsi EXPAND di Excel dengan Java dan Aspose.Cells untuk memperluas rentang data secara dinamis.
 
+### [Cara mengatur rumus Excel dan membaca nilai sel di Java](./how-to-set-excel-formula-and-read-cell-value-in-java/)
+
 ## Sumber Daya Tambahan
 
 - [Dokumentasi Aspose.Cells untuk Java](https://docs.aspose.com/cells/java/)
