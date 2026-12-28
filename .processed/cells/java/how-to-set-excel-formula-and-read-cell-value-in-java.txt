@@ -1,0 +1,7 @@
+Title: How to set Excel formula and read cell value in Java
+Slug: how-to-set-excel-formula-and-read-cell-value-in-java
+Category: formulas-functions
+ProcessedDate: 2026-12-28T23:32:22.006565
+SourceRepo: AI Search API
+Keywords: set excel formula, read cell value, print excel cell, write array formula, expand array excel
+PRNumber: 229
