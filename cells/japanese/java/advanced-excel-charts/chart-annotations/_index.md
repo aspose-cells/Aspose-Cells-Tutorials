@@ -1,24 +1,26 @@
 ---
-date: 2026-09-02
-description: Aspose.Cells を使用して Java で Excel チャートを作成し、Excel ワークブックを生成し、ワークシートにデータを追加し、注釈の色をカスタマイズする方法を学びます。
+date: 2026-12-28
+description: Aspose.Cells を使用して Java で Excel のチャートに注釈を追加する方法を学びます。ワークブックの生成、データの追加、注釈の色のカスタマイズが可能です。
+images:
+- /java/advanced-excel-charts/chart-annotations/og-image.png
 keywords:
-- create excel chart java
+- how to add annotation
 - generate excel workbook java
-- add data to worksheet
 - add chart annotations
 - customize annotation color
-lastmod: 2026-09-02
+- excel chart with annotations
+lastmod: 2026-12-28
 linktitle: チャート注釈
-og_description: Aspose.Cells for Java を使用して、Java で Excel チャートを作成し、Excel ワークブックを生成し、ワークシートにデータを追加し、注釈の色をカスタマイズする方法を学びます。
-og_image_alt: 'Aspose.Cells tutorial: creating an Excel chart with annotated callouts
-  in Java'
-og_title: Aspose.Cells を使用して Java で Excel チャートに注釈を付ける方法
+og_description: Aspose.Cells を使用して Java で Excel のチャートに注釈を追加する方法をご紹介します。ワークブックの生成、データの追加、注釈の色のカスタマイズを数分で行えます。
+og_image_alt: 'Aspose.Cells tutorial: adding annotated callouts to Excel charts in
+  Java'
+og_title: Aspose.Cells を使用した Java でのチャートへの注釈の追加方法
 schemas:
 - author: Aspose
-  dateModified: '2026-09-02'
-  description: Learn how to create excel chart java using Aspose.Cells, generate excel
-    workbook java, add data to worksheet, and customize annotation color.
-  headline: Create excel chart java with annotations using Aspose.Cells
+  dateModified: '2026-12-28'
+  description: Learn how to add annotation to Excel charts in Java using Aspose.Cells,
+    generate workbooks, add data, and customize annotation colors.
+  headline: How to add annotation to charts in Java using Aspose.Cells
   type: TechArticle
 - questions:
   - answer: Aspose.Cells for Java
@@ -38,7 +40,7 @@ tags:
 - Aspose.Cells
 - Java charting
 - Excel automation
-title: Aspose.Cells を使用して Java で Excel チャートに注釈を付ける方法
+title: Aspose.Cells を使用した Java でのチャートへの注釈の追加方法
 url: /ja/java/advanced-excel-charts/chart-annotations/
 weight: 16
 ---
@@ -51,14 +53,14 @@ weight: 16
 
 ## Aspose.Cells for Java を使用したチャート注釈の紹介
 
-When you work with **aspose cells java**, you get a powerful, license‑ready API that lets you build Excel files completely from code. In this tutorial we’ll walk through how to add informative notes—also known as annotations—to your charts, turning ordinary graphs into storytelling‑ready visualizations.
+When you work with **Aspose.Cells for Java**, you get a powerful, license‑ready API that lets you build Excel files completely from code. In this tutorial you’ll learn **how to add annotation** to Excel charts, turning ordinary graphs into storytelling‑ready visualizations that stakeholders can understand at a glance.
 
 ## クイック回答
-- **どのライブラリで excel chart java を作成できますか？** Aspose.Cells for Java  
-- **本番環境でライセンスが必要ですか？** はい、商用ライセンスが必要です  
-- **サポートされている Java バージョンは？** Java 8 以上  
-- **注釈の色をカスタマイズできますか？** もちろんです – `FontSetting` API を使用してください  
-- **基本的な実装にどれくらい時間がかかりますか？** 約10〜15分  
+- **どのライブラリで Java の Excel チャートを作成できますか？** Aspose.Cells for Java  
+- **本番環境でライセンスが必要ですか？** Yes, a commercial license is required  
+- **サポートされている Java バージョンはどれですか？** Java 8 or higher  
+- **注釈の色をカスタマイズできますか？** Absolutely – use the `FontSetting` API  
+- **基本的な実装にどれくらい時間がかかりますか？** About 10‑15 minutes  
 
 ## “create excel chart java” とは何ですか？
 
@@ -66,9 +68,11 @@ Creating an Excel chart in Java means programmatically generating an Excel workb
 
 ## なぜチャートに注釈を追加するのか？
 
-Annotations act like call‑outs on a presentation slide, highlighting trends, outliers, or contextual notes that raw numbers can’t convey. **Adding annotations improves chart readability for stakeholders who may not be familiar with the underlying data, reducing the time spent explaining key insights by up to 40 %.** Properly colored and positioned notes also guide the viewer’s eye, making your reports more persuasive.
+Annotations act like call‑outs on a presentation slide, highlighting trends, outliers, or contextual notes that raw numbers can’t convey. Adding annotations improves chart readability for stakeholders who may not be familiar with the underlying data, reducing the time spent explaining key insights by up to **40 %**. Properly colored and positioned notes also guide the viewer’s eye, making your reports more persuasive.
 
 ## 前提条件
+
+Before we dive into the implementation, ensure you have the following prerequisites in place:
 
 - Java 開発環境 (JDK 8+)
 - Aspose.Cells for Java ライブラリ
@@ -78,23 +82,76 @@ Annotations act like call‑outs on a presentation slide, highlighting trends, o
 
 To get started, you need to set up Aspose.Cells for Java in your project. You can download the library from the Aspose website [Aspose.Cells for Java ダウンロードページ](https://releases.aspose.com/cells/java/). Once downloaded, add the library to your Java project.
 
-## excel workbook java の生成
+## Java で Excel ワークブックを生成
 
-Let's begin by **generate excel workbook java** code that will serve as the canvas for our chart.
+The `Workbook` class is Aspose.Cells' top‑level object that represents a single Excel file in memory. Creating a workbook gives you a clean canvas for charts and annotations.
 
-The `Workbook` class represents an Excel file in memory.
+Load a new workbook instance, then you’ll have a fresh file ready for data and chart creation.
+
+## ワークシートにデータを追加
+
+The `Worksheet` class represents an individual sheet within a workbook. Populating a worksheet provides the data series that the chart will plot.
+
+Insert a simple sales data table into the first worksheet so the chart has something meaningful to display.
+
+## Java で Excel チャートを作成
+
+A chart object is a visual representation of a data series within a worksheet. With data in place, you can now add a column chart to the worksheet. The chart object binds to the data range you defined and becomes the visual representation of those numbers.
+
+## 注釈の追加方法
+
+Load your chart, then create a `TextFrame` object. The `TextFrame` class is a floating text box that can be positioned anywhere on a chart surface. It holds the annotation text you want to display. This allows you to place explanatory notes directly on the chart without modifying the underlying data.
+
+## 注釈フォントの設定
+
+The `FontSetting` object lets you define font name, size, color, and style for the annotation text. By customizing these properties you ensure the annotation stands out against the chart background.
+
+Adjust the font color, size, and style to match your corporate branding or to improve readability.
+
+## よくある落とし穴とヒント
+
+- **配置は重要です** – `setLeft` と `setTop` の値を調整して、チャート要素と重ならないようにします。  
+- **カラーコントラスト** – 読みやすさのため、注釈の色がチャートの背景と対照的になるようにします。  
+- **ワークブックの保存** – 注釈を追加した後は必ず `workbook.save("AnnotatedChart.xlsx");` を呼び出します。
+
+## 結論
+
+In this tutorial you’ve learned **how to add annotation** to Excel charts in Java with Aspose.Cells, how to **generate excel workbook java**, **add data to worksheet**, and **customize annotation color** for clear, annotated visualizations. Feel free to experiment with different chart types, multiple annotations, and dynamic data sources to further enrich your reports.
+
+## よくある質問
+
+**Q: Aspose.Cells for Java はどこからダウンロードできますか？**  
+A: Aspose のウェブサイトの [Aspose.Cells for Java ダウンロードページ](https://releases.aspose.com/cells/java/) からダウンロードできます。
+
+**Q: 注釈の外観をカスタマイズできますか？**  
+A: はい、フォント、色、サイズ、その他のプロパティをカスタマイズして希望のスタイルに合わせることができます。
+
+**Q: Aspose.Cells for Java がサポートしている他のチャートタイプはありますか？**  
+A: はい、Aspose.Cells for Java は棒グラフ、折れ線グラフ、円グラフなど、幅広いチャートタイプをサポートしています。
+
+**Q: Aspose.Cells for Java はプロフェッショナルなデータ可視化に適していますか？**  
+A: もちろんです！Aspose.Cells for Java は、プロフェッショナル品質の Excel ベースのデータ可視化を作成するための堅牢なツールと機能を提供します。
+
+**Q: Aspose.Cells for Java のその他のチュートリアルはどこで見つけられますか？**  
+A: [Aspose.Cells Java リファレンス ドキュメント](https://reference.aspose.com/cells/java/) で、さらに多くのチュートリアルとドキュメントを見つけられます。
+
+---
+
+**最終更新日:** 2026-12-28  
+**テスト環境:** Aspose.Cells for Java 24.12 (latest)  
+**作者:** Aspose
+
+## 関連チュートリアル
+
+- [Aspose.Cells for Java でワークブックを作成しチャートを追加する包括的ガイド](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
+- [Aspose.Cells Java を使用して Excel チャートにテキストボックスを追加](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
+- [Aspose.Cells for Java を使用した Excel チャート データ ラベルのカスタマイズ：ステップバイステップ ガイド](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 
 ```java
 // Java code to create a new Excel workbook
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
 ```
-
-## ワークシートへのデータ追加
-
-Next, we need to **add data to worksheet** so the chart has something to plot. For this example, we'll create a simple sales dataset.
-
-The `Worksheet` class represents a single sheet within a workbook.
 
 ```java
 // Adding data to the worksheet
@@ -110,10 +167,6 @@ worksheet.getCells().get("B3").putValue(1500);
 // Add more data as needed
 ```
 
-## excel chart java の作成
-
-Now that the data is in place, we can **create excel chart java** by adding a column chart to the worksheet.
-
 ```java
 // Adding a chart to the worksheet
 int chartIndex = worksheet.getCharts().add(ChartType.COLUMN, 5, 0, 15, 5);
@@ -123,10 +176,6 @@ Chart chart = worksheet.getCharts().get(chartIndex);
 chart.getNSeries().add("B2:B13", true);
 chart.getNSeries().setCategoryData("A2:A13");
 ```
-
-## 注釈の追加方法
-
-To **add text annotation to chart**, we use the `TextFrame` class. **The `TextFrame` class represents a floating text box that can be placed anywhere on a chart surface.** This creates a floating text box that can be positioned anywhere on the chart.
 
 ```java
 // Adding annotations to the chart
@@ -138,10 +187,6 @@ textFrame.setLeft(250);
 textFrame.setTop(50);
 ```
 
-## 注釈フォントの設定
-
-You can **set annotation font** and other visual properties by accessing the font settings of the text frame. **The `FontSetting` object lets you define font name, size, color, and style for the annotation text.** Adjust these properties to ensure the annotation stands out against the chart background.
-
 ```java
 // Customizing annotation properties
 FontSetting font = textFrame.getText().getCharacters().getFont();
@@ -149,51 +194,6 @@ font.setSize(12);
 font.setBold(true);
 textFrame.getText().getCharacters().setColor(Color.getRed());
 ```
-
-## よくある落とし穴とヒント
-
-- **配置が重要** – `setLeft` と `setTop` の値を調整して、チャート要素と重ならないようにします。  
-- **カラーコントラスト** – 読みやすさのため、注釈の色がチャート背景と対照的であることを確認してください。  
-- **ワークブックの保存** – 注釈を追加した後は必ず `workbook.save("AnnotatedChart.xlsx");` を呼び出してください。  
-
-## 結論
-
-In this tutorial, we've learned how to **create excel chart java** with Aspose.Cells, **generate excel workbook java**, **add data to worksheet**, and **customize annotation color** to produce clear, annotated visualizations. Feel free to experiment with different chart types, multiple annotations, and dynamic data sources to further enrich your reports.
-
-## よくある質問
-
-### Aspose.Cells for Java のダウンロード方法は？
-
-You can download Aspose.Cells for Java from the Aspose website [Aspose.Cells for Java ダウンロードページ](https://releases.aspose.com/cells/java/).
-
-### 注釈の外観をカスタマイズできますか？
-
-Yes, you can customize the font, color, size, and other properties of annotations to match your desired style.
-
-### Aspose.Cells for Java がサポートする他のチャートタイプはありますか？
-
-Yes, Aspose.Cells for Java supports a wide range of chart types, including bar charts, line charts, and pie charts.
-
-### Aspose.Cells for Java はプロフェッショナルなデータ可視化に適していますか？
-
-Absolutely! Aspose.Cells for Java provides a robust set of tools and features for creating professional‑grade Excel‑based data visualizations.
-
-### Aspose.Cells for Java のさらに多くのチュートリアルはどこで見つけられますか？
-
-You can find more tutorials and documentation on Aspose.Cells for Java at [Aspose.Cells Java reference documentation](https://reference.aspose.com/cells/java/).
-
----
-
-**最終更新日:** 2026-09-02  
-**テスト環境:** Aspose.Cells for Java 24.12 (latest)  
-**著者:** Aspose
-
-## 関連チュートリアル
-
-- [Aspose.Cells for Java でワークブック作成とチャート追加: 包括的ガイド](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
-- [Aspose.Cells Java を使用した Excel チャートへのテキストボックス追加](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
-- [Aspose.Cells for Java を使用した Excel チャート データラベルのカスタマイズ: ステップバイステップガイド](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

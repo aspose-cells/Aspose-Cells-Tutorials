@@ -1,26 +1,29 @@
 ---
-date: 2026-09-02
-description: excel chart java oluşturmayı, excel workbook java üretmeyi, worksheet'e
-  veri eklemeyi ve annotation color özelleştirmeyi öğrenin.
+date: 2026-12-28
+description: Java kullanarak Aspose.Cells ile Excel charts'e annotation eklemeyi öğrenin,
+  workbooks oluşturun, data ekleyin ve annotation colors'ı özelleştirin.
+images:
+- /java/advanced-excel-charts/chart-annotations/og-image.png
 keywords:
-- create excel chart java
+- how to add annotation
 - generate excel workbook java
-- add data to worksheet
 - add chart annotations
 - customize annotation color
-lastmod: 2026-09-02
-linktitle: Chart Annotations
-og_description: excel chart java oluşturmayı, excel workbook java üretmeyi, worksheet'e
-  veri eklemeyi ve annotation color özelleştirmeyi öğrenin.
-og_image_alt: 'Aspose.Cells tutorial: creating an Excel chart with annotated callouts
-  in Java'
-og_title: Aspose.Cells kullanarak java ile excel chart oluşturma ve annotations ekleme
+- excel chart with annotations
+lastmod: 2026-12-28
+linktitle: Chart annotations
+og_description: Java kullanarak Aspose.Cells ile Excel charts'e annotation eklemeyi
+  öğrenin. Workbooks oluşturun, data ekleyin ve annotation colors'ı dakikalar içinde
+  özelleştirin.
+og_image_alt: 'Aspose.Cells tutorial: adding annotated callouts to Excel charts in
+  Java'
+og_title: Java kullanarak Aspose.Cells ile grafiklere annotation ekleme
 schemas:
 - author: Aspose
-  dateModified: '2026-09-02'
-  description: Learn how to create excel chart java using Aspose.Cells, generate excel
-    workbook java, add data to worksheet, and customize annotation color.
-  headline: Create excel chart java with annotations using Aspose.Cells
+  dateModified: '2026-12-28'
+  description: Learn how to add annotation to Excel charts in Java using Aspose.Cells,
+    generate workbooks, add data, and customize annotation colors.
+  headline: How to add annotation to charts in Java using Aspose.Cells
   type: TechArticle
 - questions:
   - answer: Aspose.Cells for Java
@@ -40,7 +43,7 @@ tags:
 - Aspose.Cells
 - Java charting
 - Excel automation
-title: Aspose.Cells kullanarak java ile excel chart oluşturma ve annotations ekleme
+title: Java kullanarak Aspose.Cells ile grafiklere annotation ekleme
 url: /tr/java/advanced-excel-charts/chart-annotations/
 weight: 16
 ---
@@ -53,52 +56,105 @@ weight: 16
 
 ## Aspose.Cells for Java kullanarak grafik açıklamalarına giriş
 
-**aspose cells java** ile çalıştığınızda, koddan tamamen Excel dosyaları oluşturmanıza olanak tanıyan güçlü, lisans‑hazır bir API elde edersiniz. Bu öğreticide, grafiklerinize bilgilendirici notlar—diğer adıyla açıklamalar—eklemeyi adım adım gösterecek ve sıradan grafikleri hikaye anlatımına hazır görsellere dönüştüreceğiz.
+Aspose.Cells for Java ile çalıştığınızda, tamamen koddan Excel dosyaları oluşturmanıza olanak tanıyan güçlü, lisans‑hazır bir API elde edersiniz. Bu öğreticide **grafiklere açıklama eklemeyi** öğrenecek ve sıradan grafikleri, paydaşların bir bakışta anlayabileceği hikaye anlatımına hazır görsellere dönüştüreceksiniz.
 
-## Hızlı cevaplar
-- **Excel grafik java oluşturmayı sağlayan kütüphane nedir?** Aspose.Cells for Java  
-- **Üretim için lisansa ihtiyacım var mı?** Yes, a commercial license is required  
-- **Hangi Java sürümü destekleniyor?** Java 8 or higher  
-- **Açıklama rengini özelleştirebilir miyim?** Absolutely – use the `FontSetting` API  
-- **Temel bir uygulama ne kadar sürer?** About 10‑15 minutes  
+## Hızlı yanıtlar
+- **Hangi kütüphane Java ile Excel grafik oluşturmayı sağlar?** Aspose.Cells for Java  
+- **Üretim için lisansa ihtiyacım var mı?** Evet, ticari bir lisans gereklidir  
+- **Hangi Java sürümü destekleniyor?** Java 8 ve üzeri  
+- **Açıklama rengini özelleştirebilir miyim?** Kesinlikle – `FontSetting` API'sini kullanın  
+- **Temel bir uygulama ne kadar sürer?** Yaklaşık 10‑15 dakika  
 
 ## “create excel chart java” nedir?
 
-Java'da bir Excel grafiği oluşturmak, programlı olarak bir Excel çalışma kitabı üretmek, veri eklemek ve bir grafik nesnesi tanımlamak anlamına gelir—hepsi kod aracılığıyla. **Java'da bir Excel grafiği, bir çalışma kitabı örneği oluşturarak, bir çalışma sayfası ekleyerek, hücreleri doldurarak ve ardından o çalışma sayfasına bir grafik nesnesi ekleyerek oluşturulur.** Aspose.Cells, düşük seviyeli dosya formatı ayrıntılarını soyutlayarak görsel çıktıya odaklanmanızı sağlar.
+Java’da bir Excel grafiği oluşturmak, programlı olarak bir Excel çalışma kitabı üretmek, veri eklemek ve bir grafik nesnesi tanımlamak anlamına gelir—tüm bunlar kod aracılığıyla yapılır. **Java’da bir Excel grafiği oluşturmak, bir çalışma kitabı örneği oluşturup, bir çalışma sayfası ekleyip, hücreleri doldurup ve ardından bu çalışma sayfasına bir grafik nesnesi ekleyerek yapılır.** Aspose.Cells, düşük seviyeli dosya formatı ayrıntılarını soyutlayarak görsel çıktıya odaklanmanızı sağlar.
 
 ## Neden grafiğinize açıklama eklemelisiniz?
 
-Açıklamalar, bir sunum slaytındaki işaretler gibi davranır, eğilimleri, aykırı değerleri veya ham sayıların iletemediği bağlamsal notları vurgular. **Açıklama eklemek, temel verilerle aşina olmayan paydaşlar için grafik okunabilirliğini artırır ve ana içgörüleri açıklama süresini %40'a kadar azaltır.** Doğru renk ve konumlandırılmış notlar izleyicinin gözünü yönlendirir, raporlarınızı daha ikna edici kılar.
+Açıklamalar, bir sunum slaytındaki balonlar gibi, eğilimleri, aykırı değerleri veya ham sayıların iletemediği bağlamsal notları vurgular. Açıklama eklemek, veriye aşina olmayan paydaşların grafiği daha kolay anlamasını sağlar ve ana içgörüleri açıklama süresini **%40**’a kadar azaltır. Uygun renk ve konumlandırılmış notlar, izleyicinin gözünü yönlendirerek raporlarınızı daha ikna edici kılar.
 
 ## Önkoşullar
 
-Uygulamaya geçmeden önce, aşağıdaki önkoşulların sağlandığından emin olun:
+Uygulamaya başlamadan önce aşağıdaki önkoşulların sağlandığından emin olun:
 
 - Java Geliştirme Ortamı (JDK 8+)
 - Aspose.Cells for Java Kütüphanesi
-- Java programlamaya temel anlayış
+- Java programlamaya temel bir anlayış
 
-## Aspose.Cells for Java Kurulumu
+## Aspose.Cells for Java kurulumu
 
-Başlamak için, projenizde Aspose.Cells for Java'ı kurmanız gerekir. Kütüphaneyi Aspose web sitesinden [Aspose.Cells for Java indirme sayfası](https://releases.aspose.com/cells/java/) adresinden indirebilirsiniz. İndirdikten sonra, kütüphaneyi Java projenize ekleyin.
+Başlamak için Aspose.Cells for Java’ı projenize eklemeniz gerekir. Kütüphaneyi Aspose web sitesinden indirebilirsiniz: [Aspose.Cells for Java download page](https://releases.aspose.com/cells/java/). İndirdikten sonra kütüphaneyi Java projenize ekleyin.
 
-## Excel çalışma kitabı java oluşturma
+## Java ile Excel çalışma kitabı oluşturma
 
-Grafiğimiz için bir tuval görevi görecek **generate excel workbook java** kodu ile başlayalım.
+`Workbook` sınıfı, Aspose.Cells'in bellekteki tek bir Excel dosyasını temsil eden üst‑seviye nesnesidir. Bir çalışma kitabı oluşturmak, grafikler ve açıklamalar için temiz bir tuval sağlar.
 
-`Workbook` sınıfı, bellekte bir Excel dosyasını temsil eder.
+Yeni bir çalışma kitabı örneği yükleyin; böylece veri ve grafik oluşturma için hazır bir dosyanız olur.
+
+## Çalışma sayfasına veri ekleme
+
+`Worksheet` sınıfı, bir çalışma kitabı içindeki bireysel sayfayı temsil eder. Bir çalışma sayfasını doldurmak, grafiğin çizeceği veri serilerini sağlar.
+
+İlk çalışma sayfasına basit bir satış veri tablosu ekleyin, böylece grafik anlamlı bir şey gösterebilir.
+
+## Java ile Excel grafik oluşturma
+
+Bir grafik nesnesi, bir çalışma sayfasındaki veri serisinin görsel temsilidir. Veriler yerinde olduğunda, çalışma sayfasına bir sütun grafiği ekleyebilirsiniz. Grafik nesnesi, tanımladığınız veri aralığına bağlanır ve bu sayıların görsel temsilini oluşturur.
+
+## Açıklama nasıl eklenir
+
+Grafiğinizi yükleyin, ardından bir `TextFrame` nesnesi oluşturun. `TextFrame` sınıfı, grafik yüzeyinde herhangi bir yere konumlandırılabilen yüzen bir metin kutusudur. Görüntülemek istediğiniz açıklama metnini içinde tutar. Bu sayede temel veriyi değiştirmeden doğrudan grafiğe açıklayıcı notlar ekleyebilirsiniz.
+
+## Açıklama yazı tipini ayarlama
+
+`FontSetting` nesnesi, açıklama metni için yazı tipi adı, boyutu, rengi ve stili tanımlamanıza olanak verir. Bu özellikleri özelleştirerek açıklamanın grafik arka planına karşı öne çıkmasını sağlarsınız.
+
+Kurumsal marka kimliğinize veya okunabilirliği artırmaya uygun şekilde yazı tipi rengini, boyutunu ve stilini ayarlayın.
+
+## Yaygın tuzaklar ve ipuçları
+
+- **Konumlandırma önemlidir** – `setLeft` ve `setTop` değerlerini ayarlayarak grafik öğeleriyle çakışmayı önleyin.  
+- **Renk kontrastı** – okunabilirlik için açıklama renginin grafik arka planıyla kontrast oluşturduğundan emin olun.  
+- **Çalışma kitabını kaydetme** – açıklamaları ekledikten sonra her zaman `workbook.save("AnnotatedChart.xlsx");` komutunu çağırın.
+
+## Sonuç
+
+Bu öğreticide **Excel grafiklerine açıklama eklemeyi** Aspose.Cells for Java ile nasıl yapacağınızı, **Java ile Excel çalışma kitabı oluşturmayı**, **çalışma sayfasına veri eklemeyi** ve **açıklama rengini özelleştirerek net, açıklamalı görselleştirmeler elde etmeyi** öğrendiniz. Farklı grafik türleri, birden fazla açıklama ve dinamik veri kaynaklarıyla deneyler yaparak raporlarınızı daha da zenginleştirebilirsiniz.
+
+## Sıkça Sorulan Sorular
+
+**Q: Aspose.Cells for Java nasıl indirilir?**  
+A: Aspose.Cells for Java’ı Aspose web sitesinden indirebilirsiniz: [Aspose.Cells for Java download page](https://releases.aspose.com/cells/java/).
+
+**Q: Açıklamaların görünümünü özelleştirebilir miyim?**  
+A: Evet, açıklamaların yazı tipi, renk, boyut ve diğer özelliklerini istediğiniz stile uygun şekilde özelleştirebilirsiniz.
+
+**Q: Aspose.Cells for Java hangi diğer grafik türlerini destekliyor?**  
+A: Evet, Aspose.Cells for Java bar grafikleri, çizgi grafikleri, pasta grafikleri gibi geniş bir grafik yelpazesini destekler.
+
+**Q: Aspose.Cells for Java profesyonel veri görselleştirme için uygun mu?**  
+A: Kesinlikle! Aspose.Cells for Java, profesyonel düzeyde Excel tabanlı veri görselleştirmeleri oluşturmak için sağlam bir araç seti ve özellikler sunar.
+
+**Q: Aspose.Cells for Java hakkında daha fazla öğretici nerede bulunabilir?**  
+A: Aspose.Cells for Java ile ilgili daha fazla öğretici ve dokümantasyonu şu adreste bulabilirsiniz: [Aspose.Cells Java reference documentation](https://reference.aspose.com/cells/java/).
+
+---
+
+**Last Updated:** 2026-12-28  
+**Tested With:** Aspose.Cells for Java 24.12 (latest)  
+**Author:** Aspose
+
+## İlgili Öğreticiler
+
+- [Create a Workbook & Add Charts with Aspose.Cells for Java: A Comprehensive Guide](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
+- [Add TextBox to Excel Chart Using Aspose.Cells Java](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
+- [Customize Excel Chart Data Labels Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 
 ```java
 // Java code to create a new Excel workbook
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
 ```
-
-## Çalışma sayfasına veri ekleme
-
-Sonra, grafiğin çizim yapabilmesi için **add data to worksheet** işlemine ihtiyacımız var. Bu örnek için basit bir satış veri kümesi oluşturacağız.
-
-`Worksheet` sınıfı, bir çalışma kitabı içinde tek bir sayfayı temsil eder.
 
 ```java
 // Adding data to the worksheet
@@ -114,10 +170,6 @@ worksheet.getCells().get("B3").putValue(1500);
 // Add more data as needed
 ```
 
-## Excel grafik java oluşturma
-
-Veri yerleştirildiğine göre, çalışma sayfasına bir sütun grafiği ekleyerek **create excel chart java** yapabiliriz.
-
 ```java
 // Adding a chart to the worksheet
 int chartIndex = worksheet.getCharts().add(ChartType.COLUMN, 5, 0, 15, 5);
@@ -127,10 +179,6 @@ Chart chart = worksheet.getCharts().get(chartIndex);
 chart.getNSeries().add("B2:B13", true);
 chart.getNSeries().setCategoryData("A2:A13");
 ```
-
-## Açıklama nasıl eklenir
-
-Grafiğe **metin açıklaması eklemek** için `TextFrame` sınıfını kullanırız. **`TextFrame` sınıfı, bir grafik yüzeyinde herhangi bir yere yerleştirilebilen yüzen bir metin kutusunu temsil eder.** Bu, grafikte istediğiniz yere konumlandırılabilen yüzen bir metin kutusu oluşturur.
 
 ```java
 // Adding annotations to the chart
@@ -142,10 +190,6 @@ textFrame.setLeft(250);
 textFrame.setTop(50);
 ```
 
-## Açıklama yazı tipini ayarlama
-
-Metin çerçevesinin yazı tipi ayarlarına erişerek **açıklama yazı tipini** ve diğer görsel özellikleri ayarlayabilirsiniz. **`FontSetting` nesnesi, açıklama metni için yazı tipi adı, boyutu, rengi ve stilini tanımlamanıza olanak verir.** Bu özellikleri, açıklamanın grafik arka planına karşı öne çıkmasını sağlamak için ayarlayın.
-
 ```java
 // Customizing annotation properties
 FontSetting font = textFrame.getText().getCharacters().getFont();
@@ -153,51 +197,6 @@ font.setSize(12);
 font.setBold(true);
 textFrame.getText().getCharacters().setColor(Color.getRed());
 ```
-
-## Yaygın tuzaklar ve ipuçları
-
-- **Konum önemlidir** – grafik öğeleriyle çakışmayı önlemek için `setLeft` ve `setTop` değerlerini ayarlayın.  
-- **Renk kontrastı** – okunabilirlik için açıklama renginin grafik arka planıyla kontrast oluşturduğundan emin olun.  
-- **Çalışma kitabını kaydetme** – açıklamaları ekledikten sonra her zaman `workbook.save("AnnotatedChart.xlsx");` çağırın.
-
-## Sonuç
-
-Bu öğreticide, Aspose.Cells ile **create excel chart java**, **generate excel workbook java**, **add data to worksheet** ve **customize annotation color** işlemlerini öğrenerek net, açıklamalı görselleştirmeler üretmeyi gördük. Farklı grafik türleri, birden fazla açıklama ve dinamik veri kaynaklarıyla denemeler yaparak raporlarınızı daha da zenginleştirmekten çekinmeyin.
-
-## Sıkça Sorulan Sorular
-
-### Aspose.Cells for Java'ı nasıl indiririm?
-
-Aspose.Cells for Java'ı Aspose web sitesinden [Aspose.Cells for Java indirme sayfası](https://releases.aspose.com/cells/java/) adresinden indirebilirsiniz.
-
-### Açıklamaların görünümünü özelleştirebilir miyim?
-
-Evet, açıklamaların yazı tipi, renk, boyut ve diğer özelliklerini istediğiniz stile uygun şekilde özelleştirebilirsiniz.
-
-### Aspose.Cells for Java tarafından desteklenen başka grafik türleri var mı?
-
-Evet, Aspose.Cells for Java, çubuk grafikler, çizgi grafikler ve pasta grafikler dahil olmak üzere geniş bir grafik tipi yelpazesini destekler.
-
-### Aspose.Cells for Java profesyonel veri görselleştirme için uygun mu?
-
-Kesinlikle! Aspose.Cells for Java, profesyonel düzeyde Excel tabanlı veri görselleştirmeleri oluşturmak için sağlam bir araç ve özellik seti sunar.
-
-### Aspose.Cells for Java hakkında daha fazla öğretici nerede bulunabilir?
-
-Aspose.Cells for Java hakkında daha fazla öğretici ve dokümantasyonu [Aspose.Cells Java referans dokümantasyonu](https://reference.aspose.com/cells/java/) adresinde bulabilirsiniz.
-
----
-
-**Son Güncelleme:** 2026-09-02  
-**Test Edilen Versiyon:** Aspose.Cells for Java 24.12 (latest)  
-**Yazar:** Aspose
-
-## İlgili Öğreticiler
-
-- [Aspose.Cells for Java ile Çalışma Kitabı Oluşturma ve Grafik Ekleme: Kapsamlı Rehber](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
-- [Aspose.Cells Java Kullanarak Excel Grafiğine Metin Kutusu Ekleme](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel Grafik Veri Etiketlerini Özelleştirme: Adım Adım Kılavuz](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -1,28 +1,30 @@
 ---
-date: 2026-09-02
-description: Ismerje meg, hogyan hozhat létre Excel diagramot Java-ban az Aspose.Cells
-  használatával, hogyan generálhat Excel munkafüzetet Java-ban, hogyan adhat adatot
-  a munkalaphoz, és hogyan testreszabhatja a megjegyzés színét.
+date: 2026-12-28
+description: Ismerje meg, hogyan adjon annotation-t az Excel charts-hez Java-ban az
+  Aspose.Cells használatával, generáljon workbooks-et, adjon hozzá data-t, és testre
+  szabja az annotation colors-t.
+images:
+- /java/advanced-excel-charts/chart-annotations/og-image.png
 keywords:
-- create excel chart java
+- how to add annotation
 - generate excel workbook java
-- add data to worksheet
 - add chart annotations
 - customize annotation color
-lastmod: 2026-09-02
-linktitle: Diagram megjegyzések
-og_description: Ismerje meg, hogyan hozhat létre Excel diagramot Java-ban, hogyan
-  generálhat Excel munkafüzetet Java-ban, hogyan adhat adatot a munkalaphoz, és hogyan
-  testreszabhatja a megjegyzés színét az Aspose.Cells for Java segítségével.
-og_image_alt: 'Aspose.Cells tutorial: creating an Excel chart with annotated callouts
-  in Java'
-og_title: Excel diagram létrehozása Java-ban megjegyzésekkel az Aspose.Cells használatával
+- excel chart with annotations
+lastmod: 2026-12-28
+linktitle: Chart annotations
+og_description: Ismerje meg, hogyan adjon annotation-t az Excel charts-hez Java-ban
+  az Aspose.Cells használatával. Generáljon workbooks-et, adjon hozzá data-t, és percenként
+  testre szabja az annotation colors-t.
+og_image_alt: 'Aspose.Cells tutorial: adding annotated callouts to Excel charts in
+  Java'
+og_title: Hogyan adjon annotation-t a charts-hez Java-ban az Aspose.Cells használatával
 schemas:
 - author: Aspose
-  dateModified: '2026-09-02'
-  description: Learn how to create excel chart java using Aspose.Cells, generate excel
-    workbook java, add data to worksheet, and customize annotation color.
-  headline: Create excel chart java with annotations using Aspose.Cells
+  dateModified: '2026-12-28'
+  description: Learn how to add annotation to Excel charts in Java using Aspose.Cells,
+    generate workbooks, add data, and customize annotation colors.
+  headline: How to add annotation to charts in Java using Aspose.Cells
   type: TechArticle
 - questions:
   - answer: Aspose.Cells for Java
@@ -42,7 +44,7 @@ tags:
 - Aspose.Cells
 - Java charting
 - Excel automation
-title: Excel diagram létrehozása Java-ban megjegyzésekkel az Aspose.Cells használatával
+title: Hogyan adjon annotation-t a charts-hez Java-ban az Aspose.Cells használatával
 url: /hu/java/advanced-excel-charts/chart-annotations/
 weight: 16
 ---
@@ -55,24 +57,26 @@ weight: 16
 
 ## Bevezetés a diagram annotációkba az Aspose.Cells for Java használatával
 
-Amikor **aspose cells java**-val dolgozol, egy erőteljes, licenc‑kész API-t kapsz, amely lehetővé teszi, hogy kódból teljesen Excel fájlokat építs. Ebben az útmutatóban végigvezetünk, hogyan adjunk hozzá informatív megjegyzéseket – más néven annotációkat – a diagramjaidhoz, így az egyszerű grafikonok történetmesélésre kész vizualizációkká válnak.
+Amikor az **Aspose.Cells for Java**-t használod, egy erőteljes, licenc‑kész API-t kapsz, amely lehetővé teszi, hogy kódból teljesen Excel fájlokat építs. Ebben az útmutatóban megtanulod, **hogyan adj hozzá annotációt** az Excel diagramokhoz, így az egyszerű grafikonok történetmesélő vizualizációkká válnak, amelyeket az érintettek egy pillantásra megértenek.
 
 ## Gyors válaszok
-- **Melyik könyvtár teszi lehetővé, hogy excel diagramot hozzak létre Java-ban?** Aspose.Cells for Java  
+- **Melyik könyvtár teszi lehetővé, hogy Java-ban Excel diagramot hozzak létre?** Aspose.Cells for Java  
 - **Szükségem van licencre a termeléshez?** Igen, kereskedelmi licenc szükséges  
-- **Melyik Java verzió támogatott?** Java 8 or higher  
+- **Melyik Java verzió támogatott?** Java 8 vagy újabb  
 - **Testreszabhatom az annotáció színét?** Természetesen – használd a `FontSetting` API-t  
 - **Mennyi időt vesz igénybe egy alapvető megvalósítás?** Körülbelül 10‑15 perc  
 
 ## Mi az a „create excel chart java”?
 
-Az Excel diagram létrehozása Java-ban azt jelenti, hogy programozottan generálsz egy Excel munkafüzetet, adatokat illesztesz be, és definiálsz egy diagram objektumot – mindezt kódból. **Az Excel diagramot Java-ban úgy hozod létre, hogy példányosítasz egy munkafüzetet, hozzáadsz egy munkalapot, feltöltöd a cellákat, majd egy diagram objektumot csatolsz ahhoz a munkalaphoz.** Az Aspose.Cells elrejti az alacsony szintű fájlformátum részleteket, így a vizuális kimenetre koncentrálhatsz.
+Az Excel diagram Java-ban való létrehozása azt jelenti, hogy programozottan generálsz egy Excel munkafüzetet, adatokat illesztesz be, és definiálsz egy diagram objektumot—mindezt kódból. **Az Excel diagramot Java-ban úgy hozod létre, hogy példányosítasz egy munkafüzetet, hozzáadsz egy munkalapot, feltöltöd a cellákat, majd egy diagram objektumot csatolsz ahhoz a munkalaphoz.** Az Aspose.Cells elrejti az alacsony szintű fájlformátum részleteket, így a vizuális kimenetre koncentrálhatsz.
 
 ## Miért adjunk annotációkat a diagramhoz?
 
-Az annotációk úgy működnek, mint a prezentációs diákon lévő felhívások, kiemelve trendeket, kiugró értékeket vagy kontextuális megjegyzéseket, amelyeket a nyers számok nem tudnak közvetíteni. **Az annotációk hozzáadása javítja a diagram olvashatóságát az érintettek számára, akik esetleg nem ismerik a háttéradatokat, ezáltal akár 40 %-kal csökkentve a kulcsfontosságú betekintések magyarázatára fordított időt.** A megfelelően színezett és elhelyezett megjegyzések továbbá irányítják a néző szemét, így a jelentéseid meggyőzőbbek lesznek.
+Az annotációk úgy működnek, mint a prezentációs diákon lévő felhívások, kiemelve trendeket, kiugró értékeket vagy kontextuális megjegyzéseket, amelyeket a nyers számok nem tudnak közvetíteni. Az annotációk hozzáadása javítja a diagram olvashatóságát az érintettek számára, akik nem ismerik a háttéradatokat, ezáltal akár **40 %**-kal csökkentve a kulcsfontosságú betekintések magyarázatára fordított időt. A megfelelően színezett és elhelyezett megjegyzések irányítják a néző szemét, így a jelentéseid meggyőzőbbek lesznek.
 
 ## Előfeltételek
+
+Mielőtt belemerülnénk a megvalósításba, győződj meg róla, hogy a következő előfeltételek rendelkezésre állnak:
 
 - Java fejlesztői környezet (JDK 8+)
 - Aspose.Cells for Java könyvtár
@@ -84,21 +88,74 @@ A kezdéshez be kell állítanod az Aspose.Cells for Java-t a projektedben. A k�
 
 ## Excel munkafüzet generálása Java-ban
 
-Kezdjük a **generate excel workbook java** kóddal, amely a diagramunk vásznaként szolgál.
+`Workbook` osztály az Aspose.Cells felső szintű objektuma, amely egyetlen Excel fájlt képvisel a memóriában. Munkafüzet létrehozása tiszta vásznat biztosít a diagramok és annotációk számára.
 
-A `Workbook` osztály egy memóriában lévő Excel fájlt képvisel.
+Tölts be egy új munkafüzet példányt, így egy friss fájlod lesz, amely készen áll az adatok és diagramok létrehozására.
+
+## Adatok hozzáadása munkalaphoz
+
+`Worksheet` osztály egy munkafüzeten belüli egyedi lapot képvisel. A munkalap feltöltése biztosítja a diagram által ábrázolandó adat sorozatot.
+
+Helyezz be egy egyszerű értékesítési adat táblázatot az első munkalapra, hogy a diagramnak legyen értelmes megjelenítendő adata.
+
+## Excel diagram létrehozása Java-ban
+
+A diagram objektum egy vizuális ábrázolása egy adat sorozatnak egy munkalapon belül. Az adatok rendelkezésre állnak, most már hozzáadhatsz egy oszlopdiagramot a munkalaphoz. A diagram objektum a megadott adat tartományhoz kapcsolódik, és a számok vizuális ábrázolásává válik.
+
+## Hogyan adjunk hozzá annotációt
+
+Töltsd be a diagramodat, majd hozz létre egy `TextFrame` objektumot. A `TextFrame` osztály egy lebegő szövegdoboz, amely a diagram felületén bárhol elhelyezhető. Tartalmazza a megjeleníteni kívánt annotáció szöveget. Ez lehetővé teszi, hogy magyarázó megjegyzéseket helyezz közvetlenül a diagramra anélkül, hogy módosítanád a háttéradatokat.
+
+## Annotáció betűtípusának beállítása
+
+A `FontSetting` objektum lehetővé teszi a betűtípus nevét, méretét, színét és stílusát meghatározni az annotáció szövegéhez. Ezeknek a tulajdonságoknak a testreszabásával biztosítod, hogy az annotáció kiemelkedjen a diagram háttérrel szemben.
+
+Állítsd be a betűszínt, méretet és stílust, hogy megfeleljen a vállalati arculatnak vagy javítsa az olvashatóságot.
+
+## Gyakori buktatók és tippek
+
+- **A helyzet számít** – állítsd be a `setLeft` és `setTop` értékeket, hogy elkerüld a diagram elemeinek átfedését.  
+- **Színkontraszt** – biztosítsd, hogy az annotáció színe kontrasztban legyen a diagram háttérrel az olvashatóság érdekében.  
+- **A munkafüzet mentése** – mindig hívd meg a `workbook.save("AnnotatedChart.xlsx");` parancsot az annotációk hozzáadása után.
+
+## Következtetés
+
+Ebben az útmutatóban megtanultad, **hogyan adj hozzá annotációt** az Excel diagramokhoz Java-ban az Aspose.Cells segítségével, hogyan **generálj Excel munkafüzetet Java-ban**, **adj adatokat a munkalaphoz**, és **testreszabhatod az annotáció színét** a tiszta, annotált vizualizációkhoz. Nyugodtan kísérletezz különböző diagramtípusokkal, több annotációval és dinamikus adatforrásokkal, hogy tovább gazdagítsd a jelentéseidet.
+
+## Gyakran ismételt kérdések
+
+**Q: Hogyan tölthetem le az Aspose.Cells for Java-t?**  
+A: Letöltheted az Aspose.Cells for Java-t az Aspose weboldaláról: [Aspose.Cells for Java letöltési oldal](https://releases.aspose.com/cells/java/).
+
+**Q: Testreszabhatom az annotációk megjelenését?**  
+A: Igen, testreszabhatod az annotációk betűtípusát, színét, méretét és egyéb tulajdonságait, hogy megfeleljen a kívánt stílusnak.
+
+**Q: Vannak más diagramtípusok, amelyeket az Aspose.Cells for Java támogat?**  
+A: Igen, az Aspose.Cells for Java számos diagramtípust támogat, beleértve az oszlopdiagramokat, vonaldiagramokat és kördiagramokat.
+
+**Q: Az Aspose.Cells for Java alkalmas professzionális adatvizualizációra?**  
+A: Teljes mértékben! Az Aspose.Cells for Java erős eszközkészletet és funkciókat biztosít professzionális szintű, Excel-alapú adatvizualizációk létrehozásához.
+
+**Q: Hol találok további útmutatókat az Aspose.Cells for Java-hoz?**  
+A: További útmutatókat és dokumentációt az Aspose.Cells for Java-hoz a [Aspose.Cells Java referencia dokumentációban](https://reference.aspose.com/cells/java/) találsz.
+
+---
+
+**Legutóbb frissítve:** 2026-12-28  
+**Tesztelve:** Aspose.Cells for Java 24.12 (latest)  
+**Szerző:** Aspose
+
+## Kapcsolódó útmutatók
+
+- [Munkafüzet létrehozása és diagramok hozzáadása az Aspose.Cells for Java-val: Átfogó útmutató](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
+- [Szövegdoboz hozzáadása Excel diagramhoz az Aspose.Cells Java használatával](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
+- [Excel diagram adatcímkék testreszabása az Aspose.Cells for Java-val: Lépésről lépésre útmutató](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 
 ```java
 // Java code to create a new Excel workbook
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
 ```
-
-## Adatok hozzáadása munkalaphoz
-
-Ezután szükségünk van a **add data to worksheet** műveletre, hogy a diagramnak legyen mit ábrázolnia. Ebben a példában egy egyszerű értékesítési adatkészletet hozunk létre.
-
-A `Worksheet` osztály egy munkafüzeten belüli egyetlen lapot képvisel.
 
 ```java
 // Adding data to the worksheet
@@ -114,10 +171,6 @@ worksheet.getCells().get("B3").putValue(1500);
 // Add more data as needed
 ```
 
-## Excel diagram létrehozása Java-ban
-
-Miután az adatok a helyükön vannak, **create excel chart java**-t hozhatunk létre egy oszlopdiagram hozzáadásával a munkalaphoz.
-
 ```java
 // Adding a chart to the worksheet
 int chartIndex = worksheet.getCharts().add(ChartType.COLUMN, 5, 0, 15, 5);
@@ -127,10 +180,6 @@ Chart chart = worksheet.getCharts().get(chartIndex);
 chart.getNSeries().add("B2:B13", true);
 chart.getNSeries().setCategoryData("A2:A13");
 ```
-
-## Hogyan adjunk hozzá annotációt
-
-A **add text annotation to chart** művelethez a `TextFrame` osztályt használjuk. **A `TextFrame` osztály egy lebegő szövegdobozt képvisel, amely a diagram felületén bárhol elhelyezhető.** Ez egy lebegő szövegdobozt hoz létre, amely a diagramon bárhol pozicionálható.
 
 ```java
 // Adding annotations to the chart
@@ -142,10 +191,6 @@ textFrame.setLeft(250);
 textFrame.setTop(50);
 ```
 
-## Annotáció betűtípusának beállítása
-
-A **set annotation font** és egyéb vizuális tulajdonságok a szövegkeret betűtípus-beállításainak elérésével állíthatók be. **A `FontSetting` objektum lehetővé teszi a betűtípus nevének, méretének, színének és stílusának meghatározását az annotáció szövegéhez.** Állítsd be ezeket a tulajdonságokat, hogy az annotáció kiemelkedjen a diagram háttérrel szemben.
-
 ```java
 // Customizing annotation properties
 FontSetting font = textFrame.getText().getCharacters().getFont();
@@ -153,51 +198,6 @@ font.setSize(12);
 font.setBold(true);
 textFrame.getText().getCharacters().setColor(Color.getRed());
 ```
-
-## Gyakori buktatók és tippek
-
-- **A helyzet fontos** – állítsd be a `setLeft` és `setTop` értékeket, hogy elkerüld a diagram elemeinek átfedését.  
-- **Színkontraszt** – biztosítsd, hogy az annotáció színe kontrasztban legyen a diagram háttérrel az olvashatóság érdekében.  
-- **A munkafüzet mentése** – mindig hívd meg a `workbook.save("AnnotatedChart.xlsx");` parancsot az annotációk hozzáadása után.
-
-## Következtetés
-
-Ebben az útmutatóban megtanultuk, hogyan **create excel chart java**-t készítsünk az Aspose.Cells segítségével, **generate excel workbook java**-t, **add data to worksheet**-t, és **customize annotation color**-t, hogy tiszta, annotált vizualizációkat hozzunk létre. Nyugodtan kísérletezz különböző diagramtípusokkal, több annotációval és dinamikus adatforrásokkal, hogy tovább gazdagítsd a jelentéseidet.
-
-## Gyakran ismételt kérdések
-
-### Hogyan tölthetem le az Aspose.Cells for Java-t?
-
-Az Aspose.Cells for Java-t letöltheted az Aspose weboldaláról: [Aspose.Cells for Java letöltési oldal](https://releases.aspose.com/cells/java/).
-
-### Testreszabhatom az annotációk megjelenését?
-
-Igen, testreszabhatod az annotációk betűtípusát, színét, méretét és egyéb tulajdonságait, hogy megfeleljenek a kívánt stílusnak.
-
-### Vannak-e más diagramtípusok, amelyeket az Aspose.Cells for Java támogat?
-
-Igen, az Aspose.Cells for Java számos diagramtípust támogat, beleértve az oszlopdiagramokat, vonaldiagramokat és kördiagramokat.
-
-### Az Aspose.Cells for Java alkalmas professzionális adatvizualizációra?
-
-Teljesen! Az Aspose.Cells for Java egy erőteljes eszközkészletet és funkciókat biztosít professzionális szintű, Excel‑alapú adatvizualizációk létrehozásához.
-
-### Hol találok további útmutatókat az Aspose.Cells for Java-hoz?
-
-További útmutatókat és dokumentációt az Aspose.Cells for Java-hoz a [Aspose.Cells Java referencia dokumentációban](https://reference.aspose.com/cells/java/) találsz.
-
----
-
-**Utolsó frissítés:** 2026-09-02  
-**Tesztelve ezzel:** Aspose.Cells for Java 24.12 (legújabb)  
-**Szerző:** Aspose
-
-## Kapcsolódó útmutatók
-
-- [Munkafüzet létrehozása és diagramok hozzáadása az Aspose.Cells for Java-val: Átfogó útmutató](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
-- [Szövegdoboz hozzáadása Excel diagramhoz az Aspose.Cells Java használatával](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
-- [Excel diagram adatcímkék testreszabása az Aspose.Cells for Java-val: Lépésről‑lépésre útmutató](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
