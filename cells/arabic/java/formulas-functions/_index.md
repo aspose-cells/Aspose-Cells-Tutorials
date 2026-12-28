@@ -55,6 +55,7 @@
 ### [كيفية استخدام wrapcols لتحويل قائمة إلى أعمدة متعددة في Java](./how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
 ### [Aspose.Cells تعيين الصيغة باستخدام الدالة EXPAND – دليل Java كامل](./aspose-cells-set-formula-with-expand-function-complete-java/)
 ### [كيفية استخدام دالة expand في Excel مع Java و Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+### [كيفية تعيين صيغة Excel وقراءة قيمة الخلية في Java](./how-to-set-excel-formula-and-read-cell-value-in-java/)
 
 ## موارد إضافية
 

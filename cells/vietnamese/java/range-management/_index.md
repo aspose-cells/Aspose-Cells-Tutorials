@@ -26,6 +26,9 @@ Khám phá cách thao tác hiệu quả các phạm vi ô trong Excel với hư�
 
 ## Hướng dẫn có sẵn
 
+### [How to copy range in Java using Aspose.Cells – step‑by‑step guide](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+
+
 ### [Tự động điều chỉnh hàng và cột trong Excel bằng Aspose.Cells Java để quản lý sổ làm việc liền mạch](./aspose-cells-java-auto-fit-rows-columns/)
 Tìm hiểu cách tự động điều chỉnh hàng và cột trong sổ làm việc Excel một cách dễ dàng với Aspose.Cells Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến triển khai, đảm bảo định dạng tối ưu.
 

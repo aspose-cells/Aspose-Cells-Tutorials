@@ -49,6 +49,8 @@ Aspose.Cells for Java ile bir çalışma kitabından PDF oluşturmayı adım ad�
 Aspose.Cells for Java kullanarak Excel dosyalarını PDF'e nasıl dönüştüreceğinizi adım adım öğrenin. Kaynak kodlu kapsamlı rehber.
 ### [Excel'i PowerPoint'e Aktarma – Adım Adım Kılavuz](./how-to-export-excel-to-powerpoint-step-by-step-guide/)
 Aspose.Cells for Java kullanarak Excel dosyalarını PowerPoint sunumlarına nasıl aktaracağınızı öğrenin. Adım adım örnek kodlarla süreci basitleştirin.
+### [Excel'i PowerPoint'e Aktarma – Tam Java Rehberi](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
+Aspose.Cells for Java ile Excel dosyalarını tam kapsamlı bir Java rehberiyle PowerPoint sunumlarına dönüştürün.
 ### [Excel'i XML'e Aktar Java](./export-excel-to-xml-java/)
 Java'da Aspose.Cells for Java ile Excel'i XML'e nasıl aktaracağınızı öğrenin. Sorunsuz veri dönüşümü için kaynak kodlu adım adım kılavuz.
 ### [Formüller Dahil Edilerek Dışa Aktarım – Excel Hücrelerini Metne Çevirme](./include-formulas-export-in-java-convert-excel-cells-to-text/)

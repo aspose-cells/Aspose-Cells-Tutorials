@@ -26,6 +26,9 @@ Java開発者向けの包括的なAspose.Cells数式チュートリアルで、E
 
 ## 利用可能なチュートリアル
 
+### [How to set Excel formula and read cell value in Java](./how-to-set-excel-formula-and-read-cell-value-in-java/)
+
+
 ### [Aspose.Cells Java で Excel の配列数式をマスター: 計算と書式設定を効率化](./aspose-cells-java-array-formulas-custom-calculations/)
 Aspose.Cells for Java を使用して、配列数式を設定し、数値スタイルを適用し、計算をカスタマイズし、ワークブックを効率的に保存する方法を学習します。
 

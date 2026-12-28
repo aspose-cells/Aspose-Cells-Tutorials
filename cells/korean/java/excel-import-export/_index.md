@@ -29,6 +29,9 @@
 Aspose.Cells for Java를 사용하여 Excel 가져오기 및 내보내기 기술을 익히면 귀중한 기술을 갖추게 됩니다. 분석을 위해 데이터를 가져오거나, 보고서를 생성하거나, 데이터 교환을 자동화해야 하는 경우, 이 튜토리얼을 통해 데이터 처리 작업에 필요한 지식을 습득할 수 있습니다. 지금 바로 Aspose.Cells for Java를 사용하여 Excel 가져오기 및 내보내기 기술을 마스터하세요!
 
 ## Excel 가져오기 내보내기 튜토리얼
+### [How to export Excel to PowerPoint – a complete Java guide](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
+
+
 ### [대량 데이터 가져오기 Excel](./bulk-data-import-excel/)
 Aspose.Cells for Java API를 사용하여 Excel에서 대량 데이터를 가져오는 방법을 알아보세요. 이 단계별 가이드를 통해 데이터 처리를 간소화하세요.
 ### [Excel 데이터 내보내기 방법](./excel-data-export-methods/)

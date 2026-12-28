@@ -63,6 +63,8 @@
 ### [如何使用 Aspose.Cells 在 Java 中复制范围](./how-to-copy-range-in-java-with-aspose-cells/)
 学习如何使用 Aspose.Cells for Java 在 Excel 中复制指定单元格范围，实现高效的数据迁移和处理。
 
+### [如何在 Java 中使用 Aspose.Cells 复制范围 – 分步指南](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+
 ### [使用 Aspose.Cells Java 在 Excel 中创建联合范围：综合指南](./create-union-range-excel-aspose-cells-java/)
 了解如何使用 Aspose.Cells for Java 在 Excel 中创建联合范围，增强数据呈现和可读性。
 

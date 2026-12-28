@@ -109,6 +109,9 @@ Aspose.Cells for Java를 사용하여 Excel에서 expand 함수를 활용하는 
 ### [Java를 사용하여 Excel에서 범위 확장하는 방법](./how-to-expand-range-in-excel-with-java/)
 Java를 사용하여 Excel에서 범위를 확장하는 방법을 단계별로 안내합니다.
 
+### [Aspose.Cells를 사용하여 Java에서 범위 복사하는 방법 – 단계별 가이드](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+Aspose.Cells를 활용해 Java에서 Excel 범위를 복사하는 단계별 방법을 자세히 안내합니다.
+
 ## 추가 자료
 
 - [Java용 Aspose.Cells 문서](https://docs.aspose.com/cells/java/)

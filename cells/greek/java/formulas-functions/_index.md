@@ -97,14 +97,14 @@
 Μάθετε πώς να δημιουργήσετε ένα βιβλίο εργασίας Excel με νέες συναρτήσεις χρησιμοποιώντας το Aspose σε Java.
 ### [Χρησιμοποιήστε τη λειτουργία expand στο Aspose.Cells Java – οδηγός βήμα προς βήμα](./use-expand-function-in-aspose-cells-java-step-by-step-guide/)
 Μάθετε πώς να χρησιμοποιήσετε τη λειτουργία expand στο Aspose.Cells για Java για δυναμική επέκταση περιοχών κελιών.
-
 ### [Πώς να χρησιμοποιήσετε τη λειτουργία expand στο Excel με Java και Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
 Μάθετε πώς να εφαρμόζετε τη λειτουργία EXPAND σε φύλλα εργασίας Excel χρησιμοποιώντας το Aspose.Cells για Java.
-
 ### [Πώς να χρησιμοποιήσετε το wrapcols για να μετατρέψετε μια λίστα σε πολλαπλές στήλες σε Java](./how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
 Μάθετε πώς να χρησιμοποιήσετε τη λειτουργία WRAPCOLS στο Aspose.Cells για Java ώστε να μετατρέψετε λίστες σε πολλαπλές στήλες.
-
 ### [Aspose.Cells ορισμός τύπου με τη λειτουργία EXPAND – πλήρης οδηγός Java](./aspose-cells-set-formula-with-expand-function-complete-java/)
+
+### [Πώς να ορίσετε τύπο Excel και να διαβάσετε την τιμή κελιού σε Java](./how-to-set-excel-formula-and-read-cell-value-in-java/)
+Μάθετε πώς να ορίσετε τύπο Excel και να διαβάσετε την τιμή ενός κελιού χρησιμοποιώντας Aspose.Cells για Java.
 
 ## Πρόσθετοι Πόροι
 

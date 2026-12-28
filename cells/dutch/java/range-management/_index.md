@@ -98,7 +98,6 @@ Leer hoe u Excel-afdrukgebieden kunt automatiseren met Aspose.Cells voor Java. B
 
 ### [Bereik kopiëren in Java met Aspose.Cells](./how-to-copy-range-in-java-with-aspose-cells/)
 
-
 ### [Hoe de expand-functie te gebruiken in Java Excel-verwerking](./how-to-use-expand-function-in-java-excel-processing/)
 
 ### [Hoe een bereik uit te breiden in Excel met Java](./how-to-expand-range-in-excel-with-java/)
@@ -106,6 +105,9 @@ Leer hoe je een bereik in Excel kunt uitbreiden met Aspose.Cells voor Java.
 
 ### [Hoe wrapcols te gebruiken in Java met Aspose.Cells](./how-to-use-wrapcols-in-java-with-aspose-cells/)
 Leer hoe u de wrapcols-functie in Java met Aspose.Cells kunt toepassen om kolomtekst automatisch te laten afbreken.
+
+### [Hoe een bereik te kopiëren in Java met Aspose.Cells – stapsgewijze handleiding](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+Leer stap voor stap hoe u met Aspose.Cells een bereik in een Excel-werkblad kunt kopiëren via Java.
 
 ## Aanvullende bronnen
 

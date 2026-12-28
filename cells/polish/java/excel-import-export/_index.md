@@ -29,6 +29,9 @@ Nasze kompleksowe samouczki przeprowadzą Cię przez skomplikowany proces import
 Opanowując sztukę importu i eksportu Excela za pomocą Aspose.Cells for Java, wyposażasz się w cenne umiejętności. Niezależnie od tego, czy potrzebujesz importować dane do analizy, generować raporty czy automatyzować wymianę danych, te samouczki wyposażą Cię w wiedzę, która pozwoli Ci osiągnąć doskonałość w Twoich działaniach związanych z obsługą danych. Zanurz się w naszych samouczkach i zacznij opanowywać import i eksport Excela za pomocą Aspose.Cells for Java już dziś!
 
 ## Samouczki importu i eksportu programu Excel
+### [How to export Excel to PowerPoint – a complete Java guide](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
+
+
 ### [Importowanie danych zbiorczych do programu Excel](./bulk-data-import-excel/)
 Dowiedz się, jak wykonać masowy import danych z programu Excel za pomocą interfejsu API Aspose.Cells for Java. Usprawnij przetwarzanie danych dzięki temu przewodnikowi krok po kroku.
 ### [Metody eksportu danych programu Excel](./excel-data-export-methods/)

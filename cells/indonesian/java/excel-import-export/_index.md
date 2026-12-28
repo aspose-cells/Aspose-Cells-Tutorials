@@ -245,6 +245,9 @@ Pelajari cara membuat file Excel dari data JSON menggunakan Aspose Cells untuk J
 ### [Cara Mengekspor Excel ke PowerPoint – panduan langkah demi langkah](./how-to-export-excel-to-powerpoint-step-by-step-guide/)
 Pelajari cara mengekspor file Excel ke PowerPoint menggunakan Aspose.Cells untuk Java melalui panduan langkah demi langkah yang mudah diikuti.
 
+### [Cara mengekspor Excel ke PowerPoint – panduan lengkap Java](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
+Panduan lengkap mengekspor file Excel ke PowerPoint dengan Aspose.Cells untuk Java.
+
 ### [Ekspor sel terpilih ke CSV dalam Java – panduan lengkap](./export-selected-cells-to-csv-in-java-complete-guide/)
 Pelajari cara mengekspor sel tertentu dari file Excel ke format CSV menggunakan Aspose.Cells untuk Java dengan contoh kode lengkap.
 

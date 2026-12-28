@@ -53,6 +53,8 @@
 了解如何使用 Aspose.Cells 將 Excel 檔案匯出為 PowerPoint 簡報，提供完整的程式碼範例與逐步說明。
 ### [如何使用 Aspose.Cells 在 Java 中將 Excel 工作表匯出為 PowerPoint](./how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
 了解如何使用 Aspose.Cells for Java 將 Excel 工作表匯出為 PowerPoint 簡報，提供完整範例與步驟說明。
+### [如何將 Excel 匯出為 PowerPoint – 完整 Java 指南](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
+了解如何使用 Aspose.Cells for Java 將 Excel 匯出為 PowerPoint，提供完整的步驟與程式碼範例。
 ### [將 Excel 匯出為 XML Java](./export-excel-to-xml-java/)
 了解如何使用 Aspose.Cells for Java 將 Excel 匯出為 Java 中的 XML。具有原始程式碼的逐步指南，可實現無縫資料轉換。
 

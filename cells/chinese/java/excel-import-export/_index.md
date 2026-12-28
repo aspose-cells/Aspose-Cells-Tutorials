@@ -29,6 +29,9 @@
 掌握使用 Aspose.Cells for Java 导入和导出 Excel 的技巧，您将获得宝贵的技能组合。无论您需要导入数据进行分析、生成报告还是自动化数据交换，这些教程都能为您提供所需的知识，助您在数据处理方面脱颖而出。立即学习我们的教程，开始使用 Aspose.Cells for Java 导入和导出 Excel！
 
 ## Excel 导入导出教程
+### [How to export Excel to PowerPoint – a complete Java guide](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
+
+
 ### [批量数据导入Excel](./bulk-data-import-excel/)
 了解如何使用 Aspose.Cells for Java API 从 Excel 批量导入数据。本分步指南将帮助您简化数据处理流程。
 

@@ -26,6 +26,9 @@
 
 ## البرامج التعليمية المتاحة
 
+### [How to copy range in Java using Aspose.Cells – step‑by‑step guide](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+
+
 ### [ضبط الصفوف والأعمدة تلقائيًا في Excel باستخدام Aspose.Cells Java لإدارة المصنفات بسلاسة](./aspose-cells-java-auto-fit-rows-columns/)
 تعرّف على كيفية ضبط الصفوف والأعمدة تلقائيًا في مصنفات Excel بسهولة باستخدام Aspose.Cells Java. يغطي هذا الدليل كل شيء، من الإعداد إلى التنفيذ، لضمان التنسيق الأمثل.
 

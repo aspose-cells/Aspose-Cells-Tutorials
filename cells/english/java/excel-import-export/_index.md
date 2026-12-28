@@ -29,6 +29,9 @@ Our comprehensive tutorials will guide you through the intricate process of Exce
 By mastering the art of Excel import and export with Aspose.Cells for Java, you empower yourself with a valuable skillset. Whether you need to import data for analysis, generate reports, or automate data exchange, these tutorials equip you with the knowledge to excel in your data handling endeavors. Dive into our tutorials, and start mastering Excel import and export with Aspose.Cells for Java today!
 
 ## Excel Import Export Tutorials
+### [How to export Excel to PowerPoint – a complete Java guide](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
+
+
 ### [How to create SVG from Excel with Java – step‑by‑step guide](./how-to-create-svg-from-excel-with-java-step-by-step-guide/)
 
 

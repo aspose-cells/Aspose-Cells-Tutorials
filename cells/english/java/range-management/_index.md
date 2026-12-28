@@ -90,6 +90,8 @@ Learn how to automate the process of copying single columns across multiple othe
 
 ### [How to copy range in Java with Aspose.Cells](./how-to-copy-range-in-java-with-aspose-cells/)
 
+### [How to copy range in Java using Aspose.Cells – step‑by‑step guide](./how-to-copy-range-in-java-using-aspose-cells-step-by-step-gu/)
+
 ### [Import Custom Objects into Merged Excel Cells Using Aspose.Cells for Java&#58; A Comprehensive Guide](./import-custom-objects-merged-cells-java-aspose-cells/)
 Learn how to efficiently import custom objects into merged cells in Excel using Aspose.Cells for Java. Master data handling with this comprehensive guide.
 

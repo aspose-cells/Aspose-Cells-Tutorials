@@ -29,6 +29,9 @@ Az adatkezelés világában az Excel-fájlok zökkenőmentes importálásának �
 Az Excel importálásának és exportálásának elsajátításával az Aspose.Cells for Java segítségével értékes készségekre tehetsz szert. Akár elemzés céljából kell adatokat importálnod, akár jelentéseket kell készítened, akár automatizálnod kell az adatcserét, ezek az oktatóanyagok felvértezik azzal a tudással, hogy kimagasló teljesítményt nyújthass az adatkezelési feladataidban. Merülj el oktatóanyagainkban, és kezdd el elsajátítani az Excel importálását és exportálását az Aspose.Cells for Java segítségével még ma!
 
 ## Excel import export oktatóanyagok
+### [How to export Excel to PowerPoint – a complete Java guide](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
+
+
 ### [How to embed fonts when saving Excel as HTML – complete guide](./how-to-embed-fonts-when-saving-excel-as-html-complete-guide/)
 
 

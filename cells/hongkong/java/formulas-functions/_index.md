@@ -113,6 +113,9 @@ Aspose.Words Java 程式碼教程
 ### [如何在 Excel 中使用 Expand 函數（Java 與 Aspose.Cells）](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
 了解如何在 Java 中使用 Aspose.Cells 於 Excel 工作表套用 Expand 函數，以動態展開資料範圍。
 
+### [如何在 Java 中設定 Excel 公式並讀取儲存格值](./how-to-set-excel-formula-and-read-cell-value-in-java/)
+了解如何使用 Aspose.Cells for Java 在 Excel 中設定公式並讀取儲存格的值。
+
 ## 其他資源
 
 - [Aspose.Cells for Java文檔](https://docs.aspose.com/cells/java/)

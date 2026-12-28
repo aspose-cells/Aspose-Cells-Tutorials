@@ -60,6 +60,8 @@ Aprenda a salvar uma pasta de trabalho como PDF definindo a precisão numérica 
 Aprenda a converter arquivos Excel para PDF usando Aspose.Cells para Java. Guia passo a passo com exemplos de código para conversão perfeita.
 ### [Como exportar Excel para PowerPoint com Aspose.Cells – guia passo a passo](./how-to-export-excel-to-powerpoint-with-aspose-cells-step-by/)
 Aprenda a converter planilhas Excel em apresentações PowerPoint usando Aspose.Cells para Java, com exemplos de código passo a passo.
+### [Como exportar Excel para PowerPoint – guia completo Java](./how-to-export-excel-to-powerpoint-a-complete-java-guide/)
+Aprenda a exportar planilhas Excel para PowerPoint usando Aspose.Cells para Java, com código‑fonte completo passo a passo.
 ### [Como exportar Excel para PPTX com formas editáveis](./how-to-export-excel-to-pptx-with-editable-shapes/)
 Aprenda a exportar planilhas Excel para arquivos PPTX preservando formas editáveis usando Aspose.Cells para Java.
 ### [Exportar Excel para XML Java](./export-excel-to-xml-java/)
