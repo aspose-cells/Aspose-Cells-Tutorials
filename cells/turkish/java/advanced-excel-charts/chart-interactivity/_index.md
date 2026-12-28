@@ -1,23 +1,26 @@
 ---
-date: 2026-08-21
-description: Aspose.Cells for Java kullanarak Excel grafiklerine araç ipuçları, veri
-  etiketleri eklemeyi ve grafik tipini değiştirmeyi öğrenin – etkileşimli örneklerle
-  adım adım kılavuz.
+date: 2026-12-28
+description: Aspose.Cells for Java kullanarak Excel grafiklerine tooltips, data labels
+  eklemeyi ve chart type değiştirmeyi öğrenin – adım adım rehber ve etkileşimli örnekler.
+images:
+- /java/advanced-excel-charts/chart-interactivity/og-image.png
 keywords:
 - how to add tooltips
-- how to change chart type
-- how to add data labels
-lastmod: 2026-08-21
-linktitle: Excel Grafik Tipini Değiştir
-og_description: Aspose.Cells for Java kullanarak Excel grafiklerine araç ipuçları,
-  veri etiketleri eklemeyi ve grafik tipini değiştirmeyi öğrenin – etkileşimli örneklerle
-  adım adım kılavuz.
+- how to change chart
+- add data labels excel
+- how to add labels
+- export chart to html
+lastmod: 2026-12-28
+linktitle: Excel Chart Type'ı Değiştir
+og_description: Aspose.Cells for Java kullanarak Excel grafiklerine tooltips, data
+  labels eklemeyi ve chart type değiştirmeyi öğrenin – etkileşimli, export‑ready grafikler
+  oluşturmayı ve web dashboards için hazırlamayı gösteren ayrıntılı, adım adım rehber.
 og_image_alt: 'Developer guide: Adding tooltips and data labels to Excel charts with
   Aspose.Cells for Java'
-og_title: Java'da Excel grafiklerine araç ipuçları ve veri etiketleri ekleme
+og_title: Java'da Excel grafiklerine tooltips ve data labels ekleme
 schemas:
 - author: Aspose
-  dateModified: '2026-08-21'
+  dateModified: '2026-12-28'
   description: Learn how to add tooltips, data labels, and change chart type in Excel
     charts using Aspose.Cells for Java – step‑by‑step guide with interactive examples.
   headline: How to add tooltips and data labels to Excel charts in Java
@@ -44,49 +47,44 @@ tags:
 - Excel interactivity
 - tooltips
 - data labels
-title: Java'da Excel grafiklerine araç ipuçları ve veri etiketleri ekleme
+title: Java'da Excel grafiklerine tooltips ve data labels ekleme
 url: /tr/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Excel grafiğine veri etiketleri ekleyin ve grafik tipini değiştirin – Aspose.Cells Java
+# Excel grafiğine veri etiketleri ekleyin ve grafik türünü değiştirin – Aspose.Cells Java
 
-Etkileşimli grafikler Excel raporlarınıza yeni bir içgörü seviyesi kazandırır ve **araç ipuçları ekleme** bilgiyi anında okunabilir hâle getirir. Bu öğreticide **Excel grafiğine veri etiketleri ekleme**, **grafik tipini değiştirme** ve Aspose.Cells ile etkileşimli Java çözümleri oluşturmayı öğreneceksiniz. Ayrıca araç ipuçları eklemeyi ve izleyicilerinizin veriyi derinlemesine keşfetmesi için basit bir drill‑down (derinlemesine) hiperlinki nasıl ekleyeceğinizi de göstereceğiz.
+Etkileşimli grafikler Excel raporlarınıza yeni bir içgörü seviyesi kazandırır ve **how to add tooltips** bilgiyi anında okunabilir kılar. Bu öğreticide **add data labels to Excel chart**, **change the chart type** nasıl yapılacağını ve Aspose.Cells ile etkileşimli Java çözümleri oluşturmayı öğreneceksiniz. Ayrıca araç ipuçları eklemeyi ve izleyicilerinizin veriyi derinlemesine keşfetmesi için basit bir drill‑down bağlantısı eklemeyi de göstereceğiz.
 
-## Hızlı yanıtlar
-- **Hangi kütüphane kullanılıyor?** Aspose.Cells for Java  
-- **Grafik tipini değiştirebilir miyim?** Evet – grafiği oluştururken `ChartType` enum değerini değiştirmeniz yeterlidir.  
-- **Bir grafiğe araç ipuçları nasıl eklenir?** Veri‑etiket API'sini (`setHasDataLabels(true)`) kullanın ve değer gösterimini etkinleştirin.  
-- **Drill‑down destekleniyor mu?** Veri noktalarına hiperlink ekleyerek temel drill‑down davranışı sağlayabilirsiniz.  
-- **Önkoşullar?** Java IDE, Aspose.Cells JAR ve örnek veri içeren bir Excel dosyası.
+## Hızlı cevaplar
+- **What library is used?** Aspose.Cells for Java  
+- **Can I change the chart type?** Yes – just modify the `ChartType` enum when you create the chart.  
+- **How do I add tooltips to a chart?** Use the data‑label API (`setHasDataLabels(true)`) and enable value display.  
+- **Is drill‑down supported?** You can attach hyperlinks to data points for basic drill‑down behavior.  
+- **Prerequisites?** Java IDE, Aspose.Cells JAR, and an Excel file with sample data.
 
 ## Araç ipuçları ekleme nedir?
-**Araç ipuçları ekleme**, bir Excel grafiğinde veri noktasının değerini veya özel bilgiyi gösteren üzerine gelindiğinde (hover) metni etkinleştirme sürecine denir. Aspose.Cells'te bu, grafiğin veri‑etiket ayarlarıyla sağlanır. Araç ipuçları, kullanıcıların veriyi grafiği karıştırmadan hızlıca anlamalarına yardımcı olur ve yazı tipi, renk ve biçim için özelleştirilebilir.
+**How to add tooltips**, bir Excel grafiğinde veri noktasının değerini veya özel bilgiyi gösteren fareyle üzerine gelindiğinde metin etkinleştirme sürecidir. Aspose.Cells'te bu, grafiğin veri‑etiket ayarlarıyla sağlanır. Araç ipuçları, kullanıcıların grafiği karıştırmadan veriyi hızlıca anlamalarına yardımcı olur ve yazı tipi, renk ve biçim için özelleştirilebilir.
 
-## Aspose.Cells ile etkileşimli grafikleri neden kullanmalısınız?
-Aspose.Cells, **50+ giriş ve çıkış formatını**—XLSX, CSV, PDF ve HTML dahil—destekler ve tüm dosyayı belleğe yüklemeden **1 000'den fazla sayfa** içeren çalışma kitaplarını işleyebilir, kurumsal raporlama için hızlı, sunucu‑tarafı grafik oluşturma sağlar. Etkileşimli grafikler ayrıca hiperlink eklemeye, dinamik veri güncellemelerine ve web‑uyumlu formatlara dışa aktarmaya olanak tanır; bu da onları gösterge panoları ve raporlama portalları için ideal kılar.
+## Aspose.Cells ile etkileşimli grafikler neden kullanılmalı?
+Aspose.Cells **50+ giriş ve çıkış formatını**—XLSX, CSV, PDF ve HTML dahil—destekler ve tüm dosyayı belleğe yüklemeden **1 000'den fazla sayfa** içeren çalışma kitaplarını işleyebilir, kurumsal raporlama için hızlı, sunucu‑tarafı grafik üretimi sağlar. Etkileşimli grafikler ayrıca hiperlink eklemeye, dinamik veri güncellemelerine ve web‑uyumlu formatlara dışa aktarmaya izin verir, bu da onları panolar ve raporlama portalları için ideal kılar.
 
 ## Önkoşullar
-
 Başlamadan önce aşağıdakilere sahip olduğunuzdan emin olun:
 
 - Java Geliştirme Ortamı (JDK 8+ önerilir)  
-- Aspose.Cells for Java kütüphanesi ([Aspose.Cells for Java indirme sayfasından](https://releases.aspose.com/cells/java/))  
-- Görselleştirmek istediğiniz verileri içeren örnek bir çalışma kitabı (`data.xlsx`)  
+- Aspose.Cells for Java kütüphanesi (download from the [Aspose.Cells for Java download page](https://releases.aspose.com/cells/java/))  
+- Görselleştirmek istediğiniz verileri içeren örnek bir çalışma kitabı (`data.xlsx`)
 
 ## Adım 1: Java projenizi kurma
-
 1. Favori IDE'nizde (IntelliJ IDEA, Eclipse vb.) yeni bir Java projesi oluşturun.  
 2. Aspose.Cells JAR dosyasını projenizin derleme yoluna veya Maven/Gradle bağımlılıklarına ekleyin.
 
 ## Adım 2: Verileri yükleme
-
 Grafiklerle çalışmak için önce bir çalışma kitabının belleğe yüklenmesi gerekir.
 
 `Workbook` sınıfı bir Excel dosyasını temsil eder ve `Worksheet` bu dosya içindeki tek bir sayfayı temsil eder.
@@ -97,15 +95,13 @@ Workbook workbook = new Workbook("data.xlsx");
 Worksheet worksheet = workbook.getWorksheets().get(0);
 ```
 
-## Aspose.Cells'te grafik tipini nasıl değiştirirsiniz?
+## Aspose.Cells'te grafik türünü nasıl değiştirirsiniz?
+İstenen `ChartType` enum'ı ile yeni bir grafik oluşturun; Aspose.Cells mevcut bir grafiğin türünü yerinde değiştirmez, bu yüzden doğru türde yeni bir grafik eklemeli ve isteğe bağlı olarak eskiyi kaldırmalısınız. Bu yaklaşım, tüm seriler ve eksenlerin yeni görsel temsile uygun şekilde yeniden oluşturulmasını garanti eder.
 
-İstenen `ChartType` enum değeriyle yeni bir grafik oluşturun; Aspose.Cells mevcut bir grafiğin tipini yerinde değiştirmez, bu yüzden doğru tipte yeni bir grafik eklemeli ve isteğe bağlı olarak eski grafiği kaldırmalısınız. Bu yaklaşım, tüm serilerin ve eksenlerin yeni görsel temsile uygun şekilde yeniden oluşturulmasını garanti eder.
+## Adım 3: Grafik oluşturma (ve türünü değiştirme)
+Analizinize uygun herhangi bir grafik türünü seçebilirsiniz. Aşağıda bir **column chart** oluşturuyoruz, ancak `ChartType` enum'ını değiştirerek kolayca çizgi, pasta veya çubuk grafikine geçebilirsiniz.
 
-## Adım 3: Grafik oluşturma (ve tipini değiştirme)
-
-Analizinize uygun herhangi bir grafik tipini seçebilirsiniz. Aşağıda bir **sütun grafiği** oluşturuyoruz, ancak `ChartType` enum değerini değiştirerek kolayca çizgi, pasta veya çubuk grafiklerine geçebilirsiniz.
-
-`Chart` nesnesi, çalışma sayfasındaki verilerin görsel temsili için yapılandırma yöntemleri sağlar.
+`Chart` nesnesi, çalışma sayfasındaki verinin görsel temsili için yapılandırma yöntemleri sağlar.
 
 ```java
 // Create a column chart
@@ -113,13 +109,12 @@ int chartIndex = worksheet.getCharts().add(ChartType.COLUMN, 5, 0, 15, 5);
 Chart chart = worksheet.getCharts().get(chartIndex);
 ```
 
-> **Pro tip:** **Excel grafik tipini değiştirmek** için `ChartType.COLUMN` yerine `ChartType.LINE`, `ChartType.PIE` vb. kullanın.
+> **Pro tip:** **Excel grafik türünü değiştirmek** için `ChartType.COLUMN` yerine `ChartType.LINE`, `ChartType.PIE` vb. kullanın.
 
 ## Excel grafiğine araç ipuçları nasıl eklenir?
+Grafiğinizi yükleyin, veri etiketlerini etkinleştirin ve `showValue` bayrağını ayarlayın. Böylece bir kullanıcı işlenmiş Excel dosyasında veya HTML görünümünde bir veri noktasının üzerine geldiğinde araç ipucu temel hücre değerini gösterir. Ayrıca araç ipucunun yazı tipi, renk ve arka planını rapor stilinize göre özelleştirebilirsiniz.
 
-Grafiğinizi yükleyin, veri etiketlerini etkinleştirin ve `showValue` bayrağını ayarlayın. Böylece bir kullanıcı render edilmiş Excel dosyasında veya HTML görünümünde bir veri noktasının üzerine geldiğinde araç ipucu, alttaki hücre değerini gösterir. Ayrıca araç ipucunun yazı tipini, rengini ve arka planını rapor stilinize uygun şekilde özelleştirebilirsiniz.
-
-`DataLabel` sınıfı, veri etiketlerinin görünümünü ve içeriğini kontrol eder; bu etiketler aynı zamanda araç ipuçları olarak da işlev görür.
+`DataLabel` sınıfı, aynı zamanda araç ipuçları olarak da işlev gören veri etiketlerinin görünüm ve içeriğini kontrol eder.
 
 ```java
 // Enable tooltips for data points
@@ -129,9 +124,8 @@ chart.getNSeries().get(0).getPoints().getDataLabels().setShowValue(true);
 
 ## Adım 4: Etkileşim ekleme
 
-### 4.1. Araç ipuçları ekleme (grafiğe araç ipuçları ekleme)
-
-Araç ipuçları, kullanıcı bir veri noktasının üzerine geldiğinde görünür. Aşağıdaki kod veri etiketlerini etkinleştirir ve değeri bir araç ipucu olarak gösterir.
+### 4.1. Araç ipuçları ekleme (add tooltips to chart)
+Araç ipuçları, kullanıcı bir veri noktasının üzerine geldiğinde görünür. Aşağıdaki kod veri etiketlerini etkinleştirir ve değeri araç ipucu olarak gösterir.
 
 ```java
 // Enable data labels for data points
@@ -139,19 +133,17 @@ chart.getNSeries().get(0).getPoints().setHasDataLabels(true);
 chart.getNSeries().get(0).getPoints().getDataLabels().setShowLabelAsDataCallout(true);
 ```
 
-### 4.2. Veri etiketleri ekleme – **Excel grafiğine veri etiketleri ekleme**
+### 4.2. Veri etiketleri ekleme – **add data labels to excel chart**
+Veri etiketleri, grafiğin kendisinde kalıcı bir görsel ipucu sağlar. Daha iyi okunabilirlik için bunları açıklama balonları olarak gösterebilirsiniz.
 
-Veri etiketleri, grafiğin kendisinde kalıcı bir görsel ipucu sağlar. Daha iyi okunabilirlik için bunları açıklama balonları şeklinde gösterebilirsiniz.
+`DataLabel` sınıfı, her seri üzerindeki etiketlerin görünümünü kontrol eder. `setHasDataLabels(true)` çağırarak ve `setShowValue(true)` gibi özellikleri yapılandırarak sayısal değeri doğrudan grafiğe yerleştirirsiniz; bu, herhangi bir etkileşim olmadan anında görünür hâle getirir. Ek seçenekler, seri adlarını, yüzde değerlerini veya özel metinleri göstererek daha zengin bir bağlam sağlar.
 
-`DataLabel` sınıfı, her seri için etiketlerin görünümünü kontrol eder. `setHasDataLabels(true)` çağırarak ve `setShowValue(true)` gibi özellikleri yapılandırarak sayısal değeri doğrudan grafiğe yerleştirirsiniz; bu, herhangi bir etkileşim olmadan anında görünür hâle getirir. Ek seçenekler, seri adlarını, yüzde değerlerini veya özel metinleri göstererek daha zengin bir bağlam sağlar.
+> **Neden veri etiketleri eklenir?** Veri etiketlerini doğrudan grafiğe dahil etmek, kullanıcıların üzerine gelmesi veya değerleri tahmin etmesi ihtiyacını ortadan kaldırır, rapor netliğini artırır.
 
-> **Veri etiketleri neden eklenir?** Veri etiketlerini doğrudan grafiğe eklemek, kullanıcıların üzerine gelme veya değer tahmin etme ihtiyacını ortadan kaldırır, rapor netliğini artırır.
+### 4.3. Drill‑down uygulama (veri noktasına hiperlink)
+Drill‑down yeteneği eklemenin basit bir yolu, belirli bir noktaya bir hiperlink eklemektir. Noktaya tıklamak, ayrıntılı bilgiler içeren bir web sayfasını açar.
 
-### 4.3. Drill‑down uygulama (veri noktasına hiperlink ekleme)
-
-Drill‑down yeteneği eklemenin basit bir yolu, belirli bir noktaya hiperlink eklemektir. Noktaya tıklandığında detaylı bilgileri içeren bir web sayfası açılır.
-
-`Hyperlink` sınıfı, bir grafik öğesine tıklanabilir bir bağlantı ekleyerek drill‑down navigasyonunu sağlar.
+`Hyperlink` sınıfı, bir grafik öğesine tıklanabilir bir bağlantı ekler ve drill‑down gezinmesini etkinleştirir.
 
 ```java
 // Add a hyperlink to a data point
@@ -160,12 +152,10 @@ chart.getNSeries().get(0).getPoints().get(0).getHyperlinks().add(url);
 ```
 
 ## Excel grafiğine veri etiketleri nasıl eklenir?
-
-`DataLabel` sınıfı, her seri için etiketlerin görünümünü kontrol eder. `setHasDataLabels(true)` çağırarak ve `setShowValue(true)` gibi özellikleri yapılandırarak sayısal değeri doğrudan grafiğe yerleştirirsiniz; bu, etkileşim olmadan anında görünür hâle getirir. Ek seçenekler, seri adlarını, yüzde değerlerini veya özel metinleri göstererek daha zengin bir bağlam sağlar.
+`DataLabel` sınıfı, her seri üzerindeki etiketlerin görünümünü kontrol eder. `setHasDataLabels(true)` çağırarak ve `setShowValue(true)` gibi özellikleri ayarlayarak sayısal değeri doğrudan grafiğe yerleştirirsiniz; bu, herhangi bir etkileşim olmadan anında görünür hâle getirir. Ek seçenekler, seri adlarını, yüzde değerlerini veya özel metinleri göstererek daha zengin bir bağlam sağlar.
 
 ## Adım 5: Çalışma kitabını kaydetme
-
-Grafiği yapılandırdıktan sonra, etkileşimli özelliklerin çıktı dosyasında saklanması için çalışma kitabını kalıcı hâle getirin.
+Grafiği yapılandırdıktan sonra, etkileşimli özelliklerin çıktı dosyasında saklanması için çalışma kitabını kalıcı hale getirin.
 
 `workbook.save` çağrısı, değiştirilmiş çalışma kitabını seçilen formatta bir dosyaya yazar.
 
@@ -180,37 +170,38 @@ workbook.save("interactive_chart_output.xlsx");
 |-------|----------|
 | **Araç ipuçları görünmüyor** | `setHasDataLabels(true)`'in `setShowValue(true)` yapılandırılmadan önce çağrıldığından emin olun. |
 | **Hiperlink tıklanabilir değil** | Çıktı formatının hiperlinkleri desteklediğini doğrulayın (ör. XLSX, CSV değil). |
-| **Grafik tipi değişmiyor** | Grafik eklerken doğru `ChartType` enum değerini değiştirdiğinizi iki kez kontrol edin. |
+| **Grafik türü değişmiyor** | Grafik eklerken doğru `ChartType` enum'ını değiştirdiğinizi iki kez kontrol edin. |
 
 ## Sıkça sorulan sorular
 
-**S:** Grafik oluşturulduktan sonra tipini nasıl değiştirebilirim?  
+**S: Bir grafik oluşturulduktan sonra grafik türünü nasıl değiştirebilirim?**  
 **C:** İstenen `ChartType` ile yeni bir grafik oluşturmanız gerekir. Aspose.Cells yerinde tip dönüşümü sağlamaz, bu yüzden eski grafiği kaldırıp yenisini ekleyin.
 
-**S:** Araç ipuçlarının görünümünü özelleştirebilir miyim?  
+**S: Araç ipuçlarının görünümünü özelleştirebilir miyim?**  
 **C:** Evet. `DataLabel` özelliklerini, örneğin `setFontSize`, `setFontColor` ve `setBackgroundColor` kullanarak araç ipucu metnini biçimlendirebilirsiniz.
 
-**S:** Web uygulamasında kullanıcı etkileşimlerini nasıl yönetirim?  
+**S: Bir web uygulamasında kullanıcı etkileşimlerini nasıl yönetirim?**  
 **C:** Çalışma kitabını HTML veya XLSX dosyasına dışa aktarın ve istemci tarafında JavaScript kullanarak grafik öğelerindeki tıklama olaylarını yakalayın.
 
-**S:** Daha fazla örnek ve belgeleri nerede bulabilirim?  
-**C:** Tam bir grafik‑ilişkili sınıf ve metod listesi için [Aspose.Cells Java API Reference](https://reference.aspose.com/cells/java/) adresini ziyaret edin.
+**S: Daha fazla örnek ve belgeyi nerede bulabilirim?**  
+**C:** Grafik‑ile ilgili sınıflar ve yöntemlerin tam listesi için [Aspose.Cells Java API Reference](https://reference.aspose.com/cells/java/) adresini ziyaret edin.
 
 ## Sonuç
 
-Artık **Excel grafiğine veri etiketleri eklemeyi**, **Excel grafik tipini değiştirmeyi**, **etkileşimli grafik Java** çözümleri oluşturmayı ve bunları Aspose.Cells for Java kullanarak araç ipuçları, veri etiketleri ve drill‑down hiperlinkleriyle zenginleştirmeyi biliyorsunuz. Bu geliştirmeler, Excel raporlarınızı son kullanıcılar için çok daha ilgi çekici ve içgörülü hâle getirir.
+Artık **add data labels to Excel chart**, **change Excel chart type**, **create interactive chart Java** çözümlerini nasıl yapacağınızı ve Aspose.Cells for Java kullanarak bunları araç ipuçları, veri etiketleri ve drill‑down hiperlinkleriyle nasıl zenginleştireceğinizi biliyorsunuz. Bu iyileştirmeler, Excel raporlarınızı son kullanıcılar için çok daha çekici ve içgörülü hâle getirir.
 
 ---
 
-**Son Güncelleme:** 2026-08-21  
-**Test Edilen Sürüm:** Aspose.Cells for Java 24.12  
+**Son Güncelleme:** 2026-12-28  
+**Test Edilen Versiyon:** Aspose.Cells for Java 24.12  
 **Yazar:** Aspose
 
-## İlgili Öğreticiler
+## İlgili öğreticiler
 
-- [Aspose.Cells for Java Kullanarak Excel Grafiklerini ve Veri Etiketlerini Nasıl Değiştirilir](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
-- [Aspose.Cells Java Kullanarak Excel Grafik Eksen Etiketlerini Çıkarma: Kapsamlı Bir Rehber](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
-- [Aspose.Cells for Java Kullanarak Excel'de Balon Grafikler Oluşturma: Adım Adım Rehber](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
+- [Aspose.Cells for Java kullanarak Excel Grafiklerini ve Veri Etiketlerini Değiştirme](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
+- [Aspose.Cells Java ile Excel Grafik Eksen Etiketlerini Çıkarma: Kapsamlı Rehber](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
+- [Aspose.Cells for Java ile Excel'de Balon Grafikler Oluşturma: Adım Adım Kılavuz](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
