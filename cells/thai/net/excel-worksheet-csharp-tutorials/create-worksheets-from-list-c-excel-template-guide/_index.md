@@ -28,10 +28,8 @@ schemas:
       references (like `Sheet1!A1`) will still point to the original sheet. Adjust
       formulas to use relative references or update them after cloning.
     question: What if my template contains formulas that reference other sheets?
-  - answer: 'Yes. Aspose.Cells is cross‑platform; just ensure the native dependencies
-      are installed (usually none for pure .NET). --- ## Next steps – expand your
-      automation Now that you can **create worksheets from list**, consider these
-      follow‑up ideas: - **populate excel template** with more complex objects (e'
+  - answer: Yes. Aspose.Cells is cross‑platform; just ensure the native dependencies
+      are installed (usually none for pure .NET).
     question: Does this work on .NET Core on Linux?
   type: FAQPage
 tags:

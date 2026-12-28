@@ -32,10 +32,8 @@ schemas:
   - answer: Use a different built‑in number index (`14` for short date, `22` for long
       date) or a custom format like `yyyy‑mm‑dd`. The workflow stays the same.
     question: What if I need to format dates instead of currency?
-  - answer: 'Yes. Just change the file extension in `workbook.save("MyFile.xls")`.
-      Aspose will automatically switch to the binary format. ## Wrap‑Up – What We
-      Achieved We have **applied number format excel** to a column of monetary values,
-      demonstrated how to **apply currency style excel**, shown the simplest wa'
+  - answer: Yes. Just change the file extension in `workbook.save("MyFile.xls")`.
+      Aspose will automatically switch to the binary format.
     question: Does this work with older Excel versions (.xls)?
   type: FAQPage
 tags:

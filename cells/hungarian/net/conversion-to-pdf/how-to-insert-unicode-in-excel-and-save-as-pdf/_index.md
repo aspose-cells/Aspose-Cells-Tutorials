@@ -31,10 +31,8 @@ schemas:
       "*.xlsx"))` loop and call `wb.Save($"{Path.GetFileNameWithoutExtension(file)}.pdf",
       SaveFormat.Pdf);`.
     question: Can I batch‑convert multiple Excel files to PDF?
-  - answer: 'Use `PdfSaveOptions` again and set `PdfSaveOptions.Password = "yourPassword";`
-      before saving. --- ## Conclusion We’ve covered **how to insert unicode** into
-      an Excel worksheet, how to **save excel as pdf**, and how to **export workbook
-      to pdf** with full control over the output. By following the ste'
+  - answer: Use `PdfSaveOptions` again and set `PdfSaveOptions.Password = "yourPassword";`
+      before saving.
     question: What if I need to protect the PDF with a password?
   type: FAQPage
 tags:

@@ -47,10 +47,8 @@ schemas:
   - answer: Yes. Set `htmlOptions.setOnePagePerSheet(true)` to split the output.
     question: Can I generate a single HTML file per worksheet instead of one massive
       file?
-  - answer: 'Embedding a restricted font may violate its license. In such cases, either
-      obtain the proper license or fall back to standard web‑safe fonts. --- ## Next
-      Steps Now that you’ve mastered **embed fonts HTML**, consider exploring these
-      related topics: - **Customize the generated CSS** – use `htmlOptions'
+  - answer: Embedding a restricted font may violate its license. In such cases, either
+      obtain the proper license or fall back to standard web‑safe fonts.
     question: What if my workbook uses a font that isn’t licensed for embedding?
   type: FAQPage
 tags:

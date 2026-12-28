@@ -63,10 +63,8 @@ schemas:
       a different start cell.
     question: What if the destination workbook already contains data in the target
       range?
-  - answer: 'The source workbook is opened in read‑write mode by default. If you only
-      need to read, pass `LoadOptions` with `setReadOnly(true)`. ## Next Steps & Related
-      Topics Now that you know **how to copy pivot table** programmatically, you might
-      explore: - **Refreshing pivot caches** after copying (`pivotTab'
+  - answer: The source workbook is opened in read‑write mode by default. If you only
+      need to read, pass `LoadOptions` with `setReadOnly(true)`.
     question: Does this work with read‑only source files?
   type: FAQPage
 tags:

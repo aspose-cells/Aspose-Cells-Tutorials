@@ -37,9 +37,7 @@ schemas:
       same API applies.
     question: Does this work with `.xls` files?
   - answer: 'Target the specific table by name: `Table myTable = sheet.Tables["MyTable"];`
-      then use `myTable.Range.StartRow` to calculate the rows to delete. --- ## Full
-      Working Example Below is the complete, ready‑to‑run program that incorporates
-      everything we discussed. Copy‑paste it into a console app, adjust'
+      then use `myTable.Range.StartRow` to calculate the rows to delete.'
     question: What if my workbook contains multiple tables and I only want to affect
       one?
   type: FAQPage

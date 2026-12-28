@@ -52,10 +52,8 @@ schemas:
       with: ```java try (FileOutputStream out = new FileOutputStream("output.xlsx"))
       { workbook.save(out, SaveFormat.XLSX); } ```'
     question: Can I write directly to a stream instead of a file?
-  - answer: 'Use the `SmartMarkerProcessor.setCustomFieldNames` method to map JSON
-      keys to placeholder names. ## Conclusion We’ve covered everything you need to
-      **save workbook as xlsx** while **generating XLSX from JSON** and **populating
-      Excel from JSON** using Aspose Cells’ SmartMarker. The short program show'
+  - answer: Use the `SmartMarkerProcessor.setCustomFieldNames` method to map JSON
+      keys to placeholder names.
     question: What if my JSON keys don’t match Excel column names?
   type: FAQPage
 tags:

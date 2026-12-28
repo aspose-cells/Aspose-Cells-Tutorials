@@ -63,10 +63,8 @@ schemas:
       options = new CsvSaveOptions { Separator = ';' // Use semicolon for European
       locales. }; workbook.Save(outputPath, options); ```
     question: Does the locale affect the CSV delimiter?
-  - answer: 'Aspose.Cells supports .NET Standard 2.0 and later, so .NET 6 is fully
-      compatible. Just make sure you reference the latest NuGet package. --- ## Wrap‑Up
-      We’ve just walked through how to **create excel workbook**, drop a **numeric
-      value** into it, **set custom number format**, and finally **save workb'
+  - answer: Aspose.Cells supports .NET Standard 2.0 and later, so .NET 6 is fully
+      compatible. Just make sure you reference the latest NuGet package.
     question: I’m using .NET 6—any compatibility concerns?
   type: FAQPage
 tags:

@@ -29,10 +29,9 @@ schemas:
   - answer: Absolutely. Replace `destinationWorkbook` with `sourceWorkbook` and pick
       another worksheet index.
     question: Can I copy the pivot to a different sheet within the same workbook?
-  - answer: 'Use `CopyRows`/`CopyColumns` overloads that accept a `CopyOptions` object—set
+  - answer: Use `CopyRows`/`CopyColumns` overloads that accept a `CopyOptions` object—set
       `CopyOptions.CopyType = CopyType.ValuesOnly` or `CopyType.All` depending on
-      your needs. --- ## Conclusion We’ve just walked through a **create new workbook**
-      scenario that **copy pivot table**, **preserve pivot table**, an'
+      your needs.
     question: Is there a way to copy formatting only?
   type: FAQPage
 tags:

@@ -27,10 +27,10 @@ schemas:
   - name: Gradle
     text: '```groovy implementation ''com.aspose:aspose-cells:24.9:jdk17'' ```'
   - name: Expected SVG Output
-    text: "Open `varSvg.svg` in any modern browser or graphics editor. You should
-      see a single‑page view with the cell **A1** displaying the character `\U0001D7D8`
-      (double‑struck zero). The SVG markup will contain `<text>` elements with the
-      Unicode code points preserved, ensuring crisp rendering at any zoom level."
+    text: Open `varSvg.svg` in any modern browser or graphics editor. You should see
+      a single‑page view with the cell **A1** displaying the character `𝟘` (double‑struck
+      zero). The SVG markup will contain `<text>` elements with the Unicode code points
+      preserved, ensuring crisp rendering at any zoom level.
   - name: Customizing Styles
     text: 'If you want a different font or color, adjust the cell style before saving:'
   type: HowTo
@@ -43,10 +43,9 @@ schemas:
       new LoadOptions(LoadFormat.XLSX) {{ setPassword("myPwd"); }});` before saving
       to SVG.
     question: Does the library support password‑protected workbooks?
-  - answer: 'For massive workbooks, consider using `SaveOptions` to limit rows/columns
+  - answer: For massive workbooks, consider using `SaveOptions` to limit rows/columns
       or enable streaming (`Workbook.setForceCalculation(true)`) to reduce memory
-      overhead. ## Next Steps Now that you know **how to export Excel to SVG**, you
-      might want to explore: - **Generating SVG from Excel** with custom theme'
+      overhead.
     question: What about performance for huge files?
   type: FAQPage
 tags:

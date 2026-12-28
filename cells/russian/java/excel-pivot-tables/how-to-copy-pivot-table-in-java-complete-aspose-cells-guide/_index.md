@@ -52,10 +52,9 @@ schemas:
   - answer: Simply change the third argument of `copyRange` to the desired top‑left
       address, e.g., `"B5"`.
     question: What if I need to copy the pivot to a specific cell other than `A1`?
-  - answer: 'Not directly. The pivot cache lives inside the workbook; removing the
+  - answer: Not directly. The pivot cache lives inside the workbook; removing the
       source data will render the pivot unusable. Export the source data to a hidden
-      sheet if you want a lightweight copy. --- ## Conclusion You now have a clear,
-      end‑to‑end answer to **how to copy pivot table** in Java using Aspose.Cel'
+      sheet if you want a lightweight copy.
     question: Can I copy a pivot without its source data?
   type: FAQPage
 tags:

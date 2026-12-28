@@ -42,10 +42,8 @@ schemas:
   - answer: Absolutely. The `@font-face` rules are standard CSS, and modern mobile
       browsers support Base64‑encoded fonts.
     question: Will the HTML work on mobile browsers?
-  - answer: 'Wrap the conversion logic in a loop, reusing a single `HtmlSaveOptions`
-      instance for efficiency. Remember to close each `Workbook` to free memory. ---
-      ## Conclusion You now have a solid, production‑ready method to **convert Excel
-      file to HTML**, **save workbook as HTML**, and **embed all fonts in HT'
+  - answer: Wrap the conversion logic in a loop, reusing a single `HtmlSaveOptions`
+      instance for efficiency. Remember to close each `Workbook` to free memory.
     question: What if I need to convert many Excel files in a batch?
   type: FAQPage
 tags:

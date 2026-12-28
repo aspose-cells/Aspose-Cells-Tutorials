@@ -55,10 +55,9 @@ schemas:
   - answer: Yes. Aspose.Cells also supports `SaveFormat.Svg`. The API is identical—just
       replace `SaveFormat.Html` with `SaveFormat.Svg`.
     question: Can I export to other web formats like SVG?
-  - answer: 'Browser print styles often ignore `<thead>` sticky behavior. You can
-      add a custom `@media print` CSS rule to force the header to repeat on each printed
-      page. --- ## Conclusion We’ve just demonstrated how to **export Excel to HTML**
-      while preserving frozen panes, turning a regular spreadsheet into a '
+  - answer: Browser print styles often ignore `<thead>` sticky behavior. You can add
+      a custom `@media print` CSS rule to force the header to repeat on each printed
+      page.
     question: My frozen rows disappear after printing the page. Why?
   type: FAQPage
 tags:

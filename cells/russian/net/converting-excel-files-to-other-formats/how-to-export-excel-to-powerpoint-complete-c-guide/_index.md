@@ -52,10 +52,9 @@ schemas:
   - answer: 'After creating the `Presentation` object, set: ```csharp presentation.SlideSize.Size
       = SlideSizeType.Widescreen; ```'
     question: How do I change the slide size to widescreen (16:9)?
-  - answer: 'Open‑source libraries like EPPlus can read Excel, but they don’t provide
+  - answer: Open‑source libraries like EPPlus can read Excel, but they don’t provide
       direct Excel‑to‑PowerPoint conversion. You’d need to manually render charts
-      to images and insert them, which is far more code. ## Tips & Best Practices
-      - **Batch processing:** If you have dozens of workbooks, wrap the conversio'
+      to images and insert them, which is far more code.
     question: Is there a free alternative?
   type: FAQPage
 tags:

@@ -31,10 +31,9 @@ schemas:
   - answer: Pass both row and column counts to `EXPAND`. For example, `=EXPAND(A1:B2,4,3)`
       expands to a 4 × 3 block.
     question: What if I need to expand a two‑dimensional range?
-  - answer: 'Not necessarily. Aspose.Cells can also write `.xls`, `.xlsb`, or even
+  - answer: Not necessarily. Aspose.Cells can also write `.xls`, `.xlsb`, or even
       `.csv`. The **save workbook as xlsx** option is recommended for modern compatibility
-      and smaller file size. ## Next steps Now that you know **aspose cells calculate
-      formulas**, you can explore: * **java generate excel file** with '
+      and smaller file size.
     question: Does the workbook need to be saved as `.xlsx`?
   type: FAQPage
 tags:

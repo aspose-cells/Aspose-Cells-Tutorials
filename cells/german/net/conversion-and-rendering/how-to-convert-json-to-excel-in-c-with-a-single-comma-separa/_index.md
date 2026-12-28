@@ -36,10 +36,9 @@ schemas:
   - answer: A trial license works for development and testing. For production you’ll
       need a valid license to remove evaluation watermarks.
     question: Do I need a license for Aspose.Cells?
-  - answer: 'Absolutely. Replace `workbook.Save(outPath);` with `using var ms = new
+  - answer: Absolutely. Replace `workbook.Save(outPath);` with `using var ms = new
       MemoryStream(); workbook.Save(ms, SaveFormat.Xlsx);` and then return the byte
-      array from a web API. ## Conclusion You now know how to **convert JSON to Excel**
-      in C# by loading a JSON file, **deserializing a JSON string array**, '
+      array from a web API.
     question: Can I write directly to a `MemoryStream` instead of a file?
   type: FAQPage
 tags:

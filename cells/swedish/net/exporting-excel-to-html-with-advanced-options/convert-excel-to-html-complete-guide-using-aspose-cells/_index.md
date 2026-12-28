@@ -48,10 +48,9 @@ schemas:
   - answer: Yes. Set `saveOptions.ExportSingleSheet = true` and specify the sheet
       index via `wb.Worksheets[0].Name` before calling `Save`.
     question: Can I convert only a specific worksheet?
-  - answer: 'Use `ExportCssSeparately = true` and `ExportImagesAsBase64 = false`.
-      Then you’ll receive a folder with separate CSS and image files you can reference
-      from your main page. ## Conclusion We’ve just **converted Excel to HTML** using
-      Aspose.Cells, preserving frozen panes and customizing the output with '
+  - answer: Use `ExportCssSeparately = true` and `ExportImagesAsBase64 = false`. Then
+      you’ll receive a folder with separate CSS and image files you can reference
+      from your main page.
     question: What if I need to embed the HTML into an existing web page?
   type: FAQPage
 tags:

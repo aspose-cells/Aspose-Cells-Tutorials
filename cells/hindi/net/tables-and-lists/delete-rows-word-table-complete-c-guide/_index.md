@@ -44,10 +44,8 @@ schemas:
   - answer: Yes. Aspose.Words supports both `.doc` and `.docx`. Just change the file
       extension in the `Document` constructor and `Save` call.
     question: Does this work with .doc files?
-  - answer: 'Retrieve it via `doc.FirstSection.HeadersFooters` collection, then apply
-      the same `DeleteRows` logic. ## Conclusion You now have a solid, end‑to‑end
-      solution for **delete rows word table** using C#. The example shows *how to
-      delete rows* individually and how to **delete multiple rows word** in a sin'
+  - answer: Retrieve it via `doc.FirstSection.HeadersFooters` collection, then apply
+      the same `DeleteRows` logic.
     question: What if the table is inside a header/footer?
   type: FAQPage
 tags:

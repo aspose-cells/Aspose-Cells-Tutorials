@@ -56,10 +56,9 @@ schemas:
       needs to refresh from the original source, you’ll have to re‑configure the data
       connection manually.
     question: What if the pivot uses an external data source?
-  - answer: 'No. A pivot table needs its cache. The most reliable way is to copy the
+  - answer: No. A pivot table needs its cache. The most reliable way is to copy the
       rows that contain the cache, as demonstrated. You can later hide those rows
-      if you don’t want them visible. ## Conclusion You now know **how to copy pivot
-      table** from one Excel file to another using C#. The tutorial covered **l'
+      if you don’t want them visible.
     question: Can I copy the pivot without the underlying data rows?
   type: FAQPage
 tags:

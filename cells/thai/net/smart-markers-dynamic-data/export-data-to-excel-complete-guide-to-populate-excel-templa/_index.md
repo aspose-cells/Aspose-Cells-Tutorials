@@ -28,10 +28,8 @@ schemas:
     question: Can I use Smart Markers with DataTables or Entity Framework objects?
   - answer: Run `SmartMarkerProcessing` multiple times, each with its own `SmartMarkerOptions.DetailSheetNewName`.
     question: What if I need multiple detail sheets for different child collections?
-  - answer: 'Yes. Replace `Save` with `workbook.Save(stream, SaveFormat.Xlsx)` and
-      return the stream as a file download. ## Wrap‑Up We’ve just walked through a
-      practical, end‑to‑end example of how to **export data to Excel** using Aspose.Cells
-      Smart Markers. By preparing a clean data source, configuring a few op'
+  - answer: Yes. Replace `Save` with `workbook.Save(stream, SaveFormat.Xlsx)` and
+      return the stream as a file download.
     question: Is it possible to write the workbook to a `MemoryStream` for web APIs?
   type: FAQPage
 tags:

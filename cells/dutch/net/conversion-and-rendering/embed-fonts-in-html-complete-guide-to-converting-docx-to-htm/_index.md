@@ -57,7 +57,7 @@ schemas:
   - answer: 'You can write the HTML to a `MemoryStream` instead of a file: ```csharp
       using (MemoryStream htmlStream = new MemoryStream()) { doc.Save(htmlStream,
       saveOptions); string htmlContent = Encoding.UTF8.GetString(htmlStream.ToArray());
-      // Return htmlContent from your API } ``` --- ## Conclusion We’ve cove'
+      // Return htmlContent from your API } ```'
     question: What if I need to generate HTML for a web service?
   type: FAQPage
 tags:

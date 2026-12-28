@@ -29,10 +29,10 @@ schemas:
       does (e.g., “Noto Sans CJK”). | | You need to write multiple Unicode strings
       quickly | Loop through an array of strings and call `PutValue` inside'
   - name: Verifying the Result
-    text: "Open the generated `UnicodeDemo.out.xps` with Windows XPS Viewer. You should
-      see the cell **A1** displaying the kanji **\U00020BB7** with the variant glyph
-      (if your system font supports it). If the character looks like a box, double‑check
-      that the font used in the worksheet supports the variation selector."
+    text: Open the generated `UnicodeDemo.out.xps` with Windows XPS Viewer. You should
+      see the cell **A1** displaying the kanji **𠮷** with the variant glyph (if your
+      system font supports it). If the character looks like a box, double‑check that
+      the font used in the worksheet supports the variation selector.
   - name: Expected Output
     text: 'When you run the program, the console prints something like:'
   type: HowTo
@@ -40,16 +40,14 @@ schemas:
   - answer: Yes. Aspose.Cells writes the underlying file in the OpenXML format (`.xlsx`),
       which Excel 2007+ can read. The XPS export is independent of the Excel version.
     question: Does this work with older versions of Excel?
-  - answer: "Emojis are also Unicode code points. Use the same `PutValue` method,
-      e.g., `sheet.Cells[\"B2\"].PutValue(\"\U0001F600\")` for a grinning face."
+  - answer: Emojis are also Unicode code points. Use the same `PutValue` method, e.g.,
+      `sheet.Cells["B2"].PutValue("😀")` for a grinning face.
     question: What if I need to write emojis?
   - answer: You can adjust the worksheet’s `PageSetup` properties before saving, such
       as `sheet.PageSetup.PaperSize = PaperSizeType.PaperA4;`.
     question: Can I set the XPS page size?
-  - answer: 'Minimal. Aspose.Cells processes strings efficiently, but if you’re handling
+  - answer: Minimal. Aspose.Cells processes strings efficiently, but if you’re handling
       millions of cells, consider batching writes or using `Cells.ImportDataTable`.
-      ## Pro Tips for a Smooth Experience - **Font Embedding:** When you need the
-      XPS to look identical on any machine, embed the font into the workbook'
     question: Is there a performance impact when writing many Unicode cells?
   type: FAQPage
 tags:

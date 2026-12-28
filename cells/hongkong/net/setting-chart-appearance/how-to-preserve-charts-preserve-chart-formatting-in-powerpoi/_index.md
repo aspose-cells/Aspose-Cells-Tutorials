@@ -34,10 +34,8 @@ schemas:
   - answer: Absolutely. The same `ExportEditableObjects` flag keeps SmartArt, tables,
       and diagrams editable.
     question: Can I preserve other objects like SmartArt?
-  - answer: 'The slide size is stored in the presentation metadata and isn’t affected
-      by these options. No extra code needed. --- ## Next steps – keep the momentum
-      Now that you’ve nailed **how to preserve charts**, try exploring: - **preserve
-      chart formatting** for specific chart types (e.g., stacked bar vs. rad'
+  - answer: The slide size is stored in the presentation metadata and isn’t affected
+      by these options. No extra code needed.
     question: What if I need to keep the original slide size?
   type: FAQPage
 tags:

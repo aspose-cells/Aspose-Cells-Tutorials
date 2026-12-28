@@ -49,10 +49,8 @@ schemas:
       custom images, you may need to extract them first and then insert them using
       Aspose.Words.
     question: What if I need to embed images from the spreadsheet into the Word file?
-  - answer: 'Not directly via `ImageOrPrintOptions`. You can generate the DOCX first,
-      then use Aspose.Words to prepend a cover page programmatically. --- ## Conclusion
-      We’ve just covered everything you need to **convert Excel to Word** using Java:
-      loading the workbook, configuring `ImageOrPrintOptions`, and fina'
+  - answer: Not directly via `ImageOrPrintOptions`. You can generate the DOCX first,
+      then use Aspose.Words to prepend a cover page programmatically.
     question: Is there a way to add a cover page to the generated DOCX?
   type: FAQPage
 tags:

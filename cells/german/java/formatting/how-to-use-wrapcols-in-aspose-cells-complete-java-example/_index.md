@@ -72,10 +72,8 @@ schemas:
       string: ```java int cols = 4; sheet.getCells().get("A1") .setFormula("=WRAPCOLS({1,2,3,4,5,6,7,8},
       " + cols + ")"); ```'
     question: What if I need dynamic column counts based on data size?
-  - answer: 'Yes. Aspose.Cells supports over 500 functions, including newer dynamic
-      array functions like `FILTER` and `SORT`. ## Wrap‑Up You now know **how to use
-      WRAPCOLS** (and its sibling **WRAPROWS**) with Aspose.Cells for Java, how to
-      **calculate formulas aspose.cells**, and the exact steps to **save workbo'
+  - answer: Yes. Aspose.Cells supports over 500 functions, including newer dynamic
+      array functions like `FILTER` and `SORT`.
     question: Does `calculateFormula()` also evaluate other Excel functions?
   type: FAQPage
 tags:

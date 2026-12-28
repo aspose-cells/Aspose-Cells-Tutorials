@@ -59,10 +59,9 @@ schemas:
       rows back to the server, and use `worksheet.Cells.ImportArray` again to overwrite
       the original data before calling `workbook.Save("output.xlsx")`.
     question: What if I need to export back to Excel after user edits?
-  - answer: 'The renderer displays the *calculated* values, not the formulas themselves.
+  - answer: The renderer displays the *calculated* values, not the formulas themselves.
       If you need to preserve formulas, you’ll have to export the workbook itself,
-      not just the HTML grid. ## Conclusion We’ve just covered **how to create workbook**,
-      **populate worksheet with data**, and **convert Excel to HTML*'
+      not just the HTML grid.
     question: Does this work with .xlsx files that have formulas?
   type: FAQPage
 tags:

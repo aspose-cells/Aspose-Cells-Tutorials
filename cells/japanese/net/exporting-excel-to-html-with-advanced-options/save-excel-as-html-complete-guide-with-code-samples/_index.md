@@ -40,10 +40,8 @@ schemas:
   - answer: Absolutely. Load the CSV with `new Workbook(csvPath, new LoadOptions(LoadFormat.Csv))`
       and then follow the same `HtmlSaveOptions`.
     question: Can I convert a CSV to HTML using the same approach?
-  - answer: 'Aspose.Cells streams data, but you may want to increase the `MemorySetting`
-      to `MemorySetting.MemoryPreference` to avoid out‑of‑memory exceptions. --- ##
-      Conclusion You now have a solid, end‑to‑end solution for **save Excel as HTML**
-      that handles frozen rows, custom styling, and multi‑sheet scenario'
+  - answer: Aspose.Cells streams data, but you may want to increase the `MemorySetting`
+      to `MemorySetting.MemoryPreference` to avoid out‑of‑memory exceptions.
     question: What about large workbooks (hundreds of MB)?
   type: FAQPage
 tags:

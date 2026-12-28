@@ -48,10 +48,9 @@ schemas:
       the whole package. To isolate a sheet, create a new `Workbook`, copy the desired
       sheet, then export.
     question: Can I export only a single sheet?
-  - answer: 'Absolutely. Because it’s plain text, you can diff it, merge changes,
-      and store it in Git. Just remember that the order of XML elements may change
-      between saves, which can cause noisy diffs – disabling `PrettyPrint` helps.
-      --- ## What’s Next? Now that you’ve mastered **how to use FlatOpcSaveOptions**'
+  - answer: Absolutely. Because it’s plain text, you can diff it, merge changes, and
+      store it in Git. Just remember that the order of XML elements may change between
+      saves, which can cause noisy diffs – disabling `PrettyPrint` helps.
     question: Is the generated XML suitable for version control?
   type: FAQPage
 tags:

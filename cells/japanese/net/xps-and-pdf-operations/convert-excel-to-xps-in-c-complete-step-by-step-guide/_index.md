@@ -30,10 +30,8 @@ schemas:
   - answer: Absolutely—just replace `XpsSaveOptions` with `PdfSaveOptions` and change
       the file extension. The rest of the code stays the same.
     question: Can I convert to PDF instead of XPS?
-  - answer: 'While PDF dominates, XPS is still used in some enterprise archiving pipelines
-      and for fixed‑layout printing on Windows platforms. ## Next Steps & Related
-      Topics Now that you’ve mastered **convert Excel to XPS in C#**, you might want
-      to explore: - **Batch conversion** – loop through a folder of `.xls'
+  - answer: While PDF dominates, XPS is still used in some enterprise archiving pipelines
+      and for fixed‑layout printing on Windows platforms.
     question: Is the XPS format still relevant?
   type: FAQPage
 tags:

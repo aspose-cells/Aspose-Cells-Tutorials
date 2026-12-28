@@ -45,10 +45,8 @@ schemas:
   - answer: Absolutely. Aspose.Cells abstracts the format; just point the `Workbook`
       constructor at the `.xls` file and everything else stays the same.
     question: Does this work with older `.xls` files?
-  - answer: 'Practically, Excel supports comments up to 32,767 characters. Aspose.Cells
-      respects the same limit—larger strings will be truncated. --- ## Recap & Next
-      Steps We’ve covered how to **add comment to Excel** using C#, demonstrated the
-      **write comment to cell** technique with Smart Markers, and explored'
+  - answer: Practically, Excel supports comments up to 32,767 characters. Aspose.Cells
+      respects the same limit—larger strings will be truncated.
     question: Is there a limit to comment length?
   type: FAQPage
 tags:

@@ -30,10 +30,8 @@ schemas:
   - answer: Only chart and textbox objects are transferred to PowerPoint. Cell formatting
       stays in the Excel file; it does not appear in the PPTX.
     question: Does this method preserve cell formatting?
-  - answer: 'Use `SaveFormat.PDF` and the same `PdfSaveOptions`. The `setExportEditableTextBoxes`
-      flag works for PDF as well. ## Next steps Now that you know how to **save workbook
-      as PPTX** and **export chart to PPTX**, you might explore: * Adding multiple
-      charts to different slides (`create powerpoint from exc'
+  - answer: Use `SaveFormat.PDF` and the same `PdfSaveOptions`. The `setExportEditableTextBoxes`
+      flag works for PDF as well.
     question: What if I need to export to PDF instead of PPTX?
   type: FAQPage
 tags:

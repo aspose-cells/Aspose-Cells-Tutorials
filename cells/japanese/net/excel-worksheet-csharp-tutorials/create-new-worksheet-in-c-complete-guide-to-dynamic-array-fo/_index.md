@@ -27,10 +27,8 @@ schemas:
   - answer: Absolutely. Use `=SORT(A2:C10, {1,2}, {1,-1})` where the second argument
       specifies the column indices and the third the sort order.
     question: Can I sort by multiple columns?
-  - answer: 'After saving the workbook, load it again and call `worksheet.Cells.ExportDataTableAsString`
-      or use `CsvSaveOptions` if your library provides one. --- ## Next Steps - **Explore
-      other dynamic array functions** such as `FILTER`, `UNIQUE`, and `SEQUENCE`.
-      - **Automate chart creation** on the same worksh'
+  - answer: After saving the workbook, load it again and call `worksheet.Cells.ExportDataTableAsString`
+      or use `CsvSaveOptions` if your library provides one.
     question: What if I need to export the sorted data to CSV?
   type: FAQPage
 tags:

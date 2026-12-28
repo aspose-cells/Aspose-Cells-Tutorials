@@ -27,10 +27,7 @@ schemas:
   - answer: POI does not execute VBA macros, but it can preserve them when you write
       the file back. The formulas will still be recalculated.
     question: What if the workbook contains macros?
-  - answer: 'Yes—call `evaluator.evaluateAll()` on the sheet object: `evaluator.evaluateAll(sheet);`.
-      ## Wrap‑Up We’ve just shown you how to **open XLSX file in Java**, **load Excel
-      workbook**, and **recalculate all formulas** in a clean, production‑ready way.
-      The example covers *how to recalculate Excel formula'
+  - answer: 'Yes—call `evaluator.evaluateAll()` on the sheet object: `evaluator.evaluateAll(sheet);`.'
     question: Can I recalculate only a single sheet?
   type: FAQPage
 tags:

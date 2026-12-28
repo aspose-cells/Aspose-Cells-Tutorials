@@ -37,10 +37,8 @@ schemas:
       txtOptions);`. This is handy for web APIs that need to return the TXT content
       without touching the file system.'
     question: Can I export directly to a memory stream?
-  - answer: 'Use `txtOptions.ExportFormattedValues = true`. This forces Aspose.Cells
-      to write the cell’s displayed text rather than the raw value. ## Conclusion
-      You now know how to **save Excel as TXT** with full control over precision,
-      formatting, and output location. By following the four steps—create a workbo'
+  - answer: Use `txtOptions.ExportFormattedValues = true`. This forces Aspose.Cells
+      to write the cell’s displayed text rather than the raw value.
     question: What if I need to keep the original formatting (e.g., dates)?
   type: FAQPage
 tags:

@@ -56,10 +56,8 @@ schemas:
   - answer: Load the file with `new Workbook("path.xlsx")`, apply the filter, then
       `Save` again.
     question: What if I need to filter *after* the workbook is already saved?
-  - answer: 'Absolutely. Use `worksheet.AutoFilter.Range = "A1:C5";` and then `worksheet.AutoFilter.ApplyFilter();`.
-      However, tables give you built‑in styling and easier column referencing. ---
-      ## Image – Visual Confirmation ![Screenshot showing AutoFilter applied to column
-      B in an Excel workbook created with C#'
+  - answer: Absolutely. Use `worksheet.AutoFilter.Range = "A1:C5";` and then `worksheet.AutoFilter.ApplyFilter();`.
+      However, tables give you built‑in styling and easier column referencing.
     question: Can I apply a filter to a *range* that isn’t a table?
   type: FAQPage
 tags:

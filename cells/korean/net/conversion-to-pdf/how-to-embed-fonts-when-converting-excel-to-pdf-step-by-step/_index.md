@@ -51,10 +51,8 @@ schemas:
       on the Linux machine (e.g., `msttcorefonts` package) so the library can locate
       them before embedding.
     question: What if I’m using .NET Core on Linux?
-  - answer: 'Yes. Use `pdfOptions.FontEmbeddingMode = FontEmbeddingMode.Custom` and
-      provide a list of font names to embed. --- ## Wrapping Up We’ve covered **how
-      to embed fonts when converting Excel to PDF** from start to finish: loading
-      the workbook, tweaking `PdfSaveOptions`, saving the file, and verifying the'
+  - answer: Yes. Use `pdfOptions.FontEmbeddingMode = FontEmbeddingMode.Custom` and
+      provide a list of font names to embed.
     question: Can I embed only specific fonts?
   type: FAQPage
 tags:

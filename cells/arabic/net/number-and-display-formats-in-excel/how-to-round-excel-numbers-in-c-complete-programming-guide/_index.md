@@ -52,10 +52,8 @@ schemas:
       iterate over the desired columns and use `Cell.PutValue(Math.Round(...))` for
       custom logic.
     question: Can I round only specific columns?
-  - answer: 'Adjust `SignificantDigits` to the required count. The same algorithm
-      scales automatically. ## Next steps Now that you know **how to round Excel numbers**
-      in C#, consider exploring these related topics: * **Load Excel workbook C#**
-      – Learn how to read cell styles, formulas, and embedded images. * **S'
+  - answer: Adjust `SignificantDigits` to the required count. The same algorithm scales
+      automatically.
     question: What if I need more than four digits?
   type: FAQPage
 tags:

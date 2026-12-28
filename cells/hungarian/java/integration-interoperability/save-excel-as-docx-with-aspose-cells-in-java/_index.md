@@ -35,10 +35,8 @@ schemas:
   - answer: No. Word does not support Excel formulas, so Aspose.Cells evaluates them
       and writes the resulting values.
     question: Can I preserve Excel formulas in the Word document?
-  - answer: 'Wrap the conversion logic in a loop that iterates over a directory of
-      `.xlsx` files. Remember to reuse the same JVM heap to improve performance. ##
-      Conclusion You now know how to **save Excel as DOCX** using Aspose.Cells in
-      Java, effectively **convert Excel workbook to Word document** with minimal c'
+  - answer: Wrap the conversion logic in a loop that iterates over a directory of
+      `.xlsx` files. Remember to reuse the same JVM heap to improve performance.
     question: What if I need to convert many files in a batch?
   type: FAQPage
 tags:

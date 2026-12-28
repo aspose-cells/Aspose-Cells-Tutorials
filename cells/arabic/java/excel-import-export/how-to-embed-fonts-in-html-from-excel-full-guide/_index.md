@@ -29,10 +29,9 @@ schemas:
   - answer: Yes. Use `htmlOptions.getCustomFontMap().put("FontName", new FontInfo(...))`
       to whitelist fonts and ignore the rest.
     question: Can I embed only specific fonts?
-  - answer: 'Aspose generates inline CSS for cell formatting. If you prefer external
+  - answer: Aspose generates inline CSS for cell formatting. If you prefer external
       stylesheets, set `htmlOptions.setExportCssSeparately(true)` and handle the generated
-      `.css` file yourself. ## Full Working Example Below is the complete, ready‑to‑run
-      Java class that demonstrates **how to embed fonts** when you '
+      `.css` file yourself.
     question: What about CSS styling?
   type: FAQPage
 tags:

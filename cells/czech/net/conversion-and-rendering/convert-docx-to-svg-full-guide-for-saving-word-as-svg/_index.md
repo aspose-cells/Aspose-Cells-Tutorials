@@ -38,10 +38,8 @@ schemas:
   - answer: Load the document with `new Document(path, new LoadOptions { Password
       = "myPwd" })` before configuring SVG options.
     question: What about password‑protected Word files?
-  - answer: 'Use `doc.GetPageInfo(pageNumber)` to extract a single page, then set
-      `svgOptions.PageSavingCallback` to write only that page. --- ## Conclusion We’ve
-      just demonstrated a clean, production‑ready way to **convert docx to svg** using
-      Aspose.Words. By loading the document, enabling **font embedding**, a'
+  - answer: Use `doc.GetPageInfo(pageNumber)` to extract a single page, then set `svgOptions.PageSavingCallback`
+      to write only that page.
     question: Is there a way to export only a specific page?
   type: FAQPage
 tags:

@@ -30,10 +30,8 @@ schemas:
   - answer: Absolutely. Replace `{1,2,3}` with a named range like `MyNumbers`. The
       formula becomes `=WRAPCOLS(MyNumbers,3)`.
     question: Can I use WRAPCOLS with named ranges instead of literal arrays?
-  - answer: 'POI currently doesn’t evaluate array formulas out of the box, so you’d
-      need a custom evaluator or switch to Aspose for full support. --- ## Conclusion
-      We’ve covered **how to use WRAPCOLS** in Java, shown you how to **apply array
-      formula Excel** techniques, and demonstrated a practical **list to matr'
+  - answer: POI currently doesn’t evaluate array formulas out of the box, so you’d
+      need a custom evaluator or switch to Aspose for full support.
     question: What if I’m using Apache POI instead of Aspose?
   type: FAQPage
 tags:

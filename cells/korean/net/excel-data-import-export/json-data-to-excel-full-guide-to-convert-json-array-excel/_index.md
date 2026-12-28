@@ -51,10 +51,8 @@ schemas:
       string may exceed Excel’s 32,767‑character limit per cell. In that case, consider
       splitting the array across rows or columns.'
     question: What if the array is huge (thousands of items)?
-  - answer: 'Aspose.Cells implements `IDisposable` on `Workbook`. Wrap it in a `using`
-      block for clean resource handling, especially in long‑running services. ```csharp
-      using (Workbook wb = new Workbook()) { // work with wb... } ``` ## Tips for
-      Production‑Ready Code - **Validate JSON** before processing – malfor'
+  - answer: Aspose.Cells implements `IDisposable` on `Workbook`. Wrap it in a `using`
+      block for clean resource handling, especially in long‑running services.
     question: Do I need to dispose of any objects?
   type: FAQPage
 tags:

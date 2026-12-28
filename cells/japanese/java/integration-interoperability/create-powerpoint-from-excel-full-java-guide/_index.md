@@ -61,10 +61,8 @@ schemas:
   - answer: Load the workbook with `loadOptions.setPassword("yourPassword");` before
       creating the `Workbook` object.
     question: What about password‑protected workbooks?
-  - answer: 'Not directly via `ImageOrPrintOptions`. You’d need to post‑process the
+  - answer: Not directly via `ImageOrPrintOptions`. You’d need to post‑process the
       generated PPTX with Aspose.Slides for Java, adding notes to each slide programmatically.
-      ## Full Working Example – Paste and Run Below is the complete, ready‑to‑run
-      program. Copy it into a file named `ExcelToPowerPoint.java`, adj'
     question: Is there a way to add speaker notes automatically?
   type: FAQPage
 tags:

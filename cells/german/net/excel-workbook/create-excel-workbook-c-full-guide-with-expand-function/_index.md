@@ -48,10 +48,8 @@ schemas:
     question: Does this work with .NET Framework 4.8?
   - answer: Use `ws.Protect(ProtectionType.All, "yourPassword");` before saving.
     question: What if I need to protect the sheet?
-  - answer: 'Yes—`workbook.Save(stream, SaveFormat.Xlsx);` is handy for web APIs that
-      return the file as a download. --- ## TL;DR We built a **complete C# console
-      app** that: 1. **Creates an Excel workbook C#** using Aspose.Cells. 2. **Uses
-      the EXPAND function in Excel** to turn a 3‑row array into a 5 × 5 block.'
+  - answer: Yes—`workbook.Save(stream, SaveFormat.Xlsx);` is handy for web APIs that
+      return the file as a download.
     question: Can I write the workbook directly to a `MemoryStream`?
   type: FAQPage
 tags:
