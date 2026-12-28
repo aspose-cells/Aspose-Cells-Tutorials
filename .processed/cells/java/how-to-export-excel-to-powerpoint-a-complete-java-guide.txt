@@ -1,0 +1,7 @@
+Title: How to export Excel to PowerPoint – a complete Java guide
+Slug: how-to-export-excel-to-powerpoint-a-complete-java-guide
+Category: excel-import-export
+ProcessedDate: 2026-12-28T23:32:18.925787
+SourceRepo: AI Search API
+Keywords: how to export excel, convert excel to pptx, set print area, create powerpoint from excel, convert xlsx to pptx
+PRNumber: 229
