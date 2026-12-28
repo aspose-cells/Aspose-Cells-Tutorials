@@ -188,20 +188,20 @@ Aspose.CellsをJavaアプリケーションに統合することで、Excelブ�
 
 ## FAQセクション
 
-1. **テキストの方向を左から右に戻すことはできますか?**  
-   はい、設定します `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` セルのスタイルによって異なります。
-   
-2. **ワークブックの操作中に例外を処理するにはどうすればよいですか?**  
-   コードスニペットをtry-catchブロックで囲んでキャッチして処理する `CellsException`。
-   
-3. **Aspose.Cells はすべての Excel 形式と互換性がありますか?**  
-   はい、XLS、XLSX、その他の形式をサポートしています。
-   
-4. **大規模なデータ セットに Aspose.Cells を使用できますか?**  
-   そうです。最適化されたアルゴリズムを通じて膨大なデータを効率的に処理できるように設計されています。
+**テキストの方向を左から右に戻すことはできますか?**  
+はい、設定します `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` セルのスタイルによって異なります。
 
-5. **Aspose.Cells の使用例をもっと知りたい場合は、どこに行けばよいですか?**  
-   訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/java/) さまざまなコードサンプルを調べてみましょう。
+**ワークブックの操作中に例外を処理するにはどうすればよいですか?**  
+コードスニペットをtry-catchブロックで囲んでキャッチして処理する `CellsException`。
+
+**Aspose.Cells はすべての Excel 形式と互換性がありますか?**  
+はい、XLS、XLSX、その他の形式をサポートしています。
+
+**大規模なデータ セットに Aspose.Cells を使用できますか?**  
+そうです。最適化されたアルゴリズムを通じて膨大なデータを効率的に処理できるように設計されています。
+
+**Aspose.Cells の使用例をもっと知りたい場合は、どこに行けばよいですか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/java/) さまざまなコードサンプルを調べてみましょう。
 
 ## リソース
 

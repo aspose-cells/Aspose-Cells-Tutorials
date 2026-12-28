@@ -171,20 +171,20 @@ Aspose.Cellsの機能をさらに詳しく知るには、 [Aspose ドキュメ�
 
 ## FAQセクション
 
-1. **Aspose.Cells for Java とは何ですか?**
-   - Aspose.Cells for Java は、開発者が Microsoft Office を必要とせずに Excel ファイルを作成、変更、変換できるようにするライブラリです。
+**Aspose.Cells for Java とは何ですか?**  
+Aspose.Cells for Java は、開発者が Microsoft Office を必要とせずに Excel ファイルを作成、変更、変換できるようにするライブラリです。
 
-2. **Maven または Gradle を使用して Aspose.Cells をインストールするにはどうすればよいですか?**
-   - 上記の「設定」セクションに示されているように依存関係を追加します。
+**Maven または Gradle を使用して Aspose.Cells をインストールするにはどうすればよいですか?**  
+上記の「設定」セクションに示されているように依存関係を追加します。
 
-3. **小計ラベルをカスタマイズできますか?**
-   - はい、小計を適用する前にグローバリゼーション設定を設定することで可能です。
+**小計ラベルをカスタマイズできますか?**  
+はい、小計を適用する前にグローバリゼーション設定を設定することで可能です。
 
-4. **Aspose.Cells の無料試用版はどこからダウンロードできますか?**
-   - 訪問 [Aspose リリース](https://releases。aspose.com/cells/java/).
+**Aspose.Cells の無料試用版はどこからダウンロードできますか?**  
+訪問 [Aspose リリース](https://releases。aspose.com/cells/java/).
 
-5. **アプリケーションで大きな Excel ファイルを処理する必要がある場合はどうすればよいですか?**
-   - Java メモリ管理を最適化し、Aspose.Cells が提供する効率的なデータ処理方法を使用します。
+**アプリケーションで大きな Excel ファイルを処理する必要がある場合はどうすればよいですか?**  
+Java メモリ管理を最適化し、Aspose.Cells が提供する効率的なデータ処理方法を使用します。
 
 ## リソース
 

@@ -146,16 +146,20 @@ book.Save(dataDir + "output.xls");
 
 ## FAQセクション
 
-1. **Aspose.Cells for .NET をインストールするにはどうすればよいですか?**
-   - .NET CLIコマンドを使用する `dotnet add package Aspose.Cells` またはパッケージマネージャコンソールで `Install-Package Aspose。Cells`.
-2. **複数のワークシートからペインを一度に削除できますか?**
-   - はい、各ワークシートをループして `Workbook.Worksheets` そして適用する `RemoveSplit()` それぞれに。
-3. **Excel ファイルがパスワードで保護されている場合はどうなりますか?**
-   - ワークブックを読み込むときにパスワードを入力する必要があります。 `new Workbook("path", new LoadOptions { Password = "yourpassword" });`。
-4. **Aspose.Cells を使用して大規模なデータセットを効率的に処理するにはどうすればよいですか?**
-   - メモリ使用量を管理し、データをバッチ処理し、ファイル操作を最小限に抑えることでコードを最適化します。
-5. **複数のファイルにわたってペインの削除を自動化する方法はありますか?**
-   - はい、C#アプリケーションにExcelファイルのディレクトリを反復処理するループを実装し、 `RemoveSplit()` それぞれの方法。
+**Aspose.Cells for .NET をインストールするにはどうすればよいですか?**  
+.NET CLIコマンドを使用する `dotnet add package Aspose.Cells` またはパッケージマネージャコンソールで `Install-Package Aspose。Cells`.
+
+**複数のワークシートからペインを一度に削除できますか?**  
+はい、各ワークシートをループして `Workbook.Worksheets` そして適用する `RemoveSplit()` それぞれに。
+
+**Excel ファイルがパスワードで保護されている場合はどうなりますか?**  
+ワークブックを読み込むときにパスワードを入力する必要があります。 `new Workbook("path", new LoadOptions { Password = "yourpassword" });`。
+
+**Aspose.Cells を使用して大規模なデータセットを効率的に処理するにはどうすればよいですか?**  
+メモリ使用量を管理し、データをバッチ処理し、ファイル操作を最小限に抑えることでコードを最適化します。
+
+**複数のファイルにわたってペインの削除を自動化する方法はありますか?**  
+はい、C#アプリケーションにExcelファイルのディレクトリを反復処理するループを実装し、 `RemoveSplit()` それぞれの方法。
 
 ## リソース
 - [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/)

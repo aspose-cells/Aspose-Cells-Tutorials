@@ -127,20 +127,20 @@ wbk.Save(outputDir + "/outputUnMergingtheMergedCells.xlsx");
 
 ## FAQセクション
 
-1. **Aspose.Cells はどのバージョンの .NET をサポートしていますか?**
-   - Aspose.Cellsは、さまざまなバージョンの.NET Frameworkおよび.NET Coreをサポートしています。 [ドキュメント](https://reference.aspose.com/cells/net/) 詳細については。
+**Aspose.Cells はどのバージョンの .NET をサポートしていますか?**  
+Aspose.Cellsは、さまざまなバージョンの.NET Frameworkおよび.NET Coreをサポートしています。 [ドキュメント](https://reference.aspose.com/cells/net/) 詳細については。
 
-2. **Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?**
-   - 一時ライセンスを申請するには、 [購入ページ](https://purchase。aspose.com/temporary-license/).
+**Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?**  
+一時ライセンスを申請するには、 [購入ページ](https://purchase。aspose.com/temporary-license/).
 
-3. **パフォーマンスの問題なく、大きな Excel ファイル内のセルの結合を解除できますか?**
-   - はい、メモリ使用量を最適化し、ワークブックの必要な部分のみを処理します。
+**パフォーマンスの問題なく、大きな Excel ファイル内のセルの結合を解除できますか?**  
+はい、メモリ使用量を最適化し、ワークブックの必要な部分のみを処理します。
 
-4. **Aspose.Cells はクラウドベースのアプリケーションと互換性がありますか?**
-   - はい、クラウド サービスを含むさまざまな環境に統合できます。
+**Aspose.Cells はクラウドベースのアプリケーションと互換性がありますか?**  
+はい、クラウド サービスを含むさまざまな環境に統合できます。
 
-5. **Aspose.Cells のより高度な機能はどこで見つかりますか?**
-   - さらに詳しく [Asposeのドキュメント](https://reference.aspose.com/cells/net/) その機能を包括的に理解するため。
+**Aspose.Cells のより高度な機能はどこで見つかりますか?**  
+さらに詳しく [Asposeのドキュメント](https://reference.aspose.com/cells/net/) その機能を包括的に理解するため。
 
 ## リソース
 - **ドキュメント**： [Aspose.Cells .NET リファレンス](https://reference.aspose.com/cells/net/)

@@ -137,16 +137,21 @@ workbook.save(dataDir + "DBlankColumns_out.xlsx");
 **行動喚起:** 今すぐこのソリューションをデータセットに実装して、違いを確認してください。
 
 ## FAQセクション
-1. **メモリ不足に陥ることなく大きな Excel ファイルを処理するにはどうすればよいでしょうか?** 
-   - バッチ処理を使用して Java のメモリ設定を最適化し、リソースを効率的に管理します。
-2. **Aspose.Cells を使用して空白行も削除できますか?**
-   - はい、 `deleteBlankRows()` 同様の方法 `deleteBlankColumns()` 行管理用。
-3. **実装中にエラーが発生した場合はどうすればよいですか?**
-   - 依存関係、ファイルパスを確認し、正しいライブラリバージョンが使用されていることを確認してください。 [Aspose ドキュメント](https://reference.aspose.com/cells/java/) ガイダンスのため。
-4. **Aspose.Cells はすべての Excel 形式と互換性がありますか?**
-   - はい、XLSX、XLS、CSV などさまざまな形式をサポートしています。
-5. **助けが必要な場合、どこでサポートを受けられますか?**
-   - 訪問 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティのサポートが必要な場合は、Aspose サポートに直接お問い合わせください。
+
+**メモリ不足に陥ることなく大きな Excel ファイルを処理するにはどうすればよいでしょうか?**  
+バッチ処理を使用して Java のメモリ設定を最適化し、リソースを効率的に管理します。
+
+**Aspose.Cells を使用して空白行も削除できますか?**  
+はい、 `deleteBlankRows()` 同様の方法 `deleteBlankColumns()` 行管理用。
+
+**実装中にエラーが発生した場合はどうすればよいですか?**  
+依存関係、ファイルパスを確認し、正しいライブラリバージョンが使用されていることを確認してください。 [Aspose ドキュメント](https://reference.aspose.com/cells/java/) ガイダンスのため。
+
+**Aspose.Cells はすべての Excel 形式と互換性がありますか?**  
+はい、XLSX、XLS、CSV などさまざまな形式をサポートしています。
+
+**助けが必要な場合、どこでサポートを受けられますか?**  
+訪問 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティのサポートが必要な場合は、Aspose サポートに直接お問い合わせください。
 
 ## リソース
 - **ドキュメント:** 詳細なガイドをご覧ください [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/java/)

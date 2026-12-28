@@ -145,16 +145,21 @@ destination.Cells.CopyRows(source.Cells, 0, 0, source.Cells.MaxDisplayRange.RowC
 次のステップに進む準備はできましたか？公式の [ドキュメント](https://reference.aspose.com/cells/net/) さまざまな機能を試してみてください。
 
 ## FAQセクション
-1. **Aspose.Cells for .NET とは何ですか?**
-   - これは、.NET アプリケーションで Excel ファイルを操作するための包括的な機能を提供するライブラリです。
-2. **PasteOptions を使用して数式をコピーできますか?**
-   - はい、調整してください `PasteType` で `PasteOptions` 必要に応じて数式を追加します。
-3. **大きな Excel ファイルを効率的に処理するにはどうすればよいですか?**
-   - ストリーミングとオブジェクト破棄のテクニックを使用して、メモリ管理を改善します。
-4. **Aspose.Cells の使用例をもっと知りたい場合は、どこに行けばよいですか?**
-   - 彼らの [GitHubリポジトリ](https://github.com/aspose-cells/Aspose.Cells-for-.NET) 包括的な例については、こちらをご覧ください。
-5. **問題が発生した場合、どのようなサポート オプションが利用できますか?**
-   - 訪問 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティとサポート チームから支援を受けることができます。
+
+**Aspose.Cells for .NET とは何ですか?**  
+これは、.NET アプリケーションで Excel ファイルを操作するための包括的な機能を提供するライブラリです。
+
+**PasteOptions を使用して数式をコピーできますか?**  
+はい、調整してください `PasteType` で `PasteOptions` 必要に応じて数式を追加します。
+
+**大きな Excel ファイルを効率的に処理するにはどうすればよいですか?**  
+ストリーミングとオブジェクト破棄のテクニックを使用して、メモリ管理を改善します。
+
+**Aspose.Cells の使用例をもっと知りたい場合は、どこに行けばよいですか?**  
+彼らの [GitHubリポジトリ](https://github.com/aspose-cells/Aspose.Cells-for-.NET) 包括的な例については、こちらをご覧ください。
+
+**問題が発生した場合、どのようなサポート オプションが利用できますか?**  
+訪問 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティとサポート チームから支援を受けることができます。
 
 ## リソース
 - **ドキュメント**詳細なガイドをご覧ください [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/)

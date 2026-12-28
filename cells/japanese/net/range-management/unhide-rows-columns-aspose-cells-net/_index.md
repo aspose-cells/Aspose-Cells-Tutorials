@@ -98,16 +98,22 @@ workbook.Save(dir + "output.xls");
 Aspose.Cells for .NET を使って行と列を表示する方法を習得し、Excel ファイルの操作性を向上させました。この知識があれば、スプレッドシート内の非表示データを効率的に管理し、様々なアプリケーション間のワークフローを効率化できます。
 さらに詳しく知りたいですか？Aspose.Cellsのその他の機能については、 [公式文書](https://reference。aspose.com/cells/net/).
 ## FAQセクション
-**Q: 複数の行または列を一度に非表示にすることはできますか?**
+
+**Q: 複数の行または列を一度に非表示にすることはできますか?**  
 A: はい、インデックスをループして呼び出すことができます。 `UnhideRow` または `UnhideColumn` それぞれについて。
-**Q: 有料ライセンスなしで Aspose.Cells を使用することは可能ですか?**
+
+**Q: 有料ライセンスなしで Aspose.Cells を使用することは可能ですか?**  
 A: 無料トライアルは、いくつかの制限付きでテスト目的で利用できます。
-**Q: Aspose.Cells はどのようなファイル形式をサポートしていますか?**
+
+**Q: Aspose.Cells はどのようなファイル形式をサポートしていますか?**  
 A: XLS、XLSX、CSV など、さまざまな形式をサポートしています。
-**Q: 大きな Excel ファイルを効率的に処理するにはどうすればよいですか?**
+
+**Q: 大きな Excel ファイルを効率的に処理するにはどうすればよいですか?**  
 A: タスクをより小さな操作に分割し、ストリームとオブジェクトを適切に管理してリソースの使用を最適化することを検討してください。
-**Q: Aspose.Cells 機能のより高度な例はどこで見つかりますか?**
+
+**Q: Aspose.Cells 機能のより高度な例はどこで見つかりますか?**  
 A: 探索する [Aspose.Cells GitHubリポジトリ](https://github.com/aspose-cells) 包括的なコード サンプルについては、こちらをご覧ください。
+
 ## リソース
 - **ドキュメント**： [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/)
 - **ダウンロード**： [Aspose.Cells を入手する](https://releases.aspose.com/cells/net/)

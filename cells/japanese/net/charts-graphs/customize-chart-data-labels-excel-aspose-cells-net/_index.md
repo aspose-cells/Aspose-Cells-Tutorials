@@ -126,16 +126,20 @@ Aspose.Cells for .NET を使って、Excel グラフのデータラベルの図�
 
 ## FAQセクション（H2）
 
-1. **Aspose.Cells for .NET とは何ですか?**
-   - Microsoft Office を必要とせずに Excel ファイルを操作するためのライブラリ。
-2. **Aspose.Cells を他のプログラミング言語で使用できますか?**
-   - はい、Java、C++、Python などをサポートしています。
-3. **大きな Excel ファイルを効率的に処理するにはどうすればよいですか?**
-   - 最適化された方法を活用して効率的なメモリ管理を実現します。
-4. **データ ラベル以外のグラフのカスタマイズはサポートされていますか?**
-   - もちろんです！Aspose.Cells で利用できるさまざまなグラフ書式設定オプションを調べてみましょう。
-5. **Aspose.Cells の使用例をもっと知りたい場合は、どこに行けばよいですか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) GitHub リポジトリでサンプル プロジェクトを調べてみましょう。
+**Aspose.Cells for .NET とは何ですか?**  
+Microsoft Office を必要とせずに Excel ファイルを操作するためのライブラリ。
+
+**Aspose.Cells を他のプログラミング言語で使用できますか?**  
+はい、Java、C++、Python などをサポートしています。
+
+**大きな Excel ファイルを効率的に処理するにはどうすればよいですか?**  
+最適化された方法を活用して効率的なメモリ管理を実現します。
+
+**データ ラベル以外のグラフのカスタマイズはサポートされていますか?**  
+もちろんです！Aspose.Cells で利用できるさまざまなグラフ書式設定オプションを調べてみましょう。
+
+**Aspose.Cells の使用例をもっと知りたい場合は、どこに行けばよいですか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) GitHub リポジトリでサンプル プロジェクトを調べてみましょう。
 
 ## リソース
 - **ドキュメント**詳細はこちら [Aspose.Cells .NET リファレンス](https://reference。aspose.com/cells/net/).

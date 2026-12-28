@@ -138,16 +138,22 @@ wb.Save("SpecifyCompatibility_out.xlsx", SaveFormat.Xlsx);
 - グラフの作成や高度な書式設定などの追加機能について説明します。
 Excel ファイル管理をマスターする準備はできましたか? 今すぐ Aspose.Cells for .NET をお試しください。
 ## FAQセクション
-**Q: ライセンスなしで Aspose.Cells for .NET を使用できますか?**
+
+**Q: ライセンスなしで Aspose.Cells for .NET を使用できますか?**  
 A: はい、ただし制限があります。一時ライセンスまたはフルライセンスを取得すると、制限が解除され、すべての機能が利用できるようになります。
-**Q: 異なる Excel バージョン間の互換性の問題をどのように処理すればよいですか?**
+
+**Q: 異なる Excel バージョン間の互換性の問題をどのように処理すればよいですか?**  
 A: `IsExcel2003Compatible` さまざまな Excel バージョン間でのデータ処理を管理するためのプロパティ。
-**Q: Aspose.Cells でグラフを作成するサポートはありますか?**
+
+**Q: Aspose.Cells でグラフを作成するサポートはありますか?**  
 A: はい、幅広い種類のグラフとカスタマイズ オプションをサポートしています。
-**Q: 長いテキスト文字列でエラーが発生した場合はどうなりますか?**
+
+**Q: 長いテキスト文字列でエラーが発生した場合はどうなりますか?**  
 A: 確認してください `IsExcel2003Compatible` 設定。テキストが切り捨てられるかどうかを決定します。
-**Q: Aspose.Cells を使用して Excel ファイル内のセルをフォーマットできますか?**
+
+**Q: Aspose.Cells を使用して Excel ファイル内のセルをフォーマットできますか?**  
 A: はい、フォント サイズや色などのスタイルを調整したり、テキストの折り返しを適用して読みやすさを向上させることができます。
+
 ## リソース
 - [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells for .NET をダウンロード](https://releases.aspose.com/cells/net/)

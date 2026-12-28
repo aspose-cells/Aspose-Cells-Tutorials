@@ -119,16 +119,21 @@ Aspose.Cells を使用する際の最適なパフォーマンス:
 このチュートリアルでは、Aspose.Cells for Java を使用してExcelからPDFへの変換中に発生するエラー処理について詳しく説明しました。これにより、ソースデータに軽微な問題が発生した場合でも、アプリケーションがファイルをスムーズに処理できるようになります。次のステップでは、PDFでの書式設定やグラフ処理など、Aspose.Cellsが提供するより高度な機能について学んでみましょう。
 
 ## FAQセクション
-1. **Aspose.Cells でライセンスの問題が発生した場合はどうなりますか?**
-   - ライセンスが正しく適用されていることを確認してください。 [Asposeの購入ページ](https://purchase.aspose.com/buy) ライセンスの取得の詳細については、こちらをご覧ください。
-2. **大きな Excel ファイルを変換するときにメモリ使用量を最適化するにはどうすればよいですか?**
-   - 変換前にワークブックを小さな部分に分割するか、データを最適化します。
-3. **特定のシートのみを PDF に変換できますか?**
-   - はい、変換するシートを次のように設定します。 `PdfSaveOptions`。
-4. **Aspose.Cells for Java と互換性のある Java のバージョンは何ですか?**
-   - Aspose.Cellsは、ほとんどの最新のJavaバージョンをサポートしています。 [Aspose ドキュメント](https://reference.aspose.com/cells/java/) 詳細については。
-5. **さらに詳しい例やサポートはどこで見つかりますか?**
-   - 訪問 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) または公式の [ドキュメント](https://reference。aspose.com/cells/java/).
+
+**Aspose.Cells でライセンスの問題が発生した場合はどうなりますか?**  
+ライセンスが正しく適用されていることを確認してください。 [Asposeの購入ページ](https://purchase.aspose.com/buy) ライセンスの取得の詳細については、こちらをご覧ください。
+
+**大きな Excel ファイルを変換するときにメモリ使用量を最適化するにはどうすればよいですか?**  
+変換前にワークブックを小さな部分に分割するか、データを最適化します。
+
+**特定のシートのみを PDF に変換できますか?**  
+はい、変換するシートを次のように設定します。 `PdfSaveOptions`。
+
+**Aspose.Cells for Java と互換性のある Java のバージョンは何ですか?**  
+Aspose.Cellsは、ほとんどの最新のJavaバージョンをサポートしています。 [Aspose ドキュメント](https://reference.aspose.com/cells/java/) 詳細については。
+
+**さらに詳しい例やサポートはどこで見つかりますか?**  
+訪問 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) または公式の [ドキュメント](https://reference。aspose.com/cells/java/).
 
 ## リソース
 - **ドキュメント**： [Aspose.Cells Java リファレンス](https://reference.aspose.com/cells/java/)

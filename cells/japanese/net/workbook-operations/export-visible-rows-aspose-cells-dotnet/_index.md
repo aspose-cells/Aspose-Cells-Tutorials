@@ -125,16 +125,20 @@ Aspose.Cells for .NET を使用して Excel ブックを読み込み、表示さ
 
 ## FAQセクション
 
-1. **Aspose.Cells for .NET とは何ですか?** 
-   .NET アプリケーションでプログラムによって Excel ファイルを作成、変更、変換するための強力なライブラリです。
-2. **Aspose.Cells を試用することはできますか?**
-   はい、無料トライアルをダウンロードしてAspose.Cellsの機能をお試しください [ここ](https://releases。aspose.com/cells/net/).
-3. **Aspose.Cells を使用して大規模な Excel ファイルを効率的に処理するにはどうすればよいですか?**
-   データのエクスポートには特定の範囲を使用し、オブジェクトを適切に破棄してメモリを管理します。
-4. **Excel シートから表示されている行のみをエクスポートすることは可能ですか?**
-   もちろん、 `ExportTableOptions` 設定できます `PlotVisibleRows` 真実に。
-5. **Aspose.Cells for .NET で問題が発生した場合、どこでサポートを受けることができますか?**
-   訪問 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティと公式サポートのため。
+**Aspose.Cells for .NET とは何ですか?**  
+.NET アプリケーションでプログラムによって Excel ファイルを作成、変更、変換するための強力なライブラリです。
+
+**Aspose.Cells を試用することはできますか?**  
+はい、無料トライアルをダウンロードしてAspose.Cellsの機能をお試しください [ここ](https://releases。aspose.com/cells/net/).
+
+**Aspose.Cells を使用して大規模な Excel ファイルを効率的に処理するにはどうすればよいですか?**  
+データのエクスポートには特定の範囲を使用し、オブジェクトを適切に破棄してメモリを管理します。
+
+**Excel シートから表示されている行のみをエクスポートすることは可能ですか?**  
+もちろん、 `ExportTableOptions` 設定できます `PlotVisibleRows` 真実に。
+
+**Aspose.Cells for .NET で問題が発生した場合、どこでサポートを受けることができますか?**  
+訪問 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティと公式サポートのため。
 
 ## リソース
 

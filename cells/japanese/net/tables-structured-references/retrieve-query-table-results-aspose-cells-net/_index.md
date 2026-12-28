@@ -136,16 +136,20 @@ Aspose.Cells for .NET を使用してクエリテーブルの結果を取得す�
 
 ## FAQセクション
 
-1. **Aspose.Cells for .NET を Linux で使用できますか?**
-   - はい、.NET Core と互換性があるため、Linux でも使用できます。
-2. **Aspose.Cells を実行するためのシステム要件は何ですか?**
-   - .NET Framework または .NET Core と Visual Studio (または任意の C# IDE) の互換性のあるバージョン。
-3. **大きな Excel ファイルを効率的に処理するにはどうすればよいですか?**
-   - 読み取り/書き込み操作を最適化し、メモリ管理手法を考慮します。
-4. **Aspose.Cells ユーザー向けのコミュニティまたはサポート フォーラムはありますか?**
-   - はい、訪問します [Asposeのフォーラム](https://forum.aspose.com/c/cells/9) サポートとディスカッションのため。
-5. **データ取得プロセスをさらにカスタマイズできますか?**
-   - もちろんです！Aspose.Cells の高度な機能を活用して、ニーズに合わせてソリューションをカスタマイズしてください。
+**Aspose.Cells for .NET を Linux で使用できますか?**  
+はい、.NET Core と互換性があるため、Linux でも使用できます。
+
+**Aspose.Cells を実行するためのシステム要件は何ですか?**  
+.NET Framework または .NET Core と Visual Studio (または任意の C# IDE) の互換性のあるバージョン。
+
+**大きな Excel ファイルを効率的に処理するにはどうすればよいですか?**  
+読み取り/書き込み操作を最適化し、メモリ管理手法を考慮します。
+
+**Aspose.Cells ユーザー向けのコミュニティまたはサポート フォーラムはありますか?**  
+はい、訪問します [Asposeのフォーラム](https://forum.aspose.com/c/cells/9) サポートとディスカッションのため。
+
+**データ取得プロセスをさらにカスタマイズできますか?**  
+もちろんです！Aspose.Cells の高度な機能を活用して、ニーズに合わせてソリューションをカスタマイズしてください。
 
 ## リソース
 - **ドキュメント**包括的なガイド [Aspose ドキュメント](https://reference.aspose.com/cells/net/)

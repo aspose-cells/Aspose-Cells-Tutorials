@@ -116,16 +116,21 @@ Aspose.Cells for .NET を使用して、Excel グラフのデータラベルの�
 さらに詳しく [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/) 他の機能もぜひお試しください。このソリューションをぜひあなたのプロジェクトに導入してみてください。
 
 ## FAQセクション
-1. **Aspose.Cells for .NET を使用する利点は何ですか?**
-   - Microsoft Office をインストールしなくても、シームレスな Excel ファイル操作が可能になります。
-2. **Aspose.Cells の新しいバージョンに更新するにはどうすればよいですか?**
-   - NuGet を使用するか、公式サイトからダウンロードしてください。
-3. **Aspose.Cells を商用プロジェクトで使用できますか?**
-   - はい、適切なライセンスがあれば可能です。 [Aspose 購入](https://purchase.aspose.com/buy) 詳細については。
-4. **設定後もテキストの折り返しが表示されている場合はどうすればよいですか？ `IsTextWrapped` 偽ですか？**
-   - チャートシリーズが正しく更新され、保存されていることを確認してください。また、コードロジックも再確認してください。
-5. **Aspose.Cells 機能のその他の例はどこで見つかりますか?**
-   - 探検する [Asposeの公式ドキュメント](https://reference.aspose.com/cells/net/) さまざまなユースケースとコードサンプル。
+
+**Aspose.Cells for .NET を使用する利点は何ですか?**  
+Microsoft Office をインストールしなくても、シームレスな Excel ファイル操作が可能になります。
+
+**Aspose.Cells の新しいバージョンに更新するにはどうすればよいですか?**  
+NuGet を使用するか、公式サイトからダウンロードしてください。
+
+**Aspose.Cells を商用プロジェクトで使用できますか?**  
+はい、適切なライセンスがあれば可能です。 [Aspose 購入](https://purchase.aspose.com/buy) 詳細については。
+
+**設定後もテキストの折り返しが表示されている場合はどうすればよいですか？ `IsTextWrapped` 偽ですか？**  
+チャートシリーズが正しく更新され、保存されていることを確認してください。また、コードロジックも再確認してください。
+
+**Aspose.Cells 機能のその他の例はどこで見つかりますか?**  
+探検する [Asposeの公式ドキュメント](https://reference.aspose.com/cells/net/) さまざまなユースケースとコードサンプル。
 
 ## リソース
 - **ドキュメント:** [Aspose.Cells .NET ドキュメント](https://reference.aspose.com/cells/net/)

@@ -146,20 +146,20 @@ Console.WriteLine("Metadata Custom Property MyTest: " + w.CustomDocumentProperti
 
 ## FAQセクション
 
-1. **Excel ファイルのメタデータとは何ですか?**
-   - メタデータには、作成者の詳細、作成日、特定の目的のために追加されたカスタム プロパティなど、Excel ファイルに関する情報が含まれます。
+**Excel ファイルのメタデータとは何ですか?**  
+メタデータには、作成者の詳細、作成日、特定の目的のために追加されたカスタム プロパティなど、Excel ファイルに関する情報が含まれます。
 
-2. **Aspose.Cells に一時ライセンスを追加するにはどうすればよいですか?**
-   - 訪問 [一時ライセンスページ](https://purchase.aspose.com/temporary-license/) リクエストするには、そこに記載されている手順に従ってください。
+**Aspose.Cells に一時ライセンスを追加するにはどうすればよいですか?**  
+訪問 [一時ライセンスページ](https://purchase.aspose.com/temporary-license/) リクエストするには、そこに記載されている手順に従ってください。
 
-3. **Aspose.Cells を .NET Core プロジェクトで使用できますか?**
-   - はい、Aspose.Cells は .NET Framework アプリケーションと .NET Core アプリケーションの両方と互換性があります。
+**Aspose.Cells を .NET Core プロジェクトで使用できますか?**  
+はい、Aspose.Cells は .NET Framework アプリケーションと .NET Core アプリケーションの両方と互換性があります。
 
-4. **メタデータを設定するときによくある問題は何ですか?**
-   - ファイル パスが正しいこと、およびその場所にあるファイルの読み取り/書き込みに必要な権限があることを確認してください。
+**メタデータを設定するときによくある問題は何ですか?**  
+ファイル パスが正しいこと、およびその場所にあるファイルの読み取り/書き込みに必要な権限があることを確認してください。
 
-5. **カスタム ドキュメント プロパティを削除するにはどうすればよいですか?**
-   - 使用 `meta.CustomDocumentProperties.Remove("PropertyName")` 特定のプロパティを削除します。
+**カスタム ドキュメント プロパティを削除するにはどうすればよいですか?**  
+使用 `meta.CustomDocumentProperties.Remove("PropertyName")` 特定のプロパティを削除します。
 
 ## リソース
 

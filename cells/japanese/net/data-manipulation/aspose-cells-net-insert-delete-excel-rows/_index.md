@@ -143,16 +143,21 @@ Aspose.Cells for .NET を使用して Excel ブックに行を挿入および削
 さらに詳しく調べるには、Aspose.Cells が提供する他の機能を調べたり、データベースや Web アプリケーションなどの追加システムと統合することを検討してください。
 
 ## FAQセクション
-1. **必要な最小 .NET バージョンは何ですか?**
-   - Aspose.Cells は、.NET Core を含む .NET Framework 4.0 以降のバージョンをサポートしています。
-2. **大きな Excel ファイルを効率的に処理するにはどうすればよいですか?**
-   - Aspose.Cells が提供するストリーミング メソッドを利用して、メモリ使用量を効率的に管理します。
-3. **複数のワークシートを同時に操作できますか?**
-   - はい、繰り返します `Worksheets` 必要に応じて各シートにアクセスして変更するためのコレクション。
-4. **さまざまな Excel 形式がサポートされていますか?**
-   - Aspose.Cells は、XLSX、XLSM、CSV などさまざまな形式をサポートしています。
-5. **Aspose.Cells のより高度な使用例はどこで見つかりますか?**
-   - 訪問 [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/) 包括的なガイドと例については、こちらをご覧ください。
+
+**必要な最小 .NET バージョンは何ですか?**  
+Aspose.Cells は、.NET Core を含む .NET Framework 4.0 以降のバージョンをサポートしています。
+
+**大きな Excel ファイルを効率的に処理するにはどうすればよいですか?**  
+Aspose.Cells が提供するストリーミング メソッドを利用して、メモリ使用量を効率的に管理します。
+
+**複数のワークシートを同時に操作できますか?**  
+はい、繰り返します `Worksheets` 必要に応じて各シートにアクセスして変更するためのコレクション。
+
+**さまざまな Excel 形式がサポートされていますか?**  
+Aspose.Cells は、XLSX、XLSM、CSV などさまざまな形式をサポートしています。
+
+**Aspose.Cells のより高度な使用例はどこで見つかりますか?**  
+訪問 [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/) 包括的なガイドと例については、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント:** 詳細なガイドをご覧ください [Aspose.Cells ドキュメント](https://reference。aspose.com/cells/net/).

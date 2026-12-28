@@ -138,16 +138,20 @@ workbook.Save("output.xlsx");
 
 ## FAQセクション
 
-1. **Aspose.Cells for .NET とは何ですか?**
-   - これは強力なスプレッドシート操作 API であり、開発者は Microsoft Office をインストールしなくても Excel ファイルを作成、変更、変換、レンダリングできます。
-2. **Aspose.Cells を商用プロジェクトで使用できますか?**
-   - はい、適切なライセンスを取得すれば商用利用が可能です。
-3. **1 つの範囲に複数の条件を適用するにはどうすればよいですか?**
-   - 複数追加 `FormatCondition` 同じに反対する `FormatConditionCollection`。
-4. **追加できる条件付き書式の数に制限はありますか?**
-   - 制限は主にシステムのメモリとパフォーマンス能力によって制限されます。
-5. **Aspose.Cells 機能のその他の例はどこで見つかりますか?**
-   - チェックアウト [Aspose のドキュメント](https://reference.aspose.com/cells/net/) 包括的なガイドと例については、こちらをご覧ください。
+**Aspose.Cells for .NET とは何ですか?**  
+これは強力なスプレッドシート操作 API であり、開発者は Microsoft Office をインストールしなくても Excel ファイルを作成、変更、変換、レンダリングできます。
+
+**Aspose.Cells を商用プロジェクトで使用できますか?**  
+はい、適切なライセンスを取得すれば商用利用が可能です。
+
+**1 つの範囲に複数の条件を適用するにはどうすればよいですか?**  
+複数追加 `FormatCondition` 同じに反対する `FormatConditionCollection`。
+
+**追加できる条件付き書式の数に制限はありますか?**  
+制限は主にシステムのメモリとパフォーマンス能力によって制限されます。
+
+**Aspose.Cells 機能のその他の例はどこで見つかりますか?**  
+チェックアウト [Aspose のドキュメント](https://reference.aspose.com/cells/net/) 包括的なガイドと例については、こちらをご覧ください。
 
 ## リソース
 

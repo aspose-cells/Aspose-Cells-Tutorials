@@ -131,16 +131,21 @@ GlobalizationSettings.setInstance(globalizationSettings);
 次のプロジェクトでこれらのソリューションを実装して、レポート プロセスをどのように効率化できるかを確認してください。
 
 ## FAQセクション
-1. **合計の言語を変更するにはどうすればよいですか?**
-   - 伸ばす `GlobalizationSettings` そして次のようなメソッドをオーバーライドする `getTotalName`。
-2. **Aspose.Cells は何に使用されますか?**
-   - これは Java で Excel ファイルを管理するための強力なライブラリであり、スプレッドシートの読み取り、書き込み、カスタマイズなどの機能を提供します。
-3. **Aspose.Cells を他の JVM 言語で使用できますか?**
-   - はい、Kotlin または Scala を使用してプロジェクトに統合できます。
-4. **Apache POI ではなく Aspose.Cells を使用する利点は何ですか?**
-   - Aspose.Cells は、より優れたパフォーマンスや、複雑な Excel 操作のためのより広範な機能セットなどの高度な機能を提供します。
-5. **Aspose.Cells の問題をトラブルシューティングするにはどうすればよいですか?**
-   - ライセンス設定を確認し、正しいバージョンを使用していることを確認し、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) サポートのため。
+
+**合計の言語を変更するにはどうすればよいですか?**  
+伸ばす `GlobalizationSettings` そして次のようなメソッドをオーバーライドする `getTotalName`。
+
+**Aspose.Cells は何に使用されますか?**  
+これは Java で Excel ファイルを管理するための強力なライブラリであり、スプレッドシートの読み取り、書き込み、カスタマイズなどの機能を提供します。
+
+**Aspose.Cells を他の JVM 言語で使用できますか?**  
+はい、Kotlin または Scala を使用してプロジェクトに統合できます。
+
+**Apache POI ではなく Aspose.Cells を使用する利点は何ですか?**  
+Aspose.Cells は、より優れたパフォーマンスや、複雑な Excel 操作のためのより広範な機能セットなどの高度な機能を提供します。
+
+**Aspose.Cells の問題をトラブルシューティングするにはどうすればよいですか?**  
+ライセンス設定を確認し、正しいバージョンを使用していることを確認し、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) サポートのため。
 
 ## リソース
 - **ドキュメント**https://reference.aspose.com/cells/java/

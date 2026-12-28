@@ -123,16 +123,21 @@ Aspose.Cells for Java を使用して、Excel セルのスレッド化された�
 さらに詳しく知りたいですか？このソリューションを自分のプロジェクトに実装してみてください。
 
 ## FAQセクション
-1. **スレッド化されたコメントの複数のワークシートをどのように処理すればよいですか?**
-   - 各ワークシートをループして `workbook.getWorksheets().forEach()` 同じロジックを適用します。
-2. **Aspose.Cells は .xlsx 以外の Excel ファイルも管理できますか?**
-   - はい、様々なフォーマットをサポートしています。 `.xls`、 `.xlsm`、などなど。
-3. **コメントを読んでいるときにエラーが発生した場合はどうすればよいですか?**
-   - ファイル パスが正しいこと、およびファイルを読み取るために必要な権限があることを確認してください。
-4. **Aspose.Cells を使用してスレッド コメントを更新または削除するにはどうすればよいですか?**
-   - 使用 `worksheet.getComments().add()` 更新情報、および `worksheet.getComments().removeAt(index)` 削除の場合。
-5. **Java 以外のプログラミング言語もサポートされていますか?**
-   - はい、Aspose.Cells は C#、.NET、Python などで利用できます。
+
+**スレッド化されたコメントの複数のワークシートをどのように処理すればよいですか?**  
+各ワークシートをループして `workbook.getWorksheets().forEach()` 同じロジックを適用します。
+
+**Aspose.Cells は .xlsx 以外の Excel ファイルも管理できますか?**  
+はい、様々なフォーマットをサポートしています。 `.xls`、 `.xlsm`、などなど。
+
+**コメントを読んでいるときにエラーが発生した場合はどうすればよいですか?**  
+ファイル パスが正しいこと、およびファイルを読み取るために必要な権限があることを確認してください。
+
+**Aspose.Cells を使用してスレッド コメントを更新または削除するにはどうすればよいですか?**  
+使用 `worksheet.getComments().add()` 更新情報、および `worksheet.getComments().removeAt(index)` 削除の場合。
+
+**Java 以外のプログラミング言語もサポートされていますか?**  
+はい、Aspose.Cells は C#、.NET、Python などで利用できます。
 
 ## リソース
 - [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/java/)

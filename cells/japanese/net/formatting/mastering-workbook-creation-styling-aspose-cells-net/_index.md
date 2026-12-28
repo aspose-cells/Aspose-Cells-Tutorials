@@ -139,20 +139,20 @@ Aspose.Cells for .NET でワークブックの作成とスタイル設定をマ�
 
 ## FAQセクション
 
-**Q1: Aspose.Cells を .NET 以外の環境でも使用できますか?**
-- A1: はい、AsposeはJava、C++、Pythonなどのライブラリを提供しています。 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) 詳細についてはこちらをご覧ください。
+**Q1: Aspose.Cells を .NET 以外の環境でも使用できますか?**  
+はい、AsposeはJava、C++、Pythonなどのライブラリを提供しています。 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) 詳細についてはこちらをご覧ください。
 
-**Q2: 範囲のスタイル設定時によくある問題は何ですか?**
-- A2: スタイル属性が正しく設定され、適用可能であることを確認するには、 `StyleFlag`。
+**Q2: 範囲のスタイル設定時によくある問題は何ですか?**  
+スタイル属性が正しく設定され、適用可能であることを確認するには、 `StyleFlag`。
 
-**Q3: Aspose.Cells を使用して大規模な Excel ファイルを効率的に処理するにはどうすればよいですか?**
-- A3: メモリ使用量を管理するには、Aspose が提供するストリーミング API を使用します。
+**Q3: Aspose.Cells を使用して大規模な Excel ファイルを効率的に処理するにはどうすればよいですか?**  
+メモリ使用量を管理するには、Aspose が提供するストリーミング API を使用します。
 
-**Q4: 条件付き書式を適用する方法はありますか?**
-- A4: はい、Aspose.Cellsは複雑な条件付き書式をサポートしています。例についてはドキュメントをご覧ください。
+**Q4: 条件付き書式を適用する方法はありますか?**  
+はい、Aspose.Cellsは複雑な条件付き書式をサポートしています。例についてはドキュメントをご覧ください。
 
-**Q5: Aspose.Cells をクラウド サービスと統合できますか?**
-- A5: もちろんです！ [Aspose クラウド API](https://products.aspose.cloud/cells/family/) シームレスな統合を実現します。
+**Q5: Aspose.Cells をクラウド サービスと統合できますか?**  
+もちろんです！ [Aspose クラウド API](https://products.aspose.cloud/cells/family/) シームレスな統合を実現します。
 
 ## リソース
 

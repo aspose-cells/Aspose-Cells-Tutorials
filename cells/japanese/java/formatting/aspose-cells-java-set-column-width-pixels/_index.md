@@ -146,20 +146,20 @@ Aspose.Cells for Java を使って列ビューの幅をピクセル単位で設�
 
 ## FAQセクション
 
-1. **違いは何ですか？ `setColumnWidth` そして `setViewColumnWidthPixel` Aspose.Cells では?**
-   - `setColumnWidth` 文字に基づいて幅を調整し、 `setViewColumnWidthPixel` 特定のピクセル値に設定します。
+**違いは何ですか？ `setColumnWidth` そして `setViewColumnWidthPixel` Aspose.Cells では?**  
+`setColumnWidth` 文字に基づいて幅を調整し、 `setViewColumnWidthPixel` 特定のピクセル値に設定します。
 
-2. **複数の列の列幅を一度に設定できますか?**
-   - はい、必要な列を反復処理して適用します `setViewColumnWidthPixel` 個別に、または新しいバージョンで利用可能な場合は一括操作を使用します。
+**複数の列の列幅を一度に設定できますか?**  
+はい、必要な列を反復処理して適用します `setViewColumnWidthPixel` 個別に、または新しいバージョンで利用可能な場合は一括操作を使用します。
 
-3. **Aspose.Cells を使用してファイルを保存する際に例外を処理するにはどうすればよいですか?**
-   - IOExceptions を効果的に管理するには、保存操作を try-catch ブロック内にラップします。
+**Aspose.Cells を使用してファイルを保存する際に例外を処理するにはどうすればよいですか?**  
+IOExceptions を効果的に管理するには、保存操作を try-catch ブロック内にラップします。
 
-4. **ピクセルを使用して設定できる最大の列幅はどれくらいですか?**
-   - 明示的な制限はありませんが、読みやすさを維持し、非常に大きな幅によるパフォーマンスの問題を回避します。
+**ピクセルを使用して設定できる最大の列幅はどれくらいですか?**  
+明示的な制限はありませんが、読みやすさを維持し、非常に大きな幅によるパフォーマンスの問題を回避します。
 
-5. **Aspose.Cells for Java を Web アプリケーションで使用できますか?**
-   - はい、Aspose.Cells をサーバー側ロジックに統合して、Web アプリケーション コンテキスト内で Excel ファイルを処理します。
+**Aspose.Cells for Java を Web アプリケーションで使用できますか?**  
+はい、Aspose.Cells をサーバー側ロジックに統合して、Web アプリケーション コンテキスト内で Excel ファイルを処理します。
 
 ## リソース
 - [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/java/)

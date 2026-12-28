@@ -150,20 +150,20 @@ Excel アプリケーションを強化する準備はできましたか? 今す
 
 ## FAQセクション
 
-1. **Aspose.Cells for .NET とは何ですか?**
-   Aspose.Cells for .NET は、開発者が .NET 環境でプログラムによって Excel ファイルを作成、変更、管理できるようにするライブラリです。
+**Aspose.Cells for .NET とは何ですか?**  
+Aspose.Cells for .NET は、開発者が .NET 環境でプログラムによって Excel ファイルを作成、変更、管理できるようにするライブラリです。
 
-2. **Aspose.Cells を使用して、古いバージョンの Excel の Web 拡張機能にアクセスできますか?**
-   Web 拡張機能にアクセスするには、Aspose.Cells for .NET のバージョン 22.3 以降が必要です。
+**Aspose.Cells を使用して、古いバージョンの Excel の Web 拡張機能にアクセスできますか?**  
+Web 拡張機能にアクセスするには、Aspose.Cells for .NET のバージョン 22.3 以降が必要です。
 
-3. **Aspose.Cells の一時ライセンスを設定するにはどうすればよいですか?**
-   訪問 [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/) リクエストします。
+**Aspose.Cells の一時ライセンスを設定するにはどうすればよいですか?**  
+訪問 [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/) リクエストします。
 
-4. **タスク ウィンドウにアクセスするときによく発生する問題は何ですか?**
-   Excel ファイルに有効な Web 拡張機能が含まれており、コード内のパスが正しく構成されていることを確認します。
+**タスク ウィンドウにアクセスするときによく発生する問題は何ですか?**  
+Excel ファイルに有効な Web 拡張機能が含まれており、コード内のパスが正しく構成されていることを確認します。
 
-5. **Aspose.Cells for .NET に関する詳細なリソースはどこで入手できますか?**
-   訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
+**Aspose.Cells for .NET に関する詳細なリソースはどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント**詳細なガイドをご覧ください [Aspose ドキュメント](https://reference。aspose.com/cells/net/).

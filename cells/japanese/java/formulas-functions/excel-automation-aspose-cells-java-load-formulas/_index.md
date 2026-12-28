@@ -144,16 +144,21 @@ workbook.save(outDir + "/SSharedFormula_out.xlsx", SaveFormat.XLSX);
 これらのスキルを実践する準備はできましたか? このソリューションをプロジェクトに実装し、Excel 自動化のパワーを体験してください。
 
 ## FAQセクション
-1. **Aspose.Cells for Java とは何ですか?**
-   - Java アプリケーションで Excel ファイルをプログラム的に操作できるようにする強力なライブラリです。
-2. **Maven または Gradle を使用して Aspose.Cells をインストールするにはどうすればよいですか?**
-   - 依存関係の構成については、上記のセットアップ セクションを参照してください。
-3. **共有数式は任意の範囲サイズに適用できますか?**
-   - はい。ただし、システム リソースが広範囲に対応できる十分なものであることを確認してください。
-4. **Aspose.Cells はどのようなファイル形式をサポートしていますか?**
-   - XLSX、CSV など、幅広い Excel 形式をサポートします。
-5. **Aspose.Cells に関する詳細なドキュメントはどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/java/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
+
+**Aspose.Cells for Java とは何ですか?**  
+Java アプリケーションで Excel ファイルをプログラム的に操作できるようにする強力なライブラリです。
+
+**Maven または Gradle を使用して Aspose.Cells をインストールするにはどうすればよいですか?**  
+依存関係の構成については、上記のセットアップ セクションを参照してください。
+
+**共有数式は任意の範囲サイズに適用できますか?**  
+はい。ただし、システム リソースが広範囲に対応できる十分なものであることを確認してください。
+
+**Aspose.Cells はどのようなファイル形式をサポートしていますか?**  
+XLSX、CSV など、幅広い Excel 形式をサポートします。
+
+**Aspose.Cells に関する詳細なドキュメントはどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/java/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント:** [Aspose.Cells Java リファレンス](https://reference.aspose.com/cells/java/)

@@ -140,20 +140,20 @@ Aspose.Cells for .NET を使って、QueryTable データソースで Excel テ�
 
 ## FAQセクション
 
-1. **Excel ファイルを読み込むときにエラーを処理するにはどうすればよいですか?**
-   - ファイル パスが正しいこと、およびファイル形式が Aspose.Cells でサポートされていることを確認します。
+**Excel ファイルを読み込むときにエラーを処理するにはどうすればよいですか?**  
+ファイル パスが正しいこと、およびファイル形式が Aspose.Cells でサポートされていることを確認します。
 
-2. **Web クエリ以外のデータ ソースを使用してクエリ テーブルを変更できますか?**
-   - はい、それが認識されれば `TableDataSourceType。QueryTable`.
+**Web クエリ以外のデータ ソースを使用してクエリ テーブルを変更できますか?**  
+はい、それが認識されれば `TableDataSourceType。QueryTable`.
 
-3. **テーブルに QueryTable DataSource がない場合はどうなりますか?**
-   - Excel ファイルのソースを確認し、クエリベースのソースを使用するように変換します。
+**テーブルに QueryTable DataSource がない場合はどうなりますか?**  
+Excel ファイルのソースを確認し、クエリベースのソースを使用するように変換します。
 
-4. **Aspose.Cells の異なるバージョン間での互換性を確保するにはどうすればよいですか?**
-   - 常に参照してください [公式文書](https://reference.aspose.com/cells/net/) バージョン固有の機能については。
+**Aspose.Cells の異なるバージョン間での互換性を確保するにはどうすればよいですか?**  
+常に参照してください [公式文書](https://reference.aspose.com/cells/net/) バージョン固有の機能については。
 
-5. **Aspose.Cells for .NET を他のプログラミング言語で使用できますか?**
-   - このガイドは C# に重点を置いていますが、Aspose.Cells では Java、Python などのライブラリも提供しています。
+**Aspose.Cells for .NET を他のプログラミング言語で使用できますか?**  
+このガイドは C# に重点を置いていますが、Aspose.Cells では Java、Python などのライブラリも提供しています。
 
 ## リソース
 

@@ -198,20 +198,20 @@ Aspose.Cells for Java を活用して Excel ファイルを効率的に管理す
 
 ## FAQセクション
 
-1. **Aspose.Cells で大きな Excel ファイルを処理するにはどうすればよいでしょうか?**  
-   ストリーミング API を使用するか、データをチャンクで処理して、メモリを効率的に管理します。
+**Aspose.Cells で大きな Excel ファイルを処理するにはどうすればよいでしょうか?**  
+ストリーミング API を使用するか、データをチャンクで処理して、メモリを効率的に管理します。
 
-2. **複数のワークシートを一度にエクスポートできますか?**  
-   はい、繰り返します `WorksheetCollection` 設定を個別に適用します。
+**複数のワークシートを一度にエクスポートできますか?**  
+はい、繰り返します `WorksheetCollection` 設定を個別に適用します。
 
-3. **印刷領域が正しくエクスポートされない場合はどうすればいいですか?**  
-   保存する前に、範囲構文を再確認し、正しく設定されていることを確認してください。
+**印刷領域が正しくエクスポートされない場合はどうすればいいですか?**  
+保存する前に、範囲構文を再確認し、正しく設定されていることを確認してください。
 
-4. **Aspose.Cells はすべての Excel 形式と互換性がありますか?**  
-   はい、XLS、XLSX、CSV などさまざまな形式をサポートしています。
+**Aspose.Cells はすべての Excel 形式と互換性がありますか?**  
+はい、XLS、XLSX、CSV などさまざまな形式をサポートしています。
 
-5. **Aspose.Cells Java の追加の例はどこで見つかりますか?**  
-   訪問 [公式文書](https://reference.aspose.com/cells/java/) または、コードサンプルを [GitHubリポジトリ](https://github。com/aspose-cells/Aspose.Cells-for-Java).
+**Aspose.Cells Java の追加の例はどこで見つかりますか?**  
+訪問 [公式文書](https://reference.aspose.com/cells/java/) または、コードサンプルを [GitHubリポジトリ](https://github。com/aspose-cells/Aspose.Cells-for-Java).
 
 ## リソース
 

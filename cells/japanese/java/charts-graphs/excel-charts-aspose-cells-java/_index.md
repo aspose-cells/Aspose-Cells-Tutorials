@@ -217,20 +217,20 @@ Excel スキルを次のレベルに引き上げる準備はできましたか? 
 
 ## FAQセクション
 
-1. **Aspose.Cells for Java をインストールするにはどうすればよいですか?**
-   - 上記のように、Maven または Gradle の依存関係を使用します。
+**Aspose.Cells for Java をインストールするにはどうすればよいですか?**  
+上記のように、Maven または Gradle の依存関係を使用します。
 
-2. **ライセンスなしで Aspose.Cells を使用できますか?**
-   - はい、ただし制限があります。フルアクセスをご希望の場合は、一時ライセンスの取得をご検討ください。
+**ライセンスなしで Aspose.Cells を使用できますか?**  
+はい、ただし制限があります。フルアクセスをご希望の場合は、一時ライセンスの取得をご検討ください。
 
-3. **Aspose.Cells と互換性のある Java のバージョンは何ですか?**
-   - バージョン 8 以上が推奨されます。
+**Aspose.Cells と互換性のある Java のバージョンは何ですか?**  
+バージョン 8 以上が推奨されます。
 
-4. **Aspose.Cells を使用して Excel でグラフ データをフォーマットするにはどうすればよいですか?**
-   - 使用 `setValuesFormatCode` 特定の形式を適用する方法。
+**Aspose.Cells を使用して Excel でグラフ データをフォーマットするにはどうすればよいですか?**  
+使用 `setValuesFormatCode` 特定の形式を適用する方法。
 
-5. **Aspose.Cells for Java に関するその他のリソースはどこで入手できますか?**
-   - 訪問 [公式文書](https://reference.aspose.com/cells/java/) そして [サポートフォーラム](https://forum。aspose.com/c/cells/9).
+**Aspose.Cells for Java に関するその他のリソースはどこで入手できますか?**  
+訪問 [公式文書](https://reference.aspose.com/cells/java/) そして [サポートフォーラム](https://forum。aspose.com/c/cells/9).
 
 ## リソース
 

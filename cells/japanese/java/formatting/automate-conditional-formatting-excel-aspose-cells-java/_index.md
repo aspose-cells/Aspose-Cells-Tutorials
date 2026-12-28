@@ -157,16 +157,21 @@ Aspose.Cells for Java はさまざまなシナリオで使用できます。
 次のステップでは、さまざまな種類の条件を試し、Aspose.Cells ライブラリが提供するその他の機能を調べます。
 
 ## FAQセクション
-1. **Aspose.Cells for Java とは何ですか?** 
-   Java でプログラム的に Excel ファイルを管理するための強力なライブラリ。
-2. **複数の条件付き書式ルールを適用できますか?**
-   はい、必要な数だけルールを追加できます。 `ConditionalFormattingCollection`。
-3. **Aspose.Cells で大規模なデータセットを処理するにはどうすればよいですか?**
-   適用される条件の数を制限し、メモリ使用量を効果的に管理することで最適化します。
-4. **Aspose.Cells for Java を使用するには費用がかかりますか?**
-   無料トライアルは提供されていますが、長期使用にはライセンスを購入する必要があります。
-5. **Aspose.Cells for Java に関するその他のリソースはどこで入手できますか?**
-   訪問 [公式文書](https://reference.aspose.com/cells/java/) およびサポート フォーラム。
+
+**Aspose.Cells for Java とは何ですか?**  
+Java でプログラム的に Excel ファイルを管理するための強力なライブラリ。
+
+**複数の条件付き書式ルールを適用できますか?**  
+はい、必要な数だけルールを追加できます。 `ConditionalFormattingCollection`。
+
+**Aspose.Cells で大規模なデータセットを処理するにはどうすればよいですか?**  
+適用される条件の数を制限し、メモリ使用量を効果的に管理することで最適化します。
+
+**Aspose.Cells for Java を使用するには費用がかかりますか?**  
+無料トライアルは提供されていますが、長期使用にはライセンスを購入する必要があります。
+
+**Aspose.Cells for Java に関するその他のリソースはどこで入手できますか?**  
+訪問 [公式文書](https://reference.aspose.com/cells/java/) およびサポート フォーラム。
 
 ## リソース
 - ドキュメント: [Aspose.Cells Java リファレンス](https://reference.aspose.com/cells/java/)

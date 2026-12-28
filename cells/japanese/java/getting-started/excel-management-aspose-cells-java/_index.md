@@ -176,16 +176,21 @@ Aspose.Cells for Java は、さまざまな実際のシナリオで使用でき�
 今すぐソリューションを実装して、Aspose.Cells for Java が提供する機能について詳しく調べてみましょう。
 
 ## FAQセクション
-1. **Aspose.Cells for Java とは何ですか?**
-   - Java アプリケーションで Excel ファイルの読み取り、書き込み、操作を可能にするライブラリ。
-2. **Aspose.Cells を使い始めるにはどうすればよいですか?**
-   - ライブラリをダウンロードするには [Aspose ダウンロード](https://releases.aspose.com/cells/java/)を依存関係として追加し、このチュートリアルに従って初期設定を行います。
-3. **ライセンスなしで Aspose.Cells を使用できますか?**
-   - はい、ただし制限があります。すべての機能を利用するには、一時ライセンスまたは永久ライセンスを取得してください。
-4. **Aspose.Cells はどのようなファイル形式をサポートしていますか?**
-   - XLS、XLSX、CSV など、さまざまな Excel 形式をサポートしています。
-5. **Aspose.Cells Java のドキュメントはどこにありますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/java/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
+
+**Aspose.Cells for Java とは何ですか?**  
+Java アプリケーションで Excel ファイルの読み取り、書き込み、操作を可能にするライブラリ。
+
+**Aspose.Cells を使い始めるにはどうすればよいですか?**  
+ライブラリをダウンロードするには [Aspose ダウンロード](https://releases.aspose.com/cells/java/)を依存関係として追加し、このチュートリアルに従って初期設定を行います。
+
+**ライセンスなしで Aspose.Cells を使用できますか?**  
+はい、ただし制限があります。すべての機能を利用するには、一時ライセンスまたは永久ライセンスを取得してください。
+
+**Aspose.Cells はどのようなファイル形式をサポートしていますか?**  
+XLS、XLSX、CSV など、さまざまな Excel 形式をサポートしています。
+
+**Aspose.Cells Java のドキュメントはどこにありますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/java/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント:** [Aspose Cells Java リファレンス](https://reference.aspose.com/cells/java/)

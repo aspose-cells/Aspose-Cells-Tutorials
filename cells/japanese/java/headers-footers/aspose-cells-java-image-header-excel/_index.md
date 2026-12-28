@@ -138,16 +138,21 @@ Aspose.Cells for Javaを使ってExcelに画像ヘッダーを追加し、スプ
 さらに詳しい情報やサポートについては、 [Asposeのドキュメント](https://reference。aspose.com/cells/java/).
 
 ## FAQセクション
-1. **他の画像形式も使用できますか?**
-   - はい、JPEG、PNG、BMP などの形式がサポートされています。
-2. **すべてのページにヘッダーを適用するにはどうすればよいですか?**
-   - 取り除く `setHFDiffFirst(true)` グローバルに設定できます。
-3. **オンライン画像はどうですか?**
-   - 上記のように、使用する前に画像をダウンロードしてください。
-4. **大きなファイルを効率的に処理しますか?**
-   - はい、適切なメモリ管理を行えば可能です。
-5. **Aspose.Cells 機能のその他の例はありますか?**
-   - チェック [Asposeの公式サンプル](https://reference。aspose.com/cells/java/).
+
+**他の画像形式も使用できますか?**  
+はい、JPEG、PNG、BMP などの形式がサポートされています。
+
+**すべてのページにヘッダーを適用するにはどうすればよいですか?**  
+取り除く `setHFDiffFirst(true)` グローバルに設定できます。
+
+**オンライン画像はどうですか?**  
+上記のように、使用する前に画像をダウンロードしてください。
+
+**大きなファイルを効率的に処理しますか?**  
+はい、適切なメモリ管理を行えば可能です。
+
+**Aspose.Cells 機能のその他の例はありますか?**  
+チェック [Asposeの公式サンプル](https://reference。aspose.com/cells/java/).
 
 ## リソース
 - ドキュメント: [Aspose.Cells for Java ドキュメント](https://reference.aspose.com/cells/java/)

@@ -177,20 +177,20 @@ Aspose.Cells for Javaを使用して、セル範囲を画像としてエクス�
 
 ## FAQセクション
 
-1. **Aspose.Cells for Java をインストールするにはどうすればよいですか?**
-   - このガイドに示されているように、Maven または Gradle 経由で依存関係を追加します。
+**Aspose.Cells for Java をインストールするにはどうすればよいですか?**  
+このガイドに示されているように、Maven または Gradle 経由で依存関係を追加します。
 
-2. **JPEG以外の形式でエクスポートできますか?**
-   - はい、変更します `setImageType()` Aspose.Cells では PNG や BMP などの形式がサポートされています。
+**JPEG以外の形式でエクスポートできますか?**  
+はい、変更します `setImageType()` Aspose.Cells では PNG や BMP などの形式がサポートされています。
 
-3. **印刷領域が画像サイズと一致しない場合はどうなりますか?**
-   - 指定した範囲と余白が正しいことを確認し、希望する出力に応じて調整します。
+**印刷領域が画像サイズと一致しない場合はどうなりますか?**  
+指定した範囲と余白が正しいことを確認し、希望する出力に応じて調整します。
 
-4. **無料試用ライセンスを入手するにはどうすればよいですか?**
-   - 訪問 [Aspose 無料トライアル](https://releases.aspose.com/cells/java/) 無制限のアクセスを開始します。
+**無料試用ライセンスを入手するにはどうすればよいですか?**  
+訪問 [Aspose 無料トライアル](https://releases.aspose.com/cells/java/) 無制限のアクセスを開始します。
 
-5. **Aspose.Cells の機能に関する詳細なドキュメントはどこで入手できますか?**
-   - 包括的な [Aspose.Cells ドキュメント](https://reference。aspose.com/cells/java/).
+**Aspose.Cells の機能に関する詳細なドキュメントはどこで入手できますか?**  
+包括的な [Aspose.Cells ドキュメント](https://reference。aspose.com/cells/java/).
 
 ## リソース
 

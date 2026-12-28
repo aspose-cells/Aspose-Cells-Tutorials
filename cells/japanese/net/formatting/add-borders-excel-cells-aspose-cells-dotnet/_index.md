@@ -124,16 +124,22 @@ Aspose.Cells for .NET を使ってセルに罫線を追加するのは簡単で�
 - グラフや数式などの追加の Aspose.Cells 機能を調べます。
 **スプレッドシートを強化する準備はできましたか? 今すぐ Aspose.Cells を使用して境界線を追加してみましょう。**
 ## FAQセクション
-1. **Aspose.Cells for .NET とは何ですか?**
-   - Microsoft Office をインストールしなくても .NET アプリケーションで Excel ファイルを操作できるライブラリ。
-2. **カスタム境界線スタイルを追加するにはどうすればよいですか?**
-   - 使用 `LineStyle` そして `Color` 内のプロパティ `Style.Borders` 境界をカスタマイズするための配列。
-3. **Aspose.Cells は大きな Excel ファイルを効率的に処理できますか?**
-   - はい、大規模なデータセットでパフォーマンスを最適化するためのさまざまなオプションが用意されています。
-4. **Aspose.Cells に関する追加リソースはどこで見つかりますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
-5. **問題が発生した場合、サポートを受けることはできますか?**
-   - はい、助けを求めることができます [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
+
+**Aspose.Cells for .NET とは何ですか?**  
+Microsoft Office をインストールしなくても .NET アプリケーションで Excel ファイルを操作できるライブラリ。
+
+**カスタム境界線スタイルを追加するにはどうすればよいですか?**  
+使用 `LineStyle` そして `Color` 内のプロパティ `Style.Borders` 境界をカスタマイズするための配列。
+
+**Aspose.Cells は大きな Excel ファイルを効率的に処理できますか?**  
+はい、大規模なデータセットでパフォーマンスを最適化するためのさまざまなオプションが用意されています。
+
+**Aspose.Cells に関する追加リソースはどこで見つかりますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
+
+**問題が発生した場合、サポートを受けることはできますか?**  
+はい、助けを求めることができます [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
+
 ## リソース
 - **ドキュメント**詳細なガイドをご覧ください [Aspose ドキュメント](https://reference.aspose.com/cells/net/)
 - **ダウンロード**Aspose.Cellsを使い始める [ここ](https://releases.aspose.com/cells/net/)

@@ -167,16 +167,21 @@ public class WorkbookDataImport {
 さまざまなデータ構造を試したり、Aspose.Cells を大規模なプロジェクトに統合して機能を強化したりして、さらに詳しく調べてください。
 
 ## FAQセクション
-1. **Aspose.Cells とは何ですか?**  
-   Excel ファイルをプログラムで管理するための強力なライブラリ。Java 開発者に最適です。
-2. **大規模なデータセットを効率的に処理するにはどうすればよいですか?**  
-   メモリ管理のベスト プラクティスを使用し、Aspose.Cells の効率的なデータ処理機能を活用します。
-3. **最初の行を下に移動せずにデータをインポートできますか?**  
-   はい、設定します `ImportTableOptions` と `setShiftFirstRowDown(false)` インポート中に行がずれるのを防ぐためです。
-4. **Aspose.Cells の使用にはコストがかかりますか?**  
-   商業的な側面もありますが、まずは無料トライアルでその機能を評価することが可能です。
-5. **Aspose.Cells for Java に関するその他のリソースはどこで入手できますか?**  
-   公式サイトをご覧ください [Aspose ドキュメント](https://reference.aspose.com/cells/java/) サポートと例のためのコミュニティ フォーラム。
+
+**Aspose.Cells とは何ですか?**  
+Excel ファイルをプログラムで管理するための強力なライブラリ。Java 開発者に最適です。
+
+**大規模なデータセットを効率的に処理するにはどうすればよいですか?**  
+メモリ管理のベスト プラクティスを使用し、Aspose.Cells の効率的なデータ処理機能を活用します。
+
+**最初の行を下に移動せずにデータをインポートできますか?**  
+はい、設定します `ImportTableOptions` と `setShiftFirstRowDown(false)` インポート中に行がずれるのを防ぐためです。
+
+**Aspose.Cells の使用にはコストがかかりますか?**  
+商業的な側面もありますが、まずは無料トライアルでその機能を評価することが可能です。
+
+**Aspose.Cells for Java に関するその他のリソースはどこで入手できますか?**  
+公式サイトをご覧ください [Aspose ドキュメント](https://reference.aspose.com/cells/java/) サポートと例のためのコミュニティ フォーラム。
 
 ## リソース
 - **ドキュメント:** [Aspose.Cells リファレンス](https://reference.aspose.com/cells/java/)

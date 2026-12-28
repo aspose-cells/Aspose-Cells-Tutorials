@@ -130,16 +130,20 @@ Aspose.Cells for .NET を使用して、Excel ファイル内の図形が SmartA
 
 ## FAQセクション
 
-1. **Aspose.Cells .NET とは何ですか?**
-   - Aspose.Cells for .NET を使用すると、Microsoft Office をインストールしなくても、Excel ファイルをプログラムで管理できます。
-2. **Aspose.Cells を商用プロジェクトで使用できますか?**
-   - はい、ただし試用期間後にライセンスを購入する必要があります。
-3. **大きな Excel ファイルを効率的に処理するにはどうすればよいですか?**
-   - 必要なデータのみをロードし、効率的なメモリ管理手法を使用して最適化します。
-4. **SmartArt 図形を識別するときによくある問題は何ですか?**
-   - よくある問題としては、ファイル パスが正しくないことや、存在しないシェイプ インデックスにアクセスしていることなどが挙げられます。
-5. **Aspose.Cells for .NET に関する詳細なリソースはどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) そして彼らの [サポートフォーラム](https://forum。aspose.com/c/cells/9).
+**Aspose.Cells .NET とは何ですか?**  
+Aspose.Cells for .NET を使用すると、Microsoft Office をインストールしなくても、Excel ファイルをプログラムで管理できます。
+
+**Aspose.Cells を商用プロジェクトで使用できますか?**  
+はい、ただし試用期間後にライセンスを購入する必要があります。
+
+**大きな Excel ファイルを効率的に処理するにはどうすればよいですか?**  
+必要なデータのみをロードし、効率的なメモリ管理手法を使用して最適化します。
+
+**SmartArt 図形を識別するときによくある問題は何ですか?**  
+よくある問題としては、ファイル パスが正しくないことや、存在しないシェイプ インデックスにアクセスしていることなどが挙げられます。
+
+**Aspose.Cells for .NET に関する詳細なリソースはどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) そして彼らの [サポートフォーラム](https://forum。aspose.com/c/cells/9).
 
 ## リソース
 - **ドキュメント:** [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/)

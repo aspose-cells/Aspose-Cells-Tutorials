@@ -139,16 +139,22 @@ workbook.save(outDir + "sampleMergedTemplate_out.xlsx", SaveFormat.XLSX);
 - グラフの作成や数式の評価などの追加の Aspose.Cells 機能を調べます。
 さらに先へ進みたいですか？これらのテクニックをプロジェクトに実装してみましょう。
 ## FAQセクション
-1. **Aspose.Cells for Java は何に使用されますか?**
-   - Aspose.Cells for Java は、Excel ファイルをプログラムで作成、操作、変換するために設計されたライブラリです。
-2. **Aspose.Cells を他のプログラミング言語で使用できますか?**
-   - はい、C#、.NET、Python などの複数の言語をサポートしています。
-3. **大規模なデータセットを効率的に処理するにはどうすればよいですか?**
-   - Aspose.Cells が提供するチャンク処理とメモリ効率の高いメソッドを使用します。
-4. **結合されたセル内でデータが正しく配置されない場合はどうすればよいでしょうか?**
-   - 確保する `setCheckMergedCells(true)` インポート中にセルの結合を尊重できるようになりました。
-5. **Aspose.Cells for Java に関するその他のリソースはどこで入手できますか?**
-   - 詳細なガイドとコミュニティ サポートについては、下記のリンク先の公式ドキュメントとサポート フォーラムをご覧ください。
+
+**Aspose.Cells for Java は何に使用されますか?**  
+Aspose.Cells for Java は、Excel ファイルをプログラムで作成、操作、変換するために設計されたライブラリです。
+
+**Aspose.Cells を他のプログラミング言語で使用できますか?**  
+はい、C#、.NET、Python などの複数の言語をサポートしています。
+
+**大規模なデータセットを効率的に処理するにはどうすればよいですか?**  
+Aspose.Cells が提供するチャンク処理とメモリ効率の高いメソッドを使用します。
+
+**結合されたセル内でデータが正しく配置されない場合はどうすればよいでしょうか?**  
+確保する `setCheckMergedCells(true)` インポート中にセルの結合を尊重できるようになりました。
+
+**Aspose.Cells for Java に関するその他のリソースはどこで入手できますか?**  
+詳細なガイドとコミュニティ サポートについては、下記のリンク先の公式ドキュメントとサポート フォーラムをご覧ください。
+
 ## リソース
 - **ドキュメント:** [Aspose.Cells for Java ドキュメント](https://reference.aspose.com/cells/java/)
 - **ダウンロード：** [Aspose.Cells リリース](https://releases.aspose.com/cells/java/)

@@ -135,16 +135,21 @@ workbook.save(outDir + "SettingHeightAllRows_out.xls");
 Aspose.Cellsの他の機能を試して、スプレッドシートのタスクをさらに自動化・最適化しましょう。より高度な機能については、ドキュメントをご覧ください。
 
 ## FAQセクション
-1. **個々の行の高さを設定するにはどうすればよいでしょうか?**
-   - 使用 `getCells().setRowHeight(row, height)` 方法 `row` はインデックスであり、 `height` ポイントで。
-2. **同様に列幅も調整できますか?**
-   - はい、使います `setColumnWidth(columnIndex, widthInPoints)` 列用。
-3. **Aspose.Cells のバージョンが古い場合はどうなりますか?**
-   - 新しい機能やバグ修正にアクセスするには、依存関係を最新の安定リリースに更新してください。
-4. **ファイル操作中に例外を処理するにはどうすればよいですか?**
-   - エラーを適切に管理するには、ファイル操作の周囲に try-catch ブロックを実装します。
-5. **Aspose.Cells の使用例をもっと知りたい場合は、どこに行けばよいですか?**
-   - 公式の [Aspose.Cells Java リファレンス](https://reference.aspose.com/cells/java/) 包括的なガイドとコード サンプルについては、こちらをご覧ください。
+
+**個々の行の高さを設定するにはどうすればよいでしょうか?**  
+使用 `getCells().setRowHeight(row, height)` 方法 `row` はインデックスであり、 `height` ポイントで。
+
+**同様に列幅も調整できますか?**  
+はい、使います `setColumnWidth(columnIndex, widthInPoints)` 列用。
+
+**Aspose.Cells のバージョンが古い場合はどうなりますか?**  
+新しい機能やバグ修正にアクセスするには、依存関係を最新の安定リリースに更新してください。
+
+**ファイル操作中に例外を処理するにはどうすればよいですか?**  
+エラーを適切に管理するには、ファイル操作の周囲に try-catch ブロックを実装します。
+
+**Aspose.Cells の使用例をもっと知りたい場合は、どこに行けばよいですか?**  
+公式の [Aspose.Cells Java リファレンス](https://reference.aspose.com/cells/java/) 包括的なガイドとコード サンプルについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント**： [Aspose.Cells Java リファレンス](https://reference.aspose.com/cells/java/)

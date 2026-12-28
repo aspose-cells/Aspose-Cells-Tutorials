@@ -136,20 +136,20 @@ Aspose.Cells for .NET を使ってCSVファイルを開き、クレンジング�
 
 ## FAQセクション
 
-**Q1: Aspose.Cells で大きな CSV ファイルを処理するにはどうすればよいでしょうか?**
-- 使用 `LoadFilter` 必要なデータのみをロードし、メモリ使用量を削減します。
+**Q1: Aspose.Cells で大きな CSV ファイルを処理するにはどうすればよいでしょうか?**  
+使用 `LoadFilter` 必要なデータのみをロードし、メモリ使用量を削減します。
 
-**Q2: さまざまな CSV 形式の区切り文字設定をカスタマイズできますか?**
-- はい、設定してください `Separator` 不動産の `TxtLoadOptions`。
+**Q2: さまざまな CSV 形式の区切り文字設定をカスタマイズできますか?**  
+はい、設定してください `Separator` 不動産の `TxtLoadOptions`。
 
-**Q3: CSV ファイルに区切り文字が混在している場合はどうなりますか?**
-- CSV 形式を標準化するか、ロードする前に前処理します。
+**Q3: CSV ファイルに区切り文字が混在している場合はどうなりますか?**  
+CSV 形式を標準化するか、ロードする前に前処理します。
 
-**Q4: Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?**
-- 訪問 [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license/).
+**Q4: Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license/).
 
-**Q5: その他の例やドキュメントはどこで見つかりますか?**
-- 公式の [Aspose ドキュメント](https://reference。aspose.com/cells/net/).
+**Q5: その他の例やドキュメントはどこで見つかりますか?**  
+公式の [Aspose ドキュメント](https://reference。aspose.com/cells/net/).
 
 ## リソース
 

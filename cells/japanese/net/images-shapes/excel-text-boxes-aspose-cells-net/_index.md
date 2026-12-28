@@ -160,20 +160,21 @@ Aspose.Cells for .NET を統合することで、Excel でテキストボック�
 **行動喚起**これらのソリューションをプロジェクトに実装し、Aspose.Cells を通じて Excel の強化された機能を体験してください。
 
 ## FAQセクション（H2）
-1. **Aspose.Cells for .NET をインストールするにはどうすればよいですか?**
-   - プロジェクトに追加するには、上記のように .NET CLI またはパッケージ マネージャーを使用します。
 
-2. **Aspose.Cells を使用してテキスト ボックスのフォントをカスタマイズできますか?**
-   - はい、色、サイズ、スタイルなどのフォントプロパティをプログラムで設定できます。
+**Aspose.Cells for .NET をインストールするにはどうすればよいですか?**  
+プロジェクトに追加するには、上記のように .NET CLI またはパッケージ マネージャーを使用します。
 
-3. **Aspose.Cells の PlacementType とは何ですか?**
-   - FREE_FLOATING や MOVE_AND_SIZE など、テキスト ボックスがワークシートに対してどのように動作するかを定義します。
+**Aspose.Cells を使用してテキスト ボックスのフォントをカスタマイズできますか?**  
+はい、色、サイズ、スタイルなどのフォントプロパティをプログラムで設定できます。
 
-4. **テキスト ボックスにハイパーリンクを追加するにはどうすればよいですか?**
-   - 使用 `addHyperlink` 目的の URL を持つ TextBox オブジェクトのメソッドを実行します。
+**Aspose.Cells の PlacementType とは何ですか?**  
+FREE_FLOATING や MOVE_AND_SIZE など、テキスト ボックスがワークシートに対してどのように動作するかを定義します。
 
-5. **Aspose.Cells for .NET の使用例をもっと知りたい場合は、どこに行けばよいですか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) さまざまなチュートリアルや API リファレンスを参照してください。
+**テキスト ボックスにハイパーリンクを追加するにはどうすればよいですか?**  
+使用 `addHyperlink` 目的の URL を持つ TextBox オブジェクトのメソッドを実行します。
+
+**Aspose.Cells for .NET の使用例をもっと知りたい場合は、どこに行けばよいですか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) さまざまなチュートリアルや API リファレンスを参照してください。
 
 ## リソース
 - **ドキュメント**： [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/)

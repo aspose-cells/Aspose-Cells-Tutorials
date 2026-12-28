@@ -159,20 +159,21 @@ book.Save(outputFilePath);
 このガイドでは、Aspose.Cells for .NET を使用したディレクトリの設定、ワークブックの作成、保護された範囲の管理、ファイルの保存について理解を深めました。これらのスキルは、.NET 環境で Excel を扱うすべての開発者にとって不可欠です。Aspose.Cells の機能をさらに詳しく知りたい場合は、 [ドキュメント](https://reference.aspose.com/cells/net/) または他の機能を試してみましょう。
 
 ## FAQセクション
-1. **Aspose.Cells for .NET をインストールするにはどうすればよいですか?**
-   - .NET CLIコマンドを使用する `dotnet add package Aspose.Cells` またはパッケージマネージャーの `Install-Package Aspose。Cells`.
-   
-2. **ワークシートだけでなく、ワークブック全体を保護できますか?**
-   - はい、同様の方法を使用して、ワークシート レベルとワークブック レベルの両方で保護を適用できます。
-   
-3. **ディレクトリを設定するときによくある問題は何ですか?**
-   - パスが正しく定義され、アプリケーションの実行環境からアクセスできることを確認します。
-   
-4. **Aspose.Cells の無料試用ライセンスを入手するにはどうすればよいですか?**
-   - 訪問 [一時ライセンス](https://purchase.aspose.com/temporary-license/) 一時ライセンスをリクエストするページ。
-   
-5. **Aspose.Cells は Web アプリケーションで使用できますか?**
-   - もちろんです! Aspose.Cells は、Web アプリケーション開発用の ASP.NET を含むさまざまな .NET 環境と互換性があります。
+
+**Aspose.Cells for .NET をインストールするにはどうすればよいですか?**  
+.NET CLIコマンドを使用する `dotnet add package Aspose.Cells` またはパッケージマネージャーの `Install-Package Aspose。Cells`.
+
+**ワークシートだけでなく、ワークブック全体を保護できますか?**  
+はい、同様の方法を使用して、ワークシート レベルとワークブック レベルの両方で保護を適用できます。
+
+**ディレクトリを設定するときによくある問題は何ですか?**  
+パスが正しく定義され、アプリケーションの実行環境からアクセスできることを確認します。
+
+**Aspose.Cells の無料試用ライセンスを入手するにはどうすればよいですか?**  
+訪問 [一時ライセンス](https://purchase.aspose.com/temporary-license/) 一時ライセンスをリクエストするページ。
+
+**Aspose.Cells は Web アプリケーションで使用できますか?**  
+もちろんです! Aspose.Cells は、Web アプリケーション開発用の ASP.NET を含むさまざまな .NET 環境と互換性があります。
 
 ## リソース
 - **ドキュメント**： [Aspose.Cells for .NET ドキュメント](https://reference.aspose.com/cells/net/)

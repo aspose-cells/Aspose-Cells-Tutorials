@@ -119,16 +119,21 @@ vPageBreaks.removeAt(0); // 最初の垂直ページ区切りを削除します
 このチュートリアルでは、Aspose.Cells Java を使用して Excel ファイルの改ページを効率的に管理および削除する方法を学びました。ここで説明した手順に従うことで、ドキュメント処理プロセスをシームレスに自動化できます。さらに詳しく知りたい場合は、Aspose.Cells のより高度な機能について学んだり、他のシステムと統合して堅牢なソリューションを構築したりすることを検討してください。
 
 ## FAQセクション
-1. **Aspose.Cells for Java とは何ですか?**
-   - Java でプログラム的に Excel ファイルを管理および操作するための包括的なライブラリ。
-2. **複数のページ区切りを一度に削除するにはどうすればよいですか?**
-   - 繰り返し処理 `HまたはizontalPageBreakCollection` or `VerticalPageBreakCollection`、呼び出し `removeAt()` 削除するインデックスごとに。
-3. **Aspose.Cells は大きな Excel ファイルを効率的に処理できますか?**
-   - はい、パフォーマンスを重視して設計されており、適切な最適化手法を使用して大規模なワークブックを効果的に管理できます。
-4. **Aspose.Cells の機能に関する詳細なドキュメントはどこで入手できますか?**
-   - 訪問 [Aspose.Cells Java ドキュメント](https://reference.aspose.com/cells/java/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
-5. **Aspose 製品のコミュニティ サポート フォーラムはありますか?**
-   - はい、サポートは [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
+
+**Aspose.Cells for Java とは何ですか?**  
+Java でプログラム的に Excel ファイルを管理および操作するための包括的なライブラリ。
+
+**複数のページ区切りを一度に削除するにはどうすればよいですか?**  
+繰り返し処理 `HまたはizontalPageBreakCollection` or `VerticalPageBreakCollection`、呼び出し `removeAt()` 削除するインデックスごとに。
+
+**Aspose.Cells は大きな Excel ファイルを効率的に処理できますか?**  
+はい、パフォーマンスを重視して設計されており、適切な最適化手法を使用して大規模なワークブックを効果的に管理できます。
+
+**Aspose.Cells の機能に関する詳細なドキュメントはどこで入手できますか?**  
+訪問 [Aspose.Cells Java ドキュメント](https://reference.aspose.com/cells/java/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
+
+**Aspose 製品のコミュニティ サポート フォーラムはありますか?**  
+はい、サポートは [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
 
 ## リソース
 - **ドキュメント**： [Aspose.Cells Java ドキュメント](https://reference.aspose.com/cells/java/)

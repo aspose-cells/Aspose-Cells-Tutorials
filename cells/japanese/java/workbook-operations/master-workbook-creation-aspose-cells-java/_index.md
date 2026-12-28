@@ -138,16 +138,21 @@ Aspose.Cells for Java は汎用性が高く、さまざまなシナリオで使�
 Aspose.Cells for Javaを使ったExcelワークブックの作成とスタイル設定をマスターしました。これらの手順に従うことで、Excelファイル管理タスクを自動化し、効率化することができます。Aspose.Cellsの機能をさらに詳しく知りたい方は、ドキュメントをご覧いただくか、グラフ作成やピボットテーブルなどの高度な機能をお試しください。
 
 ## FAQセクション
-1. **下付き文字ではなく上付き文字のテキストを設定するにはどうすればよいですか?**
-   - 使用 `font.setSuperscript(true);` の代わりに `setSubscript()`。
-2. **Aspose.Cells は大きな Excel ファイルを効率的に処理できますか?**
-   - はい、最小限のメモリフットプリントで大規模なデータセットを処理するように最適化されています。
-3. **Aspose.Cells Java を使用して条件付き書式を適用する方法はありますか?**
-   - はい、Aspose.Cells は条件付き書式をサポートしており、セルの値に基づいて動的にセルのスタイルを設定できます。
-4. **ワークブックを異なる形式で保存するにはどうすればよいですか?**
-   - 使用 `workbook.save("path/to/file", SaveFormat.XLSX);` どこ `SaveFormat` 希望する形式を指定します。
-5. **Aspose.Cells は Spring や Hibernate などの Java フレームワークと統合できますか?**
-   - もちろんです。あらゆる Java ベースのアプリケーション環境にシームレスに統合されます。
+
+**下付き文字ではなく上付き文字のテキストを設定するにはどうすればよいですか?**  
+使用 `font.setSuperscript(true);` の代わりに `setSubscript()`。
+
+**Aspose.Cells は大きな Excel ファイルを効率的に処理できますか?**  
+はい、最小限のメモリフットプリントで大規模なデータセットを処理するように最適化されています。
+
+**Aspose.Cells Java を使用して条件付き書式を適用する方法はありますか?**  
+はい、Aspose.Cells は条件付き書式をサポートしており、セルの値に基づいて動的にセルのスタイルを設定できます。
+
+**ワークブックを異なる形式で保存するにはどうすればよいですか?**  
+使用 `workbook.save("path/to/file", SaveFormat.XLSX);` どこ `SaveFormat` 希望する形式を指定します。
+
+**Aspose.Cells は Spring や Hibernate などの Java フレームワークと統合できますか?**  
+もちろんです。あらゆる Java ベースのアプリケーション環境にシームレスに統合されます。
 
 ## リソース
 - **ドキュメント**： [Aspose.Cells for Java リファレンス](https://reference.aspose.com/cells/java/)

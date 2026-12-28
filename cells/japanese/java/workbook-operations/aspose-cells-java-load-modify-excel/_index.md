@@ -160,16 +160,20 @@ Aspose.Cells の使用中に最適なパフォーマンスを確保するには�
 
 ## FAQセクション
 
-1. **Maven を使用して Aspose.Cells for Java をインストールするにはどうすればよいですか?**  
-   上記の依存関係スニペットを `pom。xml`.
-2. **Aspose.Cells の 'ListObject' とは何ですか?**  
-   ListObject は、Excel ワークシート内のテーブルまたはリストを表します。
-3. **ワークブック内の複数のテーブルを変更できますか?**  
-   はい、繰り返します `worksheet.getListObjects()` 各テーブルにアクセスして変更します。
-4. **大きなワークブックを効率的に処理するにはどうすればよいですか?**  
-   可能な場合は、Java のガベージ コレクションを使用してデータをチャンク単位で処理します。
-5. **Aspose.Cells for Java に関する詳細なドキュメントはどこで入手できますか?**  
-   訪問 [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/java/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
+**Maven を使用して Aspose.Cells for Java をインストールするにはどうすればよいですか?**  
+上記の依存関係スニペットを `pom。xml`.
+
+**Aspose.Cells の 'ListObject' とは何ですか?**  
+ListObject は、Excel ワークシート内のテーブルまたはリストを表します。
+
+**ワークブック内の複数のテーブルを変更できますか?**  
+はい、繰り返します `worksheet.getListObjects()` 各テーブルにアクセスして変更します。
+
+**大きなワークブックを効率的に処理するにはどうすればよいですか?**  
+可能な場合は、Java のガベージ コレクションを使用してデータをチャンク単位で処理します。
+
+**Aspose.Cells for Java に関する詳細なドキュメントはどこで入手できますか?**  
+訪問 [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/java/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/cells/java/)

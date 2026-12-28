@@ -187,20 +187,20 @@ public class CustomCalculationEngineDemo {
 
 ## FAQセクション
 
-1. **Aspose.Cells Java とは何ですか?**
-   - Aspose.Cells for Java は、Java アプリケーションで Excel ファイルをプログラム的に操作できるようにするライブラリです。
+**Aspose.Cells Java とは何ですか?**  
+Aspose.Cells for Java は、Java アプリケーションで Excel ファイルをプログラム的に操作できるようにするライブラリです。
 
-2. **Aspose.Cells ライブラリを設定するにはどうすればよいですか?**
-   - プロジェクト構成ファイルに適切な依存関係を追加して、Maven または Gradle を使用してセットアップします。
+**Aspose.Cells ライブラリを設定するにはどうすればよいですか?**  
+プロジェクト構成ファイルに適切な依存関係を追加して、Maven または Gradle を使用してセットアップします。
 
-3. **SUM 以外の関数を変更できますか?**
-   - はい、延長できます `AbstractCalculationEngine` Excel でサポートされている任意の関数をカスタマイズします。
+**SUM 以外の関数を変更できますか?**  
+はい、延長できます `AbstractCalculationEngine` Excel でサポートされている任意の関数をカスタマイズします。
 
-4. **カスタム エンジンでよくある問題は何ですか?**
-   - 一般的な問題としては、メソッドのオーバーライドが不適切であることや、ライブラリのバージョンが古いことによる互換性の問題などがあります。
+**カスタム エンジンでよくある問題は何ですか?**  
+一般的な問題としては、メソッドのオーバーライドが不適切であることや、ライブラリのバージョンが古いことによる互換性の問題などがあります。
 
-5. **Aspose.Cells for Java の詳細情報はどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/java/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
+**Aspose.Cells for Java の詳細情報はどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/java/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 

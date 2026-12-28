@@ -212,20 +212,20 @@ Aspose.Cells for .NET を使用してディレクトリを設定し、Excel ワ�
 
 ## FAQセクション
 
-**Q1: この方法を使用して、XLS などの古い形式の Excel ファイルを作成できますか?**
-- はい、保存時に形式を指定するだけです。 `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
+**Q1: この方法を使用して、XLS などの古い形式の Excel ファイルを作成できますか?**  
+はい、保存時に形式を指定するだけです。 `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
 
-**Q2: ディレクトリを作成するときに例外をどのように処理しますか?**
-- 権限の問題やその他の I/O 例外を処理するには、ディレクトリの作成を try-catch ブロックでラップします。
+**Q2: ディレクトリを作成するときに例外をどのように処理しますか?**  
+権限の問題やその他の I/O 例外を処理するには、ディレクトリの作成を try-catch ブロックでラップします。
 
-**Q3: 生成された Excel ファイルをパスワードで保護できますか?**
-- はい、Aspose.Cells は Protection クラスを通じてワークシートとワークブックの保護機能を提供します。
+**Q3: 生成された Excel ファイルをパスワードで保護できますか?**  
+はい、Aspose.Cells は Protection クラスを通じてワークシートとワークブックの保護機能を提供します。
 
-**Q4: ワークシートのセルに書式を適用するにはどうすればよいですか?**
-- 書式を適用するには、Style オブジェクトを使用します。 `worksheet.Cells["A1"].Style.Font.IsBold = true;`
+**Q4: ワークシートのセルに書式を適用するにはどうすればよいですか?**  
+書式を適用するには、Style オブジェクトを使用します。 `worksheet.Cells["A1"].Style.Font.IsBold = true;`
 
-**Q5: Microsoft Office のないサーバー上で Excel ファイルを生成できますか?**
-- はい、それが Aspose.Cells の主な利点です。Microsoft Office から独立して動作します。
+**Q5: Microsoft Office のないサーバー上で Excel ファイルを生成できますか?**  
+はい、それが Aspose.Cells の主な利点です。Microsoft Office から独立して動作します。
 
 ## リソース
 

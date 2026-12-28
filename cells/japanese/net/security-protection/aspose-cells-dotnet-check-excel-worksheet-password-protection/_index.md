@@ -131,20 +131,20 @@ Aspose.Cells for .NET を使用して、Excel ファイル内のワークシー�
 
 ## FAQセクション
 
-1. **Aspose.Cells for .NET は何に使用されますか?** 
-   Aspose.Cells for .NET は、プログラムによるスプレッドシートの読み取り、書き込み、変更など、Excel ファイルの操作用に設計されたライブラリです。
+**Aspose.Cells for .NET は何に使用されますか?**  
+Aspose.Cells for .NET は、プログラムによるスプレッドシートの読み取り、書き込み、変更など、Excel ファイルの操作用に設計されたライブラリです。
 
-2. **ワークブック全体がパスワードで保護されているかどうかを確認するにはどうすればよいですか?**
-   使用できます `Workbook.Settings.Password` ワークブック自体にパスワードが設定されているかどうかを確認します。
+**ワークブック全体がパスワードで保護されているかどうかを確認するにはどうすればよいですか?**  
+使用できます `Workbook.Settings.Password` ワークブック自体にパスワードが設定されているかどうかを確認します。
 
-3. **Aspose.Cells は大きな Excel ファイルを効率的に処理できますか?**
-   はい、最適化されたパフォーマンス技術による大きなファイルの処理をサポートしています。
+**Aspose.Cells は大きな Excel ファイルを効率的に処理できますか?**  
+はい、最適化されたパフォーマンス技術による大きなファイルの処理をサポートしています。
 
-4. **異なる .NET バージョンのサポートはありますか?**
-   Aspose.Cells は、.NET Core や .NET Framework を含む複数の .NET フレームワークと互換性があります。
+**異なる .NET バージョンのサポートはありますか?**  
+Aspose.Cells は、.NET Core や .NET Framework を含む複数の .NET フレームワークと互換性があります。
 
-5. **Aspose.Cells の使用例をもっと知りたい場合は、どこに行けばよいですか?**
-   訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) さらなるユースケースと機能を探ります。
+**Aspose.Cells の使用例をもっと知りたい場合は、どこに行けばよいですか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) さらなるユースケースと機能を探ります。
 
 ## リソース
 - **ドキュメント**： [Aspose.Cells for .NET ドキュメント](https://reference.aspose.com/cells/net/)

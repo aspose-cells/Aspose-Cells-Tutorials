@@ -148,16 +148,21 @@ Aspose.Cells のさらなる機能については、チャート作成オプシ�
 **行動喚起:** 今すぐこのソリューションをプロジェクトに実装し、ドキュメント処理における Aspose.Cells の変革力を体験してください。
 
 ## FAQセクション
-1. **Aspose.Cells .NET とは何ですか?**
-   - .NET アプリケーション内でプログラムによって Excel ファイルを操作するための強力なライブラリです。
-2. **Aspose.Cells を使用して PDF の作成時間を設定するにはどうすればよいですか?**
-   - 使用 `PdfSaveOptions.CreatedTime` PDF として保存する前にタイムスタンプを指定します。
-3. **ライセンスを購入せずに Aspose.Cells を使用できますか?**
-   - はい、無料トライアルから始めることは可能ですが、評価機能には制限があります。本番環境では、一時ライセンスまたはフルライセンスのご購入をお勧めします。
-4. **Aspose.Cells を使用して PDF に変換できるファイル形式は何ですか?**
-   - Aspose.Cells は、Excel ファイルの他に、CSV および JSON を PDF 形式に変換することもサポートしています。
-5. **Aspose.Cells .NET に関する詳細なドキュメントはどこで入手できますか?**
-   - 包括的なガイドとAPIリファレンスは以下から入手できます。 [Aspose ドキュメント](https://reference。aspose.com/cells/net/).
+
+**Aspose.Cells .NET とは何ですか?**  
+.NET アプリケーション内でプログラムによって Excel ファイルを操作するための強力なライブラリです。
+
+**Aspose.Cells を使用して PDF の作成時間を設定するにはどうすればよいですか?**  
+使用 `PdfSaveOptions.CreatedTime` PDF として保存する前にタイムスタンプを指定します。
+
+**ライセンスを購入せずに Aspose.Cells を使用できますか?**  
+はい、無料トライアルから始めることは可能ですが、評価機能には制限があります。本番環境では、一時ライセンスまたはフルライセンスのご購入をお勧めします。
+
+**Aspose.Cells を使用して PDF に変換できるファイル形式は何ですか?**  
+Aspose.Cells は、Excel ファイルの他に、CSV および JSON を PDF 形式に変換することもサポートしています。
+
+**Aspose.Cells .NET に関する詳細なドキュメントはどこで入手できますか?**  
+包括的なガイドとAPIリファレンスは以下から入手できます。 [Aspose ドキュメント](https://reference。aspose.com/cells/net/).
 
 ## リソース
 - **ドキュメント:** ガイドを見る [Aspose Cells .NET ドキュメント](https://reference.aspose.com/cells/net/)

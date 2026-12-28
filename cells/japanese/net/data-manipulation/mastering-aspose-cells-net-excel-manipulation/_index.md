@@ -144,20 +144,21 @@ workbook.Save(outputPath);
 始める準備はできましたか? 今すぐ Aspose.Cells for .NET で自動ファイル管理の世界に飛び込んでみましょう。
 
 ## FAQセクション
-**1. Aspose.Cells for .NET をインストールするにはどうすればよいですか?**
-- セットアップ セクションに示されているように、NuGet パッケージ マネージャーまたは .NET CLI を使用します。
 
-**2. ライセンスなしで Aspose.Cells を使用できますか?**
-- はい、無料トライアル期間中は制限付きでご利用いただけます。
+**1. Aspose.Cells for .NET をインストールするにはどうすればよいですか?**  
+セットアップ セクションに示されているように、NuGet パッケージ マネージャーまたは .NET CLI を使用します。
 
-**3. Aspose.Cells はどのような形式をサポートしていますか?**
-- XLS、XLSX など、さまざまな Excel 形式をサポートしています。
+**2. ライセンスなしで Aspose.Cells を使用できますか?**  
+はい、無料トライアル期間中は制限付きでご利用いただけます。
 
-**4. Excel シートに画像を追加するにはどうすればよいですか?**
-- 使用 `Pictures.Add` ガイドに示されている方法。
+**3. Aspose.Cells はどのような形式をサポートしていますか?**  
+XLS、XLSX など、さまざまな Excel 形式をサポートしています。
 
-**5. 学習のための追加リソースはどこで見つかりますか?**
-- 訪問 [Asposeのドキュメント](https://reference.aspose.com/cells/net/) 包括的なガイドと例については、こちらをご覧ください。
+**4. Excel シートに画像を追加するにはどうすればよいですか?**  
+使用 `Pictures.Add` ガイドに示されている方法。
+
+**5. 学習のための追加リソースはどこで見つかりますか?**  
+訪問 [Asposeのドキュメント](https://reference.aspose.com/cells/net/) 包括的なガイドと例については、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント**： [Aspose.Cells .NET ドキュメント](https://reference.aspose.com/cells/net/)

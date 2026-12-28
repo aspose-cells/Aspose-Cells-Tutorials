@@ -126,16 +126,21 @@ Aspose.Cells for .NET を使用して Numbers スプレッドシートを PDF �
 次のプロジェクトにこのソリューションを導入する準備はできていますか？ぜひお試しいただき、ワークフローがどのように変化するかをご確認ください。
 
 ## FAQセクション
-1. **Aspose.Cells を無料で使用できますか?**
-   - はい、無料トライアルから始めることができます。 [リリースページ](https://releases。aspose.com/cells/net/).
-2. **Aspose.Cells はどのようなファイル形式をサポートしていますか?**
-   - XLSX、CSV、Numbers などのさまざまなスプレッドシート形式をサポートしています。
-3. **大きなファイルを効率的に処理するにはどうすればよいですか?**
-   - リソースを効果的に管理し、バッチ処理することでパフォーマンスを最適化します。
-4. **すべての .NET バージョンと互換性がありますか?**
-   - はい、Aspose.Cells は .NET Core と .NET Framework の両方と互換性があります。
-5. **Aspose.Cells の使用例をもっと知りたい場合は、どこに行けばよいですか?**
-   - 公式 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) 包括的なガイドとサンプルを提供します。
+
+**Aspose.Cells を無料で使用できますか?**  
+はい、無料トライアルから始めることができます。 [リリースページ](https://releases。aspose.com/cells/net/).
+
+**Aspose.Cells はどのようなファイル形式をサポートしていますか?**  
+XLSX、CSV、Numbers などのさまざまなスプレッドシート形式をサポートしています。
+
+**大きなファイルを効率的に処理するにはどうすればよいですか?**  
+リソースを効果的に管理し、バッチ処理することでパフォーマンスを最適化します。
+
+**すべての .NET バージョンと互換性がありますか?**  
+はい、Aspose.Cells は .NET Core と .NET Framework の両方と互換性があります。
+
+**Aspose.Cells の使用例をもっと知りたい場合は、どこに行けばよいですか?**  
+公式 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) 包括的なガイドとサンプルを提供します。
 
 ## リソース
 - **ドキュメント:** [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/)
