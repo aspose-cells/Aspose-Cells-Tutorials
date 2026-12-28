@@ -138,7 +138,7 @@ using Aspose.Cells.Charts;
 ## FAQセクション
 
 **Q1: Visual Studio に Aspose.Cells for .NET をインストールするにはどうすればよいですか?**
-A1: NuGetパッケージマネージャーコンソールを使用して実行します `Install-Package Aspose。Cells`.
+A1: NuGetパッケージマネージャーコンソールを使用して実行します `Install-Package Aspose.Cells`.
 
 **Q2: Aspose.Cells を使用してすべてのグラフの種類をカスタマイズできますか?**
 A2: はい、Aspose.Cells は、豊富なカスタマイズ オプションを備えたさまざまなグラフ タイプをサポートしています。

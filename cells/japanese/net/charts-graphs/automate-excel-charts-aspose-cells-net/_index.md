@@ -143,7 +143,7 @@ Aspose.Cells が提供する様々なグラフの種類と機能をご覧くだ�
 ## FAQセクション
 
 **Q1: Aspose.Cells for .NET をインストールするにはどうすればよいですか?**
-A1: NuGetパッケージマネージャーを使用してインストールします。 `dotnet add package Aspose.Cells` またはパッケージマネージャコンソールから `Install-Package Aspose。Cells`.
+A1: NuGetパッケージマネージャーを使用してインストールします。 `dotnet add package Aspose.Cells` またはパッケージマネージャコンソールから `Install-Package Aspose.Cells`.
 
 **Q2: Excel グラフをプログラムで変更できますか?**
 A2: はい、タイトルやデータ系列などのグラフのプロパティにアクセスして更新できます。

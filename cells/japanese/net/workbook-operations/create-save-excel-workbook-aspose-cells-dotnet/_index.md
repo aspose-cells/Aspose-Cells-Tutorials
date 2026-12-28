@@ -142,7 +142,7 @@ Aspose.Cells .NET を使用した Excel ブックの作成と保存は、多く�
 ## FAQセクション
 
 **Q1: Aspose.Cells for .NET をインストールするにはどうすればよいですか?**
-A1: .NET CLIコマンドを使用する `dotnet add package Aspose.Cells` またはパッケージマネージャーで `NuGet\Install-Package Aspose。Cells`.
+A1: .NET CLIコマンドを使用する `dotnet add package Aspose.Cells` またはパッケージマネージャーで `NuGet\Install-Package Aspose.Cells`.
 
 **Q2: ライセンスなしでワークブックを作成できますか?**
 A2: はい、ただし評価透かし付きのドキュメントの作成に制限されます。

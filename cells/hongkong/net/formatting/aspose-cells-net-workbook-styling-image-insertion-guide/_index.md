@@ -167,7 +167,7 @@ workbook.Save(outputDir + "/AddPictureToCell.xlsx");
 ## 常見問題部分
 
 ### 如何安裝 Aspose.Cells for .NET？
-- 使用 .NET CLI 指令 `dotnet add package Aspose.Cells` 或使用套件管理器 `NuGet\Install-Package Aspose。Cells`.
+- 使用 .NET CLI 指令 `dotnet add package Aspose.Cells` 或使用套件管理器 `NuGet\Install-Package Aspose.Cells`.
 
 ### 什麼是臨時許可證？為什麼我應該使用它？
 - 臨時許可證可讓您無限制地評估所有功能。它非常適合在開發環境中進行測試。

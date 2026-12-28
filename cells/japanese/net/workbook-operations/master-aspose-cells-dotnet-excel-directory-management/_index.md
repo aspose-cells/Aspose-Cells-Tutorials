@@ -170,7 +170,7 @@ workbook.Save(outputDir + "book1.out.xlsx", SaveFormat.Xlsx); // ワークブッ
 ## FAQセクション
 
 **Q1: .NET アプリケーションに Aspose.Cells をインストールするにはどうすればよいですか?**
-A1: NuGetパッケージマネージャーを以下のコマンドで使用します。 `Install-Package Aspose。Cells`.
+A1: NuGetパッケージマネージャーを以下のコマンドで使用します。 `Install-Package Aspose.Cells`.
 
 **Q2: Aspose.Cells では、Excel ファイルを保存するためにどのようなファイル形式がサポートされていますか?**
 A2: Aspose.Cells は、XLSX、XLS、CSV など、複数の形式をサポートしています。

@@ -147,7 +147,7 @@ book.Save(dataDir + "output.xls");
 ## FAQセクション
 
 **Aspose.Cells for .NET をインストールするにはどうすればよいですか?**  
-.NET CLIコマンドを使用する `dotnet add package Aspose.Cells` またはパッケージマネージャコンソールで `Install-Package Aspose。Cells`.
+.NET CLIコマンドを使用する `dotnet add package Aspose.Cells` またはパッケージマネージャコンソールで `Install-Package Aspose.Cells`.
 
 **複数のワークシートからペインを一度に削除できますか?**  
 はい、各ワークシートをループして `Workbook.Worksheets` そして適用する `RemoveSplit()` それぞれに。

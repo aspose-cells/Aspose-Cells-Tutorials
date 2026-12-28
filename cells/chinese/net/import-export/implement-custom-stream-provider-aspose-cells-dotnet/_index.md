@@ -145,7 +145,7 @@ Aspose.Cells 中的自定义流提供程序提供了许多实际应用程序：
 A1：有效管理 Excel 工作簿中链接的外部资源（如图像或文档）。
 
 **问题2：如何在我的项目中安装 Aspose.Cells for .NET？**
-A2：使用 .NET CLI `dotnet add package Aspose.Cells` 或使用包管理器 `PM> NuGet\Install-Package Aspose。Cells`.
+A2：使用 .NET CLI `dotnet add package Aspose.Cells` 或使用包管理器 `PM> NuGet\Install-Package Aspose.Cells`.
 
 **问题3：我可以不购买许可证就立即使用 Aspose.Cells 吗？**
 A3：是的，您可以先免费试用来评估其功能。

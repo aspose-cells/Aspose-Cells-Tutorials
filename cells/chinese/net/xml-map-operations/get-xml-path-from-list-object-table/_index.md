@@ -13,7 +13,7 @@
 在本详细教程中，我们将深入探讨如何使用 Aspose.Cells for .NET 从 Excel 工作表中的列表对象表中检索 XML 路径。Aspose.Cells 是一个功能强大的库，可让您轻松地以编程方式操作和管理 Excel 文件。无论您处理的是复杂的数据结构还是简单的表格，本教程都将向您展示如何从具有 XML 映射的列表对象中获取 XML 路径，这对于管理数据驱动的应用程序尤其有用。
 ## 先决条件
 在开始之前，请确保您已进行以下设置：
-1. Aspose.Cells for .NET：从下载并安装 Aspose.Cells [下载链接](https://releases.aspose.com/cells/net/)或者，您可以通过 Visual Studio 中的 NuGet 包管理器来安装它，运行 `Install-Package Aspose。Cells`.
+1. Aspose.Cells for .NET：从下载并安装 Aspose.Cells [下载链接](https://releases.aspose.com/cells/net/)或者，您可以通过 Visual Studio 中的 NuGet 包管理器来安装它，运行 `Install-Package Aspose.Cells`.
 2. 开发环境：本教程中我们将使用 Visual Studio，但任何与 .NET 兼容的 IDE 都可以使用。
 3. 对 C# 的基本了解：本教程假设您熟悉 C# 并且对在 .NET 中使用文件和包有基本的了解。
 ## 导入包

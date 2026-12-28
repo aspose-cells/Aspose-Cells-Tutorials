@@ -114,7 +114,7 @@ wb.Save(outputDir + "/outputSettingTextEffectsShadowOfShapeOrTextbox.xlsx", Save
 
 ## 常見問題部分
 **問題1：如何安裝 Aspose.Cells for .NET？**
-答：使用 NuGet 套件管理器 `Install-Package Aspose。Cells`.
+答：使用 NuGet 套件管理器 `Install-Package Aspose.Cells`.
 
 **問題 2：我可以將文字效果應用於文字方塊以外的形狀嗎？**
 答：是的，類似的方法可以應用在其他形狀類型。

@@ -157,7 +157,7 @@ Aspose.Cells的圖表功能可以應用在各種實際場景：
 
 ## 常見問題部分（H2）
 **1. 如何使用 Aspose.Cells 更改圖表類型？**
-您可以指定不同的 `ChartType` 新增圖表時，例如 `Aspose。Cells.Charts.ChartType.Pie`.
+您可以指定不同的 `ChartType` 新增圖表時，例如 `Aspose.Cells.Charts.ChartType.Pie`.
 
 **2. 我可以在一個工作表中新增多個圖表嗎？**
 是的，每次調用 `Charts.Add()` 在同一工作表上建立一個新的圖表實例。

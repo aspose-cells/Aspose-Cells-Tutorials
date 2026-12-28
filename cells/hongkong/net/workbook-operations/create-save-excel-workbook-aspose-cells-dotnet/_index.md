@@ -142,7 +142,7 @@ if (!Directory.Exists(outputDir))
 ## 常見問題部分
 
 **問題1：如何安裝 Aspose.Cells for .NET？**
-A1：使用 .NET CLI 指令 `dotnet add package Aspose.Cells` 或使用套件管理器 `NuGet\Install-Package Aspose。Cells`.
+A1：使用 .NET CLI 指令 `dotnet add package Aspose.Cells` 或使用套件管理器 `NuGet\Install-Package Aspose.Cells`.
 
 **問題 2：我可以在沒有許可證的情況下建立工作簿嗎？**
 A2：是的，但您只能建立具有評估浮水印的文件。

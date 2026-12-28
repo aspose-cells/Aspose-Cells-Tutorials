@@ -157,7 +157,7 @@ Workbook wb = new Workbook();
 一个用于管理电子表格的综合库，允许开发人员以编程方式创建、编辑和操作 Excel 文件。
 
 **如何在我的项目中设置 Aspose.Cells？**  
-通过 NuGet 包管理器安装 `Install-Package Aspose。Cells`.
+通过 NuGet 包管理器安装 `Install-Package Aspose.Cells`.
 
 **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
 是的，可以免费试用以探索基本功能。

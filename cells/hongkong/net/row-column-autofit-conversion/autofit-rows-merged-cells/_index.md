@@ -135,7 +135,7 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，可讓您以程式設計�
 ### 我可以免費使用 Aspose.Cells 嗎？
 是的！ Aspose.Cells 提供免費試用版，您可以使用它來探索其功能。只是頭 [這裡](https://releases.aspose.com/) 開始吧。
 ### 如何安裝 Aspose.Cells？
-您可以使用 Visual Studio 中的 NuGet 透過以下命令輕鬆安裝它： `Install-Package Aspose。Cells`.
+您可以使用 Visual Studio 中的 NuGet 透過以下命令輕鬆安裝它： `Install-Package Aspose.Cells`.
 ### 我可以與 Aspose.Cells 一起使用哪些程式語言？
 Aspose.Cells 主要為 .NET 設計，也可與其他 .NET 相容語言（如 C# 和 VB.NET）一起使用。
 ### 在哪裡可以找到對 Aspose.Cells 的支援？

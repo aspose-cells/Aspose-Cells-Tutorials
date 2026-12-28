@@ -157,7 +157,7 @@ Aspose.Cells を使用する際に最適なパフォーマンスを確保する�
 ## FAQセクション
 
 **Aspose.Cells for .NET をインストールするにはどうすればよいですか?**  
-NuGetパッケージマネージャーを使用してインストールする `dotnet add package Aspose。Cells`.
+NuGetパッケージマネージャーを使用してインストールする `dotnet add package Aspose.Cells`.
 
 **ライセンスなしで Aspose.Cells を使用できますか?**  
 はい、無料トライアルから始めることができますが、機能には制限があります。

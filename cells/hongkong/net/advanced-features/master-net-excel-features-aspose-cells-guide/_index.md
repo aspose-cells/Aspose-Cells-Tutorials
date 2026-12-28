@@ -161,7 +161,7 @@ book.Save(outputFilePath);
 ## 常見問題部分
 
 **如何安裝 Aspose.Cells for .NET？**  
-使用 .NET CLI 指令 `dotnet add package Aspose.Cells` 或套件管理器的 `Install-Package Aspose。Cells`.
+使用 .NET CLI 指令 `dotnet add package Aspose.Cells` 或套件管理器的 `Install-Package Aspose.Cells`.
 
 **我可以保護整個工作簿而不僅僅是工作表嗎？**  
 是的，您可以使用類似的方法在工作表和工作簿層級套用保護。

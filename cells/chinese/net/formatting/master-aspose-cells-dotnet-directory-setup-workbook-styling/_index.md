@@ -168,7 +168,7 @@ workbook.Save(Path.Combine(outputDir, "styled_workbook.xlsx"), SaveFormat.Xlsx);
 一个允许您以编程方式处理 Excel 文件的库，提供工作簿创建、操作和样式等功能。
 
 **如何在我的项目中安装 Aspose.Cells？**  
-使用 .NET CLI 或包管理器 `dotnet add package Aspose.Cells` 或者 `PM> NuGet\Install-Package Aspose。Cells`.
+使用 .NET CLI 或包管理器 `dotnet add package Aspose.Cells` 或者 `PM> NuGet\Install-Package Aspose.Cells`.
 
 **我可以设置整行或整列的样式吗？**  
 是的，您可以使用 Aspose.Cells 提供的方法将样式应用于整行和整列。

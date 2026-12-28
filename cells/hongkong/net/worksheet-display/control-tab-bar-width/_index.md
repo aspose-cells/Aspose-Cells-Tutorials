@@ -27,7 +27,7 @@
 要在專案中使用 Aspose.Cells，您需要新增對 Aspose.Cells.dll 的參考：
 1. 在解決方案資源管理器中以滑鼠右鍵按一下您的專案。
 2. 選擇“新增”➜“參考...”。
-3. 瀏覽到您提取 Aspose.Cells 的資料夾並選擇 `Aspose。Cells.dll`.
+3. 瀏覽到您提取 Aspose.Cells 的資料夾並選擇 `Aspose.Cells.dll`.
 4. 按一下「確定」將其新增至您的專案。
 ### 使用 Using 指令
 在程式的頂部，包含存取 Aspose.Cells 庫所需的 using 指令：

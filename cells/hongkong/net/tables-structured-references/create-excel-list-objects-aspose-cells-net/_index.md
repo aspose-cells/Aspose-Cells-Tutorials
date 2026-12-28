@@ -144,7 +144,7 @@ workbook.Save(dataDir + "output.xls");
 ## 常見問題部分
 
 **如何安裝 Aspose.Cells for .NET？**  
-使用 NuGet 套件管理器或 .NET CLI 命令 `dotnet add package Aspose。Cells`.
+使用 NuGet 套件管理器或 .NET CLI 命令 `dotnet add package Aspose.Cells`.
 
 **除了總和以外，我還能計算總計嗎？**  
 是的，您可以透過設定使用不同類型，如平均值、計數、最小值、最大值等 `TotalsCalculation` 按照您想要的方法。

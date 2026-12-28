@@ -114,7 +114,7 @@ Aspose.Cells for .NET を使用して Excel でテキストに影を付ける方
 
 ## FAQセクション
 **Q1: Aspose.Cells for .NET をインストールするにはどうすればよいですか?**
-A: NuGetパッケージマネージャーを使用します `Install-Package Aspose。Cells`.
+A: NuGetパッケージマネージャーを使用します `Install-Package Aspose.Cells`.
 
 **Q2: テキスト ボックス以外の図形にテキスト効果を適用できますか?**
 A: はい、同様の方法を他の形状タイプにも適用できます。

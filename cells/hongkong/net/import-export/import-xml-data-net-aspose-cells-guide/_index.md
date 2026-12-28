@@ -146,7 +146,7 @@ workbook.Save(outputDir + "outputImportXmlData.xlsx");
 A1：它是一個允許開發人員以程式設計方式管理 Excel 檔案的函式庫，提供將 XML 資料匯入工作簿等功能。
 
 **問題2：如何在我的.NET專案中安裝Aspose.Cells？**
-A2：您可以透過 .NET CLI 使用下列命令來新增它 `dotnet add package Aspose.Cells` 或透過套件管理器 `PM> NuGet\Install-Package Aspose。Cells`.
+A2：您可以透過 .NET CLI 使用下列命令來新增它 `dotnet add package Aspose.Cells` 或透過套件管理器 `PM> NuGet\Install-Package Aspose.Cells`.
 
 **問題3：我可以將 Aspose.Cells 用於商業用途嗎？**
 A3：是的，您需要購買許可證。您可以先免費試用，然後根據需要選擇臨時許可證或完整許可證。

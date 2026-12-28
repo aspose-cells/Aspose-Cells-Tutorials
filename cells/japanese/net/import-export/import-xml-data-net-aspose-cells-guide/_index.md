@@ -146,7 +146,7 @@ Aspose.Cells を使用する際に最適なパフォーマンスを確保する�
 A1: これは、開発者が Excel ファイルをプログラムで管理し、XML データをワークブックにインポートするなどの機能を提供するライブラリです。
 
 **Q2: .NET プロジェクトに Aspose.Cells をインストールするにはどうすればよいですか?**
-A2: .NET CLIを使用して追加できます。 `dotnet add package Aspose.Cells` またはパッケージマネージャーから `PM> NuGet\Install-Package Aspose。Cells`.
+A2: .NET CLIを使用して追加できます。 `dotnet add package Aspose.Cells` またはパッケージマネージャーから `PM> NuGet\Install-Package Aspose.Cells`.
 
 **Q3: Aspose.Cells を商用目的で使用できますか?**
 A3: はい、ライセンスを購入する必要があります。まずは無料トライアルから始めて、必要に応じて一時ライセンスまたはフルライセンスをご購入いただけます。

@@ -117,7 +117,7 @@ workbook.Save(outputDir + "outputCopyControls.xlsx");
 ## 常见问题解答部分
 
 **如果我不使用 .NET CLI，该如何安装 Aspose.Cells for .NET？**  
-您可以使用 Visual Studio 中的包管理器控制台： `PM> NuGet\Install-Package Aspose。Cells`.
+您可以使用 Visual Studio 中的包管理器控制台： `PM> NuGet\Install-Package Aspose.Cells`.
 
 **除了文本框和椭圆形之外，我还可以复制其他类型的形状吗？**  
 当然！探索形状集合中的不同索引，查找并复制各种形状类型。

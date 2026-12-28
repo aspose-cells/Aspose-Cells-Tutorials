@@ -157,7 +157,7 @@ countbook.Save(outputDir + "outputAddConditionalIconsSet.xlsx");
 ## 常见问题解答部分
 
 **如何安装 Aspose.Cells for .NET？**  
-通过 NuGet 包管理器安装 `dotnet add package Aspose。Cells`.
+通过 NuGet 包管理器安装 `dotnet add package Aspose.Cells`.
 
 **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
 是的，您可以先免费试用，但功能有所限制。

@@ -117,7 +117,7 @@ Aspose.Cells for .NET を使用して、ワークシート間で図形をコピ�
 ## FAQセクション
 
 **.NET CLI を使用しない場合、Aspose.Cells for .NET をインストールするにはどうすればよいですか?**  
-Visual Studio 内でパッケージ マネージャー コンソールを使用できます。 `PM> NuGet\Install-Package Aspose。Cells`.
+Visual Studio 内でパッケージ マネージャー コンソールを使用できます。 `PM> NuGet\Install-Package Aspose.Cells`.
 
 **テキスト ボックスや楕円以外の種類の図形をコピーできますか?**  
 もちろんです！シェイプコレクション内のさまざまなインデックスを調べて、さまざまな種類のシェイプを見つけてコピーしてください。

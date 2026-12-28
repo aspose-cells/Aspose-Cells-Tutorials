@@ -161,7 +161,7 @@ book.Save(outputFilePath);
 ## FAQセクション
 
 **Aspose.Cells for .NET をインストールするにはどうすればよいですか?**  
-.NET CLIコマンドを使用する `dotnet add package Aspose.Cells` またはパッケージマネージャーの `Install-Package Aspose。Cells`.
+.NET CLIコマンドを使用する `dotnet add package Aspose.Cells` またはパッケージマネージャーの `Install-Package Aspose.Cells`.
 
 **ワークシートだけでなく、ワークブック全体を保護できますか?**  
 はい、同様の方法を使用して、ワークシート レベルとワークブック レベルの両方で保護を適用できます。

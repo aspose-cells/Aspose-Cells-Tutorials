@@ -143,7 +143,7 @@ Aspose.Cellsのより高度な機能については、 [ドキュメント](http
 .NET での Excel ファイル操作用の強力なライブラリ。プログラムで Excel ファイルを作成および変更できます。
 
 **NuGet を使用して Aspose.Cells をインストールするにはどうすればよいですか?**  
-使用 `dotnet add package Aspose.Cells` または `PM> NuGet\Install-Package Aspose。Cells`.
+使用 `dotnet add package Aspose.Cells` または `PM> NuGet\Install-Package Aspose.Cells`.
 
 **Aspose.Cells を使用して 1 つのセルに複数のスタイルを適用できますか?**  
 はい、さまざまな書式設定オプションを適用して Excel ファイルを強化できます。

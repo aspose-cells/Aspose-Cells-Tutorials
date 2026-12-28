@@ -145,7 +145,7 @@ Aspose.Cells 中的自訂串流提供者提供了許多實際應用程式：
 A1：有效管理 Excel 工作簿中連結的外部資源（如圖片或文件）。
 
 **問題2：如何在我的專案中安裝 Aspose.Cells for .NET？**
-A2：使用 .NET CLI `dotnet add package Aspose.Cells` 或使用套件管理器 `PM> NuGet\Install-Package Aspose。Cells`.
+A2：使用 .NET CLI `dotnet add package Aspose.Cells` 或使用套件管理器 `PM> NuGet\Install-Package Aspose.Cells`.
 
 **問題3：我可以不購買許可證就立即使用 Aspose.Cells 嗎？**
 A3：是的，您可以先免費試用來評估其功能。

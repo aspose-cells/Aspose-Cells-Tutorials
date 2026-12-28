@@ -146,7 +146,7 @@ foreach (var property in customProperties)
 ## FAQセクション
 
 **Q1: .NET CLI がインストールされていない場合、Aspose.Cells for .NET をインストールするにはどうすればよいですか?**
-A1: Visual Studio内でパッケージマネージャーコンソールを使用するには、 `Install-Package Aspose。Cells`.
+A1: Visual Studio内でパッケージマネージャーコンソールを使用するには、 `Install-Package Aspose.Cells`.
 
 **Q2: 複数の Excel ファイルのドキュメント プロパティを同時に管理できますか?**
 A2: はい、Excel ファイルのディレクトリを反復処理し、各ファイルに同じロジックを適用します。

@@ -136,7 +136,7 @@ workbook.Save("outputMajorGridlinesOfChart.xlsx");
 ## 常見問題部分
 
 **如果我使用的是 Visual Studio 2019，如何安裝 Aspose.Cells for .NET？**  
-使用 NuGet 套件管理器搜尋並安裝 `Aspose。Cells`.
+使用 NuGet 套件管理器搜尋並安裝 `Aspose.Cells`.
 
 **我可以不購買許可證就立即使用 Aspose.Cells 嗎？**  
 是的，您可以先免費試用，或申請臨時許可證。

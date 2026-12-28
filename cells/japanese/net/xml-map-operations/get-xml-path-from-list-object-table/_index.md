@@ -13,7 +13,7 @@
 この詳細なチュートリアルでは、Aspose.Cells for .NET を使用して、Excel ワークシート内のリストオブジェクトテーブルから XML パスを取得する方法を詳しく説明します。Aspose.Cells は、Excel ファイルをプログラムで簡単に操作・管理できる強力なライブラリです。複雑なデータ構造を扱う場合でも、基本的なテーブルを扱う場合でも、このチュートリアルでは、XML マッピングを持つリストオブジェクトから XML パスを取得する方法を説明します。これは、データ駆動型アプリケーションの管理に特に役立ちます。
 ## 前提条件
 始める前に、次の設定がされていることを確認してください。
-1. Aspose.Cells for .NET: Aspose.Cellsを以下のサイトからダウンロードしてインストールします。 [ダウンロードリンク](https://releases.aspose.com/cells/net/)または、Visual StudioのNuGetパッケージマネージャーからインストールすることもできます。 `Install-Package Aspose。Cells`.
+1. Aspose.Cells for .NET: Aspose.Cellsを以下のサイトからダウンロードしてインストールします。 [ダウンロードリンク](https://releases.aspose.com/cells/net/)または、Visual StudioのNuGetパッケージマネージャーからインストールすることもできます。 `Install-Package Aspose.Cells`.
 2. 開発環境: このチュートリアルでは Visual Studio を使用しますが、.NET 互換の IDE であればどれでも動作します。
 3. C# の基本的な理解: このチュートリアルでは、読者が C# に慣れており、.NET でのファイルとパッケージの操作について基本的な理解があることを前提としています。
 ## パッケージのインポート

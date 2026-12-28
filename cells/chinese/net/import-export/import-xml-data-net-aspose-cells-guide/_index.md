@@ -146,7 +146,7 @@ workbook.Save(outputDir + "outputImportXmlData.xlsx");
 A1：它是一个允许开发人员以编程方式管理 Excel 文件的库，提供将 XML 数据导入工作簿等功能。
 
 **问题2：如何在我的.NET项目中安装Aspose.Cells？**
-A2：您可以通过 .NET CLI 使用以下命令添加它 `dotnet add package Aspose.Cells` 或者通过包管理器 `PM> NuGet\Install-Package Aspose。Cells`.
+A2：您可以通过 .NET CLI 使用以下命令添加它 `dotnet add package Aspose.Cells` 或者通过包管理器 `PM> NuGet\Install-Package Aspose.Cells`.
 
 **问题3：我可以将 Aspose.Cells 用于商业用途吗？**
 A3：是的，您需要购买许可证。您可以先免费试用，然后根据需要选择临时许可证或完整许可证。

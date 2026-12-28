@@ -134,7 +134,7 @@ Excelの範囲に罫線を追加すると、読みやすさとプレゼンテー
 ## FAQセクション
 
 **Q1: Aspose.Cells for .NET を自分のマシンにインストールするにはどうすればいいですか?**
-A1: .NET CLIコマンドを使用する `dotnet add package Aspose.Cells` またはパッケージマネージャーコマンド `Install-Package Aspose。Cells`.
+A1: .NET CLIコマンドを使用する `dotnet add package Aspose.Cells` またはパッケージマネージャーコマンド `Install-Package Aspose.Cells`.
 
 **Q2: 太さや色以外にも境界線のスタイルをカスタマイズできますか?**
 A2: はい、ダッシュ スタイルや透明度などの追加のプロパティを調べてください。

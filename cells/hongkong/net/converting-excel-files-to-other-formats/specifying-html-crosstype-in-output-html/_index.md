@@ -84,7 +84,7 @@ HtmlCrossType 定義在 HTML 轉換期間如何處理 Excel 檔案中的交叉�
 ### 我可以免費使用 Aspose.Cells 嗎？  
 Aspose.Cells 提供免費試用版。您可以從他們的網站下載 [網站](https://releases。aspose.com/).
 ### 如何在我的.NET專案中安裝Aspose.Cells？  
-您可以透過執行以下命令在 Visual Studio 中透過 NuGet 套件管理器安裝 Aspose.Cells： `Install-Package Aspose。Cells`.
+您可以透過執行以下命令在 Visual Studio 中透過 NuGet 套件管理器安裝 Aspose.Cells： `Install-Package Aspose.Cells`.
 ### 在哪裡可以找到 Aspose.Cells 的文件？  
 您可以在 Aspose.Cells 上找到全面的文檔 [這裡](https://reference。aspose.com/cells/net/).
 ### 如果儲存 HTML 檔案時遇到錯誤，該怎麼辦？  

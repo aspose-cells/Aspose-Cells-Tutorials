@@ -135,7 +135,7 @@ Aspose.Cells は、Excel ファイルをプログラムで作成、操作、変�
 ### Aspose.Cells を無料で使用できますか?
 はい！Aspose.Cellsは無料トライアルを提供しており、機能をお試しいただけます。 [ここ](https://releases.aspose.com/) 始めましょう。
 ### Aspose.Cells をインストールするにはどうすればよいですか?
-次のコマンドで Visual Studio の NuGet を使用して簡単にインストールできます。 `Install-Package Aspose。Cells`.
+次のコマンドで Visual Studio の NuGet を使用して簡単にインストールできます。 `Install-Package Aspose.Cells`.
 ### Aspose.Cells ではどのようなプログラミング言語を使用できますか?
 Aspose.Cells は主に .NET 向けに設計されていますが、C# や VB.NET などの他の .NET 互換言語でも使用できます。
 ### Aspose.Cells のサポートはどこで見つかりますか?

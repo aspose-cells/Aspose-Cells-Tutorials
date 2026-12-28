@@ -143,7 +143,7 @@ wb.Save(outputDir + "/outputReadManipulateExcel2016Charts.xlsx");
 ## 常见问题解答部分
 
 **问题1：如何安装 Aspose.Cells for .NET？**
-A1：通过 NuGet 包管理器安装 `dotnet add package Aspose.Cells` 或通过程序包管理器控制台 `Install-Package Aspose。Cells`.
+A1：通过 NuGet 包管理器安装 `dotnet add package Aspose.Cells` 或通过程序包管理器控制台 `Install-Package Aspose.Cells`.
 
 **问题 2：我可以通过编程修改 Excel 图表吗？**
 A2：是的，您可以访问和更新图表属性，如标题和数据系列。

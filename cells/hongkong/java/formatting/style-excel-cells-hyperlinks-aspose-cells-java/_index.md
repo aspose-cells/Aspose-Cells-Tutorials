@@ -65,7 +65,7 @@ Workbook workbook = new Workbook();
 
 ## 實施指南
 
-在本節中，我們將把實作分解為可管理的步驟，以設定單元格樣式並添加超鏈接 `Aspose。Cells for Java`.
+在本節中，我們將把實作分解為可管理的步驟，以設定單元格樣式並添加超鏈接 `Aspose.Cells for Java`.
 
 ### 建立單元格並設定其樣式
 

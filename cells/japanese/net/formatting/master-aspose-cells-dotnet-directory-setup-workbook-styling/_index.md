@@ -168,7 +168,7 @@ Aspose.Cells を使用しながらアプリケーションのパフォーマン�
 ワークブックの作成、操作、スタイル設定などの機能を提供し、Excel ファイルをプログラムで操作できるライブラリです。
 
 **プロジェクトに Aspose.Cells をインストールするにはどうすればよいですか?**  
-.NET CLIまたはパッケージマネージャーを使用して `dotnet add package Aspose.Cells` または `PM> NuGet\Install-Package Aspose。Cells`.
+.NET CLIまたはパッケージマネージャーを使用して `dotnet add package Aspose.Cells` または `PM> NuGet\Install-Package Aspose.Cells`.
 
 **行全体または列全体にスタイルを設定できますか?**  
 はい、Aspose.Cells が提供するメソッドを使用して、行と列全体にスタイルを適用できます。

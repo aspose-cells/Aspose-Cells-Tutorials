@@ -27,7 +27,7 @@
 要在项目中使用 Aspose.Cells，您需要添加对 Aspose.Cells.dll 的引用：
 1. 在解决方案资源管理器中右键单击您的项目。
 2. 选择“添加”➜“参考...”。
-3. 浏览到您提取 Aspose.Cells 的文件夹并选择 `Aspose。Cells.dll`.
+3. 浏览到您提取 Aspose.Cells 的文件夹并选择 `Aspose.Cells.dll`.
 4. 单击“确定”将其添加到您的项目中。
 ### 使用 Using 指令
 在程序的顶部，包含访问 Aspose.Cells 库所需的 using 指令：

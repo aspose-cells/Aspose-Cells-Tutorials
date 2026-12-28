@@ -84,7 +84,7 @@ HtmlCrossType は、Excel ファイル内の相互参照を HTML 変換時にど
 ### Aspose.Cells を無料で使用できますか?  
 Aspose.Cellsは無料トライアル版を提供しています。こちらからダウンロードできます。 [Webサイト](https://releases。aspose.com/).
 ### .NET プロジェクトに Aspose.Cells をインストールするにはどうすればよいですか?  
-次のコマンドを実行すると、Visual Studio の NuGet パッケージ マネージャー経由で Aspose.Cells をインストールできます。 `Install-Package Aspose。Cells`.
+次のコマンドを実行すると、Visual Studio の NuGet パッケージ マネージャー経由で Aspose.Cells をインストールできます。 `Install-Package Aspose.Cells`.
 ### Aspose.Cells のドキュメントはどこにありますか?  
 Aspose.Cellsに関する包括的なドキュメントが見つかります [ここ](https://reference。aspose.com/cells/net/).
 ### HTML ファイルの保存中にエラーが発生した場合はどうすればよいですか?  

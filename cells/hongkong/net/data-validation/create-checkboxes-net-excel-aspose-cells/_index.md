@@ -115,7 +115,7 @@ excelbook.Save(dataDir + "book1.out.xls");
 ## 常見問題部分
 
 **如何為 .NET Core 專案安裝 Aspose.Cells？**  
-使用 `.NET CLI` 命令： `dotnet add package Aspose。Cells`.
+使用 `.NET CLI` 命令： `dotnet add package Aspose.Cells`.
 
 **我可以將多個單元格連結到一個複選框嗎？**  
 雖然您不能直接連結多個單元格，但您可以使用 VBA 或腳本來實現類似的功能。

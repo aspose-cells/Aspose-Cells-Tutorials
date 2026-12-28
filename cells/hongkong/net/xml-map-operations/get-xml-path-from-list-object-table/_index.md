@@ -13,7 +13,7 @@
 在本詳細教學中，我們將深入研究如何使用 Aspose.Cells for .NET 從 Excel 工作表中的清單物件表中擷取 XML 路徑。 Aspose.Cells 是一個功能強大的程式庫，可讓您輕鬆地以程式設計方式操作和管理 Excel 檔案。無論您處理的是複雜的資料結構還是基本表，本教學都會向您展示如何從具有 XML 對應的清單物件中取得 XML 路徑，這對於管理資料驅動的應用程式特別有用。
 ## 先決條件
 在開始之前，請確保您已進行以下設定：
-1. Aspose.Cells for .NET：下載並安裝 Aspose.Cells [下載連結](https://releases.aspose.com/cells/net/)。或者，您可以透過 Visual Studio 中的 NuGet 套件管理器來安裝它，並執行 `Install-Package Aspose。Cells`.
+1. Aspose.Cells for .NET：下載並安裝 Aspose.Cells [下載連結](https://releases.aspose.com/cells/net/)。或者，您可以透過 Visual Studio 中的 NuGet 套件管理器來安裝它，並執行 `Install-Package Aspose.Cells`.
 2. 開發環境：本教學課程我們將使用 Visual Studio，但任何與 .NET 相容的 IDE 都可以使用。
 3. 對 C# 的基本了解：本教學假設您熟悉 C# 並且對在 .NET 中使用檔案和套件有基本的了解。
 ## 導入包

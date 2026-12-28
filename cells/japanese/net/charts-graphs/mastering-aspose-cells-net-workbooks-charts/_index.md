@@ -200,7 +200,7 @@ Aspose.Cells を使用する際に最適なパフォーマンスを確保する�
 ## FAQセクション
 
 **Aspose.Cells for .NET をインストールするにはどうすればよいですか?**  
-NuGet パッケージ マネージャーを使用します。 `Install-Package Aspose。Cells`.
+NuGet パッケージ マネージャーを使用します。 `Install-Package Aspose.Cells`.
 
 **ライセンスなしで Aspose.Cells を使用できますか?**  
 はい、ただし評価透かしなどの制限があります。

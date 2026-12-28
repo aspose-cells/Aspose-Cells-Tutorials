@@ -140,7 +140,7 @@ Aspose.Cells for .NET を使用して Excel ファイル内のグラフ操作を
 ## FAQセクション
 
 **Q1: プロジェクトに Aspose.Cells for .NET をインストールするにはどうすればよいですか?**
-A1: .NET CLIを使用する `dotnet add package Aspose.Cells` またはパッケージマネージャコンソールで `Install-Package Aspose。Cells`.
+A1: .NET CLIを使用する `dotnet add package Aspose.Cells` またはパッケージマネージャコンソールで `Install-Package Aspose.Cells`.
 
 **Q2: Aspose.Cells はすべてのバージョンの Excel のグラフを処理できますか?**
 A2: はい、さまざまなバージョンの Excel グラフ タイプを幅広くサポートしています。

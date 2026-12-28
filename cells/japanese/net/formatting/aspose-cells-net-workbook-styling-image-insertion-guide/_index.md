@@ -167,7 +167,7 @@ workbook.Save(outputDir + "/AddPictureToCell.xlsx");
 ## FAQセクション
 
 ### Aspose.Cells for .NET をインストールするにはどうすればよいですか?
-- .NET CLIコマンドを使用する `dotnet add package Aspose.Cells` またはパッケージマネージャーで `NuGet\Install-Package Aspose。Cells`.
+- .NET CLIコマンドを使用する `dotnet add package Aspose.Cells` またはパッケージマネージャーで `NuGet\Install-Package Aspose.Cells`.
 
 ### 一時ライセンスとは何ですか? また、なぜそれを使用する必要があるのですか?
 - 一時ライセンスでは、すべての機能を制限なく評価できます。開発環境でのテストに最適です。

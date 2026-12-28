@@ -21,8 +21,8 @@ Excelで複雑なデータセットや動的なレポート作成ニーズを管
 
 ### 必要なライブラリと依存関係
 - **Aspose.Cells .NET 版**次のいずれかを使用してインストールします。
-  - **.NET CLI**： 走る `dotnet add package Aspose。Cells`.
-  - **パッケージマネージャー**： 実行する `PM> NuGet\Install-Package Aspose。Cells`.
+  - **.NET CLI**： 走る `dotnet add package Aspose.Cells`.
+  - **パッケージマネージャー**： 実行する `PM> NuGet\Install-Package Aspose.Cells`.
 
 ### 環境設定
 - .NET Framework または .NET Core の互換性のあるバージョン (特定のバージョンについては Aspose のドキュメントを参照してください)。

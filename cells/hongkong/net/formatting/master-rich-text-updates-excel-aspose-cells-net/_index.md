@@ -178,7 +178,7 @@ Console.WriteLine("UpdateRichTextCells executed successfully.");
 是的，但有限制。取得臨時或完整許可證以不受限制地存取所有功能。
 
 **如何在我的專案中安裝 Aspose.Cells？**  
-使用 .NET CLI： `dotnet add package Aspose.Cells` 或套件管理器： `NuGet\Install-Package Aspose。Cells`.
+使用 .NET CLI： `dotnet add package Aspose.Cells` 或套件管理器： `NuGet\Install-Package Aspose.Cells`.
 
 **更新富文本儲存格時有哪些常見問題？**  
 忘記使用 `SetCharacters()` 是一個經常被忽略的問題。

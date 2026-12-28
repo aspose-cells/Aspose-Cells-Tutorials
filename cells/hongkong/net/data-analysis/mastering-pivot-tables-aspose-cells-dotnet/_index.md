@@ -21,8 +21,8 @@
 
 ### 所需的庫和依賴項
 - **Aspose.Cells for .NET**：使用以下任一方式安裝：
-  - **.NET CLI**： 跑步 `dotnet add package Aspose。Cells`.
-  - **套件管理器**： 執行 `PM> NuGet\Install-Package Aspose。Cells`.
+  - **.NET CLI**： 跑步 `dotnet add package Aspose.Cells`.
+  - **套件管理器**： 執行 `PM> NuGet\Install-Package Aspose.Cells`.
 
 ### 環境設定
 - .NET Framework 或 .NET Core 的相容版本（有關特定版本，請參閱 Aspose 文件）。

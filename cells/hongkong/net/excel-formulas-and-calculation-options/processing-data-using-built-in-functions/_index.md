@@ -25,7 +25,7 @@ Excel 是最通用的資料處理和分析工具之一，使用者只需點擊�
 2. 選擇“控制台應用程式（.NET Framework）”並點擊“下一步”。
 3. 為你的專案命名（我們稱之為 `ExcelDataProcessor`並點選「建立」。
 ## 第 2 步：透過 NuGet 新增 Aspose.Cells
-- 在解決方案資源管理器中右鍵單擊您的項目，選擇“管理 NuGet 套件”，然後搜尋 `Aspose。Cells`.
+- 在解決方案資源管理器中右鍵單擊您的項目，選擇“管理 NuGet 套件”，然後搜尋 `Aspose.Cells`.
 - 安裝軟體包，您就可以開始了！
 ```csharp
 using System.IO;

@@ -113,7 +113,7 @@ fstream.Close();
 ## 常見問題部分
 
 **如何在我的系統上安裝 Aspose.Cells？**  
-使用 NuGet 套件管理器指令 `dotnet add package Aspose。Cells`.
+使用 NuGet 套件管理器指令 `dotnet add package Aspose.Cells`.
 
 **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
 是的，但試用模式下可用的功能有限。

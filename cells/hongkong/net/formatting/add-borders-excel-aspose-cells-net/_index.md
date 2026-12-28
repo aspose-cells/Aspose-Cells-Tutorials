@@ -134,7 +134,7 @@ workbook.Save(dataDir + "book1.out.xls");
 ## 常見問題部分
 
 **問題1：如何在我的電腦上安裝 Aspose.Cells for .NET？**
-A1：使用 .NET CLI 指令 `dotnet add package Aspose.Cells` 或套件管理器命令 `Install-Package Aspose。Cells`.
+A1：使用 .NET CLI 指令 `dotnet add package Aspose.Cells` 或套件管理器命令 `Install-Package Aspose.Cells`.
 
 **問題 2：除了粗細和顏色之外，我還可以自訂邊框樣式嗎？**
 A2：是的，探索其他屬性，例如虛線樣式和透明度。

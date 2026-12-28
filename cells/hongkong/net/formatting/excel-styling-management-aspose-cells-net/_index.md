@@ -143,7 +143,7 @@ workbook.save(outputDir + "/book1.out.xlsx");
 .NET 中用於操作 Excel 檔案的強大程式庫，可讓您以程式設計方式建立和修改 Excel 檔案。
 
 **如何使用 NuGet 安裝 Aspose.Cells？**  
-使用 `dotnet add package Aspose.Cells` 或者 `PM> NuGet\Install-Package Aspose。Cells`.
+使用 `dotnet add package Aspose.Cells` 或者 `PM> NuGet\Install-Package Aspose.Cells`.
 
 **我可以使用 Aspose.Cells 將多種樣式套用到單一儲存格嗎？**  
 是的，您可以套用各種格式選項來增強您的 Excel 檔案。

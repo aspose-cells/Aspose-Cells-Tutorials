@@ -170,7 +170,7 @@ workbook.Save(outputDir + "book1.out.xlsx", SaveFormat.Xlsx); // 儲存工作簿
 ## 常見問題部分
 
 **問題1：如何在我的.NET應用程式中安裝Aspose.Cells？**
-A1：使用 NuGet 套件管理器指令 `Install-Package Aspose。Cells`.
+A1：使用 NuGet 套件管理器指令 `Install-Package Aspose.Cells`.
 
 **問題2：Aspose.Cells 支援哪些文件格式來保存 Excel 檔案？**
 A2：Aspose.Cells 支援多種格式，包括 XLSX、XLS、CSV 等。

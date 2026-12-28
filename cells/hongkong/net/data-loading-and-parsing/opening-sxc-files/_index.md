@@ -38,7 +38,7 @@ using System;
 ## 步驟 2： 新增 Aspose.Cells 庫
 接下來，我們將把 Aspose.Cells 函式庫加入我們的專案中。方法如下：
 1. 透過在解決方案資源管理器中右鍵點擊您的專案並選擇管理 NuGet 套件來開啟 NuGet 套件管理器。
-2. 切換到“瀏覽”選項卡並蒐索 `Aspose。Cells`.
+2. 切換到“瀏覽”選項卡並蒐索 `Aspose.Cells`.
 3. 按一下搜尋結果中 Aspose.Cells 套件旁的「安裝」。
 4. 如果出現提示，請接受任何許可或協議。
 成功安裝 Aspose.Cells 後，我們現在可以寫程式了！

@@ -25,7 +25,7 @@
 您可以使用 NuGet 套件管理器安裝 Aspose.Cells。方法如下：
 - 在解決方案資源管理器中以滑鼠右鍵按一下您的專案。
 - 選擇管理 NuGet 套件。
-- 在「瀏覽」標籤中搜尋 `Aspose。Cells`.
+- 在「瀏覽」標籤中搜尋 `Aspose.Cells`.
 - 按一下“安裝”。
 ```csharp
 using System.IO;

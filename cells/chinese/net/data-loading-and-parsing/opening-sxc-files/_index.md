@@ -38,7 +38,7 @@ using System;
 ## 第 2 步：添加 Aspose.Cells 库
 接下来，我们将 Aspose.Cells 库添加到我们的项目中。操作如下：
 1. 通过在解决方案资源管理器中右键单击您的项目并选择管理 NuGet 包来打开 NuGet 包管理器。
-2. 切换到“浏览”选项卡并搜索 `Aspose。Cells`.
+2. 切换到“浏览”选项卡并搜索 `Aspose.Cells`.
 3. 单击搜索结果中 Aspose.Cells 包旁边的“安装”。
 4. 如果出现提示，请接受任何许可或协议。
 成功安装 Aspose.Cells 后，我们现在可以编写代码了！

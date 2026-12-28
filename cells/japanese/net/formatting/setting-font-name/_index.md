@@ -25,7 +25,7 @@ Aspose.Cells for .NET を使用するには、次の手順に従います。
    - 最新バージョンを入手するには [Aspose.Cells のダウンロード](https://releases。aspose.com/cells/net/).  
 
 3. Aspose.Cellsへの参照を追加します。  
-   - .NETプロジェクトで、次の参照を追加します。 `Aspose。Cells.dll`.  
+   - .NETプロジェクトで、次の参照を追加します。 `Aspose.Cells.dll`.  
 
 4. ライセンスの適用（オプション）:  
    - ライセンス版を使用する場合は、ライセンス ファイルを次のように設定します。  

@@ -27,7 +27,7 @@ Visual Studio を開き、新しいコンソールアプリケーションを作
 プロジェクトで Aspose.Cells を使用するには、Aspose.Cells.dll への参照を追加する必要があります。
 1. ソリューション エクスプローラーでプロジェクトを右クリックします。
 2. 「追加」➜「参照…」を選択します。
-3. Aspose.Cellsを抽出したフォルダを参照し、 `Aspose。Cells.dll`.
+3. Aspose.Cellsを抽出したフォルダを参照し、 `Aspose.Cells.dll`.
 4. 「OK」をクリックしてプロジェクトに追加します。
 ### Usingディレクティブを使用する
 プログラムの先頭に、Aspose.Cells ライブラリにアクセスするために必要な using ディレクティブを含めます。

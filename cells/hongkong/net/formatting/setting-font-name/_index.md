@@ -25,7 +25,7 @@
    - 取得最新版本 [Aspose.Cells 下載](https://releases。aspose.com/cells/net/).  
 
 3. 新增對 Aspose.Cells 的引用：  
-   - 在您的 .NET 專案中，新增對 `Aspose。Cells.dll`.  
+   - 在您的 .NET 專案中，新增對 `Aspose.Cells.dll`.  
 
 4. 申請許可證（可選）：  
    - 如果使用許可版本，請按如下方式設定許可證文件：  

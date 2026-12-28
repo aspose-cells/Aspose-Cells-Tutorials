@@ -178,7 +178,7 @@ C# を使用してプログラム的に Excel ファイルを作成、操作、�
 はい、ただし制限があります。すべての機能に無制限にアクセスするには、一時ライセンスまたはフルライセンスを取得してください。
 
 **プロジェクトに Aspose.Cells をインストールするにはどうすればよいですか?**  
-.NET CLI を使用します。 `dotnet add package Aspose.Cells` またはパッケージマネージャー: `NuGet\Install-Package Aspose。Cells`.
+.NET CLI を使用します。 `dotnet add package Aspose.Cells` またはパッケージマネージャー: `NuGet\Install-Package Aspose.Cells`.
 
 **リッチ テキスト セルを更新するときによく発生する問題は何ですか?**  
 変更を適用するのを忘れる `SetCharacters()` よくある見落としです。

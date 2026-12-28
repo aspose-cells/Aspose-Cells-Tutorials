@@ -145,7 +145,7 @@ Aspose.Cells for .NET を使用してカスタム ストリーム プロバイ�
 A1: Excel ブック内でリンクされた画像やドキュメントなどの外部リソースを効率的に管理します。
 
 **Q2: プロジェクトに Aspose.Cells for .NET をインストールするにはどうすればよいですか?**
-A2: .NET CLI と `dotnet add package Aspose.Cells` またはパッケージマネージャーで `PM> NuGet\Install-Package Aspose。Cells`.
+A2: .NET CLI と `dotnet add package Aspose.Cells` またはパッケージマネージャーで `PM> NuGet\Install-Package Aspose.Cells`.
 
 **Q3: ライセンスをすぐに購入せずに Aspose.Cells を使用できますか?**
 A3: はい、まずは無料トライアルで機能を評価することができます。

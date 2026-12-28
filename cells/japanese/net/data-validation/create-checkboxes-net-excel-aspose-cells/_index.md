@@ -115,7 +115,7 @@ excelbook.Save(dataDir + "book1.out.xls");
 ## FAQセクション
 
 **.NET Core プロジェクトに Aspose.Cells をインストールするにはどうすればよいですか?**  
-使用 `.NET CLI` 指示： `dotnet add package Aspose。Cells`.
+使用 `.NET CLI` 指示： `dotnet add package Aspose.Cells`.
 
 **複数のセルを 1 つのチェックボックスにリンクできますか?**  
 複数のセルを直接リンクすることはできませんが、VBA またはスクリプトを使用して同様の機能を実現できます。

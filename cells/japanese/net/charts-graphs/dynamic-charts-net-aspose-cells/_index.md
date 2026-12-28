@@ -157,7 +157,7 @@ Aspose.Cells をデータベースや CRM ツールなどの他のシステム�
 
 ## FAQセクション（H2）
 **1. Aspose.Cells を使用してグラフの種類を変更するにはどうすればよいですか?**
-別の `ChartType` 新しいチャートを追加する場合、例えば `Aspose。Cells.Charts.ChartType.Pie`.
+別の `ChartType` 新しいチャートを追加する場合、例えば `Aspose.Cells.Charts.ChartType.Pie`.
 
 **2. 1 つのワークシートに複数のグラフを追加できますか?**
 はい、各通話 `Charts.Add()` 同じワークシートに新しいグラフインスタンスを作成します。

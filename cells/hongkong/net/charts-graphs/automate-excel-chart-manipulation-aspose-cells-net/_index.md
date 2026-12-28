@@ -140,7 +140,7 @@ Console.WriteLine("Manipulation completed successfully.");
 ## 常見問題部分
 
 **問題1：如何在我的專案中安裝 Aspose.Cells for .NET？**
-A1：使用 .NET CLI `dotnet add package Aspose.Cells` 或使用 `Install-Package Aspose。Cells`.
+A1：使用 .NET CLI `dotnet add package Aspose.Cells` 或使用 `Install-Package Aspose.Cells`.
 
 **問題2：Aspose.Cells 可以處理所有版本的 Excel 圖表嗎？**
 A2：是的，它支援不同版本的多種 Excel 圖表類型。

@@ -146,7 +146,7 @@ foreach (var property in customProperties)
 ## 常見問題部分
 
 **問題1：如果我沒有安裝.NET CLI，如何安裝 Aspose.Cells for .NET？**
-A1：透過運行 `Install-Package Aspose。Cells`.
+A1：透過運行 `Install-Package Aspose.Cells`.
 
 **問題2：我可以同時管理多個Excel檔案中的文件屬性嗎？**
 A2：是的，遍歷 Excel 檔案目錄並將相同的邏輯套用至每個檔案。

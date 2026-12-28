@@ -200,7 +200,7 @@ Aspose.Cells for .NET 可用于多种场景：
 ## 常见问题解答部分
 
 **如何安装 Aspose.Cells for .NET？**  
-使用 NuGet 包管理器： `Install-Package Aspose。Cells`.
+使用 NuGet 包管理器： `Install-Package Aspose.Cells`.
 
 **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
 是的，但有评估水印等限制。

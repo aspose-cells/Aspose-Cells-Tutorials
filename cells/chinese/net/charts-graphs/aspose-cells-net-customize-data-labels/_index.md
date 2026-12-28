@@ -138,7 +138,7 @@ using Aspose.Cells.Charts;
 ## 常见问题解答部分
 
 **问题1：如何在Visual Studio中安装Aspose.Cells for .NET？**
-A1：使用 NuGet 包管理器控制台运行 `Install-Package Aspose。Cells`.
+A1：使用 NuGet 包管理器控制台运行 `Install-Package Aspose.Cells`.
 
 **问题2：我可以使用 Aspose.Cells 自定义所有图表类型吗？**
 A2：是的，Aspose.Cells 支持多种图表类型并提供丰富的自定义选项。

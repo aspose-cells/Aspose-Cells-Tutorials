@@ -39,7 +39,7 @@
 
 1. 在解决方案资源管理器中，右键单击“引用”。
 2. 选择“添加引用”。
-3. 浏览到下载 Aspose.Cells 的文件夹并选择 `Aspose。Cells.dll`.
+3. 浏览到下载 Aspose.Cells 的文件夹并选择 `Aspose.Cells.dll`.
 
 ### 导入所需的命名空间
 

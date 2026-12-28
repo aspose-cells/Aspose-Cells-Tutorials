@@ -147,7 +147,7 @@ book.Save(dataDir + "output.xls");
 ## 常见问题解答部分
 
 **如何安装 Aspose.Cells for .NET？**  
-使用 .NET CLI 命令 `dotnet add package Aspose.Cells` 或使用 `Install-Package Aspose。Cells`.
+使用 .NET CLI 命令 `dotnet add package Aspose.Cells` 或使用 `Install-Package Aspose.Cells`.
 
 **我可以一次从多个工作表中删除窗格吗？**  
 是的，使用循环遍历每个工作表 `Workbook.Worksheets` 并申请 `RemoveSplit()` 对每个人。
