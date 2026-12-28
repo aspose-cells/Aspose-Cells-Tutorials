@@ -1,26 +1,28 @@
 ---
-date: 2026-09-02
-description: เรียนรู้วิธีสร้างแผนภูมิ Excel ด้วย Java, สร้างเวิร์กบุ๊ก Excel ด้วย
-  Java, เพิ่มข้อมูลลงในแผ่นงาน, และปรับแต่งสีของคำอธิบาย
+date: 2026-12-28
+description: เรียนรู้วิธีเพิ่ม annotation ให้กับ Excel charts ใน Java ด้วย Aspose.Cells,
+  สร้าง workbooks, เพิ่ม data, และ customize annotation colors.
+images:
+- /java/advanced-excel-charts/chart-annotations/og-image.png
 keywords:
-- create excel chart java
+- how to add annotation
 - generate excel workbook java
-- add data to worksheet
 - add chart annotations
 - customize annotation color
-lastmod: 2026-09-02
-linktitle: คำอธิบายแผนภูมิ
-og_description: เรียนรู้วิธีสร้างแผนภูมิ Excel ด้วย Java, สร้างเวิร์กบุ๊ก Excel ด้วย
-  Java, เพิ่มข้อมูลลงในแผ่นงาน, และปรับแต่งสีของคำอธิบายด้วย Aspose.Cells สำหรับ Java.
-og_image_alt: 'Aspose.Cells tutorial: creating an Excel chart with annotated callouts
-  in Java'
-og_title: สร้างแผนภูมิ Excel ด้วย Java พร้อมคำอธิบายโดยใช้ Aspose.Cells
+- excel chart with annotations
+lastmod: 2026-12-28
+linktitle: Chart annotations
+og_description: เรียนรู้วิธีเพิ่ม annotation ให้กับ Excel charts ใน Java ด้วย Aspose.Cells.
+  สร้าง workbooks, เพิ่ม data, และ customize annotation colors ภายในไม่กี่นาที.
+og_image_alt: 'Aspose.Cells tutorial: adding annotated callouts to Excel charts in
+  Java'
+og_title: วิธีเพิ่ม annotation ให้กับ charts ใน Java ด้วย Aspose.Cells
 schemas:
 - author: Aspose
-  dateModified: '2026-09-02'
-  description: Learn how to create excel chart java using Aspose.Cells, generate excel
-    workbook java, add data to worksheet, and customize annotation color.
-  headline: Create excel chart java with annotations using Aspose.Cells
+  dateModified: '2026-12-28'
+  description: Learn how to add annotation to Excel charts in Java using Aspose.Cells,
+    generate workbooks, add data, and customize annotation colors.
+  headline: How to add annotation to charts in Java using Aspose.Cells
   type: TechArticle
 - questions:
   - answer: Aspose.Cells for Java
@@ -40,7 +42,7 @@ tags:
 - Aspose.Cells
 - Java charting
 - Excel automation
-title: สร้างแผนภูมิ Excel ด้วย Java พร้อมคำอธิบายโดยใช้ Aspose.Cells
+title: วิธีเพิ่ม annotation ให้กับ charts ใน Java ด้วย Aspose.Cells
 url: /th/java/advanced-excel-charts/chart-annotations/
 weight: 16
 ---
@@ -53,50 +55,103 @@ weight: 16
 
 ## บทนำสู่การอธิบายแผนภูมิด้วย Aspose.Cells for Java
 
-เมื่อคุณทำงานกับ **aspose cells java**, คุณจะได้ API ที่ทรงพลังและพร้อมใช้งานตามใบอนุญาต ซึ่งช่วยให้คุณสร้างไฟล์ Excel อย่างสมบูรณ์จากโค้ด ในบทแนะนำนี้เราจะอธิบายวิธีการเพิ่มโน้ตข้อมูล—หรือที่เรียกว่า annotation—ลงในแผนภูมิของคุณ ทำให้กราฟธรรมดากลายเป็นภาพที่พร้อมเล่าเรื่อง
+เมื่อคุณทำงานกับ **Aspose.Cells for Java**, คุณจะได้ API ที่ทรงพลังและพร้อมใช้งานตามใบอนุญาตที่ช่วยให้คุณสร้างไฟล์ Excel อย่างสมบูรณ์จากโค้ด ในบทเรียนนี้คุณจะได้เรียนรู้ **วิธีเพิ่มคำอธิบาย** ให้กับแผนภูมิ Excel, เปลี่ยนกราฟธรรมดาให้เป็นภาพเชิงเรื่องราวที่ผู้มีส่วนได้ส่วนเสียสามารถเข้าใจได้ทันที
 
-## คำตอบด่วน
-- **ไลบรารีใดที่ทำให้ฉันสร้าง excel chart java ได้?** Aspose.Cells for Java  
-- **ฉันต้องการใบอนุญาตสำหรับการผลิตหรือไม่?** Yes, a commercial license is required  
-- **เวอร์ชัน Java ใดที่รองรับ?** Java 8 or higher  
-- **ฉันสามารถปรับสีของ annotation ได้หรือไม่?** Absolutely – use the `FontSetting` API  
-- **การดำเนินการพื้นฐานใช้เวลานานเท่าไหร่?** About 10‑15 minutes  
+## คำตอบอย่างรวดเร็ว
+- **What library lets me create excel chart java?** Aspose.Cells for Java  
+- **Do I need a license for production?** ฉันต้องการใบอนุญาตสำหรับการผลิตหรือไม่? Yes, a commercial license is required  
+- **Which Java version is supported?** เวอร์ชัน Java ที่รองรับคืออะไร? Java 8 or higher  
+- **Can I customize annotation color?** ฉันสามารถปรับแต่งสีของคำอธิบายได้หรือไม่? Absolutely – use the `FontSetting` API  
+- **How long does a basic implementation take?** การดำเนินการพื้นฐานใช้เวลานานเท่าใด? About 10‑15 minutes  
 
-## “create excel chart java” คืออะไร
+## “create excel chart java” คืออะไร?
 
-การสร้างแผนภูมิ Excel ใน Java หมายถึงการสร้างเวิร์กบุ๊ก Excel อย่างโปรแกรมเมติก, แทรกข้อมูล, และกำหนดอ็อบเจ็กต์แผนภูมิ—ทั้งหมดผ่านโค้ด **คุณสร้างแผนภูมิ Excel ใน Java โดยการสร้างอินสแตนซ์ของเวิร์กบุ๊ก, เพิ่ม worksheet, เติมข้อมูลในเซลล์, แล้วแนบอ็อบเจ็กต์แผนภูมิไปยัง worksheet นั้น** Aspose.Cells แยกรายละเอียดระดับไฟล์ที่ต่ำออกไป ทำให้คุณโฟกัสที่ผลลัพธ์ภาพได้เต็มที่
+การสร้างแผนภูมิ Excel ด้วย Java หมายถึงการสร้างเวิร์กบุ๊ก Excel ผ่านโปรแกรม, แทรกข้อมูล, และกำหนดออบเจกต์แผนภูมิ—ทั้งหมดผ่านโค้ด **คุณสร้างแผนภูมิ Excel ด้วย Java โดยการสร้างอินสแตนซ์ของเวิร์กบุ๊ก, เพิ่มแผ่นงาน, เติมข้อมูลในเซลล์, แล้วแนบออบเจกต์แผนภูมิไปยังแผ่นงานนั้น** Aspose.Cells แยกรายละเอียดรูปแบบไฟล์ระดับต่ำออก, ทำให้คุณมุ่งเน้นที่ผลลัพธ์ภาพ
 
-## ทำไมต้องเพิ่ม annotation ลงในแผนภูมิของคุณ?
+## ทำไมต้องเพิ่มคำอธิบายลงในแผนภูมิของคุณ?
 
-Annotation ทำหน้าที่คล้าย call‑out บนสไลด์การนำเสนอ, เน้นเทรนด์, จุดเบี่ยงเบน, หรือโน้ตเชิงบริบทที่ตัวเลขดิบไม่สามารถสื่อได้ **การเพิ่ม annotation ช่วยให้แผนภูมิอ่านง่ายขึ้นสำหรับผู้มีส่วนได้ส่วนเสียที่อาจไม่คุ้นเคยกับข้อมูลพื้นฐาน, ลดเวลาที่ใช้ในการอธิบายข้อมูลสำคัญได้ถึง 40 %** การใช้สีและตำแหน่งที่เหมาะสมยังช่วยชี้นำสายตาผู้ชม ทำให้รายงานของคุณน่าเชื่อถือยิ่งขึ้น
+คำอธิบายทำหน้าที่คล้ายกับ call‑outs บนสไลด์การนำเสนอ, เน้นเทรนด์, ค่าผิดปกติ, หรือบันทึกเชิงบริบทที่ตัวเลขดิบไม่สามารถสื่อได้ การเพิ่มคำอธิบายช่วยปรับปรุงความอ่านง่ายของแผนภูมิสำหรับผู้มีส่วนได้ส่วนเสียที่อาจไม่คุ้นเคยกับข้อมูลพื้นฐาน, ลดเวลาที่ใช้ในการอธิบายข้อมูลสำคัญได้ถึง **40 %** คำอธิบายที่มีสีและตำแหน่งที่เหมาะสมยังช่วยนำสายตาของผู้ชม, ทำให้รายงานของคุณน่าเชื่อถือยิ่งขึ้น
 
 ## ข้อกำหนดเบื้องต้น
 
 - สภาพแวดล้อมการพัฒนา Java (JDK 8+)
-- Aspose.Cells for Java Library
+- ไลบรารี Aspose.Cells for Java
 - ความเข้าใจพื้นฐานในการเขียนโปรแกรม Java
 
 ## การตั้งค่า Aspose.Cells for Java
 
-เพื่อเริ่มต้น, คุณต้องตั้งค่า Aspose.Cells for Java ในโปรเจกต์ของคุณ คุณสามารถดาวน์โหลดไลบรารีจากเว็บไซต์ Aspose ที่ [Aspose.Cells for Java download page](https://releases.aspose.com/cells/java/) หลังจากดาวน์โหลดแล้วให้เพิ่มไลบรารีลงในโปรเจกต์ Java ของคุณ
+เพื่อเริ่มต้น, คุณต้องตั้งค่า Aspose.Cells for Java ในโปรเจกต์ของคุณ คุณสามารถดาวน์โหลดไลบรารีจากเว็บไซต์ Aspose ที่ [Aspose.Cells for Java download page](https://releases.aspose.com/cells/java/) หลังจากดาวน์โหลดแล้ว, เพิ่มไลบรารีเข้าไปในโปรเจกต์ Java ของคุณ
 
-## สร้าง excel workbook java
+## สร้าง Excel workbook ด้วย Java
 
-เรามาเริ่มด้วยโค้ด **generate excel workbook java** ที่จะทำหน้าที่เป็นผืนผ้าใบสำหรับแผนภูมิของเรา
+คลาส `Workbook` เป็นออบเจกต์ระดับบนของ Aspose.Cells ที่แทนไฟล์ Excel หนึ่งไฟล์ในหน่วยความจำ การสร้างเวิร์กบุ๊กให้คุณมีผืนผ้าเปล่าสำหรับแผนภูมิและคำอธิบาย
 
-คลาส `Workbook` แทนไฟล์ Excel ในหน่วยความจำ
+โหลดอินสแตนซ์เวิร์กบุ๊กใหม่, จากนั้นคุณจะมีไฟล์ใหม่พร้อมสำหรับการใส่ข้อมูลและสร้างแผนภูมิ
+
+## เพิ่มข้อมูลลงใน Worksheet
+
+คลาส `Worksheet` แทนแผ่นงานแต่ละแผ่นภายในเวิร์กบุ๊ก การเติมข้อมูลใน Worksheet จะให้ชุดข้อมูลที่แผนภูมิจะพล็อต
+
+แทรกตารางข้อมูลการขายอย่างง่ายลงใน Worksheet แรกเพื่อให้แผนภูมิมีข้อมูลที่มีความหมายสำหรับการแสดงผล
+
+## สร้าง Excel chart ด้วย Java
+
+ออบเจกต์แผนภูมิเป็นการแสดงผลภาพของชุดข้อมูลภายใน Worksheet ด้วยข้อมูลที่พร้อม, คุณสามารถเพิ่มแผนภูมิคอลัมน์ลงใน Worksheet ได้แล้ว ออบเจกต์แผนภูมิจะผูกกับช่วงข้อมูลที่คุณกำหนดและกลายเป็นการแสดงผลภาพของตัวเลขเหล่านั้น
+
+## วิธีเพิ่มคำอธิบาย
+
+โหลดแผนภูมิของคุณ, จากนั้นสร้างออบเจกต์ `TextFrame` คลาส `TextFrame` เป็นกล่องข้อความลอยที่สามารถวางตำแหน่งได้ทุกที่บนพื้นผิวแผนภูมิ มันเก็บข้อความคำอธิบายที่คุณต้องการแสดง สิ่งนี้ทำให้คุณสามารถวางโน้ตอธิบายโดยตรงบนแผนภูมิโดยไม่ต้องแก้ไขข้อมูลพื้นฐาน
+
+## ตั้งค่าแบบอักษรของคำอธิบาย
+
+ออบเจกต์ `FontSetting` ให้คุณกำหนดชื่อแบบอักษร, ขนาด, สี, และสไตล์สำหรับข้อความคำอธิบาย โดยการปรับแต่งคุณสมบัติเหล่านี้คุณจะทำให้คำอธิบายโดดเด่นเหนือพื้นหลังของแผนภูมิ
+
+ปรับสี, ขนาด, และสไตล์ของแบบอักษรให้สอดคล้องกับแบรนด์ขององค์กรหรือเพื่อปรับปรุงการอ่าน
+
+## ข้อผิดพลาดทั่วไปและเคล็ดลับ
+
+- **Placement matters** – ปรับค่า `setLeft` และ `setTop` เพื่อหลีกเลี่ยงการทับซ้อนกับองค์ประกอบของแผนภูมิ  
+- **Color contrast** – ตรวจสอบให้แน่ใจว่สีของคำอธิบายมีความคอนทราสต์กับพื้นหลังของแผนภูมิเพื่อการอ่านที่ชัดเจน  
+- **Saving the workbook** – เรียกใช้ `workbook.save("AnnotatedChart.xlsx");` เสมอหลังจากเพิ่มคำอธิบาย  
+
+## สรุป
+
+ในบทเรียนนี้คุณได้เรียนรู้ **วิธีเพิ่มคำอธิบาย** ให้กับแผนภูมิ Excel ด้วย Java ผ่าน Aspose.Cells, วิธี **สร้าง excel workbook java**, **เพิ่มข้อมูลลงใน worksheet**, และ **ปรับแต่งสีของคำอธิบาย** เพื่อให้ได้ภาพที่ชัดเจนและมีคำอธิบาย Feel free to experiment with different chart types, multiple annotations, and dynamic data sources to further enrich your reports.
+
+## คำถามที่พบบ่อย
+
+**Q: How do I download Aspose.Cells for Java?**  
+A: คุณสามารถดาวน์โหลด Aspose.Cells for Java จากเว็บไซต์ Aspose ที่ [Aspose.Cells for Java download page](https://releases.aspose.com/cells/java/)
+
+**Q: Can I customize the appearance of annotations?**  
+A: ใช่, คุณสามารถปรับแต่งแบบอักษร, สี, ขนาด, และคุณสมบัติอื่น ๆ ของคำอธิบายให้ตรงกับสไตล์ที่ต้องการ
+
+**Q: Are there any other chart types supported by Aspose.Cells for Java?**  
+A: มี, Aspose.Cells for Java รองรับประเภทแผนภูมิต่าง ๆ มากมาย รวมถึงแผนภูมิแท่ง, แผนภูมิเส้น, และแผนภูมิวงกลม
+
+**Q: Is Aspose.Cells for Java suitable for professional data visualization?**  
+A: แน่นอน! Aspose.Cells for Java มีชุดเครื่องมือและฟีเจอร์ที่แข็งแกร่งสำหรับการสร้างภาพข้อมูลระดับมืออาชีพบน Excel
+
+**Q: Where can I find more tutorials on Aspose.Cells for Java?**  
+A: คุณสามารถค้นหาบทเรียนและเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Cells for Java ได้ที่ [Aspose.Cells Java reference documentation](https://reference.aspose.com/cells/java/)
+
+---
+
+**Last Updated:** 2026-12-28  
+**Tested With:** Aspose.Cells for Java 24.12 (latest)  
+**Author:** Aspose
+
+## บทเรียนที่เกี่ยวข้อง
+
+- [สร้าง Workbook & เพิ่ม Charts ด้วย Aspose.Cells for Java: คู่มือเชิงลึก](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
+- [เพิ่ม TextBox ไปยัง Excel Chart ด้วย Aspose.Cells Java](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
+- [ปรับแต่ง Data Labels ของ Excel Chart ด้วย Aspose.Cells for Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 
 ```java
 // Java code to create a new Excel workbook
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
 ```
-
-## เพิ่มข้อมูลลงใน worksheet
-
-ต่อไปเราต้อง **add data to worksheet** เพื่อให้แผนภูมิมีข้อมูลสำหรับพล็อต ในตัวอย่างนี้เราจะสร้างชุดข้อมูลการขายอย่างง่าย
-
-คลาส `Worksheet` แทนชีตเดียวภายในเวิร์กบุ๊ก
 
 ```java
 // Adding data to the worksheet
@@ -112,10 +167,6 @@ worksheet.getCells().get("B3").putValue(1500);
 // Add more data as needed
 ```
 
-## สร้าง excel chart java
-
-ตอนนี้ข้อมูลพร้อมแล้ว, เราสามารถ **create excel chart java** โดยเพิ่ม column chart ไปยัง worksheet
-
 ```java
 // Adding a chart to the worksheet
 int chartIndex = worksheet.getCharts().add(ChartType.COLUMN, 5, 0, 15, 5);
@@ -125,10 +176,6 @@ Chart chart = worksheet.getCharts().get(chartIndex);
 chart.getNSeries().add("B2:B13", true);
 chart.getNSeries().setCategoryData("A2:A13");
 ```
-
-## วิธีเพิ่ม annotation
-
-เพื่อ **add text annotation to chart**, เราใช้คลาส `TextFrame` **คลาส `TextFrame` แทนกล่องข้อความลอยที่สามารถวางได้ทุกตำแหน่งบนพื้นผิวแผนภูมิ** ซึ่งสร้างกล่องข้อความลอยที่สามารถวางได้ทุกตำแหน่งบนแผนภูมิ
 
 ```java
 // Adding annotations to the chart
@@ -140,10 +187,6 @@ textFrame.setLeft(250);
 textFrame.setTop(50);
 ```
 
-## ตั้งค่าแบบอักษรของ annotation
-
-คุณสามารถ **set annotation font** และคุณสมบัติดูอื่น ๆ ได้โดยเข้าถึงการตั้งค่าแบบอักษรของ text frame **อ็อบเจ็กต์ `FontSetting` ให้คุณกำหนดชื่อแบบอักษร, ขนาด, สี, และสไตล์สำหรับข้อความ annotation** ปรับคุณสมบัติเหล่านี้เพื่อให้ annotation โดดเด่นบนพื้นหลังของแผนภูมิ
-
 ```java
 // Customizing annotation properties
 FontSetting font = textFrame.getText().getCharacters().getFont();
@@ -151,51 +194,6 @@ font.setSize(12);
 font.setBold(true);
 textFrame.getText().getCharacters().setColor(Color.getRed());
 ```
-
-## ข้อผิดพลาดทั่วไปและเคล็ดลับ
-
-- **ตำแหน่งสำคัญ** – ปรับค่า `setLeft` และ `setTop` เพื่อหลีกเลี่ยงการทับซ้อนกับองค์ประกอบของแผนภูมิ  
-- **ความแตกต่างของสี** – ตรวจสอบให้แน่ใจว่าสีของ annotation มีความคอนทราสต์กับพื้นหลังของแผนภูมิเพื่อความอ่านง่าย  
-- **การบันทึก workbook** – ควรเรียก `workbook.save("AnnotatedChart.xlsx");` หลังจากเพิ่ม annotation เสมอ  
-
-## สรุป
-
-ในบทแนะนำนี้เราได้เรียนรู้วิธี **create excel chart java** ด้วย Aspose.Cells, **generate excel workbook java**, **add data to worksheet**, และ **customize annotation color** เพื่อสร้างภาพที่ชัดเจนและมี annotation คุณสามารถทดลองใช้ประเภทแผนภูมิต่าง ๆ, เพิ่มหลาย annotation, หรือใช้แหล่งข้อมูลแบบไดนามิกเพื่อทำให้รายงานของคุณสมบูรณ์ยิ่งขึ้น
-
-## คำถามที่พบบ่อย
-
-### วิธีดาวน์โหลด Aspose.Cells for Java?
-
-คุณสามารถดาวน์โหลด Aspose.Cells for Java จากเว็บไซต์ Aspose ที่ [Aspose.Cells for Java download page](https://releases.aspose.com/cells/java/)
-
-### ฉันสามารถปรับแต่งลักษณะของ annotation ได้หรือไม่?
-
-ได้, คุณสามารถปรับแบบอักษร, สี, ขนาด, และคุณสมบัติอื่น ๆ ของ annotation ให้ตรงกับสไตล์ที่ต้องการ
-
-### มีประเภทแผนภูมิอื่น ๆ ที่รองรับโดย Aspose.Cells for Java หรือไม่?
-
-มี, Aspose.Cells for Java รองรับประเภทแผนภูมิหลายรูปแบบ รวมถึง bar chart, line chart, และ pie chart
-
-### Aspose.Cells for Java เหมาะสำหรับการสร้างภาพข้อมูลระดับมืออาชีพหรือไม่?
-
-แน่นอน! Aspose.Cells for Java มีชุดเครื่องมือและฟีเจอร์ที่แข็งแกร่งสำหรับการสร้างภาพข้อมูลระดับมืออาชีพบน Excel
-
-### ฉันจะหา tutorial เพิ่มเติมเกี่ยวกับ Aspose.Cells for Java ได้ที่ไหน?
-
-คุณสามารถค้นหา tutorial และเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Cells for Java ได้ที่ [Aspose.Cells Java reference documentation](https://reference.aspose.com/cells/java/)
-
----
-
-**อัปเดตล่าสุด:** 2026-09-02  
-**ทดสอบด้วย:** Aspose.Cells for Java 24.12 (latest)  
-**ผู้เขียน:** Aspose
-
-## บทแนะนำที่เกี่ยวข้อง
-
-- [สร้าง Workbook & เพิ่ม Charts ด้วย Aspose.Cells for Java: คู่มือเชิงลึก](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
-- [เพิ่ม TextBox ไปยัง Excel Chart ด้วย Aspose.Cells Java](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
-- [ปรับแต่ง Data Labels ของ Excel Chart ด้วย Aspose.Cells for Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

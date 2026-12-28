@@ -1,23 +1,28 @@
 ---
-date: 2026-08-21
-description: Ismerje meg, hogyan adhat hozzá tooltip-eket, adatcímkéket, és módosíthatja
-  a diagram típusát az Excel diagramokban az Aspose.Cells for Java használatával –
+date: 2026-12-28
+description: Ismerje meg, hogyan adhat hozzá tooltip-eket, data label-eket, és változtathatja
+  meg a chart type-ot az Excel charts-ban az Aspose.Cells for Java használatával –
   lépésről‑lépésre útmutató interaktív példákkal.
+images:
+- /java/advanced-excel-charts/chart-interactivity/og-image.png
 keywords:
 - how to add tooltips
-- how to change chart type
-- how to add data labels
-lastmod: 2026-08-21
-linktitle: Excel diagram típusának módosítása
-og_description: Ismerje meg, hogyan adhat hozzá tooltip-eket, adatcímkéket, és módosíthatja
-  a diagram típusát az Excel diagramokban az Aspose.Cells for Java használatával –
-  lépésről‑lépésre útmutató interaktív példákkal.
+- how to change chart
+- add data labels excel
+- how to add labels
+- export chart to html
+lastmod: 2026-12-28
+linktitle: Excel chart típusának módosítása
+og_description: Ismerje meg, hogyan adhat hozzá tooltip-eket, data label-eket, és
+  módosíthatja a chart type-ot az Excel charts-ban az Aspose.Cells for Java segítségével
+  – részletes, lépésről‑lépésre útmutató, amely bemutatja, hogyan hozhat létre interaktív,
+  exportálásra kész chartokat webes irányítópultokhoz.
 og_image_alt: 'Developer guide: Adding tooltips and data labels to Excel charts with
   Aspose.Cells for Java'
-og_title: Hogyan adjunk hozzá tooltip-eket és adatcímkéket az Excel diagramokhoz Java-ban
+og_title: Hogyan adjon hozzá tooltip-eket és data label-eket az Excel charts-hoz Java-ban
 schemas:
 - author: Aspose
-  dateModified: '2026-08-21'
+  dateModified: '2026-12-28'
   description: Learn how to add tooltips, data labels, and change chart type in Excel
     charts using Aspose.Cells for Java – step‑by‑step guide with interactive examples.
   headline: How to add tooltips and data labels to Excel charts in Java
@@ -44,33 +49,33 @@ tags:
 - Excel interactivity
 - tooltips
 - data labels
-title: Hogyan adjunk hozzá tooltip-eket és adatcímkéket az Excel diagramokhoz Java-ban
+title: Hogyan adjon hozzá tooltip-eket és data label-eket az Excel charts-hoz Java-ban
 url: /hu/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Adjon adatcímkéket az Excel diagramhoz és módosítsa a diagram típusát – Aspose.Cells Java
+# Adjon adatcímkéket az Excel diagramhoz és változtassa meg a diagram típusát – Aspose.Cells Java
 
-Az interaktív diagramok új szintre emelik az Excel jelentéseket, és **how to add tooltips** teszi az információt azonnal olvashatóvá. Ebben az oktatóanyagról megtanulja, hogyan **add data labels to Excel chart**, **change the chart type**, és interaktív Java megoldásokat hozhat létre az Aspose.Cells segítségével. Bemutatjuk továbbá, hogyan adhat hozzá tooltips-et és egy egyszerű drill‑down hiperhivatkozást, hogy a közönség mélyebben felfedezhesse az adatokat.
+Az interaktív diagramok új szintre emelik az Excel jelentéseit, és a **hogyan adjunk hozzá tooltip-eket** lehetővé teszi, hogy az információ azonnal olvasható legyen. Ebben az oktatóanyagban megtanulja, hogyan **adjunk adatcímkéket az Excel diagramhoz**, **változtassuk meg a diagram típusát**, és hogyan hozzunk létre interaktív Java megoldásokat az Aspose.Cells segítségével. Megmutatjuk, hogyan adjon hozzá tooltip-eket és egy egyszerű drill‑down hiperhivatkozást, hogy a közönség mélyebben felfedezhesse az adatokat.
 
 ## Gyors válaszok
-- **Melyik könyvtárat használnak?** Aspose.Cells for Java  
+- **Melyik könyvtárat használják?** Aspose.Cells for Java  
 - **Módosíthatom a diagram típusát?** Igen – egyszerűen módosítsa a `ChartType` enumot a diagram létrehozásakor.  
-- **Hogyan adhatok tooltips-et egy diagramhoz?** Használja az adatcímke API-t (`setHasDataLabels(true)`) és engedélyezze az érték megjelenítését.  
+- **Hogyan adhatok hozzá tooltip-eket egy diagramhoz?** Használja az adatcímke API‑t (`setHasDataLabels(true)`) és engedélyezze az érték megjelenítését.  
 - **Támogatott a drill‑down?** Csatolhat hiperhivatkozásokat az adatpontokhoz az alapvető drill‑down viselkedéshez.  
-- **Előfeltételek?** Java IDE, Aspose.Cells JAR, és egy Excel fájl mintaadatokkal.
+- **Előfeltételek?** Java IDE, Aspose.Cells JAR, és egy Excel fájl mintadatokkal.
 
-## Mi az a how to add tooltips?
-**How to add tooltips** arra a folyamatra utal, amely lehetővé teszi a hover‑over szöveg megjelenítését, ami egy adatpont értékét vagy egyéni információt mutat egy Excel diagramon. Az Aspose.Cells-ben ez a diagram adatcímke beállításain keresztül valósul meg. A tooltips segíti a felhasználókat gyorsan megérteni az adatokat anélkül, hogy a diagramot zsúfolná, és testreszabható betűtípus, szín és formátum szerint.
+## Mi az a tooltip hozzáadása?
+
+**Hogyan adjunk hozzá tooltip-eket** az a folyamat, amely lehetővé teszi a hover‑over szöveg megjelenítését, amely egy adatpont értékét vagy egyéni információt mutat egy Excel diagramon. Az Aspose.Cells-ben ez a diagram adatcímke beállításain keresztül valósul meg. A tooltip-ek segítik a felhasználókat gyorsan megérteni az adatokat anélkül, hogy a diagramot túlzsúfolnák, és testre szabhatók betűtípus, szín és formátum szerint.
 
 ## Miért használjunk interaktív diagramokat az Aspose.Cells-szel?
-Az Aspose.Cells támogatja a **50+ bemeneti és kimeneti formátumot** – beleértve az XLSX, CSV, PDF és HTML formátumokat – és képes **több mint 1 000 munkalappal** rendelkező munkafüzeteket feldolgozni anélkül, hogy a teljes fájlt a memóriába töltené, gyors, szerver‑oldali diagramgenerálást biztosítva vállalati jelentésekhez. Az interaktív diagramok lehetővé teszik hiperhivatkozások beágyazását, dinamikus adatfrissítéseket és exportálást web‑barát formátumokba, így ideálisak műszerfalakhoz és jelentési portálokhoz.
+
+Az Aspose.Cells támogatja a **50+ bemeneti és kimeneti formátumot** – köztük az XLSX, CSV, PDF és HTML formátumokat – és képes több mint **1 000 munkalappal** rendelkező munkafüzeteket feldolgozni anélkül, hogy a teljes fájlt a memóriába töltené, így gyors, szerver‑oldali diagramgenerálást biztosít vállalati jelentésekhez. Az interaktív diagramok lehetővé teszik hiperhivatkozások beágyazását, dinamikus adatfrissítéseket és exportálást web‑barát formátumokba, így ideálisak irányítópultok és jelentésportálok számára.
 
 ## Előfeltételek
 
@@ -78,7 +83,7 @@ Mielőtt elkezdenénk, győződjön meg róla, hogy a következőkkel rendelkezi
 
 - Java fejlesztői környezet (JDK 8+ ajánlott)  
 - Aspose.Cells for Java könyvtár (letölthető a [Aspose.Cells for Java letöltési oldalról](https://releases.aspose.com/cells/java/))  
-- Egy minta munkafüzet (`data.xlsx`), amely tartalmazza a megjeleníteni kívánt adatokat  
+- Minta munkafüzet (`data.xlsx`) a megjeleníteni kívánt adatokkal  
 
 ## 1. lépés: Java projekt beállítása
 
@@ -87,7 +92,7 @@ Mielőtt elkezdenénk, győződjön meg róla, hogy a következőkkel rendelkezi
 
 ## 2. lépés: adatok betöltése
 
-A diagramokkal való munkához először egy memóriába betöltött munkafüzetre van szükség.
+A diagramokkal való munka előtt először be kell tölteni egy munkafüzetet a memóriába.
 
 A `Workbook` osztály egy Excel fájlt képvisel, a `Worksheet` pedig egyetlen munkalapot a fájlon belül.
 
@@ -99,13 +104,13 @@ Worksheet worksheet = workbook.getWorksheets().get(0);
 
 ## Hogyan változtassuk meg a diagram típusát az Aspose.Cells-ben?
 
-Hozzon létre egy új diagramot a kívánt `ChartType` enummal; az Aspose.Cells nem módosítja egy meglévő diagram típusát helyben, ezért egy új diagramot kell hozzáadni a megfelelő típussal, és opcionálisan el kell távolítani a régit. Ez a megközelítés biztosítja, hogy minden sorozat és tengely helyesen újraépüljön az új vizuális megjelenítéshez.
+Hozzon létre egy új diagramot a kívánt `ChartType` enummal; az Aspose.Cells nem módosítja egy meglévő diagram típusát helyben, ezért friss diagramot kell hozzáadni a megfelelő típussal, és opcionálisan el kell távolítani a régit. Ez a megközelítés garantálja, hogy az összes sorozat és tengely helyesen újraépül az új vizuális ábrázoláshoz.
 
-## 3. lépés: diagram létrehozása (és típusának módosítása)
+## 3. lépés: diagram létrehozása (és a típusának módosítása)
 
-Bármilyen diagram típust választhat, amely megfelel az elemzésnek. Az alábbiakban egy **oszlopdiagramot** hozunk létre, de egyszerűen átválthat vonal-, kör- vagy sávdiagramra a `ChartType` enum módosításával.
+Bármelyik diagram típust kiválaszthatja, amely illeszkedik az elemzéséhez. Az alábbiakban egy **column chart**-ot hozunk létre, de könnyen átválthat egy vonal-, kör- vagy oszlopdiagramra a `ChartType` enum módosításával.
 
-`Chart` objektum metódusokat biztosít az adatok vizuális megjelenítésének konfigurálásához a munkalapon.
+A `Chart` objektum metódusokat biztosít a munkalapon lévő adatok vizuális ábrázolásának konfigurálásához.
 
 ```java
 // Create a column chart
@@ -113,13 +118,13 @@ int chartIndex = worksheet.getCharts().add(ChartType.COLUMN, 5, 0, 15, 5);
 Chart chart = worksheet.getCharts().get(chartIndex);
 ```
 
-> **Pro tipp:** A **change Excel chart type** módosításához cserélje le a `ChartType.COLUMN`-t `ChartType.LINE`, `ChartType.PIE` stb. értékekre.
+> **Pro tip:** A **Excel diagram típusának megváltoztatásához** cserélje a `ChartType.COLUMN`-t `ChartType.LINE`, `ChartType.PIE` stb. értékekre.
 
-## Hogyan adjunk tooltips-et egy Excel diagramhoz?
+## Hogyan adjunk hozzá tooltip-eket egy Excel diagramhoz?
 
-Töltse be a diagramot, engedélyezze az adatcímkéket, és állítsa be a `showValue` jelzőt. A tooltip ezután megjeleníti az alatta lévő cella értékét, amikor a felhasználó egy adatpontra húzza az egeret a megjelenített Excel fájlban vagy HTML nézetben. A tooltip betűtípusa, színe és háttérszíne is testreszabható a jelentés stílusához igazítva.
+Töltse be a diagramot, engedélyezze az adatcímkéket, és állítsa be a `showValue` jelzőt. A tooltip ezután megjeleníti a mögöttes cellaértéket, amikor a felhasználó egy adatpontra húzza az egeret a megjelenített Excel fájlban vagy HTML nézetben. Testre szabhatja a tooltip betűtípusát, színét és háttérszínét, hogy illeszkedjen a jelentés stílusához.
 
-`DataLabel` osztály szabályozza az adatcímkék megjelenését és tartalmát, amelyek egyúttal tooltipként is működnek.
+A `DataLabel` osztály szabályozza az adatcímkék megjelenését és tartalmát, amelyek egyben tooltip‑ként is működnek.
 
 ```java
 // Enable tooltips for data points
@@ -129,9 +134,9 @@ chart.getNSeries().get(0).getPoints().getDataLabels().setShowValue(true);
 
 ## 4. lépés: interaktivitás hozzáadása
 
-### 4.1. Tooltips hozzáadása (add tooltips to chart)
+### 4.1. Tooltip-ek hozzáadása (tooltip-ek hozzáadása a diagramhoz)
 
-A tooltips megjelenik, amikor a felhasználó egy adatpontra húzza az egeret. Az alábbi kód engedélyezi az adatcímkéket és megjeleníti az értéket tooltipként.
+A tooltip-ek megjelennek, amikor a felhasználó egy adatpontra húzza az egeret. Az alábbi kód engedélyezi az adatcímkéket és a tooltip‑ként megjelenő értéket.
 
 ```java
 // Enable data labels for data points
@@ -141,17 +146,17 @@ chart.getNSeries().get(0).getPoints().getDataLabels().setShowLabelAsDataCallout(
 
 ### 4.2. Adatcímkék hozzáadása – **add data labels to excel chart**
 
-Az adatcímkék állandó vizuális jelzést biztosítanak a diagramon. Megjelenítheti őket felhívásokként a jobb olvashatóság érdekében.
+Az adatcímkék állandó vizuális jelzést biztosítanak a diagramon magán. Megjelenítheti őket felhívásokként a jobb olvashatóság érdekében.
 
-`DataLabel` osztály szabályozza a címkék megjelenését minden sorozatnál. A `setHasDataLabels(true)` hívásával és a `setShowValue(true)` stb. tulajdonságok beállításával a numerikus értéket közvetlenül a diagramra ágyazza, így az azonnal látható anélkül, hogy interakcióra lenne szükség. További beállítások lehetővé teszik sorozatnevek, százalékok vagy egyéni szöveg megjelenítését a gazdagabb kontextusért.
+A `DataLabel` osztály szabályozza az egyes sorozatok címkéinek megjelenését. A `setHasDataLabels(true)` hívás és a `setShowValue(true)` beállítások segítségével a numerikus értéket közvetlenül a diagramra ágyazza, így az azonnal látható anélkül, hogy interakcióra lenne szükség. További lehetőségek révén megjeleníthető a sorozat neve, százalékos arány vagy egyéni szöveg a gazdagabb kontextusért.
 
-> **Miért adjunk adatcímkéket?** Az adatcímkék közvetlenül a diagramra helyezése megszünteti a felhasználók számára a hover vagy a becslés szükségességét, javítva a jelentés átláthatóságát.
+> **Miért adjunk adatcímkéket?** Az adatcímkék közvetlenül a diagramon való elhelyezése megszünteti a felhasználók hover‑ vagy találgatási igényét, ezáltal javítva a jelentés átláthatóságát.
 
-### 4.3. Drill‑down megvalósítása (hiperhivatkozás egy adatpontra)
+### 4.3. Drill‑down megvalósítása (hyperlink egy adatpontra)
 
-Egy egyszerű mód a drill‑down képesség hozzáadására, ha egy adott ponthoz hiperhivatkozást csatol. A pontra kattintva egy részletes információkat tartalmazó weboldal nyílik meg.
+Egy egyszerű módja a drill‑down képesség hozzáadásának, ha egy adott ponthoz hiperhivatkozást csatol. A pontra kattintva egy részletes információkat tartalmazó weboldal nyílik meg.
 
-`Hyperlink` osztály kattintható linket csatol egy diagram elemhez, lehetővé téve a drill‑down navigációt.
+A `Hyperlink` osztály kattintható linket csatol egy diagram elemhez, lehetővé téve a drill‑down navigációt.
 
 ```java
 // Add a hyperlink to a data point
@@ -159,15 +164,15 @@ String url = "https://example.com/data-details";
 chart.getNSeries().get(0).getPoints().get(0).getHyperlinks().add(url);
 ```
 
-## Hogyan adjunk adatcímkéket egy Excel diagramhoz?
+## Hogyan adjunk hozzá adatcímkéket egy Excel diagramhoz?
 
-`DataLabel` osztály szabályozza a címkék megjelenését minden sorozatnál. A `setHasDataLabels(true)` hívásával és a `setShowValue(true)` stb. tulajdonságok beállításával a numerikus értéket közvetlenül a diagramra ágyazza, így az azonnal látható anélkül, hogy interakcióra lenne szükség. További beállítások lehetővé teszik sorozatnevek, százalékok vagy egyéni szöveg megjelenítését a gazdagabb kontextusért.
+A `DataLabel` osztály szabályozza az egyes sorozatok címkéinek megjelenését. A `setHasDataLabels(true)` hívás és a `setShowValue(true)` beállítások segítségével a numerikus értéket közvetlenül a diagramra ágyazza, így az azonnal látható anélkül, hogy interakcióra lenne szükség. További lehetőségek révén megjeleníthető a sorozat neve, százalékos arány vagy egyéni szöveg a gazdagabb kontextusért.
 
 ## 5. lépés: munkafüzet mentése
 
-A diagram konfigurálása után mentse a munkafüzetet, hogy az interaktív funkciók az output fájlban tárolódjanak.
+A diagram konfigurálása után mentse a munkafüzetet, hogy az interaktív funkciók a kimeneti fájlban tárolódjanak.
 
-`workbook.save` hívásával a módosított munkafüzet a kiválasztott formátumban kerül mentésre.
+A `workbook.save` hívás a módosított munkafüzetet a kiválasztott formátumban egy fájlba írja.
 
 ```java
 // Save the workbook
@@ -176,42 +181,41 @@ workbook.save("interactive_chart_output.xlsx");
 
 ## Gyakori problémák és megoldások
 
-| Probléma | Megoldás |
-|----------|----------|
-| **Tooltips nem jelenik meg** | Győződjön meg róla, hogy a `setHasDataLabels(true)` hívás megtörtént a `setShowValue(true)` beállítása előtt. |
-| **Hyperlink nem kattintható** | Ellenőrizze, hogy a kimeneti formátum támogatja-e a hiperhivatkozásokat (pl. XLSX, nem CSV). |
-| **Diagram típusa nem változik** | Ellenőrizze, hogy a diagram hozzáadásakor a megfelelő `ChartType` enumot módosította-e. |
+| Issue | Solution |
+|-------|----------|
+| **Tooltip-ek nem jelennek meg** | Győződjön meg arról, hogy a `setHasDataLabels(true)` hívás megtörtént a `setShowValue(true)` konfigurálása előtt. |
+| **Hyperlink nem kattintható** | Ellenőrizze, hogy a kimeneti formátum támogatja-e a hyperlinkeket (pl. XLSX, nem CSV). |
+| **A diagram típusa nem változik** | Ellenőrizze, hogy a megfelelő `ChartType` enumot módosította-e a diagram hozzáadása során. |
 
 ## Gyakran feltett kérdések
 
-**Q: Hogyan változtathatom meg a diagram típusát a létrehozás után?**  
-A: Létre kell hoznia egy új diagramot a kívánt `ChartType`-tal. Az Aspose.Cells nem biztosít helyben történő típuskonverziót, ezért távolítsa el a régi diagramot és adjon hozzá egy újat.
+**Q: Hogyan változtathatom meg a diagram típusát a létrehozása után?**  
+A: Új diagramot kell létrehoznia a kívánt `ChartType` értékkel. Az Aspose.Cells nem biztosít helyben történő típuskonverziót, ezért el kell távolítania a régi diagramot és újat kell hozzáadnia.
 
-**Q: Testreszabhatom a tooltips megjelenését?**  
-A: Igen. Használja a `DataLabel` tulajdonságokat, mint például `setFontSize`, `setFontColor`, és `setBackgroundColor`, a tooltip szöveg stílusozásához.
+**Q: Testreszabhatom a tooltip-ek megjelenését?**  
+A: Igen. Használja a `DataLabel` tulajdonságokat, például a `setFontSize`, `setFontColor` és `setBackgroundColor` metódusokat a tooltip szövegének stílusozásához.
 
 **Q: Hogyan kezeljem a felhasználói interakciókat egy webalkalmazásban?**  
-A: Exportálja a munkafüzetet HTML vagy XLSX fájlba, és használjon JavaScriptet a kliens oldalon a diagram elemeire történő kattintási események rögzítéséhez.
+A: Exportálja a munkafüzetet HTML vagy XLSX formátumba, és használjon JavaScriptet a kliensoldalon a diagram elemein történő kattintási események rögzítéséhez.
 
 **Q: Hol találok további példákat és dokumentációt?**  
-A: Látogassa meg a [Aspose.Cells Java API Reference](https://reference.aspose.com/cells/java/) oldalt a diagramokhoz kapcsolódó osztályok és metódusok teljes listájáért.
+A: Látogassa meg a [Aspose.Cells Java API Reference](https://reference.aspose.com/cells/java/) oldalt a diagramokkal kapcsolatos osztályok és metódusok teljes listájáért.
 
 ## Következtetés
 
-Most már tudja, hogyan **add data labels to Excel chart**, **change Excel chart type**, **create interactive chart Java** megoldásokat hozhat létre, és gazdagíthatja őket tooltips-ekkel, adatcímkékkel és drill‑down hiperhivatkozásokkal az Aspose.Cells for Java segítségével. Ezek a fejlesztések sokkal vonzóbbá és átfogóbbá teszik az Excel jelentéseket a végfelhasználók számára.
+Most már tudja, hogyan **add data labels to Excel chart**, **change Excel chart type**, **create interactive chart Java** megoldásokat, és hogyan gazdagíthatja őket tooltip-ekkel, adatcímkékkel és drill‑down hiperhivatkozásokkal az Aspose.Cells for Java használatával. Ezek a fejlesztések sokkal vonzóbbá és informatívabbá teszik az Excel jelentéseket a végfelhasználók számára.
 
 ---
 
-**Utoljára frissítve:** 2026-08-21  
+**Legutóbb frissítve:** 2026-12-28  
 **Tesztelve a következővel:** Aspose.Cells for Java 24.12  
 **Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan módosítsuk az Excel diagramokat és adatcímkéket az Aspose.Cells for Java használatával](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
-- [Excel diagram tengelycímkék kinyerése Aspose.Cells Java segítségével: átfogó útmutató](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
-- [Buborékdiagramok létrehozása Excelben az Aspose.Cells for Java használatával: lépésről‑lépésre útmutató](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
+- [Excel diagram tengelycímkék kinyerése Aspose.Cells Java-val: Átfogó útmutató](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
+- [Buborék diagramok létrehozása Excelben az Aspose.Cells for Java használatával: Lépésről‑lépésre útmutató](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
