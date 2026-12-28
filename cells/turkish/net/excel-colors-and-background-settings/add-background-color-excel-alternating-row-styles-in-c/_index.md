@@ -161,8 +161,6 @@ Dosyayı açın ve düzgün biçimlendirilmiş bir sayfa görmelisiniz:
 
 Satır 2, 4, 6, … hafif‑sarı arka planla görünür—tam olarak **apply alternating row colors** etkisini elde ederiz.
 
-![Excel arka plan rengi ekleme örneği](https://example.com/excel-background.png "Excel arka plan rengi ekleme örneği")
-
 *(Alt metin, SEO için birincil anahtar kelimeyi içerir.)*
 
 ## Kenar Durumları ve Varyasyonlarıyla Baş Etme

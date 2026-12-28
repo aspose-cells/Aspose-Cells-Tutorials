@@ -122,8 +122,6 @@ Akhirnya, kita memberi tahu processor untuk menerapkan template menggunakan peta
 
 > **Output yang diharapkan:** Buka `SmartMarkerResult.xlsx` di Excel. Sel A1 (titik sisipan default) akan berisi `Bob Reviewed`. Jika Anda mengomentari baris `Comment`, sel tersebut hanya akan menampilkan `Bob`.
 
-![Diagram Buat Workbook SmartMarker](https://example.com/images/create-workbook-smartmarker.png "Diagram Buat Workbook SmartMarker")
-
 *Teks alt gambar:* **Diagram buat workbook smartmarker yang menunjukkan alur template**
 
 ## Pertanyaan Umum & Hal-hal yang Perlu Diwaspadai

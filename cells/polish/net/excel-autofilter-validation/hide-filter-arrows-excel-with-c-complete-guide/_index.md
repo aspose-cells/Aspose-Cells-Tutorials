@@ -237,5 +237,3 @@ Masz teraz solidne, kompleksowe rozwiązanie, jak **ukryć strzałki filtrów w 
 Stąd możesz zgłębiać powiązane tematy, takie jak **załadować plik Excel w C#** do masowego wyodrębniania danych, lub zagłębić się w **automatyzację Excela usuwanie autofilter** dla bardziej złożonych scenariuszy, takich jak formatowanie warunkowe czy dynamiczne aktualizacje wykresów. Eksperymentuj, a wkrótce będziesz automatyzować każde żmudne zadanie w Excelu z pewnością.  
 
 Miłego kodowania i niech Twoje arkusze pozostaną uporządkowane! 
-
-![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")

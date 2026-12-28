@@ -142,8 +142,6 @@ namespace ExcelAutomationDemo
 - เซลล์ `A1:B5` มีเมทริกซ์ 5 × 2 (แถวแรกสี่แถวมีตัวเลข 1‑4, แถวที่ห้าว่าง)  
 - เซลล์ `B1` แสดงค่า `1` ยืนยันการคำนวณคอตังเจนต์
 
-![สร้าง Excel workbook C# แสดงเมทริกซ์ที่สร้างและค่าคอตังเจนต์](https://example.com/placeholder-image.png "ตัวอย่างสร้าง Excel workbook C#")
-
 *ข้อความแทนภาพ: สร้าง Excel workbook C# – ภาพหน้าจอของไฟล์ Excel ที่ได้*
 
 ---

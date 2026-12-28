@@ -42,8 +42,6 @@ Mengapa penting? Karena menyematkan ID langsung di dalam file menghilangkan kebu
 
 ---
 
-![create excel workbook c# example](https://example.com/images/create-excel-workbook-csharp.png "create excel workbook c# example")
-
 *Gambar menunjukkan proyek console C# minimal yang membuat workbook Excel, menambahkan properti kustom, dan menyimpannya sebagai XLSB.*
 
 ## Langkah 1: Inisialisasi Workbook & Tambahkan Properti Kustom

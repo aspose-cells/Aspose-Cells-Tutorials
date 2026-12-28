@@ -75,8 +75,6 @@ Bài hướng dẫn sẽ đi qua từng bước — từ việc chuẩn bị cá
 
 Mỗi bước sẽ được giải thích bên dưới, kèm đầy đủ mã và đầu ra mong đợi.
 
-![ví dụ populate excel template](https://example.com/images/populate-excel-template.png "ví dụ populate excel template")
-
 ## Bước 1: Chuẩn bị collection dữ liệu master‑detail
 
 ```csharp

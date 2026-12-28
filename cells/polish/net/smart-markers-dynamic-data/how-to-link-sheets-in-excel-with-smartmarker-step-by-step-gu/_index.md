@@ -175,8 +175,6 @@ Otwórz plik, a zobaczysz dwa arkusze: *MasterSheet* wymienia `A` i `B`, natomia
 
 ## Przegląd wizualny
 
-![Diagram illustrating how to link sheets in Excel using SmartMarkerProcessor](https://example.com/diagram.png "How to link sheets diagram")
-
 Diagram (tekst alternatywny zawiera główne słowo kluczowe) pokazuje przepływ danych od obiektów C# → SmartMarkerProcessor → połączonych arkuszy Excela.
 
 ---

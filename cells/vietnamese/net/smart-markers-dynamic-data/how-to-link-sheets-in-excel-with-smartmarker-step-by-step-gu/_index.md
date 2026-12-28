@@ -176,8 +176,6 @@ Mở tệp và bạn sẽ thấy hai sheet: *MasterSheet* liệt kê `A` và `B`
 
 ## Tổng Quan Trực Quan
 
-![Diagram illustrating how to link sheets in Excel using SmartMarkerProcessor](https://example.com/diagram.png "How to link sheets diagram")
-
 Sơ đồ (văn bản thay thế bao gồm từ khóa chính) cho thấy luồng dữ liệu từ các đối tượng C# → SmartMarkerProcessor → các sheet Excel được liên kết.
 
 ---

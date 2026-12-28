@@ -189,5 +189,3 @@ class EmbedFontsDemo
 ต่อไปคุณอาจสำรวจ **create HTML from Excel** สำหรับหลายแผ่นงาน หรือเจาะลึก **save Excel as HTML** พร้อมธีม CSS ที่กำหนดเอง ทั้งสองกรณีใช้วัตถุ `HtmlSaveOptions` เดียวกัน—เพียงปรับคุณสมบัติเช่น `ExportActiveWorksheetOnly` หรือ `CssStyleSheetType`  
 
 ลองทำดู ปรับตัวเลือกต่าง ๆ แล้วให้ฟอนต์ที่ฝังทำหน้าที่หนัก ๆ หากเจอปัญหาใด ๆ แสดงความคิดเห็นได้—ขอให้สนุกกับการเขียนโค้ด!  
-
-![ตัวอย่างการฝังฟอนต์ใน HTML](https://example.com/images/embed-fonts.png "ตัวอย่างการฝังฟอนต์ใน HTML")

@@ -171,8 +171,6 @@ Ezek a kiegészítések egy csupasz kódrészletet **robosztus megoldássá alak
 
 A program futtatása után nyisd meg a `FrozenRows.html` fájlt bármely modern böngészőben. Valami ilyesmit kell látnod:
 
-![Freeze first two rows example](https://example.com/freeze-rows-screenshot.png "Screenshot showing freeze first two rows in an Excel worksheet")
-
 - Az első két sor a tetején rögzítve marad.
 - Minden cellaszín, betűtípus és szegély pontosan úgy jelenik meg, mint az eredeti Excel fájlban.
 - Nem szükséges további JavaScript; a viselkedés tisztán az Aspose.Cells által generált HTML/CSS.

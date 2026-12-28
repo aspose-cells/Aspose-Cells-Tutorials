@@ -268,8 +268,6 @@ public class ExcelToPowerPoint {
 
 ### Várható eredmény képernyőképe
 
-![excelből powerpoint létrehozása példa](https://example.com/images/create-powerpoint-from-excel.png "excelből powerpoint létrehozása")
-
 *(A kép egy Excel lapból generált PowerPoint diát mutat, amely a megőrzött cellaszegélyeket és egy diagramot ábrázolja.)*
 
 ## Összegzés

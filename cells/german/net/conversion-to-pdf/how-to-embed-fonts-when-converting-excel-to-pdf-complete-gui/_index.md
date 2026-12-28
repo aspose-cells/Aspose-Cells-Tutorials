@@ -48,8 +48,6 @@ In diesem Tutorial führen wir Sie durch den gesamten Prozess, eine Excel‑Date
 
 Das Einbetten von Schriftarten ist der entscheidende Schritt, der sicherstellt, dass Ihr PDF identisch zum Quell‑Excel‑Dokument aussieht. Nachfolgend finden Sie ein kompaktes, ausführbares Beispiel, das den gesamten Arbeitsablauf demonstriert.
 
-![Screenshot der PDF-Vorschau, die korrekt eingebettete Schriftarten zeigt – wie man Schriftarten bei der Excel‑zu‑PDF‑Konvertierung einbettet](https://example.com/images/pdf-preview.png "wie man Schriftarten bei der Excel‑zu‑PDF‑Konvertierung einbettet")
-
 ### Schritt 1 – Installieren Sie das Aspose.Cells NuGet‑Paket
 
 Öffnen Sie die **.csproj**‑Datei Ihres Projekts oder verwenden Sie die Package Manager Console:

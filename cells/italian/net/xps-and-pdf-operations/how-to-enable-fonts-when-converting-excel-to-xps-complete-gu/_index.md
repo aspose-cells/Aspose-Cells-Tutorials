@@ -69,8 +69,6 @@ Prima di immergerci, assicurati di avere:
 
 È tutto—nessun pacchetto NuGet aggiuntivo, nessun COM interop complicato, solo C# semplice.
 
-![Diagramma che mostra il flusso dal workbook Excel al documento XPS – come abilitare i caratteri durante la conversione](https://example.com/images/enable-fonts-xps.png "come abilitare i caratteri nella conversione da Excel a XPS")
-
 ## Passo 1: Configura il progetto e importa i namespace
 
 Per prima cosa, crea una nuova app console (o integrala in una soluzione esistente). Aggiungi il riferimento a Aspose.Cells tramite NuGet:

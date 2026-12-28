@@ -56,8 +56,6 @@ We lopen elke regel code door, leggen uit waarom elke instelling belangrijk is, 
 
 Dat is alles. Geen extra tools, geen COM‑interop, alleen pure managed code.
 
-![Diagram hoe Excel naar PowerPoint exporteren](https://example.com/placeholder.png "Diagram dat de stroom van het exporteren van Excel‑gegevens naar PowerPoint toont")
-
 ## Stap 1: Installeer Aspose.Cells en zet het project op
 
 Om **hoe je excel** te exporteren heb je eerst de bibliotheek nodig die dit mogelijk maakt. Open een terminal in je projectmap en voer uit:

@@ -164,8 +164,6 @@ namespace ExportChartsDemo
 
 **Kết quả mong đợi:** Sau khi chạy chương trình, mở `editable.pptx` trong PowerPoint. Nhấp chuột phải vào bất kỳ biểu đồ nào → *Edit Data* → trình chỉnh sửa biểu đồ sẽ mở, xác nhận rằng **việc làm cho biểu đồ có thể chỉnh sửa** đã thành công. Nhấp đúp vào một sheet Excel được nhúng, và nó sẽ mở trong Excel, chứng minh rằng **xuất OLE objects** đã hoạt động.
 
-![cách xuất biểu đồ sơ đồ](https://example.com/images/export-charts.png "cách xuất biểu đồ – PowerPoint sau khi xuất")
-
 *(Văn bản thay thế: cách xuất biểu đồ – ảnh chụp màn hình PowerPoint với biểu đồ có thể chỉnh sửa và đối tượng OLE)*
 
 ## Câu Hỏi Thường Gặp & Các Trường Hợp Cạnh

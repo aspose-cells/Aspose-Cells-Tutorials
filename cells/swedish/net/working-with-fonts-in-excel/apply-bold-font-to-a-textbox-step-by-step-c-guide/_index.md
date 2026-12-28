@@ -226,5 +226,3 @@ Klar för nästa utmaning? Prova att kombinera denna teknik med:
 - **Styling av flera kontroller** (`set textbox font` för ett helt formulär).
 
 Experimentera, iterera, och låt ditt UI tala högre med fet text där det räknas. Lycka till med kodandet!  
-
-![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")

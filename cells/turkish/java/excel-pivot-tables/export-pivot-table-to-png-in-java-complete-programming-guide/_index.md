@@ -231,8 +231,6 @@ public class PivotTableExporter {
 
 Bu sınıfı çalıştırdığınızda `C:/exports` içinde `pivot.png` oluşturulur. Dosyayı açtığınızda orijinal pivot tablonun tam bir görsel kopyasını göreceksiniz—raporlara, e-postalara veya web sayfalarına yerleştirmek için mükemmel.
 
-![PNG olarak kaydedilmiş dışa aktarılan pivot tablo – bir excel pivot görüntüsü örneği](https://example.com/images/pivot-export.png "pivot tablo örneği dışa aktar")
-
 *Image alt text:* **PNG Excel pivot görüntüsü gösteren dışa aktarılan pivot tablo örneği**
 
 ## Sonuç

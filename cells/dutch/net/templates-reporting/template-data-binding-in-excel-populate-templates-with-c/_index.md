@@ -230,5 +230,3 @@ Probeer vervolgens het voorbeeld uit te breiden:
 Experimenteer, breek dingen, en los ze vervolgens op—omdat dat de manier is om echt **how to populate spreadsheet** programmatisch te beheersen.
 
 Heb je vragen of een lastig scenario? Laat een reactie achter, en happy coding! 
-
-![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")

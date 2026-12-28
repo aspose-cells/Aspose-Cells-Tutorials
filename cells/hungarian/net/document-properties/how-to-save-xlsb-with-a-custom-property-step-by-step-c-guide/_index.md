@@ -234,5 +234,3 @@ Már tudja, **hogyan mentse el az XLSB‑t** miután **egyéni tulajdonságot ad
 Készen áll a következő kihívásra? Próbálja meg felsorolni az összes meglévő egyéni tulajdonságot, vagy exportálja őket egy JSON manifeszthez a további feldolgozáshoz. Továbbá felfedezheti, hogyan **adjunk hozzá tulajdonságot** diagramobjektumokhoz vagy pivot táblákhoz – ezek csak néhány lépésre vannak.
 
 Ha hasznosnak találta ezt az útmutatót, adjon egy lájkot, ossza meg a csapattagokkal, vagy hagyjon megjegyzést alább a saját felhasználási esetével. Boldog kódolást, és legyenek a táblázatai mindig jól megjegyzettek!
-
-![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)

@@ -212,8 +212,6 @@ Jangan ragu meninggalkan komentar jika Anda memiliki pertanyaan, atau bagikan ba
 
 ---
 
-![Diagram yang menunjukkan alur cara menyematkan font saat mengonversi Excel ke PDF menggunakan Java](https://example.com/images/how-to-embed-fonts-flow.png "diagram alur cara menyematkan font")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.

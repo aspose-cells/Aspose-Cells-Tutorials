@@ -209,8 +209,6 @@ Smart Markers はプレースホルダーで、プロセッサが認識して実
 
 ## ビジュアル概要
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="Java Smart Markers を使用した Excel ワークブック作成例"}
-
 この図は **create excel workbook** → Smart Markers の挿入 → `Map` のバインド → 処理 → **save workbook xlsx** のフローを示しています。
 
 ## よくある質問とエッジケース

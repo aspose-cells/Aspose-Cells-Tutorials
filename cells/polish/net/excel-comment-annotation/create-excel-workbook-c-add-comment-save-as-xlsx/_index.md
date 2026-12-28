@@ -164,8 +164,6 @@ Ta metoda jest przydatna, gdy tekst komentarza jest już znany w czasie kompilac
 - **Komórka B2:** Pokazuje tekst zastępczy `${Comment:UserComment}` (możesz go ukryć, ustawiając kolor czcionki komórki na biały).  
 - **Komentarz dołączony do B2:** Wyświetla „Reviewed by QA” po najechaniu.
 
-![Utwórz skoroszyt Excel C# przykład pokazujący komentarz w komórce B2](https://example.com/placeholder-image.png "Utwórz skoroszyt Excel C# przykład pokazujący komentarz w komórce B2")
-
 *Tekst alternatywny obrazu:* **Utwórz skoroszyt Excel C# przykład pokazujący komentarz w komórce B2**
 
 ---

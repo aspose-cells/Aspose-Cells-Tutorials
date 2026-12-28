@@ -60,8 +60,6 @@ Before we dive in, make sure you have:
 
 都有了嗎？太好了——讓我們動手實作。
 
-![使用 WRAPCOLS 函數於 C# 後產生的 2x3 矩陣 – 如何使用 WRAPCOLS](https://example.com/images/wrapcols-result.png "如何使用 WRAPCOLS – 產生的 2x3 矩陣")
-
 ## 步驟 1：設定專案並加入 Aspose.Cells
 
 ### 為何這很重要

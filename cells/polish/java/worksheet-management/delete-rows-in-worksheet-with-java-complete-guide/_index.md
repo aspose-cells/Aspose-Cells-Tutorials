@@ -254,8 +254,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## Podsumowanie wizualne
 
-![Arkusz Excel przed i po usunięciu wierszy](https://example.com/images/delete-rows-workbook.png "Przed i po usunięciu wierszy w arkuszu")
-
 *Alt text:* „Przed i po usunięciu wierszy w arkuszu – nagłówek usunięty, wiersze danych wyczyszczone.”
 
 ## Zakończenie

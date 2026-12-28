@@ -241,8 +241,6 @@ Ouvrez le `frozen.html` généré et vous verrez une réplique web fidèle de `i
 
 ## Référence visuelle
 
-![convert excel to html example](https://example.com/images/convert-excel-to-html.png "Capture d’écran du rendu HTML après conversion d’Excel en HTML")
-
 *L’image ci‑dessus montre la page HTML rendue avec les volets figés intacts.*
 
 ## Questions fréquentes

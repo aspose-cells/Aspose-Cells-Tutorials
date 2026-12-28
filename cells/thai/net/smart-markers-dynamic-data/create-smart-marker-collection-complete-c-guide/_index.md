@@ -228,5 +228,3 @@ Workbook saved as Result.xlsx
 หากคุณเจอปัญหาใด ๆ หรืออยากแบ่งปันวิธีที่คุณใช้ smart markers ในโปรเจกต์ของคุณ อย่าลังเลที่จะคอมเมนต์ไว้ ขอให้สนุกกับการเขียนโค้ด!
 
 ---
-
-![แผนภาพแสดงวิธีสร้าง smart marker collection ใน Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "แผนภาพสร้าง smart marker collection") 

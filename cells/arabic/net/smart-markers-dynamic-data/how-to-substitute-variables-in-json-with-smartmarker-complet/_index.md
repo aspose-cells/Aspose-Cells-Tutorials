@@ -44,8 +44,6 @@ url: /ar/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with
 
 فيما يلي صورة عالية المستوى لسير العمل. فكر فيها كخط أنابيب حيث يدخل قالب JSON الخام الخاص بك من اليسار، يقوم محرك SmartMarker بسحره، وتخرج JSON المُنشأة بالكامل من اليمين.
 
-![مخطط يوضح كيفية استبدال المتغيرات في JSON](https://example.com/images/smartmarker-flow.png "كيفية استبدال المتغيرات في JSON")
-
 *نص بديل للصورة: مخطط يوضح كيفية استبدال المتغيرات في JSON.*
 
 ---

@@ -234,8 +234,6 @@ static void GenerateReport()
 
 Παρακάτω υπάρχει ένα mock‑up της αναμενόμενης διάταξης του βιβλίου (η εικόνα είναι εικονογραφική· μπορείτε να την αντικαταστήσετε με πραγματικό στιγμιότυπο εάν το επιθυμείτε).
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Αναμενόμενο αποτέλεσμα
 
 | Όνομα φύλλου | Περιγραφή περιεχομένου |

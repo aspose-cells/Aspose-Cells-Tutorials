@@ -142,8 +142,6 @@ R: Aspose.Words è una libreria commerciale. Per la valutazione puoi usare una l
 
 Di seguito trovi uno schema rapido del flusso—nota la parola chiave principale nel testo alternativo.
 
-![Esempio di esportazione grafici – diagramma che mostra i passaggi carica → configura → salva](https://example.com/images/export-charts-diagram.png)
-
 *Testo alternativo:* **diagramma di esportazione grafici che illustra i passaggi carica, configura e salva**
 
 ## Conclusione

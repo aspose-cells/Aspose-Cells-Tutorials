@@ -268,8 +268,6 @@ public class ExcelToPowerPoint {
 
 ### لقطة شاشة للنتيجة المتوقعة
 
-![إنشاء PowerPoint من مثال Excel](https://example.com/images/create-powerpoint-from-excel.png "إنشاء PowerPoint من مثال Excel")
-
 *(تظهر الصورة شريحة PowerPoint تم إنشاؤها من ورقة Excel، موضحة الحفاظ على حدود الخلايا ومخطط.)*
 
 ## الخلاصة

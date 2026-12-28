@@ -273,8 +273,6 @@ Sběr názvů je O(N), kde N je počet tabulek. Pro tisíce tabulek to stále tr
 
 ## Vizualizace
 
-![Diagram illustrating how to rename table in C# using Aspose.Words – how to rename table process flow](https://example.com/rename-table-diagram.png "how to rename table diagram")
-
 *Obrázek vás provede načtením, kontrolou, generováním jedinečného názvu, přiřazením a uložením.*
 
 ---

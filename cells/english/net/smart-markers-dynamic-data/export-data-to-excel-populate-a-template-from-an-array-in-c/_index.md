@@ -38,8 +38,6 @@ In this tutorial we’ll walk through a complete, runnable example that **popula
 
 **Prerequisites**: .NET 6+ (or .NET Framework 4.6+) and the Aspose.Cells for .NET NuGet package. If you’re already using Visual Studio, just add the package via the NuGet Manager—no extra configuration needed.
 
-![Export data to Excel process diagram](https://example.com/export-data-diagram.png "Export data to Excel workflow")
-
 ## Export Data to Excel Using a SmartMarker Template
 
 The first thing we need is a workbook that acts as a skeleton for our report. Think of it as a Word document with merge fields, except it’s an Excel file and the fields are called **Smart Markers**.  

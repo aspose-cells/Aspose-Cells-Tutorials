@@ -235,8 +235,6 @@ public class PivotTableExporter {
 
 L’esecuzione di questa classe genererà `pivot.png` all’interno di `C:/exports`. Apri il file e vedrai una replica visiva esatta della tabella pivot originale—perfetta per incorporarla in report, email o pagine web.
 
-![Tabella pivot esportata salvata come PNG – esempio di immagine pivot di Excel](https://example.com/images/pivot-export.png "esempio di esportazione della tabella pivot")
-
 *Testo alternativo dell'immagine:* **esempio di esportazione della tabella pivot che mostra un'immagine PNG di una pivot Excel**
 
 ## Conclusione

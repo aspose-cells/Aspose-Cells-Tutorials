@@ -168,8 +168,6 @@ Teraz dzieje się magia. Metoda `ToImage` zapisuje tabelę przestawną na dysku 
 
 Uruchom program (F5 w Visual Studio lub `dotnet run` w wierszu poleceń). Przejdź do `C:\Exports\pivot.png` i powinieneś zobaczyć wyraźny zrzut swojej tabeli przestawnej, identyczny z tym, co widzisz w Excelu.
 
-![przykład eksportu tabeli przestawnej jako obrazu](https://example.com/images/pivot-export.png "przykład eksportu tabeli przestawnej jako obrazu")
-
 *Tekst alternatywny obrazu: przykład eksportu tabeli przestawnej jako obrazu*
 
 Jeśli obraz jest przycięty, dostosuj właściwości `ImageOrPrintOptions` takie jak `HorizontalResolution`, `VerticalResolution` lub `OnePagePerSheet`. Te drobne zmiany pozwalają **zapisac tabelę przestawną jako obraz** w dokładnie takich wymiarach, jakich potrzebujesz.

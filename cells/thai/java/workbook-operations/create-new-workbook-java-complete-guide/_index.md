@@ -71,7 +71,7 @@ url: /th/java/workbook-operations/create-new-workbook-java-complete-guide/
 
 ไม่จำเป็นต้องมีประสบการณ์กับ Aspose มาก่อน; เพียงการตั้งค่า Java พื้นฐานและความสนใจในการทำอัตโนมัติไฟล์ Excel.
 
-![ตัวอย่างการสร้าง workbook java ใหม่](https://example.com/image.png)<!-- alt: ตัวอย่างการสร้าง workbook java ใหม่ -->
+<!-- alt: ตัวอย่างการสร้าง workbook java ใหม่ -->
 
 ## ข้อกำหนดเบื้องต้น
 

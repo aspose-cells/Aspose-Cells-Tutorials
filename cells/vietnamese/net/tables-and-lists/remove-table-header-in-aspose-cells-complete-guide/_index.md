@@ -165,8 +165,6 @@ Cả hai kết quả đều chứng minh rằng chúng ta đã **xóa tiêu đ�
 
 ## Minh hoạ hình ảnh
 
-![remove table header diagram](https://example.com/remove-table-header.png "remove table header")
-
 *Alt text:* **remove table header diagram** – hiển thị trạng thái trước/sau của một bảng Excel khi các hàng được xóa.
 
 ---

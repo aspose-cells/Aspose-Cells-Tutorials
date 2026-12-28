@@ -231,8 +231,6 @@ static void GenerateReport()
 
 以下は期待されるブックレイアウトのモックアップです（画像はイラストです。必要に応じて実際のスクリーンショットに差し替えてください）。
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Expected output
 
 | Sheet name | Content description |

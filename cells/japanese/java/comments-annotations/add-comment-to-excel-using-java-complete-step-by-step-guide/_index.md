@@ -186,8 +186,6 @@ public class AddCommentExample {
 
 **期待される出力:** `output.xlsx` を開くと、元々 `${Comment:UserNote}` が入っていたセルに、テキスト *Reviewed on 2025‑10‑12* が表示されたコメントバブルが現れます。
 
-![Diagram showing how to add comment to Excel using Java](https://example.com/images/add-comment-to-excel.png "Add comment to Excel workflow")
-
 *Alt text:* *Java で Excel にコメントを追加する手順を示す図。*
 
 ---

@@ -164,8 +164,6 @@ comment.Note = "Directly added comment";
 - **الخلية B2:** تعرض النص `${Comment:UserComment}` (يمكنك إخفاؤه بتغيير لون الخط إلى أبيض).  
 - **التعليق المرفق بـ B2:** يظهر “Reviewed by QA” عند التحويم.
 
-![Create Excel workbook C# example showing comment in cell B2](https://example.com/placeholder-image.png "Create Excel workbook C# example showing comment in cell B2")
-
 *نص بديل للصورة:* **مثال إنشاء مصنف Excel باستخدام C# يظهر التعليق في الخلية B2**
 
 ---

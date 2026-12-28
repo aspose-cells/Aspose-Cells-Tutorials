@@ -194,8 +194,6 @@ namespace ExcelPivotImageDemo
 
 **Förväntat resultat:** Efter att du kört programmet kommer `PivotImage.png` att visas i den mapp du angav, och visar en pixel‑perfekt avbildning av pivottabellen.
 
-![Create image from Excel example](https://example.com/placeholder.png "Create image from Excel example")
-
 *Alt‑text:* exempel på att skapa bild från excel som visar exporterad pivottabell som PNG.
 
 ## Vanliga frågor & kantfall

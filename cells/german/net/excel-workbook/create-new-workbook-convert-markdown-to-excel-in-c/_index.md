@@ -194,5 +194,3 @@ Sie wissen jetzt, wie man **ein neues Arbeitsbuch erstellt**, **Markdown importi
 Bereit für den nächsten Schritt? Versuchen Sie, diesen Ablauf mit einem File‑Watcher zu verknüpfen, sodass jedes Mal, wenn ein Entwickler eine `.md`‑Datei in ein Repository pusht, automatisch ein aktualisierter Excel‑Report erzeugt wird. Oder experimentieren Sie mit Styling – fügen Sie bedingte Formatierung, Datenvalidierung oder sogar Diagramme basierend auf den importierten Daten hinzu. Der Himmel ist die Grenze, wenn Sie eine solide Import‑Routine mit den umfangreichen Features von Excel kombinieren.  
 
 Haben Sie eine eigene Variante, die Sie teilen möchten, oder sind Sie auf ein Problem gestoßen? Hinterlassen Sie unten einen Kommentar, und wir führen die Diskussion weiter. Happy coding!  
-
-![Beispiel für neues Arbeitsbuch](https://example.com/assets/create-new-workbook.png "Beispiel für neues Arbeitsbuch")

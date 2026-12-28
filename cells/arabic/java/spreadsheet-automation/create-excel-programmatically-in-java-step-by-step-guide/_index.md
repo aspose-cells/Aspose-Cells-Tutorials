@@ -205,8 +205,6 @@ Excel file created: significant-digits.xlsx
 
 ---
 
-![إنشاء مصنف Excel برمجيًا](https://example.com/images/create-excel-programmatically.png "إنشاء Excel برمجيًا")
-
 *نص بديل للصورة:* إنشاء Excel برمجيًا – مثال Java يوضح جدولًا ممتلئًا
 
 --- 

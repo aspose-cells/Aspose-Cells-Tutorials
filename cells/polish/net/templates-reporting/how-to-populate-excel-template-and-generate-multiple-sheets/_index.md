@@ -76,8 +76,6 @@ Zanim rozpoczniesz, upewnij się, że masz:
 
 Każdy krok jest opisany poniżej, wraz z pełnym kodem i oczekiwanym wynikiem.
 
-![przykład wypełniania szablonu Excela](https://example.com/images/populate-excel-template.png "przykład wypełniania szablonu Excela")
-
 ## Krok 1: Przygotuj kolekcje danych master‑detail
 
 Raporty master‑detail opierają się na dwóch powiązanych kolekcjach: liście zamówień (master) i liście pozycji zamówień (detail). Silnik Smart Marker dopasowuje wiersze po polu `OrderId`.

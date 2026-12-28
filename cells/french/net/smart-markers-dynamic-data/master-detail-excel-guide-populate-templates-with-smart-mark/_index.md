@@ -104,8 +104,6 @@ Les Smart Markers sont des espaces réservés qu’Aspose.Cells remplace par des
 
 Ouvrez Excel, saisissez quelques en‑têtes statiques, puis dans la ligne où vous voulez les données maître écrivez `{Master.Id}` et `{Master.Name}`. En dessous, créez une sous‑table et placez `{Detail.Id}` et `{Detail.Item}` dans les cellules appropriées. Enregistrez le fichier sous `template.xlsx`.
 
-![master detail excel report example](https://example.com/placeholder.png "master detail excel report example")
-
 *Texte alternatif de l’image : exemple de rapport master detail excel montrant les espaces réservés Smart Marker.*
 
 ## Parcours du code pas à pas

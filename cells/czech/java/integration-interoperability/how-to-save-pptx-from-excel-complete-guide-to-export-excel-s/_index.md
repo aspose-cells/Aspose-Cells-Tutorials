@@ -260,8 +260,6 @@ Jste připraveni na další úroveň? Zkuste vrstvit **Aspose.Slides** navrchu a
 
 Pokud vám tento průvodce pomohl zvládnout proces **how to save pptx**, dejte mu palec nahoru, sdílejte ho s kolegou nebo zanechte komentář s případnými otázkami. Šťastné programování!
 
-![Diagram znázorňující tok z Excel sešitu do souboru PPTX – how to save pptx](https://example.com/images/excel-to-pptx-flow.png "Diagram ukazující, jak uložit pptx z Excelu")
-
 ---
 
 ## Co byste se měli naučit dál?

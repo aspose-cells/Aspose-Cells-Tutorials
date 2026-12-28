@@ -164,8 +164,6 @@ namespace ExportChartsDemo
 
 **Expected output:** प्रोग्राम चलाने के बाद, PowerPoint में `editable.pptx` खोलें। किसी भी चार्ट पर राइट‑क्लिक → *Edit Data* → चार्ट एडिटर खुलेगा, जिससे यह पुष्टि होगी कि **make charts editable** सफल रहा। एम्बेडेड Excel शीट पर डबल‑क्लिक करें, और वह Excel में खुलेगी, जिससे यह सिद्ध होगा कि **export OLE objects** काम किया।
 
-![how to export charts diagram](https://example.com/images/export-charts.png "how to export charts – PowerPoint after export")
-
 *(Alt text: how to export charts – PowerPoint में संपादन योग्य चार्ट और OLE ऑब्जेक्ट के साथ स्क्रीनशॉट)*
 
 ## सामान्य प्रश्न एवं किनारी मामलों

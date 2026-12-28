@@ -244,8 +244,6 @@ Ready for the next challenge? Try exporting the copied pivot to PDF, or programm
 
 Got questions or want to share your own tweaks? Drop a comment below—happy coding! 
 
-![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "how to copy range diagram")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

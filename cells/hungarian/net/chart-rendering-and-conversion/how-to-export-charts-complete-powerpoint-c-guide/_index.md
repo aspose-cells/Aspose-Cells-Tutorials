@@ -166,8 +166,6 @@ namespace ExportChartsDemo
 
 **Várható kimenet:** A program futtatása után nyisd meg a `editable.pptx`‑t PowerPointban. Jobb‑kattints egy diagramra → *Edit Data* → a diagram szerkesztő megnyílik, ami megerősíti, hogy a **diagramok szerkeszthetővé tétele** sikeres volt. Duplán kattints egy beágyazott Excel‑lapra, és az Excelben nyílik meg, bizonyítva, hogy az **OLE objektumok exportálása** működött.
 
-![how to export charts diagram](https://example.com/images/export-charts.png "how to export charts – PowerPoint after export")
-
 *(Alt szöveg: hogyan exportáljunk diagramokat – PowerPoint képernyőkép szerkeszthető diagrammal és OLE objektummal)*
 
 ## Gyakori kérdések és szélhelyzetek

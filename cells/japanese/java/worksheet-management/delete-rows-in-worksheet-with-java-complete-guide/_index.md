@@ -252,8 +252,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## ビジュアルサマリー
 
-![Excel worksheet before and after deleting rows](https://example.com/images/delete-rows-workbook.png "Before and after deleting rows in worksheet")
-
 *代替テキスト:* 「ワークシートの行削除前後 – ヘッダーが削除され、データ行がクリアされた状態」
 
 ## 結論

@@ -51,8 +51,6 @@ Wymagania wstępne? Tylko .NET SDK (3.1+ lub .NET 6) oraz darmowa biblioteka A
 
 ---
 
-![Utwórz wykres liniowy sparkline w Excelu przy użyciu C#](https://example.com/images/create-line-sparkline.png "Utwórz wykres liniowy sparkline w Excelu przy użyciu C#")
-
 *Tekst alternatywny obrazu: utwórz wykres liniowy sparkline w Excelu przy użyciu przykładu kodu C#*
 
 ---

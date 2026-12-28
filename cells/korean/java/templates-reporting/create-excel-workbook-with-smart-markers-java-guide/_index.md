@@ -220,8 +220,6 @@ Smart Markers는 프로세서가 인식하고 실제 데이터로 교체하는 �
 
 ## Visual Overview
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="Java Smart Markers를 사용한 Excel 워크북 만들기"}
-
 다이어그램은 **create excel workbook** → Smart Markers 삽입 → `Map` 바인딩 → 처리 → **save workbook xlsx** 흐름을 시각적으로 보여줍니다.
 
 ---

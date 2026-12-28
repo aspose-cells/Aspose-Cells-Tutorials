@@ -77,8 +77,6 @@ url: /ru/net/excel-custom-number-date-formatting/create-excel-workbook-with-japa
 
 Каждый шаг вынесен в отдельный раздел с кодом, объяснениями и несколькими «профессиональными советами», которые пригодятся позже.
 
-![Create Excel workbook screenshot](https://example.com/create-excel-workbook.png "Screenshot of a newly created Excel workbook")
-
 ## Шаг 1: Создание Excel‑книги и доступ к первому листу
 
 Первое, что нам нужно — это свежий объект книги. Представьте его как чистый холст, на котором будут выполнены все последующие операции.

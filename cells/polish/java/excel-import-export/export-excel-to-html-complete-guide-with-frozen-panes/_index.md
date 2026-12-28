@@ -196,8 +196,6 @@ Teraz możesz pewnie **konwertować Excel workbook HTML**, osadzać te pliki w i
 
 Masz pytania dotyczące dostosowywania eksportu lub ciekawi Cię eksport wykresów wraz z zamrożonymi okienkami? Zostaw komentarz i powodzenia w kodowaniu!
 
-![Export Excel to HTML example screenshot](https://example.com/images/export-excel-to-html.png "Export Excel to HTML")
-
 ---
 
 ## Co powinieneś nauczyć się dalej?

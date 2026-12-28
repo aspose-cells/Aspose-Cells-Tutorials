@@ -256,8 +256,6 @@ Vad blir nästa steg? Prova att lägga till styling (typsnitt, färger) direkt i
 
 Har du frågor eller en knepig datastruktur du kämpar med? Lägg en kommentar nedan, och lycka till med kodningen!
 
-![excel data merging workflow diagram](https://example.com/images/excel-data-merging-workflow.png "excel data merging workflow")
-
 ---
 
 ## Vad bör du lära dig härnäst?

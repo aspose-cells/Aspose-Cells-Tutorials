@@ -222,8 +222,6 @@ Att köra `Main` producerar en `output.xlsx`‑fil med tre arbetsblad—ett per 
 
 ## Visuell översikt
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="Create Excel workbook using Java Smart Markers"}
-
 Diagrammet illustrerar flödet från **create excel workbook** → insert Smart Markers → bind a `Map` → process → **save workbook xlsx**.
 
 ---

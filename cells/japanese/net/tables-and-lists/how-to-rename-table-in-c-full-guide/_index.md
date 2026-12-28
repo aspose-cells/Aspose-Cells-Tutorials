@@ -271,8 +271,6 @@ Document saved successfully.
 
 ## ビジュアル概要
 
-![Aspose.Words を使用した C# でテーブルの名前を変更する方法を示す図 – テーブル名変更プロセスフロー](https://example.com/rename-table-diagram.png "テーブル名変更図")
-
 *この図は、ロード、チェック、一意な名前の生成、割り当て、保存の手順を示しています。*
 
 ---

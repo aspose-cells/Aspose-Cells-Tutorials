@@ -266,5 +266,3 @@ Siap meningkatkan level? Coba gabungkan pendekatan ini dengan API styling **Aspo
 Jika Anda menemukan tutorial ini membantu, beri jempol, bagikan kepada rekan tim, atau tinggalkan komentar dengan solusi kasus tepi Anda sendiri. Selamat coding!  
 
 ---
-
-![Contoh Aspose Cells Delete Rows – Baris Header Dilindungi](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

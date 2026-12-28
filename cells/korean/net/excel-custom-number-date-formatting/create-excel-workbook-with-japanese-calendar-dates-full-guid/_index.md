@@ -75,8 +75,6 @@ Excel 워크북을 **생성**하면서 일본 연호 달력을 준수해야 할 
 
 각 단계는 자체 섹션으로 나뉘며, 코드, 설명, 그리고 나중에 유용할 “프로 팁”을 포함합니다.
 
-![Create Excel workbook screenshot](https://example.com/create-excel-workbook.png "Screenshot of a newly created Excel workbook")
-
 ## Step 1: Create Excel Workbook and Access the First Sheet
 
 가장 먼저 필요한 것은 새 워크북 객체입니다. 이는 이후 모든 작업이 그 위에 그려지는 빈 캔버스와 같습니다.

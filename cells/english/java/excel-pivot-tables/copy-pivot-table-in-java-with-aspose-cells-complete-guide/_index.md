@@ -273,8 +273,6 @@ Each of these builds on the foundation we just laid, letting you build end‑to�
 
 Give it a try with your own files, tweak the range, and watch the pivot migrate flawlessly. If you hit any snags, drop a comment below—happy coding!
 
-![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

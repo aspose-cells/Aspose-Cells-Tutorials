@@ -110,8 +110,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![移除 Excel 自動篩選螢幕截圖](https://example.com/placeholder.png "移除 Excel 自動篩選")
-
 *上圖顯示了移除篩選前後的活頁簿畫面。*
 
 ## 處理常見的邊緣情況

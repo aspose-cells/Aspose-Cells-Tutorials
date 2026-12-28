@@ -36,8 +36,6 @@ C# uygulamasından **save workbook as PDF** mi gerekiyor? Doğru yerdesiniz. Rap
 
 Başka üçüncü‑taraf araç gerektirmez ve çözüm Windows, Linux ve macOS'ta aynı şekilde çalışır.
 
-![save workbook as pdf example](https://example.com/placeholder.png "save workbook as pdf example")
-
 ## Çalışma Kitabını PDF Olarak Kaydet – Adım‑Adım Genel Bakış
 
 Aşağıda izleyeceğimiz yüksek‑seviye akış yer almaktadır:

@@ -238,8 +238,6 @@ C:\Data\output\frozen.html
 
 ## दृश्य संदर्भ
 
-![एक्सेल को HTML में बदलने का उदाहरण](https://example.com/images/convert-excel-to-html.png "Excel को HTML में बदलने के बाद HTML आउटपुट का स्क्रीनशॉट")
-
 *ऊपर की छवि रेंडर किए गए HTML पेज को दिखाती है जिसमें फ्रोज़न पेन बरकरार हैं।*
 
 ## अक्सर पूछे जाने वाले प्रश्न

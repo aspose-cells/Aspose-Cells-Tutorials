@@ -151,8 +151,6 @@ Ez a módszer hasznos, ha a megjegyzés szövege már a fordítási időben isme
 - **Cell B2:** A `${Comment:UserComment}` helyőrző szöveget mutatja (elrejtheted, ha a cella betűszínét fehérre állítod).  
 - **Megjegyzés a B2-hez csatolva:** A kurzor fölé viselve megjeleníti a „Reviewed by QA” szöveget.
 
-![Excel munkafüzet C# példa, amely megmutatja a megjegyzést a B2 cellában](https://example.com/placeholder-image.png "Excel munkafüzet C# példa, amely megmutatja a megjegyzést a B2 cellában")
-
 *Kép alternatív szöveg:* **Excel munkafüzet C# példa, amely megmutatja a megjegyzést a B2 cellában**
 
 ## Összefoglalás – Amit elértünk

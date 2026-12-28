@@ -254,5 +254,3 @@ Bạn đã có một giải pháp toàn diện, từ đầu đến cuối, để
 Từ đây, bạn có thể khám phá các chủ đề liên quan như **load excel file c#** để trích xuất dữ liệu hàng loạt, hoặc đi sâu hơn vào **excel automation remove autofilter** cho các kịch bản phức tạp hơn như định dạng có điều kiện hoặc cập nhật biểu đồ động. Hãy tiếp tục thử nghiệm, và sớm thôi bạn sẽ tự động hoá mọi công việc tẻ nhạt trong Excel một cách tự tin.
 
 Chúc lập trình vui vẻ, và mong các bảng tính của bạn luôn gọn gàng! 
-
-![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")

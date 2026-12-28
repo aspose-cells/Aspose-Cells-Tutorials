@@ -228,5 +228,3 @@ Sei pronto per la prossima sfida? Prova a combinare questa tecnica con:
 - **Stilizzare più controlli** (`set textbox font` per un intero form).
 
 Sperimenta, itera e lascia che la tua UI parli più forte con testo in grassetto dove conta. Buon coding!  
-
-![Screenshot di una finestra che mostra una textbox “Note” in grassetto – esempio di applicazione del font grassetto](https://example.com/images/bold-font-textbox.png "esempio di applicazione del font grassetto")

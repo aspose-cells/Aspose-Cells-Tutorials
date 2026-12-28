@@ -221,8 +221,6 @@ Running `Main` produces an `output.xlsx` file with three worksheets—one per de
 
 ## Visual Overview
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="Create Excel workbook using Java Smart Markers"}
-
 The diagram illustrates the flow from **create excel workbook** → insert Smart Markers → bind a `Map` → process → **save workbook xlsx**.
 
 ---

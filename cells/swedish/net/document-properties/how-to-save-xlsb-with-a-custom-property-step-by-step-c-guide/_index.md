@@ -234,5 +234,3 @@ Du vet nu **hur man sparar XLSB** efter att du **lagt till en anpassad egenskap*
 Redo för nästa utmaning? Prova att enumerera alla befintliga anpassade egenskaper, eller exportera dem till ett JSON‑manifest för vidare bearbetning. Du kan också utforska **hur man lägger till egenskap** på diagramobjekt eller pivottabeller – de är bara några steg bort.
 
 Om du tyckte att den här handledningen var hjälpsam, ge den en tumme upp, dela den med kollegor, eller lämna en kommentar nedan med ditt eget användningsfall. Happy coding, och må dina kalkylblad alltid vara välannoterade!  
-
-![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)

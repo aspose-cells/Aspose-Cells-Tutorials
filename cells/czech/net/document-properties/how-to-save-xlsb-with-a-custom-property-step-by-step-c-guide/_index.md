@@ -233,5 +233,3 @@ Nyní víte **jak uložit XLSB** po **přidání vlastní vlastnosti** do listu 
 Jste připraveni na další výzvu? Zkuste vypsat všechny existující vlastní vlastnosti nebo je exportovat do JSON manifestu pro následné zpracování. Můžete také prozkoumat **jak přidat vlastnost** k objektům grafů nebo kontingenčních tabulek – to je jen pár kroků dál.
 
 Pokud se vám tento tutoriál hodil, dejte mu palec nahoru, sdílejte ho s kolegy nebo zanechte komentář níže s vaším vlastním použitím. Šťastné programování a ať jsou vaše tabulky vždy dobře anotované!  
-
-![Diagram ukazující tok otevření XLSB souboru, přidání vlastní vlastnosti a uložení sešitu – jak uložit xlsb](https://example.com/images/save-xlsb-flow.png)

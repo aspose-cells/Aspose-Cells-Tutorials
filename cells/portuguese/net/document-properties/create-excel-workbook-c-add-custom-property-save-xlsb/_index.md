@@ -44,8 +44,6 @@ Por que se importar? Porque incorporar IDs diretamente no arquivo elimina a nece
 
 ---
 
-![create excel workbook c# example](https://example.com/images/create-excel-workbook-csharp.png "create excel workbook c# example")
-
 *Imagem mostra um projeto console C# minimal que cria uma planilha Excel, adiciona uma propriedade customizada e a salva como XLSB.*
 
 ## Step 1: Initialize the Workbook & Add a Custom Property

@@ -234,5 +234,3 @@ wordDoc.Save(@"C:\Docs\EmbeddedWorkbook.docx");
 准备好迎接下一个挑战了吗？尝试自动化批量转换、将此逻辑集成到 ASP.NET Core API 中，或探索 **convert Excel to docx** 用于多工作表仪表盘。你刚学到的技能是任何文档自动化项目的基础。
 
 有问题或遇到难以转换的工作簿？留下评论，我们一起排查。祝编码愉快！  
-
-![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")

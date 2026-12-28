@@ -196,8 +196,6 @@ Ora puoi **convertire Excel workbook HTML** con fiducia, incorporare quei file i
 
 Hai domande su come perfezionare l’esportazione, o sei curioso di esportare grafici insieme ai riquadri congelati? Lascia un commento, e buona programmazione!
 
-![Esempio di esportazione di Excel in HTML](https://example.com/images/export-excel-to-html.png "Export Excel to HTML")
-
 ---
 
 ## Cosa dovresti imparare dopo?

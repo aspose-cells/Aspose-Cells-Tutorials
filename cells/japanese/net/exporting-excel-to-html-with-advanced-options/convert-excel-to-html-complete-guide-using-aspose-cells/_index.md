@@ -238,8 +238,6 @@ C:\Data\output\frozen.html
 
 ## Visual Reference
 
-![convert excel to html example](https://example.com/images/convert-excel-to-html.png "Screenshot of the HTML output after converting Excel to HTML")
-
 *上の画像は、凍結ペインが保持された状態でレンダリングされた HTML ページを示しています。*
 
 ## Frequently Asked Questions

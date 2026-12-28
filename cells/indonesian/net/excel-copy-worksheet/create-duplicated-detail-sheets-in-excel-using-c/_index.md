@@ -232,8 +232,6 @@ Pemanggilan `Save` menulis file ke disk. Saat Anda membuka workbook, Anda akan m
 
 Berikut adalah contoh tampilan layout workbook yang diharapkan (gambar bersifat ilustratif; Anda dapat menggantinya dengan screenshot nyata jika diinginkan).
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Output yang diharapkan
 
 | Nama Lembar | Deskripsi Konten |

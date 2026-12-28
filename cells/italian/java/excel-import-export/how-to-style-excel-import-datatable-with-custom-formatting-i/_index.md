@@ -210,8 +210,6 @@ Provalo: modifica l'array di stili, aggiungi altre colonne o collega una query r
 
 ---
 
-![Foglio Excel formattato generato dal codice del tutorial](https://example.com/images/styled-worksheet.png "Screenshot di un foglio Excel formattato creato con Java e Aspose.Cells")
-
 *Testo alternativo immagine: “Foglio Excel formattato creato con Java e Aspose.Cells, con intestazione in grassetto e colonna data formattata.”*
 
 ## Cosa dovresti imparare dopo?

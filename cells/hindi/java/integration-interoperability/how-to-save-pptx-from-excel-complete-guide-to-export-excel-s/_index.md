@@ -264,8 +264,6 @@ If this guide helped you master the **how to save pptx** process, give it a thum
 
 ---
 
-![Excel वर्कबुक से PPTX फ़ाइल तक का फ्लो दर्शाता डायग्राम – how to save pptx](https://example.com/images/excel-to-pptx-flow.png "Excel से PPTX कैसे सहेजें दिखाने वाला डायग्राम")
-
 ---
 
 ## What Should You Learn Next?

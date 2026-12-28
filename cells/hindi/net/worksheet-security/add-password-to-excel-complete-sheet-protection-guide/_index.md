@@ -185,8 +185,6 @@ class ProtectSheetDemo
 
 ## विज़ुअल रेफ़रेंस
 
-![Add password to Excel sheet protection screenshot](https://example.com/images/add-password-to-excel.png "add password to excel")
-
 *Alt text में मुख्य कीवर्ड SEO के लिए शामिल है।*
 
 ## पुनरावलोकन एवं अगले कदम

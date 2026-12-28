@@ -122,8 +122,6 @@ SmartMarker *टेम्पलेट्स* के साथ काम कर�
 
 > **अपेक्षित आउटपुट:** `SmartMarkerResult.xlsx` को Excel में खोलें। सेल A1 (डिफ़ॉल्ट इन्सर्शन पॉइंट) में `Bob Reviewed` दिखेगा। अगर आप `Comment` लाइन को कमेंट‑आउट कर देते हैं, तो सेल में सिर्फ `Bob` दिखेगा।
 
-![Create Workbook SmartMarker diagram](https://example.com/images/create-workbook-smartmarker.png "Create Workbook SmartMarker")
-
 *Image alt text:* **Create workbook smartmarker diagram showing template flow** → **टेम्पलेट फ्लो दिखाने वाला create workbook smartmarker डायग्राम**
 
 ## Common Questions & Gotchas

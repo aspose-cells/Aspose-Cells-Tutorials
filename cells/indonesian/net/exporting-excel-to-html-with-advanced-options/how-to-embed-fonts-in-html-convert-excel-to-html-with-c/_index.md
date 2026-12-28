@@ -195,5 +195,3 @@ Kami telah membahas **cara menyematkan font di HTML** ketika Anda **mengonversi 
 Selanjutnya, Anda dapat menjelajahi **create HTML from Excel** untuk beberapa lembar kerja, atau menyelami **save Excel as HTML** dengan tema CSS khusus. Kedua skenario menggunakan objek `HtmlSaveOptions` yang sama—cukup sesuaikan properti seperti `ExportActiveWorksheetOnly` atau `CssStyleSheetType`.
 
 Cobalah, sesuaikan opsi, dan biarkan font yang disematkan melakukan pekerjaan berat. Jika Anda mengalami kendala, tinggalkan komentar—selamat coding!  
-
-![How to embed fonts in HTML example](https://example.com/images/embed-fonts.png "How to embed fonts in HTML")

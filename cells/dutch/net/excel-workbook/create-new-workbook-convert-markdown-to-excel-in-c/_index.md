@@ -194,5 +194,3 @@ Je weet nu hoe je **een nieuw werkboek kunt maken**, **markdown kunt importeren*
 Klaar voor de volgende stap? Probeer deze routine te koppelen aan een file‑watcher zodat elke keer dat een ontwikkelaar een `.md`‑bestand naar een repo pusht, er automatisch een bijgewerkt Excel‑rapport wordt gegenereerd. Of experimenteer met styling—voeg voorwaardelijke opmaak, gegevensvalidatie, of zelfs grafieken toe op basis van de geïmporteerde data. De mogelijkheden zijn eindeloos wanneer je een solide importroutine combineert met de rijke functionaliteit van Excel.  
 
 Heb je een eigen twist die je wilt delen, of liep je tegen een probleem aan? Laat een reactie achter hieronder, en laten we het gesprek gaande houden. Happy coding!  
-
-![Create new workbook example screenshot](https://example.com/assets/create-new-workbook.png "Create new workbook example")

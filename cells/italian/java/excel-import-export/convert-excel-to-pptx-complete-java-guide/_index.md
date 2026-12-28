@@ -196,8 +196,6 @@ Ogni iterazione produce un file PPTX separato con una singola diapositiva modifi
 
 ## Panoramica Visiva
 
-![Diagramma che mostra il flusso di conversione da Excel a PPTX – caricamento della cartella di lavoro, configurazione di PptxSaveOptions e salvataggio come PowerPoint modificabile](https://example.com/convert-excel-to-pptx-diagram.png "diagramma del flusso di conversione da excel a pptx")
-
 *Testo alternativo dell'immagine*: **Diagramma che mostra il flusso di conversione da Excel a PPTX** – questo soddisfa il requisito del testo alternativo dell'immagine rafforzando la parola chiave principale.
 
 ## Riepilogo

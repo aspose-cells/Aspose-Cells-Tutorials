@@ -256,8 +256,6 @@ Vervolgens kun je onderzoeken hoe je naar andere web‑vriendelijke formaten con
 
 Heb je een lastig Excel‑bestand waar je tegenaan loopt? Laat een reactie achter hieronder, dan lossen we het samen op. Veel programmeerplezier!  
 
-![Voorbeeldoutput van Excel-bestand naar HTML](https://example.com/images/convert-excel-to-html.png "excel-bestand naar html converteren")
-
 ## Wat je hierna moet leren
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

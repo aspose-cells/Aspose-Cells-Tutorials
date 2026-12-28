@@ -260,8 +260,6 @@ Execute o programa, abra `output.xlsx` e você verá os dados mestre‑detalhe b
 
 ## Referência visual
 
-![Captura de tela da saída do relatório mestre‑detalhe](https://example.com/images/master-detail-report.png "Exemplo de relatório mestre‑detalhe")
-
 *A imagem mostra a planilha Orders com IDs 1 e 2, e a planilha OrderDetail com as três linhas SKU‑Qty.*
 
 ## Conclusão

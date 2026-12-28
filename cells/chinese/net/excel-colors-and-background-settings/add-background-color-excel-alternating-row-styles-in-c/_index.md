@@ -167,8 +167,6 @@ System.Diagnostics.Process.Start("StudentScores.xlsx");
 
 Rows 2, 4, 6, … appear with a light‑yellow background—exactly the **apply alternating row colors** effect we aimed for.
 
-![Add background color excel example](https://example.com/excel-background.png "Add background color excel example")
-
 *(Alt 文本包含主要关键词以提升 SEO。)*
 
 ---

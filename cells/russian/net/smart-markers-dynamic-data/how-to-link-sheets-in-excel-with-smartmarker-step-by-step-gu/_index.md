@@ -175,8 +175,6 @@ wb.Save("MasterDetailReport.xlsx");
 
 ## Визуальный обзор
 
-![Диаграмма, иллюстрирующая как связать листы в Excel с помощью SmartMarkerProcessor](https://example.com/diagram.png "Диаграмма как связать листы")
-
 Диаграмма (alt‑текст включает основной ключевой запрос) показывает поток данных от объектов C# → SmartMarkerProcessor → связанные листы Excel.
 
 ---

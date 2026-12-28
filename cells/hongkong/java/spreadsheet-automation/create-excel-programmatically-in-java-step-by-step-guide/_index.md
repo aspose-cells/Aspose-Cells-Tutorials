@@ -203,8 +203,6 @@ Excel file created: significant-digits.xlsx
 
 ---
 
-![以程式方式建立的 Excel 工作簿](https://example.com/images/create-excel-programmatically.png "以程式方式建立 Excel")
-
 *圖片說明:* 以程式方式建立 Excel – Java 範例展示已填寫的試算表
 
 **恭喜！** 您剛剛掌握了在 Java 中**以程式方式建立 Excel**的關鍵步驟，從插入數值、控制位數精度，到最後**儲存 Excel 檔案**。持續玩弄 API——還有整個試算表自動化的世界等著您。祝開發愉快！

@@ -171,8 +171,6 @@ Open het bestand en je zou een net geformatteerd blad moeten zien:
 
 Rijen 2, 4, 6, … verschijnen met een licht‑gele achtergrond—precies het **apply alternating row colors** effect dat we beoogden.
 
-![Add background color excel example](https://example.com/excel-background.png "Add background color excel example")
-
 *(Alt‑tekst bevat het primaire zoekwoord voor SEO.)*
 
 ---

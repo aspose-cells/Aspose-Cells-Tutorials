@@ -210,5 +210,3 @@ C# と Aspose.Cells を使って Excel ワークシート内で **配列を拡�
 Aspose.Cells を使ったより複雑なシナリオについて質問がありますか？ コメントを残すか、公式の Aspose.Cells ドキュメントで数式処理、パフォーマンスチューニング、クロスプラットフォームサポートに関する詳細情報をご確認ください。
 
 Happy coding, and enjoy turning tiny arrays into mighty columns! 
-
-![Diagram showing a C# program creating a workbook, applying the EXPAND formula, and printing results – illustrates how to expand array with Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram of how to expand array using Aspose.Cells in C#")

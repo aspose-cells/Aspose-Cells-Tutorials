@@ -240,7 +240,6 @@ Anda sekarang tahu **how to read Excel** tanggal yang menggunakan notasi era Jep
 
 Punya format tanggal rumit yang tidak dapat Anda pecahkan? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding!
 
-![Contoh mendapatkan datetime dari sel](https://example.com/images/get-datetime-from-cell.png "Contoh mendapatkan datetime dari sel")
 [Contoh mendapatkan datetime dari sel](https://example.com/images/get-datetime-from-cell.png "Contoh mendapatkan datetime dari sel")
 
 ## Apa yang harus Anda pelajari selanjutnya?

@@ -192,8 +192,6 @@ namespace ExcelPivotImageDemo
 
 **预期结果：** 运行程序后，`PivotImage.png` 将出现在你指定的文件夹中，呈现透视表的像素级快照。
 
-![从 Excel 创建图像示例](https://example.com/placeholder.png "从 Excel 创建图像示例")
-
 *Alt text:* 从 Excel 创建图像示例，显示导出的透视表为 PNG。
 
 ## 常见问题与边缘情况

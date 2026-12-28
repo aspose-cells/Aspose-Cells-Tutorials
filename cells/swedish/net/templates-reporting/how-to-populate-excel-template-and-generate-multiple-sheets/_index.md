@@ -74,8 +74,6 @@ Tutorialen går igenom varje steg—från att förbereda master‑detail‑samli
 
 Varje steg förklaras nedan, med fullständig kod och förväntat resultat.
 
-![populate excel template example](https://example.com/images/populate-excel-template.png "populate excel template example")
-
 ## Steg 1: Förbered master‑detail‑datainsamlingar
 
 Master‑detail‑rapporter bygger på två relaterade samlingar: en lista med beställningar (master) och en lista med orderrader (detail). Smart Marker‑motorn matchar rader efter fältet `OrderId`.

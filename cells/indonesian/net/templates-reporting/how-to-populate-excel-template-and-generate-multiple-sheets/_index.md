@@ -75,8 +75,6 @@ Tutorial ini menjelaskan setiap langkah—dari menyiapkan koleksi master‑detai
 
 Setiap langkah dijelaskan di bawah ini, dengan kode lengkap dan output yang diharapkan.
 
-![populate excel template example](https://example.com/images/populate-excel-template.png "populate excel template example")
-
 ## Langkah 1: Siapkan koleksi data master‑detail
 
 Laporan master‑detail bergantung pada dua koleksi terkait: daftar pesanan (master) dan daftar baris pesanan (detail). Mesin Smart Marker mencocokkan baris berdasarkan field `OrderId`.

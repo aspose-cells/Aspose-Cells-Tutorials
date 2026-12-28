@@ -236,5 +236,3 @@ Sie wissen jetzt, **wie man XLSB speichert**, nachdem Sie **eine benutzerdefinie
 Bereit für die nächste Herausforderung? Versuchen Sie, alle vorhandenen benutzerdefinierten Eigenschaften aufzulisten oder sie in ein JSON‑Manifest für die Weiterverarbeitung zu exportieren. Sie könnten auch **wie man eine Eigenschaft zu Diagrammobjekten** oder Pivot‑Tabellen hinzufügt – das liegt nur ein paar Schritte entfernt.
 
 Wenn Ihnen dieses Tutorial geholfen hat, geben Sie ihm einen Daumen hoch, teilen Sie es mit Teamkollegen oder hinterlassen Sie unten einen Kommentar mit Ihrem Anwendungsfall. Viel Spaß beim Coden und mögen Ihre Tabellen stets gut annotiert sein!  
-
-![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)

@@ -267,8 +267,6 @@ Probrali jsme **enable spell check** v GridJs od začátku do konce, ukázali **
 
 Pokud narazíte na problémy nebo máte nápady, jak funkčnost rozšířit, zanechte komentář níže. Šťastné programování a ať jsou vaše tabulky bez chyb!
 
-![Snímek obrazovky panelu nastavení GridJs s povolenou kontrolou pravopisu](https://example.com/images/enable-spell-check.png "Povolení kontroly pravopisu v nastavení GridJs")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

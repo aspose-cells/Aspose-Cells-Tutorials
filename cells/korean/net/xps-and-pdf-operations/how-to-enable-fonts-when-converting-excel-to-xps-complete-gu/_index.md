@@ -64,8 +64,6 @@ Excel‑to‑XPS 변환이 원본 워크북과 정확히 동일하게 보이도�
 
 그것뿐입니다—추가 NuGet 패키지도 없고, 복잡한 COM 인터옵도 없으며, 순수 C#만 사용합니다.
 
-![Excel 워크북에서 XPS 문서로 흐름을 보여주는 다이어그램 – 변환 중 글꼴 활성화 방법](https://example.com/images/enable-fonts-xps.png "Excel을 XPS로 변환할 때 글꼴을 활성화하는 방법")
-
 ## Step 1: 프로젝트 설정 및 네임스페이스 가져오기
 
 먼저 새 콘솔 앱을 만들거나 기존 솔루션에 통합합니다. NuGet을 통해 Aspose.Cells 참조를 추가합니다:

@@ -212,5 +212,3 @@ Další kroky? Zkuste nahradit zdrojové pole pojmenovaným rozsahem, experiment
 Máte otázky ohledně použití Aspose.Cells v složitějších scénářích? Zanechte komentář níže nebo se podívejte na oficiální dokumentaci Aspose.Cells pro podrobnější informace o práci s vzorci, ladění výkonu a podpoře napříč platformami.
 
 Šťastné kódování a užívejte si proměňování malých polí na mohutné sloupce! 
-
-![Diagram ukazující C# program vytvářející workbook, aplikující vzorec EXPAND a tiskící výsledky – ilustruje, jak rozšířit pole pomocí Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram, jak rozšířit pole pomocí Aspose.Cells v C#")

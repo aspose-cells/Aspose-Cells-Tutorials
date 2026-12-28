@@ -143,8 +143,6 @@ When you run the program, `output.xlsx` will appear at the specified location. O
 - Cells `A1:B5` filled with a 5 × 2 matrix (the first four rows contain numbers 1‑4, the fifth row is blank).  
 - Cell `B1` displays `1`, confirming the cotangent calculation.
 
-![Create Excel workbook C# screenshot showing the generated matrix and cotangent value](https://example.com/placeholder-image.png "Create Excel workbook C# example")
-
 *Alt text: create excel workbook c# – screenshot of the resulting Excel file.*
 
 ---

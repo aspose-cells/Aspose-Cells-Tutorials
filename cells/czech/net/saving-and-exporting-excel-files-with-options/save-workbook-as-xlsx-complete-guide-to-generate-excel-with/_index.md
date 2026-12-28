@@ -47,8 +47,6 @@ Než se pustíme do práce, ujistěte se, že máte:
 
 Máte vše připravené? Skvěle – pojďme na to.
 
-![Diagram ukazující tok od datového objektu k uloženému souboru XLSX](https://example.com/diagram.png "tok ukládání sešitu jako xlsx")
-
 *Alt text: diagram toku ilustrující, jak po zpracování chytrých značek uložit sešit jako xlsx.*
 
 ## Krok 1: Nastavení projektu a import jmenných prostorů

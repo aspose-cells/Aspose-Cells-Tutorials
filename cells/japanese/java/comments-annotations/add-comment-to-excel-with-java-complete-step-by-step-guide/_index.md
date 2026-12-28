@@ -228,8 +228,6 @@ System.out.println("Comment text: " + existing.getCommentText());
 
 以下はプレースホルダーから最終コメントまでのフローを示す簡易図です。
 
-![add comment to excel flow diagram](https://example.com/diagram.png "Diagram showing add comment to excel process")
-
 *Alt text:* *add comment to excel flow diagram – from placeholder insertion to comment generation.*
 
 ## 結論

@@ -38,8 +38,6 @@ Before we start, make sure you have:
 
 No other third‑party tools are required, and the solution works on Windows, Linux, and macOS alike.
 
-![save workbook as pdf example](https://example.com/placeholder.png "save workbook as pdf example")
-
 ## Save Workbook as PDF – Step‑by‑Step Overview
 
 Below is the high‑level flow we’ll follow:

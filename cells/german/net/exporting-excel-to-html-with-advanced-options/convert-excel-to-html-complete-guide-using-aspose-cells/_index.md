@@ -241,8 +241,6 @@ C:\Data\output\frozen.html
 
 ## Visuelle Referenz
 
-![convert excel to html example](https://example.com/images/convert-excel-to-html.png "Screenshot of the HTML output after converting Excel to HTML")
-
 *Das obige Bild zeigt die gerenderte HTML‑Seite mit intakten eingefrorenen Bereichen.*
 
 ## Häufig gestellte Fragen

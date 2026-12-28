@@ -48,8 +48,6 @@ Dans ce tutoriel, nous parcourrons un exemple pratique, de bout en bout, qui vou
 
 Vous avez tout cela ? Super — commençons.
 
-![Diagramme montrant le flux de l'objet de données vers le fichier XLSX enregistré](https://example.com/diagram.png "flux d'enregistrement du classeur au format xlsx")
-
 *Texte alternatif : diagramme de flux illustrant comment **save workbook as xlsx** après le traitement des smart markers.*
 
 ## Étape 1 : Configurer le projet et importer les espaces de noms

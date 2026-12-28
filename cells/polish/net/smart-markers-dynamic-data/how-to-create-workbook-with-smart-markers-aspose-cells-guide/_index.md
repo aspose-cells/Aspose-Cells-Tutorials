@@ -196,5 +196,3 @@ Każdy z tych tematów naturalnie wykorzystuje **smart markers aspose.cells**, w
 Przeszliśmy przez **jak utworzyć skoroszyt** od podstaw, **jak dodać znaczniki** oraz **jak używać tablicy JSON** z inteligentnymi znacznikami Aspose.Cells. Kompletny, gotowy do uruchomienia przykład demonstruje cały przepływ pracy, od inicjalizacji `Workbook` po zapis finalnego pliku. Dzięki przełączaniu flagi `ArrayAsSingle` zyskujesz precyzyjną kontrolę nad tym, jak dane JSON pojawiają się w Excelu, co czyni rozwiązanie elastycznym dla szerokiego zakresu scenariuszy raportowych.
 
 Wypróbuj kod, zmodyfikuj JSON i eksperymentuj z dodatkowymi znacznikami. Gdy opanujesz te elementy budulcowe, generowanie zaawansowanych raportów Excel stanie się bułką z masłem. Masz pytania lub chcesz podzielić się ciekawym przypadkiem użycia? zostaw komentarz poniżej – powodzenia w kodowaniu! 
-
-![Diagram pokazujący, jak utworzyć skoroszyt z inteligentnymi znacznikami w Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "jak utworzyć skoroszyt z inteligentnymi znacznikami Aspose.Cells")

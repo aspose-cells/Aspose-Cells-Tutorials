@@ -45,8 +45,6 @@ Bu öğreticide, yeni bir çalışma kitabı oluşturmayı, hücrelere akıllı 
 
 Hepsine sahip misiniz? Harika—başlayalım.
 
-![Veri nesnesinden kaydedilen XLSX dosyasına akışı gösteren diyagram](https://example.com/diagram.png "çalışma kitabını xlsx olarak kaydet akışı")
-
 *Alt metin: akıllı işaretçileri işledikten sonra çalışma kitabını xlsx olarak kaydetmeyi gösteren akış diyagramı.*
 
 ## Adım 1: Projeyi Kurun ve Ad Alanlarını İçe Aktarın

@@ -230,8 +230,6 @@ System.out.println("Comment text: " + existing.getCommentText());
 
 नीचे एक त्वरित डायग्राम है जो प्लेसहोल्डर से अंतिम टिप्पणी तक के प्रवाह को दर्शाता है।
 
-![add comment to excel flow diagram](https://example.com/diagram.png "Diagram showing add comment to excel process")
-
 *Alt text:* *add comment to excel flow diagram – from placeholder insertion to comment generation.*
 
 ## Conclusion

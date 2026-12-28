@@ -47,8 +47,6 @@ In questo tutorial percorreremo l’intero processo di conversione di un file Ex
 
 L’incorporamento dei caratteri è il passaggio chiave che garantisce che il tuo PDF abbia un aspetto identico al file Excel di origine. Di seguito trovi un esempio conciso e eseguibile che dimostra l’intero flusso di lavoro.
 
-![Screenshot dell’anteprima PDF che mostra i caratteri correttamente incorporati – come incorporare i caratteri nella conversione da Excel a PDF](https://example.com/images/pdf-preview.png "come incorporare i caratteri nella conversione da Excel a PDF")
-
 ### Passo 1 – Installa il pacchetto NuGet Aspose.Cells
 
 Apri il file **.csproj** del tuo progetto o usa la Console di Gestione Pacchetti:

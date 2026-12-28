@@ -78,8 +78,6 @@ In questo tutorial vedremo come caricare una cartella di lavoro Excel in C#, tra
 
 Se hai tutto questo, immergiamoci.
 
-![Diagramma che mostra come esportare Excel in PowerPoint usando C#](https://example.com/images/export-excel-to-pptx.png "Diagramma Come esportare Excel in PowerPoint")
-
 ## Come esportare Excel in PowerPoint con C# – Panoramica
 
 Prima di iniziare a scrivere codice, è utile capire il flusso a tre passaggi:

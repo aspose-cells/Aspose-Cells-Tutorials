@@ -196,8 +196,6 @@ Vous pouvez désormais **convert Excel workbook HTML** en toute confiance, inté
 
 Des questions sur l’ajustement de l’exportation, ou curieux d’exporter des graphiques avec les volets figés ? Laissez un commentaire, et bon codage !
 
-![Export Excel to HTML example screenshot](https://example.com/images/export-excel-to-html.png "Export Excel to HTML")
-
 ---
 
 ## Que devriez‑vous apprendre ensuite ?

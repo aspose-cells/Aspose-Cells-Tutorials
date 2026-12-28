@@ -242,7 +242,6 @@ Bây giờ bạn đã biết **cách đọc Excel** các ngày sử dụng ký h
 
 Có định dạng ngày khó mà bạn chưa phá giải? Hãy để lại bình luận bên dưới, chúng ta cùng nhau khắc phục. Chúc lập trình vui!
 
-![Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 [Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 
 ## Bạn nên học gì tiếp theo?

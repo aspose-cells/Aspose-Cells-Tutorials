@@ -185,8 +185,6 @@ Spusťte program, otevřete vygenerovaný soubor a uvidíte ochranu v akci.
 
 ## Vizuální reference
 
-![Přidání hesla do ochrany listu v Excelu](https://example.com/images/add-password-to-excel.png "přidání hesla do excelu")
-
 *Alt text obsahuje primární klíčové slovo pro SEO.*
 
 ## Shrnutí a další kroky

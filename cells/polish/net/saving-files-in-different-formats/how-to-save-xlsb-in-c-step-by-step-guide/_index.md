@@ -91,8 +91,6 @@ Nadszedł moment prawdy: zapisanie pliku w binarnym formacie XLSB. Metoda `Save`
 }
 ```
 
-![zrzut ekranu jak zapisać xlsb](https://example.com/images/how-to-save-xlsb.png "Zrzut ekranu pokazujący zapisany plik XLSB – jak zapisać XLSB w C#")
-
 **Dlaczego XLSB?** Format binarny jest zazwyczaj 2‑5× mniejszy niż standardowy XLSX, ładuje się szybciej i jest idealny dla dużych zestawów danych lub gdy trzeba zminimalizować zużycie pasma sieciowego.
 
 ## Krok 4 – Zweryfikuj i uruchom (write excel c#)

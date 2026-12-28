@@ -114,8 +114,6 @@ Végül a workbook‑ot a lemezre mentjük a most definiált beállításokkal.
 **Az eredmény, amit látsz:**  
 Amikor megnyitod a `FlatFile.xlsx`‑t Excelben, az A1 cellában a “Hello, Flat OPC!” szöveget fogod látni. Ha kicsomagolod a fájlt (vagy szövegszerkesztővel nyitod meg), egyetlen XML dokumentumot látsz a szokásos részfájlok gyűjteménye helyett – bizonyíték arra, hogy a Flat OPC működik.
 
-![Excel-fájl programozott létrehozása képernyőkép](https://example.com/flat-opc-screenshot.png "Excel-fájl programozott létrehozása – flat OPC nézet")
-
 *Kép alt szöveg: “Excel-fájl programozott létrehozása – flat OPC XLSX szövegszerkesztőben megjelenítve”*
 
 ## Teljes, futtatható példa

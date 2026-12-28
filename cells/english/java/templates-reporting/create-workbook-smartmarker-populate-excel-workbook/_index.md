@@ -122,8 +122,6 @@ Finally, we tell the processor to apply our template using the data map, then wr
 
 > **Expected output:** Open `SmartMarkerResult.xlsx` in Excel. Cell A1 (the default insertion point) will contain `Bob Reviewed`. If you comment‑out the `Comment` line, the cell will show just `Bob`.
 
-![Create Workbook SmartMarker diagram](https://example.com/images/create-workbook-smartmarker.png "Create Workbook SmartMarker")
-
 *Image alt text:* **Create workbook smartmarker diagram showing template flow**
 
 ## Common Questions & Gotchas

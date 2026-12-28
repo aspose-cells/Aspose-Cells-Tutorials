@@ -32,8 +32,6 @@ Imagine you’re building an invoice generator, a reporting tool, or an e‑lear
 
 ---
 
-![convert docx to pdf using Aspose.Words](https://example.com/convert-docx-to-pdf.png "convert docx to pdf using Aspose.Words")
-
 ## What You’ll Need
 
 Before we dive in, make sure you have:

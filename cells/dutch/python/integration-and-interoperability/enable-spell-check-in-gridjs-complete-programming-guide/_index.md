@@ -279,8 +279,6 @@ We hebben **spellingscontrole inschakelen** in GridJs van begin tot eind behande
 
 Als je ergens tegenaan loopt of ideeën hebt om de functionaliteit uit te breiden, laat dan een reactie achter. Veel programmeerplezier, en moge je spreadsheets fout‑vrij blijven! 
 
-![Schermafbeelding van GridJs instellingenpaneel met spellingscontrole ingeschakeld](https://example.com/images/enable-spell-check.png "Spellingscontrole inschakelen in GridJs instellingen")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

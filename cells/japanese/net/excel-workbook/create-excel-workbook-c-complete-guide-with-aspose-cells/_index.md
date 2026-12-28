@@ -140,8 +140,6 @@ namespace ExcelAutomationDemo
 - セル `A1:B5` には 5 × 2 のマトリックスが入力されます（最初の4行は数字 1‑4、5行目は空白）。  
 - セル `B1` は `1` を表示し、余接の計算が正しいことを確認します。
 
-![create excel workbook c# – 生成されたマトリックスと余接値を示すスクリーンショット](https://example.com/placeholder-image.png "Create Excel workbook C# の例")
-
 *Alt text: create excel workbook c# – 生成された Excel ファイルのスクリーンショットです。*
 
 ## 手順 6: 一般的なエッジケースの処理

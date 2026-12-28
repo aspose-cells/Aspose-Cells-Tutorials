@@ -176,8 +176,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 - **Color handling**: При работе с .NET Core используйте `System.Drawing.Color` из пакета `System.Drawing.Common`; иначе возникнет ошибка выполнения.
 - **Saving format**: Если нужна совместимость со старыми версиями Excel, измените `SaveFormat.Xlsx` на `SaveFormat.Xls`.
 
-![Создание стиля ячейки пример](https://example.com/images/create-cell-style.png "Создание стиля ячейки в C#")
-
 *Alt text: скриншот, показывающий ячейку с центрированным текстом и тонкой границей, созданную в руководстве по create cell style.*
 
 ---

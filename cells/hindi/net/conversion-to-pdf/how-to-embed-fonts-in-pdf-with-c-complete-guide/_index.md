@@ -83,8 +83,6 @@ Aspose का कोई पूर्व अनुभव आवश्यक न�
 
 ---
 
-![PDF में फ़ॉन्ट एम्बेड करने की प्रक्रिया को दर्शाता आरेख](https://example.com/placeholder-image.png "PDF में फ़ॉन्ट एम्बेड करने का आरेख")
-
 ## Step 1: Install Aspose.Cells and Add References
 
 सबसे पहले—यदि आपने अभी तक नहीं किया है, तो अपने प्रोजेक्ट में Aspose.Cells NuGet पैकेज जोड़ें:

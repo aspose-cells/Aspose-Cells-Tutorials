@@ -112,8 +112,6 @@ Finally, we persist the workbook to disk using the options we just defined.
 **Result you’ll see:**  
 When you open `FlatFile.xlsx` in Excel, you’ll see the text “Hello, Flat OPC!” in cell A1. If you unzip the file (or open it with a text editor), you’ll notice a single XML document instead of the usual collection of part files—proof that Flat OPC worked.
 
-![Create Excel file programmatically screenshot](https://example.com/flat-opc-screenshot.png "Create Excel file programmatically – flat OPC view")
-
 *Image alt text: “Create Excel file programmatically – flat OPC XLSX shown in a text editor”*
 
 ## Full, Runnable Example

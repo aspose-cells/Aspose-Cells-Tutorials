@@ -64,8 +64,6 @@ Mielőtt belevágnánk, győződj meg róla, hogy a következőkkel rendelkezel:
 
 Ezeknek a feltételeknek a megléte biztosítja, hogy a kód „out‑of‑the‑box” működjön.
 
-![SmartMarker alkalmazása munkalapra C#‑ben](https://example.com/images/apply-smartmarker-worksheet.png "SmartMarker alkalmazása munkalapra C#‑ben")
-
 *Kép alt szöveg: SmartMarker alkalmazása munkalapra C#‑ben*
 
 ---

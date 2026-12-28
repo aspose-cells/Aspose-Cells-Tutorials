@@ -59,8 +59,6 @@ url: /ja/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-comp
 - 基本的な C# の知識 – 特別なものは不要です。匿名オブジェクトに慣れていれば OK です。
 - **Master** という名前のシートがあり、`&=Orders.Id` のような SmartMarker タグが埋め込まれた空の Excel ワークブック。
 
-![C# を使用してワークシートに SmartMarker を適用する](https://example.com/images/apply-smartmarker-worksheet.png "C# を使用してワークシートに SmartMarker を適用する")
-
 *画像の代替テキスト: C# を使用してワークシートに SmartMarker を適用する*
 
 ---

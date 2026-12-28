@@ -46,8 +46,6 @@ Dalam tutorial ini kami akan membahas contoh praktis, end‑to‑end yang menunj
 
 Sudah semua? Bagus—mari kita mulai.
 
-![Diagram yang menunjukkan alur dari objek data ke file XLSX yang disimpan](https://example.com/diagram.png "alur menyimpan workbook sebagai xlsx")
-
 *Teks alternatif: diagram alur yang menggambarkan cara menyimpan workbook sebagai xlsx setelah memproses smart markers.*
 
 ## Langkah 1: Siapkan Proyek dan Impor Namespace

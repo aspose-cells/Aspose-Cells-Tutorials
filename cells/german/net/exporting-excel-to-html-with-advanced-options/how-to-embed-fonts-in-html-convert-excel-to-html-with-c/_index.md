@@ -182,5 +182,3 @@ Wir haben behandelt, **wie man Schriftarten in HTML einbettet**, wenn Sie **Exce
 Als Nächstes könnten Sie **HTML aus Excel erstellen** für mehrere Arbeitsblätter erkunden oder in **Excel als HTML speichern** mit benutzerdefinierten CSS‑Themen eintauchen. Beide Szenarien verwenden dasselbe `HtmlSaveOptions`‑Objekt – passen Sie einfach Eigenschaften wie `ExportActiveWorksheetOnly` oder `CssStyleSheetType` an.  
 
 Probieren Sie es aus, passen Sie die Optionen an und lassen Sie die eingebetteten Schriftarten die schwere Arbeit übernehmen. Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar – happy coding!  
-
-![Beispiel für das Einbetten von Schriftarten in HTML](https://example.com/images/embed-fonts.png "Wie man Schriftarten in HTML einbettet")

@@ -256,8 +256,6 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thêm định dạng ngày tùy 
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy cho nó một ngôi sao trên GitHub, chia sẻ với đồng nghiệp, hoặc để lại bình luận với trường hợp sử dụng của bạn. Chúc lập trình vui vẻ!  
 
-![hình minh họa lưu workbook dưới dạng csv](https://example.com/images/save-workbook-as-csv.png "lưu workbook dưới dạng csv")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

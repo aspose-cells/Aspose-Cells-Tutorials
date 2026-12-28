@@ -262,8 +262,6 @@ namespace ExcelDataMergingDemo
 
 Έχετε ερωτήσεις ή ένα δύσκολο σχήμα δεδομένων που προσπαθείτε να αντιμετωπίσετε; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
 
-![Διάγραμμα ροής συγχώνευσης δεδομένων Excel](https://example.com/images/excel-data-merging-workflow.png "ροή εργασίας συγχώνευσης δεδομένων Excel")
-
 ---
 
 ## What Should You Learn Next?

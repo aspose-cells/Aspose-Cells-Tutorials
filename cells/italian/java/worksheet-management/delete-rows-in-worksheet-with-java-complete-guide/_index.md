@@ -255,8 +255,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## Riepilogo visivo
 
-![Foglio di lavoro Excel prima e dopo l'eliminazione delle righe](https://example.com/images/delete-rows-workbook.png "Prima e dopo l'eliminazione delle righe nel foglio di lavoro")
-
 *Testo alternativo:* “Prima e dopo l'eliminazione delle righe nel foglio di lavoro – intestazione rimossa, righe di dati cancellate.”
 
 ## Conclusione

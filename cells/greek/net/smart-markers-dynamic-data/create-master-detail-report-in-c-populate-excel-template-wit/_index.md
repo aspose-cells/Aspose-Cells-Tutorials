@@ -260,8 +260,6 @@ namespace MasterDetailReportDemo
 
 ## Οπτική αναφορά
 
-![Στιγμιότυπο εξόδου αναφοράς master‑detail](https://example.com/images/master-detail-report.png "Παράδειγμα αναφοράς master‑detail")
-
 *Η εικόνα δείχνει το φύλλο Orders με IDs 1 και 2, και το φύλλο OrderDetail με τις τρεις γραμμές SKU‑Qty.*
 
 ## Συμπέρασμα

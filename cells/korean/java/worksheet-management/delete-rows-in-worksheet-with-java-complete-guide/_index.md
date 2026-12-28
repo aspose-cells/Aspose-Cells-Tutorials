@@ -251,8 +251,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## 시각적 요약
 
-![행 삭제 전후의 Excel 워크시트](https://example.com/images/delete-rows-workbook.png "워크시트에서 행을 삭제하기 전후")
-
 *Alt text:* “행 삭제 전후 – 헤더가 제거되고 데이터 행이 삭제되었습니다.”
 
 ## 결론

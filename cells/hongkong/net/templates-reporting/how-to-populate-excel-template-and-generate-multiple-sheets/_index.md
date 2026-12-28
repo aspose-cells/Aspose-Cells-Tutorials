@@ -72,8 +72,6 @@ url: /zh-hant/net/templates-reporting/how-to-populate-excel-template-and-generat
 
 以下將說明每個步驟，並提供完整程式碼與預期輸出。
 
-![populate excel template example](https://example.com/images/populate-excel-template.png "populate excel template example")
-
 ## 步驟 1：準備 master‑detail 資料集合
 
 master‑detail 報表依賴兩個相關的集合：訂單清單（master）與訂單明細清單（detail）。Smart Marker 引擎會依據 `OrderId` 欄位匹配列。

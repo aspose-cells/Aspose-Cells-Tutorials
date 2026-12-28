@@ -171,8 +171,6 @@ Ez az üzenet megerősíti, hogy a **log error message** a kívánt módon műk�
 
 ---
 
-![Diagram showing create new workbook flow](https://example.com/create-new-workbook-diagram.png "create new workbook flow diagram")
-
 *Az ábra a munkafüzet inicializálásától a hibakezelésig mutatja a lépéseket.*
 
 ---

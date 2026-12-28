@@ -246,5 +246,3 @@ Prossimi passi, prova a estendere l'esempio:
 Sperimenta, rompi le cose e poi riparale—perché è così che si padroneggia davvero **come popolare spreadsheet** programmaticamente.
 
 Hai domande o uno scenario complesso? Lascia un commento qui sotto, e buona programmazione! 
-
-![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")

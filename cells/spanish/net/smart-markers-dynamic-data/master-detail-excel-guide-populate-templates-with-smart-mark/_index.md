@@ -99,8 +99,6 @@ Smart Markers son marcadores de posición que Aspose.Cells reemplaza con datos e
 
 Abre Excel, escribe algunos encabezados estáticos, luego en la fila donde deseas los datos maestros escribe `{Master.Id}` y `{Master.Name}`. Debajo de eso, crea una sub‑tabla y coloca `{Detail.Id}` y `{Detail.Item}` en las celdas correspondientes. Guarda el archivo como `template.xlsx`.
 
-![ejemplo de informe master detail excel](https://example.com/placeholder.png "ejemplo de informe master detail excel")
-
 *Texto alternativo de la imagen: ejemplo de informe master detail excel mostrando marcadores Smart Marker.*
 
 ## Recorrido paso a paso del código

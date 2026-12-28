@@ -102,8 +102,6 @@ Smart Markers は実行時に Aspose.Cells がデータで置き換えるプレ�
 
 Excel を開き、静的な見出しを入力したら、マスターデータを入れたい行に `{Master.Id}` と `{Master.Name}` を記入します。その下にサブテーブルを作り、適切なセルに `{Detail.Id}` と `{Detail.Item}` を配置します。ファイルは `template.xlsx` として保存してください。
 
-![master detail excel report example](https://example.com/placeholder.png "master detail excel report example")
-
 *画像代替テキスト: Smart Marker プレースホルダーを示す master detail excel レポート例*
 
 ## Step‑by‑Step Code Walkthrough

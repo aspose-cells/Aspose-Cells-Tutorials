@@ -134,8 +134,6 @@ workbook.Save("SalesSummary.xlsx", SaveFormat.Xlsx);
 
 ### Ожидаемый скриншот результата
 
-![преобразование markdown в excel – пример вывода](https://example.com/placeholder-image.png "преобразование markdown в excel – пример вывода")
-
 *Alt text:* **преобразование markdown в excel – пример вывода**  
 
 *(Если вы читаете это офлайн, представьте чистый лист Excel с таблицей и небольшим логотипом внизу.)*

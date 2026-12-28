@@ -36,8 +36,6 @@ We zullen behandelen hoe je **xlsx naar pdf converteert**, ingaan op de nuances 
 
 Geen andere tools van derden zijn vereist, en de oplossing werkt zowel op Windows, Linux als macOS.
 
-![voorbeeld van workbook opslaan als pdf](https://example.com/placeholder.png "voorbeeld van workbook opslaan als pdf")
-
 ## Werkmap opslaan als PDF – Stap‑voor‑stap overzicht
 
 Hieronder staat de high‑level flow die we volgen:

@@ -166,8 +166,6 @@ Her iki sonuç da **tablo başlığını kaldırma** (veya tutma) işlemini, kor
 
 ## Görsel Açıklama
 
-![remove table header diagram](https://example.com/remove-table-header.png "remove table header")
-
 *Alt metin:* **remove table header diagram** – satırların silinmesi sonrası bir Excel tablosunun önce/sonra durumunu gösterir.
 
 ---

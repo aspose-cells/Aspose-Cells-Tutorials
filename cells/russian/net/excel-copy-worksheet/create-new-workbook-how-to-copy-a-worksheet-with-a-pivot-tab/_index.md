@@ -163,8 +163,6 @@ Number of rows in pivot cache: 100
 
 ---
 
-![Пример создания новой книги](https://example.com/images/create-new-workbook.png "Создание новой книги")
-
 *Текст alt: пример создания новой книги – копирование листа со сводной таблицей*
 
 ---

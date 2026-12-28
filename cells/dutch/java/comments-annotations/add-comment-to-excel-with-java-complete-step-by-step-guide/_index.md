@@ -230,8 +230,6 @@ Deze problemen vroegtijdig aanpakken bespaart je de klassieke “waarom verschij
 
 Hieronder staat een snel diagram dat de stroom van placeholder tot eindcommentaar illustreert.
 
-![add comment to excel flow diagram](https://example.com/diagram.png "Diagram showing add comment to excel process")
-
 *Alt‑tekst:* *add comment to excel flow diagram – van invoegen van placeholder tot generatie van commentaar.*
 
 ## Conclusie

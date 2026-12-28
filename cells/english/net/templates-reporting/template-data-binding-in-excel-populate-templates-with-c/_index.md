@@ -245,5 +245,3 @@ Next, try extending the example:
 Experiment, break things, and then fix them—because that’s how you truly master **how to populate spreadsheet** programmatically.
 
 Got questions or a tricky scenario? Drop a comment below, and happy coding! 
-
-![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")

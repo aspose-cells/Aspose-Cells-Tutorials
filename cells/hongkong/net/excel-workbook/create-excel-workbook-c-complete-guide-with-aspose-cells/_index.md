@@ -140,8 +140,6 @@ namespace ExcelAutomationDemo
 - 儲存格 `A1:B5` 內填入 5 × 2 矩陣（前四列為數字 1‑4，第五列為空白）。  
 - 儲存格 `B1` 顯示 `1`，證實餘切計算正確。
 
-![Create Excel workbook C# 螢幕截圖，顯示產生的矩陣與餘切值](https://example.com/placeholder-image.png "Create Excel workbook C# 範例")
-
 *Alt text: create excel workbook c# – 產生之 Excel 檔案的螢幕截圖。*
 
 ## 步驟 6：處理常見的例外情況

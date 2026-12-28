@@ -162,8 +162,6 @@ Các bảng pivot lấy dữ liệu từ kết nối bên ngoài (ví dụ, Powe
 
 ---
 
-![Create new workbook example](https://example.com/images/create-new-workbook.png "Create new workbook")
-
 *Image alt text: tạo sổ làm việc mới – sao chép một worksheet có bảng pivot*
 
 ## Ví dụ Hoạt động đầy đủ (Tất cả các Bước Kết hợp)

@@ -245,5 +245,3 @@ class Program
 * 将其转换为 JSON 供 API 响应使用（`JsonConvert.SerializeObject(table)`）。
 
 尽情实验吧——可以尝试导出更大的工作表，或结合 **how to export excel to datatable** 从网络共享导出。模式保持不变，代码已准备好投入生产。
-
-![Excel → DataTable 转换流程图 – export excel to datatable](https://example.com/placeholder.png "export excel to datatable diagram")

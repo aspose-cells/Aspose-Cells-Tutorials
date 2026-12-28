@@ -176,8 +176,6 @@ Abra o arquivo e você verá duas planilhas: *MasterSheet* lista `A` e `B`, enqu
 
 ## Visão Geral Visual
 
-![Diagram illustrating how to link sheets in Excel using SmartMarkerProcessor](https://example.com/diagram.png "How to link sheets diagram")
-
 O diagrama (o texto alternativo inclui a palavra‑chave principal) mostra o fluxo de dados de objetos C# → SmartMarkerProcessor → planilhas Excel vinculadas.
 
 ---

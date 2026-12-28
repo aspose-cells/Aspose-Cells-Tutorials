@@ -255,8 +255,6 @@ Nästa steg kan vara att utforska konvertering till andra webbvänliga format so
 
 Har du en knepig Excel‑fil du har problem med? Lämna en kommentar nedan så felsöker vi tillsammans. Lycka till med kodandet!  
 
-![Exempel på konvertering av Excel-fil till HTML](https://example.com/images/convert-excel-to-html.png "konvertera excel-fil till html")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.

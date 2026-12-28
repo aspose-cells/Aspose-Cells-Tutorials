@@ -144,8 +144,6 @@ Khi chạy chương trình, `output.xlsx` sẽ xuất hiện ở vị trí đã 
 - Các ô `A1:B5` được lấp đầy bởi ma trận 5 × 2 (bốn hàng đầu chứa số 1‑4, hàng thứ năm để trống).  
 - Ô `B1` hiển thị `1`, xác nhận phép tính cotangent.
 
-![Create Excel workbook C# screenshot showing the generated matrix and cotangent value](https://example.com/placeholder-image.png "Create Excel workbook C# example")
-
 *Alt text: tạo workbook excel c# – ảnh chụp màn hình file Excel đã tạo.*
 
 ---

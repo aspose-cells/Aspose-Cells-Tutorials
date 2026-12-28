@@ -277,8 +277,6 @@ We’ve covered **enable spell check** in GridJs from start to finish, demonstra
 
 If you ran into any snags or have ideas for extending the functionality, drop a comment below. Happy coding, and may your spreadsheets stay error‑free! 
 
-![Screenshot of GridJs settings panel with spell check enabled](https://example.com/images/enable-spell-check.png "Enable spell check in GridJs settings")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

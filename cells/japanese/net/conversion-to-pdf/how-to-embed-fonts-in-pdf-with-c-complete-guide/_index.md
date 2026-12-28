@@ -81,8 +81,6 @@ Aspose の経験は不要です。C# と .NET の基本的な理解があれば�
 
 ---
 
-![C# で PDF にフォントを埋め込む方法を示す図](https://example.com/placeholder-image.png "PDF にフォントを埋め込む方法の図")
-
 ## 手順 1: Aspose.Cells をインストールし参照を追加
 
 まず最初に、まだ導入していなければ Aspose.Cells の NuGet パッケージをプロジェクトに追加します：

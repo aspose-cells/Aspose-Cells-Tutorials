@@ -230,8 +230,6 @@ System.out.println("Comment text: " + existing.getCommentText());
 
 فيما يلي مخطط سريع يوضح التدفق من العنصر النائب إلى التعليق النهائي.
 
-![add comment to excel flow diagram](https://example.com/diagram.png "Diagram showing add comment to excel process")
-
 *نص بديل:* *مخطط تدفق add comment to excel – من إدراج العنصر النائب إلى إنشاء التعليق.*
 
 ## الخاتمة

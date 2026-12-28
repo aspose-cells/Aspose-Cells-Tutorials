@@ -46,8 +46,6 @@ En este tutorial recorreremos todo el proceso de convertir un archivo Excel a PD
 
 Incrustar fuentes es el paso clave que garantiza que tu PDF se vea idéntico al archivo Excel de origen. A continuación tienes un ejemplo conciso y ejecutable que muestra todo el flujo de trabajo.
 
-![Vista previa de PDF que muestra fuentes correctamente incrustadas – cómo incrustar fuentes en la conversión de Excel a PDF](https://example.com/images/pdf-preview.png "cómo incrustar fuentes en la conversión de Excel a PDF")
-
 ### Step 1 – Install the Aspose.Cells NuGet Package
 
 Abre el archivo **.csproj** de tu proyecto o usa la Consola del Administrador de Paquetes:

@@ -77,8 +77,6 @@ Berikut adalah peta jalan tingkat tinggi yang akan kita ikuti:
 
 Setiap langkah dibahas dalam bagian tersendiri, lengkap dengan kode, penjelasan, dan beberapa “pro tip” yang akan Anda hargai nanti.
 
-![Buat workbook Excel screenshot](https://example.com/create-excel-workbook.png "Screenshot dari workbook Excel yang baru dibuat")
-
 ## Langkah 1: Buat Workbook Excel dan Akses Sheet Pertama
 
 Hal pertama yang kita butuhkan adalah objek workbook yang baru. Anggap saja ini sebagai kanvas kosong di mana setiap operasi selanjutnya akan digambar.

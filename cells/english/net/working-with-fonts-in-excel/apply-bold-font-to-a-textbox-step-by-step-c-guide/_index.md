@@ -225,5 +225,3 @@ Ready for the next challenge? Try combining this technique with:
 - **Styling multiple controls** (`set textbox font` for a whole form).
 
 Experiment, iterate, and let your UI speak louder with bold text where it counts. Happy coding!  
-
-![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")

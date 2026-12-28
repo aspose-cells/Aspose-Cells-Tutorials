@@ -77,8 +77,6 @@ Apple, Banana, Cherry, Date
 
 Không cần công cụ bên ngoài, không sao chép‑dán thủ công—chỉ Python thuần.
 
-![Ảnh chụp màn hình của một script Python tạo workbook Excel, thêm công thức TEXTJOIN và in ra kết quả nối](https://example.com/images/create-excel-workbook-python.png "Ví dụ tạo workbook Excel bằng Python")
-
 *Văn bản thay thế: Ảnh chụp màn hình của một script Python tạo workbook Excel, thêm công thức TEXTJOIN và in ra kết quả nối.*
 
 ## Yêu Cầu Trước

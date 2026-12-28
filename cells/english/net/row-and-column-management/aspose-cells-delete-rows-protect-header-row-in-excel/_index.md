@@ -266,5 +266,3 @@ Ready to level up? Try combining this approach with **Aspose Cells’** styling 
 If you found this tutorial helpful, give it a thumbs‑up, share it with teammates, or drop a comment with your own edge‑case solutions. Happy coding!  
 
 ---
-
-![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

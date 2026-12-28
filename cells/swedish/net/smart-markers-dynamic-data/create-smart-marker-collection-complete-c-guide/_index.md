@@ -226,5 +226,3 @@ Du vet nu hur du **create smart marker collection** i C# med Aspose.Cells, lägg
 - Utforska `MarkerCollection.Clone()`‑metoden för att återanvända mallar i flera arbetsböcker utan att bygga om markörer varje gång.
 
 Känn dig fri att lämna en kommentar om du stöter på problem, eller dela hur du har utnyttjat smart markers i dina egna projekt. Lycka till med kodandet!  
-
-![Diagram som visar hur man skapar smart marker collection i Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Diagram för att skapa smart marker collection")

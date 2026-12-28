@@ -279,8 +279,6 @@ Deney yapmaktan çekinmeyin—bir yardımcıyı kapatın, dilleri değiştirin y
 
 Herhangi bir sorunla karşılaştıysanız ya da işlevselliği genişletmek için fikirleriniz varsa, aşağıya yorum bırakın. İyi kodlamalar ve elektronik tablolarınızın hatasız kalması dileğiyle!
 
-![GridJs ayar panelinin yazım denetimi açık ekran görüntüsü](https://example.com/images/enable-spell-check.png "GridJs ayarlarında yazım denetimini etkinleştir")
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ek API özelliklerini keşfetmenize yardımcı olacak konuları içerir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri sunar.

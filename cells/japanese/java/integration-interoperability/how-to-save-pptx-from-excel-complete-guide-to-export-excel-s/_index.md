@@ -261,8 +261,6 @@ Aspose.Cells for Java を使用して Excel ブックから **pptx を保存** �
 
 ---
 
-![Diagram illustrating the flow from Excel workbook to PPTX file – how to save pptx](https://example.com/images/excel-to-pptx-flow.png "Diagram showing how to save pptx from Excel")
-
 ---
 
 ## 次に学ぶべきことは？

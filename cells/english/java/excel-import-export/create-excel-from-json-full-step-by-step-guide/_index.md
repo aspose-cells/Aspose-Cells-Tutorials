@@ -265,7 +265,6 @@ Each of those topics builds on the same core concepts, so you’re already well�
 --- 
 
 *Image illustrating the flow from JSON → SmartMarkerProcessor → Excel file*  
-![create excel from json diagram](https://example.com/diagram.png
 
 ## What Should You Learn Next?
 

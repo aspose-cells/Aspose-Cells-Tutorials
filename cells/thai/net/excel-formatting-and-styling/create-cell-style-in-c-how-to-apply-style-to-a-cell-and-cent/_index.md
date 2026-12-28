@@ -176,8 +176,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 
 ---
 
-![ตัวอย่างการสร้างสไตล์เซลล์](https://example.com/images/create-cell-style.png "สร้างสไตล์เซลล์ใน C#")
-
 *Alt text: ภาพหน้าจอแสดงเซลล์ที่มีข้อความจัดศูนย์และเส้นขอบบางที่สร้างโดยบทเรียนการสร้างสไตล์เซลล์*
 
 ---

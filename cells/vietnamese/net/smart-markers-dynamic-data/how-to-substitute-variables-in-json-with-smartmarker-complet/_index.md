@@ -44,8 +44,6 @@ Không có dịch vụ bên ngoài, không có phụ thuộc nặng—chỉ cầ
 
 Dưới đây là một hình ảnh tổng quan về quy trình. Hãy nghĩ nó như một pipeline nơi mẫu JSON thô của bạn vào từ phía trái, engine SmartMarker thực hiện phép màu, và JSON đã được render hoàn chỉnh ra phía phải.
 
-![Sơ đồ cho thấy cách thay thế biến trong JSON](https://example.com/images/smartmarker-flow.png "Cách thay thế biến trong JSON")
-
 *Văn bản thay thế ảnh: Sơ đồ cho thấy cách thay thế biến trong JSON.*
 
 ---

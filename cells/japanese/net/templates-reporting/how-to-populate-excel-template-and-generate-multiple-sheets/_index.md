@@ -73,8 +73,6 @@ The tutorial walks through every step—from preparing master‑detail collectio
 
 Each step is explained below, with full code and expected output.
 
-![Excelテンプレートにデータを入力する例](https://example.com/images/populate-excel-template.png "Excelテンプレートにデータを入力する例")
-
 ## 手順 1: master‑detail データコレクションの準備
 
 Master‑detail レポートは、2 つの関連コレクション（注文リスト（マスター）と注文行リスト（詳細））に依存します。Smart Marker エンジンは `OrderId` フィールドで行をマッチングします。

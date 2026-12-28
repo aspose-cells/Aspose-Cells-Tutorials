@@ -242,5 +242,3 @@ Từ đây bạn có thể:
 * Chuyển đổi nó sang JSON cho phản hồi API (`JsonConvert.SerializeObject(table)`).
 
 Bạn có thể thoải mái thử nghiệm—có thể thử xuất một sheet lớn hơn, hoặc kết hợp với **how to export excel to datatable** từ một chia sẻ mạng. Mẫu vẫn giống nhau, và code đã sẵn sàng cho môi trường production.
-
-![Sơ đồ luồng chuyển đổi Excel → DataTable – export excel to datatable](https://example.com/placeholder.png "sơ đồ export excel to datatable")

@@ -110,8 +110,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![移除 Excel 自动筛选的截图](https://example.com/placeholder.png "移除 Excel 自动筛选")
-
 *上图展示了移除筛选前后的工作簿对比。*
 
 ## 处理常见边缘情况

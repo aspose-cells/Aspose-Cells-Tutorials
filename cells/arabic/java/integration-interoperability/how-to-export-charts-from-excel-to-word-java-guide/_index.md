@@ -183,8 +183,6 @@ Workbook workbook = new Workbook(excelPath.toString());
 
 ## نظرة بصرية
 
-![كيفية تصدير المخططات من Excel إلى Word باستخدام Java](https://example.com/images/export-charts-java.png "كيفية تصدير المخططات من Excel إلى Word باستخدام Java")
-
 *نص بديل للصورة:* **كيفية تصدير المخططات من Excel إلى Word باستخدام Java**
 
 الرسم البياني أعلاه يوضح التدفق: مصنف Excel → Aspose.Cells → DOCX مع مخططات مدمجة.

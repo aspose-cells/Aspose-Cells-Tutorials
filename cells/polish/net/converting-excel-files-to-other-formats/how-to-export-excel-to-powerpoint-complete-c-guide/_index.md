@@ -79,8 +79,6 @@ W tym samouczku przeprowadzimy Cię przez ładowanie skoroszytu Excel w C#, prze
 
 Jeśli masz te elementy, zanurzmy się w temat.
 
-![Diagram pokazujący, jak wyeksportować Excel do PowerPoint przy użyciu C#](https://example.com/images/export-excel-to-pptx.png "Diagram Jak wyeksportować Excel do PowerPoint")
-
 ## Jak wyeksportować Excel do PowerPoint przy użyciu C# – Przegląd
 
 Zanim zaczniemy pisać kod, warto zrozumieć trzyetapowy przepływ:

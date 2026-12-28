@@ -50,8 +50,6 @@ Gerçek bir senaryo üzerinden ilerleyeceğiz: bir puan tablosu oluşturma, yük
 
 ---
 
-![Create conditional formatting example](https://example.com/images/create-conditional-formatting.png "Koşullu biçimlendirmeyi gösteren ekran görüntüsü, oluşturulan Excel dosyasında")
-
 *Image alt text: Aspose.Cells ile oluşturulmuş bir Excel çalışma kitabında koşullu biçimlendirme örneği.*
 
 ## Aspose.Cells ile Excel Workbook Nasıl Oluşturulur

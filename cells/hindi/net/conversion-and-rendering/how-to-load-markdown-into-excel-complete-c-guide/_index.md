@@ -46,8 +46,6 @@ dotnet add package Aspose.Cells
 
 > **Pro tip:** Aspose.Cells कई फ़ॉर्मेट्स को बॉक्स से बाहर सपोर्ट करता है, जिसमें Markdown, CSV, HTML, और बेशक XLSX शामिल हैं। इसका उपयोग करने से आपको कस्टम पार्सर लिखने की ज़रूरत नहीं पड़ती।
 
-![how to load markdown को workbook में लोड करने का स्क्रीनशॉट](https://example.com/markdown-load.png "how to load markdown उदाहरण")
-
 *Image alt text:* **how to load markdown** C# में डेमोंस्ट्रेशन।
 
 ## चरण 1: Load Options निर्धारित करें – इंजन को बताएं कि यह Markdown है

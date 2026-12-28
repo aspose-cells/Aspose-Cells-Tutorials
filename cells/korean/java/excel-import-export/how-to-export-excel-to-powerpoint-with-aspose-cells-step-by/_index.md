@@ -72,8 +72,6 @@ Prerequisites:
 
 ---
 
-![Excel을 PowerPoint로 내보내는 방법을 보여주는 다이어그램](https://example.com/diagram.png "Excel을 PowerPoint로 내보내는 방법 일러스트")
-
 ## Aspose.Cells를 사용하여 Excel을 PowerPoint로 내보내는 방법
 
 변환의 핵심은 네 가지 간결한 단계에 있습니다. 각 단계는 메서드로 감싸져 있어 더 큰 애플리케이션에서 로직을 재사용할 수 있습니다.

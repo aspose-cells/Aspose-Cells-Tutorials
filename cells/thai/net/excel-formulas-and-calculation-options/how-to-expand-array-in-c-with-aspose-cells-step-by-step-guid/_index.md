@@ -210,5 +210,3 @@ namespace ExpandArrayDemo
 มีคำถามเกี่ยวกับการใช้ Aspose.Cells ในสถานการณ์ที่ซับซ้อนมากขึ้นหรือไม่? แสดงความคิดเห็นด้านล่างหรือดูเอกสารอย่างเป็นทางการของ Aspose.Cells เพื่อศึกษาการจัดการสูตร, การปรับประสิทธิภาพ, และการสนับสนุนข้ามแพลตฟอร์ม
 
 ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับการเปลี่ยนอาเรย์เล็ก ๆ ให้กลายเป็นคอลัมน์ที่ทรงพลัง!
-
-![Diagram showing a C# program creating a workbook, applying the EXPAND formula, and printing results – illustrates how to expand array with Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram of how to expand array using Aspose.Cells in C#")

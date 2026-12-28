@@ -83,8 +83,6 @@ Tutto qui—nulla di più.
 
 ---
 
-![Diagramma che mostra come incorporare i font in PDF usando C#](https://example.com/placeholder-image.png "Diagramma su come incorporare i font in PDF")
-
 ## Passo 1: Installa Aspose.Cells e aggiungi i riferimenti
 
 Prima di tutto—se non l'hai già fatto, aggiungi il pacchetto NuGet Aspose.Cells al tuo progetto:

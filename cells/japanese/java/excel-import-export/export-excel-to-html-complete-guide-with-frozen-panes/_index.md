@@ -195,8 +195,6 @@ Aspose.Cells を使った **Excel を HTML にエクスポート**の全工程�
 
 エクスポートの調整に関する質問や、凍結ペインと同時にチャートをエクスポートしたい場合はコメントで教えてください。Happy coding!
 
-![Export Excel to HTML example screenshot](https://example.com/images/export-excel-to-html.png "Export Excel to HTML")
-
 ---
 
 ## 次に学ぶべきことは？

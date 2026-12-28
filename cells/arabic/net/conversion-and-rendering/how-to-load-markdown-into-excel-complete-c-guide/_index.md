@@ -46,8 +46,6 @@ dotnet add package Aspose.Cells
 
 > **نصيحة احترافية:** يدعم Aspose.Cells العديد من الصيغ مباشرةً، بما في ذلك Markdown، CSV، HTML، وبالطبع XLSX. استخدامه يوفر عليك كتابة محلل مخصص.
 
-![لقطة شاشة لتحميل markdown إلى دفتر العمل](https://example.com/markdown-load.png "مثال على تحميل markdown")
-
 *نص بديل للصورة:* **how to load markdown** توضيح في C#.
 
 ## الخطوة 1: تعريف خيارات التحميل – إبلاغ المحرك بأنها Markdown

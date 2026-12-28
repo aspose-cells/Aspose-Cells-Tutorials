@@ -222,8 +222,6 @@ Smart Markers — это заполнители, которые процессо
 
 ## Visual Overview
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="Создание Excel workbook с помощью Java Smart Markers"}
-
 Диаграмма иллюстрирует поток от **create excel workbook** → вставка Smart Markers → привязка `Map` → обработка → **save workbook xlsx**.
 
 ---

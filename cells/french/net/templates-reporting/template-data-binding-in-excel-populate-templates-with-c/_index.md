@@ -246,5 +246,3 @@ Ensuite, essayez d’étendre l’exemple :
 Expérimentez, cassez des choses, puis réparez‑les—c’est ainsi que l’on maîtrise vraiment **comment remplir une feuille de calcul** de façon programmatique.
 
 Des questions ou un scénario difficile ? Laissez un commentaire ci‑dessous, et bon codage ! 
-
-![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")

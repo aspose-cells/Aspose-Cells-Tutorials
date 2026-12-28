@@ -291,8 +291,6 @@ If this guide helped you master the **how to save pptx** process, give it a thum
 
 이 가이드가 **how to save pptx** 프로세스를 마스터하는 데 도움이 되었다면 좋아요를 눌러주시고, 팀원과 공유하거나 남은 질문을 댓글로 남겨 주세요. 즐거운 코딩 되세요!  
 
-![Excel 워크북에서 PPTX 파일로 흐름을 보여주는 다이어그램 – how to save pptx](https://example.com/images/excel-to-pptx-flow.png "Excel에서 PPTX 저장 방법을 보여주는 다이어그램")
-
 ---
 
 ## 다음에 배울 내용은?

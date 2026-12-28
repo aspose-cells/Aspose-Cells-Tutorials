@@ -135,8 +135,6 @@ Po uruchomieniu programu otwórz `SalesSummary.xlsx` i powinieneś zobaczyć:
 
 ### Zrzut ekranu oczekiwanego wyniku
 
-![convert markdown to excel – sample output](https://example.com/placeholder-image.png "convert markdown to excel – sample output")
-
 *Tekst alternatywny:* **konwertuj markdown do excela – przykładowy wynik**  
 
 *(Jeśli czytasz to offline, wyobraź sobie czysty arkusz Excel z tabelą i małym logo na dole.)*

@@ -175,8 +175,6 @@ wb.Save("MasterDetailReport.xlsx");
 
 ## Visual Overview
 
-![แผนภาพแสดงวิธีเชื่อมโยงชีตใน Excel ด้วย SmartMarkerProcessor](https://example.com/diagram.png "แผนภาพการเชื่อมโยงชีต")
-
 แผนภาพ (alt text includes the primary keyword) แสดงการไหลของข้อมูลจากอ็อบเจ็กต์ C# → SmartMarkerProcessor → ชีต Excel ที่เชื่อมโยงกัน
 
 ---

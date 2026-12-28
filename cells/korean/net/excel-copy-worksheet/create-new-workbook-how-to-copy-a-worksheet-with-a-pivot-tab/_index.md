@@ -161,8 +161,6 @@ Number of rows in pivot cache: 100
 
 ---
 
-![새 워크북 예시](https://example.com/images/create-new-workbook.png "새 워크북")
-
 *이미지 대체 텍스트: 새 워크북 – 피벗 테이블이 있는 워크시트 복사*
 
 ---

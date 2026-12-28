@@ -197,7 +197,6 @@ public class WorkbookSorter
 ```
 
 > **Captura de tela do resultado**  
-> ![resultado do cálculo da planilha no Excel](https://example.com/images/sorted-result.png "resultado do cálculo da planilha no Excel")
 
 A imagem acima mostra o workbook após o cálculo — a célula **B1** contém o array ordenado `{2, 5}`.
 

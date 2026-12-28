@@ -249,8 +249,6 @@ Siap untuk langkah berikutnya? Coba tambahkan format tanggal khusus, atau integr
 
 Jika Anda menemukan panduan ini bermanfaat, beri bintang di GitHub, bagikan dengan rekan tim, atau tinggalkan komentar dengan kasus penggunaan Anda sendiri. Selamat coding!  
 
-![save workbook as csv illustration](https://example.com/images/save-workbook-as-csv.png "save workbook as csv")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

@@ -218,8 +218,6 @@ Smart Markers คือตัวแทนที่ตัวประมวลผ
 
 ## ภาพรวมโดยรวม
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="สร้าง Excel workbook ด้วย Java Smart Markers"}
-
 แผนภาพแสดงกระบวนการจาก **create excel workbook** → แทรก Smart Markers → ผูก `Map` → ประมวลผล → **save workbook xlsx**.
 
 ---

@@ -206,8 +206,6 @@ Ahora tienes un ejemplo sólido, de extremo a extremo, de **how to style Excel**
 
 Pruébalo: ajusta la matriz de estilos, agrega más columnas o conecta una consulta real a la base de datos. El mismo patrón te permitirá generar informes de aspecto profesional con solo pulsar un botón, sin necesidad de formato manual.
 
-![Hoja de Excel con estilo generada por el código del tutorial](https://example.com/images/styled-worksheet.png "Captura de pantalla de la hoja de Excel con estilo creada usando Java y Aspose.Cells")
-
 *Texto alternativo de la imagen: “Hoja de Excel con estilo creada usando Java y Aspose.Cells, mostrando encabezado en negrita y columna de fecha formateada.”*
 
 ## ¿Qué deberías aprender a continuación?

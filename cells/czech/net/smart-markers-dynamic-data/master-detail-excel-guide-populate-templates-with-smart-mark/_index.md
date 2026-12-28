@@ -102,8 +102,6 @@ Smart Markery jsou zástupné symboly, které Aspose.Cells nahradí daty za běh
 
 Otevřete Excel, zadejte několik statických nadpisů a do řádku, kde chcete master data, napište `{Master.Id}` a `{Master.Name}`. Pod tím vytvořte podtabulku a vložte `{Detail.Id}` a `{Detail.Item}` do příslušných buněk. Soubor uložte jako `template.xlsx`.
 
-![master detail excel report example](https://example.com/placeholder.png "master detail excel report example")
-
 *Obrázek: příklad master detail excel reportu zobrazující placeholdery Smart Markerů.*
 
 ## Krok‑za‑krokem: Prohlídka kódu

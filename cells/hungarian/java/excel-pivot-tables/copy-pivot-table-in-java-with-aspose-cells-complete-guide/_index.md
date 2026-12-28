@@ -273,8 +273,6 @@ Ezek mind a most felállított alapra épülnek, lehetővé téve, hogy végpont
 
 Próbáld ki a saját fájljaiddal, állítsd be a tartományt, és figyeld, ahogy a pivot hibátlanul átmigrál. Ha bármilyen problémába ütközöl, írj egy megjegyzést alább—boldog kódolást!
 
-![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
-
 ## Mit érdemes legközelebb megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

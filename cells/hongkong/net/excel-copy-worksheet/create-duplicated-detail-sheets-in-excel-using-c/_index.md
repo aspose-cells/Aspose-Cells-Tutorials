@@ -228,8 +228,6 @@ static void GenerateReport()
 
 以下是預期活頁簿布局的示意圖（圖片僅供說明；如有需要可替換為實際螢幕截圖）。
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### 預期輸出
 
 | 工作表名稱 | 內容說明 |

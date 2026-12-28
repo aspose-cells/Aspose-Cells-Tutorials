@@ -59,8 +59,6 @@ url: /ja/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-res
 
 揃いましたか？ 素晴らしい—さっそく手を動かしましょう。
 
-![C# で WRAPCOLS 関数を使用した結果の 2x3 行列 – WRAPCOLS の使い方](https://example.com/images/wrapcols-result.png "WRAPCOLS の使い方 – 結果の 2x3 行列")
-
 ## 手順 1: プロジェクトのセットアップと Aspose.Cells の追加
 
 ### なぜ重要か

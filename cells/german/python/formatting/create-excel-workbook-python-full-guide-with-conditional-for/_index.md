@@ -176,8 +176,6 @@ print(f"Workbook saved to: {output_path}")
 
 ---
 
-![Excel sheet showing highlighted yesterday date](https://example.com/images/excel-demo.png "Screenshot of the generated Excel file with highlighted cells")
-
 *Das obige Bild veranschaulicht die fertige Arbeitsmappe; beachten Sie die rosa Hervorhebung in der Zelle, die das gestrige Datum enthält.*
 
 ## Zusammenfassung: Was wir erreicht haben

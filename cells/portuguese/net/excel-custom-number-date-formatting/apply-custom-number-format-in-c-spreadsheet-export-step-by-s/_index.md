@@ -49,8 +49,6 @@ Ao final do tutorial, você será capaz de **aplicar formato numérico personali
 
 Vamos começar.
 
-![exemplo de aplicação de formato numérico personalizado](https://example.com/image.png "exemplo de aplicação de formato numérico personalizado")
-
 ## Etapa 1 – Criar uma workbook e obter a primeira worksheet
 
 A primeira coisa que você precisa é um objeto workbook. Pense nele como o arquivo Excel que você abriria no aplicativo Office. Depois de obtê‑lo, pegue a primeira planilha — a maioria dos tutoriais começa por aí porque mantém o exemplo conciso.

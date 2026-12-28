@@ -186,8 +186,6 @@ Programı çalıştırın, oluşturulan dosyayı açın ve korumanın etkisini g
 
 ## Görsel Referans
 
-![Add password to Excel sheet protection screenshot](https://example.com/images/add-password-to-excel.png "add password to excel")
-
 *Alt metin, SEO için ana anahtar kelimeyi içerir.*
 
 ## Özet ve Sonraki Adımlar

@@ -175,8 +175,6 @@ wb.Save("MasterDetailReport.xlsx");
 
 ## نظرة بصرية عامة
 
-![مخطط يوضح كيفية ربط الأوراق في Excel باستخدام SmartMarkerProcessor](https://example.com/diagram.png "مخطط ربط الأوراق")
-
 المخطط (نص alt يتضمن الكلمة المفتاحية الأساسية) يُظهر تدفق البيانات من كائنات C# → SmartMarkerProcessor → أوراق Excel المرتبطة.
 
 ---

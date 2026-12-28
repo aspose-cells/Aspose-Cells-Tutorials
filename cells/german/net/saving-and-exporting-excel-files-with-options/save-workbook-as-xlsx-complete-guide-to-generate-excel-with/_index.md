@@ -47,8 +47,6 @@ In diesem Tutorial führen wir Sie durch ein praktisches, End‑to‑End‑Beisp
 
 Alles erledigt? Super – lassen Sie uns beginnen.
 
-![Diagramm, das den Ablauf vom Datenobjekt zur gespeicherten XLSX‑Datei zeigt](https://example.com/diagram.png "Arbeitsmappe als XLSX speichern Ablauf")
-
 *Alt‑Text: Flussdiagramm, das zeigt, wie man nach der Verarbeitung von Smart Markern die Arbeitsmappe als XLSX speichert.*
 
 ## Schritt 1: Projekt einrichten und Namespaces importieren

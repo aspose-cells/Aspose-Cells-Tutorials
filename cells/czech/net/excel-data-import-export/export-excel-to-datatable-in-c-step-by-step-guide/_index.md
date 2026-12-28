@@ -246,5 +246,3 @@ Nyní máte **kompletní, samostatné řešení pro export Excel do DataTable** 
 - Převést ji na JSON pro odpověď API (`JsonConvert.SerializeObject(table)`).
 
 Neváhejte experimentovat – třeba zkuste exportovat větší list, nebo kombinujte toto s **jak exportovat excel do datatable** ze síťového sdílení. Vzor zůstává stejný a kód je připravený pro produkci.
-
-![Diagram of Excel → DataTable conversion flow – export excel to datatable](https://example.com/placeholder.png "export excel to datatable diagram")

@@ -227,5 +227,3 @@ namespace BoldFontDemo
 - **कई कंट्रोल्स की स्टाइलिंग** (`set textbox font` पूरे फॉर्म के लिए)।
 
 प्रयोग करें, दोहराएँ, और जहाँ ज़रूरत हो वहाँ बोल्ड टेक्स्ट के साथ अपने UI को अधिक प्रभावशाली बनाएँ। Happy coding!  
-
-![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")

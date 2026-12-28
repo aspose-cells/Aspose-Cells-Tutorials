@@ -174,8 +174,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 
 ---
 
-![Create cell style example](https://example.com/images/create-cell-style.png "Create cell style in C#")
-
 *Alt text: 顯示已建立儲存格樣式的螢幕截圖，文字置中且有細框線。*
 
 ---

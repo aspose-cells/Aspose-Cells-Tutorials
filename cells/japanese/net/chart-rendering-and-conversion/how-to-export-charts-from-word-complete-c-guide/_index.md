@@ -141,8 +141,6 @@ A: Aspose.Words は商用ライブラリです。評価目的であれば一時�
 
 以下はフローの簡易図です—alt テキストの主要キーワードに注目してください。
 
-![Word からチャートをエクスポートする例 – ロード → 設定 → 保存 手順を示す図](https://example.com/images/export-charts-diagram.png)
-
 *Alt text:* **チャートをエクスポートする手順を示すロード、設定、保存の図解**
 
 ## Wrap‑Up

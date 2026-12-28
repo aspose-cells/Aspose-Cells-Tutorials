@@ -77,8 +77,6 @@ Hieronder vind je de globale routekaart die we gaan volgen:
 
 Elke stap staat in een eigen sectie, compleet met code, uitleg en een paar “pro‑tips” die je later zult waarderen.
 
-![Create Excel workbook screenshot](https://example.com/create-excel-workbook.png "Screenshot van een nieuw aangemaakt Excel‑werkboek")
-
 ## Stap 1: Maak Excel‑werkboek en krijg toegang tot het eerste blad
 
 Het allereerste wat we nodig hebben is een vers werkboekobject. Beschouw het als een leeg canvas waarop elke volgende bewerking wordt geschilderd.

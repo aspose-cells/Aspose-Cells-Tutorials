@@ -72,7 +72,7 @@ Bạn đã bao giờ cần **create new workbook java** cho một mô-đun báo 
 
 Bạn không cần kinh nghiệm trước với Aspose; chỉ cần một môi trường Java cơ bản và sự tò mò muốn tự động hoá các tệp Excel.
 
-![Ví dụ tạo workbook java mới](https://example.com/image.png)<!-- alt: Ví dụ tạo workbook java mới -->
+<!-- alt: Ví dụ tạo workbook java mới -->
 
 ## Yêu Cầu Trước
 

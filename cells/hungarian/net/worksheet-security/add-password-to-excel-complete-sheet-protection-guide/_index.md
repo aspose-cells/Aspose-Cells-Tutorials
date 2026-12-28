@@ -186,8 +186,6 @@ Futtasd a programot, nyisd meg a generált fájlt, és láthatod a védelem műk
 
 ## Vizuális referencia
 
-![Jelszó hozzáadása az Excel munkalap védelem képernyőképe](https://example.com/images/add-password-to-excel.png "jelszó hozzáadása az excelhez")
-
 *Az alt szöveg tartalmazza az elsődleges kulcsszót a SEO-hoz.*
 
 ## Összefoglalás és következő lépések

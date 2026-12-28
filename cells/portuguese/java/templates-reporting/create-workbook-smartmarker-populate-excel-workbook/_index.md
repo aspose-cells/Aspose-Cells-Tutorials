@@ -123,8 +123,6 @@ Finalmente, instruímos o processador a aplicar nosso template usando o mapa de 
 
 > **Saída esperada:** Abra `SmartMarkerResult.xlsx` no Excel. A célula A1 (o ponto de inserção padrão) conterá `Bob Reviewed`. Se você comentar a linha `Comment`, a célula mostrará apenas `Bob`.
 
-![Diagrama do Create Workbook SmartMarker](https://example.com/images/create-workbook-smartmarker.png "Criar Workbook SmartMarker")
-
 *Texto alternativo da imagem:* **Diagrama do create workbook smartmarker mostrando o fluxo do template**
 
 ## Perguntas Frequentes & Armadilhas

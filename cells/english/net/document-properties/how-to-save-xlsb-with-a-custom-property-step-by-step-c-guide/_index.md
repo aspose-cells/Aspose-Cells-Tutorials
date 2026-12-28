@@ -233,5 +233,3 @@ You now know **how to save XLSB** after you’ve **added a custom property** to 
 Ready for the next challenge? Try enumerating all existing custom properties, or export them to a JSON manifest for downstream processing. You could also explore **how to add property** to chart objects or pivot tables—those are just a few steps away.
 
 If you found this tutorial helpful, give it a thumbs‑up, share it with teammates, or drop a comment below with your own use‑case. Happy coding, and may your spreadsheets always be well‑annotated!  
-
-![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)

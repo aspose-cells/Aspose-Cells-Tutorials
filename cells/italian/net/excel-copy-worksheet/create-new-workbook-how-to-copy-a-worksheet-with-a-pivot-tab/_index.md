@@ -165,8 +165,6 @@ Per file più grandi di 50 MB, considera di abilitare `WorkbookSettings.Memory
 
 ---
 
-![Esempio di creazione nuovo workbook](https://example.com/images/create-new-workbook.png "Crea nuovo workbook")
-
 *Testo alternativo immagine: crea nuovo workbook – copia di un foglio di lavoro con una tabella pivot*
 
 ## Esempio completo funzionante (Tutti i passi combinati)

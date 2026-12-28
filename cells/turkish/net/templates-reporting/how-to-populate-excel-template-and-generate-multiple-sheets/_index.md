@@ -74,8 +74,6 @@ Bu öğretici, master‑detail koleksiyonlarını hazırlamaktan son dosyayı ka
 
 Her adım aşağıda tam kod ve beklenen çıktı ile açıklanmıştır.
 
-![populate excel template example](https://example.com/images/populate-excel-template.png "populate excel template example")
-
 ## Adım 1: Master‑detail veri koleksiyonlarını hazırlama
 
 Master‑detail raporlar iki ilişkili koleksiyona dayanır: siparişlerin listesi (master) ve sipariş satırlarının listesi (detail). Smart Marker motoru satırları `OrderId` alanına göre eşleştirir.

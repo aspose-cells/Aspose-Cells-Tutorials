@@ -42,8 +42,6 @@ Why care? Because embedding IDs directly in the file eliminates the need for a s
 
 ---
 
-![create excel workbook c# example](https://example.com/images/create-excel-workbook-csharp.png "create excel workbook c# example")
-
 *छवि में एक न्यूनतम C# कंसोल प्रोजेक्ट दिखाया गया है जो Excel वर्कबुक बनाता है, एक कस्टम प्रॉपर्टी जोड़ता है, और इसे XLSB के रूप में सेव करता है।*
 
 ## Step 1: Initialize the Workbook & Add a Custom Property

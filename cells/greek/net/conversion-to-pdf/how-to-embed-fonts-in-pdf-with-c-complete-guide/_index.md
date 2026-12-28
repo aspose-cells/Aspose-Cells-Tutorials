@@ -83,8 +83,6 @@ url: /el/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 
 ---
 
-![Διάγραμμα που δείχνει πώς να ενσωματώσετε γραμματοσειρές σε PDF χρησιμοποιώντας C#](https://example.com/placeholder-image.png "Διάγραμμα ενσωμάτωσης γραμματοσειρών σε PDF")
-
 ## Βήμα 1: Εγκατάσταση Aspose.Cells και Προσθήκη Αναφορών
 
 Πρώτα απ' όλα — αν δεν το έχετε κάνει ήδη, προσθέστε το πακέτο NuGet Aspose.Cells στο έργο σας:

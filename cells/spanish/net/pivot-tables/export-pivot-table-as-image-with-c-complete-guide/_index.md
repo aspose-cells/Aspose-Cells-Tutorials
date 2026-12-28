@@ -168,8 +168,6 @@ Ahora ocurre la magia. El método `ToImage` escribe la tabla dinámica en disco 
 
 Ejecuta el programa (F5 en Visual Studio o `dotnet run` desde la línea de comandos). Navega a `C:\Exports\pivot.png` y deberías ver una captura nítida de tu tabla dinámica, idéntica a lo que ves dentro de Excel.
 
-![ejemplo de exportar tabla dinámica como imagen](https://example.com/images/pivot-export.png "ejemplo de exportar tabla dinámica como imagen")
-
 *Texto alternativo de la imagen: ejemplo de exportar tabla dinámica como imagen*
 
 Si la imagen se ve recortada, ajusta las propiedades `HorizontalResolution`, `VerticalResolution` o `OnePagePerSheet` de `ImageOrPrintOptions`. Estos ajustes te permiten **guardar tabla dinámica como imagen** con las dimensiones exactas que necesitas.

@@ -195,8 +195,6 @@ namespace ExcelPivotImageDemo
 
 **Αναμενόμενο αποτέλεσμα:** Μετά την εκτέλεση του προγράμματος, το `PivotImage.png` θα εμφανιστεί στο φάκελο που καθορίσατε, εμφανίζοντας ένα pixel‑perfect στιγμιότυπο του πίνακα pivot.
 
-![Create image from Excel example](https://example.com/placeholder.png "Create image from Excel example")
-
 *Alt text:* παράδειγμα δημιουργίας εικόνας από excel που δείχνει τον εξαγόμενο πίνακα pivot ως PNG.
 
 ## Συχνές Ερωτήσεις & Edge Cases

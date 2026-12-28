@@ -48,8 +48,6 @@ Bu adımları tamamladığınızda, **özel sayı biçimi**ni herhangi bir sayı
 
 Haydi başlayalım.
 
-![apply custom number format example](https://example.com/image.png "apply custom number format")
-
 ## Adım 1 – Bir çalışma kitabı oluşturun ve ilk çalışma sayfasını alın
 
 İlk olarak bir çalışma kitabı nesnesine ihtiyacınız var. Bunu, Office uygulamasında açtığınız Excel dosyası gibi düşünün. Elinize geçince, çoğu öğreticinin örneği kısa tutmak için ilk sayfayı kullandığını göreceksiniz, bu yüzden ilk sayfayı alın.

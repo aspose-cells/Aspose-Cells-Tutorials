@@ -164,8 +164,6 @@ namespace ExportChartsDemo
 
 **Expected output:** หลังจากรันโปรแกรมแล้ว เปิด `editable.pptx` ใน PowerPoint คลิกขวาแผนภูมิใด ๆ → *Edit Data* → ตัวแก้ไขแผนภูมิจะเปิดขึ้น ยืนยันว่า **make charts editable** ทำงานสำเร็จ ดับเบิลคลิกแผ่นงาน Excel ที่ฝังอยู่ จะเปิดใน Excel แสดงว่า **export OLE objects** ทำงานได้
 
-![แผนภาพวิธีส่งออกแผนภูมิ](https://example.com/images/export-charts.png "วิธีส่งออกแผนภูมิ – PowerPoint หลังการส่งออก")
-
 *(ข้อความแทนภาพ: วิธีส่งออกแผนภูมิ – ภาพหน้าจอ PowerPoint ที่มีแผนภูมิแก้ไขได้และวัตถุ OLE)*
 
 ## คำถามทั่วไป & กรณีขอบ

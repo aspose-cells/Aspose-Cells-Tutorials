@@ -71,7 +71,7 @@ url: /ar/java/workbook-operations/create-new-workbook-java-complete-guide/
 
 لا تحتاج إلى خبرة سابقة مع Aspose؛ فقط إعداد Java أساسي ورغبة في أتمتة ملفات Excel.
 
-![إنشاء دفتر عمل جديد java مثال](https://example.com/image.png)<!-- alt: إنشاء دفتر عمل جديد java مثال -->
+<!-- alt: إنشاء دفتر عمل جديد java مثال -->
 
 ## المتطلبات المسبقة
 

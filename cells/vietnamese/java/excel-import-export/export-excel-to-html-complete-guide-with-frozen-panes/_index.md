@@ -196,8 +196,6 @@ Bây giờ bạn có thể tự tin **convert Excel workbook HTML**, nhúng các
 
 Có câu hỏi về việc tùy chỉnh xuất, hoặc muốn biết cách xuất biểu đồ cùng với các ô đóng băng? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
 
-![Export Excel to HTML example screenshot](https://example.com/images/export-excel-to-html.png "Export Excel to HTML")
-
 ---
 
 ## Bạn Nên Học Gì Tiếp Theo?

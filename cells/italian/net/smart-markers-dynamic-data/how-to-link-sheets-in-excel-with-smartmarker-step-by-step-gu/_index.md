@@ -176,8 +176,6 @@ Apri il file e vedrai due fogli: *MasterSheet* elenca `A` e `B`, mentre *DetailS
 
 ## Panoramica visiva
 
-![Diagramma che illustra come collegare i fogli in Excel usando SmartMarkerProcessor](https://example.com/diagram.png "Diagramma di collegamento dei fogli")
-
 Il diagramma (il testo alternativo include la parola chiave principale) mostra il flusso dei dati da oggetti C# → SmartMarkerProcessor → fogli Excel collegati.
 
 ---

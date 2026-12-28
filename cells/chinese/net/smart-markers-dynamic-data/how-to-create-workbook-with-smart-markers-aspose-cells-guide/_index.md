@@ -194,5 +194,3 @@ class SmartMarkerDemo
 我们已经完整演示了 **如何创建工作簿**、**如何添加标记**，以及 **使用 JSON 数组** 与 Aspose.Cells 智能标记的全过程。完整可运行的示例展示了从初始化 `Workbook` 到保存最终文件的全部工作流。通过切换 `ArrayAsSingle` 标志，你可以细粒度地控制 JSON 数据在 Excel 中的呈现方式，使解决方案能够适配各种报表需求。
 
 动手试一试代码，修改 JSON，尝试添加更多标记。当你熟练掌握这些构建块后，生成复杂的 Excel 报表将轻而易举。有什么问题或想分享酷炫的使用案例？欢迎在下方留言——祝编码愉快！
-
-![展示如何在 Aspose.Cells 中使用智能标记创建工作簿的示意图](https://example.com/images/create-workbook-smart-markers.png "如何在 Aspose.Cells 中使用智能标记创建工作簿")

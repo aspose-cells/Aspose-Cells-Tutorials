@@ -79,8 +79,6 @@ Dalam tutorial ini kita akan memandu cara memuat workbook Excel di C#, mengubah 
 
 Jika Anda sudah memiliki semua itu, mari mulai.
 
-![Diagram showing how to export Excel to PowerPoint using C#](https://example.com/images/export-excel-to-pptx.png "How to Export Excel to PowerPoint diagram")
-
 ## Cara Mengekspor Excel ke PowerPoint dengan C# – Ikhtisar
 
 Sebelum kita mulai menulis kode, ada baiknya memahami alur tiga langkah berikut:

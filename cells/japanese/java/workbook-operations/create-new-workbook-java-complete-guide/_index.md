@@ -70,7 +70,7 @@ url: /ja/java/workbook-operations/create-new-workbook-java-complete-guide/
 
 Aspose の事前経験は不要です。基本的な Java 環境と、Excel ファイルを自動化したいという好奇心があれば始められます。
 
-![Create new workbook java example](https://example.com/image.png)<!-- alt: 新しいワークブック Java の例 -->
+<!-- alt: 新しいワークブック Java の例 -->
 
 ## 前提条件
 

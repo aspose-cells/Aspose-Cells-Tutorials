@@ -163,8 +163,6 @@ namespace ExportChartsDemo
 
 **Expected output:** プログラム実行後、PowerPoint で `editable.pptx` を開きます。任意のチャートを右クリック → *Edit Data* → チャートエディタが開き、**チャートを編集可能にする** が成功したことが確認できます。埋め込みの Excel シートをダブルクリックすると Excel が起動し、**OLE オブジェクトのエクスポート** が機能したことが証明されます。
 
-![チャートのエクスポート図](https://example.com/images/export-charts.png "チャートのエクスポート – エクスポート後の PowerPoint")
-
 *(Alt text: チャートのエクスポート – 編集可能なチャートと OLE オブジェクトを含む PowerPoint のスクリーンショット)*
 
 ## よくある質問とエッジケース

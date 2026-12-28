@@ -203,8 +203,6 @@ Když otevřete **StyledImport.xlsx**, uvidíte:
 - Sloupec „Score“ v **modrém** textu.  
 - Hlavičky sloupců ve výchozím stylu (můžete je také stylovat, ale to je už další tutoriál).
 
-![Příklad aplikace stylů buněk](https://example.com/images/apply-cell-styles.png "Aplikace stylů buněk v Aspose.Cells")
-
 > **Poznámka:** Obrázek výše ukazuje finální vzhled. Atribut `alt` obsahuje hlavní klíčové slovo, což splňuje SEO požadavky.
 
 ---

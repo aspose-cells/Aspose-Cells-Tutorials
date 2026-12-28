@@ -237,5 +237,3 @@ Nyní máte robustní řešení end‑to‑end pro **save Excel as docx** pomoc�
 Jste připraveni na další výzvu? Zkuste automatizovat hromadnou konverzi, integrovat tuto logiku do ASP.NET Core API, nebo prozkoumat **convert Excel to docx** pro vícelistové dashboardy. Dovednosti, které jste právě získali, jsou základem pro jakýkoli projekt automatizace dokumentů.
 
 Máte otázky nebo obtížný sešit, který se odmítá konvertovat? Zanechte komentář a společně to vyřešíme. Šťastné kódování!  
-
-![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")

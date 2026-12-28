@@ -162,8 +162,6 @@ namespace ExportChartsDemo
 
 **预期输出：** 运行程序后，在 PowerPoint 中打开 `editable.pptx`。右键单击任意图表 → *编辑数据* → 图表编辑器打开，确认 **使图表可编辑** 成功。双击嵌入的 Excel 工作表，它将在 Excel 中打开，证明 **导出 OLE 对象** 已生效。
 
-![如何导出图表的示意图](https://example.com/images/export-charts.png "如何导出图表 – 导出后 PowerPoint")
-
 （Alt 文本：如何导出图表 – PowerPoint 中带有可编辑图表和 OLE 对象的截图）
 
 ## 常见问题与边缘情况

@@ -166,8 +166,6 @@ namespace ExportChartsDemo
 
 **Output yang diharapkan:** Setelah menjalankan program, buka `editable.pptx` di PowerPoint. Klik kanan pada grafik apa pun → *Edit Data* → editor grafik terbuka, mengonfirmasi bahwa **membuat grafik dapat diedit** berhasil. Klik ganda pada lembar Excel yang disematkan, dan akan terbuka di Excel, membuktikan bahwa **ekspor objek OLE** berhasil.
 
-![diagram cara mengekspor grafik](https://example.com/images/export-charts.png "cara mengekspor grafik – PowerPoint setelah ekspor")
-
 *(Teks alternatif: cara mengekspor grafik – tangkapan layar PowerPoint dengan grafik yang dapat diedit dan objek OLE)*
 
 ## Pertanyaan Umum & Kasus Tepi

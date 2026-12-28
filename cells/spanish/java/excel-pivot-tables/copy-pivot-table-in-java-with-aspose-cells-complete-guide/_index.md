@@ -275,8 +275,6 @@ Cada uno de estos se basa en la base que acabamos de establecer, permitiéndote 
 
 Pruébalo con tus propios archivos, ajusta el rango y observa cómo la tabla se migra sin problemas. Si encuentras algún obstáculo, deja un comentario abajo—¡feliz codificación!
 
-![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
-
 ## ¿Qué deberías aprender a continuación?
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funcionalidades adicionales de la API y explorar enfoques alternativos en tus propios proyectos.

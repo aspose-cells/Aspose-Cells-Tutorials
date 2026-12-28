@@ -234,5 +234,3 @@ wordDoc.Save(@"C:\Docs\EmbeddedWorkbook.docx");
 次のステップに挑戦してみませんか？バッチ変換の自動化、ASP.NET Core API への組み込み、あるいは **convert Excel to docx** を使ったマルチシートダッシュボードの作成など。今回習得したスキルは、あらゆるドキュメント自動化プロジェクトの基盤となります。
 
 質問や変換できない難解なブックがあればコメントで教えてください。一緒にトラブルシュートします。ハッピーコーディング！
-
-![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")

@@ -246,5 +246,3 @@ You now have a **complete, self‑contained solution for exporting Excel to Data
 * Átalakíthatod JSON‑ná egy API válaszhoz (`JsonConvert.SerializeObject(table)`).  
 
 Feel free to experiment—maybe try exporting a larger sheet, or combine this with **how to export excel to datatable** from a network share. The pattern stays the same, and the code is ready for production.
-
-![Diagram of Excel → DataTable conversion flow – export excel to datatable](https://example.com/placeholder.png "export excel to datatable diagram")

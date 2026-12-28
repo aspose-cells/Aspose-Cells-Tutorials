@@ -60,8 +60,6 @@ Bu öğreticide tüm süreci adım adım inceleyeceğiz: bir çalışma kitabı 
 
 Bunlara sahip misiniz? Harika—hadi işe koyulalım.
 
-![C#'ta WRAPCOLS işlevi kullanıldıktan sonra oluşan 2x3 matris – WRAPCOLS nasıl kullanılır](https://example.com/images/wrapcols-result.png "WRAPCOLS nasıl kullanılır – oluşan 2x3 matris")
-
 ## Adım 1: Projeyi Kurun ve Aspose.Cells'i Ekleyin
 
 ### Neden Önemli

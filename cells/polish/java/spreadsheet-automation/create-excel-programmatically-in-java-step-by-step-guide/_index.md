@@ -205,8 +205,6 @@ Każdy z tych tematów opiera się na fundamentach, które tutaj zbudowaliśmy, 
 
 ---
 
-![Skoroszyt Excel utworzony programowo](https://example.com/images/create-excel-programmatically.png "tworzenie excel programowo")
-
 *Tekst alternatywny obrazu:* tworzenie excel programowo – przykład w Javie pokazujący wypełniony arkusz kalkulacyjny
 
 --- 

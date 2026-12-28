@@ -50,8 +50,6 @@ Voraussetzungen: .NET 6+ (oder .NET Framework 4.6+), Visual Studio (oder j
 
 ---
 
-![Beispiel für bedingte Formatierung in einer mit Aspose.Cells erzeugten Excel‑Arbeitsmappe](https://example.com/images/create-conditional-formatting.png "Screenshot, der die bedingte Formatierung in der erzeugten Excel‑Datei zeigt")
-
 *Image alt text: Beispiel für bedingte Formatierung in einer mit Aspose.Cells erzeugten Excel‑Arbeitsmappe.*
 
 ## Wie man ein Excel‑Workbook mit Aspose.Cells erstellt

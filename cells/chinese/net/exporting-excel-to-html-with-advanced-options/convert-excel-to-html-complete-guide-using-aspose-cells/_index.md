@@ -237,8 +237,6 @@ C:\Data\output\frozen.html
 
 ## 可视化参考
 
-![将 Excel 转换为 HTML 示例](https://example.com/images/convert-excel-to-html.png "将 Excel 转换为 HTML 后的 HTML 输出截图")
-
 *上图展示了渲染后的 HTML 页面，冻结窗格保持完整。*
 
 ## 常见问题

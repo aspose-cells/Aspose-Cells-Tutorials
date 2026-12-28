@@ -210,8 +210,6 @@ Programı `dotnet run` ile çalıştırın. Her şey doğru ayarlandıysa, onay 
 
 Elde edilen dosyanın hızlı bir ekran görüntüsünü görmek isterseniz, herhangi bir metin düzenleyicide açabilirsiniz. Aşağıda beklenen düzeni gösteren bir yer tutucu resim var.
 
-![how to export excel table screenshot](https://example.com/images/export-excel-table.png "how to export excel table")
-
 *Alt text:* **Excel tablo dışa aktarma** – dışa aktarılmış bir Excel tablosunun düz‑metin çıktısını gösterir.
 
 ## Özet & Sonraki Adımlar

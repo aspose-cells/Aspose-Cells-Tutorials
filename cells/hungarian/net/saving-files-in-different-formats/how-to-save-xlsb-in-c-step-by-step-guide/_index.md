@@ -93,8 +93,6 @@ Most jön a döntő pillanat: a fájl mentése bináris XLSB formátumban. A `Sa
 }
 ```
 
-![hogyan mentse el az xlsb képernyőkép](https://example.com/images/how-to-save-xlsb.png "Képernyőkép, amely a mentett XLSB fájlt mutatja – hogyan mentse el az XLSB-t C#‑ban")
-
 **Miért XLSB?** A bináris formátum általában 2‑5‑ször kisebb, mint a szabványos XLSX, gyorsabban betöltődik, és ideális nagy adathalmazokhoz vagy amikor a hálózati sávszélességet kell minimalizálni.
 
 ## 4. lépés – Ellenőrzés és futtatás (write excel c#)

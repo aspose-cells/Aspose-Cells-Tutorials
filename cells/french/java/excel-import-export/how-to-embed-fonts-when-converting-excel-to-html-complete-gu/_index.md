@@ -148,8 +148,6 @@ Assemblons le tout :
 
 **Ce que vous verrez :** Le fichier `styled.html` généré contient un bloc `<style>` avec des déclarations `@font-face` encodées en Base64 pour chaque police personnalisée utilisée dans le classeur. Les navigateurs décodent ces données à la volée, de sorte que la page s’affiche avec les mêmes types de caractères que dans Excel.
 
-![how to embed fonts in HTML output](https://example.com/images/font-embedding.png "how to embed fonts in HTML output")
-
 *Texte alternatif de l’image : comment intégrer des polices dans la sortie HTML – capture d’écran du HTML généré avec les données de police intégrées.*
 
 ## Vérifier le résultat

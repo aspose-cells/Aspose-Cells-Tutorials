@@ -197,7 +197,6 @@ public class WorkbookSorter
 ```
 
 > **Result screenshot**  
-> ![Excel में वर्कबुक परिणाम कैसे कैलकुलेट करें](https://example.com/images/sorted-result.png "Excel में वर्कबुक परिणाम कैसे कैलकुलेट करें")
 
 ऊपर की तस्वीर में कैलकुलेशन के बाद वर्कबुक दिखाया गया है—सेल **B1** में सॉर्टेड एरे `{2, 5}` मौजूद है।
 

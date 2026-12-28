@@ -237,5 +237,3 @@ Ora disponi di una soluzione solida, end‑to‑end, su come **nascondere le fre
 Da qui potresti esplorare argomenti correlati come **load excel file c#** per l'estrazione di dati in blocco, o approfondire **excel automation remove autofilter** per scenari più complessi come la formattazione condizionale o gli aggiornamenti dinamici dei grafici. Continua a sperimentare, e presto automatizzerai ogni noiosa attività Excel con sicurezza.
 
 Buon coding, e che i tuoi fogli di calcolo rimangano ordinati! 
-
-![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")

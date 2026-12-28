@@ -261,8 +261,6 @@ Wir haben **die Rechtschreibprüfung in GridJs** von Anfang bis Ende behandelt, 
 
 Falls Sie auf Probleme gestoßen sind oder Ideen zur Erweiterung der Funktionalität haben, hinterlassen Sie unten einen Kommentar. Viel Spaß beim Programmieren und möge Ihre Tabellen fehlerfrei bleiben!
 
-![Screenshot des GridJs‑Einstellungs‑Panels mit aktivierter Rechtschreibprüfung](https://example.com/images/enable-spell-check.png "Rechtschreibprüfung in GridJs‑Einstellungen aktivieren")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

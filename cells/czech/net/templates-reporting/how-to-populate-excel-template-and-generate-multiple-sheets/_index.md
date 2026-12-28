@@ -74,8 +74,6 @@ Tutoriál vás provede každým krokem – od přípravy master‑detail kolekc�
 
 Každý krok je podrobně vysvětlen níže, s kompletním kódem a očekávaným výstupem.
 
-![příklad naplnění šablony Excel](https://example.com/images/populate-excel-template.png "příklad naplnění šablony Excel")
-
 ## Krok 1: Připravit master‑detail datové kolekce
 
 Master‑detail reporty se opírají o dvě související kolekce: seznam objednávek (master) a seznam řádků objednávek (detail). Smart Marker engine přiřazuje řádky podle pole `OrderId`.

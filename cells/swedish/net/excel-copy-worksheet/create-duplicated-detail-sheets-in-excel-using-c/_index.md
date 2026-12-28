@@ -233,8 +233,6 @@ static void GenerateReport()
 
 Nedan är en mock‑up av den förväntade arbetsbokslayouten (bilden är illustrativ; du kan ersätta den med en riktig skärmdump om så önskas).
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Förväntat resultat
 
 | Bladnamn | Innehållsbeskrivning |

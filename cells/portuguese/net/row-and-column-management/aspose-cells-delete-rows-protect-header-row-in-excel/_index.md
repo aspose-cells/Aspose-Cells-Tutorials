@@ -252,5 +252,3 @@ Acabamos de demonstrar como **aspose cells delete rows** enquanto **protecting t
 Pronto para avançar? Experimente combinar esta abordagem com as APIs de estilo do **Aspose Cells** para destacar linhas excluídas antes da remoção, ou automatizar o processo em várias planilhas. As possibilidades são infinitas, e agora você tem um padrão confiável para construir.
 
 Se você achou este tutorial útil, dê um joinha, compartilhe com colegas ou deixe um comentário com suas próprias soluções de casos extremos. Feliz codificação!  
-
-![Exemplo de Aspose Cells Delete Rows – Linha de Cabeçalho Protegida](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

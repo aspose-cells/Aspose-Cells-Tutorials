@@ -212,5 +212,3 @@ Nächste Schritte? Versuchen Sie, das Quell‑Array durch einen benannten Bereic
 Haben Sie Fragen zur Verwendung von Aspose.Cells in komplexeren Szenarien? Hinterlassen Sie unten einen Kommentar oder schauen Sie in die offizielle Aspose.Cells‑Dokumentation für tiefere Einblicke in Formelbehandlung, Performance‑Optimierung und plattformübergreifende Unterstützung.
 
 Viel Spaß beim Coden und genießen Sie es, kleine Arrays in mächtige Spalten zu verwandeln! 
-
-![Diagramm, das ein C#‑Programm zeigt, das eine Arbeitsmappe erstellt, die EXPAND‑Formel anwendet und Ergebnisse ausgibt – veranschaulicht, wie man ein Array mit Aspose.Cells erweitert](https://example.com/expand-array-diagram.png "Diagramm, wie man ein Array mit Aspose.Cells in C# erweitert")

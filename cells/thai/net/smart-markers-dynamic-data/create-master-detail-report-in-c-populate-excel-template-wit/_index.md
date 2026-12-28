@@ -258,8 +258,6 @@ namespace MasterDetailReportDemo
 
 ## ตัวอย่างภาพ
 
-![Create master detail report output screenshot](https://example.com/images/master-detail-report.png "Create master detail report example")
-
 *ภาพแสดงแผ่น Orders ที่มี ID 1 และ 2, และแผ่น OrderDetail ที่มีแถว SKU‑Qty ทั้งสามแถว.*
 
 ## สรุป

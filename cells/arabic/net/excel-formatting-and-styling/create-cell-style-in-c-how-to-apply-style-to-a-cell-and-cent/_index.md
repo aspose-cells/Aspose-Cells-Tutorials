@@ -176,8 +176,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 
 ---
 
-![Create cell style example](https://example.com/images/create-cell-style.png "Create cell style in C#")
-
 *نص بديل: لقطة شاشة تُظهر خلية بنص مُوسَّط وحد رفيع تم إنشاؤها بواسطة دليل إنشاء نمط خلية.*
 
 ---

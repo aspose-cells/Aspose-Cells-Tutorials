@@ -61,8 +61,6 @@ V tomto průvodci vás provedeme praktickým řešením pomocí Aspose.Cells pro
 
 ---
 
-![Ukázka Java kódu ukazující, jak převést Excel do PPTX](https://example.com/images/convert-excel-to-pptx-java.png "Java kód pro převod Excelu do PPTX")
-
 ## Krok 1: Nastavení Aspose.Cells ve vašem projektu
 
 Nejprve potřebujete knihovnu Aspose.Cells pro Javu. Pokud používáte Maven, přidejte závislost do svého `pom.xml`:

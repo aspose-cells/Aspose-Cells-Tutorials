@@ -168,8 +168,6 @@ Aspose.Cells आपको इमेज आउटपुट पर सूक्ष
 
 प्रोग्राम चलाएँ (Visual Studio में F5 या कमांड लाइन से `dotnet run`)। `C:\Exports\pivot.png` पर जाएँ और आपको अपने pivot table का साफ़ स्नैपशॉट दिखना चाहिए, जो Excel के अंदर दिखता है, उसी जैसा।
 
-![pivot तालिका को इमेज के रूप में एक्सपोर्ट करने का उदाहरण](https://example.com/images/pivot-export.png "pivot तालिका को इमेज के रूप में एक्सपोर्ट करने का उदाहरण")
-
 *Image alt text: pivot तालिका को इमेज के रूप में एक्सपोर्ट करने का उदाहरण*
 
 यदि इमेज कट गई दिखती है, तो `ImageOrPrintOptions` प्रॉपर्टीज़ `HorizontalResolution`, `VerticalResolution`, या `OnePagePerSheet` को समायोजित करें। ये बदलाव आपको **save pivot table as picture** को ठीक वही आयाम देने में मदद करेंगे जिसकी आपको आवश्यकता है।

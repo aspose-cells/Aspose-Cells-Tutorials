@@ -248,5 +248,3 @@ class Program
 * Μετατρέψτε το σε JSON για απάντηση API (`JsonConvert.SerializeObject(table)`).  
 
 Νιώστε ελεύθεροι να πειραματιστείτε—ίσως δοκιμάσετε την εξαγωγή ενός μεγαλύτερου φύλλου, ή συνδυάστε αυτό με **how to export excel to datatable** από κοινόχρηστο δίκτυο. Το μοτίβο παραμένει το ίδιο, και ο κώδικας είναι έτοιμος για παραγωγή.
-
-![Διάγραμμα ροής μετατροπής Excel → DataTable – export excel to datatable](https://example.com/placeholder.png "διάγραμμα export excel to datatable")

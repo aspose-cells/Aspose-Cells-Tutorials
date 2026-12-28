@@ -255,5 +255,3 @@ Vous disposez maintenant d’une solution complète, de bout en bout, pour **hid
 À partir d’ici, vous pourrez explorer des sujets connexes comme **load excel file c#** pour l’extraction massive de données, ou approfondir **excel automation remove autofilter** pour des scénarios plus complexes tels que le formatage conditionnel ou la mise à jour dynamique de graphiques. Continuez à expérimenter, et vous automatiserez bientôt chaque tâche fastidieuse d’Excel avec assurance.
 
 Bon codage, et que vos classeurs restent impeccables ! 
-
-![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")

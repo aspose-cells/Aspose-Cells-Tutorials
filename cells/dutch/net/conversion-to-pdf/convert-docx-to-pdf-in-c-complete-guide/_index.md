@@ -30,8 +30,6 @@ Stel u bouwt een factuurgenerator, een rapportagetool of een e‑learningplatfor
 
 > **Pro tip:** Aspose.Words werkt zowel met .NET 6, .NET 7 als .NET Framework 4.8, dus u hoeft zich geen zorgen te maken over de exacte runtime‑versie—kies gewoon de versie die u al gebruikt.
 
-![docx naar pdf converteren met Aspose.Words](https://example.com/convert-docx-to-pdf.png "docx naar pdf converteren met Aspose.Words")
-
 ## Wat u nodig heeft
 
 Voordat we beginnen, zorg ervoor dat u het volgende heeft:

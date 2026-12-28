@@ -251,8 +251,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## Visuell sammanfattning
 
-![Excel‑kalkylblad före och efter rader har tagits bort](https://example.com/images/delete-rows-workbook.png "Före och efter rader har tagits bort i kalkylblad")
-
 *Alt text:* “Före och efter rader har tagits bort i kalkylblad – rubrik borttagen, datarader rensade.”
 
 ## Slutsats

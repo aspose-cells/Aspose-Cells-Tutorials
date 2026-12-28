@@ -166,8 +166,6 @@ Beide uitkomsten bevestigen dat we met succes **remove table header** hebben uit
 
 ## Image Illustration
 
-![verwijder tabelkop diagram](https://example.com/remove-table-header.png "verwijder tabelkop")
-
 *Alt‑tekst:* **verwijder tabelkop diagram** – toont de voor/na‑staat van een Excel‑tabel wanneer rijen worden verwijderd.
 
 ---

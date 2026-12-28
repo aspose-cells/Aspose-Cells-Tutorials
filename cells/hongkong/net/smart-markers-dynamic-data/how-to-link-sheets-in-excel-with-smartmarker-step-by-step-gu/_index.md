@@ -171,8 +171,6 @@ wb.Save("MasterDetailReport.xlsx");
 
 ## 視覺概覽
 
-![Diagram illustrating how to link sheets in Excel using SmartMarkerProcessor](https://example.com/diagram.png "How to link sheets diagram")
-
 圖示（替代文字已包含主要關鍵字）說明了資料從 C# 物件 → SmartMarkerProcessor → 連結的 Excel 工作表之流程。
 
 ---

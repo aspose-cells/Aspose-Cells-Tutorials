@@ -195,8 +195,6 @@ namespace ExcelPivotImageDemo
 
 **Várható eredmény:** A program futtatása után a `PivotImage.png` megjelenik a megadott mappában, egy pixel‑tökéletes pillanatképet mutatva a pivot tábláról.
 
-![Create image from Excel example](https://example.com/placeholder.png "Create image from Excel example")
-
 *Alt text:* create image from excel example showing exported pivot table as PNG.
 
 ## Gyakori kérdések és edge case‑ek

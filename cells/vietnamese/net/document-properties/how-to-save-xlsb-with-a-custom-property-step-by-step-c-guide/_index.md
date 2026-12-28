@@ -233,5 +233,3 @@ Bạn đã biết **cách lưu XLSB** sau khi **thêm một custom property** v�
 Sẵn sàng cho thử thách tiếp theo? Hãy thử liệt kê tất cả các custom property hiện có, hoặc xuất chúng ra một manifest JSON để xử lý downstream. Bạn cũng có thể khám phá **cách thêm property** vào các đối tượng chart hoặc pivot table—đó chỉ là vài bước nữa.
 
 Nếu bạn thấy tutorial này hữu ích, hãy nhấn thích, chia sẻ với đồng nghiệp, hoặc để lại bình luận bên dưới với trường hợp sử dụng của bạn. Chúc lập trình vui vẻ, và mong các bảng tính của bạn luôn được chú thích đầy đủ!
-
-![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)

@@ -166,8 +166,6 @@ Pour les fichiers de plus de 50 Mo, envisagez d'activer `WorkbookSettings.Memo
 
 ---
 
-![Create new workbook example](https://example.com/images/create-new-workbook.png "Create new workbook")
-
 *Texte alternatif de l'image : créer un nouveau classeur – copier une feuille de calcul avec un tableau croisé dynamique*
 
 ## Exemple complet fonctionnel (Toutes les étapes combinées)

@@ -275,8 +275,6 @@ Mỗi mục này dựa trên nền tảng chúng ta vừa xây dựng, cho phép
 
 Hãy thử với các tệp của bạn, điều chỉnh phạm vi và xem pivot di chuyển một cách hoàn hảo. Nếu gặp bất kỳ vấn đề nào, hãy để lại bình luận bên dưới—chúc bạn lập trình vui!
 
-![Sơ đồ sao chép bảng pivot hiển thị workbook nguồn và đích](https://example.com/images/copy-pivot-table-diagram.png)
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

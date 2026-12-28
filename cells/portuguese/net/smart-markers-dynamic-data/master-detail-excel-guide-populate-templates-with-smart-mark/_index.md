@@ -103,8 +103,6 @@ Marcadores Inteligentes são marcadores de posição que o Aspose.Cells substitu
 
 Abra o Excel, digite alguns cabeçalhos estáticos e, na linha onde deseja os dados mestre, escreva `{Master.Id}` e `{Master.Name}`. Abaixo, crie uma sub‑tabela e coloque `{Detail.Id}` e `{Detail.Item}` nas células apropriadas. Salve o arquivo como `template.xlsx`.
 
-![exemplo de relatório master detail excel](https://example.com/placeholder.png "exemplo de relatório master detail excel")
-
 *Texto alternativo da imagem: exemplo de relatório master detail excel mostrando marcadores Smart Marker.*
 
 ## Passo a passo do código

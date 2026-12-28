@@ -43,8 +43,6 @@ url: /zh-hant/net/excel-custom-number-date-formatting/apply-custom-number-format
 
 讓我們直接開始吧。
 
-![套用自訂數字格式範例](https://example.com/image.png "apply custom number format")
-
 ## 步驟 1 – 建立工作簿並取得第一張工作表
 
 首先需要一個工作簿物件。可以把它想像成你在 Office 應用程式中開啟的 Excel 檔案。取得工作簿後，抓取第一張工作表——大多數教學都從這裡開始，因為它能讓範例保持簡潔。

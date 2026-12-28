@@ -194,8 +194,6 @@ wb.save("C:/reports/AllSheets.html", htmlOpts);
 
 對匯出有任何疑問，或想了解如何同時匯出圖表與凍結窗格？歡迎留言，祝開發愉快！
 
-![匯出 Excel 為 HTML 範例截圖](https://example.com/images/export-excel-to-html.png "匯出 Excel 為 HTML")
-
 ---
 
 ## 接下來該學什麼？

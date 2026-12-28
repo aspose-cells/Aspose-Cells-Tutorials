@@ -78,8 +78,6 @@ Apple, Banana, Cherry, Date
 
 ---
 
-![مثال على إنشاء مصنف Excel باستخدام Python](https://example.com/images/create-excel-workbook-python.png "مثال على إنشاء مصنف Excel باستخدام Python")
-
 *نص بديل: لقطة شاشة لسكريبت Python ينشئ مصنف Excel، يضيف صيغة TEXTJOIN، ويطبع النتيجة المدمجة.*
 
 ## المتطلبات المسبقة

@@ -230,8 +230,6 @@ Abordar estos problemas temprano te ahorra el clásico dolor de cabeza “¿por 
 
 A continuación se muestra un diagrama rápido que ilustra el flujo desde el marcador de posición hasta el comentario final.
 
-![add comment to excel flow diagram](https://example.com/diagram.png "Diagram showing add comment to excel process")
-
 *Texto alternativo:* *diagrama del flujo de añadir comentario a excel – desde la inserción del marcador de posición hasta la generación del comentario.*
 
 ## Conclusión

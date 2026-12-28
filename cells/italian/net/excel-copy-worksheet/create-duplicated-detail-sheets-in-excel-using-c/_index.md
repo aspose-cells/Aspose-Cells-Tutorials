@@ -233,8 +233,6 @@ La chiamata `Save` scrive il file su disco. Quando apri la cartella di lavoro, v
 
 Di seguito è presente un mock‑up del layout previsto della cartella di lavoro (l'immagine è illustrativa; puoi sostituirla con uno screenshot reale se lo desideri).
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Output previsto
 
 | Nome foglio | Descrizione contenuto |

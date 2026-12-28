@@ -48,8 +48,6 @@ Prerequisites? Just the .NET SDK (3.1+ or .NET 6) and the free Aspose.Cells fo
 
 ---
 
-![Create line sparkline in Excel using C#](https://example.com/images/create-line-sparkline.png "Create line sparkline in Excel with C#")
-
 *Image alt text: create line sparkline in Excel using C# code example*
 
 ---

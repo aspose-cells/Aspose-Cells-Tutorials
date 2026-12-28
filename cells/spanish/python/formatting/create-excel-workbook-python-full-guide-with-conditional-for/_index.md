@@ -175,8 +175,6 @@ Si abres `TimePeriodDemo.xlsx` en Excel, el formato condicional ya estará aplic
 
 ---
 
-![Hoja de Excel que muestra la fecha de ayer resaltada](https://example.com/images/excel-demo.png "Captura de pantalla del archivo Excel generado con celdas resaltadas")
-
 *La imagen anterior ilustra el libro de trabajo final; observa el resaltado rosa en la celda que contiene la fecha de ayer.*
 
 ## Recapitulación: Lo que logramos

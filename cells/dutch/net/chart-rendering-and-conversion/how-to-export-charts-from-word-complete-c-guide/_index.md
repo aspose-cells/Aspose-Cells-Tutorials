@@ -142,8 +142,6 @@ A: Aspose.Words is een commerciële bibliotheek. Voor evaluatie kun je een tijde
 
 Hieronder een snel schema van de workflow—let op het primaire trefwoord in de alt‑tekst.
 
-![How to export charts example – diagram showing load → configure → save steps](https://example.com/images/export-charts-diagram.png)
-
 *Alt‑tekst:* **how to export charts diagram illustrating load, configure, and save steps**
 
 ## Afronding

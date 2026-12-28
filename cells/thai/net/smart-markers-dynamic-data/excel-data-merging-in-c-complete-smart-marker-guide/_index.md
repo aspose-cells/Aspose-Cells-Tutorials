@@ -260,8 +260,6 @@ namespace ExcelDataMergingDemo
 
 มีคำถามหรือรูปแบบข้อมูลที่ซับซ้อนที่คุณกำลังต่อสู้กับมัน? ฝากคอมเมนต์ด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
 
-![excel data merging workflow diagram](https://example.com/images/excel-data-merging-workflow.png "excel data merging workflow")
-
 ---
 
 ## คุณควรเรียนรู้อะไรต่อไป?

@@ -260,8 +260,6 @@ Ejecuta el programa, abre `output.xlsx` y verás los datos maestro‑detalle her
 
 ## Referencia visual
 
-![Crear informe maestro‑detalle salida captura de pantalla](https://example.com/images/master-detail-report.png "Ejemplo de crear informe maestro‑detalle")
-
 *La imagen muestra la hoja Orders con los IDs 1 y 2, y la hoja OrderDetail con las tres filas SKU‑Qty.*
 
 ## Conclusión

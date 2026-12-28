@@ -275,8 +275,6 @@ Bu başlıkların her biri, kurduğumuz temelin üzerine inşa edilerek Java’d
 
 Kendi dosyalarınızla deneyin, aralığı ayarlayın ve pivotun sorunsuzca taşındığını izleyin. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın — iyi kodlamalar!
 
-![Pivot tabloyu kopyalama diyagramı, kaynak ve hedef çalışma kitaplarını gösterir](https://example.com/images/copy-pivot-table-diagram.png)
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.

@@ -256,8 +256,6 @@ Tiếp theo, bạn có thể khám phá chuyển đổi sang các định dạng
 
 Có tệp Excel khó xử lý? Để lại bình luận bên dưới, chúng tôi sẽ cùng bạn khắc phục. Chúc lập trình vui vẻ!  
 
-![Convert Excel file to HTML example output](https://example.com/images/convert-excel-to-html.png "convert excel file to html")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

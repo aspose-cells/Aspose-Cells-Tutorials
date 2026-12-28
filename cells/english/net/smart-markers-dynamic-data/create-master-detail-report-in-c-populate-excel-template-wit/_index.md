@@ -254,8 +254,6 @@ Run the program, open `output.xlsx`, and you’ll see the master‑detail data b
 
 ## Visual reference
 
-![Create master detail report output screenshot](https://example.com/images/master-detail-report.png "Create master detail report example")
-
 *The image shows the Orders sheet with IDs 1 and 2, and the OrderDetail sheet with the three SKU‑Qty rows.*
 
 ## Conclusion

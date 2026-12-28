@@ -72,7 +72,7 @@ Už jste někdy potřebovali **create new workbook java** pro reportingový modu
 
 Předchozí zkušenost s Aspose není vyžadována; stačí základní nastavení Java a zvědavost automatizovat soubory Excel.
 
-![Příklad vytvoření nového sešitu Java](https://example.com/image.png)<!-- alt: Příklad vytvoření nového sešitu Java -->
+<!-- alt: Příklad vytvoření nového sešitu Java -->
 
 ## Požadavky
 

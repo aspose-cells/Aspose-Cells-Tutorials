@@ -275,8 +275,6 @@ Recopilar nombres es O(N) donde N es el número de tablas. Para miles de tablas 
 
 ## Visión general visual
 
-![Diagram illustrating how to rename table in C# using Aspose.Words – how to rename table process flow](https://example.com/rename-table-diagram.png "how to rename table diagram")
-
 *La figura te guía a través de la carga, verificación, generación de un nombre único, asignación y guardado.*
 
 ---

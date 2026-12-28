@@ -265,7 +265,6 @@ Al deze onderwerpen bouwen voort op dezelfde kernconcepten, dus je bent al goed 
 --- 
 
 *Afbeelding die de stroom van JSON → SmartMarkerProcessor → Excel‑bestand illustreert*  
-![diagram van het maken van excel vanuit json](https://example.com/diagram.png
 
 ## Wat Moet Je Volgende Leren?
 

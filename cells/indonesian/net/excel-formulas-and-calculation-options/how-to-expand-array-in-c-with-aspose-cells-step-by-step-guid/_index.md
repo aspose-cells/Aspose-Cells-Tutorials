@@ -212,5 +212,3 @@ Langkah selanjutnya? Coba ganti array sumber dengan named range, bereksperimen d
 Ada pertanyaan tentang penggunaan Aspose.Cells untuk skenario yang lebih kompleks? Tinggalkan komentar di bawah atau lihat dokumentasi resmi Aspose.Cells untuk pendalaman lebih lanjut tentang penanganan formula, penyetelan performa, dan dukungan lintas platform.
 
 Selamat coding, dan nikmati mengubah array kecil menjadi kolom yang kuat! 
-
-![Diagram yang menunjukkan program C# membuat workbook, menerapkan formula EXPAND, dan mencetak hasil – mengilustrasikan cara memperluas array dengan Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram cara memperluas array menggunakan Aspose.Cells di C#")

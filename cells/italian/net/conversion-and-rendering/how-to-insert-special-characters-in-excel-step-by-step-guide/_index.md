@@ -248,8 +248,6 @@ Da qui puoi sperimentare con intervalli più ampi, applicare formattazione condi
 
 Hai altre domande su **uso di caratteri Unicode nelle celle di Excel** o ti serve aiuto con l’elaborazione batch? Lascia un commento, e buona programmazione!  
 
-![how to insert special characters in excel example](https://example.com/images/unicode-excel.png "how to insert special characters in excel example")
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive e a esplorare approcci di implementazione alternativi nei tuoi progetti.

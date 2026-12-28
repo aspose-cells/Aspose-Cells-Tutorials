@@ -78,8 +78,6 @@ V tomto tutoriálu si projdeme načtení Excel sešitu v C#, převod jeho obsahu
 
 Pokud máte vše připravené, pojďme na to.
 
-![Diagram ukazující, jak exportovat Excel do PowerPointu pomocí C#](https://example.com/images/export-excel-to-pptx.png "Diagram Jak exportovat Excel do PowerPointu")
-
 ## Jak exportovat Excel do PowerPointu pomocí C# – Přehled
 
 Než začneme psát kód, je dobré pochopit trojstupňový tok:

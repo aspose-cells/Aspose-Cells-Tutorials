@@ -209,5 +209,3 @@ namespace ExpandArrayDemo
 對於在更複雜情境下使用 Aspose.Cells 有任何疑問嗎？歡迎在下方留言，或參閱官方 Aspose.Cells 文件，深入了解公式處理、效能調校與跨平台支援。
 
 祝程式開發順利，盡情將小小陣列變成強大的欄位吧！
-
-![示意圖：C# 程式建立 workbook、套用 EXPAND 公式並印出結果 – 說明如何使用 Aspose.Cells 展開陣列](https://example.com/expand-array-diagram.png "使用 Aspose.Cells 在 C# 中展開陣列的示意圖")

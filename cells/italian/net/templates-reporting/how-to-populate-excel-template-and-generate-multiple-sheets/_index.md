@@ -76,8 +76,6 @@ Prima di iniziare, assicurati di avere:
 
 Ogni passaggio è spiegato di seguito, con codice completo e output previsto.
 
-![esempio di popolamento modello excel](https://example.com/images/populate-excel-template.png "esempio di popolamento modello excel")
-
 ## Passo 1: Preparare le collezioni di dati master‑detail
 
 I report master‑detail si basano su due collezioni correlate: un elenco di ordini (master) e un elenco di righe d'ordine (detail). Il motore Smart Marker associa le righe tramite il campo `OrderId`.

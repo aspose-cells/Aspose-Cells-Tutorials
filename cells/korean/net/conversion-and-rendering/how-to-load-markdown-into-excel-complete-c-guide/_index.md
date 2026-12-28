@@ -45,8 +45,6 @@ dotnet add package Aspose.Cells
 
 > **Pro tip:** Aspose.Cells는 Markdown, CSV, HTML, 물론 XLSX 등 다양한 포맷을 기본적으로 지원합니다. 이를 사용하면 커스텀 파서를 직접 작성할 필요가 없습니다.
 
-![워크북에 마크다운을 로드하는 방법 스크린샷](https://example.com/markdown-load.png "마크다운 로드 예시")
-
 *이미지 대체 텍스트:* **마크다운 로드** C# 시연.
 
 ## Step 1: Define Load Options – Tell the Engine It’s Markdown

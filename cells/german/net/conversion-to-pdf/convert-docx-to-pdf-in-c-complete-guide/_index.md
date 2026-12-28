@@ -31,8 +31,6 @@ Stellen Sie sich vor, Sie bauen einen Rechnungsgenerator, ein Reporting‑Tool o
 
 > **Profi‑Tipp:** Aspose.Words funktioniert sowohl mit .NET 6, .NET 7 als auch mit .NET Framework 4.8, sodass Sie sich keine Sorgen über die genaue Laufzeitversion machen müssen – wählen Sie einfach die, die Sie bereits verwenden.
 
-![convert docx to pdf using Aspose.Words](https://example.com/convert-docx-to-pdf.png "convert docx to pdf using Aspose.Words")
-
 ## Was Sie benötigen
 
 Bevor wir beginnen, stellen Sie sicher, dass Sie Folgendes haben:

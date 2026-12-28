@@ -273,8 +273,6 @@ Každý z nich staví na základech, které jsme právě položili, a umožňuje
 
 Vyzkoušejte to se svými soubory, upravte rozsah a sledujte, jak se kontingenční tabulka bezchybně přenáší. Pokud narazíte na problémy, zanechte komentář níže – šťastné programování!
 
-![Diagram kopírování kontingenční tabulky zobrazující zdrojové a cílové sešity](https://example.com/images/copy-pivot-table-diagram.png)
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

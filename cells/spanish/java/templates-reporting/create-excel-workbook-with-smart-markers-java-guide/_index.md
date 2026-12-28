@@ -222,8 +222,6 @@ Ejecutar `Main` produce un archivo `output.xlsx` con tres hojas —una por depar
 
 ## Visión general visual
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="Crear libro de Excel usando Marcadores Inteligentes de Java"}
-
 El diagrama ilustra el flujo desde **crear libro de Excel** → insertar Marcadores Inteligentes → enlazar un `Map` → procesar → **guardar libro xlsx**.
 
 ---

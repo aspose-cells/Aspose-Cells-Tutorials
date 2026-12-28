@@ -122,8 +122,6 @@ Abschließend lassen wir den Processor unsere Vorlage mit der Daten‑Map anwend
 
 > **Erwartetes Ergebnis:** Öffnen Sie `SmartMarkerResult.xlsx` in Excel. Zelle A1 (der Standard‑Einfügepunkt) enthält `Bob Reviewed`. Kommentieren Sie die Zeile `Comment` aus, zeigt die Zelle nur `Bob`.
 
-![Create Workbook SmartMarker diagram](https://example.com/images/create-workbook-smartmarker.png "Create Workbook SmartMarker")
-
 *Bild‑Alt‑Text:* **Diagramm zum Erstellen von Workbook SmartMarker, das den Vorlagenfluss zeigt**
 
 ## Häufige Fragen & Stolperfallen

@@ -179,8 +179,6 @@ public class AddCommentExample {
 
 **Oczekiwany wynik:** Po otwarciu `output.xlsx` komórka, która pierwotnie zawierała `${Comment:UserNote}`, teraz wyświetla dymek komentarza z tekstem *Reviewed on 2025‑10‑12*.
 
-![Diagram pokazujący, jak dodać komentarz do Excela przy użyciu Javy](https://example.com/images/add-comment-to-excel.png "Przebieg dodawania komentarza do Excela")
-
 *Tekst alternatywny:* *Diagram pokazujący, jak dodać komentarz do Excela przy użyciu Javy.*
 
 ## Częste pytania i przypadki brzegowe

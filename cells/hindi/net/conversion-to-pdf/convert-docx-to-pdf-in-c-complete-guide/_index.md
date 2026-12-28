@@ -31,8 +31,6 @@ url: /hi/net/conversion-to-pdf/convert-docx-to-pdf-in-c-complete-guide/
 
 > **Pro tip:** Aspose.Words .NET 6, .NET 7, और .NET Framework 4.8 के साथ समान रूप से काम करता है, इसलिए आपको सटीक रनटाइम संस्करण की चिंता नहीं करनी चाहिए—बस वह संस्करण चुनें जो आप पहले से उपयोग कर रहे हैं।
 
-![convert docx to pdf using Aspose.Words](https://example.com/convert-docx-to-pdf.png "convert docx to pdf using Aspose.Words")
-
 ## आपको क्या चाहिए
 
 Before we dive in, make sure you have:

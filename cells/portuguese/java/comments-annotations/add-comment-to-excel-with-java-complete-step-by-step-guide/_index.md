@@ -230,8 +230,6 @@ Abordar esses problemas antecipadamente evita a clássica dor de cabeça “por 
 
 Below is a quick diagram illustrating the flow from placeholder to final comment.
 
-![add comment to excel flow diagram](https://example.com/diagram.png "Diagram showing add comment to excel process")
-
 *Alt text:* *diagrama de fluxo de add comment to excel – da inserção do placeholder à geração do comentário.*
 
 ## Conclusão

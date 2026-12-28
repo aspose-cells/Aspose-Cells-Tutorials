@@ -37,8 +37,6 @@ url: /zh-hant/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-tem
 
 **Prerequisites**： .NET 6+（或 .NET Framework 4.6+）以及 Aspose.Cells for .NET NuGet 套件。若你已在使用 Visual Studio，只需透過 NuGet 管理員加入套件——不需額外設定。
 
-![Export data to Excel process diagram](https://example.com/export-data-diagram.png "Export data to Excel workflow")
-
 ## 使用 SmartMarker 範本將資料匯出至 Excel
 
 我們首先需要一個活頁簿，作為報表的骨架。可以把它想像成帶有合併欄位的 Word 文件，只不過它是 Excel 檔案，且欄位稱為 **Smart Markers**。  

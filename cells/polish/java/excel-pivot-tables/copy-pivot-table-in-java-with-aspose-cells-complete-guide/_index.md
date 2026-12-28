@@ -275,8 +275,6 @@ Każdy z nich opiera się na fundamentach, które właśnie położyliśmy, umo�
 
 Wypróbuj to na własnych plikach, dostosuj zakres i obserwuj, jak tabela przestawna migruje bezproblemowo. Jeśli napotkasz trudności, zostaw komentarz poniżej — miłego kodowania!
 
-![Diagram kopiowania tabeli przestawnej pokazujący skoroszyty źródłowy i docelowy](https://example.com/images/copy-pivot-table-diagram.png)
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera pełne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.

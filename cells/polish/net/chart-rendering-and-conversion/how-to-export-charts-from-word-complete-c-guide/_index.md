@@ -142,8 +142,6 @@ A: Aspose.Words jest biblioteką komercyjną. Do oceny możesz użyć tymczasowe
 
 Poniżej znajduje się szybki schemat przepływu — zwróć uwagę na główne słowo kluczowe w tekście alternatywnym.
 
-![Przykład eksportowania wykresów – diagram pokazujący kroki ładowania → konfiguracji → zapisu](https://example.com/images/export-charts-diagram.png)
-
 *Tekst alternatywny:* **how to export charts diagram illustrating load, configure, and save steps**
 
 ## Podsumowanie

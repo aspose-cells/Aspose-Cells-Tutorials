@@ -268,8 +268,6 @@ public class ExcelToPowerPoint {
 
 ### 預期結果截圖
 
-![create powerpoint from excel example](https://example.com/images/create-powerpoint-from-excel.png "create powerpoint from excel")
-
 *（圖示顯示由 Excel 工作表產生的 PowerPoint 投影片，保留了儲存格邊框與圖表。）*
 
 ## 結論

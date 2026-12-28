@@ -49,8 +49,6 @@ Requisitos previos: .NET 6+ (o .NET Framework 4.6+), Visual Studio (o cua
 
 ---
 
-![Create conditional formatting example](https://example.com/images/create-conditional-formatting.png "Screenshot showing conditional formatting in the generated Excel file")
-
 *Texto alternativo de la imagen: ejemplo de crear formato condicional en un libro de Excel generado con Aspose.Cells.*
 
 ## Cómo crear un Excel Workbook con Aspose.Cells

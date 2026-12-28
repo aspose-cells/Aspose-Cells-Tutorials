@@ -77,8 +77,6 @@ Az útmutató minden lépésen végigvezet – a master‑detail gyűjtemények 
 
 Minden lépést alább részletezünk, teljes kóddal és a várt kimenettel.
 
-![populate excel template example](https://example.com/images/populate-excel-template.png "populate excel template example")
-
 ## 1. lépés: Készítse elő a master‑detail adatgyűjteményeket
 
 Az master‑detail jelentések két kapcsolódó gyűjteményre támaszkodnak: egy megrendelések listájára (master) és egy megrendelési sorok listájára (detail). A Smart Marker motor a `OrderId` mező alapján párosítja a sorokat.

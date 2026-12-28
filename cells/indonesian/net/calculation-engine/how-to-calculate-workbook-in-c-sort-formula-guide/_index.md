@@ -197,7 +197,6 @@ public class WorkbookSorter
 ```
 
 > **Screenshot hasil**  
-> ![how to calculate workbook result in Excel](https://example.com/images/sorted-result.png "how to calculate workbook result in Excel")
 
 Gambar di atas menunjukkan workbook setelah perhitungan—sel **B1** berisi array yang sudah diurutkan `{2, 5}`.
 

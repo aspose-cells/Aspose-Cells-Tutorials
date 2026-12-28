@@ -195,8 +195,6 @@ namespace ExcelPivotImageDemo
 
 **Verwacht resultaat:** Na het uitvoeren van het programma verschijnt `PivotImage.png` in de map die je hebt opgegeven, met een pixel‑perfecte weergave van de pivot‑tabel.
 
-![Voorbeeld van afbeelding maken vanuit Excel](https://example.com/placeholder.png "Voorbeeld van afbeelding maken vanuit Excel")
-
 *Alt‑tekst:* voorbeeld van afbeelding maken vanuit Excel, toont geëxporteerde pivot‑tabel als PNG.
 
 ## Veelgestelde vragen & randgevallen

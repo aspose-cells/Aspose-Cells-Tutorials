@@ -164,8 +164,6 @@ Aspose.Cells 提供對圖像輸出的精細控制。此處我們將格式設定�
 
 執行程式（在 Visual Studio 按 F5 或在命令列使用 `dotnet run`）。前往 `C:\Exports\pivot.png`，你應該會看到樞紐分析表的清晰快照，與 Excel 中顯示的完全相同。
 
-![匯出樞紐分析表為圖像範例](https://example.com/images/pivot-export.png "匯出樞紐分析表為圖像範例")
-
 *圖片替代文字：匯出樞紐分析表為圖像範例*
 
 若圖像被裁切，請調整 `ImageOrPrintOptions` 的 `HorizontalResolution`、`VerticalResolution` 或 `OnePagePerSheet` 屬性。這些微調可讓你 **save pivot table as picture** 取得所需的精確尺寸。

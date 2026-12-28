@@ -59,8 +59,6 @@ url: /ko/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-res
 
 준비되셨나요? 좋습니다—이제 직접 해봅시다.
 
-![C#에서 WRAPCOLS 함수를 사용한 결과 2x3 행렬](https://example.com/images/wrapcols-result.png "WRAPCOLS 사용 방법 – 결과 2x3 행렬")
-
 ## 단계 1: 프로젝트 설정 및 Aspose.Cells 추가
 
 ### 왜 중요한가

@@ -275,8 +275,6 @@ A nevek összegyűjtése O(N), ahol N a táblák száma. Több ezer táblánál 
 
 ## Vizuális áttekintés
 
-![Diagram, amely bemutatja, hogyan nevezzen át egy táblázatot C#‑ban az Aspose.Words használatával – a táblázat átnevezés folyamatábrája](https://example.com/rename-table-diagram.png "táblázat átnevezés diagram")
-
 *Az ábra végigvezeti a betöltés, ellenőrzés, egyedi név generálása, hozzárendelés és mentés lépésein.*
 
 ---

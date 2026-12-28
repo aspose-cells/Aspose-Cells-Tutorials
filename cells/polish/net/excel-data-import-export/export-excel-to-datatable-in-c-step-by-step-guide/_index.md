@@ -249,5 +249,3 @@ Od tego momentu możesz:
 * Przekonwertować go na JSON jako odpowiedź API (`JsonConvert.SerializeObject(table)`).
 
 Śmiało eksperymentuj — spróbuj wyeksportować większy arkusz lub połącz to z **how to export excel to datatable** z udziału sieciowego. Wzorzec pozostaje ten sam, a kod jest gotowy do produkcji.
-
-![Diagram przepływu konwersji Excel → DataTable – export excel to datatable](https://example.com/placeholder.png "diagram eksportu excel do datatable")

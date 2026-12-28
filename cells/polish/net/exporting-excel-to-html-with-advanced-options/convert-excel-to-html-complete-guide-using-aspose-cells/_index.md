@@ -239,8 +239,6 @@ Otwórz wygenerowany `frozen.html`, a zobaczysz wierną replikę internetową `i
 
 ## Odniesienie wizualne
 
-![convert excel to html example](https://example.com/images/convert-excel-to-html.png "Zrzut ekranu wyjściowego HTML po konwersji Excela do HTML")
-
 *Powyższy obraz przedstawia renderowaną stronę HTML z zachowanymi zamrożonymi okienkami.*
 
 ## Najczęściej zadawane pytania

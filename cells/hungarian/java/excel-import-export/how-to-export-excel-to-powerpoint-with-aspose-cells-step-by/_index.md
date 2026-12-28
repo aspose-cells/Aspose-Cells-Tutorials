@@ -75,8 +75,6 @@ Előfeltételek:
 
 ---
 
-![Diagram, amely bemutatja, hogyan exportáljunk Excel-t PowerPoint-ba](https://example.com/diagram.png "hogyan exportáljunk excel-t powerpoint ábrázolás")
-
 ## Hogyan exportáljunk Excel-t PowerPoint-ba az Aspose.Cells használatával
 
 A konverzió lényege négy tömör lépésben valósul meg. Minden lépés egy metódusba van csomagolva, így újra felhasználható nagyobb alkalmazásokban.

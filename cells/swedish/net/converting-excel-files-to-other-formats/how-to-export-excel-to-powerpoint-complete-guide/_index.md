@@ -57,8 +57,6 @@ Innan vi dyker ner, se till att du har:
 
 Det är allt. Inga extra verktyg, ingen COM‑interop, bara ren hanterad kod.
 
-![How to export excel to PowerPoint diagram](https://example.com/placeholder.png "Diagram showing the flow of how to export excel data into PowerPoint")
-
 ## Steg 1: Installera Aspose.Cells och konfigurera projektet
 
 För att **hur man exporterar Excel** behöver du först biblioteket som möjliggör det. Öppna en terminal i din projektmapp och kör:

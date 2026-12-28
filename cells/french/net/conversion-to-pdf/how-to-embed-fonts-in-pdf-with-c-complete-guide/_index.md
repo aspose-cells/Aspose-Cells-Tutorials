@@ -83,8 +83,6 @@ C’est tout—rien d’autre.
 
 ---
 
-![Diagramme montrant comment intégrer des polices dans un PDF avec C#](https://example.com/placeholder-image.png "Diagramme d'intégration des polices dans un PDF")
-
 ## Étape 1 : Installer Aspose.Cells et ajouter les références
 
 Tout d’abord, si ce n’est pas déjà fait, ajoutez le package NuGet Aspose.Cells à votre projet :

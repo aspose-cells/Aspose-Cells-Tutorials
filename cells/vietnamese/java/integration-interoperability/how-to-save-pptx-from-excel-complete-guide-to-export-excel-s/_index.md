@@ -263,8 +263,6 @@ Nếu hướng dẫn này đã giúp bạn nắm vững quy trình **cách lưu 
 
 ---
 
-![Sơ đồ minh họa luồng từ workbook Excel đến tệp PPTX – cách lưu pptx](https://example.com/images/excel-to-pptx-flow.png "Sơ đồ cho thấy cách lưu pptx từ Excel")
-
 ---
 
 ## Bạn Nên Học Gì Tiếp Theo?

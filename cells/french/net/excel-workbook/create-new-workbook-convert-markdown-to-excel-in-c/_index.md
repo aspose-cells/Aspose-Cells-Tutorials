@@ -194,5 +194,3 @@ Vous savez maintenant comment **créer un nouveau classeur**, **importer du mark
 Prêt pour l’étape suivante ? Essayez d’enchaîner cette routine avec un observateur de fichiers afin que chaque fois qu’un développeur pousse un fichier `.md` dans un dépôt, un rapport Excel mis à jour soit généré automatiquement. Ou expérimentez le style — ajoutez une mise en forme conditionnelle, une validation de données, voire des graphiques basés sur les données importées. Le ciel est la limite lorsque vous combinez une routine d’importation solide avec les riches fonctionnalités d’Excel.  
 
 Vous avez une variante à partager, ou vous êtes tombé sur un problème ? Laissez un commentaire ci‑dessous, et continuons la discussion. Bon codage !  
-
-![Capture d’écran de création d’un nouveau classeur](https://example.com/assets/create-new-workbook.png "Exemple de création d’un nouveau classeur")

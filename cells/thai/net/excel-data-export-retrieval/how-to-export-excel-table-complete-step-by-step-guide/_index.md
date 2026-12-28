@@ -208,8 +208,6 @@ namespace ExcelTableExport
 
 หากคุณต้องการดูภาพหน้าจอของไฟล์ที่ได้ คุณสามารถเปิดไฟล์ในโปรแกรมแก้ไขข้อความใดก็ได้ ด้านล่างเป็นภาพตัวอย่างที่แสดงเลย์เอาต์ที่คาดหวัง
 
-![how to export excel table screenshot](https://example.com/images/export-excel-table.png "how to export excel table")
-
 *Alt text:* **how to export excel table** – แสดงผลลัพธ์เป็นข้อความธรรมดาของตาราง Excel ที่ส่งออก
 
 ## สรุป & ขั้นตอนต่อไป

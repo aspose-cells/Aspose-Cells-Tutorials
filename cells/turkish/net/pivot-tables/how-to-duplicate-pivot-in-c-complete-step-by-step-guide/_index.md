@@ -50,8 +50,6 @@ dotnet add package Aspose.Cells
 
 Eğer bunlardan herhangi biri size yabancı geliyorsa, bir an durup paketi kurun; rehberin geri kalan kısmı kütüphanenin hazır olduğunu varsayar.
 
-![Aspose.Cells kullanarak C#'ta pivot'i nasıl çoğaltacağının illüstrasyonu](https://example.com/duplicate-pivot.png "C#'ta pivot'i nasıl çoğaltırız illüstrasyonu")
-
 *Görsel alt metni: "C#'ta pivot'i nasıl çoğaltırız örneği, kaynak ve çoğaltılmış pivot satırlarını gösteriyor".*
 
 ## Adım 1: Excel Çalışma Kitabını C# ile Yükleme – Dosyayı Açma

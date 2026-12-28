@@ -195,5 +195,3 @@ We hebben **how to embed fonts in HTML** behandeld wanneer je **convert Excel to
 Vervolgens kun je **create HTML from Excel** verkennen voor meerdere werkbladen, of duiken in **save Excel as HTML** met aangepaste CSS‑thema's. Beide scenario's hergebruiken hetzelfde `HtmlSaveOptions`‑object — pas gewoon eigenschappen aan zoals `ExportActiveWorksheetOnly` of `CssStyleSheetType`.  
 
 Probeer het, pas de opties aan, en laat de ingesloten lettertypen het zware werk doen. Als je ergens tegenaan loopt, laat dan een reactie achter — happy coding!  
-
-![How to embed fonts in HTML example](https://example.com/images/embed-fonts.png "How to embed fonts in HTML")

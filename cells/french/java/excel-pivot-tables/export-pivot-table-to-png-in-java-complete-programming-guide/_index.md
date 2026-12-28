@@ -237,8 +237,6 @@ public class PivotTableExporter {
 
 L'exécution de cette classe générera `pivot.png` dans `C:/exports`. Ouvrez le fichier et vous verrez une réplique visuelle exacte du tableau croisé dynamique original—parfait pour l'intégrer dans des rapports, des e‑mails ou des pages web.
 
-![Tableau croisé dynamique exporté enregistré en PNG – exemple d'une image de tableau croisé Excel](https://example.com/images/pivot-export.png "exemple d'exportation de tableau croisé")
-
 *Texte alternatif de l'image :* **exemple de tableau croisé dynamique exporté montrant une image PNG d'un tableau croisé Excel**
 
 ## Conclusion

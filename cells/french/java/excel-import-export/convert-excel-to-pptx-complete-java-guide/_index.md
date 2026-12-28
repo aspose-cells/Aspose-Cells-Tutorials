@@ -192,8 +192,6 @@ for (int i = 0; i < sheetCount; i++) {
 
 ## Vue d'ensemble visuelle
 
-![Diagramme montrant le flux de conversion d'Excel en PPTX – chargement du classeur, configuration de PptxSaveOptions et enregistrement en PowerPoint éditable](https://example.com/convert-excel-to-pptx-diagram.png "diagramme du flux de conversion excel en pptx")
-
 *Texte alternatif de l'image* : **Diagramme montrant le flux de conversion d'Excel en PPTX** – cela satisfait l'exigence d'alt d'image tout en renforçant le mot‑clé principal.
 
 ## Récapitulatif

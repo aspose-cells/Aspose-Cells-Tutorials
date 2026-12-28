@@ -64,8 +64,6 @@ url: /zh/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to
 
 就这些——无需额外的 NuGet 包，无需繁琐的 COM 互操作，只需直接的 C#。
 
-![显示从 Excel 工作簿到 XPS 文档的流程图 – 转换过程中如何启用字体](https://example.com/images/enable-fonts-xps.png "在 Excel 转换为 XPS 时如何启用字体")
-
 ## 第 1 步：设置项目并导入命名空间
 
 首先，创建一个新的控制台应用（或集成到现有解决方案中）。通过 NuGet 添加 Aspose.Cells 引用：

@@ -46,8 +46,6 @@ Neste tutorial, percorreremos um exemplo prático, de ponta a ponta, que mostra 
 
 Tudo pronto? Ótimo — vamos começar.
 
-![Diagrama mostrando o fluxo do objeto de dados ao arquivo XLSX salvo](https://example.com/diagram.png "fluxo de salvar pasta de trabalho como xlsx")
-
 *Texto alternativo: diagrama de fluxo ilustrando como salvar pasta de trabalho como xlsx após processar smart markers.*
 
 ## Etapa 1: Configurar o Projeto e Importar Namespaces

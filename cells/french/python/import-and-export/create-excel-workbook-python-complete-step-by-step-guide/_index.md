@@ -80,8 +80,6 @@ Aucun outil externe, aucune copie‑collage manuelle—juste du Python pur.
 
 ---
 
-![Exemple de création d'un classeur Excel python](https://example.com/images/create-excel-workbook-python.png "Exemple de création d'un classeur Excel python")
-
 *Texte alternatif : Capture d’écran d’un script Python qui crée un classeur Excel, ajoute une formule TEXTJOIN et affiche le résultat concaténé.*
 
 ## Prérequis

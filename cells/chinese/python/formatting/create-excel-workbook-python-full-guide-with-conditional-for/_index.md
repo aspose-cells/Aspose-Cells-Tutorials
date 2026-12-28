@@ -172,8 +172,6 @@ print(f"Workbook saved to: {output_path}")
 
 ---
 
-![Excel sheet showing highlighted yesterday date](https://example.com/images/excel-demo.png "生成的 Excel 文件带有高亮单元格的截图")
-
 *上图展示了最终工作簿；请注意昨天日期所在单元格的粉红色高亮。*
 
 ## 小结：我们完成了什么

@@ -208,8 +208,6 @@ namespace ExcelTableExport
 
 إذا رغبت في رؤية لقطة سريعة للملف الناتج، يمكنك فتحه في أي محرر نصوص. أدناه صورة placeholder تُظهر التخطيط المتوقع.
 
-![how to export excel table screenshot](https://example.com/images/export-excel-table.png "how to export excel table")
-
 *نص بديل:* **how to export excel table** – يُظهر ناتج نصي لجدول Excel تم تصديره.
 
 ## ملخص وخطوات قادمة

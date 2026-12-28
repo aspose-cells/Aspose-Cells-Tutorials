@@ -248,5 +248,3 @@ class Program
 * Преобразовать её в JSON для ответа API (`JsonConvert.SerializeObject(table)`).
 
 Не стесняйтесь экспериментировать — попробуйте экспортировать более крупный лист или комбинировать это с **how to export excel to datatable** из сетевого ресурса. Паттерн остаётся тем же, а код готов к продакшну.
-
-![Схема потока преобразования Excel → DataTable – export excel to datatable](https://example.com/placeholder.png "диаграмма export excel to datatable")

@@ -49,8 +49,6 @@ Antes de sumergirnos, asegúrate de tener:
 
 ¿Todo listo? Genial—comencemos.
 
-![Diagrama que muestra el flujo del objeto de datos al archivo XLSX guardado](https://example.com/diagram.png "flujo de guardar libro de trabajo como xlsx")
-
 *Texto alternativo: diagrama de flujo que ilustra cómo guardar libro de trabajo como xlsx después de procesar marcadores inteligentes.*
 
 ## Paso 1: Configurar el proyecto e importar espacios de nombres

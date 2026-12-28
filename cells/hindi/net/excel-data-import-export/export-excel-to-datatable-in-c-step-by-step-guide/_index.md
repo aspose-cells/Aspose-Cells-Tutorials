@@ -251,5 +251,3 @@ class Program
 बिना झिझक प्रयोग करें—शायद बड़े शीट को एक्सपोर्ट करने की कोशिश करें, या इसे **how to export excel to datatable** के साथ नेटवर्क शेयर से जोड़ें। पैटर्न वही रहता है, और कोड प्रोडक्शन के लिए तैयार है।
 
 ---
-
-![Diagram of Excel → DataTable conversion flow – export excel to datatable](https://example.com/placeholder.png "export excel to datatable diagram")

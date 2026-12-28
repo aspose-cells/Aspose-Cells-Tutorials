@@ -33,8 +33,6 @@ Imaginez que vous construisez un générateur de factures, un outil de reporting
 
 ---
 
-![convertir docx en pdf avec Aspose.Words](https://example.com/convert-docx-to-pdf.png "convertir docx en pdf avec Aspose.Words")
-
 ## Ce dont vous avez besoin
 
 | Pré-requis | Pourquoi c’est important |

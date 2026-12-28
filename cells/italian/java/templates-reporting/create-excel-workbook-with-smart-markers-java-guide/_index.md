@@ -222,8 +222,6 @@ Eseguendo `Main` otterrai un file `output.xlsx` con tre fogli di lavoro—uno pe
 
 ## Panoramica Visiva
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="Crea cartella di lavoro Excel usando Java Smart Markers"}
-
 Il diagramma illustra il flusso da **creare cartella di lavoro Excel** → inserire Smart Markers → collegare una `Map` → elaborare → **salvare cartella di lavoro xlsx**.
 
 ---

@@ -250,8 +250,6 @@ Nous venons de couvrir **comment insérer des caractères spéciaux dans Excel**
 
 Vous avez d’autres questions sur **l’utilisation de caractères Unicode dans les cellules Excel** ou besoin d’aide pour le traitement par lots ? Laissez un commentaire, et bon codage !  
 
-![exemple d'insertion de caractères spéciaux dans Excel](https://example.com/images/unicode-excel.png "exemple d'insertion de caractères spéciaux dans Excel")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.

@@ -182,8 +182,6 @@ Run the program, open the generated file, and you’ll see the protection in act
 
 ## Visual Reference
 
-![在 Excel 工作表保護中新增密碼的截圖](https://example.com/images/add-password-to-excel.png "在 Excel 中新增密碼")
-
 *Alt text includes the primary keyword for SEO.*
 
 ## Recap & Next Steps

@@ -186,8 +186,6 @@ Voer het programma uit, open het gegenereerde bestand, en je ziet de beveiliging
 
 ## Visuele referentie
 
-![Add password to Excel sheet protection screenshot](https://example.com/images/add-password-to-excel.png "add password to excel")
-
 *Alt‑tekst bevat het primaire zoekwoord voor SEO.*
 
 ## Samenvatting & vervolgstappen

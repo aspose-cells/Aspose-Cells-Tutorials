@@ -42,8 +42,6 @@ url: /th/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with
 
 ด้านล่างเป็นภาพระดับสูงของกระบวนการทำงาน คิดว่าเป็นท่อส่งที่เทมเพลต JSON ดิบของคุณเข้าสู่ด้านซ้าย, เครื่องยนต์ SmartMarker ทำเวทมนตร์ของมัน, และ JSON ที่เรนเดอร์เต็มรูปแบบออกทางด้านขวา
 
-![แผนภาพแสดงวิธีแทนที่ตัวแปรใน JSON](https://example.com/images/smartmarker-flow.png "วิธีแทนที่ตัวแปรใน JSON")
-
 *ข้อความแทนภาพ: แผนภาพแสดงวิธีแทนที่ตัวแปรใน JSON.*
 
 ## ขั้นตอนที่ 1: ติดตั้งและนำเข้า SmartMarker

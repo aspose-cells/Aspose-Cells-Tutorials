@@ -212,5 +212,3 @@ Hemos cubierto **cómo expandir una matriz** dentro de una hoja de Excel usando 
 ¿Tienes preguntas sobre el uso de Aspose.Cells en escenarios más complejos? Deja un comentario abajo o consulta la documentación oficial de Aspose.Cells para profundizar en el manejo de fórmulas, optimización de rendimiento y soporte multiplataforma.
 
 ¡Feliz codificación, y disfruta convirtiendo pequeñas matrices en poderosas columnas! 
-
-![Diagram showing a C# program creating a workbook, applying the EXPAND formula, and printing results – illustrates how to expand array with Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram of how to expand array using Aspose.Cells in C#")

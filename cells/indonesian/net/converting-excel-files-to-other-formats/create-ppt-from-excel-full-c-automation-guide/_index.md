@@ -60,8 +60,6 @@ Secara umum, **creating PPT from Excel** mengikuti tiga langkah sederhana:
 
 Di bawah ini kami akan memecah setiap langkah, menjelaskan mekanisme di baliknya, dan menunjukkan kode tepat yang Anda perlukan.
 
-![Diagram Membuat PPT dari Excel](https://example.com/create-ppt-from-excel.png "Alur kerja Membuat PPT dari Excel")
-
 *Teks alt gambar: Diagram yang menunjukkan cara membuat PPT dari Excel menggunakan C# dan pustaka Aspose.*
 
 ## Langkah 1: Muat Workbook Excel yang Berisi Bentuk

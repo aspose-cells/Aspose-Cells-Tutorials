@@ -239,8 +239,6 @@ C:\Data\output\frozen.html
 
 ## Visual Reference
 
-![แปลง excel เป็น html ตัวอย่าง](https://example.com/images/convert-excel-to-html.png "ภาพหน้าจอของผลลัพธ์ HTML หลังจากแปลง Excel เป็น HTML")
-
 *ภาพด้านบนแสดงหน้า HTML ที่เรนเดอร์แล้วพร้อม frozen panes คงอยู่*
 
 ## Frequently Asked Questions

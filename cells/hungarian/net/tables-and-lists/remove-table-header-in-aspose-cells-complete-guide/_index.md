@@ -154,8 +154,6 @@ Mindkét eredmény bizonyítja, hogy sikeresen **eltávolítottuk a táblázatfe
 
 ## Képi illusztráció
 
-![táblázatfejléc eltávolítása diagram](https://example.com/remove-table-header.png "táblázatfejléc eltávolítása")
-
 *Alt szöveg:* **táblázatfejléc eltávolítása diagram** – mutatja egy Excel tábla elő‑ és utóállapotát, amikor sorokat törölnek.
 
 ## Összefoglalás és következő lépések

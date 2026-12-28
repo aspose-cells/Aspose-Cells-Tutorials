@@ -190,7 +190,6 @@ public class AddCommentExample {
 
 **Αναμενόμενο αποτέλεσμα:** Όταν ανοίξετε το `output.xlsx`, το κελί που αρχικά περιείχε `${Comment:UserNote}` τώρα εμφανίζει μια φούσκα σχολίου με το κείμενο *Reviewed on 2025‑10‑12*.
 
-![Diagram showing how to add comment to Excel using Java](https://example.com/images/add-comment-to-excel.png "Add comment to Excel workflow")
 *Alt text:* *Διάγραμμα που δείχνει πώς να προσθέσετε σχόλιο σε Excel χρησιμοποιώντας Java.*
 
 ---

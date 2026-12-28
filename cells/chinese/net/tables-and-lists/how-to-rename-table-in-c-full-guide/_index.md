@@ -271,8 +271,6 @@ Document saved successfully.
 
 ## 可视化概览
 
-![使用 Aspose.Words 在 C# 中重命名表格的流程图](https://example.com/rename-table-diagram.png "重命名表格流程图")
-
 *该图展示了加载、检查、生成唯一名称、分配以及保存的全过程。*
 
 ---

@@ -220,8 +220,6 @@ L’exécution de `Main` produit un fichier `output.xlsx` contenant trois feuill
 
 ## Vue d’ensemble visuelle
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="Créer un classeur Excel en utilisant les Smart Markers Java"}
-
 Le diagramme illustre le flux de **créer un classeur Excel** → insérer des Smart Markers → lier une `Map` → traiter → **enregistrer le classeur xlsx**.
 
 ---

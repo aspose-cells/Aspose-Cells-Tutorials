@@ -210,8 +210,6 @@ Futtasd a programot a `dotnet run` paranccsal. Ha minden helyesen van beállítv
 
 Ha szeretnél gyorsan egy képernyőképet látni a létrejött fájlról, megnyithatod bármely szövegszerkesztőben. Az alábbi helyőrző kép a várt elrendezést mutatja.
 
-![hogyan exportáljunk excel táblázat képernyőkép](https://example.com/images/export-excel-table.png "hogyan exportáljunk excel táblázat")
-
 *Alt szöveg:* **how to export excel table** – egy exportált Excel táblázat egyszerű szöveges kimenetét mutatja.
 
 ## Összefoglalás és következő lépések

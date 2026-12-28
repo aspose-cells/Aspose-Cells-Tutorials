@@ -100,8 +100,6 @@ A Smart Markerek helyőrzők, amelyeket az Aspose.Cells futásidőben adatokkal 
 
 Nyisd meg az Excelt, írj be néhány statikus fejlécet, majd abban a sorban, ahol a master adatot szeretnéd, írd be `{Master.Id}` és `{Master.Name}`. Alatta hozz létre egy al-táblázatot, és helyezd el `{Detail.Id}` és `{Detail.Item}` a megfelelő cellákba. Mentsd el a fájlt `template.xlsx` néven.
 
-![master detail excel jelentés példa, amely Smart Marker helyőrzőket mutat](https://example.com/placeholder.png "master detail excel jelentés példa, amely Smart Marker helyőrzőket mutat")
-
 *Image alt text: master detail excel jelentés példa, amely Smart Marker helyőrzőket mutat.*
 
 ## Lépésről‑lépésre kódfutás

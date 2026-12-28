@@ -46,8 +46,6 @@ Khi hoàn thành bài hướng dẫn, bạn sẽ có thể **áp dụng định 
 
 Hãy bắt đầu.
 
-![ví dụ áp dụng định dạng số tùy chỉnh](https://example.com/image.png "áp dụng định dạng số tùy chỉnh")
-
 ## Bước 1 – Tạo workbook và lấy worksheet đầu tiên
 
 Điều đầu tiên bạn cần là một đối tượng workbook. Hãy nghĩ nó như một tệp Excel mà bạn sẽ mở trong ứng dụng Office. Khi đã có, lấy sheet đầu tiên—hầu hết các hướng dẫn bắt đầu ở đây vì nó giữ cho ví dụ ngắn gọn.

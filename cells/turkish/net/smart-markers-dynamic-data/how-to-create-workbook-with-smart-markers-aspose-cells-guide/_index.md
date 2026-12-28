@@ -196,5 +196,3 @@ Bu konuların her biri doğal olarak **smart markers aspose.cells** içerdiği i
 **Çalışma kitabı nasıl oluşturulur**, **işaretçeler nasıl eklenir** ve **json array nasıl kullanılır** konularını Aspose.Cells akıllı işaretçileriyle adım adım inceledik. Tam, çalıştırılabilir örnek, `Workbook`'u başlatmaktan son dosyayı kaydetmeye kadar tüm süreci gösteriyor. `ArrayAsSingle` bayrağını değiştirerek JSON verisinin Excel içinde nasıl görüneceği üzerinde ince ayar yapabilir, raporlamayı çok çeşitli senaryolara uyarlayabilirsiniz.
 
 Kodu deneyin, JSON'u değiştirin ve ek işaretçiler ekleyerek oynayın. Bu yapı taşlarını ustalaştığınızda, karmaşık Excel raporları üretmek çocuk oyuncağı olur. Sorularınız veya paylaşmak istediğiniz ilginç bir kullanım durumu varsa, aşağıya yorum bırakın—mutlu kodlamalar!
-
-![Diagram showing how to create workbook with smart markers in Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "how to create workbook with Aspose.Cells smart markers")

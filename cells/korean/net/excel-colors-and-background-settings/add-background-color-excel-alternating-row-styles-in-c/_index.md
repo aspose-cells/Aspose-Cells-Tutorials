@@ -169,8 +169,6 @@ Open the file and you should see a neatly formatted sheet:
 
 Rows 2, 4, 6, … appear with a light‑yellow background—exactly the **apply alternating row colors** effect we aimed for.
 
-![Add background color excel example](https://example.com/excel-background.png "Add background color excel example")
-
 *(Alt 텍스트에는 SEO를 위한 주요 키워드가 포함되어 있습니다.)*
 
 ---

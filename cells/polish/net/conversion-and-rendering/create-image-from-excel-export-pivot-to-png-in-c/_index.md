@@ -195,8 +195,6 @@ namespace ExcelPivotImageDemo
 
 **Oczekiwany rezultat:** Po uruchomieniu programu w folderze, który określiłeś, pojawi się plik `PivotImage.png` przedstawiający piksel‑idealny zrzut tabeli przestawnej.
 
-![Utworzenie obrazu z Excela – przykład](https://example.com/placeholder.png "Utworzenie obrazu z Excela – przykład")
-
 *Alt text:* utworzenie obrazu z excela przykład pokazujący wyeksportowaną tabelę przestawną jako PNG.
 
 ## Często zadawane pytania i przypadki brzegowe

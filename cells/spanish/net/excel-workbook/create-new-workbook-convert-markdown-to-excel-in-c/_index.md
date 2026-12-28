@@ -194,5 +194,3 @@ Ahora sabes cómo **crear nuevo libro de trabajo**, **importar markdown** y **gu
 ¿Listo para el siguiente paso? Prueba encadenar esta rutina con un observador de archivos para que cada vez que un desarrollador envíe un archivo `.md` a un repositorio, se genere automáticamente un informe de Excel actualizado. O experimenta con estilos—añade formato condicional, validación de datos o incluso gráficos basados en los datos importados. El cielo es el límite cuando combinas una rutina de importación sólida con el rico conjunto de funciones de Excel.  
 
 ¿Tienes una variante que quieras compartir o encontraste un problema? Deja un comentario abajo y sigamos la conversación. ¡Feliz codificación!  
-
-![Create new workbook example screenshot](https://example.com/assets/create-new-workbook.png "Create new workbook example")

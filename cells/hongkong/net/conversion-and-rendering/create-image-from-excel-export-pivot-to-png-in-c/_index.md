@@ -192,8 +192,6 @@ namespace ExcelPivotImageDemo
 
 **預期結果：** 執行程式後，`PivotImage.png` 會出現在你指定的資料夾中，呈現樞紐分析表的像素完美快照。
 
-![Create image from Excel example](https://example.com/placeholder.png "Create image from Excel example")
-
 *Alt text:* 從 Excel 建立圖像的範例，顯示已匯出的樞紐分析表 PNG 圖片。
 
 ## 常見問題與邊緣情況

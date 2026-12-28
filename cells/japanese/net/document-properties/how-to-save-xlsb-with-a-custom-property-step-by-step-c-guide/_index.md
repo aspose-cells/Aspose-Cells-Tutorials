@@ -231,5 +231,3 @@ A: 同じ方法で取得します: `var dept = worksheet.CustomProperties["Depar
 次の課題に挑戦してみませんか？既存のカスタム プロパティをすべて列挙したり、JSON マニフェストにエクスポートして下流処理に回すこともできます。また、チャート オブジェクトやピボットテーブルへの **プロパティ追加** もすぐに試せます。
 
 このチュートリアルが役立ったら、いいねやシェア、コメントでご感想をお聞かせください。コーディングを楽しみながら、スプレッドシートが常に適切に注釈付けされていることを願っています！  
-
-![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)

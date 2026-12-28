@@ -144,8 +144,6 @@ Hepsini bir araya getirdiğimizde:
 
 **What you’ll see:** Oluşturulan `styled.html` içinde, çalışma kitabında kullanılan her özel yazı tipi için Base64‑kodlu `@font-face` bildirimlerini içeren bir `<style>` bloğu bulunur. Tarayıcılar bunları anında çözer, böylece sayfa Excel'de uyguladığınız tam yazı tipleriyle render edilir.
 
-![HTML çıktısına yazı tiplerini gömme](https://example.com/images/font-embedding.png "HTML çıktısına yazı tiplerini gömme")
-
 *Görsel alt metni: HTML çıktısına yazı tiplerini gömme – gömülü yazı tipi verileriyle oluşturulan HTML'nin ekran görüntüsü.*
 
 ## Verifying the Result

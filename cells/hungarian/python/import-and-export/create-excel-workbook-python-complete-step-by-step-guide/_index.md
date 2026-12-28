@@ -78,8 +78,6 @@ Apple, Banana, Cherry, Date
 
 Nincs külső eszköz, nincs kézi másolás‑beillesztés—csak tiszta Python.
 
-![Képernyőkép egy Python szkriptről, amely Excel munkafüzetet hoz létre, hozzáad egy TEXTJOIN képletet, és kiírja a konkatenált eredményt.](https://example.com/images/create-excel-workbook-python.png "Excel munkafüzet létrehozása Python példa")
-
 *Alt text: Képernyőkép egy Python szkriptről, amely Excel munkafüzetet hoz létre, hozzáad egy TEXTJOIN képletet, és kiírja a konkatenált eredményt.*
 
 ## Előfeltételek

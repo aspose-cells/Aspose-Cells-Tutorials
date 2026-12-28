@@ -210,5 +210,3 @@ Visual Studio, Rider, 혹은 `dotnet run` CLI에서 실행하면 설명한 대�
 Aspose.Cells를 활용한 복잡한 시나리오에 대해 궁금한 점이 있나요? 아래 댓글로 남겨주시거나 공식 Aspose.Cells 문서에서 수식 처리, 성능 튜닝, 크로스‑플랫폼 지원 등에 대한 자세한 내용을 확인해 보세요.
 
 즐거운 코딩 되시고, 작은 배열을 강력한 열로 변환하는 재미를 만끽하세요! 
-
-![C# 프로그램이 워크북을 생성하고 EXPAND 수식을 적용해 결과를 출력하는 다이어그램 – Aspose.Cells로 배열을 확장하는 방법을 보여줍니다](https://example.com/expand-array-diagram.png "Aspose.Cells를 사용한 C#에서 배열을 확장하는 방법 다이어그램")

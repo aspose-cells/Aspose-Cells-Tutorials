@@ -144,8 +144,6 @@ Ketika Anda menjalankan program, `output.xlsx` akan muncul di lokasi yang ditent
 - Sel `A1:B5` terisi dengan matriks 5 × 2 (empat baris pertama berisi angka 1‑4, baris kelima kosong).  
 - Sel `B1` menampilkan `1`, mengonfirmasi perhitungan kotangen.
 
-![create excel workbook c# – tangkapan layar file Excel yang dihasilkan](https://example.com/placeholder-image.png "Contoh create Excel workbook C#")
-
 *Alt text: create excel workbook c# – tangkapan layar file Excel yang dihasilkan.*
 
 ---

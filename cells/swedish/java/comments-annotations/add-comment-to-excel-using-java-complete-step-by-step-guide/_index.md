@@ -189,8 +189,6 @@ public class AddCommentExample {
 
 **Förväntat resultat:** När du öppnar `output.xlsx` visar cellen som ursprungligen innehöll `${Comment:UserNote}` nu en kommentarbubbla med texten *Reviewed on 2025‑10‑12*.
 
-![Diagram showing how to add comment to Excel using Java](https://example.com/images/add-comment-to-excel.png "Add comment to Excel workflow")
-
 *Alt text:* *Diagram showing how to add comment to Excel using Java.*
 
 ---

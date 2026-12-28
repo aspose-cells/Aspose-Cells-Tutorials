@@ -142,8 +142,6 @@ A: Aspose.Words is a commercial library. For evaluation you can use a temporary 
 
 Below is a quick schematic of the flow—notice the primary keyword in the alt text.
 
-![How to export charts example – diagram showing load → configure → save steps](https://example.com/images/export-charts-diagram.png)
-
 *Alt text:* **how to export charts diagram illustrating load, configure, and save steps**
 
 ## Wrap‑Up

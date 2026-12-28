@@ -133,8 +133,6 @@ workbook.Save("SalesSummary.xlsx", SaveFormat.Xlsx);
 
 ### 预期输出截图
 
-![将 markdown 转换为 excel – 示例输出](https://example.com/placeholder-image.png "将 markdown 转换为 excel – 示例输出")
-
 *Alt 文本:* **将 markdown 转换为 excel – 示例输出**  
 
 （如果你离线阅读，请想象一个干净的 Excel 表格，包含该表格和底部的小标志。）

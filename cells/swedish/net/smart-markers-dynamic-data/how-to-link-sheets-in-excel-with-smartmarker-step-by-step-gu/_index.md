@@ -165,8 +165,6 @@ wb.Save("MasterDetailReport.xlsx");
 
 ## Visuell översikt
 
-![Diagram som illustrerar hur man länkar blad i Excel med SmartMarkerProcessor](https://example.com/diagram.png "Diagram för hur man länkar blad")
-
 Diagrammet (alt‑texten innehåller huvudnyckelordet) visar dataflödet från C#‑objekt → SmartMarkerProcessor → länkade Excel‑blad.
 
 ## Hantera vanliga kantfall

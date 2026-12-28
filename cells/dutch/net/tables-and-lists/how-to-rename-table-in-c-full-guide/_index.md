@@ -274,8 +274,6 @@ Het verzamelen van namen is O(N) waarbij N het aantal tabellen is. Voor duizende
 
 ## Visueel overzicht
 
-![Diagram dat laat zien hoe een tabel te hernoemen in C# met Aspose.Words – processtroom voor hoe een tabel te hernoemen](https://example.com/rename-table-diagram.png "diagram hoe een tabel te hernoemen")
-
 *De afbeelding leidt je door het laden, controleren, genereren van een unieke naam, toewijzen en opslaan.*
 
 ---

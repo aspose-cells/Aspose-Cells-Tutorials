@@ -246,5 +246,3 @@ Selanjutnya, coba kembangkan contoh ini:
 Bereksperimen, pecahkan masalah, dan perbaiki kembali—karena itulah cara menguasai **how to populate spreadsheet** secara programatik.
 
 Ada pertanyaan atau skenario rumit? Tinggalkan komentar di bawah, dan selamat coding! 
-
-![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")

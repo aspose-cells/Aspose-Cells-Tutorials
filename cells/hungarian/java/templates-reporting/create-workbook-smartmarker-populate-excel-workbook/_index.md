@@ -122,8 +122,6 @@ Végül megmondjuk a processzornak, hogy alkalmazza a sablont az adatmap segíts
 
 > **Várt kimenet:** Nyisd meg a `SmartMarkerResult.xlsx`-t Excelben. Az A1 cella (az alapértelmezett beszúrási pont) a `Bob Reviewed` szöveget tartalmazza. Ha kikommenteled a `Comment` sort, a cella csak `Bob`-ot fog mutatni.
 
-![Munkafüzet SmartMarker diagram](https://example.com/images/create-workbook-smartmarker.png "Munkafüzet SmartMarker")
-
 *Kép alternatív szöveg:* **Munkafüzet smartmarker diagram, amely a sablon áramlását mutatja**
 
 ## Gyakori kérdések és buktatók

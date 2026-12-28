@@ -263,8 +263,6 @@ Prêt pour l’étape suivante ? Essayez d’ajouter des formats de date perso
 
 Si ce guide vous a été utile, donnez‑lui une étoile sur GitHub, partagez‑le avec vos collègues, ou laissez un commentaire avec votre propre cas d’utilisation. Bon codage !  
 
-![illustration d’enregistrement d’un classeur au format CSV](https://example.com/images/save-workbook-as-csv.png "illustration d’enregistrement d’un classeur au format CSV")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.

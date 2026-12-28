@@ -150,8 +150,6 @@ Bu yöntem, yorum metni derleme zamanında zaten biliniyorsa ya da yazar, geniş
 - **B2 hücresi:** `${Comment:UserComment}` yer tutucu metnini gösterir (hücrenin yazı tipini beyaz yaparak gizleyebilirsiniz).  
 - **B2'ye eklenmiş yorum:** Üzerine gelindiğinde “Reviewed by QA” görüntüler.
 
-![Excel çalışma kitabı C# örneği, B2 hücresinde yorum gösteriyor](https://example.com/placeholder-image.png "Excel çalışma kitabı C# örneği, B2 hücresinde yorum gösteriyor")
-
 *Görsel alt metni:* **Excel çalışma kitabı C# örneği, B2 hücresinde yorum gösteriyor**
 
 ## Özet – Başardıklarımız

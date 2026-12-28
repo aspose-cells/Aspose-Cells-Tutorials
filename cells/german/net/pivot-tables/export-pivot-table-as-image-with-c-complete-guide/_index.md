@@ -169,8 +169,6 @@ Jetzt passiert die Magie. Die Methode `ToImage` schreibt die Pivot‑Tabelle mit
 
 Programm starten (F5 in Visual Studio oder `dotnet run` in der Konsole). Navigieren Sie zu `C:\Exports\pivot.png` – dort sollte ein scharfes Abbild Ihrer Pivot‑Tabelle zu sehen sein, exakt wie in Excel.
 
-![export pivot table as image example](https://example.com/images/pivot-export.png "export pivot table as image example")
-
 *Bild‑Alt‑Text: export pivot table as image example*
 
 Falls das Bild beschnitten wirkt, passen Sie die Eigenschaften `HorizontalResolution`, `VerticalResolution` oder `OnePagePerSheet` von `ImageOrPrintOptions` an. Diese Anpassungen ermöglichen es Ihnen, **Pivot‑Tabelle als Bild speichern** mit den genauen Abmessungen, die Sie benötigen.

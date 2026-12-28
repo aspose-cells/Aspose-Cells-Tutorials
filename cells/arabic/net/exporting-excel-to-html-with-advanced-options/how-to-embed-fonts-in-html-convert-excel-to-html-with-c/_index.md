@@ -194,5 +194,3 @@ class EmbedFontsDemo
 بعد ذلك، قد تستكشف **إنشاء HTML من Excel** لأوراق عمل متعددة، أو تغوص في **حفظ Excel كـ HTML** مع سمات CSS مخصصة. كلا السيناريوهين يستخدمان نفس كائن `HtmlSaveOptions`—فقط عدّل الخصائص مثل `ExportActiveWorksheetOnly` أو `CssStyleSheetType`.  
 
 جرّبه، عدّل الخيارات، ودع الخطوط المضمّنة تقوم بالعمل الشاق. إذا واجهت أي مشاكل، اترك تعليقًا—برمجة سعيدة!  
-
-![مثال على كيفية تضمين الخطوط في HTML](https://example.com/images/embed-fonts.png "كيفية تضمين الخطوط في HTML")

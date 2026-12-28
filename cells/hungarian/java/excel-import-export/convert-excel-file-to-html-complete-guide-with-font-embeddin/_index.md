@@ -257,8 +257,6 @@ Ezután érdemes lehet más web‑barát formátumokra, például PDF‑re vagy 
 
 Van egy nehéz Excel fájlod, amivel küzdesz? Írj egy megjegyzést alább, és együtt megoldjuk. Boldog kódolást!  
 
-![Convert Excel file to HTML example output](https://example.com/images/convert-excel-to-html.png "convert excel file to html")
-
 ## What Should You Learn Next?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.

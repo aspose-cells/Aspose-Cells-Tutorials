@@ -227,5 +227,3 @@ Készen állsz a következő kihívásra? Próbáld meg kombinálni ezt a techni
 - **Több vezérlő stílusozása** (`set textbox font` egy egész űrlapra).
 
 Kísérletezz, iterálj, és hagyd, hogy UI-d hangosabban szóljon félkövér szöveggel, ahol számít. Boldog kódolást!  
-
-![Képernyőkép egy ablakról, amely félkövér „Note” szövegmezőt jelenít meg – félkövér betűtípus alkalmazása példa](https://example.com/images/bold-font-textbox.png "félkövér betűtípus alkalmazása példa")

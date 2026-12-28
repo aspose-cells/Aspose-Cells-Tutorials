@@ -104,8 +104,6 @@ Smart Markers adalah placeholder yang digantikan Aspose.Cells dengan data pada s
 
 Buka Excel, ketik beberapa judul statis, lalu pada baris tempat Anda ingin data master tuliskan `{Master.Id}` dan `{Master.Name}`. Di bawahnya, buat sub‑tabel dan letakkan `{Detail.Id}` serta `{Detail.Item}` di sel yang sesuai. Simpan file sebagai `template.xlsx`.
 
-![contoh laporan master detail excel](https://example.com/placeholder.png "contoh laporan master detail excel")
-
 *Teks alt gambar: contoh laporan master detail excel yang menampilkan placeholder Smart Marker.*
 
 ## Langkah‑per‑Langkah Penjelasan Kode

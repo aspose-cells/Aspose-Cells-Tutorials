@@ -160,8 +160,6 @@ Pivot table ที่ดึงข้อมูลจากการเชื่�
 
 สำหรับไฟล์ที่ใหญ่กว่า 50 MB ให้พิจารณาเปิดใช้งาน `WorkbookSettings.MemorySetting = MemorySetting.MemoryPreference;` เพื่อลดภาระหน่วยความจำ
 
-![ตัวอย่างการสร้าง workbook ใหม่](https://example.com/images/create-new-workbook.png "สร้าง workbook ใหม่")
-
 *ข้อความแทนภาพ: สร้าง workbook ใหม่ – คัดลอก worksheet พร้อม pivot table*
 
 ## ตัวอย่างทำงานเต็มรูปแบบ (รวมทุกขั้นตอน)

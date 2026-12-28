@@ -44,8 +44,6 @@ Geen externe services, geen zware afhankelijkheden—alleen plain C# en het Smar
 
 Hieronder zie je een overzichtsdiagram van de workflow. Beschouw het als een pijplijn waarbij je ruwe JSON‑template aan de linkerkant binnenkomt, de SmartMarker‑engine zijn magie doet, en de volledig gerenderde JSON aan de rechterkant uitkomt.
 
-![Diagram dat laat zien hoe variabelen te vervangen in JSON](https://example.com/images/smartmarker-flow.png "Hoe variabelen te vervangen in JSON")
-
 *Afbeeldingsalt‑tekst: Diagram dat laat zien hoe variabelen te vervangen in JSON.*
 
 ## Stap 1: Installeer en importeer SmartMarker

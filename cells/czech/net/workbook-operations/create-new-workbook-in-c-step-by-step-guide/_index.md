@@ -159,8 +159,6 @@ Error deleting range: Cannot delete a range that consists solely of header rows.
 
 Tato zpráva potvrzuje, že naše **log error message** fungovala podle očekávání.
 
-![Diagram ukazující tok vytvoření nového sešitu](https://example.com/create-new-workbook-diagram.png "diagram toku vytvoření nového sešitu")
-
 *Obrázek výše vizualizuje kroky od inicializace sešitu po zpracování chyb.*
 
 ## Závěr

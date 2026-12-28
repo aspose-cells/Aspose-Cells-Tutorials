@@ -55,8 +55,6 @@ We’ll walk through every line of code, explain why each setting matters, and f
 
 以上です。余計なツールや COM インターロップは不要で、純粋なマネージドコードだけです。
 
-![How to export excel to PowerPoint diagram](https://example.com/placeholder.png "Diagram showing the flow of how to export excel data into PowerPoint")
-
 ## 手順 1: Aspose.Cells のインストールとプロジェクトの設定
 
 To **Excel をエクスポートする方法** you first need the library that makes it possible. Open a terminal in your project folder and run:

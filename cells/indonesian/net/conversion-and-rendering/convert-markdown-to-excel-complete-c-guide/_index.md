@@ -134,8 +134,6 @@ Setelah menjalankan program, buka `SalesSummary.xlsx` dan Anda harus melihat:
 
 ### Tangkapan Layar Output yang Diharapkan
 
-![mengonversi markdown ke excel – contoh output](https://example.com/placeholder-image.png "mengonversi markdown ke excel – contoh output")
-
 *Teks alt:* **mengonversi markdown ke excel – contoh output**  
 
 *(Jika Anda membaca ini secara offline, bayangkan lembar Excel yang bersih dengan tabel dan logo kecil di bagian bawah.)*

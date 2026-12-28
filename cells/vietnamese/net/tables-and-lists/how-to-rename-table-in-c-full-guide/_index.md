@@ -273,8 +273,6 @@ Việc thu thập tên là O(N) trong đó N là số bảng. Với hàng nghìn
 
 ## Tổng Quan Hình Ảnh
 
-![Sơ đồ minh họa cách đổi tên bảng trong C# bằng Aspose.Words – quy trình đổi tên bảng](https://example.com/rename-table-diagram.png "sơ đồ đổi tên bảng")
-
 *Hình ảnh này hướng dẫn bạn qua các bước tải, kiểm tra, tạo tên duy nhất, gán và lưu.*
 
 ---

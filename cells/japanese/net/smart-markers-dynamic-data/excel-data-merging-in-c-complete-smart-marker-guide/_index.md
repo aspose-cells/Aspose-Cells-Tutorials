@@ -258,8 +258,6 @@ namespace ExcelDataMergingDemo
 
 質問や扱いにくいデータ構造があれば、下のコメント欄に投稿してください。Happy coding!
 
-![Excel データマージ ワークフロー図](https://example.com/images/excel-data-merging-workflow.png "Excel データマージ ワークフロー")
-
 ---
 
 ## 次に学ぶべきことは？

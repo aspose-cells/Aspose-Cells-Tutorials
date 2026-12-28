@@ -36,8 +36,6 @@ url: /zh-hant/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pd
 
 不需要其他第三方工具，且此解決方案可在 Windows、Linux 以及 macOS 上皆可執行。
 
-![將活頁簿另存為 PDF 範例](https://example.com/placeholder.png "將活頁簿另存為 PDF 範例")
-
 ## 將活頁簿另存為 PDF – 步驟概覽
 
 以下是我們將遵循的高層流程：

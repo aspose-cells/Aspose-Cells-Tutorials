@@ -240,7 +240,6 @@ A: हाँ, उत्पादन डिप्लॉयमेंट के ल
 
 कोई जटिल तिथि फ़ॉर्मेट है जिसे आप नहीं तोड़ पा रहे? नीचे टिप्पणी छोड़ें, और चलिए साथ में समस्या हल करते हैं। Happy coding!
 
-![सेल से datetime प्राप्त करने का उदाहरण](https://example.com/images/get-datetime-from-cell.png "सेल से datetime प्राप्त करने का उदाहरण")
 [सेल से datetime प्राप्त करने का उदाहरण](https://example.com/images/get-datetime-from-cell.png "सेल से datetime प्राप्त करने का उदाहरण")
 
 ## आपको आगे क्या सीखना चाहिए?

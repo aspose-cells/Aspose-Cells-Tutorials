@@ -61,8 +61,6 @@ In questo tutorial percorreremo l'intero processo: dalla creazione di una cartel
 
 Li hai? Ottimo—mettiamoci al lavoro.
 
-![Resulting 2x3 matrix after using WRAPCOLS function in C# – how to use WRAPCOLS](https://example.com/images/wrapcols-result.png "How to use WRAPCOLS – resulting 2x3 matrix")
-
 ## Passo 1: Configurare il progetto e aggiungere Aspose.Cells
 
 ### Perché è importante

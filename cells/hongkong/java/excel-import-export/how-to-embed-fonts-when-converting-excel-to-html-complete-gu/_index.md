@@ -141,8 +141,6 @@ import java.io.IOException;
 
 **你會看到的結果：** 產生的 `styled.html` 包含一個 `<style>` 區塊，內有針對活頁簿中每種自訂字型的 Base64 編碼 `@font-face` 宣告。瀏覽器會即時解碼，因而以 Excel 中使用的精確字型呈現頁面。
 
-![在 HTML 輸出中嵌入字型的方式](https://example.com/images/font-embedding.png "在 HTML 輸出中嵌入字型的方式")
-
 *圖片說明文字：在 HTML 輸出中嵌入字型 – 產生的 HTML 截圖，顯示嵌入的字型資料。*
 
 ## 驗證結果

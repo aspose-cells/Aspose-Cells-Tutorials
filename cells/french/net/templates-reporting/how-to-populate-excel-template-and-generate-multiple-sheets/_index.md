@@ -75,8 +75,6 @@ Le tutoriel parcourt chaque étape — de la préparation des collections maîtr
 
 Chaque étape est expliquée ci‑dessous, avec le code complet et le résultat attendu.
 
-![populate excel template example](https://example.com/images/populate-excel-template.png "populate excel template example")
-
 ## Étape 1 : Préparer les collections de données maître‑détail
 
 Les rapports maître‑détail reposent sur deux collections liées : une liste de commandes (maître) et une liste de lignes de commande (détail). Le moteur Smart Marker associe les lignes au champ `OrderId`.

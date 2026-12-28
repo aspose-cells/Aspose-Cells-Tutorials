@@ -195,5 +195,3 @@ Omówiliśmy **jak osadzić czcionki w HTML** podczas **convert Excel to HTML**,
 Następnie możesz zbadać **create HTML from Excel** dla wielu arkuszy lub zagłębić się w **save Excel as HTML** z własnymi motywami CSS. Oba scenariusze korzystają z tego samego obiektu `HtmlSaveOptions` — wystarczy dostosować właściwości takie jak `ExportActiveWorksheetOnly` czy `CssStyleSheetType`.
 
 Wypróbuj, dostosuj opcje i pozwól, by osadzone czcionki wykonały ciężką pracę. Jeśli napotkasz problemy, zostaw komentarz — powodzenia w kodowaniu!  
-
-![Jak osadzić czcionki w HTML – przykład](https://example.com/images/embed-fonts.png "Jak osadzić czcionki w HTML")

@@ -162,8 +162,6 @@ namespace ExportChartsDemo
 
 **Expected output:** After running the program, open `editable.pptx` in PowerPoint. Right‑click any chart → *Edit Data* → the chart editor opens, confirming that **make charts editable** succeeded. Double‑click an embedded Excel sheet, and it opens in Excel, proving that **export OLE objects** worked.
 
-![匯出圖表示意圖](https://example.com/images/export-charts.png "匯出圖表 – 匯出後的 PowerPoint")
-
 *(Alt text: 匯出圖表 – PowerPoint 截圖，顯示可編輯圖表與 OLE 物件)*
 
 ## 常見問題與邊緣案例

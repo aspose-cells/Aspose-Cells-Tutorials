@@ -173,8 +173,6 @@ Error deleting range: Cannot delete a range that consists solely of header rows.
 
 ---
 
-![Διάγραμμα που δείχνει τη ροή δημιουργίας νέου βιβλίου εργασίας](https://example.com/create-new-workbook-diagram.png "Διάγραμμα ροής δημιουργίας νέου βιβλίου εργασίας")
-
 *Η παραπάνω εικόνα οπτικοποιεί τα βήματα από την αρχικοποίηση του βιβλίου εργασίας μέχρι τη διαχείριση σφαλμάτων.*
 
 ---

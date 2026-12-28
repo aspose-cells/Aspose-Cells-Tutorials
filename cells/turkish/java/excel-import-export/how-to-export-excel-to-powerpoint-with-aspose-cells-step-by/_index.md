@@ -74,8 +74,6 @@ Bu rehberde, grafik ve resimlerin düzenlenebilirliğini koruyarak **Excel'i PPT
 
 ---
 
-![Excel'i PowerPoint'e nasıl dışa aktarılacağını gösteren diyagram](https://example.com/diagram.png "excel'i powerpoint'e dışa aktarma illüstrasyonu")
-
 ## Aspose.Cells kullanarak Excel'i PowerPoint'e Aktarma
 
 Dönüşümün temeli dört özlü adımda yer alır. Her adım bir metod içinde paketlenmiştir, böylece daha büyük uygulamalarda mantığı yeniden kullanabilirsiniz.

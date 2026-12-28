@@ -72,8 +72,6 @@ url: /th/java/excel-import-export/how-to-export-excel-to-powerpoint-with-aspose-
 
 ---
 
-![ภาพแสดงวิธีการส่งออก Excel ไปยัง PowerPoint](https://example.com/diagram.png "ภาพแสดงวิธีการส่งออก Excel ไปยัง PowerPoint")
-
 ## วิธีการส่งออก Excel ไปยัง PowerPoint ด้วย Aspose.Cells
 
 แกนหลักของการแปลงประกอบด้วยสี่ขั้นตอนสั้น ๆ แต่ครบถ้วน แต่ละขั้นตอนถูกห่อหุ้มในเมธอดเพื่อให้คุณสามารถนำไปใช้ซ้ำในแอปพลิเคชันที่ใหญ่ขึ้นได้

@@ -268,8 +268,6 @@ public class ExcelToPowerPoint {
 
 ### ภาพผลลัพธ์ที่คาดหวัง
 
-![สร้าง PowerPoint จาก Excel ตัวอย่าง](https://example.com/images/create-powerpoint-from-excel.png "สร้าง PowerPoint จาก Excel")
-
 *(ภาพแสดงสไลด์ PowerPoint ที่สร้างจากแผ่นงาน Excel แสดงเส้นขอบเซลล์และแผนภูมิที่คงอยู่)*
 
 ## สรุป

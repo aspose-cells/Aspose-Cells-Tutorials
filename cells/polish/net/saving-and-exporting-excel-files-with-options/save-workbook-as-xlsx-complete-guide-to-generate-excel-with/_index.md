@@ -48,8 +48,6 @@ Zanim zaczniemy, upewnij się, że masz:
 
 Masz wszystko? Świetnie — zaczynamy.
 
-![Diagram pokazujący przepływ od obiektu danych do zapisanego pliku XLSX](https://example.com/diagram.png "przepływ zapisu skoroszytu jako xlsx")
-
 *Alt text: diagram przepływu ilustrujący, jak zapisać skoroszyt jako xlsx po przetworzeniu smart markerów.*
 
 ## Krok 1: Konfiguracja projektu i import przestrzeni nazw

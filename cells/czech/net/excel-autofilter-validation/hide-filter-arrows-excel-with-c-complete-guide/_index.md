@@ -237,5 +237,3 @@ Nyní máte pevné, end‑to‑end řešení, jak **hide filter arrows excel** p
 Odtud můžete zkoumat související témata jako **load excel file c#** pro hromadný výběr dat, nebo se ponořit hlouběji do **excel automation remove autofilter** pro složitější scénáře, jako je podmíněné formátování nebo dynamické aktualizace grafů. Pokračujte v experimentování a brzy budete automatizovat každou nudnou úlohu v Excelu s jistotou.
 
 Šťastné kódování a ať jsou vaše tabulky vždy úhledné! 
-
-![příklad skrýt filtrační šipky excel](https://example.com/images/hide-filter-arrows-excel.png "skrýt filtrační šipky excel")

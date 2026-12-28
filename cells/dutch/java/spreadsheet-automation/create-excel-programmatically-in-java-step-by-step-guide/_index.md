@@ -206,8 +206,6 @@ Elk van deze onderwerpen bouwt voort op de basis die we hier hebben gelegd, dus 
 
 ---
 
-![Excel-werkmap programmatically gemaakt](https://example.com/images/create-excel-programmatically.png "excel programmatically maken")
-
 *Afbeeldingsalt-tekst:* create excel programmatically – Java‑voorbeeld dat een gevulde spreadsheet toont
 
 --- 

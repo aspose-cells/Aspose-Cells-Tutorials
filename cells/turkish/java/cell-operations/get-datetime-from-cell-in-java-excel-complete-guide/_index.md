@@ -241,7 +241,6 @@ Artık **how to read Excel** tarihlerini Japon era notasyonu ile nasıl okuyaca�
 
 Zor bir tarih formatıyla mı karşılaştınız? Aşağıya yorum bırakın, birlikte sorun giderelim. Kodlamanın tadını çıkarın!
 
-![Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 [Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 
 ## Sonra ne öğrenmelisiniz?

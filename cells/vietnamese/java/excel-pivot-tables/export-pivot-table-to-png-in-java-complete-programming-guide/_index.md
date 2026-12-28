@@ -234,8 +234,6 @@ public class PivotTableExporter {
 
 Chạy lớp này sẽ tạo ra `pivot.png` trong thư mục `C:/exports`. Mở file và bạn sẽ thấy một bản sao hình ảnh chính xác của bảng pivot gốc—hoàn hảo để nhúng vào báo cáo, email hoặc trang web.
 
-![Bảng pivot đã xuất và lưu dưới dạng PNG – ví dụ về một hình ảnh pivot Excel](https://example.com/images/pivot-export.png "ví dụ xuất bảng pivot")
-
 *Văn bản thay thế ảnh:* **ví dụ xuất bảng pivot hiển thị một hình ảnh pivot Excel dạng PNG**
 
 ---

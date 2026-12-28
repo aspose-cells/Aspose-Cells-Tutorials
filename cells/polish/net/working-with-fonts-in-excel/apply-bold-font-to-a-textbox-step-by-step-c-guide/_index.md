@@ -228,5 +228,3 @@ Gotowy na kolejne wyzwanie? Spróbuj połączyć tę technikę z:
 - **Stylowaniem wielu kontrolek** (`set textbox font` dla całego formularza).
 
 Eksperymentuj, iteruj i pozwól, aby Twój UI przemawiał głośniej dzięki pogrubionemu tekstowi tam, gdzie ma to znaczenie. Szczęśliwego kodowania!  
-
-![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")

@@ -241,7 +241,6 @@ Most már tudod, **how to read Excel** dátumokat, amelyek japán korszak jelöl
 
 Van egy bonyolult dátumformátum, amit nem tudsz megoldani? Hagyj megjegyzést alább, és együtt keresünk megoldást. Boldog kódolást!
 
-![Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 [Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 
 ## Mit érdemes legközelebb megtanulni?

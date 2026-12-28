@@ -122,8 +122,6 @@ SmartMarker ทำงานกับ *เทมเพลต*—สตริง�
 
 > **ผลลัพธ์ที่คาดหวัง:** เปิด `SmartMarkerResult.xlsx` ใน Excel. เซลล์ A1 (จุดแทรกค่าเริ่มต้น) จะมีค่า `Bob Reviewed`. หากคุณคอมเมนต์บรรทัด `Comment` ออก, เซลล์จะแสดงแค่ `Bob`.
 
-![Create Workbook SmartMarker diagram](https://example.com/images/create-workbook-smartmarker.png "Create Workbook SmartMarker")
-
 *Image alt text:* **Create workbook smartmarker diagram showing template flow**
 
 ## คำถามที่พบบ่อย & ข้อควรระวัง

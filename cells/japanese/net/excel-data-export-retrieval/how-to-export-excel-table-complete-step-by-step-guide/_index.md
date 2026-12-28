@@ -207,8 +207,6 @@ namespace ExcelTableExport
 
 結果ファイルのスクリーンショットをすぐに確認したい場合は、任意のテキストエディタで開くことができます。以下は期待されるレイアウトを示すプレースホルダー画像です。
 
-![how to export excel table screenshot](https://example.com/images/export-excel-table.png "how to export excel table")
-
 *Alt text:* **how to export excel table** – エクスポートされた Excel テーブルのプレーンテキスト出力を示します。
 
 ## まとめと次のステップ

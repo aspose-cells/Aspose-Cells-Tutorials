@@ -190,8 +190,6 @@ public class AddCommentExample {
 
 **Output previsto:** Quando apri `output.xlsx`, la cella che originariamente conteneva `${Comment:UserNote}` ora mostra una bolla di commento con il testo *Reviewed on 2025‑10‑12*.
 
-![Diagram showing how to add comment to Excel using Java](https://example.com/images/add-comment-to-excel.png "Add comment to Excel workflow")
-
 *Alt text:* *Diagramma che mostra come aggiungere un commento a Excel usando Java.*
 
 ---

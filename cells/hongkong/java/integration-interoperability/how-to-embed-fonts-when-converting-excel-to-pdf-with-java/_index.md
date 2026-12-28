@@ -214,8 +214,6 @@ PDF created successfully with embedded fonts at: C:/Documents/varPdf.pdf
 
 ---
 
-![Diagram showing the flow of how to embed fonts while converting Excel to PDF using Java](https://example.com/images/how-to-embed-fonts-flow.png "how to embed fonts flow diagram")
-
 ## 接下來該學什麼？
 
 以下教學與本篇內容密切相關，能在此基礎上延伸更多技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，或在專案中探索替代實作方式。

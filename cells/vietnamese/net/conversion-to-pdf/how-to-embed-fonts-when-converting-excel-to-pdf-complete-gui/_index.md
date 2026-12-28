@@ -46,8 +46,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình chuyển
 
 Nhúng phông là bước then chốt đảm bảo PDF của bạn trông giống hệt file Excel nguồn. Dưới đây là một ví dụ ngắn gọn, có thể chạy được, minh họa toàn bộ quy trình.
 
-![Ảnh chụp màn hình xem trước PDF hiển thị phông được nhúng đúng – cách nhúng phông trong chuyển đổi Excel sang PDF](https://example.com/images/pdf-preview.png "cách nhúng phông trong chuyển đổi Excel sang PDF")
-
 ### Bước 1 – Cài Đặt Gói NuGet Aspose.Cells
 
 Open your project’s **.csproj** file or use the Package Manager Console:

@@ -235,8 +235,6 @@ L’appel `Save` écrit le fichier sur le disque. Lorsque vous ouvrez le classeu
 
 Voici une maquette de la disposition attendue du classeur (l’image est illustrative ; vous pouvez la remplacer par une vraie capture d’écran si vous le souhaitez).
 
-![Capture d’écran d’un fichier Excel qui a créé des feuilles de détail dupliquées en sortie](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Résultat attendu
 
 | Nom de la feuille | Description du contenu |

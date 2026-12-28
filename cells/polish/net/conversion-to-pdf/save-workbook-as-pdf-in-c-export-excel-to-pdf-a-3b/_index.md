@@ -40,8 +40,6 @@ Zanim zaczniemy, upewnij się, że masz:
 
 Inne narzędzia firm trzecich nie są wymagane, a rozwiązanie działa na Windows, Linux i macOS.
 
-![save workbook as pdf example](https://example.com/placeholder.png "save workbook as pdf example")
-
 ## Zapisz skoroszyt jako PDF – przegląd krok po kroku
 
 Poniżej przedstawiamy wysokopoziomowy przepływ, którego będziemy się trzymać:

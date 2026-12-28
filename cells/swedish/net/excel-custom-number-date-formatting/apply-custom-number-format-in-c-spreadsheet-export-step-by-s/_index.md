@@ -47,8 +47,6 @@ När du är klar med genomgången kan du **apply custom number format** på vilk
 
 Låt oss köra igång.
 
-![apply custom number format example](https://example.com/image.png "apply custom number format")
-
 ## Step 1 – Create a workbook and get the first worksheet
 
 Det första du behöver är ett workbook‑objekt. Tänk på det som Excel‑filen du skulle öppna i Office‑appen. När du har den, hämta det första bladet – de flesta tutorials börjar där eftersom det håller exemplet kortfattat.

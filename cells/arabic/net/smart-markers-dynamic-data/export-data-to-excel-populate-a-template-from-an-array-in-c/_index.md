@@ -37,8 +37,6 @@ url: /ar/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template
 
 **المتطلبات المسبقة**: .NET 6+ (أو .NET Framework 4.6+) وحزمة NuGet الخاصة بـ Aspose.Cells for .NET. إذا كنت تستخدم Visual Studio، فقط أضف الحزمة عبر مدير NuGet—لا حاجة لإعدادات إضافية.
 
-![مخطط عملية تصدير البيانات إلى Excel](https://example.com/export-data-diagram.png "سير عمل تصدير البيانات إلى Excel")
-
 ## تصدير البيانات إلى Excel باستخدام قالب SmartMarker
 
 أول شيء نحتاجه هو مصنف يعمل كهيكل لتقريرنا. فكر فيه كوثيقة Word تحتوي على حقول دمج، إلا أنه ملف Excel والحقول تُسمى **Smart Markers**.  

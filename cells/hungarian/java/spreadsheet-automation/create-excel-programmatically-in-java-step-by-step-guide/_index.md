@@ -207,8 +207,6 @@ Ezek a témák mind a most felvázolt alapra épülnek, így bátran kísérlete
 
 ---
 
-![Programozottan létrehozott Excel munkafüzet](https://example.com/images/create-excel-programmatically.png "excel programozott létrehozása")
-
 *Kép alternatív szövege:* create excel programmatically – Java példa egy kitöltött táblázatra
 
 --- 

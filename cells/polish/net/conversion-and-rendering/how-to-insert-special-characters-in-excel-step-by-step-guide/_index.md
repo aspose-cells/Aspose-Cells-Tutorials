@@ -248,8 +248,6 @@ Od tego momentu możesz eksperymentować z większymi zakresami, stosować forma
 
 Masz więcej pytań o **using Unicode characters in Excel cells** lub potrzebujesz pomocy przy przetwarzaniu wsadowym? zostaw komentarz i powodzenia w kodowaniu!  
 
-![jak wstawiać znaki specjalne w excel przykład](https://example.com/images/unicode-excel.png "jak wstawiać znaki specjalne w excel przykład")
-
 ## Co warto nauczyć się dalej?
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.

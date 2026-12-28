@@ -51,8 +51,6 @@ dotnet add package Aspose.Cells
 
 إذا كان أي من هذه غير مألوف لك، خذ لحظة لتثبيت الحزمة؛ باقي الدليل يفترض أن المكتبة جاهزة للاستخدام.
 
-![Illustration of how to duplicate pivot in C# using Aspose.Cells](https://example.com/duplicate-pivot.png "how to duplicate pivot in C# illustration")
-
 *نص بديل للصورة: "how to duplicate pivot in C# example showing source and duplicated pivot rows".*
 
 ## الخطوة 1: Load Excel Workbook C# – فتح الملف

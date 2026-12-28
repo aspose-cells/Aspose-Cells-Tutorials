@@ -172,8 +172,6 @@ Buka file dan Anda akan melihat lembar yang terformat rapi:
 
 Baris 2, 4, 6, … muncul dengan latar belakang kuning‑terang—tepat efek **apply alternating row colors** yang kami tuju.
 
-![Add background color excel example](https://example.com/excel-background.png "Add background color excel example")
-
 *(Alt text includes the primary keyword for SEO.)*
 
 ---

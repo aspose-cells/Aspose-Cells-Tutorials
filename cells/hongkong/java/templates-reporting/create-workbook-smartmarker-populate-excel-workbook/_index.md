@@ -120,8 +120,6 @@ SmartMarker 使用 *範本*——包含 `${Name}` 之類佔位符的字串。特
 
 > **預期輸出：** 在 Excel 中開啟 `SmartMarkerResult.xlsx`。儲存格 A1（預設插入點）會顯示 `Bob Reviewed`。若將 `Comment` 行註解掉，儲存格只會顯示 `Bob`。
 
-![Create Workbook SmartMarker diagram](https://example.com/images/create-workbook-smartmarker.png "Create Workbook SmartMarker")
-
 *圖片替代文字：* **建立工作簿 smartmarker 圖示，顯示範本流程**
 
 ## 常見問題與注意事項

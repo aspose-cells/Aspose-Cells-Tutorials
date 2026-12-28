@@ -142,8 +142,6 @@ namespace ExportChartsDemo
 
 Ниже представлена быстрая схема процесса — обратите внимание на ключевое слово в альтернативном тексте.
 
-![How to export charts example – diagram showing load → configure → save steps](https://example.com/images/export-charts-diagram.png)
-
 *Alt text:* **how to export charts diagram illustrating load, configure, and save steps**
 
 ## Итоги

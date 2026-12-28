@@ -63,8 +63,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 Có đầy đủ các điều kiện trên sẽ giúp mã chạy ngay mà không cần chỉnh sửa thêm.
 
-![Áp dụng SmartMarker vào worksheet bằng C#](https://example.com/images/apply-smartmarker-worksheet.png "Áp dụng SmartMarker vào worksheet bằng C#")
-
 *Văn bản thay thế ảnh: Áp dụng SmartMarker vào worksheet bằng C#*
 
 ---

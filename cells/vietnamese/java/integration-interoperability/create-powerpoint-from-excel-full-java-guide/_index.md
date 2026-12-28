@@ -268,8 +268,6 @@ public class ExcelToPowerPoint {
 
 ### Ảnh chụp màn hình kết quả dự kiến
 
-![tạo powerpoint từ excel example](https://example.com/images/create-powerpoint-from-excel.png "tạo powerpoint từ excel")
-
 *(Hình ảnh hiển thị một slide PowerPoint được tạo từ một sheet Excel, minh họa việc giữ lại viền ô và biểu đồ.)*
 
 ## Kết luận

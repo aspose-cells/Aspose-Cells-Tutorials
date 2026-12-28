@@ -223,5 +223,3 @@ namespace BoldFontDemo
 - **为多个控件设置样式**（为整个窗体`set textbox font`）。
 
 多加实验、迭代，让你的 UI 在关键位置通过粗体文字更有表现力。祝编码愉快！
-
-![显示粗体 “Note” 文本框的窗口截图 – 应用粗体字体示例](https://example.com/images/bold-font-textbox.png "应用粗体字体示例")

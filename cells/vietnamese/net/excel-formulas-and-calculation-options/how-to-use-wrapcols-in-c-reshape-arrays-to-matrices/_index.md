@@ -61,8 +61,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình: từ t�
 
 Đã có chưa? Tuyệt—hãy bắt tay vào thực hành.
 
-![Ma trận 2x3 kết quả sau khi sử dụng hàm WRAPCOLS trong C# – cách sử dụng WRAPCOLS](https://example.com/images/wrapcols-result.png "Cách sử dụng WRAPCOLS – ma trận 2x3 kết quả")
-
 ## Bước 1: Thiết lập Dự án và Thêm Aspose.Cells
 
 ### Tại sao điều này quan trọng

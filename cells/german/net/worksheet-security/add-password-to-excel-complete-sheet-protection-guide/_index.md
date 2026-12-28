@@ -186,8 +186,6 @@ Programm ausführen, die erzeugte Datei öffnen und Sie sehen den Schutz in Akti
 
 ## Visuelle Referenz
 
-![Screenshot der Excel‑Blattschutz mit Passwort](https://example.com/images/add-password-to-excel.png "Passwort zu Excel hinzufügen")
-
 *Alt‑Text enthält das Haupt‑Keyword für SEO.*
 
 ## Zusammenfassung & nächste Schritte

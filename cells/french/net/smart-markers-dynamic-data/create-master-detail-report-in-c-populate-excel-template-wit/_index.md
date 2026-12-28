@@ -260,8 +260,6 @@ Exécutez le programme, ouvrez `output.xlsx`, et vous verrez les données maîtr
 
 ## Référence visuelle
 
-![Create master detail report output screenshot](https://example.com/images/master-detail-report.png "Create master detail report example")
-
 *L’image montre la feuille Orders avec les ID 1 et 2, et la feuille OrderDetail avec les trois lignes SKU‑Qty.*
 
 ## Conclusion

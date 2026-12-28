@@ -50,8 +50,6 @@ En este tutorial repasaremos todo lo que necesitas saber: desde los conceptos b�
 
 ---
 
-![ejemplo de código para crear sparkline de línea en Excel usando C#](https://example.com/images/create-line-sparkline.png "Crear sparkline de línea en Excel con C#")
-
 *Texto alternativo de la imagen: ejemplo de código para crear sparkline de línea en Excel usando C#*
 
 ---

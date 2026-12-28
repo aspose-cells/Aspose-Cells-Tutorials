@@ -228,5 +228,3 @@ Bây giờ bạn đã biết cách **tạo bộ sưu tập smart marker** trong 
 Hãy để lại comment nếu gặp khó khăn, hoặc chia sẻ cách bạn đã tận dụng smart markers trong dự án của mình. Chúc bạn coding vui!  
 
 ---
-
-![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Sơ đồ tạo bộ sưu tập smart marker")  

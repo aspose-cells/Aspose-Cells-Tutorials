@@ -62,8 +62,6 @@ Antes de mergulharmos, certifique‑se de que você tem o seguinte:
 
 Ter esses pré‑requisitos garante que o código funcione imediatamente.
 
-![Aplicando SmartMarker à planilha usando C#](https://example.com/images/apply-smartmarker-worksheet.png "Aplicando SmartMarker à planilha usando C#")
-
 *Texto alternativo da imagem: Aplicando SmartMarker à planilha usando C#*
 
 ---

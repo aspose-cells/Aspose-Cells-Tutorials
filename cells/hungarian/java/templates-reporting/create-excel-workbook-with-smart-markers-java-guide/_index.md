@@ -222,8 +222,6 @@ A `Main` futtatása egy `output.xlsx` fájlt hoz létre három munkalappal – e
 
 ## Visual Overview
 
-![Excel munkafüzet létrehozása példája](https://example.com/images/create-excel-workbook.png){alt="Excel munkafüzet létrehozása Java Smart Markerekkel"}
-
 A diagram szemlélteti a folyamatot: **create excel workbook** → Smart Markerek beszúrása → `Map` kötése → feldolgozás → **save workbook xlsx**.
 
 ---

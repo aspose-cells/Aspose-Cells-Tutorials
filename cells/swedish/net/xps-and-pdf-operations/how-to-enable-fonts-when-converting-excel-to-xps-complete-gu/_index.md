@@ -69,8 +69,6 @@ Innan vi dyker ner, se till att du har:
 
 Det är allt—inga extra NuGet‑paket, ingen krånglig COM‑interop, bara ren C#.
 
-![Diagram som visar flödet från Excel‑arbetsbok till XPS‑dokument – hur man aktiverar teckensnitt under konvertering](https://example.com/images/enable-fonts-xps.png "hur man aktiverar teckensnitt i Excel till XPS‑konvertering")
-
 ## Steg 1: Ställ in projektet och importera namnrymder
 
 Först, skapa en ny konsolapp (eller integrera i en befintlig lösning). Lägg till Aspose.Cells‑referensen via NuGet:

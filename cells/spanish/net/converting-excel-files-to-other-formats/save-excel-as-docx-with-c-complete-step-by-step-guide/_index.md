@@ -237,5 +237,3 @@ Ahora dispones de una solución sólida de extremo a extremo para **guardar Exce
 ¿Listo para el próximo reto? Prueba automatizar una conversión por lotes, integrar esta lógica en una API ASP.NET Core o explorar **convert Excel to docx** para paneles de varias hojas. Las habilidades que acabas de adquirir son la base para cualquier proyecto de automatización de documentos.
 
 ¿Tienes preguntas o un libro complicado que se niega a convertir? Deja un comentario y lo resolveremos juntos. ¡Feliz codificación!  
-
-![Diagrama que muestra el flujo desde el libro de Excel al archivo DOCX de Word – ilustración del proceso save excel as docx](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")

@@ -212,5 +212,3 @@ Kolejne kroki? Spróbuj zamienić tablicę źródłową na nazwany zakres, ekspe
 Masz pytania dotyczące użycia Aspose.Cells w bardziej złożonych scenariuszach? Dodaj komentarz poniżej lub zapoznaj się z oficjalną dokumentacją Aspose.Cells, aby zgłębić obsługę formuł, optymalizację wydajności i wsparcie wieloplatformowe.
 
 Miłego kodowania i ciesz się przekształcaniem małych tablic w potężne kolumny! 
-
-![Diagram showing a C# program creating a workbook, applying the EXPAND formula, and printing results – illustrates how to expand array with Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram of how to expand array using Aspose.Cells in C#")

@@ -235,5 +235,3 @@ Teraz wiesz, **jak zapisać XLSB** po **dodaniu własnej właściwości** do ark
 Gotowy na kolejny wyzwanie? Spróbuj wyliczyć wszystkie istniejące własne właściwości lub wyeksportować je do manifestu JSON dla dalszego przetwarzania. Możesz także zbadać **jak dodać właściwość** do obiektów wykresu lub tabel przestawnych – to tylko kilka kroków dalej.
 
 Jeśli ten samouczek okazał się przydatny, daj łapkę w górę, podziel się nim z kolegami lub zostaw komentarz poniżej z własnym przypadkiem użycia. Szczęśliwego kodowania i niech Twoje arkusze zawsze będą dobrze opisane!  
-
-![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)

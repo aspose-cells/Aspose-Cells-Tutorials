@@ -226,5 +226,3 @@ Jste připraveni na další výzvu? Vyzkoušejte kombinaci této techniky s:
 - **Stylingem více ovládacích prvků** (`set textbox font` pro celý formulář).
 
 Experimentujte, iterujte a nechte své UI mluvit hlasitěji s tučným textem tam, kde to má smysl. Šťastné kódování!  
-
-![Snímek obrazovky okna zobrazujícího tučný textbox „Note“ – příklad aplikace tučného fontu](https://example.com/images/bold-font-textbox.png "příklad aplikace tučného fontu")

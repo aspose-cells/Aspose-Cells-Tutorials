@@ -98,8 +98,6 @@ Smart Markers 是 Aspose.Cells 在執行時會以資料取代的佔位符。對�
 
 在 Excel 中輸入一些靜態標題，然後在想放置 master 資料的列寫入 `{Master.Id}` 與 `{Master.Name}`。在其下方建立子表格，並在相應儲存格中放入 `{Detail.Id}` 與 `{Detail.Item}`。將檔案儲存為 `template.xlsx`。
 
-![master detail excel 報表範例](https://example.com/placeholder.png "master detail excel 報表範例")
-
 *圖片說明：master detail excel 報表範例，顯示 Smart Marker 佔位符。*
 
 ## 步驟說明程式碼走讀

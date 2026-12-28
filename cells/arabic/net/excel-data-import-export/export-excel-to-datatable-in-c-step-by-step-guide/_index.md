@@ -249,5 +249,3 @@ class Program
 لا تتردد في التجربة—ربما تحاول تصدير ورقة أكبر، أو دمج هذا مع **how to export excel to datatable** من مشاركة شبكة. النمط يبقى نفسه، والشيفرة جاهزة للإنتاج.
 
 ---
-
-![مخطط تحويل Excel → DataTable – تصدير excel إلى datatable](https://example.com/placeholder.png "مخطط تصدير excel إلى datatable")

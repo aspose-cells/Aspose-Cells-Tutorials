@@ -38,8 +38,6 @@ V tomto tutoriálu projdeme kompletní, spustitelný příklad, který **naplňu
 
 **Požadavky**: .NET 6+ (nebo .NET Framework 4.6+) a NuGet balíček Aspose.Cells for .NET. Pokud už používáte Visual Studio, stačí přidat balíček přes NuGet Manager — žádná další konfigurace není potřeba.
 
-![Export data to Excel process diagram](https://example.com/export-data-diagram.png "Export data to Excel workflow")
-
 ## Export dat do Excelu pomocí SmartMarker šablony
 
 Prvním, co potřebujeme, je sešit, který bude sloužit jako kostra našeho reportu. Představte si ho jako Word dokument s políčky pro sloučení, jenže je to Excel soubor a pole se nazývají **Smart Markery**.  

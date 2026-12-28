@@ -48,8 +48,6 @@ Dans ce tutoriel, nous parcourrons l’ensemble du processus de conversion d’u
 
 L’intégration des polices est l’étape clé qui garantit que votre PDF ressemble exactement au fichier Excel source. Vous trouverez ci‑dessous un exemple concis et exécutable qui illustre l’ensemble du flux de travail.
 
-![Capture d’écran de l’aperçu PDF montrant les polices correctement intégrées – comment intégrer les polices dans la conversion d’Excel en PDF](https://example.com/images/pdf-preview.png "comment intégrer les polices dans la conversion d’Excel en PDF")
-
 ### Étape 1 – Installer le package NuGet Aspose.Cells
 
 Ouvrez le fichier **.csproj** de votre projet ou utilisez la console du gestionnaire de packages :

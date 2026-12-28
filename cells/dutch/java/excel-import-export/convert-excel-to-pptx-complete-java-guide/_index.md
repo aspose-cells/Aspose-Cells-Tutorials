@@ -193,8 +193,6 @@ for (int i = 0; i < sheetCount; i++) {
 
 ## Visueel overzicht
 
-![Diagram dat de conversiestroom van Excel naar PPTX toont – werkmap laden, PptxSaveOptions configureren en opslaan als bewerkbare PowerPoint](https://example.com/convert-excel-to-pptx-diagram.png "excel naar pptx stroomdiagram")
-
 *Afbeeldings‑alt‑tekst*: **Diagram dat de conversiestroom van Excel naar PPTX toont** – dit voldoet aan de alt‑tekstvereiste en versterkt het primaire trefwoord.
 
 ## Samenvatting

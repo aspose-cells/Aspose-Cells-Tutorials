@@ -192,8 +192,6 @@ Ketika Anda membuka **StyledImport.xlsx**, Anda akan melihat:
 - Kolom “Score” dengan teks **biru**.  
 - Header kolom dengan gaya default (Anda dapat memberi gaya pada mereka juga, tetapi itu tutorial lain).
 
-![Contoh penerapan gaya sel](https://example.com/images/apply-cell-styles.png "Menerapkan gaya sel di Aspose.Cells")
-
 > **Catatan:** Gambar di atas menunjukkan tampilan akhir. Atribut `alt` berisi kata kunci utama, memenuhi persyaratan SEO.
 
 ## Pertanyaan Umum & Kasus Tepi

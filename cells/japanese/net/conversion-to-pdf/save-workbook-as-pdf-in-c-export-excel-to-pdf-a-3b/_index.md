@@ -38,8 +38,6 @@ C# アプリケーションから **save workbook as PDF** が必要ですか？
 
 他のサードパーティーツールは不要で、ソリューションは Windows、Linux、macOS すべてで動作します。
 
-![save workbook as pdf example](https://example.com/placeholder.png "save workbook as pdf example")
-
 ## Save Workbook as PDF – 手順概要
 
 以下の高レベルフローに従います。

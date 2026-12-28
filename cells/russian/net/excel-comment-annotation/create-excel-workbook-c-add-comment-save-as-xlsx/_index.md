@@ -167,8 +167,6 @@ comment.Note = "Directly added comment";
 - **Cell B2:** Показывает заполнитель `${Comment:UserComment}` (можно скрыть, задав цвет шрифта ячейки белым).  
 - **Comment attached to B2:** При наведении отображает «Reviewed by QA».
 
-![Create Excel workbook C# example showing comment in cell B2](https://example.com/placeholder-image.png "Create Excel workbook C# example showing comment in cell B2")
-
 *Image alt text:* **Create Excel workbook C# example showing comment in cell B2**
 
 ---

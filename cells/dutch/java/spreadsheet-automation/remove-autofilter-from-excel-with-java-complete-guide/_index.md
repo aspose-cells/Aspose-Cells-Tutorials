@@ -112,8 +112,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![schermafbeelding van het verwijderen van autofilter uit excel](https://example.com/placeholder.png "verwijderen van autofilter uit excel")
-
 *De afbeelding hierboven toont de werkmap vóór en na het verwijderen van het filter.*
 
 ## Veelvoorkomende randgevallen afhandelen

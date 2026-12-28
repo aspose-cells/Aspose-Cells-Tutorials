@@ -39,8 +39,6 @@ In diesem Tutorial gehen wir Schritt für Schritt durch ein vollständiges, ausf
 
 **Voraussetzungen**: .NET 6+ (oder .NET Framework 4.6+) und das Aspose.Cells for .NET NuGet‑Paket. Wenn Sie bereits Visual Studio verwenden, fügen Sie das Paket einfach über den NuGet‑Manager hinzu – keine zusätzliche Konfiguration nötig.
 
-![Export‑Daten‑nach‑Excel‑Prozessdiagramm](https://example.com/export-data-diagram.png "Export‑Daten‑nach‑Excel‑Workflow")
-
 ## Daten nach Excel exportieren mit einer SmartMarker‑Vorlage
 
 Das Erste, was wir benötigen, ist eine Arbeitsmappe, die als Gerüst für unseren Bericht dient. Denken Sie an ein Word‑Dokument mit Seriendruckfeldern, nur dass es sich um eine Excel‑Datei handelt und die Felder **Smart Markers** genannt werden.  

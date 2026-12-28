@@ -122,8 +122,6 @@ Enfin, nous demandons au processeur d’appliquer notre modèle à l’aide de l
 
 > **Résultat attendu :** Ouvrez `SmartMarkerResult.xlsx` dans Excel. La cellule A1 (le point d’insertion par défaut) contiendra `Bob Reviewed`. Si vous commentez la ligne `Comment`, la cellule affichera simplement `Bob`.
 
-![Diagramme du SmartMarker de création de classeur](https://example.com/images/create-workbook-smartmarker.png "Créer un Workbook SmartMarker")
-
 *Texte alternatif de l'image :* **Diagramme du smartmarker de création de classeur montrant le flux du modèle**
 
 ## Questions fréquentes & Pièges

@@ -216,8 +216,6 @@ Feel free to drop a comment if you have questions, or share how you tweaked the 
 
 ---
 
-![Diagram showing the flow of how to embed fonts while converting Excel to PDF using Java](https://example.com/images/how-to-embed-fonts-flow.png "how to embed fonts flow diagram")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

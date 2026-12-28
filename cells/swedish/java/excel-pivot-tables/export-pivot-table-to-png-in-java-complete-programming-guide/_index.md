@@ -234,8 +234,6 @@ public class PivotTableExporter {
 
 När denna klass körs genereras `pivot.png` i `C:/exports`. Öppna filen så ser du en exakt visuell kopia av den ursprungliga pivottabellen—perfekt för inbäddning i rapporter, e‑post eller webbsidor.
 
-![Exporterad pivottabell sparad som PNG – exempel på en Excel‑pivottabell‑bild](https://example.com/images/pivot-export.png "exempel på export av pivottabell")
-
 *Bildtext:* **exempel på export av pivottabell som visar en PNG‑Excel‑pivottabell‑bild**
 
 ---

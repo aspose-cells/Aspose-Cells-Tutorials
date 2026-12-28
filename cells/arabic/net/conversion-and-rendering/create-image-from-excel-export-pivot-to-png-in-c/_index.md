@@ -190,8 +190,6 @@ namespace ExcelPivotImageDemo
 
 **النتيجة المتوقعة:** بعد تشغيل البرنامج، سيظهر `PivotImage.png` في المجلد الذي حددته، مع صورة دقيقة بكسلية لجدول Pivot.
 
-![مثال إنشاء صورة من Excel](https://example.com/placeholder.png "مثال إنشاء صورة من Excel")
-
 *Alt text:* مثال إنشاء صورة من Excel يظهر جدول Pivot المُصدّر كملف PNG.
 
 ## أسئلة شائعة وحالات حافة

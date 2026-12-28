@@ -46,8 +46,6 @@ W tym tutorialu przeprowadzimy Cię przez cały proces konwersji pliku Excel do 
 
 Osadzanie czcionek to kluczowy krok, który zapewnia, że Twój PDF wygląda identycznie jak źródłowy plik Excel. Poniżej znajduje się zwięzły, gotowy do uruchomienia przykład, który demonstruje cały przepływ pracy.
 
-![Zrzut ekranu podglądu PDF pokazujący prawidłowo osadzone czcionki – jak osadzić czcionki w konwersji Excel do PDF](https://example.com/images/pdf-preview.png "jak osadzić czcionki w konwersji Excel do PDF")
-
 ### Krok 1 – Zainstaluj pakiet NuGet Aspose.Cells
 
 Otwórz plik **.csproj** swojego projektu lub użyj konsoli Package Manager:

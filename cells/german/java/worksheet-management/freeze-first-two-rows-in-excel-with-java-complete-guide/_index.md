@@ -185,8 +185,6 @@ Wenn Sie sich dieser Stolperfallen bewusst sind, sparen Sie später Stunden an F
 
 Nach dem Ausführen des Programms öffnen Sie `FrozenRows.html` in einem modernen Browser. Sie sollten etwas Ähnliches sehen:
 
-![Beispiel: Erste zwei Zeilen fixieren](https://example.com/freeze-rows-screenshot.png "Screenshot, der das Fixieren der ersten beiden Zeilen in einem Excel‑Arbeitsblatt zeigt")
-
 - Die ersten beiden Zeilen bleiben oben fixiert.
 - Alle Zellfarben, Schriftarten und Rahmen erscheinen exakt wie in der ursprünglichen Excel‑Datei.
 - Es ist kein zusätzliches JavaScript erforderlich; das Verhalten ist reines HTML/CSS, das von Aspose.Cells erzeugt wird.

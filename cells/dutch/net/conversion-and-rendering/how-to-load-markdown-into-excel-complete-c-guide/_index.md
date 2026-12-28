@@ -47,8 +47,6 @@ Dat is alles—geen extra DLL's, geen COM‑interop, en geen verborgen magie.
 
 > **Pro tip:** Aspose.Cells ondersteunt veel formaten direct, waaronder Markdown, CSV, HTML, en uiteraard XLSX. Het gebruik ervan bespaart je het schrijven van een eigen parser.
 
-![hoe markdown te laden in werkmap screenshot](https://example.com/markdown-load.png "voorbeeld van markdown laden")
-
 *Afbeeldingsalt‑tekst:* **how to load markdown** demonstratie in C#.
 
 ## Stap 1: Definieer Laadopties – Vertel de Engine dat het Markdown is

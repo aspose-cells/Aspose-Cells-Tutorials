@@ -165,8 +165,6 @@ comment.Note = "Directly added comment";
 - **Cell B2:** Εμφανίζει το placeholder κείμενο `${Comment:UserComment}` (μπορείς να το κρύψεις ορίζοντας το χρώμα γραμματοσειράς του κελιού σε λευκό).  
 - **Comment attached to B2:** Εμφανίζει “Reviewed by QA” όταν περάσεις το ποντίκι.
 
-![Create Excel workbook C# example showing comment in cell B2](https://example.com/placeholder-image.png "Create Excel workbook C# example showing comment in cell B2")
-
 *Image alt text:* **Create Excel workbook C# example showing comment in cell B2**
 
 ---

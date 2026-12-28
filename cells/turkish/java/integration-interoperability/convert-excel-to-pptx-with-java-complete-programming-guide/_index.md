@@ -61,8 +61,6 @@ Bu rehberde, Aspose.Cells for Java kullanarak sadece birkaç kod satırıyla **E
 
 Harici betikler yok, manuel kopyala‑yapıştır yok—herhangi bir Maven veya Gradle projesine ekleyebileceğiniz saf Java kodu.
 
-![Excel'i PPTX'e dönüştürmeyi gösteren Java kod parçacığı](https://example.com/images/convert-excel-to-pptx-java.png "Excel'i PPTX'e dönüştürmek için Java kodu")
-
 ## 1. Adım: Projenizde Aspose.Cells'i Kurun
 
 İlk olarak, Aspose.Cells for Java kütüphanesine ihtiyacınız var. Maven kullanıyorsanız, bağımlılığı `pom.xml` dosyanıza ekleyin:

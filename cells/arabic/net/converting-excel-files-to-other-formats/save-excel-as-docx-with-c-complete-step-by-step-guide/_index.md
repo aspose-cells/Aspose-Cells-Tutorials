@@ -236,5 +236,3 @@ wordDoc.Save(@"C:\Docs\EmbeddedWorkbook.docx");
 هل أنت مستعد للتحدي التالي؟ جرّب أتمتة تحويل دفعات، دمج هذه المنطق في API ASP.NET Core، أو استكشف **convert Excel to docx** للوحة تحكم متعددة الأوراق. المهارات التي اكتسبتها الآن هي أساس لأي مشروع أتمتة مستندات.
 
 هل لديك أسئلة أو دفتر عمل صعب يرفض التحويل؟ اترك تعليقًا، وسنحل المشكلة معًا. برمجة سعيدة!  
-
-![مخطط يوضح تدفق دفتر Excel إلى ملف Word DOCX – توضيح عملية حفظ Excel كـ docx](https://example.com/images/save-excel-as-docx.png "سير عمل حفظ Excel كـ Docx")

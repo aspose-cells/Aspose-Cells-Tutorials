@@ -242,7 +242,6 @@ You now know **how to read Excel** dates that use Japanese era notation and how 
 
 Got a tricky date format you can’t crack? Drop a comment below, and let’s troubleshoot together. Happy coding!
 
-![Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 [Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 
 ## What should you learn next?

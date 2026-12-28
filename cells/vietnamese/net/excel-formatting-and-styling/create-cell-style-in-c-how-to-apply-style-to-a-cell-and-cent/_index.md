@@ -176,8 +176,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 
 ---
 
-![Create cell style example](https://example.com/images/create-cell-style.png "Create cell style in C#")
-
 *Alt text: ảnh chụp màn hình cho thấy một ô với văn bản được căn giữa và viền mỏng được tạo bởi tutorial tạo kiểu ô.*
 
 ---

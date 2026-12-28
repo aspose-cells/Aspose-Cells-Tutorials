@@ -112,8 +112,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![remove autofilter from excel screenshot](https://example.com/placeholder.png "remove autofilter from excel")
-
 *위 이미지는 필터 제거 전후의 워크북 모습을 보여줍니다.*
 
 ## 일반적인 엣지 케이스 처리

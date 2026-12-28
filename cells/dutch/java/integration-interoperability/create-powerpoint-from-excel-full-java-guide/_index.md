@@ -269,8 +269,6 @@ public class ExcelToPowerPoint {
 
 ### Screenshot van het verwachte resultaat
 
-![create powerpoint from excel example](https://example.com/images/create-powerpoint-from-excel.png "create powerpoint from excel")
-
 *(Afbeelding toont een PowerPoint‑slide gegenereerd vanuit een Excel‑blad, met behoud van celranden en een grafiek.)*
 
 ## Conclusie

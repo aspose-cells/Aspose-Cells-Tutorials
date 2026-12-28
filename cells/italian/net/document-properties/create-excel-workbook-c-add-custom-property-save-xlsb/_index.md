@@ -44,8 +44,6 @@ Perché importa? Perché incorporare gli ID direttamente nel file elimina la nec
 
 ---
 
-![creare workbook excel c# esempio](https://example.com/images/create-excel-workbook-csharp.png "creare workbook excel c# esempio")
-
 *L'immagine mostra un progetto console C# minimale che crea un workbook Excel, aggiunge una proprietà personalizzata e lo salva come XLSB.*
 
 ## Passo 1: Inizializzare il Workbook e aggiungere una proprietà personalizzata

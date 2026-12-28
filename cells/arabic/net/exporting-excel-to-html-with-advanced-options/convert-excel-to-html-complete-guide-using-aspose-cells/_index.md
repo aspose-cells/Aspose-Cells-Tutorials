@@ -239,8 +239,6 @@ C:\Data\output\frozen.html
 
 ## مرجع بصري
 
-![مثال تحويل Excel إلى HTML](https://example.com/images/convert-excel-to-html.png "لقطة شاشة لنتيجة HTML بعد تحويل Excel إلى HTML")
-
 *الصورة أعلاه تُظهر صفحة HTML المُصدَّرة مع الحفاظ على الألواح المجمدة.*
 
 ## الأسئلة المتكررة

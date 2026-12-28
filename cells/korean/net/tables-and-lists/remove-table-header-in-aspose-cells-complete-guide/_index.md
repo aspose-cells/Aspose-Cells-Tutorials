@@ -164,8 +164,6 @@ wb.Save("sample_cleared.xlsx");
 
 ## 이미지 설명
 
-![테이블 헤더 제거 다이어그램](https://example.com/remove-table-header.png "테이블 헤더 제거")
-
 *Alt text:* **테이블 헤더 제거 다이어그램** – 행이 삭제될 때 Excel 테이블의 전/후 상태를 보여줍니다.
 
 ---

@@ -252,8 +252,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## Visuele samenvatting
 
-![Excel-werkblad vóór en na het verwijderen van rijen](https://example.com/images/delete-rows-workbook.png "Voor en na het verwijderen van rijen in werkblad")
-
 *Alt‑tekst:* “Voor en na het verwijderen van rijen in werkblad – kop verwijderd, gegevensrijen gewist.”
 
 ## Conclusie

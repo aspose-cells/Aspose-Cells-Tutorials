@@ -46,8 +46,6 @@ Az útmutató végére képes leszel **egyéni számformátum alkalmazására** 
 4. A cella exportálása és a formázott eredmény kiírása.  
 5. Szélsőséges esetek kezelése – mi van, ha a cella képletet vagy null értéket tartalmaz?
 
-![egyéni számformátum alkalmazása példa](https://example.com/image.png "egyéni számformátum alkalmazása")
-
 ## 1. lépés – Munkafüzet létrehozása és az első munkalap lekérése
 
 Az első dolog, amire szükséged van, egy munkafüzet objektum. Gondolj rá úgy, mint az Excel fájlra, amelyet az Office alkalmazásban nyitsz meg. Miután megvan, vedd az első lapot – a legtöbb útmutató itt kezd, mert így a példa tömör marad.

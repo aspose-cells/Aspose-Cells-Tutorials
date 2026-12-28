@@ -194,8 +194,6 @@ wb.save("C:/reports/AllSheets.html", htmlOpts);
 
 对导出细节有疑问，或想了解如何在冻结窗格的同时导出图表？欢迎留言，祝编码愉快！
 
-![Export Excel to HTML example screenshot](https://example.com/images/export-excel-to-html.png "Export Excel to HTML")
-
 ---
 
 ## 接下来该学习什么？

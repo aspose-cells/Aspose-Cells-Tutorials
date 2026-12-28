@@ -83,8 +83,6 @@ Itu saja—tidak ada yang lain.
 
 ---
 
-![Diagram yang menunjukkan cara menyematkan font dalam PDF menggunakan C#](https://example.com/placeholder-image.png "Diagram cara menyematkan font dalam PDF")
-
 ## Langkah 1: Instal Aspose.Cells dan Tambahkan Referensi
 
 Hal pertama yang harus dilakukan—jika belum, tarik paket NuGet Aspose.Cells ke dalam proyek Anda:

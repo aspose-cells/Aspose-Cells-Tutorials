@@ -252,8 +252,6 @@ Készen állsz a következő lépésre? Próbálj meg egyedi dátumformátumokat
 
 Ha hasznosnak találtad ezt az útmutatót, adj egy csillagot a GitHub‑on, oszd meg a csapattagokkal, vagy hagyj egy megjegyzést a saját felhasználási esetedről. Boldog kódolást!  
 
-![save workbook as csv illustration](https://example.com/images/save-workbook-as-csv.png "save workbook as csv")
-
 ## Mit érdemes még megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

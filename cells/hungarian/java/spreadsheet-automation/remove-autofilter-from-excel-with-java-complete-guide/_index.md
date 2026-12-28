@@ -113,8 +113,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![autofilter eltávolítása Excelből képernyőkép](https://example.com/placeholder.png "autofilter eltávolítása Excelből")
-
 *A fenti kép a munkafüzetet mutatja a szűrő eltávolítása előtt és után.*
 
 ## Gyakori szélhelyzetek kezelése

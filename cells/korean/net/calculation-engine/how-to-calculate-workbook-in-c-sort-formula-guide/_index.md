@@ -195,7 +195,6 @@ public class WorkbookSorter
 ```
 
 > **결과 스크린샷**  
-> ![워크북 계산 결과 예시](https://example.com/images/sorted-result.png "워크북 계산 결과 예시")
 
 위 그림은 계산 후 워크북을 보여줍니다—셀 **B1**에 정렬된 배열 `{2, 5}`가 들어 있습니다.
 

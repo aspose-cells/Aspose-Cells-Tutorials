@@ -212,5 +212,3 @@ Prochaines étapes ? Essayez de remplacer le tableau source par une plage nomm
 Des questions sur l’utilisation d’Aspose.Cells pour des scénarios plus complexes ? Laissez un commentaire ci‑dessous ou consultez la documentation officielle d’Aspose.Cells pour approfondir la gestion des formules, l’optimisation des performances et le support multiplateforme.
 
 Bon codage, et profitez de transformer de petits tableaux en puissantes colonnes ! 
-
-![Diagramme montrant un programme C# créant un workbook, appliquant la formule EXPAND et affichant les résultats – illustre comment étendre un tableau avec Aspose.Cells](https://example.com/expand-array-diagram.png "Diagramme de la façon d’étendre un tableau en utilisant Aspose.Cells en C#")

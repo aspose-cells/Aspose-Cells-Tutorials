@@ -187,8 +187,6 @@ Workbook workbook = new Workbook(excelPath.toString());
 
 ## Οπτική Επισκόπηση
 
-![πώς να εξάγετε διαγράμματα από το Excel στο Word χρησιμοποιώντας Java](https://example.com/images/export-charts-java.png "πώς να εξάγετε διαγράμματα από το Excel στο Word χρησιμοποιώντας Java")
-
 *Image alt text:* **πώς να εξάγετε διαγράμματα από το Excel στο Word χρησιμοποιώντας Java**
 
 Το παραπάνω διάγραμμα απεικονίζει τη ροή: Excel workbook → Aspose.Cells → DOCX με ενσωματωμένα διαγράμματα.

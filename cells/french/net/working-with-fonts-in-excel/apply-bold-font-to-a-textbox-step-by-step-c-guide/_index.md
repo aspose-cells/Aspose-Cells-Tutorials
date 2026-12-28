@@ -227,5 +227,3 @@ Prêt pour le prochain défi ? Essayez de combiner cette technique avec :
 - **Stylisation de plusieurs contrôles** (`set textbox font` pour tout un formulaire).
 
 Expérimentez, itérez, et laissez votre UI parler plus fort avec du texte en gras là où cela compte. Bon codage !  
-
-![Capture d’écran d’une fenêtre affichant une zone de texte « Note » en gras – exemple d’application de police en gras](https://example.com/images/bold-font-textbox.png "exemple d’application de police en gras")

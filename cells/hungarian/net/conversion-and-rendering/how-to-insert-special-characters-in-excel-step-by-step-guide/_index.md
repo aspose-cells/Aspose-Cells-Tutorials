@@ -250,8 +250,6 @@ Innen tovább kísérletezhetsz nagyobb tartományokkal, alkalmazhatsz feltétel
 
 További kérdésed van a **Unicode karakterek használatáról Excel cellákban**, vagy segítségre van szükséged a tömeges feldolgozáshoz? Írj egy megjegyzést, és jó kódolást!  
 
-![hogyan szúrjunk be speciális karaktereket az excel példában](https://example.com/images/unicode-excel.png "hogyan szúrjunk be speciális karaktereket az excel példában")
-
 ## Mit érdemes még tanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

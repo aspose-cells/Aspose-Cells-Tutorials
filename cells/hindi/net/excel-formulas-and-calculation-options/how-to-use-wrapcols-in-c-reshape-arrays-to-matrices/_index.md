@@ -61,8 +61,6 @@ url: /hi/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-res
 
 ये सब हैं? बढ़िया—चलिए काम शुरू करते हैं।
 
-![Resulting 2x3 matrix after using WRAPCOLS function in C# – how to use WRAPCOLS](https://example.com/images/wrapcols-result.png "How to use WRAPCOLS – resulting 2x3 matrix")
-
 ## चरण 1: प्रोजेक्ट सेट अप करें और Aspose.Cells जोड़ें
 
 ### क्यों यह महत्वपूर्ण है

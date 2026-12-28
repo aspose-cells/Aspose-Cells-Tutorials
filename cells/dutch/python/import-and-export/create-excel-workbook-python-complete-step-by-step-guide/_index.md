@@ -79,8 +79,6 @@ Geen externe tools, geen handmatig knippen‑en‑plakken – alleen pure Python
 
 ---
 
-![Voorbeeld van een Excel-werkmap maken met Python](https://example.com/images/create-excel-workbook-python.png "Voorbeeld van een Excel-werkmap maken met Python")
-
 *Alt‑tekst: Screenshot van een Python‑script dat een Excel‑werkmap maakt, een TEXTJOIN‑formule toevoegt en het samengevoegde resultaat afdrukt.*
 
 ## Vereisten

@@ -192,8 +192,6 @@ for (int i = 0; i < sheetCount; i++) {
 
 ## Visuell översikt
 
-![Diagram som visar konverteringsflödet från Excel till PPTX – laddar arbetsbok, konfigurerar PptxSaveOptions och sparar som redigerbar PowerPoint](https://example.com/convert-excel-to-pptx-diagram.png "konvertera excel till pptx flödesdiagram")
-
 *Bild alt‑text*: **Diagram som visar konverteringsflödet från Excel till PPTX** – detta uppfyller bild‑alt‑kravet samtidigt som det förstärker huvudnyckelordet.
 
 ## Sammanfattning

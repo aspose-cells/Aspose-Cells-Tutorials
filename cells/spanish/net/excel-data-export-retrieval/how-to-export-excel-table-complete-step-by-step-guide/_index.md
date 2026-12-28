@@ -210,8 +210,6 @@ Ejecuta el programa con `dotnet run`. Si todo está configurado correctamente, v
 
 Si te gusta ver una captura rápida del archivo resultante, puedes abrirlo en cualquier editor de texto. A continuación hay una imagen de marcador de posición que muestra el diseño esperado.
 
-![how to export excel table screenshot](https://example.com/images/export-excel-table.png "how to export excel table")
-
 *Texto alternativo:* **how to export excel table** – muestra la salida en texto plano de una tabla de Excel exportada.
 
 ## Recapitulación y próximos pasos

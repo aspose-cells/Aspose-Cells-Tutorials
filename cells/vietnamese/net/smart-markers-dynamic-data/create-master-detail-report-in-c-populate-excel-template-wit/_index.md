@@ -259,8 +259,6 @@ Chạy chương trình, mở `output.xlsx`, và bạn sẽ thấy dữ liệu ma
 
 ## Tham chiếu hình ảnh
 
-![Ảnh chụp màn hình kết quả báo cáo master‑detail](https://example.com/images/master-detail-report.png "Ví dụ báo cáo master‑detail")
-
 *Hình ảnh hiển thị sheet Orders với các ID 1 và 2, và sheet OrderDetail với ba hàng SKU‑Qty.*
 
 ## Kết luận

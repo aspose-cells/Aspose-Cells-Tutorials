@@ -196,7 +196,6 @@ public class WorkbookSorter
 ```
 
 > **Result screenshot**  
-> ![how to calculate workbook result in Excel](https://example.com/images/sorted-result.png "how to calculate workbook result in Excel")
 
 The picture above shows the workbook after calculation—cell **B1** contains the sorted array `{2, 5}`.
 

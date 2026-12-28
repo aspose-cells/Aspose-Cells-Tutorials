@@ -212,8 +212,6 @@ Eğer sadece satırları tekrarlamanız gerekiyorsa, bu bayrağı kapalı bırak
 
 ## Görsel Genel Bakış
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="Java Smart Markers kullanarak Excel çalışma kitabı oluşturma örneği"}
-
 Diagram, **create excel workbook** → Smart Markers ekle → bir `Map` bağla → işleme → **save workbook xlsx** akışını göstermektedir.
 
 ## Yaygın Sorular ve Köşe Durumlar

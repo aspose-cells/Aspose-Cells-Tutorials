@@ -186,8 +186,6 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 
 جرّبه، عدّل النطاق، وشاهد كيف تُبسّط هذه التقنية خطوط أتمتة Excel الخاصة بك. إذا واجهت أي مشاكل أو كان لديك أفكار لتوسعات، لا تتردد في ترك تعليق أدناه. برمجة سعيدة!
 
-![Copy workbook in C# example diagram](https://example.com/images/copy-workbook-diagram.png "Copy workbook in C# example showing source, export, and destination steps")
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.

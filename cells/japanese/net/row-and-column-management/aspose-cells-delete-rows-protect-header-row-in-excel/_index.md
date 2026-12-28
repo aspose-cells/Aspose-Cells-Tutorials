@@ -264,5 +264,3 @@ class AsposeDeleteRowsDemo
 このチュートリアルが役立ったら、いいねやシェア、または独自のエッジケース解決策をコメントで共有してください。Happy coding!  
 
 ---
-
-![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

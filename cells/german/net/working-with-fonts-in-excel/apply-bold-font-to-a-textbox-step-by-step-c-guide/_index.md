@@ -227,5 +227,3 @@ Bereit für die nächste Herausforderung? Versuchen Sie, diese Technik zu kombin
 - **Mehrere Steuerelemente stylen** (`set textbox font` für ein ganzes Formular).
 
 Experimentieren Sie, iterieren Sie und lassen Sie Ihre UI dort lauter sprechen, wo es zählt – mit fettem Text. Viel Spaß beim Coden!  
-
-![Screenshot eines Fensters, das ein fettes „Note“-Textfeld zeigt – Beispiel für apply bold font](https://example.com/images/bold-font-textbox.png "Beispiel für apply bold font")

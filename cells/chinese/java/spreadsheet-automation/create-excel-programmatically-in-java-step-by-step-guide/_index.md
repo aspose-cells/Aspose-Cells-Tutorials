@@ -203,8 +203,6 @@ Excel file created: significant-digits.xlsx
 
 ---
 
-![以编程方式创建的 Excel 工作簿](https://example.com/images/create-excel-programmatically.png "以编程方式创建 Excel")
-
 *图片说明:* 以编程方式创建 Excel – Java 示例展示了已填充的电子表格
 
 --- 

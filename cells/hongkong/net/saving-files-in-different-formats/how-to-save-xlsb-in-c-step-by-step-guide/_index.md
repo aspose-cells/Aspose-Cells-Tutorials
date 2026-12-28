@@ -89,8 +89,6 @@ namespace XlsbDemo
 }
 ```
 
-![如何儲存 XLSB 截圖](https://example.com/images/how-to-save-xlsb.png "顯示已儲存的 XLSB 檔案 – 如何在 C# 中儲存 XLSB")
-
 **為什麼選擇 XLSB？** 二進位格式通常比標準 XLSX 小 2‑5 倍，載入更快，且非常適合大型資料集或需要減少網路頻寬的情境。
 
 ## Step 4 – 驗證與執行 (write excel c#)

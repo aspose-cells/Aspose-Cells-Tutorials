@@ -44,8 +44,6 @@ Sin archivos de configuración externos, sin trucos oscuros—solo C# puro que p
 
 ---
 
-![ejemplo de crear libro de Excel C#](https://example.com/images/create-excel-workbook-csharp.png "ejemplo de crear libro de Excel C#")
-
 *La imagen muestra un proyecto de consola C# mínimo que crea un libro de Excel, añade una propiedad personalizada y lo guarda como XLSB.*
 
 ## Paso 1: Inicializar el Workbook & Añadir una Propiedad Personalizada

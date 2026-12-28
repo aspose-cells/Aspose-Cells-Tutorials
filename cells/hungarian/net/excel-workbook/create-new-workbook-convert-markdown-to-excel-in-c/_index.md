@@ -194,5 +194,3 @@ Most már tudja, hogyan **új munkafüzetet hozzon létre**, **markdownot import
 Készen áll a következő lépésre? Próbálja meg összekapcsolni ezt a rutinot egy fájl‑figyelővel, hogy minden alkalommal, amikor egy fejlesztő `.md` fájlt tol egy repóba, egy frissített Excel jelentés jöjjön létre automatikusan. Vagy kísérletezzen a stílusokkal – adjon hozzá feltételes formázást, adatellenőrzést, vagy akár diagramokat a beimportált adatok alapján. A lehetőségek határtalanok, ha egy szilárd importálási eljárást kombinál az Excel gazdag funkciókészletével.  
 
 Van egy trükk, amit meg szeretne osztani, vagy elakadt? Hagyjon megjegyzést lent, és tartsuk a beszélgetést. Boldog kódolást!  
-
-![Új munkafüzet létrehozása példa képernyőkép](https://example.com/assets/create-new-workbook.png "Új munkafüzet létrehozása példa képernyőkép")

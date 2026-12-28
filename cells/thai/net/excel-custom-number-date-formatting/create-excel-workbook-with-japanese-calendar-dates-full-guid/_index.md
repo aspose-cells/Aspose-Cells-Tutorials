@@ -75,8 +75,6 @@ url: /th/net/excel-custom-number-date-formatting/create-excel-workbook-with-japa
 
 แต่ละขั้นตอนจะมีส่วนของโค้ด คำอธิบาย และ “pro tip” เล็กน้อยที่คุณจะชื่นชอบในภายหลัง
 
-![Create Excel workbook screenshot](https://example.com/create-excel-workbook.png "Screenshot of a newly created Excel workbook")
-
 ## ขั้นตอนที่ 1: สร้าง Excel Workbook และเข้าถึง Sheet แรก
 
 สิ่งแรกที่ต้องทำคือสร้างอ็อบเจ็กต์ workbook ใหม่ คิดว่าเป็นผืนผ้าใบเปล่าที่ทุกการดำเนินการต่อจากนี้จะวาดลงไป

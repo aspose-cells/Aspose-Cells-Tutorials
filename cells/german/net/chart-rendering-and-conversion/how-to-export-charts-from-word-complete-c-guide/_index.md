@@ -142,8 +142,6 @@ A: Aspose.Words ist eine kommerzielle Bibliothek. Für Evaluationen können Sie 
 
 Unten ist ein kurzer schematischer Ablauf – beachten Sie das Schlüsselwort im Alt‑Text.
 
-![How to export charts example – diagram showing load → configure → save steps](https://example.com/images/export-charts-diagram.png)
-
 *Alt‑Text:* **how to export charts diagram illustrating load, configure, and save steps**
 
 ## Abschluss

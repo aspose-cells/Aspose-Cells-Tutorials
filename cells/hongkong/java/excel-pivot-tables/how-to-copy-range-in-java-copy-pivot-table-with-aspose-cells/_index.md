@@ -243,8 +243,6 @@ public class CopyPivotDemo {
 
 有任何問題或想分享自己的最佳化技巧嗎？歡迎在下方留言——祝開發順利！
 
-![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "how to copy range diagram")
-
 ## 接下來該學什麼？
 
 以下教學與本篇內容密切相關，能進一步深化你對 API 的掌握，並提供其他實作方式的範例程式碼。

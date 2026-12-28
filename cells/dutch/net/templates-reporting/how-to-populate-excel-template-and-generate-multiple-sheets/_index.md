@@ -74,8 +74,6 @@ De tutorial loopt elke stap door — van het voorbereiden van master‑detail‑
 
 Elke stap wordt hieronder uitgelegd, met volledige code en verwachte output.
 
-![voorbeeld van het vullen van een Excel‑sjabloon](https://example.com/images/populate-excel-template.png "voorbeeld van het vullen van een Excel‑sjabloon")
-
 ## Stap 1: Bereid master‑detail‑datacollecties voor
 
 Master‑detail‑rapporten vertrouwen op twee gerelateerde collecties: een lijst met bestellingen (master) en een lijst met orderregels (detail). De Smart Marker‑engine matcht rijen op basis van het `OrderId`‑veld.

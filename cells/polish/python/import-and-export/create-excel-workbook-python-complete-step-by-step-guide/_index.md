@@ -79,8 +79,6 @@ Bez zewnętrznych narzędzi, bez ręcznego kopiowania‑wklejania — czysty Pyt
 
 ---
 
-![Przykład tworzenia skoroszytu Excel w Pythonie](https://example.com/images/create-excel-workbook-python.png "Przykład tworzenia skoroszytu Excel w Pythonie")
-
 *Alt text: Zrzut ekranu skryptu Pythona, który tworzy skoroszyt Excel, dodaje formułę TEXTJOIN i wypisuje połączony wynik.*
 
 ## Wymagania wstępne

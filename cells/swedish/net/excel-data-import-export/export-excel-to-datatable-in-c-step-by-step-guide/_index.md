@@ -248,5 +248,3 @@ Från och med nu kan du:
 * Konvertera den till JSON för ett API‑svar (`JsonConvert.SerializeObject(table)`).
 
 Känn dig fri att experimentera—kanske prova att exportera ett större blad, eller kombinera detta med **how to export excel to datatable** från en nätverksdelning. Mönstret förblir detsamma, och koden är klar för produktion.
-
-![Diagram of Excel → DataTable conversion flow – export excel to datatable](https://example.com/placeholder.png "export excel to datatable diagram")

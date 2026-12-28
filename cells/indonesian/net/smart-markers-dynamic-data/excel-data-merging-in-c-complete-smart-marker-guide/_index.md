@@ -262,8 +262,6 @@ Apa selanjutnya? Coba tambahkan styling (font, warna) langsung di template, bere
 
 Punya pertanyaan atau bentuk data rumit yang sedang Anda hadapi? Tinggalkan komentar di bawah, dan selamat coding! 
 
-![diagram alur penggabungan data excel](https://example.com/images/excel-data-merging-workflow.png "alur penggabungan data excel")
-
 ---
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?

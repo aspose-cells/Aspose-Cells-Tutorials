@@ -77,8 +77,6 @@ Poniżej znajduje się plan na wysokim poziomie, którego będziemy się trzyma�
 
 Każdy krok jest wydzielony w osobnej sekcji, zawierającej kod, wyjaśnienia oraz kilka „pro tipów”, które docenisz później.
 
-![Create Excel workbook screenshot](https://example.com/create-excel-workbook.png "Screenshot of a newly created Excel workbook")
-
 ## Krok 1: Utwórz skoroszyt Excel i uzyskaj dostęp do pierwszego arkusza
 
 Pierwszą rzeczą, której potrzebujemy, jest nowy obiekt skoroszytu. Traktuj go jak czyste płótno, na którym będą wykonywane kolejne operacje.

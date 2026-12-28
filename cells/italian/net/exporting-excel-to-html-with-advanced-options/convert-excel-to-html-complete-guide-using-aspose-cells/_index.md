@@ -241,8 +241,6 @@ Apri il `frozen.html` generato e vedrai una replica web fedele di `input.xlsx`, 
 
 ## Riferimento Visivo
 
-![convert excel to html example](https://example.com/images/convert-excel-to-html.png "Screenshot of the HTML output after converting Excel to HTML")
-
 *L'immagine sopra mostra la pagina HTML renderizzata con i riquadri congelati intatti.*
 
 ## Domande Frequenti

@@ -255,8 +255,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## Οπτική Σύνοψη
 
-![Excel worksheet before and after deleting rows](https://example.com/images/delete-rows-workbook.png "Before and after deleting rows in worksheet")
-
 *Alt text:* “Πριν και μετά τη διαγραφή γραμμών σε φύλλο εργασίας – η κεφαλίδα αφαιρέθηκε, οι γραμμές δεδομένων εκκαθαρίστηκαν.”
 
 ## Συμπέρασμα

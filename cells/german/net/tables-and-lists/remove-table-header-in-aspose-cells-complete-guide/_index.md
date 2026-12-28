@@ -166,8 +166,6 @@ Beide Ergebnisse zeigen, dass wir erfolgreich **den Tabellenkopf entfernt** (ode
 
 ## Bildliche Darstellung
 
-![remove table header diagram](https://example.com/remove-table-header.png "remove table header")
-
 *Alt‑Text:* **remove table header diagram** – zeigt den Vorher/Nachher‑Zustand einer Excel‑Tabelle, wenn Zeilen gelöscht werden.
 
 ---

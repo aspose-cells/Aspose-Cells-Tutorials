@@ -79,8 +79,6 @@ Nessuno strumento esterno, nessun copia‑incolla manuale—solo puro Python.
 
 ---
 
-![Create Excel workbook python example](https://example.com/images/create-excel-workbook-python.png "Create Excel workbook python example")
-
 *Testo alternativo: Screenshot di uno script Python che crea una cartella di lavoro Excel, aggiunge una formula TEXTJOIN e stampa il risultato concatenato.*
 
 ## Prerequisiti

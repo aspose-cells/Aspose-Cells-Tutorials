@@ -172,8 +172,6 @@ Error deleting range: Cannot delete a range that consists solely of header rows.
 
 ---
 
-![새 워크북 생성 흐름을 보여주는 다이어그램](https://example.com/create-new-workbook-diagram.png "새 워크북 흐름 다이어그램")
-
 *위 이미지는 워크북 초기화부터 오류 처리까지의 단계를 시각화한 것입니다.*
 
 ---

@@ -138,8 +138,6 @@ A: Aspose.Words 為商業函式庫。評估期間可使用臨時授權；正式�
 
 以下是一個流程的快速示意圖——請留意 alt 文字中的主要關鍵字。
 
-![如何匯出圖表範例 – 示意圖顯示載入 → 設定 → 儲存 步驟](https://example.com/images/export-charts-diagram.png)
-
 *Alt text:* **說明載入、設定與儲存步驟的匯出圖表示意圖**
 
 ## 結語

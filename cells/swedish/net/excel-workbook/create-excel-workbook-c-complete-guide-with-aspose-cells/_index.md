@@ -143,8 +143,6 @@ När du kör programmet kommer `output.xlsx` att dyka upp på den angivna platse
 - Cellerna `A1:B5` fyllda med en 5 × 2‑matris (de första fyra raderna innehåller siffrorna 1‑4, den femte raden är tom).  
 - Cell `B1` visar `1`, vilket bekräftar cotangens‑beräkningen.
 
-![Create Excel workbook C# screenshot showing the generated matrix and cotangent value](https://example.com/placeholder-image.png "Create Excel workbook C# example")
-
 *Alt text: create excel workbook c# – screenshot of the resulting Excel file.*
 
 ---

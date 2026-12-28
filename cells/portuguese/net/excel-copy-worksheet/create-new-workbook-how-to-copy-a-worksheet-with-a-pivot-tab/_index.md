@@ -163,8 +163,6 @@ Para arquivos maiores que 50 MB, considere habilitar `WorkbookSettings.MemoryS
 
 ---
 
-![criar nova pasta de trabalho – copiando uma planilha com uma tabela dinâmica](https://example.com/images/create-new-workbook.png "Criar nova pasta de trabalho")
-
 *Texto alternativo da imagem: criar nova pasta de trabalho – copiando uma planilha com uma tabela dinâmica*
 
 ---

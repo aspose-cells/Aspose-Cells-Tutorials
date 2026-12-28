@@ -36,8 +36,6 @@ Ukážeme si, jak **convert xlsx to pdf**, ponoříme se do detailů **c# export
 
 Žádné další nástroje třetích stran nejsou potřeba a řešení funguje na Windows, Linuxu i macOS.
 
-![save workbook as pdf example](https://example.com/placeholder.png "save workbook as pdf example")
-
 ## Uložení sešitu jako PDF – Přehled krok za krokem
 
 Níže je vysokou úrovní tok, který budeme následovat:

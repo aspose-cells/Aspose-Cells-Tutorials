@@ -230,5 +230,3 @@ Nästa steg, prova att utöka exemplet:
 Experimentera, bryt saker, och reparera dem sedan—för det är så du verkligen behärskar **how to populate spreadsheet** programatiskt.
 
 Har du frågor eller ett knepigt scenario? Lämna en kommentar nedan, och lycka till med kodandet! 
-
-![exempel på mallbindning av data i Excel](https://example.com/images/template-data-binding.png "exempel på mallbindning av data i Excel")

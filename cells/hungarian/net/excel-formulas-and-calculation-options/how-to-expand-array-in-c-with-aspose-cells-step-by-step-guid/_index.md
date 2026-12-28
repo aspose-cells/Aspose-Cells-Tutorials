@@ -213,5 +213,3 @@ Mi a következő lépés? Próbáld ki a forrás‑tömböt egy névvel ellátot
 Van kérdésed az Aspose.Cells összetettebb szcenáriókkal kapcsolatban? Hagyj kommentet alább, vagy nézd meg az hivatalos Aspose.Cells dokumentációt a képletkezelés, teljesítményoptimalizálás és platformközi támogatás mélyebb megismeréséhez.
 
 Boldog kódolást, és élvezd a kicsi tömbök nagy oszlopokká alakítását! 
-
-![Diagram showing a C# program creating a workbook, applying the EXPAND formula, and printing results – illustrates how to expand array with Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram of how to expand array using Aspose.Cells in C#")

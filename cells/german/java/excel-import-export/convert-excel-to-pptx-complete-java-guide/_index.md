@@ -196,8 +196,6 @@ Jede Iteration erzeugt eine separate PPTX‑Datei mit einer einzigen editierbare
 
 ## Visueller Überblick
 
-![Diagramm, das den Konvertierungsablauf von Excel zu PPTX zeigt – Arbeitsmappe laden, PptxSaveOptions konfigurieren und als editierbares PowerPoint speichern](https://example.com/convert-excel-to-pptx-diagram.png "Konvertierungsablauf von Excel zu PPTX")
-
 *Bild‑Alt‑Text*: **Diagramm, das den Konvertierungsablauf von Excel zu PPTX zeigt** – erfüllt die Anforderung an den Alt‑Text und verstärkt das Haupt‑Keyword.
 
 ## Zusammenfassung

@@ -135,8 +135,6 @@ Na het uitvoeren van het programma, open `SalesSummary.xlsx` en je zou moeten zi
 
 ### Verwachte output‑screenshot
 
-![markdown naar excel – voorbeeldoutput](https://example.com/placeholder-image.png "markdown naar excel – voorbeeldoutput")
-
 *Alt‑tekst:* **markdown naar excel – voorbeeldoutput**  
 
 *(Als je dit offline leest, stel je je een nette Excel‑sheet voor met de tabel en een klein logo onderaan.)*

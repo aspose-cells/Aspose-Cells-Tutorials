@@ -273,8 +273,6 @@ Collecting names is O(N) where N is the number of tables. For thousands of table
 
 ## Visual Overview
 
-![Diagram illustrating how to rename table in C# using Aspose.Words – how to rename table process flow](https://example.com/rename-table-diagram.png "how to rename table diagram")
-
 *The figure walks you through loading, checking, generating a unique name, assigning, and saving.*
 
 ---

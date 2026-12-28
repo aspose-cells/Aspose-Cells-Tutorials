@@ -266,7 +266,6 @@ Bu konular aynı temel kavramlar üzerine kurulu, böylece keşfetmeye zaten iyi
 --- 
 
 *Image illustrating the flow from JSON → SmartMarkerProcessor → Excel file*  
-![create excel from json diagram](https://example.com/diagram.png
 
 ## What Should You Learn Next?
 

@@ -269,8 +269,6 @@ public class ExcelToPowerPoint {
 
 ### Captura de Tela do Resultado Esperado
 
-![create powerpoint from excel example](https://example.com/images/create-powerpoint-from-excel.png "create powerpoint from excel")
-
 *(A imagem mostra um slide PowerPoint gerado a partir de uma planilha Excel, ilustrando bordas de células preservadas e um gráfico.)*
 
 ## Conclusão

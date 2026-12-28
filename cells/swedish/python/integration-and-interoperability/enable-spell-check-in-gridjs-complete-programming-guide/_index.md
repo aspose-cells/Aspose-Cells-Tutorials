@@ -277,8 +277,6 @@ Vi har gått igenom **aktivera stavningskontroll** i GridJs från början till s
 
 Om du stött på problem eller har idéer för att utöka funktionaliteten, lämna gärna en kommentar nedan. Lycka till med kodandet, och må dina kalkylblad vara felfria! 
 
-![Skärmbild av GridJs inställningspanel med stavningskontroll aktiverad](https://example.com/images/enable-spell-check.png "Aktivera stavningskontroll i GridJs-inställningar")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.

@@ -44,8 +44,6 @@ url: /ru/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-c
 
 Встраивание шрифтов – ключевой шаг, гарантирующий, что ваш PDF будет выглядеть идентично исходному файлу Excel. Ниже приведён лаконичный, готовый к запуску пример, демонстрирующий весь рабочий процесс.
 
-![Screenshot of PDF preview showing correctly embedded fonts – how to embed fonts in Excel to PDF conversion](https://example.com/images/pdf-preview.png "how to embed fonts in Excel to PDF conversion")
-
 ### Шаг 1 – Установите NuGet‑пакет Aspose.Cells
 
 Откройте файл **.csproj** вашего проекта или используйте консоль диспетчера пакетов:

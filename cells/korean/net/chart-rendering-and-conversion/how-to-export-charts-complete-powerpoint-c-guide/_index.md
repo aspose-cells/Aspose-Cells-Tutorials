@@ -164,8 +164,6 @@ namespace ExportChartsDemo
 
 **Expected output:** 프로그램을 실행한 뒤 `editable.pptx`를 PowerPoint에서 열어 보세요. 차트를 오른쪽 클릭 → *Edit Data* → 차트 편집기가 열리면 **make charts editable**이 성공한 것입니다. 삽입된 Excel 시트를 더블‑클릭하면 Excel에서 열리며 **export OLE objects**가 정상 작동했음을 확인할 수 있습니다.
 
-![how to export charts diagram](https://example.com/images/export-charts.png "how to export charts – PowerPoint after export")
-
 *(Alt text: 차트 내보내기 – 편집 가능한 차트와 OLE 객체가 포함된 PowerPoint 스크린샷)*
 
 ## Common Questions & Edge Cases

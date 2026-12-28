@@ -134,8 +134,6 @@ Depois de executar o programa, abra `SalesSummary.xlsx` e você deverá ver:
 
 ### Captura de Tela do Resultado Esperado
 
-![converter markdown para excel – exemplo de saída](https://example.com/placeholder-image.png "converter markdown para excel – exemplo de saída")
-
 *Texto alternativo:* **converter markdown para excel – exemplo de saída**  
 
 *(Se você está lendo isso offline, imagine uma planilha Excel limpa com a tabela e um pequeno logo na parte inferior.)*

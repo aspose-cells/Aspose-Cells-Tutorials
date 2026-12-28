@@ -68,8 +68,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 Đó là tất cả—không cần thêm gói NuGet nào, không cần COM interop phức tạp, chỉ cần C# đơn giản.
 
-![Sơ đồ mô tả luồng từ workbook Excel tới tài liệu XPS – cách bật phông trong quá trình chuyển đổi](https://example.com/images/enable-fonts-xps.png "cách bật phông trong chuyển đổi Excel sang XPS")
-
 ## Bước 1: Thiết Lập Dự Án và Nhập Các Namespace
 
 Đầu tiên, tạo một ứng dụng console mới (hoặc tích hợp vào solution hiện có). Thêm tham chiếu Aspose.Cells qua NuGet:

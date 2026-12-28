@@ -237,8 +237,6 @@ C:\Data\output\frozen.html
 
 ## 視覺參考
 
-![convert excel to html example](https://example.com/images/convert-excel-to-html.png "Screenshot of the HTML output after converting Excel to HTML")
-
 *上圖顯示轉換後的 HTML 頁面，凍結窗格完整保留。*
 
 ## 常見問題

@@ -235,8 +235,6 @@ public class PivotTableExporter {
 
 Ennek az osztálynak a futtatása `pivot.png`‑t generál a `C:/exports` mappában. Nyisd meg a fájlt, és egy pontos vizuális másolatot látsz az eredeti pivot tábláról – tökéletes beágyazáshoz jelentésekbe, e‑mailekbe vagy weboldalakra.
 
-![Exportált pivot tábla PNG‑ként mentve – például egy excel pivot kép](https://example.com/images/pivot-export.png "export pivot tábla példa")
-
 *Image alt text:* **export pivot tábla példa, amely PNG Excel pivot képet mutat**
 
 ---

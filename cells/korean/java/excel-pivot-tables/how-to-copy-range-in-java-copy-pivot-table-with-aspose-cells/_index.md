@@ -244,8 +244,6 @@ public class CopyPivotDemo {
 
 질문이 있거나 자신만의 팁을 공유하고 싶다면 아래 댓글을 남겨 주세요—행복한 코딩 되세요!
 
-![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "how to copy range diagram")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

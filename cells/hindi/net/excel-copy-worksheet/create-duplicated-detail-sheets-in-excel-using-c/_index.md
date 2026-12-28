@@ -232,8 +232,6 @@ static void GenerateReport()
 
 नीचे अपेक्षित वर्कबुक लेआउट का एक मॉक‑अप दिया गया है (इमेज केवल उदाहरणात्मक है; आप चाहें तो इसे वास्तविक स्क्रीनशॉट से बदल सकते हैं)।
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Expected output
 
 | Sheet name | Content description |

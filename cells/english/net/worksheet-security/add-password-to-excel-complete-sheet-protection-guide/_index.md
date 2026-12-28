@@ -184,8 +184,6 @@ Run the program, open the generated file, and you’ll see the protection in act
 
 ## Visual Reference
 
-![Add password to Excel sheet protection screenshot](https://example.com/images/add-password-to-excel.png "add password to excel")
-
 *Alt text includes the primary keyword for SEO.*
 
 ## Recap & Next Steps

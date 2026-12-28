@@ -260,8 +260,6 @@ namespace MasterDetailReportDemo
 
 ## दृश्य संदर्भ
 
-![मास्टर डिटेल रिपोर्ट आउटपुट स्क्रीनशॉट](https://example.com/images/master-detail-report.png "मास्टर डिटेल रिपोर्ट उदाहरण")
-
 *छवि में Orders शीट में IDs 1 और 2 दिखाए गए हैं, और OrderDetail शीट में तीन SKU‑Qty पंक्तियाँ दिख रही हैं।*
 
 ## निष्कर्ष

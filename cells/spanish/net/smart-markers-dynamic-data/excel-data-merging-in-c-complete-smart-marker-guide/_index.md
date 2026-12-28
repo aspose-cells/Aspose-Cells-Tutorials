@@ -262,8 +262,6 @@ Acabamos de cubrir todo lo que necesitas saber sobre **fusión de datos de Excel
 
 ¿Tienes preguntas o una forma de datos complicada con la que estás luchando? ¡Deja un comentario abajo y feliz codificación! 
 
-![diagrama del flujo de trabajo de fusión de datos de Excel](https://example.com/images/excel-data-merging-workflow.png "diagrama del flujo de trabajo de fusión de datos de Excel")
-
 ---
 
 ## ¿Qué deberías aprender a continuación?

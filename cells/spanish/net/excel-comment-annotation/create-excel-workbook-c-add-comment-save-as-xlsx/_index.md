@@ -166,8 +166,6 @@ Este método es útil cuando el texto del comentario ya se conoce en tiempo de c
 - **Celda B2:** Muestra el texto del marcador `${Comment:UserComment}` (puedes ocultarlo cambiando el color de fuente a blanco).  
 - **Comentario adjunto a B2:** Muestra “Reviewed by QA” al pasar el cursor.
 
-![Crear libro de Excel C# ejemplo mostrando comentario en la celda B2](https://example.com/placeholder-image.png "Crear libro de Excel C# ejemplo mostrando comentario en la celda B2")
-
 *Texto alternativo de la imagen:* **Crear libro de Excel C# ejemplo mostrando comentario en la celda B2**
 
 ---

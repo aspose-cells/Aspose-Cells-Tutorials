@@ -197,7 +197,6 @@ public class WorkbookSorter
 ```
 
 > **Eredmény képernyőképe**  
-> ![hogyan számítsuk ki a munkafüzet eredményét Excelben](https://example.com/images/sorted-result.png "hogyan számítsuk ki a munkafüzet eredményét Excelben")
 
 A fenti kép a számítás után lévő munkafüzetet mutatja – a **B1** cella a rendezett `{2, 5}` tömböt tartalmazza.
 

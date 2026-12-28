@@ -275,8 +275,6 @@ Elk van deze bouwt voort op de basis die we net hebben gelegd, zodat je end‑to
 
 Probeer het met je eigen bestanden, pas het bereik aan, en zie hoe de draaitabel moeiteloos migreert. Als je ergens vastloopt, laat dan een reactie achter—happy coding!
 
-![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

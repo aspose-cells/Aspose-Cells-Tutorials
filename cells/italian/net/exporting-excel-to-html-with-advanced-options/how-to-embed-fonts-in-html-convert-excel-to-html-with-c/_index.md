@@ -195,5 +195,3 @@ Abbiamo coperto **come incorporare i font in HTML** quando **converti Excel in H
 Successivamente, potresti esplorare **creare HTML da Excel** per più fogli di lavoro, o approfondire **salvare Excel come HTML** con temi CSS personalizzati. Entrambi gli scenari riutilizzano lo stesso oggetto `HtmlSaveOptions`—basta regolare proprietà come `ExportActiveWorksheetOnly` o `CssStyleSheetType`.  
 
 Provalo, modifica le opzioni e lascia che i font incorporati facciano il lavoro pesante. Se incontri problemi, lascia un commento—buona programmazione!  
-
-![How to embed fonts in HTML example](https://example.com/images/embed-fonts.png "How to embed fonts in HTML")

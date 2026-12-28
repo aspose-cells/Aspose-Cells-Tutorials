@@ -42,8 +42,6 @@ url: /zh-hant/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-
 
 字型嵌入是確保 PDF 與來源 Excel 檔案外觀一致的關鍵步驟。以下是一個簡潔、可直接執行的範例，示範完整工作流程。
 
-![Screenshot of PDF preview showing correctly embedded fonts – how to embed fonts in Excel to PDF conversion](https://example.com/images/pdf-preview.png "how to embed fonts in Excel to PDF conversion")
-
 ### 步驟 1 – 安裝 Aspose.Cells NuGet 套件
 
 開啟專案的 **.csproj** 檔案或使用套件管理員主控台：

@@ -50,8 +50,6 @@ url: /ru/net/excel-conditional-formatting/create-conditional-formatting-in-excel
 
 ---
 
-![Create conditional formatting example](https://example.com/images/create-conditional-formatting.png "Screenshot showing conditional formatting in the generated Excel file")
-
 *Текст альтернативы изображения: пример создания условного форматирования в рабочей книге Excel, сгенерированной с помощью Aspose.Cells.*
 
 ## Как создать Excel Workbook с помощью Aspose.Cells

@@ -45,8 +45,6 @@ url: /zh/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx
 
 全部准备好了吗？太好了——让我们开始吧。
 
-![展示从数据对象到已保存 XLSX 文件的流程图](https://example.com/diagram.png "将工作簿保存为 xlsx 的流程")
-
 *Alt text: 展示在处理智能标记后如何将工作簿保存为 xlsx 的流程图。*
 
 ## 第 1 步：设置项目并导入命名空间

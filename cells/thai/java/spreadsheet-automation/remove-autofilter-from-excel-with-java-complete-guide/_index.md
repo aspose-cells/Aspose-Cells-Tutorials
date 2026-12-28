@@ -112,8 +112,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![ลบ autofilter จาก excel screenshot](https://example.com/placeholder.png "ลบ autofilter จาก excel")
-
 *ภาพด้านบนแสดงเวิร์กบุ๊กก่อนและหลังการลบฟิลเตอร์*
 
 ## การจัดการกับกรณีขอบทั่วไป

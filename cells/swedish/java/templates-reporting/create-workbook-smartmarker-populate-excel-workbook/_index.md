@@ -122,8 +122,6 @@ Till sist säger vi åt processorn att applicera vår mall med hjälp av datamap
 
 > **Förväntat resultat:** Öppna `SmartMarkerResult.xlsx` i Excel. Cell A1 (standardinfogningspunkten) kommer att innehålla `Bob Reviewed`. Om du kommenterar bort `Comment`‑raden visar cellen bara `Bob`.
 
-![Create Workbook SmartMarker diagram](https://example.com/images/create-workbook-smartmarker.png "Skapa arbetsbok SmartMarker")
-
 *Bildens alt‑text:* **Skapa arbetsbok SmartMarker-diagram som visar mallflödet**
 
 ## Vanliga frågor & fallgropar

@@ -144,8 +144,6 @@ V: Az Aspose.Words egy kereskedelmi könyvtár. Kiértékeléshez használhatsz 
 
 Alább egy gyors vázlat a folyamatáról – vedd észre a kulcsszót az alt szövegben.
 
-![How to export charts example – diagram showing load → configure → save steps](https://example.com/images/export-charts-diagram.png)
-
 *Alt szöveg:* **diagram a diagramok exportálásáról, bemutatva a betöltés, konfigurálás és mentés lépéseit**
 
 ## Összegzés

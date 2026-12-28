@@ -206,8 +206,6 @@ Excel file created: significant-digits.xlsx
 
 ---
 
-![Excel workbook created programmatically](https://example.com/images/create-excel-programmatically.png "create excel programmatically")
-
 *Текст альтернативного изображения:* create excel programmatically – пример на Java с заполненной таблицей
 
 --- 

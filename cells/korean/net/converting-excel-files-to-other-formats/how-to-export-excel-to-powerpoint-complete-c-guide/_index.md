@@ -75,8 +75,6 @@ Excel 데이터를 서식 손실 없이 바로 PowerPoint 프레젠테이션으�
 > * Aspose.Cells 및 Aspose.Slides NuGet 패키지 (무거운 작업을 처리해 줍니다)  
 > * 최소 하나의 차트가 포함된 샘플 Excel 파일 (`chartOle.xlsx`라고 부르겠습니다)
 
-![Excel을 C#로 PowerPoint로 내보내는 방법을 보여주는 다이어그램](https://example.com/images/export-excel-to-pptx.png "Excel을 PowerPoint로 내보내는 방법 다이어그램")
-
 ## C#를 사용한 Excel을 PowerPoint로 내보내는 방법 – 개요
 
 코딩을 시작하기 전에, 3단계 흐름을 이해하면 도움이 됩니다:

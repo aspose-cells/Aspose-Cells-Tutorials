@@ -142,8 +142,6 @@ namespace ExcelAutomationDemo
 - सेल `A1:B5` में 5 × 2 मैट्रिक्स भरा होता है (पहली चार पंक्तियों में संख्याएँ 1‑4 हैं, पाँचवीं पंक्ति खाली है)।  
 - सेल `B1` में `1` दिखता है, जो कोटैन्जेंट गणना की पुष्टि करता है।
 
-![create excel workbook c# – परिणामी Excel फ़ाइल का स्क्रीनशॉट](https://example.com/placeholder-image.png "Create Excel workbook C# उदाहरण")
-
 *Alt text: create excel workbook c# – परिणामी Excel फ़ाइल का स्क्रीनशॉट.*
 
 ## चरण 6: सामान्य किनारी मामलों को संभालना

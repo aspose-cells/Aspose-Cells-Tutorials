@@ -253,8 +253,6 @@ namespace ExcelDataMergingDemo
 
 궁금한 점이나 복잡한 데이터 구조에 대해 고민이 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
 
-![excel 데이터 병합 워크플로우 다이어그램](https://example.com/images/excel-data-merging-workflow.png "excel 데이터 병합 워크플로우")
-
 ---
 
 ## What Should You Learn Next?

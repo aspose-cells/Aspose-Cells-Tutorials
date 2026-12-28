@@ -232,8 +232,6 @@ De `Save`‑aanroep schrijft het bestand naar schijf. Wanneer je de werkmap open
 
 Hieronder staat een mock‑up van de verwachte werkmapindeling (de afbeelding is illustratief; je kunt deze vervangen door een echte screenshot indien gewenst).
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Verwachte output
 
 | Bladnaam | Inhoudsbeschrijving |

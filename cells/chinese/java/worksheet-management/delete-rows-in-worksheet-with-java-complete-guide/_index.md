@@ -251,8 +251,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## 可视化概览
 
-![Excel worksheet before and after deleting rows](https://example.com/images/delete-rows-workbook.png "Before and after deleting rows in worksheet")
-
 *Alt text:* “删除行前后的 Excel 工作表 – 表头已移除，数据行已清除。”
 
 ## 结论

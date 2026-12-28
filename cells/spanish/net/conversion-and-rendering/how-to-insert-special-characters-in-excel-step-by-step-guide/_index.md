@@ -248,8 +248,6 @@ Desde aquí puedes experimentar con rangos más extensos, aplicar formato condic
 
 ¿Tienes más preguntas sobre **usar caracteres Unicode en celdas de Excel** o necesitas ayuda con procesamiento por lotes? ¡Deja un comentario y feliz codificación!  
 
-![ejemplo de cómo insertar caracteres especiales en excel](https://example.com/images/unicode-excel.png "ejemplo de cómo insertar caracteres especiales en excel")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

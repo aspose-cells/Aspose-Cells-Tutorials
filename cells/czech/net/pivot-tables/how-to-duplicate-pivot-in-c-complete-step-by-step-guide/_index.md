@@ -52,8 +52,6 @@ dotnet add package Aspose.Cells
 
 Pokud vám některá z těchto věcí není známá, zastavte se na chvíli a nainstalujte balíček; zbytek průvodce předpokládá, že knihovna je připravena k použití.
 
-![Ilustrace, jak duplikovat kontingenční tabulku v C# pomocí Aspose.Cells](https://example.com/duplicate-pivot.png "ilustrace, jak duplikovat kontingenční tabulku v C#")
-
 *Text alternativního obrázku: "příklad, jak duplikovat kontingenční tabulku v C# ukazující zdrojové a duplikované řádky kontingenční tabulky".*
 
 ---

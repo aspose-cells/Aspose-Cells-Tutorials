@@ -69,8 +69,6 @@ Mielőtt belevágnánk, győződj meg róla, hogy rendelkezel a következőkkel:
 
 Ennyi—nincs extra NuGet csomag, nincs bonyolult COM interop, csak egyszerű C#.
 
-![Diagram showing the flow from Excel workbook to XPS document – how to enable fonts during conversion](https://example.com/images/enable-fonts-xps.png "how to enable fonts in Excel to XPS conversion")
-
 ## 1. lépés: A projekt beállítása és a névterek importálása
 
 Először hozz létre egy új konzolos alkalmazást (vagy integráld egy meglévő megoldásba). Add hozzá az Aspose.Cells referenciát a NuGet‑en keresztül:

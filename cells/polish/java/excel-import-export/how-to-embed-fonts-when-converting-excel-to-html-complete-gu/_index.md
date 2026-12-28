@@ -144,8 +144,6 @@ Teraz łączymy dwa elementy: skoroszyt i opcje zapisu. Metoda `save` zapisuje p
 
 **Co zobaczysz:** Wygenerowany `styled.html` zawiera blok `<style>` z deklaracjami `@font-face` zakodowanymi w Base64 dla każdej niestandardowej czcionki użytej w skoroszycie. Przeglądarki dekodują je w locie, więc strona renderuje się z dokładnie takimi czcionkami, jakie zastosowano w Excelu.
 
-![jak osadzić czcionki w wyjściu HTML](https://example.com/images/font-embedding.png "jak osadzić czcionki w wyjściu HTML")
-
 *Tekst alternatywny obrazu: jak osadzić czcionki w wyjściu HTML – zrzut ekranu wygenerowanego HTML z osadzonymi danymi czcionek.*
 
 ## Weryfikacja wyniku

@@ -264,8 +264,6 @@ Als deze gids je heeft geholpen het **how to save pptx**‑proces onder de knie 
 
 ---
 
-![Diagram illustrating the flow from Excel workbook to PPTX file – how to save pptx](https://example.com/images/excel-to-pptx-flow.png "Diagram showing how to save pptx from Excel")
-
 ---
 
 ## Wat moet je hierna leren?

@@ -62,8 +62,6 @@ Before we dive in, make sure you have:
 
 Got those? Great—let’s get our hands dirty.
 
-![Resulting 2x3 matrix after using WRAPCOLS function in C# – how to use WRAPCOLS](https://example.com/images/wrapcols-result.png "How to use WRAPCOLS – resulting 2x3 matrix")
-
 ## Step 1: Set Up the Project and Add Aspose.Cells
 
 ### Why this matters

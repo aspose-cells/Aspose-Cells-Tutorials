@@ -62,8 +62,6 @@ url: /ar/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-comp
 
 وجود هذه المتطلبات يضمن تشغيل الكود دون أي إعدادات إضافية.
 
-![Applying SmartMarker to worksheet using C#](https://example.com/images/apply-smartmarker-worksheet.png "Applying SmartMarker to worksheet using C#")
-
 *نص بديل للصورة: تطبيق SmartMarker على ورقة العمل باستخدام C#*
 
 ---

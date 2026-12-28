@@ -144,8 +144,6 @@ Gdy uruchomisz program, `output.xlsx` pojawi się w określonym miejscu. Po otwa
 - Komórki `A1:B5` wypełnione macierzą 5 × 2 (pierwsze cztery wiersze zawierają liczby 1‑4, piąty wiersz jest pusty).  
 - Komórka `B1` wyświetla `1`, potwierdzając obliczenie cotangensa.
 
-![Zrzut ekranu tworzenia skoroszytu Excel w C# pokazujący wygenerowaną macierz i wartość cotangensa](https://example.com/placeholder-image.png "Przykład tworzenia skoroszytu Excel w C#")
-
 *Tekst alternatywny: create excel workbook c# – zrzut ekranu wynikowego pliku Excel.*
 
 ---

@@ -41,8 +41,6 @@ url: /zh-hant/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json
 
 以下是一張高階流程圖。把它想像成一條管線，左側放入原始 JSON 範本，SmartMarker 引擎負責處理，右側則輸出完整渲染好的 JSON。
 
-![顯示如何在 JSON 中替換變數的圖示](https://example.com/images/smartmarker-flow.png "如何在 JSON 中替換變數")
-
 *圖片說明：顯示如何在 JSON 中替換變數的圖示。*
 
 ## Step 1: Install and Import SmartMarker

@@ -75,8 +75,6 @@ url: /ar/net/excel-custom-number-date-formatting/create-excel-workbook-with-japa
 
 كل خطوة مفصلة في قسمها الخاص، مع الشيفرة، الشروحات، وبعض “نصائح الخبراء” التي ستقدّرها لاحقاً.
 
-![Create Excel workbook screenshot](https://example.com/create-excel-workbook.png "Screenshot of a newly created Excel workbook")
-
 ## الخطوة 1: إنشاء مصنف Excel والوصول إلى الورقة الأولى
 
 أول شيء نحتاجه هو كائن مصنف جديد. فكر فيه كقماش فارغ حيث ستُرسم كل العمليات اللاحقة.

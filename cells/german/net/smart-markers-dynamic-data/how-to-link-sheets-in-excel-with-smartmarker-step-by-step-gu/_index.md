@@ -178,8 +178,6 @@ wb.Save("MasterDetailReport.xlsx");
 
 ## Visual Overview
 
-![Diagramm, das zeigt, wie man Tabellen in Excel mit SmartMarkerProcessor verknüpft](https://example.com/diagram.png "Diagramm zum Verknüpfen von Tabellen")
-
 Das Diagramm (Alt‑Text enthält das Haupt‑Keyword) zeigt den Datenfluss von C#‑Objekten → SmartMarkerProcessor → verknüpfte Excel‑Tabellen.
 
 ---

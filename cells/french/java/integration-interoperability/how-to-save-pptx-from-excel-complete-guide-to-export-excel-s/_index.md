@@ -260,8 +260,6 @@ Prêt pour le niveau suivant ? Essayez d’ajouter **Aspose.Slides** pour ajou
 
 Si ce guide vous a aidé à maîtriser le processus **how to save pptx**, donnez‑lui un pouce en l’air, partagez‑le avec un collègue, ou laissez un commentaire avec vos questions restantes. Bon codage !
 
-![Diagramme illustrant le flux du classeur Excel vers le fichier PPTX – comment enregistrer pptx](https://example.com/images/excel-to-pptx-flow.png "Diagramme montrant comment enregistrer pptx depuis Excel")
-
 ---
 
 ## Que devriez‑vous apprendre ensuite ?

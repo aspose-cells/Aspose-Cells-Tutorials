@@ -140,8 +140,6 @@ A: Aspose.Words là một thư viện thương mại. Đối với việc đánh
 
 Dưới đây là sơ đồ nhanh về luồng—lưu ý từ khóa chính trong văn bản thay thế.
 
-![Ví dụ xuất biểu đồ – sơ đồ hiển thị các bước tải → cấu hình → lưu](https://example.com/images/export-charts-diagram.png)
-
 *Văn bản thay thế:* **sơ đồ cách xuất biểu đồ minh họa các bước tải, cấu hình và lưu**
 
 ## Kết luận

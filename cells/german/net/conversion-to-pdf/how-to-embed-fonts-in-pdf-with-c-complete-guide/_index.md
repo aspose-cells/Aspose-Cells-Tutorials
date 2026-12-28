@@ -81,8 +81,6 @@ Das war’s – nichts weiter.
 
 ---
 
-![Diagramm, das zeigt, wie man Schriftarten in PDF mit C# einbettet](https://example.com/placeholder-image.png "Diagramm zum Einbetten von Schriftarten in PDF")
-
 ## Schritt 1: Aspose.Cells installieren und Referenzen hinzufügen
 
 Zuerst das Wichtigste – falls Sie es noch nicht getan haben, holen Sie das Aspose.Cells‑NuGet‑Paket in Ihr Projekt:

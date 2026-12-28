@@ -50,8 +50,6 @@ Prérequis ? Juste le .NET SDK (3.1+ ou .NET 6) et la bibliothèque gratuite
 
 ---
 
-![Create line sparkline in Excel using C#](https://example.com/images/create-line-sparkline.png "Créer line sparkline dans Excel avec C#")
-
 *Texte alternatif de l’image : créer line sparkline dans Excel en utilisant du code C#*
 
 ---

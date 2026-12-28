@@ -48,8 +48,6 @@ In deze tutorial lopen we alles door wat je moet weten: van de basis van **creat
 
 Vereisten? Alleen de .NET SDK (3.1+ of .NET 6) en de gratis Aspose.Cells for .NET‑bibliotheek (beschikbaar via NuGet). Als je nog nooit Aspose.Cells hebt gebruikt, zie het dan als een krachtige Excel‑engine die je vanuit code kunt aanroepen—geen COM‑interop, geen Excel‑installatie nodig.
 
-![Lijn sparkline maken in Excel met C#](https://example.com/images/create-line-sparkline.png "Lijn sparkline maken in Excel met C#")
-
 *Afbeeldingsalttekst: line sparkline maken in Excel met C# code‑voorbeeld*
 
 ---

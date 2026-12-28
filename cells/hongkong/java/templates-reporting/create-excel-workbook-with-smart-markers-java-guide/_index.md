@@ -220,8 +220,6 @@ Smart Markers 是處理器會辨識並替換成真實資料的佔位符。此處
 
 ## 視覺概覽
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="使用 Java Smart Markers 建立 Excel 工作簿"}
-
 此圖示說明了 **create excel workbook** → 插入 Smart Markers → 綁定 `Map` → 處理 → **save workbook xlsx** 的流程。
 
 ---

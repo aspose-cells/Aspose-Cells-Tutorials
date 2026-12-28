@@ -50,8 +50,6 @@ Bu öğreticide, **create Excel workbook C#** temellerinden, verileri doldurmaya
 
 ---
 
-![C# kullanarak Excel’de çizgi sparkline oluşturma](https://example.com/images/create-line-sparkline.png "C# ile Excel’de çizgi sparkline oluşturma")
-
 *Image alt text: C# kod örneğiyle Excel’de çizgi sparkline oluşturma*
 
 ---

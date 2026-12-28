@@ -196,8 +196,6 @@ Agora você pode **converter Excel workbook HTML** com confiança, incorporar es
 
 Tem perguntas sobre como ajustar a exportação, ou curiosidade sobre exportar gráficos junto aos painéis congelados? Deixe um comentário e feliz codificação!
 
-![Export Excel to HTML example screenshot](https://example.com/images/export-excel-to-html.png "Export Excel to HTML")
-
 ---
 
 ## O que você deve aprender a seguir?

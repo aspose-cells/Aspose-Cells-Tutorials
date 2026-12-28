@@ -166,8 +166,6 @@ wb.Save("sample_cleared.xlsx");
 
 ## Иллюстрация
 
-![remove table header diagram](https://example.com/remove-table-header.png "remove table header")
-
 *Alt text:* **remove table header diagram** – показывает состояние таблицы Excel до и после удаления строк.
 
 ---

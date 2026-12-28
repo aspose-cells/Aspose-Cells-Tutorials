@@ -72,7 +72,7 @@ Har du någonsin behövt **create new workbook java** för en rapportmodul men v
 
 Ingen tidigare erfarenhet av Aspose krävs; bara en grundläggande Java‑miljö och ett intresse för att automatisera Excel‑filer.
 
-![Skapa ny arbetsbok java exempel](https://example.com/image.png)<!-- alt: Skapa ny arbetsbok java exempel -->
+<!-- alt: Skapa ny arbetsbok java exempel -->
 
 ## Förutsättningar
 

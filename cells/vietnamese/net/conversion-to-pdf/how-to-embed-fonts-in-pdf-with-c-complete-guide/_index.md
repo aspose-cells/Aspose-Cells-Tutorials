@@ -80,8 +80,6 @@ Chỉ vậy—không cần gì thêm.
 
 ---
 
-![Sơ đồ cho thấy cách nhúng phông chữ vào PDF bằng C#](https://example.com/placeholder-image.png "Sơ đồ cách nhúng phông chữ vào PDF")
-
 ## Bước 1: Cài Đặt Aspose.Cells và Thêm Tham Chiếu
 
 Đầu tiên—nếu bạn chưa làm, hãy thêm gói Aspose.Cells NuGet vào dự án của bạn:

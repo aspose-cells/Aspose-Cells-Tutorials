@@ -160,8 +160,6 @@ Number of rows in pivot cache: 100
 
 ---
 
-![Create new workbook example](https://example.com/images/create-new-workbook.png "创建新工作簿")
-
 *图片说明：创建新工作簿 – 复制包含数据透视表的工作表*
 
 ---

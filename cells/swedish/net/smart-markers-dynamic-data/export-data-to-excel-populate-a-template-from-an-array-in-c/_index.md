@@ -38,8 +38,6 @@ I den här handledningen går vi igenom ett komplett, körbart exempel som **fyl
 
 **Förutsättningar**: .NET 6+ (eller .NET Framework 4.6+) och Aspose.Cells för .NET NuGet‑paketet. Om du redan använder Visual Studio, lägg bara till paketet via NuGet‑hanteraren – ingen extra konfiguration behövs.
 
-![Exportera data till Excel processdiagram](https://example.com/export-data-diagram.png "Exportera data till Excel arbetsflöde")
-
 ## Exportera data till Excel med en SmartMarker‑mall
 
 Det första vi behöver är en arbetsbok som fungerar som ett skelett för vår rapport. Tänk på den som ett Word‑dokument med sammanslagningsfält, fast det är en Excel‑fil och fälten kallas **Smart Markers**.  

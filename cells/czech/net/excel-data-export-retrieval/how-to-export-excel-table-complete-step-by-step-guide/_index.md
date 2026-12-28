@@ -210,8 +210,6 @@ Program spusťte pomocí `dotnet run`. Pokud je vše nastaveno správně, uvidí
 
 Pokud chcete rychle vidět snímek výsledného souboru, můžete jej otevřít v libovolném textovém editoru. Níže je zástupný obrázek ukazující očekávané rozložení.
 
-![screenshot jak exportovat excel tabulku](https://example.com/images/export-excel-table.png "jak exportovat excel tabulku")
-
 *Alt text:* **jak exportovat excel tabulku** – zobrazuje výstup prostého textu exportované Excel tabulky.
 
 ## Shrnutí a další kroky

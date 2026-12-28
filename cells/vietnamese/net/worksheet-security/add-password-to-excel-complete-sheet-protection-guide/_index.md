@@ -185,8 +185,6 @@ Chạy chương trình, mở tệp đã tạo, và bạn sẽ thấy bảo vệ 
 
 ## Tham chiếu Hình ảnh
 
-![Add password to Excel sheet protection screenshot](https://example.com/images/add-password-to-excel.png "add password to excel")
-
 *Văn bản thay thế bao gồm từ khóa chính cho SEO.*
 
 ## Tóm tắt & Các Bước Tiếp Theo

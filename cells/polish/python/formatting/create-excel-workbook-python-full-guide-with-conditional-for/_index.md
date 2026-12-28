@@ -174,8 +174,6 @@ print(f"Workbook saved to: {output_path}")
 
 Jeśli otworzysz `TimePeriodDemo.xlsx` w Excelu, formatowanie warunkowe będzie już zastosowane — nie są potrzebne dodatkowe kroki.
 
-![Arkusz Excel z podświetloną datą wczorajszą](https://example.com/images/excel-demo.png "Zrzut ekranu wygenerowanego pliku Excel z podświetlonymi komórkami")
-
 *Powyższy obraz ilustruje końcowy skoroszyt; zauważ różowe podświetlenie komórki zawierającej wczorajszą datę.*
 
 ## Podsumowanie: Co osiągnęliśmy

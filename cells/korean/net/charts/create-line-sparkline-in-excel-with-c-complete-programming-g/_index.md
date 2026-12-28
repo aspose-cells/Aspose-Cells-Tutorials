@@ -48,8 +48,6 @@ Excel 파일에서 **create line sparkline**을 C#로 만들고 싶으신가요?
 
 ---
 
-![Create line sparkline in Excel using C#](https://example.com/images/create-line-sparkline.png "Create line sparkline in Excel with C#")
-
 *이미지 대체 텍스트: C# 코드 예제로 Excel에서 라인 스파크라인 만들기*
 
 ---

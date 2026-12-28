@@ -79,8 +79,6 @@ To wszystko — nic więcej.
 
 ---
 
-![Diagram pokazujący, jak osadzić czcionki w PDF przy użyciu C#](https://example.com/placeholder-image.png "Diagram jak osadzić czcionki w PDF")
-
 ## Krok 1: Zainstaluj Aspose.Cells i dodaj odwołania
 
 Na początek — jeśli jeszcze tego nie zrobiłeś, pobierz pakiet Aspose.Cells NuGet do swojego projektu:

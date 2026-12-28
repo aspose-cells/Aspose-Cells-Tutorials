@@ -112,8 +112,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![remove autofilter from excel screenshot](https://example.com/placeholder.png "remove autofilter from excel")
-
 *ऊपर की छवि फ़िल्टर हटाने से पहले और बाद की वर्कबुक को दर्शाती है।*
 
 ## Handling Common Edge Cases

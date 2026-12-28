@@ -227,5 +227,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp kỹ thuật n�
 - **Styling multiple controls** (`set textbox font` cho toàn bộ form).
 
 Thử nghiệm, lặp lại, và để UI của bạn nói to hơn với văn bản đậm ở những nơi quan trọng. Chúc lập trình vui vẻ!  
-
-![Ảnh chụp màn hình của một cửa sổ hiển thị textbox “Note” đậm – ví dụ apply bold font example](https://example.com/images/bold-font-textbox.png "ví dụ apply bold font")

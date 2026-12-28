@@ -222,8 +222,6 @@ Chạy lớp `Main` sẽ tạo ra tệp `output.xlsx` với ba worksheet—một
 
 ## Tổng quan bằng hình ảnh
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="Create Excel workbook using Java Smart Markers"}
-
 Sơ đồ minh họa luồng từ **create excel workbook** → chèn Smart Markers → ràng buộc `Map` → xử lý → **save workbook xlsx**.
 
 ---

@@ -171,8 +171,6 @@ Otevřete soubor a měli byste vidět přehledně naformátovaný list:
 
 Rows 2, 4, 6, … appear with a light‑yellow background—exactly the **apply alternating row colors** effect we aimed for.
 
-![Add background color excel example](https://example.com/excel-background.png "Add background color excel example")
-
 *(Alt text obsahuje primární klíčové slovo pro SEO.)*
 
 ---

@@ -260,8 +260,6 @@ Jalankan program, buka `output.xlsx`, dan Anda akan melihat data master‑detail
 
 ## Referensi visual
 
-![Tangkapan layar output laporan master detail](https://example.com/images/master-detail-report.png "Contoh laporan master detail")
-
 *Gambar ini menunjukkan sheet Orders dengan ID 1 dan 2, serta sheet OrderDetail dengan tiga baris SKU‑Qty.*
 
 ## Kesimpulan

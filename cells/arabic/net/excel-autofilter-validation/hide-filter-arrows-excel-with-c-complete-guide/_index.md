@@ -237,5 +237,3 @@ package.SaveAs(new FileInfo(outputPath));
 من هنا يمكنك استكشاف مواضيع ذات صلة مثل **load excel file c#** لاستخراج البيانات بالجملة، أو الغوص أعمق في **excel automation remove autofilter** لسيناريوهات أكثر تعقيدًا مثل التنسيق الشرطي أو تحديث المخططات الديناميكية. استمر في التجربة، وسرعان ما ستتمكن من أتمتة كل مهمة مملة في Excel بثقة.
 
 Happy coding, and may your spreadsheets stay tidy! 
-
-![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")

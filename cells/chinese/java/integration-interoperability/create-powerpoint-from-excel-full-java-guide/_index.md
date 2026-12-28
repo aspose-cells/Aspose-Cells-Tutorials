@@ -268,8 +268,6 @@ public class ExcelToPowerPoint {
 
 ### 预期结果截图
 
-![create powerpoint from excel example](https://example.com/images/create-powerpoint-from-excel.png "create powerpoint from excel")
-
 *(图片展示了从 Excel 工作表生成的 PowerPoint 幻灯片，保留了单元格边框和图表。)*
 
 ## 结论

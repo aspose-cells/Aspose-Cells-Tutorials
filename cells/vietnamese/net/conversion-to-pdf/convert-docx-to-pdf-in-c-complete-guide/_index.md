@@ -30,8 +30,6 @@ Hãy tưởng tượng bạn đang xây dựng một công cụ tạo hoá đơn
 
 > **Mẹo chuyên nghiệp:** Aspose.Words hoạt động với .NET 6, .NET 7 và .NET Framework 4.8 giống nhau, vì vậy bạn không cần lo lắng về phiên bản runtime chính xác—chỉ cần chọn phiên bản bạn đã đang sử dụng.
 
-![chuyển đổi docx sang pdf bằng Aspose.Words](https://example.com/convert-docx-to-pdf.png "chuyển đổi docx sang pdf bằng Aspose.Words")
-
 ## Những gì bạn cần
 
 | Yêu cầu trước | Lý do quan trọng |

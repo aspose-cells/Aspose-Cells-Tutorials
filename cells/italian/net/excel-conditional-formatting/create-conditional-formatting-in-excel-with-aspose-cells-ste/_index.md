@@ -48,8 +48,6 @@ Passeremo in rassegna un esempio reale: generare una tabella dei punteggi, evide
 
 Prerequisiti: .NET 6+ (o .NET Framework 4.6+), Visual Studio (o qualsiasi IDE C#), e un riferimento al pacchetto NuGet Aspose.Cells. Se non hai mai usato Aspose prima, non preoccuparti—copriremo **come usare Aspose** da zero.
 
-![Esempio di formattazione condizionale](https://example.com/images/create-conditional-formatting.png "Screenshot che mostra la formattazione condizionale nel file Excel generato")
-
 *Testo alternativo dell'immagine: esempio di formattazione condizionale in un workbook Excel generato con Aspose.Cells.*
 
 ## Come Creare un Workbook Excel con Aspose.Cells

@@ -262,7 +262,6 @@ public class JsonToExcelDemo {
 --- 
 
 *說明 JSON → SmartMarkerProcessor → Excel 檔案流程的圖示*  
-![說明 JSON → SmartMarkerProcessor → Excel 檔案流程的圖示](https://example.com/diagram.png
 
 ## 接下來該學什麼？
 

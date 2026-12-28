@@ -270,8 +270,6 @@ public class ExcelToPowerPoint {
 
 ### Erwarteter Screenshot
 
-![PowerPoint aus Excel Beispiel](https://example.com/images/create-powerpoint-from-excel.png "PowerPoint aus Excel")
-
 *(Das Bild zeigt eine PowerPoint‑Folie, die aus einem Excel‑Blatt generiert wurde, mit erhaltenen Zellenrändern und einem Diagramm.)*
 
 ## Fazit

@@ -273,8 +273,6 @@ Var och en av dessa bygger på grunden vi just lagt, så att du kan bygga end‑
 
 Prova det med dina egna filer, justera området och se hur pivottabellen migrerar felfritt. Om du stöter på problem, lämna en kommentar nedan—lycklig kodning!
 
-![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.

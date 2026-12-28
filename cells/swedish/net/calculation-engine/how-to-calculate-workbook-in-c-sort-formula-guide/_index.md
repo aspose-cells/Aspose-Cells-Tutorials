@@ -196,7 +196,6 @@ public class WorkbookSorter
 ```
 
 > **Resultatskärmbild**  
-> ![hur man beräknar arbetsbok resultat i Excel](https://example.com/images/sorted-result.png "hur man beräknar arbetsbok resultat i Excel")
 
 Bilden ovan visar arbetsboken efter beräkning—cell **B1** innehåller den sorterade arrayen `{2, 5}`.
 

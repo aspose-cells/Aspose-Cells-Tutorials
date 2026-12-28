@@ -144,8 +144,6 @@ Cuando ejecutes el programa, `output.xlsx` aparecerá en la ubicación especific
 - Celdas `A1:B5` llenas con una matriz de 5 × 2 (las primeras cuatro filas contienen los números 1‑4, la quinta fila está en blanco).  
 - La celda `B1` muestra `1`, confirmando el cálculo de la cotangente.
 
-![Captura de pantalla de Create Excel workbook C# que muestra la matriz generada y el valor de cotangente](https://example.com/placeholder-image.png "Ejemplo de Create Excel workbook C#")
-
 *Texto alternativo: create excel workbook c# – captura de pantalla del archivo Excel resultante.*
 
 ## Paso 6: Manejo de Casos Límite Comunes

@@ -266,7 +266,6 @@ All diese Themen bauen auf denselben Kernkonzepten auf, sodass Sie bereits gut g
 --- 
 
 *Bild, das den Ablauf von JSON → SmartMarkerProcessor → Excel‑Datei veranschaulicht*  
-![Excel aus JSON Diagramm](https://example.com/diagram.png
 
 ## Was sollten Sie als Nächstes lernen?
 

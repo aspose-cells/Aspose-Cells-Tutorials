@@ -38,8 +38,6 @@ url: /zh/net/document-properties/create-excel-workbook-c-add-custom-property-sav
 
 ---
 
-![创建 Excel 工作簿 C# 示例](https://example.com/images/create-excel-workbook-csharp.png "创建 Excel 工作簿 C# 示例")
-
 *图片展示了一个最小的 C# 控制台项目，创建 Excel 工作簿、添加自定义属性并保存为 XLSB。*
 
 ## Step 1: Initialize the Workbook & Add a Custom Property

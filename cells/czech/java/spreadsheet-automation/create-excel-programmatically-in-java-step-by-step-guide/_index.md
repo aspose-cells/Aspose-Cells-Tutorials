@@ -205,8 +205,6 @@ Každé z těchto témat staví na základech, které jsme zde vytvořili, takž
 
 ---
 
-![Excel workbook created programmatically](https://example.com/images/create-excel-programmatically.png "vytvoření excelu programově")
-
 *Alt text obrázku:* vytvoření excelu programově – Java příklad ukazující vyplněný sešit
 
 --- 

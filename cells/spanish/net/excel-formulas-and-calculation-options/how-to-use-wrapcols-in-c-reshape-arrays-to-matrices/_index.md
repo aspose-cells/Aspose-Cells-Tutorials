@@ -61,8 +61,6 @@ En este tutorial recorreremos todo el proceso: desde crear un libro de trabajo, 
 
 ¿Los tienes? Genial—pongámonos manos a la obra.
 
-![Matriz 2x3 resultante después de usar la función WRAPCOLS en C# – cómo usar WRAPCOLS](https://example.com/images/wrapcols-result.png "Cómo usar WRAPCOLS – matriz 2x3 resultante")
-
 ## Paso 1: Configurar el proyecto y agregar Aspose.Cells
 
 ### Por qué es importante

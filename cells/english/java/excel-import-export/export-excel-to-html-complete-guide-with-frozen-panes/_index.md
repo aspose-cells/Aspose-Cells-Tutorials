@@ -196,8 +196,6 @@ Now you can confidently **convert Excel workbook HTML**, embed those files in in
 
 Got questions about tweaking the export, or curious about exporting charts alongside frozen panes? Drop a comment, and happy coding!
 
-![Export Excel to HTML example screenshot](https://example.com/images/export-excel-to-html.png "Export Excel to HTML")
-
 ---
 
 ## What Should You Learn Next?

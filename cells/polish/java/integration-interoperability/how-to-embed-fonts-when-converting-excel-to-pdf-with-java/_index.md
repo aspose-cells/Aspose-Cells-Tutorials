@@ -216,8 +216,6 @@ Co dalej? Spróbuj dodać własny folder czcionek do ścieżki `java.awt.Font` J
 
 ---
 
-![Diagram przedstawiający przepływ, jak osadzić czcionki przy konwertowaniu Excela do PDF przy użyciu Javy](https://example.com/images/how-to-embed-fonts-flow.png "diagram przepływu osadzania czcionek")
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.

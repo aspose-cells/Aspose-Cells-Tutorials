@@ -240,8 +240,6 @@ C:\Data\output\frozen.html
 
 ## Визуальная ссылка
 
-![convert excel to html example](https://example.com/images/convert-excel-to-html.png "Screenshot of the HTML output after converting Excel to HTML")
-
 *На изображении выше показана отрендеренная HTML‑страница с сохранёнными замороженными областями.*
 
 ## Часто задаваемые вопросы

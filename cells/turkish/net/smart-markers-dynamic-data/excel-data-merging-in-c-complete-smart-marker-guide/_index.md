@@ -262,8 +262,6 @@ Sırada ne var? Şablonda doğrudan stil (yazı tipleri, renkler) eklemeyi deney
 
 Sorularınız mı var ya da zor bir veri yapısıyla mı mücadele ediyorsunuz? Aşağıya yorum bırakın, iyi kodlamalar!
 
-![excel veri birleştirme iş akışı diyagramı](https://example.com/images/excel-data-merging-workflow.png "excel veri birleştirme iş akışı")
-
 ---
 
 ## Sonra Ne Öğrenmelisiniz?

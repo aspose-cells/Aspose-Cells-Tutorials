@@ -188,8 +188,6 @@ public class AddCommentExample {
 
 **Expected output:** เมื่อคุณเปิด `output.xlsx` เซลล์ที่เคยมี `${Comment:UserNote}` จะมีฟองคอมเมนต์แสดงข้อความ *Reviewed on 2025‑10‑12* 
 
-![Diagram showing how to add comment to Excel using Java](https://example.com/images/add-comment-to-excel.png "Add comment to Excel workflow")
-
 *Alt text:* *Diagram showing how to add comment to Excel using Java.*
 
 ---

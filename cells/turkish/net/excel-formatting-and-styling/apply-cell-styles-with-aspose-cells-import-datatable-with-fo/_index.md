@@ -205,8 +205,6 @@ class Program
 - “Score” sütunu **mavi** metin olarak.
 - Sütun başlıkları varsayılan stil ile (başlıkları da stilize edebilirsiniz, ama bu başka bir öğreticinin konusu).
 
-![Apply cell styles example](https://example.com/images/apply-cell-styles.png "Aspose.Cells'ta Hücre Stilleri Uygulama")
-
 > **Not:** Yukarıdaki görsel, son görünümü göstermektedir. `alt` özniteliği anahtar kelimeyi içerir, SEO gereksinimlerini karşılar.
 
 ---

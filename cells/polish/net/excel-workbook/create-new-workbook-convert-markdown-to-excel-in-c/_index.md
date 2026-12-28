@@ -194,5 +194,3 @@ Teraz wiesz, jak **utworzyć nowy skoroszyt**, **zaimportować markdown** i **za
 Gotowy na kolejny krok? Spróbuj połączyć tę procedurę z watcherem plików, aby przy każdym wypchnięciu pliku `.md` do repozytorium automatycznie generować zaktualizowany raport Excel. Albo poeksperymentuj ze stylizacją — dodaj formatowanie warunkowe, walidację danych czy nawet wykresy na podstawie zaimportowanych danych. Niebo jest granicą, gdy połączysz solidny import z bogatym zestawem funkcji Excela.  
 
 Masz własny pomysł, którym chcesz się podzielić, lub napotkałeś problem? Zostaw komentarz poniżej i kontynuujmy dyskusję. Szczęśliwego kodowania!  
-
-![Przykład tworzenia nowego skoroszytu](https://example.com/assets/create-new-workbook.png "Przykład tworzenia nowego skoroszytu")

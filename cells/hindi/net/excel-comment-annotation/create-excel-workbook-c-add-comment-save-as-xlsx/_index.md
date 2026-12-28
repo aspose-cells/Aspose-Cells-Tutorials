@@ -166,8 +166,6 @@ comment.Note = "Directly added comment";
 - **सेल B2:** प्लेसहोल्डर टेक्स्ट `${Comment:UserComment}` दिखाता है (आप फ़ॉन्ट रंग को सफ़ेद करके इसे छुपा सकते हैं)।  
 - **B2 से जुड़ी टिप्पणी:** होवर करने पर “Reviewed by QA” प्रदर्शित होती है।
 
-![Create Excel workbook C# example showing comment in cell B2](https://example.com/placeholder-image.png "Create Excel workbook C# example showing comment in cell B2")
-
 *Image alt text:* **Create Excel workbook C# example showing comment in cell B2** (यहाँ alt टेक्स्ट को हिंदी में अनुवाद नहीं किया गया क्योंकि यह मूल शीर्षक है; यदि आवश्यक हो तो इसे हिंदी में बदल सकते हैं)
 
 ---

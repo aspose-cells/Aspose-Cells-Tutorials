@@ -257,8 +257,6 @@ namespace MasterDetailReportDemo
 
 ## 視覺參考
 
-![建立主從報表輸出截圖](https://example.com/images/master-detail-report.png "建立主從報表範例")
-
 *此圖顯示 Orders 工作表的 ID 為 1 與 2，及 OrderDetail 工作表的三筆 SKU‑Qty 列。*
 
 ## 結論

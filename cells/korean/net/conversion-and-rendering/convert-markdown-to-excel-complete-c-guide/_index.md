@@ -133,8 +133,6 @@ workbook.Save("SalesSummary.xlsx", SaveFormat.Xlsx);
 
 ### 기대 출력 스크린샷
 
-![convert markdown to excel – sample output](https://example.com/placeholder-image.png "convert markdown to excel – sample output")
-
 *Alt text:* **convert markdown to excel – sample output**  
 
 *(오프라인에서 보시는 경우, 테이블과 하단에 작은 로고가 있는 깔끔한 Excel 시트를 상상해 보세요.)*

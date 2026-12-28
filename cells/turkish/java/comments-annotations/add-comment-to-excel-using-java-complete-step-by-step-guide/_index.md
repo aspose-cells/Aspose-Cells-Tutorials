@@ -215,8 +215,6 @@ public class AddCommentExample {
 
 **Beklenen çıktı:** `output.xlsx` dosyasını açtığınızda, başlangıçta `${Comment:UserNote}` içeren hücre artık *Reviewed on 2025‑10‑12* metniyle bir yorum balonu gösterir.
 
-![Excel'e Java ile yorum ekleme diyagramı](https://example.com/images/add-comment-to-excel.png "Excel'e yorum ekleme iş akışı")
-
 *Alt metin:* *Excel'e Java ile yorum ekleme diyagramı.*
 
 ## Yaygın Sorular & Köşe Durumları

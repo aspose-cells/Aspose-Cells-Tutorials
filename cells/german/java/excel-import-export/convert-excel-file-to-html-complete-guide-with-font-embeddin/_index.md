@@ -237,8 +237,6 @@ Als Nächstes könnten Sie die Konvertierung in andere web‑freundliche Formate
 
 Haben Sie eine knifflige Excel‑Datei, mit der Sie Probleme haben? Hinterlassen Sie unten einen Kommentar, und wir lösen das gemeinsam. Viel Spaß beim Coden!  
 
-![Beispielausgabe der Excel‑Datei‑zu‑HTML‑Konvertierung](https://example.com/images/convert-excel-to-html.png "Excel‑Datei in HTML konvertieren")
-
 ## Was Sie als Nächstes lernen sollten
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

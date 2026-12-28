@@ -260,8 +260,6 @@ Ready for the next step? Try adding custom date formats, or integrate the routin
 
 If you found this guide helpful, give it a star on GitHub, share it with teammates, or drop a comment with your own use‑case. Happy coding!  
 
-![save workbook as csv illustration](https://example.com/images/save-workbook-as-csv.png "save workbook as csv")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

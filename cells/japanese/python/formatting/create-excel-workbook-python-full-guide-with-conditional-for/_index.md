@@ -169,8 +169,6 @@ print(f"Workbook saved to: {output_path}")
 
 `TimePeriodDemo.xlsx` を Excel で開くと、条件付き書式がすでに適用されており、追加の手順は不要です。
 
-![ハイライトされた昨日の日付を示す Excel シート](https://example.com/images/excel-demo.png "ハイライトされたセルを含む生成された Excel ファイルのスクリーンショット")
-
 *上の画像は最終的なワークブックを示しています。昨日の日付が入ったセルのピンクハイライトに注目してください。*
 
 ## まとめ: 達成したこと

@@ -42,8 +42,6 @@ Varför bry sig? För att inbäddning av ID:n direkt i filen eliminerar behovet 
 
 ---
 
-![create excel workbook c# example](https://example.com/images/create-excel-workbook-csharp.png "create excel workbook c# example")
-
 *Bilden visar ett minimalt C#‑konsolprojekt som skapar en Excel‑arbetsbok, lägger till en anpassad egenskap och sparar den som XLSB.*
 
 ## Steg 1: Initiera arbetsboken & lägg till en anpassad egenskap

@@ -79,8 +79,6 @@ Harici araçlar yok, manuel kopyala‑yapıştır yok—sadece saf Python.
 
 ---
 
-![Python ile Excel çalışma kitabı oluşturma örneği](https://example.com/images/create-excel-workbook-python.png "Python ile Excel çalışma kitabı oluşturma örneği")
-
 *Alt metin: Python ile bir Excel çalışma kitabı oluşturan, bir TEXTJOIN formülü ekleyen ve birleştirilmiş sonucu yazdıran bir betiğin ekran görüntüsü.*
 
 ## Önkoşullar

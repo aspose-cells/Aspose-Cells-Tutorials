@@ -57,8 +57,6 @@ Excel 데이터를 편집 가능한 상태로 바로 PowerPoint 슬라이드에 
 
 이것만 있으면 됩니다. 별도의 도구나 COM 인터옵 없이 순수 관리 코드만으로 가능합니다.
 
-![How to export excel to PowerPoint diagram](https://example.com/placeholder.png "Diagram showing the flow of how to export excel data into PowerPoint")
-
 ## 단계 1: Aspose.Cells 설치 및 프로젝트 설정
 
 **Excel을 내보내는 방법**을 구현하려면 먼저 해당 라이브러리를 설치해야 합니다. 프로젝트 폴더에서 터미널을 열고 다음을 실행하세요:

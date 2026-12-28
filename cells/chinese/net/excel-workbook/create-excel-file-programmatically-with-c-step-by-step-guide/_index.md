@@ -111,8 +111,6 @@ Flat OPC 文件更易于在源码控制中进行差异比较，因为整个工�
 **你将看到的结果：**  
 在 Excel 中打开 `FlatFile.xlsx` 时，你会在 A1 单元格看到文本 “Hello, Flat OPC!”。如果解压该文件（或用文本编辑器打开），会发现只有一个 XML 文档，而不是通常的多个部件文件——这证明 Flat OPC 已生效。
 
-![以编程方式创建 Excel 文件的截图](https://example.com/flat-opc-screenshot.png "以编程方式创建 Excel 文件 – flat OPC 视图")
-
 *图片替代文字：“以编程方式创建 Excel 文件 – 在文本编辑器中显示的 flat OPC XLSX”*
 
 ## 完整、可运行的示例

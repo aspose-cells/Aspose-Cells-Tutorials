@@ -168,8 +168,6 @@ Nu gebeurt de magie. De `ToImage`‑methode schrijft de pivot‑tabel naar schij
 
 Voer het programma uit (F5 in Visual Studio of `dotnet run` vanaf de commandoregel). Navigeer naar `C:\Exports\pivot.png` en je zou een scherpe snapshot van je pivot‑tabel moeten zien, identiek aan wat je in Excel ziet.
 
-![export pivot table als afbeelding voorbeeld](https://example.com/images/pivot-export.png "export pivot table als afbeelding voorbeeld")
-
 *Afbeeldings‑alt‑tekst: export pivot table als afbeelding voorbeeld*
 
 Als de afbeelding bijgesneden lijkt, pas dan de eigenschappen `HorizontalResolution`, `VerticalResolution` of `OnePagePerSheet` van `ImageOrPrintOptions` aan. Met deze tweaks kun je **pivot‑tabel opslaan als afbeelding** met precies de afmetingen die je nodig hebt.

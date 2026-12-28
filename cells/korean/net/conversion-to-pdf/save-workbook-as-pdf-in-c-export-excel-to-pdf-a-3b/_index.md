@@ -36,8 +36,6 @@ C# 애플리케이션에서 **워크북을 PDF로 저장**해야 하나요? 올�
 
 다른 서드파티 도구는 필요 없으며, 솔루션은 Windows, Linux, macOS 모두에서 동작합니다.
 
-![save workbook as pdf example](https://example.com/placeholder.png "save workbook as pdf example")
-
 ## 워크북을 PDF로 저장 – 단계별 개요
 
 아래는 우리가 따를 고수준 흐름입니다:

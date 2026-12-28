@@ -50,8 +50,6 @@ dotnet add package Aspose.Cells
 
 Si alguno de estos conceptos te resulta desconocido, detente un momento e instala el paquete; el resto de la guía asume que la biblioteca está lista para usar.
 
-![Ilustración de cómo duplicar una tabla dinámica en C# usando Aspose.Cells](https://example.com/duplicate-pivot.png "ilustración de cómo duplicar una tabla dinámica en C#")
-
 *Texto alternativo de la imagen: "cómo duplicar una tabla dinámica en C# ejemplo que muestra filas de la tabla dinámica original y duplicada".*
 
 ## Paso 1: Cargar libro de Excel C# – Abrir el archivo

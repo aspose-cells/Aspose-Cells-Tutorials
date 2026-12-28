@@ -45,8 +45,6 @@ By the end of the walkthrough you’ll be able to **apply custom number format**
 
 Let’s jump in.
 
-![apply custom number format example](https://example.com/image.png "apply custom number format")
-
 ## Step 1 – Create a workbook and get the first worksheet
 
 The first thing you need is a workbook object. Think of it as the Excel file you’d open in the Office app. Once you have it, grab the first sheet—most tutorials start there because it keeps the example concise.

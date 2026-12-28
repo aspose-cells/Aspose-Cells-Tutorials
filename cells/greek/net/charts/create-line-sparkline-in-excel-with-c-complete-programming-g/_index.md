@@ -48,8 +48,6 @@ url: /el/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g
 
 Προαπαιτούμενα; Απλώς το .NET SDK (3.1+ ή .NET 6) και η δωρεάν βιβλιοθήκη Aspose.Cells for .NET (διαθέσιμη μέσω NuGet). Αν δεν έχετε χρησιμοποιήσει ποτέ το Aspose.Cells, σκεφτείτε το ως μια ισχυρή μηχανή Excel που μπορείτε να καλέσετε από κώδικα—χωρίς COM interop, χωρίς ανάγκη εγκατάστασης του Excel.
 
-![Δημιουργία γραμμικής sparkline στο Excel χρησιμοποιώντας C#](https://example.com/images/create-line-sparkline.png "Δημιουργία γραμμικής sparkline στο Excel με C#")
-
 *Κείμενο εναλλακτικής εικόνας: δημιουργία γραμμικής sparkline στο Excel χρησιμοποιώντας κώδικα C#*
 
 ---

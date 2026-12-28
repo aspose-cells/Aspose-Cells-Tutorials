@@ -244,5 +244,3 @@ namespace ExcelTemplateBindingDemo
 جرّب، كسر الأشياء، ثم أصلحها—فهذه هي الطريقة لتتقن **how to populate spreadsheet** برمجيًا.
 
 هل لديك أسئلة أو سيناريو صعب؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة! 
-
-![مثال على ربط بيانات القالب في Excel](https://example.com/images/template-data-binding.png "مثال على ربط بيانات القالب في Excel")

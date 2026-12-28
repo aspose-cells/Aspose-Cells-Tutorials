@@ -51,8 +51,6 @@ dotnet add package Aspose.Cells
 
 ---
 
-![如何使用 Aspose.Cells 在 C# 中复制透视表的示意图](https://example.com/duplicate-pivot.png "如何在 C# 中复制透视表的示意图")
-
 *图片替代文字：“如何在 C# 中复制透视表的示例，展示源透视表和复制后的透视表行”。*
 
 ---

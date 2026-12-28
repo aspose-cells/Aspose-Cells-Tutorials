@@ -259,8 +259,6 @@ Jste připraveni na další krok? Zkuste přidat vlastní formáty data nebo int
 
 Pokud se vám tento průvodce hodil, dejte mu hvězdičku na GitHubu, sdílejte ho s kolegy nebo zanechte komentář s vaším vlastním případem použití. Šťastné programování!  
 
-![ilustrace uložení sešitu jako csv](https://example.com/images/save-workbook-as-csv.png "ilustrace uložení sešitu jako csv")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.

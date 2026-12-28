@@ -207,8 +207,6 @@ Excel file created: significant-digits.xlsx
 
 ---
 
-![Φύλλο εργασίας Excel δημιουργημένο προγραμματιστικά](https://example.com/images/create-excel-programmatically.png "δημιουργία excel προγραμματιστικά")
-
 *Κείμενο εναλλακτικής εικόνας:* δημιουργία excel προγραμματιστικά – Παράδειγμα Java που δείχνει ένα γεμάτο υπολογιστικό φύλλο
 
 --- 

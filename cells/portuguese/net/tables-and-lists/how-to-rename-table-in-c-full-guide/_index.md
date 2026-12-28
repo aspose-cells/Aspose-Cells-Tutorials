@@ -273,8 +273,6 @@ Coletar nomes é O(N), onde N é o número de tabelas. Para milhares de tabelas 
 
 ## Visão Geral Visual
 
-![Diagram illustrating how to rename table in C# using Aspose.Words – how to rename table process flow](https://example.com/rename-table-diagram.png "how to rename table diagram")
-
 *A figura orienta você através das etapas de carregamento, verificação, geração de um nome único, atribuição e salvamento.*
 
 ---

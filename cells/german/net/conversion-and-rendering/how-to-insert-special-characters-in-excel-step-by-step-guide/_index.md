@@ -248,8 +248,6 @@ Ab hier können Sie mit größeren Bereichen experimentieren, bedingte Formatier
 
 Haben Sie weitere Fragen zu **Unicode‑Zeichen in Excel‑Zellen** oder benötigen Hilfe beim Batch‑Processing? Hinterlassen Sie einen Kommentar – happy coding!  
 
-![wie man Sonderzeichen in Excel einfügt Beispiel](https://example.com/images/unicode-excel.png "wie man Sonderzeichen in Excel einfügt Beispiel")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.

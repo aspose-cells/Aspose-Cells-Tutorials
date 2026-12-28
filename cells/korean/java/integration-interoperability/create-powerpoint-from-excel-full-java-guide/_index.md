@@ -268,8 +268,6 @@ public class ExcelToPowerPoint {
 
 ### Expected Result Screenshot
 
-![Excel에서 PowerPoint 생성 예시](https://example.com/images/create-powerpoint-from-excel.png "Excel에서 PowerPoint 생성 예시")
-
 *(이미지는 Excel 시트에서 생성된 PowerPoint 슬라이드를 보여주며, 셀 테두리와 차트가 보존된 모습을 나타냅니다.)*
 
 ## Conclusion

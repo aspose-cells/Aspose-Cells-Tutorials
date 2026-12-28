@@ -264,8 +264,6 @@ Si esta guía te ayudó a dominar el proceso de **how to save pptx**, dale un pu
 
 ---
 
-![Diagrama que ilustra el flujo desde el libro de Excel al archivo PPTX – cómo guardar pptx](https://example.com/images/excel-to-pptx-flow.png "Diagrama que muestra cómo guardar pptx desde Excel")
-
 ---
 
 ## ¿Qué deberías aprender a continuación?

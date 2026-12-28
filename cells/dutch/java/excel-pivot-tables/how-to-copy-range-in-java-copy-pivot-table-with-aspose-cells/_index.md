@@ -245,8 +245,6 @@ Klaar voor de volgende uitdaging? Probeer de gekopieerde draaitabel naar PDF te 
 
 Heb je vragen of wil je je eigen aanpassingen delen? Laat een reactie achter—happy coding! 
 
-![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "how to copy range diagram")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

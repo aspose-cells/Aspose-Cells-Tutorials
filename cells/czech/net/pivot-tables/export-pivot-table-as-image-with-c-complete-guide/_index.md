@@ -170,8 +170,6 @@ Teď se děje magie. Metoda `ToImage` zapíše kontingenční tabulku na disk ve
 
 Spusťte program (F5 ve Visual Studiu nebo `dotnet run` z příkazové řádky). Přejděte do `C:\Exports\pivot.png` a měli byste vidět ostrý snímek vaší kontingenční tabulky, identický s tím, co vidíte v Excelu.
 
-![příklad exportu kontingenční tabulky jako obrázku](https://example.com/images/pivot-export.png "příklad exportu kontingenční tabulky jako obrázku")
-
 *Alt text obrázku: příklad exportu kontingenční tabulky jako obrázku*
 
 Pokud je obrázek oříznutý, upravte vlastnosti `ImageOrPrintOptions` jako `HorizontalResolution`, `VerticalResolution` nebo `OnePagePerSheet`. Tyto úpravy vám umožní **uložit kontingenční tabulku jako obrázek** s přesnými rozměry, které potřebujete.

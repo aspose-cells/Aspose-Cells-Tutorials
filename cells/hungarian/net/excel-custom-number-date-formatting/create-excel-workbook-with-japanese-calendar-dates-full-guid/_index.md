@@ -77,8 +77,6 @@ Az alábbi magas szintű útitervet követjük:
 
 Az egyes lépéseket külön szekciókba bontottuk, kóddal, magyarázatokkal és néhány később hasznos “pro tip‑pel”.
 
-![Excel munkafüzet létrehozása képernyőkép](https://example.com/create-excel-workbook.png "Újonnan létrehozott Excel munkafüzet képernyőképe")
-
 ## 1. lépés: Excel munkafüzet létrehozása és az első lap elérése
 
 A legelső dolog, amire szükségünk van, egy friss munkafüzet objektum. Tekintsd úgy, mint egy üres vászonra, ahol minden későbbi művelet megjelenik.

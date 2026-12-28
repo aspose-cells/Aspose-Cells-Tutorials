@@ -58,8 +58,6 @@ dotnet add package Aspose.Slides
 
 아래에서는 각 단계를 자세히 나누어 설명하고, 기본 메커니즘을 해설하며, 필요한 정확한 코드를 보여드립니다.
 
-![Excel에서 PPT 만들기 다이어그램](https://example.com/create-ppt-from-excel.png "Excel에서 PPT 만들기 워크플로우")
-
 *이미지 대체 텍스트: C#와 Aspose 라이브러리를 사용하여 Excel에서 PPT를 만드는 방법을 보여주는 다이어그램.*
 
 ## 단계 1: 도형이 포함된 Excel 워크북 로드

@@ -173,8 +173,6 @@ Ouvrez le fichier et vous devriez voir une feuille correctement formatée :
 
 Les lignes 2, 4, 6, … apparaissent avec un arrière‑plan jaune‑clair — exactement l’effet **apply alternating row colors** visé.
 
-![Add background color excel example](https://example.com/excel-background.png "Add background color excel example")
-
 *(Le texte alternatif inclut le mot‑clé principal pour le SEO.)*
 
 ---

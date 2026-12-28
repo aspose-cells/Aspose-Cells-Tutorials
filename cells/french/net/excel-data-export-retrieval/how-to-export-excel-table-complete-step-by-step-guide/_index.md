@@ -210,8 +210,6 @@ Exécutez le programme avec `dotnet run`. Si tout est correctement configuré, v
 
 Si vous souhaitez voir rapidement une capture d’écran du fichier résultant, ouvrez‑le dans n’importe quel éditeur de texte. Ci‑dessous, une image de substitution montre la mise en page attendue.
 
-![how to export excel table screenshot](https://example.com/images/export-excel-table.png "how to export excel table")
-
 *Texte alternatif :* **how to export excel table** – montre la sortie texte brut d’une table Excel exportée.
 
 ## Récapitulatif & étapes suivantes

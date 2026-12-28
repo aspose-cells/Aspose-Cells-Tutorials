@@ -264,7 +264,6 @@ Ezek a témák mind ugyanazon alapfogalmakra épülnek, így már jól fel vagy 
 --- 
 
 *Kép, amely a JSON → SmartMarkerProcessor → Excel fájl folyamatát ábrázolja*  
-![excel létrehozása json diagram](https://example.com/diagram.png
 
 ## Mit érdemes legközelebb megtanulni?
 

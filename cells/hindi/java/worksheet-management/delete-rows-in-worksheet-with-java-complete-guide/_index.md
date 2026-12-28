@@ -255,8 +255,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## दृश्य सारांश
 
-![Excel worksheet before and after deleting rows](https://example.com/images/delete-rows-workbook.png "Before and after deleting rows in worksheet")
-
 *Alt text:* “वर्कशीट में पंक्तियों को हटाने से पहले और बाद – हेडर हटाया गया, डेटा पंक्तियाँ साफ़ हो गईं।”
 
 ## निष्कर्ष

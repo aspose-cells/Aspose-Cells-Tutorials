@@ -48,8 +48,6 @@ url: /ar/net/excel-conditional-formatting/create-conditional-formatting-in-excel
 
 ---
 
-![Create conditional formatting example](https://example.com/images/create-conditional-formatting.png "لقطة شاشة تُظهر التنسيق الشرطي في ملف Excel المُولد")
-
 *نص بديل للصورة: مثال على إنشاء تنسيق شرطي في مصنف Excel تم إنشاؤه باستخدام Aspose.Cells.*
 
 ## كيفية إنشاء مصنف Excel باستخدام Aspose.Cells

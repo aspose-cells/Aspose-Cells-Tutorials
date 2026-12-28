@@ -166,8 +166,6 @@ Les deux résultats confirment que nous avons réussi à **remove table header**
 
 ## Illustration d'image
 
-![diagramme de suppression de l'en-tête du tableau](https://example.com/remove-table-header.png "diagramme de suppression de l'en-tête du tableau")
-
 *Texte alternatif :* **diagramme de suppression de l'en-tête du tableau** – montre l'état avant/après d'une table Excel lorsque des lignes sont supprimées.
 
 ---

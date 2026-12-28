@@ -177,8 +177,6 @@ public class AddCommentExample {
 
 **Očekávaný výstup:** Když otevřete `output.xlsx`, buňka, která původně obsahovala `${Comment:UserNote}`, nyní zobrazuje bublinu komentáře s textem *Reviewed on 2025‑10‑12*.
 
-![Diagram ukazující, jak přidat komentář do Excelu pomocí Javy](https://example.com/images/add-comment-to-excel.png "Průběh přidání komentáře do Excelu")
-
 *Alt text:* *Diagram ukazující, jak přidat komentář do Excelu pomocí Javy.*
 
 ## Časté otázky a okrajové případy

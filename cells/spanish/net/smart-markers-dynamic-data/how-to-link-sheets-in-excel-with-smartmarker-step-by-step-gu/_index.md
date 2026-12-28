@@ -162,8 +162,6 @@ Abre el archivo y verás dos hojas: *MasterSheet* muestra `A` y `B`, mientras qu
 
 ## Visión general visual
 
-![Diagrama que ilustra cómo vincular hojas en Excel usando SmartMarkerProcessor](https://example.com/diagram.png "Diagrama de cómo vincular hojas")
-
 El diagrama (el texto alternativo incluye la palabra clave principal) muestra el flujo de datos desde objetos C# → SmartMarkerProcessor → hojas de Excel vinculadas.
 
 ## Manejo de casos límite comunes

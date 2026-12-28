@@ -255,8 +255,6 @@ Dále můžete zkoumat převod do dalších web‑přátelských formátů, jako
 
 Máte problematický Excel soubor, se kterým bojujete? Zanechte komentář níže a společně to vyřešíme. Šťastné kódování!  
 
-![Příklad výstupu převodu souboru Excel do HTML](https://example.com/images/convert-excel-to-html.png "převod souboru excel do html")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

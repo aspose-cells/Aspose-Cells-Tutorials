@@ -164,8 +164,6 @@ Metode ini berguna ketika teks komentar sudah diketahui pada waktu kompilasi, at
 - **Cell B2:** Menampilkan teks placeholder `${Comment:UserComment}` (Anda dapat menyembunyikannya dengan mengatur warna font sel menjadi putih).  
 - **Comment attached to B2:** Menampilkan “Reviewed by QA” saat dihover.
 
-![Contoh membuat workbook Excel C# yang menampilkan komentar di sel B2](https://example.com/placeholder-image.png "Contoh membuat workbook Excel C# yang menampilkan komentar di sel B2")
-
 *Teks alt gambar:* **Contoh membuat workbook Excel C# yang menampilkan komentar di sel B2**
 
 ---

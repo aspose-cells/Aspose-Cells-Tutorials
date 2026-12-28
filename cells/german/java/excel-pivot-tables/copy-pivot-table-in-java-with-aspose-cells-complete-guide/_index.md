@@ -275,8 +275,6 @@ Jeder dieser Punkte baut auf dem hier gelegten Fundament auf und ermöglicht Ihn
 
 Probieren Sie es mit Ihren eigenen Dateien, passen Sie den Bereich an und beobachten Sie, wie die Pivot‑Tabelle fehlerfrei migriert. Wenn Sie Probleme haben, hinterlassen Sie einen Kommentar – happy coding!
 
-![Pivot‑Tabelle kopieren Diagramm, das Quell‑ und Ziel‑Arbeitsmappen zeigt](https://example.com/images/copy-pivot-table-diagram.png)
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.

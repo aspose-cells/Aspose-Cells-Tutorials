@@ -194,5 +194,3 @@ Hemos cubierto **cómo incrustar fuentes en HTML** cuando **conviertes Excel a H
 A continuación, podrías explorar **crear HTML desde Excel** para múltiples hojas, o profundizar en **guardar Excel como HTML** con temas CSS personalizados. Ambos escenarios reutilizan el mismo objeto `HtmlSaveOptions`—solo ajusta propiedades como `ExportActiveWorksheetOnly` o `CssStyleSheetType`.
 
 Pruébalo, ajusta las opciones y deja que las fuentes incrustadas hagan el trabajo pesado. Si encuentras algún problema, deja un comentario—¡feliz codificación!  
-
-![Ejemplo de cómo incrustar fuentes en HTML](https://example.com/images/embed-fonts.png "Cómo incrustar fuentes en HTML")

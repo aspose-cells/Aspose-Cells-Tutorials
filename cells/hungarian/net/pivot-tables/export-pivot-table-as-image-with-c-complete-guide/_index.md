@@ -169,8 +169,6 @@ Most jön a varázslat. A `ToImage` metódus a korábban beállított formátumb
 
 Futtasd a programot (F5 Visual Studio‑ban vagy `dotnet run` a parancssorból). Navigálj a `C:\Exports\pivot.png` helyre, és egy tiszta pillanatképnek kell látnod a pivot tábládról, amely pontosan megegyezik az Excel‑ben láthatóval.
 
-![pivot tábla exportálása képként példa](https://example.com/images/pivot-export.png "pivot tábla exportálása képként példa")
-
 *Image alt text: pivot tábla exportálása képként példa*
 
 Ha a kép levágott, állítsd a `ImageOrPrintOptions` tulajdonságait: `HorizontalResolution`, `VerticalResolution` vagy `OnePagePerSheet`. Ezekkel a finomhangolásokkal **pivot tábla mentése képként** a pontos méretekkel érheted el.

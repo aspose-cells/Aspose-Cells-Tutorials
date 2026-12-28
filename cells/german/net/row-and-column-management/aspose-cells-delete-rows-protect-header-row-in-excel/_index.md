@@ -267,5 +267,3 @@ Bereit für den nächsten Schritt? Versuchen Sie, diesen Ansatz mit den Styling�
 Wenn Ihnen dieses Tutorial geholfen hat, geben Sie ihm einen Daumen hoch, teilen Sie es mit Kolleg*innen oder hinterlassen Sie einen Kommentar mit Ihren eigenen Sonderfall‑Lösungen. Viel Spaß beim Coden!
 
 ---
-
-![Aspose Cells Delete Rows Beispiel – Kopfzeile geschützt](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

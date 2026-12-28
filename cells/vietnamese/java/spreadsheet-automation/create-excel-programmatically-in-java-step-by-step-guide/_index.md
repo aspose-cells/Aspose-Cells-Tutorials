@@ -205,8 +205,6 @@ Mỗi chủ đề trên xây dựng trên nền tảng chúng ta đã đặt, v�
 
 ---
 
-![Excel workbook created programmatically](https://example.com/images/create-excel-programmatically.png "tạo excel bằng chương trình")
-
 *Văn bản thay thế ảnh:* tạo excel bằng chương trình – Ví dụ Java hiển thị bảng tính đã được điền
 
 --- 

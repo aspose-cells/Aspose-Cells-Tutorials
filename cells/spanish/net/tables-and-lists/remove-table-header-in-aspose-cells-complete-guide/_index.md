@@ -166,8 +166,6 @@ Ambos resultados verifican que hemos eliminado correctamente **remove table head
 
 ## Ilustración de imagen
 
-![diagrama de eliminar encabezado de tabla](https://example.com/remove-table-header.png "eliminar encabezado de tabla")
-
 *Texto alternativo:* **diagrama de eliminar encabezado de tabla** – muestra el estado antes/después de una tabla de Excel cuando se eliminan filas.
 
 ---

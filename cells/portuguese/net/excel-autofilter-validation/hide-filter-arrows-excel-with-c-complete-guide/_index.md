@@ -255,5 +255,3 @@ Agora você tem uma solução completa, de ponta a ponta, para **ocultar setas d
 A partir daqui, você pode explorar tópicos relacionados como **carregar arquivo excel c#** para extração em massa de dados, ou aprofundar em **automação excel remover autofilter** para cenários mais complexos, como formatação condicional ou atualizações dinâmicas de gráficos. Continue experimentando, e em breve você estará automatizando todas as tarefas tediosas do Excel com confiança.
 
 Feliz codificação, e que suas planilhas permaneçam organizadas! 
-
-![exemplo de ocultar setas de filtro excel](https://example.com/images/hide-filter-arrows-excel.png "ocultar setas de filtro excel")

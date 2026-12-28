@@ -45,8 +45,6 @@ Trong tutorial này, chúng ta sẽ đi qua một ví dụ thực tế, từ đ�
 
 Đã có tất cả chưa? Tuyệt—hãy bắt đầu.
 
-![Sơ đồ cho thấy luồng từ đối tượng dữ liệu đến tệp XLSX đã lưu](https://example.com/diagram.png "luồng lưu workbook dưới dạng xlsx")
-
 *Alt text: sơ đồ luồng minh họa cách **save workbook as xlsx** sau khi xử lý smart markers.*
 
 ## Bước 1: Thiết lập dự án và nhập các namespace

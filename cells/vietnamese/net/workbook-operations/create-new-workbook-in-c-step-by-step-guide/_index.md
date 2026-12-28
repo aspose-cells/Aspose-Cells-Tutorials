@@ -171,8 +171,6 @@ Thông báo đó xác nhận **log error message** của chúng ta đã hoạt �
 
 ---
 
-![Sơ đồ cho thấy luồng tạo workbook mới](https://example.com/create-new-workbook-diagram.png "sơ đồ luồng tạo workbook mới")
-
 *Hình ảnh trên minh họa các bước từ khởi tạo workbook đến xử lý lỗi.*
 
 ---

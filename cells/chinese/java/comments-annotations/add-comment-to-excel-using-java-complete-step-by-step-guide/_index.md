@@ -186,8 +186,6 @@ public class AddCommentExample {
 
 **预期输出：** 打开 `output.xlsx` 后，原本包含 `${Comment:UserNote}` 的单元格现在会显示一个批注气泡，文本为 *Reviewed on 2025‑10‑12*。
 
-![展示如何使用 Java 向 Excel 添加批注的示意图](https://example.com/images/add-comment-to-excel.png "向 Excel 添加批注工作流")
-
 *Alt text:* *展示如何使用 Java 向 Excel 添加批注的示意图。*
 
 ---

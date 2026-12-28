@@ -76,8 +76,6 @@ Before you start, make sure you have:
 
 Each step is explained below, with full code and expected output.
 
-![populate excel template example](https://example.com/images/populate-excel-template.png "populate excel template example")
-
 ## Step 1: Prepare master‑detail data collections
 
 Master‑detail reports rely on two related collections: a list of orders (master) and a list of order lines (detail). The Smart Marker engine matches rows by the `OrderId` field.

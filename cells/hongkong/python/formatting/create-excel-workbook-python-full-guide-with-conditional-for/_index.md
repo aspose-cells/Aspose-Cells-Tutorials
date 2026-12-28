@@ -172,8 +172,6 @@ print(f"Workbook saved to: {output_path}")
 
 ---
 
-![顯示已突顯昨天日期的 Excel 工作表](https://example.com/images/excel-demo.png "產生的 Excel 檔案之螢幕截圖，顯示已突顯的儲存格")
-
 *上圖說明最終的工作簿；請注意含有昨天日期的儲存格被粉紅色突顯。*
 
 ## 回顧：我們完成了什麼

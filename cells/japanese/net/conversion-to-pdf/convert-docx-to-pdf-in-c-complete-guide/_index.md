@@ -29,8 +29,6 @@ C# アプリケーションから **docx を pdf に変換** したいですか�
 
 > **Pro tip:** Aspose.Words は .NET 6、.NET 7、.NET Framework 4.8 すべてで動作するため、正確なランタイム バージョンを気にする必要はありません。使用中のものをそのまま選んでください。
 
-![Aspose.Words を使用した docx から pdf への変換](https://example.com/convert-docx-to-pdf.png "Aspose.Words を使用した docx から pdf への変換")
-
 ## 必要なもの
 
 本題に入る前に、以下が揃っていることを確認してください：

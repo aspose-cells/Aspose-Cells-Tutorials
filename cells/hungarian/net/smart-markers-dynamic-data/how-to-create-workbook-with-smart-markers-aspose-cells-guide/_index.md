@@ -198,5 +198,3 @@ Ezek a témák mind **smart markers aspose.cells** köré épülnek, így a most
 Áttekintettük, **hogyan hozzunk létre munkafüzetet** a nulláról, **hogyan adjunk hozzá jelölőket**, és **hogyan használjunk json tömböt** az Aspose.Cells okos jelölőkkel. A teljes, futtatható példa bemutatja a teljes munkafolyamatot, a `Workbook` inicializálásától a végső fájl mentéséig. Az `ArrayAsSingle` zászló beállításával finomhangolhatod, hogyan jelenjen meg a JSON adat az Excelben, így a megoldás könnyen alkalmazkodik különféle jelentéskészítési forgatókönyvekhez.
 
 Próbáld ki a kódot, módosítsd a JSON‑t, és kísérletezz további jelölőkkel. Amint elsajátítod ezeket az építőelemeket, a kifinomult Excel‑jelentések generálása gyerekjáték lesz. Van kérdésed vagy szeretnél egy izgalmas felhasználási esetet megosztani? Írj kommentet lent – jó kódolást!
-
-![Diagram showing how to create workbook with smart markers in Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "how to create workbook with Aspose.Cells smart markers")

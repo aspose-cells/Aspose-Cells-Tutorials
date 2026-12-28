@@ -122,8 +122,6 @@ Nakonec řekneme procesoru, aby použil naši šablonu s datovou mapou, a zapí�
 
 > **Očekávaný výstup:** Otevřete `SmartMarkerResult.xlsx` v Excelu. Buňka A1 (výchozí místo vložení) bude obsahovat `Bob Reviewed`. Pokud zakomentujete řádek s `Comment`, buňka zobrazí jen `Bob`.
 
-![Diagram vytvoření Workbook SmartMarker](https://example.com/images/create-workbook-smartmarker.png "Diagram vytvoření Workbook SmartMarker")
-
 *Alternativní text obrázku:* **Diagram vytvoření workbook smartmarker zobrazující tok šablony**
 
 ## Časté otázky a úskalí

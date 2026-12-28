@@ -192,8 +192,6 @@ Gdy otworzysz **StyledImport.xlsx**, zobaczysz:
 - Kolumna „Score” w **niebieskim** tekście.  
 - Nagłówki kolumn w domyślnym stylu (można je również stylizować, ale to kolejny samouczek).
 
-![Przykład zastosowania stylów komórek](https://example.com/images/apply-cell-styles.png "Zastosowanie stylów komórek w Aspose.Cells")
-
 > **Uwaga:** Powyższy obrazek demonstruje ostateczny wygląd. Atrybut `alt` zawiera główne słowo kluczowe, spełniając wymagania SEO.
 
 ## Częste pytania i przypadki brzegowe

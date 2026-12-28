@@ -61,8 +61,6 @@ W tym samouczku przeprowadzimy Cię przez cały proces: od tworzenia skoroszytu,
 
 Masz to? Świetnie — zabierzmy się do pracy.
 
-![Wynikowa macierz 2x3 po użyciu funkcji WRAPCOLS w C# – jak używać WRAPCOLS](https://example.com/images/wrapcols-result.png "Jak używać WRAPCOLS – wynikowa macierz 2x3")
-
 ## Krok 1: Konfiguracja projektu i dodanie Aspose.Cells
 
 ### Dlaczego to ważne

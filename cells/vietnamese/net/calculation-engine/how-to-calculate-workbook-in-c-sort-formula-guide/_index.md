@@ -197,7 +197,6 @@ public class WorkbookSorter
 ```
 
 > **Ảnh chụp kết quả**  
-> ![how to calculate workbook result in Excel](https://example.com/images/sorted-result.png "how to calculate workbook result in Excel")
 
 Hình trên hiển thị workbook sau khi tính toán — ô **B1** chứa mảng đã sắp xếp `{2, 5}`.
 

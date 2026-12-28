@@ -233,8 +233,6 @@ Lệnh `Save` ghi file ra đĩa. Khi bạn mở workbook, bạn sẽ thấy:
 
 Dưới đây là một mô phỏng bố cục workbook mong đợi (hình ảnh chỉ mang tính minh họa; bạn có thể thay bằng ảnh chụp màn hình thực tế nếu muốn).
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Kết quả mong đợi
 
 | Tên sheet | Mô tả nội dung |

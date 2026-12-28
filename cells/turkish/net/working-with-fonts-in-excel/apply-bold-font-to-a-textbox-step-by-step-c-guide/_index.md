@@ -227,5 +227,3 @@ Bir sonraki meydan okumaya hazır mısınız? Bu tekniği şu şeylerle birleşt
 - **Styling multiple controls** (`set textbox font` for a whole form).
 
 Deneyin, yineleyin ve UI'nizin sayısız yerde kalın metinle daha yüksek sesle konuşmasını sağlayın. İyi kodlamalar!  
-
-![Kalın “Note” metin kutusunu gösteren bir pencerenin ekran görüntüsü – apply bold font örneği](https://example.com/images/bold-font-textbox.png "apply bold font örneği")

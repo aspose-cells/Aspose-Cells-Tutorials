@@ -195,8 +195,6 @@ wb.save("C:/reports/AllSheets.html", htmlOpts);
 
 내보내기 설정에 대한 질문이 있거나 차트와 고정 창을 함께 내보내는 방법이 궁금하다면 댓글을 남겨 주세요. Happy coding!
 
-![Excel을 HTML로 내보내기 예시 스크린샷](https://example.com/images/export-excel-to-html.png "Excel을 HTML로 내보내기")
-
 ---
 
 ## 다음에 배울 내용은?

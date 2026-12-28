@@ -114,8 +114,6 @@ Tot slot slaan we het workbook op schijf op met de opties die we zojuist hebben 
 **Resultaat dat je ziet:**  
 Wanneer je `FlatFile.xlsx` opent in Excel, zie je de tekst “Hello, Flat OPC!” in cel A1. Als je het bestand uitpakt (of opent met een teksteditor), merk je een enkel XML‑document op in plaats van de gebruikelijke verzameling deel‑bestanden—bewijs dat Flat OPC heeft gewerkt.
 
-![Create Excel file programmatically screenshot](https://example.com/flat-opc-screenshot.png "Create Excel file programmatically – flat OPC view")
-
 *Afbeeldings‑alt‑tekst: “Excel‑bestand programmatisch maken – flat OPC‑XLSX weergegeven in een teksteditor”*
 
 ## Volledig, uitvoerbaar voorbeeld

@@ -245,8 +245,6 @@ Jste připraveni na další výzvu? Zkuste exportovat zkopírovanou kontingenčn
 
 Máte otázky nebo chcete sdílet své úpravy? Zanechte komentář níže – šťastné programování! 
 
-![Diagram ukazující, jak je oblast s kontingenční tabulkou zkopírována z jednoho sešitu do druhého](https://example.com/images/how-to-copy-range-diagram.png "diagram jak zkopírovat oblast")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

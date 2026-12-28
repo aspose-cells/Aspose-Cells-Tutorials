@@ -192,5 +192,3 @@ Bây giờ bạn đã biết cách **tạo sổ làm việc mới**, **nhập ma
 Sẵn sàng cho bước tiếp theo? Hãy thử nối chuỗi quy trình này với một file‑watcher để mỗi khi nhà phát triển đẩy một tệp `.md` lên repo, một báo cáo Excel cập nhật sẽ được tạo tự động. Hoặc thử nghiệm với việc định dạng—thêm conditional formatting, data validation, hoặc thậm chí biểu đồ dựa trên dữ liệu đã nhập. Không gì là không thể khi bạn kết hợp quy trình nhập vững chắc với bộ tính năng phong phú của Excel.  
 
 Có một cách tiếp cận bạn muốn chia sẻ, hoặc gặp khó khăn? Hãy để lại bình luận bên dưới, và chúng ta sẽ tiếp tục trao đổi. Chúc lập trình vui vẻ!  
-
-![Create new workbook example screenshot](https://example.com/assets/create-new-workbook.png "Create new workbook example")

@@ -40,8 +40,6 @@ url: /th/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3
 
 ไม่ต้องใช้เครื่องมือของบุคคลที่สามอื่น ๆ และโซลูชันนี้ทำงานได้บน Windows, Linux, และ macOS ทั้งหมด
 
-![save workbook as pdf example](https://example.com/placeholder.png "save workbook as pdf example")
-
 ## บันทึก Workbook เป็น PDF – ภาพรวมขั้นตอน
 
 ต่อไปนี้คือขั้นตอนระดับสูงที่เราจะทำตาม:

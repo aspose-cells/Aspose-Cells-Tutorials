@@ -245,8 +245,6 @@ Pronto per la prossima sfida? Prova a esportare la pivot copiata in PDF, o a rin
 
 Hai domande o vuoi condividere le tue personalizzazioni? Lascia un commento qui sotto—buona programmazione! 
 
-![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "diagramma di come copiare l'intervallo")
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.

@@ -191,8 +191,6 @@ Workbook workbook = new Workbook(excelPath.toString());
 
 ## ภาพรวมเชิงภาพ
 
-![วิธีส่งออกแผนภูมิจาก Excel ไปยัง Word ด้วย Java](https://example.com/images/export-charts-java.png "วิธีส่งออกแผนภูมิจาก Excel ไปยัง Word ด้วย Java")
-
 *ข้อความแทนภาพ:* **วิธีส่งออกแผนภูมิจาก Excel ไปยัง Word ด้วย Java**
 
 แผนภาพด้านบนแสดงกระบวนการ: Excel workbook → Aspose.Cells → DOCX ที่ฝังแผนภูมิ  

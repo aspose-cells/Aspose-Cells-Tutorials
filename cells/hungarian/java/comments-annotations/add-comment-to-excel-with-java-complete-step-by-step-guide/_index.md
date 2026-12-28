@@ -230,8 +230,6 @@ Ezeknek a problémáknak a korai kezelése megakadályozza a klasszikus „miér
 
 Az alábbi egyszerű diagram szemlélteti a helyőrzőtől a végső megjegyzésig tartó folyamatot.
 
-![megjegyzés hozzáadása Excel folyamatábra](https://example.com/diagram.png "Diagram, amely bemutatja a megjegyzés hozzáadása Excel folyamatot")
-
 *Alt szöveg:* *megjegyzés hozzáadása Excel folyamatábra – a helyőrző beszúrásától a megjegyzés generálásáig.*
 
 ## Következtetés

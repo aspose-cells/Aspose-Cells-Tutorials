@@ -77,8 +77,6 @@ Antes de começar, certifique‑se de que você tem:
 
 Cada passo é explicado abaixo, com código completo e saída esperada.
 
-![exemplo de preenchimento de modelo excel](https://example.com/images/populate-excel-template.png "exemplo de preenchimento de modelo excel")
-
 ## Etapa 1: Preparar coleções de dados mestre‑detalhe
 
 Relatórios mestre‑detalhe dependem de duas coleções relacionadas: uma lista de pedidos (mestre) e uma lista de linhas de pedido (detalhe). O motor Smart Marker combina linhas pelo campo `OrderId`.

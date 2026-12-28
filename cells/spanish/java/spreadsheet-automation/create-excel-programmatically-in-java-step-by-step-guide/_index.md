@@ -205,8 +205,6 @@ Cada uno de esos temas se basa en la base que hemos establecido aquí, así que 
 
 ---
 
-![Excel workbook created programmatically](https://example.com/images/create-excel-programmatically.png "crear Excel programáticamente")
-
 *Texto alternativo de la imagen:* crear Excel programáticamente – ejemplo en Java que muestra una hoja de cálculo rellenada
 
 --- 

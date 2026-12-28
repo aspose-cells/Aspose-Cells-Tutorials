@@ -165,8 +165,6 @@ Buka file tersebut dan Anda akan melihat dua sheet: *MasterSheet* menampilkan `A
 
 ## Ikhtisar Visual
 
-![Diagram illustrating how to link sheets in Excel using SmartMarkerProcessor](https://example.com/diagram.png "How to link sheets diagram")
-
 Diagram (teks alt mencakup kata kunci utama) menunjukkan alur data dari objek C# → SmartMarkerProcessor → sheet Excel yang terhubung.
 
 ## Menangani Kasus Tepi Umum

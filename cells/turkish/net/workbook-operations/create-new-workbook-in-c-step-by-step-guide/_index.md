@@ -160,8 +160,6 @@ Error deleting range: Cannot delete a range that consists solely of header rows.
 
 Bu mesaj, **hata mesajı kaydımızın** amaçlandığı gibi çalıştığını doğrular.
 
-![Yeni çalışma kitabı oluşturma akışını gösteren diyagram](https://example.com/create-new-workbook-diagram.png "yeni çalışma kitabı oluşturma akış diyagramı")
-
 *Yukarıdaki görsel, çalışma kitabını başlatmadan hataları ele almaya kadar olan adımları görselleştirir.*
 
 ## Sonuç

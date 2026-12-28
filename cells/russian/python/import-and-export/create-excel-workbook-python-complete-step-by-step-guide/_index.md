@@ -79,8 +79,6 @@ Apple, Banana, Cherry, Date
 
 ---
 
-![Create Excel workbook python example](https://example.com/images/create-excel-workbook-python.png "Create Excel workbook python example")
-
 *Alt text: Скриншот Python‑скрипта, который создаёт Excel‑книгу, добавляет формулу TEXTJOIN и печатает объединённый результат.*
 
 ## Требования

@@ -36,8 +36,6 @@ We’ll cover everything from pulling data out of a database to styling each col
 
 ---
 
-![Create Workbook C# example showing styled Excel export](https://example.com/images/create-workbook-csharp.png)
-
 ## Step 1: Create Workbook C# – Initialize the Spreadsheet Object
 
 First things first. We need a fresh workbook instance that will become the container for our Excel file.

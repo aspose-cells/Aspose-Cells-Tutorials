@@ -133,8 +133,6 @@ After running the program, open `SalesSummary.xlsx` and you should see:
 
 ### Expected Output Screenshot
 
-![convert markdown to excel – sample output](https://example.com/placeholder-image.png "convert markdown to excel – sample output")
-
 *Alt text:* **convert markdown to excel – sample output**  
 
 *(If you’re reading this offline, imagine a clean Excel sheet with the table and a small logo at the bottom.)*

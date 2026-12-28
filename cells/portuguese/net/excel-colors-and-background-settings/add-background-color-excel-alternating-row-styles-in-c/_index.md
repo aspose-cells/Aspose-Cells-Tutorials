@@ -171,8 +171,6 @@ Abra o arquivo e você deverá ver uma planilha bem formatada:
 
 Linhas 2, 4, 6, … aparecem com fundo amarelo‑claro — exatamente o efeito de **aplicar cores alternadas nas linhas** que buscamos.
 
-![Exemplo de adicionar cor de fundo no Excel](https://example.com/excel-background.png "Exemplo de adicionar cor de fundo no Excel")
-
 *(O texto alternativo inclui a palavra‑chave principal para SEO.)*
 
 ---

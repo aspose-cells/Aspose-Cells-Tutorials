@@ -60,8 +60,6 @@ I den här handledningen går vi igenom ett verkligt exempel som visar hur du **
 
 Att ha dessa förutsättningar på plats säkerställer att koden körs direkt ur lådan.
 
-![Tillämpa SmartMarker på arbetsblad med C#](https://example.com/images/apply-smartmarker-worksheet.png "Tillämpa SmartMarker på arbetsblad med C#")
-
 *Bildtext: Tillämpa SmartMarker på arbetsblad med C#*
 
 ---

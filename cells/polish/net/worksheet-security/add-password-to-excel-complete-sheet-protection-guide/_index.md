@@ -184,8 +184,6 @@ class ProtectSheetDemo
 
 ## Odniesienie wizualne
 
-![Zrzut ekranu ochrony arkusza Excel hasłem](https://example.com/images/add-password-to-excel.png "dodaj hasło do excela")
-
 *Tekst alternatywny zawiera główne słowo kluczowe dla SEO.*
 
 ## Podsumowanie i kolejne kroki

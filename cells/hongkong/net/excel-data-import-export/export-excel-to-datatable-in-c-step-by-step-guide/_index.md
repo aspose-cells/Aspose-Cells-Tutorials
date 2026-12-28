@@ -247,5 +247,3 @@ class Program
 盡情實驗吧——或許可以嘗試匯出更大的工作表，或結合 **how to export excel to datatable** 從網路共享匯出。模式保持不變，程式碼已可直接投入生產環境。
 
 ---
-
-![Diagram of Excel → DataTable conversion flow – export excel to datatable](https://example.com/placeholder.png "export excel to datatable diagram")

@@ -234,8 +234,6 @@ public class PivotTableExporter {
 
 تشغيل هذه الفئة سيولد `pivot.png` داخل `C:/exports`. افتح الملف وسترى نسخة بصرية مطابقة تمامًا للجدول المحوري الأصلي—مثالي لتضمينه في التقارير، الرسائل الإلكترونية، أو صفحات الويب.
 
-![Exported pivot table saved as PNG – example of an excel pivot image](https://example.com/images/pivot-export.png "export pivot table example")
-
 *نص بديل للصورة:* **export pivot table example showing a PNG Excel pivot image**
 
 ---

@@ -264,7 +264,6 @@ public class JsonToExcelDemo {
 --- 
 
 *صورة توضح التدفق من JSON → SmartMarkerProcessor → ملف Excel*  
-![إنشاء مخطط Excel من JSON](https://example.com/diagram.png
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 

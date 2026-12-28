@@ -62,8 +62,6 @@ Before we dive in, make sure you have:
 
 Máte to? Skvělé—ponořme se do toho.
 
-![Výsledná 2x3 matice po použití funkce WRAPCOLS v C# – jak používat WRAPCOLS](https://example.com/images/wrapcols-result.png "Jak používat WRAPCOLS – výsledná 2x3 matice")
-
 ## Krok 1: Nastavení projektu a přidání Aspose.Cells
 
 ### Proč je to důležité

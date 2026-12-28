@@ -112,8 +112,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![remove autofilter from excel screenshot](https://example.com/placeholder.png "remove autofilter from excel")
-
 *На изображении выше показана книга до и после удаления фильтра.*
 
 ## Обработка распространённых граничных случаев

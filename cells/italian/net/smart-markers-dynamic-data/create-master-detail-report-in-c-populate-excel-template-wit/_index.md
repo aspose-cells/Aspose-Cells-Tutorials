@@ -256,8 +256,6 @@ Esegui il programma, apri `output.xlsx` e vedrai i dati master‑detail splendid
 
 ## Visual reference
 
-![Create master detail report output screenshot](https://example.com/images/master-detail-report.png "Create master detail report example")
-
 *L’immagine mostra il foglio Orders con gli ID 1 e 2, e il foglio OrderDetail con le tre righe SKU‑Qty.*
 
 ## Conclusion

@@ -192,8 +192,6 @@ for (int i = 0; i < sheetCount; i++) {
 
 ## Vizuális áttekintés
 
-![Diagram a konvertálási folyamatról Excelből PPTX‑be – munkafüzet betöltése, PptxSaveOptions konfigurálása és szerkeszthető PowerPoint](https://example.com/convert-excel-to-pptx-diagram.png "excel konvertálása pptx folyamat diagram")
-
 *Kép alt szöveg*: **Diagram a konvertálási folyamatról Excelből PPTX‑be** – ez teljesíti a kép alt követelményt, miközben megerősíti az elsődleges kulcsszót.
 
 ## Összefoglalás

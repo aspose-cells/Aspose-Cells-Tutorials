@@ -185,8 +185,6 @@ Estar ciente dessas armadilhas economiza horas de depuração depois.
 
 Depois de executar o programa, abra `FrozenRows.html` em qualquer navegador moderno. Você deverá ver algo como isto:
 
-![Exemplo de congelar as duas primeiras linhas](https://example.com/freeze-rows-screenshot.png "Captura de tela mostrando congelar as duas primeiras linhas em uma planilha Excel")
-
 - As duas primeiras linhas permanecem fixas no topo.  
 - Todas as cores de célula, fontes e bordas aparecem exatamente como no arquivo Excel original.  
 - Nenhum JavaScript adicional é necessário; o comportamento é puro HTML/CSS gerado pelo Aspose.Cells.

@@ -112,8 +112,6 @@ Flat OPC هو تمثيل XML واحد لملف XLSX، مفيد في السينا
 **النتيجة التي ستراها:**  
 عند فتح `FlatFile.xlsx` في Excel، ستظهر العبارة “Hello, Flat OPC!” في الخلية A1. إذا فكّ ضغط الملف (أو فتحته بمحرر نصوص)، ستلاحظ وجود مستند XML واحد بدلًا من مجموعة ملفات الأجزاء المعتادة—دليل على أن Flat OPC قد عمل.
 
-![Create Excel file programmatically screenshot](https://example.com/flat-opc-screenshot.png "Create Excel file programmatically – flat OPC view")
-
 *Image alt text: “إنشاء ملف Excel برمجياً – ملف XLSX بصيغة Flat OPC معروض في محرر نصوص”*
 
 ## مثال كامل قابل للتنفيذ

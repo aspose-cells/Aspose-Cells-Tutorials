@@ -268,5 +268,3 @@ class AsposeDeleteRowsDemo
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, δώστε του ένα thumbs‑up, μοιραστείτε τον με συναδέλφους, ή αφήστε ένα σχόλιο με τις δικές σας λύσεις για edge‑case. Καλή προγραμματιστική δουλειά!  
 
 ---
-
-![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

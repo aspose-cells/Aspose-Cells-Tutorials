@@ -166,8 +166,6 @@ wb.Save("sample_cleared.xlsx");
 
 ## Image Illustration
 
-![remove table header diagram](https://example.com/remove-table-header.png "remove table header")
-
 *Alt text:* **remove table header diagram** – Excel टेबल में पंक्तियों को हटाने से पहले/बाद की स्थिति दर्शाता है।
 
 ---

@@ -251,8 +251,6 @@ Pronto per il passo successivo? Prova ad aggiungere formati data personalizzati,
 
 Se hai trovato utile questa guida, metti una stella su GitHub, condividila con i colleghi, o lascia un commento con il tuo caso d'uso. Buon coding!  
 
-![illustrazione salva cartella di lavoro come csv](https://example.com/images/save-workbook-as-csv.png "salva cartella di lavoro come csv")
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.

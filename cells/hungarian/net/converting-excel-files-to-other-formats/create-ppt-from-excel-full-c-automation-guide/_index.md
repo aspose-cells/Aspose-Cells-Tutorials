@@ -60,8 +60,6 @@ dotnet add package Aspose.Slides
 
 Az alábbiakban részletezzük az egyes lépéseket, elmagyarázzuk a mögöttes mechanikát, és megmutatjuk a szükséges pontos kódot.
 
-![PPT létrehozása Excelből diagram](https://example.com/create-ppt-from-excel.png "PPT létrehozása Excelből munkafolyamat")
-
 *Kép alt szöveg: Diagram, amely bemutatja, hogyan hozható létre PPT Excelből C# és Aspose könyvtárak használatával.*
 
 ## 1. lépés: Az alakzatokat tartalmazó Excel munkafüzet betöltése

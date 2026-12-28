@@ -197,7 +197,6 @@ public class WorkbookSorter
 ```
 
 > **Result screenshot**  
-> ![hoe je een werkmapresultaat in Excel berekent](https://example.com/images/sorted-result.png "hoe je een werkmapresultaat in Excel berekent")
 
 De afbeelding hierboven toont het workbook na berekening—cel **B1** bevat de gesorteerde array `{2, 5}`.
 

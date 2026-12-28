@@ -77,8 +77,6 @@ A seguir está o roteiro de alto nível que seguiremos:
 
 Cada passo está detalhado em sua própria seção, com código, explicações e alguns “pro tips” que você vai apreciar mais adiante.
 
-![Captura de tela da criação da pasta de trabalho Excel](https://example.com/create-excel-workbook.png "Captura de tela de uma pasta de trabalho Excel recém‑criada")
-
 ## Passo 1: Criar Pasta de Trabalho Excel e Acessar a Primeira Planilha
 
 A primeira coisa que precisamos é um objeto de pasta de trabalho novo. Pense nele como uma tela em branco onde cada operação subsequente será pintada.

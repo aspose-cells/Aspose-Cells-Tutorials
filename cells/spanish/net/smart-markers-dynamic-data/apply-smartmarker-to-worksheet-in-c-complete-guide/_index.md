@@ -61,8 +61,6 @@ Antes de sumergirnos, asegúrate de contar con lo siguiente:
 - Conocimientos básicos de C#—nada exótico, solo familiaridad con objetos anónimos.
 - Un libro de Excel vacío con una hoja llamada **Master** que contenga etiquetas SmartMarker como `&=Orders.Id`.
 
-![Aplicando SmartMarker a una hoja de cálculo usando C#](https://example.com/images/apply-smartmarker-worksheet.png "Aplicando SmartMarker a una hoja de cálculo usando C#")
-
 *Texto alternativo de la imagen: Aplicando SmartMarker a una hoja de cálculo usando C#*
 
 ---

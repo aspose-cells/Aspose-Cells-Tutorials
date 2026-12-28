@@ -163,8 +163,6 @@ Otevřete soubor a uvidíte dva listy: *MasterSheet* uvádí `A` a `B`, zatímco
 
 ## Vizualní přehled
 
-![Diagram ilustrující, jak propojit listy v Excelu pomocí SmartMarkerProcessor](https://example.com/diagram.png "Diagram propojení listů")
-
 Diagram (alternativní text obsahuje hlavní klíčové slovo) ukazuje tok dat z objektů C# → SmartMarkerProcessor → propojené listy Excelu.
 
 ## Řešení běžných okrajových případů

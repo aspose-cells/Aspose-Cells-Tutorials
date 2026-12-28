@@ -238,7 +238,6 @@ settings.setUseJapaneseEraCalendar(false);
 
 有無法破解的奇怪日期格式嗎？在下方留言，我們一起排除問題。祝程式開發愉快！
 
-![從儲存格取得日期時間範例](https://example.com/images/get-datetime-from-cell.png "從儲存格取得日期時間範例")
 [從儲存格取得日期時間範例](https://example.com/images/get-datetime-from-cell.png "從儲存格取得日期時間範例")
 
 ## 接下來該學什麼？

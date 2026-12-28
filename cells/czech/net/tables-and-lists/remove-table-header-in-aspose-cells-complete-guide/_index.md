@@ -165,8 +165,6 @@ Obě výsledky potvrzují, že jsme úspěšně **odstranili záhlaví tabulky**
 
 ## Ilustrace obrázku
 
-![diagram odstranění záhlaví tabulky](https://example.com/remove-table-header.png "odstranění záhlaví tabulky")
-
 *Alt text:* **diagram odstranění záhlaví tabulky** – ukazuje stav před a po smazání řádků v tabulce Excel.
 
 ---

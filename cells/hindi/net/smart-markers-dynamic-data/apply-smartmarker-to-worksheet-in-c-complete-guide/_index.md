@@ -59,8 +59,6 @@ url: /hi/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-comp
 - बेसिक C# ज्ञान—कुछ भी जटिल नहीं, बस अनाम ऑब्जेक्ट्स की परिचितता।
 - एक खाली Excel वर्कबुक जिसमें **Master** नाम की शीट हो और उसमें `&=Orders.Id` जैसे SmartMarker टैग्स मौजूद हों।
 
-![C# का उपयोग करके Worksheet पर SmartMarker लागू करना](https://example.com/images/apply-smartmarker-worksheet.png "C# का उपयोग करके Worksheet पर SmartMarker लागू करना")
-
 *छवि वैकल्पिक पाठ: C# का उपयोग करके Worksheet पर SmartMarker लागू करना*
 
 ---

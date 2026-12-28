@@ -210,8 +210,6 @@ Execute o programa com `dotnet run`. Se tudo estiver configurado corretamente, v
 
 Se você quiser ver rapidamente uma captura de tela do arquivo resultante, pode abri‑lo em qualquer editor de texto. A seguir, uma imagem de placeholder mostrando o layout esperado.
 
-![captura de tela de como exportar tabela do Excel](https://example.com/images/export-excel-table.png "como exportar tabela do Excel")
-
 *Texto alternativo:* **como exportar tabela do Excel** – mostra a saída em texto puro de uma tabela do Excel exportada.
 
 ## Recapitulação & Próximos Passos

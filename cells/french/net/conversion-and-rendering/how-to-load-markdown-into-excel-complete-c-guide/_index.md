@@ -47,8 +47,6 @@ C’est tout—pas de DLL supplémentaires, pas d’interop COM, et aucune magie
 
 > **Conseil pro :** Aspose.Cells prend en charge de nombreux formats dès le départ, y compris Markdown, CSV, HTML, et bien sûr XLSX. L’utiliser vous évite d’écrire un analyseur personnalisé.
 
-![comment charger du markdown dans un classeur capture d’écran](https://example.com/markdown-load.png "exemple de chargement du markdown")
-
 *Texte alternatif de l’image :* **how to load markdown** démonstration en C#.
 
 ## Étape 1 : Définir les options de chargement – Indiquer au moteur que c’est du Markdown

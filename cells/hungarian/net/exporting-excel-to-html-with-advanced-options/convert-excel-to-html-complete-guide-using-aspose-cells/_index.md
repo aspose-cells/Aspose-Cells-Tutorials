@@ -241,8 +241,6 @@ Nyisd meg a generált `frozen.html` fájlt, és egy hűséges webes másolatot l
 
 ## Vizuális referencia
 
-![excel konvertálása html példája](https://example.com/images/convert-excel-to-html.png "A HTML kimenet képernyőképe az Excel HTML-re konvertálása után")
-
 *A fenti kép a renderelt HTML oldalt mutatja fagyasztott panelek megtartásával.*
 
 ## Gyakran Ismételt Kérdések

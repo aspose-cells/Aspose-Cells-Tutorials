@@ -255,5 +255,3 @@ Sie besitzen nun eine solide End‑zu‑End‑Lösung, um **Filterpfeile in Exce
 Ab hier können Sie verwandte Themen wie **Excel‑Datei C# laden** für die Massendaten‑Extraktion erkunden oder tiefer in **Excel‑Automatisierung – AutoFilter entfernen** für komplexere Szenarien wie bedingte Formatierung oder dynamische Diagramm‑Updates einsteigen. Experimentieren Sie weiter, und bald automatisieren Sie jede lästige Excel‑Aufgabe mit Zuversicht.
 
 Viel Spaß beim Coden, und mögen Ihre Tabellen stets aufgeräumt bleiben! 
-
-![Filterpfeile in Excel ausblenden Beispiel](https://example.com/images/hide-filter-arrows-excel.png "Filterpfeile in Excel ausblenden")

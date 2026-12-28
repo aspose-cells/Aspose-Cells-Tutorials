@@ -57,8 +57,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 Đó là tất cả. Không cần công cụ bổ sung, không cần COM interop, chỉ cần mã quản lý thuần túy.
 
-![Cách xuất excel sang PowerPoint diagram](https://example.com/placeholder.png "Sơ đồ mô tả quy trình xuất dữ liệu excel sang PowerPoint")
-
 ## Bước 1: Cài Đặt Aspose.Cells và Thiết Lập Dự Án
 
 Để **cách xuất excel** bạn trước tiên cần thư viện cho phép thực hiện điều này. Mở terminal trong thư mục dự án và chạy:

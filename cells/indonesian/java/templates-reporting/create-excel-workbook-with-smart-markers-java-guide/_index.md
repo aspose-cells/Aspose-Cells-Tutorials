@@ -222,8 +222,6 @@ Menjalankan `Main` menghasilkan file `output.xlsx` dengan tiga worksheet—satu 
 
 ## Gambaran Visual
 
-![Contoh pembuatan workbook Excel](https://example.com/images/create-excel-workbook.png){alt="Membuat workbook Excel menggunakan Java Smart Markers"}
-
 Diagram ini menggambarkan alur dari **membuat workbook Excel** → sisipkan Smart Markers → bind `Map` → proses → **simpan workbook xlsx**.
 
 ---

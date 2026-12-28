@@ -205,8 +205,6 @@ Excel file created: significant-digits.xlsx
 
 ---
 
-![Excel workbook created programmatically](https://example.com/images/create-excel-programmatically.png "create excel programmatically")
-
 *이미지 대체 텍스트:* create excel programmatically – 채워진 스프레드시트를 보여주는 Java 예제
 
 ---

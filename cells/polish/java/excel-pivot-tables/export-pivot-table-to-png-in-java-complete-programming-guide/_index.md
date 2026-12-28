@@ -236,8 +236,6 @@ public class PivotTableExporter {
 
 Uruchomienie tej klasy wygeneruje `pivot.png` w katalogu `C:/exports`. Otwórz plik, a zobaczysz dokładną wizualną replikę oryginalnej tabeli przestawnej — idealną do osadzania w raportach, e‑mailach lub stronach internetowych.
 
-![Wyeksportowana tabela przestawna zapisana jako PNG – przykład obrazu tabeli przestawnej Excel](https://example.com/images/pivot-export.png "przykład eksportu tabeli przestawnej")
-
 *Image alt text:* **przykład eksportu tabeli przestawnej pokazujący PNG obrazu tabeli przestawnej Excel**
 
 ## Zakończenie

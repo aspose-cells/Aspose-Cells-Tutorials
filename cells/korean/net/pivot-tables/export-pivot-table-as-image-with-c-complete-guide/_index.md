@@ -168,8 +168,6 @@ Aspose.Cells는 이미지 출력에 대해 세밀한 제어를 제공합니다. 
 
 프로그램을 실행합니다(Visual Studio에서는 F5, 커맨드 라인에서는 `dotnet run`). `C:\Exports\pivot.png` 로 이동하면 Excel 내부에서 보는 것과 동일한 선명한 피벗 스냅샷을 확인할 수 있습니다.
 
-![피벗 테이블을 이미지로 내보낸 예시](https://example.com/images/pivot-export.png "피벗 테이블을 이미지로 내보낸 예시")
-
 *이미지 대체 텍스트: 피벗 테이블을 이미지로 내보낸 예시*
 
 이미지가 잘려 보인다면 `ImageOrPrintOptions` 의 `HorizontalResolution`, `VerticalResolution`, `OnePagePerSheet` 속성을 조정하세요. 이러한 튜닝을 통해 **피벗 테이블을 그림으로 저장하기** 시 정확한 크기를 맞출 수 있습니다.

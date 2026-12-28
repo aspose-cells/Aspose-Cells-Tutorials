@@ -104,8 +104,6 @@ url: /el/net/smart-markers-dynamic-data/master-detail-excel-guide-populate-templ
 
 Ανοίξτε το Excel, πληκτρολογήστε κάποιες στατικές επικεφαλίδες, και στη γραμμή όπου θέλετε τα master δεδομένα γράψτε `{Master.Id}` και `{Master.Name}`. Κάτω από αυτήν, δημιουργήστε έναν υπο‑πίνακα και τοποθετήστε `{Detail.Id}` και `{Detail.Item}` στα κατάλληλα κελιά. Αποθηκεύστε το αρχείο ως `template.xlsx`.
 
-![master detail excel report example](https://example.com/placeholder.png "master detail excel report example")
-
 *Image alt text: master detail excel report example showing Smart Marker placeholders.*
 
 ## Step‑by‑Step Code Walkthrough

@@ -134,8 +134,6 @@ Po spuštění programu otevřete `SalesSummary.xlsx` a měli byste vidět:
 
 ### Očekávaný výstup – screenshot
 
-![převod markdown do excel – ukázkový výstup](https://example.com/placeholder-image.png "převod markdown do excel – ukázkový výstup")
-
 *Alt text:* **převod markdown do excel – ukázkový výstup**  
 
 *(Pokud čtete offline, představte si čistý list Excelu s tabulkou a malým logem dole.)*

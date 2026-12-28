@@ -42,8 +42,6 @@ Nincs szükség külső konfigurációs fájlokra, nincs bonyolult trükk – cs
 
 Miért fontos? Mert az azonosítók közvetlen beágyazása a fájlba megszünteti a külön adatbázis‑lekérdezés szükségességét, amikor később megnyitod a munkafüzetet. Ez egy apró szokás, amely órákat takaríthat meg a nagy léptékű jelentéskészítési megoldások hibakeresésében.
 
-![excel munkafüzet létrehozása c# példa](https://example.com/images/create-excel-workbook-csharp.png "excel munkafüzet létrehozása c# példa")
-
 *A kép egy minimális C# konzolprojektet mutat, amely Excel munkafüzetet hoz létre, egy egyéni tulajdonságot ad hozzá, és XLSB‑ként menti.*
 
 ## 1. lépés: A munkafüzet inicializálása és egy egyéni tulajdonság hozzáadása

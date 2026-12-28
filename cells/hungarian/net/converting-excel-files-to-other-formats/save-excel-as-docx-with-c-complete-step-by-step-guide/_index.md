@@ -238,5 +238,3 @@ Most már egy stabil, vég‑a‑végig megoldással rendelkezel a **save Excel 
 Készen állsz a következő kihívásra? Próbáld meg automatizálni a kötegelt konvertálást, integráld ezt a logikát egy ASP.NET Core API-ba, vagy fedezd fel a **convert Excel to docx** lehetőséget több‑lapos irányítópultokhoz. Az általad most megszerzett képességek bármely dokumentum‑automatizálási projekt alapját képezik.
 
 Van kérdésed vagy egy nehéz munkafüzet, amely nem konvertálódik? Hagyj megjegyzést, és együtt megoldjuk. Boldog kódolást!  
-
-![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")

@@ -143,8 +143,6 @@ Bu varyasyonlar, “**Word'den grafikleri dışa aktarma**” sorgusuna farklı 
 
 Aşağıda akışın hızlı bir şeması yer alıyor—alternatif metindeki anahtar kelimeye dikkat edin.
 
-![Grafikleri dışa aktarma örneği – yükle → yapılandır → kaydet adımlarını gösteren diyagram](https://example.com/images/export-charts-diagram.png)
-
 *Alt metin:* **grafikleri dışa aktarma diyagramı, yükleme, yapılandırma ve kaydetme adımlarını gösterir**
 
 ## Wrap‑Up

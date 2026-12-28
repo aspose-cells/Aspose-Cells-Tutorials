@@ -245,5 +245,3 @@ class Program
 - แปลงเป็น JSON สำหรับการตอบสนอง API (`JsonConvert.SerializeObject(table)`).  
 
 ลองทดลองได้ตามใจ—อาจลองส่งออกชีตที่ใหญ่ขึ้น, หรือรวมกับ **how to export excel to datatable** จากแชร์เครือข่าย รูปแบบยังคงเหมือนเดิมและโค้ดพร้อมใช้ในโปรดักชัน.
-
-![Diagram of Excel → DataTable conversion flow – export excel to datatable](https://example.com/placeholder.png "export excel to datatable diagram")

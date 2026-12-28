@@ -48,8 +48,6 @@ url: /th/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g
 
 ---
 
-![สร้าง line sparkline ใน Excel ด้วย C#](https://example.com/images/create-line-sparkline.png "สร้าง line sparkline ใน Excel ด้วย C#")
-
 *ข้อความแทนภาพ: ตัวอย่างโค้ดสร้าง line sparkline ใน Excel ด้วย C#*
 
 ---

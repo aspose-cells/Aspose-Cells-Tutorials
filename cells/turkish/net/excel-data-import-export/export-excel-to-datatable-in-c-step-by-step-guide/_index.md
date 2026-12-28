@@ -250,5 +250,3 @@ Bundan sonra şunları yapabilirsiniz:
 Denemekten çekinmeyin—belki daha büyük bir sayfa dışa aktarın ya da **excel'i datatable'a nasıl dışa aktarılır** konusunu bir ağ paylaşımından deneyin. Desen aynı kalır ve kod üretime hazırdır.
 
 ---
-
-![Excel → DataTable dönüşüm akışı diyagramı – export excel to datatable](https://example.com/placeholder.png "export excel to datatable diagram")

@@ -45,8 +45,6 @@ Bez zewnętrznych usług, bez ciężkich zależności — tylko czysty C# i paki
 
 Poniżej znajduje się wysokopoziomowy schemat przepływu. Wyobraź sobie go jako potok, w którym surowy szablon JSON wchodzi po lewej, silnik SmartMarker wykonuje swoją magię, a w pełni wyrenderowany JSON wychodzi po prawej.
 
-![Diagram showing how to substitute variables in JSON](https://example.com/images/smartmarker-flow.png "How to substitute variables in JSON")
-
 *Tekst alternatywny obrazu: Diagram pokazujący, jak podmienić zmienne w JSON.*
 
 ---

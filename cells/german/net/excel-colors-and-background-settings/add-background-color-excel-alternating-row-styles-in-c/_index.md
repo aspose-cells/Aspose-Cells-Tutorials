@@ -171,8 +171,6 @@ System.Diagnostics.Process.Start("StudentScores.xlsx");
 
 Zeilen 2, 4, 6, … erscheinen mit einem hell‑gelben Hintergrund — genau der **apply alternating row colors** Effekt, den wir anstrebten.
 
-![Add background color excel example](https://example.com/excel-background.png "Add background color excel example")
-
 *(Alt-Text enthält das primäre Schlüsselwort für SEO.)*
 
 ---

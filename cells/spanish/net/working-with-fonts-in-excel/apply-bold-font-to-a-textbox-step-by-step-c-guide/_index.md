@@ -227,5 +227,3 @@ Ahora sabes exactamente cómo **aplicar fuente en negrita** a un `GridJsTextbox`
 - **Estilizar múltiples controles** (`set textbox font` para todo un formulario).
 
 Experimenta, itera y permite que tu UI hable más fuerte con texto en negrita donde realmente importa. ¡Feliz codificación!  
-
-![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")

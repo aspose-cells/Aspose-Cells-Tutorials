@@ -243,5 +243,3 @@ Smart Marker はセルの既存の数値書式を尊重します。対象セル�
 実験し、失敗し、そして修正する――それが **スプレッドシートをプログラムで埋め込む** 真のマスターになる道です。
 
 質問や難しいシナリオがあれば下のコメント欄へどうぞ。Happy coding!
-
-![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")

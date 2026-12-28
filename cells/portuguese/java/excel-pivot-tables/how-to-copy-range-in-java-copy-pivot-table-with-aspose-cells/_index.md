@@ -246,8 +246,6 @@ Pronto para o próximo desafio? Tente exportar a tabela dinâmica copiada para P
 
 Tem dúvidas ou quer compartilhar suas próprias adaptações? Deixe um comentário abaixo — feliz codificação! 
 
-![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "how to copy range diagram")
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.

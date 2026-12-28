@@ -193,8 +193,6 @@ Workbook workbook = new Workbook(excelPath.toString());
 
 ## Visual Overview
 
-![Java का उपयोग करके Excel से Word में चार्ट निर्यात कैसे करें](https://example.com/images/export-charts-java.png "Java का उपयोग करके Excel से Word में चार्ट निर्यात कैसे करें")
-
 *Image alt text:* **Java का उपयोग करके Excel से Word में चार्ट निर्यात कैसे करें**
 
 ऊपर का डायग्राम प्रवाह दर्शाता है: Excel वर्कबुक → Aspose.Cells → एम्बेडेड चार्ट्स के साथ DOCX।

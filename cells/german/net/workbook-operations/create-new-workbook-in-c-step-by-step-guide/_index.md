@@ -174,8 +174,6 @@ Diese Meldung bestätigt, dass unsere **Fehlermeldung** wie beabsichtigt funktio
 
 ---
 
-![Diagram showing create new workbook flow](https://example.com/create-new-workbook-diagram.png "create new workbook flow diagram")
-
 *Das obige Bild visualisiert die Schritte von der Initialisierung der Arbeitsmappe bis zur Fehlerbehandlung.*
 
 ---

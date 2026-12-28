@@ -92,8 +92,6 @@ Nu volgt het moment van de waarheid: het bestand opslaan in het binaire XLSB‑f
 }
 ```
 
-![how to save xlsb screenshot](https://example.com/images/how-to-save-xlsb.png "Screenshot showing the saved XLSB file – how to save XLSB in C#")
-
 **Waarom XLSB?** Het binaire formaat is doorgaans 2‑5× kleiner dan het standaard XLSX, laadt sneller, en is ideaal voor grote datasets of wanneer je netwerkbandbreedte wilt minimaliseren.
 
 ## Stap 4 – Verifieer en voer uit (write excel c#)

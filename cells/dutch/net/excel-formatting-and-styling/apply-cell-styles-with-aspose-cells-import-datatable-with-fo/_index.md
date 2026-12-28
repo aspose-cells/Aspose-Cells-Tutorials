@@ -203,8 +203,6 @@ Wanneer je **StyledImport.xlsx** opent, zie je:
 - De “Score”‑kolom in **blauwe** tekst.  
 - Kolomkoppen in de standaardstijl (je kunt ze ook stijlen, maar dat is een andere tutorial).
 
-![Voorbeeld van celstijlen toepassen](https://example.com/images/apply-cell-styles.png "Celstijlen toepassen in Aspose.Cells")
-
 > **Opmerking:** De afbeelding hierboven toont het uiteindelijke uiterlijk. Het `alt`‑attribuut bevat het primaire zoekwoord, wat voldoet aan SEO‑vereisten.
 
 ---

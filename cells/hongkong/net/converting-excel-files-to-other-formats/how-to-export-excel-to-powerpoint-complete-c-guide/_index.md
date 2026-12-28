@@ -77,8 +77,6 @@ url: /zh-hant/net/converting-excel-files-to-other-formats/how-to-export-excel-to
 
 如果你已備妥上述條件，讓我們開始吧。
 
-![示意圖：使用 C# 將 Excel 匯出至 PowerPoint](https://example.com/images/export-excel-to-pptx.png "如何將 Excel 匯出至 PowerPoint 圖示")
-
 ## 使用 C# 匯出 Excel 至 PowerPoint – 概觀
 
 在開始編寫程式碼之前，先了解三步流程會很有幫助：

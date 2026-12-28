@@ -204,8 +204,6 @@ När du öppnar **StyledImport.xlsx** kommer du att se:
 - “Score”-kolumnen i **blå** text.  
 - Kolumnrubrikerna i standardstil (du kan också styla dem, men det är ett annat exempel).
 
-![Applicera cellstilar exempel](https://example.com/images/apply-cell-styles.png "Applicera cellstilar i Aspose.Cells")
-
 > **Obs:** Bilden ovan visar det slutgiltiga utseendet. `alt`‑attributet innehåller huvudnyckelordet, vilket uppfyller SEO‑kraven.
 
 ---

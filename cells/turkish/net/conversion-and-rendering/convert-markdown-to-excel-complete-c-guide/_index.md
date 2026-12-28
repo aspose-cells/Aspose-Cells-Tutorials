@@ -134,8 +134,6 @@ Programı çalıştırdıktan sonra `SalesSummary.xlsx` dosyasını açtığın�
 
 ### Beklenen Çıktı Ekran Görüntüsü
 
-![convert markdown to excel – sample output](https://example.com/placeholder-image.png "convert markdown to excel – sample output")
-
 *Alt metin:* **convert markdown to excel – sample output**  
 
 *(Bu içeriği çevrim dışı okuyorsanız, tablonun ve alt kısımda küçük bir logonun bulunduğu temiz bir Excel sayfasını hayal edin.)*

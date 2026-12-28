@@ -38,8 +38,6 @@ url: /zh/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3
 
 无需其他第三方工具，解决方案可在 Windows、Linux 和 macOS 上统一运行。
 
-![将工作簿保存为 PDF 示例](https://example.com/placeholder.png "将工作簿保存为 PDF 示例")
-
 ## Save Workbook as PDF – 步骤概览
 
 下面是我们将遵循的高级流程：

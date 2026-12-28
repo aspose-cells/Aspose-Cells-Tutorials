@@ -163,8 +163,6 @@ Open het bestand en je ziet twee bladen: *MasterSheet* toont `A` en `B`, terwijl
 
 ## Visueel overzicht
 
-![Diagram dat laat zien hoe je werkbladen in Excel koppelt met SmartMarkerProcessor](https://example.com/diagram.png "Diagram hoe werkbladen koppelen")
-
 Het diagram (alt‑tekst bevat het primaire zoekwoord) toont de gegevensstroom van C#‑objecten → SmartMarkerProcessor → gekoppelde Excel‑bladen.
 
 ## Veelvoorkomende randgevallen behandelen

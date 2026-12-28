@@ -196,8 +196,6 @@ for (int i = 0; i < sheetCount; i++) {
 
 ## Visual Overview
 
-![Excel에서 PPTX로 변환 흐름을 보여주는 다이어그램 – 워크북 로드, PptxSaveOptions 설정, 편집 가능한 PowerPoint로 저장](https://example.com/convert-excel-to-pptx-diagram.png "Excel에서 PPTX로 변환 흐름 다이어그램")
-
 *이미지 대체 텍스트*: **Excel에서 PPTX로 변환 흐름을 보여주는 다이어그램** – 주요 키워드인 “convert excel to pptx” 를 강조하면서 이미지 대체 텍스트 요구 사항을 충족합니다.
 
 ## Recap

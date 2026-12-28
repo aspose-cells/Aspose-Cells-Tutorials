@@ -58,8 +58,6 @@ Na wysokim poziomie, **creating PPT from Excel** składa się z trzech prostych 
 
 Poniżej rozłożymy każdy krok, wyjaśnimy leżącą u podstaw mechanikę i pokażemy dokładny kod, którego potrzebujesz.
 
-![Diagram tworzenia PPT z Excela](https://example.com/create-ppt-from-excel.png "Przebieg tworzenia PPT z Excela")
-
 *Tekst alternatywny obrazu: Diagram pokazujący, jak tworzyć PPT z Excela przy użyciu C# i bibliotek Aspose.*
 
 ## Krok 1: Wczytaj skoroszyt Excel zawierający kształty

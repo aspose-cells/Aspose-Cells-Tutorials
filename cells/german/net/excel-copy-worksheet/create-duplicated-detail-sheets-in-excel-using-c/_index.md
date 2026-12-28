@@ -233,8 +233,6 @@ Der Aufruf von `Save` schreibt die Datei auf die Festplatte. Wenn Sie die Arbeit
 
 Unten finden Sie eine schematische Darstellung des erwarteten Arbeitsblatt‑Layouts (das Bild ist illustrativ; Sie können es durch einen echten Screenshot ersetzen, falls gewünscht).
 
-![Screenshot einer Excel‑Datei, die duplizierte Detailblätter ausgibt](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Erwartete Ausgabe
 
 | Blattname | Inhaltsbeschreibung |

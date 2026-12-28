@@ -264,7 +264,6 @@ public class JsonToExcelDemo {
 --- 
 
 *Image illustrating the flow from JSON → SmartMarkerProcessor → Excel file*  
-![create excel from json diagram](https://example.com/diagram.png
 
 ## 接下来该学习什么？
 

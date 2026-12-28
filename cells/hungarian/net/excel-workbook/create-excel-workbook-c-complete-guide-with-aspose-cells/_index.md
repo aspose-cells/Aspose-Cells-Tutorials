@@ -144,8 +144,6 @@ A program futtatásakor az `output.xlsx` a megadott helyen megjelenik. Megnyitva
 - Az `A1:B5` cellák egy 5 × 2‑es mátrixot tartalmaznak (az első négy sorban 1‑4 számok, az ötödik sor üres).  
 - A `B1` cella `1`‑et mutat, ami megerősíti a kotangens számítást.
 
-![Create Excel workbook C# screenshot showing the generated matrix and cotangent value](https://example.com/placeholder-image.png "Create Excel workbook C# example")
-
 *Alt text: create excel workbook c# – a létrehozott Excel fájl képernyőképe.*
 
 ---

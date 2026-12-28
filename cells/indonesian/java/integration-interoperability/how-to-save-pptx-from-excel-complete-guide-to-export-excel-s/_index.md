@@ -264,8 +264,6 @@ Jika panduan ini membantu Anda menguasai proses **cara menyimpan pptx**, beri je
 
 ---
 
-![Diagram illustrating the flow from Excel workbook to PPTX file – how to save pptx](https://example.com/images/excel-to-pptx-flow.png "Diagram showing how to save pptx from Excel")
-
 ---
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?

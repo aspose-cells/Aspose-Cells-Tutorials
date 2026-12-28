@@ -102,8 +102,6 @@ Smart Markers là các placeholder mà Aspose.Cells thay thế bằng dữ liệ
 
 Mở Excel, nhập một vài tiêu đề tĩnh, sau đó ở hàng mà bạn muốn dữ liệu master viết `{Master.Id}` và `{Master.Name}`. Bên dưới, tạo một bảng phụ và đặt `{Detail.Id}` và `{Detail.Item}` vào các ô thích hợp. Lưu file dưới tên `template.xlsx`.
 
-![master detail excel report example](https://example.com/placeholder.png "master detail excel report example")
-
 *Văn bản thay thế ảnh: ví dụ báo cáo master detail excel hiển thị các placeholder Smart Marker.*
 
 ## Step‑by‑Step Code Walkthrough

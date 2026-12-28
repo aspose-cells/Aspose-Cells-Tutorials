@@ -47,8 +47,6 @@ Before we dive in, make sure you have:
 
 Got all that? Great—let’s get started.
 
-![Diagram showing the flow from data object to saved XLSX file](https://example.com/diagram.png "save workbook as xlsx flow")
-
 *Alt text: flow diagram illustrating how to save workbook as xlsx after processing smart markers.*
 
 ## Step 1: Set Up the Project and Import Namespaces

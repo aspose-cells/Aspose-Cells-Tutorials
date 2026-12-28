@@ -196,8 +196,6 @@ Jetzt können Sie **Excel‑Arbeitsmappe HTML** selbstbewusst konvertieren, die 
 
 Haben Sie Fragen zur Feinabstimmung des Exports oder möchten Sie wissen, wie man Diagramme zusammen mit eingefrorenen Bereichen exportiert? Hinterlassen Sie einen Kommentar – happy coding!
 
-![Export Excel nach HTML Beispiel‑Screenshot](https://example.com/images/export-excel-to-html.png "Export Excel nach HTML")
-
 ---
 
 ## Was sollten Sie als Nächstes lernen?

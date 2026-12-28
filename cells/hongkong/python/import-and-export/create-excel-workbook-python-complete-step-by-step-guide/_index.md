@@ -76,8 +76,6 @@ Apple, Banana, Cherry, Date
 
 ---
 
-![建立 Excel 工作簿 Python 範例](https://example.com/images/create-excel-workbook-python.png "建立 Excel 工作簿 Python 範例")
-
 *Alt text: 顯示一段 Python 程式碼的螢幕截圖，該程式碼建立 Excel 工作簿、加入 TEXTJOIN 公式，並印出串接結果。*
 
 ## 前置條件

@@ -233,8 +233,6 @@ public class PivotTableExporter {
 
 이 클래스를 실행하면 `C:/exports` 폴더 안에 `pivot.png`가 생성됩니다. 파일을 열어 보면 원본 피벗 테이블과 정확히 동일한 시각적 복제본이 표시됩니다—보고서, 이메일, 웹 페이지에 삽입하기에 최적입니다.
 
-![Exported pivot table saved as PNG – example of an excel pivot image](https://example.com/images/pivot-export.png "export pivot table example")
-
 *Image alt text:* **PNG Excel 피벗 이미지 예시인 피벗 테이블 내보내기 예시**
 
 ---

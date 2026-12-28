@@ -39,8 +39,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 Không cần công cụ bên thứ ba nào khác, và giải pháp hoạt động trên Windows, Linux và macOS.
 
-![save workbook as pdf example](https://example.com/placeholder.png "save workbook as pdf example")
-
 ## Lưu Workbook dưới dạng PDF – Tổng quan các bước
 
 Dưới đây là luồng công việc cấp cao mà chúng ta sẽ thực hiện:

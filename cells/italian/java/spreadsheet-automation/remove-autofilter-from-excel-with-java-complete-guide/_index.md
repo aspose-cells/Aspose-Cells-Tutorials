@@ -112,8 +112,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![screenshot rimozione autofiltro da excel](https://example.com/placeholder.png "rimozione autofiltro da excel")
-
 *L'immagine sopra mostra la cartella di lavoro prima e dopo la rimozione del filtro.*
 
 ## Gestione dei casi comuni

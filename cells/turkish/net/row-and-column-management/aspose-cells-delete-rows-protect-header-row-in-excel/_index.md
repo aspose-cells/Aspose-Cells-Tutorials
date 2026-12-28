@@ -268,5 +268,3 @@ Hazır mısınız? Bu yaklaşımı **Aspose Cells** stil API'leriyle birleştire
 Bu öğreticiyi faydalı bulduysanız beğenin, ekip arkadaşlarınızla paylaşın ya da kendi uç durum çözümlerinizi yorum olarak bırakın. Mutlu kodlamalar!  
 
 ---
-
-![Aspose Cells Delete Rows Örneği – Başlık Satırı Korunmuş](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

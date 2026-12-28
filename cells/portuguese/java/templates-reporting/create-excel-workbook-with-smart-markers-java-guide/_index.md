@@ -220,8 +220,6 @@ Executar `Main` produz um arquivo `output.xlsx` com três planilhas — uma por 
 
 ## Visão Geral Visual
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="Criar pasta de trabalho Excel usando Marcadores Inteligentes Java"}
-
 O diagrama ilustra o fluxo de **criar pasta de trabalho excel** → inserir Marcadores Inteligentes → vincular um `Map` → processar → **salvar pasta de trabalho xlsx**.
 
 ## Perguntas Frequentes & Casos de Borda

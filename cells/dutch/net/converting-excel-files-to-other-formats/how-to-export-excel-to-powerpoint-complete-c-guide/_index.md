@@ -79,8 +79,6 @@ In deze tutorial lopen we stap voor stap door het laden van een Excel‑werkmap 
 
 Als je die hebt, laten we erin duiken.
 
-![Diagram dat laat zien hoe je Excel naar PowerPoint exporteert met C#](https://example.com/images/export-excel-to-pptx.png "Hoe Excel naar PowerPoint exporteren diagram")
-
 ## Hoe Excel naar PowerPoint exporteren met C# – Overzicht
 
 Voordat we beginnen met coderen, is het handig om de drie‑stappen‑stroom te begrijpen:

@@ -81,8 +81,6 @@ url: /zh/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 
 ---
 
-![Diagram showing how to embed fonts in PDF using C#](https://example.com/placeholder-image.png "How to embed fonts in PDF diagram")
-
 ## 第一步：安装 Aspose.Cells 并添加引用
 
 首先，如果还没有，将 Aspose.Cells NuGet 包引入你的项目：

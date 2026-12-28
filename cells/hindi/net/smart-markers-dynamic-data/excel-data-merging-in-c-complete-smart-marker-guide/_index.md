@@ -262,8 +262,6 @@ That’s the entire **populate excel workbook** cycle, from source object to fin
 
 कोई सवाल या जटिल डेटा स्ट्रक्चर है जिस पर आप फँसे हैं? नीचे कमेंट करें, और खुश कोडिंग!
 
-![excel डेटा मर्जिंग वर्कफ़्लो आरेख](https://example.com/images/excel-data-merging-workflow.png "excel डेटा मर्जिंग वर्कफ़्लो आरेख")
-
 ---
 
 ## आगे क्या सीखें?

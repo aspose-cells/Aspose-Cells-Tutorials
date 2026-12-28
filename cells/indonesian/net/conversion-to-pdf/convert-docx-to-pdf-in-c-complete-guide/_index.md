@@ -33,8 +33,6 @@ Bayangkan Anda sedang membangun generator faktur, alat pelaporan, atau platform 
 
 ---
 
-![convert docx to pdf using Aspose.Words](https://example.com/convert-docx-to-pdf.png "convert docx to pdf using Aspose.Words")
-
 ## Apa yang Anda Butuhkan
 
 Sebelum kita mulai, pastikan Anda memiliki:

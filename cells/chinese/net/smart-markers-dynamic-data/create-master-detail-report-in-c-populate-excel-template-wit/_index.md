@@ -253,8 +253,6 @@ namespace MasterDetailReportDemo
 
 ## 可视化参考
 
-![Create master detail report output screenshot](https://example.com/images/master-detail-report.png "Create master detail report example")
-
 *该图片展示了 Orders 工作表中的 ID 为 1 和 2，以及 OrderDetail 工作表中的三行 SKU‑Qty 数据。*
 
 ## 结论

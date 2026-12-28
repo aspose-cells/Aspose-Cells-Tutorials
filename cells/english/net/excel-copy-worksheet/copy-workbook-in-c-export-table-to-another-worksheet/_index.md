@@ -188,8 +188,6 @@ From here you might explore:
 
 Give it a spin, tweak the range, and see how this technique simplifies your Excel automation pipelines. If you hit any snags or have ideas for extensions, feel free to drop a comment below. Happy coding!
 
-![Copy workbook in C# example diagram](https://example.com/images/copy-workbook-diagram.png "Copy workbook in C# example showing source, export, and destination steps")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

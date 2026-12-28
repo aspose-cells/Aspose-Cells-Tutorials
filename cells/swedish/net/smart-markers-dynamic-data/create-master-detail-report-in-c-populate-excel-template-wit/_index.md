@@ -254,8 +254,6 @@ Kör programmet, öppna `output.xlsx`, och du kommer att se master‑detail‑da
 
 ## Visuell referens
 
-![Skärmdump av skapad master detail‑rapport](https://example.com/images/master-detail-report.png "Exempel på master detail‑rapport")
-
 *Bilden visar Orders‑bladet med ID:n 1 och 2, samt OrderDetail‑bladet med de tre SKU‑Qty‑raderna.*
 
 ## Slutsats

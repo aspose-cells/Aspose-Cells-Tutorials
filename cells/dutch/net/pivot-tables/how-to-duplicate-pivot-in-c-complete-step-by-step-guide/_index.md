@@ -54,8 +54,6 @@ Als een van deze onderdelen onbekend is, pauzeer even en installeer het pakket; 
 
 ---
 
-![Illustratie van hoe je een draaitabel dupliceert in C# met Aspose.Cells](https://example.com/duplicate-pivot.png "illustratie van hoe je een draaitabel dupliceert in C#")
-
 *Afbeeldings‑alt‑tekst: "voorbeeld van hoe je een draaitabel dupliceert in C# met bron‑ en gedupliceerde draaitabel‑rijen".*
 
 ---

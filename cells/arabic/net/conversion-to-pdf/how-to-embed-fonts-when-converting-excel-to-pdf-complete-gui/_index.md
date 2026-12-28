@@ -44,8 +44,6 @@ url: /ar/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-c
 
 تضمين الخطوط هو الخطوة الأساسية التي تضمن أن يبدو ملف PDF الخاص بك مطابقًا لملف Excel الأصلي. أدناه مثال مختصر وقابل للتنفيذ يوضح سير العمل بالكامل.
 
-![لقطة شاشة لمعاينة PDF تُظهر الخطوط المضمنة بشكل صحيح – كيفية تضمين الخطوط في تحويل Excel إلى PDF](https://example.com/images/pdf-preview.png "كيفية تضمين الخطوط في تحويل Excel إلى PDF")
-
 ### الخطوة 1 – تثبيت حزمة Aspose.Cells عبر NuGet
 
 افتح ملف **.csproj** الخاص بالمشروع أو استخدم وحدة تحكم مدير الحزم:

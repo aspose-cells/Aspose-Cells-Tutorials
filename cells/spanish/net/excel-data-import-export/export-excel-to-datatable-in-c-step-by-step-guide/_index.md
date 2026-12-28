@@ -250,5 +250,3 @@ A partir de aquí puedes:
 Siéntete libre de experimentar—quizás probar exportar una hoja más grande, o combinar esto con **cómo exportar excel a datatable** desde un recurso compartido en red. El patrón sigue siendo el mismo, y el código está listo para producción.
 
 ---
-
-![Diagrama del flujo de conversión de Excel → DataTable – export excel to datatable](https://example.com/placeholder.png "diagrama de export excel to datatable")

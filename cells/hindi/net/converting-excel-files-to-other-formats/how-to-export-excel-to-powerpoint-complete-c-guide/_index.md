@@ -78,8 +78,6 @@ url: /hi/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powe
 
 यदि आपके पास ये सब है, तो चलिए शुरू करते हैं।
 
-![Diagram showing how to export Excel to PowerPoint using C#](https://example.com/images/export-excel-to-pptx.png "How to Export Excel to PowerPoint diagram")
-
 ## Excel को PowerPoint में निर्यात कैसे करें C# के साथ – अवलोकन
 
 कोड लिखना शुरू करने से पहले, तीन‑स्टेप फ्लो को समझना मददगार होता है:

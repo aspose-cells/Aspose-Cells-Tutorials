@@ -196,5 +196,3 @@ class SmartMarkerDemo
 استعرضنا **كيفية إنشاء دفتر عمل** من الصفر، **كيفية إضافة العلامات**، وكيفية **استخدام مصفوفة JSON** مع العلامات الذكية في Aspose.Cells. المثال الكامل القابل للتنفيذ يوضح سير العمل بالكامل، من تهيئة `Workbook` إلى حفظ الملف النهائي. من خلال تبديل علم `ArrayAsSingle` تحصل على تحكم دقيق في طريقة ظهور بيانات JSON في Excel، مما يجعل الحل قابلًا للتكيف مع مجموعة واسعة من سيناريوهات التقارير.
 
 جرّب الكود، عدّل JSON، واختبر علامات إضافية. عندما تتقن هذه اللبنات الأساسية، يصبح إنشاء تقارير Excel متقدمة أمرًا سهلًا. هل لديك أسئلة أو تريد مشاركة حالة استخدام مميزة؟ اترك تعليقًا أدناه—برمجة سعيدة! 
-
-![Diagram showing how to create workbook with smart markers in Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "how to create workbook with Aspose.Cells smart markers")

@@ -191,8 +191,6 @@ Workbook workbook = new Workbook(excelPath.toString());
 
 ## 시각적 개요
 
-![Excel 차트를 Java로 Word에 내보내는 방법](https://example.com/images/export-charts-java.png "Excel 차트를 Java로 Word에 내보내는 방법")
-
 *이미지 대체 텍스트:* **Excel 차트를 Java로 Word에 내보내는 방법**
 
 위 다이어그램은 흐름을 보여줍니다: Excel 워크북 → Aspose.Cells → 차트가 포함된 DOCX.

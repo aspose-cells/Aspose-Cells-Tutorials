@@ -45,8 +45,6 @@ url: /zh-hant/net/saving-and-exporting-excel-files-with-options/save-workbook-as
 
 全部準備好了嗎？太好了——讓我們開始吧。
 
-![Diagram showing the flow from data object to saved XLSX file](https://example.com/diagram.png "save workbook as xlsx flow")
-
 *Alt text: flow diagram illustrating how to save workbook as xlsx after processing smart markers.*
 
 ## 第一步：設定專案並匯入命名空間

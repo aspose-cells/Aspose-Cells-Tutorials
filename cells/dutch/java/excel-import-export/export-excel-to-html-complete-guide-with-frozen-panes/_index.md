@@ -196,8 +196,6 @@ Nu kun je vol vertrouwen **Excel-werkmap naar HTML converteren**, die bestanden 
 
 Heb je vragen over het aanpassen van de export, of ben je benieuwd naar het exporteren van grafieken naast bevroren panelen? Laat een reactie achter, en happy coding!
 
-![Export Excel to HTML example screenshot](https://example.com/images/export-excel-to-html.png "Export Excel to HTML")
-
 ---
 
 ## Wat moet je hierna leren?

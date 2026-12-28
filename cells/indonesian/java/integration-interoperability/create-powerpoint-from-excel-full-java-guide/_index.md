@@ -269,8 +269,6 @@ public class ExcelToPowerPoint {
 
 ### Screenshot Hasil yang Diharapkan
 
-![contoh membuat powerpoint dari excel](https://example.com/images/create-powerpoint-from-excel.png "contoh membuat powerpoint dari excel")
-
 *(Gambar menunjukkan slide PowerPoint yang dihasilkan dari lembar Excel, menampilkan batas sel dan diagram yang dipertahankan.)*
 
 ## Kesimpulan

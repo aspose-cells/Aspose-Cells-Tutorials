@@ -246,5 +246,3 @@ Dále můžete rozšířit příklad:
 Experimentujte, porušujte věci a pak je opravujte — tak se skutečně naučíte, **jak programově vyplnit tabulku**.
 
 Máte otázky nebo složitý scénář? Zanechte komentář níže a šťastné kódování! 
-
-![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")

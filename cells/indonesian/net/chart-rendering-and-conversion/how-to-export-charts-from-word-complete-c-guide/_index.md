@@ -140,8 +140,6 @@ A: Aspose.Words is a commercial library. For evaluation you can use a temporary 
 
 Berikut adalah skema cepat alur kerja—perhatikan kata kunci utama di teks alt.
 
-![Contoh cara mengekspor grafik – diagram yang menunjukkan langkah muat → konfigurasi → simpan](https://example.com/images/export-charts-diagram.png)
-
 *Alt text:* **diagram how to export charts yang menggambarkan langkah muat, konfigurasi, dan simpan**
 
 ## Kesimpulan

@@ -260,8 +260,6 @@ namespace MasterDetailReportDemo
 
 ## Визуальная ссылка
 
-![Скриншот вывода отчёта master detail](https://example.com/images/master-detail-report.png "Пример отчёта master detail")
-
 *На изображении показан лист Orders с идентификаторами 1 и 2, а также лист OrderDetail с тремя строками SKU‑Qty.*
 
 ## Заключение

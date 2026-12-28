@@ -279,8 +279,6 @@ Chúng ta đã bao quát **cách bật kiểm tra chính tả** trong GridJs t�
 
 Nếu bạn gặp bất kỳ khó khăn nào hoặc có ý tưởng mở rộng tính năng, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ và hy vọng các bảng tính của bạn luôn không lỗi!
 
-![Screenshot of GridJs settings panel with spell check enabled](https://example.com/images/enable-spell-check.png "Bật kiểm tra chính tả trong bảng cài đặt GridJs")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

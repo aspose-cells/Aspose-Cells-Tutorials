@@ -264,7 +264,6 @@ Varje av dessa ämnen bygger på samma grundkoncept, så du är redan väl rusta
 --- 
 
 *Image illustrating the flow from JSON → SmartMarkerProcessor → Excel file*  
-![skapa excel från json diagram](https://example.com/diagram.png
 
 ## Vad bör du lära dig härnäst?
 

@@ -39,8 +39,6 @@ Dalam tutorial ini kami akan membahas contoh lengkap yang dapat dijalankan yang 
 
 **Prasyarat**: .NET 6+ (atau .NET Framework 4.6+) dan paket NuGet Aspose.Cells untuk .NET. Jika Anda sudah menggunakan Visual Studio, cukup tambahkan paket melalui NuGet Manager—tidak perlu konfigurasi tambahan.
 
-![Export data to Excel process diagram](https://example.com/export-data-diagram.png "Export data to Excel workflow")
-
 ## Mengekspor Data ke Excel Menggunakan Template SmartMarker
 
 Hal pertama yang kita butuhkan adalah workbook yang berfungsi sebagai kerangka laporan kita. Anggap saja seperti dokumen Word dengan bidang merge, kecuali ini adalah file Excel dan bidang‑bidangnya disebut **Smart Markers**.  

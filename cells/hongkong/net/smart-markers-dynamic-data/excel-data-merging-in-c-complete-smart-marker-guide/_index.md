@@ -254,8 +254,6 @@ namespace ExcelDataMergingDemo
 
 有任何問題或是資料結構較為複雜想討論？歡迎在下方留言，祝編程愉快！ 
 
-![excel data merging workflow diagram](https://example.com/images/excel-data-merging-workflow.png "excel data merging workflow")
-
 ---
 
 ## 接下來該學什麼？

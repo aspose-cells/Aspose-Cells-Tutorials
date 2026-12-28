@@ -277,8 +277,6 @@ python gridjs_helpers.py
 
 إذا واجهت أي مشاكل أو لديك أفكار لتوسيع الوظيفة، اترك تعليقًا أدناه. برمجة سعيدة، ولتظل جداول بياناتك خالية من الأخطاء! 
 
-![Screenshot of GridJs settings panel with spell check enabled](https://example.com/images/enable-spell-check.png "Enable spell check in GridJs settings")
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شرح خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.

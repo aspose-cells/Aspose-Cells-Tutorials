@@ -195,5 +195,3 @@ A program futtatása egy `Sample.html` fájlt hoz létre, amely **embed fonts in
 A következő lépésként felfedezheted a **create HTML from Excel** lehetőséget több munkalap esetén, vagy mélyebben beleáshatsz a **save Excel as HTML** testreszabott CSS‑témákkal. Mindkét esetben ugyanazt a `HtmlSaveOptions` objektumot használod – csak állítsd be például az `ExportActiveWorksheetOnly` vagy a `CssStyleSheetType` tulajdonságokat.
 
 Próbáld ki, finomítsd a beállításokat, és hagyd, hogy a beágyazott betűtípusok végezzék a nehéz munkát. Ha elakadsz, írj egy megjegyzést – jó kódolást!  
-
-![Hogyan ágyazzunk be betűtípusokat HTML‑ben példa](https://example.com/images/embed-fonts.png "Hogyan ágyazzunk be betűtípusokat HTML‑ben")

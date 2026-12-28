@@ -144,8 +144,6 @@ namespace ExportChartsDemo
 
 Παρακάτω υπάρχει ένα γρήγορο σχήμα της ροής—σημειώστε τη βασική λέξη-κλειδί στο κείμενο alt.
 
-![How to export charts example – diagram showing load → configure → save steps](https://example.com/images/export-charts-diagram.png)
-
 *Alt text:* **διάγραμμα εξαγωγής διαγραμμάτων που απεικονίζει τα βήματα φόρτωσης, διαμόρφωσης και αποθήκευσης**
 
 ## Συμπέρασμα

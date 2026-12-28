@@ -98,8 +98,6 @@ Smart Markers sind Platzhalter, die Aspose.Cells zur Laufzeit durch Daten ersetz
 
 Open Excel, type some static headings, then in the row where you want master data write `{Master.Id}` and `{Master.Name}`. Below that, create a sub‑table and put `{Detail.Id}` and `{Detail.Item}` in the appropriate cells. Save the file as `template.xlsx`.
 
-![Beispiel für einen master detail excel Bericht, der Smart Marker Platzhalter zeigt](https://example.com/placeholder.png "Beispiel für einen master detail excel Bericht")
-
 *Bildbeschreibung: Beispiel für einen master detail excel Bericht, der Smart Marker Platzhalter zeigt.*
 
 ## Schritt‑für‑Schritt Code‑Durchgang

@@ -166,8 +166,6 @@ Oba wyniki potwierdzają, że udało się nam skutecznie **usunąć nagłówek t
 
 ## Ilustracja
 
-![diagram usuwania nagłówka tabeli](https://example.com/remove-table-header.png "usuwanie nagłówka tabeli")
-
 *Alt text:* **diagram usuwania nagłówka tabeli** – pokazuje stan przed/po tabeli Excel po usunięciu wierszy.
 
 ---

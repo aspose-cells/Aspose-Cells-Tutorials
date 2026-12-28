@@ -257,8 +257,6 @@ Ahora sabes cómo **obtener fecha y hora de una celda** cuando la fuente usa not
 
 ¿Tienes un formato de fecha complicado que no puedes descifrar? Deja un comentario abajo y solucionemos el problema juntos. ¡Feliz codificación!  
 
-![Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

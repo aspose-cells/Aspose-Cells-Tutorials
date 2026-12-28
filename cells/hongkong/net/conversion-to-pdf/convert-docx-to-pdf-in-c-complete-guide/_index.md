@@ -29,8 +29,6 @@ url: /zh-hant/net/conversion-to-pdf/convert-docx-to-pdf-in-c-complete-guide/
 
 > **小技巧:** Aspose.Words 同時支援 .NET 6、.NET 7 與 .NET Framework 4.8，您不必擔心執行環境版本，只要選擇您已在使用的版本即可。
 
-![使用 Aspose.Words 將 docx 轉換為 pdf](https://example.com/convert-docx-to-pdf.png "使用 Aspose.Words 將 docx 轉換為 pdf")
-
 ## 您需要的條件
 
 在開始之前，請確保您已具備以下條件：

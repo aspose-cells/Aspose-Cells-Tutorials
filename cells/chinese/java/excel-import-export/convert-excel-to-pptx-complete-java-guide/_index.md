@@ -192,8 +192,6 @@ for (int i = 0; i < sheetCount; i++) {
 
 ## 可视化概览
 
-![展示从 Excel 到 PPTX 转换流程的图示 – 加载工作簿、配置 PptxSaveOptions 并保存为可编辑 PowerPoint](https://example.com/convert-excel-to-pptx-diagram.png "excel 转换为 pptx 流程图")
-
 *图片替代文字*：**展示从 Excel 到 PPTX 转换流程的图示** – 这满足了图片 alt 要求，同时强化了主要关键词。
 
 ## 回顾

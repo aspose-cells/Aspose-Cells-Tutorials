@@ -261,8 +261,6 @@ Wat nu? Probeer styling (lettertypen, kleuren) direct in het sjabloon toe te voe
 
 Heb je vragen of een lastig datastructuur waar je mee worstelt? Laat een reactie achter hieronder, en happy coding! 
 
-![workflowdiagram voor excel-gegevenssamenvoeging](https://example.com/images/excel-data-merging-workflow.png "workflow voor excel-gegevenssamenvoeging")
-
 ---
 
 ## Wat moet je hierna leren?

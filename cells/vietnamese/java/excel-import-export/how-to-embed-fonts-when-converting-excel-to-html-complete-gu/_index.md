@@ -146,8 +146,6 @@ Putting it all together:
 
 **Bạn sẽ thấy:** Tệp `styled.html` được tạo ra chứa một khối `<style>` với các khai báo `@font-face` được mã hoá Base64 cho mọi phông chữ tùy chỉnh được sử dụng trong workbook. Trình duyệt giải mã chúng ngay lập tức, vì vậy trang hiển thị với các kiểu chữ chính xác như bạn đã áp dụng trong Excel.
 
-![cách nhúng phông chữ trong đầu ra HTML](https://example.com/images/font-embedding.png "cách nhúng phông chữ trong đầu ra HTML")
-
 *Văn bản thay thế hình ảnh: cách nhúng phông chữ trong đầu ra HTML – ảnh chụp màn hình HTML đã tạo với dữ liệu phông chữ được nhúng.*
 
 ## Xác minh kết quả

@@ -228,8 +228,6 @@ System.out.println("Comment text: " + existing.getCommentText());
 
 以下是一張簡易圖示，說明從佔位符到最終批註的流程。
 
-![向 Excel 添加批註流程圖](https://example.com/diagram.png "顯示向 Excel 添加批註流程的圖示")
-
 *Alt text:* *向 Excel 添加批註流程圖 – 從佔位符插入到批註產生。*
 
 ## 結論

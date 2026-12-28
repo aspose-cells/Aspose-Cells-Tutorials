@@ -42,8 +42,6 @@ Proč na tom záleží? Protože vložení ID přímo do souboru eliminuje potř
 
 ---
 
-![vytvořit excel sešit c# příklad](https://example.com/images/create-excel-workbook-csharp.png "vytvořit excel sešit c# příklad")
-
 *Obrázek ukazuje minimální C# konzolový projekt, který vytváří Excel sešit, přidává vlastní vlastnost a ukládá jej jako XLSB.*
 
 ## Krok 1: Inicializace sešitu a přidání vlastní vlastnosti

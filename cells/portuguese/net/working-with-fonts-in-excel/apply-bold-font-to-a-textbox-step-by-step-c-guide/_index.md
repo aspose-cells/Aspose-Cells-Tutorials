@@ -227,5 +227,3 @@ Pronto para o próximo desafio? Experimente combinar esta técnica com:
 - **Estilizando múltiplos controles** (`set textbox font` para um formulário inteiro).
 
 Experimente, itere e deixe sua UI falar mais alto com texto em negrito onde realmente importa. Feliz codificação!  
-
-![Captura de tela de uma janela exibindo uma caixa de texto em negrito “Note” – exemplo de aplicar fonte negrito](https://example.com/images/bold-font-textbox.png "exemplo de aplicar fonte negrito")

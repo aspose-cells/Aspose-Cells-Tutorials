@@ -253,8 +253,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## Görsel Özet
 
-![Satırları silmeden önce ve sonra Excel çalışma sayfası](https://example.com/images/delete-rows-workbook.png "Çalışma sayfasında satırları silmeden önce ve sonra")
-
 *Alt metin:* “Çalışma sayfasında satırları silmeden önce ve sonra – başlık kaldırıldı, veri satırları temizlendi.”
 
 ## Sonuç

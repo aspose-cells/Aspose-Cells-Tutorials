@@ -162,8 +162,6 @@ wb.Save("MasterDetailReport.xlsx");
 
 ## Visual Overview
 
-![Diagram illustrating how to link sheets in Excel using SmartMarkerProcessor](https://example.com/diagram.png "How to link sheets diagram")
-
 डायग्राम (alt text में मुख्य कीवर्ड शामिल है) C# ऑब्जेक्ट्स → SmartMarkerProcessor → लिंक्ड Excel शीट्स के डेटा फ्लो को दर्शाता है।
 
 ## सामान्य किनारे के मामलों को संभालना

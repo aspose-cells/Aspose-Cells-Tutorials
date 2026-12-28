@@ -47,8 +47,6 @@ Aan het einde van deze walkthrough kun je **aangepaste getalnotatie** toepassen 
 
 Laten we beginnen.
 
-![apply custom number format example](https://example.com/image.png "apply custom number format")
-
 ## Stap 1 – Maak een workbook en haal het eerste werkblad op
 
 Het eerste wat je nodig hebt is een workbook‑object. Beschouw het als het Excel‑bestand dat je in de Office‑app zou openen. Zodra je het hebt, pak je het eerste blad—de meeste tutorials beginnen daar omdat het voorbeeld beknopt blijft.

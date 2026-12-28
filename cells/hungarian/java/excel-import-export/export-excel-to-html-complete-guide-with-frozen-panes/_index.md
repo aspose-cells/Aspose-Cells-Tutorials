@@ -196,8 +196,6 @@ Most már magabiztosan **konvertálhatod az Excel munkafüzetet HTML‑re**, be�
 
 Van kérdésed a export finomhangolásáról, vagy érdekel, hogyan exportálhatók diagramok a rögzített panelek mellett? Írj egy megjegyzést, és jó kódolást!
 
-![Export Excel to HTML példakép](https://example.com/images/export-excel-to-html.png "Export Excel to HTML")
-
 ---
 
 ## Mihez érdemes még tanulni?

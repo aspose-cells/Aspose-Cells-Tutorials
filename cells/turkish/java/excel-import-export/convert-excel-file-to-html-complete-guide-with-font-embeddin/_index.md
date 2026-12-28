@@ -256,8 +256,6 @@ Sonraki adımda, PDF veya CSV gibi diğer web‑dostu formatlara dönüştürmey
 
 Zor bir Excel dosyanız mı var? Aşağıya yorum bırakın, birlikte sorunu çözelim. İyi kodlamalar!  
 
-![Excel dosyasını HTML'ye dönüştürme örnek çıktısı](https://example.com/images/convert-excel-to-html.png "excel dosyasını html'ye dönüştür")
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.

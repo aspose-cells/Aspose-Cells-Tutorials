@@ -122,8 +122,6 @@ Cuối cùng, chúng ta yêu cầu processor áp dụng mẫu của mình bằng
 
 > **Expected output:** Mở `SmartMarkerResult.xlsx` trong Excel. Ô A1 (điểm chèn mặc định) sẽ chứa `Bob Reviewed`. Nếu bạn comment‑out dòng `Comment`, ô sẽ chỉ hiển thị `Bob`.
 
-![Create Workbook SmartMarker diagram](https://example.com/images/create-workbook-smartmarker.png "Create Workbook SmartMarker")
-
 *Văn bản thay thế hình ảnh:* **Sơ đồ tạo workbook smartmarker hiển thị luồng mẫu**
 
 ## Câu hỏi thường gặp & Lưu ý

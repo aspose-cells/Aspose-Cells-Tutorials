@@ -163,8 +163,6 @@ Dla plików większych niż 50 MB rozważ włączenie `WorkbookSettings.Memory
 
 ---
 
-![Utwórz nowy skoroszyt – kopiowanie arkusza z tabelą przestawną](https://example.com/images/create-new-workbook.png "Create new workbook")
-
 *Tekst alternatywny obrazu: utwórz nowy skoroszyt – kopiowanie arkusza z tabelą przestawną*
 
 ## Full Working Example (All Steps Combined)

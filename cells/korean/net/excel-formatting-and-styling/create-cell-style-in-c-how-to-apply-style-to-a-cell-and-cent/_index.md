@@ -174,8 +174,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 - **색상 처리**: .NET Core를 대상으로 할 때는 `System.Drawing.Common` 패키지의 `System.Drawing.Color`를 사용하세요; 그렇지 않으면 런타임 오류가 발생합니다.
 - **저장 형식**: 오래된 Excel 버전과 호환이 필요하면 `SaveFormat.Xlsx`를 `SaveFormat.Xls`로 변경하세요.
 
-![셀 스타일 만들기 예시](https://example.com/images/create-cell-style.png "C#에서 셀 스타일 만들기")
-
 *Alt text: 가운데 정렬된 텍스트와 얇은 테두리가 적용된 셀을 보여주는 스크린샷( create cell style 튜토리얼에서 생성).*
 
 ---

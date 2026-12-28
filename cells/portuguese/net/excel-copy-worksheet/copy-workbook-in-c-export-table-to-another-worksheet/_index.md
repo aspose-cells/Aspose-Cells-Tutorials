@@ -188,8 +188,6 @@ A partir daqui você pode explorar:
 
 Teste, ajuste o intervalo e veja como essa técnica simplifica seus pipelines de automação Excel. Se encontrar algum obstáculo ou tiver ideias de extensões, deixe um comentário abaixo. Boa codificação!
 
-![Diagrama de exemplo de copiar pasta de trabalho em C#](https://example.com/images/copy-workbook-diagram.png "Diagrama de exemplo de copiar pasta de trabalho em C# mostrando etapas de origem, exportação e destino")
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.

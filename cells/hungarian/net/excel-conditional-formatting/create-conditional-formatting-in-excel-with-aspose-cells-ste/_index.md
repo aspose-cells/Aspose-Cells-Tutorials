@@ -51,8 +51,6 @@ Előfeltételek: .NET 6+ (vagy .NET Framework 4.6+), Visual Studio (vagy b
 
 ---
 
-![Create conditional formatting example](https://example.com/images/create-conditional-formatting.png "Screenshot showing conditional formatting in the generated Excel file")
-
 *Image alt text: create conditional formatting example in an Excel workbook generated with Aspose.Cells.*
 
 ## Hogyan hozd létre az Excel munkafüzetet az Aspose.Cells‑szel

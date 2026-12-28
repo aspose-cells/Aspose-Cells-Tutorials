@@ -229,8 +229,6 @@ System.out.println("Comment text: " + existing.getCommentText());
 
 ด้านล่างเป็นแผนภาพสั้น ๆ ที่แสดงกระบวนการจาก placeholder ไปจนถึงคอมเมนต์ขั้นสุดท้าย
 
-![add comment to excel flow diagram](https://example.com/diagram.png "Diagram showing add comment to excel process")
-
 *Alt text:* *แผนภาพการไหลของการเพิ่มคอมเมนต์ใน Excel – ตั้งแต่การแทรก placeholder ถึงการสร้างคอมเมนต์*
 
 ## สรุป

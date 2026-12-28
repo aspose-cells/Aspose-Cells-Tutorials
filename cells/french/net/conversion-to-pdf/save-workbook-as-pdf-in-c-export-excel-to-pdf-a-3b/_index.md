@@ -38,8 +38,6 @@ Nous couvrirons comment **convertir xlsx en pdf**, explorerons les nuances de **
 
 Aucun autre outil tiers n'est requis, et la solution fonctionne sur Windows, Linux et macOS.
 
-![exemple d'enregistrement du classeur au format pdf](https://example.com/placeholder.png "exemple d'enregistrement du classeur au format pdf")
-
 ## Enregistrer le classeur au format PDF – Vue d'ensemble étape par étape
 
 Voici le flux de haut niveau que nous suivrons :

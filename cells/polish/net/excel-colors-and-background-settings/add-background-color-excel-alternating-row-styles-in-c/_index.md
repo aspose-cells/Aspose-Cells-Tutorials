@@ -171,8 +171,6 @@ Otwórz plik, a powinieneś zobaczyć schludnie sformatowany arkusz:
 
 Wiersze 2, 4, 6, … pojawiają się z jasno‑żółtym tłem — dokładnie efekt **zastosowania naprzemiennych kolorów wierszy**, którego się spodziewaliśmy.
 
-![Przykład dodawania koloru tła w Excelu](https://example.com/excel-background.png "Przykład dodawania koloru tła w Excelu")
-
 *(Tekst alternatywny zawiera główne słowo kluczowe dla SEO.)*
 
 ---

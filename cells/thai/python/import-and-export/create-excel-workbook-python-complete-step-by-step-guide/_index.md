@@ -76,8 +76,6 @@ Apple, Banana, Cherry, Date
 
 ไม่มีเครื่องมือภายนอก, ไม่มีการคัดลอก‑วางด้วยมือ—เพียงแค่ Python ธรรมดา
 
-![ภาพหน้าจอของสคริปต์ Python ที่สร้าง Excel workbook, เพิ่มสูตร TEXTJOIN, และพิมพ์ผลลัพธ์ที่ต่อกัน](https://example.com/images/create-excel-workbook-python.png "Create Excel workbook python example")
-
 *ข้อความแทนภาพ: ภาพหน้าจอของสคริปต์ Python ที่สร้าง Excel workbook, เพิ่มสูตร TEXTJOIN, และพิมพ์ผลลัพธ์ที่ต่อกัน*
 
 ## สิ่งที่ต้องเตรียม

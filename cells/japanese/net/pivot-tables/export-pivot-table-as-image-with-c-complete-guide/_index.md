@@ -166,8 +166,6 @@ Aspose.Cells は画像出力を細かく制御できます。ここではフォ�
 
 プログラムを実行します（Visual Studio の F5、またはコマンドラインで `dotnet run`）。`C:\Exports\pivot.png` に移動すると、Excel 内で見えるものと同一の鮮明なピボットテーブルのスナップショットが表示されます。
 
-![ピボットテーブルを画像としてエクスポートした例](https://example.com/images/pivot-export.png "ピボットテーブルを画像としてエクスポートした例")
-
 *画像の代替テキスト: ピボットテーブルを画像としてエクスポートした例*
 
 画像が切り取られているように見える場合は、`ImageOrPrintOptions` の `HorizontalResolution`、`VerticalResolution`、または `OnePagePerSheet` プロパティを調整してください。これらの微調整により、必要な正確なサイズで **save pivot table as picture** が可能になります。

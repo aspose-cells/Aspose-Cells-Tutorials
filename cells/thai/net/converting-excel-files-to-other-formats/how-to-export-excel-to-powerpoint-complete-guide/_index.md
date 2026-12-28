@@ -55,8 +55,6 @@ url: /th/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powe
 
 แค่นั้นแหละ ไม่ต้องใช้เครื่องมือเสริม, ไม่ต้องใช้ COM interop, เพียงโค้ดที่จัดการโดย .NET เท่านั้น
 
-![แผนภาพวิธีการส่งออก excel ไปยัง PowerPoint](https://example.com/placeholder.png "แผนภาพแสดงขั้นตอนการส่งออกข้อมูล excel ไปยัง PowerPoint")
-
 ## ขั้นตอนที่ 1: ติดตั้ง Aspose.Cells และตั้งค่าโปรเจกต์
 
 เพื่อ **how to export excel** คุณต้องมีไลบรารีที่ทำให้สิ่งนี้เป็นไปได้ เปิดเทอร์มินัลในโฟลเดอร์โปรเจกต์ของคุณและรัน:

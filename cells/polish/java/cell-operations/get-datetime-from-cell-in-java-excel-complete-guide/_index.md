@@ -238,7 +238,6 @@ Teraz wiesz, **how to read Excel** daty używające notacji japońskich er oraz 
 
 Masz trudny format daty, którego nie możesz rozgryźć? Dodaj komentarz poniżej, a wspólnie znajdziemy rozwiązanie. Szczęśliwego kodowania!
 
-![Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 [Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 
 ## Co powinieneś nauczyć się dalej?

@@ -208,8 +208,6 @@ Most már egy szilárd, vég‑től‑végig példát rendelkezel arra, hogyan *
 
 Próbáld ki: módosítsd a stílustömböt, adj hozzá több oszlopot, vagy csatlakoztass egy valódi adatbázis‑lekérdezést. Ugyanaz a minta lehetővé teszi, hogy egy gombnyomásra professzionális kinézetű jelentéseket generálj, manuális formázás nélkül.
 
-![A tutorial kód által generált formázott Excel munkalap](https://example.com/images/styled-worksheet.png "Képernyőkép a Java és Aspose.Cells használatával létrehozott formázott Excel munkalapról")
-
 *Kép alternatív szöveg: „Java és Aspose.Cells által létrehozott formázott Excel munkalap, félkövér fejléc és formázott dátumoszlop megjelenítésével.”*
 
 ## Mit érdemes legközelebb megtanulni?

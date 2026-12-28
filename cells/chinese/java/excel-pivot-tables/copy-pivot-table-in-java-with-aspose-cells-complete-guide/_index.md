@@ -269,8 +269,6 @@ A: 默认情况下，源工作簿以读写模式打开。如果只需要读取�
 
 使用您自己的文件尝试一下，调整范围，您会看到数据透视表顺利迁移。如果遇到任何问题，请在下方留言——祝编码愉快！
 
-![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。

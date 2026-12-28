@@ -73,8 +73,6 @@ url: /zh/net/excel-custom-number-date-formatting/create-excel-workbook-with-japa
 
 每一步都拆分为独立的章节，包含代码、解释以及一些你以后会欣赏的 “pro tips”。
 
-![创建 Excel 工作簿截图](https://example.com/create-excel-workbook.png "新创建的 Excel 工作簿截图")
-
 ## 步骤 1：创建 Excel 工作簿并访问第一个工作表
 
 我们首先需要的是一个全新的工作簿对象。可以把它想象成一块空白画布，后续的所有操作都将在其上绘制。

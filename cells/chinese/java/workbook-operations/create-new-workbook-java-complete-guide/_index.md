@@ -69,7 +69,7 @@ url: /zh/java/workbook-operations/create-new-workbook-java-complete-guide/
 
 不需要任何 Aspose 经验；只需基本的 Java 环境和对自动化 Excel 文件的兴趣。
 
-![创建新的 workbook java 示例](https://example.com/image.png)<!-- alt: 创建新的 workbook java 示例 -->
+<!-- alt: 创建新的 workbook java 示例 -->
 
 ## 前置条件
 

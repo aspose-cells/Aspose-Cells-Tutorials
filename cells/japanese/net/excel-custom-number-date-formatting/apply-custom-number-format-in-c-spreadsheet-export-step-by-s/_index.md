@@ -43,8 +43,6 @@ url: /ja/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c
 
 さあ、始めましょう。
 
-![カスタム数値書式の例](https://example.com/image.png "カスタム数値書式")
-
 ## 手順 1 – ワークブックを作成し、最初のワークシートを取得
 
 最初に必要なのはワークブックオブジェクトです。これは Office アプリで開く Excel ファイルと考えてください。取得したら最初のシートを取得します—多くのチュートリアルがそこから始めるのは、例を簡潔に保つためです。

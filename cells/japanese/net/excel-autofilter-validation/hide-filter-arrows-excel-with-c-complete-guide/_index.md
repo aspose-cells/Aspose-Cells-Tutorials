@@ -252,5 +252,3 @@ package.SaveAs(new FileInfo(outputPath));
 ここからは **load excel file c#** を使った大量データ抽出や、**excel automation remove autofilter** を応用した条件付き書式や動的チャート更新など、さらに高度なシナリオに挑戦してみてください。実験を重ねれば、あらゆる面倒な Excel 作業を自信を持って自動化できるようになります。
 
 Happy coding, and may your spreadsheets stay tidy! 
-
-![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")

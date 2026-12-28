@@ -265,7 +265,6 @@ public class JsonToExcelDemo {
 --- 
 
 *Изображение, иллюстрирующее поток данных от JSON → SmartMarkerProcessor → Excel‑файл*  
-![диаграмма создания excel из json](https://example.com/diagram.png
 
 ## Что изучать дальше?
 

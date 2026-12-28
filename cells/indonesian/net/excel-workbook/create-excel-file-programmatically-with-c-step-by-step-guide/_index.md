@@ -114,8 +114,6 @@ Akhirnya, kami menyimpan workbook ke disk menggunakan opsi yang baru saja kami d
 **Hasil yang akan Anda lihat:**  
 Saat Anda membuka `FlatFile.xlsx` di Excel, Anda akan melihat teks “Hello, Flat OPC!” di sel A1. Jika Anda mengekstrak file (atau membukanya dengan editor teks), Anda akan melihat satu dokumen XML alih‑alih kumpulan file bagian biasa—bukti bahwa Flat OPC berhasil.
 
-![Tangkapan layar membuat file Excel secara programatis](https://example.com/flat-opc-screenshot.png "Membuat file Excel secara programatis – tampilan flat OPC")
-
 *Image alt text: “Membuat file Excel secara programatis – flat OPC XLSX ditampilkan dalam editor teks”*
 
 ## Contoh Lengkap yang Dapat Dijalankan

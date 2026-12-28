@@ -187,8 +187,6 @@ Dari sini Anda dapat mengeksplorasi:
 
 Cobalah, sesuaikan rentangnya, dan lihat bagaimana teknik ini menyederhanakan pipeline otomatisasi Excel Anda. Jika Anda menemukan kendala atau memiliki ide untuk ekstensi, silakan tinggalkan komentar di bawah. Selamat coding!
 
-![Diagram contoh copy workbook di C#](https://example.com/images/copy-workbook-diagram.png "Contoh copy workbook di C# yang menunjukkan langkah sumber, ekspor, dan tujuan")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.

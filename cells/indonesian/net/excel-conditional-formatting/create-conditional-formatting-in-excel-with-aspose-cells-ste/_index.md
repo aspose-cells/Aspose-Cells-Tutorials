@@ -49,8 +49,6 @@ Kami akan membahas contoh dunia nyata: menghasilkan lembar skor, menyorot skor t
 
 Prasyarat: .NET 6+ (atau .NET Framework 4.6+), Visual Studio (atau IDE C# apa pun), dan referensi ke paket NuGet Aspose.Cells. Jika Anda belum pernah menggunakan Aspose sebelumnya, jangan khawatir—kami akan membahas **how to use Aspose** dari awal.
 
-![Contoh pemformatan bersyarat](https://example.com/images/create-conditional-formatting.png "Tangkapan layar yang menunjukkan pemformatan bersyarat dalam file Excel yang dihasilkan")
-
 *Teks alt gambar: contoh pemformatan bersyarat dalam workbook Excel yang dihasilkan dengan Aspose.Cells.*
 
 ## Cara Membuat Workbook Excel dengan Aspose.Cells

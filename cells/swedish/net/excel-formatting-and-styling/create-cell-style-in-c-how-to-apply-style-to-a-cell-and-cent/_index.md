@@ -174,7 +174,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 - **Färghantering**: När du riktar dig mot .NET Core, använd `System.Drawing.Color` från `System.Drawing.Common`‑paketet; annars får du ett körningsfel.
 - **Sparaformat**: Om du behöver kompatibilitet med äldre Excel‑versioner, ändra `SaveFormat.Xlsx` till `SaveFormat.Xls`.
 
-![Exempel på cellstil](https://example.com/images/create-cell-style.png "Skapa cellstil i C#")
 *Alt text: skärmdump som visar en cell med centrerad text och tunn ram skapad av create cell style‑handledningen.*
 
 ---

@@ -237,5 +237,3 @@ Anda kini memiliki solusi menyeluruh, dari awal hingga akhir, untuk **save Excel
 Siap untuk tantangan berikutnya? Cobalah mengotomatisasi konversi batch, integrasikan logika ini ke dalam API ASP.NET Core, atau jelajahi **convert Excel to docx** untuk dasbor multi‑sheet. Keterampilan yang baru Anda kuasai menjadi fondasi bagi proyek otomatisasi dokumen apa pun.
 
 Punya pertanyaan atau workbook rumit yang menolak untuk dikonversi? Tinggalkan komentar, dan kami akan membantu memecahkan masalah bersama. Selamat coding!  
-
-![Diagram yang menunjukkan alur dari workbook Excel ke file Word DOCX – ilustrasi proses save excel as docx](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")

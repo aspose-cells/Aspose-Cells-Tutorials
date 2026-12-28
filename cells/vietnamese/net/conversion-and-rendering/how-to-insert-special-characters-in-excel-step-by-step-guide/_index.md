@@ -248,8 +248,6 @@ Từ đây, bạn có thể thử nghiệm với các vùng lớn hơn, áp dụ
 
 Có thêm câu hỏi về **sử dụng ký tự Unicode trong các ô Excel** hoặc cần hỗ trợ xử lý hàng loạt? Hãy để lại bình luận, chúc bạn lập trình vui vẻ!  
 
-![how to insert special characters in excel example](https://example.com/images/unicode-excel.png "how to insert special characters in excel example")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

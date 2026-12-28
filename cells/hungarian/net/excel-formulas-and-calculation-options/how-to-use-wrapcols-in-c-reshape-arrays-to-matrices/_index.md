@@ -61,8 +61,6 @@ Ezen az útmutatón végigvezetünk a teljes folyamaton: a munkafüzet létrehoz
 
 Megvan mindez? Remek – vágjunk bele.
 
-![Az eredményül kapott 2x3-as mátrix a WRAPCOLS függvény C#-ban történő használata után – hogyan használjuk a WRAPCOLS-t](https://example.com/images/wrapcols-result.png "Hogyan használjuk a WRAPCOLS-t – eredményül kapott 2x3-as mátrix")
-
 ## 1. lépés: A projekt beállítása és az Aspose.Cells hozzáadása
 
 ### Miért fontos ez

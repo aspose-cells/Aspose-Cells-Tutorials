@@ -247,8 +247,6 @@ Készen állsz a következő kihívásra? Próbáld meg a másolt pivotot PDF‑
 
 Van kérdésed, vagy szeretnéd megosztani a saját trükkjeidet? Írj egy megjegyzést alább – jó kódolást!
 
-![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "how to copy range diagram")
-
 ## Mit érdemes még tanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhass.

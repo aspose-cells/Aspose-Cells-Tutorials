@@ -230,5 +230,3 @@ Ezután próbáld meg kibővíteni a példát:
 Kísérletezz, törj el dolgokat, majd javítsd őket – mert így sajátíthatod el igazán a **how to populate spreadsheet** programozott módon.
 
 Van kérdésed vagy egy bonyolult helyzet? Írj egy megjegyzést alább, és jó kódolást! 
-
-![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")

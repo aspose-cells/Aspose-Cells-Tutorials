@@ -226,5 +226,3 @@ Workbook saved as Result.xlsx
 如果在使用過程中遇到任何問題，或想分享你如何在專案中運用智慧標記，歡迎留下評論。祝開發順利！
 
 ---
-
-![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "建立智慧標記集合示意圖")

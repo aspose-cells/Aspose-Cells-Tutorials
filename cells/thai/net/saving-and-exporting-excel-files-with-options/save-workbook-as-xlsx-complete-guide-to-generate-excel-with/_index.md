@@ -47,8 +47,6 @@ url: /th/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx
 
 มีทั้งหมดแล้วหรือยัง? ดีมาก—มาเริ่มกันเลย
 
-![แผนภาพแสดงกระบวนการจากอ็อบเจ็กต์ข้อมูลไปยังไฟล์ XLSX ที่บันทึกแล้ว](https://example.com/diagram.png "กระบวนการ save workbook as xlsx")
-
 *Alt text: flow diagram illustrating how to save workbook as xlsx after processing smart markers.*
 
 ## ขั้นตอนที่ 1: ตั้งค่าโปรเจกต์และนำเข้า Namespaces

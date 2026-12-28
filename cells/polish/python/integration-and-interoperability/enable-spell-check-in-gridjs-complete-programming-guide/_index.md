@@ -277,8 +277,6 @@ Omówiliśmy **włączanie sprawdzania pisowni** w GridJs od początku do końca
 
 Jeśli napotkasz problemy lub masz pomysły na rozszerzenie funkcjonalności, zostaw komentarz poniżej. Powodzenia w kodowaniu i niech Twoje arkusze będą wolne od błędów!
 
-![Screenshot of GridJs settings panel with spell check enabled](https://example.com/images/enable-spell-check.png "Enable spell check in GridJs settings")
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.

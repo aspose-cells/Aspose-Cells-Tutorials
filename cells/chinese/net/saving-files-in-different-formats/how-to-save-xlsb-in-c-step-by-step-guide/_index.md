@@ -89,8 +89,6 @@ namespace XlsbDemo
 }
 ```
 
-![how to save xlsb screenshot](https://example.com/images/how-to-save-xlsb.png "Screenshot showing the saved XLSB file – how to save XLSB in C#")
-
 **为什么选择 XLSB？** 二进制格式通常比标准 XLSX 小 2‑5 倍，加载更快，且非常适合大数据集或需要最小化网络带宽的场景。
 
 ## 第四步 – 验证并运行（write excel c#）

@@ -120,8 +120,6 @@ SmartMarker는 *템플릿*—`${Name}` 같은 플레이스홀더를 포함한 �
 
 > **예상 출력:** Excel에서 `SmartMarkerResult.xlsx`를 열어보세요. 기본 삽입 지점인 셀 A1에 `Bob Reviewed`가 표시됩니다. `Comment` 라인을 주석 처리하면 셀에 `Bob`만 표시됩니다.
 
-![워크북 SmartMarker 생성 다이어그램](https://example.com/images/create-workbook-smartmarker.png "워크북 SmartMarker 생성 다이어그램")
-
 *이미지 대체 텍스트:* **워크북 SmartMarker 생성 다이어그램 – 템플릿 흐름 표시**
 
 ## 자주 묻는 질문 및 주의사항

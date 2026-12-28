@@ -264,8 +264,6 @@ Ha ez az útmutató segített elsajátítani a **how to save pptx** folyamatot, 
 
 ---
 
-![Diagram, amely bemutatja az Excel munkafüzetből PPTX fájlba folyamatot – how to save pptx](https://example.com/images/excel-to-pptx-flow.png "Diagram showing how to save pptx from Excel")
-
 ---
 
 ## Mit érdemes még megtanulni?

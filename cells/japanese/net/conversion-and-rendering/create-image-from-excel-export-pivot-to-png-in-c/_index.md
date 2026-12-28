@@ -192,8 +192,6 @@ namespace ExcelPivotImageDemo
 
 **Expected result:** プログラムを実行すると、指定したフォルダーに `PivotImage.png` が生成され、ピボットテーブルのピクセルパーフェクトなスナップショットが表示されます。
 
-![Excel から画像を作成する例](https://example.com/placeholder.png "Excel から画像を作成する例")
-
 *Alt text:* Excel から画像を作成する例で、エクスポートされたピボットテーブルが PNG として表示されています。
 
 ## よくある質問とエッジケース

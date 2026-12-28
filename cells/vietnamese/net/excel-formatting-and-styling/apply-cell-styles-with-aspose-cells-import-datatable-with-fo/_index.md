@@ -203,8 +203,6 @@ Khi bạn mở **StyledImport.xlsx**, bạn sẽ thấy:
 - Cột “Score” có văn bản **blue**.  
 - Các tiêu đề cột ở kiểu mặc định (bạn cũng có thể định dạng chúng, nhưng đó là một tutorial khác).
 
-![Ví dụ áp dụng kiểu ô](https://example.com/images/apply-cell-styles.png "Áp dụng kiểu ô trong Aspose.Cells")
-
 > **Lưu ý:** Hình ảnh trên minh họa giao diện cuối cùng. Thuộc tính `alt` chứa từ khóa chính, đáp ứng yêu cầu SEO.
 
 ---

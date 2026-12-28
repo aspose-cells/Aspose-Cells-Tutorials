@@ -233,8 +233,6 @@ Wywołanie `Save` zapisuje plik na dysku. Po otwarciu skoroszytu zobaczysz:
 
 Poniżej znajduje się mock‑up oczekiwanego układu skoroszytu (obraz jest ilustracyjny; możesz go zamienić na prawdziwy zrzut ekranu, jeśli chcesz).
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Expected output
 
 | Sheet name | Content description |

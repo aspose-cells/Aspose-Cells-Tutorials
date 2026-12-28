@@ -164,8 +164,6 @@ comment.Note = "Directly added comment";
 - **เซลล์ B2:** แสดงข้อความ placeholder `${Comment:UserComment}` (คุณสามารถซ่อนโดยตั้งสีฟอนต์เป็นสีขาว)  
 - **คอมเมนต์ที่แนบกับ B2:** แสดง “Reviewed by QA” เมื่อวางเมาส์
 
-![ตัวอย่างการสร้าง Excel workbook C# แสดงคอมเมนต์ในเซลล์ B2](https://example.com/placeholder-image.png "ตัวอย่างการสร้าง Excel workbook C# แสดงคอมเมนต์ในเซลล์ B2")
-
 *ข้อความแทนภาพ:* **ตัวอย่างการสร้าง Excel workbook C# แสดงคอมเมนต์ในเซลล์ B2**
 
 ---

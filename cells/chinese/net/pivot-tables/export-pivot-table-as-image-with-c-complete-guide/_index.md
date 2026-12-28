@@ -166,8 +166,6 @@ Aspose.Cells 为图像输出提供了细粒度的控制。在这里我们将格�
 
 运行程序（在 Visual Studio 中按 F5，或在命令行中使用 `dotnet run`）。打开 `C:\\Exports\\pivot.png`，你应该会看到数据透视表的清晰快照，与你在 Excel 中看到的完全一致。
 
-![导出数据透视表为图像示例](https://example.com/images/pivot-export.png "导出数据透视表为图像示例")
-
 如果图像被裁剪，请调整 `ImageOrPrintOptions` 的属性 `HorizontalResolution`、`VerticalResolution` 或 `OnePagePerSheet`。这些微调可以让你 **save pivot table as picture** 获得所需的精确尺寸。
 
 ## 常见问题与注意事项

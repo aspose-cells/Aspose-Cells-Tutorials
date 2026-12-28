@@ -193,8 +193,6 @@ Workbook workbook = new Workbook(excelPath.toString());
 
 ## Przegląd wizualny
 
-![Jak eksportować wykresy z Excela do Worda przy użyciu Java](https://example.com/images/export-charts-java.png "Jak eksportować wykresy z Excela do Worda przy użyciu Java")
-
 *Tekst alternatywny obrazu:* **jak eksportować wykresy z Excela do Worda przy użyciu Java**
 
 Diagram powyżej ilustruje przepływ: Skoroszyt Excel → Aspose.Cells → DOCX z osadzonymi wykresami.

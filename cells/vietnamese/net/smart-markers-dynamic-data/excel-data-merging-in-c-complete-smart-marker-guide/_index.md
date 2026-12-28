@@ -262,8 +262,6 @@ Tiếp theo bạn có thể gì? Thử thêm style (phông chữ, màu sắc) tr
 
 Có câu hỏi hoặc gặp dữ liệu phức tạp khó xử lý? Hãy để lại bình luận bên dưới, chúc bạn coding vui! 
 
-![excel data merging workflow diagram](https://example.com/images/excel-data-merging-workflow.png "excel data merging workflow")
-
 ---
 
 ## Bạn Nên Học Gì Tiếp Theo?

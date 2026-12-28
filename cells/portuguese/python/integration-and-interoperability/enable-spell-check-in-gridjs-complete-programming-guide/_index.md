@@ -279,8 +279,6 @@ Cobremos **como habilitar a verificação ortográfica** no GridJs do início ao
 
 Se você encontrou algum obstáculo ou tem ideias para expandir a funcionalidade, deixe um comentário abaixo. Boa codificação, e que suas planilhas permaneçam livres de erros!
 
-![Screenshot of GridJs settings panel with spell check enabled](https://example.com/images/enable-spell-check.png "Habilitar verificação ortográfica nas configurações do GridJs")
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.

@@ -74,8 +74,6 @@ url: /zh/net/templates-reporting/how-to-populate-excel-template-and-generate-mul
 
 下面依次解释每一步，并提供完整代码和预期输出。
 
-![填充 Excel 模板示例](https://example.com/images/populate-excel-template.png "填充 Excel 模板示例")
-
 ## 步骤 1：准备主‑从数据集合
 
 主‑从报表依赖两个相关集合：订单列表（主）和订单行列表（从）。Smart Marker 引擎通过 `OrderId` 字段匹配行。

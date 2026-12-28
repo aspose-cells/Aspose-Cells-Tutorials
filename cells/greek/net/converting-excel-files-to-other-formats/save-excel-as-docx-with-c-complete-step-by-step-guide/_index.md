@@ -238,5 +238,3 @@ wordDoc.Save(@"C:\Docs\EmbeddedWorkbook.docx");
 Έτοιμος για την επόμενη πρόκληση; Δοκίμασε να αυτοματοποιήσεις μια μαζική μετατροπή, ενσωμάτωσε αυτή τη λογική σε ένα ASP.NET Core API, ή εξερεύνησε **convert Excel to docx** για πίνακες ελέγχου πολλαπλών φύλλων. Οι δεξιότητες που μόλις απέκτησες αποτελούν τη βάση για οποιοδήποτε έργο αυτοματοποίησης εγγράφων.
 
 Έχεις ερωτήσεις ή ένα δύσκολο βιβλίο εργασίας που αρνείται να μετατραπεί; Άφησε ένα σχόλιο και θα το αντιμετωπίσουμε μαζί. Καλό κώδικα!  
-
-![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")

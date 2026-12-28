@@ -164,8 +164,6 @@ Este método é útil quando o texto do comentário já é conhecido em tempo de
 - **Célula B2:** Exibe o texto do marcador `${Comment:UserComment}` (você pode ocultá-lo definindo a cor da fonte da célula como branco).  
 - **Comentário anexado a B2:** Exibe “Reviewed by QA” ao passar o mouse.
 
-![Exemplo de criação de pasta de trabalho Excel C# mostrando comentário na célula B2](https://example.com/placeholder-image.png "Exemplo de criação de pasta de trabalho Excel C# mostrando comentário na célula B2")
-
 *Texto alternativo da imagem:* **Exemplo de criação de pasta de trabalho Excel C# mostrando comentário na célula B2**
 
 ---

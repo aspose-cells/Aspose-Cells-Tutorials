@@ -167,8 +167,6 @@ Error deleting range: Cannot delete a range that consists solely of header rows.
 
 Dat bericht bevestigt dat onze **foutmelding logten** werkt zoals bedoeld.
 
-![Diagram dat de stroom van een nieuwe werkmap laat zien](https://example.com/create-new-workbook-diagram.png "diagram van de stroom van een nieuwe werkmap")
-
 *De bovenstaande afbeelding visualiseert de stappen van het initialiseren van de werkmap tot het afhandelen van fouten.*
 
 ---

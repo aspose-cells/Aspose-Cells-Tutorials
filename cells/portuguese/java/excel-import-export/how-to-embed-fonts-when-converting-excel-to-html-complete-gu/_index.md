@@ -144,8 +144,6 @@ Juntando tudo:
 
 **O que você verá:** O `styled.html` gerado contém um bloco `<style>` com declarações `@font-face` codificadas em Base64 para cada fonte personalizada usada na pasta de trabalho. Os navegadores decodificam isso em tempo real, de modo que a página renderiza com as tipografias exatas que você aplicou no Excel.
 
-![como incorporar fontes na saída HTML](https://example.com/images/font-embedding.png "como incorporar fontes na saída HTML")
-
 *Texto alternativo da imagem: como incorporar fontes na saída HTML – captura de tela do HTML gerado com dados de fonte incorporados.*
 
 ## Verificando o Resultado

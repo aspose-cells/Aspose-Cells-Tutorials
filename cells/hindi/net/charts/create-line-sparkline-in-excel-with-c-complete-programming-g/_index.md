@@ -49,8 +49,6 @@ url: /hi/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g
 
 ---
 
-![Create line sparkline in Excel using C#](https://example.com/images/create-line-sparkline.png "C# के साथ Excel में लाइन स्पार्कलाइन बनाएं")
-
 *छवि वैकल्पिक पाठ: C# कोड उदाहरण के साथ Excel में लाइन स्पार्कलाइन बनाना*
 
 ---

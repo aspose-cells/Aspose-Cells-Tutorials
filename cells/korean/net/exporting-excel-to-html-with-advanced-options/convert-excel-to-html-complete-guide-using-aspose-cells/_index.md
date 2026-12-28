@@ -239,8 +239,6 @@ C:\Data\output\frozen.html
 
 ## 시각적 참고
 
-![Excel을 HTML로 변환 예시](https://example.com/images/convert-excel-to-html.png "Excel을 HTML로 변환한 후 HTML 출력 화면 스크린샷")
-
 *위 이미지는 고정 창고가 유지된 렌더링된 HTML 페이지를 보여줍니다.*
 
 ## 자주 묻는 질문

@@ -146,8 +146,6 @@ Alles bij elkaar gezet:
 
 **Wat je zult zien:** Het gegenereerde `styled.html` bevat een `<style>`‑blok met Base64‑gecodeerde `@font-face`‑declaraties voor elk aangepast lettertype dat in de werkmap wordt gebruikt. Browsers decoderen deze direct, zodat de pagina wordt weergegeven met exact de lettertypen die je in Excel hebt toegepast.
 
-![hoe lettertypen in HTML-uitvoer inbedden](https://example.com/images/font-embedding.png "hoe lettertypen in HTML-uitvoer inbedden")
-
 *Afbeeldingsalt‑tekst: hoe lettertypen in HTML‑uitvoer inbedden – screenshot van gegenereerde HTML met ingesloten lettertype‑gegevens.*
 
 ## Resultaat verifiëren

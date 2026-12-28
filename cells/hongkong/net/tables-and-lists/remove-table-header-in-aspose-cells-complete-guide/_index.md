@@ -164,8 +164,6 @@ wb.Save("sample_cleared.xlsx");
 
 ## 圖像說明
 
-![移除表格標題示意圖](https://example.com/remove-table-header.png "移除表格標題")
-
 *Alt text:* **移除表格標題示意圖** – 顯示刪除列前後的 Excel 表格狀態。
 
 ---

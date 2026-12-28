@@ -230,8 +230,6 @@ Bu sorunları erken aşamada ele almak, “yorumum neden görünmüyor?” başl
 
 Aşağıda yer tutucudan son yoruma kadar akışı gösteren hızlı bir diyagram yer alıyor.
 
-![add comment to excel flow diagram](https://example.com/diagram.png "Diagram showing add comment to excel process")
-
 *Alt metin:* *add comment to excel akış diyagramı – yer tutucu eklemeden yorum oluşturulmasına kadar.*
 
 ## Sonuç

@@ -188,8 +188,6 @@ public class AddCommentExample {
 
 **الناتج المتوقع:** عند فتح `output.xlsx`، الخلية التي كانت تحتوي أصلاً على `${Comment:UserNote}` ستظهر فقاعة تعليق بالنص *Reviewed on 2025‑10‑12*.
 
-![مخطط يوضح كيفية إضافة تعليق إلى Excel باستخدام Java](https://example.com/images/add-comment-to-excel.png "إضافة تعليق إلى Excel سير العمل")
-
 *نص بديل:* *مخطط يوضح كيفية إضافة تعليق إلى Excel باستخدام Java.*
 
 ---

@@ -104,8 +104,6 @@ Smart Markery to znaczniki, które Aspose.Cells zamienia na dane w czasie wykony
 
 Otwórz Excel, wpisz kilka statycznych nagłówków, a w wierszu, w którym mają się pojawić dane master, wpisz `{Master.Id}` i `{Master.Name}`. Poniżej utwórz pod‑tabelę i umieść `{Detail.Id}` oraz `{Detail.Item}` w odpowiednich komórkach. Zapisz plik jako `template.xlsx`.
 
-![master detail excel report example](https://example.com/placeholder.png "master detail excel report example")
-
 *Image alt text: master detail excel report example showing Smart Marker placeholders.*
 
 ## Step‑by‑Step Code Walkthrough

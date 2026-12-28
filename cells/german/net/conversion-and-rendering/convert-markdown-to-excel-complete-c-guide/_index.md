@@ -134,8 +134,6 @@ Nach dem Ausführen des Programms öffnen Sie `SalesSummary.xlsx` und Sie sollte
 
 ### Erwarteter Ausgabescreenshot
 
-![Markdown nach Excel konvertieren – Beispielausgabe](https://example.com/placeholder-image.png "Markdown nach Excel konvertieren – Beispielausgabe")
-
 *Alt‑Text:* **Markdown nach Excel konvertieren – Beispielausgabe**  
 
 *(Wenn Sie dies offline lesen, stellen Sie sich ein sauberes Excel‑Blatt mit der Tabelle und einem kleinen Logo am unteren Rand vor.)*

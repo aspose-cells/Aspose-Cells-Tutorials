@@ -180,8 +180,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 
 ---
 
-![Create cell style example](https://example.com/images/create-cell-style.png "C# में सेल स्टाइल बनाना")
-
 *Alt text: एक सेल का स्क्रीनशॉट जिसमें टेक्स्ट सेंटर किया गया है और पतली बॉर्डर है, जो create cell style ट्यूटोरियल द्वारा बनाया गया है।*
 
 ---

@@ -59,8 +59,6 @@ Bu öğreticide, C# kullanarak **SmartMarker'ı çalışma sayfasına uygulamay�
 - Temel C# bilgisi—özel bir şey değil, anonim nesnelere aşina olmak yeterli.
 - **Master** adlı bir sayfaya sahip, `&=Orders.Id` gibi SmartMarker etiketleri içeren boş bir Excel çalışma kitabı.
 
-![C# kullanarak SmartMarker'ı çalışma sayfasına uygulama](https://example.com/images/apply-smartmarker-worksheet.png "C# kullanarak SmartMarker'ı çalışma sayfasına uygulama")
-
 *Görsel alt metni: C# kullanarak SmartMarker'ı çalışma sayfasına uygulama*
 
 ---

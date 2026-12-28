@@ -165,8 +165,6 @@ Bei Dateien größer als 50 MB sollten Sie `WorkbookSettings.MemorySetting = M
 
 ---
 
-![Create new workbook example](https://example.com/images/create-new-workbook.png "Neues Arbeitsbuch erstellen")
-
 *Bildbeschreibung: neues Arbeitsbuch – ein Arbeitsblatt mit einer Pivot‑Tabelle kopieren*
 
 ## Vollständiges funktionierendes Beispiel (Alle Schritte kombiniert)

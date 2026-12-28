@@ -191,8 +191,6 @@ Nous venons de démontrer un modèle propre et réutilisable pour **copier un cl
 
 Essayez, ajustez la plage et constatez comment cette technique simplifie vos pipelines d’automatisation Excel. Si vous rencontrez des difficultés ou avez des idées d’extensions, n’hésitez pas à laisser un commentaire ci‑dessous. Bon codage !
 
-![Diagramme d’exemple de copie de classeur en C#](https://example.com/images/copy-workbook-diagram.png "Diagramme d’exemple de copie de classeur en C# montrant les étapes source, export et destination")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.

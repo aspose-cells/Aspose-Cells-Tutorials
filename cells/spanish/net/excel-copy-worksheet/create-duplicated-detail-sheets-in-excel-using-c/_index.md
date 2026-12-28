@@ -231,8 +231,6 @@ La llamada `Save` escribe el archivo en disco. Cuando abras el libro de trabajo,
 
 A continuación se muestra una maqueta del diseño esperado del libro de trabajo (la imagen es ilustrativa; puedes reemplazarla con una captura de pantalla real si lo deseas).
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Resultado esperado
 
 | Nombre de hoja | Descripción del contenido |

@@ -165,8 +165,6 @@ namespace ExportChartsDemo
 
 **Oczekiwany wynik:** Po uruchomieniu programu otwórz `editable.pptx` w PowerPoint. Kliknij prawym przyciskiem dowolny wykres → *Edit Data* → otworzy się edytor wykresu, potwierdzając, że **sprawienie wykresów edytowalnymi** się powiodło. Dwukrotnie kliknij osadzony arkusz Excel, a otworzy się w Excelu, dowodząc, że **eksport OLE** zadziałał.
 
-![diagram jak eksportować wykresy](https://example.com/images/export-charts.png "jak eksportować wykresy – PowerPoint po eksporcie")
-
 *(Alt text: jak eksportować wykresy – zrzut ekranu PowerPoint z edytowalnym wykresem i obiektem OLE)*
 
 ## Często zadawane pytania i przypadki brzegowe

@@ -183,8 +183,6 @@ Estas adiciones convierten un fragmento básico en una **robust solution for fre
 
 Después de ejecutar el programa, abre `FrozenRows.html` en cualquier navegador moderno. Deberías ver algo como esto:
 
-![Ejemplo de congelar las dos primeras filas](https://example.com/freeze-rows-screenshot.png "Captura de pantalla que muestra congelar las dos primeras filas en una hoja de cálculo de Excel")
-
 - Las dos primeras filas permanecen fijas en la parte superior.
 - Todos los colores de celdas, fuentes y bordes aparecen exactamente como en el archivo Excel original.
 - No se requiere JavaScript adicional; el comportamiento es HTML/CSS puro generado por Aspose.Cells.

@@ -46,8 +46,6 @@ Harici hizmetler yok, ağır bağımlılıklar yok—sadece saf C# ve SmartMarke
 
 Aşağıda iş akışının yüksek seviyeli bir resmi var. Bunu, ham JSON şablonunuzun soldan girdiği, SmartMarker motorunun sihrini yaptığı ve tamamen oluşturulmuş JSON'un sağdan çıktığı bir boru hattı olarak düşünün.
 
-![JSON'da değişkenleri nasıl değiştireceğinizi gösteren diyagram](https://example.com/images/smartmarker-flow.png "JSON'da değişkenleri nasıl değiştireceğinizi gösteren diyagram")
-
 *Görsel alt metni: JSON'da değişkenleri nasıl değiştireceğinizi gösteren diyagram.*
 
 ---

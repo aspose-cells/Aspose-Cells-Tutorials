@@ -252,8 +252,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## Vizualizovaný přehled
 
-![Excel list před a po smazání řádků](https://example.com/images/delete-rows-workbook.png "Před a po smazání řádků v listu")
-
 *Alt text:* „Před a po smazání řádků v listu – záhlaví odstraněno, datové řádky vymazány.“
 
 ## Závěr

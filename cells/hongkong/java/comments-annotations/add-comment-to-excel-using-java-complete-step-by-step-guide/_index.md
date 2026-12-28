@@ -186,8 +186,6 @@ public class AddCommentExample {
 
 **預期結果：** 開啟 `output.xlsx` 後，原本含有 `${Comment:UserNote}` 的儲存格現在會顯示一個註解氣泡，文字為 *Reviewed on 2025‑10‑12*。
 
-![Diagram showing how to add comment to Excel using Java](https://example.com/images/add-comment-to-excel.png "Add comment to Excel workflow")
-
 *Alt text:* *Diagram showing how to add comment to Excel using Java.*
 
 ---

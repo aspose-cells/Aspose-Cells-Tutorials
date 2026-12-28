@@ -196,5 +196,3 @@ Nous avons couvert **how to embed fonts in HTML** lorsque vous **convert Excel t
 Ensuite, vous pourriez explorer **create HTML from Excel** pour plusieurs feuilles de calcul, ou vous plonger dans **save Excel as HTML** avec des thèmes CSS personnalisés. Les deux scénarios réutilisent le même objet `HtmlSaveOptions`—il suffit d'ajuster des propriétés comme `ExportActiveWorksheetOnly` ou `CssStyleSheetType`.  
 
 Essayez, ajustez les options, et laissez les polices intégrées faire le travail lourd. Si vous rencontrez des problèmes, laissez un commentaire—bon codage !  
-
-![Exemple d'intégration de polices dans HTML](https://example.com/images/embed-fonts.png "Intégration de polices dans HTML")

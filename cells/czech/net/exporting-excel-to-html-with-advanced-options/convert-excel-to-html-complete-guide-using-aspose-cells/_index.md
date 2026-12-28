@@ -239,8 +239,6 @@ Otevřete vygenerovaný `frozen.html` a uvidíte věrnou webovou repliku `input.
 
 ## Vizuální reference
 
-![příklad převodu excelu do html](https://example.com/images/convert-excel-to-html.png "Snímek obrazovky výstupu HTML po převodu Excelu do HTML")
-
 *Obrázek výše ukazuje vykreslenou HTML stránku se zachovanými zmrazenými panely.*
 
 ## Často kladené otázky

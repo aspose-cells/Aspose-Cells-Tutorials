@@ -49,7 +49,6 @@ url: /el/net/excel-conditional-formatting/create-conditional-formatting-in-excel
 
 Απαιτήσεις: .NET 6+ (ή .NET Framework 4.6+), Visual Studio (ή οποιοδήποτε IDE C#), και μια αναφορά στο πακέτο NuGet Aspose.Cells. Αν δεν έχετε χρησιμοποιήσει ποτέ το Aspose, μην ανησυχείτε—θα καλύψουμε **πώς να χρησιμοποιήσετε το Aspose** από την αρχή.
 
-![create conditional formatting example](https://example.com/images/create-conditional-formatting.png "Στιγμιότυπο οθόνης που δείχνει τη μορφοποίηση υπό όρους στο παραγόμενο αρχείο Excel")
 *Image alt text: παράδειγμα δημιουργίας μορφοποίησης υπό όρους σε βιβλίο εργασίας Excel που δημιουργήθηκε με το Aspose.Cells.*
 
 ## Πώς να Δημιουργήσετε Βιβλίο Εργασίας Excel με το Aspose.Cells

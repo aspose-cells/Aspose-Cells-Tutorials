@@ -193,8 +193,6 @@ for (int i = 0; i < sheetCount; i++) {
 
 ## Gambaran Visual
 
-![Diagram yang menunjukkan alur konversi dari Excel ke PPTX – memuat workbook, mengonfigurasi PptxSaveOptions, dan menyimpan sebagai PowerPoint yang dapat diedit](https://example.com/convert-excel-to-pptx-diagram.png "diagram alur convert excel to pptx")
-
 *Teks alt gambar*: **Diagram yang menunjukkan alur konversi dari Excel ke PPTX** – ini memenuhi persyaratan alt gambar sambil menegaskan kata kunci utama.
 
 ## Ringkasan

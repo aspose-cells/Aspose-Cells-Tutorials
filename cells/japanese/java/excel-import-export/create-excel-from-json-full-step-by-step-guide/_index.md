@@ -263,7 +263,6 @@ Aspose.Cells を使って **create excel from json** を実現する方法を、
 --- 
 
 *Image illustrating the flow from JSON → SmartMarkerProcessor → Excel file*  
-![create excel from json diagram](https://example.com/diagram.png
 
 ## 次に学ぶべきことは？
 

@@ -267,8 +267,6 @@ public class ExcelToPowerPoint {
 
 ### अपेक्षित परिणाम स्क्रीनशॉट
 
-![Excel से PowerPoint बनाने का उदाहरण](https://example.com/images/create-powerpoint-from-excel.png "Excel से PowerPoint बनाने का उदाहरण")
-
 *(छवि में एक PowerPoint स्लाइड दिखती है जो Excel शीट से जेनरेट हुई है, जिसमें सेल बॉर्डर्स और चार्ट संरक्षित दिख रहे हैं।)*
 
 ## निष्कर्ष

@@ -62,8 +62,6 @@ Tanpa skrip eksternal, tanpa menyalin‑tempel manual—hanya kode Java murni ya
 
 ---
 
-![Potongan kode Java yang menunjukkan cara mengonversi Excel ke PPTX](https://example.com/images/convert-excel-to-pptx-java.png "Kode Java untuk mengonversi Excel ke PPTX")
-
 ## Langkah 1: Siapkan Aspose.Cells di Proyek Anda
 
 Hal pertama yang harus dilakukan adalah menambahkan pustaka Aspose.Cells untuk Java. Jika Anda menggunakan Maven, tambahkan dependensi ke `pom.xml` Anda:

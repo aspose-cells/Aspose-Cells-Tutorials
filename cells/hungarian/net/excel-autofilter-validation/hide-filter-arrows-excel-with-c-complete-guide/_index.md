@@ -235,5 +235,3 @@ Most már egy átfogó, vég‑től‑végig megoldással rendelkezel arra, hogy
 Innen tovább felfedezheted a kapcsolódó témákat, mint a **load excel file c#** tömeges adatkinyeréshez, vagy mélyebben belemerülhetsz az **excel automation remove autofilter**‑be összetettebb esetekhez, például feltételes formázáshoz vagy dinamikus diagramfrissítésekhez. Folytasd a kísérletezést, és hamarosan magabiztosan automatizálod a minden unalmas Excel feladatot.
 
 Boldog kódolást, és legyenek a táblázataid rendezettek! 
-
-![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")

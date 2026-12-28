@@ -45,8 +45,6 @@ dotnet add package Aspose.Cells
 
 > **專業提示：** Aspose.Cells 內建支援多種格式，包括 Markdown、CSV、HTML，當然還有 XLSX。使用它可免除自行編寫解析器的麻煩。
 
-![將 markdown 載入活頁簿的螢幕截圖](https://example.com/markdown-load.png "載入 markdown 範例")
-
 *圖片替代文字：* **how to load markdown** 在 C# 中的示範。
 
 ## 步驟 1：定義載入選項 – 告訴引擎這是 Markdown

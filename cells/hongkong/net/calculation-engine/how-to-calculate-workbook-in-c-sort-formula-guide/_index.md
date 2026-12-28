@@ -194,7 +194,6 @@ public class WorkbookSorter
 ```
 
 > **結果截圖**  
-> ![how to calculate workbook result in Excel](https://example.com/images/sorted-result.png "how to calculate workbook result in Excel")
 
 上圖顯示計算後的 workbook——儲存格 **B1** 包含排序後的陣列 `{2, 5}`。
 

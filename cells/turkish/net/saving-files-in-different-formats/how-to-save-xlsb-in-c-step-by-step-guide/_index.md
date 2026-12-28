@@ -91,8 +91,6 @@ namespace XlsbDemo
 }
 ```
 
-![how to save xlsb screenshot](https://example.com/images/how-to-save-xlsb.png "Screenshot showing the saved XLSB file – how to save XLSB in C#")
-
 **Neden XLSB?** İkili format, standart XLSX'e göre genellikle 2‑5 kat daha küçüktür, daha hızlı yüklenir ve büyük veri setleri ya da ağ bant genişliğini minimize etmeniz gerektiğinde idealdir.
 
 ## Adım 4 – Doğrulama ve Çalıştırma (write excel c#)

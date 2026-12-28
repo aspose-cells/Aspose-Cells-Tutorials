@@ -163,8 +163,6 @@ Untuk file yang lebih besar dari 50 MB, pertimbangkan mengaktifkan `WorkbookSe
 
 ---
 
-![Contoh membuat workbook baru](https://example.com/images/create-new-workbook.png "Buat workbook baru")
-
 *Image alt text: create new workbook – menyalin worksheet dengan pivot table*
 
 ---

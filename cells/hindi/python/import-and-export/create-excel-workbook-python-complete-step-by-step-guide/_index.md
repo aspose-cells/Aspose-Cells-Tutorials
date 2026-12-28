@@ -79,8 +79,6 @@ No external tools, no manual copy‑pasting—just pure Python.
 
 ---
 
-![Excel वर्कबुक Python उदाहरण बनाएं](https://example.com/images/create-excel-workbook-python.png "Excel वर्कबुक Python उदाहरण बनाएं")
-
 *Alt text: एक Python स्क्रिप्ट का स्क्रीनशॉट जो एक Excel वर्कबुक बनाता है, TEXTJOIN फ़ॉर्मूला जोड़ता है, और संयोजित परिणाम को प्रिंट करता है।*
 
 ## Prerequisites

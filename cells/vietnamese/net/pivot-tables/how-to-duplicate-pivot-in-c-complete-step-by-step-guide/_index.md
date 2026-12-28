@@ -52,8 +52,6 @@ dotnet add package Aspose.Cells
 
 Nếu bất kỳ mục nào ở trên chưa quen, hãy tạm dừng một chút và cài đặt gói; phần còn lại của hướng dẫn giả định thư viện đã sẵn sàng để sử dụng.
 
-![Minh họa cách sao chép pivot trong C# bằng Aspose.Cells](https://example.com/duplicate-pivot.png "minh họa cách sao chép pivot trong C#")
-
 *Văn bản thay thế ảnh: "cách sao chép pivot trong C# ví dụ hiển thị các hàng pivot gốc và đã sao chép".*
 
 ## Bước 1: Load Excel Workbook C# – Mở tệp

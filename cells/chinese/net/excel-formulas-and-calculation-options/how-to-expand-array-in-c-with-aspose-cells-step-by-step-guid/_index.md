@@ -209,5 +209,3 @@ namespace ExpandArrayDemo
 对使用 Aspose.Cells 处理更复杂场景有疑问吗？欢迎在下方留言，或查阅官方 Aspose.Cells 文档，深入了解公式处理、性能调优以及跨平台支持。
 
 祝编码愉快，玩转小数组，成就大列！
-
-![Diagram showing a C# program creating a workbook, applying the EXPAND formula, and printing results – illustrates how to expand array with Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram of how to expand array using Aspose.Cells in C#")

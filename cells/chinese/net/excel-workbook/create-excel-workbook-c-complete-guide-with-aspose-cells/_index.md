@@ -142,8 +142,6 @@ namespace ExcelAutomationDemo
 - `A1:B5` 单元格填充了一个 5 × 2 矩阵（前四行包含数字 1‑4，第五行为空）。  
 - `B1` 单元格显示 `1`，验证了余切计算。
 
-![Create Excel workbook C# 截图，显示生成的矩阵和余切值](https://example.com/placeholder-image.png "Create Excel workbook C# 示例")
-
 *替代文字：create excel workbook c# – 生成的 Excel 文件的截图。*
 
 ## 步骤 6：处理常见的边缘情况

@@ -77,8 +77,6 @@ url: /el/net/templates-reporting/how-to-populate-excel-template-and-generate-mul
 
 Κάθε βήμα εξηγείται παρακάτω, με πλήρη κώδικα και το αναμενόμενο αποτέλεσμα.
 
-![παράδειγμα γεμίσματος προτύπου Excel](https://example.com/images/populate-excel-template.png "παράδειγμα γεμίσματος προτύπου Excel")
-
 ## Βήμα 1: Προετοιμάστε συλλογές δεδομένων master‑detail
 
 Οι αναφορές master‑detail βασίζονται σε δύο σχετικές συλλογές: μια λίστα παραγγελιών (master) και μια λίστα γραμμών παραγγελίας (detail). Η μηχανή Smart Marker ταιριάζει τις γραμμές με βάση το πεδίο `OrderId`.

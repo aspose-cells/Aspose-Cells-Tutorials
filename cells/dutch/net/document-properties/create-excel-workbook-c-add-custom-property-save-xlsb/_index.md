@@ -42,8 +42,6 @@ Waarom zou je dit willen? Omdat het insluiten van ID’s direct in het bestand d
 
 ---
 
-![create excel workbook c# example](https://example.com/images/create-excel-workbook-csharp.png "create excel workbook c# example")
-
 *Afbeelding toont een minimale C# console‑project dat een Excel‑werkmap maakt, een aangepaste eigenschap toevoegt en deze opslaat als XLSB.*
 
 ## Stap 1: Initialiseer de werkmap & voeg een aangepaste eigenschap toe

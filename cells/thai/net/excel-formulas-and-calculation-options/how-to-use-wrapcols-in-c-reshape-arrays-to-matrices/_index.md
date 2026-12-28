@@ -59,8 +59,6 @@ url: /th/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-res
 
 มีครบหรือยัง? ดีมาก—มาเริ่มทำกันเลย.
 
-![เมทริกซ์ 2x3 ที่ได้หลังจากใช้ฟังก์ชัน WRAPCOLS ใน C# – วิธีใช้ WRAPCOLS](https://example.com/images/wrapcols-result.png "วิธีใช้ WRAPCOLS – เมทริกซ์ 2x3 ที่ได้")
-
 ## ขั้นตอนที่ 1: ตั้งค่าโปรเจกต์และเพิ่ม Aspose.Cells
 
 ### ทำไมเรื่องนี้สำคัญ

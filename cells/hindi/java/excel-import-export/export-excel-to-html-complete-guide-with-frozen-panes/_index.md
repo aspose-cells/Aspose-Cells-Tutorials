@@ -196,8 +196,6 @@ wb.save("C:/reports/AllSheets.html", htmlOpts);
 
 एक्सपोर्ट को ट्यून करने के बारे में सवाल हैं, या फ्रोज़न पेनस के साथ चार्ट्स एक्सपोर्ट करने में रुचि है? कमेंट करें, और हैप्पी कोडिंग!
 
-![Export Excel to HTML example screenshot](https://example.com/images/export-excel-to-html.png "Export Excel to HTML")
-
 ---
 
 ## अगला आप क्या सीखें?

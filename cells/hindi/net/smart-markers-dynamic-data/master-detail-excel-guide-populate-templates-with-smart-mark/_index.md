@@ -103,8 +103,6 @@ Smart Markers प्लेसहोल्डर होते हैं जिन
 
 Excel खोलें, कुछ स्थिर हेडिंग लिखें, फिर उस पंक्ति में जहाँ आप मास्टर डेटा चाहते हैं `{Master.Id}` और `{Master.Name}` लिखें। उसके नीचे एक सब‑टेबल बनाएं और उपयुक्त सेल्स में `{Detail.Id}` और `{Detail.Item}` रखें। फ़ाइल को `template.xlsx` के रूप में सेव करें।
 
-![master detail excel report example](https://example.com/placeholder.png "master detail excel report example")
-
 *छवि वैकल्पिक पाठ: master detail excel report example दिखाता है Smart Marker प्लेसहोल्डर।*
 
 ## Step‑by‑Step Code Walkthrough

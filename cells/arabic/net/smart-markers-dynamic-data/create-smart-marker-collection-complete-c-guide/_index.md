@@ -224,5 +224,3 @@ Workbook saved as Result.xlsx
 - استكشف طريقة `MarkerCollection.Clone()` لإعادة استخدام القوالب عبر مصنفات متعددة دون إعادة بناء العلامات في كل مرة.
 
 لا تتردد في ترك تعليق إذا واجهت أي صعوبات، أو مشاركة كيف استفدت من العلامات الذكية في مشاريعك. Happy coding!  
-
-![مخطط يوضح كيفية إنشاء مجموعة علامات ذكية في Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "مخطط إنشاء مجموعة علامات ذكية")

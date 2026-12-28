@@ -164,8 +164,6 @@ Deze methode is handig wanneer de opmerkingstekst al bekend is tijdens compilati
 - **Cel B2:** Toont de tijdelijke aanduiding `${Comment:UserComment}` (je kunt deze verbergen door de letterkleur van de cel wit te maken).  
 - **Opmerking gekoppeld aan B2:** Toont “Reviewed by QA” bij hover.
 
-![Voorbeeld van Excel-werkmap maken met C# met opmerking in cel B2](https://example.com/placeholder-image.png "Create Excel workbook C# example showing comment in cell B2")
-
 *Afbeeldings‑alt‑tekst:* **Voorbeeld van Excel-werkmap maken met C# met opmerking in cel B2**
 
 ---

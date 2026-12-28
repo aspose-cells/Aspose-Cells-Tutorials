@@ -239,8 +239,6 @@ Open de gegenereerde `frozen.html` en je ziet een getrouwe web‑replica van `in
 
 ## Visuele referentie
 
-![voorbeeld van excel naar html converteren](https://example.com/images/convert-excel-to-html.png "Schermafbeelding van de HTML‑output na het converteren van Excel naar HTML")
-
 *De bovenstaande afbeelding toont de gerenderde HTML‑pagina met bevroren rijen/kolommen intact.*
 
 ## Veelgestelde vragen

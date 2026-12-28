@@ -234,8 +234,6 @@ static void GenerateReport()
 
 Ниже показан макет ожидаемой структуры книги (изображение иллюстративное; при желании замените его реальным скриншотом).
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Expected output
 
 | Sheet name | Content description |

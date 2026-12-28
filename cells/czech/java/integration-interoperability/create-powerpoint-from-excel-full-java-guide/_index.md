@@ -266,8 +266,6 @@ public class ExcelToPowerPoint {
 
 ### Očekávaný snímek výsledku
 
-![vytvořit powerpoint z excel příklad](https://example.com/images/create-powerpoint-from-excel.png "vytvořit powerpoint z excel")
-
 *(Obrázek ukazuje PowerPoint snímek vygenerovaný z Excel listu, ilustrující zachované okraje buněk a graf.)*
 
 ## Závěr

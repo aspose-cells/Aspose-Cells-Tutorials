@@ -189,8 +189,6 @@ Da qui potresti approfondire:
 
 Provalo, modifica l’intervallo e osserva come questa tecnica semplifica le tue pipeline di automazione Excel. Se incontri difficoltà o hai idee per estensioni, lascia un commento qui sotto. Buona programmazione!
 
-![Diagramma di esempio per copiare cartella di lavoro in C#](https://example.com/images/copy-workbook-diagram.png "Diagramma di esempio per copiare cartella di lavoro in C# che mostra i passaggi di sorgente, esportazione e destinazione")
-
 ## Cosa Dovresti Imparare Dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.

@@ -101,8 +101,6 @@ Smart Markers are placeholders that Aspose.Cells replaces with data at runtime. 
 
 Open Excel, type some static headings, then in the row where you want master data write `{Master.Id}` and `{Master.Name}`. Below that, create a sub‑table and put `{Detail.Id}` and `{Detail.Item}` in the appropriate cells. Save the file as `template.xlsx`.
 
-![пример отчёта master detail excel](https://example.com/placeholder.png "пример отчёта master detail excel")
-
 *Текст alt изображения: пример отчёта master detail excel, показывающий заполнители Smart Marker.*
 
 ## Пошаговый разбор кода

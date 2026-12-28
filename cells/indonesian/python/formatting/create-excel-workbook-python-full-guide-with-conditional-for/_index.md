@@ -175,8 +175,6 @@ Jika Anda membuka `TimePeriodDemo.xlsx` di Excel, conditional formatting sudah d
 
 ---
 
-![Lembar Excel yang menampilkan tanggal kemarin yang disorot](https://example.com/images/excel-demo.png "Tangkapan layar file Excel yang dihasilkan dengan sel yang disorot")
-
 *Gambar di atas menggambarkan workbook akhir; perhatikan sorotan merah muda pada sel yang berisi tanggal kemarin.*
 
 ## Ringkasan: Apa yang Kami Capai

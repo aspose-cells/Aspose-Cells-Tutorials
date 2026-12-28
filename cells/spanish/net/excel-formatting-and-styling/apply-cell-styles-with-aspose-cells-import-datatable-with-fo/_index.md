@@ -204,8 +204,6 @@ Al abrir **StyledImport.xlsx**, verás:
 - La columna “Score” con texto **azul**.  
 - Los encabezados de columna con el estilo predeterminado (puedes estilarlos también, pero eso es otro tutorial).
 
-![Ejemplo de aplicación de estilos de celda](https://example.com/images/apply-cell-styles.png "Aplicación de estilos de celda en Aspose.Cells")
-
 > **Nota:** La imagen anterior muestra la apariencia final. El atributo `alt` contiene la palabra clave principal, cumpliendo con los requisitos SEO.
 
 ---

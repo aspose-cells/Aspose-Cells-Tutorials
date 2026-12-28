@@ -164,8 +164,6 @@ wb.Save("sample_cleared.xlsx");
 
 ## 图片示例
 
-![删除表头示意图](https://example.com/remove-table-header.png "删除表头")
-
 *Alt text:* **删除表头示意图** – 显示删除行前后 Excel 表的状态。
 
 ---

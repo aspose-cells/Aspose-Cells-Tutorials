@@ -160,8 +160,6 @@ Number of rows in pivot cache: 100
 
 ---
 
-![建立新工作簿範例](https://example.com/images/create-new-workbook.png "建立新工作簿")
-
 *圖片說明：建立新工作簿 – 複製包含樞紐分析表的工作表*
 
 ## 完整範例（結合所有步驟）

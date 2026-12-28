@@ -182,8 +182,6 @@ Tyto doplňky promění základní útržek kódu na **robust solution for freez
 
 Po spuštění programu otevřete `FrozenRows.html` v libovolném moderním prohlížeči. Měli byste vidět něco podobného:
 
-![Příklad zmrazení prvních dvou řádků](https://example.com/freeze-rows-screenshot.png "Snímek obrazovky ukazující zmrazení prvních dvou řádků v listu Excel")
-
 - První dva řádky zůstávají pevně nahoře.
 - Všechny barvy buněk, písma a ohraničení se zobrazují přesně tak, jak byly v původním Excel souboru.
 - Není potřeba žádný další JavaScript; chování je čisté HTML/CSS generované Aspose.Cells.

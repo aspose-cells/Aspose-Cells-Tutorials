@@ -40,8 +40,6 @@ Bevor wir beginnen, stellen Sie sicher, dass Sie folgendes haben:
 
 Keine weiteren Drittanbieter‑Tools sind erforderlich, und die Lösung funktioniert sowohl unter Windows, Linux als auch macOS.
 
-![Beispiel: Arbeitsmappe als PDF speichern](https://example.com/placeholder.png "Beispiel: Arbeitsmappe als PDF speichern")
-
 ## Arbeitsmappe als PDF speichern – Schritt‑für‑Schritt‑Übersicht
 
 Im Folgenden der grobe Ablauf, dem wir folgen werden:

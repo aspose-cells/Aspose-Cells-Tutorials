@@ -195,8 +195,6 @@ namespace ExcelPivotImageDemo
 
 **Hasil yang diharapkan:** Setelah Anda menjalankan program, `PivotImage.png` akan muncul di folder yang Anda tentukan, menampilkan snapshot pixel‑perfect dari pivot table.
 
-![Contoh membuat gambar dari Excel](https://example.com/placeholder.png "Contoh membuat gambar dari Excel")
-
 *Alt text:* contoh membuat gambar dari excel yang menampilkan pivot table yang diekspor sebagai PNG.
 
 ## Pertanyaan Umum & Kasus Tepi

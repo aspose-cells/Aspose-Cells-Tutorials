@@ -192,8 +192,6 @@ Workbook workbook = new Workbook(excelPath.toString());
 
 ## Tổng Quan Hình Ảnh
 
-![Cách xuất biểu đồ từ Excel sang Word bằng Java](https://example.com/images/export-charts-java.png "Cách xuất biểu đồ từ Excel sang Word bằng Java")
-
 *Văn bản thay thế hình ảnh:* **cách xuất biểu đồ từ Excel sang Word bằng Java**
 
 Sơ đồ trên minh họa luồng: Workbook Excel → Aspose.Cells → DOCX với các biểu đồ được nhúng.

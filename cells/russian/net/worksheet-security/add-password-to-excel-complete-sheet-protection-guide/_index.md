@@ -186,8 +186,6 @@ class ProtectSheetDemo
 
 ## Визуальная ссылка
 
-![Скриншот защиты листа Excel паролем](https://example.com/images/add-password-to-excel.png "добавить пароль в excel")
-
 *Текст alt включает основной ключевой запрос для SEO.*
 
 ## Итоги и дальнейшие шаги

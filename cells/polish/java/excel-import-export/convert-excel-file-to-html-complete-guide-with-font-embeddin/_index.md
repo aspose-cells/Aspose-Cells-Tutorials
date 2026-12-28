@@ -255,8 +255,6 @@ Następnie możesz eksplorować konwersję do innych formatów przyjaznych sieci
 
 Masz problematyczny plik Excel, z którym nie możesz sobie poradzić? zostaw komentarz poniżej, a wspólnie znajdziemy rozwiązanie. Szczęśliwego kodowania!  
 
-![Przykładowy wynik konwersji pliku Excel do HTML](https://example.com/images/convert-excel-to-html.png "konwersja pliku excel do html")
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.

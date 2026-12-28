@@ -242,7 +242,6 @@ settings.setUseJapaneseEraCalendar(false);
 
 هل تواجه صيغة تاريخ معقدة لا يمكنك فك شيفرتها؟ اترك تعليقًا أدناه، وسنساعدك على حل المشكلة. برمجة سعيدة!
 
-![Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 [Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 
 ## ما الذي ينبغي أن تتعلمه بعد ذلك؟

@@ -31,8 +31,6 @@ Wyobraź sobie, że tworzysz generator faktur, narzędzie raportujące lub platf
 
 > **Pro tip:** Aspose.Words działa zarówno z .NET 6, .NET 7, jak i .NET Framework 4.8, więc nie musisz się martwić o dokładną wersję środowiska uruchomieniowego — po prostu wybierz tę, której już używasz.
 
-![convert docx to pdf using Aspose.Words](https://example.com/convert-docx-to-pdf.png "convert docx to pdf using Aspose.Words")
-
 ## Czego będziesz potrzebować
 
 Zanim zaczniemy, upewnij się, że masz:

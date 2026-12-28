@@ -112,8 +112,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![snímek obrazovky odstranění automatického filtru z Excelu](https://example.com/placeholder.png "odstranění automatického filtru z Excelu")
-
 *Obrázek výše ukazuje sešit před a po odstranění filtru.*
 
 ## Řešení běžných okrajových případů

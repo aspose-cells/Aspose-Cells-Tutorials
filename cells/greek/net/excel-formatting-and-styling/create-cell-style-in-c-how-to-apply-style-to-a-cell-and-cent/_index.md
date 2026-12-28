@@ -177,8 +177,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 - **Διαχείριση χρωμάτων**: Όταν στοχεύετε .NET Core, χρησιμοποιήστε το `System.Drawing.Color` από το πακέτο `System.Drawing.Common`; διαφορετικά θα αντιμετωπίσετε σφάλμα χρόνου εκτέλεσης.
 - **Μορφή αποθήκευσης**: Αν χρειάζεστε συμβατότητα με παλαιότερες εκδόσεις Excel, αλλάξτε το `SaveFormat.Xlsx` σε `SaveFormat.Xls`.
 
-![Δημιουργία στυλ κελιού παράδειγμα](https://example.com/images/create-cell-style.png "Δημιουργία στυλ κελιού σε C#")
-
 *Κείμενο alt: στιγμιότυπο που δείχνει ένα κελί με κεντραρισμένο κείμενο και λεπτό περίγραμμα, δημιουργημένο από το tutorial create cell style.*
 
 ---

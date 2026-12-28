@@ -144,8 +144,6 @@ Ces variantes répondent à la requête « **exporter des graphiques depuis Wo
 
 Voici un schéma rapide du flux — notez le mot‑clé principal dans le texte alternatif.
 
-![Exemple d'exportation de graphiques – diagramme montrant les étapes charger → configurer → enregistrer](https://example.com/images/export-charts-diagram.png)
-
 *Texte alternatif :* **diagramme d'exportation de graphiques illustrant les étapes charger, configurer et enregistrer**
 
 ## Conclusion

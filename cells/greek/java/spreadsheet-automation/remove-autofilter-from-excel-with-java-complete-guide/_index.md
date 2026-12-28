@@ -113,8 +113,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![Στιγμιότυπο αφαίρεσης autofilter από το Excel](https://example.com/placeholder.png "αφαίρεση autofilter από το Excel")
-
 *Η παραπάνω εικόνα δείχνει το βιβλίο εργασίας πριν και μετά την αφαίρεση του φίλτρου.*
 
 ## Διαχείριση Συνηθισμένων Περιπτώσεων Άκρων

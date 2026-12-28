@@ -196,8 +196,6 @@ wb.save("C:/reports/AllSheets.html", htmlOpts);
 
 Есть вопросы по настройке экспорта или хотите узнать, как экспортировать графики вместе с замороженными областями? Оставляйте комментарий, и happy coding!
 
-![Скриншот экспорта Excel в HTML](https://example.com/images/export-excel-to-html.png "Экспорт Excel в HTML")
-
 ---
 
 ## What Should You Learn Next?

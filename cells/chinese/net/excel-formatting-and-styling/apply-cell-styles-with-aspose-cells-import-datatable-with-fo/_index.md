@@ -189,8 +189,6 @@ class Program
 - “Score” 列的文字为 **蓝色**。  
 - 列标题使用默认样式（你也可以为其设置样式，但那是另一个教程）。
 
-![应用单元格样式示例](https://example.com/images/apply-cell-styles.png "Aspose.Cells 中的单元格样式应用")
-
 > **注意：** 上图展示了最终效果。`alt` 属性包含主要关键词，满足 SEO 要求。
 
 ## 常见问题与边缘情况

@@ -100,8 +100,6 @@ Smart Markers는 Aspose.Cells가 런타임에 데이터를 삽입하는 자리�
 
 Excel을 열어 정적 헤더를 입력하고, 마스터 데이터를 넣을 행에 `{Master.Id}`와 `{Master.Name}`을 작성합니다. 그 아래에 서브 테이블을 만들고 적절한 셀에 `{Detail.Id}`와 `{Detail.Item}`을 넣습니다. 파일을 `template.xlsx` 로 저장합니다.
 
-![마스터 디테일 엑셀 보고서 예시](https://example.com/placeholder.png "마스터 디테일 엑셀 보고서 예시")
-
 *이미지 대체 텍스트: 스마트 마커 자리표시자가 표시된 마스터 디테일 엑셀 보고서 예시.*
 
 ## 단계별 코드 설명

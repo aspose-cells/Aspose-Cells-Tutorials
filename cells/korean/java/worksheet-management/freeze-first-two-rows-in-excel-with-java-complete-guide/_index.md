@@ -183,8 +183,6 @@ public class HtmlFreezeTopRows {
 
 프로그램을 실행한 후, 최신 브라우저에서 `FrozenRows.html`을 열면 다음과 같은 화면이 표시됩니다:
 
-![첫 두 행 고정 예시](https://example.com/freeze-rows-screenshot.png "Excel 워크시트에서 첫 두 행이 고정된 스크린샷")
-
 - 첫 두 행이 상단에 고정된 상태로 유지됩니다.
 - 모든 셀 색상, 글꼴, 테두리가 원본 Excel 파일과 정확히 동일하게 표시됩니다.
 - 추가 JavaScript가 필요하지 않으며, 동작은 Aspose.Cells가 생성한 순수 HTML/CSS에 의해 구현됩니다.

@@ -225,5 +225,3 @@ namespace BoldFontDemo
 - **여러 컨트롤 스타일링** (`set textbox font` 를 폼 전체에 적용).
 
 실험하고, 반복하며, 중요한 곳에서는 굵은 텍스트로 UI가 더 크게 말하도록 만들어 보세요. 즐거운 코딩 되세요!  
-
-![굵은 “Note” 텍스트 박스를 표시하는 창의 스크린샷 – 굵은 글꼴 적용 예시](https://example.com/images/bold-font-textbox.png "굵은 글꼴 적용 예시")

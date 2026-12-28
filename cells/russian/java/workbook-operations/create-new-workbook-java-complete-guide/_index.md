@@ -72,7 +72,7 @@ url: /ru/java/workbook-operations/create-new-workbook-java-complete-guide/
 
 Предыдущий опыт работы с Aspose не требуется; достаточно базовой настройки Java и желания автоматизировать файлы Excel.
 
-![Пример создания нового workbook java](https://example.com/image.png)<!-- alt: Create new workbook java example -->
+<!-- alt: Create new workbook java example -->
 
 ## Предварительные требования
 

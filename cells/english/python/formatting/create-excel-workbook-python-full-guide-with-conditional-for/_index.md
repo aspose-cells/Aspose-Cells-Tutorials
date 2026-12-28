@@ -173,8 +173,6 @@ If you open `TimePeriodDemo.xlsx` in Excel, the conditional formatting will alre
 
 ---
 
-![Excel sheet showing highlighted yesterday date](https://example.com/images/excel-demo.png "Screenshot of the generated Excel file with highlighted cells")
-
 *The image above illustrates the final workbook; notice the pink highlight on the cell containing yesterday’s date.*
 
 ## Recap: What We Achieved

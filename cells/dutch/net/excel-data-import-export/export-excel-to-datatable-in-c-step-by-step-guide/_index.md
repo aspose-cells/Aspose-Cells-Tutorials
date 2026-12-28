@@ -248,5 +248,3 @@ Vanaf hier kun je:
 * Converteren naar JSON voor een API‑respons (`JsonConvert.SerializeObject(table)`).
 
 Voel je vrij om te experimenteren—probeer bijvoorbeeld een grotere sheet te exporteren, of combineer dit met **hoe je Excel naar DataTable exporteert** vanaf een netwerkschijf. Het patroon blijft hetzelfde, en de code is klaar voor productie.
-
-![Diagram van Excel → DataTable conversiestroom – export excel to datatable](https://example.com/placeholder.png "export excel to datatable diagram")

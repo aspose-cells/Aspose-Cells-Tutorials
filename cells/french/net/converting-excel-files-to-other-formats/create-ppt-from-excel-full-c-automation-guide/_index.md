@@ -60,8 +60,6 @@ dotnet add package Aspose.Slides
 
 Nous détaillerons chaque étape, expliquerons la mécanique sous‑jacente et vous montrerons le code exact dont vous avez besoin.
 
-![Diagramme de création PPT à partir d'Excel](https://example.com/create-ppt-from-excel.png "Flux de travail de création PPT à partir d'Excel")
-
 *Texte alternatif de l’image : Diagramme montrant comment créer un PPT à partir d'Excel en utilisant C# et les bibliothèques Aspose.*
 
 ## Étape 1 : Charger le classeur Excel contenant les formes

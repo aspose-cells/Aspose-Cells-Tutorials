@@ -186,8 +186,6 @@ A partir de aquí podrías explorar:
 
 Pruébalo, ajusta el rango y observa cómo esta técnica simplifica tus flujos de automatización de Excel. Si encuentras algún problema o tienes ideas para extensiones, no dudes en dejar un comentario abajo. ¡Feliz codificación!
 
-![Diagrama de ejemplo de copiar libro de trabajo en C#](https://example.com/images/copy-workbook-diagram.png "Ejemplo de copiar libro de trabajo en C# que muestra los pasos de origen, exportación y destino")
-
 ## ¿Qué Deberías Aprender a Continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

@@ -171,8 +171,6 @@ System.Diagnostics.Process.Start("StudentScores.xlsx");
 
 Rader 2, 4, 6, … visas med en ljus‑gul bakgrund—exakt den **apply alternating row colors**‑effekt vi siktade på.
 
-![Exempel på att lägga till bakgrundsfärg i Excel](https://example.com/excel-background.png "Exempel på att lägga till bakgrundsfärg i Excel")
-
 *(Alt‑texten innehåller huvudnyckelordet för SEO.)*
 
 ---

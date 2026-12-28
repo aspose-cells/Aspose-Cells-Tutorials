@@ -122,8 +122,6 @@ SmartMarker работает с *шаблонами* — строками, со�
 
 > **Ожидаемый результат:** Откройте `SmartMarkerResult.xlsx` в Excel. Ячейка A1 (точка вставки по умолчанию) будет содержать `Bob Reviewed`. Если закомментировать строку `Comment`, в ячейке будет просто `Bob`.
 
-![Создание Workbook SmartMarker диаграмма](https://example.com/images/create-workbook-smartmarker.png "Создание Workbook SmartMarker")
-
 *Текст alt изображения:* **Диаграмма создания workbook smartmarker, показывающая поток шаблона**
 
 ## Часто задаваемые вопросы и подводные камни

@@ -196,5 +196,3 @@ Cada uno de estos temas involucra naturalmente **marcadores inteligentes aspose.
 Hemos recorrido **cómo crear un libro de trabajo** desde cero, **cómo agregar marcadores** y cómo **usar arreglo json** con los marcadores inteligentes de Aspose.Cells. El ejemplo completo y ejecutable muestra todo el flujo de trabajo, desde la inicialización del `Workbook` hasta el guardado del archivo final. Al alternar la bandera `ArrayAsSingle` obtienes un control granular sobre cómo aparecen los datos JSON en Excel, lo que hace que la solución sea adaptable a una amplia gama de escenarios de generación de informes.
 
 Prueba el código, modifica el JSON y experimenta con marcadores adicionales. Cuando domines estos bloques de construcción, generar informes Excel sofisticados será pan comido. ¿Tienes preguntas o quieres compartir un caso de uso interesante? Deja un comentario abajo—¡feliz codificación!
-
-![Diagrama que muestra cómo crear un libro de trabajo con marcadores inteligentes en Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "cómo crear un libro de trabajo con marcadores inteligentes de Aspose.Cells")

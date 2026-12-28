@@ -55,8 +55,6 @@ Projdeme každý řádek kódu, vysvětlíme, proč je každé nastavení důle�
 
 To je vše. Žádné další nástroje, žádné COM interop, jen čistý spravovaný kód.
 
-![Jak exportovat excel do PowerPoint diagram](https://example.com/placeholder.png "Diagram ukazující tok, jak exportovat excel data do PowerPointu")
-
 ## Krok 1: Nainstalujte Aspose.Cells a nastavte projekt
 
 Pro **jak exportovat excel** nejprve potřebujete knihovnu, která to umožňuje. Otevřete terminál ve složce projektu a spusťte:

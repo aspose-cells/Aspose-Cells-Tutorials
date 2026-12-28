@@ -197,7 +197,6 @@ public class WorkbookSorter
 ```
 
 > **Ergebnis‑Screenshot**  
-> ![how to calculate workbook result in Excel](https://example.com/images/sorted-result.png "how to calculate workbook result in Excel")
 
 Das Bild oben zeigt das Workbook nach der Berechnung – Zelle **B1** enthält das sortierte Array `{2, 5}`.
 

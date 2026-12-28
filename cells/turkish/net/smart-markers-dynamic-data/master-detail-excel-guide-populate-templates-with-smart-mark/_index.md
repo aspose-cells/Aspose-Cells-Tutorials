@@ -102,8 +102,6 @@ Smart Markers, Aspose.Cells’in çalışma zamanında veri ile değiştirdiği 
 
 Excel’i açın, bazı sabit başlıklar yazın, ardından master verisinin bulunmasını istediğiniz satıra `{Master.Id}` ve `{Master.Name}` yazın. Altına bir alt‑tablo oluşturup `{Detail.Id}` ve `{Detail.Item}` hücrelerine yerleştirin. Dosyayı `template.xlsx` olarak kaydedin.
 
-![master detail excel report example](https://example.com/placeholder.png "master detail excel report example")
-
 *Image alt text: master detail excel report example showing Smart Marker placeholders.*
 
 ## Adım‑Adım Kod İncelemesi

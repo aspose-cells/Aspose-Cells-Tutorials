@@ -169,8 +169,6 @@ Error deleting range: Cannot delete a range that consists solely of header rows.
 
 Det meddelandet bekräftar att vårt **loggfelmeddelande** fungerade som avsett.
 
-![Diagram som visar flödet för att skapa ny arbetsbok](https://example.com/create-new-workbook-diagram.png "diagram över flödet för att skapa ny arbetsbok")
-
 *Bilden ovan visualiserar stegen från att initiera arbetsboken till att hantera fel.*
 
 ---

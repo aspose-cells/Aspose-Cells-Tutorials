@@ -259,8 +259,6 @@ public class ExcelToPptxDemo {
 
 如果本指南幫助你掌握 **how to save pptx** 流程，歡迎給予讚好、分享給同事，或留下評論提出任何未解之惑。祝程式開發愉快！
 
-![Diagram illustrating the flow from Excel workbook to PPTX file – how to save pptx](https://example.com/images/excel-to-pptx-flow.png "Diagram showing how to save pptx from Excel")
-
 ---
 
 ## 接下來該學什麼？

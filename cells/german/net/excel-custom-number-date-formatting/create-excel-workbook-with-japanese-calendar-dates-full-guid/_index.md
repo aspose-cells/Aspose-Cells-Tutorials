@@ -77,8 +77,6 @@ Im Folgenden finden Sie die grobe Roadmap, der wir folgen:
 
 Jeder Schritt ist in einem eigenen Abschnitt mit Code, Erklärungen und ein paar „Pro‑Tipps“ versehen, die Sie später zu schätzen wissen werden.
 
-![Excel‑Arbeitsmappe erstellen Screenshot](https://example.com/create-excel-workbook.png "Screenshot einer neu erstellten Excel‑Arbeitsmappe")
-
 ## Schritt 1: Excel‑Arbeitsmappe erstellen und erstes Blatt öffnen
 
 Das allererste, was wir benötigen, ist ein frisches Workbook‑Objekt. Stellen Sie sich das wie eine leere Leinwand vor, auf der jede nachfolgende Operation gemalt wird.

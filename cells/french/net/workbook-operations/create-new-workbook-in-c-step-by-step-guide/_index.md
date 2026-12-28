@@ -172,8 +172,6 @@ Ce message confirme que notre **message d’erreur de journal** a fonctionné co
 
 ---
 
-![Diagramme montrant le flux de création d’un nouveau classeur](https://example.com/create-new-workbook-diagram.png "diagramme du flux de création d’un nouveau classeur")
-
 *L’image ci‑dessus visualise les étapes, de l’initialisation du classeur à la gestion des erreurs.*
 
 ---

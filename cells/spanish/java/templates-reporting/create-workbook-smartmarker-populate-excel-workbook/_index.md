@@ -122,8 +122,6 @@ Finalmente, indicamos al procesador que aplique nuestra plantilla usando el mapa
 
 > **Expected output:** Open `SmartMarkerResult.xlsx` in Excel. Cell A1 (the default insertion point) will contain `Bob Reviewed`. If you comment‑out the `Comment` line, the cell will show just `Bob`.
 
-![Diagrama de Create Workbook SmartMarker](https://example.com/images/create-workbook-smartmarker.png "Crear Workbook SmartMarker")
-
 *Texto alternativo de la imagen:* **Diagrama de create workbook smartmarker que muestra el flujo de la plantilla**
 
 ## Preguntas frecuentes y trampas

@@ -230,8 +230,6 @@ Giải quyết những vấn đề này sớm sẽ giúp bạn tránh được c
 
 Dưới đây là sơ đồ nhanh mô tả luồng từ placeholder đến chú thích cuối cùng.
 
-![add comment to excel flow diagram](https://example.com/diagram.png "Diagram showing add comment to excel process")
-
 *Alt text:* *add comment to excel flow diagram – from placeholder insertion to comment generation.*
 
 ## Kết luận

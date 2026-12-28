@@ -75,8 +75,6 @@ url: /ja/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powe
 
 これらが揃ったら、さっそく始めましょう。
 
-![C# を使用して Excel を PowerPoint にエクスポートする方法を示す図](https://example.com/images/export-excel-to-pptx.png "Excel を PowerPoint にエクスポートする方法の図")
-
 ## C# で Excel を PowerPoint にエクスポートする概要
 
 コードを書く前に、3 つのステップの流れを把握しておきましょう。

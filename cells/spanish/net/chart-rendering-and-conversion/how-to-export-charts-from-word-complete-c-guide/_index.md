@@ -142,8 +142,6 @@ R: Aspose.Words es una biblioteca comercial. Para evaluación puedes usar una li
 
 A continuación hay un esquema rápido del flujo—observa la palabra clave principal en el texto alternativo.
 
-![Ejemplo de cómo exportar gráficos – diagrama que muestra los pasos cargar → configurar → guardar](https://example.com/images/export-charts-diagram.png)
-
 *Texto alternativo:* **diagrama de cómo exportar gráficos que ilustra los pasos cargar, configurar y guardar**
 
 ## Conclusión

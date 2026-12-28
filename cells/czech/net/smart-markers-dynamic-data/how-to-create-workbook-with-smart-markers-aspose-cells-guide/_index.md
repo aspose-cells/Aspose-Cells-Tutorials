@@ -196,5 +196,3 @@ Každé z těchto témat přirozeně zahrnuje **smart markers aspose.cells**, ta
 Prošli jsme **jak vytvořit sešit**, **jak přidat značky** a **použít json array** s inteligentními značkami Aspose.Cells. Kompletní, spustitelný příklad demonstruje celý pracovní postup, od inicializace `Workbook` až po uložení finálního souboru. Přepínáním příznaku `ArrayAsSingle` získáte jemnou kontrolu nad tím, jak se data JSON zobrazují v Excelu, což řešení činí přizpůsobitelným pro širokou škálu reportovacích scénářů.
 
 Vyzkoušejte kód, upravte JSON a experimentujte s dalšími značkami. Když zvládnete tyto stavební bloky, generování složitých Excel reportů bude hračka. Máte otázky nebo chcete sdílet zajímavý případ použití? Zanechte komentář níže — šťastné kódování!
-
-![Diagram ukazující, jak vytvořit sešit s inteligentními značkami v Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "jak vytvořit sešit s Aspose.Cells inteligentními značkami")

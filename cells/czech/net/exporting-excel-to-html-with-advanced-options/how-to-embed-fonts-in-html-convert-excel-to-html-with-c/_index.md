@@ -188,5 +188,3 @@ Probrali jsme **how to embed fonts in HTML** při **convert Excel to HTML**, č�
 Dále můžete zkoumat **create HTML from Excel** pro více listů, nebo se ponořit do **save Excel as HTML** s vlastními CSS tématy. Obě situace používají stejný objekt `HtmlSaveOptions`—stačí upravit vlastnosti jako `ExportActiveWorksheetOnly` nebo `CssStyleSheetType`.  
 
 Vyzkoušejte to, upravte možnosti a nechte vložené fonty udělat těžkou práci. Pokud narazíte na problémy, zanechte komentář—šťastné programování!  
-
-![Příklad vložení fontů do HTML](https://example.com/images/embed-fonts.png "Jak vložit fonty do HTML")

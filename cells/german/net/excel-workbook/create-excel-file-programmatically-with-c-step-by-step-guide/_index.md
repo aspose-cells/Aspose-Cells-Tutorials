@@ -114,8 +114,6 @@ Abschließend schreiben wir das Workbook mit den gerade definierten Optionen auf
 **Ergebnis, das Sie sehen werden:**  
 Wenn Sie `FlatFile.xlsx` in Excel öffnen, erscheint der Text „Hello, Flat OPC!“ in Zelle A1. Wenn Sie die Datei entpacken (oder mit einem Texteditor öffnen), bemerken Sie ein einzelnes XML‑Dokument anstelle der üblichen Sammlung von Teil‑Dateien – ein Beweis dafür, dass Flat OPC funktioniert hat.
 
-![Create Excel file programmatically screenshot](https://example.com/flat-opc-screenshot.png "Excel-Datei programmgesteuert erstellen – Flat‑OPC‑Ansicht")
-
 *Bild‑Alt‑Text: „Excel-Datei programmgesteuert erstellen – Flat‑OPC‑XLSX in einem Texteditor angezeigt“*
 
 ## Vollständiges, ausführbares Beispiel

@@ -48,8 +48,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua mọi thứ bạn cần biết
 
 ---
 
-![Create line sparkline in Excel using C#](https://example.com/images/create-line-sparkline.png "Create line sparkline in Excel with C#")
-
 *Image alt text: create line sparkline in Excel using C# code example*
 
 ---

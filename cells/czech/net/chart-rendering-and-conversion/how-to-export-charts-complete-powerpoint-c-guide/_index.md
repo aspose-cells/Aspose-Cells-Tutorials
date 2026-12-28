@@ -164,8 +164,6 @@ namespace ExportChartsDemo
 
 **Očekávaný výstup:** Po spuštění programu otevřete `editable.pptx` v PowerPointu. Klikněte pravým tlačítkem na libovolný graf → *Edit Data* → otevře se editor grafu, což potvrzuje, že **make charts editable** uspěl. Dvojklikem na vložený list Excelu se otevře v Excelu, což dokazuje, že **export OLE objects** fungoval.
 
-![jak exportovat grafy diagram](https://example.com/images/export-charts.png "jak exportovat grafy – PowerPoint po exportu")
-
 *(Alt text: jak exportovat grafy – snímek PowerPoint s editovatelným grafem a OLE objektem)*
 
 ## Časté otázky a okrajové případy

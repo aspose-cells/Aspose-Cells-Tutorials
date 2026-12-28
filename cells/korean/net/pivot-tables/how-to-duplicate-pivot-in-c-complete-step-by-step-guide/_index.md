@@ -48,8 +48,6 @@ dotnet add package Aspose.Cells
 
 위 내용 중 익숙하지 않은 것이 있다면 잠시 멈춰 패키지를 설치하세요; 이후 가이드는 라이브러리가 준비되어 있다고 가정합니다.
 
-![Illustration of how to duplicate pivot in C# using Aspose.Cells](https://example.com/duplicate-pivot.png "C#에서 피벗을 복제하는 방법 일러스트")
-
 *이미지 대체 텍스트: "C#에서 피벗을 복제하는 방법 예시 – 원본 및 복제된 피벗 행을 보여줍니다".*
 
 ## 단계 1: Load Excel Workbook C# – 파일 열기

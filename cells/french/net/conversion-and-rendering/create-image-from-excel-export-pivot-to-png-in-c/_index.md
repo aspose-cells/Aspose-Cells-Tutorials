@@ -197,8 +197,6 @@ namespace ExcelPivotImageDemo
 
 **Résultat attendu :** Après l’exécution du programme, `PivotImage.png` apparaîtra dans le dossier que vous avez indiqué, affichant une capture pixel‑par‑pixel du tableau croisé dynamique.
 
-![Créer une image à partir d’Excel exemple](https://example.com/placeholder.png "Créer une image à partir d’Excel exemple")
-
 *Texte alternatif :* créer une image à partir d’excel exemple montrant le tableau croisé dynamique exporté en PNG.
 
 ## Questions fréquentes & cas particuliers

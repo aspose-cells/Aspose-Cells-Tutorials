@@ -194,8 +194,6 @@ for (int i = 0; i < sheetCount; i++) {
 
 ## نظرة بصرية
 
-![مخطط يوضح تدفق التحويل من Excel إلى PPTX – تحميل المصنف، تكوين PptxSaveOptions، وحفظه كـ PowerPoint قابل للتحرير](https://example.com/convert-excel-to-pptx-diagram.png "مخطط تدفق تحويل excel إلى pptx")
-
 *نص بديل للصورة*: **مخطط يوضح تدفق التحويل من Excel إلى PPTX** – هذا يفي بمتطلبات النص البديل للصورة بينما يعزز الكلمة المفتاحية الأساسية.
 
 ## ملخص

@@ -166,8 +166,6 @@ namespace ExportChartsDemo
 
 **Erwartete Ausgabe:** Nach dem Ausführen des Programms öffnen Sie `editable.pptx` in PowerPoint. Rechts‑klicken Sie ein beliebiges Diagramm → *Edit Data* → der Diagramm‑Editor öffnet sich und bestätigt, dass **Diagramme editierbar gemacht** wurden. Doppelklicken Sie ein eingebettetes Excel‑Blatt, und es öffnet sich in Excel, was beweist, dass **OLE‑Objekte exportiert** wurden.
 
-![how to export charts diagram](https://example.com/images/export-charts.png "how to export charts – PowerPoint after export")
-
 *(Alt‑Text: Diagramme exportieren – Screenshot von PowerPoint mit editierbarem Diagramm und OLE‑Objekt)*
 
 ## Häufige Fragen & Sonderfälle

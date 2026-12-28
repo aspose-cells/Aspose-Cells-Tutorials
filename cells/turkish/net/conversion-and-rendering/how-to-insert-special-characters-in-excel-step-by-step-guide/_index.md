@@ -250,8 +250,6 @@ Buradan itibaren daha büyük aralıklarla deneyler yapabilir, Unicode hücreler
 
 **Unicode karakterleri Excel hücrelerinde kullanma** hakkında daha fazla sorunuz varsa ya da toplu işleme konusunda yardıma ihtiyacınız varsa yorum bırakın, mutlu kodlamalar!  
 
-![Excel'de özel karakterlerin nasıl ekleneceğine dair örnek](https://example.com/images/unicode-excel.png "Excel'de özel karakterlerin nasıl ekleneceğine dair örnek")
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.

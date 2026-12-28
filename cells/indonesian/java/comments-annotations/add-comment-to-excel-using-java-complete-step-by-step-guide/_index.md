@@ -191,8 +191,6 @@ public class AddCommentExample {
 
 **Output yang diharapkan:** Saat Anda membuka `output.xlsx`, sel yang semula berisi `${Comment:UserNote}` kini menampilkan gelembung komentar dengan teks *Reviewed on 2025‑10‑12*.
 
-![Diagram showing how to add comment to Excel using Java](https://example.com/images/add-comment-to-excel.png "Alur menambahkan komentar ke Excel")
-
 *Alt text:* *Diagram yang menunjukkan cara menambahkan komentar ke Excel menggunakan Java.*
 
 ---

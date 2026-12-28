@@ -179,8 +179,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 
 ---
 
-![Create cell style example](https://example.com/images/create-cell-style.png "Create cell style in C#")
-
 *Alt text: screenshot che mostra una cella con testo centrato e bordo sottile creati dal tutorial su create cell style.*
 
 ---

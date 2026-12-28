@@ -233,5 +233,3 @@ package.SaveAs(new FileInfo(outputPath));
 接下来，你可以探索诸如 **load excel file c#** 用于批量数据提取的相关主题，或深入研究 **excel automation remove autofilter**，以应对更复杂的场景，如条件格式或动态图表更新。持续实验，你很快就能自信地自动化所有繁琐的 Excel 任务。
 
 祝编码愉快，愿你的电子表格保持整洁！ 
-
-![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")

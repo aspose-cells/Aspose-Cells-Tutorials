@@ -50,8 +50,6 @@ Prerequisites: .NET 6+ (या .NET Framework 4.6+), Visual Studio (या
 
 ---
 
-![Conditional Formatting का उदाहरण बनाएं](https://example.com/images/create-conditional-formatting.png "जनरेट किए गए Excel फ़ाइल में Conditional Formatting दिखाने वाला स्क्रीनशॉट")
-
 *Image alt text: Aspose.Cells से जनरेट किए गए Excel वर्कबुक में conditional formatting का उदाहरण*.
 
 ## Aspose.Cells के साथ Excel Workbook कैसे बनाएं

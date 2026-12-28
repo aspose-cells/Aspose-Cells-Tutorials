@@ -63,8 +63,6 @@ Sebelum kita mulai, pastikan Anda memiliki hal‑hal berikut:
 
 Memiliki prasyarat ini memastikan kode dapat dijalankan langsung tanpa konfigurasi tambahan.
 
-![Menerapkan SmartMarker ke worksheet menggunakan C#](https://example.com/images/apply-smartmarker-worksheet.png "Menerapkan SmartMarker ke worksheet menggunakan C#")
-
 *Teks alt gambar: Menerapkan SmartMarker ke worksheet menggunakan C#*
 
 ---

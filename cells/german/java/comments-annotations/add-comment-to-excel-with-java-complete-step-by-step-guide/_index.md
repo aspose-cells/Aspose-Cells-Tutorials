@@ -229,8 +229,6 @@ Diese Punkte frühzeitig zu adressieren spart Ihnen das klassische „Warum ersc
 
 ## Visuelle Zusammenfassung
 
-![Ablaufdiagramm zum Hinzufügen eines Kommentars zu Excel](https://example.com/diagram.png "Diagramm, das den Prozess zum Hinzufügen eines Kommentars zu Excel zeigt")
-
 *Alt‑Text:* *Ablaufdiagramm zum Hinzufügen eines Kommentars zu Excel – von der Platzhalter‑Einfügung bis zur Kommentar‑Generierung.*
 
 ## Fazit

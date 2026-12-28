@@ -73,7 +73,7 @@ Raporlama modülü için **create new workbook java** oluşturmanız gerektiğin
 
 Aspose ile ilgili önceden bir deneyime ihtiyacınız yok; sadece temel bir Java kurulumunuz ve Excel dosyalarını otomatikleştirme merakınız yeterli.
 
-![Yeni çalışma kitabı java örneği](https://example.com/image.png)<!-- alt: Yeni çalışma kitabı java örneği -->
+<!-- alt: Yeni çalışma kitabı java örneği -->
 
 ## Önkoşullar
 

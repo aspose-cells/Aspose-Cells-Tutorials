@@ -246,5 +246,3 @@ A continuación, prueba a ampliar el ejemplo:
 Experimenta, rompe cosas y luego arréglalas—porque así es como realmente dominas **cómo poblar una hoja de cálculo** programáticamente.
 
 ¿Tienes preguntas o un caso complicado? Deja un comentario abajo, ¡y feliz codificación! 
-
-![ejemplo de vinculación de datos de plantilla en Excel](https://example.com/images/template-data-binding.png "ejemplo de vinculación de datos de plantilla en Excel")

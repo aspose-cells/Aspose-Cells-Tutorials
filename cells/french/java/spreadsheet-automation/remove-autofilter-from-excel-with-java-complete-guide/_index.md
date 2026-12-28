@@ -113,8 +113,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![capture d'écran de la suppression du filtre automatique d'Excel](https://example.com/placeholder.png "suppression du filtre automatique d'Excel")
-
 *L'image ci‑dessus montre le classeur avant et après la suppression du filtre.*
 
 ## Gestion des cas limites courants

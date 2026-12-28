@@ -134,8 +134,6 @@ Después de ejecutar el programa, abre `SalesSummary.xlsx` y deberías ver:
 
 ### Captura de pantalla del resultado esperado
 
-![convertir markdown a excel – salida de ejemplo](https://example.com/placeholder-image.png "convertir markdown a excel – salida de ejemplo")
-
 *Texto alternativo:* **convertir markdown a excel – salida de ejemplo**  
 
 *(Si estás leyendo esto sin conexión, imagina una hoja de Excel limpia con la tabla y un pequeño logo en la parte inferior.)*

@@ -78,8 +78,6 @@ url: /el/net/excel-custom-number-date-formatting/create-excel-workbook-with-japa
 
 Κάθε βήμα χωρίζεται σε δική του ενότητα, με κώδικα, εξηγήσεις και μερικές “συμβουλές pro” που θα εκτιμήσετε αργότερα.
 
-![Create Excel workbook screenshot](https://example.com/create-excel-workbook.png "Screenshot of a newly created Excel workbook")
-
 ## Βήμα 1: Δημιουργία βιβλίου εργασίας Excel και πρόσβαση στο πρώτο φύλλο
 
 Το πρώτο πράγμα που χρειαζόμαστε είναι ένα φρέσκο αντικείμενο βιβλίου εργασίας. Σκεφτείτε το ως ένα κενό καμβά όπου κάθε επόμενη λειτουργία θα ζωγραφιστεί.

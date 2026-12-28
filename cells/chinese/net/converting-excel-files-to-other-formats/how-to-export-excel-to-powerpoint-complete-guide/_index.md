@@ -56,8 +56,6 @@ url: /zh/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powe
 
 就这些。无需额外工具，无需 COM 互操作，纯托管代码即可。
 
-![How to export excel to PowerPoint diagram](https://example.com/placeholder.png "Diagram showing the flow of how to export excel data into PowerPoint")
-
 ## 第 1 步：安装 Aspose.Cells 并设置项目
 
 要 **how to export excel**，首先需要能够实现该功能的库。在项目文件夹的终端中运行：

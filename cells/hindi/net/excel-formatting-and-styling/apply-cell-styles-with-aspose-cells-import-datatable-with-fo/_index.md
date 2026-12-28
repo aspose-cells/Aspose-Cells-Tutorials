@@ -205,8 +205,6 @@ class Program
 - “Score” कॉलम **नीला** टेक्स्ट में।  
 - कॉलम हेडर डिफ़ॉल्ट स्टाइल में (आप इन्हें भी स्टाइल कर सकते हैं, लेकिन वह एक अलग ट्यूटोरियल है)।
 
-![Apply cell styles example](https://example.com/images/apply-cell-styles.png "Apply cell styles in Aspose.Cells")
-
 > **नोट:** ऊपर की इमेज अंतिम लुक दिखाती है। `alt` एट्रिब्यूट में मुख्य कीवर्ड शामिल है, जिससे SEO आवश्यकताएँ पूरी होती हैं।
 
 ---

@@ -59,8 +59,6 @@ Op een hoog niveau volgt **PPT maken vanuit Excel** drie eenvoudige stappen:
 
 Below we’ll break each step down, explain the underlying mechanics, and show you the exact code you need.
 
-![Diagram voor PPT maken vanuit Excel](https://example.com/create-ppt-from-excel.png "Workflow voor PPT maken vanuit Excel")
-
 *Afbeeldingsbeschrijving: Diagram dat laat zien hoe je PPT maakt vanuit Excel met C# en Aspose‑bibliotheken.*
 
 ## Stap 1: Laad de Excel‑werkmap met vormen

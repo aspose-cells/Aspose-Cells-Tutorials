@@ -273,8 +273,6 @@ Document saved successfully.
 
 ## 시각적 개요
 
-![Diagram illustrating how to rename table in C# using Aspose.Words – how to rename table process flow](https://example.com/rename-table-diagram.png "how to rename table diagram")
-
 *이 그림은 로드 → 확인 → 고유 이름 생성 → 할당 → 저장 순서를 단계별로 보여줍니다.*
 
 ---

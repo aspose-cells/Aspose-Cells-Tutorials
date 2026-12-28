@@ -77,8 +77,6 @@ Apple, Banana, Cherry, Date
 
 ---
 
-![Create Excel workbook python example](https://example.com/images/create-excel-workbook-python.png "Excel 워크북 Python 예제")
-
 *Alt text: Excel 워크북을 생성하고 TEXTJOIN 수식을 추가한 뒤, 연결된 결과를 출력하는 Python 스크립트의 스크린샷.*
 
 ## 사전 요구 사항

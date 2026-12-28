@@ -71,7 +71,7 @@ Ever needed to **create new workbook java** for a reporting module but weren’t
 
 No prior experience with Aspose is required; just a basic Java setup and a curiosity to automate Excel files.
 
-![Create new workbook java example](https://example.com/image.png)<!-- alt: Create new workbook java example -->
+<!-- alt: Create new workbook java example -->
 
 ## Prerequisites
 

@@ -77,8 +77,6 @@ Nedan är den övergripande färdplanen vi följer:
 
 Varje steg är uppdelat i en egen sektion, komplett med kod, förklaringar och några “pro‑tips” du kommer att uppskatta senare.
 
-![Skapa Excel‑arbetsbok skärmbild](https://example.com/create-excel-workbook.png "Skärmbild av en nyss skapad Excel‑arbetsbok")
-
 ## Steg 1: Skapa Excel‑arbetsbok och öppna första bladet
 
 Det allra första vi behöver är ett färskt arbetsboksobjekt. Tänk på det som en tom duk där varje efterföljande operation målas.

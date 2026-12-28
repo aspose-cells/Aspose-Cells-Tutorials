@@ -178,8 +178,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 
 ---
 
-![Przykład tworzenia stylu komórki](https://example.com/images/create-cell-style.png "Tworzenie stylu komórki w C#")
-
 *Alt text: zrzut ekranu pokazujący komórkę z wyśrodkowanym tekstem i cienką obramowaniem utworzony w tutorialu create cell style.*
 
 ---

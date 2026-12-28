@@ -261,8 +261,6 @@ Redo för nästa steg? Prova att lägga till anpassade datumformat, eller integr
 
 Om du fann den här guiden hjälpsam, ge den ett stjärnmärke på GitHub, dela den med kollegor, eller lämna en kommentar med ditt eget användningsfall. Glad kodning!  
 
-![illustration för spara arbetsbok som CSV](https://example.com/images/save-workbook-as-csv.png "spara arbetsbok som CSV")
-
 ## Vad bör du lära dig härnäst?
 
 Följande tutorials täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.

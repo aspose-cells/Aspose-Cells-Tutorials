@@ -44,8 +44,6 @@ url: /el/net/document-properties/create-excel-workbook-c-add-custom-property-sav
 
 ---
 
-![παράδειγμα δημιουργίας βιβλίου εργασίας excel c#](https://example.com/images/create-excel-workbook-csharp.png "παράδειγμα δημιουργίας βιβλίου εργασίας excel c#")
-
 *Η εικόνα δείχνει ένα ελάχιστο έργο C# console που δημιουργεί ένα Excel workbook, προσθέτει μια προσαρμοσμένη ιδιότητα και το αποθηκεύει ως XLSB.*
 
 ## Βήμα 1: Αρχικοποίηση του Workbook & Προσθήκη Προσαρμοσμένης Ιδιότητας

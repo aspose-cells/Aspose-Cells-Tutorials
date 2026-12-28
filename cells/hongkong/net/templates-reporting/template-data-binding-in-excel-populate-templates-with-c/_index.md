@@ -227,5 +227,3 @@ Smart Markers 會遵循儲存格現有的數字格式。若目標儲存格的格
 多加實驗、故意弄錯再修正——因為這才是真正掌握 **how to populate spreadsheet** 程式化方式的關鍵。
 
 有任何問題或特殊情境嗎？在下方留言，我們一起討論。祝開發愉快！ 
-
-![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")

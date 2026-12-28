@@ -162,8 +162,6 @@ wb.Save("sample_cleared.xlsx");
 
 ## 画像イラスト
 
-![テーブルヘッダー削除図](https://example.com/remove-table-header.png "テーブルヘッダー削除図")
-
 *Alt text:* **テーブルヘッダー削除図** – 行が削除されたときの Excel テーブルのビフォー/アフター状態を示します。
 
 ---

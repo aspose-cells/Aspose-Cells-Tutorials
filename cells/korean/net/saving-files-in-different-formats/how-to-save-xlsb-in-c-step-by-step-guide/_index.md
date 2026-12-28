@@ -90,8 +90,6 @@ namespace XlsbDemo
 }
 ```
 
-![XLSB 저장 스크린샷](https://example.com/images/how-to-save-xlsb.png "저장된 XLSB 파일을 보여주는 스크린샷 – C#에서 XLSB 저장 방법")
-
 **왜 XLSB인가?** 바이너리 형식은 일반 XLSX보다 보통 2‑5배 작으며, 로드 속도가 빠르고 대용량 데이터 세트나 네트워크 대역폭을 최소화해야 할 때 이상적입니다.
 
 ## Step 4 – 검증 및 실행 (write excel c#)

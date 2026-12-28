@@ -78,8 +78,6 @@ Di seguito è riportata la roadmap ad alto livello che seguirà:
 
 Ogni passaggio è suddiviso nella propria sezione, completa di codice, spiegazioni e qualche “pro tip” che apprezzerai più avanti.
 
-![Create Excel workbook screenshot](https://example.com/create-excel-workbook.png "Screenshot of a newly created Excel workbook")
-
 ## Passo 1: Crea Cartella di Lavoro Excel e Accedi al Primo Foglio
 
 La prima cosa di cui abbiamo bisogno è un nuovo oggetto workbook. Pensalo come una tela vuota su cui verranno dipinte tutte le operazioni successive.

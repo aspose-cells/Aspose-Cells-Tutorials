@@ -274,8 +274,6 @@ Evet—Aspose.Words temel formatı soyutlar, bu yüzden aynı kod `.doc`, `.docx
 
 ## Görsel Genel Bakış
 
-![C#'ta Aspose.Words kullanarak tablo adını nasıl değiştireceğinizi gösteren diyagram – tablo adını değiştirme süreç akışı](https://example.com/rename-table-diagram.png "tabloyu yeniden adlandırma diyagramı")
-
 *Şekil, yükleme, kontrol, benzersiz bir isim oluşturma, atama ve kaydetme adımlarını size gösterir.*
 
 ---

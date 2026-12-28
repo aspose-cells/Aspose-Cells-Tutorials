@@ -72,7 +72,7 @@ Pernah membutuhkan **create new workbook java** untuk modul pelaporan tetapi tid
 
 Tidak diperlukan pengalaman sebelumnya dengan Aspose; cukup dengan pengaturan Java dasar dan rasa ingin tahu untuk mengotomatisasi file Excel.
 
-![Create new workbook java example](https://example.com/image.png)<!-- alt: Create new workbook java example -->
+<!-- alt: Create new workbook java example -->
 
 ## Prasyarat
 

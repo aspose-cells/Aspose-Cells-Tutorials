@@ -248,8 +248,6 @@ Härifrån kan du experimentera med större områden, applicera villkorlig forma
 
 Har du fler frågor om **att använda Unicode‑tecken i Excel‑celler** eller behöver hjälp med batch‑bearbetning? Lämna en kommentar, och lycka till med kodandet!  
 
-![how to insert special characters in excel example](https://example.com/images/unicode-excel.png "how to insert special characters in excel example")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.

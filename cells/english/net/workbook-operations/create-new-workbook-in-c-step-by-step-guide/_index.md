@@ -171,8 +171,6 @@ That message confirms our **log error message** worked as intended.
 
 ---
 
-![Diagram showing create new workbook flow](https://example.com/create-new-workbook-diagram.png "create new workbook flow diagram")
-
 *The image above visualises the steps from initializing the workbook to handling errors.*
 
 ---

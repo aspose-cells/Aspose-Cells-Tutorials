@@ -195,5 +195,3 @@ We’ve covered **how to embed fonts in HTML** when you **convert Excel to HTML*
 Next, you might explore **create HTML from Excel** for multiple worksheets, or dive into **save Excel as HTML** with custom CSS themes. Both scenarios reuse the same `HtmlSaveOptions` object—just adjust properties like `ExportActiveWorksheetOnly` or `CssStyleSheetType`.
 
 Give it a try, tweak the options, and let the embedded fonts do the heavy lifting. If you hit any snags, drop a comment—happy coding!  
-
-![HTML'de yazı tiplerini gömme örneği](https://example.com/images/embed-fonts.png "HTML'de yazı tiplerini gömme")

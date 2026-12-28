@@ -229,5 +229,3 @@ Artık Aspose.Cells kullanarak C#’ta **akıllı işaretleyici koleksiyonu** ol
 Herhangi bir sorunla karşılaşırsanız yorum bırakın ya da akıllı işaretleyicileri kendi projelerinizde nasıl kullandığınızı paylaşın. İyi kodlamalar!  
 
 ---
-
-![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Create smart marker collection diagram")

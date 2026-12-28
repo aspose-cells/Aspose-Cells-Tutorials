@@ -268,5 +268,3 @@ Prêt à passer à la vitesse supérieure ? Essayez de combiner cette approche
 Si vous avez trouvé ce tutoriel utile, donnez‑lui un pouce en l’air, partagez‑le avec vos collègues, ou laissez un commentaire avec vos propres solutions de cas limites. Bon codage !  
 
 ---
-
-![Exemple de suppression de lignes Aspose Cells – En‑tête protégé](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

@@ -46,8 +46,6 @@ url: /hi/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-c
 
 फ़ॉन्ट एम्बेड करना वह मुख्य कदम है जो सुनिश्चित करता है कि आपका PDF स्रोत Excel फ़ाइल के समान दिखे। नीचे एक संक्षिप्त, चलाने योग्य उदाहरण दिया गया है जो पूरे वर्कफ़्लो को दर्शाता है।
 
-![PDF प्रीव्यू का स्क्रीनशॉट जो सही ढंग से एम्बेडेड फ़ॉन्ट्स दिखा रहा है – how to embed fonts in Excel to PDF conversion](https://example.com/images/pdf-preview.png "how to embed fonts in Excel to PDF conversion")
-
 ### चरण 1 – Aspose.Cells NuGet पैकेज स्थापित करें
 
 Open your project’s **.csproj** file or use the Package Manager Console:

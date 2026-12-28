@@ -237,5 +237,3 @@ Du har nu en solid, helhetslösning för **save Excel as docx** med C#. Handledn
 Redo för nästa utmaning? Prova att automatisera en batch‑konvertering, integrera denna logik i ett ASP.NET Core‑API, eller utforska **convert Excel to docx** för flerdelade dashboards. De färdigheter du just har lärt dig är en grund för alla dokument‑automatiseringsprojekt.
 
 Har du frågor eller en knepig arbetsbok som vägrar konverteras? Lämna en kommentar så felsöker vi tillsammans. Lycka till med kodandet!  
-
-![Diagram som visar flödet från Excel‑arbetsbok till Word DOCX‑fil – save excel as docx‑processillustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx arbetsflöde")

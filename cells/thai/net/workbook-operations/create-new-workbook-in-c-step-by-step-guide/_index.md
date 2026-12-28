@@ -171,8 +171,6 @@ Error deleting range: Cannot delete a range that consists solely of header rows.
 
 ---
 
-![แผนภาพแสดงขั้นตอนการสร้าง workbook ใหม่](https://example.com/create-new-workbook-diagram.png "แผนภาพการไหลของการสร้าง workbook ใหม่")
-
 *ภาพด้านบนแสดงภาพรวมของขั้นตอนตั้งแต่การเริ่มต้น workbook จนถึงการจัดการข้อผิดพลาด*
 
 ---

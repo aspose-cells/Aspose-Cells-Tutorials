@@ -247,8 +247,6 @@ Exported SVG: C:\Temp\Variations.svg
 
 如果你对 **在 Excel 单元格中使用 Unicode 字符** 还有其他疑问，或需要批量处理方面的帮助，欢迎留言讨论，祝编码愉快！  
 
-![如何在 Excel 中插入特殊字符示例](https://example.com/images/unicode-excel.png "如何在 Excel 中插入特殊字符示例")
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。

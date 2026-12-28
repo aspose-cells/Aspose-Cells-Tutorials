@@ -267,8 +267,6 @@ public class ExcelToPowerPoint {
 
 ### Förväntad resultat‑skärmdump
 
-![exempel på att skapa powerpoint från excel](https://example.com/images/create-powerpoint-from-excel.png "exempel på att skapa powerpoint från excel")
-
 *(Bilden visar en PowerPoint‑bildruta genererad från ett Excel‑ark, som illustrerar bevarade cellramar och ett diagram.)*
 
 ## Slutsats

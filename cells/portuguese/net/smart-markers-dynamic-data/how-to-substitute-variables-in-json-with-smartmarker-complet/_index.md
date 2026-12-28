@@ -46,8 +46,6 @@ Sem serviços externos, sem dependências pesadas—apenas C# puro e o pacote Nu
 
 Abaixo está uma visão de alto nível do fluxo de trabalho. Pense nele como um pipeline onde seu template JSON bruto entra à esquerda, o motor SmartMarker faz sua mágica, e o JSON totalmente renderizado sai à direita.
 
-![Diagrama mostrando como substituir variáveis em JSON](https://example.com/images/smartmarker-flow.png "Como substituir variáveis em JSON")
-
 *Texto alternativo da imagem: Diagrama mostrando como substituir variáveis em JSON.*
 
 ---

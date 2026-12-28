@@ -267,5 +267,3 @@ Klaar om een stap hoger te gaan? Probeer deze aanpak te combineren met de stylin
 Als je deze tutorial nuttig vond, geef hem een duim‑omhoog, deel hem met teamgenoten, of laat een reactie achter met je eigen edge‑case oplossingen. Veel plezier met coderen!  
 
 ---
-
-![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

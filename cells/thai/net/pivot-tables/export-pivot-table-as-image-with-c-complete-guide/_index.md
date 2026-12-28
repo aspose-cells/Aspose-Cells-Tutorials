@@ -166,8 +166,6 @@ Now the magic happens. The `ToImage` method writes the pivot table to disk in th
 
 Run the program (F5 in Visual Studio or `dotnet run` from the command line). Navigate to `C:\Exports\pivot.png` and you should see a crisp snapshot of your pivot table, identical to what you see inside Excel.
 
-![ตัวอย่างการส่งออก pivot table เป็นภาพ](https://example.com/images/pivot-export.png "ตัวอย่างการส่งออก pivot table เป็นภาพ")
-
 *ข้อความแทนภาพ: ตัวอย่างการส่งออก pivot table เป็นภาพ*
 
 If the image looks cropped, adjust the `ImageOrPrintOptions` properties `HorizontalResolution`, `VerticalResolution`, or `OnePagePerSheet`. These tweaks let you **save pivot table as picture** with the exact dimensions you need.

@@ -230,8 +230,6 @@ System.out.println("Comment text: " + existing.getCommentText());
 
 Παρακάτω υπάρχει ένα γρήγορο διάγραμμα που απεικονίζει τη ροή από το placeholder μέχρι το τελικό σχόλιο.
 
-![add comment to excel flow diagram](https://example.com/diagram.png "Diagram showing add comment to excel process")
-
 *Alt text:* *Διάγραμμα ροής προσθήκης σχολίου σε excel – από την εισαγωγή placeholder μέχρι τη δημιουργία σχολίου.*
 
 ## Συμπέρασμα

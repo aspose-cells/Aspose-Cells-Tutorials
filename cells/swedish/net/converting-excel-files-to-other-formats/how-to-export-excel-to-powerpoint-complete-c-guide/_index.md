@@ -78,8 +78,6 @@ I den här handledningen går vi igenom hur du laddar en Excel-arbetsbok i C#, o
 
 Om du har det, låt oss dyka ner.
 
-![Diagram som visar hur man exporterar Excel till PowerPoint med C#](https://example.com/images/export-excel-to-pptx.png "Diagram för hur man exporterar Excel till PowerPoint")
-
 ## Så exporterar du Excel till PowerPoint med C# – Översikt
 
 Innan vi börjar koda är det bra att förstå flödet i tre steg:

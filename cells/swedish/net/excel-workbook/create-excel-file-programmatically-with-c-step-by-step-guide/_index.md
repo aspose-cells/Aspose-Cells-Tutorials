@@ -110,8 +110,6 @@ Slutligen sparar vi arbetsboken till disk med de alternativ vi just definierade.
 **Resultat du kommer att se:**  
 När du öppnar `FlatFile.xlsx` i Excel kommer du att se texten “Hello, Flat OPC!” i cell A1. Om du packar upp filen (eller öppnar den med en textredigerare) kommer du att märka ett enda XML‑dokument istället för den vanliga samlingen av del‑filer—bevis på att Flat OPC fungerade.
 
-![Skapa Excel-fil programatiskt skärmbild](https://example.com/flat-opc-screenshot.png "Skapa Excel-fil programatiskt – flat OPC‑vy")
-
 *Bildtext: “Skapa Excel-fil programatiskt – flat OPC XLSX visad i en textredigerare”*
 
 ## Fullt, körbart exempel

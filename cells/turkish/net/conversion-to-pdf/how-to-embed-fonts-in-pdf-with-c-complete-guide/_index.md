@@ -79,8 +79,6 @@ Hepsi bu—başka bir şey yok.
 
 ---
 
-![C# kullanarak PDF'de fontları gömme diyagramı](https://example.com/placeholder-image.png "PDF'de fontları gömme diyagramı")
-
 ## Adım 1: Aspose.Cells'i Yükleyin ve Referansları Ekleyin
 
 İlk olarak—eğer henüz yapmadıysanız, Aspose.Cells NuGet paketini projenize ekleyin:

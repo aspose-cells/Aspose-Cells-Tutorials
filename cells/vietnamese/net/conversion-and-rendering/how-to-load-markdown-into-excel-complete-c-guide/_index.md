@@ -46,8 +46,6 @@ Thế là xong—không cần DLL bổ sung, không cần COM interop, và khôn
 
 > **Mẹo chuyên nghiệp:** Aspose.Cells hỗ trợ nhiều định dạng ngay từ đầu, bao gồm Markdown, CSV, HTML, và tất nhiên XLSX. Việc dùng nó giúp bạn tránh phải viết trình phân tích tùy chỉnh.
 
-![cách tải markdown vào workbook screenshot](https://example.com/markdown-load.png "ví dụ cách tải markdown")
-
 *Văn bản thay thế hình ảnh:* **cách tải markdown** minh họa trong C#.
 
 ## Bước 1: Định nghĩa Load Options – Thông báo cho Engine rằng đây là Markdown

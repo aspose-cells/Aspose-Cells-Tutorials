@@ -138,8 +138,6 @@ A: Aspose.Words 是商业库。评估时可以使用临时许可证；生产环�
 
 下面是流程的快速示意图——请注意 alt 文本中的关键关键词。
 
-![如何导出图表示例 – 展示加载 → 配置 → 保存 步骤的示意图](https://example.com/images/export-charts-diagram.png)
-
 *Alt 文本：* **how to export charts diagram illustrating load, configure, and save steps**
 
 ## 总结

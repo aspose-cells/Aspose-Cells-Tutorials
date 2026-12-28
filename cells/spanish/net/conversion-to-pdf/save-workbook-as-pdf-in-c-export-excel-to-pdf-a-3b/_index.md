@@ -40,8 +40,6 @@ Antes de comenzar, asegúrate de tener:
 
 No se requieren otras herramientas de terceros, y la solución funciona en Windows, Linux y macOS por igual.
 
-![guardar libro de trabajo como pdf ejemplo](https://example.com/placeholder.png "guardar libro de trabajo como pdf ejemplo")
-
 ## Guardar libro de trabajo como PDF – Visión general paso a paso
 
 A continuación se muestra el flujo de alto nivel que seguiremos:

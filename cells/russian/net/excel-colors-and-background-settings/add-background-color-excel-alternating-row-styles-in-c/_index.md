@@ -171,8 +171,6 @@ System.Diagnostics.Process.Start("StudentScores.xlsx");
 
 Строки 2, 4, 6, … отображаются со светло‑желтым фоном — точно тот эффект **apply alternating row colors**, к которому мы стремились.
 
-![Пример добавления цвета фона в Excel](https://example.com/excel-background.png "Пример добавления цвета фона в Excel")
-
 *(Alt‑text содержит основной ключевой запрос для SEO.)*
 
 ---

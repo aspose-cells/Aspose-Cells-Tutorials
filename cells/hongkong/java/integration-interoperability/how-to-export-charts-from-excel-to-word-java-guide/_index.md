@@ -191,8 +191,6 @@ Workbook workbook = new Workbook(excelPath.toString());
 
 ## 視覺概覽
 
-![如何使用 Java 將 Excel 圖表匯出至 Word](https://example.com/images/export-charts-java.png "如何使用 Java 將 Excel 圖表匯出至 Word")
-
 *圖片說明文字:* **如何使用 Java 將 Excel 圖表匯出至 Word**
 
 上圖說明了流程：Excel 活頁簿 → Aspose.Cells → 含嵌入圖表的 DOCX。

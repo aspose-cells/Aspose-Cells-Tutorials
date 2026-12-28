@@ -194,8 +194,6 @@ for (int i = 0; i < sheetCount; i++) {
 
 ## ビジュアル概要
 
-![Diagram showing conversion flow from Excel to PPTX – loading workbook, configuring PptxSaveOptions, and saving as editable PowerPoint](https://example.com/convert-excel-to-pptx-diagram.png "convert excel to pptx flow diagram")
-
 *画像代替テキスト*: **Excel から PPTX への変換フロー図** – 画像の alt 要件を満たしつつ、主要キーワードを強調しています。
 
 ## まとめ

@@ -111,8 +111,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![Excel のオートフィルタ削除スクリーンショット](https://example.com/placeholder.png "Excel のオートフィルタ削除")
-
 *上の画像は、フィルタ削除前後のワークブックを示しています。*
 
 ## 一般的なエッジケースの対処

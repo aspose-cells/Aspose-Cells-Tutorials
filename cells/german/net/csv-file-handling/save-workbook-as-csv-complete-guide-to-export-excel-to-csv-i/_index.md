@@ -261,8 +261,6 @@ Bereit für den nächsten Schritt? Versuchen Sie, benutzerdefinierte Datumsforma
 
 Wenn Ihnen diese Anleitung geholfen hat, geben Sie ihr einen Stern auf GitHub, teilen Sie sie mit Kollegen oder hinterlassen Sie einen Kommentar mit Ihrem eigenen Anwendungsfall. Viel Spaß beim Coden!  
 
-![Arbeitsmappe als CSV speichern Illustration](https://example.com/images/save-workbook-as-csv.png "Arbeitsmappe als CSV speichern")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

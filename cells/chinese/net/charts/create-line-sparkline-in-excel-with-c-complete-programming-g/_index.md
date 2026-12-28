@@ -44,8 +44,6 @@ url: /zh/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g
 
 先决条件？只需 .NET SDK（3.1+ 或 .NET 6）以及免费提供的 Aspose.Cells for .NET 库（可通过 NuGet 获取）。如果你从未使用过 Aspose.Cells，可以把它视为一个强大的 Excel 引擎，可直接在代码中调用——无需 COM 互操作，也不需要安装 Excel。
 
-![使用 C# 在 Excel 中创建折线微型图的代码示例](https://example.com/images/create-line-sparkline.png "使用 C# 在 Excel 中创建折线微型图")
-
 *Image alt text: 使用 C# 在 Excel 中创建折线微型图的代码示例*
 
 ---

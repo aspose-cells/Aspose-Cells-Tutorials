@@ -232,8 +232,6 @@ The `Save` call writes the file to disk. When you open the workbook, you’ll se
 
 Below is a mock‑up of the expected workbook layout (the image is illustrative; you can replace it with a real screenshot if desired).
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Expected output
 
 | Sheet name | Content description |

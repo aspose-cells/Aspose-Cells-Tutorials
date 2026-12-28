@@ -180,8 +180,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 
 ---
 
-![Exemplo de criação de estilo de célula](https://example.com/images/create-cell-style.png "Criar estilo de célula em C#")
-
 *Texto alternativo: captura de tela mostrando uma célula com texto centralizado e borda fina criada pelo tutorial de criar estilo de célula.*
 
 ---

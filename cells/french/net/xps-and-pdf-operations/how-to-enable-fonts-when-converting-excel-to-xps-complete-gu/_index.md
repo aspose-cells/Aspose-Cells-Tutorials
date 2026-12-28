@@ -69,8 +69,6 @@ Avant de commencer, assurez‑vous d’avoir :
 
 C’est tout — aucune dépendance NuGet supplémentaire, aucune interop COM compliquée, juste du C# simple.
 
-![Diagram showing the flow from Excel workbook to XPS document – how to enable fonts during conversion](https://example.com/images/enable-fonts-xps.png "how to enable fonts in Excel to XPS conversion")
-
 ## Étape 1 : Configurer le projet et importer les espaces de noms
 
 Tout d’abord, créez une nouvelle application console (ou intégrez‑la à une solution existante). Ajoutez la référence Aspose.Cells via NuGet :

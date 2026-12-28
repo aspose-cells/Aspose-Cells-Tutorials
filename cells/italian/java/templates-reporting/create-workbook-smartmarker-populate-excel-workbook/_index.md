@@ -122,8 +122,6 @@ Infine, diciamo al processor di applicare il nostro modello usando la mappa dei 
 
 > **Output previsto:** Apri `SmartMarkerResult.xlsx` in Excel. La cella A1 (il punto di inserimento predefinito) conterrà `Bob Reviewed`. Se commenti la riga `Comment`, la cella mostrerà solo `Bob`.
 
-![Diagramma Create Workbook SmartMarker](https://example.com/images/create-workbook-smartmarker.png "Crea Workbook SmartMarker")
-
 *Testo alternativo immagine:* **Diagramma create workbook smartmarker che mostra il flusso del modello**
 
 ## Domande Frequenti & Trappole

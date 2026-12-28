@@ -194,8 +194,6 @@ Mỗi vòng lặp tạo ra một tệp PPTX riêng với một slide có thể c
 
 ## Tổng quan Trực quan
 
-![Sơ đồ mô tả quy trình chuyển đổi từ Excel sang PPTX – tải workbook, cấu hình PptxSaveOptions, và lưu dưới dạng PowerPoint có thể chỉnh sửa](https://example.com/convert-excel-to-pptx-diagram.png "sơ đồ luồng chuyển đổi excel sang pptx")
-
 *Văn bản thay thế hình ảnh*: **Sơ đồ mô tả quy trình chuyển đổi từ Excel sang PPTX** – điều này đáp ứng yêu cầu alt text của hình ảnh đồng thời củng cố từ khóa chính.
 
 ## Tóm tắt

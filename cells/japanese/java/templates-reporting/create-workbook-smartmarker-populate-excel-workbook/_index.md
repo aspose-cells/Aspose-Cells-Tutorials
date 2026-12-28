@@ -120,8 +120,6 @@ SmartMarker は *templates*（`${Name}` のようなプレースホルダーを�
 
 > **Expected output:** Excel で `SmartMarkerResult.xlsx` を開きます。 デフォルトの挿入ポイントであるセル A1 には `Bob Reviewed` が入ります。 `Comment` 行をコメントアウトすると、セルには `Bob` だけが表示されます。
 
-![ワークブック SmartMarker 作成図](https://example.com/images/create-workbook-smartmarker.png "ワークブック SmartMarker の作成")
-
 *画像の代替テキスト:* **テンプレートフローを示すワークブック SmartMarker 作成図**
 
 ## よくある質問と落とし穴

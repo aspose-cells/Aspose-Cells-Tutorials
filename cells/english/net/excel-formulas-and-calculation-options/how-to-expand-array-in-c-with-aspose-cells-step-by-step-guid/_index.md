@@ -211,5 +211,3 @@ Next steps? Try swapping the source array for a named range, experiment with dif
 Got questions about using Aspose.Cells for more complex scenarios? Drop a comment below or check out the official Aspose.Cells documentation for deeper dives into formula handling, performance tuning, and cross‑platform support.
 
 Happy coding, and enjoy turning tiny arrays into mighty columns! 
-
-![Diagram showing a C# program creating a workbook, applying the EXPAND formula, and printing results – illustrates how to expand array with Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram of how to expand array using Aspose.Cells in C#")

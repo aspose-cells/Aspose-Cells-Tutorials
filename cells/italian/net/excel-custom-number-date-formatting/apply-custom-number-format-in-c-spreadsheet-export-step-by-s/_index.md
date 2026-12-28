@@ -49,8 +49,6 @@ Al termine del walkthrough sarai in grado di **applicare un formato numerico per
 
 Iniziamo.
 
-![apply custom number format example](https://example.com/image.png "apply custom number format")
-
 ## Step 1 – Crea una cartella di lavoro e ottieni il primo foglio
 
 La prima cosa di cui hai bisogno è un oggetto workbook. Pensalo come il file Excel che apriresti nell'app Office. Una volta ottenuto, prendi il primo foglio—la maggior parte dei tutorial parte da lì perché mantiene l'esempio conciso.

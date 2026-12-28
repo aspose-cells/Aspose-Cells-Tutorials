@@ -210,8 +210,6 @@ Jalankan program dengan `dotnet run`. Jika semuanya telah disiapkan dengan benar
 
 Jika Anda ingin melihat tangkapan layar cepat dari file yang dihasilkan, Anda dapat membukanya di editor teks apa pun. Di bawah ini adalah gambar placeholder yang menunjukkan tata letak yang diharapkan.
 
-![how to export excel table screenshot](https://example.com/images/export-excel-table.png "how to export excel table")
-
 *Alt text:* **how to export excel table** – menampilkan output teks biasa dari tabel Excel yang diekspor.
 
 ## Ringkasan & Langkah Selanjutnya

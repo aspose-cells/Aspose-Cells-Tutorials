@@ -157,8 +157,6 @@ logger.Error(ex, "Failed to delete range {Range}", "A1:C1");
 Error deleting range: Cannot delete a range that consists solely of header rows.
 ```
 
-![नया वर्कबुक बनाना प्रवाह दर्शाने वाला आरेख](https://example.com/create-new-workbook-diagram.png "नया वर्कबुक बनाना प्रवाह आरेख")
-
 *ऊपर की छवि वर्कबुक को इनिशियलाइज़ करने से लेकर त्रुटियों को संभालने तक के चरणों को दर्शाती है।*
 
 ## निष्कर्ष

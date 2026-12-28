@@ -112,8 +112,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![ảnh chụp màn hình xóa autofilter khỏi excel](https://example.com/placeholder.png "xóa autofilter khỏi excel")
-
 *Hình ảnh trên cho thấy workbook trước và sau khi loại bỏ bộ lọc.*
 
 ## Xử lý các trường hợp đặc biệt phổ biến

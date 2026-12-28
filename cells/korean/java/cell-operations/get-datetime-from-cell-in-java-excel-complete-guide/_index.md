@@ -248,7 +248,6 @@ A: 예, 프로덕션 배포에는 유효한 Aspose.Cells 라이선스가 필요�
 
 해결하기 어려운 날짜 형식이 있나요? 아래에 댓글을 남겨 주세요. 함께 문제를 해결해 봅시다. 즐거운 코딩 되세요!
 
-![셀에서 날짜/시간 가져오기 예시](https://example.com/images/get-datetime-from-cell.png "셀에서 날짜/시간 가져오기 예시")
 [셀에서 날짜/시간 가져오기 예시](https://example.com/images/get-datetime-from-cell.png "셀에서 날짜/시간 가져오기 예시")
 
 ## 다음에 배워야 할 내용은?

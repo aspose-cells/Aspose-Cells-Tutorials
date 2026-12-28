@@ -256,8 +256,6 @@ Führen Sie das Programm aus, öffnen Sie `output.xlsx`, und Sie sehen die Maste
 
 ## Visuelle Referenz
 
-![Create master detail report output screenshot](https://example.com/images/master-detail-report.png "Create master detail report example")
-
 *Das Bild zeigt das Orders‑Blatt mit den IDs 1 und 2 sowie das OrderDetail‑Blatt mit den drei SKU‑Qty‑Zeilen.*
 
 ## Fazit

@@ -227,5 +227,3 @@ class Program
 * API 応答用に JSON に変換する（`JsonConvert.SerializeObject(table)`）。
 
 自由に試してみてください—例えば、より大きなシートをエクスポートしたり、ネットワーク共有から **how to export excel to datatable** と組み合わせたりできます。パターンは変わらず、コードは本番環境でも使用可能です。
-
-![Excel → DataTable 変換フローの図 – export excel to datatable](https://example.com/placeholder.png "export excel to datatable diagram")

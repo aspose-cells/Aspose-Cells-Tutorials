@@ -210,8 +210,6 @@ Kör programmet med `dotnet run`. Om allt är korrekt konfigurerat kommer du att
 
 Om du vill se en snabb skärmdump av den resulterande filen kan du öppna den i någon textredigerare. Nedan är en platshållarbild som visar den förväntade layouten.
 
-![how to export excel table screenshot](https://example.com/images/export-excel-table.png "how to export excel table")
-
 *Alt text:* **how to export excel table** – visar ren‑text‑output av en exporterad Excel‑tabell.
 
 ## Sammanfattning & nästa steg

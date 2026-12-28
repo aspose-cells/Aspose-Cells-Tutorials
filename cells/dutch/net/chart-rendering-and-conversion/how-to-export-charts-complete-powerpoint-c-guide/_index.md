@@ -166,8 +166,6 @@ namespace ExportChartsDemo
 
 **Verwachte output:** Na het uitvoeren van het programma, open `editable.pptx` in PowerPoint. Klik met de rechtermuisknop op een grafiek → *Edit Data* → de grafiekeditor opent, wat bevestigt dat **grafieken bewerkbaar maken** is gelukt. Dubbelklik op een ingebed Excel‑blad, en het opent in Excel, wat aantoont dat **export OLE‑objecten** heeft gewerkt.
 
-![how to export charts diagram](https://example.com/images/export-charts.png "how to export charts – PowerPoint after export")
-
 *(Alt‑tekst: how to export charts – screenshot van PowerPoint met bewerkbare grafiek en OLE‑object)*
 
 ## Veelgestelde vragen & randgevallen

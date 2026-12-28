@@ -35,8 +35,6 @@ Bir fatura oluşturucu, raporlama aracı veya kullanıcıların çalışmaların
 
 > **Pro tip:** Aspose.Words .NET 6, .NET 7 ve .NET Framework 4.8 ile aynı şekilde çalışır, bu yüzden kesin çalışma zamanı sürümü hakkında endişelenmenize gerek yok—sadece zaten kullandığınız sürümü seçin.
 
-![Aspose.Words kullanarak docx'i pdf'ye dönüştürme](https://example.com/convert-docx-to-pdf.png "Aspose.Words kullanarak docx'i pdf'ye dönüştürme")
-
 ## İhtiyacınız Olanlar
 
 İlerlemeye başlamadan önce, şunların olduğundan emin olun:

@@ -175,8 +175,6 @@ print(f"Workbook saved to: {output_path}")
 
 ---
 
-![Dünün vurgulanan tarihini gösteren Excel sayfası](https://example.com/images/excel-demo.png "Oluşturulan Excel dosyasının vurgulanan hücreleri gösteren ekran görüntüsü")
-
 *Yukarıdaki görsel, son çalışma kitabını gösterir; dün tarihini içeren hücrenin pembe vurgusuna dikkat edin.*
 
 ## Özet: Başardıklarımız

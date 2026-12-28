@@ -279,8 +279,6 @@ Nyugodtan kísérletezz – kapcsolj ki egy segédeszközt, változtass nyelveke
 
 Ha bármilyen problémába ütköztél, vagy ötleteid vannak a funkcionalitás bővítésére, írj egy megjegyzést alább. Boldog kódolást, és legyenek a táblázataid hibamentesek!
 
-![A GridJs beállítási paneljének képernyőképe, ahol a helyesírás-ellenőrzés be van kapcsolva](https://example.com/images/enable-spell-check.png "Helyesírás-ellenőrzés engedélyezése a GridJs beállításokban")
-
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

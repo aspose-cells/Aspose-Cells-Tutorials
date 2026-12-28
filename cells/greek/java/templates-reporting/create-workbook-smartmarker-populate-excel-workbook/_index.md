@@ -122,8 +122,6 @@ public class SmartMarkerDemo {
 
 > **Αναμενόμενο αποτέλεσμα:** Ανοίξτε το `SmartMarkerResult.xlsx` στο Excel. Το κελί A1 (το προεπιλεγμένο σημείο εισαγωγής) θα περιέχει `Bob Reviewed`. Αν σχολιάσετε τη γραμμή `Comment`, το κελί θα δείχνει μόνο `Bob`.
 
-![Διάγραμμα Create Workbook SmartMarker](https://example.com/images/create-workbook-smartmarker.png "Διάγραμμα Create Workbook SmartMarker")
-
 *Κείμενο alt εικόνας:* **Διάγραμμα create workbook smartmarker που δείχνει τη ροή του προτύπου**
 
 ## Συχνές Ερωτήσεις & Πιθανά Προβλήματα

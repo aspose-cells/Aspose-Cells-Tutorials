@@ -163,8 +163,6 @@ Open the file and you’ll see two sheets: *MasterSheet* lists `A` and `B`, whil
 
 ## Visual Overview
 
-![SmartMarkerProcessor를 사용하여 Excel에서 시트를 연결하는 방법을 보여주는 다이어그램](https://example.com/diagram.png "시트 연결 다이어그램")
-
 The diagram (alt text includes the primary keyword) shows the data flow from C# objects → SmartMarkerProcessor → linked Excel sheets.
 
 ## Handling Common Edge Cases

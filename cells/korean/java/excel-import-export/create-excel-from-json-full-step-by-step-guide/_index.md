@@ -264,7 +264,6 @@ public class JsonToExcelDemo {
 --- 
 
 *JSON → SmartMarkerProcessor → Excel 파일 흐름을 보여주는 이미지*  
-![JSON → SmartMarkerProcessor → Excel 파일 흐름도](https://example.com/diagram.png
 
 ## 다음에 배울 내용은?
 

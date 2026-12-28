@@ -206,8 +206,6 @@ Anda kini memiliki contoh lengkap, ujung‑ke‑ujung tentang **how to style Exc
 
 Cobalah: sesuaikan array gaya, tambahkan lebih banyak kolom, atau sambungkan kueri basis data nyata. Pola yang sama akan memungkinkan Anda menghasilkan laporan tampak profesional dengan satu klik tombol, tanpa perlu pemformatan manual.
 
-![Worksheet Excel yang ditata oleh kode tutorial](https://example.com/images/styled-worksheet.png "Tangkapan layar worksheet Excel yang ditata menggunakan Java dan Aspose.Cells")
-
 *Teks alt gambar: “Worksheet Excel yang ditata menggunakan Java dan Aspose.Cells, menampilkan header tebal dan kolom tanggal yang diformat.”*
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?

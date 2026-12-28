@@ -208,7 +208,6 @@ Masz teraz solidny, kompleksowy przykład **how to style Excel** skoroszytów po
 
 Spróbuj: dostosuj tablicę stylów, dodaj więcej kolumn lub podłącz rzeczywiste zapytanie do bazy danych. Ten sam wzorzec pozwoli Ci generować profesjonalnie wyglądające raporty jednym kliknięciem, bez ręcznego formatowania.
 
-![Arkusz Excel stylowany wygenerowany przez kod tutoriala](https://example.com/images/styled-worksheet.png "Zrzut ekranu stylowanego arkusza Excel utworzonego przy użyciu Javy i Aspose.Cells")
 *Tekst alternatywny obrazu: „Arkusz Excel stylowany przy użyciu Javy i Aspose.Cells, pokazujący pogrubiony nagłówek i sformatowaną kolumnę daty.”*
 
 ## Co powinieneś nauczyć się dalej?

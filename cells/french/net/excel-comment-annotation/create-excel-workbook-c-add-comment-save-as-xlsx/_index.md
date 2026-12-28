@@ -166,8 +166,6 @@ Cette méthode est pratique lorsque le texte du commentaire est déjà connu au 
 - **Cellule B2 :** Affiche le texte d'espace réservé `${Comment:UserComment}` (vous pouvez le masquer en définissant la couleur de police de la cellule en blanc).  
 - **Commentaire attaché à B2 :** Affiche « Reviewed by QA » lors du survol.
 
-![Exemple de création de classeur Excel C# montrant le commentaire dans la cellule B2](https://example.com/placeholder-image.png "Exemple de création de classeur Excel C# montrant le commentaire dans la cellule B2")
-
 *Texte alternatif de l'image :* **Exemple de création de classeur Excel C# montrant le commentaire dans la cellule B2**
 
 ---

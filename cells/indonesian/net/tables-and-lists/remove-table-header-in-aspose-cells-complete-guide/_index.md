@@ -165,8 +165,6 @@ Kedua hasil tersebut membuktikan bahwa kami berhasil **menghapus header tabel** 
 
 ## Ilustrasi Gambar
 
-![diagram menghapus header tabel](https://example.com/remove-table-header.png "menghapus header tabel")
-
 *Teks alternatif:* **diagram menghapus header tabel** – menampilkan keadaan sebelum/setelah sebuah tabel Excel ketika baris dihapus.
 
 ---

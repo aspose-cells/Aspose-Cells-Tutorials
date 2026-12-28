@@ -203,8 +203,6 @@ Amikor megnyitod a **StyledImport.xlsx** fájlt, a következőket fogod látni:
 - A „Score” oszlop **kék** szöveggel.  
 - Az oszlopfejlécek az alapértelmezett stílusban (ezeket is formázhatod, de ez egy másik útmutató).
 
-![Cellastílusok alkalmazásának példája](https://example.com/images/apply-cell-styles.png "Cellastílusok alkalmazása az Aspose.Cells‑ben")
-
 > **Megjegyzés:** A fenti kép a végső megjelenést mutatja. Az `alt` attribútum tartalmazza a fő kulcsszót, ezzel megfelelve az SEO‑követelményeknek.
 
 ---

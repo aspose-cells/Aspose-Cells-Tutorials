@@ -273,8 +273,6 @@ Mengumpulkan nama adalah O(N) dimana N adalah jumlah tabel. Untuk ribuan tabel m
 
 ## Gambaran Visual
 
-![Diagram yang menggambarkan cara mengubah nama tabel di C# menggunakan Aspose.Words – alur proses mengubah nama tabel](https://example.com/rename-table-diagram.png "diagram cara mengubah nama tabel")
-
 *Gambar ini memandu Anda melalui proses memuat, memeriksa, menghasilkan nama unik, menetapkan, dan menyimpan.*
 
 ---

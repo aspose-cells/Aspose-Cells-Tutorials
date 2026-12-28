@@ -47,8 +47,6 @@ UI を開かずに **条件付き書式を作成** したことがあります�
 
 ---
 
-![条件付き書式の作成例](https://example.com/images/create-conditional-formatting.png "生成された Excel ファイルで条件付き書式が適用されたスクリーンショット")
-
 *画像代替テキスト: Aspose.Cells で生成された Excel ワークブックにおける条件付き書式の作成例。*
 
 ## Aspose.Cells で Excel ワークブックを作成する方法

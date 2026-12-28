@@ -235,8 +235,6 @@ A `Save` hívás a fájlt a lemezre írja. Amikor megnyitod a munkafüzetet, a k
 
 Alább egy vázlat a várt munkafüzet felépítéséről (a kép illusztratív; szükség esetén cserélheted egy valódi képernyőképre).
 
-![Excel fájl képernyőképe, amely a create duplicated detail sheets kimenetet mutatja](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Várt kimenet
 
 | Lap neve | Tartalom leírása |

@@ -223,5 +223,3 @@ namespace BoldFontDemo
 - **多控制項樣式設定**（為整個表單 `set textbox font`）。
 
 多加實驗、反覆調整，讓你的 UI 在關鍵位置以粗體文字更有說服力。祝開發愉快！  
-
-![顯示粗體「Note」文字方塊的視窗截圖 – 套用粗體字型範例](https://example.com/images/bold-font-textbox.png "套用粗體字型範例")

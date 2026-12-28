@@ -168,8 +168,6 @@ Nu händer magin. Metoden `ToImage` skriver pivottabellen till disk i det format
 
 Kör programmet (F5 i Visual Studio eller `dotnet run` från kommandoraden). Navigera till `C:\Exports\pivot.png` och du bör se en skarp avbildning av din pivottabell, identisk med vad du ser i Excel.
 
-![exempel på export av pivottabell som bild](https://example.com/images/pivot-export.png "exempel på export av pivottabell som bild")
-
 *Bildens alt‑text: exportera pivottabell som bild exempel*
 
 Om bilden ser avklippt ut, justera `ImageOrPrintOptions`‑egenskaperna `HorizontalResolution`, `VerticalResolution` eller `OnePagePerSheet`. Dessa justeringar låter dig **spara pivottabell som bild** med exakt de dimensioner du behöver.

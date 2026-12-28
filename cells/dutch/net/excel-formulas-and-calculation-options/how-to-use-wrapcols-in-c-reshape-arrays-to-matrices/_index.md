@@ -61,8 +61,6 @@ In deze tutorial lopen we het volledige proces door: van het maken van een werkm
 
 Heb je die? Geweldig—laten we de handen uit de mouwen steken.
 
-![Resulterende 2x3 matrix na gebruik van WRAPCOLS-functie in C# – hoe WRAPCOLS te gebruiken](https://example.com/images/wrapcols-result.png "Hoe WRAPCOLS te gebruiken – resulterende 2x3 matrix")
-
 ## Stap 1: Het project opzetten en Aspose.Cells toevoegen
 
 ### Waarom dit belangrijk is

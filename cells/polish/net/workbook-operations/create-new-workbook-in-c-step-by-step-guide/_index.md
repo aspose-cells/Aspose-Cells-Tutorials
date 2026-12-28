@@ -171,8 +171,6 @@ Ta wiadomość potwierdza, że nasz **log error message** działał zgodnie z za
 
 ---
 
-![Diagram pokazujący przepływ tworzenia nowego skoroszytu](https://example.com/create-new-workbook-diagram.png "diagram przepływu tworzenia nowego skoroszytu")
-
 *Powyższy obraz wizualizuje kroki od inicjalizacji skoroszytu po obsługę błędów.*
 
 ---

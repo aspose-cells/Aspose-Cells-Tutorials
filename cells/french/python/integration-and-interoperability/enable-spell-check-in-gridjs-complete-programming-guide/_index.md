@@ -279,8 +279,6 @@ Nous avons couvert **activer la vérification orthographique** dans GridJs de bo
 
 Si vous avez rencontré des problèmes ou avez des idées pour étendre les fonctionnalités, laissez un commentaire ci‑dessous. Bon codage, et que vos classeurs restent sans erreur ! 
 
-![Capture d'écran du panneau des paramètres GridJs avec la vérification orthographique activée](https://example.com/images/enable-spell-check.png "Activer la vérification orthographique dans les paramètres GridJs")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.

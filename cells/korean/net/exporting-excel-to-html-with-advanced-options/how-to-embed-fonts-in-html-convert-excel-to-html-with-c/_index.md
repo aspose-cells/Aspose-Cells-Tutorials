@@ -180,5 +180,3 @@ Running this program produces an `Sample.html` file that **embed fonts in html**
 다음으로, 여러 워크시트에 대해 **Excel에서 HTML 만들기**를 탐색하거나, 커스텀 CSS 테마와 함께 **Excel을 HTML로 저장**을 시도해 볼 수 있습니다. 두 경우 모두 동일한 `HtmlSaveOptions` 객체를 재사용하되, `ExportActiveWorksheetOnly` 또는 `CssStyleSheetType`과 같은 속성을 조정하면 됩니다.  
 
 시도해 보고 옵션을 조정하면서 삽입된 폰트가 무거운 작업을 대신하도록 하세요. 문제가 발생하면 댓글을 남겨 주세요—즐거운 코딩 되세요!  
-
-![HTML에 폰트를 삽입하는 예시](https://example.com/images/embed-fonts.png "HTML에 폰트를 삽입하는 예시")

@@ -187,8 +187,6 @@ Innen tovább felfedezheted:
 
 Próbáld ki, módosítsd a tartományt, és nézd meg, hogyan egyszerűsíti ez a technika az Excel automatizálási folyamatokat. Ha bármilyen problémába ütközöl vagy ötleted van a bővítéshez, nyugodtan hagyj megjegyzést alább. Boldog kódolást!
 
-![Copy workbook in C# example diagram](https://example.com/images/copy-workbook-diagram.png "Copy workbook in C# example showing source, export, and destination steps")
-
 ## Mit érdemes még megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.

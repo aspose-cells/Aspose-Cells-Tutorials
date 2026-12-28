@@ -185,8 +185,6 @@ Kör programmet, öppna den genererade filen, och du kommer att se skyddet i akt
 
 ## Visuell referens
 
-![Skärmdump av att lägga till lösenord i Excel bladskydd](https://example.com/images/add-password-to-excel.png "lägg till lösenord i excel")
-
 *Alt‑texten innehåller huvudnyckelordet för SEO.*
 
 ## Sammanfattning & nästa steg

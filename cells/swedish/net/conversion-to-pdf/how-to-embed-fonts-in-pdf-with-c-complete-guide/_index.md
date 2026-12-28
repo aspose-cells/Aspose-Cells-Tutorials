@@ -83,8 +83,6 @@ Det är allt—inget mer.
 
 ---
 
-![Diagram som visar hur man bäddar in teckensnitt i PDF med C#](https://example.com/placeholder-image.png "Diagram för hur man bäddar in teckensnitt i PDF")
-
 ## Steg 1: Installera Aspose.Cells och lägg till referenser
 
 Först och främst—om du inte redan har gjort det, hämta Aspose.Cells NuGet-paketet till ditt projekt:

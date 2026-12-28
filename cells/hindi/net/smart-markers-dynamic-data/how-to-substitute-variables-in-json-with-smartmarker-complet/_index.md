@@ -46,8 +46,6 @@ url: /hi/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with
 
 नीचे वर्कफ़्लो की एक उच्च‑स्तरीय तस्वीर है। इसे एक पाइपलाइन की तरह सोचें जहाँ आपका कच्चा JSON टेम्प्लेट बाएँ से प्रवेश करता है, SmartMarker इंजन अपना जादू करता है, और पूरी‑तरह रेंडर किया हुआ JSON दाएँ से बाहर निकलता है।
 
-![JSON में वेरिएबल्स को बदलने का आरेख](https://example.com/images/smartmarker-flow.png "JSON में वेरिएबल्स को बदलना")
-
 *छवि वैकल्पिक पाठ: JSON में वेरिएबल्स को बदलने का आरेख.*
 
 ---

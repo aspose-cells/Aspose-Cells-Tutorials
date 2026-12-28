@@ -32,8 +32,6 @@ Imagina que estás creando un generador de facturas, una herramienta de informes
 
 ---
 
-![convert docx to pdf using Aspose.Words](https://example.com/convert-docx-to-pdf.png "convert docx to pdf using Aspose.Words")
-
 ## Lo que necesitarás
 
 Antes de profundizar, asegúrate de contar con:

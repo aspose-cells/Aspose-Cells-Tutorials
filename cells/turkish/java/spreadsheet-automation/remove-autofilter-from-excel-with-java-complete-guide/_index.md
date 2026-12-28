@@ -113,8 +113,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![Excel'de otomatik filtre kaldırma ekran görüntüsü](https://example.com/placeholder.png "Excel'de otomatik filtre kaldırma")
-
 *Yukarıdaki görüntü, filtre kaldırılmadan önce ve sonra çalışma kitabını gösterir.*
 
 ## Yaygın Kenar Durumlarını Ele Alma

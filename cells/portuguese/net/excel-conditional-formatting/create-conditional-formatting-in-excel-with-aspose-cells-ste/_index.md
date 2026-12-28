@@ -50,8 +50,6 @@ Pré‑requisitos: .NET 6+ (ou .NET Framework 4.6+), Visual Studio (ou qua
 
 ---
 
-![Exemplo de formatação condicional](https://example.com/images/create-conditional-formatting.png "Captura de tela mostrando formatação condicional no arquivo Excel gerado")
-
 *Texto alternativo da imagem: exemplo de formatação condicional em uma planilha Excel gerada com Aspose.Cells.*
 
 ## Como Criar um Excel Workbook com Aspose.Cells

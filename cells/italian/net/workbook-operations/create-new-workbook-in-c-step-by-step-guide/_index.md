@@ -173,8 +173,6 @@ Quel messaggio conferma che il nostro **messaggio di log di errore** ha funziona
 
 ---
 
-![Diagramma che mostra il flusso di creazione di un nuovo workbook](https://example.com/create-new-workbook-diagram.png "diagramma del flusso di creazione di un nuovo workbook")
-
 *L'immagine sopra visualizza i passaggi dall'inizializzazione del workbook alla gestione degli errori.*
 
 ---

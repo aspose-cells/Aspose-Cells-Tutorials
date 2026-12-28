@@ -248,8 +248,6 @@ Dari sini Anda dapat bereksperimen dengan rentang yang lebih besar, menerapkan p
 
 Masih ada pertanyaan tentang **menggunakan karakter Unicode di sel Excel** atau butuh bantuan dengan pemrosesan batch? Tinggalkan komentar, dan selamat coding!  
 
-![how to insert special characters in excel example](https://example.com/images/unicode-excel.png "contoh cara menyisipkan karakter khusus di excel")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.

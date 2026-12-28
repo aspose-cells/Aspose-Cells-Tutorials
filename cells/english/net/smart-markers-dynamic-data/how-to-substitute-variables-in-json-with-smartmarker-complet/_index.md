@@ -45,8 +45,6 @@ No external services, no heavy dependencies—just plain C# and the SmartMarker 
 
 Below is a high‑level picture of the workflow. Think of it as a pipeline where your raw JSON template enters on the left, the SmartMarker engine does its magic, and the fully‑rendered JSON exits on the right.
 
-![Diagram showing how to substitute variables in JSON](https://example.com/images/smartmarker-flow.png "How to substitute variables in JSON")
-
 *Image alt text: Diagram showing how to substitute variables in JSON.*
 
 ---

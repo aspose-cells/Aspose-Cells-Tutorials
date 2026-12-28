@@ -48,8 +48,6 @@ UI를 열지 않고 Excel 파일에서 **create conditional formatting**이 궁�
 
 ---
 
-![조건부 서식 예시](https://example.com/images/create-conditional-formatting.png "생성된 Excel 파일에서 조건부 서식이 적용된 스크린샷")
-
 *이미지 설명: Aspose.Cells로 생성된 Excel 워크북에서 조건부 서식 예시.*
 
 ## Aspose.Cells로 Excel Workbook 만들기

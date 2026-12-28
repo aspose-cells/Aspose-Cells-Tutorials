@@ -98,8 +98,6 @@ Gli Smart Markers sono segnaposto che Aspose.Cells sostituisce con i dati a runt
 
 Apri Excel, inserisci alcune intestazioni statiche, poi nella riga in cui desideri i dati master scrivi `{Master.Id}` e `{Master.Name}`. Sotto, crea una sotto‑tabella e inserisci `{Detail.Id}` e `{Detail.Item}` nelle celle appropriate. Salva il file come `template.xlsx`.
 
-![esempio di report master detail excel](https://example.com/placeholder.png "esempio di report master detail excel")
-
 *Testo alternativo dell'immagine: esempio di report master detail excel che mostra i segnaposto Smart Marker.*
 
 ## Guida passo‑passo al codice

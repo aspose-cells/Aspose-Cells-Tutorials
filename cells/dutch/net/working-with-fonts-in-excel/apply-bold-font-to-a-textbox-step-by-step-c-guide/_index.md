@@ -227,5 +227,3 @@ Klaar voor de volgende uitdaging? Probeer deze techniek te combineren met:
 - **Meerdere besturingselementen stijlen** (`set textbox font` voor een heel formulier).
 
 Experimenteer, itereer, en laat je UI harder spreken met vetgedrukte tekst waar het telt. Happy coding!  
-
-![Schermafbeelding van een venster met een vet “Note” tekstvak – voorbeeld van vet lettertype toepassen](https://example.com/images/bold-font-textbox.png "voorbeeld van vet lettertype toepassen")

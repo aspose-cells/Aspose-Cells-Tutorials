@@ -49,8 +49,6 @@ Al final del tutorial podrás **apply custom number format** a cualquier celda n
 
 Vamos a comenzar.
 
-![ejemplo de aplicar formato numérico personalizado](https://example.com/image.png "aplicar formato numérico personalizado")
-
 ## Paso 1 – Crear un libro de trabajo y obtener la primera hoja de cálculo
 
 Lo primero que necesitas es un objeto workbook. Piensa en él como el archivo de Excel que abrirías en la aplicación Office. Una vez que lo tienes, obtén la primera hoja—la mayoría de los tutoriales comienzan allí porque mantiene el ejemplo conciso.

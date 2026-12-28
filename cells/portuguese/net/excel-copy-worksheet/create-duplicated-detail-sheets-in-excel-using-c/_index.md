@@ -234,8 +234,6 @@ A chamada `Save` grava o arquivo no disco. Quando você abrir a pasta de trabalh
 
 A seguir, uma ilustração do layout esperado da pasta de trabalho (a imagem é ilustrativa; você pode substituí‑la por uma captura de tela real, se desejar).
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Saída esperada
 
 | Nome da planilha | Descrição do conteúdo |

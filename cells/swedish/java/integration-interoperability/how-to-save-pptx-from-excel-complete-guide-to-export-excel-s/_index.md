@@ -263,8 +263,6 @@ Om den här guiden hjälpte dig att bemästra **how to save pptx**‑processen, 
 
 ---
 
-![Diagram som illustrerar flödet från Excel‑arbetsbok till PPTX‑fil – how to save pptx](https://example.com/images/excel-to-pptx-flow.png "Diagram som visar hur man sparar pptx från Excel")
-
 ---
 
 ## Vad bör du lära dig härnäst?

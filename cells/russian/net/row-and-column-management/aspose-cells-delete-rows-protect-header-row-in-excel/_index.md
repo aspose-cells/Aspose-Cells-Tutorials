@@ -266,5 +266,3 @@ class AsposeDeleteRowsDemo
 Если этот урок оказался полезным, поставьте лайк, поделитесь им с коллегами или оставьте комментарий с вашими решениями сложных кейсов. Приятного кодинга!  
 
 ---
-
-![Пример Aspose Cells Delete Rows – Защищённый заголовок строки](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

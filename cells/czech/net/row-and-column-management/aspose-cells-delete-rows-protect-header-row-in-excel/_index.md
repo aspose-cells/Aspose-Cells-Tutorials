@@ -266,5 +266,3 @@ Jste připraveni na další úroveň? Zkuste kombinovat tento přístup s **Aspo
 Pokud se vám tento tutoriál líbil, dejte mu palec nahoru, sdílejte ho s kolegy nebo zanechte komentář s vašimi vlastními řešeními okrajových případů. Šťastné programování!  
 
 ---
-
-![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

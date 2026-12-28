@@ -192,5 +192,3 @@ A: 네, 많은 라이브러리가 `ExportToMarkdown` 을 제공합니다. 이는
 다음 단계가 궁금하신가요? 파일 감시자를 연결해 개발자가 `.md` 파일을 레포에 푸시할 때마다 자동으로 최신 Excel 보고서를 생성하도록 해보세요. 혹은 스타일링을 실험해 보세요—조건부 서식, 데이터 검증, 심지어 가져온 데이터를 기반으로 차트까지 추가할 수 있습니다. 견고한 가져오기 루틴과 Excel의 풍부한 기능을 결합하면 가능성은 무한합니다.  
 
 공유하고 싶은 팁이나 겪은 문제점이 있나요? 아래에 댓글을 남겨 주세요. 함께 이야기를 이어가며 더 나은 솔루션을 만들어갑시다. Happy coding!  
-
-![Create new workbook example screenshot](https://example.com/assets/create-new-workbook.png "Create new workbook example")

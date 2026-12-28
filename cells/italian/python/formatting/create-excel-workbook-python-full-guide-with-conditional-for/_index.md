@@ -177,8 +177,6 @@ Se apri `TimePeriodDemo.xlsx` in Excel, la formattazione condizionale sarà già
 
 ---
 
-![Foglio Excel che mostra la data di ieri evidenziata](https://example.com/images/excel-demo.png "Screenshot del file Excel generato con celle evidenziate")
-
 *L'immagine sopra illustra il workbook finale; nota l'evidenziazione rosa sulla cella contenente la data di ieri.*
 
 ## Riepilogo: Cosa Abbiamo Realizzato

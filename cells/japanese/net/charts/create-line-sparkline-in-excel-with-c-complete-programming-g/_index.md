@@ -44,8 +44,6 @@ C# を使って Excel ファイルに **create line sparkline** を作成する�
 
 前提条件は？ .NET SDK（3.1 以上または .NET 6）と、NuGet で入手できる無料の Aspose.Cells for .NET ライブラリだけです。Aspose.Cells を使ったことがない場合は、コードから呼び出せる強力な Excel エンジンと考えてください—COM 相互運用や Excel のインストールは不要です。
 
-![C# を使用した Excel でのライン スパークライン作成](https://example.com/images/create-line-sparkline.png "C# で Excel にライン スパークラインを作成")
-
 *画像の代替テキスト: C# を使用した Excel でのライン スパークライン作成コード例*
 
 ---

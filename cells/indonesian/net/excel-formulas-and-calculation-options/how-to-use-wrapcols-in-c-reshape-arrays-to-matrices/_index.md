@@ -63,8 +63,6 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 Sudah siap? Bagus—mari kita mulai.
 
-![Matriks 2x3 yang dihasilkan setelah menggunakan fungsi WRAPCOLS di C# – cara menggunakan WRAPCOLS](https://example.com/images/wrapcols-result.png "Cara menggunakan WRAPCOLS – matriks 2x3 yang dihasilkan")
-
 ## Langkah 1: Siapkan Proyek dan Tambahkan Aspose.Cells
 
 ### Mengapa ini penting

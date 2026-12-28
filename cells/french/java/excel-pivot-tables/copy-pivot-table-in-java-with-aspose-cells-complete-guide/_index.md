@@ -276,8 +276,6 @@ Chacune de ces options s’appuie sur les bases que nous venons de poser, vous p
 
 Essayez avec vos propres fichiers, ajustez la plage, et voyez le tableau migrer sans problème. Si vous rencontrez des difficultés, laissez un commentaire ci‑dessous—bon codage !
 
-![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.

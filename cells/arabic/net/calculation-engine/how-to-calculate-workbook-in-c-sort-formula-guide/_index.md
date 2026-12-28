@@ -195,7 +195,6 @@ public class WorkbookSorter
 ```
 
 > **صورة النتيجة**  
-> ![نتيجة حساب المصنف في Excel](https://example.com/images/sorted-result.png "نتيجة حساب المصنف في Excel")
 
 الصورة أعلاه تُظهر المصنف بعد الحساب — الخلية **B1** تحتوي على المصفوفة المرتبة `{2, 5}`.
 

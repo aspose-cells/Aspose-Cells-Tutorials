@@ -65,8 +65,6 @@ W tym samouczku przeprowadzimy praktyczne rozwiązanie, które nie tylko pokaże
 
 To wszystko — bez dodatkowych pakietów NuGet, bez skomplikowanego COM interop, po prostu czysty C#.
 
-![Diagram przedstawiający przepływ od skoroszytu Excel do dokumentu XPS – jak włączyć czcionki podczas konwersji](https://example.com/images/enable-fonts-xps.png "jak włączyć czcionki w konwersji Excel do XPS")
-
 ## Krok 1: Skonfiguruj projekt i zaimportuj przestrzenie nazw
 
 Najpierw utwórz nową aplikację konsolową (lub zintegrować ją z istniejącym rozwiązaniem). Dodaj odwołanie do Aspose.Cells za pomocą NuGet:

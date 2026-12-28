@@ -161,8 +161,6 @@ comment.Note = "Directly added comment";
 - **儲存格 B2：** 顯示佔位文字 `${Comment:UserComment}`（可透過將儲存格字型顏色設為白色來隱藏）。  
 - **附加於 B2 的註解：** 懸停時顯示「Reviewed by QA」。
 
-![建立 Excel 工作簿 C# 範例，顯示 B2 儲存格的註解](https://example.com/placeholder-image.png "建立 Excel 工作簿 C# 範例，顯示 B2 儲存格的註解")
-
 *圖片替代文字:* **建立 Excel 工作簿 C# 範例，顯示 B2 儲存格的註解**
 
 ---

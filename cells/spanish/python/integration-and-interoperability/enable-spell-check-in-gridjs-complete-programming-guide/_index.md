@@ -279,8 +279,6 @@ Hemos cubierto **cómo habilitar la corrección ortográfica** en GridJs de prin
 
 Si encontraste algún obstáculo o tienes ideas para ampliar la funcionalidad, deja un comentario abajo. ¡Feliz codificación y que tus hojas de cálculo permanezcan libres de errores!
 
-![Captura de pantalla del panel de configuración de GridJs con la corrección ortográfica habilitada](https://example.com/images/enable-spell-check.png "Habilitar corrección ortográfica en la configuración de GridJs")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

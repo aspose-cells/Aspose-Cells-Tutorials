@@ -257,8 +257,6 @@ using (var ms = new MemoryStream())
 
 このガイドが役に立ったら、GitHub でスターを付ける、チームと共有する、または独自のユースケースをコメントで教えてください。Happy coding!  
 
-![save workbook as csv illustration](https://example.com/images/save-workbook-as-csv.png "save workbook as csv")
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。

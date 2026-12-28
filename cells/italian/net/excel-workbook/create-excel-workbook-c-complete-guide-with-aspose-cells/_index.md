@@ -144,8 +144,6 @@ Quando esegui il programma, `output.xlsx` apparirà nella posizione specificata.
 - Le celle `A1:B5` riempite con una matrice **5 × 2** (le prime quattro righe contengono i numeri 1‑4, la quinta riga è vuota).  
 - La cella `B1` mostra `1`, confermando il calcolo della cotangente.
 
-![Creare cartella di lavoro Excel C# screenshot che mostra la matrice generata e il valore della cotangente](https://example.com/placeholder-image.png "Esempio di Creare cartella di lavoro Excel C#")
-
 *Testo alternativo: create excel workbook c# – screenshot del file Excel risultante.*
 
 ---

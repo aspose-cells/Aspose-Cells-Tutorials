@@ -274,8 +274,6 @@ Att samla namn är O(N) där N är antalet tabeller. För tusentals tabeller är
 
 ## Visuell översikt
 
-![Diagram illustrating how to rename table in C# using Aspose.Words – how to rename table process flow](https://example.com/rename-table-diagram.png "how to rename table diagram")
-
 *Figuren guidar dig genom att ladda, kontrollera, generera ett unikt namn, tilldela och spara.*
 
 ---

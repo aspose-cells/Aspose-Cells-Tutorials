@@ -266,7 +266,6 @@ Mỗi chủ đề trên dựa trên các khái niệm cốt lõi đã học, vì
 --- 
 
 *Hình ảnh minh họa luồng từ JSON → SmartMarkerProcessor → file Excel*  
-![create excel from json diagram](https://example.com/diagram.png
 
 ## Bạn nên học gì tiếp theo?
 

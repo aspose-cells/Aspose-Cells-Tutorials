@@ -182,8 +182,6 @@ class ProtectSheetDemo
 
 ## 可视化参考
 
-![为 Excel 工作表保护添加密码的截图](https://example.com/images/add-password-to-excel.png "为 Excel 添加密码")
-
 *Alt 文本已包含主要关键词，利于 SEO。*
 
 ## 小结与后续

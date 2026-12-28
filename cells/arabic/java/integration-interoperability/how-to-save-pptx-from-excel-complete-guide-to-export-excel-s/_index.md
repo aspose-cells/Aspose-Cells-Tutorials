@@ -261,8 +261,6 @@ public class ExcelToPptxDemo {
 
 ---
 
-![مخطط يوضح تدفق التحويل من مصنف Excel إلى ملف PPTX – how to save pptx](https://example.com/images/excel-to-pptx-flow.png "مخطط يوضح كيفية حفظ pptx من Excel")
-
 ---
 
 ## ماذا يجب أن تتعلم بعد ذلك؟

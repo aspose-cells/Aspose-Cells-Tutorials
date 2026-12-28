@@ -49,8 +49,6 @@ Vous avez déjà eu besoin d'**appliquer un format numérique personnalisé** à
 
 Allons-y.
 
-![exemple d'application d'un format numérique personnalisé](https://example.com/image.png "application d'un format numérique personnalisé")
-
 ## Étape 1 – Créer un classeur et obtenir la première feuille de calcul
 
 La première chose dont vous avez besoin est un objet workbook. Considérez-le comme le fichier Excel que vous ouvririez dans l'application Office. Une fois que vous l'avez, récupérez la première feuille—la plupart des tutoriels commencent ainsi car cela rend l'exemple concis.

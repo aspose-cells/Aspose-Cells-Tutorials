@@ -177,8 +177,6 @@ print(f"Workbook saved to: {output_path}")
 
 Ha megnyitod a `TimePeriodDemo.xlsx` fájlt Excelben, a feltételes formázás már alkalmazva lesz – nincs szükség további lépésekre.
 
-![Excel táblázat, amely a kiemelt tegnapi dátumot mutatja](https://example.com/images/excel-demo.png "A generált Excel fájl képernyőképe kiemelt cellákkal")
-
 *Az fenti kép a végső munkafüzetet ábrázolja; vedd észre a rózsaszín kiemelést a tegnapi dátumot tartalmazó cellán.*
 
 ## Összefoglalás: Mit értünk el

@@ -51,8 +51,6 @@ dotnet add package Aspose.Cells
 
 ---
 
-![C# と Aspose.Cells を使用してピボットを複製する方法のイラスト](https://example.com/duplicate-pivot.png "C# でピボットを複製する方法のイラスト")
-
 *画像代替テキスト: 「C# でピボットを複製する例 – ソースと複製されたピボット行を示す」*
 
 ---

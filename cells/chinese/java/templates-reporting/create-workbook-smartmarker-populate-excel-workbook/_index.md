@@ -120,8 +120,6 @@ SmartMarker 使用 *模板*——包含占位符（如 `${Name}`）的字符串�
 
 > **预期输出：** 在 Excel 中打开 `SmartMarkerResult.xlsx`。单元格 A1（默认插入点）将显示 `Bob Reviewed`。如果将 `Comment` 行注释掉，单元格只会显示 `Bob`。
 
-![创建工作簿 SmartMarker 图示](https://example.com/images/create-workbook-smartmarker.png "创建工作簿 SmartMarker")
-
 *图片替代文字：* **展示模板流程的创建工作簿 smartmarker 图示**
 
 ## 常见问题与注意事项

@@ -171,8 +171,6 @@ Apri il file e dovresti vedere un foglio ordinatamente formattato:
 
 Le righe 2, 4, 6, … appaiono con uno sfondo giallo chiaro—esattamente l'effetto **apply alternating row colors** che ci siamo prefissati.
 
-![Add background color excel example](https://example.com/excel-background.png "Add background color excel example")
-
 *(Il testo alternativo include la parola chiave principale per SEO.)*
 
 ---

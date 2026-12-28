@@ -91,8 +91,6 @@ Sekarang saatnya menguji: menyimpan file dalam format biner XLSB. Metode `Save` 
 }
 ```
 
-![tangkapan layar cara menyimpan xlsb](https://example.com/images/how-to-save-xlsb.png "Tangkapan layar yang menunjukkan file XLSB yang disimpan – cara menyimpan XLSB di C#")
-
 **Mengapa XLSB?** Format biner biasanya 2‑5× lebih kecil daripada XLSX standar, memuat lebih cepat, dan ideal untuk set data besar atau ketika Anda perlu meminimalkan bandwidth jaringan.
 
 ## Langkah 4 – Verifikasi dan Jalankan (write excel c#)

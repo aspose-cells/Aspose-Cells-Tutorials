@@ -89,8 +89,6 @@ namespace XlsbDemo
 }
 ```
 
-![XLSB を保存する方法のスクリーンショット](https://example.com/images/how-to-save-xlsb.png "C# で XLSB を保存した結果のスクリーンショット")
-
 **なぜ XLSB か？** バイナリ形式は標準の XLSX に比べて通常 2〜5 倍小さく、読み込みが速く、大量データやネットワーク帯域を最小化したいシナリオに最適です。
 
 ## Step 4 – 動作確認と実行 (write excel c#)

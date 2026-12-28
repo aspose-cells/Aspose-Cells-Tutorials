@@ -46,8 +46,6 @@ Nessun servizio esterno, nessuna dipendenza pesante—solo puro C# e il pacchett
 
 Di seguito è mostrata una panoramica ad alto livello del flusso di lavoro. Pensalo come una pipeline in cui il tuo modello JSON grezzo entra a sinistra, il motore SmartMarker fa la sua magia e il JSON completamente renderizzato esce a destra.
 
-![Diagramma che mostra come sostituire le variabili in JSON](https://example.com/images/smartmarker-flow.png "Come sostituire le variabili in JSON")
-
 *Testo alternativo dell'immagine: Diagramma che mostra come sostituire le variabili in JSON.*
 
 ---

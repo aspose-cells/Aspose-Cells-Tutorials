@@ -47,8 +47,6 @@ Ebben az útmutatóban végigvezetünk a teljes folyamaton, amely során egy Exc
 
 A betűtípusok beágyazása a kulcsfontosságú lépés, amely biztosítja, hogy a PDF pontosan megegyezzen a forrás Excel‑fájllal. Az alábbiakban egy tömör, futtatható példát láthatsz, amely bemutatja a teljes munkafolyamatot.
 
-![PDF‑előnézet képernyőképe, amely helyesen beágyazott betűtípusokat mutat – hogyan ágyazzunk be betűtípusokat Excel‑PDF konverzió során](https://example.com/images/pdf-preview.png "hogyan ágyazzunk be betűtípusokat Excel‑PDF konverzió során")
-
 ### 1. lépés – Az Aspose.Cells NuGet csomag telepítése
 
 Nyisd meg a projekt **.csproj** fájlját vagy használd a Package Manager Console‑t:

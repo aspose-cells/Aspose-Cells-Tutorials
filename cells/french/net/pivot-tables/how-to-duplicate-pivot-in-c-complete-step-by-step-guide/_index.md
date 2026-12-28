@@ -53,7 +53,6 @@ dotnet add package Aspose.Cells
 
 Si l'un de ces éléments vous est inconnu, faites une pause et installez le package ; le reste du guide suppose que la bibliothèque est prête à l'emploi.
 
-![Illustration of how to duplicate pivot in C# using Aspose.Cells](https://example.com/duplicate-pivot.png "illustration de comment dupliquer un tableau croisé dynamique en C#")
 *Texte alternatif de l'image : « exemple de duplication d'un tableau croisé dynamique en C# montrant les lignes source et dupliquées ». *
 
 ## Étape 1 : Charger un classeur Excel C# – Ouverture du fichier

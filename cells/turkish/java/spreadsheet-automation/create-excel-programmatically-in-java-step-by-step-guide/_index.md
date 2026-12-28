@@ -206,8 +206,6 @@ Bu konuların her biri burada oluşturduğumuz temele dayanır, bu yüzden kodu 
 
 ---
 
-![Programatik olarak oluşturulmuş Excel çalışma kitabı](https://example.com/images/create-excel-programmatically.png "programatik olarak excel oluşturma")
-
 *Resim alt metni:* programatik olarak excel oluşturma – Dolu bir elektronik tablo gösteren Java örneği
 
 --- 

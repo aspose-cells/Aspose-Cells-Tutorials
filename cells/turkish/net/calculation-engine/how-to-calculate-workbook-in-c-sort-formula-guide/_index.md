@@ -197,7 +197,6 @@ public class WorkbookSorter
 ```
 
 > **Sonuç ekran görüntüsü**  
-> ![çalışma kitabı sonucunun Excel’de nasıl hesaplandığı](https://example.com/images/sorted-result.png "çalışma kitabı sonucunun Excel’de nasıl hesaplandığı")
 
 Yukarıdaki resim, hesaplamadan sonra çalışma kitabını gösterir—**B1** hücresi `{2, 5}` sıralı dizisini içerir.
 

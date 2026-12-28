@@ -192,8 +192,6 @@ public class AddCommentExample {
 
 **Várható kimenet:** Amikor megnyitod a `output.xlsx`‑t, az eredetileg `${Comment:UserNote}`‑t tartalmazó cella most egy megjegyzés buborékot mutat a *Reviewed on 2025‑10‑12* szöveggel.
 
-![Diagram, amely bemutatja, hogyan adhatunk megjegyzést Excelhez Java használatával](https://example.com/images/add-comment-to-excel.png "Excel megjegyzés hozzáadása munkafolyamat")
-
 *Alt szöveg:* *Diagram, amely bemutatja, hogyan adhatunk megjegyzést Excelhez Java használatával.*
 
 ---

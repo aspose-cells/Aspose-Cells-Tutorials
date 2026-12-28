@@ -56,8 +56,6 @@ Przejdziemy przez każdy wiersz kodu, wyjaśnimy, dlaczego każde ustawienie ma 
 
 To wszystko. Żadnych dodatkowych narzędzi, żadnego COM interop, tylko czysty kod zarządzany.
 
-![Diagram pokazujący przepływ eksportu danych Excel do PowerPoint](https://example.com/placeholder.png "Diagram pokazujący przepływ eksportu danych Excel do PowerPoint")
-
 ## Krok 1: Zainstaluj Aspose.Cells i skonfiguruj projekt
 
 Aby **jak wyeksportować Excel**, najpierw potrzebujesz biblioteki, która to umożliwia. Otwórz terminal w folderze projektu i uruchom:

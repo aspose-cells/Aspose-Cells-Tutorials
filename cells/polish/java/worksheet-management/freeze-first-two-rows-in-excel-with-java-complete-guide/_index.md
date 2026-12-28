@@ -186,8 +186,6 @@ Te dodatki zamieniają surowy fragment kodu w **robust solution for freezing row
 
 Po uruchomieniu programu otwórz `FrozenRows.html` w dowolnej nowoczesnej przeglądarce. Powinieneś zobaczyć coś takiego:
 
-![Przykład zamrożenia pierwszych dwóch wierszy](https://example.com/freeze-rows-screenshot.png "Zrzut ekranu pokazujący zamrożenie pierwszych dwóch wierszy w arkuszu Excel")
-
 - Pierwsze dwa wiersze pozostają na stałe u góry.  
 - Wszystkie kolory komórek, czcionki i obramowania wyglądają dokładnie tak, jak w oryginalnym pliku Excel.  
 - Nie jest wymagany dodatkowy JavaScript; zachowanie to czysty HTML/CSS wygenerowany przez Aspose.Cells.

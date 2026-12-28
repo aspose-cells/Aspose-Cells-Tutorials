@@ -162,8 +162,6 @@ Number of rows in pivot cache: 100
 
 ---
 
-![नया वर्कबुक उदाहरण](https://example.com/images/create-new-workbook.png "नया वर्कबुक")
-
 *छवि वैकल्पिक पाठ: नया वर्कबुक – पिवट टेबल वाली वर्कशीट को कॉपी करना*
 
 ---

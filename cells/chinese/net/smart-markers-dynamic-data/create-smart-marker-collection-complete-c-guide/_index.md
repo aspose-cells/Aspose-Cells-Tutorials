@@ -208,5 +208,3 @@ Workbook saved as Result.xlsx
 - 探索 `MarkerCollection.Clone()` 方法，以在多个工作簿之间复用模板，而无需每次重新构建标记。
 
 如果遇到任何问题，欢迎留言，或分享你在项目中如何使用智能标记。祝编码愉快！
-
-![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Create smart marker collection diagram")

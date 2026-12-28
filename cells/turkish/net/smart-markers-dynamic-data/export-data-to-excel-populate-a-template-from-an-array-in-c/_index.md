@@ -39,8 +39,6 @@ Bu öğreticide, Aspose.Cells Smart Markers kullanarak **Excel şablonunu do
 
 **Önkoşullar**: .NET 6+ (veya .NET Framework 4.6+) ve Aspose.Cells for .NET NuGet paketi. Visual Studio kullanıyorsanız, paketi NuGet Manager üzerinden eklemeniz yeterli; ekstra bir yapılandırma gerekmez.
 
-![Verileri Excel'e Aktarma süreç diyagramı](https://example.com/export-data-diagram.png "Verileri Excel'e Aktarma iş akışı")
-
 ## SmartMarker Şablonu Kullanarak Verileri Excel'e Aktarma
 
 İlk olarak raporumuzun iskeleti olacak bir çalışma kitabına ihtiyacımız var. Bunu bir Word belgesiyle birleştirme alanları gibi düşünün, fakat bu bir Excel dosyası ve alanlara **Smart Markers** deniyor.  

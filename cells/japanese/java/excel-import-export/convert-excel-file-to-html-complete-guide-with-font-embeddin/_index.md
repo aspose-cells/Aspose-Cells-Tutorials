@@ -253,8 +253,6 @@ Next, you might explore converting to other web‑friendly formats such as PDF o
 
 Got a tricky Excel file you’re struggling with? Drop a comment below, and we’ll troubleshoot together. Happy coding!  
 
-![Excel ファイルを HTML に変換した例の出力](https://example.com/images/convert-excel-to-html.png "convert excel file to html")
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。

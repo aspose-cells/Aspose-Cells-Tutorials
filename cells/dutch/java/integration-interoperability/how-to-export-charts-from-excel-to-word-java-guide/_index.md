@@ -192,8 +192,6 @@ Workbook workbook = new Workbook(excelPath.toString());
 
 ## Visueel overzicht
 
-![Hoe grafieken exporteren van Excel naar Word met Java](https://example.com/images/export-charts-java.png "Hoe grafieken exporteren van Excel naar Word met Java")
-
 *Afbeeldings‑alt‑tekst:* **hoe grafieken exporteren van Excel naar Word met Java**
 
 Het diagram hierboven illustreert de stroom: Excel‑werkmap → Aspose.Cells → DOCX met ingesloten grafieken.

@@ -230,8 +230,6 @@ Affrontare questi problemi in anticipo ti salva dal classico mal di testa “per
 
 Di seguito un diagramma rapido che illustra il flusso dal segnaposto al commento finale.
 
-![diagramma del flusso di aggiunta commento a excel](https://example.com/diagram.png "Diagramma che mostra il processo di aggiunta commento a excel")
-
 *Testo alternativo:* *diagramma del flusso di aggiunta commento a excel – dall'inserimento del segnaposto alla generazione del commento.*
 
 ## Conclusione

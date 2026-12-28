@@ -250,5 +250,3 @@ Dari sini Anda dapat:
 Silakan bereksperimen—mungkin coba mengekspor sheet yang lebih besar, atau gabungkan ini dengan **cara mengekspor excel ke datatable** dari share jaringan. Polanya tetap sama, dan kodenya siap untuk produksi.
 
 ---
-
-![Diagram of Excel → DataTable conversion flow – export excel to datatable](https://example.com/placeholder.png "export excel to datatable diagram")

@@ -143,8 +143,6 @@ import java.io.IOException;
 
 **运行结果：** 生成的 `styled.html` 包含一个 `<style>` 块，其中有针对工作簿中每种自定义字体的 Base64 编码 `@font-face` 声明。浏览器会即时解码，从而以 Excel 中使用的确切字体渲染页面。
 
-![how to embed fonts in HTML output](https://example.com/images/font-embedding.png "how to embed fonts in HTML output")
-
 *图片 alt 文本：在 HTML 输出中嵌入字体 – 生成的 HTML 带有嵌入的字体数据截图。*
 
 ## 验证结果

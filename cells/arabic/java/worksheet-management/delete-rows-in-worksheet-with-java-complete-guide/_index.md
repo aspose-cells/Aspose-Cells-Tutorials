@@ -253,8 +253,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## ملخص بصري
 
-![ورقة عمل Excel قبل وبعد حذف الصفوف](https://example.com/images/delete-rows-workbook.png "قبل وبعد حذف الصفوف في ورقة العمل")
-
 *نص بديل:* “قبل وبعد حذف الصفوف في ورقة العمل – تم إزالة الرأس، وتم مسح صفوف البيانات.”
 
 ## الخلاصة

@@ -74,8 +74,6 @@ url: /ar/net/templates-reporting/how-to-populate-excel-template-and-generate-mul
 
 يتم شرح كل خطوة أدناه، مع الشيفرة الكاملة والناتج المتوقع.
 
-![populate excel template example](https://example.com/images/populate-excel-template.png "populate excel template example")
-
 ## الخطوة 1: إعداد مجموعات بيانات master‑detail
 
 تقارير master‑detail تعتمد على مجموعتين مرتبطتين: قائمة الطلبات (master) وقائمة سطور الطلب (detail). محرك Smart Marker يطابق الصفوف بناءً على حقل `OrderId`.

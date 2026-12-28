@@ -255,5 +255,3 @@ package.SaveAs(new FileInfo(outputPath));
 Далее вы можете изучить связанные темы, такие как **load excel file c#** для массового извлечения данных, или углубиться в **excel automation remove autofilter** для более сложных сценариев, включая условное форматирование или динамические обновления графиков. Экспериментируйте, и скоро вы будете автоматизировать любые скучные задачи Excel с уверенностью.
 
 Happy coding, and may your spreadsheets stay tidy! 
-
-![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")

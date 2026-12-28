@@ -44,8 +44,6 @@ Warum das wichtig ist? Weil das Einbetten von IDs direkt in die Datei die Notwen
 
 ---
 
-![Excel‑Arbeitsmappe in C# Beispiel](https://example.com/images/create-excel-workbook-csharp.png "Excel‑Arbeitsmappe in C# Beispiel")
-
 *Das Bild zeigt ein minimales C#‑Konsolenprojekt, das eine Excel‑Arbeitsmappe erstellt, eine benutzerdefinierte Eigenschaft hinzufügt und sie als XLSB speichert.*
 
 ## Schritt 1: Arbeitsmappe initialisieren & benutzerdefinierte Eigenschaft hinzufügen

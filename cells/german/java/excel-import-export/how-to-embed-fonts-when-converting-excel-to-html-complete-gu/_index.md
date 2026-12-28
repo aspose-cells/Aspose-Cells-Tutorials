@@ -145,8 +145,6 @@ Alles zusammengeführt:
 
 **Was Sie sehen werden:** Das erzeugte `styled.html` enthält einen `<style>`‑Block mit Base64‑kodierten `@font-face`‑Deklarationen für jede im Workbook verwendete benutzerdefinierte Schriftart. Browser dekodieren diese on‑the‑fly, sodass die Seite mit den genauen Schriftarten gerendert wird, die Sie in Excel angewendet haben.
 
-![wie man Schriftarten in HTML‑Ausgabe einbettet](https://example.com/images/font-embedding.png "wie man Schriftarten in HTML‑Ausgabe einbettet")
-
 *Bild‑Alt‑Text: wie man Schriftarten in HTML‑Ausgabe einbettet – Screenshot des erzeugten HTML mit eingebetteten Schriftartdaten.*
 
 ## Ergebnis überprüfen

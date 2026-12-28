@@ -188,8 +188,6 @@ public class AddCommentExample {
 
 **Kết quả mong đợi:** Khi mở `output.xlsx`, ô ban đầu chứa `${Comment:UserNote}` bây giờ hiển thị một bong bóng bình luận với văn bản *Reviewed on 2025‑10‑12*.
 
-![Diagram showing how to add comment to Excel using Java](https://example.com/images/add-comment-to-excel.png "Add comment to Excel workflow")
-
 *Alt text:* *Sơ đồ mô tả cách thêm bình luận vào Excel bằng Java.*
 
 ---

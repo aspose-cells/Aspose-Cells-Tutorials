@@ -175,8 +175,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 - **Renk işleme**: .NET Core hedefliyorsanız, `System.Drawing.Common` paketinden `System.Drawing.Color` kullanın; aksi takdirde çalışma zamanı hatası alırsınız.
 - **Kaydetme formatı**: Eski Excel sürümleriyle uyumluluk gerekiyorsa, `SaveFormat.Xlsx` yerine `SaveFormat.Xls` kullanın.
 
-![ortalanmış metin ve ince kenarlık gösteren bir hücre örneği](https://example.com/images/create-cell-style.png "C#'ta hücre stili oluşturma")
-
 *Alt metin: ortalanmış metin ve ince kenarlık gösteren bir hücrenin ekran görüntüsü, create cell style öğreticisi tarafından oluşturulmuştur.*
 
 ---

@@ -49,8 +49,6 @@ url: /ru/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c
 
 Давайте начнём.
 
-![apply custom number format example](https://example.com/image.png "apply custom number format")
-
 ## Шаг 1 — Создание рабочей книги и получение первого листа
 
 Первое, что вам нужно, — объект рабочей книги. Думайте о нём как о файле Excel, **который вы открываете** в приложении Office. Как только он у вас есть, возьмите первый лист — большинство учебников начинают **с него**, потому что это упрощает пример.

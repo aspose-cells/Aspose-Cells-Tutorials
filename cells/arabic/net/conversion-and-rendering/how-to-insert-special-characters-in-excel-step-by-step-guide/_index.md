@@ -248,8 +248,6 @@ Exported SVG: C:\Temp\Variations.svg
 
 هل لديك المزيد من الأسئلة حول **استخدام أحرف Unicode في خلايا Excel** أو تحتاج مساعدة في المعالجة الدفعية؟ اترك تعليقًا، وتمنياتنا لك بالبرمجة السعيدة!  
 
-![how to insert special characters in excel example](https://example.com/images/unicode-excel.png "how to insert special characters in excel example")
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.

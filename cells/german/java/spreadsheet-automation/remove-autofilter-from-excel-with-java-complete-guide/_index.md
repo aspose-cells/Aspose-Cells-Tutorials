@@ -112,8 +112,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![Entfernen des Autofilters aus Excel Screenshot](https://example.com/placeholder.png "Entfernen des Autofilters aus Excel")
-
 *Das obige Bild zeigt die Arbeitsmappe vor und nach dem Entfernen des Filters.*
 
 ## Handling Common Edge Cases

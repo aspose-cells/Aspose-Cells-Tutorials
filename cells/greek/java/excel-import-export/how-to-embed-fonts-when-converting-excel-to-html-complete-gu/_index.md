@@ -148,8 +148,6 @@ import java.io.IOException;
 
 **Τι θα δείτε:** Το παραγόμενο `styled.html` περιέχει ένα μπλοκ `<style>` με δηλώσεις `@font-face` κωδικοποιημένες σε Base64 για κάθε προσαρμοσμένη γραμματοσειρά που χρησιμοποιείται στο βιβλίο εργασίας. Οι browsers τις αποκωδικοποιούν άμεσα, έτσι η σελίδα αποδίδει τις ακριβείς γραμματοσειρές που εφαρμόσατε στο Excel.
 
-![how to embed fonts in HTML output](https://example.com/images/font-embedding.png "how to embed fonts in HTML output")
-
 *Image alt text: how to embed fonts in HTML output – screenshot of generated HTML with embedded font data.*
 
 ## Επαλήθευση του Αποτελέσματος

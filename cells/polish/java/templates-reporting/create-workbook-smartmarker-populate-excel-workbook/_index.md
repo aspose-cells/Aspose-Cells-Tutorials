@@ -122,8 +122,6 @@ Na koniec instruujemy procesor, aby zastosował nasz szablon przy użyciu mapy d
 
 > **Oczekiwany wynik:** Otwórz `SmartMarkerResult.xlsx` w Excelu. Komórka A1 (domyślny punkt wstawiania) będzie zawierała `Bob Reviewed`. Jeśli zakomentujesz linię `Comment`, komórka pokaże tylko `Bob`.
 
-![Utwórz diagram Workbook SmartMarker](https://example.com/images/create-workbook-smartmarker.png "Utwórz Workbook SmartMarker")
-
 *Tekst alternatywny obrazu:* **Diagram create workbook smartmarker pokazujący przepływ szablonu**
 
 ## Często zadawane pytania i pułapki

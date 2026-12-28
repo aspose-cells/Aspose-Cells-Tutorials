@@ -44,8 +44,6 @@ Bu öğreticide, bir Excel dosyasını **tüm yazı tipleri gömülü** bir PDF'
 
 ## ## PDF Dışa Aktarımında Yazı Tiplerini Gömme
 
-![Doğru gömülmüş yazı tiplerini gösteren PDF önizlemesinin ekran görüntüsü – Excel'ten PDF'ye dönüşümde yazı tiplerini nasıl gömeceğiniz](https://example.com/images/pdf-preview.png "Excel'ten PDF'ye dönüşümde yazı tiplerini nasıl gömeceğiniz")
-
 ### Adım 1 – Aspose.Cells NuGet Paketini Yükleyin
 
 Projenizin **.csproj** dosyasını açın veya Paket Yöneticisi Konsolunu kullanın:

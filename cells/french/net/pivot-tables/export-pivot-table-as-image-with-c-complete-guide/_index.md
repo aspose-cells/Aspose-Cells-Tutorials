@@ -169,8 +169,6 @@ Maintenant, la magie opère. La méthode `ToImage` écrit le tableau croisé dyn
 
 Exécutez le programme (F5 dans Visual Studio ou `dotnet run` depuis la ligne de commande). Accédez à `C:\Exports\pivot.png` et vous devriez voir un instantané net de votre tableau croisé dynamique, identique à ce que vous voyez dans Excel.
 
-![exemple d'exportation de tableau croisé dynamique en image](https://example.com/images/pivot-export.png "exemple d'exportation de tableau croisé dynamique en image")
-
 *Texte alternatif de l'image : exemple d'exportation de tableau croisé dynamique en image*
 
 Si l'image apparaît recadrée, ajustez les propriétés `HorizontalResolution`, `VerticalResolution` ou `OnePagePerSheet` de `ImageOrPrintOptions`. Ces ajustements vous permettent de **save pivot table as picture** avec les dimensions exactes dont vous avez besoin.

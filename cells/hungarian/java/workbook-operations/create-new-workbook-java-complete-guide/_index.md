@@ -73,7 +73,7 @@ Szükséged volt már **új munkafüzet java** létrehozására egy jelentésmod
 
 Nem szükséges előzetes Aspose tapasztalat; elegendő egy alap Java környezet és a kíváncsiság az Excel‑fájlok automatizálásához.
 
-![Új munkafüzet java példa](https://example.com/image.png)<!-- alt: Új munkafüzet java példa -->
+<!-- alt: Új munkafüzet java példa -->
 
 ## Előfeltételek
 

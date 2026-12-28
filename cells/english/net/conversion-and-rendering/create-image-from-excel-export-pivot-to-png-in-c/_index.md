@@ -193,8 +193,6 @@ namespace ExcelPivotImageDemo
 
 **Expected result:** After you run the program, `PivotImage.png` will appear in the folder you specified, showing a pixel‑perfect snapshot of the pivot table.
 
-![Create image from Excel example](https://example.com/placeholder.png "Create image from Excel example")
-
 *Alt text:* create image from excel example showing exported pivot table as PNG.
 
 ## Common Questions & Edge Cases

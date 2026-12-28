@@ -232,8 +232,6 @@ public class PivotTableExporter {
 
 运行此类会在 `C:/exports` 下生成 `pivot.png`。打开文件即可看到原始数据透视表的精确视觉复制——非常适合嵌入报告、邮件或网页中。
 
-![已导出为 PNG 的数据透视表 – Excel 数据透视图像示例](https://example.com/images/pivot-export.png "导出数据透视表示例")
-
 *图片替代文字:* **导出数据透视表示例，显示 PNG Excel 数据透视图像**
 
 ---

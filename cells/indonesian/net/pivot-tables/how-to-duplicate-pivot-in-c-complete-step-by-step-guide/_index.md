@@ -52,8 +52,6 @@ dotnet add package Aspose.Cells
 
 Jika ada yang belum Anda kenal, jeda sejenak dan instal paketnya; sisanya mengasumsikan perpustakaan sudah siap pakai.
 
-![Ilustrasi cara menggandakan pivot di C# menggunakan Aspose.Cells](https://example.com/duplicate-pivot.png "ilustrasi cara menggandakan pivot di C#")
-
 *Teks alt gambar: "cara menggandakan pivot di C# contoh yang menunjukkan baris pivot sumber dan yang digandakan".*
 
 ---

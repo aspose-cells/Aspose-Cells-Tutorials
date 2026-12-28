@@ -164,8 +164,6 @@ Both outcomes verify that we’ve successfully **remove table header** (or keep 
 
 ## Image Illustration
 
-![แผนภาพการลบส่วนหัวของตาราง](https://example.com/remove-table-header.png "ลบส่วนหัวของตาราง")
-
 *Alt text:* **remove table header diagram** – shows before/after state of an Excel table when rows are deleted.
 
 ---

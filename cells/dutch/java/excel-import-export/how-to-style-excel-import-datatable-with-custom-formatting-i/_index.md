@@ -204,8 +204,6 @@ Je hebt nu een solide, end‑to‑end voorbeeld van **how to style Excel** werkb
 
 Probeer het: pas de stijlarray aan, voeg meer kolommen toe, of koppel een echte database‑query. Hetzelfde patroon stelt je in staat om professioneel uitziende rapporten te genereren met één klik, zonder handmatige opmaak.
 
-![Styled Excel worksheet created using Java and Aspose.Cells, showing bold header and formatted date column](https://example.com/images/styled-worksheet.png "Screenshot of styled Excel worksheet created using Java and Aspose.Cells")
-
 *Afbeelding alt‑tekst: “Gestylede Excel-werkblad gemaakt met Java en Aspose.Cells, met vet koptekst en opgemaakte datumkolom.”*
 
 ## Wat Moet Je Hierna Leren?

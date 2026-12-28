@@ -250,5 +250,3 @@ class AsposeDeleteRowsDemo
 准备好升级了吗？尝试将此方法与 **Aspose Cells** 的样式 API 结合，在删除前突出显示要删除的行，或在多个工作表之间自动化此过程。可能性无限，而您现在拥有了可靠的模式可供构建。
 
 如果您觉得本教程有帮助，请点个赞，分享给团队成员，或留下评论分享您的特殊案例解决方案。祝编码愉快！  
-
-![Aspose Cells 删除行示例 – 标题行受保护](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

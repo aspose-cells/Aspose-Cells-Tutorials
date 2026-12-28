@@ -39,8 +39,6 @@ W tym samouczku przeprowadzimy Cię przez kompletny, działający przykład, kt�
 
 **Wymagania wstępne**: .NET 6+ (lub .NET Framework 4.6+) oraz pakiet NuGet Aspose.Cells for .NET. Jeśli już używasz Visual Studio, po prostu dodaj pakiet przez Menedżera NuGet — nie wymaga dodatkowej konfiguracji.
 
-![Export data to Excel process diagram](https://example.com/export-data-diagram.png "Export data to Excel workflow")
-
 ## Eksport danych do Excela przy użyciu szablonu SmartMarker
 
 Pierwszą rzeczą, której potrzebujemy, jest skoroszyt, który będzie szkieletą naszego raportu. Pomyśl o nim jak o dokumencie Word z polami scalania, z tą różnicą, że to plik Excel, a pola nazywają się **Smart Markers**.  

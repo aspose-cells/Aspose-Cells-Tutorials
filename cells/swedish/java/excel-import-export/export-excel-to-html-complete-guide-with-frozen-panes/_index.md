@@ -196,8 +196,6 @@ Nu kan du tryggt **convert Excel workbook HTML**, bädda in dessa filer i intran
 
 Har du frågor om att finjustera exporten, eller är nyfiken på att exportera diagram tillsammans med frysta rutor? Lägg en kommentar, och lycka till med kodandet!
 
-![Export Excel to HTML example screenshot](https://example.com/images/export-excel-to-html.png "Export Excel to HTML")
-
 ---
 
 ## Vad bör du lära dig härnäst?

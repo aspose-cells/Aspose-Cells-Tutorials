@@ -75,8 +75,6 @@ Dalam panduan ini Anda akan belajar cara **mengonversi Excel ke PPTX**, **membua
 
 ---
 
-![Diagram yang menggambarkan cara mengekspor Excel ke PowerPoint](https://example.com/diagram.png "ilustrasi cara mengekspor excel ke powerpoint")
-
 ## Cara mengekspor Excel ke PowerPoint menggunakan Aspose.Cells
 
 Inti konversi terdiri dari empat langkah singkat. Setiap langkah dibungkus dalam sebuah metode sehingga Anda dapat menggunakan kembali logika tersebut dalam aplikasi yang lebih besar.

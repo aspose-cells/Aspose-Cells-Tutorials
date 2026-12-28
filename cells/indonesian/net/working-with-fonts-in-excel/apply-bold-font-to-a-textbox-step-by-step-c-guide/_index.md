@@ -227,5 +227,3 @@ Siap untuk tantangan berikutnya? Coba gabungkan teknik ini dengan:
 - **Menata beberapa kontrol** (`set textbox font` untuk seluruh form).
 
 Bereksperimen, iterasi, dan biarkan UI Anda berbicara lebih keras dengan teks tebal di tempat yang penting. Selamat coding!  
-
-![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")

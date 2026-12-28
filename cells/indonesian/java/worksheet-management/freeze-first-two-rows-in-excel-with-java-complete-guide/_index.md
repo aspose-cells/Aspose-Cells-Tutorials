@@ -173,8 +173,6 @@ Penambahan ini mengubah potongan kode sederhana menjadi **solusi kuat untuk sken
 
 Setelah menjalankan program, buka `FrozenRows.html` di browser modern apa pun. Anda akan melihat sesuatu seperti ini:
 
-![Contoh membekukan dua baris pertama](https://example.com/freeze-rows-screenshot.png "Tangkapan layar menunjukkan pembekuan dua baris pertama di lembar kerja Excel")
-
 - Dua baris pertama tetap tetap di bagian atas.
 - Semua warna sel, font, dan border muncul persis seperti di file Excel asli.
 - Tidak diperlukan JavaScript tambahan; perilakunya murni HTML/CSS yang dihasilkan oleh Aspose.Cells.

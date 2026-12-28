@@ -164,8 +164,6 @@ This method is handy when the comment text is already known at compile time, or 
 - **Cell B2:** Shows the placeholder text `${Comment:UserComment}` (you can hide it by setting the cell’s font color to white).  
 - **Comment attached to B2:** Displays “Reviewed by QA” when hovered.
 
-![Create Excel workbook C# example showing comment in cell B2](https://example.com/placeholder-image.png "Create Excel workbook C# example showing comment in cell B2")
-
 *Image alt text:* **Create Excel workbook C# example showing comment in cell B2**
 
 ---

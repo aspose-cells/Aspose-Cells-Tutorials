@@ -244,8 +244,6 @@ Acabamos de cubrir **how to copy range** en Java usando Aspose.Cells, mostrándo
 
 ¿Tienes preguntas o quieres compartir tus propias modificaciones? Deja un comentario abajo—¡feliz codificación! 
 
-![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "how to copy range diagram")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

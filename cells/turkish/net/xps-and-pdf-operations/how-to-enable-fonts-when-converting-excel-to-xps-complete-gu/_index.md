@@ -69,8 +69,6 @@ Bu öğreticide, **yazı tiplerini nasıl etkinleştireceğinizi** gösteren bir
 
 Hepsi bu—ekstra NuGet paketleri, karmaşık COM interop yok, sadece sade C#.
 
-![Diagram showing the flow from Excel workbook to XPS document – how to enable fonts during conversion](https://example.com/images/enable-fonts-xps.png "how to enable fonts in Excel to XPS conversion")
-
 ## Adım 1: Projeyi Oluşturun ve Namespace'leri İçe Aktarın
 
 İlk olarak yeni bir console uygulaması oluşturun (veya mevcut bir çözüme entegre edin). Aspose.Cells referansını NuGet üzerinden ekleyin:

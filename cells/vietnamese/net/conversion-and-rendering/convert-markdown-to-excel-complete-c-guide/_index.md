@@ -133,8 +133,6 @@ Sau khi chạy chương trình, mở `SalesSummary.xlsx` và bạn sẽ thấy:
 
 ### Ảnh chụp màn hình Kết quả dự kiến
 
-![convert markdown to excel – sample output](https://example.com/placeholder-image.png "convert markdown to excel – sample output")
-
 *Văn bản thay thế:* **convert markdown to excel – sample output**  
 
 *(Nếu bạn đang đọc offline, hãy tưởng tượng một sheet Excel sạch sẽ với bảng và một logo nhỏ ở cuối.)*

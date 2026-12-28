@@ -195,7 +195,6 @@ public class WorkbookSorter
 ```
 
 > **Snímek výsledku**  
-> ![jak vypočítat výsledek sešitu v Excelu](https://example.com/images/sorted-result.png "jak vypočítat výsledek sešitu v Excelu")
 
 Obrázek výše zobrazuje sešit po výpočtu – buňka **B1** obsahuje seřazené pole `{2, 5}`.
 

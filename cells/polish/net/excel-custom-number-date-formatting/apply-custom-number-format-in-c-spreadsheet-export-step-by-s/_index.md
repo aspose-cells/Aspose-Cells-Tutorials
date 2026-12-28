@@ -48,8 +48,6 @@ Po zakończeniu tego tutorialu będziesz w stanie **zastosować własny format l
 
 Zaczynajmy.
 
-![przykład zastosowania własnego formatu liczbowego](https://example.com/image.png "zastosowanie własnego formatu liczbowego")
-
 ## Krok 1 – Utwórz skoroszyt i pobierz pierwszy arkusz
 
 Pierwszą rzeczą, której potrzebujesz, jest obiekt workbook. Myśl o nim jak o pliku Excel, który otwierasz w aplikacji Office. Gdy już go masz, pobierz pierwszy arkusz — większość tutoriali zaczyna właśnie tak, aby przykład był zwięzły.

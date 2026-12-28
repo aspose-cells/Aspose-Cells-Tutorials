@@ -45,8 +45,6 @@ I den här handledningen går vi igenom ett praktiskt, end‑to‑end‑exempel 
 
 Har du allt? Bra – låt oss börja.
 
-![Diagram som visar flödet från dataobjekt till sparad XLSX‑fil](https://example.com/diagram.png "spara arbetsbok som xlsx-flöde")
-
 *Alt‑text: flödesdiagram som illustrerar hur man sparar arbetsbok som xlsx efter bearbetning av smart markers.*
 
 ## Steg 1: Ställ in projektet och importera namnrymder

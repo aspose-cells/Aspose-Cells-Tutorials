@@ -47,8 +47,6 @@ Before we dive in, make sure you have:
 
 Got all that? Great—let’s get started.
 
-![데이터 객체에서 저장된 XLSX 파일까지의 흐름을 보여주는 다이어그램](https://example.com/diagram.png "워크북을 XLSX로 저장 흐름")
-
 *Alt text: flow diagram illustrating how to save workbook as xlsx after processing smart markers.*
 
 ## 1단계: Set Up the Project and Import Namespaces

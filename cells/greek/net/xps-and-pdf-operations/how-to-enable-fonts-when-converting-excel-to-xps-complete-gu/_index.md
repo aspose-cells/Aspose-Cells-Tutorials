@@ -68,8 +68,6 @@ url: /el/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to
 
 Αυτό είναι όλο—χωρίς επιπλέον πακέτα NuGet, χωρίς πολύπλοκο COM interop, απλώς απλό C#.
 
-![Diagram showing the flow from Excel workbook to XPS document – how to enable fonts during conversion](https://example.com/images/enable-fonts-xps.png "how to enable fonts in Excel to XPS conversion")
-
 ## Βήμα 1: Ρύθμιση του Έργου και Εισαγωγή Ονομάτων Χώρων
 
 Πρώτα, δημιουργήστε μια νέα εφαρμογή console (ή ενσωματώστε την σε υπάρχουσα λύση). Προσθέστε την αναφορά Aspose.Cells μέσω NuGet:

@@ -64,8 +64,6 @@ url: /el/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-comp
 
 Η ύπαρξη αυτών των προαπαιτούμενων εξασφαλίζει ότι ο κώδικας θα τρέξει αμέσως.
 
-![Εφαρμογή SmartMarker σε φύλλο εργασίας χρησιμοποιώντας C#](https://example.com/images/apply-smartmarker-worksheet.png "Εφαρμογή SmartMarker σε φύλλο εργασίας χρησιμοποιώντας C#")
-
 *Image alt text: Εφαρμογή SmartMarker σε φύλλο εργασίας χρησιμοποιώντας C#*
 
 ---

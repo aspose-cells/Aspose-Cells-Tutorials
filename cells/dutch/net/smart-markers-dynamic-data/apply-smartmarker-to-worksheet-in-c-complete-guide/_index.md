@@ -63,8 +63,6 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 
 Deze voorwaarden zorgen ervoor dat de code direct uit de doos werkt.
 
-![SmartMarker toepassen op werkblad met C#](https://example.com/images/apply-smartmarker-worksheet.png "SmartMarker toepassen op werkblad met C#")
-
 *Afbeeldings‑alt‑tekst: SmartMarker toepassen op werkblad met C#*
 
 ---

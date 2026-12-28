@@ -175,8 +175,6 @@ Ese mensaje confirma que nuestro **log error message** funcionó como se esperab
 
 ---
 
-![Diagrama que muestra el flujo de crear nuevo libro de trabajo](https://example.com/create-new-workbook-diagram.png "diagrama del flujo de crear nuevo libro de trabajo")
-
 *La imagen anterior visualiza los pasos desde la inicialización del libro de trabajo hasta el manejo de errores.*
 
 ---

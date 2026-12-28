@@ -32,8 +32,6 @@ Imagine que você está construindo um gerador de faturas, uma ferramenta de rel
 
 ---
 
-![converter docx para pdf usando Aspose.Words](https://example.com/convert-docx-to-pdf.png "converter docx para pdf usando Aspose.Words")
-
 ## O que você precisará
 
 Antes de mergulharmos, certifique‑se de que você tem:

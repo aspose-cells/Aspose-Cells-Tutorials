@@ -40,8 +40,6 @@ Không cần tệp cấu hình bên ngoài, không có thủ thuật phức tạ
 
 Tại sao lại quan tâm? Bởi vì việc nhúng ID trực tiếp vào tệp loại bỏ nhu cầu tra cứu cơ sở dữ liệu riêng khi bạn mở workbook sau này. Đó là một thói quen nhỏ có thể tiết kiệm hàng giờ gỡ lỗi trong các giải pháp báo cáo quy mô lớn.
 
-![tạo workbook excel c# ví dụ](https://example.com/images/create-excel-workbook-csharp.png "tạo workbook excel c# ví dụ")
-
 *Hình ảnh hiển thị một dự án console C# tối thiểu tạo một workbook Excel, thêm một thuộc tính tùy chỉnh và lưu nó dưới dạng XLSB.*
 
 ## Bước 1: Khởi tạo Workbook & Thêm Thuộc tính Tùy chỉnh

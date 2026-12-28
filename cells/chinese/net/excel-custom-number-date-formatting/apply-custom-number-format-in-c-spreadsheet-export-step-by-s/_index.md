@@ -43,8 +43,6 @@ url: /zh/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c
 
 让我们开始吧。
 
-![应用自定义数字格式示例](https://example.com/image.png "应用自定义数字格式")
-
 ## 步骤 1 – 创建工作簿并获取第一个工作表
 
 你首先需要的是一个工作簿对象。可以把它想象成在 Office 应用中打开的 Excel 文件。获取到工作簿后，拿到第一张工作表——大多数教程从这里开始，因为这样可以让示例保持简洁。

@@ -185,8 +185,6 @@ Bu tuzakların farkında olmak, ileride saatler süren hata ayıklamayı önler.
 
 Programı çalıştırdıktan sonra `FrozenRows.html` dosyasını modern bir tarayıcıda açın. Şuna benzer bir şey görmelisiniz:
 
-![İlk iki satırı dondurma örneği](https://example.com/freeze-rows-screenshot.png "Excel çalışma sayfasında ilk iki satırın dondurulduğunu gösteren ekran görüntüsü")
-
 - İlk iki satır üstte sabit kalır.
 - Tüm hücre renkleri, yazı tipleri ve kenarlıklar, orijinal Excel dosyasındaki gibi görünür.
 - Ek bir JavaScript gerekmez; davranış tamamen Aspose.Cells tarafından üretilen saf HTML/CSS’dir.

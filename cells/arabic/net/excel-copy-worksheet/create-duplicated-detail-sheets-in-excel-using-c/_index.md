@@ -232,8 +232,6 @@ static void GenerateReport()
 
 فيما يلي نموذج تخطيط المصنف المتوقع (الصورة توضيحية؛ يمكنك استبدالها بلقطة شاشة فعلية إذا رغبت).
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### النتيجة المتوقعة
 
 | اسم الورقة | وصف المحتوى |

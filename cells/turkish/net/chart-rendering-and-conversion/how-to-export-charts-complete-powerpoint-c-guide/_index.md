@@ -166,8 +166,6 @@ namespace ExportChartsDemo
 
 **Beklenen çıktı:** Programı çalıştırdıktan sonra `editable.pptx` dosyasını PowerPoint’te açın. Herhangi bir grafiğe sağ‑tıklayın → *Edit Data* → grafik düzenleyicisi açılır, bu da **grafikleri düzenlenebilir hâle getirme** işleminin başarılı olduğunu gösterir. Gömülü bir Excel sayfasına çift‑tıklayın, Excel’de açılır ve **OLE nesnelerini dışa aktarma** işleminin çalıştığını kanıtlar.
 
-![grafikleri dışa aktarma diyagramı](https://example.com/images/export-charts.png "grafikleri dışa aktarma – PowerPoint dışa aktarma sonrası")
-
 *(Alt metin: grafikleri dışa aktarma – düzenlenebilir grafik ve OLE nesnesi içeren PowerPoint ekran görüntüsü)*
 
 ## Yaygın Sorular & Kenar Durumlar

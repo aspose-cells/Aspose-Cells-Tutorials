@@ -264,8 +264,6 @@ public class ExcelToPptxDemo {
 
 ---
 
-![Диаграмма, иллюстрирующая поток от книги Excel к файлу PPTX – how to save pptx](https://example.com/images/excel-to-pptx-flow.png "Диаграмма, показывающая как сохранить pptx из Excel")
-
 ---
 
 ## Что изучать дальше?

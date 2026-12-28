@@ -75,8 +75,6 @@ Apple, Banana, Cherry, Date
 
 ---
 
-![Excel ワークブック作成 Python 例](https://example.com/images/create-excel-workbook-python.png "Excel ワークブック作成 Python 例")
-
 *Alt text: Excel ワークブックを作成し、TEXTJOIN 数式を追加し、結合結果を出力する Python スクリプトのスクリーンショットです。*
 
 ## 前提条件

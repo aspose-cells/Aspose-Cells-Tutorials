@@ -246,5 +246,3 @@ Sie haben nun eine **vollständige, eigenständige Lösung zum Exportieren von E
 * In JSON für eine API‑Antwort konvertieren (`JsonConvert.SerializeObject(table)`).
 
 Fühlen Sie sich frei zu experimentieren – versuchen Sie vielleicht, ein größeres Blatt zu exportieren, oder kombinieren Sie dies mit **wie man Excel nach DataTable exportiert** von einem Netzwerkshare. Das Muster bleibt gleich, und der Code ist produktionsreif.
-
-![Diagramm des Excel → DataTable Konvertierungsflusses – export excel to datatable](https://example.com/placeholder.png "export excel to datatable Diagram")

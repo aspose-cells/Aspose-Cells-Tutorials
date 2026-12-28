@@ -222,8 +222,6 @@ Das Ausführen von `Main` erzeugt eine `output.xlsx`‑Datei mit drei Arbeitsbl�
 
 ## Visueller Überblick
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="Excel‑Arbeitsmappe mit Java Smart Markers erstellen"}
-
 Das Diagramm veranschaulicht den Ablauf von **create excel workbook** → Smart Markers einfügen → `Map` binden → verarbeiten → **save workbook xlsx**.
 
 ---

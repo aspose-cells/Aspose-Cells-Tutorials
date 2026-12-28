@@ -212,5 +212,3 @@ Nästa steg? Prova att byta ut källarrayen mot ett namngivet område, experimen
 Har du frågor om att använda Aspose.Cells för mer komplexa scenarier? Lämna en kommentar nedan eller kolla in den officiella Aspose.Cells‑dokumentationen för djupare insikter i formelhantering, prestandaoptimering och plattformsoberoende stöd.
 
 Lycka till med kodandet, och njut av att förvandla små arrayer till mäktiga kolumner! 
-
-![Diagram som visar ett C#‑program som skapar en workbook, tillämpar EXPAND‑formeln och skriver ut resultat – illustrerar hur man expanderar en array med Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram som visar hur man expanderar en array med Aspose.Cells i C#")

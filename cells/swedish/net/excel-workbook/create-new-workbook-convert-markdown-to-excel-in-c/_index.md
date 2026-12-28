@@ -193,5 +193,3 @@ Du vet nu hur du **create new workbook**, **import markdown** och **save workboo
 Redo för nästa steg? Prova att kedja ihop denna rutin med en fil‑watcher så att varje gång en utvecklare pushar en `.md`‑fil till ett repo, genereras en uppdaterad Excel‑rapport automatiskt. Eller experimentera med styling—lägg till villkorsstyrd formatering, datavalidering eller till och med diagram baserade på den importerade datan. Himlen är gränsen när du kombinerar en solid import‑rutin med Excels rika funktionsuppsättning.  
 
 Har du ett eget knep du vill dela, eller stött på ett problem? Lämna en kommentar nedan, så fortsätter vi konversationen. Lycka till med kodandet!  
-
-![Create new workbook example screenshot](https://example.com/assets/create-new-workbook.png "Create new workbook example")

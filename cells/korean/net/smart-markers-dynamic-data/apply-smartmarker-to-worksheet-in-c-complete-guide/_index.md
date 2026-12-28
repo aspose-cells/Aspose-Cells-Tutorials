@@ -60,8 +60,6 @@ url: /ko/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-comp
 - 기본적인 C# 지식—특별한 것이 아니라 익명 객체에 대한 이해 정도면 충분합니다.
 - **Master**라는 이름의 시트가 포함된 빈 Excel 워크북이며, `&=Orders.Id`와 같은 SmartMarker 태그가 들어 있어야 합니다.
 
-![C#를 사용한 워크시트에 SmartMarker 적용](https://example.com/images/apply-smartmarker-worksheet.png "C#를 사용한 워크시트에 SmartMarker 적용")
-
 *이미지 대체 텍스트: C#를 사용한 워크시트에 SmartMarker 적용*
 
 ---

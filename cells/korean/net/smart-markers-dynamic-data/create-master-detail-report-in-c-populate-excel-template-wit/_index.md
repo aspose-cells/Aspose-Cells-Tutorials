@@ -287,8 +287,6 @@ Run the program, open `output.xlsx`, and you’ll see the master‑detail data b
 
 ## 시각적 참고
 
-![Create master detail report output screenshot](https://example.com/images/master-detail-report.png "Create master detail report example")
-
 *이미지는 Orders 시트에 ID 1과 2가 표시되고, OrderDetail 시트에 세 개의 SKU‑Qty 행이 표시된 모습을 보여줍니다.*
 
 ## 결론

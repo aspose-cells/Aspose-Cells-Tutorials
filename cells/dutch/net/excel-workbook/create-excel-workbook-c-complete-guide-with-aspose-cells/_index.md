@@ -144,8 +144,6 @@ Wanneer je het programma uitvoert, verschijnt `output.xlsx` op de opgegeven loca
 - Cell​en `A1:B5` gevuld met een 5 × 2‑matrix (de eerste vier rijen bevatten de getallen 1‑4, de vijfde rij is leeg).  
 - Cel `B1` toont `1`, wat de cotangens‑berekening bevestigt.
 
-![Create Excel workbook C# screenshot showing the generated matrix and cotangent value](https://example.com/placeholder-image.png "Create Excel workbook C# example")
-
 *Alt‑tekst: create excel workbook c# – screenshot van het resulterende Excel‑bestand.*
 
 ---

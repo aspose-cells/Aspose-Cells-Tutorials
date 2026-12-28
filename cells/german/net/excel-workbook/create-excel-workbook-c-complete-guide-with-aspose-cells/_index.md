@@ -144,8 +144,6 @@ Wenn Sie das Programm ausführen, erscheint `output.xlsx` am angegebenen Ort. Be
 - Zellen `A1:B5` gefüllt mit einer 5 × 2‑Matrix (die ersten vier Zeilen enthalten die Zahlen 1‑4, die fünfte Zeile ist leer).  
 - Zelle `B1` zeigt `1` an, was die Kotangens‑Berechnung bestätigt.
 
-![Excel-Arbeitsmappe C# Screenshot, der die erzeugte Matrix und den Kotangenswert zeigt](https://example.com/placeholder-image.png "Excel-Arbeitsmappe C# Beispiel")
-
 *Alt‑Text: Excel‑Arbeitsmappe C# – Screenshot der resultierenden Excel‑Datei.*
 
 ---

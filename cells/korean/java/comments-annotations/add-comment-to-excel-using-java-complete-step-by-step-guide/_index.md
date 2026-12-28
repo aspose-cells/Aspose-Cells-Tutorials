@@ -188,8 +188,6 @@ public class AddCommentExample {
 
 **Expected output:** `output.xlsx`를 열면 원래 `${Comment:UserNote}`가 있던 셀에 *Reviewed on 2025‑10‑12* 텍스트가 들어 있는 주석 풍선이 표시됩니다.
 
-![Java를 사용하여 Excel에 주석을 추가하는 방법을 보여주는 다이어그램](https://example.com/images/add-comment-to-excel.png "Excel에 주석 추가 워크플로우")
-
 *Alt text:* *Java를 사용하여 Excel에 주석을 추가하는 방법을 보여주는 다이어그램.*
 
 ---

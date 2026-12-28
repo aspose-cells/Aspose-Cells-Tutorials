@@ -48,8 +48,6 @@ In deze tutorial lopen we het volledige proces door van het converteren van een 
 
 Lettertypen inbedden is de cruciale stap die garandeert dat je PDF er identiek uitziet als het bron‑Excel‑bestand. Hieronder vind je een beknopt, uitvoerbaar voorbeeld dat de volledige workflow demonstreert.
 
-![Schermafbeelding van PDF‑preview die correct ingesloten lettertypen toont – hoe lettertypen inbedden in Excel‑naar‑PDF‑conversie](https://example.com/images/pdf-preview.png "hoe lettertypen inbedden in Excel‑naar‑PDF‑conversie")
-
 ### Stap 1 – Installeer het Aspose.Cells NuGet‑pakket
 
 Open het **.csproj**‑bestand van je project of gebruik de Package Manager Console:

@@ -162,8 +162,6 @@ wb.Save("MasterDetailReport.xlsx");
 
 ## ビジュアル概要
 
-![SmartMarkerProcessor を使用して Excel でシートをリンクする方法を示す図](https://example.com/diagram.png "シートをリンクする方法の図")
-
 この図（代替テキストに主要キーワードが含まれています）は、C# オブジェクト → SmartMarkerProcessor → リンクされた Excel シートへのデータフローを示しています。
 
 ## 一般的なエッジケースの処理

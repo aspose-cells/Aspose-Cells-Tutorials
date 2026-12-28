@@ -251,5 +251,3 @@ package.SaveAs(new FileInfo(outputPath));
 接下來，你可以進一步探索 **load excel file c#** 以進行大量資料擷取，或深入研究 **excel automation remove autofilter**，處理更複雜的情境，例如條件格式或動態圖表更新。持續實驗，你很快就能自信地自動化所有繁雜的 Excel 任務。
 
 祝程式開發順利，讓你的試算表保持整潔！
-
-![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")

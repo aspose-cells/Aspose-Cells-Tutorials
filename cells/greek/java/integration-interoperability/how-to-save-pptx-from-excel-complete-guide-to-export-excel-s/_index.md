@@ -264,8 +264,6 @@ public class ExcelToPptxDemo {
 
 ---
 
-![Διάγραμμα που απεικονίζει τη ροή από βιβλίο εργασίας Excel σε αρχείο PPTX – πώς να αποθηκεύσετε pptx](https://example.com/images/excel-to-pptx-flow.png "Διάγραμμα που δείχνει πώς να αποθηκεύσετε pptx από το Excel")
-
 ---
 
 ## Τι Θα Μάθετε Στη Σειρά;

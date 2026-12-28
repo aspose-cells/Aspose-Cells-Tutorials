@@ -193,8 +193,6 @@ namespace ExcelPivotImageDemo
 
 **Expected result:** หลังจากรันโปรแกรม `PivotImage.png` จะปรากฏในโฟลเดอร์ที่คุณระบุ แสดงภาพ snapshot ของ pivot table อย่างพิกเซล‑เพอร์เฟ็คท์  
 
-![ตัวอย่างการสร้างภาพจาก Excel](https://example.com/placeholder.png "ตัวอย่างการสร้างภาพจาก Excel")
-
 *Alt text:* ตัวอย่างการสร้างภาพจาก Excel แสดง pivot table ที่ส่งออกเป็น PNG
 
 ## คำถามทั่วไป & กรณีขอบ

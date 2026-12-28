@@ -262,8 +262,6 @@ Mi a következő? Próbálj meg stílusokat (betűtípusok, színek) közvetlen�
 
 Van kérdésed vagy egy bonyolult adatstruktúrával küzdesz? Hagyj megjegyzést alább, és jó kódolást!
 
-![excel adatösszevonási munkafolyamat diagram](https://example.com/images/excel-data-merging-workflow.png "excel adatösszevonási munkafolyamat")
-
 ---
 
 ## Mit érdemes legközelebb megtanulni?

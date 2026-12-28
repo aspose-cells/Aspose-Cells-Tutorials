@@ -54,8 +54,6 @@ If any of these sound unfamiliar, pause a moment and install the package; the re
 
 Jeśli coś z tego jest Ci nieznane, zatrzymaj się na chwilę i zainstaluj pakiet; dalsza część przewodnika zakłada, że biblioteka jest gotowa do użycia.
 
-![Ilustracja jak zduplikować tabelę przestawną w C# przy użyciu Aspose.Cells](https://example.com/duplicate-pivot.png "ilustracja jak zduplikować tabelę przestawną w C#")
-
 *Tekst alternatywny obrazu: "przykład jak zduplikować tabelę przestawną w C# pokazujący źródłowe i zduplikowane wiersze tabeli przestawnej".*
 
 ---

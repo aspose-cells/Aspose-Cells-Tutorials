@@ -259,8 +259,6 @@ Programı çalıştırın, `output.xlsx` dosyasını açın ve master‑detail v
 
 ## Görsel referans
 
-![Master detail raporu çıktısı ekran görüntüsü](https://example.com/images/master-detail-report.png "Master detail raporu örneği")
-
 *Görsel, ID’leri 1 ve 2 olan Orders sayfasını ve üç SKU‑Qty satırını içeren OrderDetail sayfasını göstermektedir.*
 
 ## Sonuç

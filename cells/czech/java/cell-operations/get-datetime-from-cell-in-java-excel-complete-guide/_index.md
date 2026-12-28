@@ -240,7 +240,6 @@ Nyní víte **jak číst Excel** data, která používají notaci japonské éry
 
 Máte problém s formátem data, který se vám nedaří rozluštit? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné programování!
 
-![Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 [Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 
 ## Co byste se měli naučit dál?

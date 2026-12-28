@@ -212,5 +212,3 @@ Volgende stappen? Probeer de bron‑array te vervangen door een benoemd bereik, 
 Heb je vragen over het gebruik van Aspose.Cells voor complexere scenario's? Laat een reactie achter hieronder of bekijk de officiële Aspose.Cells‑documentatie voor diepere duiken in formule‑afhandeling, prestatie‑optimalisatie en cross‑platform ondersteuning.
 
 Veel plezier met coderen, en geniet van het omzetten van kleine arrays naar machtige kolommen!
-
-![Diagram dat een C#‑programma toont dat een workbook maakt, de EXPAND‑formule toepast en resultaten print – illustreert hoe een array uit te breiden met Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram van hoe een array uit te breiden met Aspose.Cells in C#")

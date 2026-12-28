@@ -72,7 +72,7 @@ Já precisou **create new workbook java** para um módulo de relatórios, mas n�
 
 Nenhuma experiência prévia com Aspose é necessária; basta uma configuração básica de Java e curiosidade para automatizar arquivos Excel.
 
-![Create new workbook java example](https://example.com/image.png)<!-- alt: Exemplo de create new workbook java -->
+<!-- alt: Exemplo de create new workbook java -->
 
 ## Pré‑requisitos
 

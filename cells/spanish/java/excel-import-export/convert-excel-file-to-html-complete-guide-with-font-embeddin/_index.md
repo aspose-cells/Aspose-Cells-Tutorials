@@ -256,8 +256,6 @@ A continuación, podrías explorar la conversión a otros formatos web‑amigabl
 
 ¿Tienes un archivo Excel complicado con el que estás teniendo problemas? Deja un comentario abajo y lo solucionaremos juntos. ¡Feliz codificación!  
 
-![Convert Excel file to HTML example output](https://example.com/images/convert-excel-to-html.png "convert excel file to html")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

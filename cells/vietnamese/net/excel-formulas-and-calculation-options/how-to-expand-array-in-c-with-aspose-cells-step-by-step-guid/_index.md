@@ -212,5 +212,3 @@ Bước tiếp theo? Hãy thử thay mảng nguồn bằng một named range, th
 Có câu hỏi về việc sử dụng Aspose.Cells cho các kịch bản phức tạp hơn? Để lại bình luận bên dưới hoặc tham khảo tài liệu chính thức của Aspose.Cells để tìm hiểu sâu hơn về xử lý công thức, tối ưu hiệu năng, và hỗ trợ đa nền tảng.
 
 Chúc lập trình vui vẻ, và tận hưởng việc biến những mảng nhỏ thành các cột mạnh mẽ!
-
-![Diagram showing a C# program creating a workbook, applying the EXPAND formula, and printing results – illustrates how to expand array with Aspose.Cells](https://example.com/expand-array-diagram.png "Sơ đồ cách mở rộng mảng bằng Aspose.Cells trong C#")

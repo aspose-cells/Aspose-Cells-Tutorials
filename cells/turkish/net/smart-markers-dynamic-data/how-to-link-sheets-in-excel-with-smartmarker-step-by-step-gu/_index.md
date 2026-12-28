@@ -177,8 +177,6 @@ Dosyayı açtığınızda iki sayfa göreceksiniz: *MasterSheet* `A` ve `B` değ
 
 ## Görsel Genel Bakış
 
-![SmartMarkerProcessor kullanarak Excel'de sayfaları nasıl bağlayacağınızı gösteren diyagram](https://example.com/diagram.png "Sayfaları bağlama diyagramı")
-
 Diyagram (alt metin ana anahtar kelimeyi içerir), veri akışını C# nesnelerinden → SmartMarkerProcessor → bağlanmış Excel sayfalarına gösterir.
 
 ---

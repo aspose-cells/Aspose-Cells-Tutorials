@@ -81,8 +81,6 @@ Aspose 사용 경험은 필요 없으며, C# 및 .NET에 대한 기본 이해만
 
 ---
 
-![PDF에 C#를 사용해 글꼴을 삽입하는 방법을 보여주는 다이어그램](https://example.com/placeholder-image.png "PDF에 글꼴을 삽입하는 방법 다이어그램")
-
 ## 1단계: Aspose.Cells 설치 및 참조 추가
 
 먼저, 아직 설치하지 않았다면 프로젝트에 Aspose.Cells NuGet 패키지를 추가하세요:

@@ -230,8 +230,6 @@ System.out.println("Comment text: " + existing.getCommentText());
 
 아래는 플레이스홀더에서 최종 주석까지의 흐름을 보여주는 간단한 다이어그램입니다.
 
-![Excel에 주석 추가 흐름도](https://example.com/diagram.png "Excel에 주석 추가 과정을 보여주는 다이어그램")
-
 *Alt text:* *Excel에 주석 추가 흐름도 – 플레이스홀더 삽입부터 주석 생성까지.*
 
 ## 결론

@@ -174,8 +174,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 
 ---
 
-![Create cell style example](https://example.com/images/create-cell-style.png "C# でセルスタイルを作成")
-
 *代替テキスト: セルにセンタリングされたテキストと細い枠線が表示されたスクリーンショット（セルスタイル作成チュートリアル）*
 
 ---

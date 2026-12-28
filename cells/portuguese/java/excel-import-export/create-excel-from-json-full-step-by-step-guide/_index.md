@@ -265,7 +265,6 @@ Cada um desses tópicos se baseia nos mesmos conceitos centrais, então você j�
 --- 
 
 *Imagem ilustrando o fluxo de JSON → SmartMarkerProcessor → arquivo Excel*  
-![diagrama de criação de excel a partir de json](https://example.com/diagram.png
 
 ## O Que Você Deve Aprender a Seguir?
 

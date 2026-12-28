@@ -177,8 +177,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 - **Manejo de colores**: Cuando apuntas a .NET Core, usa `System.Drawing.Color` del paquete `System.Drawing.Common`; de lo contrario tendrás un error en tiempo de ejecución.
 - **Formato de guardado**: Si necesitas compatibilidad con versiones antiguas de Excel, cambia `SaveFormat.Xlsx` a `SaveFormat.Xls`.
 
-![Ejemplo de crear estilo de celda](https://example.com/images/create-cell-style.png "Crear estilo de celda en C#")
-
 *Texto alternativo: captura de pantalla que muestra una celda con texto centrado y borde fino creado por el tutorial de crear estilo de celda.*
 
 ---

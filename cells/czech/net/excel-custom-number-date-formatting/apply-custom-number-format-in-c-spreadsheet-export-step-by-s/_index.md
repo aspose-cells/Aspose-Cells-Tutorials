@@ -46,8 +46,6 @@ Do konce tohoto návodu budete schopni **aplikovat vlastní formát čísel** na
 
 Pojďme na to.
 
-![příklad aplikace vlastního formátu čísel](https://example.com/image.png "aplikace vlastního formátu čísel")
-
 ## Krok 1 – Vytvořte sešit a získejte první list
 
 Prvním, co potřebujete, je objekt sešitu. Představte si ho jako soubor Excel, který otevřete v aplikaci Office. Jakmile jej máte, vezměte první list – většina tutoriálů začíná zde, protože to udržuje příklad stručný.

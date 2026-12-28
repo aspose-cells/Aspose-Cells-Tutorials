@@ -112,8 +112,6 @@ Nakonec uložíme sešit na disk pomocí právě nastavených možností.
 **Výsledek, který uvidíte:**  
 Když otevřete `FlatFile.xlsx` v Excelu, uvidíte text „Hello, Flat OPC!“ v buňce A1. Pokud soubor rozbalíte (nebo otevřete v textovém editoru), uvidíte jediný XML dokument místo obvyklé kolekce částí — důkaz, že Flat OPC fungoval.
 
-![Create Excel file programmatically screenshot](https://example.com/flat-opc-screenshot.png "Create Excel file programmatically – flat OPC view")
-
 *Alternativní text obrázku: „Create Excel file programmatically – flat OPC XLSX zobrazený v textovém editoru“*
 
 ## Kompletní, spustitelný příklad

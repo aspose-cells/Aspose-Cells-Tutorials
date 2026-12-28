@@ -61,8 +61,6 @@ url: /zh/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-res
 
 准备好了吗？太好了——让我们动手吧。
 
-![使用 WRAPCOLS 函数在 C# 中得到的 2x3 矩阵 – 如何使用 WRAPCOLS](https://example.com/images/wrapcols-result.png "如何使用 WRAPCOLS – 生成的 2x3 矩阵")
-
 ## 第一步：设置项目并添加 Aspose.Cells
 
 ### 为什么这很重要

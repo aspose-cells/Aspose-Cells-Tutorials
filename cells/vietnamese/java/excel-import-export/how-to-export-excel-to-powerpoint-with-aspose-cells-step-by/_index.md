@@ -74,8 +74,6 @@ Trong hướng dẫn này, bạn sẽ học cách **convert Excel to PPTX**, **c
 
 ---
 
-![Sơ đồ minh họa cách xuất Excel sang PowerPoint](https://example.com/diagram.png "hình minh họa cách xuất excel sang powerpoint")
-
 ## Cách xuất Excel sang PowerPoint bằng Aspose.Cells
 
 Cốt lõi của quá trình chuyển đổi bao gồm bốn bước ngắn gọn. Mỗi bước được đóng gói trong một phương thức để bạn có thể tái sử dụng logic trong các ứng dụng lớn hơn.

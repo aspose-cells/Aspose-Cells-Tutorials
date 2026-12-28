@@ -77,8 +77,6 @@ url: /zh-hant/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-gu
 
 ---
 
-![示意圖：使用 C# 在 PDF 中嵌入字型](https://example.com/placeholder-image.png "如何在 PDF 中嵌入字型示意圖")
-
 ## 步驟 1：安裝 Aspose.Cells 並加入參考
 
 首先，如果尚未安裝，請將 Aspose.Cells NuGet 套件加入你的專案：

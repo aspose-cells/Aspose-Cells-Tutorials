@@ -195,8 +195,6 @@ namespace ExcelPivotImageDemo
 
 **Očekávaný výsledek:** Po spuštění programu se v určené složce objeví soubor `PivotImage.png`, který zobrazí pixel‑dokonalý snímek kontingenční tabulky.
 
-![Create image from Excel example](https://example.com/placeholder.png "Create image from Excel example")
-
 *Alt text:* create image from excel example showing exported pivot table as PNG.
 
 ## Časté otázky a okrajové případy

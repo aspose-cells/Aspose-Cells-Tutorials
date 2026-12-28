@@ -193,7 +193,6 @@ public class WorkbookSorter
 ```
 
 > **結果スクリーンショット**  
-> ![Excel でのブック計算結果](https://example.com/images/sorted-result.png "Excel でのブック計算結果")
 
 上図は計算後のワークブックを示しています。セル **B1** にはソートされた配列 `{2, 5}` が格納されています。
 

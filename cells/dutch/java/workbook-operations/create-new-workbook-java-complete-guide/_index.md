@@ -73,7 +73,7 @@ Heb je ooit een **create new workbook java** nodig gehad voor een rapportagemodu
 
 Ervaring met Aspose is niet vereist; alleen een basis Java‑omgeving en de nieuwsgierigheid om Excel‑bestanden te automatiseren.
 
-![Voorbeeld van nieuw workbook java](https://example.com/image.png)<!-- alt: Voorbeeld van nieuw workbook java -->
+<!-- alt: Voorbeeld van nieuw workbook java -->
 
 ## Vereisten
 

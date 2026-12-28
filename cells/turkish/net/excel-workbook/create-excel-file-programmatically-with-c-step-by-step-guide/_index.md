@@ -114,8 +114,6 @@ Son olarak, tanımladığımız seçeneklerle çalışma kitabını diske kalıc
 **Görürsünüz sonuç:**  
 `FlatFile.xlsx` dosyasını Excel'de açtığınızda A1 hücresinde “Hello, Flat OPC!” metnini görürsünüz. Dosyayı açıp unzip (ya da bir metin editörüyle) incelediğinizde, bir dizi parça dosyası yerine tek bir XML belgesi olduğunu fark edeceksiniz—Flat OPC'nin çalıştığının kanıtı.
 
-![Create Excel file programmatically screenshot](https://example.com/flat-opc-screenshot.png "Create Excel file programmatically – flat OPC view")
-
 *Görsel alt metni: “Programlı olarak Excel dosyası oluşturma – flat OPC XLSX bir metin editöründe gösteriliyor”*
 
 ## Tam, Çalıştırılabilir Örnek

@@ -43,8 +43,6 @@ Excel‑to‑PDF 変換時に **フォントを埋め込む方法** を知りた
 
 フォントを埋め込むことは、PDF が元の Excel ファイルと同一に見えることを保証する重要なステップです。以下に、全体のワークフローを示す簡潔で実行可能な例を示します。
 
-![PDF プレビューのスクリーンショット（正しくフォントが埋め込まれていることを示す） – Excel を PDF に変換する際のフォント埋め込み方法](https://example.com/images/pdf-preview.png "Excel を PDF に変換する際のフォント埋め込み方法")
-
 ### Step 1 – Aspose.Cells NuGet パッケージのインストール
 
 プロジェクトの **.csproj** ファイルを開くか、Package Manager Console を使用します：

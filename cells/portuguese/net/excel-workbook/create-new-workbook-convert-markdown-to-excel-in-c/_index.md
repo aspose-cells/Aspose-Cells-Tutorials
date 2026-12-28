@@ -193,5 +193,3 @@ Agora você sabe como **criar nova pasta de trabalho**, **importar markdown** e 
 Pronto para o próximo passo? Experimente encadear esta rotina com um monitor de arquivos para que, sempre que um desenvolvedor enviar um arquivo `.md` para um repositório, um relatório Excel atualizado seja gerado automaticamente. Ou experimente estilizar—adicione formatação condicional, validação de dados ou até mesmo gráficos baseados nos dados importados. O céu é o limite quando você combina uma rotina de importação sólida com o rico conjunto de recursos do Excel.  
 
 Tem uma variação que gostaria de compartilhar ou encontrou algum problema? Deixe um comentário abaixo e vamos continuar a conversa. Feliz codificação!  
-
-![Create new workbook example screenshot](https://example.com/assets/create-new-workbook.png "Create new workbook example")

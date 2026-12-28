@@ -236,8 +236,6 @@ public class PivotTableExporter {
 
 Η εκτέλεση αυτής της κλάσης θα δημιουργήσει το `pivot.png` μέσα στο `C:/exports`. Άνοιξε το αρχείο και θα δεις μια ακριβή οπτική αναπαράσταση του αρχικού πίνακα pivot – ιδανική για ενσωμάτωση σε αναφορές, email ή ιστοσελίδες.
 
-![Exported pivot table saved as PNG – example of an excel pivot image](https://example.com/images/pivot-export.png "παράδειγμα εξαγωγής πίνακα pivot")
-
 *Image alt text:* **παράδειγμα εξαγωγής πίνακα pivot που δείχνει μια εικόνα PNG πίνακα pivot Excel**
 
 ---

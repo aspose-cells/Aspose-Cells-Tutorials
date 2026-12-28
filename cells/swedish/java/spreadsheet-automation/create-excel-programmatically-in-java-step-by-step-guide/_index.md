@@ -205,8 +205,6 @@ Var och en av dessa ämnen bygger på grunden vi lagt här, så känn dig fri at
 
 ---
 
-![Excel workbook created programmatically](https://example.com/images/create-excel-programmatically.png "create excel programmatically")
-
 *Bildtext:* create excel programmatically – Java‑exempel som visar ett fyllt kalkylblad
 
 **Grattis!** Du har just bemästrat de grundläggande stegen för att **create Excel programmatically** i Java, från att infoga ett numeriskt värde till att kontrollera siffraprecision och slutligen **saving the Excel file**. Fortsätt leka med API‑et — en hel värld av kalkylbladsautomatisering väntar på dig. Lycka till med kodandet!

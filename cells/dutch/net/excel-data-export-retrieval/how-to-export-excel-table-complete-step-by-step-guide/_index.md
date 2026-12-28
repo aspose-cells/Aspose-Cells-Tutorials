@@ -210,8 +210,6 @@ Voer het programma uit met `dotnet run`. Als alles correct is ingesteld, zie je 
 
 Als je graag een snelle screenshot van het resulterende bestand wilt zien, kun je het openen in elke teksteditor. Hieronder staat een placeholder‑afbeelding die de verwachte lay‑out toont.
 
-![hoe excel‑tabel exporteren screenshot](https://example.com/images/export-excel-table.png "hoe excel‑tabel exporteren")
-
 *Alt‑tekst:* **hoe excel‑tabel exporteren** – toont platte‑tekst uitvoer van een geëxporteerde Excel‑tabel.
 
 ## Samenvatting & volgende stappen

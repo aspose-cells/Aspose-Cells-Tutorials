@@ -188,8 +188,6 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 
 한 번 실행해 보고, 범위를 조정해 보며 이 기법이 Excel 자동화 파이프라인을 얼마나 단순화하는지 체험해 보세요. 문제나 확장 아이디어가 있으면 아래 댓글에 남겨 주세요. 즐거운 코딩 되세요!
 
-![C#에서 워크북 복사 예시 다이어그램](https://example.com/images/copy-workbook-diagram.png "C#에서 워크북 복사 예시 – 소스, 내보내기, 대상 단계")
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 다양한 구현 방법을 탐색할 수 있도록 도와줍니다.

@@ -265,8 +265,6 @@ public class ExcelToPowerPoint {
 
 ### 期待結果のスクリーンショット
 
-![Excel から PowerPoint を作成する例](https://example.com/images/create-powerpoint-from-excel.png "Excel から PowerPoint を作成する例")
-
 *(画像は Excel シートから生成された PowerPoint スライドを示し、セルの枠線とチャートが保持されていることが分かります。)*
 
 ## 結論

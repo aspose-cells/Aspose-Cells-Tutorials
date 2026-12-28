@@ -227,5 +227,3 @@ namespace BoldFontDemo
 - **Στυλιζάρισμα πολλαπλών ελέγχων** (`set textbox font` για ολόκληρη τη φόρμα).
 
 Πειραματίσου, επανάλαβε και άσε το UI σου να μιλήσει πιο δυνατά με έντονο κείμενο όπου χρειάζεται. Καλό coding!  
-
-![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")

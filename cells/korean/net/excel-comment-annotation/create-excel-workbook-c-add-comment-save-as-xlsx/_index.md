@@ -162,8 +162,6 @@ comment.Note = "Directly added comment";
 - **셀 B2:** 플레이스홀더 텍스트 `${Comment:UserComment}`가 표시됩니다 (셀의 글꼴 색을 흰색으로 설정하면 숨길 수 있습니다).  
 - **B2에 연결된 주석:** 마우스를 올리면 “Reviewed by QA”가 표시됩니다.
 
-![셀 B2에 주석이 표시된 Excel 워크북 C# 예제](https://example.com/placeholder-image.png "셀 B2에 주석이 표시된 Excel 워크북 C# 예제")
-
 *이미지 대체 텍스트:* **셀 B2에 주석이 표시된 Excel 워크북 C# 예제**
 
 ---

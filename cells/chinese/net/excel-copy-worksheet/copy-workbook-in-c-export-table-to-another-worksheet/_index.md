@@ -184,8 +184,6 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 
 试一试，调整范围，看看此技术如何简化你的 Excel 自动化流程。如果遇到任何问题或有扩展思路，欢迎在下方留言。祝编码愉快！
 
-![Copy workbook in C# 示例图](https://example.com/images/copy-workbook-diagram.png "Copy workbook in C# 示例，展示源、导出和目标步骤")
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。

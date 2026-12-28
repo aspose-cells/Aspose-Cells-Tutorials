@@ -254,8 +254,6 @@ Pronto para o próximo passo? Experimente adicionar formatos de data personaliza
 
 Se este guia foi útil, dê uma estrela no GitHub, compartilhe com colegas ou deixe um comentário com seu caso de uso. Feliz codificação!  
 
-![ilustração de salvar pasta de trabalho como csv](https://example.com/images/save-workbook-as-csv.png "salvar pasta de trabalho como csv")
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.

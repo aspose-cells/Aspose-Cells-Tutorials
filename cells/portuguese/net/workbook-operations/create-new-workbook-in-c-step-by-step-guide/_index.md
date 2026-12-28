@@ -171,8 +171,6 @@ Essa mensagem confirma que nossa **mensagem de erro de log** funcionou como espe
 
 ---
 
-![Diagrama mostrando o fluxo de criação de nova planilha](https://example.com/create-new-workbook-diagram.png "diagrama do fluxo de criação de nova planilha")
-
 *A imagem acima visualiza os passos desde a inicialização da workbook até o tratamento de erros.*
 
 ---

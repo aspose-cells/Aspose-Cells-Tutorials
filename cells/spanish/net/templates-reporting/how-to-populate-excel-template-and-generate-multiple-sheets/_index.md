@@ -77,8 +77,6 @@ Antes de comenzar, asegúrate de tener:
 
 Cada paso se explica a continuación, con código completo y salida esperada.
 
-![ejemplo de rellenar plantilla de excel](https://example.com/images/populate-excel-template.png "ejemplo de rellenar plantilla de excel")
-
 ## Paso 1: Preparar colecciones de datos maestro‑detalle
 
 Los informes maestro‑detalle se basan en dos colecciones relacionadas: una lista de órdenes (maestro) y una lista de líneas de orden (detalle). El motor Smart Marker empareja filas mediante el campo `OrderId`.

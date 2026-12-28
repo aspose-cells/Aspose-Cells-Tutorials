@@ -31,8 +31,6 @@ Képzeld el, hogy egy számlagenerátort, egy jelentéskészítő eszközt vagy 
 
 > **Pro tip:** Az Aspose.Words működik a .NET 6, .NET 7 és a .NET Framework 4.8 verziókkal egyaránt, így nem kell aggódnod a pontos futtatókörnyezet verziója miatt – egyszerűen válaszd azt, amelyet már használsz.
 
-![convert docx to pdf using Aspose.Words](https://example.com/convert-docx-to-pdf.png "convert docx to pdf using Aspose.Words")
-
 ## Amire szükséged lesz
 
 Mielőtt belemerülnénk, győződj meg róla, hogy rendelkezel:

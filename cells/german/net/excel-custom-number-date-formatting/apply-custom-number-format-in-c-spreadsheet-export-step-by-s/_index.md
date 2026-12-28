@@ -47,8 +47,6 @@ Am Ende des Durchlaufs können Sie **custom number format** auf jede numerische 
 
 Los geht's.
 
-![apply custom number format example](https://example.com/image.png "apply custom number format")
-
 ## Schritt 1 – Arbeitsmappe erstellen und das erste Arbeitsblatt abrufen
 
 Das Erste, das Sie benötigen, ist ein Workbook‑Objekt. Denken Sie daran wie an die Excel‑Datei, die Sie in der Office‑App öffnen würden. Sobald Sie es haben, holen Sie sich das erste Blatt – die meisten Tutorials beginnen dort, weil es das Beispiel kompakt hält.

@@ -210,5 +210,3 @@ Nyní víte, jak **create smart marker collection** v C# pomocí Aspose.Cells, p
 - Prozkoumejte metodu `MarkerCollection.Clone()`, abyste mohli znovu použít šablony napříč více sešity bez opětovného vytváření značek pokaždé.
 
 Neváhejte zanechat komentář, pokud narazíte na potíže, nebo se podělit, jak jste využili smart markers ve svých projektech. Šťastné programování!  
-
-![Diagram ukazující, jak vytvořit kolekci inteligentních značek v Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Diagram vytvoření kolekce inteligentních značek")

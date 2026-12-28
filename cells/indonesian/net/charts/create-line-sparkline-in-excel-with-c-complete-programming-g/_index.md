@@ -50,8 +50,6 @@ Prasyarat? Hanya .NET SDK (3.1+ atau .NET 6) dan perpustakaan gratis Aspose.Ce
 
 ---
 
-![Create line sparkline in Excel using C#](https://example.com/images/create-line-sparkline.png "Create line sparkline in Excel with C#")
-
 *Image alt text: create line sparkline in Excel using C# code example*
 
 ---

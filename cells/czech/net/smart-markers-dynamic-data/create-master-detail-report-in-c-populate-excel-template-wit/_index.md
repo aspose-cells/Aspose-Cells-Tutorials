@@ -254,8 +254,6 @@ Spusťte program, otevřete `output.xlsx` a uvidíte master‑detail data krásn
 
 ## Vizuální reference
 
-![Snímek výstupu master detail reportu](https://example.com/images/master-detail-report.png "Příklad master detail reportu")
-
 *Obrázek zobrazuje list Orders s ID 1 a 2 a list OrderDetail se třemi řádky SKU‑Qty.*
 
 ## Závěr

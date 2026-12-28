@@ -32,8 +32,6 @@ Představte si, že vytváříte generátor faktur, nástroj pro reportování n
 
 ---
 
-![převod docx na pdf pomocí Aspose.Words](https://example.com/convert-docx-to-pdf.png "převod docx na pdf pomocí Aspose.Words")
-
 ## Co budete potřebovat
 
 Než se pustíme dál, ujistěte se, že máte:

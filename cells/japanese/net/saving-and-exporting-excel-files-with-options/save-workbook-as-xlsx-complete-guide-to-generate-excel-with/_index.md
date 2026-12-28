@@ -45,8 +45,6 @@ url: /ja/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx
 
 すべて揃いましたか？それでは始めましょう。
 
-![Diagram showing the flow from data object to saved XLSX file](https://example.com/diagram.png "save workbook as xlsx flow")
-
 *Alt text: データ オブジェクトから XLSX ファイルが保存されるまでのフローを示す図。*
 
 ## Step 1: Set Up the Project and Import Namespaces

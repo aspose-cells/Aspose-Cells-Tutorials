@@ -232,5 +232,3 @@ namespace XlsbCustomPropertyDemo
 هل أنت مستعد للتحدي التالي؟ جرّب تعداد جميع الخصائص المخصصة الموجودة، أو صدّرها إلى ملف JSON للمعالجة اللاحقة. يمكنك أيضًا استكشاف **كيفية إضافة خاصية** إلى كائنات المخططات أو جداول المحور—هذه خطوات قليلة فقط.
 
 إذا وجدت هذا الدرس مفيدًا، اضغط إعجاب، شاركه مع زملائك، أو اترك تعليقًا أدناه بحالتك الخاصة. برمجة سعيدة، ولتظل جداول البيانات لديك دائمًا موثقة جيدًا!  
-
-![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)

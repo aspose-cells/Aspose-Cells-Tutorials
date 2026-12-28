@@ -75,8 +75,6 @@ Prerequisites:
 
 ---
 
-![Diagram illustrating how to export Excel to PowerPoint](https://example.com/diagram.png "how to export excel to powerpoint illustration")
-
 ## Aspose.Cells का उपयोग करके Excel को PowerPoint में निर्यात कैसे करें
 
 परिवर्तन की मुख्य प्रक्रिया चार संक्षिप्त चरणों में निहित है। प्रत्येक चरण को एक मेथड में लपेटा गया है ताकि आप बड़े अनुप्रयोगों में लॉजिक को पुन: उपयोग कर सकें।

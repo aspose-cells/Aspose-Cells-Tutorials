@@ -262,8 +262,6 @@ O que vem a seguir? Experimente adicionar estilos (fontes, cores) diretamente no
 
 Tem perguntas ou um formato de dados complicado com o qual está lutando? Deixe um comentário abaixo, e feliz codificação! 
 
-![excel data merging workflow diagram](https://example.com/images/excel-data-merging-workflow.png "excel data merging workflow")
-
 ---
 
 ## O que você deve aprender a seguir?

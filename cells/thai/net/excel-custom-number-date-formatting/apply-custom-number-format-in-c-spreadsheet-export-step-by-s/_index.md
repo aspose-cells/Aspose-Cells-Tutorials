@@ -45,8 +45,6 @@ url: /th/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c
 
 มาเริ่มกันเลย
 
-![apply custom number format example](https://example.com/image.png "ใช้รูปแบบตัวเลขแบบกำหนดเอง")
-
 ## Step 1 – Create a workbook and get the first worksheet
 
 สิ่งแรกที่คุณต้องมีคืออ็อบเจ็กต์ workbook คิดว่าเป็นไฟล์ Excel ที่คุณเปิดในแอป Office เมื่อได้แล้วให้ดึง worksheet แรก—ส่วนใหญ่บทเรียนเริ่มจากที่นี่เพื่อให้ตัวอย่างกระชับ

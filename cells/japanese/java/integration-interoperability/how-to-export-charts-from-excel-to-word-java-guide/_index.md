@@ -182,8 +182,6 @@ Workbook workbook = new Workbook(excelPath.toString());
 
 ## ビジュアル概要
 
-![Java を使用して Excel から Word へチャートをエクスポートする方法](https://example.com/images/export-charts-java.png "Java を使用して Excel から Word へチャートをエクスポートする方法")
-
 *Image alt text:* **Java を使用して Excel から Word へチャートをエクスポートする方法**
 
 上図はフローを示しています: Excel ワークブック → Aspose.Cells → 埋め込みチャート付き DOCX。

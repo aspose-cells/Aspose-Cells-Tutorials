@@ -44,8 +44,6 @@ url: /ru/net/document-properties/create-excel-workbook-c-add-custom-property-sav
 
 ---
 
-![create excel workbook c# example](https://example.com/images/create-excel-workbook-csharp.png "create excel workbook c# example")
-
 *Изображение показывает минимальный C# консольный проект, который создаёт Excel workbook, добавляет пользовательское свойство и сохраняет его как XLSB.*
 
 ## Шаг 1: Инициализация Workbook и добавление пользовательского свойства

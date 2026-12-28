@@ -49,8 +49,6 @@ url: /th/net/excel-conditional-formatting/create-conditional-formatting-in-excel
 
 ---
 
-![ตัวอย่างการสร้าง conditional formatting](https://example.com/images/create-conditional-formatting.png "ภาพหน้าจอแสดง conditional formatting ในไฟล์ Excel ที่สร้างขึ้น")
-
 *ข้อความแทนรูป: ตัวอย่างการสร้าง conditional formatting ใน Excel workbook ที่สร้างด้วย Aspose.Cells.*
 
 ## วิธีสร้าง Excel Workbook ด้วย Aspose.Cells

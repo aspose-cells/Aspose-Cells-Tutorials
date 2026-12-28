@@ -260,8 +260,6 @@ What’s next? Try adding styling (fonts, colors) directly in the template, expe
 
 Got questions or a tricky data shape you’re wrestling with? Drop a comment below, and happy coding! 
 
-![excel data merging workflow diagram](https://example.com/images/excel-data-merging-workflow.png "excel data merging workflow")
-
 ---
 
 ## What Should You Learn Next?

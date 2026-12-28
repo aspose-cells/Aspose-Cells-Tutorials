@@ -216,8 +216,6 @@ public class Main {
 
 ## Οπτική Επισκόπηση
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="Δημιουργία Excel workbook χρησιμοποιώντας Java Smart Markers"}
-
 Το διάγραμμα απεικονίζει τη ροή από **create excel workbook** → εισαγωγή Smart Markers → σύνδεση ενός `Map` → επεξεργασία → **save workbook xlsx**.
 
 ## Συχνές Ερωτήσεις & Ειδικές Περιπτώσεις

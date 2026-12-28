@@ -72,7 +72,7 @@ Czy kiedykolwiek potrzebowałeś **create new workbook java** dla modułu raport
 
 Nie wymagana jest wcześniejsza znajomość Aspose; wystarczy podstawowa konfiguracja Java oraz ciekawość automatyzacji plików Excel.
 
-![Przykład tworzenia nowego skoroszytu Java](https://example.com/image.png)<!-- alt: Przykład tworzenia nowego skoroszytu Java -->
+<!-- alt: Przykład tworzenia nowego skoroszytu Java -->
 
 ## Wymagania wstępne
 

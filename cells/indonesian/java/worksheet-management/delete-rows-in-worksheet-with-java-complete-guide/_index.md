@@ -254,8 +254,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## Ringkasan Visual
 
-![Excel worksheet before and after deleting rows](https://example.com/images/delete-rows-workbook.png "Before and after deleting rows in worksheet")
-
 *Alt text:* “Sebelum dan sesudah menghapus baris di worksheet – header dihapus, baris data dibersihkan.”
 
 ## Kesimpulan

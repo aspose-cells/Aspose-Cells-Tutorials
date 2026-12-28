@@ -58,8 +58,6 @@ dotnet add package Aspose.Slides
 
 فيما يلي سنفصل كل خطوة، نشرح الآليات الأساسية، ونظهر لك الشيفرة الدقيقة التي تحتاجها.
 
-![مخطط إنشاء PPT من Excel](https://example.com/create-ppt-from-excel.png "سير عمل إنشاء PPT من Excel")
-
 *نص بديل للصورة: مخطط يوضح كيفية إنشاء PPT من Excel باستخدام C# ومكتبات Aspose.*
 
 ## الخطوة 1: تحميل دفتر عمل Excel الذي يحتوي على الأشكال

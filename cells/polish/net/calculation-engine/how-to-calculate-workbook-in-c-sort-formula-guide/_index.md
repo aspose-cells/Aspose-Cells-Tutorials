@@ -196,7 +196,6 @@ public class WorkbookSorter
 ```
 
 > **Zrzut ekranu wyniku**  
-> ![how to calculate workbook result in Excel](https://example.com/images/sorted-result.png "how to calculate workbook result in Excel")
 
 Powyższy obrazek pokazuje skoroszyt po obliczeniu — komórka **B1** zawiera posortowaną tablicę `{2, 5}`.
 

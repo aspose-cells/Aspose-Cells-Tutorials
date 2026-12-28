@@ -167,8 +167,6 @@ Error deleting range: Cannot delete a range that consists solely of header rows.
 
 該訊息證實我們的 **記錄錯誤訊息** 如預期般運作。
 
-![顯示建立新工作簿流程的圖示](https://example.com/create-new-workbook-diagram.png "建立新工作簿流程圖")
-
 *上圖說明了從初始化工作簿到處理錯誤的各個步驟。*
 
 ---

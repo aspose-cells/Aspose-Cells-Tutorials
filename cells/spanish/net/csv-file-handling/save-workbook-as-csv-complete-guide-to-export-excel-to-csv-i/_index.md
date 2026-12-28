@@ -259,8 +259,6 @@ Hemos cubierto todo lo que necesitas para **save workbook as CSV** con control t
 
 Si encontraste útil esta guía, dale una estrella en GitHub, compártela con tus compañeros, o deja un comentario con tu propio caso de uso. ¡Feliz codificación!  
 
-![save workbook as csv illustration](https://example.com/images/save-workbook-as-csv.png "save workbook as csv")
-
 ## ¿Qué Deberías Aprender a Continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

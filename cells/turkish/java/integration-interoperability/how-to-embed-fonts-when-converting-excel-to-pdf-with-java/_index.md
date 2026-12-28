@@ -216,8 +216,6 @@ Sorularınız varsa yorum bırakın ya da kodu kendi projelerinizde nasıl uyarl
 
 ---
 
-![Excel'i Java ile PDF'e dönüştürürken yazı tiplerini gömmeyi gösteren akış diyagramı](https://example.com/images/how-to-embed-fonts-flow.png "yazı tiplerini gömme akış diyagramı")
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.

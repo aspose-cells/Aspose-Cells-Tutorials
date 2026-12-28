@@ -190,8 +190,6 @@ public class AddCommentExample {
 
 **Salida esperada:** Al abrir `output.xlsx`, la celda que originalmente contenía `${Comment:UserNote}` ahora muestra una burbuja de comentario con el texto *Reviewed on 2025‑10‑12*.
 
-![Diagrama que muestra cómo añadir un comentario a Excel usando Java](https://example.com/images/add-comment-to-excel.png "Flujo de trabajo para añadir comentario a Excel")
-
 *Texto alternativo:* *Diagrama que muestra cómo añadir un comentario a Excel usando Java.*
 
 ---

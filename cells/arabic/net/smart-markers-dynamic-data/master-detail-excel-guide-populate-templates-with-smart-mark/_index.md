@@ -102,8 +102,6 @@ url: /ar/net/smart-markers-dynamic-data/master-detail-excel-guide-populate-templ
 
 افتح Excel، اكتب بعض العناوين الثابتة، ثم في الصف الذي تريد وضع بيانات الرئيس اكتب `{Master.Id}` و `{Master.Name}`. أسفل ذلك، أنشئ جدولًا فرعيًا وضع `{Detail.Id}` و `{Detail.Item}` في الخلايا المناسبة. احفظ الملف باسم `template.xlsx`.
 
-![مثال لتقرير master detail excel](https://example.com/placeholder.png "مثال لتقرير master detail excel")
-
 *نص بديل للصورة: مثال لتقرير master detail excel يظهر نواقل العلامات الذكية.*
 
 ## دليل خطوة بخطوة للشفرة

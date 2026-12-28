@@ -60,8 +60,6 @@ Genel hatlarıyla, **Excel'den PPT oluşturma** üç basit adımı izler:
 
 Aşağıda her adımı ayrıntılı olarak inceleyecek, temel mekanizmaları açıklayacak ve ihtiyacınız olan tam kodu göstereceğiz.
 
-![Excel'den PPT oluşturma diyagramı](https://example.com/create-ppt-from-excel.png "Excel'den PPT oluşturma iş akışı")
-
 *Görsel alt metni: C# ve Aspose kütüphaneleri kullanarak Excel'den PPT oluşturma sürecini gösteren diyagram.*
 
 ## Adım 1: Şekilleri İçeren Excel Çalışma Kitabını Yükleme

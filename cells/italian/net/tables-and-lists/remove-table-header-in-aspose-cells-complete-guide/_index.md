@@ -166,8 +166,6 @@ Entrambi i risultati verificano che abbiamo rimosso con successo **l'intestazion
 
 ## Illustrazione Immagine
 
-![diagramma rimuovere intestazione tabella](https://example.com/remove-table-header.png "rimuovere intestazione tabella")
-
 *Testo alternativo:* **diagramma rimuovere intestazione tabella** – mostra lo stato prima/dopo di una tabella Excel quando le righe vengono eliminate.
 
 ---

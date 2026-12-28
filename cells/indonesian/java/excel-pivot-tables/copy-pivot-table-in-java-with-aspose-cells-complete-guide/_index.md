@@ -273,8 +273,6 @@ Masing‑masing ini dibangun di atas fondasi yang baru saja kita buat, memungkin
 
 Cobalah dengan file Anda sendiri, sesuaikan rentangnya, dan saksikan pivot berpindah dengan mulus. Jika Anda menemukan kendala, tinggalkan komentar di bawah—selamat coding!
 
-![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut membahas topik terkait yang erat kaitannya dengan teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyediakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

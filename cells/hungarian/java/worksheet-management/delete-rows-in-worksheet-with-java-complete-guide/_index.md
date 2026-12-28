@@ -253,8 +253,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## Vizuális összefoglaló
 
-![Excel munkalap sorok törlése előtt és után](https://example.com/images/delete-rows-workbook.png "Sorok törlése előtt és után a munkalapon")
-
 *Alt text:* „Sorok törlése előtt és után a munkalapon – a fejléc eltávolítva, az adat sorok törölve.”
 
 ## Következtetés

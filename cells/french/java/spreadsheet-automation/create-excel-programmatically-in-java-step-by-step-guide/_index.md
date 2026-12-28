@@ -207,8 +207,6 @@ Chacun de ces sujets s’appuie sur les bases que nous avons posées ici, n’h�
 
 ---
 
-![Classeur Excel créé de manière programmatique](https://example.com/images/create-excel-programmatically.png "créer excel programmatically")
-
 *Texte alternatif de l’image :* create excel programmatically – Exemple Java montrant une feuille de calcul remplie
 
 --- 

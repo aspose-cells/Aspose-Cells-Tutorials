@@ -191,8 +191,6 @@ for (int i = 0; i < sheetCount; i++) {
 
 ## ภาพรวมเชิงภาพ
 
-![แผนภาพแสดงกระบวนการแปลงจาก Excel ไปยัง PPTX – การโหลดเวิร์กบุ๊ก, การกำหนดค่า PptxSaveOptions, และการบันทึกเป็น PowerPoint ที่แก้ไขได้](https://example.com/convert-excel-to-pptx-diagram.png "แผนภาพกระบวนการแปลง excel เป็น pptx")
-
 *ข้อความแทนภาพ*: **Diagram showing conversion flow from Excel to PPTX** – นี้เป็นการตอบสนองข้อกำหนด alt ของภาพพร้อมเน้นคีย์เวิร์ดหลัก
 
 ## สรุป

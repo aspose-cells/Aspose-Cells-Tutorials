@@ -77,7 +77,6 @@ Apple, Banana, Cherry, Date
 
 Inga externa verktyg, ingen manuell kopiering‑och‑klistring—bara ren Python.
 
-![Skapa Excel-arbetsbok Python‑exempel](https://example.com/images/create-excel-workbook-python.png "Skapa Excel-arbetsbok Python‑exempel")
 *Alt text: Skärmbild av ett Python‑skript som skapar en Excel‑arbetsbok, lägger till en TEXTJOIN‑formel och skriver ut det sammanslagna resultatet.*
 
 ## Förutsättningar

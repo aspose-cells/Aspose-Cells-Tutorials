@@ -196,8 +196,6 @@ Nyní můžete sebejistě **convert Excel workbook HTML**, vkládat tyto soubory
 
 Máte otázky ohledně ladění exportu, nebo vás zajímá export grafů spolu se zmraženými panely? Zanechte komentář a šťastné kódování!
 
-![Ukázkový snímek exportu Excel do HTML](https://example.com/images/export-excel-to-html.png "Export Excel do HTML")
-
 ---
 
 ## Co byste se měli naučit dál?

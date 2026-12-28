@@ -253,5 +253,3 @@ You now have a solid, end‑to‑end solution for how to **hide filter arrows ex
 From here you might explore related topics like **load excel file c#** for bulk data extraction, or dive deeper into **excel automation remove autofilter** for more complex scenarios such as conditional formatting or dynamic chart updates. Keep experimenting, and soon you’ll be automating every tedious Excel task with confidence.
 
 Happy coding, and may your spreadsheets stay tidy! 
-
-![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")

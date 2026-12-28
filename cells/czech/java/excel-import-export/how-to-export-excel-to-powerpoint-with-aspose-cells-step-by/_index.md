@@ -74,8 +74,6 @@ V tomto průvodci se naučíte, jak **převést Excel na PPTX**, **vytvořit Pow
 
 ---
 
-![Diagram ilustrující, jak exportovat Excel do PowerPointu](https://example.com/diagram.png "ilustrace, jak exportovat excel do powerpointu")
-
 ## Jak exportovat Excel do PowerPointu pomocí Aspose.Cells
 
 Jádro konverze spočívá ve čtyřech stručných krocích. Každý krok je zabalen do metody, takže můžete logiku znovu použít ve větších aplikacích.

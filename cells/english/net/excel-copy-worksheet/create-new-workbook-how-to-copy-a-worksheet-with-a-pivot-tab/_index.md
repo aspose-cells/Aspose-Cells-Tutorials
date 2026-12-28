@@ -162,8 +162,6 @@ For files larger than 50 MB, consider enabling `WorkbookSettings.MemorySetting
 
 ---
 
-![Create new workbook example](https://example.com/images/create-new-workbook.png "Create new workbook")
-
 *Image alt text: create new workbook – copying a worksheet with a pivot table*
 
 ---

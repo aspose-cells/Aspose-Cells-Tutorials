@@ -174,8 +174,6 @@ print(f"Workbook saved to: {output_path}")
 
 Se você abrir `TimePeriodDemo.xlsx` no Excel, a formatação condicional já estará aplicada — sem etapas extras necessárias.
 
-![Planilha Excel mostrando data de ontem destacada](https://example.com/images/excel-demo.png "Captura de tela do arquivo Excel gerado com células destacadas")
-
 *A imagem acima ilustra a workbook final; observe o destaque rosa na célula que contém a data de ontem.*
 
 ## Recapitulação: O que Conquistamos

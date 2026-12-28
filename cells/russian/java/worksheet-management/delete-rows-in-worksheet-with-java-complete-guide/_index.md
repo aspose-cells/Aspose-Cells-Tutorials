@@ -254,8 +254,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## Визуальное резюме
 
-![Лист Excel до и после удаления строк](https://example.com/images/delete-rows-workbook.png "До и после удаления строк в листе")
-
 *Alt text:* “До и после удаления строк в листе – заголовок удалён, строки данных очищены.”
 
 ## Заключение

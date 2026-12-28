@@ -195,5 +195,3 @@ Vi har gått igenom **how to embed fonts in HTML** när du **convert Excel to HT
 Nästa steg kan vara att utforska **create HTML from Excel** för flera kalkylblad, eller dyka ner i **save Excel as HTML** med anpassade CSS‑teman. Båda scenarierna återanvänder samma `HtmlSaveOptions`‑objekt—justera bara egenskaper som `ExportActiveWorksheetOnly` eller `CssStyleSheetType`.  
 
 Prova det, justera alternativen, och låt de inbäddade typsnitten göra det tunga arbetet. Om du stöter på problem, lämna en kommentar—lycklig kodning!  
-
-![Exempel på hur man bäddar in typsnitt i HTML](https://example.com/images/embed-fonts.png "Exempel på hur man bäddar in typsnitt i HTML")

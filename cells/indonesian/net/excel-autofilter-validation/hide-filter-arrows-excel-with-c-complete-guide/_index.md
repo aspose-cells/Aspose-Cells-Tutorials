@@ -255,5 +255,3 @@ Anda kini memiliki solusi menyeluruh, dari awal hingga akhir, untuk **hide filte
 Selanjutnya, Anda dapat mengeksplorasi topik terkait seperti **load excel file c#** untuk ekstraksi data massal, atau mendalami **excel automation remove autofilter** untuk skenario yang lebih kompleks seperti conditional formatting atau pembaruan chart dinamis. Terus bereksperimen, dan segera Anda akan mengotomatisasi setiap tugas membosankan di Excel dengan percaya diri.
 
 Selamat coding, semoga spreadsheet Anda tetap rapi! 
-
-![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")

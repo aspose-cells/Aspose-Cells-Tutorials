@@ -193,8 +193,6 @@ Workbook workbook = new Workbook(excelPath.toString());
 
 ## Vizuális áttekintés
 
-![Hogyan exportáljunk diagramokat Excelből Word-be Java használatával](https://example.com/images/export-charts-java.png "Hogyan exportáljunk diagramokat Excelből Word-be Java használatával")
-
 *Kép alt szöveg:* **hogyan exportáljunk diagramokat Excelből Word-be Java használatával**
 
 A fenti diagram szemlélteti a folyamatot: Excel munkafüzet → Aspose.Cells → DOCX beágyazott diagramokkal.

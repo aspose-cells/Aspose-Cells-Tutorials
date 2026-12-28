@@ -49,8 +49,6 @@ dotnet add package Aspose.Cells
 
 如果上述任一項您不熟悉，請先暫停一下並安裝套件；本指南的其餘部分假設該函式庫已可使用。
 
-![使用 Aspose.Cells 在 C# 中複製樞紐分析表的示意圖](https://example.com/duplicate-pivot.png "在 C# 中複製樞紐分析表的示意圖")
-
 *圖片說明文字：「在 C# 中複製樞紐分析表的範例，顯示來源與複製後的樞紐分析表列」*
 
 ---

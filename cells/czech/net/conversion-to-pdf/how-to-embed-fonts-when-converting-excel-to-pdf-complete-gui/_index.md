@@ -44,8 +44,6 @@ V tomto tutoriálu vás provedeme celým procesem převodu souboru Excel na PDF 
 
 Vložení písem je klíčovým krokem, který zajišťuje, že vaše PDF vypadá identicky jako zdrojový soubor Excel. Níže je stručný, spustitelný příklad, který demonstruje celý pracovní postup.
 
-![Screenshot náhledu PDF ukazující správně vložená písma – jak vložit písma při převodu Excelu na PDF conversion](https://example.com/images/pdf-preview.png "jak vložit písma při převodu Excelu na PDF conversion")
-
 ### Krok 1 – Instalace NuGet balíčku Aspose.Cells
 
 Otevřete soubor **.csproj** vašeho projektu nebo použijte Package Manager Console:

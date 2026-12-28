@@ -32,8 +32,6 @@ url: /ar/net/conversion-to-pdf/convert-docx-to-pdf-in-c-complete-guide/
 
 ---
 
-![convert docx to pdf using Aspose.Words](https://example.com/convert-docx-to-pdf.png "convert docx to pdf using Aspose.Words")
-
 ## ما ستحتاجه
 
 قبل أن نبدأ، تأكد من وجود ما يلي:

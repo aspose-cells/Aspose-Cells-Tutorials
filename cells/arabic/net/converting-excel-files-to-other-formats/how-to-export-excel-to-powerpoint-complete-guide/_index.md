@@ -57,8 +57,6 @@ url: /ar/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powe
 
 هذا كل شيء. لا أدوات إضافية، لا COM interop، مجرد كود مُدار نقي.
 
-![مخطط كيفية تصدير Excel إلى PowerPoint](https://example.com/placeholder.png "مخطط يوضح تدفق كيفية تصدير بيانات Excel إلى PowerPoint")
-
 ## الخطوة 1: تثبيت Aspose.Cells وإعداد المشروع
 
 لـ **كيف تصدر Excel** تحتاج أولاً إلى المكتبة التي تجعل ذلك ممكنًا. افتح الطرفية في مجلد مشروعك وشغّل:

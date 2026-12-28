@@ -256,8 +256,6 @@ Uruchom program, otwórz `output.xlsx`, a zobaczysz pięknie wypełnione dane ma
 
 ## Odniesienie wizualne
 
-![Create master detail report output screenshot](https://example.com/images/master-detail-report.png "Create master detail report example")
-
 *Obrazek pokazuje arkusz Orders z identyfikatorami 1 i 2 oraz arkusz OrderDetail z trzema wierszami SKU‑Qty.*
 
 ## Zakończenie

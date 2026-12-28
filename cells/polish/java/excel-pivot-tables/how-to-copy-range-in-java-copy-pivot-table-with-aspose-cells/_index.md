@@ -245,8 +245,6 @@ Gotowy na kolejny wyzwanie? Spróbuj wyeksportować skopiowaną tabelę przestaw
 
 Masz pytania lub chcesz podzielić się własnymi modyfikacjami? zostaw komentarz poniżej — miłego kodowania! 
 
-![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "how to copy range diagram")
-
 ## Co warto nauczyć się dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.

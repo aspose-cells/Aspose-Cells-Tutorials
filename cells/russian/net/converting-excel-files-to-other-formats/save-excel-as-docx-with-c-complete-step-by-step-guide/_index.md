@@ -237,5 +237,3 @@ wordDoc.Save(@"C:\Docs\EmbeddedWorkbook.docx");
 Готовы к следующему вызову? Попробуйте автоматизировать пакетную конвертацию, интегрировать эту логику в ASP.NET Core API или изучить **convert Excel to docx** для многолистовых панелей. Навыки, которые вы только что получили, являются основой любого проекта по автоматизации документов.
 
 Есть вопросы или проблемный файл Excel, который отказывается конвертироваться? Оставьте комментарий, и мы разберёмся вместе. Счастливого кодинга!  
-
-![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")

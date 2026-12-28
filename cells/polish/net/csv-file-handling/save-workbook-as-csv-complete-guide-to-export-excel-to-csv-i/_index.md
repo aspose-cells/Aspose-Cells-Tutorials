@@ -249,8 +249,6 @@ Gotowy na kolejny krok? Spróbuj dodać własne formaty dat lub zintegrować pro
 
 Jeśli uznałeś ten przewodnik za pomocny, daj mu gwiazdkę na GitHubie, udostępnij go współpracownikom lub zostaw komentarz ze swoim przypadkiem użycia. Szczęśliwego kodowania!  
 
-![ilustracja zapisu skoroszytu jako csv](https://example.com/images/save-workbook-as-csv.png "zapis skoroszytu jako csv")
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.

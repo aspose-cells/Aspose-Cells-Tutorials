@@ -273,8 +273,6 @@ Workbook sourceWorkbook = new Workbook("bigfile.xlsx", loadOptions);
 
 جرّب ذلك مع ملفاتك الخاصة، عدّل النطاق، وشاهد الجدول المحوري ينتقل بسلاسة. إذا واجهت أي مشاكل، اترك تعليقًا أدناه—برمجة سعيدة!
 
-![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.

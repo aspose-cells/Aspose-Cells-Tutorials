@@ -174,8 +174,6 @@ Nếu bạn mở `TimePeriodDemo.xlsx` trong Excel, định dạng có điều k
 
 ---
 
-![Bảng tính Excel hiển thị ngày hôm qua được tô sáng](https://example.com/images/excel-demo.png "Ảnh chụp màn hình file Excel đã tạo với các ô được tô sáng")
-
 *Hình ảnh trên minh họa workbook cuối cùng; chú ý màu hồng nổi bật trên ô chứa ngày hôm qua.*
 
 ## Tóm Tắt: Những Gì Chúng Ta Đã Đạt Được

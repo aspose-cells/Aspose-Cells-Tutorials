@@ -171,8 +171,6 @@ Error deleting range: Cannot delete a range that consists solely of header rows.
 
 ---
 
-![مخطط يوضح تدفق إنشاء دفتر عمل جديد](https://example.com/create-new-workbook-diagram.png "مخطط تدفق إنشاء دفتر عمل جديد")
-
 *الصورة أعلاه توضح الخطوات من تهيئة دفتر العمل إلى معالجة الأخطاء.*
 
 ---

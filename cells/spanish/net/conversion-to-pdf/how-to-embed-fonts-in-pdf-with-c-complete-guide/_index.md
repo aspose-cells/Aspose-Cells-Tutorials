@@ -79,8 +79,6 @@ Eso es todo—no se necesita nada más.
 
 ---
 
-![Diagrama que muestra cómo incrustar fuentes en PDF usando C#](https://example.com/placeholder-image.png "Diagrama de cómo incrustar fuentes en PDF")
-
 ## Paso 1: Instalar Aspose.Cells y agregar referencias
 
 Primero lo primero—si aún no lo has hecho, agrega el paquete NuGet de Aspose.Cells a tu proyecto:

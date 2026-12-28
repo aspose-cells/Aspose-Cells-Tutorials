@@ -230,8 +230,6 @@ static void GenerateReport()
 
 下面是预期工作簿布局的示意图（图片仅作示例；如有需要可替换为真实截图）。
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Expected output
 
 | 工作表名称 | 内容描述 |

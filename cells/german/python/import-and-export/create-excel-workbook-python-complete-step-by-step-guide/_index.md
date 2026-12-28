@@ -79,8 +79,6 @@ Keine externen Tools, kein manuelles Kopieren – nur reines Python.
 
 ---
 
-![Create Excel workbook python example](https://example.com/images/create-excel-workbook-python.png "Create Excel workbook python example")
-
 *Alt‑Text: Screenshot eines Python‑Skripts, das eine Excel‑Arbeitsmappe erstellt, eine TEXTJOIN‑Formel hinzufügt und das verkettete Ergebnis ausgibt.*
 
 ## Voraussetzungen

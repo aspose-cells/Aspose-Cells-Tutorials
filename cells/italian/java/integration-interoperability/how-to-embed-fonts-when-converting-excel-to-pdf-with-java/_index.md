@@ -212,8 +212,6 @@ Sentiti libero di lasciare un commento se hai domande, o condividi come hai modi
 
 ---
 
-![Diagramma che mostra il flusso di come incorporare i font durante la conversione di Excel in PDF usando Java](https://example.com/images/how-to-embed-fonts-flow.png "diagramma del flusso di incorporamento dei font")
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.

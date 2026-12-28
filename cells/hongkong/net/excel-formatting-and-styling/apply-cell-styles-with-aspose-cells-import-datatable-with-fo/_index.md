@@ -201,8 +201,6 @@ class Program
 - “Score” 欄位的文字為 **藍色**。  
 - 欄位標題使用預設樣式（你也可以自行設定樣式，但那是另一篇教學）。
 
-![套用儲存格樣式範例](https://example.com/images/apply-cell-styles.png "Aspose.Cells 中的套用儲存格樣式示例")
-
 > **注意：** 上圖示範最終的外觀。`alt` 屬性包含主要關鍵字，以符合 SEO 要求。
 
 ---

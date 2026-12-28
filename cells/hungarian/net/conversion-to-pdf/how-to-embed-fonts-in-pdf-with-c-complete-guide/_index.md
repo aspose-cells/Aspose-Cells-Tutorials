@@ -79,8 +79,6 @@ Ennyi—semmi más.
 
 ---
 
-![Diagram showing how to embed fonts in PDF using C#](https://example.com/placeholder-image.png "How to embed fonts in PDF diagram")
-
 ## 1. lépés: Aspose.Cells telepítése és hivatkozások hozzáadása
 
 Először is — ha még nem tetted meg, húzd be az Aspose.Cells NuGet csomagot a projektedbe:

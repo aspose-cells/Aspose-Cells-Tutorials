@@ -190,8 +190,6 @@ Quando apri **StyledImport.xlsx**, vedrai:
 - La colonna “Score” con testo **blu**.  
 - Le intestazioni di colonna nello stile predefinito (potresti anche stilizzarle, ma è un altro tutorial).
 
-![Esempio di applicazione di stili di cella](https://example.com/images/apply-cell-styles.png "Applicare stili di cella in Aspose.Cells")
-
 > **Nota:** L'immagine sopra mostra l'aspetto finale. L'attributo `alt` contiene la parola chiave principale, soddisfacendo i requisiti SEO.
 
 ## Domande Frequenti & Casi Limite

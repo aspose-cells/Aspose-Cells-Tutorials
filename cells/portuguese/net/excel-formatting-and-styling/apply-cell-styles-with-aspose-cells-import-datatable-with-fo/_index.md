@@ -203,8 +203,6 @@ Ao abrir **StyledImport.xlsx**, você verá:
 - A coluna “Score” em texto **azul**.  
 - Os cabeçalhos de coluna no estilo padrão (você poderia estilizar também, mas isso fica para outro tutorial).
 
-![Apply cell styles example](https://example.com/images/apply-cell-styles.png "Apply cell styles in Aspose.Cells")
-
 > **Observação:** A imagem acima demonstra a aparência final. O atributo `alt` contém a palavra‑chave principal, atendendo aos requisitos de SEO.
 
 ---

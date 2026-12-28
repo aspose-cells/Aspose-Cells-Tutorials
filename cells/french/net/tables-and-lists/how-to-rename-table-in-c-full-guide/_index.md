@@ -275,8 +275,6 @@ Collecter les noms est O(N) où N est le nombre de tables. Pour des milliers de 
 
 ## Vue d'ensemble visuelle
 
-![Diagramme illustrant comment renommer une table en C# avec Aspose.Words – flux du processus de renommage de table](https://example.com/rename-table-diagram.png "diagramme de renommage de table")
-
 *La figure vous guide à travers le chargement, la vérification, la génération d'un nom unique, l'attribution et l'enregistrement.*
 
 ---

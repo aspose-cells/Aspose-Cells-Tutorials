@@ -279,8 +279,6 @@ Abbiamo coperto **enable spell check** in GridJs dall'inizio alla fine, dimostra
 
 Se hai incontrato difficoltà o hai idee per estendere la funzionalità, lascia un commento qui sotto. Buon coding, e che i tuoi spreadsheet rimangano privi di errori!
 
-![Screenshot del pannello impostazioni di GridJs con controllo ortografico abilitato](https://example.com/images/enable-spell-check.png "Abilita il controllo ortografico nelle impostazioni di GridJs")
-
 ## Cosa Dovresti Imparare Dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.

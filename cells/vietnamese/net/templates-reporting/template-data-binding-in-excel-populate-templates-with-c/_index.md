@@ -245,5 +245,3 @@ Tiếp theo, hãy thử mở rộng ví dụ:
 Thử nghiệm, gặp lỗi, rồi sửa chúng—bởi vì đó là cách bạn thực sự làm chủ **cách điền bảng tính** một cách lập trình.
 
 Có câu hỏi hoặc kịch bản khó khăn? Để lại bình luận bên dưới, và chúc bạn coding vui vẻ! 
-
-![ví dụ ràng buộc dữ liệu mẫu trong Excel](https://example.com/images/template-data-binding.png "ví dụ ràng buộc dữ liệu mẫu trong Excel")

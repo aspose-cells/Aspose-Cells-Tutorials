@@ -186,8 +186,6 @@ Esegui il programma, apri il file generato e vedrai la protezione in azione.
 
 ## Riferimento visivo
 
-![Screenshot della protezione del foglio Excel con password](https://example.com/images/add-password-to-excel.png "aggiungere password a excel")
-
 *Il testo alternativo include la parola chiave principale per SEO.*
 
 ## Riepilogo e prossimi passi

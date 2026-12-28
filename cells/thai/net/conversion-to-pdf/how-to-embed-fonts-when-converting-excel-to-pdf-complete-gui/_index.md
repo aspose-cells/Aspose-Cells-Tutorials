@@ -44,8 +44,6 @@ url: /th/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-c
 
 การฝังฟอนต์เป็นขั้นตอนสำคัญที่รับประกันว่า PDF ของคุณจะดูเหมือนไฟล์ Excel ต้นฉบับ ด้านล่างเป็นตัวอย่างสั้น ๆ ที่สามารถรันได้เต็มรูปแบบเพื่อสาธิตขั้นตอนทั้งหมด
 
-![ภาพหน้าต่างแสดงตัวอย่าง PDF ที่ฝังฟอนต์อย่างถูกต้อง – วิธีฝังฟอนต์ในการแปลง Excel เป็น PDF](https://example.com/images/pdf-preview.png "วิธีฝังฟอนต์ในการแปลง Excel เป็น PDF")
-
 ### ขั้นตอนที่ 1 – ติดตั้งแพคเกจ NuGet Aspose.Cells
 
 เปิดไฟล์ **.csproj** ของโปรเจกต์หรือใช้ Package Manager Console:

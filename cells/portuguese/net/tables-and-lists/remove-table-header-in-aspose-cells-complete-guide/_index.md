@@ -166,8 +166,6 @@ Ambos os resultados verificam que removemos com sucesso o **cabeçalho da tabela
 
 ## Ilustração da Imagem
 
-![remover cabeçalho da tabela diagrama](https://example.com/remove-table-header.png "remover cabeçalho da tabela")
-
 *Texto alternativo:* **diagrama de remoção de cabeçalho da tabela** – mostra o estado antes/depois de uma tabela Excel quando linhas são excluídas.
 
 ---

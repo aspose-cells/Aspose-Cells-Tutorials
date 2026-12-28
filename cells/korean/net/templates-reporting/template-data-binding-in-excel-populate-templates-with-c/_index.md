@@ -244,5 +244,3 @@ Next, try extending the example:
 Experiment, break things, and then fix them—because that’s how you truly master **how to populate spreadsheet** programmatically.
 
 Got questions or a tricky scenario? Drop a comment below, and happy coding! 
-
-![Excel에서 템플릿 데이터 바인딩 예시](https://example.com/images/template-data-binding.png "Excel에서 템플릿 데이터 바인딩 예시")

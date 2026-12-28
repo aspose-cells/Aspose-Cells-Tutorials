@@ -40,8 +40,6 @@ Why care? Because embedding IDs directly in the file eliminates the need for a s
 
 ---
 
-![Excel 워크북 C# 예제 이미지](https://example.com/images/create-excel-workbook-csharp.png "Excel 워크북 C# 예제 이미지")
-
 *Image shows a minimal C# console project that creates an Excel workbook, adds a custom property, and saves it as XLSB.*
 
 ## Step 1: Initialize the Workbook & Add a Custom Property

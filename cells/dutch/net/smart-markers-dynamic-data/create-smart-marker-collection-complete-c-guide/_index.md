@@ -228,5 +228,3 @@ Je weet nu hoe je **een slimme markerverzameling** maakt in C# met Aspose.Cells,
 Laat gerust een commentaar achter als je ergens vastloopt, of deel hoe jij smart markers in je eigen projecten hebt ingezet. Happy coding!  
 
 ---
-
-![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Create smart marker collection diagram")

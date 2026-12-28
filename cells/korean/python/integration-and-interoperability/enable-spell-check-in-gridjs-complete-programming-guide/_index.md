@@ -276,8 +276,6 @@ python gridjs_helpers.py
 
 문제에 부딪히거나 기능 확장 아이디어가 있다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, 스프레드시트가 오류 없이 깨끗하게 유지되길 바랍니다!
 
-![Screenshot of GridJs settings panel with spell check enabled](https://example.com/images/enable-spell-check.png "Enable spell check in GridJs settings")
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.

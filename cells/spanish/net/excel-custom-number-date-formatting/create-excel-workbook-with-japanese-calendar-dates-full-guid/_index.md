@@ -77,8 +77,6 @@ A continuación se muestra la hoja de ruta de alto nivel que seguiremos:
 
 Cada paso está dividido en su propia sección, con código, explicaciones y algunos “consejos profesionales” que apreciarás más adelante.
 
-![Captura de pantalla de creación de libro de Excel](https://example.com/create-excel-workbook.png "Captura de pantalla de un libro de Excel recién creado")
-
 ## Paso 1: Crear libro de Excel y acceder a la primera hoja
 
 Lo primero que necesitamos es un objeto de libro nuevo. Piensa en él como un lienzo en blanco donde se pintará cada operación posterior.

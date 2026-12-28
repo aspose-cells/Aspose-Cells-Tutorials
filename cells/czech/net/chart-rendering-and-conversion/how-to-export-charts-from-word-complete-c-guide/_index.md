@@ -140,8 +140,6 @@ namespace ExportChartsDemo
 
 Níže je rychlý schéma toku – všimněte si hlavního klíčového slova v alt textu.
 
-![Jak exportovat grafy – diagram ukazující kroky načtení → konfigurace → uložení](https://example.com/images/export-charts-diagram.png)
-
 *Alt text:* **diagram jak exportovat grafy ilustrující kroky načtení, konfigurace a uložení**
 
 ## Závěr

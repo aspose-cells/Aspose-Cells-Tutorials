@@ -77,8 +77,6 @@ Voici la feuille de route de haut niveau que nous allons suivre :
 
 Chaque étape est détaillée dans sa propre section, avec du code, des explications et quelques « pro tips » que vous apprécierez plus tard.
 
-![Capture d’écran du classeur Excel créé](https://example.com/create-excel-workbook.png "Capture d’écran d’un classeur Excel nouvellement créé")
-
 ## Étape 1 : Créer le classeur Excel et accéder à la première feuille
 
 La toute première chose dont nous avons besoin est un objet classeur vierge. Pensez‑y comme à une toile blanche où chaque opération ultérieure sera peinte.

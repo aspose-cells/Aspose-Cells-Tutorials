@@ -77,8 +77,6 @@ Bu öğreticide, C# ile bir Excel çalışma kitabını nasıl yükleyeceğimizi
 > * Aspose.Cells ve Aspose.Slides NuGet paketleri (ağır işi halleder)  
 > * En az bir grafik içeren örnek bir Excel dosyası (ona `chartOle.xlsx` diyeceğiz)
 
-![C# kullanarak Excel'i PowerPoint'e nasıl aktarılacağını gösteren diyagram](https://example.com/images/export-excel-to-pptx.png "Excel'i PowerPoint'e Aktarma diyagramı")
-
 ## C# ile Excel'i PowerPoint'e Aktarma – Genel Bakış
 
 Kodlamaya başlamadan önce, üç adımlı akışı anlamak faydalı olacaktır:

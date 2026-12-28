@@ -188,8 +188,6 @@ public class AddCommentExample {
 
 **Erwartete Ausgabe:** Wenn Sie `output.xlsx` öffnen, zeigt die Zelle, die ursprünglich `${Comment:UserNote}` enthielt, jetzt eine Kommentarblase mit dem Text *Reviewed on 2025‑10‑12*.
 
-![Diagramm, das zeigt, wie man mit Java einen Kommentar zu Excel hinzufügt](https://example.com/images/add-comment-to-excel.png "Ablauf zum Hinzufügen eines Kommentars zu Excel")
-
 *Alt‑Text:* *Diagramm, das zeigt, wie man mit Java einen Kommentar zu Excel hinzufügt.*
 
 ---

@@ -197,7 +197,6 @@ public class WorkbookSorter
 ```
 
 > **Captura de resultado**  
-> ![cómo calcular el resultado del libro de trabajo en Excel](https://example.com/images/sorted-result.png "cómo calcular el resultado del libro de trabajo en Excel")
 
 La imagen anterior muestra el libro de trabajo después del cálculo—la celda **B1** contiene la matriz ordenada `{2, 5}`.
 

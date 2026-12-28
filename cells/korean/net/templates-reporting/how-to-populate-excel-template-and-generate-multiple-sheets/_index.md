@@ -74,8 +74,6 @@ url: /ko/net/templates-reporting/how-to-populate-excel-template-and-generate-mul
 
 각 단계는 아래에서 설명되며, 전체 코드와 예상 출력이 제공됩니다.
 
-![populate excel template example](https://example.com/images/populate-excel-template.png "populate excel template example")
-
 ## 단계 1: 마스터‑디테일 데이터 컬렉션 준비
 
 마스터‑디테일 보고서는 두 개의 관련 컬렉션에 의존합니다: 주문 목록(마스터)과 주문 라인 목록(디테일). Smart Marker 엔진은 `OrderId` 필드로 행을 매칭합니다.

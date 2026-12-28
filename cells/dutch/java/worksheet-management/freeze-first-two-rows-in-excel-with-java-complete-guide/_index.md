@@ -173,8 +173,6 @@ Deze aanvullingen maken van een eenvoudige snippet een **robust solution for fre
 
 Na het uitvoeren van het programma, open `FrozenRows.html` in een moderne browser. Je zou iets moeten zien zoals dit:
 
-![Voorbeeld van eerste twee rijen bevriezen](https://example.com/freeze-rows-screenshot.png "Schermafbeelding die het bevriezen van de eerste twee rijen in een Excel-werkblad toont")
-
 - De eerste twee rijen blijven vast aan de bovenkant.
 - Alle celkleuren, lettertypen en randen verschijnen precies zoals in het originele Excel‑bestand.
 - Er is geen extra JavaScript nodig; het gedrag is pure HTML/CSS gegenereerd door Aspose.Cells.

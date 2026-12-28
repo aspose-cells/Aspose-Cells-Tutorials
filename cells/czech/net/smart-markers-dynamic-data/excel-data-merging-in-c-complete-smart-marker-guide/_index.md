@@ -260,8 +260,6 @@ Co dál? Zkuste přidat stylování (písma, barvy) přímo v šabloně, experim
 
 Máte otázky nebo komplikovanou strukturu dat, se kterou bojujete? Zanechte komentář níže a šťastné kódování!
 
-![excel data merging workflow diagram](https://example.com/images/excel-data-merging-workflow.png "excel data merging workflow")
-
 ---
 
 ## Co byste se měli naučit dál?

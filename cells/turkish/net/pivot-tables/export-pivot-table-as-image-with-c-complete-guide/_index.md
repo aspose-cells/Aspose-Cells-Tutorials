@@ -168,8 +168,6 @@ Aspose.Cells, görüntü çıktısı üzerinde ince ayar yapmanıza olanak tanı
 
 Programı çalıştırın (Visual Studio’da F5 ya da komut satırından `dotnet run`). `C:\Exports\pivot.png` konumuna gidin; Excel’de gördüğünüzle aynı net görüntüyü görmelisiniz.
 
-![pivot tablosunu görüntü olarak dışa aktarma örneği](https://example.com/images/pivot-export.png "pivot tablosunu görüntü olarak dışa aktarma örneği")
-
 *Görsel alt metni: pivot tablosunu görüntü olarak dışa aktarma örneği*
 
 Görüntü kırpılmış gibi görünüyorsa, `ImageOrPrintOptions` özelliklerinden `HorizontalResolution`, `VerticalResolution` veya `OnePagePerSheet` değerlerini ayarlayın. Bu ince ayarlar, **pivot tabloyu resim olarak kaydetme** işlemini tam istediğiniz boyutlarda gerçekleştirmenizi sağlar.

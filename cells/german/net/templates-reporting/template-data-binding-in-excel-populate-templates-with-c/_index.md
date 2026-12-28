@@ -250,5 +250,3 @@ Als Nächstes versuchen Sie, das Beispiel zu erweitern:
 Experimentieren Sie, brechen Sie Dinge und reparieren Sie sie dann – denn so meistern Sie wirklich, **how to populate spreadsheet** programmgesteuert.
 
 Haben Sie Fragen oder ein kniffliges Szenario? Hinterlassen Sie unten einen Kommentar und happy coding! 
-
-![Vorlagen‑Datenbindung Beispiel in Excel](https://example.com/images/template-data-binding.png "Vorlagen‑Datenbindung Beispiel in Excel")

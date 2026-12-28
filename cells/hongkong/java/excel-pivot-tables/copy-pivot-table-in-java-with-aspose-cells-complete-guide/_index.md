@@ -271,8 +271,6 @@ A: 預設情況下，來源工作簿以讀寫模式開啟。若僅需讀取，�
 
 請使用自己的檔案試試看，調整範圍，即可看到樞紐順利遷移。若遇到任何問題，歡迎在下方留言——祝編程愉快！
 
-![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。

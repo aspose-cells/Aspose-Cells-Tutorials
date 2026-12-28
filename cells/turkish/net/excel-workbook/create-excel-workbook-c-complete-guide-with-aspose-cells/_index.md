@@ -144,8 +144,6 @@ Programı çalıştırdığınızda, `output.xlsx` belirtilen konumda görünece
 - `A1:B5` hücreleri 5 × 2 bir matrisle doldurulur (ilk dört satır 1‑4 sayıları içerir, beşinci satır boştur).  
 - `B1` hücresi `1` gösterir, kotanjant hesabını doğrular.
 
-![Excel çalışma kitabı C# oluşturma ekran görüntüsü, oluşturulan matris ve kotanjant değerini gösteriyor](https://example.com/placeholder-image.png "Excel çalışma kitabı C# örneği")
-
 *Alt metin: excel çalışma kitabı c# – ortaya çıkan Excel dosyasının ekran görüntüsü.*
 
 ## Adım 6: Yaygın Kenar Durumlarını Ele Alma

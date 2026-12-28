@@ -184,8 +184,6 @@ class ProtectSheetDemo
 
 ## Referensi Visual
 
-![Menambahkan password ke screenshot perlindungan lembar Excel](https://example.com/images/add-password-to-excel.png "menambahkan password ke excel")
-
 *Teks alt mencakup kata kunci utama untuk SEO.*
 
 ## Ringkasan & Langkah Selanjutnya

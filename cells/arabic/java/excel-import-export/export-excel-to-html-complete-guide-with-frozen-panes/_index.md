@@ -196,8 +196,6 @@ wb.save("C:/reports/AllSheets.html", htmlOpts);
 
 هل لديك أسئلة حول تعديل التصدير، أو تتساءل عن تصدير الرسوم البيانية جنبًا إلى جنب مع الألواح المجمدة؟ اترك تعليقًا، وتمنياتنا لك بالبرمجة السعيدة!
 
-![مثال على تصدير Excel إلى HTML](https://example.com/images/export-excel-to-html.png "تصدير Excel إلى HTML")
-
 ---
 
 ## ماذا يجب أن تتعلم بعد ذلك؟

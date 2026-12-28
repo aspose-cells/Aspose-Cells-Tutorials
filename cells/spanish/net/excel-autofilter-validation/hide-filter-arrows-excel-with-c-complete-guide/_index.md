@@ -255,5 +255,3 @@ Ahora dispones de una solución integral, de extremo a extremo, para **ocultar f
 A partir de aquí puedes explorar temas relacionados como **cargar archivo excel c#** para extracción masiva de datos, o profundizar en **automatización excel eliminar autofilter** para escenarios más complejos como formato condicional o actualizaciones dinámicas de gráficos. Sigue experimentando y pronto estarás automatizando cualquier tarea tediosa de Excel con confianza.
 
 ¡Feliz codificación, y que tus hojas de cálculo se mantengan ordenadas! 
-
-![ejemplo de ocultar flechas de filtro en Excel](https://example.com/images/hide-filter-arrows-excel.png "ocultar flechas de filtro excel")

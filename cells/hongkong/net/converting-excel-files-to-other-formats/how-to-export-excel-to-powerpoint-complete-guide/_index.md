@@ -57,8 +57,6 @@ url: /zh-hant/net/converting-excel-files-to-other-formats/how-to-export-excel-to
 
 就是這樣。無需額外工具，無需 COM interop，僅使用純受管理的程式碼。
 
-![How to export excel to PowerPoint diagram](https://example.com/placeholder.png "Diagram showing the flow of how to export excel data into PowerPoint")
-
 ## 步驟 1：安裝 Aspose.Cells 並設定專案
 
 要 **how to export excel**，首先需要能夠實現此功能的函式庫。於專案資料夾開啟終端機並執行以下指令：

@@ -173,8 +173,6 @@ print(f"Workbook saved to: {output_path}")
 
 If you open `TimePeriodDemo.xlsx` in Excel, the conditional formatting will already be applied—no extra steps needed.
 
-![어제 날짜가 강조된 Excel 시트](https://example.com/images/excel-demo.png "생성된 Excel 파일의 강조된 셀 스크린샷")
-
 *위 이미지는 최종 워크북을 보여줍니다; 어제 날짜가 들어 있는 셀에 분홍색 강조가 적용된 것을 확인하세요.*
 
 ## 요약: 달성한 내용

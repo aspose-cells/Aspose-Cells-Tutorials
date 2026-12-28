@@ -240,7 +240,6 @@ Ora sai **how to read Excel** date che usano la notazione dell’era giapponese 
 
 Hai un formato di data ostico che non riesci a decifrare? Lascia un commento qui sotto e risolviamo insieme. Buon coding!
 
-![Ottieni data/ora dalla cella esempio](https://example.com/images/get-datetime-from-cell.png "Ottieni data/ora dalla cella esempio")
 [Ottieni data/ora dalla cella esempio](https://example.com/images/get-datetime-from-cell.png "Ottieni data/ora dalla cella esempio")
 
 ## Cosa dovresti imparare dopo?

@@ -62,8 +62,6 @@ Bevor wir starten, stellen Sie sicher, dass Sie Folgendes haben:
 - Grundkenntnisse in C# – nichts Exotisches, nur Vertrautheit mit anonymen Objekten.
 - Eine leere Excel‑Arbeitsmappe mit einem Blatt namens **Master**, das SmartMarker‑Tags wie `&=Orders.Id` enthält.
 
-![SmartMarker auf Arbeitsblatt mit C# anwenden](https://example.com/images/apply-smartmarker-worksheet.png "SmartMarker auf Arbeitsblatt mit C# anwenden")
-
 *Image alt text: SmartMarker auf Arbeitsblatt mit C# anwenden*
 
 ---

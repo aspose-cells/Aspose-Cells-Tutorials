@@ -32,8 +32,6 @@ Föreställ dig att du bygger en fakturagenerator, ett rapportverktyg eller en e
 
 ---
 
-![konvertera docx till pdf med Aspose.Words](https://example.com/convert-docx-to-pdf.png "konvertera docx till pdf med Aspose.Words")
-
 ## Vad du behöver
 
 Innan vi dyker ner, se till att du har:

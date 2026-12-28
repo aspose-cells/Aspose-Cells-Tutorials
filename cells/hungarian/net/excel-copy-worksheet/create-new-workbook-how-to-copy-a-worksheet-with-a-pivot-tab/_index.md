@@ -163,8 +163,6 @@ Azok a pivot táblák, amelyek külső kapcsolatokból (pl. Power Query) húznak
 
 ---
 
-![Create new workbook example](https://example.com/images/create-new-workbook.png "Create new workbook")
-
 *Kép alternatív szöveg: create new workbook – munkalap másolása pivot táblával*
 
 ## Teljes működő példa (Minden lépés egyben)

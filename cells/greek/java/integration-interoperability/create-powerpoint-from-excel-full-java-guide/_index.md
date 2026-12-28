@@ -267,8 +267,6 @@ public class ExcelToPowerPoint {
 
 ### Αναμενόμενη Στιγμιότυπο Αποτελέσματος
 
-![παράδειγμα δημιουργίας powerpoint από excel](https://example.com/images/create-powerpoint-from-excel.png "δημιουργία powerpoint από excel")
-
 *(Η εικόνα δείχνει μια διαφάνεια PowerPoint που δημιουργήθηκε από ένα φύλλο Excel, απεικονίζοντας τα διατηρημένα σύνορα κελιών και ένα γράφημα.)*
 
 ## Συμπέρασμα

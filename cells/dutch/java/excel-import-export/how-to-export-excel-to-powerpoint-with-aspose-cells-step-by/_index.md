@@ -74,8 +74,6 @@ Prerequisites:
 
 ---
 
-![Diagram dat laat zien hoe Excel naar PowerPoint te exporteren](https://example.com/diagram.png "illustratie van hoe Excel naar PowerPoint te exporteren")
-
 ## Hoe Excel naar PowerPoint exporteren met Aspose.Cells
 
 De kern van de conversie bestaat uit vier beknopte stappen. Elke stap is ingepakt in een methode zodat je de logica kunt hergebruiken in grotere applicaties.

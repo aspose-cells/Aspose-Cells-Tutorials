@@ -44,8 +44,6 @@ In this tutorial we’ll walk through the entire process of converting an Excel 
 
 Embedding fonts is the key step that guarantees your PDF looks identical to the source Excel file. Below is a concise, runnable example that demonstrates the whole workflow.
 
-![Screenshot of PDF preview showing correctly embedded fonts – how to embed fonts in Excel to PDF conversion](https://example.com/images/pdf-preview.png "Excel을 PDF로 변환할 때 글꼴을 포함하는 방법 – PDF 미리보기 화면에 올바르게 포함된 글꼴이 표시된 스크린샷")
-
 ### Step 1 – Aspose.Cells NuGet 패키지 설치
 
 Open your project’s **.csproj** file or use the Package Manager Console:

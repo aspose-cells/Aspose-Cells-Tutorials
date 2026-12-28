@@ -142,8 +142,6 @@ namespace ExcelAutomationDemo
 - `A1:B5` 셀에 5 × 2 매트릭스가 채워집니다 (첫 네 행은 1‑4 숫자를 포함하고, 다섯 번째 행은 빈칸).  
 - `B1` 셀에 `1` 이 표시되어 코탄젠트 계산이 확인됩니다.
 
-![생성된 매트릭스와 코탄젠트 값을 보여주는 Create Excel workbook C# 스크린샷](https://example.com/placeholder-image.png "Create Excel workbook C# 예제")
-
 *Alt text: create excel workbook c# – screenshot of the resulting Excel file.*
 
 ---

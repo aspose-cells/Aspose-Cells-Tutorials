@@ -58,8 +58,6 @@ Her kod satırını adım adım inceleyecek, her ayarın neden önemli olduğunu
 
 Hepsi bu kadar. Başka bir araç, COM interop yok, sadece saf yönetilen kod.
 
-![How to export excel to PowerPoint diagram](https://example.com/placeholder.png "Diagram showing the flow of how to export excel data into PowerPoint")
-
 ## Adım 1: Aspose.Cells'i Yükleyin ve Projeyi Hazırlayın
 
 **Excel'i nasıl dışa aktaracağınızı** gerçekleştirebilmek için önce bu kütüphaneye ihtiyacınız var. Proje klasörünüzde bir terminal açın ve şu komutu çalıştırın:

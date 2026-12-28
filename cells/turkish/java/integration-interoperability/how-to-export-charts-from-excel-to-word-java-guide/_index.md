@@ -185,8 +185,6 @@ Workbook workbook = new Workbook(excelPath.toString());
 
 ## Görsel Genel Bakış
 
-![Excel'den Word'e Java kullanarak grafikleri nasıl dışa aktarılır](https://example.com/images/export-charts-java.png "Excel'den Word'e Java kullanarak grafikleri nasıl dışa aktarılır")
-
 *Görsel alt metni:* **Excel'den Word'e Java kullanarak grafikleri dışa aktarma**
 
 Yukarıdaki diyagram akışı gösterir: Excel çalışma kitabı → Aspose.Cells → Gömülü grafiklerle DOCX.

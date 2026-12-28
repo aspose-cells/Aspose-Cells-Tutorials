@@ -269,8 +269,6 @@ public class ExcelToPowerPoint {
 
 ### Beklenen Sonuç Ekran Görüntüsü
 
-![create powerpoint from excel example](https://example.com/images/create-powerpoint-from-excel.png "create powerpoint from excel")
-
 *(Görsel, bir Excel sayfasından üretilen PowerPoint slaydını, hücre kenarlıkları ve bir grafiğin korunmuş hâlini gösterir.)*
 
 ## Sonuç

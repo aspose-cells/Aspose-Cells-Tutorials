@@ -122,8 +122,6 @@ Tot slot laten we de processor onze template toepassen met behulp van de datamap
 
 > **Verwachte output:** Open `SmartMarkerResult.xlsx` in Excel. Cel A1 (het standaard invoerpunt) zal `Bob Reviewed` bevatten. Als je de `Comment`‑regel uitcommentarieert, toont de cel alleen `Bob`.
 
-![Diagram van workbook smartmarker](https://example.com/images/create-workbook-smartmarker.png "Workbook SmartMarker maken")
-
 *Afbeeldings‑alt‑tekst:* **Diagram van workbook smartmarker dat de template‑stroom toont**
 
 ## Veelgestelde vragen & valkuilen

@@ -60,8 +60,6 @@ Dans ce tutoriel, nous parcourrons un exemple réel qui vous montre comment **ap
 - Connaissances de base en C# — rien d'exotique, juste une familiarité avec les objets anonymes.
 - Un classeur Excel vide avec une feuille nommée **Master** contenant des balises SmartMarker comme `&=Orders.Id`.
 
-![Application de SmartMarker à une feuille de calcul avec C#](https://example.com/images/apply-smartmarker-worksheet.png "Application de SmartMarker à une feuille de calcul avec C#")
-
 *Texte alternatif de l'image : Application de SmartMarker à une feuille de calcul avec C#*
 
 ---

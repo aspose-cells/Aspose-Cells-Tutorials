@@ -63,8 +63,6 @@ url: /ru/java/integration-interoperability/convert-excel-to-pptx-with-java-compl
 
 ---
 
-![Java code snippet showing how to convert Excel to PPTX](https://example.com/images/convert-excel-to-pptx-java.png "Java code to convert Excel to PPTX")
-
 ## Шаг 1: Настройте Aspose.Cells в вашем проекте
 
 Сначала вам нужна библиотека Aspose.Cells for Java. Если вы используете Maven, добавьте зависимость в ваш `pom.xml`:

@@ -168,8 +168,6 @@ Bây giờ phần “ma thuật” diễn ra. Phương thức `ToImage` ghi pivo
 
 Chạy chương trình (F5 trong Visual Studio hoặc `dotnet run` từ dòng lệnh). Điều hướng tới `C:\Exports\pivot.png` và bạn sẽ thấy một ảnh chụp sắc nét của pivot table, giống hệt như trong Excel.
 
-![export pivot table as image example](https://example.com/images/pivot-export.png "export pivot table as image example")
-
 *Văn bản thay thế ảnh: ví dụ xuất pivot table dưới dạng hình ảnh*
 
 Nếu ảnh bị cắt, hãy điều chỉnh các thuộc tính của `ImageOrPrintOptions` như `HorizontalResolution`, `VerticalResolution`, hoặc `OnePagePerSheet`. Những tinh chỉnh này cho phép bạn **save pivot table as picture** với kích thước chính xác mà bạn cần.

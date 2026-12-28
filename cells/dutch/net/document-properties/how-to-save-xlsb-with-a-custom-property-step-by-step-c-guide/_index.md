@@ -234,5 +234,3 @@ Je weet nu **hoe je XLSB opslaat** nadat je **een aangepaste eigenschap** aan ee
 Klaar voor de volgende uitdaging? Probeer alle bestaande aangepaste eigenschappen op te sommen, of exporteer ze naar een JSON‑manifest voor downstream verwerking. Je kunt ook **hoe eigenschap toe te voegen** aan diagram‑objecten of draaitabellen verkennen – dat zijn slechts een paar stappen verder.
 
 Als je deze tutorial nuttig vond, geef dan een duimpje omhoog, deel hem met collega’s, of laat een reactie achter met jouw eigen use‑case. Happy coding, en moge je spreadsheets altijd goed geannoteerd zijn!  
-
-![Diagram die de stroom van het openen van een XLSB‑bestand, het toevoegen van een aangepaste eigenschap, en het opslaan van het werkboek toont – hoe XLSB op te slaan](https://example.com/images/save-xlsb-flow.png)

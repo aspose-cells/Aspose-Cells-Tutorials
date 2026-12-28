@@ -222,8 +222,6 @@ Smart Markers प्लेसहोल्डर होते हैं जिन
 
 ## विज़ुअल ओवरव्यू
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="Java Smart Markers के साथ Excel वर्कबुक बनाना"}
-
 डायग्राम **create excel workbook** → Smart Markers डालना → `Map` बाइंड करना → प्रोसेस करना → **save workbook xlsx** के फ्लो को दर्शाता है।
 
 ---

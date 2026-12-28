@@ -40,8 +40,6 @@ url: /ar/net/document-properties/create-excel-workbook-c-add-custom-property-sav
 
 ---
 
-![مثال إنشاء دفتر عمل Excel C#](https://example.com/images/create-excel-workbook-csharp.png "مثال إنشاء دفتر عمل Excel C#")
-
 *الصورة تُظهر مشروع Console بسيط بلغة C# ينشئ دفتر عمل Excel، يضيف خاصية مخصصة، ويحفظه كـ XLSB.*
 
 ## الخطوة 1: تهيئة Workbook وإضافة خاصية مخصصة

@@ -206,8 +206,6 @@ Lorsque vous ouvrez **StyledImport.xlsx**, vous verrez :
 - La colonne « Score » en texte **bleu**.  
 - Les en‑têtes de colonne dans le style par défaut (vous pourriez également les styliser, mais cela relève d’un autre tutoriel).
 
-![Exemple d'application de styles de cellule](https://example.com/images/apply-cell-styles.png "Application de styles de cellule dans Aspose.Cells")
-
 > **Remarque :** L’image ci‑dessus montre l’apparence finale. L’attribut `alt` contient le mot‑clé principal, répondant aux exigences SEO.
 
 ---

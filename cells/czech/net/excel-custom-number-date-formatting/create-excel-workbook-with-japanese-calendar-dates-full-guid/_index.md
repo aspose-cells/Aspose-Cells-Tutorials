@@ -76,8 +76,6 @@ Níže je vysokou úrovní plán, který budeme následovat:
 
 Každý krok je rozdělen do vlastní sekce s kódem, vysvětlením a několika „pro tipy“, které později oceníte.
 
-![Snímek obrazovky vytvoření sešitu Excel](https://example.com/create-excel-workbook.png "Snímek obrazovky nově vytvořeného sešitu Excel")
-
 ## Krok 1: Vytvoření sešitu Excel a přístup k prvnímu listu
 
 První věc, kterou potřebujeme, je čerstvý objekt sešitu. Představte si ho jako prázdné plátno, na které se postupně kreslí všechny operace.

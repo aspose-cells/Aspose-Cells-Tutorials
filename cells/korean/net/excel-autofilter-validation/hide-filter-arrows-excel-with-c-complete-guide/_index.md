@@ -253,5 +253,3 @@ package.SaveAs(new FileInfo(outputPath));
 앞으로는 **load excel file c#**를 활용해 대량 데이터 추출을 시도하거나, **excel automation remove autofilter**를 더 복잡한 시나리오(조건부 서식, 동적 차트 업데이트 등)에 적용해 보세요. 계속 실험하면서 모든 지루한 Excel 작업을 자신 있게 자동화해 보시기 바랍니다.
 
 Happy coding, and may your spreadsheets stay tidy! 
-
-![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")

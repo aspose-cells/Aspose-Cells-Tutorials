@@ -241,8 +241,6 @@ Oluşturulan `frozen.html` dosyasını açtığınızda, `input.xlsx` dosyanız�
 
 ## Görsel Referans
 
-![excel'i html'ye dönüştür örneği](https://example.com/images/convert-excel-to-html.png "Excel'i HTML'ye dönüştürdükten sonra HTML çıktısının ekran görüntüsü")
-
 *Yukarıdaki görsel, dondurulmuş bölmelerin korunduğu render edilmiş HTML sayfasını göstermektedir.*
 
 ## Sık Sorulan Sorular

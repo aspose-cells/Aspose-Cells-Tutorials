@@ -174,8 +174,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 
 ---
 
-![创建单元格样式示例](https://example.com/images/create-cell-style.png "在 C# 中创建单元格样式")
-
 *Alt text: 截图显示一个通过创建单元格样式教程生成的、文本居中且带细边框的单元格。*
 
 ---

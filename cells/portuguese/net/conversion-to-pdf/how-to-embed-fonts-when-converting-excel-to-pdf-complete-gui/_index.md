@@ -46,8 +46,6 @@ Neste tutorial, percorreremos todo o processo de conversão de um arquivo Excel 
 
 Incorporar fontes é a etapa chave que garante que seu PDF tenha a mesma aparência do arquivo Excel original. Abaixo está um exemplo conciso e executável que demonstra todo o fluxo de trabalho.
 
-![Captura de tela da visualização do PDF mostrando fontes corretamente incorporadas – como incorporar fontes na conversão de Excel para PDF](https://example.com/images/pdf-preview.png "como incorporar fontes na conversão de Excel para PDF")
-
 ### Etapa 1 – Instalar o Pacote NuGet Aspose.Cells
 
 Open your project’s **.csproj** file or use the Package Manager Console:

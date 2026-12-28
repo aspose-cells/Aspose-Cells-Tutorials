@@ -169,8 +169,6 @@ Error deleting range: Cannot delete a range that consists solely of header rows.
 
 ---
 
-![Diagram showing create new workbook flow](https://example.com/create-new-workbook-diagram.png "create new workbook flow diagram")
-
 *上図は、ワークブックの初期化からエラー処理までのフローを視覚化したものです。*
 
 ---

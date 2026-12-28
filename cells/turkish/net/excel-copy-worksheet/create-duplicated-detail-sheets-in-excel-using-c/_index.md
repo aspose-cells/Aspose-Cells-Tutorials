@@ -229,8 +229,6 @@ static void GenerateReport()
 * **Sheet1** – fatura başlıklarını içeren master sayfa.  
 * **Detail_1**, **Detail_2**, … – her sayfa belirli bir faturaya ait **Detail** tablosundaki satırları içerir.
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Beklenen çıktı
 
 | Sayfa adı | İçerik açıklaması |

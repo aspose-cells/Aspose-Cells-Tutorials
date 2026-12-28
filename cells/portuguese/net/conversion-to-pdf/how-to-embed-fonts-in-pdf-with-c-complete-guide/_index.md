@@ -79,8 +79,6 @@ Nenhuma experiência prévia com Aspose é necessária; um entendimento básico 
 
 ---
 
-![Diagrama mostrando como incorporar fontes em PDF usando C#](https://example.com/placeholder-image.png "Diagrama de como incorporar fontes em PDF")
-
 ## Etapa 1: Instalar Aspose.Cells e adicionar referências
 
 Primeiro de tudo — se ainda não o fez, adicione o pacote NuGet Aspose.Cells ao seu projeto:

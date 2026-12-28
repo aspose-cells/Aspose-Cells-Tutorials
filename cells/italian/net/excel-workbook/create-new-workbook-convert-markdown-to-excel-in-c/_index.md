@@ -194,5 +194,3 @@ Ora sai come **create new workbook**, **import markdown** e **save workbook as x
 Pronto per il passo successivo? Prova a concatenare questa routine con un file‑watcher così ogni volta che uno sviluppatore invia un file `.md` a un repository, viene generato automaticamente un report Excel aggiornato. Oppure sperimenta con lo styling—aggiungi formattazione condizionale, convalida dati o anche grafici basati sui dati importati. Il cielo è il limite quando combini una solida routine di importazione con le ricche funzionalità di Excel.  
 
 Hai un'idea da condividere o hai incontrato un problema? Lascia un commento qui sotto e continuiamo la conversazione. Buon coding!  
-
-![Screenshot esempio di creazione nuovo workbook](https://example.com/assets/create-new-workbook.png "Esempio di creazione nuovo workbook")

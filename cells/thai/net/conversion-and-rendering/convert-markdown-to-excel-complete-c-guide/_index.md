@@ -133,8 +133,6 @@ workbook.Save("SalesSummary.xlsx", SaveFormat.Xlsx);
 
 ### ภาพตัวอย่างผลลัพธ์ที่คาดหวัง
 
-![แปลง markdown เป็น excel – ตัวอย่างผลลัพธ์](https://example.com/placeholder-image.png "แปลง markdown เป็น excel – ตัวอย่างผลลัพธ์")
-
 *ข้อความแทน:* **แปลง markdown เป็น excel – ตัวอย่างผลลัพธ์**  
 
 *(หากคุณกำลังอ่านแบบออฟไลน์ ให้จินตนาการถึงแผ่น Excel ที่สะอาดพร้อมตารางและโลโก้ขนาดเล็กที่ด้านล่าง.)*  

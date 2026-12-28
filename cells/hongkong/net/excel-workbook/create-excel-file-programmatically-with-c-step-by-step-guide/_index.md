@@ -111,8 +111,6 @@ Flat OPC 檔案因為整個工作簿只存在於單一 XML 檔案中，而非多
 **你會看到的結果：**  
 當你在 Excel 中開啟 `FlatFile.xlsx` 時，會在 A1 儲存格看到文字 “Hello, Flat OPC!”。若將檔案解壓（或以文字編輯器開啟），會發現只有單一 XML 文件，而非一般的多部件檔案集合——證明 Flat OPC 已成功運作。
 
-![程式化建立 Excel 檔案截圖](https://example.com/flat-opc-screenshot.png "程式化建立 Excel 檔案 – flat OPC 檢視")
-
 *圖片替代文字：「程式化建立 Excel 檔案 – 在文字編輯器中顯示的 flat OPC XLSX」*
 
 ## 完整、可執行範例

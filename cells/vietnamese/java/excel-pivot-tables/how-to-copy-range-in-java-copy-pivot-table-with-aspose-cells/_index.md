@@ -244,8 +244,6 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử xuất pivot đã sao chép
 
 Có câu hỏi hoặc muốn chia sẻ các tùy chỉnh của bạn? Để lại bình luận bên dưới—chúc lập trình vui!
 
-![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "how to copy range diagram")
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, có giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

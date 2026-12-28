@@ -195,8 +195,6 @@ namespace ExcelPivotImageDemo
 
 **Resultado esperado:** Depois de executar o programa, `PivotImage.png` aparecerá na pasta que você especificou, mostrando uma captura de tela pixel‑perfeita da tabela dinâmica.
 
-![exemplo de criação de imagem a partir do Excel mostrando a tabela dinâmica exportada como PNG](https://example.com/placeholder.png "Exemplo de criação de imagem a partir do Excel")
-
 *Alt text:* exemplo de criação de imagem a partir do Excel mostrando a tabela dinâmica exportada como PNG.
 
 ## Perguntas Frequentes & Casos Limite

@@ -77,8 +77,6 @@ Aşağıda izleyeceğimiz yüksek‑seviye yol haritası yer alıyor:
 
 Her adım, kod, açıklama ve ileride işinize yarayacak birkaç “pro tip” ile kendi bölümüne ayrılmıştır.
 
-![Excel çalışma kitabı oluşturma ekran görüntüsü](https://example.com/create-excel-workbook.png "Yeni oluşturulmuş bir Excel çalışma kitabının ekran görüntüsü")
-
 ## Adım 1: Excel Çalışma Kitabı Oluşturma ve İlk Sayfaya Erişme
 
 İlk ihtiyacımız taze bir çalışma kitabı nesnesi. Bunu, sonraki tüm işlemlerin üzerine çizileceği boş bir tuval gibi düşünün.

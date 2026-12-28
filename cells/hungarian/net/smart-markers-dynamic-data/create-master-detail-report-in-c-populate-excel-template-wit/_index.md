@@ -256,8 +256,6 @@ Futtasd a programot, nyisd meg az `output.xlsx`‑t, és a master‑detail adato
 
 ## Vizuális referencia
 
-![Create master detail report output screenshot](https://example.com/images/master-detail-report.png "Create master detail report example")
-
 *A kép az Orders munkalapot mutatja 1 és 2 azonosítókkal, valamint az OrderDetail munkalapot a három SKU‑Qty sorral.*
 
 ## Következtetés

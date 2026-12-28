@@ -49,8 +49,6 @@ Požadavky? Pouze .NET SDK (3.1+ nebo .NET 6) a bezplatná knihovna Aspose.Cel
 
 ---
 
-![Create line sparkline in Excel using C#](https://example.com/images/create-line-sparkline.png "Create line sparkline in Excel with C#")
-
 *Image alt text: vytvoření čárového sparkline v Excelu pomocí C# ukázkový kód*
 
 ---

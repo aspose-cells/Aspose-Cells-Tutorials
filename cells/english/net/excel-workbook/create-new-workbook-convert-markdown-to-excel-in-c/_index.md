@@ -192,5 +192,3 @@ You now know how to **create new workbook**, **import markdown**, and **save wor
 Ready for the next step? Try chaining this routine with a file‑watcher so every time a developer pushes a `.md` file to a repo, an updated Excel report is generated automatically. Or experiment with styling—add conditional formatting, data validation, or even charts based on the imported data. The sky’s the limit when you combine a solid import routine with Excel’s rich feature set.  
 
 Got a twist you’d like to share, or ran into a snag? Drop a comment below, and let’s keep the conversation going. Happy coding!  
-
-![Create new workbook example screenshot](https://example.com/assets/create-new-workbook.png "Create new workbook example")

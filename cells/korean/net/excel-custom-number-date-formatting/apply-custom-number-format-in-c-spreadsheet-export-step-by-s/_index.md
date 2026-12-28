@@ -45,8 +45,6 @@ url: /ko/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c
 
 시작해 봅시다.
 
-![사용자 정의 숫자 형식 적용 예시](https://example.com/image.png "사용자 정의 숫자 형식 적용")
-
 ## 단계 1 – 워크북을 생성하고 첫 번째 워크시트 가져오기
 
 먼저 필요한 것은 워크북 객체입니다. 이를 Office 앱에서 여는 Excel 파일이라고 생각하면 됩니다. 워크북을 얻은 뒤 첫 번째 시트를 가져오세요—대부분의 튜토리얼이 여기서 시작하는 이유는 예제를 간결하게 유지할 수 있기 때문입니다.

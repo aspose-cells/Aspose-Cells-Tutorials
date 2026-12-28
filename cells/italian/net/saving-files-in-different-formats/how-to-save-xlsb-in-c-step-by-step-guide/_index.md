@@ -92,8 +92,6 @@ Ora arriva il momento della verità: persistere il file nel formato binario XLSB
 }
 ```
 
-![come salvare screenshot xlsb](https://example.com/images/how-to-save-xlsb.png "Screenshot che mostra il file XLSB salvato – come salvare XLSB in C#")
-
 **Perché XLSB?** Il formato binario è tipicamente da 2‑5 volte più piccolo rispetto al normale XLSX, si carica più velocemente ed è ideale per grandi set di dati o quando è necessario ridurre al minimo la larghezza di banda di rete.
 
 ## Passo 4 – Verificare ed Eseguire (write excel c#)

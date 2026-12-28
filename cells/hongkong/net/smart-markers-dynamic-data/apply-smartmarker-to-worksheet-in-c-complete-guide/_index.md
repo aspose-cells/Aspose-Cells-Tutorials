@@ -62,8 +62,6 @@ url: /zh-hant/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c
 
 具備上述前置條件，即可直接執行範例程式碼。
 
-![Applying SmartMarker to worksheet using C#](https://example.com/images/apply-smartmarker-worksheet.png "Applying SmartMarker to worksheet using C#")
-
 *圖片說明：使用 C# 套用 SmartMarker 至工作表*
 
 ---

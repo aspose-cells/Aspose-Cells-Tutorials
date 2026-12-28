@@ -47,8 +47,6 @@ Ennyi—nincs további DLL, nincs COM interop, és nincs rejtett varázslat.
 
 > **Hasznos tipp:** Az Aspose.Cells alapból számos formátumot támogat, köztük a Markdown‑t, CSV‑t, HTML‑t és természetesen az XLSX‑et. Ennek használata megspórolja a saját parser írását.
 
-![hogyan töltsünk be markdown‑t munkafüzetbe képernyőkép](https://example.com/markdown-load.png "markdown betöltés példája")
-
 *Kép alternatív szövege:* **markdown betöltés** bemutató C#‑ban.
 
 ## 1. lépés: Betöltési beállítások meghatározása – Mondd meg a motornak, hogy Markdown

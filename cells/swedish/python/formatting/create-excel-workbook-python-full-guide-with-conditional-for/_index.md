@@ -172,8 +172,6 @@ print(f"Workbook saved to: {output_path}")
 
 Om du öppnar `TimePeriodDemo.xlsx` i Excel kommer villkorsformateringen redan att vara tillämpad – inga extra steg behövs.
 
-![Excel-ark som visar markerat gårdagens datum](https://example.com/images/excel-demo.png "Skärmbild av den genererade Excel-filen med markerade celler")
-
 *Bilden ovan illustrerar den färdiga arbetsboken; observera den rosa markeringen på cellen som innehåller gårdagens datum.*
 
 ## Sammanfattning: Vad vi uppnådde

@@ -193,5 +193,3 @@ class EmbedFontsDemo
 接下來，你可以探索針對多工作表的 **create HTML from Excel**，或深入使用自訂 CSS 主題的 **save Excel as HTML**。這兩種情境皆可重複使用相同的 `HtmlSaveOptions` 物件，只需調整 `ExportActiveWorksheetOnly` 或 `CssStyleSheetType` 等屬性。
 
 試試看，微調選項，讓嵌入的字型幫你完成繁重工作。若遇到任何問題，歡迎留言——祝開發愉快！
-
-![如何在 HTML 中嵌入字型範例](https://example.com/images/embed-fonts.png "如何在 HTML 中嵌入字型")

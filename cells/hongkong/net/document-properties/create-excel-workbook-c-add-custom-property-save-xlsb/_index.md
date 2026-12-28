@@ -38,8 +38,6 @@ url: /zh-hant/net/document-properties/create-excel-workbook-c-add-custom-propert
 
 ---
 
-![建立 Excel 工作簿 C# 範例](https://example.com/images/create-excel-workbook-csharp.png "建立 Excel 工作簿 C# 範例")
-
 *圖片顯示一個最小的 C# Console 專案，會建立 Excel 工作簿、加入自訂屬性，並儲存為 XLSB。*
 
 ## 步驟 1：初始化工作簿並新增自訂屬性

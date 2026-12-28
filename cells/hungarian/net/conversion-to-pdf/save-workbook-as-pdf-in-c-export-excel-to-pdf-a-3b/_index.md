@@ -40,8 +40,6 @@ Mielőtt elkezdenénk, győződj meg róla, hogy rendelkezel a következőkkel:
 
 Más harmadik féltől származó eszközre nincs szükség, a megoldás Windows, Linux és macOS rendszereken egyaránt működik.
 
-![save workbook as pdf example](https://example.com/placeholder.png "save workbook as pdf example")
-
 ## Save Workbook as PDF – Lépésről‑lépésre áttekintés
 
 Az alábbi magas szintű folyamatot követjük:

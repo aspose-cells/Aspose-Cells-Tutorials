@@ -266,5 +266,3 @@ Acabamos de demostrar cómo **aspose cells delete rows** mientras **protecting t
 ¿Listo para subir de nivel? Prueba combinar este enfoque con las APIs de estilo de **Aspose Cells** para resaltar filas eliminadas antes de su supresión, o automatiza el proceso en varias hojas de cálculo. Las posibilidades son infinitas, y ahora tienes un patrón confiable para construir.
 
 Si encontraste útil este tutorial, dale un pulgar arriba, compártelo con tus compañeros, o deja un comentario con tus propias soluciones a casos límite. ¡Feliz codificación!  
-
-![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

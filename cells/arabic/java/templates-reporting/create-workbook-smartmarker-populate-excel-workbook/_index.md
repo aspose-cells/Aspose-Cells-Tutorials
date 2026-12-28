@@ -122,8 +122,6 @@ public class SmartMarkerDemo {
 
 > **الناتج المتوقع:** افتح `SmartMarkerResult.xlsx` في Excel. الخلية A1 (نقطة الإدخال الافتراضية) ستحتوي على `Bob Reviewed`. إذا علقّت سطر `Comment`، ستظهر الخلية فقط `Bob`.
 
-![Create Workbook SmartMarker diagram](https://example.com/images/create-workbook-smartmarker.png "Create Workbook SmartMarker")
-
 *نص بديل للصورة:* **مخطط إنشاء workbook smartmarker يوضح تدفق القالب**
 
 ## أسئلة شائعة ومشكلات محتملة

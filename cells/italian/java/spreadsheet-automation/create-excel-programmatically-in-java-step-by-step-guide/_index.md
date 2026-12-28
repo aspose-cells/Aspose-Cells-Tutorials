@@ -206,8 +206,6 @@ Ognuno di questi argomenti si basa sulle fondamenta che abbiamo posto qui, quind
 
 ---
 
-![Cartella di lavoro Excel creata programmaticamente](https://example.com/images/create-excel-programmatically.png "creare excel programmatically")
-
 *Testo alternativo immagine:* create excel programmatically – esempio Java che mostra un foglio di calcolo riempito
 
 --- 

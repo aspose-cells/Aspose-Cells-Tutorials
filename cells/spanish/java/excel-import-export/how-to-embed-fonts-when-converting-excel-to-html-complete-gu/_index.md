@@ -146,8 +146,6 @@ Juntándolo todo:
 
 **Lo que verás:** El `styled.html` generado contiene un bloque `<style>` con declaraciones `@font-face` codificadas en Base64 para cada fuente personalizada usada en el libro. Los navegadores decodifican estas fuentes al vuelo, de modo que la página se muestra con los tipos de letra exactos que aplicaste en Excel.
 
-![how to embed fonts in HTML output](https://example.com/images/font-embedding.png "how to embed fonts in HTML output")
-
 *Texto alternativo de la imagen: cómo incrustar fuentes en la salida HTML – captura de pantalla del HTML generado con datos de fuente incrustados.*
 
 ## Verificando el resultado

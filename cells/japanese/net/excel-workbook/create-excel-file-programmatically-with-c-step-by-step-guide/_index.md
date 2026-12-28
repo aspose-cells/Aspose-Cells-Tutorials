@@ -110,8 +110,6 @@ Flat OPC ファイルは、ワークブック全体が多数のパートから�
 **Result you’ll see:**  
 Excel で `FlatFile.xlsx` を開くと、セル A1 に「Hello, Flat OPC!」というテキストが表示されます。ファイルを解凍する（またはテキストエディタで開く）と、通常の多数のパートファイルの集合ではなく、単一の XML ドキュメントが存在することが確認でき、Flat OPC が有効になっていることが分かります。
 
-![プログラムで作成した Excel ファイル – テキストエディタで表示した flat OPC XLSX](https://example.com/flat-opc-screenshot.png "Create Excel file programmatically – flat OPC view")
-
 *画像の代替テキスト: “プログラムで作成した Excel ファイル – テキストエディタで表示した flat OPC XLSX”*
 
 ## 完全な実行可能サンプル

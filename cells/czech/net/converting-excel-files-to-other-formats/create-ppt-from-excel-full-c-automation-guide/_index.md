@@ -59,8 +59,6 @@ Na vysoké úrovni **vytvoření PPT z Excelu** zahrnuje tři jednoduché kroky:
 
 Níže rozložíme každý krok, vysvětlíme podkladovou mechaniku a ukážeme přesný kód, který potřebujete.
 
-![Diagram vytvoření PPT z Excelu](https://example.com/create-ppt-from-excel.png "Pracovní postup vytvoření PPT z Excelu")
-
 *Image alt text: Diagram ukazující, jak vytvořit PPT z Excelu pomocí C# a knihoven Aspose.*
 
 ## Krok 1: Načtení sešitu Excel obsahujícího tvary

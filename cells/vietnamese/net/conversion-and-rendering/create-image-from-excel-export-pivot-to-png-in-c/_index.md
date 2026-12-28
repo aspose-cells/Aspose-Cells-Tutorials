@@ -195,8 +195,6 @@ namespace ExcelPivotImageDemo
 
 **Expected result:** Sau khi chạy chương trình, `PivotImage.png` sẽ xuất hiện trong thư mục bạn chỉ định, hiển thị một ảnh chụp pixel‑perfect của bảng pivot.
 
-![Tạo hình ảnh từ Excel ví dụ](https://example.com/placeholder.png "Tạo hình ảnh từ Excel ví dụ")
-
 *Alt text:* ví dụ tạo hình ảnh từ excel hiển thị bảng pivot đã xuất dưới dạng PNG.
 
 ## Câu hỏi thường gặp & Trường hợp đặc biệt

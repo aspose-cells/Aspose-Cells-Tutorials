@@ -81,8 +81,6 @@ That’s it—nothing else.
 
 ---
 
-![Diagram showing how to embed fonts in PDF using C#](https://example.com/placeholder-image.png "How to embed fonts in PDF diagram")
-
 ## Step 1: Install Aspose.Cells and Add References
 
 First things first—if you haven’t already, pull the Aspose.Cells NuGet package into your project:

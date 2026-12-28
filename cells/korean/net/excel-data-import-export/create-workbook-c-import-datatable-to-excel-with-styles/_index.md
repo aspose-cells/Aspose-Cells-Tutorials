@@ -45,8 +45,6 @@ We’ll cover everything from pulling data out of a database to styling each col
 
 ---
 
-![Create Workbook C# example showing styled Excel export](https://example.com/images/create-workbook-csharp.png)
-
 ## Step 1: Create Workbook C# – Initialize the Spreadsheet Object
 
 ## 1단계: 워크북 생성 C# – 스프레드시트 객체 초기화

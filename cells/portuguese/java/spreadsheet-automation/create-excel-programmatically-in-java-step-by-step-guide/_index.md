@@ -207,8 +207,6 @@ Cada um desses tópicos se baseia na fundação que estabelecemos aqui, então s
 
 ---
 
-![Pasta de trabalho Excel criada programaticamente](https://example.com/images/create-excel-programmatically.png "criar excel programaticamente")
-
 *Texto alternativo da imagem:* criar excel programaticamente – exemplo Java mostrando uma planilha preenchida
 
 --- 

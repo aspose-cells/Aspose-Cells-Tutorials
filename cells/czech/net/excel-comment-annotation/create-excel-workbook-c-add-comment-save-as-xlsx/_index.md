@@ -165,8 +165,6 @@ Tato metoda je užitečná, když je text komentáře znám již při kompilaci,
 - **Buňka B2:** Zobrazuje placeholder text `${Comment:UserComment}` (můžete jej skrýt nastavením barvy písma na bílou).  
 - **Komentář připojený k B2:** Zobrazí „Reviewed by QA“ při najetí myší.
 
-![Create Excel workbook C# example showing comment in cell B2](https://example.com/placeholder-image.png "Create Excel workbook C# example showing comment in cell B2")
-
 *Alt text obrázku:* **Příklad vytvoření Excel sešitu C# zobrazující komentář v buňce B2**
 
 ---

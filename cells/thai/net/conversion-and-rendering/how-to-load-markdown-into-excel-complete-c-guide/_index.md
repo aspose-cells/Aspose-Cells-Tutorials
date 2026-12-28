@@ -45,8 +45,6 @@ dotnet add package Aspose.Cells
 
 > **เคล็ดลับ:** Aspose.Cells รองรับหลายรูปแบบโดยอัตโนมัติ รวมถึง Markdown, CSV, HTML, และแน่นอน XLSX. การใช้มันช่วยคุณหลีกเลี่ยงการเขียน parser เอง.
 
-![ภาพตัวอย่างการโหลด markdown ไปยัง workbook](https://example.com/markdown-load.png "ตัวอย่างการโหลด markdown")
-
 *ข้อความแทนภาพ:* **how to load markdown** การสาธิตใน C#.
 
 ## ขั้นตอนที่ 1: กำหนด Load Options – บอกให้ Engine รู้ว่าเป็น Markdown

@@ -195,8 +195,6 @@ Cada iteração produz um arquivo PPTX separado com um único slide editável �
 
 ## Visão Geral Visual
 
-![Diagram showing conversion flow from Excel to PPTX – loading workbook, configuring PptxSaveOptions, and saving as editable PowerPoint](https://example.com/convert-excel-to-pptx-diagram.png "convert excel to pptx flow diagram")
-
 *Texto alternativo da imagem*: **Diagrama mostrando o fluxo de conversão de Excel para PPTX** – isso satisfaz o requisito de alt da imagem enquanto reforça a palavra‑chave principal.
 
 ## Recapitulação

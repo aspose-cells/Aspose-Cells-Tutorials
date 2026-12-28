@@ -195,8 +195,6 @@ namespace ExcelPivotImageDemo
 
 **Ожидаемый результат:** После запуска программы файл `PivotImage.png` появится в указанной папке, представляя пиксельно‑точный снимок сводной таблицы.
 
-![Create image from Excel example](https://example.com/placeholder.png "Create image from Excel example")
-
 *Alt text:* пример создания изображения из Excel, показывающий экспортированную сводную таблицу в PNG.
 
 ## Часто задаваемые вопросы и краевые случаи

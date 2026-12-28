@@ -171,8 +171,6 @@ Ces ajouts transforment un extrait minimaliste en une **solution robuste pour le
 
 Après avoir exécuté le programme, ouvrez `FrozenRows.html` dans n'importe quel navigateur moderne. Vous devriez voir quelque chose comme ceci :
 
-![Exemple de gel des deux premières lignes](https://example.com/freeze-rows-screenshot.png "Capture d'écran montrant le gel des deux premières lignes dans une feuille Excel")
-
 - Les deux premières lignes restent fixes en haut.
 - Toutes les couleurs de cellules, polices et bordures apparaissent exactement comme dans le fichier Excel original.
 - Aucun JavaScript supplémentaire n'est requis ; le comportement est du pur HTML/CSS généré par Aspose.Cells.

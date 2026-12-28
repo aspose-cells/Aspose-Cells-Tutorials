@@ -269,8 +269,6 @@ public class ExcelToPowerPoint {
 
 ### Скриншот ожидаемого результата
 
-![пример создания powerpoint из excel](https://example.com/images/create-powerpoint-from-excel.png "пример создания powerpoint из excel")
-
 *(Изображение показывает слайд PowerPoint, сгенерированный из листа Excel, демонстрируя сохранённые границы ячеек и диаграмму.)*
 
 ## Заключение

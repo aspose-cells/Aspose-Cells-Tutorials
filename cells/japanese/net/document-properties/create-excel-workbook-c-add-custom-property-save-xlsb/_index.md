@@ -38,8 +38,6 @@ url: /ja/net/document-properties/create-excel-workbook-c-add-custom-property-sav
 
 ---
 
-![Excel ワークブック C# 作成例](https://example.com/images/create-excel-workbook-csharp.png "Excel ワークブック C# 作成例")
-
 *画像は、Excel ワークブックを作成し、カスタム プロパティを追加して XLSB として保存する最小限の C# コンソール プロジェクトを示しています。*
 
 ## Step 1: Initialize the Workbook & Add a Custom Property

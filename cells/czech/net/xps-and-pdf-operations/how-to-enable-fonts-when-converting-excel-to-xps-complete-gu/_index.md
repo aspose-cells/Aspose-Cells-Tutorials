@@ -66,8 +66,6 @@ Než se pustíme do práce, ujistěte se, že máte:
 
 A to je vše — žádné další NuGet balíčky, žádné složité COM interop, jen přímočarý C#.
 
-![Diagram zobrazující tok z Excel sešitu do XPS dokumentu – jak povolit písma během převodu](https://example.com/images/enable-fonts-xps.png "jak povolit písma při převodu Excelu na XPS")
-
 ## Krok 1: Nastavení projektu a import jmenných prostorů
 
 Nejprve vytvořte novou konzolovou aplikaci (nebo ji začleňte do existujícího řešení). Přidejte odkaz na Aspose.Cells přes NuGet:

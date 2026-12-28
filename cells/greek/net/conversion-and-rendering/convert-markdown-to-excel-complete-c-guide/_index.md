@@ -135,8 +135,6 @@ workbook.Save("SalesSummary.xlsx", SaveFormat.Xlsx);
 
 ### Αναμενόμενη Στιγμιότυπο Εξόδου
 
-![μετατροπή markdown σε excel – δείγμα εξόδου](https://example.com/placeholder-image.png "μετατροπή markdown σε excel – δείγμα εξόδου")
-
 *Κείμενο εναλλακτικού:* **μετατροπή markdown σε excel – δείγμα εξόδου**  
 
 *(Αν διαβάζετε αυτό εκτός σύνδεσης, φανταστείτε ένα καθαρό φύλλο Excel με τον πίνακα και ένα μικρό λογότυπο στο κάτω μέρος.)*

@@ -186,8 +186,6 @@ Odtud můžete dále zkoumat:
 
 Vyzkoušejte to, upravte oblast a uvidíte, jak tato technika zjednodušuje vaše automatizační pipeline v Excelu. Pokud narazíte na problémy nebo máte nápady na rozšíření, neváhejte zanechat komentář níže. Šťastné programování!
 
-![Copy workbook in C# example diagram](https://example.com/images/copy-workbook-diagram.png "Copy workbook in C# example showing source, export, and destination steps")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

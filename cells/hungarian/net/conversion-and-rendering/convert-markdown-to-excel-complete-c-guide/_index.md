@@ -134,8 +134,6 @@ A program futtatása után nyisd meg a `SalesSummary.xlsx` fájlt, és a követk
 
 ### Várt kimenet képernyőképe
 
-![convert markdown to excel – sample output](https://example.com/placeholder-image.png "convert markdown to excel – sample output")
-
 *Alt szöveg:* **convert markdown to excel – sample output**  
 
 *(Ha offline olvasod, képzeld el egy tiszta Excel lapot a táblázattal és egy kis logóval alul.)*

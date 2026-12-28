@@ -266,7 +266,6 @@ Setiap topik tersebut dibangun di atas konsep inti yang sama, jadi Anda sudah cu
 --- 
 
 *Gambar yang menggambarkan alur dari JSON → SmartMarkerProcessor → file Excel*  
-![create excel from json diagram](https://example.com/diagram.png
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 

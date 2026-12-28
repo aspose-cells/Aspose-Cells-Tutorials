@@ -69,8 +69,6 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 
 Dat is alles—geen extra NuGet‑pakketten, geen ingewikkelde COM‑interop, gewoon eenvoudige C#.
 
-![Diagram dat de stroom van Excel‑werkboek naar XPS‑document toont – hoe lettertypen in te schakelen tijdens conversie](https://example.com/images/enable-fonts-xps.png "how to enable fonts in Excel to XPS conversion")
-
 ## Stap 1: Het project opzetten en namespaces importeren
 
 Maak eerst een nieuwe console‑app (of integreer in een bestaande oplossing). Voeg de Aspose.Cells‑referentie toe via NuGet:

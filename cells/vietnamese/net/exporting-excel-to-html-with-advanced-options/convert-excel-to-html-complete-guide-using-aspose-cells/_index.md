@@ -240,8 +240,6 @@ Mở `frozen.html` đã được tạo và bạn sẽ thấy một bản sao web
 
 ## Tham chiếu hình ảnh
 
-![chuyển đổi excel sang html ví dụ](https://example.com/images/convert-excel-to-html.png "Ảnh chụp màn hình đầu ra HTML sau khi chuyển đổi Excel sang HTML")
-
 *Hình ảnh trên hiển thị trang HTML đã render với các frozen panes vẫn giữ nguyên.*
 
 ## Câu hỏi thường gặp

@@ -192,8 +192,6 @@ for (int i = 0; i < sheetCount; i++) {
 
 ## Vizuální přehled
 
-![Diagram ukazující tok konverze z Excelu do PPTX – načtení sešitu, konfigurace PptxSaveOptions a uložení jako editovatelný PowerPoint](https://example.com/convert-excel-to-pptx-diagram.png "diagram toku převodu excel do pptx")
-
 *Text alternativy obrázku*: **Diagram ukazující tok konverze z Excelu do PPTX** – to splňuje požadavek na alt text obrázku a zároveň posiluje hlavní klíčové slovo.
 
 ## Shrnutí

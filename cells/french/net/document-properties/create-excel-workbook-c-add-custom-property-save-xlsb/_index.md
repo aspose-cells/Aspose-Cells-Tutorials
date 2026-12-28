@@ -44,8 +44,6 @@ Pourquoi s’en soucier ? Parce qu’intégrer des ID directement dans le fich
 
 ---
 
-![exemple de création de classeur Excel C#](https://example.com/images/create-excel-workbook-csharp.png "exemple de création de classeur Excel C#")
-
 *L’image montre un projet console C# minimal qui crée un classeur Excel, ajoute une propriété personnalisée et l’enregistre au format XLSB.*
 
 ## Étape 1 : Initialiser le classeur et ajouter une propriété personnalisée

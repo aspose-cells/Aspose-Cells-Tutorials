@@ -237,5 +237,3 @@ Vous disposez maintenant d’une solution solide, de bout en bout, pour **save E
 Prêt pour le prochain défi ? Essayez d’automatiser une conversion par lots, intégrez cette logique dans une API ASP.NET Core, ou explorez **convert Excel to docx** pour des tableaux de bord multi‑feuilles. Les compétences que vous venez d’acquérir constituent une base pour tout projet d’automatisation de documents.
 
 Des questions ou un classeur récalcitrant qui refuse de se convertir ? Laissez un commentaire, et nous résoudrons le problème ensemble. Bon codage !  
-
-![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")

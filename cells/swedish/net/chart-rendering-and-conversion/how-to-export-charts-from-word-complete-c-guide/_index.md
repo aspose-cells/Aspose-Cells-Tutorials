@@ -142,8 +142,6 @@ A: Aspose.Words är ett kommersiellt bibliotek. För utvärdering kan du använd
 
 Nedan är ett snabbt schema över flödet—lägg märke till det primära nyckelordet i alt‑texten.
 
-![Exempel på hur man exporterar diagram – diagram som visar steg: läs in → konfigurera → spara](https://example.com/images/export-charts-diagram.png)
-
 *Alt text:* **how to export charts-diagram som illustrerar laddning, konfiguration och sparsteg**
 
 ## Sammanfattning

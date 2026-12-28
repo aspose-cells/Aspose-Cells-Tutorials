@@ -240,7 +240,6 @@ A: ใช่, จำเป็นต้องมีลิขสิทธิ์ As
 
 มีรูปแบบวันที่ที่ยุ่งยากและแก้ไม่ได้? แสดงความคิดเห็นด้านล่าง แล้วเราจะช่วยกันแก้ไข Happy coding!
 
-![Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 [Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 
 ## คุณควรเรียนรู้อะไรต่อไป?

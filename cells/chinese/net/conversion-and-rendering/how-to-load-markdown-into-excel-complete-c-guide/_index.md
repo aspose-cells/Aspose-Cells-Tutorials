@@ -45,8 +45,6 @@ dotnet add package Aspose.Cells
 
 > **专业提示：** Aspose.Cells 开箱即支持多种格式，包括 Markdown、CSV、HTML，当然还有 XLSX。使用它可以省去编写自定义解析器的麻烦。
 
-![如何将 markdown 加载到工作簿的截图](https://example.com/markdown-load.png "如何加载 markdown 示例")
-
 *图片说明:* **如何加载 markdown** 在 C# 中的演示。
 
 ## 第 1 步：定义加载选项 – 告诉引擎这是 Markdown

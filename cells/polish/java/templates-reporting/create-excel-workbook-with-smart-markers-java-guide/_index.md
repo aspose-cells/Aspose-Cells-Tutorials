@@ -214,8 +214,6 @@ Uruchomienie `Main` generuje plik `output.xlsx` z trzema arkuszami — po jednym
 
 ## Przegląd wizualny
 
-![Przykład tworzenia skoroszytu Excel](https://example.com/images/create-excel-workbook.png){alt="Utwórz skoroszyt Excel przy użyciu Java Smart Markers"}
-
 Diagram ilustruje przepływ od **utworzenia skoroszytu Excel** → wstawianie Smart Markers → powiązanie `Map` → przetworzenie → **zapisania skoroszytu xlsx**.
 
 ## Często zadawane pytania i przypadki brzegowe

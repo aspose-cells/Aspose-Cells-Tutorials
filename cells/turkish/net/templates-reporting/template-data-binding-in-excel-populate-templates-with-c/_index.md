@@ -246,5 +246,3 @@ Sonra, örneği genişletmeyi deneyin:
 Deneyin, hatalar yapın ve ardından düzeltin—çünkü **how to populate spreadsheet** programmatically'ı gerçekten bu şekilde ustalaşırsınız.
 
 Sorularınız veya zor bir senaryonuz mu var? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")

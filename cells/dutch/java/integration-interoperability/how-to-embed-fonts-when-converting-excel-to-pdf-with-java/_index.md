@@ -210,8 +210,6 @@ Wat is de volgende stap? Probeer een aangepaste lettertype‑map toe te voegen a
 
 Voel je vrij om een reactie achter te laten als je vragen hebt, of deel hoe je de code hebt aangepast voor je eigen projecten. Veel plezier met coderen, en moge je PDF’s er altijd perfect uitzien! 
 
-![Diagram showing the flow of how to embed fonts while converting Excel to PDF using Java](https://example.com/images/how-to-embed-fonts-flow.png "how to embed fonts flow diagram")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

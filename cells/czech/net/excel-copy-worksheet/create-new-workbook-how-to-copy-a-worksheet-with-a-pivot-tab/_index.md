@@ -163,8 +163,6 @@ Pro soubory větší než 50 MB zvažte povolení `WorkbookSettings.MemorySett
 
 ---
 
-![create new workbook – copying a worksheet with a pivot table](https://example.com/images/create-new-workbook.png "Create new workbook")
-
 *Text obrázku: create new workbook – copying a worksheet with a pivot table*
 
 ---

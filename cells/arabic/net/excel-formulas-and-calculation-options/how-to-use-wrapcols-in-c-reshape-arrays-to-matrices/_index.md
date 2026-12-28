@@ -63,8 +63,6 @@ url: /ar/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-res
 
 هل لديك كل ذلك؟ عظيم—لنبدأ.
 
-![Resulting 2x3 matrix after using WRAPCOLS function in C# – how to use WRAPCOLS](https://example.com/images/wrapcols-result.png "كيفية استخدام WRAPCOLS – مصفوفة 2×3 الناتجة")
-
 ## الخطوة 1: إعداد المشروع وإضافة Aspose.Cells
 
 ### لماذا هذا مهم

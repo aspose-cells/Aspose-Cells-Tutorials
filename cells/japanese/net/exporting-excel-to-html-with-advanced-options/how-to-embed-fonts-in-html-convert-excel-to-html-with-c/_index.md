@@ -193,5 +193,3 @@ class EmbedFontsDemo
 次のステップとして、**create HTML from Excel** で複数シートを処理したり、**save Excel as HTML** でカスタム CSS テーマを適用したりしてみてください。どちらも同じ `HtmlSaveOptions` オブジェクトを再利用でき、`ExportActiveWorksheetOnly` や `CssStyleSheetType` といったプロパティを調整するだけです。
 
 ぜひ試してみて、オプションを微調整し、埋め込まれたフォントにお任せください。問題があればコメントで教えてください—ハッピーコーディング！
-
-![HTML にフォントを埋め込む例](https://example.com/images/embed-fonts.png "HTML にフォントを埋め込む例")

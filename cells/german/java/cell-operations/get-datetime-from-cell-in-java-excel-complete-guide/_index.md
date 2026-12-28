@@ -239,7 +239,6 @@ Sie wissen jetzt, **wie man Excel**‑Daten liest, die die japanische Ära‑Not
 
 Sie haben ein kniffliges Datumsformat, das Sie nicht knacken können? Hinterlassen Sie unten einen Kommentar, und wir lösen das Problem gemeinsam. Viel Spaß beim Coden!
 
-![Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 [Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 
 ## Was sollten Sie als Nächstes lernen?

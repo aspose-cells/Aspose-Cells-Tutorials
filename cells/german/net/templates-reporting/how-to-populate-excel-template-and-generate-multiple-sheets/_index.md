@@ -77,8 +77,6 @@ Das Tutorial führt Sie durch jeden Schritt – von der Vorbereitung der Master�
 
 Jeder Schritt wird unten erklärt, inklusive vollständigem Code und erwarteter Ausgabe.
 
-![Beispiel für das Befüllen einer Excel‑Vorlage](https://example.com/images/populate-excel-template.png "Beispiel für das Befüllen einer Excel‑Vorlage")
-
 ## Schritt 1: Master‑Detail‑Datenkollektionen vorbereiten
 
 Master‑Detail‑Berichte basieren auf zwei verwandten Sammlungen: einer Liste von Bestellungen (Master) und einer Liste von Bestellpositionen (Detail). Die Smart‑Marker‑Engine ordnet Zeilen anhand des Feldes `OrderId` zu.

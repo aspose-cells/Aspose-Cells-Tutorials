@@ -166,8 +166,6 @@ Diese Methode ist praktisch, wenn der Kommentar‑Text bereits zur Compile‑Zei
 - **Zelle B2:** Zeigt den Platzhalter‑Text `${Comment:UserComment}` (Sie können ihn ausblenden, indem Sie die Schriftfarbe auf Weiß setzen).  
 - **Kommentar zu B2:** Zeigt beim Hovern „Reviewed by QA“.
 
-![Create Excel workbook C# example showing comment in cell B2](https://example.com/placeholder-image.png "Create Excel workbook C# example showing comment in cell B2")
-
 *Bild‑Alt‑Text:* **Create Excel workbook C# example showing comment in cell B2**
 
 ---

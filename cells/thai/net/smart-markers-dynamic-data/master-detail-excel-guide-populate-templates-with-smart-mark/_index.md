@@ -102,8 +102,6 @@ Smart Markers คือ ตัวแทนที่ Aspose.Cells จะเปล
 
 เปิด Excel, พิมพ์หัวข้อคงที่บางส่วน, แล้วในแถวที่ต้องการข้อมูล master พิมพ์ `{Master.Id}` และ `{Master.Name}`. ด้านล่างสร้างตารางย่อยและใส่ `{Detail.Id}` กับ `{Detail.Item}` ในเซลล์ที่เหมาะสม. บันทึกไฟล์เป็น `template.xlsx`.
 
-![master detail excel report example](https://example.com/placeholder.png "master detail excel report example")
-
 *Image alt text: master detail excel report example showing Smart Marker placeholders.*
 
 ## Step‑by‑Step Code Walkthrough

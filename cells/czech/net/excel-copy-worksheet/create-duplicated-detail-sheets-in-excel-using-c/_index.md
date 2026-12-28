@@ -230,8 +230,6 @@ Volání `Save` zapíše soubor na disk. Když otevřete sešit, uvidíte:
 
 Níže je náčrt očekávaného rozložení sešitu (obrázek je ilustrativní; můžete jej nahradit skutečným snímkem obrazovky, pokud chcete).
 
-![Screenshot of an Excel file that has create duplicated detail sheets output](https://example.com/images/duplicated-detail-sheets.png)
-
 ### Očekávaný výstup
 
 | Název listu | Popis obsahu |

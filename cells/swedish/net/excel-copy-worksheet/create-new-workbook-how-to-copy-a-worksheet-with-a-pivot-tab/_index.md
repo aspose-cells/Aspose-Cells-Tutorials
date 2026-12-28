@@ -163,8 +163,6 @@ För filer större än 50 MB, överväg att aktivera `WorkbookSettings.MemoryS
 
 ---
 
-![Exempel på ny arbetsbok](https://example.com/images/create-new-workbook.png "Skapa ny arbetsbok")
-
 *Bildtext: create new workbook – kopierar ett kalkylblad med en pivottabell*
 
 ---

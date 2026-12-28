@@ -78,8 +78,6 @@ Dat is alles—niets anders.
 
 ---
 
-![Diagram dat laat zien hoe je lettertypen in PDF inbedt met C#](https://example.com/placeholder-image.png "Diagram hoe lettertypen in PDF inbedden")
-
 ## Stap 1: Installeer Aspose.Cells en voeg referenties toe
 
 Allereerst—als je dat nog niet gedaan hebt, haal je het Aspose.Cells NuGet‑pakket in je project:

@@ -241,7 +241,6 @@ Vous savez maintenant **how to read Excel** les dates utilisant la notation d’
 
 Vous avez un format de date difficile à décoder ? Laissez un commentaire ci‑dessous, et résolvons-le ensemble. Bon codage !
 
-![Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 [Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 
 ## Que devriez‑vous apprendre ensuite ?

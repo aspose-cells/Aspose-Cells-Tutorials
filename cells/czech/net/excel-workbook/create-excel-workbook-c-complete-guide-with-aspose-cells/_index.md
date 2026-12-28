@@ -144,8 +144,6 @@ Po spuštění programu se v určeném umístění objeví soubor `output.xlsx`.
 - Buňky `A1:B5` naplněné maticí 5 × 2 (první čtyři řádky obsahují čísla 1‑4, pátý řádek je prázdný).  
 - Buňka `B1` zobrazuje `1`, což potvrzuje výpočet kotangensu.
 
-![Create Excel workbook C# screenshot showing the generated matrix and cotangent value](https://example.com/placeholder-image.png "Create Excel workbook C# example")
-
 *Alt text: vytvoření excel sešitu c# – snímek výsledného Excel souboru.*
 
 ---

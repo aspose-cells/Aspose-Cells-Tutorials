@@ -45,8 +45,6 @@ In deze tutorial lopen we een praktisch, end‑to‑end voorbeeld door dat je pr
 
 Heb je dat allemaal? Geweldig—laten we beginnen.
 
-![Diagram dat de stroom van data‑object naar opgeslagen XLSX‑bestand toont](https://example.com/diagram.png "workflow werkboek opslaan als xlsx")
-
 *Alt‑tekst: flow‑diagram dat illustreert hoe je werkboek opslaat als xlsx na het verwerken van smart markers.*
 
 ## Stap 1: Het project opzetten en namespaces importeren

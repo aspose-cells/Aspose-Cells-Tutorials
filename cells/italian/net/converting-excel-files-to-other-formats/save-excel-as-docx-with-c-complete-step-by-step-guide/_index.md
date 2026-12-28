@@ -237,5 +237,3 @@ Ora hai una soluzione solida, end‑to‑end per **save Excel as docx** usando C
 Pronto per la prossima sfida? Prova ad automatizzare una conversione batch, integra questa logica in un'API ASP.NET Core, o esplora **convert Excel to docx** per dashboard multi‑foglio. Le competenze appena acquisite sono una base per qualsiasi progetto di automazione dei documenti.
 
 Domande o una cartella di lavoro ostinata che rifiuta di convertire? Lascia un commento e risolveremo il problema insieme. Buon coding!  
-
-![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")

@@ -177,8 +177,6 @@ Ouvrez le fichier et vous verrez deux feuilles : *MasterSheet* répertorie `A`
 
 ## Vue d'ensemble visuelle
 
-![Diagramme illustrant comment lier des feuilles dans Excel avec SmartMarkerProcessor](https://example.com/diagram.png "Diagramme de liaison des feuilles")
-
 Le diagramme (le texte alternatif inclut le mot‑clé principal) montre le flux de données des objets C# → SmartMarkerProcessor → feuilles Excel liées.
 
 ---

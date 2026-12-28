@@ -196,5 +196,3 @@ Each of these topics naturally involves **smart markers aspose.cells**, so you�
 We’ve walked through **how to create workbook** from scratch, **how to add markers**, and how to **use json array** with Aspose.Cells smart markers. The complete, runnable example demonstrates the entire workflow, from initializing the `Workbook` to saving the final file. By toggling the `ArrayAsSingle` flag you gain fine‑grained control over how JSON data appears in Excel, making the solution adaptable to a wide range of reporting scenarios.
 
 Give the code a spin, tweak the JSON, and experiment with additional markers. When you master these building blocks, generating sophisticated Excel reports becomes a piece of cake. Got questions or want to share a cool use‑case? Drop a comment below—happy coding! 
-
-![Diagram showing how to create workbook with smart markers in Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "how to create workbook with Aspose.Cells smart markers")

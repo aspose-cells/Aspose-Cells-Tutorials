@@ -79,8 +79,6 @@ Tanpa alat eksternal, tanpa menyalin‑tempel manual—hanya Python murni.
 
 ---
 
-![Tangkapan layar skrip Python yang membuat workbook Excel, menambahkan formula TEXTJOIN, dan mencetak hasil penggabungan](https://example.com/images/create-excel-workbook-python.png "Contoh create Excel workbook python")
-
 *Alt text: Tangkapan layar skrip Python yang membuat workbook Excel, menambahkan formula TEXTJOIN, dan mencetak hasil penggabungan.*
 
 ## Prasyarat

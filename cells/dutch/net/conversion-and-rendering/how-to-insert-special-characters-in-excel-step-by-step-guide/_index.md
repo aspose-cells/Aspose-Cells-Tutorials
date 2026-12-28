@@ -248,8 +248,6 @@ Vanaf hier kun je experimenteren met grotere bereiken, voorwaardelijke opmaak to
 
 Heb je meer vragen over **Unicode‑tekens gebruiken in Excel‑cellen** of heb je hulp nodig bij batch‑verwerking? Laat een reactie achter, en happy coding!  
 
-![voorbeeld van speciale tekens invoegen in Excel](https://example.com/images/unicode-excel.png "voorbeeld van speciale tekens invoegen in Excel")
-
 ## Wat kun je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

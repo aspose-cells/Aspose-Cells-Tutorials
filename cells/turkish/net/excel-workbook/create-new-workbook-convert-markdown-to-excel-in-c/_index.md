@@ -194,5 +194,3 @@ Artık sadece birkaç C# ifadesiyle **yeni çalışma kitabı oluştur**, **mark
 Bir sonraki adıma hazır mısınız? Bu rutini bir dosya‑izleyiciyle zincirleyin; böylece bir geliştirici bir `.md` dosyasını repoya gönderdiğinde otomatik olarak güncellenmiş bir Excel raporu oluşturulsun. Ya da stil denemeleri yapın—koşullu biçimlendirme, veri doğrulama ya da içe aktarılan verilere dayalı grafikler ekleyin. Katı bir içe aktarma rutunu Excel'in zengin özellik setiyle birleştirdiğinizde olanaklar sınırsızdır.  
 
 Bir dönüşüm ya da sorun paylaşmak ister misiniz? Aşağıya bir yorum bırakın, sohbeti sürdürelim. Mutlu kodlamalar!  
-
-![Yeni çalışma kitabı örnek ekran görüntüsü](https://example.com/assets/create-new-workbook.png "Yeni çalışma kitabı örneği")

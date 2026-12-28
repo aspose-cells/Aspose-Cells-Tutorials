@@ -114,8 +114,6 @@ Cuối cùng, chúng ta ghi workbook ra đĩa bằng các tùy chọn vừa đ�
 **Kết quả bạn sẽ thấy:**  
 Khi mở `FlatFile.xlsx` trong Excel, bạn sẽ thấy văn bản “Hello, Flat OPC!” ở ô A1. Nếu giải nén file (hoặc mở bằng trình soạn thảo văn bản), bạn sẽ thấy một tài liệu XML duy nhất thay vì bộ sưu tập các phần file—chứng tỏ Flat OPC đã hoạt động.
 
-![Create Excel file programmatically screenshot](https://example.com/flat-opc-screenshot.png "Create Excel file programmatically – flat OPC view")
-
 *Image alt text: “Create Excel file programmatically – flat OPC XLSX shown in a text editor”*
 
 ## Ví Dụ Đầy Đủ, Có Thể Chạy Ngay

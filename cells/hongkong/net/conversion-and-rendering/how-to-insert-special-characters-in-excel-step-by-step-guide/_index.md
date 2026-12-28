@@ -247,8 +247,6 @@ Exported SVG: C:\Temp\Variations.svg
 
 對 **在 Excel 儲存格中使用 Unicode 字元** 有更多疑問，或需要批次處理的協助嗎？歡迎留言，祝開發愉快！  
 
-![在 Excel 中插入特殊字符範例](https://example.com/images/unicode-excel.png "在 Excel 中插入特殊字符範例")
-
 ## 接下來該學什麼？
 
 以下教學與本指南的技巧密切相關，提供完整的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在自己的專案中探索其他實作方式。

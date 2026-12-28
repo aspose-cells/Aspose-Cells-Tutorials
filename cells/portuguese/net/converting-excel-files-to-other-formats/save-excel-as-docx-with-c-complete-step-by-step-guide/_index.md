@@ -237,5 +237,3 @@ Agora você tem uma solução sólida, de ponta a ponta, para **salvar Excel com
 Pronto para o próximo desafio? Tente automatizar uma conversão em lote, integrar essa lógica em uma API ASP.NET Core, ou explorar **convert Excel to docx** para painéis de múltiplas planilhas. As habilidades que você acabou de adquirir são a base para qualquer projeto de automação de documentos.
 
 Tem perguntas ou uma pasta de trabalho complicada que se recusa a converter? Deixe um comentário e nós vamos solucionar juntos. Feliz codificação!  
-
-![Diagrama mostrando o fluxo de pasta de trabalho Excel para arquivo Word DOCX – ilustração do processo salvar excel como docx](https://example.com/images/save-excel-as-docx.png "Fluxo Salvar Excel como Docx")

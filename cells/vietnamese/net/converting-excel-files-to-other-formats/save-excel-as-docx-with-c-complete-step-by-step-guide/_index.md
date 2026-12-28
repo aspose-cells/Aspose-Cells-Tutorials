@@ -237,5 +237,3 @@ Bây giờ bạn đã có một giải pháp toàn diện, đầu‑cuối cho *
 Sẵn sàng cho thử thách tiếp theo? Hãy thử tự động hoá chuyển đổi hàng loạt, tích hợp logic này vào một ASP.NET Core API, hoặc khám phá **convert Excel to docx** cho các bảng điều khiển đa sheet. Những kỹ năng bạn vừa học là nền tảng cho bất kỳ dự án tự động hoá tài liệu nào.
 
 Có câu hỏi hoặc một workbook khó chịu không chuyển đổi? Hãy để lại bình luận, và chúng tôi sẽ cùng bạn khắc phục. Chúc lập trình vui vẻ!  
-
-![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")

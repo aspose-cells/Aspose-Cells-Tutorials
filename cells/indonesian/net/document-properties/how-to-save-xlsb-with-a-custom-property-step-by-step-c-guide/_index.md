@@ -234,5 +234,3 @@ Anda kini tahu **cara menyimpan XLSB** setelah **menambahkan properti kustom** k
 Siap untuk tantangan berikutnya? Coba enumerasi semua properti kustom yang ada, atau ekspor mereka ke manifest JSON untuk pemrosesan selanjutnya. Anda juga dapat menjelajahi **cara menambah properti** ke objek chart atau pivot table—semua hanya beberapa langkah lagi.
 
 Jika tutorial ini membantu, beri jempol, bagikan kepada rekan, atau tinggalkan komentar di bawah dengan kasus penggunaan Anda. Selamat coding, semoga spreadsheet Anda selalu ter‑annotasi dengan baik!
-
-![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)

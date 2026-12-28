@@ -64,8 +64,6 @@ url: /el/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-res
 
 Τα έχετε; Τέλεια—ας βάλουμε τα χέρια στη δουλειά.
 
-![Αποτέλεσμα 2x3 μήτρας μετά τη χρήση της συνάρτησης WRAPCOLS σε C# – πώς να χρησιμοποιήσετε το WRAPCOLS](https://example.com/images/wrapcols-result.png "Πώς να χρησιμοποιήσετε το WRAPCOLS – αποτέλεσμα 2x3 μήτρας")
-
 ## Step 1: Set Up the Project and Add Aspose.Cells
 
 ### Why this matters

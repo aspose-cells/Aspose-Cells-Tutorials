@@ -165,8 +165,6 @@ Dış bağlantılardan (ör. Power Query) veri çeken pivot tabloları kopyalama
 
 ---
 
-![Create new workbook example](https://example.com/images/create-new-workbook.png "Create new workbook")
-
 *Görsel alt metni: create new workbook – copying a worksheet with a pivot table*
 
 ## Tam Çalışan Örnek (Tüm Adımlar Birleştirildi)

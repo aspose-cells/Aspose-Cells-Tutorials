@@ -257,8 +257,6 @@ namespace MasterDetailReportDemo
 
 ## ビジュアルリファレンス
 
-![マスターディテールレポート出力スクリーンショット](https://example.com/images/master-detail-report.png "マスターディテールレポート例")
-
 *この画像は、ID が 1 と 2 の Orders シートと、3 つの SKU‑Qty 行がある OrderDetail シートを示しています。*
 
 ## 結論

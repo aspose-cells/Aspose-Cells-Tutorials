@@ -74,8 +74,6 @@ url: /hi/net/templates-reporting/how-to-populate-excel-template-and-generate-mul
 
 प्रत्येक चरण नीचे समझाया गया है, पूर्ण कोड और अपेक्षित आउटपुट के साथ।
 
-![populate excel template example](https://example.com/images/populate-excel-template.png "populate excel template example")
-
 ## चरण 1: मास्टर‑डिटेल डेटा कलेक्शन तैयार करें
 
 मास्टर‑डिटेल रिपोर्ट दो संबंधित कलेक्शन पर निर्भर करती हैं: ऑर्डर्स की सूची (मास्टर) और ऑर्डर लाइन्स की सूची (डिटेल)। Smart Marker इंजन `OrderId` फ़ील्ड के आधार पर पंक्तियों को मिलाता है।

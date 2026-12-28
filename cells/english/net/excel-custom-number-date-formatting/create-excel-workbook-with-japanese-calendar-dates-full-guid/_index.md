@@ -75,8 +75,6 @@ Below is the high‑level roadmap we’ll follow:
 
 Each step is broken out into its own section, complete with code, explanations, and a few “pro tips” you’ll appreciate later.
 
-![Create Excel workbook screenshot](https://example.com/create-excel-workbook.png "Screenshot of a newly created Excel workbook")
-
 ## Step 1: Create Excel Workbook and Access the First Sheet
 
 The very first thing we need is a fresh workbook object. Think of it as a blank canvas where every subsequent operation will be painted.

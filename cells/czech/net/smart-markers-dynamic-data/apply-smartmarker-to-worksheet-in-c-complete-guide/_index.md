@@ -62,8 +62,6 @@ Než se pustíme dál, ujistěte se, že máte následující:
 
 Mít tyto předpoklady zajišťuje, že kód bude fungovat hned po vybalení.
 
-![Applying SmartMarker to worksheet using C#](https://example.com/images/apply-smartmarker-worksheet.png "Applying SmartMarker to worksheet using C#")
-
 *Alternativní text obrázku: Použití SmartMarker na list pomocí C#*
 
 ---

@@ -176,8 +176,6 @@ Si vous ouvrez `TimePeriodDemo.xlsx` dans Excel, la mise en forme conditionnelle
 
 ---
 
-![Feuille Excel montrant la date d'hier mise en évidence](https://example.com/images/excel-demo.png "Capture d'écran du fichier Excel généré avec les cellules mises en évidence")
-
 *L'image ci‑dessus illustre le classeur final ; remarquez la mise en évidence rose sur la cellule contenant la date d'hier.*
 
 ## Récapitulatif : Ce que nous avons réalisé

@@ -197,5 +197,3 @@ Ognuno di questi argomenti coinvolge naturalmente **smart markers Aspose.Cells**
 Abbiamo percorso **come creare una cartella di lavoro** da zero, **come aggiungere i marker** e **come usare un array JSON** con gli smart markers di Aspose.Cells. L’esempio completo, eseguibile, dimostra l’intero flusso, dall’inizializzazione del `Workbook` al salvataggio del file finale. Attivando il flag `ArrayAsSingle` ottieni un controllo preciso su come i dati JSON appaiono in Excel, rendendo la soluzione adattabile a molteplici scenari di reporting.
 
 Prova il codice, modifica il JSON e sperimenta con marker aggiuntivi. Quando padroneggerai questi blocchi fondamentali, generare report Excel sofisticati sarà un gioco da ragazzi. Hai domande o vuoi condividere un caso d’uso interessante? Lascia un commento qui sotto—buona programmazione!
-
-![Diagramma che mostra come creare una cartella di lavoro con smart markers in Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "come creare una cartella di lavoro con smart markers Aspose.Cells")

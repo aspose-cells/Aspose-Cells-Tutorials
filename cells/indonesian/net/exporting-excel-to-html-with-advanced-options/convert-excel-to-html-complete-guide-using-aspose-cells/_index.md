@@ -238,8 +238,6 @@ Buka `frozen.html` yang dihasilkan dan Anda akan melihat replika web yang setia 
 
 ## Referensi Visual
 
-![contoh mengonversi excel ke html](https://example.com/images/convert-excel-to-html.png "Tangkapan layar output HTML setelah mengonversi Excel ke HTML")
-
 *Gambar di atas menunjukkan halaman HTML yang dirender dengan frozen panes tetap.*
 
 ## Pertanyaan yang Sering Diajukan

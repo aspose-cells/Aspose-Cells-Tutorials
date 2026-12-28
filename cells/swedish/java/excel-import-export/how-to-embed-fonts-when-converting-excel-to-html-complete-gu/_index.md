@@ -144,8 +144,6 @@ Sätt ihop allt:
 
 **Vad du kommer att se:** Den genererade `styled.html` innehåller ett `<style>`‑block med Base64‑kodade `@font-face`‑deklarationer för varje anpassat typsnitt som används i arbetsboken. Webbläsare avkodar dessa i realtid, så sidan renderas med exakt de teckensnitt du använde i Excel.
 
-![hur man bäddar in typsnitt i HTML‑utdata](https://example.com/images/font-embedding.png "hur man bäddar in typsnitt i HTML‑utdata")
-
 *Bildens alt‑text: hur man bäddar in typsnitt i HTML‑utdata – skärmdump av genererad HTML med inbäddad typsnittsinformation.*
 
 ## Verifiera resultatet

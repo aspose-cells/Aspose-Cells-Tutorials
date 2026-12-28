@@ -254,8 +254,6 @@ namespace MasterDetailReportDemo
 
 ## مرجع بصري
 
-![إنشاء تقرير رئيس‑تفصيل - لقطة شاشة للنتيجة](https://example.com/images/master-detail-report.png "مثال على إنشاء تقرير رئيس‑تفصيل")
-
 *تُظهر الصورة ورقة Orders مع المعرفات 1 و 2، وورقة OrderDetail مع صفوف SKU‑Qty الثلاثة.*
 
 ## الخلاصة

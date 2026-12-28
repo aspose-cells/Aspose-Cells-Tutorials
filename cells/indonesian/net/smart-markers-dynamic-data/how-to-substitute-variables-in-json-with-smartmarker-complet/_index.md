@@ -46,8 +46,6 @@ Tidak ada layanan eksternal, tidak ada dependensi berat—hanya C# biasa dan pak
 
 Berikut adalah gambaran tingkat tinggi dari alur kerja. Anggaplah ini sebagai pipeline di mana template JSON mentah Anda masuk dari kiri, mesin SmartMarker melakukan magisnya, dan JSON yang sudah dirender sepenuhnya keluar di sebelah kanan.
 
-![Diagram yang menunjukkan cara mengganti variabel dalam JSON](https://example.com/images/smartmarker-flow.png "Cara mengganti variabel dalam JSON")
-
 *Image alt text: Diagram yang menunjukkan cara mengganti variabel dalam JSON.*
 
 ---

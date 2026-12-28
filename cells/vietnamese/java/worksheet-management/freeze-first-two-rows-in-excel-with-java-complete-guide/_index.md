@@ -173,8 +173,6 @@ Những bổ sung này biến một đoạn mã gốc thành **robust solution f
 
 Sau khi chạy chương trình, mở `FrozenRows.html` trong bất kỳ trình duyệt hiện đại nào. Bạn sẽ thấy một thứ gì đó như sau:
 
-![Ví dụ đóng băng hai hàng đầu](https://example.com/freeze-rows-screenshot.png "Ảnh chụp màn hình hiển thị việc đóng băng hai hàng đầu trong một worksheet Excel")
-
 - Hai hàng đầu tiên vẫn cố định ở trên cùng.
 - Tất cả màu sắc ô, phông chữ và viền xuất hiện chính xác như trong tệp Excel gốc.
 - Không cần JavaScript bổ sung; hành vi là HTML/CSS thuần được tạo ra bởi Aspose.Cells.

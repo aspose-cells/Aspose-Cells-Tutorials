@@ -192,8 +192,6 @@ Wenn Sie **StyledImport.xlsx** öffnen, sehen Sie:
 - Die Spalte „Score“ in **blauem** Text.  
 - Spaltenüberschriften im Standardstil (Sie könnten sie ebenfalls formatieren, aber das ist ein weiteres Tutorial).
 
-![Apply cell styles example](https://example.com/images/apply-cell-styles.png "Apply cell styles in Aspose.Cells")
-
 > **Hinweis:** Das obige Bild zeigt das endgültige Aussehen. Das `alt`‑Attribut enthält das Haupt‑Keyword und erfüllt die SEO‑Anforderungen.
 
 ## Häufige Fragen & Sonderfälle

@@ -212,5 +212,3 @@ Sonraki adımlar? Kaynak diziyi adlandırılmış bir aralıkla değiştirin, fa
 Aspose.Cells ile daha karmaşık senaryolar hakkında sorularınız mı var? Aşağıya yorum bırakın ya da formül işleme, performans ayarı ve çapraz‑platform desteği hakkında daha derin bilgiler için resmi Aspose.Cells belgelerine göz atın.
 
 Kodlamanın tadını çıkarın ve küçük dizileri güçlü sütunlara dönüştürmenin keyfini yaşayın! 
-
-![C# programının bir çalışma kitabı oluşturduğunu, EXPAND formülünü uyguladığını ve sonuçları yazdırdığını gösteren diyagram – diziyi nasıl genişleteceğinizi Aspose.Cells ile gösterir](https://example.com/expand-array-diagram.png "Aspose.Cells ile C#’ta diziyi nasıl genişleteceğinizi gösteren diyagram")

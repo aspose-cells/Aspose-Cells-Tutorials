@@ -49,8 +49,6 @@ Förutsättningar: .NET 6+ (eller .NET Framework 4.6+), Visual Studio (ell
 
 ---
 
-![Exempel på villkorsstyrd formatering](https://example.com/images/create-conditional-formatting.png "Skärmbild som visar villkorsstyrd formatering i den genererade Excel‑filen")
-
 *Image alt text: exempel på villkorsstyrd formatering i en Excel‑arbetsbok genererad med Aspose.Cells.*
 
 ## Så skapar du ett Excel‑arbetsbok med Aspose.Cells

@@ -46,8 +46,6 @@ dotnet add package Aspose.Cells
 
 > **Dica:** Aspose.Cells suporta muitos formatos nativamente, incluindo Markdown, CSV, HTML e, claro, XLSX. Usá‑lo evita que você escreva um analisador personalizado.
 
-![captura de tela de como carregar markdown em uma pasta de trabalho](https://example.com/markdown-load.png "exemplo de como carregar markdown")
-
 *Texto alternativo da imagem:* **como carregar markdown** demonstração em C#.
 
 ## Etapa 1: Definir Opções de Carregamento – Informar ao Motor que é Markdown

@@ -62,8 +62,6 @@ Zanim zaczniemy, upewnij się, że masz następujące elementy:
 
 Spełnienie tych wymagań zapewnia, że kod będzie działał od razu po uruchomieniu.
 
-![Applying SmartMarker to worksheet using C#](https://example.com/images/apply-smartmarker-worksheet.png "Applying SmartMarker to worksheet using C#")
-
 *Tekst alternatywny obrazu: Zastosowanie SmartMarker w arkuszu przy użyciu C#*
 
 ---

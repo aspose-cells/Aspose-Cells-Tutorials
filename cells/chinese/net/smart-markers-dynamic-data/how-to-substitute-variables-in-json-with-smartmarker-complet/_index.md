@@ -43,8 +43,6 @@ url: /zh/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with
 
 下面是一张工作流的高层示意图。可以把它想象成一个管道：左侧是原始 JSON 模板，SmartMarker 引擎在中间处理，右侧输出完整渲染后的 JSON。
 
-![Diagram showing how to substitute variables in JSON](https://example.com/images/smartmarker-flow.png "如何在 JSON 中替换变量的示意图")
-
 *图片替代文字：展示如何在 JSON 中替换变量的示意图。*
 
 ---

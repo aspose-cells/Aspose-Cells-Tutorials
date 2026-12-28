@@ -205,8 +205,6 @@ Setiap topik tersebut dibangun di atas fondasi yang telah kami buat di sini, jad
 
 ---
 
-![Buku kerja Excel yang dibuat secara programatis](https://example.com/images/create-excel-programmatically.png "membuat excel secara programatis")
-
 *Image alt text:* create excel programmatically – Contoh Java yang menampilkan spreadsheet terisi
 
 --- 

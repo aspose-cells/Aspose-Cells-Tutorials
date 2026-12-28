@@ -42,8 +42,6 @@ Dlaczego to ważne? Ponieważ osadzanie identyfikatorów bezpośrednio w pliku e
 
 ---
 
-![przykład tworzenia skoroszytu Excel w C#](https://example.com/images/create-excel-workbook-csharp.png "przykład tworzenia skoroszytu Excel w C#")
-
 *Obraz przedstawia minimalny projekt konsolowy C#, który tworzy skoroszyt Excel, dodaje własną właściwość i zapisuje go jako XLSB.*
 
 ## Krok 1: Inicjalizacja skoroszytu i dodanie własnej właściwości

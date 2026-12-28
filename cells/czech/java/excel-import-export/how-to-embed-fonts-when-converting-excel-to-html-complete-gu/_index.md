@@ -144,8 +144,6 @@ Celý postup dohromady:
 
 **Co uvidíte:** Vygenerovaný soubor `styled.html` obsahuje blok `<style>` s Base64‑kódovanými deklaracemi `@font-face` pro každé vlastní písmo použité v sešitu. Prohlížeče je dekódují za běhu, takže stránka se vykreslí s přesně těmi typy písma, které jste použili v Excelu.
 
-![how to embed fonts in HTML output](https://example.com/images/font-embedding.png "how to embed fonts in HTML output")
-
 *Alternativní text obrázku: jak vložit písma do HTML výstupu – snímek obrazovky vygenerovaného HTML s vloženými daty písem.*
 
 ## Ověření výsledku

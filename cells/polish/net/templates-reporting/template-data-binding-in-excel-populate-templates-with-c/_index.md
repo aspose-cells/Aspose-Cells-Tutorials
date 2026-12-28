@@ -246,5 +246,3 @@ Następnie spróbuj rozbudować przykład:
 Eksperymentuj, łam rzeczy, a potem je naprawiaj — tak naprawdę opanujesz **how to populate spreadsheet** programowo.
 
 Masz pytania lub trudny scenariusz? zostaw komentarz poniżej i powodzenia w kodowaniu! 
-
-![przykład powiązania danych szablonu w Excel](https://example.com/images/template-data-binding.png "przykład powiązania danych szablonu w Excel")

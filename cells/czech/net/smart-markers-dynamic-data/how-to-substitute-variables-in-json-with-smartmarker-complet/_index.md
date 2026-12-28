@@ -45,8 +45,6 @@ Provedeme vás reálným příkladem, který zahrnuje **use if expression**, **h
 
 Níže je zobrazeno diagram workflowu na vysoké úrovni. Představte si to jako pipeline, kde vaše surová JSON šablona vstupuje zleva, engine SmartMarker provede své kouzlo a plně vykreslený JSON vychází zprava.
 
-![Diagram ukazující, jak nahradit proměnné v JSON](https://example.com/images/smartmarker-flow.png "Diagram ukazující, jak nahradit proměnné v JSON")
-
 *Text obrázku: Diagram ukazující, jak nahradit proměnné v JSON.*
 
 ---

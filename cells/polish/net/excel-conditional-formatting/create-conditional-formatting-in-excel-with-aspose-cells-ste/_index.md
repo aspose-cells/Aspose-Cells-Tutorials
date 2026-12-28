@@ -50,8 +50,6 @@ Wymagania wstępne: .NET 6+ (lub .NET Framework 4.6+), Visual Studio (lub 
 
 ---
 
-![Create conditional formatting example](https://example.com/images/create-conditional-formatting.png "Zrzut ekranu pokazujący formatowanie warunkowe w wygenerowanym pliku Excel")
-
 *Tekst alternatywny obrazu: przykład formatowania warunkowego w skoroszycie Excel wygenerowanym przy użyciu Aspose.Cells.*
 
 ## Jak utworzyć skoroszyt Excel przy użyciu Aspose.Cells

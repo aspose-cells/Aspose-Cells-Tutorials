@@ -58,8 +58,6 @@ url: /ru/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powe
 
 И всё. Никаких дополнительных инструментов, без COM‑interop, только чистый управляемый код.
 
-![How to export excel to PowerPoint diagram](https://example.com/placeholder.png "Diagram showing the flow of how to export excel data into PowerPoint")
-
 ## Шаг 1: Установите Aspose.Cells и настройте проект
 
 Чтобы **how to export excel**, сначала нужна библиотека, которая делает это возможным. Откройте терминал в папке проекта и выполните:

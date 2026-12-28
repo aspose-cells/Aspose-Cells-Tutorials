@@ -166,8 +166,6 @@ namespace ExportChartsDemo
 
 **Sortie attendue :** Après l’exécution du programme, ouvrez `editable.pptx` dans PowerPoint. Faites un clic droit sur n’importe quel graphique → *Edit Data* → l’éditeur de graphique s’ouvre, confirmant que **rendre les graphiques éditables** a réussi. Double‑cliquez sur une feuille Excel intégrée, et elle s’ouvre dans Excel, prouvant que **l’exportation des objets OLE** a fonctionné.
 
-![diagramme d'exportation de graphiques](https://example.com/images/export-charts.png "exportation de graphiques – PowerPoint après exportation")
-
 *(Texte alternatif : exportation de graphiques – capture d'écran de PowerPoint avec graphique éditable et objet OLE)*
 
 ## Questions fréquentes & cas particuliers

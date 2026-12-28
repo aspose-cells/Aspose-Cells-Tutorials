@@ -48,8 +48,6 @@ url: /ar/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g
 
 ---
 
-![إنشاء مخطط خطي صغير في Excel باستخدام C#](https://example.com/images/create-line-sparkline.png "إنشاء مخطط خطي صغير في Excel باستخدام C#")
-
 *نص بديل للصورة: مثال على إنشاء مخطط خطي صغير في Excel باستخدام كود C#*
 
 ---

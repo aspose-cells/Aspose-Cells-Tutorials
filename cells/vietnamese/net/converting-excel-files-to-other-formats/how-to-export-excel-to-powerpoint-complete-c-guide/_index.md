@@ -76,8 +76,6 @@ Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách tải một wor
 > * Các gói NuGet Aspose.Cells và Aspose.Slides (chúng thực hiện phần công việc nặng)  
 > * Một tệp Excel mẫu có ít nhất một biểu đồ (chúng tôi sẽ gọi nó là `chartOle.xlsx`)  
 
-![Diagram showing how to export Excel to PowerPoint using C#](https://example.com/images/export-excel-to-pptx.png "How to Export Excel to PowerPoint diagram")
-
 ## Cách xuất Excel sang PowerPoint với C# – Tổng quan
 
 Trước khi bắt đầu viết mã, việc hiểu quy trình ba bước sẽ rất hữu ích:

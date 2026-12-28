@@ -47,8 +47,6 @@ Hepsi bu—ekstra DLL yok, COM interop yok ve gizli bir sihir de yok.
 
 > **Pro tip:** Aspose.Cells kutudan çıktığı gibi birçok formatı destekler, Markdown, CSV, HTML ve tabii ki XLSX dahil. Bunu kullanmak, özel bir ayrıştırıcı yazmaktan sizi kurtarır.
 
-![markdown'i çalışma kitabına yükleme ekran görüntüsü](https://example.com/markdown-load.png "markdown'i yükleme örneği")
-
 *Görsel alt metni:* **how to load markdown** C#'ta gösterimi.
 
 ## Adım 1: Yükleme Seçeneklerini Tanımla – Motoru Markdown Olduğunu Söyle

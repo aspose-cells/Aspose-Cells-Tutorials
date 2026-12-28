@@ -76,8 +76,6 @@ Dưới đây là lộ trình cấp cao chúng ta sẽ theo:
 
 Mỗi bước được chia thành một phần riêng, kèm mã, giải thích và một vài “mẹo chuyên nghiệp” bạn sẽ đánh giá cao sau này.
 
-![Create Excel workbook screenshot](https://example.com/create-excel-workbook.png "Screenshot of a newly created Excel workbook")
-
 ## Bước 1: Tạo Excel Workbook và Truy cập Sheet Đầu Tiên
 
 Điều đầu tiên chúng ta cần là một đối tượng workbook mới. Hãy nghĩ nó như một bức tranh trắng nơi mọi thao tác tiếp theo sẽ được vẽ lên.

@@ -230,5 +230,3 @@ Ahora sabes cómo **crear una colección de marcadores inteligentes** en C# usan
 No dudes en dejar un comentario si encuentras algún obstáculo, o compartir cómo has aprovechado los smart markers en tus propios proyectos. ¡Feliz codificación!  
 
 ---
-
-![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Create smart marker collection diagram")

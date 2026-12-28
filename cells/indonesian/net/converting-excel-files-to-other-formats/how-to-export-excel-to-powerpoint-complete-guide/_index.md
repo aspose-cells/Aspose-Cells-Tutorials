@@ -57,8 +57,6 @@ Kami akan menelusuri setiap baris kode, menjelaskan mengapa setiap pengaturan pe
 
 Itu saja. Tidak ada alat tambahan, tidak ada COM interop, hanya kode terkelola murni.
 
-![How to export excel to PowerPoint diagram](https://example.com/placeholder.png "Diagram showing the flow of how to export excel data into PowerPoint")
-
 ## Langkah 1: Instal Aspose.Cells dan Siapkan Proyek
 
 Untuk **bagaimana cara mengekspor excel** Anda pertama-tama memerlukan pustaka yang memungkinkan hal tersebut. Buka terminal di folder proyek Anda dan jalankan:

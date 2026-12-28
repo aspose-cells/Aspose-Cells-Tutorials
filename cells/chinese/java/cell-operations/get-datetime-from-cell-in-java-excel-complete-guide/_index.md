@@ -246,7 +246,6 @@ A: 是的，生产部署需要有效的 Aspose.Cells 许可证；提供免费试
 
 遇到难以破解的日期格式吗？在下方留言，让我们一起排查。祝编码愉快！
 
-![从单元格获取日期时间示例](https://example.com/images/get-datetime-from-cell.png "从单元格获取日期时间示例")
 [从单元格获取日期时间示例](https://example.com/images/get-datetime-from-cell.png "从单元格获取日期时间示例")
 
 ## 接下来应该学习什么？

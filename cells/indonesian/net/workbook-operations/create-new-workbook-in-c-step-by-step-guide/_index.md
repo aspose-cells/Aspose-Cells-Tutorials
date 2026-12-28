@@ -172,8 +172,6 @@ Pesan itu mengonfirmasi bahwa **pesan error log** kami berfungsi sebagaimana mes
 
 ---
 
-![Diagram showing create new workbook flow](https://example.com/create-new-workbook-diagram.png "diagram alur membuat workbook baru")
-
 *Gambar di atas memvisualisasikan langkah‑langkah dari inisialisasi workbook hingga penanganan error.*
 
 ---

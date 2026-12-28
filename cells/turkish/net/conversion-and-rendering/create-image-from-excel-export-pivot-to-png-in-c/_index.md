@@ -191,8 +191,6 @@ namespace ExcelPivotImageDemo
 
 **Beklenen sonuç:** Programı çalıştırdıktan sonra, belirttiğiniz klasörde `PivotImage.png` dosyası oluşacak ve pivot tablosunun pikselle tam bir anlık görüntüsünü gösterecek.
 
-![Create image from Excel example](https://example.com/placeholder.png "Create image from Excel example")
-
 *Alt metin:* Excel'den görüntü oluşturma örneği, dışa aktarılan pivot tablosunu PNG olarak gösteriyor.
 
 ## Yaygın Sorular & Kenar Durumlar

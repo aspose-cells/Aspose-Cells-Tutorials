@@ -79,8 +79,6 @@ url: /ar/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 
 ---
 
-![مخطط يوضح كيفية تضمين الخطوط في PDF باستخدام C#](https://example.com/placeholder-image.png "مخطط كيفية تضمين الخطوط في PDF")
-
 ## الخطوة 1: تثبيت Aspose.Cells وإضافة المراجع
 
 أولًا، إذا لم تقم بذلك بعد، قم بإضافة حزمة Aspose.Cells عبر NuGet إلى مشروعك:

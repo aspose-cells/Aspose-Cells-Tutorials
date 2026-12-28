@@ -147,8 +147,6 @@ Mettendo tutto insieme:
 
 **Cosa vedrai:** L'`styled.html` generato contiene un blocco `<style>` con dichiarazioni `@font-face` codificate in Base64 per ogni font personalizzato usato nel workbook. I browser decodificano questi dati al volo, così la pagina viene visualizzata con gli stessi caratteri applicati in Excel.
 
-![how to embed fonts in HTML output](https://example.com/images/font-embedding.png "how to embed fonts in HTML output")
-
 *Testo alternativo immagine: come incorporare i font nell'output HTML – screenshot dell'HTML generato con i dati del font incorporati.*
 
 ## Verifica del risultato

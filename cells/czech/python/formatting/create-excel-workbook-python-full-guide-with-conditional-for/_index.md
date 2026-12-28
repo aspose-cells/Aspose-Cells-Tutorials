@@ -172,8 +172,6 @@ print(f"Workbook saved to: {output_path}")
 
 Pokud otevřete `TimePeriodDemo.xlsx` v Excelu, podmíněné formátování bude již aplikováno – není potřeba žádné další kroky.
 
-![Excel list zobrazující zvýrazněné datum včerejška](https://example.com/images/excel-demo.png "Snímek obrazovky vygenerovaného Excel souboru se zvýrazněnými buňkami")
-
 *Obrázek výše ilustruje finální sešit; všimněte si růžového zvýraznění buňky obsahující včerejší datum.*
 
 ## Shrnutí: Co jsme dosáhli

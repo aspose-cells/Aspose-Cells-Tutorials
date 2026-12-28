@@ -78,8 +78,6 @@ Apple, Banana, Cherry, Date
 
 ---
 
-![Create Excel workbook python example](https://example.com/images/create-excel-workbook-python.png "Create Excel workbook python example")
-
 *Alt text: Screenshot Python skriptu, který vytváří Excel sešit, přidává vzorec TEXTJOIN a vypisuje spojený výsledek.*
 
 ## Požadavky

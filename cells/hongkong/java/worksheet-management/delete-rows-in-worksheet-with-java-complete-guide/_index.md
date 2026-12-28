@@ -249,8 +249,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## 視覺摘要
 
-![刪除列前後的 Excel 工作表](https://example.com/images/delete-rows-workbook.png "刪除列前後的工作表")
-
 *Alt text:* 「刪除列前後的工作表 – 標題已移除，資料列已清除。」
 
 ## 結論

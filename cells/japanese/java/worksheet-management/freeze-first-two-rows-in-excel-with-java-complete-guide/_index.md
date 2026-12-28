@@ -181,8 +181,6 @@ public class HtmlFreezeTopRows {
 
 プログラムを実行したら、`FrozenRows.html` を任意のモダンブラウザで開きます。以下のような画面が表示されます：
 
-![最初の2行を固定した例](https://example.com/freeze-rows-screenshot.png "Excelワークシートで最初の2行が固定されているスクリーンショット")
-
 - 最初の2行が上部に固定されたままです。
 - すべてのセルの色、フォント、罫線が元のExcelファイルと同じように表示されます。
 - 追加のJavaScriptは不要です；動作はAspose.Cellsが生成した純粋なHTML/CSSです。

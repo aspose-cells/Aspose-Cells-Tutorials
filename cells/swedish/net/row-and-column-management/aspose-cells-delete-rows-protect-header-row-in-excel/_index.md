@@ -267,5 +267,3 @@ Redo att ta nästa steg? Prova att kombinera detta tillvägagångssätt med **As
 Om du fann den här handledningen hjälpsam, ge den en tumme‑upp, dela den med kollegor, eller lämna en kommentar med dina egna edge‑case‑lösningar. Lycka till med kodandet!  
 
 ---
-
-![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

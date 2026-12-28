@@ -46,8 +46,6 @@ Dalam tutorial ini kami akan membahas seluruh proses mengonversi file Excel ke P
 
 Menyematkan font adalah langkah kunci yang menjamin PDF Anda terlihat identik dengan file Excel sumber. Di bawah ini contoh singkat yang dapat dijalankan yang memperlihatkan seluruh alur kerja.
 
-![Screenshot of PDF preview showing correctly embedded fonts – how to embed fonts in Excel to PDF conversion](https://example.com/images/pdf-preview.png "how to embed fonts in Excel to PDF conversion")
-
 ### Langkah 1 – Instal Paket NuGet Aspose.Cells
 
 Buka file **.csproj** proyek Anda atau gunakan Package Manager Console:

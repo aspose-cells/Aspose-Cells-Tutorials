@@ -214,8 +214,6 @@ PDF を開き、**File → Properties → Fonts** を確認してください。
 
 ---
 
-![Diagram showing the flow of how to embed fonts while converting Excel to PDF using Java](https://example.com/images/how-to-embed-fonts-flow.png "how to embed fonts flow diagram")
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで扱ったテクニックを応用した関連トピックを取り上げています。すべて実装可能なコード例とステップバイステップの解説が含まれているので、API のさらなる機能習得や代替実装の検討に役立ちます。

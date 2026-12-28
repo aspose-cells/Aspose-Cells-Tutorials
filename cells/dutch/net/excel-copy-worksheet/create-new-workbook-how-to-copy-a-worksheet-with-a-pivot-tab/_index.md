@@ -163,8 +163,6 @@ Voor bestanden groter dan 50 MB, overweeg `WorkbookSettings.MemorySetting = Me
 
 ---
 
-![Create new workbook example](https://example.com/images/create-new-workbook.png "Nieuwe werkmap")
-
 *Afbeeldingsalttekst: nieuwe werkmap – een werkblad met een pivottabel kopiëren*
 
 ## Volledig Werkend Voorbeeld (Alle Stappen Gecombineerd)

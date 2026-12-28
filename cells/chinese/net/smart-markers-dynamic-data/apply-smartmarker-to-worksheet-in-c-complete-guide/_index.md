@@ -62,8 +62,6 @@ Before we dive in, make sure you have the following:
 
 Having these prerequisites in place ensures the code runs out‑of‑the‑box.
 
-![Applying SmartMarker to worksheet using C#](https://example.com/images/apply-smartmarker-worksheet.png "Applying SmartMarker to worksheet using C#")
-
 *Image alt text: 使用 C# 将 SmartMarker 应用于工作表*
 
 ---

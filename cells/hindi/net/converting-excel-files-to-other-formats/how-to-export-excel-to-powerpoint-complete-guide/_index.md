@@ -57,8 +57,6 @@ url: /hi/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powe
 
 बस इतना ही। कोई अतिरिक्त टूल नहीं, कोई COM इंटरऑप नहीं, सिर्फ शुद्ध मैनेज्ड कोड।
 
-![Excel को PowerPoint में निर्यात करने का आरेख](https://example.com/placeholder.png "Diagram showing the flow of how to export excel data into PowerPoint")
-
 ## चरण 1: Aspose.Cells स्थापित करें और प्रोजेक्ट सेट अप करें
 
 **how to export excel** करने के लिए आपको पहले वह लाइब्रेरी चाहिए जो इसे संभव बनाती है। अपने प्रोजेक्ट फ़ोल्डर में एक टर्मिनल खोलें और चलाएँ:

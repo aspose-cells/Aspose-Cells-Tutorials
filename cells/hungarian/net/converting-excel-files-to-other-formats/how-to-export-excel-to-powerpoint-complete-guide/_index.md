@@ -58,8 +58,6 @@ Mielőtt belemerülnénk, győződj meg róla, hogy a következők rendelkezése
 
 Ennyi. Nincs szükség extra eszközökre, COM interopra, csak tiszta managed kódra.
 
-![How to export excel to PowerPoint diagram](https://example.com/placeholder.png "Diagram showing the flow of how to export excel data into PowerPoint")
-
 ## 1. lépés: Aspose.Cells telepítése és a projekt beállítása
 
 Ahhoz, hogy **how to export excel**, először a könyvtárra van szükség, amely lehetővé teszi ezt. Nyiss egy terminált a projekt mappádban, és futtasd:

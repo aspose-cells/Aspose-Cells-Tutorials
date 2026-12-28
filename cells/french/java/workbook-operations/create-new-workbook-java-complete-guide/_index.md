@@ -73,7 +73,7 @@ Vous avez déjà eu besoin de **create new workbook java** pour un module de rep
 
 Aucune expérience préalable avec Aspose n'est requise ; il suffit d'une configuration Java de base et d'une curiosité pour automatiser les fichiers Excel.
 
-![Exemple de création d'un nouveau classeur Java](https://example.com/image.png)<!-- alt: Exemple de création d'un nouveau classeur Java -->
+<!-- alt: Exemple de création d'un nouveau classeur Java -->
 
 ## Prérequis
 

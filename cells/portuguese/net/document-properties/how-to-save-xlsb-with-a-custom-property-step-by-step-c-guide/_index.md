@@ -235,5 +235,3 @@ Agora você sabe **como salvar XLSB** depois de **adicionar uma propriedade pers
 Pronto para o próximo desafio? Tente enumerar todas as propriedades personalizadas existentes ou exportá‑las para um manifesto JSON para processamento posterior. Você também pode explorar **como adicionar propriedade** a objetos de gráfico ou tabelas dinâmicas — são apenas alguns passos adiante.
 
 Se este tutorial foi útil, dê um joinha, compartilhe com a equipe ou deixe um comentário abaixo com seu caso de uso. Boa codificação, e que suas planilhas estejam sempre bem anotadas!  
-
-![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)

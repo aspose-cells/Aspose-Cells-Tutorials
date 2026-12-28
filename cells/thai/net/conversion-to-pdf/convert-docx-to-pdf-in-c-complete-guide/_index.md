@@ -32,8 +32,6 @@ url: /th/net/conversion-to-pdf/convert-docx-to-pdf-in-c-complete-guide/
 
 ---
 
-![แปลง docx เป็น pdf ด้วย Aspose.Words](https://example.com/convert-docx-to-pdf.png "แปลง docx เป็น pdf ด้วย Aspose.Words")
-
 ## สิ่งที่คุณต้องการ
 
 ก่อนที่เราจะดำเนินการต่อ, ตรวจสอบให้แน่ใจว่าคุณมี:

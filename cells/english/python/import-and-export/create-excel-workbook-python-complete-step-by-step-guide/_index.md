@@ -78,8 +78,6 @@ No external tools, no manual copy‑pasting—just pure Python.
 
 ---
 
-![Create Excel workbook python example](https://example.com/images/create-excel-workbook-python.png "Create Excel workbook python example")
-
 *Alt text: Screenshot of a Python script that creates an Excel workbook, adds a TEXTJOIN formula, and prints the concatenated result.*
 
 ## Prerequisites

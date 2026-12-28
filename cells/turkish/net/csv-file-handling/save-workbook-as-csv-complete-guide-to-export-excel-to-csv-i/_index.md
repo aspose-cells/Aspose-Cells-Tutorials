@@ -261,8 +261,6 @@ Bir sonraki adıma hazır mısınız? Özel tarih formatları ekleyin ya da ruti
 
 Bu kılavuzu faydalı bulduysanız GitHub'da yıldız verin, ekip arkadaşlarınızla paylaşın veya kendi kullanım senaryonuzu yorum olarak bırakın. Kodlamanın tadını çıkarın!  
 
-![çalışma kitabını csv olarak kaydet görseli](https://example.com/images/save-workbook-as-csv.png "çalışma kitabını csv olarak kaydet")
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.

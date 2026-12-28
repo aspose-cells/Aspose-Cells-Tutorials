@@ -230,8 +230,6 @@ Att åtgärda dessa problem tidigt sparar dig från den klassiska “varför vis
 
 Nedan är ett snabbt diagram som illustrerar flödet från platshållare till slutlig kommentar.
 
-![flödesdiagram för att lägga till kommentar i Excel](https://example.com/diagram.png "Diagram som visar processen för att lägga till kommentar i Excel")
-
 *Alt text:* *flödesdiagram för att lägga till kommentar i Excel – från platshållarinsättning till kommentargenerering.*
 
 ## Slutsats

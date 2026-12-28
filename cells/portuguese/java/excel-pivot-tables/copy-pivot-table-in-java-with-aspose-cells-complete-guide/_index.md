@@ -275,8 +275,6 @@ Cada um desses se baseia na fundação que acabamos de estabelecer, permitindo q
 
 Experimente com seus próprios arquivos, ajuste o intervalo e veja a tabela dinâmica migrar perfeitamente. Se encontrar algum problema, deixe um comentário abaixo — feliz codificação!
 
-![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.

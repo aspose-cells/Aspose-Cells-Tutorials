@@ -77,8 +77,6 @@ url: /el/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powe
 > * Τα πακέτα NuGet Aspose.Cells και Aspose.Slides (αναλαμβάνουν τη βαριά δουλειά)  
 > * Ένα δείγμα αρχείου Excel με τουλάχιστον ένα γράφημα (θα το ονομάσουμε `chartOle.xlsx`)  
 
-![Διάγραμμα που δείχνει πώς να εξάγετε το Excel σε PowerPoint χρησιμοποιώντας C#](https://example.com/images/export-excel-to-pptx.png "Διάγραμμα Πώς να Εξάγετε το Excel σε PowerPoint")
-
 ## Πώς να Εξάγετε το Excel σε PowerPoint με C# – Επισκόπηση
 
 Πριν ξεκινήσουμε τον κώδικα, βοηθά να κατανοήσουμε τη ροή τριών βημάτων:

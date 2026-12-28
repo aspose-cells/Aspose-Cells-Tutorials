@@ -261,8 +261,6 @@ Co dalej? Spróbuj dodać stylizację (czcionki, kolory) bezpośrednio w szablon
 
 Masz pytania lub trudny kształt danych, z którym walczysz? zostaw komentarz poniżej i powodzenia w kodowaniu! 
 
-![diagram przepływu scalania danych Excel](https://example.com/images/excel-data-merging-workflow.png "diagram przepływu scalania danych Excel")
-
 ---
 
 ## Co powinieneś nauczyć się dalej?

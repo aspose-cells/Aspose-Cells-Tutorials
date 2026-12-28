@@ -239,8 +239,6 @@ C:\Data\output\frozen.html
 
 ## Visuell referens
 
-![convert excel to html example](https://example.com/images/convert-excel-to-html.png "Screenshot of the HTML output after converting Excel to HTML")
-
 *Bilden ovan visar den renderade HTML‑sidan med frysta rutor intakta.*
 
 ## Vanliga frågor

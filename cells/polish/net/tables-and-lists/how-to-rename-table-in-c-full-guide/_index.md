@@ -273,8 +273,6 @@ Zbieranie nazw ma złożoność O(N), gdzie N to liczba tabel. Dla tysięcy tabe
 
 ## Przegląd wizualny
 
-![Diagram ilustrujący, jak zmienić nazwę tabeli w C# przy użyciu Aspose.Words – przepływ procesu zmiany nazwy tabeli](https://example.com/rename-table-diagram.png "diagram zmiany nazwy tabeli")
-
 *Rysunek prowadzi Cię przez ładowanie, sprawdzanie, generowanie unikalnej nazwy, przypisywanie i zapisywanie.*
 
 ---

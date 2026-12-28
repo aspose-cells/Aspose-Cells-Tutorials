@@ -244,8 +244,6 @@ Siap untuk tantangan berikutnya? Coba ekspor pivot yang disalin ke PDF, atau seg
 
 Ada pertanyaan atau ingin berbagi modifikasi Anda? Tinggalkan komentar di bawah—selamat coding! 
 
-![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "how to copy range diagram")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

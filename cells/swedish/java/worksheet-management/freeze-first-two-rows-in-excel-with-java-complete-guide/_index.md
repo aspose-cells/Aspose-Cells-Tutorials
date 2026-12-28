@@ -183,8 +183,6 @@ Dessa tillägg förvandlar ett enkelt kodstycke till en **robust solution for fr
 
 Efter att ha kört programmet, öppna `FrozenRows.html` i någon modern webbläsare. Du bör se något liknande detta:
 
-![Exempel på att låsa de två första raderna](https://example.com/freeze-rows-screenshot.png "Skärmbild som visar låsning av de två första raderna i ett Excel‑kalkylblad")
-
 - De två första raderna förblir fasta högst upp.
 - Alla cellfärger, teckensnitt och ramar visas exakt som de gjorde i den ursprungliga Excel‑filen.
 - Ingen extra JavaScript krävs; beteendet är ren HTML/CSS genererad av Aspose.Cells.

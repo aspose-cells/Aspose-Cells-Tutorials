@@ -220,8 +220,6 @@ public class Main {
 
 ## نظرة بصرية عامة
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="إنشاء دفتر عمل Excel باستخدام العلامات الذكية في Java"}
-
 الرسم البياني يوضح التدفق من **create excel workbook** → إدراج العلامات الذكية → ربط `Map` → المعالجة → **save workbook xlsx**.
 
 ---

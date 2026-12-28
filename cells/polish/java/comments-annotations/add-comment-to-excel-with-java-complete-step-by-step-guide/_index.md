@@ -230,8 +230,6 @@ Rozwiązanie tych problemów na wczesnym etapie oszczędza ból głowy „dlacze
 
 Poniżej szybki diagram ilustrujący przepływ od placeholdera do ostatecznego komentarza.
 
-![diagram przepływu dodawania komentarza do Excela](https://example.com/diagram.png "Diagram pokazujący proces dodawania komentarza do Excela")
-
 *Alt text:* *diagram przepływu dodawania komentarza do Excela – od wstawienia placeholdera do generacji komentarza.*
 
 ## Zakończenie

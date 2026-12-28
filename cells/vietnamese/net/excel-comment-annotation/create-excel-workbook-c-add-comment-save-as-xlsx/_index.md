@@ -163,8 +163,6 @@ Phương pháp này hữu ích khi nội dung comment đã biết tại thời �
 - **Ô B2:** Hiển thị văn bản placeholder `${Comment:UserComment}` (bạn có thể ẩn nó bằng cách đặt màu phông chữ của ô thành trắng).  
 - **Comment gắn vào B2:** Hiển thị “Reviewed by QA” khi di chuột.
 
-![Tạo Excel workbook C# ví dụ hiển thị comment trong ô B2](https://example.com/placeholder-image.png "Tạo Excel workbook C# ví dụ hiển thị comment trong ô B2")
-
 *Văn bản thay thế hình ảnh:* **Tạo Excel workbook C# ví dụ hiển thị comment trong ô B2**
 
 ---

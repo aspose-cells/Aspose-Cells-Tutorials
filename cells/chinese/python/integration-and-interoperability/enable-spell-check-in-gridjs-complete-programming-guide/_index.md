@@ -275,8 +275,6 @@ python gridjs_helpers.py
 
 如果在使用过程中遇到问题或有功能扩展的想法，欢迎在下方留言。祝编码愉快，愿你的电子表格永远无误！
 
-![Screenshot of GridJs settings panel with spell check enabled](https://example.com/images/enable-spell-check.png "Enable spell check in GridJs settings")
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，帮助你在已有技术基础上进一步深入。每篇资源都提供完整可运行的代码示例以及逐步解释，助你掌握更多 API 功能并探索在项目中的不同实现方式。

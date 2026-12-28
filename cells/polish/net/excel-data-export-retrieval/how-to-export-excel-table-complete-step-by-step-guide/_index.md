@@ -210,8 +210,6 @@ Uruchom program poleceniem `dotnet run`. Jeśli wszystko jest poprawnie skonfigu
 
 Jeśli chcesz zobaczyć szybki zrzut ekranu powstałego pliku, otwórz go w dowolnym edytorze tekstu. Poniżej znajduje się przykładowy obrazek pokazujący oczekiwany układ.
 
-![how to export excel table screenshot](https://example.com/images/export-excel-table.png "how to export excel table")
-
 *Alt text:* **how to export excel table** – pokazuje wyjście w postaci zwykłego tekstu wyeksportowanej tabeli Excel.
 
 ## Podsumowanie i kolejne kroki

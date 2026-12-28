@@ -230,8 +230,6 @@ Addressing these issues early saves you from the classic “why isn’t my comme
 
 Below is a quick diagram illustrating the flow from placeholder to final comment.
 
-![add comment to excel flow diagram](https://example.com/diagram.png "Diagram showing add comment to excel process")
-
 *Alt text:* *add comment to excel flow diagram – from placeholder insertion to comment generation.*
 
 ## Conclusion

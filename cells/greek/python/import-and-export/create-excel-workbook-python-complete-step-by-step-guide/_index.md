@@ -79,8 +79,6 @@ Apple, Banana, Cherry, Date
 
 ---
 
-![Δημιουργία Excel workbook python παράδειγμα](https://example.com/images/create-excel-workbook-python.png "Δημιουργία Excel workbook python παράδειγμα")
-
 *Alt text: Screenshot of a Python script that creates an Excel workbook, adds a TEXTJOIN formula, and prints the concatenated result.*
 
 ## Προαπαιτούμενα

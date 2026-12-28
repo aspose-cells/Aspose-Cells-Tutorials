@@ -194,5 +194,3 @@ Cobrimos **como incorporar fontes em HTML** ao **converter Excel para HTML**, ga
 Em seguida, você pode explorar **criar HTML a partir de Excel** para várias planilhas, ou mergulhar em **salvar Excel como HTML** com temas CSS personalizados. Ambos os cenários reutilizam o mesmo objeto `HtmlSaveOptions` — basta ajustar propriedades como `ExportActiveWorksheetOnly` ou `CssStyleSheetType`.
 
 Experimente, ajuste as opções e deixe as fontes incorporadas fazerem o trabalho pesado. Se encontrar algum problema, deixe um comentário — feliz codificação!  
-
-![Exemplo de como incorporar fontes em HTML](https://example.com/images/embed-fonts.png "Exemplo de como incorporar fontes em HTML")

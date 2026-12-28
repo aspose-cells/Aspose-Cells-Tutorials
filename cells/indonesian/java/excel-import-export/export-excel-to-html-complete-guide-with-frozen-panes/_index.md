@@ -196,8 +196,6 @@ Sekarang Anda dapat dengan yakin **mengonversi Excel workbook HTML**, menyematka
 
 Ada pertanyaan tentang penyesuaian ekspor, atau penasaran tentang mengekspor chart bersama pane beku? Tinggalkan komentar, dan selamat coding!
 
-![Contoh tangkapan layar Ekspor Excel ke HTML](https://example.com/images/export-excel-to-html.png "Ekspor Excel ke HTML")
-
 ---
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?

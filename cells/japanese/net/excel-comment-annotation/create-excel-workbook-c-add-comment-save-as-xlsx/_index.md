@@ -160,8 +160,6 @@ This method is handy when the comment text is already known at compile time, or 
 - **セル B2:** プレースホルダー文字列 `${Comment:UserComment}` を表示（セルのフォント色を白に設定すれば非表示にできます）。  
 - **B2 に添付されたコメント:** マウスオーバーすると “Reviewed by QA” が表示されます。
 
-![Excel ワークブック C# の例（セル B2 にコメントが表示される）](https://example.com/placeholder-image.png "Excel ワークブック C# の例（セル B2 にコメントが表示される）")
-
 *画像の代替テキスト:* **Excel ワークブック C# の例（セル B2 にコメントが表示される）**
 
 ---

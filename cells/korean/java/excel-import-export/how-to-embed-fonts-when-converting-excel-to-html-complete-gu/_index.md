@@ -144,8 +144,6 @@ import java.io.IOException;
 
 **출력 결과:** 생성된 `styled.html`에는 워크북에서 사용된 모든 커스텀 폰트에 대한 Base64‑인코딩된 `@font-face` 선언이 `<style>` 블록에 포함됩니다. 브라우저는 이를 실시간으로 디코딩해 Excel에서 적용한 정확한 서체로 페이지를 렌더링합니다.
 
-![how to embed fonts in HTML output](https://example.com/images/font-embedding.png "how to embed fonts in HTML output")
-
 *이미지 대체 텍스트: HTML 출력에 폰트를 포함하는 방법 – 포함된 폰트 데이터가 있는 생성된 HTML 스크린샷.*
 
 ## 결과 확인 방법

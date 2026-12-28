@@ -188,8 +188,6 @@ Ab hier könnten Sie folgendes erkunden:
 
 Probieren Sie es aus, passen Sie den Bereich an und sehen Sie, wie diese Technik Ihre Excel‑Automatisierungspipelines vereinfacht. Wenn Sie auf Probleme stoßen oder Ideen für Erweiterungen haben, hinterlassen Sie gerne einen Kommentar unten. Viel Spaß beim Coden!
 
-![Copy workbook in C# example diagram](https://example.com/images/copy-workbook-diagram.png "Copy workbook in C# example showing source, export, and destination steps")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

@@ -40,8 +40,6 @@ Prima di iniziare, assicurati di avere:
 
 Nessun altro strumento di terze parti è richiesto, e la soluzione funziona su Windows, Linux e macOS.
 
-![esempio di salvataggio cartella di lavoro come pdf](https://example.com/placeholder.png "save workbook as pdf example")
-
 ## Save Workbook as PDF – Step‑by‑Step Overview
 
 Di seguito il flusso ad alto livello che seguirà:

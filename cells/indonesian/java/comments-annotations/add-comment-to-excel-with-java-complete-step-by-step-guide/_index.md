@@ -230,8 +230,6 @@ Menangani masalah ini lebih awal menyelamatkan Anda dari sakit kepala klasik “
 
 Di bawah ini diagram singkat yang menggambarkan alur dari placeholder hingga komentar akhir.
 
-![diagram alur menambahkan komentar ke excel](https://example.com/diagram.png "Diagram yang menunjukkan proses menambahkan komentar ke excel")
-
 *Alt text:* *diagram alur menambahkan komentar ke excel – dari penyisipan placeholder hingga pembuatan komentar.*
 
 ## Kesimpulan

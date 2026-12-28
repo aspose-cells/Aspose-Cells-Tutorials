@@ -231,5 +231,3 @@ Smart Markers 会遵循单元格已有的数字格式。如果目标单元格的
 大胆实验，敢于出错，然后修复——因为这才是真正掌握 **how to populate spreadsheet** 编程技巧的方式。
 
 有问题或棘手的场景吗？在下方留言吧，祝编码愉快！ 
-
-![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")

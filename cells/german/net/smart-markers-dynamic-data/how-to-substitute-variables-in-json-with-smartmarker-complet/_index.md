@@ -46,8 +46,6 @@ Keine externen Dienste, keine schweren Abhängigkeiten – nur reines C# und das
 
 Unten sehen Sie eine schematische Darstellung des Workflows. Stellen Sie sich das als Pipeline vor, bei der Ihre rohe JSON‑Vorlage links eingibt, die SmartMarker‑Engine ihre Magie wirkt und das vollständig gerenderte JSON rechts ausgegeben wird.
 
-![Diagramm, das zeigt, wie Variablen in JSON ersetzt werden](https://example.com/images/smartmarker-flow.png "Wie man Variablen in JSON ersetzt")
-
 *Bildbeschreibung: Diagramm, das zeigt, wie Variablen in JSON ersetzt werden.*
 
 ---

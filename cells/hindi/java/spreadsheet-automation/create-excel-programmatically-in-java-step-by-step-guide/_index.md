@@ -205,8 +205,6 @@ Excel file created: significant-digits.xlsx
 
 ---
 
-![प्रोग्रामेटिकली बनाया गया Excel वर्कबुक](https://example.com/images/create-excel-programmatically.png "create excel programmatically")
-
 *छवि वैकल्पिक पाठ:* create excel programmatically – Java उदाहरण जिसमें भरा हुआ स्प्रेडशीट दिखाया गया है
 
 --- 

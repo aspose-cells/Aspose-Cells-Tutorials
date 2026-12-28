@@ -154,8 +154,6 @@ Denna metod är praktisk när kommentartexten redan är känd vid kompileringsti
 - **Cell B2:** Visar platshållartexten `${Comment:UserComment}` (du kan dölja den genom att sätta cellens teckensnittsfärg till vit).  
 - **Kommentar kopplad till B2:** Visar “Reviewed by QA” när du hovrar.
 
-![Skapa Excel workbook C#‑exempel som visar kommentar i cell B2](https://example.com/placeholder-image.png "Skapa Excel workbook C#‑exempel som visar kommentar i cell B2")
-
 *Bildens alt‑text:* **Skapa Excel workbook C#‑exempel som visar kommentar i cell B2**
 
 ## Sammanfattning – Vad vi uppnådde

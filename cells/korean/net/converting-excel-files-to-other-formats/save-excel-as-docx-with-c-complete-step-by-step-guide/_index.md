@@ -236,5 +236,3 @@ wordDoc.Save(@"C:\Docs\EmbeddedWorkbook.docx");
 다음 과제에 도전해 보세요. 배치 변환 자동화, ASP.NET Core API에 통합, 혹은 **convert Excel to docx**를 활용한 다중 시트 대시보드 구현 등. 지금 배운 기술은 모든 문서 자동화 프로젝트의 기반이 됩니다.
 
 궁금한 점이나 변환이 안 되는 복잡한 워크북이 있나요? 댓글로 알려 주세요. 함께 문제를 해결해 봅시다. 즐거운 코딩 되세요!  
-
-![Excel 워크북에서 Word DOCX 파일로 흐르는 과정을 보여주는 다이어그램 – save excel as docx 프로세스 일러스트레이션](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")

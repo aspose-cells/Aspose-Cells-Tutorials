@@ -98,8 +98,6 @@ Smart Markers är platshållare som Aspose.Cells ersätter med data vid körning
 
 Öppna Excel, skriv in några statiska rubriker, och i raden där du vill ha master‑data skriver du `{Master.Id}` och `{Master.Name}`. Nedanför skapar du en sub‑tabell och placerar `{Detail.Id}` och `{Detail.Item}` i lämpliga celler. Spara filen som `template.xlsx`.
 
-![exempel på master detail excel‑rapport](https://example.com/placeholder.png "exempel på master detail excel‑rapport")
-
 *Bildtext: exempel på master detail excel‑rapport som visar Smart Marker‑platshållare.*
 
 ## Steg‑för‑steg kodgenomgång

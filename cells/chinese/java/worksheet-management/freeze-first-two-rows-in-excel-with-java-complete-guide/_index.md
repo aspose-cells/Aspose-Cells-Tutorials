@@ -183,8 +183,6 @@ public class HtmlFreezeTopRows {
 
 运行程序后，在任意现代浏览器中打开 `FrozenRows.html`，你应看到如下效果：
 
-![Freeze first two rows example](https://example.com/freeze-rows-screenshot.png "Screenshot showing freeze first two rows in an Excel worksheet")
-
 - 前两行始终固定在顶部。  
 - 所有单元格的颜色、字体和边框与原始 Excel 完全一致。  
 - 不需要额外的 JavaScript；行为完全由 Aspose.Cells 生成的纯 HTML/CSS 实现。

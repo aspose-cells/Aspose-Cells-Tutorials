@@ -164,8 +164,6 @@ ws.Cells.CreateRange("B2:B10").ApplyStyle(cellStyle, flag);
 - **Color handling**: .NET Core célzásakor használd a `System.Drawing.Color`-t a `System.Drawing.Common` csomagból; egyébként futásidejű hibát kapsz.  
 - **Saving format**: Ha régebbi Excel verziókkal való kompatibilitásra van szükséged, változtasd a `SaveFormat.Xlsx`-t `SaveFormat.Xls`-re.
 
-![Cellastílus példa](https://example.com/images/create-cell-style.png "Cellastílus C#‑ban")
-
 *Alt text: képernyőkép, amely egy középre igazított szöveggel és vékony szegéllyel rendelkező cellát mutat, amelyet a create cell style útmutató hozott létre.*
 
 ## Teljes működő példa (másolás‑beillesztés kész)

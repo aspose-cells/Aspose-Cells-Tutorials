@@ -38,8 +38,6 @@ Vamos abordar como **converter xlsx para pdf**, mergulhar nas nuances de **c# ex
 
 Nenhuma outra ferramenta de terceiros é necessária, e a solução funciona igualmente em Windows, Linux e macOS.
 
-![exemplo de salvar pasta de trabalho como pdf](https://example.com/placeholder.png "exemplo de salvar pasta de trabalho como pdf")
-
 ## Salvar Pasta de Trabalho como PDF – Visão Geral Passo a Passo
 
 A seguir está o fluxo de alto nível que seguiremos:

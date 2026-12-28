@@ -79,8 +79,6 @@ Dans ce tutoriel, nous allons charger un classeur Excel en C#, transformer son c
 
 Si vous avez tout cela, plongeons‑y.
 
-![Diagram showing how to export Excel to PowerPoint using C#](https://example.com/images/export-excel-to-pptx.png "Diagramme : comment exporter Excel vers PowerPoint")
-
 ## Comment exporter Excel vers PowerPoint avec C# – Vue d’ensemble
 
 Avant de commencer à coder, il est utile de comprendre le flux en trois étapes :

@@ -207,8 +207,6 @@ Jedes dieser Themen baut auf dem hier gelegten Fundament auf, also experimentier
 
 ---
 
-![Excel-Arbeitsmappe programmgesteuert erstellt](https://example.com/images/create-excel-programmatically.png "Excel programmgesteuert erstellen")
-
 *Bild‑Alt‑Text:* create excel programmatically – Java‑Beispiel, das eine ausgefüllte Tabelle zeigt
 
 --- 

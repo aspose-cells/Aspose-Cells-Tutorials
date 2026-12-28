@@ -47,8 +47,6 @@ url: /zh-hant/net/excel-conditional-formatting/create-conditional-formatting-in-
 
 ---
 
-![Create conditional formatting example](https://example.com/images/create-conditional-formatting.png "Screenshot showing conditional formatting in the generated Excel file")
-
 *圖片說明：使用 Aspose.Cells 產生的 Excel 活頁簿中 **create conditional formatting** 範例。*
 
 ## How to Create Excel Workbook with Aspose.Cells

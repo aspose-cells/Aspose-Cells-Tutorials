@@ -185,8 +185,6 @@ Essere consapevoli di questi inconvenienti ti farà risparmiare ore di debug in 
 
 Dopo aver eseguito il programma, apri `FrozenRows.html` in qualsiasi browser moderno. Dovresti vedere qualcosa di simile:
 
-![Esempio di congelamento delle prime due righe](https://example.com/freeze-rows-screenshot.png "Screenshot che mostra il congelamento delle prime due righe in un foglio Excel")
-
 - Le prime due righe rimangono fisse in alto.
 - Tutti i colori delle celle, i font e i bordi appaiono esattamente come nel file Excel originale.
 - Non è necessario alcun JavaScript aggiuntivo; il comportamento è puro HTML/CSS generato da Aspose.Cells.

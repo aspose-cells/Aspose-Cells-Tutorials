@@ -262,8 +262,6 @@ Was kommt als Nächstes? Versuchen Sie, Stil (Schriftarten, Farben) direkt in de
 
 Haben Sie Fragen oder ein kniffliges Datenmodell, mit dem Sie kämpfen? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Coden!
 
-![Excel-Datenzusammenführungs-Workflow-Diagramm](https://example.com/images/excel-data-merging-workflow.png "Excel-Datenzusammenführungs-Workflow")
-
 ---
 
 ## Was sollten Sie als Nächstes lernen?

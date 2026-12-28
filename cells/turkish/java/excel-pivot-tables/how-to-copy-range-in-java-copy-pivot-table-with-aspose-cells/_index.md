@@ -246,8 +246,6 @@ Bir sonraki zorluğa hazır mısınız? Kopyalanan pivotu PDF olarak dışa akta
 
 Sorularınız mı var ya da kendi düzenlemelerinizi paylaşmak mı istiyorsunuz? Aşağıya bir yorum bırakın—mutlu kodlamalar!
 
-![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "how to copy range diagram")
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.

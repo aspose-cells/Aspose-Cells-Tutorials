@@ -67,8 +67,6 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 Itu saja—tidak ada paket NuGet tambahan, tidak ada interop COM yang rumit, hanya C# yang langsung.
 
-![Diagram yang menunjukkan alur dari buku kerja Excel ke dokumen XPS – cara mengaktifkan font selama konversi](https://example.com/images/enable-fonts-xps.png "cara mengaktifkan font dalam konversi Excel ke XPS")
-
 ## Langkah 1: Siapkan Proyek dan Impor Namespace
 
 Pertama, buat aplikasi console baru (atau integrasikan ke dalam solusi yang sudah ada). Tambahkan referensi Aspose.Cells via NuGet:

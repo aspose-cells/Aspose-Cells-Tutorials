@@ -268,5 +268,3 @@ Készen áll a következő szintre? Próbálja kombinálni ezt a megközelítés
 Ha hasznosnak találta ezt az útmutatót, nyomjon egy lájkot, ossza meg kollégáival, vagy hagyjon megjegyzést saját edge‑case megoldásaival. Boldog kódolást!  
 
 ---
-
-![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

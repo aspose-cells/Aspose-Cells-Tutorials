@@ -227,5 +227,3 @@ class Program
 * API 응답을 위해 JSON으로 변환합니다 (`JsonConvert.SerializeObject(table)`).  
 
 자유롭게 실험해 보세요—더 큰 시트를 내보내거나 네트워크 공유에서 **excel을 datatable로 내보내는 방법**과 결합해 볼 수 있습니다. 패턴은 동일하며 코드는 프로덕션에 바로 사용할 수 있습니다.
-
-![Excel → DataTable 변환 흐름 다이어그램 – export excel to datatable](https://example.com/placeholder.png "excel을 datatable로 내보내기 다이어그램")

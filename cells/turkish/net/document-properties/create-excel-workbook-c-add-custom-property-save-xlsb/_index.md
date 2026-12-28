@@ -42,8 +42,6 @@ Neden önemlidir? Çünkü kimlikleri doğrudan dosyaya gömmek, çalışma kita
 
 ---
 
-![create excel workbook c# example](https://example.com/images/create-excel-workbook-csharp.png "create excel workbook c# example")
-
 *Görsel, bir Excel çalışma kitabı oluşturan, özel bir özellik ekleyen ve XLSB olarak kaydeden minimal bir C# konsol projesini gösterir.*
 
 ## Step 1: Initialize the Workbook & Add a Custom Property

@@ -212,5 +212,3 @@ Passi successivi? Prova a sostituire l'array di origine con un intervallo denomi
 Hai domande sull'uso di Aspose.Cells per scenari più complessi? Lascia un commento qui sotto o consulta la documentazione ufficiale di Aspose.Cells per approfondimenti su gestione delle formule, ottimizzazione delle prestazioni e supporto multipiattaforma.
 
 Buona programmazione e divertiti a trasformare piccoli array in potenti colonne! 
-
-![Diagramma che mostra un programma C# che crea una cartella di lavoro, applica la formula EXPAND e stampa i risultati – illustra come espandere un array con Aspose.Cells](https://example.com/expand-array-diagram.png "Diagramma di come espandere un array usando Aspose.Cells in C#")

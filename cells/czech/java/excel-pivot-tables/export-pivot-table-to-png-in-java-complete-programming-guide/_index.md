@@ -236,8 +236,6 @@ public class PivotTableExporter {
 
 Spuštěním této třídy se vygeneruje `pivot.png` v adresáři `C:/exports`. Otevřete soubor a uvidíte přesnou vizuální repliku původní kontingenční tabulky — ideální pro vložení do reportů, e‑mailů nebo webových stránek.
 
-![Exportovaná kontingenční tabulka uložena jako PNG – příklad Excel pivot obrázku](https://example.com/images/pivot-export.png "příklad exportu kontingenční tabulky")
-
 *Text alt obrázku:* **příklad exportu kontingenční tabulky zobrazující PNG Excel pivot obrázek**
 
 ## Závěr

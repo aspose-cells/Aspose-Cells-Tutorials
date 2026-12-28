@@ -231,8 +231,6 @@ Résoudre ces problèmes dès le départ vous évite le classique « pourquoi 
 
 Voici un petit diagramme illustrant le flux de l’espace réservé au commentaire final.
 
-![diagramme du flux d’ajout de commentaire à Excel](https://example.com/diagram.png "Diagramme montrant le processus d’ajout de commentaire à Excel")
-
 *Texte alternatif :* *diagramme du flux d’ajout de commentaire à Excel – de l’insertion de l’espace réservé à la génération du commentaire.*
 
 ## Conclusion

@@ -38,8 +38,6 @@ Kami akan membahas cara **convert xlsx to pdf**, menyelami nuansa **c# export ex
 
 Tidak ada alat pihak ketiga lain yang diperlukan, dan solusi ini bekerja di Windows, Linux, dan macOS.
 
-![contoh menyimpan workbook sebagai pdf](https://example.com/placeholder.png "contoh menyimpan workbook sebagai pdf")
-
 ## Simpan Workbook sebagai PDF – Ikhtisar Langkah‑per‑Langkah
 
 Berikut adalah alur tingkat tinggi yang akan kami ikuti:

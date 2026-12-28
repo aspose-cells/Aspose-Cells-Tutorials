@@ -82,8 +82,6 @@ url: /ru/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 
 ---
 
-![Диаграмма, показывающая, как встраивать шрифты в PDF с помощью C#](https://example.com/placeholder-image.png "Диаграмма, как встраивать шрифты в PDF")
-
 ## Шаг 1: Установите Aspose.Cells и добавьте ссылки
 
 First things first—if you haven’t already, pull the Aspose.Cells NuGet package into your project:

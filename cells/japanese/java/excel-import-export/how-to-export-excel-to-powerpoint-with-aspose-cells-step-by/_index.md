@@ -71,8 +71,6 @@ PowerPoint プレゼンテーションに **Excel をエクスポートする方
 
 ---
 
-![Excel を PowerPoint にエクスポートする方法を示す図](https://example.com/diagram.png "Excel を PowerPoint にエクスポートする方法のイラスト")
-
 ## Aspose.Cells を使用して Excel を PowerPoint にエクスポートする方法
 
 変換のコアは 4 つの簡潔なステップに分かれています。各ステップはメソッドでラップされているため、より大規模なアプリケーションでロジックを再利用できます。

@@ -204,8 +204,6 @@ Excel file created: significant-digits.xlsx
 
 ---
 
-![プログラムで作成されたExcelブック](https://example.com/images/create-excel-programmatically.png "Excelをプログラム的に作成")
-
 *画像の代替テキスト:* create excel programmatically – Java の例で、記入されたスプレッドシートを示しています
 
 --- 

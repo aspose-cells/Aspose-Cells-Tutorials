@@ -134,8 +134,6 @@ Efter att ha kört programmet, öppna `SalesSummary.xlsx` och du bör se:
 
 ### Förväntad utskriftsbild
 
-![konvertera markdown till excel – exempelutdata](https://example.com/placeholder-image.png "konvertera markdown till excel – exempelutdata")
-
 *Alt‑text:* **konvertera markdown till excel – exempelutdata**  
 
 *(Om du läser detta offline, föreställ dig ett rent Excel‑ark med tabellen och en liten logotyp längst ner.)*

@@ -112,8 +112,6 @@ workbook.save("YOUR_DIRECTORY/TableNoFilter.xlsx");
 
 ---
 
-![screenshot menghapus autofilter dari excel](https://example.com/placeholder.png "menghapus autofilter dari excel")
-
 *Gambar di atas menunjukkan workbook sebelum dan sesudah penghapusan filter.*
 
 ## Menangani Kasus Edge yang Umum

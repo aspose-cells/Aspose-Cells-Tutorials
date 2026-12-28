@@ -182,8 +182,6 @@ class ProtectSheetDemo
 
 ## ビジュアルリファレンス
 
-![Add password to Excel sheet protection screenshot](https://example.com/images/add-password-to-excel.png "Excel にパスワードを追加")
-
 *Alt テキストは SEO 用の主要キーワードを含んでいます。*
 
 ## まとめと次のステップ

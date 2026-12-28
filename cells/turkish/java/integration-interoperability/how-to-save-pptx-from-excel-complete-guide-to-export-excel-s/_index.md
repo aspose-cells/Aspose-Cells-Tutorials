@@ -302,8 +302,6 @@ If this guide helped you master the **how to save pptx** process, give it a thum
 
 Bu kılavuz **how to save pptx** sürecini öğrenmenize yardımcı olduysa, beğenin, bir ekip arkadaşınızla paylaşın veya kalan sorularınızı yorum olarak bırakın. Kodlamanın tadını çıkarın!  
 
-![Excel çalışma kitabından PPTX dosyasına akışı gösteren diyagram – how to save pptx](https://example.com/images/excel-to-pptx-flow.png "Excel'ten PPTX kaydetme sürecini gösteren diyagram")
-
 ---
 
 ## Sonra Ne Öğrenmelisiniz?

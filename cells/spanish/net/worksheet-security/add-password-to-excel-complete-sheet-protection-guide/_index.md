@@ -186,8 +186,6 @@ Ejecuta el programa, abre el archivo generado y verás la protección en acción
 
 ## Referencia visual
 
-![Agregar contraseña a la protección de hoja de Excel](https://example.com/images/add-password-to-excel.png "agregar contraseña a excel")
-
 *El texto alternativo incluye la palabra clave principal para SEO.*
 
 ## Recapitulación y próximos pasos

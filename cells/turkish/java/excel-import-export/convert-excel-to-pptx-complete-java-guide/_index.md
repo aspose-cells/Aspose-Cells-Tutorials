@@ -195,8 +195,6 @@ Her yineleme, tek bir düzenlenebilir slayt içeren ayrı bir PPTX dosyası üre
 
 ## Görsel Genel Bakış
 
-![Excel'ten PPTX'e dönüşüm akışını gösteren diyagram – çalışma kitabını yükleme, PptxSaveOptions yapılandırma ve düzenlenebilir PowerPoint olarak kaydetme](https://example.com/convert-excel-to-pptx-diagram.png "excel to pptx akış diyagramı")
-
 *Görsel alt metni*: **Excel'ten PPTX'e dönüşüm akışını gösteren diyagram** – bu, görsel alt gereksinimini karşılar ve ana anahtar kelimeyi pekiştirir.
 
 ## Özet

@@ -195,7 +195,6 @@ public class WorkbookSorter
 ```
 
 > **ภาพหน้าจอผลลัพธ์**  
-> ![how to calculate workbook result in Excel](https://example.com/images/sorted-result.png "how to calculate workbook result in Excel")
 
 รูปด้านบนแสดง workbook หลังการคำนวณ—เซลล์ **B1** มีอาเรย์ที่จัดเรียงแล้ว `{2, 5}`.
 

@@ -194,8 +194,6 @@ for (int i = 0; i < sheetCount; i++) {
 
 ## Visual Overview
 
-![Diagram showing conversion flow from Excel to PPTX – loading workbook, configuring PptxSaveOptions, and saving as editable PowerPoint](https://example.com/convert-excel-to-pptx-diagram.png "convert excel to pptx flow diagram")
-
 *Image alt text*: **顯示 Excel 轉換為 PPTX 流程圖 – 載入活頁簿、設定 PptxSaveOptions、並儲存為可編輯的 PowerPoint** – 此說明符合圖片 alt 需求，同時強調主要關鍵字。
 
 ## Recap

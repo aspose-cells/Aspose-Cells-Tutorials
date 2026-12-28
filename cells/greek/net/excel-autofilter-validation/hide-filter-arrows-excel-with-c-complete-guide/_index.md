@@ -255,5 +255,3 @@ package.SaveAs(new FileInfo(outputPath));
 Από εδώ μπορείτε να εξερευνήσετε συναφή θέματα όπως **load excel file c#** για μαζική εξαγωγή δεδομένων, ή να εμβαθύνετε στο **excel automation remove autofilter** για πιο σύνθετα σενάρια όπως conditional formatting ή δυναμικές ενημερώσεις γραφημάτων. Συνεχίστε να πειραματίζεστε, και σύντομα θα αυτοματοποιείτε κάθε κουραστική εργασία του Excel με σιγουριά.
 
 Καλή προγραμματιστική, και να παραμείνουν τα spreadsheets σας τακτοποιημένα!
-
-![παράδειγμα απόκρυψης βελών φίλτρου excel](https://example.com/images/hide-filter-arrows-excel.png "απόκρυψη βελών φίλτρου excel")

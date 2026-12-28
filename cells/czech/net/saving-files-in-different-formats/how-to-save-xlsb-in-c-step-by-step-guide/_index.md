@@ -91,8 +91,6 @@ Nyní přichází okamžik pravdy: uložení souboru do binárního formátu XLS
 }
 ```
 
-![snímek obrazovky ukládání xlsb](https://example.com/images/how-to-save-xlsb.png "Snímek ukazující uložený soubor XLSB – jak uložit XLSB v C#")
-
 **Proč XLSB?** Binární formát je typicky 2‑5× menší než standardní XLSX, načítá se rychleji a je ideální pro velké datové sady nebo když potřebujete minimalizovat šířku pásma sítě.
 
 ## Krok 4 – Ověřit a spustit (write excel c#)

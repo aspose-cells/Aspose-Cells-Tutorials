@@ -55,8 +55,6 @@ På en hög nivå följer **skapa PPT från Excel** tre enkla steg:
 2. Anropa den inbyggda konverteringsrutinen som omvandlar arbetsboken till en PowerPoint‑presentation.
 3. Spara den genererade presentationen till disk, klar att öppnas eller skickas via e‑post.
 
-![Diagram för att skapa PPT från Excel](https://example.com/create-ppt-from-excel.png "Arbetsflöde för att skapa PPT från Excel")
-
 *Bildtext: Diagram som visar hur man skapar PPT från Excel med C# och Aspose‑bibliotek.*
 
 ## Steg 1: Ladda Excel‑arbetsboken som innehåller former

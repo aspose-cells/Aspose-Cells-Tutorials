@@ -100,8 +100,6 @@ Smart Markers zijn plaatsaanduidingen die Aspose.Cells vervangt door gegevens ti
 
 Open Excel, typ enkele statische koppen, en schrijf in de rij waar je master‑gegevens wilt `{Master.Id}` en `{Master.Name}`. Daaronder maak je een sub‑tabel en zet `{Detail.Id}` en `{Detail.Item}` in de juiste cellen. Sla het bestand op als `template.xlsx`.
 
-![voorbeeld master detail excel rapport](https://example.com/placeholder.png "voorbeeld master detail excel rapport")
-
 *Afbeeldingsalt‑tekst: voorbeeld master detail excel rapport met Smart Marker‑plaatsaanduidingen.*
 
 ## Stapsgewijze code‑uitleg

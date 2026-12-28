@@ -234,5 +234,3 @@ Artık **XLSB kaydetme** ve **çalışma sayfasına özel bir özellik ekleme** 
 Bir sonraki zorluğa hazır mısınız? Mevcut tüm özel özellikleri listeleyin ya da bunları aşağı akış işleme için bir JSON manifestine dışa aktarın. Ayrıca **özellik ekleme** işlemini grafik nesneleri veya pivot tablolarına da uygulayabilirsiniz—bunlar sadece birkaç adım uzakta.
 
 Bu öğreticiyi faydalı bulduysanız, beğenin, ekip arkadaşlarınızla paylaşın veya kendi kullanım senaryonuzu yorumlarda bırakın. Mutlu kodlamalar ve elektronik tablolarınız her zaman iyi belgelenmiş olsun!  
-
-![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)

@@ -39,8 +39,6 @@ Neste tutorial vamos percorrer um exemplo completo e executável que **preenche 
 
 **Pré‑requisitos**: .NET 6+ (ou .NET Framework 4.6+) e o pacote NuGet Aspose.Cells for .NET. Se você já usa o Visual Studio, basta adicionar o pacote via NuGet Manager—nenhuma configuração extra necessária.
 
-![Diagrama do processo de exportar dados para Excel](https://example.com/export-data-diagram.png "Fluxo de trabalho de exportar dados para Excel")
-
 ## Exportar Dados para Excel Usando um Modelo SmartMarker
 
 A primeira coisa que precisamos é de uma planilha que sirva como esqueleto para nosso relatório. Pense nela como um documento Word com campos de mesclagem, exceto que é um arquivo Excel e os campos são chamados **Smart Markers**.  

@@ -37,8 +37,6 @@ Excel로 **데이터를 내보내**야 하는데 일반 배열을 깔끔하게 �
 
 **전제 조건**: .NET 6+ (또는 .NET Framework 4.6+) 및 Aspose.Cells for .NET NuGet 패키지. 이미 Visual Studio를 사용 중이라면 NuGet 관리자에서 패키지를 추가하기만 하면 됩니다—추가 설정은 필요 없습니다.
 
-![Excel로 데이터 내보내기 프로세스 다이어그램](https://example.com/export-data-diagram.png "Excel로 데이터 내보내기 워크플로우")
-
 ## SmartMarker 템플릿을 사용한 Excel 데이터 내보내기
 
 먼저 보고서의 골격이 될 워크북이 필요합니다. 이는 병합 필드가 있는 Word 문서와 비슷하지만, Excel 파일이며 필드가 **Smart Markers**라고 불립니다.  

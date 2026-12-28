@@ -36,8 +36,6 @@ Vi kommer att gå igenom hur du **convert xlsx to pdf**, dyka ner i nyanserna av
 
 Inga andra tredjepartsverktyg krävs, och lösningen fungerar på Windows, Linux och macOS lika väl.
 
-![save workbook as pdf example](https://example.com/placeholder.png "save workbook as pdf example")
-
 ## Spara arbetsbok som PDF – Steg‑för‑steg‑översikt
 
 Nedan är den övergripande flödet vi kommer att följa:

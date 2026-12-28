@@ -228,8 +228,6 @@ System.out.println("Comment text: " + existing.getCommentText());
 
 下面是一张快速示意图，展示了从占位符到最终批注的流程。
 
-![add comment to excel flow diagram](https://example.com/diagram.png "Diagram showing add comment to excel process")
-
 *Alt text:* *add comment to excel flow diagram – from placeholder insertion to comment generation.*
 
 ## 结论

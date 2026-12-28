@@ -205,8 +205,6 @@ Each of those topics builds on the foundation we’ve laid here, so feel free to
 
 ---
 
-![Excel workbook created programmatically](https://example.com/images/create-excel-programmatically.png "create excel programmatically")
-
 *Image alt text:* create excel programmatically – Java example showing a filled spreadsheet
 
 --- 

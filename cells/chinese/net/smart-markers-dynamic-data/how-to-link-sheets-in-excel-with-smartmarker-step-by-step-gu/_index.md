@@ -160,8 +160,6 @@ wb.Save("MasterDetailReport.xlsx");
 
 ## 可视化概览
 
-![展示如何使用 SmartMarkerProcessor 在 Excel 中链接工作表的图示](https://example.com/diagram.png "链接工作表示意图")
-
 该图（alt 文本包含主要关键词）展示了数据流从 C# 对象 → SmartMarkerProcessor → 链接的 Excel 工作表。
 
 ## 处理常见边缘情况

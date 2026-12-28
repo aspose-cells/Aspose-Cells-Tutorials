@@ -251,5 +251,3 @@ Chúng tôi vừa trình bày cách **aspose cells delete rows** trong khi **pro
 Sẵn sàng nâng cấp? Hãy thử kết hợp cách tiếp cận này với API định dạng của **Aspose Cells** để làm nổi bật các hàng sẽ bị xóa trước khi xóa, hoặc tự động hoá quy trình trên nhiều worksheet. Các khả năng là vô hạn, và giờ bạn đã có một mẫu đáng tin cậy để xây dựng.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy bấm thích, chia sẻ với đồng nghiệp, hoặc để lại bình luận với các giải pháp trường hợp đặc biệt của bạn. Chúc lập trình vui vẻ!  
-
-![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

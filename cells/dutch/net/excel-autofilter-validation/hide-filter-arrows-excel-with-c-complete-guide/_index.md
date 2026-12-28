@@ -237,5 +237,3 @@ Je hebt nu een solide, end‑to‑end oplossing om **filterpijlen in Excel** te 
 Vanaf hier kun je gerelateerde onderwerpen verkennen, zoals **Excel‑bestand laden in C#** voor bulk‑gegevensextractie, of dieper duiken in **Excel‑automatisering: AutoFilter verwijderen** voor complexere scenario's zoals voorwaardelijke opmaak of dynamische grafiekupdates. Blijf experimenteren, en al snel automatiseer je elke saaie Excel‑taak met vertrouwen.
 
 Veel plezier met coderen, en moge je spreadsheets netjes blijven!
-
-![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")

@@ -45,8 +45,6 @@ url: /ar/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c
 
 لننطلق.
 
-![apply custom number format example](https://example.com/image.png "تطبيق تنسيق رقم مخصص")
-
 ## Step 1 – Create a workbook and get the first worksheet
 
 الخطوة الأولى هي الحصول على كائن workbook. فكر فيه كملف Excel ستفتحه في تطبيق Office. بمجرد حصولك عليه، احصل على الورقة الأولى—معظم الدروس تبدأ من هنا لأنها تجعل المثال مختصرًا.

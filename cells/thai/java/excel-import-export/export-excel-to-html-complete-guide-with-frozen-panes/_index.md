@@ -222,8 +222,6 @@ Got questions about tweaking the export, or curious about exporting charts along
 
 หากมีคำถามเกี่ยวกับการปรับแต่งการส่งออก หรือสนใจการส่งออกแผนภูมิพร้อมแผ่นค้าง ฝากคอมเมนต์ไว้ได้เลย แล้วขอให้สนุกกับการเขียนโค้ด!
 
-![ตัวอย่างการส่งออก Excel เป็น HTML](https://example.com/images/export-excel-to-html.png "Export Excel to HTML")
-
 ---
 
 ## คุณควรเรียนรู้อะไรต่อไป?

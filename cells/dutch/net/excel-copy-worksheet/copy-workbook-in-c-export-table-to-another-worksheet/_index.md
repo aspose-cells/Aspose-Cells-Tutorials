@@ -188,8 +188,6 @@ Vanaf hier kun je verder gaan met:
 
 Probeer het, pas het bereik aan, en zie hoe deze techniek je Excel‑automatiseringspijplijnen vereenvoudigt. Als je tegen problemen aanloopt of ideeën hebt voor uitbreidingen, laat dan gerust een reactie achter. Veel programmeerplezier!
 
-![Copy workbook in C# example diagram](https://example.com/images/copy-workbook-diagram.png "Copy workbook in C# example showing source, export, and destination steps")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.

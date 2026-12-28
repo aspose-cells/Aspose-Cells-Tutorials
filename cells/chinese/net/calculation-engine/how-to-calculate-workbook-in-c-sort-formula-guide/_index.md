@@ -193,7 +193,6 @@ public class WorkbookSorter
 ```
 
 > **结果截图**  
-> ![如何在 Excel 中计算工作簿的结果](https://example.com/images/sorted-result.png "如何在 Excel 中计算工作簿的结果")
 
 上图展示了计算后的工作簿——单元格 **B1** 包含排序后的数组 `{2, 5}`。
 

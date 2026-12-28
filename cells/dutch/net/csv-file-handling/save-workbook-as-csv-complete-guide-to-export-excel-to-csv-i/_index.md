@@ -261,8 +261,6 @@ Klaar voor de volgende stap? Probeer aangepaste datumformaten toe te voegen, of 
 
 Als je deze gids nuttig vond, geef hem een ster op GitHub, deel hem met collega's, of laat een reactie achter met jouw eigen use‑case. Happy coding!  
 
-![illustratie van werkmap opslaan als csv](https://example.com/images/save-workbook-as-csv.png "illustratie van werkmap opslaan als csv")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

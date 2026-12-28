@@ -79,8 +79,6 @@ Sin herramientas externas, sin copiar‑pegar manual—solo Python puro.
 
 ---
 
-![Captura de pantalla de un script Python que crea un libro de Excel, agrega una fórmula TEXTJOIN y muestra el resultado concatenado](https://example.com/images/create-excel-workbook-python.png "Ejemplo de crear libro de Excel con Python")
-
 ## Requisitos previos
 
 - Python 3.8+ instalado.

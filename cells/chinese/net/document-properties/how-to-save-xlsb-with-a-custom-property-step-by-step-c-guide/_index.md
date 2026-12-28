@@ -230,5 +230,3 @@ namespace XlsbCustomPropertyDemo
 准备好迎接下一个挑战了吗？尝试枚举所有已有的自定义属性，或将它们导出为 JSON 清单供下游处理。你也可以探索 **如何向图表对象或数据透视表添加属性**——这些都只差几步之遥。
 
 如果本教程对你有帮助，请点个赞，分享给团队成员，或在下方留言分享你的使用场景。祝编码愉快，愿你的电子表格始终标注清晰！
-
-![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)

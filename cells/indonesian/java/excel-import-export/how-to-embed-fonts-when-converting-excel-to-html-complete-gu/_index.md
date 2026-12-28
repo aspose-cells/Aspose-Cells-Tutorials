@@ -146,8 +146,6 @@ Menggabungkan semuanya:
 
 **Apa yang akan Anda lihat:** `styled.html` yang dihasilkan berisi blok `<style>` dengan deklarasi `@font-face` yang dienkode Base64 untuk setiap font khusus yang digunakan dalam workbook. Browser mendekode ini secara langsung, sehingga halaman ditampilkan dengan jenis huruf persis seperti yang Anda terapkan di Excel.
 
-![cara menyematkan font dalam output HTML](https://example.com/images/font-embedding.png "cara menyematkan font dalam output HTML")
-
 *Teks alt gambar: cara menyematkan font dalam output HTML – tangkapan layar HTML yang dihasilkan dengan data font yang disematkan.*
 
 ## Memverifikasi Hasil

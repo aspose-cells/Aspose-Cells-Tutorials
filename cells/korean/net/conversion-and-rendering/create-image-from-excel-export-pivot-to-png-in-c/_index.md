@@ -193,8 +193,6 @@ namespace ExcelPivotImageDemo
 
 **Expected result:** 프로그램을 실행하면 지정한 폴더에 `PivotImage.png` 가 생성되어 피벗 테이블의 픽셀 단위 정확한 스냅샷을 보여줍니다.
 
-![Excel에서 이미지 만들기 예시](https://example.com/placeholder.png "Excel에서 이미지 만들기 예시")
-
 *Alt text:* Excel에서 이미지 만들기 예시 – 내보낸 피벗 테이블을 PNG로 표시.
 
 ## 일반 질문 및 엣지 케이스

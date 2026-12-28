@@ -210,8 +210,6 @@ Führen Sie das Programm mit `dotnet run` aus. Wenn alles korrekt eingerichtet i
 
 Wenn Sie einen schnellen Screenshot der resultierenden Datei sehen möchten, öffnen Sie sie in einem beliebigen Text‑Editor. Unten steht ein Platzhalter‑Bild, das das erwartete Layout zeigt.
 
-![wie man Excel‑Tabelle exportiert Screenshot](https://example.com/images/export-excel-table.png "wie man Excel‑Tabelle exportiert")
-
 *Alt‑Text:* **wie man Excel‑Tabelle exportiert** – zeigt die Klartext‑Ausgabe einer exportierten Excel‑Tabelle.
 
 ## Zusammenfassung & nächste Schritte

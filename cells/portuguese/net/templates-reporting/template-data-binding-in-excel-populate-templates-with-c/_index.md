@@ -246,5 +246,3 @@ Em seguida, experimente estender o exemplo:
 Experimente, quebre coisas e depois conserte — porque é assim que se domina **como preencher planilhas** programaticamente.
 
 Tem dúvidas ou um cenário complicado? Deixe um comentário abaixo, e feliz codificação! 
-
-![exemplo de vinculação de dados de modelo no Excel](https://example.com/images/template-data-binding.png "exemplo de vinculação de dados de modelo no Excel")

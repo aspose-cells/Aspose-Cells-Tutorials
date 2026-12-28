@@ -208,8 +208,6 @@ namespace ExcelTableExport
 
 如果想快速檢視產生的檔案畫面，可在任何文字編輯器中開啟。以下是一張佔位圖，顯示預期的版面配置。
 
-![how to export excel table screenshot](https://example.com/images/export-excel-table.png "how to export excel table")
-
 *Alt text:* **how to export excel table** – 顯示匯出 Excel 表格的純文字輸出。
 
 ## 重點回顧與後續步驟

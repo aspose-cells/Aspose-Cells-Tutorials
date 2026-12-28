@@ -166,8 +166,6 @@ Questo metodo è utile quando il testo del commento è già noto al momento dell
 - **Cella B2:** Mostra il testo segnaposto `${Comment:UserComment}` (puoi nasconderlo impostando il colore del carattere della cella a bianco).  
 - **Commento allegato a B2:** Visualizza “Reviewed by QA” al passaggio del mouse.
 
-![Esempio di creazione Excel workbook C# che mostra il commento nella cella B2](https://example.com/placeholder-image.png "Esempio di creazione Excel workbook C# che mostra il commento nella cella B2")
-
 *Testo alternativo immagine:* **Esempio di creazione Excel workbook C# che mostra il commento nella cella B2**
 
 ---

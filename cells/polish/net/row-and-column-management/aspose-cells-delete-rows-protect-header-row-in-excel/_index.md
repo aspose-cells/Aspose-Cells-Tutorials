@@ -266,5 +266,3 @@ Gotowy na kolejny poziom? Spróbuj połączyć to podejście z API stylizacji **
 Jeśli ten tutorial okazał się pomocny, daj łapkę w górę, podziel się nim z zespołem lub zostaw komentarz z własnymi rozwiązaniami nietypowych przypadków. Szczęśliwego kodowania!  
 
 ---
-
-![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")

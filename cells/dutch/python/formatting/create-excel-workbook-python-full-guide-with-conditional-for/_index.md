@@ -175,8 +175,6 @@ Als je `TimePeriodDemo.xlsx` in Excel opent, is de voorwaardelijke opmaak al toe
 
 ---
 
-![Excel sheet showing highlighted yesterday date](https://example.com/images/excel-demo.png "Screenshot of the generated Excel file with highlighted cells")
-
 *De bovenstaande afbeelding illustreert het uiteindelijke werkboek; let op de roze markering op de cel met de datum van gisteren.*
 
 ## Samenvatting: Wat we hebben bereikt

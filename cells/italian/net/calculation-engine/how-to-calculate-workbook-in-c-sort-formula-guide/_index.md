@@ -197,7 +197,6 @@ public class WorkbookSorter
 ```
 
 > **Screenshot del risultato**  
-> ![risultato del calcolo del workbook in Excel](https://example.com/images/sorted-result.png "risultato del calcolo del workbook in Excel")
 
 L'immagine sopra mostra il workbook dopo il calcolo—la cella **B1** contiene l'array ordinato `{2, 5}`.
 

@@ -47,8 +47,6 @@ Pada akhir tutorial Anda akan dapat **apply custom number format** pada sel nume
 
 Mari kita mulai.
 
-![contoh apply custom number format](https://example.com/image.png "apply custom number format")
-
 ## Langkah 1 – Buat workbook dan dapatkan worksheet pertama
 
 Hal pertama yang Anda butuhkan adalah objek workbook. Anggap saja itu sebagai file Excel yang Anda buka di aplikasi Office. Setelah Anda memilikinya, ambil sheet pertama—banyak tutorial memulai di sana karena membuat contoh tetap singkat.

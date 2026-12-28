@@ -164,8 +164,6 @@ Båda resultaten bekräftar att vi framgångsrikt har **remove table header** (e
 
 ## Bildillustration
 
-![diagram för att ta bort tabellrubrik](https://example.com/remove-table-header.png "ta bort tabellrubrik")
-
 *Alt text:* **diagram för att ta bort tabellrubrik** – visar före/efter‑tillståndet för en Excel‑tabell när rader tas bort.
 
 ---

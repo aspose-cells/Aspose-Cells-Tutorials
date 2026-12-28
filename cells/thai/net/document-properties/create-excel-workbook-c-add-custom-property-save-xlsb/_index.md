@@ -40,8 +40,6 @@ url: /th/net/document-properties/create-excel-workbook-c-add-custom-property-sav
 
 ---
 
-![สร้าง excel workbook c# ตัวอย่าง](https://example.com/images/create-excel-workbook-csharp.png "สร้าง excel workbook c# ตัวอย่าง")
-
 *ภาพแสดงโครงการ console C# ขั้นต่ำที่สร้าง Excel workbook, เพิ่ม custom property, และบันทึกเป็น XLSB.*
 
 ## ขั้นตอนที่ 1: เริ่มต้น Workbook และเพิ่ม Custom Property

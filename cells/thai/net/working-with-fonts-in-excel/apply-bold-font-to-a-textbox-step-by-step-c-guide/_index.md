@@ -225,5 +225,3 @@ namespace BoldFontDemo
 - **Styling multiple controls** (`set textbox font` สำหรับฟอร์มทั้งหมด).
 
 ทดลอง, ปรับปรุง, และให้ UI ของคุณพูดได้ดังขึ้นด้วยข้อความหนาตรงที่สำคัญ. Happy coding!  
-
-![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")

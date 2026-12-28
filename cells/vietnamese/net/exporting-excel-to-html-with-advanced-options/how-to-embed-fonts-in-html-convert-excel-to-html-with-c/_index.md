@@ -194,5 +194,3 @@ Chúng ta đã tìm hiểu **cách nhúng phông chữ vào HTML** khi **convert
 Tiếp theo, bạn có thể khám phá **create HTML from Excel** cho nhiều worksheet, hoặc tìm hiểu **save Excel as HTML** với các theme CSS tùy chỉnh. Cả hai trường hợp đều tái sử dụng cùng một đối tượng `HtmlSaveOptions`—chỉ cần điều chỉnh các thuộc tính như `ExportActiveWorksheetOnly` hoặc `CssStyleSheetType`.
 
 Hãy thử, tinh chỉnh các tùy chọn, và để phông chữ đã nhúng lo phần còn lại. Nếu gặp khó khăn, hãy để lại bình luận—chúc lập trình vui vẻ!  
-
-![How to embed fonts in HTML example](https://example.com/images/embed-fonts.png "How to embed fonts in HTML")

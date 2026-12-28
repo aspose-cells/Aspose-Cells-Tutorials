@@ -232,8 +232,6 @@ public class PivotTableExporter {
 
 執行此類別會在 `C:/exports` 內產生 `pivot.png`。開啟檔案即可看到與原始樞紐分析表完全相同的視覺複製品——非常適合嵌入報表、電子郵件或網頁中。
 
-![匯出樞紐分析表為 PNG – Excel 樞紐影像範例](https://example.com/images/pivot-export.png "匯出樞紐分析表範例")
-
 *圖片說明文字:* **顯示 PNG Excel 樞紐影像的匯出樞紐分析表範例**
 
 ---

@@ -91,8 +91,6 @@ Bây giờ là lúc quyết định: lưu tệp ở định dạng nhị phân X
 }
 ```
 
-![ảnh chụp màn hình cách lưu xlsb](https://example.com/images/how-to-save-xlsb.png "Ảnh chụp màn hình hiển thị tệp XLSB đã lưu – cách lưu XLSB trong C#")
-
 **Tại sao lại là XLSB?** Định dạng nhị phân thường nhỏ hơn 2‑5× so với XLSX tiêu chuẩn, tải nhanh hơn, và lý tưởng cho các bộ dữ liệu lớn hoặc khi bạn cần giảm băng thông mạng.
 
 ## Bước 4 – Kiểm tra và Chạy (write excel c#)

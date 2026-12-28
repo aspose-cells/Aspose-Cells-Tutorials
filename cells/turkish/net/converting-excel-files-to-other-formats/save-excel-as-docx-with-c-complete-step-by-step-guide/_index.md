@@ -237,5 +237,3 @@ Artık C# kullanarak **save Excel as docx** için sağlam, uçtan uca bir çöz�
 Bir sonraki meydan okumaya hazır mısınız? Toplu dönüştürme otomasyonu, bu mantığı bir ASP.NET Core API'sine entegre etme veya çoklu‑sayfa panolar için **convert Excel to docx** keşfetme… Öğrendiğiniz beceriler, herhangi bir belge‑otomasyon projesi için temel oluşturur.
 
 Sorularınız veya dönüştürülmesi zor bir çalışma kitabınız varsa yorum bırakın; birlikte sorunları çözebiliriz. Mutlu kodlamalar!  
-
-![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")

@@ -260,8 +260,6 @@ Voer het programma uit, open `output.xlsx`, en je ziet de master‑detaildata pr
 
 ## Visuele referentie
 
-![Screenshot van master‑detailrapport uitvoer](https://example.com/images/master-detail-report.png "Voorbeeld van master‑detailrapport")
-
 *De afbeelding toont het Orders‑blad met ID’s 1 en 2, en het OrderDetail‑blad met de drie SKU‑Qty‑rijen.*
 
 ## Conclusie

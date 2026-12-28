@@ -77,8 +77,6 @@ url: /ru/net/templates-reporting/how-to-populate-excel-template-and-generate-mul
 
 Каждый шаг подробно описан ниже, с полным кодом и ожидаемым результатом.
 
-![populate excel template example](https://example.com/images/populate-excel-template.png "populate excel template example")
-
 ## Шаг 1: Подготовить коллекции данных master‑detail
 
 Отчёты master‑detail опираются на две связанные коллекции: список заказов (master) и список позиций заказа (detail). Движок Smart Marker сопоставляет строки по полю `OrderId`.

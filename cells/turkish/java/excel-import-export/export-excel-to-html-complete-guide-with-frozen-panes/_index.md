@@ -196,8 +196,6 @@ Artık **convert Excel workbook HTML** işlemini güvenle yapabilir, bu dosyalar
 
 Dışa aktarma ayarlarıyla ilgili sorularınız mı var, yoksa dondurulmuş panellerle birlikte grafik dışa aktarmayı merak mı ediyorsunuz? Yorum bırakın, kodlamanız keyifli olsun!
 
-![Export Excel to HTML example screenshot](https://example.com/images/export-excel-to-html.png "Export Excel to HTML")
-
 ---
 
 ## Sonra Ne Öğrenmelisiniz?

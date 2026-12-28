@@ -47,8 +47,6 @@ Nincs szükség külső szolgáltatásokra, nehéz függőségekre – csak tisz
 
 Az alábbi ábra a munkafolyamat magas szintű képét mutatja. Tekintsd úgy, mint egy csővezetéket, ahol a nyers JSON sablon balról érkezik, a SmartMarker motor varázsol, és a teljesen renderelt JSON jobb oldalon távozik.
 
-![Diagram showing how to substitute variables in JSON](https://example.com/images/smartmarker-flow.png "How to substitute variables in JSON")
-
 *Image alt text: Diagram showing how to substitute variables in JSON.*
 
 ---

@@ -240,7 +240,6 @@ Du vet nu **how to read Excel**‑datum som använder japansk era‑notation och
 
 Har du ett knepigt datumformat du inte kan knäcka? Lämna en kommentar nedan så felsöker vi tillsammans. Lycka till med kodningen!
 
-![Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 [Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 
 ## Vad bör du lära dig härnäst?

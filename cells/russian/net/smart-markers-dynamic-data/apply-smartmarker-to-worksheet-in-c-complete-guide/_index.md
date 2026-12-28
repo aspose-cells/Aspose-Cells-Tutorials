@@ -62,8 +62,6 @@ url: /ru/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-comp
 
 Наличие этих предварительных условий гарантирует, что код будет работать «из коробки».
 
-![Применение SmartMarker к листу с помощью C#](https://example.com/images/apply-smartmarker-worksheet.png "Применение SmartMarker к листу с помощью C#")
-
 *Текст альтернативы изображения: Применение SmartMarker к листу с помощью C#*
 
 ---

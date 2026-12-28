@@ -53,8 +53,6 @@ If any of these sound unfamiliar, pause a moment and install the package; the re
 
 ---
 
-![Illustration of how to duplicate pivot in C# using Aspose.Cells](https://example.com/duplicate-pivot.png "how to duplicate pivot in C# illustration")
-
 *Image alt text: "how to duplicate pivot in C# example showing source and duplicated pivot rows".*
 
 ---

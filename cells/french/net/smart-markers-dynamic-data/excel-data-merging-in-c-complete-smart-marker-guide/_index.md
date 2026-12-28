@@ -256,8 +256,6 @@ Et ensuite ? Essayez d’ajouter du style (polices, couleurs) directement dans
 
 Des questions ou une structure de données compliquée qui vous pose problème ? Laissez un commentaire ci‑dessous, et bon codage !
 
-![excel data merging workflow diagram](https://example.com/images/excel-data-merging-workflow.png "excel data merging workflow")
-
 ---
 
 ## Que devriez‑vous apprendre ensuite ?

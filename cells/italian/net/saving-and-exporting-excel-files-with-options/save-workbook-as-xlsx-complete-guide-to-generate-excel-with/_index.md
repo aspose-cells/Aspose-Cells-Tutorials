@@ -47,8 +47,6 @@ In questo tutorial ti guideremo attraverso un esempio pratico, end‑to‑end, c
 
 Hai tutto pronto? Ottimo—iniziamo.
 
-![Diagramma che mostra il flusso dall'oggetto dati al file XLSX salvato](https://example.com/diagram.png "flusso di salvataggio della cartella di lavoro come xlsx")
-
 *Testo alternativo: diagramma di flusso che illustra come salvare la cartella di lavoro come xlsx dopo l'elaborazione degli smart markers.*
 
 ## Passo 1: Configura il Progetto e Importa i Namespace

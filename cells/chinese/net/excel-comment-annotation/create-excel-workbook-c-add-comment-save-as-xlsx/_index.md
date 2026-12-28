@@ -160,8 +160,6 @@ comment.Note = "Directly added comment";
 - **单元格 B2：** 显示占位符文本 `${Comment:UserComment}`（可通过将单元格字体颜色设为白色来隐藏）。  
 - **附加在 B2 的批注：** 鼠标悬停时显示 “Reviewed by QA”。
 
-![创建 Excel 工作簿 C# 示例，显示单元格 B2 中的批注](https://example.com/placeholder-image.png "创建 Excel 工作簿 C# 示例，显示单元格 B2 中的批注")
-
 *图片替代文字：* **创建 Excel 工作簿 C# 示例，显示单元格 B2 中的批注**
 
 ---

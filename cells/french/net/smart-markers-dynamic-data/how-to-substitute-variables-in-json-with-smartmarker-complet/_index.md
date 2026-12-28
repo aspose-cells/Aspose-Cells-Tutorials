@@ -46,8 +46,6 @@ Aucun service externe, aucune dépendance lourde — juste du C# pur et le packa
 
 Voici une vue d’ensemble du flux de travail. Pensez à un pipeline où votre modèle JSON brut entre à gauche, le moteur SmartMarker fait sa magie, et le JSON entièrement rendu sort à droite.
 
-![Diagramme montrant comment substituer des variables dans JSON](https://example.com/images/smartmarker-flow.png "Comment substituer des variables dans JSON")
-
 *Texte alternatif de l’image : Diagramme montrant comment substituer des variables dans JSON.*
 
 ---

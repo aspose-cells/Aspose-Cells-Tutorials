@@ -209,8 +209,6 @@ Chạy chương trình bằng `dotnet run`. Nếu mọi thứ được thiết l
 
 Nếu bạn muốn xem nhanh một ảnh chụp màn hình của tệp kết quả, bạn có thể mở nó trong bất kỳ trình soạn thảo văn bản nào. Dưới đây là hình ảnh placeholder hiển thị bố cục mong đợi.
 
-![cách xuất bảng excel screenshot](https://example.com/images/export-excel-table.png "cách xuất bảng excel")
-
 *Alt text:* **cách xuất bảng excel** – hiển thị đầu ra văn bản thuần của một bảng Excel đã được xuất.
 
 ## Tóm tắt & Các bước tiếp theo

@@ -194,5 +194,3 @@ Anda kini tahu cara **create new workbook**, **import markdown**, dan **save wor
 Siap untuk langkah selanjutnya? Coba rangkaian rutin ini dengan file‑watcher sehingga setiap kali seorang pengembang meng‑push file `.md` ke repositori, laporan Excel yang diperbarui dihasilkan secara otomatis. Atau bereksperimen dengan styling—tambahkan conditional formatting, validasi data, atau bahkan diagram berdasarkan data yang diimpor. Langit adalah batasnya ketika Anda menggabungkan rutinitas impor yang solid dengan fitur kaya Excel.  
 
 Ada trik yang ingin Anda bagikan, atau mengalami kendala? Tinggalkan komentar di bawah, dan mari teruskan diskusi. Selamat coding!  
-
-![Contoh screenshot buat workbook baru](https://example.com/assets/create-new-workbook.png "Contoh screenshot buat workbook baru")

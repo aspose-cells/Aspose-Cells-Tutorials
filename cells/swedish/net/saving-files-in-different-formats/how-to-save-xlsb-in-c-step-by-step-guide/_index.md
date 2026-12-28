@@ -91,8 +91,6 @@ Nu kommer sanningsögonblicket: att lagra filen i det binära XLSB‑formatet. M
 }
 ```
 
-![skärmdump för hur man sparar xlsb](https://example.com/images/how-to-save-xlsb.png "Skärmdump som visar den sparade XLSB‑filen – hur man sparar XLSB i C#")
-
 **Varför XLSB?** Det binära formatet är vanligtvis 2‑5× mindre än standard‑XLSX, laddas snabbare och är idealiskt för stora datamängder eller när du behöver minimera nätverksbandbredd.
 
 ## Steg 4 – Verifiera och kör (write excel c#)

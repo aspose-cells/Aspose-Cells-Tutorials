@@ -48,8 +48,6 @@ Ebben az oktatóanyagban egy gyakorlati, vég‑től‑végig példán keresztü
 
 Minden megvan? Remek – kezdjünk is.
 
-![Diagram, amely a adatobjektustól a mentett XLSX fájlig terjedő folyamatot mutatja](https://example.com/diagram.png "munkafüzet mentése xlsx folyamat")
-
 *Alt szöveg: folyamatábra, amely bemutatja, hogyan menthető a munkafüzet xlsx formátumban a smart markerek feldolgozása után.*
 
 ## 1. lépés: A projekt beállítása és a névterek importálása

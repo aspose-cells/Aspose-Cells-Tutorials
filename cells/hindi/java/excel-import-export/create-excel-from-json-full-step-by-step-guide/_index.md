@@ -266,7 +266,6 @@ public class JsonToExcelDemo {
 --- 
 
 *JSON → SmartMarkerProcessor → Excel फ़ाइल* प्रवाह को दर्शाने वाला चित्र  
-![JSON से Excel बनाने का आरेख](https://example.com/diagram.png
 
 ## अगला क्या सीखें?
 

@@ -197,7 +197,6 @@ public class WorkbookSorter
 ```
 
 > **Capture d’écran du résultat**  
-> ![how to calculate workbook result in Excel](https://example.com/images/sorted-result.png "how to calculate workbook result in Excel")
 
 L’image ci‑dessus montre le classeur après le calcul—la cellule **B1** contient le tableau trié `{2, 5}`.
 

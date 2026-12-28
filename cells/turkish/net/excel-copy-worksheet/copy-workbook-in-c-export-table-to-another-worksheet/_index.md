@@ -190,8 +190,6 @@ Bu bölümde **C#'ta çalışma kitabını kopyalama** sırasında aynı anda **
 
 Deneyin, aralığı değiştirin ve bu tekniğin Excel otomasyon hatlarınızı nasıl basitleştirdiğini görün. Sorun yaşarsanız ya da geliştirme fikirleriniz varsa, aşağıya yorum bırakın. İyi kodlamalar!
 
-![C#'ta çalışma kitabı kopyalama örnek diyagramı](https://example.com/images/copy-workbook-diagram.png "C#'ta çalışma kitabı kopyalama örnek diyagramı, kaynak, dışa aktarım ve hedef adımları gösteriyor")
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.

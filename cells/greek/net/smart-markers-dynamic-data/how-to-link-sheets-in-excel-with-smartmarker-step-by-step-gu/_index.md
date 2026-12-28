@@ -163,8 +163,6 @@ wb.Save("MasterDetailReport.xlsx");
 
 ## Οπτική Επισκόπηση
 
-![Diagram illustrating how to link sheets in Excel using SmartMarkerProcessor](https://example.com/diagram.png "How to link sheets diagram")
-
 The diagram (alt text includes the primary keyword) shows the data flow from C# objects → SmartMarkerProcessor → linked Excel sheets.
 
 ## Διαχείριση Συνηθισμένων Περιπτώσεων Άκρων

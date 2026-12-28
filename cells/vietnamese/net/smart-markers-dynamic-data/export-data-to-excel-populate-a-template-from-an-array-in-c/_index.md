@@ -38,8 +38,6 @@ Trong tutorial này chúng ta sẽ đi qua một ví dụ hoàn chỉnh, có th�
 
 **Điều kiện tiên quyết**: .NET 6+ (hoặc .NET Framework 4.6+) và gói NuGet Aspose.Cells for .NET. Nếu bạn đã dùng Visual Studio, chỉ cần thêm gói qua NuGet Manager—không cần cấu hình thêm.
 
-![Export data to Excel process diagram](https://example.com/export-data-diagram.png "Export data to Excel workflow")
-
 ## Xuất Dữ Liệu ra Excel Bằng Mẫu SmartMarker
 
 Điều đầu tiên chúng ta cần là một workbook đóng vai trò là khung cho báo cáo. Hãy nghĩ nó như một tài liệu Word có các trường hợp nhập, ngoại trừ đây là file Excel và các trường được gọi là **Smart Markers**.  

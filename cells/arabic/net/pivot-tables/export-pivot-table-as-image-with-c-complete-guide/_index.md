@@ -168,8 +168,6 @@ class Program
 
 شغّل البرنامج (F5 في Visual Studio أو `dotnet run` من سطر الأوامر). انتقل إلى `C:\Exports\pivot.png` وسترى لقطة واضحة لجدولك المحوري، مطابقة تمامًا لما تراه داخل Excel.
 
-![export pivot table as image example](https://example.com/images/pivot-export.png "export pivot table as image example")
-
 *نص بديل للصورة: مثال على تصدير جدول محوري كصورة*
 
 إذا بدت الصورة مقصوصة، عدّل خصائص `ImageOrPrintOptions` مثل `HorizontalResolution`، `VerticalResolution`، أو `OnePagePerSheet`. هذه التعديلات تسمح لك بـ **save pivot table as picture** بالأبعاد الدقيقة التي تحتاجها.

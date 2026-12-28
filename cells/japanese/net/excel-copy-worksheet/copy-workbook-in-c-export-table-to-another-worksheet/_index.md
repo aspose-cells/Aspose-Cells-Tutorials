@@ -186,8 +186,6 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 
 ぜひ試してみて、範囲を調整しながら Excel 自動化パイプラインをシンプルにしてください。問題があればコメントで教えてください。Happy coding!
 
-![C# でブックをコピーする例の図](https://example.com/images/copy-workbook-diagram.png "C# でブックをコピーする例 – ソース、エクスポート、デスティネーションの手順を示す")
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自プロジェクトで試したりするのに役立ちます。

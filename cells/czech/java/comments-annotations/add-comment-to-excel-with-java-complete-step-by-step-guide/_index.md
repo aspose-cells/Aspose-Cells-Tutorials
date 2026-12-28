@@ -230,8 +230,6 @@ Pokud výstup odpovídá původnímu řetězci, úspěšně jste **write comment
 
 Níže je rychlý diagram ilustrující tok od placeholderu po finální komentář.
 
-![add comment to excel flow diagram](https://example.com/diagram.png "Diagram showing add comment to excel process")
-
 *Alt text:* *add comment to excel flow diagram – od vložení placeholderu po generování komentáře.*
 
 ## Závěr

@@ -48,8 +48,6 @@ In questo tutorial percorreremo tutto ciò che devi sapere: dalle basi di **crea
 
 Prerequisiti? Solo il .NET SDK (3.1+ o .NET 6) e la libreria gratuita Aspose.Cells per .NET (disponibile via NuGet). Se non hai mai usato Aspose.Cells, pensala come un potente motore Excel che puoi chiamare dal codice—senza interop COM, senza necessità di installare Excel.
 
-![Crea sparkline a linea in Excel usando C#](https://example.com/images/create-line-sparkline.png "Crea sparkline a linea in Excel con C#")
-
 *Testo alternativo immagine: esempio di codice per creare sparkline a linea in Excel usando C#*
 
 ## Passo 1: **Create Excel workbook C#** – Configura il file e il foglio di lavoro

@@ -147,8 +147,6 @@ Most összekapcsoljuk a két elemet: a munkafüzetet és a mentési beállítás
 
 **Mit fogsz látni:** A generált `styled.html` egy `<style>` blokkot tartalmaz Base64‑kódolt `@font-face` deklarációkkal minden egyedi betűtípusra, amely a munkafüzetben használva van. A böngészők ezeket futás közben dekódolják, így az oldal pontosan az Excel‑ben alkalmazott betűtípusokkal jelenik meg.
 
-![how to embed fonts in HTML output](https://example.com/images/font-embedding.png "how to embed fonts in HTML output")
-
 *Kép alternatív szövege: how to embed fonts in HTML output – képernyőkép a generált HTML‑ről beágyazott betűtípus‑adatokkal.*
 
 ## Az eredmény ellenőrzése

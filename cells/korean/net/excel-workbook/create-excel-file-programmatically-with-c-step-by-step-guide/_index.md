@@ -112,8 +112,6 @@ Flat OPC는 XLSX 파일을 단일 XML 형태로 표현한 것으로, 텍스트 �
 **보게 될 결과:**  
 `FlatFile.xlsx`를 Excel에서 열면 셀 A1에 “Hello, Flat OPC!” 텍스트가 표시됩니다. 파일을 압축 해제하거나 텍스트 편집기로 열면 일반적인 여러 파트 파일 대신 단일 XML 문서가 존재함을 확인할 수 있습니다—Flat OPC가 정상적으로 작동했음을 증명합니다.
 
-![프로그래밍 방식으로 Excel 파일 만들기 스크린샷](https://example.com/flat-opc-screenshot.png "프로그래밍 방식으로 Excel 파일 만들기 – flat OPC 보기")
-
 *Image alt text: “프로그래밍 방식으로 Excel 파일 만들기 – flat OPC XLSX가 텍스트 편집기에 표시된 모습”*
 
 ## 전체 실행 가능한 예제

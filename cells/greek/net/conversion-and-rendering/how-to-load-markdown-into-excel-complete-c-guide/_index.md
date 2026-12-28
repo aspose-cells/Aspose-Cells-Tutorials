@@ -47,8 +47,6 @@ dotnet add package Aspose.Cells
 
 > **Pro tip:** Το Aspose.Cells υποστηρίζει πολλές μορφές έτοιμες για χρήση, συμπεριλαμβανομένων των Markdown, CSV, HTML και φυσικά XLSX. Η χρήση του σας εξοικονομεί τον χρόνο γραφής ενός προσαρμοσμένου parser.
 
-![how to load markdown into workbook screenshot](https://example.com/markdown-load.png "παράδειγμα φόρτωσης markdown")
-
 *Κείμενο εναλλακτικής εικόνας:* **πώς να φορτώσετε markdown** επίδειξη σε C#.
 
 ## Βήμα 1: Ορισμός Load Options – Ενημερώστε τη Μηχανή ότι είναι Markdown

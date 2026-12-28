@@ -239,8 +239,6 @@ Open the generated `frozen.html` and you’ll see a faithful web replica of `inp
 
 ## Visual Reference
 
-![convert excel to html example](https://example.com/images/convert-excel-to-html.png "Screenshot of the HTML output after converting Excel to HTML")
-
 *The image above shows the rendered HTML page with frozen panes intact.*
 
 ## Frequently Asked Questions

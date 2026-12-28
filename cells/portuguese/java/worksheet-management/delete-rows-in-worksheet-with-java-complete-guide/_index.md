@@ -254,8 +254,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## Resumo Visual
 
-![Excel worksheet before and after deleting rows](https://example.com/images/delete-rows-workbook.png "Before and after deleting rows in worksheet")
-
 *Alt text:* “Antes e depois de excluir linhas na planilha – cabeçalho removido, linhas de dados limpas.”
 
 ## Conclusão

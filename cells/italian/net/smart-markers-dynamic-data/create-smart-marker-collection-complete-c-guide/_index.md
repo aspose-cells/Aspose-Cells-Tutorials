@@ -228,5 +228,3 @@ Ora sai come **creare una collezione di smart marker** in C# usando Aspose.Cells
 Sentiti libero di lasciare un commento se incontri difficoltà, o di condividere come hai sfruttato gli smart marker nei tuoi progetti. Buon coding!  
 
 ---
-
-![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Create smart marker collection diagram")

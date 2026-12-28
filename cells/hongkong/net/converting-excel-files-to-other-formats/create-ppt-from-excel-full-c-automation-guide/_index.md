@@ -58,8 +58,6 @@ dotnet add package Aspose.Slides
 
 以下我們會逐一拆解每個步驟，說明背後原理，並提供完整程式碼。
 
-![Create PPT from Excel diagram](https://example.com/create-ppt-from-excel.png "Create PPT from Excel workflow")
-
 *Image alt text: Diagram showing how to create PPT from Excel using C# and Aspose libraries.*
 
 ## 步驟 1：載入包含圖形的 Excel 活頁簿

@@ -62,8 +62,6 @@ url: /th/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-comp
 
 การมีเงื่อนไขเหล่านี้พร้อม จะทำให้โค้ดทำงานได้ทันที
 
-![ใช้ SmartMarker กับ worksheet ด้วย C#](https://example.com/images/apply-smartmarker-worksheet.png "ใช้ SmartMarker กับ worksheet ด้วย C#")
-
 *ข้อความแทนภาพ: ใช้ SmartMarker กับ worksheet ด้วย C#*
 
 ---

@@ -82,8 +82,6 @@ To je vše – nic dalšího.
 
 ---
 
-![Diagram ukazující, jak vložit písma do PDF pomocí C#](https://example.com/placeholder-image.png "Diagram, jak vložit písma do PDF")
-
 ## Krok 1: Instalace Aspose.Cells a přidání referencí
 
 Nejprve, pokud jste tak ještě neučinili, přidejte balíček Aspose.Cells NuGet do svého projektu:

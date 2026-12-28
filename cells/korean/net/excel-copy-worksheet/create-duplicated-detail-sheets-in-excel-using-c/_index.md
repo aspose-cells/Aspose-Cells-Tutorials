@@ -230,8 +230,6 @@ static void GenerateReport()
 
 다음은 예상 워크북 레이아웃의 모형(이미지는 예시이며, 필요에 따라 실제 스크린샷으로 교체할 수 있습니다)입니다.
 
-![중복 상세 시트 생성 결과를 보여주는 Excel 파일 스크린샷](https://example.com/images/duplicated-detail-sheets.png)
-
 ### 예상 출력
 
 | 시트 이름 | 내용 설명 |

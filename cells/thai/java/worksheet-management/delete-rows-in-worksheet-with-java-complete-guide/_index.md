@@ -253,8 +253,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 ## สรุปภาพรวม
 
-![Excel worksheet before and after deleting rows](https://example.com/images/delete-rows-workbook.png "Before and after deleting rows in worksheet")
-
 *ข้อความแทนภาพ:* “ก่อนและหลังการลบแถวใน worksheet – ส่วนหัวถูกลบ, แถวข้อมูลถูกลบออก.”
 
 ## สรุป

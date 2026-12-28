@@ -165,8 +165,6 @@ Para archivos mayores de 50 MB, considera habilitar `WorkbookSettings.MemorySe
 
 ---
 
-![Create new workbook example](https://example.com/images/create-new-workbook.png "Create new workbook")
-
 *Texto alternativo de la imagen: crear nuevo libro de trabajo – copiando una hoja de cálculo con una tabla dinámica*
 
 ## Ejemplo completo y funcional (Todos los pasos combinados)

@@ -142,8 +142,6 @@ namespace ExportChartsDemo
 
 아래는 흐름을 간략히 도식화한 그림입니다—alt 텍스트에 주요 키워드가 포함되어 있습니다.
 
-![차트 내보내기 다이어그램 – 로드 → 구성 → 저장 단계 표시](https://example.com/images/export-charts-diagram.png)
-
 *Alt text:* **차트 내보내기 다이어그램 – 로드, 구성 및 저장 단계 설명**
 
 ## Wrap‑Up

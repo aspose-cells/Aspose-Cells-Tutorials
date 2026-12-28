@@ -49,8 +49,6 @@ url: /ru/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g
 
 Требования? Просто .NET SDK (3.1+ или .NET 6) и бесплатная библиотека Aspose.Cells для .NET (доступна через NuGet). Если вы никогда не использовали Aspose.Cells, представьте её как мощный движок Excel, который можно вызывать из кода — без COM‑interop, без необходимости установки Excel.
 
-![Создание линейного спарклайна в Excel с помощью C#](https://example.com/images/create-line-sparkline.png "Создание линейного спарклайна в Excel с C#")
-
 *Текст alt изображения: пример кода создания линейного спарклайна в Excel с помощью C#*
 
 ---

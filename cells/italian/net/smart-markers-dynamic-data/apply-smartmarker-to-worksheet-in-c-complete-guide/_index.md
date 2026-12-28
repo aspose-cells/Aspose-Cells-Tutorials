@@ -63,8 +63,6 @@ Prima di immergerci, assicurati di avere quanto segue:
 
 Avere questi prerequisiti garantisce che il codice funzioni subito.
 
-![Applicare SmartMarker al foglio di lavoro usando C#](https://example.com/images/apply-smartmarker-worksheet.png "Applicare SmartMarker al foglio di lavoro usando C#")
-
 *Testo alternativo dell'immagine: Applicare SmartMarker al foglio di lavoro usando C#*
 
 ---

@@ -45,8 +45,6 @@ Inga externa tjänster, inga tunga beroenden—bara ren C# och SmartMarker‑pak
 
 Nedan är en översiktlig bild av arbetsflödet. Tänk på det som en pipeline där din råa JSON‑mall kommer in från vänster, SmartMarker‑motorn gör sin magi, och den fullständigt renderade JSON‑en lämnar åt höger.
 
-![Diagram som visar hur man ersätter variabler i JSON](https://example.com/images/smartmarker-flow.png "Hur man ersätter variabler i JSON")
-
 *Bildtext: Diagram som visar hur man ersätter variabler i JSON.*
 
 ---

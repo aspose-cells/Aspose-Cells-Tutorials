@@ -167,8 +167,6 @@ Nyisd meg a fájlt, és két munkalapot látsz: a *MasterSheet* listázza az `A`
 
 ## Visual Overview
 
-![Diagram, amely bemutatja, hogyan kapcsoljunk össze munkalapokat Excelben a SmartMarkerProcessor használatával](https://example.com/diagram.png "Munkalapok összekapcsolásának diagramja")
-
 A diagram (az alt szöveg tartalmazza a fő kulcsszót) a C# objektumok → SmartMarkerProcessor → összekapcsolt Excel munkalapok adatáramlását mutatja.
 
 ## Gyakori edge case‑ek kezelése

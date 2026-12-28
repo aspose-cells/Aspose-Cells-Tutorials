@@ -50,8 +50,6 @@ Előfeltételek? Csak a .NET SDK (3.1+ vagy .NET 6) és az ingyenes Aspose.Cel
 
 ---
 
-![Vonalas sparkline létrehozása Excelben C# használatával](https://example.com/images/create-line-sparkline.png "Vonalas sparkline létrehozása Excelben C#‑vel")
-
 *Image alt text: vonalas sparkline létrehozása Excelben C# kódrészlet példával*
 
 ---

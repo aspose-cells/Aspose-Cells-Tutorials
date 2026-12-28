@@ -122,8 +122,6 @@ Son olarak işlemciye şablonu veri haritası ile uygulamasını söyler, ardın
 
 > **Beklenen çıktı:** `SmartMarkerResult.xlsx` dosyasını Excel’de açın. A1 hücresi (varsayılan ekleme noktası) `Bob Reviewed` içerecek. `Comment` satırını yorum satırı haline getirirseniz hücre sadece `Bob` gösterecek.
 
-![Create Workbook SmartMarker diagram](https://example.com/images/create-workbook-smartmarker.png "Create Workbook SmartMarker")
-
 *Görsel alt metni:* **Şablon akışını gösteren çalışma kitabı smartmarker diyagramı**
 
 ## Yaygın Sorular & Dikkat Edilmesi Gerekenler

@@ -245,8 +245,6 @@ Bereit für die nächste Herausforderung? Versuchen Sie, die kopierte Pivot‑Ta
 
 Haben Sie Fragen oder möchten Sie Ihre eigenen Anpassungen teilen? Hinterlassen Sie unten einen Kommentar – happy coding! 
 
-![Diagramm, das zeigt, wie ein Bereich mit einer Pivot‑Tabelle von einer Arbeitsmappe zur anderen kopiert wird](https://example.com/images/how-to-copy-range-diagram.png "Diagramm zum Kopieren eines Bereichs")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

@@ -223,5 +223,3 @@ namespace BoldFontDemo
 - **複数コントロールのスタイリング**（フォーム全体の `set textbox font`）。
 
 実験し、繰り返し、重要な場所で太字テキストで UI をより強調させましょう。ハッピーコーディング！
-
-![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")

@@ -258,8 +258,6 @@ Cosa fare dopo? Prova ad aggiungere stili (font, colori) direttamente nel modell
 
 Hai domande o una struttura dati complessa con cui stai lottando? Lascia un commento qui sotto, e buona programmazione!
 
-![excel data merging workflow diagram](https://example.com/images/excel-data-merging-workflow.png "excel data merging workflow")
-
 ---
 
 ## Cosa dovresti imparare dopo?

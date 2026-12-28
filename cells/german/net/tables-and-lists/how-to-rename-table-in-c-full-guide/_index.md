@@ -275,8 +275,6 @@ Das Sammeln der Namen ist O(N), wobei N die Anzahl der Tabellen ist. Bei Tausend
 
 ## Visuelle Übersicht
 
-![Diagramm, das zeigt, wie man eine Tabelle in C# mit Aspose.Words umbenennt – Ablaufdiagramm zum Umbenennen von Tabellen](https://example.com/rename-table-diagram.png "Diagramm zum Umbenennen von Tabellen")
-
 *Die Abbildung führt Sie durch das Laden, Prüfen, Generieren eines eindeutigen Namens, Zuweisen und Speichern.*
 
 ---

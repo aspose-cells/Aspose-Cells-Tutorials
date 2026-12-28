@@ -76,8 +76,6 @@ url: /th/net/templates-reporting/how-to-populate-excel-template-and-generate-mul
 
 แต่ละขั้นตอนจะอธิบายรายละเอียดต่อไป พร้อมโค้ดเต็มรูปแบบและผลลัพธ์ที่คาดหวัง
 
-![ตัวอย่างการเติมข้อมูลลงในเทมเพลต Excel](https://example.com/images/populate-excel-template.png "ตัวอย่างการเติมข้อมูลลงในเทมเพลต Excel")
-
 ## ขั้นตอนที่ 1: เตรียมคอลเลกชันข้อมูล master‑detail
 
 รายงาน master‑detail ต้องอาศัยสองคอลเลกชันที่เกี่ยวข้องกัน: รายการคำสั่งซื้อ (master) และรายการรายละเอียดคำสั่งซื้อ (detail) โดย Smart Marker engine จะจับคู่แถวตามฟิลด์ `OrderId`

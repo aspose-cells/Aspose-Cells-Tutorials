@@ -48,8 +48,6 @@ Chúng ta sẽ đi qua một ví dụ thực tế: tạo một bảng điểm, t
 
 ---
 
-![Create conditional formatting example](https://example.com/images/create-conditional-formatting.png "Screenshot showing conditional formatting in the generated Excel file")
-
 *Văn bản thay thế ảnh: ví dụ tạo định dạng có điều kiện trong một workbook Excel được tạo bằng Aspose.Cells.*
 
 ## Cách Tạo Excel Workbook với Aspose.Cells

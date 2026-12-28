@@ -213,8 +213,6 @@ Spuštěním `Main` vznikne soubor `output.xlsx` se třemi listy – jeden pro k
 
 ## Vizualizace
 
-![Create Excel workbook example](https://example.com/images/create-excel-workbook.png){alt="Vytvoření Excel sešitu pomocí Java Smart Markers"}
-
 Diagram znázorňuje tok od **vytvoření excel sešitu** → vložení Smart Markerů → svázání `Map` → zpracování → **uložení sešitu xlsx**.
 
 ## Časté otázky a okrajové případy

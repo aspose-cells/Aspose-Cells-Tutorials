@@ -47,8 +47,6 @@ url: /ar/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx
 
 هل لديك كل ذلك؟ رائع—لنبدأ.
 
-![مخطط يوضح التدفق من كائن البيانات إلى ملف XLSX المحفوظ](https://example.com/diagram.png "تدفق حفظ المصنف كـ xlsx")
-
 *نص بديل: مخطط تدفق يوضح كيفية حفظ المصنف كـ xlsx بعد معالجة العلامات الذكية.*
 
 ## الخطوة 1: إعداد المشروع واستيراد المساحات الاسمية

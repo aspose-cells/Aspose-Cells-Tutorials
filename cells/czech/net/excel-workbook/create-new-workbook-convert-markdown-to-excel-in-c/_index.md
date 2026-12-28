@@ -191,5 +191,3 @@ Nyní víte, jak **create new workbook**, **import markdown** a **save workbook 
 Jste připraveni na další krok? Zkuste propojit tuto rutinu s file‑watcherem, aby se při každém pushi `.md` souboru do repozitáře automaticky vygenerovala aktualizovaná Excel zpráva. Nebo experimentujte se stylováním — přidejte podmíněné formátování, ověření dat nebo dokonce grafy na základě importovaných dat. Možnosti jsou neomezené, když spojíte solidní importní rutinu s bohatým souborem funkcí Excelu.  
 
 Máte nějaký tip, který byste chtěli sdílet, nebo jste narazili na problém? Zanechte komentář níže a pojďme konverzaci udržet. Šťastné programování!  
-
-![Create new workbook example screenshot](https://example.com/assets/create-new-workbook.png "Create new workbook example")

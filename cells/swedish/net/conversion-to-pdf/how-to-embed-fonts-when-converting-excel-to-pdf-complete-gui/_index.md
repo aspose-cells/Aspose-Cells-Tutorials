@@ -48,8 +48,6 @@ I den här handledningen går vi igenom hela processen att konvertera en Excel�
 
 Att bädda in typsnitt är nyckelsteget som garanterar att din PDF ser identisk ut med käll‑Excel‑filen. Nedan följer ett kort, körbart exempel som demonstrerar hela arbetsflödet.
 
-![Skärmbild av PDF-förhandsgranskning som visar korrekt inbäddade typsnitt – hur man bäddar in typsnitt i Excel till PDF-konvertering](https://example.com/images/pdf-preview.png "hur man bäddar in typsnitt i Excel till PDF-konvertering")
-
 ### Steg 1 – Installera Aspose.Cells‑paketet från NuGet
 
 Öppna ditt projekts **.csproj**‑fil eller använd Package Manager Console:

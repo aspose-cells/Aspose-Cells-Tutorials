@@ -66,8 +66,6 @@ url: /ar/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to
 
 هذا كل شيء—لا حزم NuGet إضافية، لا تعقيدات COM interop، مجرد C# بسيط.
 
-![مخطط يوضح التدفق من دفتر Excel إلى مستند XPS – كيفية تمكين الخطوط أثناء التحويل](https://example.com/images/enable-fonts-xps.png "كيفية تمكين الخطوط في تحويل Excel إلى XPS")
-
 ## الخطوة 1: إعداد المشروع واستيراد المساحات الاسمية
 
 أولاً، أنشئ تطبيق console جديد (أو أدمجه في حل موجود). أضف مرجع Aspose.Cells عبر NuGet:

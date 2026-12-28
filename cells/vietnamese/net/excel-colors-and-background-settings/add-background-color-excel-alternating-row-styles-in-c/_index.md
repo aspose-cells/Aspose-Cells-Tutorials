@@ -171,8 +171,6 @@ Mở tệp và bạn sẽ thấy một sheet được định dạng gọn gàng
 
 Các hàng 2, 4, 6, … sẽ xuất hiện với nền vàng nhạt—đúng là hiệu ứng **áp dụng màu nền xen kẽ cho các hàng** mà chúng ta mong muốn.
 
-![Ví dụ thêm màu nền excel](https://example.com/excel-background.png "Ví dụ thêm màu nền excel")
-
 *(Văn bản thay thế bao gồm từ khóa chính cho SEO.)*
 
 ---

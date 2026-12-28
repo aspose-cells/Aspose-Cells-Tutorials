@@ -77,8 +77,6 @@ Ebben az útmutatóban végigvezetünk az Excel munkafüzet C#-ban történő be
 > * Az Aspose.Cells és Aspose.Slides NuGet csomagok (ők végzik a nehéz munkát)  
 > * Egy minta Excel fájl legalább egy diagrammal (ezt `chartOle.xlsx`-nek hívjuk)  
 
-![Diagram, amely bemutatja, hogyan exportáljunk Excel-t PowerPoint-ba C# használatával](https://example.com/images/export-excel-to-pptx.png "Hogyan exportáljunk Excel-t PowerPoint-ba diagram")
-
 ## Hogyan exportáljunk Excel-t PowerPoint-ba C#-al – Áttekintés
 
 Mielőtt elkezdenénk kódolni, hasznos megérteni a háromlépéses folyamatot:
