@@ -30,6 +30,9 @@ Nu ska vi prata om något som ofta glider mellan stolarna: datavalidering. Inget
 Vår handledning om [Decimaldatavalidering i Excel](./decimal-data-validation-in-excel/) är din resurs för detta. Den guidar dig genom processen att hantera decimalvärden och säkerställer att dina data förblir tillförlitliga och rena. Du lär dig hur du konfigurerar valideringsregler som begränsar inmatningar och endast tillåter specifika format eller intervall. Det är som att utrusta ditt kalkylblad med en studsare som bara tillåter rätt data att matas in!
 
 ## Handledningar för autofilter och validering i Excel
+### [How to remove autofilter from Excel with Aspose.Cells](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+
+
 ### [Autofilter börjar med i Excel](./autofilter-begins-with-in-excel/)
 Lär dig hur du enkelt autofiltrerar Excel-rader med Aspose.Cells i .NET med den här omfattande steg-för-steg-guiden.
 ### [Decimaldatavalidering i Excel](./decimal-data-validation-in-excel/)

@@ -60,6 +60,9 @@
 ### [Удалить автофильтр из Excel в C# – полное руководство](./remove-autofilter-from-excel-in-c-complete-guide/)
 Узнайте, как полностью удалить автофильтр из Excel с помощью Aspose.Cells для .NET и C#.
 
+### [Как удалить автофильтр из Excel с помощью Aspose.Cells](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+Узнайте, как удалить автофильтр из Excel, используя Aspose.Cells в .NET, следуя пошаговому руководству.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

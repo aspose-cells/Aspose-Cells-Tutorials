@@ -40,6 +40,9 @@ Dla tych, którzy potrzebują specjalistycznych wyników, Aspose.Cells obsługuj
 - [Konwersja pliku Excel do formatu PPTX programowo w środowisku .NET](./converting-excel-file-to-pptx/): Zmień arkusze Excela w slajdy prezentacji. Ten samouczek oferuje łatwe do wdrożenia fragmenty kodu do konwersji danych Excela do PPTX.
 
 - [Śledzenie postępu konwersji dokumentów dla formatu TIFF programowo w środowisku .NET](./tracking-document-conversion-progress-for-tiff/):Śledź i zarządzaj konwersjami plików TIFF, cenne narzędzie do tworzenia archiwów opartych na obrazach.
+### [Export Excel to PPTX with Aspose.Cells – step‑by‑step guide](./export-excel-to-pptx-with-aspose-cells-step-by-step-guide/)
+
+
 ### [Jak wyeksportować Excel do PowerPoint – Kompletny przewodnik C#](./how-to-export-excel-to-powerpoint-complete-c-guide/)
 Dowiedz się, jak programowo konwertować arkusze Excel na prezentacje PowerPoint przy użyciu Aspose.Cells i C#.
 

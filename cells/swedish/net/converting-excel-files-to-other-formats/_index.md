@@ -42,6 +42,9 @@ För de som behöver specialiserade utdata stöder Aspose.Cells TIFF-, PowerPoin
 Aspose.Cells för .NET förenklar dokumenttransformationer, vilket gör det möjligt för utvecklare att automatisera processer och spara tid på konverteringar mellan olika format.
 
 ## Handledningar för att konvertera Excel-filer till andra format
+### [Export Excel to PPTX with Aspose.Cells – step‑by‑step guide](./export-excel-to-pptx-with-aspose-cells-step-by-step-guide/)
+
+
 ### [Konvertera CSV till JSON programmatiskt i .NET](./converting-csv-to-json/)
 Lär dig hur du konverterar CSV till JSON i .NET med Aspose.Cells. Steg-för-steg-guide för datatransformation med lättförståeliga kodexempel.
 ### [Konvertera Excel-fil till DOCX programmatiskt i .NET](./converting-excel-file-to-docx/)

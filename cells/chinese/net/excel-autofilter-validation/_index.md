@@ -59,6 +59,8 @@
 本教程演示如何使用 Aspose.Cells for .NET 在 C# 中向 Excel 添加表格、清除自动筛选并保存文件，提升数据处理效率。
 ### [使用 C# 从 Excel 中移除自动筛选 – 完整指南](./remove-autofilter-from-excel-in-c-complete-guide/)
 本教程详细演示如何使用 C# 在 Excel 中移除自动筛选功能，帮助您简化工作表界面。
+### [使用 Aspose.Cells 从 Excel 中移除自动筛选](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+本教程演示如何使用 Aspose.Cells 在 Excel 中删除自动筛选功能，简化数据处理。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

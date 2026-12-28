@@ -64,6 +64,8 @@ Aspose.Cells for .NET kullanarak C# ile Excel dosyasına tablo ekleyin, otomatik
 Aspose.Cells for .NET kullanarak Excel'deki otomatik filtreyi kaldırmayı adım adım öğrenin.
 ### [C# ile Excel'de Otomatik Filtreyi Devre Dışı Bırakma – Tam Kılavuz](./how-to-disable-autofilter-in-excel-with-c-complete-guide/)
 Aspose.Cells for .NET kullanarak C# ile Excel'de otomatik filtreyi devre dışı bırakmayı adım adım öğrenin.
+### [Aspose.Cells ile Excel'den Otomatik Filtreyi Kaldırma](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+Aspose.Cells for .NET kullanarak Excel dosyalarından otomatik filtreyi nasıl kaldıracağınızı adım adım öğrenin.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

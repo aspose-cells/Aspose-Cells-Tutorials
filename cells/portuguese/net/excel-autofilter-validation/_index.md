@@ -65,6 +65,9 @@ Aprenda a remover o AutoFiltro de tabelas Excel usando Aspose.Cells para .NET co
 ### [Remover o AutoFiltro do Excel em C# – guia completo](./remove-autofilter-from-excel-in-c-complete-guide/)
 Aprenda a remover o AutoFiltro do Excel usando Aspose.Cells e C# com este guia completo passo a passo.
 
+### [Como remover o autofiltro do Excel com Aspose.Cells](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+Aprenda a remover o autofiltro de planilhas Excel usando Aspose.Cells para .NET com este guia completo.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

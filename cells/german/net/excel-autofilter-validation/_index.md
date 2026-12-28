@@ -34,6 +34,8 @@ Unser Tutorial zu [Dezimaldatenvalidierung in Excel](./decimal-data-validation-i
 Erfahren Sie mit dieser umfassenden Schritt-für-Schritt-Anleitung, wie Sie Excel-Zeilen mit Aspose.Cells in .NET mühelos automatisch filtern.
 ### [Dezimaldatenvalidierung in Excel](./decimal-data-validation-in-excel/)
 Entdecken Sie mit unserer leicht verständlichen Anleitung, wie Sie die Dezimaldatenvalidierung in Excel mit Aspose.Cells für .NET implementieren. Verbessern Sie mühelos die Datenintegrität.
+### [Wie man den Autofilter aus Excel mit Aspose.Cells entfernt](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+Erfahren Sie, wie Sie mit Aspose.Cells den Autofilter aus Excel entfernen.
 ### [AutoFilter aus Excel entfernen – Vollständige C#-Anleitung](./remove-autofilter-from-excel-complete-c-guide/)
 Erfahren Sie, wie Sie mit Aspose.Cells den AutoFilter in Excel per C# vollständig entfernen und Ihre Arbeitsblätter bereinigen.
 ### [Erste Tabelle aus Excel-Arbeitsmappe in C# – Komplettanleitung](./get-first-table-from-excel-workbook-in-c-complete-guide/)

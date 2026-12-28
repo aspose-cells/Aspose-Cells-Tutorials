@@ -64,6 +64,8 @@ Aprenda a ocultar las flechas de filtro en Excel usando Aspose.Cells con C# en e
 Aprenda a añadir una tabla a Excel, limpiar el autofiltro y guardar el archivo usando Aspose.Cells para .NET con C#.
 ### [Eliminar el autofiltro de Excel en C# – guía completa](./remove-autofilter-from-excel-in-c-complete-guide/)
 Aprenda a eliminar el autofiltro en Excel usando Aspose.Cells con C# mediante esta guía paso a paso.
+### [Cómo eliminar el autofiltro de Excel con Aspose.Cells](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+Aprenda a quitar el autofiltro de una hoja de Excel usando Aspose.Cells en .NET con esta guía paso a paso.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -40,6 +40,9 @@ Azok számára, akik speciális kimenetekre van szükségük, az Aspose.Cells t�
 Az Aspose.Cells for .NET leegyszerűsíti a dokumentumátalakításokat, lehetővé téve a fejlesztők számára a folyamatok automatizálását és az időmegtakarítást a különböző formátumok közötti konverziókon.
 
 ## Excel fájlok konvertálása más formátumokba - Oktatóanyagok
+### [Export Excel to PPTX with Aspose.Cells – step‑by‑step guide](./export-excel-to-pptx-with-aspose-cells-step-by-step-guide/)
+
+
 ### [CSV JSON-ba konvertálása programozottan .NET-ben](./converting-csv-to-json/)
 Tanuld meg, hogyan konvertálhatsz CSV-t JSON-ná .NET-ben az Aspose.Cells használatával. Lépésről lépésre útmutató az adatátalakításhoz könnyen követhető kódpéldákkal.
 ### [Munkafüzet mentése CSV-ként és Excel exportálása TXT-be egyéni formázással C#-ban](./how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/)

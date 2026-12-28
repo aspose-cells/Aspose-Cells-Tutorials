@@ -64,6 +64,8 @@ Learn how to retrieve the first table from an Excel workbook using Aspose.Cells 
 Learn how to add a table to Excel with C#, clear any autofilter, and save the file using Aspose.Cells for .NET.
 ### [Remove autofilter from Excel in C# – complete guide](./remove-autofilter-from-excel-in-c-complete-guide/)
 Learn how to remove the autofilter from Excel using Aspose.Cells for .NET with C#.
+### [How to remove autofilter from Excel with Aspose.Cells](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+Learn how to remove autofilter from Excel using Aspose.Cells in .NET with a clear step‑by‑step guide.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

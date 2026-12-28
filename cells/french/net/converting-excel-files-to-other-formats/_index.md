@@ -67,6 +67,9 @@ Apprenez à exporter des classeurs Excel vers des présentations PowerPoint en s
 ### [Comment enregistrer un fichier Excel en PowerPoint avec C# et Aspose.Cells](./how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 Apprenez à convertir un classeur Excel en présentation PowerPoint à l'aide de C# et Aspose.Cells, étape par étape.
 
+### [Exporter Excel vers PPTX avec Aspose.Cells – guide étape par étape](./export-excel-to-pptx-with-aspose-cells-step-by-step-guide/)
+Apprenez à exporter un classeur Excel vers PPTX en suivant un guide complet étape par étape avec Aspose.Cells.
+
 ### [Spécification du CrossType HTML dans la sortie HTML par programmation dans .NET](./specifying-html-crosstype-in-output-html/)
 Apprenez à spécifier le CrossType HTML dans Aspose.Cells pour .NET. Suivez notre tutoriel étape par étape pour convertir des fichiers Excel en HTML avec précision.
 

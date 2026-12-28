@@ -155,6 +155,9 @@ Scopri come convertire i file Excel in formato Markdown utilizzando Aspose.Cells
 ### [Come esportare Excel in PowerPoint – Guida completa](./how-to-export-excel-to-powerpoint-complete-guide/)
 Scopri come esportare i fogli Excel in presentazioni PowerPoint con Aspose.Cells per .NET, passo passo e con esempi di codice.
 
+### [Esporta Excel in PPTX con Aspose.Cells – guida passo‑a‑passo](./export-excel-to-pptx-with-aspose-cells-step-by-step-guide/)
+Scopri come esportare un foglio Excel in un file PPTX usando Aspose.Cells per .NET con una guida dettagliata passo dopo passo.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

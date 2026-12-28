@@ -54,6 +54,8 @@ Aspose.Cells for .NET을 이용해 C#에서 Excel 필터 화살표를 숨기는 
 ### [C#를 사용하여 Excel에 테이블 추가 – 자동 필터 지우기 및 파일 저장](./add-table-to-excel-with-c-clear-autofilter-and-save-file/)
 ### [C#으로 Excel 자동 필터 제거 – 완전 가이드](./remove-autofilter-from-excel-in-c-complete-guide/)
 Aspose.Cells for .NET을 사용하여 C#에서 Excel 자동 필터를 완전히 제거하는 방법을 단계별로 안내합니다.
+### [Aspose.Cells를 사용하여 Excel에서 자동 필터 제거하는 방법](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+Aspose.Cells for .NET을 활용해 Excel 자동 필터를 손쉽게 제거하는 단계별 가이드.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -68,6 +68,9 @@ Aspose.Cells を使用して、C# でテーブルを作成し、オートフィ�
 ### [C# で Excel のオートフィルターを削除 – 完全ガイド](./remove-autofilter-from-excel-in-c-complete-guide/)
 C# を使用して Excel のオートフィルターを完全に削除する手順を解説します。不要なフィルターボタンを除去し、シートをクリーンに保ちます。
 
+### [Aspose.Cells で Excel のオートフィルターを削除する方法](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+Aspose.Cells for .NET を使用して、Excel のオートフィルターをプログラムで削除する手順を解説します。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

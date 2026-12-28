@@ -60,6 +60,7 @@ Erfahren Sie, wie Sie JSON mit Aspose.Cells programmgesteuert in .NET in CSV kon
 Erfahren Sie, wie Sie XLSX-Dateien mit Aspose.Cells für .NET programmgesteuert in CSV konvertieren – detaillierte Schritt‑für‑Schritt‑Anleitung.
 
 ### [Programmgesteuertes Konvertieren einer Excel-Datei in PPTX in .NET](./converting-excel-file-to-pptx/)
+### [Excel in PPTX exportieren – Schritt‑für‑Schritt‑Leitfaden mit Aspose.Cells](./export-excel-to-pptx-with-aspose-cells-step-by-step-guide/)
 ### [Wie man Excel mit C# in PNG konvertiert – Schritt‑für‑Schritt‑Leitfaden](./how-to-convert-excel-to-png-with-c-step-by-step-guide/)
 Erfahren Sie, wie Sie Excel‑Dateien mit Aspose.Cells für .NET programmgesteuert in PNG‑Bilder umwandeln.
 

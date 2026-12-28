@@ -147,6 +147,9 @@ Aspose.Cells для .NET упрощает преобразование доку�
 Узнайте, как экспортировать листы Excel в презентацию PowerPoint с редактируемыми диаграммами, используя C# и Aspose.Cells.
 ### [Встраивание шрифтов в SVG и экспорт Excel в PowerPoint с C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
 
+### [Экспорт Excel в PPTX с Aspose.Cells – пошаговое руководство](./export-excel-to-pptx-with-aspose-cells-step-by-step-guide/)
+Подробное пошаговое руководство по экспорту файлов Excel в формат PPTX с использованием Aspose.Cells для .NET.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
