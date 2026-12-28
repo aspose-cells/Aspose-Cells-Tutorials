@@ -10,8 +10,6 @@
 ## Zavedení
 Chcete vylepšit své možnosti analýzy dat optimalizací kontingenčních tabulek v souborech Excelu pomocí Javy? Pokud ano, tento tutoriál je navržen tak, aby tento problém vyřešil tím, že ukáže, jak využít výkonné funkce Aspose.Cells pro Javu. V dnešním světě založeném na datech může efektivní správa a aktualizace kontingenčních tabulek výrazně zlepšit váš pracovní postup.
 
-**Klíčová slova:** Aspose.Cells Java, optimalizace kontingenčních tabulek
-
 V této příručce se naučíte, jak:
 - Načíst sešit ze zadaného adresáře
 - Přístup k pracovním listům a jejich kolekcím kontingenčních tabulek

@@ -12,9 +12,6 @@
 
 Dalam lanskap digital saat ini, halaman web sering kali menampilkan hyperlink yang mengarahkan pengguna ke sumber daya tambahan. Manajemen hyperlink yang efisien sangat penting untuk mengoptimalkan SEO dan pengalaman pengguna. Apakah Anda perlu mengubah perilaku target hyperlink dalam file Excel saat mengekspornya sebagai dokumen HTML? Solusi kami memanfaatkan Aspose.Cells untuk Java guna menyediakan cara yang kuat untuk menyesuaikan perilaku hyperlink dalam ekspor HTML Anda.
 
-**Elsődleges kulcsszavak:** Aspose.Cells Java, mengubah target tautan HTML
-**Másodlagos kulcsszavak:** Manajemen hyperlink, ekspor HTML dari Excel
-
 Tutorial ini akan memandu Anda melalui proses penggunaan Aspose.Cells untuk Java untuk mengubah jenis target hyperlink. Pada akhirnya, Anda akan memahami cara:
 - Siapkan lingkungan Java Anda dengan Aspose.Cells
 - Ubah perilaku hyperlink di Excel saat mengekspor ke HTML

@@ -185,8 +185,3 @@ Aspose.Cells 与其他系统顺利集成，使您能够自动化需要在 Java �
 - [免费试用](https://releases.aspose.com/cells/java/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/cells)
-
-### 关键词推荐
-- “Aspose.Cells for Java”
-- “Excel 工作簿自动化”
-- “Java Excel 集成”

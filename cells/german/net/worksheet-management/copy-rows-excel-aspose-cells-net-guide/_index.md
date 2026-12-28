@@ -12,9 +12,6 @@
 
 Das Automatisieren des Kopierens von Zeilen in einer Excel-Tabelle ist häufig bei Aufgaben wie Datenmigration, Sicherungsprozessen oder Berichterstellung erforderlich. Diese Anleitung führt Sie durch die Verwendung von Aspose.Cells für .NET zum effizienten Kopieren mehrerer Zeilen in einer C#-Anwendung.
 
-**Primäre Schlüsselwörter:** Aspose.Cells .NET, Excel-Automatisierung mit C#
-**Sekundäre Schlüsselwörter:** Datenmanipulation, Arbeitsblattverwaltung
-
 In diesem Tutorial lernen Sie:
 - So richten Sie Aspose.Cells für .NET ein
 - Die Schritte zum Kopieren von Zeilen mit Aspose.Cells in einer C#-Anwendung

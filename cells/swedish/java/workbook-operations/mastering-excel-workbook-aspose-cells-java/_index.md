@@ -246,8 +246,3 @@ Den 채r testad p책 JDK 8 och senare; kontrollera dock alltid kompatibiliteten f�
 
 **Kan jag anv채nda det h채r biblioteket i kommersiella applikationer?**  
 Ja, men se till att skaffa r채tt licens fr책n Aspose.
-
-## Nyckelordsrekommendationer
-- Prim채rt nyckelord: "Aspose.Cells Java"
-- Sekund채rt nyckelord 1: "Skapa Excel-arbetsbok"
-- Sekund채rt nyckelord 2: "formatera Excel-celler med Java"

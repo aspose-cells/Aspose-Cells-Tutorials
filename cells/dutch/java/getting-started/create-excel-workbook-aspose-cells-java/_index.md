@@ -185,8 +185,3 @@ Door deze handleiding te volgen, beschikt u nu over een robuuste oplossing voor 
 - [Gratis proefperiode](https://releases.aspose.com/cells/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells)
-
-### Aanbevelingen voor trefwoorden
-- "Aspose.Cells voor Java"
-- "Automatisering van Excel-werkmappen"
-- "Java Excel-integratie"

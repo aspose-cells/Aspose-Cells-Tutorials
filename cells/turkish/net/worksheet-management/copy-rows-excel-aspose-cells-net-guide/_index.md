@@ -12,9 +12,6 @@
 
 Excel elektronik tablosunda satır kopyalama görevini otomatikleştirmek, veri taşıma, yedekleme süreçleri veya rapor oluşturma gibi görevlerde yaygın bir ihtiyaçtır. Bu kılavuz, bir C# uygulamasında birden fazla satırı verimli bir şekilde kopyalamak için Aspose.Cells for .NET'i kullanma konusunda size yol gösterecektir.
 
-**Birincil Anahtar Sözcükler:** Aspose.Cells .NET, Excel otomasyonu C# ile
-**İkincil Anahtar Sözcükler:** Veri işleme, çalışma sayfası yönetimi
-
 Bu eğitimde şunları öğreneceksiniz:
 - .NET için Aspose.Cells nasıl kurulur
 - C# uygulamasında Aspose.Cells kullanarak satırları kopyalama adımları

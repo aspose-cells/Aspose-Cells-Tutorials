@@ -202,8 +202,3 @@ workbook.Save(outputDir + "outputCreatePivotTableWithFormatting.xlsx");
 
 4. **ฉันสามารถหาแหล่งข้อมูลเพิ่มเติมและการสนับสนุนได้ที่ไหน**
    - สำรวจ [เอกสารประกอบอย่างเป็นทางการของ Aspose](https://docs.aspose.com/cells/net/) และเข้าร่วมฟอรัมชุมชนเพื่อขอความช่วยเหลือเพิ่มเติม
-
-## คำแนะนำคีย์เวิร์ด
-- "สร้าง PivotTables ด้วย Aspose.Cells"
-- “จัดรูปแบบข้อมูล Excel โดยใช้ Aspose.Cells”
-- “วิเคราะห์ข้อมูลในแอปพลิเคชัน .NET ด้วย Aspose.Cells”

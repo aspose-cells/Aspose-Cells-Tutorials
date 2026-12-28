@@ -230,8 +230,3 @@ Sla ten slotte uw geconfigureerde werkmap op als een Excel-bestand.
 ## Conclusie
 
 Je hebt nu geleerd hoe je repetitieve taken in Excel kunt automatiseren met Aspose.Cells voor .NET. Deze handleiding behandelde het lezen van afbeeldingen, het configureren van werkmappen, het toevoegen van gestileerde kopteksten, het invoegen van slimme markeringen, het maken van gegevensbronnen, het verwerken van slimme markeringen en het opslaan van de werkmap als Excel-bestand. Met deze vaardigheden kun je je Excel-workflows efficiënt stroomlijnen.
-
-## Aanbevelingen voor trefwoorden
-- "Excel-automatisering met Aspose.Cells"
-- "Aspose.Cellen .NET"
-- "Slimme markerverwerking in Excel"

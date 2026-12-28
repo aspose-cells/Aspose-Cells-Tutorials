@@ -12,9 +12,6 @@
 
 Tự động hóa tác vụ sao chép hàng trong bảng tính Excel là nhu cầu phổ biến trong các tác vụ như di chuyển dữ liệu, quy trình sao lưu hoặc tạo báo cáo. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Cells cho .NET để sao chép nhiều hàng hiệu quả trong ứng dụng C#.
 
-**Từ khóa chính:** Aspose.Cells .NET, tự động hóa Excel bằng C#
-**Từ khóa phụ:** Xử lý dữ liệu, quản lý bảng tính
-
 Trong hướng dẫn này, bạn sẽ học:
 - Cách thiết lập Aspose.Cells cho .NET
 - Các bước sao chép hàng bằng Aspose.Cells trong ứng dụng C#

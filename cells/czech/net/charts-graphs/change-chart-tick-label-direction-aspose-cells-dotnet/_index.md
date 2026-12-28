@@ -14,7 +14,6 @@ Vytváření jasných a efektivních grafů je pro vizualizaci dat zásadní. Č
 
 V této příručce se podíváme na to, jak pomocí Aspose.Cells pro .NET upravit orientaci popisků zaškrtávacích políček grafu a zlepšit tak své dovednosti v prezentaci dat. Naučíte se:
 
-- **Primární klíčové slovo:** Změna směru popisku grafu pomocí Aspose.Cells pro .NET
 - Nastavení a konfigurace Aspose.Cells v prostředí .NET
 - Podrobné pokyny k úpravě směru popisků značek grafu
 - Praktické využití této funkce

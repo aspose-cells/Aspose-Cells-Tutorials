@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## 結論
 
 您已成功學習如何使用 Aspose.Cells for Java 在 Excel 工作簿中新增文字方塊和設定行距。這增強了您建立動態、視覺吸引力強的報告的能力。
-
-## 關鍵字推薦
-- “Aspose.Cells for Java”
-- “在 Excel 中新增文字方塊”
-- “在 Excel 中設定行距”
-- “帶有樣式文字的 Excel 工作簿”
-- “Java 和 Aspose.Cells”

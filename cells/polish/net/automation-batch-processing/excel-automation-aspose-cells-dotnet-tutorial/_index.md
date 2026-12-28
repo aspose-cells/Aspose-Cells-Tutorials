@@ -230,8 +230,3 @@ Na koniec zapisz skonfigurowany skoroszyt jako plik programu Excel.
 ## Wniosek
 
 Teraz wiesz, jak automatyzować powtarzające się zadania w programie Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje czytanie obrazów, konfigurowanie skoroszytów, dodawanie stylizowanych nagłówków, wstawianie inteligentnych znaczników, tworzenie źródeł danych, przetwarzanie inteligentnych znaczników i zapisywanie skoroszytu jako pliku programu Excel. Dzięki tym umiejętnościom możesz usprawnić swoje przepływy pracy w programie Excel.
-
-## Rekomendacje słów kluczowych
-- „Automatyzacja programu Excel z Aspose.Cells”
-- „Aspose.Cells .NET”
-- „Inteligentne przetwarzanie znaczników w programie Excel”

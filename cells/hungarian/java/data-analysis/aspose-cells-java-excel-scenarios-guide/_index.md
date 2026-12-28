@@ -12,9 +12,6 @@
 
 Szeretné automatizálni az összetett adatforgatókönyveket az Excel-táblázataiban? Akár pénzügyi elemző, projektmenedzser vagy szoftverfejlesztő, a forgatókönyvek hatékony létrehozása és kezelése jelentősen javíthatja a döntéshozatali folyamatokat. Ez az útmutató végigvezeti Önt a használatán. *Aspose.Cells Java-hoz* hogy egyszerűsítse ezt a feladatot.
 
-**Elsődleges kulcsszavak**Aspose.Cells Java, Excel forgatókönyvek
-**Másodlagos kulcsszavak**Automatizálás, Adatkezelés, Forgatókönyvelemzés
-
 Ez az oktatóanyag az Excel-munkafüzetekben lévő forgatókönyvek létrehozására és kezelésére összpontosít a hatékony Aspose.Cells könyvtár segítségével. Az útmutató végére a következőket fogja tudni tenni:
 - Az Aspose.Cells beállítása és használata Java-ban
 - Forgatókönyvek programozott létrehozása és kezelése Excel-táblázatokon belül

@@ -12,9 +12,6 @@
 
 W dzisiejszym cyfrowym krajobrazie strony internetowe często zawierają hiperłącza, które kierują użytkowników do dodatkowych zasobów. Efektywne zarządzanie hiperłączami jest niezbędne do optymalizacji zarówno SEO, jak i doświadczenia użytkownika. Czy musiałeś zmodyfikować docelowe zachowanie hiperłącza w pliku Excel po wyeksportowaniu go jako dokumentu HTML? Nasze rozwiązanie wykorzystuje Aspose.Cells for Java, aby zapewnić solidny sposób dostosowywania zachowania hiperłączy w eksportach HTML.
 
-**Główne słowa kluczowe:** Aspose.Cells Java, zmiana celów linków HTML
-**Słowa kluczowe drugorzędne:** Zarządzanie hiperlinkami, eksport HTML z Excela
-
 Ten samouczek przeprowadzi Cię przez proces używania Aspose.Cells for Java do zmiany typów docelowych hiperłączy. Na koniec zrozumiesz, jak:
 - Skonfiguruj środowisko Java za pomocą Aspose.Cells
 - Modyfikowanie zachowań hiperłączy w programie Excel podczas eksportowania do formatu HTML

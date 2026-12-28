@@ -12,8 +12,6 @@
 
 Desideri semplificare l'elaborazione dei dati caricando, manipolando e salvando in modo efficiente i file Excel tramite Java? Questo tutorial ti guiderà attraverso il processo di utilizzo di **Aspose.Cells per Java**, una potente libreria che semplifica l'utilizzo dei documenti Excel. Che tu stia automatizzando report o integrando flussi di lavoro basati su Excel nelle tue applicazioni, Aspose.Cells offre soluzioni robuste e su misura per gli sviluppatori.
 
-**Parole chiave:** Aspose.Cells Java, carica e salva file Excel
-
 **Cosa imparerai:**
 - Come impostare Aspose.Cells in un progetto Java
 - Caricamento di un file Excel esistente tramite Aspose.Cells

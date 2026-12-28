@@ -12,8 +12,6 @@
 
 Czy chcesz usprawnić zadania przetwarzania danych, sprawnie ładując, manipulując i zapisując pliki Excela za pomocą Java? Ten samouczek przeprowadzi Cię przez proces wykorzystania **Aspose.Cells dla Javy**, potężna biblioteka, która upraszcza pracę z dokumentami Excela. Niezależnie od tego, czy automatyzujesz raporty, czy integrujesz przepływy pracy oparte na Excelu ze swoimi aplikacjami, Aspose.Cells oferuje solidne rozwiązania dostosowane do potrzeb programistów.
 
-**Słowa kluczowe:** Aspose.Cells Java, ładowanie i zapisywanie plików Excel
-
 **Czego się nauczysz:**
 - Jak skonfigurować Aspose.Cells w projekcie Java
 - Ładowanie istniejącego pliku Excel przy użyciu Aspose.Cells

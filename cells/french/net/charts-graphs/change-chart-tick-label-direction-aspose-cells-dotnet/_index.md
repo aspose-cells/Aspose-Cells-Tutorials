@@ -14,7 +14,6 @@ Créer des graphiques clairs et efficaces est essentiel à la visualisation des 
 
 Dans ce guide, nous découvrirons comment utiliser Aspose.Cells pour .NET pour ajuster l'orientation des graduations de votre graphique et améliorer vos compétences en présentation de données. Voici ce que vous apprendrez :
 
-- **Mot-clé principal :** Modifier la direction des graduations du graphique avec Aspose.Cells pour .NET
 - Configuration d'Aspose.Cells dans un environnement .NET
 - Instructions étape par étape pour modifier les directions des étiquettes de graduation du graphique
 - Applications pratiques de cette fonctionnalité

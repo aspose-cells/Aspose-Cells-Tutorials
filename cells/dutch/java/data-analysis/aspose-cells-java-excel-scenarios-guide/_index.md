@@ -12,9 +12,6 @@
 
 Wilt u complexe datascenario's in uw Excel-spreadsheets automatiseren? Of u nu financieel analist, projectmanager of softwareontwikkelaar bent, het efficiënt creëren en beheren van scenario's kan uw besluitvormingsprocessen aanzienlijk verbeteren. Deze handleiding begeleidt u bij het gebruik ervan. *Aspose.Cells voor Java* om deze taak te vereenvoudigen.
 
-**Primaire trefwoorden**: Aspose.Cells Java, Excel-scenario's
-**Secundaire trefwoorden**: Automatisering, Gegevensbeheer, Scenario-analyse
-
 Deze tutorial richt zich op het maken en beheren van scenario's in Excel-werkmappen met de krachtige Aspose.Cells-bibliotheek. Aan het einde van deze handleiding kunt u:
 - Aspose.Cells voor Java instellen en gebruiken
 - Programmatisch scenario's maken en beheren in Excel-sheets

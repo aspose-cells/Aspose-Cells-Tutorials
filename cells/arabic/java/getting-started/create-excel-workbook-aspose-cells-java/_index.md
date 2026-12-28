@@ -185,8 +185,3 @@ saver.saveWorkbook(wb);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells)
-
-### توصيات الكلمات الرئيسية
-- "Aspose.Cells لـ Java"
-- "أتمتة مصنفات Excel"
-- "تكامل Java Excel"

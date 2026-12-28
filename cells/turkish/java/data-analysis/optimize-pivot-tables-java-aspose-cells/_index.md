@@ -10,8 +10,6 @@
 ## giriiş
 Excel dosyalarınızdaki pivot tablolarını Java kullanarak optimize ederek veri analizi yeteneklerinizi geliştirmeyi mi düşünüyorsunuz? Öyleyse, bu eğitim, Java için Aspose.Cells'in güçlü özelliklerinden nasıl yararlanılacağını göstererek bu sorunu çözmek için tasarlanmıştır. Günümüzün veri odaklı dünyasında, pivot tablolarını verimli bir şekilde yönetmek ve güncellemek iş akışınızı önemli ölçüde iyileştirebilir.
 
-**Anahtar kelimeler:** Aspose.Cells Java, Pivot Tablo Optimizasyonu
-
 Bu kılavuzda şunları öğreneceksiniz:
 - Belirtilen dizinden bir çalışma kitabı yükleyin
 - Çalışma sayfalarına ve pivot tablo koleksiyonlarına erişim

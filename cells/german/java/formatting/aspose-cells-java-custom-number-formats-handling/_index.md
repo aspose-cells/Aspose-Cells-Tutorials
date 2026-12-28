@@ -11,9 +11,6 @@
 ## Einführung
 Haben Sie Probleme mit der Verwaltung benutzerdefinierter Zahlenformate in Ihren Excel-Arbeitsmappen mit Java? Sie sind nicht allein! Viele Entwickler stehen vor Herausforderungen bei der programmgesteuerten Verwaltung komplexer Excel-Operationen. Dieses umfassende Tutorial führt Sie durch die Erstellung und Konfiguration einer Arbeitsmappe mit Aspose.Cells für Java und konzentriert sich dabei auf die effiziente Handhabung benutzerdefinierter Zahlenformate.
 
-**Primäres Schlüsselwort**: Aspose.Cells Java-Arbeitsmappe
-**Sekundäre Schlüsselwörter**: Benutzerdefinierte Zahlenformate, Arbeitsmappenkonfiguration
-
 ### Was Sie lernen werden:
 - Erstellen und Konfigurieren einer Excel-Arbeitsmappe mit Aspose.Cells.
 - Zugriff auf Arbeitsblätter und Zellen zum Festlegen von Werten.

@@ -12,9 +12,6 @@
 
 Apakah Anda ingin mengotomatiskan skenario data yang kompleks dalam lembar kerja Excel Anda? Baik Anda seorang analis keuangan, manajer proyek, atau pengembang perangkat lunak, membuat dan mengelola skenario secara efisien dapat meningkatkan proses pengambilan keputusan secara signifikan. Panduan ini akan memandu Anda dalam menggunakan *Aspose.Cells untuk Java* untuk menyederhanakan tugas ini.
 
-**Kata Kunci Utama**: Skenario Java, Excel Aspose.Cells
-**Kata Kunci Sekunder**: Otomatisasi, Manajemen Data, Analisis Skenario
-
 Tutorial ini berfokus pada pembuatan dan pengelolaan skenario dalam buku kerja Excel dengan pustaka Aspose.Cells yang canggih. Di akhir panduan ini, Anda akan dapat:
 - Siapkan dan gunakan Aspose.Cells untuk Java
 - Buat dan kelola skenario secara terprogram dalam lembar Excel

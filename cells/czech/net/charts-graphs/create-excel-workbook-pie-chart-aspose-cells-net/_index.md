@@ -222,8 +222,3 @@ Vytváření excelových sešitů s koláčovými grafy pomocí Aspose.Cells pro
 
 5. **Je Aspose.Cells kompatibilní se všemi verzemi .NET?**
    - Ano, je kompatibilní s širokou škálou verzí .NET Frameworků a .NET Core.
-
-## Doporučení klíčových slov
-- „Aspose.Cells pro .NET“
-- "Vytvořit sešit aplikace Excel"
-- "Excelovský koláčový graf"

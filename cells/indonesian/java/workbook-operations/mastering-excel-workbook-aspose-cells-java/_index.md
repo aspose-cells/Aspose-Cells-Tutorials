@@ -246,8 +246,3 @@ Ini telah diuji pada JDK 8 dan versi yang lebih baru; namun, selalu verifikasi k
 
 **Dapatkah saya menggunakan pustaka ini dalam aplikasi komersial?**  
 Ya, tetapi pastikan untuk mendapatkan lisensi yang sesuai dari Aspose.
-
-## Rekomendasi Kata Kunci
-- Kata kunci utama: "Aspose.Cells Java"
-- Kata kunci sekunder 1: "Pembuatan buku kerja Excel"
-- Kata kunci sekunder 2: "menata sel Excel dengan Java"

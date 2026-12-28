@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## Wniosek
 
 Udało Ci się nauczyć, jak dodać pole tekstowe i ustawić odstępy między wierszami w skoroszycie programu Excel przy użyciu Aspose.Cells for Java. Dzięki temu możesz tworzyć dynamiczne, atrakcyjne wizualnie raporty.
-
-## Rekomendacje słów kluczowych
-- „Aspose.Cells dla Javy”
-- „Dodaj pole tekstowe w programie Excel”
-- „Ustaw odstępy między wierszami w programie Excel”
-- „Skoroszyt programu Excel ze stylizowanym tekstem”
-- „Java i Aspose.Cells”

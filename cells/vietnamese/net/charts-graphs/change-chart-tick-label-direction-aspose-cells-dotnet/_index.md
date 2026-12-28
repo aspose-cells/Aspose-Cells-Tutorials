@@ -14,7 +14,6 @@ Tạo biểu đồ rõ ràng và hiệu quả là điều cần thiết trong tr
 
 Trong hướng dẫn này, chúng ta sẽ khám phá cách sử dụng Aspose.Cells cho .NET để điều chỉnh hướng nhãn tick của biểu đồ, nâng cao kỹ năng trình bày dữ liệu. Sau đây là những gì bạn sẽ học:
 
-- **Từ khóa chính:** Thay đổi hướng nhãn đánh dấu biểu đồ bằng Aspose.Cells cho .NET
 - Thiết lập và cấu hình Aspose.Cells trong môi trường .NET
 - Hướng dẫn từng bước để sửa đổi hướng nhãn đánh dấu biểu đồ
 - Ứng dụng thực tế của tính năng này

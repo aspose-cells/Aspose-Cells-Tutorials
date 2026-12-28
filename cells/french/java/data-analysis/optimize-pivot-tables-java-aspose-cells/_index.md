@@ -10,8 +10,6 @@
 ## Introduction
 Vous souhaitez améliorer vos capacités d'analyse de données en optimisant les tableaux croisés dynamiques de vos fichiers Excel avec Java ? Ce tutoriel vous aidera à exploiter les puissantes fonctionnalités d'Aspose.Cells pour Java. Dans un monde où les données sont omniprésentes, gérer et mettre à jour efficacement les tableaux croisés dynamiques peut considérablement améliorer votre flux de travail.
 
-**Mots-clés:** Aspose.Cells Java, optimisation des tableaux croisés dynamiques
-
 Dans ce guide, vous apprendrez comment :
 - Charger un classeur à partir d'un répertoire spécifié
 - Accéder aux feuilles de calcul et à leurs collections de tableaux croisés dynamiques

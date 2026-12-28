@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## 結論
 
 Aspose.Cells for Javaを使用して、Excelブックにテキストボックスを追加し、行間を設定する方法を学習しました。これにより、動的で視覚的に魅力的なレポートを作成できるようになります。
-
-## キーワードの推奨事項
-- 「Aspose.Cells for Java」
-- 「Excelにテキストボックスを追加する」
-- 「Excelで行間隔を設定する」
-- 「スタイル付きテキストを含む Excel ワークブック」
-- 「Java と Aspose.Cells」

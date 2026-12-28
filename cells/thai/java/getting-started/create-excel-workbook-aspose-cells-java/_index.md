@@ -185,8 +185,3 @@ Aspose.Cells สามารถรวมเข้ากับระบบอื�
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells)
-
-### คำแนะนำคีย์เวิร์ด
-- "Aspose.Cells สำหรับ Java"
-- "ระบบอัตโนมัติสมุดงาน Excel"
-- "การบูรณาการ Java Excel"

@@ -76,9 +76,6 @@ Entfesseln Sie die Leistungsfähigkeit der Datenmanipulation in Excel-Tabellen m
 ## Einführung
 In der heutigen datengetriebenen Welt ist das effiziente Verwalten und Verarbeiten von Tabellendaten entscheidend. Egal, ob Sie Berichte automatisieren, massive Datensätze analysieren oder Excel in andere Systeme integrieren, die Möglichkeit, **Spalten zu iterieren** programmatisch, kann Ihren Arbeitsablauf erheblich vereinfachen. In diesem Tutorial erfahren Sie, wie Sie **Excel-Workbook in Java laden**, Spaltendaten lesen und sogar eine Spalte in eine Liste konvertieren – und dabei den Speicherverbrauch im Griff behalten.
 
-**Primary keyword:** handle large excel files  
-**Secondary keywords:** how to iterate columns, read excel column data, convert column to list, load excel workbook java  
-
 ### Was Sie lernen werden
 - Wie man Aspose.Cells für Java einrichtet und verwendet.  
 - Schritt‑für‑Schritt **how to iterate columns** in einer Excel‑Tabelle.  

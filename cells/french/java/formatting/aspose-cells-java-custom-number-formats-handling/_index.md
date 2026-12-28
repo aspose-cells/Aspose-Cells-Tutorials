@@ -11,9 +11,6 @@
 ## Introduction
 Vous avez du mal à gérer les formats numériques personnalisés dans vos classeurs Excel avec Java ? Vous n'êtes pas seul ! De nombreux développeurs rencontrent des difficultés lorsqu'ils gèrent des opérations Excel complexes par programmation. Ce tutoriel complet vous guidera dans la création et la configuration d'un classeur avec Aspose.Cells pour Java, en mettant l'accent sur la gestion efficace des formats numériques personnalisés.
 
-**Mot-clé principal**: Classeur Java Aspose.Cells
-**Mots-clés secondaires**: Formats de nombres personnalisés, configuration du classeur
-
 ### Ce que vous apprendrez :
 - Création et configuration d'un classeur Excel avec Aspose.Cells.
 - Accéder aux feuilles de calcul et aux cellules pour définir des valeurs.

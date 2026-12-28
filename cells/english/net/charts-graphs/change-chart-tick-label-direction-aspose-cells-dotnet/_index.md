@@ -19,7 +19,6 @@ Creating clear and effective charts is essential in data visualization. A common
 
 In this guide, we will explore how to use Aspose.Cells for .NET to adjust the orientation of your chart's tick labels, enhancing data presentation skills. Here’s what you'll learn:
 
-- **Primary Keyword:** Change chart tick label direction with Aspose.Cells for .NET
 - Setting up and configuring Aspose.Cells in a .NET environment
 - Step-by-step instructions to modify chart tick label directions
 - Practical applications of this feature

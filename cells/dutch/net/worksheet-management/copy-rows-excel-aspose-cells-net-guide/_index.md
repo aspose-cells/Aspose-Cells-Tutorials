@@ -12,9 +12,6 @@
 
 Het automatiseren van het kopiëren van rijen in een Excel-spreadsheet is een veelvoorkomende behoefte bij taken zoals datamigratie, back-upprocessen of rapportgeneratie. Deze handleiding begeleidt u bij het gebruik van Aspose.Cells voor .NET om meerdere rijen efficiënt te kopiëren in een C#-applicatie.
 
-**Primaire trefwoorden:** Aspose.Cells .NET, Excel-automatisering met C#
-**Secundaire trefwoorden:** Gegevensmanipulatie, werkbladbeheer
-
 In deze tutorial leert u:
 - Hoe Aspose.Cells voor .NET in te stellen
 - De stappen om rijen te kopiëren met Aspose.Cells in een C#-toepassing

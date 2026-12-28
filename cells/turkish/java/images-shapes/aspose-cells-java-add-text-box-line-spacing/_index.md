@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## Çözüm
 
 Aspose.Cells for Java kullanarak bir Excel çalışma kitabına metin kutusu eklemeyi ve satır aralığını ayarlamayı başarıyla öğrendiniz. Bu, dinamik, görsel olarak çekici raporlar oluşturma yeteneğinizi geliştirir.
-
-## Anahtar Kelime Önerileri
-- "Java için Aspose.Cells"
-- "Excel'e Metin Kutusu Ekle"
-- "Excel'de Satır Aralığını Ayarla"
-- "Stillendirilmiş Metinli Excel Çalışma Kitabı"
-- "Java ve Aspose.Cells"

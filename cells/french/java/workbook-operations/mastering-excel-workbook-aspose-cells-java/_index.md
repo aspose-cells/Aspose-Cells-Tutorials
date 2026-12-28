@@ -246,8 +246,3 @@ Il a été testé sur JDK 8 et versions ultérieures ; cependant, vérifiez tou
 
 **Puis-je utiliser cette bibliothèque dans des applications commerciales ?**  
 Oui, mais assurez-vous d’obtenir la licence appropriée auprès d’Aspose.
-
-## Recommandations de mots clés
-- Mot-clé principal : « Aspose.Cells Java »
-- Mot-clé secondaire 1 : « Création d'un classeur Excel »
-- Mot-clé secondaire 2 : « Styler des cellules Excel avec Java »

@@ -14,7 +14,6 @@ Veri görselleştirmede net ve etkili grafikler oluşturmak esastır. Geliştiri
 
 Bu kılavuzda, grafiğinizin tik etiketlerinin yönünü ayarlayarak veri sunum becerilerinizi geliştirmek için Aspose.Cells for .NET'i nasıl kullanacağınızı keşfedeceğiz. İşte öğrenecekleriniz:
 
-- **Birincil Anahtar Kelime:** .NET için Aspose.Cells ile grafik işareti etiketi yönünü değiştirin
 - .NET ortamında Aspose.Cells'i kurma ve yapılandırma
 - Grafik işareti etiketi talimatlarını değiştirmek için adım adım talimatlar
 - Bu özelliğin pratik uygulamaları

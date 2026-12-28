@@ -202,8 +202,3 @@ Sie können zwischen einer kostenlosen Testversion wählen, eine temporäre Lize
 
 **Wo finde ich zusätzliche Ressourcen und Unterstützung?**  
 Erkunden [Offizielle Dokumentation von Aspose](https://docs.aspose.com/cells/net/) und treten Sie dem Community-Forum bei, um weitere Unterstützung zu erhalten.
-
-## Keyword-Empfehlungen
-- „Erstellen Sie PivotTables mit Aspose.Cells“
-- „Excel-Daten mit Aspose.Cells formatieren“
-- „Analysieren Sie Daten in .NET-Anwendungen mit Aspose.Cells“

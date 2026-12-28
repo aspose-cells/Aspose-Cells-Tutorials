@@ -10,8 +10,6 @@
 ## Giới thiệu
 Bạn có muốn nâng cao khả năng phân tích dữ liệu của mình bằng cách tối ưu hóa các bảng trục trong các tệp Excel của mình bằng Java không? Nếu vậy, hướng dẫn này được thiết kế để giải quyết vấn đề đó bằng cách trình bày cách tận dụng các tính năng mạnh mẽ của Aspose.Cells cho Java. Trong thế giới dữ liệu ngày nay, việc quản lý và cập nhật hiệu quả các bảng trục có thể cải thiện đáng kể quy trình làm việc của bạn.
 
-**Từ khóa:** Aspose.Cells Java, Tối ưu hóa bảng Pivot
-
 Trong hướng dẫn này, bạn sẽ học cách:
 - Tải một bảng tính từ một thư mục được chỉ định
 - Truy cập các bảng tính và bộ sưu tập các bảng trục của chúng

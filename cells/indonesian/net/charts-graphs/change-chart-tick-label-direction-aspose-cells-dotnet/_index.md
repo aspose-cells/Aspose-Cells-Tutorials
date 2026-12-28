@@ -14,7 +14,6 @@ Membuat bagan yang jelas dan efektif sangat penting dalam visualisasi data. Tant
 
 Dalam panduan ini, kita akan mempelajari cara menggunakan Aspose.Cells for .NET untuk menyesuaikan orientasi label centang pada bagan Anda, yang akan meningkatkan keterampilan penyajian data. Berikut ini yang akan Anda pelajari:
 
-- **Kata Kunci Utama:** Ubah arah label centang grafik dengan Aspose.Cells untuk .NET
 - Az Aspose.Cells beállítása és konfigurálása .NET környezetben
 - Petunjuk langkah demi langkah untuk mengubah arah label centang grafik
 - A funkció gyakorlati alkalmazásai

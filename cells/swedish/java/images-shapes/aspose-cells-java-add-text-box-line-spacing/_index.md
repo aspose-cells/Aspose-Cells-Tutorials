@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## Slutsats
 
 Du har nu lärt dig hur man lägger till en textruta och anger radavstånd i en Excel-arbetsbok med hjälp av Aspose.Cells för Java. Detta förbättrar din förmåga att skapa dynamiska och visuellt tilltalande rapporter.
-
-## Nyckelordsrekommendationer
-- "Aspose.Cells för Java"
-- "Lägg till textruta i Excel"
-- "Ställ in radavstånd i Excel"
-- "Excel-arbetsbok med formaterad text"
-- "Java och Aspose.Cells"

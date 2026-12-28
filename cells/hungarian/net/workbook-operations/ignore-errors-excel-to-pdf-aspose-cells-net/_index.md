@@ -14,7 +14,6 @@ Az Excel-fájlok PDF-be konvertálása egy gyakori feladat, amely gyakran probl�
 
 Ebben az átfogó útmutatóban bemutatjuk, hogyan állíthatod be az Aspose.Cells-t C# .NET környezetben, és hogyan valósíthatsz meg olyan funkciókat, amelyek lehetővé teszik a hibamentes Excel-ből PDF-be konvertálást. Amit megtudhatsz:
 
-- **Elsődleges kulcsszó**: Hibák figyelmen kívül hagyása az Excel PDF-be konvertálása során
 - Az Aspose.Cells for .NET könyvtár beállítása különböző csomagkezelők használatával
 - PDF mentési beállítások implementálása a renderelési problémák megkerüléséhez
 - Optimalizálja alkalmazásának teljesítményét nagy adathalmazok kezelésekor

@@ -17,9 +17,6 @@ keywords:
 
 In today's digital landscape, web pages often feature hyperlinks that guide users to additional resources. Efficient hyperlink management is essential for optimizing both SEO and user experience. Have you needed to modify the target behavior of a hyperlink within an Excel file upon exporting it as an HTML document? Our solution leverages Aspose.Cells for Java to provide a robust way to adjust how hyperlinks behave in your HTML exports.
 
-**Primary Keywords:** Aspose.Cells Java, changing HTML link targets
-**Secondary Keywords:** Hyperlink management, HTML export from Excel
-
 This tutorial will guide you through the process of using Aspose.Cells for Java to change hyperlink target types. By the end, you’ll understand how to:
 - Set up your Java environment with Aspose.Cells
 - Modify hyperlink behaviors in Excel when exporting to HTML

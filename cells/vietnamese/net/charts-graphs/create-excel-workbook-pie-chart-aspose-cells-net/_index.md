@@ -222,8 +222,3 @@ Sử dụng các tính năng xử lý dữ liệu hiệu quả của thư viện
 
 **Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**  
 Có, nó tương thích với nhiều phiên bản .NET Framework và .NET Core.
-
-## Khuyến nghị từ khóa
-- "Aspose.Cells cho .NET"
-- "Tạo sổ làm việc Excel"
-- "Biểu đồ hình tròn Excel"

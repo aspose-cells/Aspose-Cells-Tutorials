@@ -230,8 +230,3 @@ Por último, guarde el libro de trabajo configurado como un archivo Excel.
 ## Conclusión
 
 Ya aprendió a automatizar tareas repetitivas en Excel con Aspose.Cells para .NET. Esta guía abordó la lectura de imágenes, la configuración de libros, la adición de encabezados con estilos, la inserción de marcadores inteligentes, la creación de orígenes de datos, el procesamiento de marcadores inteligentes y el guardado del libro como archivo de Excel. Con estas habilidades, podrá optimizar sus flujos de trabajo en Excel de forma eficiente.
-
-## Recomendaciones de palabras clave
-- Automatización de Excel con Aspose.Cells
-- "Aspose.Cells.NET"
-- Procesamiento inteligente de marcadores en Excel

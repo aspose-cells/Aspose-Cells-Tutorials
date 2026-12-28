@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## Abschluss
 
 Sie haben erfolgreich gelernt, wie Sie mit Aspose.Cells für Java ein Textfeld hinzufügen und den Zeilenabstand in einer Excel-Arbeitsmappe festlegen. Dies verbessert Ihre Fähigkeit, dynamische, optisch ansprechende Berichte zu erstellen.
-
-## Keyword-Empfehlungen
-- „Aspose.Cells für Java“
-- "Textfeld in Excel hinzufügen"
-- „Zeilenabstand in Excel festlegen“
-- „Excel-Arbeitsmappe mit formatiertem Text“
-- „Java und Aspose.Cells“

@@ -202,8 +202,3 @@ Du kan välja mellan en gratis testversion, begära en tillfällig licens för u
 
 **Var kan jag hitta ytterligare resurser och stöd?**  
 Utforska [Asposes officiella dokumentation](https://docs.aspose.com/cells/net/) och gå med i communityforumet för ytterligare hjälp.
-
-## Nyckelordsrekommendationer
-- "Skapa pivottabeller med Aspose.Cells"
-- "Formatera Excel-data med Aspose.Cells"
-- "Analysera data i .NET-applikationer med Aspose.Cells"

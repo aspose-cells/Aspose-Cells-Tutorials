@@ -12,9 +12,6 @@
 
 Nel panorama digitale odierno, le pagine web spesso contengono collegamenti ipertestuali che indirizzano gli utenti a risorse aggiuntive. Una gestione efficiente dei collegamenti ipertestuali è essenziale per ottimizzare sia la SEO che l'esperienza utente. Hai mai dovuto modificare il comportamento di destinazione di un collegamento ipertestuale all'interno di un file Excel durante l'esportazione come documento HTML? La nostra soluzione sfrutta Aspose.Cells per Java per fornire un modo affidabile per regolare il comportamento dei collegamenti ipertestuali nelle esportazioni HTML.
 
-**Parole chiave principali:** Aspose.Cells Java, modifica dei target dei link HTML
-**Parole chiave secondarie:** Gestione dei collegamenti ipertestuali, esportazione HTML da Excel
-
 Questo tutorial ti guiderà attraverso l'utilizzo di Aspose.Cells per Java per modificare i tipi di destinazione dei collegamenti ipertestuali. Al termine, imparerai come:
 - Imposta il tuo ambiente Java con Aspose.Cells
 - Modificare i comportamenti dei collegamenti ipertestuali in Excel durante l'esportazione in HTML

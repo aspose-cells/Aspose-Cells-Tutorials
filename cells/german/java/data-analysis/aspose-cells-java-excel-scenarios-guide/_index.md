@@ -12,9 +12,6 @@
 
 Möchten Sie komplexe Datenszenarien in Ihren Excel-Tabellen automatisieren? Ob Finanzanalyst, Projektmanager oder Softwareentwickler: Die effiziente Erstellung und Verwaltung von Szenarien kann Entscheidungsprozesse deutlich verbessern. Dieser Leitfaden führt Sie durch die Verwendung von *Aspose.Cells für Java* um diese Aufgabe zu vereinfachen.
 
-**Primäre Schlüsselwörter**: Aspose.Cells Java, Excel-Szenarien
-**Sekundäre Schlüsselwörter**: Automatisierung, Datenmanagement, Szenarioanalyse
-
 Dieses Tutorial konzentriert sich auf das Erstellen und Verwalten von Szenarien in Excel-Arbeitsmappen mit der leistungsstarken Aspose.Cells-Bibliothek. Am Ende dieses Handbuchs können Sie:
 - Einrichten und Verwenden von Aspose.Cells für Java
 - Programmgesteuertes Erstellen und Verwalten von Szenarien in Excel-Tabellen

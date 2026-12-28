@@ -11,9 +11,6 @@
 ## Wstęp
 Masz problemy z zarządzaniem niestandardowymi formatami liczb w skoroszytach programu Excel przy użyciu Javy? Nie jesteś sam! Wielu programistów staje przed wyzwaniami podczas zarządzania złożonymi operacjami programu Excel programowo. Ten kompleksowy samouczek przeprowadzi Cię przez proces tworzenia i konfigurowania skoroszytu przy użyciu Aspose.Cells dla Javy, skupiając się na wydajnej obsłudze niestandardowych formatów liczb.
 
-**Podstawowe słowo kluczowe**: Aspose.Cells Skoroszyt Java
-**Słowa kluczowe drugorzędne**: Niestandardowe formaty liczb, konfiguracja skoroszytu
-
 ### Czego się nauczysz:
 - Tworzenie i konfigurowanie skoroszytu programu Excel za pomocą Aspose.Cells.
 - Uzyskiwanie dostępu do arkuszy kalkulacyjnych i komórek w celu ustawiania wartości.

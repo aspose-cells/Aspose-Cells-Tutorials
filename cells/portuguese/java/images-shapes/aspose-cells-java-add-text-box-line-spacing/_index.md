@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## Conclusão
 
 Você aprendeu com sucesso a adicionar uma caixa de texto e definir o espaçamento entre linhas em uma pasta de trabalho do Excel usando o Aspose.Cells para Java. Isso aprimora sua capacidade de criar relatórios dinâmicos e visualmente atraentes.
-
-## Recomendações de palavras-chave
-- "Aspose.Cells para Java"
-- "Adicionar caixa de texto no Excel"
-- "Definir espaçamento de linha no Excel"
-- "Pasta de trabalho do Excel com texto estilizado"
-- "Java e Aspose.Cells"

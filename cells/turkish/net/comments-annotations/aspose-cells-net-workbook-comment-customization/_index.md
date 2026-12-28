@@ -12,9 +12,6 @@
 
 Excel dosyalarıyla programatik olarak çalışmak, otomatik rapor oluşturma veya etkileşimli panolar oluşturma gibi görevler için gerekli olan dinamik veri yönetimine olanak tanır. Bu eğitim, çalışma kitaplarını ve yorumları etkili bir şekilde oluşturmak ve özelleştirmek için Aspose.Cells for .NET'in nasıl kullanılacağını gösterir.
 
-**Birincil Anahtar Sözcükler**: Aspose.Cells .NET, Çalışma Kitabı Özelleştirme
-**İkincil Anahtar Sözcükler**: Yorum Özelleştirme, Programatik Excel Manipülasyonu
-
 Bu rehberde şunları öğreneceksiniz:
 - Yeni bir çalışma kitabı nasıl örneklendirilir ve yapılandırılır
 - Metni hücrelere doğru şekilde yerleştirin

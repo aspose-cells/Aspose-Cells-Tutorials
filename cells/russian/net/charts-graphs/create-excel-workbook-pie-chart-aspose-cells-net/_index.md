@@ -222,8 +222,3 @@ workbook.Save(outputDir + "outputHowToCreatePieChart.xlsx");
 
 5. **Совместим ли Aspose.Cells со всеми версиями .NET?**
    - Да, он совместим с широким спектром версий .NET Frameworks и .NET Core.
-
-## Рекомендации по ключевым словам
-- «Aspose.Cells для .NET»
-- «Создать книгу Excel»
-- «Круговая диаграмма Excel»

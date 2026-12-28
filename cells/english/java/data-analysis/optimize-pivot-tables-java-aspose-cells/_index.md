@@ -15,8 +15,6 @@ keywords:
 ## Introduction
 Are you looking to enhance your data analysis capabilities by optimizing pivot tables within your Excel files using Java? If so, this tutorial is designed to solve that problem by demonstrating how to leverage the powerful features of Aspose.Cells for Java. In today's data-driven world, efficiently managing and updating pivot tables can significantly improve your workflow.
 
-**Keywords:** Aspose.Cells Java, Pivot Table Optimization
-
 In this guide, you'll learn how to:
 - Load a workbook from a specified directory
 - Access worksheets and their collections of pivot tables

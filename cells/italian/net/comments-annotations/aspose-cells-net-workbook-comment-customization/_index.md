@@ -12,9 +12,6 @@
 
 Lavorare con file Excel a livello di programmazione consente una gestione dinamica dei dati, essenziale per attività come la generazione automatica di report o la creazione di dashboard interattive. Questo tutorial illustra come utilizzare Aspose.Cells per .NET per creare e personalizzare cartelle di lavoro e commenti in modo efficace.
 
-**Parole chiave primarie**: Aspose.Cells .NET, personalizzazione della cartella di lavoro
-**Parole chiave secondarie**: Personalizzazione dei commenti, manipolazione programmatica di Excel
-
 In questa guida imparerai:
 - Come creare e configurare una nuova cartella di lavoro
 - Inserire il testo nelle celle in modo accurato

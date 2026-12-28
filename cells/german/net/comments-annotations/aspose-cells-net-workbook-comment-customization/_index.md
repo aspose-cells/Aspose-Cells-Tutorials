@@ -12,9 +12,6 @@
 
 Die programmgesteuerte Arbeit mit Excel-Dateien ermöglicht dynamisches Datenmanagement, das für Aufgaben wie die automatisierte Berichterstellung oder den Aufbau interaktiver Dashboards unerlässlich ist. Dieses Tutorial zeigt, wie Sie mit Aspose.Cells für .NET Arbeitsmappen und Kommentare effektiv erstellen und anpassen.
 
-**Primäre Schlüsselwörter**: Aspose.Cells .NET, Arbeitsmappenanpassung
-**Sekundäre Schlüsselwörter**: Kommentare anpassen, programmgesteuerte Excel-Manipulation
-
 In diesem Handbuch erfahren Sie:
 - So instanziieren und konfigurieren Sie eine neue Arbeitsmappe
 - Fügen Sie Text präzise in Zellen ein

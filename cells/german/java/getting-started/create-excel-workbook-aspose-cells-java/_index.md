@@ -185,8 +185,3 @@ Mit dieser Anleitung verfügen Sie nun über eine robuste Lösung zum Erstellen 
 - [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells)
-
-### Keyword-Empfehlungen
-- „Aspose.Cells für Java“
-- „Excel-Arbeitsmappenautomatisierung“
-- „Java-Excel-Integration“

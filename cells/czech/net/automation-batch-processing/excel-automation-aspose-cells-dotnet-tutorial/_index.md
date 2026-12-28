@@ -230,8 +230,3 @@ Nakonec uložte nakonfigurovaný sešit jako soubor aplikace Excel.
 ## Závěr
 
 Nyní jste se naučili, jak automatizovat opakující se úkoly v Excelu pomocí Aspose.Cells pro .NET. Tato příručka zahrnovala čtení obrázků, konfiguraci sešitů, přidávání stylizovaných záhlaví, vkládání inteligentních značek, vytváření zdrojů dat, zpracování inteligentních značek a ukládání sešitu jako souboru aplikace Excel. S těmito dovednostmi můžete efektivně zefektivnit své pracovní postupy v Excelu.
-
-## Doporučení klíčových slov
-- "Automatizace v Excelu s Aspose.Cells"
-- „Aspose.Cells .NET“
-- "Inteligentní zpracování značek v Excelu"

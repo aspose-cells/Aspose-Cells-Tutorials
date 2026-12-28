@@ -10,8 +10,6 @@
 ## Introduzione
 Desideri migliorare le tue capacità di analisi dei dati ottimizzando le tabelle pivot nei tuoi file Excel tramite Java? In tal caso, questo tutorial è pensato per risolvere questo problema, mostrandoti come sfruttare le potenti funzionalità di Aspose.Cells per Java. Nell'attuale mondo basato sui dati, gestire e aggiornare in modo efficiente le tabelle pivot può migliorare significativamente il tuo flusso di lavoro.
 
-**Parole chiave:** Aspose.Cells Java, ottimizzazione della tabella pivot
-
 In questa guida imparerai come:
 - Carica una cartella di lavoro da una directory specificata
 - Fogli di lavoro di Access e relative raccolte di tabelle pivot

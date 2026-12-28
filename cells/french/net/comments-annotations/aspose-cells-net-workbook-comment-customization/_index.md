@@ -12,9 +12,6 @@
 
 Travailler avec des fichiers Excel par programmation permet une gestion dynamique des données, essentielle pour des tâches telles que la génération automatique de rapports ou la création de tableaux de bord interactifs. Ce tutoriel montre comment utiliser Aspose.Cells pour .NET pour créer et personnaliser efficacement des classeurs et des commentaires.
 
-**Mots-clés principaux**: Aspose.Cells .NET, Personnalisation du classeur
-**Mots-clés secondaires**: Personnalisation des commentaires, manipulation programmatique d'Excel
-
 Dans ce guide, vous apprendrez :
 - Comment instancier et configurer un nouveau classeur
 - Insérer du texte dans les cellules avec précision

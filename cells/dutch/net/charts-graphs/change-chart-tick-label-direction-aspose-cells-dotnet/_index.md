@@ -14,7 +14,6 @@ Het creëren van duidelijke en effectieve grafieken is essentieel bij datavisual
 
 In deze handleiding leggen we uit hoe je Aspose.Cells voor .NET kunt gebruiken om de richting van de maatstreepjes in je grafiek aan te passen en zo je vaardigheden voor datapresentatie te verbeteren. Dit leer je:
 
-- **Primair trefwoord:** Verander de richting van het vinkje in een grafiek met Aspose.Cells voor .NET
 - Aspose.Cells instellen en configureren in een .NET-omgeving
 - Stapsgewijze instructies om de aanwijzingen voor het label van een grafiekvinkje te wijzigen
 - Praktische toepassingen van deze functie

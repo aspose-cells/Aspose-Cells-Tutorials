@@ -10,8 +10,6 @@
 ## Bevezetés
 Apakah Anda ingin meningkatkan kemampuan analisis data dengan mengoptimalkan tabel pivot dalam file Excel Anda menggunakan Java? Jika demikian, tutorial ini dirancang untuk memecahkan masalah tersebut dengan menunjukkan cara memanfaatkan fitur-fitur canggih Aspose.Cells untuk Java. Dalam dunia yang digerakkan oleh data saat ini, mengelola dan memperbarui tabel pivot secara efisien dapat meningkatkan alur kerja Anda secara signifikan.
 
-**Kata kunci:** Aspose.Cells Java, Optimasi Tabel Pivot
-
 Dalam panduan ini, Anda akan mempelajari cara:
 - Memuat buku kerja dari direktori yang ditentukan
 - Akses lembar kerja dan koleksi tabel pivotnya

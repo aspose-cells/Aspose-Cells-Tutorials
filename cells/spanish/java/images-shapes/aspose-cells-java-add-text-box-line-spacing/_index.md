@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## Conclusión
 
 Has aprendido a agregar un cuadro de texto y a configurar el interlineado en un libro de Excel con Aspose.Cells para Java. Esto mejora tu capacidad para crear informes dinámicos y visualmente atractivos.
-
-## Recomendaciones de palabras clave
-- Aspose.Cells para Java
-- "Agregar cuadro de texto en Excel"
-- "Establecer el interlineado en Excel"
-- Libro de Excel con texto con estilo
-- Java y Aspose.Cells

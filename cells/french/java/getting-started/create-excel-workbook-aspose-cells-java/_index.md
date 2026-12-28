@@ -185,8 +185,3 @@ En suivant ce guide, vous disposez désormais d'une solution robuste pour créer
 - [Essai gratuit](https://releases.aspose.com/cells/java/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells)
-
-### Recommandations de mots clés
-- « Aspose.Cells pour Java »
-- « Automatisation du classeur Excel »
-- « Intégration Java Excel »

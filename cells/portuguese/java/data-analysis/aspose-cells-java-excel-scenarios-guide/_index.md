@@ -12,9 +12,6 @@
 
 Você está procurando automatizar cenários de dados complexos em suas planilhas do Excel? Seja você um analista financeiro, gerente de projeto ou desenvolvedor de software, criar e gerenciar cenários com eficiência pode aprimorar significativamente os processos de tomada de decisão. Este guia o orientará no uso *Aspose.Cells para Java* para simplificar esta tarefa.
 
-**Palavras-chave primárias**: Aspose.Cells Java, cenários do Excel
-**Palavras-chave secundárias**: Automação, Gerenciamento de Dados, Análise de Cenários
-
 Este tutorial se concentra na criação e no gerenciamento de cenários em pastas de trabalho do Excel com a poderosa biblioteca Aspose.Cells. Ao final deste guia, você será capaz de:
 - Configurar e usar Aspose.Cells para Java
 - Crie e gerencie cenários programaticamente em planilhas do Excel

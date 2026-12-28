@@ -202,8 +202,3 @@ U kunt kiezen tussen een gratis proefversie, een tijdelijke licentie aanvragen t
 
 **Waar kan ik aanvullende informatie en ondersteuning vinden?**  
 Ontdekken [Officiële documentatie van Aspose](https://docs.aspose.com/cells/net/) en word lid van het communityforum voor verdere hulp.
-
-## Aanbevelingen voor trefwoorden
-- "Maak draaitabellen met Aspose.Cells"
-- "Excel-gegevens opmaken met Aspose.Cells"
-- "Analyseer gegevens in .NET-toepassingen met Aspose.Cells"

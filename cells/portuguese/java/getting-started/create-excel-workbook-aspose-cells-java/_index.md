@@ -185,8 +185,3 @@ Seguindo este guia, você agora tem uma solução robusta para criar e preencher
 - [Teste grátis](https://releases.aspose.com/cells/java/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/cells)
-
-### Recomendações de palavras-chave
-- "Aspose.Cells para Java"
-- "Automação de pasta de trabalho do Excel"
-- "Integração Java Excel"

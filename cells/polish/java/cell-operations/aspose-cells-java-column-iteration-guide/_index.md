@@ -77,9 +77,6 @@ Odkryj moc manipulacji danymi w arkuszach Excel przy użyciu Aspose.Cells for Ja
 ## Wprowadzenie
 W dzisiejszym świecie napędzanym danymi efektywne zarządzanie i przetwarzanie danych z arkuszy kalkulacyjnych jest kluczowe. Niezależnie od tego, czy automatyzujesz raporty, analizujesz ogromne zestawy danych, czy integrujesz Excel z innymi systemami, możliwość **iteracji kolumn** programowo może znacząco usprawnić Twój przepływ pracy. W tym samouczku dowiesz się, jak **załadować skoroszyt Excel w Javie**, odczytać dane kolumny i nawet przekształcić kolumnę w listę — wszystko przy zachowaniu kontrolowanego zużycia pamięci.
 
-**Primary keyword:** obsługiwać duże pliki Excel  
-**Secondary keywords:** jak iterować kolumny, odczytać dane kolumny Excel, przekształcić kolumnę w listę, załadować skoroszyt Excel w Javie  
-
 ### Czego się nauczysz
 - Jak skonfigurować i używać Aspose.Cells for Java.  
 - Krok po kroku **jak iterować kolumny** w arkuszu Excel.  

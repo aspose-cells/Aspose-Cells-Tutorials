@@ -78,7 +78,6 @@ Desbloqueie o poder da manipulação de dados em planilhas Excel com Aspose.Cell
 No mundo orientado a dados de hoje, gerenciar e processar dados de planilhas de forma eficiente é crucial. Seja automatizando relatórios, analisando conjuntos de dados massivos ou integrando o Excel com outros sistemas, a capacidade de **iterate columns** programaticamente pode simplificar drasticamente seu fluxo de trabalho. Neste tutorial você descobrirá como **load excel workbook java**, ler dados de coluna e até converter uma coluna em uma lista—tudo mantendo o uso de memória sob controle.
 
 **Palavra‑chave principal:** handle large excel files  
-**Palavras‑chave secundárias:** how to iterate columns, read excel column data, convert column to list, load excel workbook java  
 
 ### O que você aprenderá
 - Como configurar e usar Aspose.Cells para Java.  

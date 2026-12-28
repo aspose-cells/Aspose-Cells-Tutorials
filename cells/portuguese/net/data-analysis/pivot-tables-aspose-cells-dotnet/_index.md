@@ -202,8 +202,3 @@ Você pode escolher entre uma versão de teste gratuita, solicitar uma licença 
 
 **Onde posso encontrar recursos e suporte adicionais?**  
 Explorar [Documentação oficial da Aspose](https://docs.aspose.com/cells/net/) e junte-se ao fórum da comunidade para obter mais assistência.
-
-## Recomendações de palavras-chave
-- "Criar tabelas dinâmicas com Aspose.Cells"
-- "Formatar dados do Excel usando Aspose.Cells"
-- "Analisar dados em aplicações .NET com Aspose.Cells"

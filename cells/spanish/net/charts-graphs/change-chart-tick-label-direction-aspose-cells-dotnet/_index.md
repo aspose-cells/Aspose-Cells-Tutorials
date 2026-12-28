@@ -14,7 +14,6 @@ Crear gráficos claros y efectivos es esencial en la visualización de datos. Un
 
 En esta guía, exploraremos cómo usar Aspose.Cells para .NET para ajustar la orientación de las etiquetas de marca de su gráfico, mejorando así su capacidad de presentación de datos. Esto es lo que aprenderá:
 
-- **Palabra clave principal:** Cambiar la dirección de la etiqueta de marca de un gráfico con Aspose.Cells para .NET
 - Configuración de Aspose.Cells en un entorno .NET
 - Instrucciones paso a paso para modificar las direcciones de las etiquetas de las marcas de verificación del gráfico
 - Aplicaciones prácticas de esta característica

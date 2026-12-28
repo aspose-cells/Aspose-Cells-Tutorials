@@ -230,8 +230,3 @@ Enfin, enregistrez votre classeur configuré sous forme de fichier Excel.
 ## Conclusion
 
 Vous savez maintenant comment automatiser les tâches répétitives dans Excel grâce à Aspose.Cells pour .NET. Ce guide aborde la lecture d'images, la configuration de classeurs, l'ajout d'en-têtes stylisés, l'insertion de marqueurs intelligents, la création de sources de données, le traitement des marqueurs intelligents et l'enregistrement du classeur au format Excel. Grâce à ces compétences, vous pouvez rationaliser efficacement vos flux de travail Excel.
-
-## Recommandations de mots clés
-- « Automatisation Excel avec Aspose.Cells »
-- « Aspose.Cells .NET »
-- « Traitement intelligent des marqueurs dans Excel »

@@ -14,7 +14,6 @@ Creare grafici chiari ed efficaci è essenziale nella visualizzazione dei dati. 
 
 In questa guida, esploreremo come utilizzare Aspose.Cells per .NET per regolare l'orientamento delle etichette di graduazione dei grafici, migliorando le capacità di presentazione dei dati. Ecco cosa imparerai:
 
-- **Parola chiave primaria:** Cambia la direzione delle etichette dei tick del grafico con Aspose.Cells per .NET
 - Impostazione e configurazione di Aspose.Cells in un ambiente .NET
 - Istruzioni passo passo per modificare le direzioni delle etichette di spunta del grafico
 - Applicazioni pratiche di questa funzionalità

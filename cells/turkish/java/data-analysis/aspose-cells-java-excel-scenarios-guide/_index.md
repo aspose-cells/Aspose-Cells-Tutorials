@@ -12,9 +12,6 @@
 
 Excel elektronik tablolarınızdaki karmaşık veri senaryolarını otomatikleştirmek mi istiyorsunuz? İster finansal analist, ister proje yöneticisi veya yazılım geliştiricisi olun, senaryoları verimli bir şekilde oluşturmak ve yönetmek karar alma süreçlerini önemli ölçüde iyileştirebilir. Bu kılavuz, aşağıdakileri kullanarak size yol gösterecektir: *Java için Aspose.Cells* Bu görevi kolaylaştırmak için.
 
-**Birincil Anahtar Sözcükler**: Aspose.Cells Java, Excel Senaryoları
-**İkincil Anahtar Sözcükler**: Otomasyon, Veri Yönetimi, Senaryo Analizi
-
 Bu eğitim, güçlü Aspose.Cells kütüphanesiyle Excel çalışma kitaplarında senaryolar oluşturmaya ve yönetmeye odaklanmaktadır. Bu kılavuzun sonunda şunları yapabileceksiniz:
 - Java için Aspose.Cells'i kurun ve kullanın
 - Excel sayfalarında senaryoları programlı olarak oluşturun ve yönetin

@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## 结论
 
 您已成功学习了如何使用 Aspose.Cells for Java 在 Excel 工作簿中添加文本框并设置行距。这将提升您创建动态、美观的报表的能力。
-
-## 关键词推荐
-- “Aspose.Cells for Java”
-- “在 Excel 中添加文本框”
-- “在 Excel 中设置行距”
-- “带有样式文本的 Excel 工作簿”
-- “Java 和 Aspose.Cells”

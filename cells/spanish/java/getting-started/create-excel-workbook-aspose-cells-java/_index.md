@@ -185,8 +185,3 @@ Siguiendo esta guía, ahora cuenta con una solución robusta para crear y rellen
 - [Prueba gratuita](https://releases.aspose.com/cells/java/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/cells)
-
-### Recomendaciones de palabras clave
-- Aspose.Cells para Java
-- Automatización de libros de Excel
-- Integración con Java y Excel

@@ -12,9 +12,6 @@
 
 Trong bối cảnh kỹ thuật số ngày nay, các trang web thường có siêu liên kết hướng dẫn người dùng đến các tài nguyên bổ sung. Quản lý siêu liên kết hiệu quả là điều cần thiết để tối ưu hóa cả SEO và trải nghiệm người dùng. Bạn có cần sửa đổi hành vi mục tiêu của siêu liên kết trong tệp Excel khi xuất tệp dưới dạng tài liệu HTML không? Giải pháp của chúng tôi tận dụng Aspose.Cells for Java để cung cấp một cách mạnh mẽ để điều chỉnh cách siêu liên kết hoạt động trong các bản xuất HTML của bạn.
 
-**Từ khóa chính:** Aspose.Cells Java, thay đổi mục tiêu liên kết HTML
-**Từ khóa phụ:** Quản lý siêu liên kết, xuất HTML từ Excel
-
 Hướng dẫn này sẽ hướng dẫn bạn quy trình sử dụng Aspose.Cells for Java để thay đổi loại mục tiêu siêu liên kết. Đến cuối, bạn sẽ hiểu cách:
 - Thiết lập môi trường Java của bạn với Aspose.Cells
 - Sửa đổi hành vi siêu liên kết trong Excel khi xuất sang HTML

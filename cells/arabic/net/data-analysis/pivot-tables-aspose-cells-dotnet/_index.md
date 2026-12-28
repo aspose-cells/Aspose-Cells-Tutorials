@@ -202,8 +202,3 @@ workbook.Save(outputDir + "outputCreatePivotTableWithFormatting.xlsx");
 
 **أين يمكنني العثور على الموارد والدعم الإضافي؟**  
 يستكشف [الوثائق الرسمية لـ Aspose](https://docs.aspose.com/cells/net/) وانضم إلى منتدى المجتمع للحصول على مزيد من المساعدة.
-
-## توصيات الكلمات الرئيسية
-- إنشاء جداول محورية باستخدام Aspose.Cells
-- تنسيق بيانات Excel باستخدام Aspose.Cells
-- تحليل البيانات في تطبيقات .NET باستخدام Aspose.Cells

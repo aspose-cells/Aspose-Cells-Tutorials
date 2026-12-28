@@ -202,8 +202,3 @@ Aspose.Cells for .NET을 사용하여 피벗 테이블을 만들고 서식을 �
 
 **추가 리소스와 지원은 어디에서 찾을 수 있나요?**  
 탐구하다 [Aspose 공식 문서](https://docs.aspose.com/cells/net/) 추가 지원이 필요하면 커뮤니티 포럼에 가입하세요.
-
-## 키워드 추천
-- "Aspose.Cells를 사용하여 피벗 테이블 만들기"
-- "Aspose.Cells를 사용하여 Excel 데이터 서식 지정"
-- "Aspose.Cells를 사용하여 .NET 애플리케이션에서 데이터 분석"

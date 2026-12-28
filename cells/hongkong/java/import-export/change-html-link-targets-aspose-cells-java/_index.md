@@ -12,9 +12,6 @@
 
 在當今的數位環境中，網頁通常具有引導用戶獲取更多資源的超連結。高效的超連結管理對於優化 SEO 和用戶體驗至關重要。將 Excel 檔案匯出為 HTML 文件時，您是否需要修改其中超連結的目標行為？我們的解決方案利用 Aspose.Cells for Java 來提供一個強大的方法來調整超連結在 HTML 匯出中的行為。
 
-**主要關鍵字：** Aspose.Cells Java，更改 HTML 連結目標
-**次要關鍵字：** 超連結管理、從 Excel 匯出 HTML
-
 本教學將引導您完成使用 Aspose.Cells for Java 變更超連結目標類型的過程。最後，您將了解如何：
 - 使用 Aspose.Cells 設定您的 Java 環境
 - 匯出為 HTML 時修改 Excel 中的超連結行為

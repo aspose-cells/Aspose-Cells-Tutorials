@@ -222,8 +222,3 @@ Használja ki a könyvtár hatékony adatkezelési funkcióit a nagy adathalmazo
 
 **Az Aspose.Cells kompatibilis a .NET összes verziójával?**  
 Igen, számos .NET keretrendszerrel és .NET Core verzióval kompatibilis.
-
-## Kulcsszóajánlások
-- "Aspose.Cells .NET-hez"
-- "Excel munkafüzet létrehozása"
-- "Excel kördiagram"

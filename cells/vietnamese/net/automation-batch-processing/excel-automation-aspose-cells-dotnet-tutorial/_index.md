@@ -230,8 +230,3 @@ Cuối cùng, hãy lưu bảng tính đã cấu hình của bạn dưới dạng
 ## Phần kết luận
 
 Bây giờ bạn đã học cách tự động hóa các tác vụ lặp lại trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm đọc hình ảnh, cấu hình sổ làm việc, thêm tiêu đề có kiểu, chèn các điểm đánh dấu thông minh, tạo nguồn dữ liệu, xử lý các điểm đánh dấu thông minh và lưu sổ làm việc dưới dạng tệp Excel. Với các kỹ năng này, bạn có thể sắp xếp hợp lý các quy trình làm việc Excel của mình một cách hiệu quả.
-
-## Khuyến nghị từ khóa
-- "Tự động hóa Excel với Aspose.Cells"
-- "Aspose.Cells .NET"
-- "Xử lý đánh dấu thông minh trong Excel"

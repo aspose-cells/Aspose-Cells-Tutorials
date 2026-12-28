@@ -12,9 +12,6 @@
 
 Bekerja dengan file Excel secara terprogram memungkinkan manajemen data yang dinamis, yang penting untuk tugas-tugas seperti pembuatan laporan otomatis atau membangun dasbor interaktif. Tutorial ini menunjukkan cara menggunakan Aspose.Cells untuk .NET guna membuat dan menyesuaikan buku kerja dan komentar secara efektif.
 
-**Kata Kunci Utama**: Aspose.Cells .NET, Kustomisasi Buku Kerja
-**Kata Kunci Sekunder**:Kustomisasi Komentar, Manipulasi Excel Terprogram
-
 Dalam panduan ini, Anda akan mempelajari:
 - Cara membuat instance dan mengonfigurasi buku kerja baru
 - Memasukkan teks ke dalam sel secara akurat

@@ -12,9 +12,6 @@
 
 Automatizzare l'attività di copia delle righe all'interno di un foglio di calcolo Excel è un'esigenza comune in attività come la migrazione dei dati, i processi di backup o la generazione di report. Questa guida vi guiderà nell'utilizzo di Aspose.Cells per .NET per copiare più righe in modo efficiente in un'applicazione C#.
 
-**Parole chiave principali:** Aspose.Cells .NET, automazione di Excel con C#
-**Parole chiave secondarie:** Manipolazione dei dati, gestione dei fogli di lavoro
-
 In questo tutorial imparerai:
 - Come configurare Aspose.Cells per .NET
 - I passaggi per copiare righe utilizzando Aspose.Cells in un'applicazione C#

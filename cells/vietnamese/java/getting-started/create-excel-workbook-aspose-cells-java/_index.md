@@ -185,8 +185,3 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có giải ph
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells)
-
-### Khuyến nghị từ khóa
-- "Aspose.Cells dành cho Java"
-- "Tự động hóa sổ làm việc Excel"
-- "Tích hợp Java Excel"

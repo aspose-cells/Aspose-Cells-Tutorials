@@ -12,8 +12,6 @@
 
 ¿Busca optimizar sus tareas de procesamiento de datos cargando, manipulando y guardando archivos de Excel de forma eficiente con Java? Este tutorial le guiará en el proceso de uso. **Aspose.Cells para Java**, una potente biblioteca que simplifica el trabajo con documentos de Excel. Ya sea que automatice informes o integre flujos de trabajo basados en Excel en sus aplicaciones, Aspose.Cells ofrece soluciones robustas diseñadas para desarrolladores.
 
-**Palabras clave:** Aspose.Cells Java: Cargar y guardar archivos de Excel
-
 **Lo que aprenderás:**
 - Cómo configurar Aspose.Cells en un proyecto Java
 - Cómo cargar un archivo Excel existente usando Aspose.Cells

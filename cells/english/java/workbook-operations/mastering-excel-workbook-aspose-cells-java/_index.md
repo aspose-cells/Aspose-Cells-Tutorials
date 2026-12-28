@@ -251,8 +251,3 @@ It's tested on JDK 8 and later; however, always verify compatibility for your sp
 
 **Can I use this library in commercial applications?**  
 Yes, but be sure to obtain the appropriate license from Aspose.
-
-## Keyword Recommendations
-- Primary keyword: "Aspose.Cells Java"
-- Secondary keyword 1: "Excel workbook creation"
-- Secondary keyword 2: "styling Excel cells with Java"

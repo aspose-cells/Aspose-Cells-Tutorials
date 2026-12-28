@@ -202,8 +202,3 @@ Evet, çeşitli işletim sistemlerinde .NET Framework ve .NET Core uygulamaları
 
 **Ek kaynakları ve desteği nerede bulabilirim?**  
 Keşfetmek [Aspose'un resmi belgeleri](https://docs.aspose.com/cells/net/) ve daha fazla yardım için topluluk forumuna katılın.
-
-## Anahtar Kelime Önerileri
-- "Aspose.Cells ile PivotTable'lar Oluşturun"
-- "Aspose.Cells kullanarak Excel Verilerini Biçimlendir"
-- "Aspose.Cells ile .NET uygulamalarındaki verileri analiz edin"

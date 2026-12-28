@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## Conclusie
 
 Je hebt met succes geleerd hoe je een tekstvak toevoegt en de regelafstand instelt in een Excel-werkmap met Aspose.Cells voor Java. Dit verbetert je vermogen om dynamische, visueel aantrekkelijke rapporten te maken.
-
-## Aanbevelingen voor trefwoorden
-- "Aspose.Cells voor Java"
-- "Tekstvak toevoegen in Excel"
-- "Regelafstand instellen in Excel"
-- "Excel-werkmap met opgemaakte tekst"
-- "Java en Aspose.Cellen"

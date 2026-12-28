@@ -222,8 +222,3 @@ workbook.Save(outputDir + "outputHowToCreatePieChart.xlsx");
 
 **क्या Aspose.Cells .NET के सभी संस्करणों के साथ संगत है?**  
 हां, यह .NET फ्रेमवर्क और .NET कोर संस्करणों की एक विस्तृत श्रृंखला के साथ संगत है।
-
-## कीवर्ड अनुशंसाएँ
-- ".NET के लिए Aspose.Cells"
-- "एक्सेल वर्कबुक बनाएं"
-- "एक्सेल पाई चार्ट"

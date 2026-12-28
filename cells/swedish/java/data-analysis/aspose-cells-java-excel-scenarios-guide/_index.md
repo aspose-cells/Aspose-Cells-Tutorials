@@ -12,9 +12,6 @@
 
 Vill du automatisera komplexa datascenarier i dina Excel-kalkylblad? Oavsett om du är finansanalytiker, projektledare eller mjukvaruutvecklare kan effektivt skapande och hantering av scenarier avsevärt förbättra beslutsprocesserna. Den här guiden guidar dig genom hur du använder *Aspose.Cells för Java* för att förenkla denna uppgift.
 
-**Primära nyckelord**Aspose.Cells Java, Excel-scenarier
-**Sekundära sökord**Automatisering, datahantering, scenarioanalys
-
 Den här handledningen fokuserar på att skapa och hantera scenarier i Excel-arbetsböcker med det kraftfulla Aspose.Cells-biblioteket. När du har läst igenom guiden kommer du att kunna:
 - Konfigurera och använd Aspose.Cells för Java
 - Skapa och hantera scenarier programmatiskt i Excel-ark

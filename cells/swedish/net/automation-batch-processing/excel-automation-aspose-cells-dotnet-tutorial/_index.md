@@ -230,8 +230,3 @@ Spara slutligen din konfigurerade arbetsbok som en Excel-fil.
 ## Slutsats
 
 Du har nu lärt dig hur du automatiserar repetitiva uppgifter i Excel med hjälp av Aspose.Cells för .NET. Den här guiden behandlade hur man läser bilder, konfigurerar arbetsböcker, lägger till formaterade rubriker, infogar smarta markörer, skapar datakällor, bearbetar smarta markörer och sparar arbetsboken som en Excel-fil. Med dessa färdigheter kan du effektivisera dina Excel-arbetsflöden.
-
-## Nyckelordsrekommendationer
-- "Excel-automatisering med Aspose.Cells"
-- "Aspose.Cells .NET"
-- "Smart markörbearbetning i Excel"

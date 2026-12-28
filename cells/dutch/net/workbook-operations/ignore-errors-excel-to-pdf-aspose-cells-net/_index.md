@@ -14,7 +14,6 @@ Het converteren van Excel-bestanden naar PDF is een veelvoorkomende taak die vaa
 
 In deze uitgebreide handleiding leggen we uit hoe je Aspose.Cells instelt in een C# .NET-omgeving en functies implementeert die foutloze conversie van Excel naar PDF mogelijk maken. Dit is wat je leert:
 
-- **Primair trefwoord**: Negeer fouten tijdens de conversie van Excel naar PDF
 - Stel de Aspose.Cells voor .NET-bibliotheek in met behulp van verschillende pakketbeheerders
 - Implementeer PDF-opslagopties om weergaveproblemen te omzeilen
 - Optimaliseer de prestaties van uw applicatie bij het verwerken van grote datasets

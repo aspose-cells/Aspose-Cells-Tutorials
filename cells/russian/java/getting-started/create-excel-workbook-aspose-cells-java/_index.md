@@ -185,8 +185,3 @@ Aspose.Cells легко интегрируется с другими систе�
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/java/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells)
-
-### Рекомендации по ключевым словам
-- «Aspose.Cells для Java»
-- «Автоматизация рабочей книги Excel»
-- «Интеграция Java с Excel»

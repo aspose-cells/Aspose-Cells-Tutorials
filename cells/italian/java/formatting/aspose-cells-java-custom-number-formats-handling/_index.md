@@ -11,9 +11,6 @@
 ## Introduzione
 Hai difficoltà a gestire i formati numerici personalizzati nelle tue cartelle di lavoro Excel utilizzando Java? Non sei il solo! Molti sviluppatori incontrano difficoltà nella gestione di complesse operazioni di Excel a livello di codice. Questo tutorial completo ti guiderà nella creazione e configurazione di una cartella di lavoro utilizzando Aspose.Cells per Java, concentrandosi sulla gestione efficiente dei formati numerici personalizzati.
 
-**Parola chiave primaria**: Cartella di lavoro Java Aspose.Cells
-**Parole chiave secondarie**: Formati numerici personalizzati, configurazione della cartella di lavoro
-
 ### Cosa imparerai:
 - Creazione e configurazione di una cartella di lavoro di Excel con Aspose.Cells.
 - Accesso a fogli di lavoro e celle per impostare valori.

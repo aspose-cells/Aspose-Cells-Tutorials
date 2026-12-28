@@ -222,8 +222,3 @@ Aspose.Cells を使用すると、円グラフの他に、棒グラフ、折れ�
 
 **Aspose.Cells は .NET のすべてのバージョンと互換性がありますか?**  
 はい、幅広い .NET Framework および .NET Core バージョンと互換性があります。
-
-## キーワードの推奨事項
-- 「Aspose.Cells for .NET」
-- 「Excel ワークブックの作成」
-- 「Excel 円グラフ」

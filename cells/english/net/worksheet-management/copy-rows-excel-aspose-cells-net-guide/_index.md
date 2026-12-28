@@ -17,9 +17,6 @@ keywords:
 
 Automating the task of copying rows within an Excel spreadsheet is a common need in tasks like data migration, backup processes, or report generation. This guide will walk you through using Aspose.Cells for .NET to copy multiple rows efficiently in a C# application.
 
-**Primary Keywords:** Aspose.Cells .NET, Excel automation with C#
-**Secondary Keywords:** Data manipulation, worksheet management
-
 In this tutorial, you'll learn:
 - How to set up Aspose.Cells for .NET
 - The steps to copy rows using Aspose.Cells in a C# application

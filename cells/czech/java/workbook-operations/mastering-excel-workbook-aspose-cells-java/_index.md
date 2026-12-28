@@ -242,8 +242,3 @@ Pro další zkoumání zvažte ponoření se do pokročilejších funkcí, jako 
    - Je testováno na JDK 8 a novějších; vždy si však ověřte kompatibilitu s vaším konkrétním nastavením.
 5. **Mohu tuto knihovnu použít v komerčních aplikacích?**
    - Ano, ale nezapomeňte si od společnosti Aspose zařídit příslušnou licenci.
-
-## Doporučení klíčových slov
-- Primární klíčové slovo: „Aspose.Cells Java“
-- Sekundární klíčové slovo 1: „Vytvoření sešitu aplikace Excel“
-- Sekundární klíčové slovo 2: „stylování buněk v Excelu pomocí Javy“

@@ -12,9 +12,6 @@
 
 Programmatisch werken met Excel-bestanden maakt dynamisch gegevensbeheer mogelijk, essentieel voor taken zoals het automatisch genereren van rapporten of het bouwen van interactieve dashboards. Deze tutorial laat zien hoe u Aspose.Cells voor .NET kunt gebruiken om effectief werkmappen en opmerkingen te maken en aan te passen.
 
-**Primaire trefwoorden**: Aspose.Cells .NET, Werkmap aanpassen
-**Secundaire trefwoorden**: Opmerkingen aanpassen, programmatische Excel-manipulatie
-
 In deze gids leert u:
 - Een nieuwe werkmap instantiëren en configureren
 - Tekst nauwkeurig in cellen invoegen

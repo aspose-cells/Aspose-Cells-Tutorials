@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## Závěr
 
 Úspěšně jste se naučili, jak přidat textové pole a nastavit řádkování v sešitu aplikace Excel pomocí Aspose.Cells pro Javu. To vám umožní vytvářet dynamické a vizuálně atraktivní sestavy.
-
-## Doporučení klíčových slov
-- „Aspose.Cells pro Javu“
-- "Přidat textové pole v Excelu"
-- "Nastavení řádkování v Excelu"
-- "Sešit aplikace Excel se stylizovaným textem"
-- „Java a Aspose.Cells“

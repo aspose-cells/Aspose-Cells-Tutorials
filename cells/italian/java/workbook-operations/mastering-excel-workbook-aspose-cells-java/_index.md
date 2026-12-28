@@ -246,8 +246,3 @@ Utilizzare metodi di streaming e assicurarsi di gestire la memoria in modo appro
 
 **Posso utilizzare questa libreria in applicazioni commerciali?**  
 Sì, ma assicurati di ottenere la licenza appropriata da Aspose.
-
-## Consigli per le parole chiave
-- Parola chiave primaria: "Aspose.Cells Java"
-- Parola chiave secondaria 1: "Creazione cartella di lavoro Excel"
-- Parola chiave secondaria 2: "stilizzare le celle di Excel con Java"

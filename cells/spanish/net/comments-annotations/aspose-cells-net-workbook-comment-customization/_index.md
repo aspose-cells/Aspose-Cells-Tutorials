@@ -12,9 +12,6 @@
 
 Trabajar con archivos de Excel mediante programación permite una gestión dinámica de datos, esencial para tareas como la generación automatizada de informes o la creación de paneles interactivos. Este tutorial muestra cómo usar Aspose.Cells para .NET para crear y personalizar libros de trabajo y comentarios eficazmente.
 
-**Palabras clave principales**: Aspose.Cells .NET, personalización del libro de trabajo
-**Palabras clave secundarias**: Personalización de comentarios, manipulación programática de Excel
-
 En esta guía aprenderás:
 - Cómo crear una instancia y configurar un nuevo libro de trabajo
 - Insertar texto en celdas con precisión

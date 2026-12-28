@@ -227,8 +227,3 @@ Use the library's efficient data handling features to manage and process large d
 
 **Is Aspose.Cells compatible with all versions of .NET?**  
 Yes, it is compatible with a wide range of .NET Frameworks and .NET Core versions.
-
-## Keyword Recommendations
-- "Aspose.Cells for .NET"
-- "Create Excel Workbook"
-- "Excel Pie Chart"

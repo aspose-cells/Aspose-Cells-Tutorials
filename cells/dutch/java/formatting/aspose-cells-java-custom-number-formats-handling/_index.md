@@ -11,9 +11,6 @@
 ## Invoering
 Heb je moeite met het beheren van aangepaste getalnotaties in je Excel-werkmappen met Java? Je bent niet de enige! Veel ontwikkelaars ondervinden uitdagingen bij het programmatisch beheren van complexe Excel-bewerkingen. Deze uitgebreide tutorial begeleidt je bij het maken en configureren van een werkmap met Aspose.Cells voor Java, met de nadruk op het efficiënt verwerken van aangepaste getalnotaties.
 
-**Primair trefwoord**: Aspose.Cells Java-werkmap
-**Secundaire trefwoorden**: Aangepaste getalnotaties, werkmapconfiguratie
-
 ### Wat je leert:
 - Een Excel-werkmap maken en configureren met Aspose.Cells.
 - Toegang tot werkbladen en cellen om waarden in te stellen.

@@ -11,9 +11,6 @@
 ## Introdução
 Com dificuldades para gerenciar formatos numéricos personalizados em suas pastas de trabalho do Excel usando Java? Você não está sozinho! Muitos desenvolvedores enfrentam desafios ao gerenciar operações complexas do Excel programaticamente. Este tutorial abrangente guiará você pela criação e configuração de uma pasta de trabalho usando o Aspose.Cells para Java, com foco no tratamento eficiente de formatos numéricos personalizados.
 
-**Palavra-chave primária**: Pasta de trabalho Java Aspose.Cells
-**Palavras-chave secundárias**: Formatos de números personalizados, configuração de pasta de trabalho
-
 ### O que você aprenderá:
 - Criando e configurando uma pasta de trabalho do Excel com Aspose.Cells.
 - Acessando planilhas e células para definir valores.

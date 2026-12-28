@@ -11,9 +11,6 @@
 ## Introduktion
 Har du problem med att hantera anpassade talformat i dina Excel-arbetsböcker med Java? Du är inte ensam! Många utvecklare möter utmaningar när de hanterar komplexa Excel-operationer programmatiskt. Den här omfattande handledningen guidar dig genom att skapa och konfigurera en arbetsbok med Aspose.Cells för Java, med fokus på att hantera anpassade talformat effektivt.
 
-**Primärt sökord**Aspose.Cells Java-arbetsbok
-**Sekundära sökord**Anpassade talformat, arbetsbokskonfiguration
-
 ### Vad du kommer att lära dig:
 - Skapa och konfigurera en Excel-arbetsbok med Aspose.Cells.
 - Åtkomst till kalkylblad och celler för att ange värden.

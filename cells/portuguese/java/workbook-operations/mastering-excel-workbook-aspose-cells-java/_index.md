@@ -246,8 +246,3 @@ Ele foi testado no JDK 8 e versões posteriores; no entanto, sempre verifique a 
 
 **Posso usar esta biblioteca em aplicações comerciais?**  
 Sim, mas certifique-se de obter a licença apropriada da Aspose.
-
-## Recomendações de palavras-chave
-- Palavra-chave primária: "Aspose.Cells Java"
-- Palavra-chave secundária 1: "Criação de pasta de trabalho do Excel"
-- Palavra-chave secundária 2: "estilizar células do Excel com Java"

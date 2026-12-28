@@ -202,8 +202,3 @@ Választhat az ingyenes próbaverzió, ideiglenes licenc igénylése kiértékel
 
 **Hol találok további forrásokat és támogatást?**  
 Felfedezés [Az Aspose hivatalos dokumentációja](https://docs.aspose.com/cells/net/) és csatlakozz a közösségi fórumhoz további segítségért.
-
-## Kulcsszóajánlások
-- "Kiváló táblázatok létrehozása az Aspose.Cells segítségével"
-- "Excel adatok formázása az Aspose.Cells használatával"
-- "Adatok elemzése .NET alkalmazásokban az Aspose.Cells segítségével"

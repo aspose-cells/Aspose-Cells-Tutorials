@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## 결론
 
 Aspose.Cells for Java를 사용하여 Excel 통합 문서에 텍스트 상자를 추가하고 줄 간격을 설정하는 방법을 성공적으로 익혔습니다. 이를 통해 동적이고 시각적으로 매력적인 보고서를 만드는 능력이 향상될 것입니다.
-
-## 키워드 추천
-- "자바용 Aspose.Cells"
-- "Excel에 텍스트 상자 추가"
-- "Excel에서 줄 간격 설정"
-- "스타일이 적용된 텍스트가 있는 Excel 통합 문서"
-- "자바와 Aspose.Cells"

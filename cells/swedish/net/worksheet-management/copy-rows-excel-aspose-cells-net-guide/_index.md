@@ -12,9 +12,6 @@
 
 Att automatisera uppgiften att kopiera rader i ett Excel-kalkylblad är ett vanligt behov i uppgifter som datamigrering, säkerhetskopieringsprocesser eller rapportgenerering. Den här guiden guidar dig genom hur du använder Aspose.Cells för .NET för att effektivt kopiera flera rader i en C#-applikation.
 
-**Primära nyckelord:** Aspose.Cells .NET, Excel-automation med C#
-**Sekundära sökord:** Datamanipulation, kalkylbladshantering
-
 I den här handledningen får du lära dig:
 - Hur man konfigurerar Aspose.Cells för .NET
 - Stegen för att kopiera rader med Aspose.Cells i ett C#-program

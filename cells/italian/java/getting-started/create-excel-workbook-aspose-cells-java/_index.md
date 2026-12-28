@@ -185,8 +185,3 @@ Seguendo questa guida, ora disponi di una soluzione affidabile per creare e popo
 - [Prova gratuita](https://releases.aspose.com/cells/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells)
-
-### Consigli per le parole chiave
-- "Aspose.Cells per Java"
-- "Automazione delle cartelle di lavoro di Excel"
-- "Integrazione Java Excel"

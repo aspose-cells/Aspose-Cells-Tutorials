@@ -190,8 +190,3 @@ By following this guide, you now have a robust solution for creating and populat
 - [Free Trial](https://releases.aspose.com/cells/java/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells)
-
-### Keyword Recommendations
-- "Aspose.Cells for Java"
-- "Excel Workbook automation"
-- "Java Excel integration"

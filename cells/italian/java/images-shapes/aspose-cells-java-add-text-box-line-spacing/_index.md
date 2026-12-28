@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## Conclusione
 
 Hai imparato con successo come aggiungere una casella di testo e impostare l'interlinea in una cartella di lavoro di Excel utilizzando Aspose.Cells per Java. Questo migliorerà la tua capacità di creare report dinamici e visivamente accattivanti.
-
-## Consigli per le parole chiave
-- "Aspose.Cells per Java"
-- "Aggiungi casella di testo in Excel"
-- "Impostare l'interlinea in Excel"
-- "Cartella di lavoro Excel con testo formattato"
-- "Java e Aspose.Cells"

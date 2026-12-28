@@ -12,9 +12,6 @@
 
 Hledáte způsoby, jak automatizovat složité datové scénáře ve svých excelových tabulkách? Ať už jste finanční analytik, projektový manažer nebo vývojář softwaru, efektivní vytváření a správa scénářů může výrazně zlepšit rozhodovací procesy. Tato příručka vás provede používáním... *Aspose.Cells pro Javu* aby se tento úkol zjednodušil.
 
-**Primární klíčová slova**Aspose.Cells Java, scénáře Excelu
-**Sekundární klíčová slova**Automatizace, Správa dat, Analýza scénářů
-
 Tento tutoriál se zaměřuje na vytváření a správu scénářů v sešitech aplikace Excel pomocí výkonné knihovny Aspose.Cells. Po prostudování tohoto průvodce budete umět:
 - Nastavení a používání Aspose.Cells pro Javu
 - Programově vytvářejte a spravujte scénáře v excelových tabulkách

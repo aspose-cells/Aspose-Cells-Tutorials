@@ -222,8 +222,3 @@ workbook.Save(outputDir + "outputHowToCreatePieChart.xlsx");
 
 **هل Aspose.Cells متوافق مع كافة إصدارات .NET؟**  
 نعم، فهو متوافق مع مجموعة واسعة من إصدارات .NET Framework و.NET Core.
-
-## توصيات الكلمات الرئيسية
-- "Aspose.Cells لـ .NET"
-- "إنشاء مصنف Excel"
-- "مخطط دائري في Excel"

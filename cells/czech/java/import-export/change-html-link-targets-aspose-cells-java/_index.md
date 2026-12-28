@@ -12,9 +12,6 @@
 
 V dnešní digitální krajině webové stránky často obsahují hypertextové odkazy, které uživatele vedou k dalším zdrojům. Efektivní správa hypertextových odkazů je nezbytná pro optimalizaci SEO i uživatelského prostředí. Potřebovali jste upravit chování hypertextového odkazu v souboru Excelu při jeho exportu do dokumentu HTML? Naše řešení využívá Aspose.Cells pro Javu k poskytnutí robustního způsobu úpravy chování hypertextových odkazů ve vašich exportech HTML.
 
-**Hlavní klíčová slova:** Aspose.Cells Java, změna cílů odkazů HTML
-**Sekundární klíčová slova:** Správa hypertextových odkazů, export HTML z Excelu
-
 Tento tutoriál vás provede procesem použití Aspose.Cells pro Javu ke změně typů cílových hypertextových odkazů. Na konci budete rozumět tomu, jak:
 - Nastavení prostředí Java pomocí Aspose.Cells
 - Úprava chování hypertextových odkazů v Excelu při exportu do HTML

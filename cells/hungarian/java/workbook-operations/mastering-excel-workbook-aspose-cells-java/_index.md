@@ -246,8 +246,3 @@ JDK 8-as és újabb verziókon tesztelték; azonban mindig ellenőrizd a kompati
 
 **Használhatom ezt a könyvtárat kereskedelmi alkalmazásokban?**  
 Igen, de mindenképpen szerezd be a megfelelő licencet az Aspose-tól.
-
-## Kulcsszóajánlások
-- Elsődleges kulcsszó: „Aspose.Cells Java”
-- Másodlagos kulcsszó 1: „Excel munkafüzet létrehozása”
-- Másodlagos kulcsszó 2: „Excel cellák formázása Java nyelven”

@@ -12,8 +12,6 @@
 
 Java를 사용하여 Excel 파일을 효율적으로 로드, 조작 및 저장하여 데이터 처리 작업을 간소화하고 싶으신가요? 이 튜토리얼은 Java 활용 과정을 안내합니다. **자바용 Aspose.Cells**Excel 문서 작업을 간소화하는 강력한 라이브러리입니다. Aspose.Cells는 보고서를 자동화하거나 Excel 기반 워크플로를 애플리케이션에 통합하는 등 개발자에게 최적화된 강력한 솔루션을 제공합니다.
 
-**키워드:** Aspose.Cells Java, Excel 파일 로드 및 저장
-
 **배울 내용:**
 - Java 프로젝트에서 Aspose.Cells를 설정하는 방법
 - Aspose.Cells를 사용하여 기존 Excel 파일 로드

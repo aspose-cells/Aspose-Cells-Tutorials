@@ -12,9 +12,6 @@
 
 Automatyzacja zadania kopiowania wierszy w arkuszu kalkulacyjnym Excel jest powszechną potrzebą w zadaniach takich jak migracja danych, procesy tworzenia kopii zapasowych lub generowanie raportów. Ten przewodnik przeprowadzi Cię przez używanie Aspose.Cells dla .NET do wydajnego kopiowania wielu wierszy w aplikacji C#.
 
-**Główne słowa kluczowe:** Aspose.Cells .NET, automatyzacja Excela z C#
-**Słowa kluczowe drugorzędne:** Manipulacja danymi, zarządzanie arkuszami kalkulacyjnymi
-
 W tym samouczku dowiesz się:
 - Jak skonfigurować Aspose.Cells dla .NET
 - Kroki kopiowania wierszy za pomocą Aspose.Cells w aplikacji C#

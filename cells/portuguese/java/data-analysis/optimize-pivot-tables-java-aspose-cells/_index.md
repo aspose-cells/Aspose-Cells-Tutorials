@@ -10,8 +10,6 @@
 ## Introdução
 Você está procurando aprimorar seus recursos de análise de dados otimizando tabelas dinâmicas em seus arquivos Excel usando Java? Se sim, este tutorial foi desenvolvido para resolver esse problema, demonstrando como aproveitar os poderosos recursos do Aspose.Cells para Java. No mundo atual, baseado em dados, gerenciar e atualizar tabelas dinâmicas com eficiência pode melhorar significativamente seu fluxo de trabalho.
 
-**Palavras-chave:** Aspose.Cells Java, Otimização de Tabela Dinâmica
-
 Neste guia, você aprenderá como:
 - Carregar uma pasta de trabalho de um diretório especificado
 - Planilhas de acesso e suas coleções de tabelas dinâmicas

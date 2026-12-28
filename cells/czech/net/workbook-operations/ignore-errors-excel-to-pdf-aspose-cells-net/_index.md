@@ -14,7 +14,6 @@ Převod souborů Excel do PDF je běžný úkol, který může často narazit na
 
 této komplexní příručce se budeme zabývat nastavením Aspose.Cells v prostředí C# .NET a implementací funkcí, které umožňují bezchybný převod Excelu do PDF. Zde se dozvíte:
 
-- **Primární klíčové slovo**Ignorovat chyby během převodu z Excelu do PDF
 - Nastavení knihovny Aspose.Cells pro .NET pomocí různých správců balíčků
 - Implementujte možnosti ukládání PDF, abyste se vyhnuli problémům s vykreslováním
 - Optimalizujte výkon vaší aplikace při zpracování velkých datových sad

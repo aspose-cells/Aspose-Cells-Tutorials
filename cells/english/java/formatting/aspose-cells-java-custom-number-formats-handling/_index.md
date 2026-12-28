@@ -16,9 +16,6 @@ keywords:
 ## Introduction
 Struggling with managing custom number formats in your Excel workbooks using Java? You're not alone! Many developers face challenges when managing complex Excel operations programmatically. This comprehensive tutorial will guide you through creating and configuring a workbook using Aspose.Cells for Java, focusing on handling custom number formats efficiently.
 
-**Primary Keyword**: Aspose.Cells Java Workbook
-**Secondary Keywords**: Custom Number Formats, Workbook Configuration
-
 ### What You'll Learn:
 - Creating and configuring an Excel workbook with Aspose.Cells.
 - Accessing worksheets and cells to set values.

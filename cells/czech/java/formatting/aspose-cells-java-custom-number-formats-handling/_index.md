@@ -11,9 +11,6 @@
 ## Zavedení
 Máte potíže se správou vlastních číselných formátů v sešitech Excelu pomocí Javy? Nejste sami! Mnoho vývojářů se potýká s problémy při programovém spravování složitých operací v Excelu. Tento komplexní tutoriál vás provede vytvořením a konfigurací sešitu pomocí Aspose.Cells pro Javu a zaměří se na efektivní práci s vlastními číselnými formáty.
 
-**Primární klíčové slovo**Pracovní sešit Aspose.Cells v Javě
-**Sekundární klíčová slova**: Vlastní formáty čísel, Konfigurace sešitu
-
 ### Co se naučíte:
 - Vytvoření a konfigurace sešitu aplikace Excel pomocí Aspose.Cells.
 - Přístup k pracovním listům a buňkám pro nastavení hodnot.

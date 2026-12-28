@@ -12,9 +12,6 @@
 
 A mai digitális világban a weboldalak gyakran tartalmaznak hiperhivatkozásokat, amelyek további forrásokhoz vezetik a felhasználókat. A hatékony hiperhivatkozás-kezelés elengedhetetlen mind a keresőoptimalizálás (SEO), mind a felhasználói élmény optimalizálásához. Módosítania kellett egy hiperhivatkozás célzott viselkedését egy Excel-fájlban, amikor HTML-dokumentumként exportálja? Megoldásunk az Aspose.Cells for Java-t használja, hogy robusztus módot biztosítson a hiperhivatkozások HTML-exportokban való viselkedésének beállítására.
 
-**Elsődleges kulcsszavak:** Aspose.Cells Java, HTML hivatkozáscélok módosítása
-**Másodlagos kulcsszavak:** Hiperhivatkozások kezelése, HTML exportálás Excelből
-
 Ez az oktatóanyag végigvezet az Aspose.Cells for Java használatán a hiperhivatkozások céltípusainak módosításához. A végére megérted, hogyan:
 - Java környezet beállítása az Aspose.Cells segítségével
 - Hivatkozások viselkedésének módosítása az Excelben HTML-be exportáláskor

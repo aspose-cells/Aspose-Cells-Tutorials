@@ -12,9 +12,6 @@
 
 Bạn có muốn tự động hóa các kịch bản dữ liệu phức tạp trong bảng tính Excel của mình không? Cho dù bạn là nhà phân tích tài chính, quản lý dự án hay nhà phát triển phần mềm, việc tạo và quản lý các kịch bản hiệu quả có thể cải thiện đáng kể các quy trình ra quyết định. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng *Aspose.Cells cho Java* để đơn giản hóa nhiệm vụ này.
 
-**Từ khóa chính**: Aspose.Cells Java, Kịch bản Excel
-**Từ khóa phụ**: Tự động hóa, Quản lý dữ liệu, Phân tích tình huống
-
 Hướng dẫn này tập trung vào việc tạo và quản lý các kịch bản trong sổ làm việc Excel với thư viện Aspose.Cells mạnh mẽ. Đến cuối hướng dẫn này, bạn sẽ có thể:
 - Thiết lập và sử dụng Aspose.Cells cho Java
 - Tạo và quản lý các kịch bản theo chương trình trong các trang tính Excel

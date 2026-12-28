@@ -185,8 +185,3 @@ Aspose.Cells अन्य प्रणालियों के साथ आस
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells)
-
-### कीवर्ड अनुशंसाएँ
-- "Aspose.Cells for Java"
-- "एक्सेल वर्कबुक स्वचालन"
-- "जावा एक्सेल एकीकरण"

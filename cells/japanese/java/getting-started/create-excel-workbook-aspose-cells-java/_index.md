@@ -185,8 +185,3 @@ Aspose.Cells は他のシステムとスムーズに統合され、Java アプ�
 - [無料トライアル](https://releases.aspose.com/cells/java/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/cells)
-
-### キーワードの推奨事項
-- 「Aspose.Cells for Java」
-- 「Excel ブックの自動化」
-- 「Java Excel統合」

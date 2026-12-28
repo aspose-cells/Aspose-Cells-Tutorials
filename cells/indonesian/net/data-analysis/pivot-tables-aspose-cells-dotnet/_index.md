@@ -202,8 +202,3 @@ Anda dapat memilih antara versi uji coba gratis, meminta lisensi sementara untuk
 
 **Di mana saya dapat menemukan sumber daya dan dukungan tambahan?**  
 Felfedezés [Az Aspose hivatalos dokumentációja](https://docs.aspose.com/cells/net/) dan bergabung dengan forum komunitas untuk bantuan lebih lanjut.
-
-## Rekomendasi Kata Kunci
-- "Buat PivotTable dengan Aspose.Cells"
-- "Memformat Data Excel menggunakan Aspose.Cells"
-- "Analisis data dalam aplikasi .NET dengan Aspose.Cells"

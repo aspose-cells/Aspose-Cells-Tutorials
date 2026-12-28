@@ -230,8 +230,3 @@ Son olarak yapılandırdığınız çalışma kitabınızı Excel dosyası olara
 ## Çözüm
 
 Artık Aspose.Cells for .NET kullanarak Excel'de tekrarlayan görevleri nasıl otomatikleştireceğinizi öğrendiniz. Bu kılavuz, resimleri okumayı, çalışma kitaplarını yapılandırmayı, biçimlendirilmiş başlıklar eklemeyi, akıllı işaretçiler eklemeyi, veri kaynakları oluşturmayı, akıllı işaretçileri işlemeyi ve çalışma kitabını bir Excel dosyası olarak kaydetmeyi kapsıyordu. Bu becerilerle Excel iş akışlarınızı verimli bir şekilde düzene sokabilirsiniz.
-
-## Anahtar Kelime Önerileri
-- "Aspose.Cells ile Excel Otomasyonu"
-- "Aspose.Hücreler .NET"
-- "Excel'de Akıllı İşaret İşleme"

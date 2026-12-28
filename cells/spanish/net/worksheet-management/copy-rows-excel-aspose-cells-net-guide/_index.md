@@ -12,9 +12,6 @@
 
 Automatizar la tarea de copiar filas en una hoja de cálculo de Excel es una necesidad común en tareas como la migración de datos, las copias de seguridad o la generación de informes. Esta guía le guiará en el uso de Aspose.Cells para .NET para copiar varias filas eficientemente en una aplicación de C#.
 
-**Palabras clave principales:** Aspose.Cells .NET, automatización de Excel con C#
-**Palabras clave secundarias:** Manipulación de datos, gestión de hojas de trabajo
-
 En este tutorial aprenderás:
 - Cómo configurar Aspose.Cells para .NET
 - Los pasos para copiar filas usando Aspose.Cells en una aplicación C#

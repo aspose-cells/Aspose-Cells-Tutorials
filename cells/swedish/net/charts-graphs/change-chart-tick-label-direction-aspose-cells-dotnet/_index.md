@@ -14,7 +14,6 @@ Att skapa tydliga och effektiva diagram är avgörande för datavisualisering. E
 
 I den här guiden utforskar vi hur man använder Aspose.Cells för .NET för att justera orienteringen på diagrammets tick-etiketter, vilket förbättrar dina färdigheter i datapresentation. Här är vad du kommer att lära dig:
 
-- **Primärt nyckelord:** Ändra riktningen för diagrammets tick-etiketter med Aspose.Cells för .NET
 - Konfigurera och installera Aspose.Cells i en .NET-miljö
 - Steg-för-steg-instruktioner för att ändra riktningarna för diagrammets tick-etiketter
 - Praktiska tillämpningar av den här funktionen

@@ -222,8 +222,3 @@ Gunakan fitur penanganan data perpustakaan yang efisien untuk mengelola dan memp
 
 **Az Aspose.Cells kompatibilis a .NET összes verziójával?**  
 Ya, ini kompatibel dengan berbagai versi .NET Framework dan .NET Core.
-
-## Rekomendasi Kata Kunci
-- "Aspose.Cells untuk .NET"
-- "Buat Buku Kerja Excel"
-- "Diagram Lingkaran Excel"

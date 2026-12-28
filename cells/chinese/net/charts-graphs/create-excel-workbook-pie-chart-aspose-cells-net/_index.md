@@ -222,8 +222,3 @@ workbook.Save(outputDir + "outputHowToCreatePieChart.xlsx");
 
 **Aspose.Cells 是否与所有版本的 .NET 兼容？**  
 是的，它与各种 .NET Framework 和 .NET Core 版本兼容。
-
-## 关键词推荐
-- “Aspose.Cells for .NET”
-- “创建 Excel 工作簿”
-- “Excel 饼图”

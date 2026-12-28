@@ -222,8 +222,3 @@ Utilizza le efficienti funzionalità di gestione dei dati della libreria per ges
 
 **Aspose.Cells è compatibile con tutte le versioni di .NET?**  
 Sì, è compatibile con un'ampia gamma di .NET Framework e versioni .NET Core.
-
-## Consigli per le parole chiave
-- "Aspose.Cells per .NET"
-- "Crea cartella di lavoro Excel"
-- "Grafico a torta di Excel"

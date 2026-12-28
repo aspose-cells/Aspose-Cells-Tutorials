@@ -246,8 +246,3 @@ JDK 8 ve üzeri sürümlerde test edilmiştir; ancak, her zaman kendi kurulumunu
 
 **Bu kütüphaneyi ticari uygulamalarda kullanabilir miyim?**  
 Evet, ancak Aspose'dan uygun lisansı aldığınızdan emin olun.
-
-## Anahtar Kelime Önerileri
-- Birincil anahtar sözcük: "Aspose.Cells Java"
-- İkincil anahtar sözcük 1: "Excel çalışma kitabı oluşturma"
-- İkincil anahtar sözcük 2: "Java ile Excel hücrelerini biçimlendirme"

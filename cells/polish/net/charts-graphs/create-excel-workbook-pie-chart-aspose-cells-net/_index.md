@@ -222,8 +222,3 @@ Wykorzystaj wydajne funkcje biblioteki do przetwarzania danych, aby skutecznie z
 
 **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**  
 Tak, jest kompatybilny z szeroką gamą wersji .NET Framework i .NET Core.
-
-## Rekomendacje słów kluczowych
-- „Aspose.Cells dla .NET”
-- „Utwórz skoroszyt programu Excel”
-- „Wykres kołowy programu Excel”

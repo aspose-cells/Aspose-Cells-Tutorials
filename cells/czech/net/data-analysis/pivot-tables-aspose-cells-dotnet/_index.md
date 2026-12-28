@@ -202,8 +202,3 @@ Při práci s velkými datovými sadami:
 
 4. **Kde mohu najít další zdroje a podporu?**
    - Prozkoumat [Oficiální dokumentace Aspose](https://docs.aspose.com/cells/net/) a připojte se k komunitnímu fóru, kde vám pomohou.
-
-## Doporučení klíčových slov
-- "Vytvoření kontingenčních tabulek pomocí Aspose.Cells"
-- "Formátování dat v Excelu pomocí Aspose.Cells"
-- Analýza dat v .NET aplikacích pomocí Aspose.Cells

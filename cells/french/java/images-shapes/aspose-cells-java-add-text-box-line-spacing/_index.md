@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## Conclusion
 
 Vous avez appris à ajouter une zone de texte et à définir l'interligne dans un classeur Excel avec Aspose.Cells pour Java. Cela vous permet de créer des rapports dynamiques et attrayants.
-
-## Recommandations de mots clés
-- « Aspose.Cells pour Java »
-- « Ajouter une zone de texte dans Excel »
-- « Définir l'espacement des lignes dans Excel »
-- « Classeur Excel avec texte stylisé »
-- « Java et Aspose.Cells »

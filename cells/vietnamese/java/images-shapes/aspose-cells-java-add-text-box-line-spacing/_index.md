@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## Phần kết luận
 
 Bạn đã học thành công cách thêm hộp văn bản và đặt khoảng cách dòng trong sổ làm việc Excel bằng Aspose.Cells for Java. Điều này giúp bạn nâng cao khả năng tạo báo cáo động, hấp dẫn về mặt hình ảnh.
-
-## Khuyến nghị từ khóa
-- "Aspose.Cells dành cho Java"
-- "Thêm hộp văn bản vào Excel"
-- "Thiết lập khoảng cách dòng trong Excel"
-- "Sổ làm việc Excel có văn bản được định dạng"
-- "Java và Aspose.Cells"

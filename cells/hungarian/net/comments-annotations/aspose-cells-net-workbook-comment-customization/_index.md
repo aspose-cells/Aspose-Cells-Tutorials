@@ -12,9 +12,6 @@
 
 Az Excel-fájlok programozott kezelése dinamikus adatkezelést tesz lehetővé, ami elengedhetetlen olyan feladatokhoz, mint az automatizált jelentéskészítés vagy az interaktív irányítópultok létrehozása. Ez az oktatóanyag bemutatja, hogyan használható az Aspose.Cells for .NET munkafüzetek és megjegyzések hatékony létrehozásához és testreszabásához.
 
-**Elsődleges kulcsszavak**Aspose.Cells .NET, Munkafüzet testreszabása
-**Másodlagos kulcsszavak**Hozzászólások testreszabása, Programozott Excel-kezelés
-
 Ebben az útmutatóban a következőket fogja megtudni:
 - Új munkafüzet példányosítása és konfigurálása
 - Szöveg pontos beillesztése a cellákba

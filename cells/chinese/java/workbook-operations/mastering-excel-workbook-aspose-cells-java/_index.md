@@ -246,8 +246,3 @@ Aspose.Cells for Java 为以编程方式处理 Excel 文件开辟了无限可能
 
 **我可以在商业应用中使用这个库吗？**  
 是的，但一定要从 Aspose 获得适当的许可证。
-
-## 关键词推荐
-- 主要关键字：“Aspose.Cells Java”
-- 次要关键字 1：“Excel 工作簿创建”
-- 次要关键字 2：“使用 Java 来设置 Excel 单元格的样式”

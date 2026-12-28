@@ -11,9 +11,6 @@
 ## Bevezetés
 Nehezen kezeli az egyéni számformátumokat az Excel-munkafüzeteiben Java használatával? Nem vagy egyedül! Sok fejlesztő szembesül kihívásokkal, amikor összetett Excel-műveleteket programozottan kezel. Ez az átfogó oktatóanyag végigvezeti Önt egy munkafüzet létrehozásán és konfigurálásán az Aspose.Cells for Java használatával, különös tekintettel az egyéni számformátumok hatékony kezelésére.
 
-**Elsődleges kulcsszó**Aspose.Cells Java munkafüzet
-**Másodlagos kulcsszavak**Egyéni számformátumok, Munkafüzet-konfiguráció
-
 ### Amit tanulni fogsz:
 - Excel munkafüzet létrehozása és konfigurálása az Aspose.Cells segítségével.
 - Munkalapok és cellák elérése értékek beállításához.

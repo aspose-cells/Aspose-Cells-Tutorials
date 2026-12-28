@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## Következtetés
 
 Sikeresen megtanultad, hogyan adhatsz hozzá szövegdobozt és állíthatsz be sorközt egy Excel-munkafüzetben az Aspose.Cells for Java használatával. Ezáltal fejlesztheted a dinamikus, vizuálisan vonzó jelentések létrehozásának képességét.
-
-## Kulcsszóajánlások
-- "Aspose.Cells Java-hoz"
-- "Szövegdoboz hozzáadása Excelben"
-- "Sorköz beállítása Excelben"
-- "Stílusos szöveggel ellátott Excel-munkafüzet"
-- „Java és Aspose.Cells”

@@ -14,7 +14,6 @@ Az adatvizualizációban elengedhetetlen a világos és hatékony diagramok lét
 
 Ebben az útmutatóban azt vizsgáljuk meg, hogyan használható az Aspose.Cells for .NET a diagram jelöléscímkéinek tájolásának beállításához, ezáltal javítva az adatprezentációs készségeket. A következőket fogja megtanulni:
 
-- **Elsődleges kulcsszó:** Diagramjel-felirat irányának módosítása az Aspose.Cells for .NET segítségével
 - Az Aspose.Cells beállítása és konfigurálása .NET környezetben
 - Lépésről lépésre útmutató a diagram jelöléscímkéjének irányának módosításához
 - A funkció gyakorlati alkalmazásai

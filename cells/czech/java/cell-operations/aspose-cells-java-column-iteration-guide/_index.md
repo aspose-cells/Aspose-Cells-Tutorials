@@ -75,9 +75,6 @@ Odemkněte sílu manipulace s daty v tabulkách Excel pomocí Aspose.Cells pro J
 ## Úvod
 V dnešním světě řízeném daty je efektivní správa a zpracování dat v tabulkách klíčové. Ať už automatizujete zprávy, analyzujete obrovské datové sady nebo integrujete Excel s jinými systémy, schopnost **iterovat sloupce** programově může výrazně zjednodušit váš pracovní postup. V tomto tutoriálu se dozvíte, jak **načíst excel sešit v Javě**, číst data sloupce a dokonce převést sloupec na seznam – vše při zachování kontrolované spotřeby paměti.
 
-**Primární klíčové slovo:** handle large excel files  
-**Sekundární klíčová slova:** how to iterate columns, read excel column data, convert column to list, load excel workbook java  
-
 ### Co se naučíte
 - Jak nastavit a používat Aspose.Cells pro Java.  
 - Krok za krokem **jak iterovat sloupce** v tabulce Excel.  

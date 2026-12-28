@@ -12,8 +12,6 @@
 
 您是否希望通过使用 Java 高效地加载、操作和保存 Excel 文件来简化数据处理任务？本教程将指导您使用 **Aspose.Cells for Java**一个功能强大的库，可简化 Excel 文档的处理。无论您是要自动化报告，还是要将基于 Excel 的工作流程集成到您的应用程序中，Aspose.Cells 都能为开发人员提供量身定制的强大解决方案。
 
-**关键词：** Aspose.Cells Java，加载和保存 Excel 文件
-
 **您将学到什么：**
 - 如何在 Java 项目中设置 Aspose.Cells
 - 使用 Aspose.Cells 加载现有 Excel 文件

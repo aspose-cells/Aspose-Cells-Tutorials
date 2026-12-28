@@ -74,9 +74,6 @@ Unlock the power of data manipulation in Excel spreadsheets with Aspose.Cells fo
 
 In today's data‑driven world, efficiently managing and processing spreadsheet data is crucial. Whether you're automating reports, analyzing massive datasets, or integrating Excel with other systems, the ability to **列をイテレート** programmatically can dramatically streamline your workflow. In this tutorial you’ll discover how to **Excel ワークブックを Java でロード**, read column data, and even convert a column to a list—all while keeping memory usage under control.
 
-**Primary keyword:** 大きな Excel ファイルを処理  
-**Secondary keywords:** 列をイテレートする方法, Excel 列データを読み取る, 列をリストに変換, Excel ワークブックを Java でロード  
-
 ### 学べること
 - Aspose.Cells for Java のセットアップと使用方法。  
 - Step‑by‑step **列をイテレートする方法** in an Excel spreadsheet.  

@@ -185,8 +185,3 @@ Dengan mengikuti panduan ini, Anda kini memiliki solusi yang kuat untuk membuat 
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells)
-
-### Rekomendasi Kata Kunci
-- "Aspose.Cells untuk Java"
-- "Otomatisasi Buku Kerja Excel"
-- "Integrasi Java Excel"

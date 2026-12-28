@@ -11,9 +11,6 @@
 ## Introducción
 ¿Tiene dificultades para gestionar formatos numéricos personalizados en sus libros de Excel con Java? ¡No está solo! Muchos desarrolladores se enfrentan a dificultades al gestionar operaciones complejas de Excel mediante programación. Este completo tutorial le guiará en la creación y configuración de un libro con Aspose.Cells para Java, centrándose en la gestión eficiente de formatos numéricos personalizados.
 
-**Palabra clave principal**Libro de trabajo de Java de Aspose.Cells
-**Palabras clave secundarias**: Formatos de números personalizados, configuración del libro de trabajo
-
 ### Lo que aprenderás:
 - Creación y configuración de un libro de Excel con Aspose.Cells.
 - Acceder a hojas de trabajo y celdas para establecer valores.

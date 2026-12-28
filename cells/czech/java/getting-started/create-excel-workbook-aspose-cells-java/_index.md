@@ -185,8 +185,3 @@ Dodržováním tohoto návodu nyní máte robustní řešení pro vytváření a
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells)
-
-### Doporučení klíčových slov
-- „Aspose.Cells pro Javu“
-- "Automatizace sešitů v Excelu"
-- Integrace Javy a Excelu

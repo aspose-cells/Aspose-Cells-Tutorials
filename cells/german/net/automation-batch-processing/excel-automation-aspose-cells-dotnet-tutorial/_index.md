@@ -230,8 +230,3 @@ Speichern Sie abschließend Ihre konfigurierte Arbeitsmappe als Excel-Datei.
 ## Abschluss
 
 Sie haben nun gelernt, wie Sie wiederkehrende Aufgaben in Excel mit Aspose.Cells für .NET automatisieren. Diese Anleitung behandelt das Lesen von Bildern, das Konfigurieren von Arbeitsmappen, das Hinzufügen formatierter Kopfzeilen, das Einfügen von Smartmarkern, das Erstellen von Datenquellen, das Verarbeiten von Smartmarkern und das Speichern der Arbeitsmappe als Excel-Datei. Mit diesen Kenntnissen können Sie Ihre Excel-Workflows effizient optimieren.
-
-## Keyword-Empfehlungen
-- „Excel-Automatisierung mit Aspose.Cells“
-- "Aspose.Cells .NET"
-- „Intelligente Markerverarbeitung in Excel“

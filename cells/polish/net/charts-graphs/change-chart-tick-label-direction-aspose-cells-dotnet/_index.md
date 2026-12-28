@@ -14,7 +14,6 @@ Tworzenie przejrzystych i efektywnych wykresów jest niezbędne w wizualizacji d
 
 W tym przewodniku pokażemy, jak używać Aspose.Cells dla .NET, aby dostosować orientację etykiet znaczników wykresu, zwiększając umiejętności prezentacji danych. Oto, czego się nauczysz:
 
-- **Główne słowo kluczowe:** Zmiana kierunku etykiety znacznika wykresu za pomocą Aspose.Cells dla .NET
 - Konfigurowanie i konfigurowanie Aspose.Cells w środowisku .NET
 - Instrukcje krok po kroku dotyczące modyfikacji kierunków etykiet znaczników wykresu
 - Praktyczne zastosowania tej funkcji

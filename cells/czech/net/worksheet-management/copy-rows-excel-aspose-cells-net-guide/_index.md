@@ -12,9 +12,6 @@
 
 Automatizace kopírování řádků v excelové tabulce je běžnou potřebou u úkolů, jako je migrace dat, zálohování nebo generování sestav. Tato příručka vás provede používáním Aspose.Cells pro .NET k efektivnímu kopírování více řádků v aplikaci C#.
 
-**Hlavní klíčová slova:** Aspose.Cells .NET, automatizace Excelu s C#
-**Sekundární klíčová slova:** Manipulace s daty, správa pracovních listů
-
 V tomto tutoriálu se naučíte:
 - Jak nastavit Aspose.Cells pro .NET
 - Kroky pro kopírování řádků pomocí Aspose.Cells v aplikaci C#

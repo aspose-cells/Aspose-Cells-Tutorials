@@ -17,9 +17,6 @@ keywords:
 
 Working with Excel files programmatically allows for dynamic data management, essential for tasks like automated report generation or building interactive dashboards. This tutorial demonstrates how to use Aspose.Cells for .NET to create and customize workbooks and comments effectively.
 
-**Primary Keywords**: Aspose.Cells .NET, Workbook Customization
-**Secondary Keywords**: Comments Customization, Programmatic Excel Manipulation
-
 In this guide, you'll learn:
 - How to instantiate and configure a new workbook
 - Insert text into cells accurately

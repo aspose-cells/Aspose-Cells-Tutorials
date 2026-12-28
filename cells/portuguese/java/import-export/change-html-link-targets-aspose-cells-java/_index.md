@@ -12,9 +12,6 @@
 
 No cenário digital atual, as páginas da web frequentemente apresentam hiperlinks que direcionam os usuários a recursos adicionais. O gerenciamento eficiente de hiperlinks é essencial para otimizar o SEO e a experiência do usuário. Você já precisou modificar o comportamento de destino de um hiperlink em um arquivo Excel ao exportá-lo como um documento HTML? Nossa solução utiliza o Aspose.Cells para Java para fornecer uma maneira robusta de ajustar o comportamento dos hiperlinks em suas exportações HTML.
 
-**Palavras-chave primárias:** Aspose.Cells Java, alterando alvos de links HTML
-**Palavras-chave secundárias:** Gerenciamento de hiperlinks, exportação de HTML do Excel
-
 Este tutorial guiará você pelo processo de uso do Aspose.Cells para Java para alterar os tipos de alvos de hiperlink. Ao final, você entenderá como:
 - Configure seu ambiente Java com Aspose.Cells
 - Modificar comportamentos de hiperlink no Excel ao exportar para HTML

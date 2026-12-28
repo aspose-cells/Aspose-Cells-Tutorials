@@ -76,9 +76,6 @@ Fedezze fel az adatmanipuláció erejét az Excel táblázatokban az Aspose.Cell
 ## Bevezetés
 A mai adat‑központú világban a táblázati adatok hatékony kezelése és feldolgozása kulcsfontosságú. Akár jelentéseket automatizál, hatalmas adathalmazokat elemez, vagy az Excelt más rendszerekkel integrálja, a **oszlopok iterálása** programozott módon drámaian leegyszerűsítheti a munkafolyamatát. Ebben az útmutatóban megtudja, hogyan **töltsön be egy Excel munkafüzetet Java‑ban**, olvassa be az oszlopadatokat, és akár egy oszlopot listává konvertáljon – mindezt a memóriahasználat kontrollálása mellett.
 
-**Elsődleges kulcsszó:** handle large excel files  
-**Másodlagos kulcsszavak:** how to iterate columns, read excel column data, convert column to list, load excel workbook java  
-
 ### Amit megtanul
 - Hogyan állítsa be és használja az Aspose.Cells for Java‑t.  
 - Lépésről‑lépésre **how to iterate columns** egy Excel táblázatban.  

@@ -12,9 +12,6 @@
 
 Dans le paysage numérique actuel, les pages web comportent souvent des hyperliens qui guident les utilisateurs vers des ressources supplémentaires. Une gestion efficace des hyperliens est essentielle pour optimiser le référencement et l'expérience utilisateur. Avez-vous déjà eu besoin de modifier le comportement cible d'un hyperlien dans un fichier Excel lors de son exportation au format HTML ? Notre solution s'appuie sur Aspose.Cells pour Java pour vous offrir un moyen fiable d'ajuster le comportement des hyperliens dans vos exportations HTML.
 
-**Mots clés principaux :** Aspose.Cells Java, modification des cibles des liens HTML
-**Mots-clés secondaires :** Gestion des hyperliens, export HTML depuis Excel
-
 Ce tutoriel vous guidera dans l'utilisation d'Aspose.Cells pour Java pour modifier les types de cibles des hyperliens. À la fin, vous saurez comment :
 - Configurez votre environnement Java avec Aspose.Cells
 - Modifier les comportements des hyperliens dans Excel lors de l'exportation au format HTML

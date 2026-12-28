@@ -185,8 +185,3 @@ Genom att följa den här guiden har du nu en robust lösning för att skapa och
 - [Gratis provperiod](https://releases.aspose.com/cells/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells)
-
-### Nyckelordsrekommendationer
-- "Aspose.Cells för Java"
-- "Automatisering av Excel-arbetsböcker"
-- "Java Excel-integration"

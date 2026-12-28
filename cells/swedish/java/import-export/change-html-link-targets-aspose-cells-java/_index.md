@@ -12,9 +12,6 @@
 
 I dagens digitala landskap innehåller webbsidor ofta hyperlänkar som leder användare till ytterligare resurser. Effektiv hyperlänkhantering är avgörande för att optimera både SEO och användarupplevelse. Har du behövt ändra beteendet för en hyperlänk i en Excel-fil när du exporterar den som ett HTML-dokument? Vår lösning använder Aspose.Cells för Java för att ge ett robust sätt att justera hur hyperlänkar beter sig i dina HTML-exporter.
 
-**Primära nyckelord:** Aspose.Cells Java, ändra HTML-länkmål
-**Sekundära sökord:** Hyperlänkhantering, HTML-export från Excel
-
 Den här handledningen guidar dig genom processen att använda Aspose.Cells för Java för att ändra hyperlänkmåltyper. I slutet kommer du att förstå hur du:
 - Konfigurera din Java-miljö med Aspose.Cells
 - Ändra hyperlänkbeteenden i Excel vid export till HTML

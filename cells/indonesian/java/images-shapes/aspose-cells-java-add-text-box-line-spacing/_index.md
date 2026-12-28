@@ -266,10 +266,3 @@ public class ExcelDemo {
 ## Következtetés
 
 Anda telah berhasil mempelajari cara menambahkan kotak teks dan mengatur spasi baris dalam buku kerja Excel menggunakan Aspose.Cells untuk Java. Ini meningkatkan kemampuan Anda untuk membuat laporan yang dinamis dan menarik secara visual.
-
-## Rekomendasi Kata Kunci
-- "Aspose.Cells untuk Java"
-- "Menambahkan Kotak Teks di Excel"
-- "Mengatur Spasi Baris di Excel"
-- "Buku Kerja Excel dengan Teks Bergaya"
-- "Java dan Aspose.Cells"

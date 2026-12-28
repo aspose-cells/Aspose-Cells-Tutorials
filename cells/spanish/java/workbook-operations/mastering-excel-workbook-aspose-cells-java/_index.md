@@ -246,8 +246,3 @@ Está probado en JDK 8 y versiones posteriores; sin embargo, verifique siempre l
 
 **¿Puedo utilizar esta biblioteca en aplicaciones comerciales?**  
 Sí, pero asegúrese de obtener la licencia adecuada de Aspose.
-
-## Recomendaciones de palabras clave
-- Palabra clave principal: "Aspose.Cells Java"
-- Palabra clave secundaria 1: "Creación de un libro de Excel"
-- Palabra clave secundaria 2: "Aplicar estilo a celdas de Excel con Java"

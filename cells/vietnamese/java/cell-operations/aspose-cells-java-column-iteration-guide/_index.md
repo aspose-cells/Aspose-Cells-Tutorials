@@ -75,9 +75,6 @@ Mở khóa sức mạnh của việc thao tác dữ liệu trong bảng tính Ex
 ## Giới thiệu
 Trong thế giới dựa trên dữ liệu ngày nay, việc quản lý và xử lý dữ liệu bảng tính một cách hiệu quả là rất quan trọng. Cho dù bạn đang tự động hoá báo cáo, phân tích các bộ dữ liệu khổng lồ, hay tích hợp Excel với các hệ thống khác, khả năng **lặp lại các cột** một cách lập trình có thể tối ưu hoá quy trình làm việc của bạn một cách đáng kể. Trong hướng dẫn này, bạn sẽ khám phá cách **tải workbook Excel bằng Java**, đọc dữ liệu cột, và thậm chí chuyển đổi một cột thành danh sách—tất cả trong khi giữ mức sử dụng bộ nhớ dưới kiểm soát.
 
-**Từ khóa chính:** handle large excel files  
-**Từ khóa phụ:** how to iterate columns, read excel column data, convert column to list, load excel workbook java  
-
 ### Những gì bạn sẽ học
 - Cách cài đặt và sử dụng Aspose.Cells for Java.  
 - Hướng dẫn **cách lặp lại các cột** trong một bảng tính Excel.  

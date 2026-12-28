@@ -207,8 +207,3 @@ You can choose between a free trial version, request a temporary license for eva
 
 **Where can I find additional resources and support?**  
 Explore [Aspose's official documentation](https://docs.aspose.com/cells/net/) and join the community forum for further assistance.
-
-## Keyword Recommendations
-- "Create PivotTables with Aspose.Cells"
-- "Format Excel Data using Aspose.Cells"
-- "Analyze data in .NET applications with Aspose.Cells"

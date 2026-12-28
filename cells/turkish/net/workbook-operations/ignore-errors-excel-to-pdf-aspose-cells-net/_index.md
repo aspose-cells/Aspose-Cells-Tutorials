@@ -14,7 +14,6 @@ Excel dosyalarını PDF'ye dönüştürmek, özellikle elektronik tablolardaki k
 
 Bu kapsamlı kılavuzda, Aspose.Cells'i bir C# .NET ortamında nasıl kuracağınızı ve hatasız Excel'den PDF'e dönüştürmeye izin veren özellikleri nasıl uygulayacağınızı ele alacağız. İşte öğreneceğiniz şeyler:
 
-- **Birincil Anahtar Kelime**: Excel'den PDF'e dönüştürme sırasında hataları yok say
 - Farklı paket yöneticilerini kullanarak Aspose.Cells for .NET kitaplığını kurun
 - İşleme sorunlarını atlatmak için PDF kaydetme seçeneklerini uygulayın
 - Büyük veri kümelerini işlerken uygulamanızın performansını optimize edin

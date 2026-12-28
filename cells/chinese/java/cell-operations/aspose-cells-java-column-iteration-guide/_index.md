@@ -73,9 +73,6 @@ Unlock the power of data manipulation in Excel spreadsheets with Aspose.Cells fo
 ## 介绍
 In today's data‑driven world, efficiently managing and processing spreadsheet data is crucial. Whether you're automating reports, analyzing massive datasets, or integrating Excel with other systems, the ability to **iterate columns** programmatically can dramatically streamline your workflow. In this tutorial you’ll discover how to **load excel workbook java**, read column data, and even convert a column to a list—all while keeping memory usage under control.
 
-**Primary keyword:** handle large excel files  
-**Secondary keywords:** how to iterate columns, read excel column data, convert column to list, load excel workbook java  
-
 ### 您将学习的内容
 - How to set up and use Aspose.Cells for Java.  
 - Step‑by‑step **how to iterate columns** in an Excel spreadsheet.  

@@ -17,9 +17,6 @@ keywords:
 
 Are you looking to automate complex data scenarios in your Excel spreadsheets? Whether you're a financial analyst, project manager, or software developer, efficiently creating and managing scenarios can significantly enhance decision-making processes. This guide will walk you through using *Aspose.Cells for Java* to simplify this task.
 
-**Primary Keywords**: Aspose.Cells Java, Excel Scenarios
-**Secondary Keywords**: Automation, Data Management, Scenario Analysis
-
 This tutorial focuses on creating and managing scenarios in Excel workbooks with the powerful Aspose.Cells library. By the end of this guide, you'll be able to:
 - Set up and use Aspose.Cells for Java
 - Programmatically create and manage scenarios within Excel sheets

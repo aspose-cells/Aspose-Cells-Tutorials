@@ -12,9 +12,6 @@
 
 在数据迁移、备份或生成报告等任务中，自动执行 Excel 电子表格中的行复制任务是常见的需求。本指南将指导您使用 Aspose.Cells for .NET 在 C# 应用程序中高效地复制多行数据。
 
-**主要关键词：** Aspose.Cells .NET，使用 C# 实现 Excel 自动化
-**次要关键词：** 数据处理、工作表管理
-
 在本教程中，您将学习：
 - 如何设置 Aspose.Cells for .NET
 - 在 C# 应用程序中使用 Aspose.Cells 复制行的步骤

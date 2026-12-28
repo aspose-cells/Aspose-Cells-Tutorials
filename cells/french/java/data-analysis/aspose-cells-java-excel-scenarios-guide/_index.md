@@ -12,9 +12,6 @@
 
 Vous souhaitez automatiser des scénarios de données complexes dans vos feuilles de calcul Excel ? Que vous soyez analyste financier, chef de projet ou développeur de logiciels, créer et gérer efficacement des scénarios peut considérablement améliorer les processus décisionnels. Ce guide vous guidera dans leur utilisation. *Aspose.Cells pour Java* pour simplifier cette tâche.
 
-**Mots-clés principaux**: Aspose.Cells Java, Scénarios Excel
-**Mots-clés secondaires**: Automatisation, gestion des données, analyse de scénarios
-
 Ce tutoriel se concentre sur la création et la gestion de scénarios dans des classeurs Excel grâce à la puissante bibliothèque Aspose.Cells. À la fin de ce guide, vous serez capable de :
 - Configurer et utiliser Aspose.Cells pour Java
 - Créer et gérer par programmation des scénarios dans des feuilles Excel

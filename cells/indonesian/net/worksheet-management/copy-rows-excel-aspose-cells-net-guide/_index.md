@@ -12,9 +12,6 @@
 
 Az Excel-táblázatokon belüli sorok másolásának automatizálása gyakori igény olyan feladatokban, mint az adatmigráció, a biztonsági mentési folyamatok vagy a jelentéskészítés. Ez az útmutató végigvezeti Önt az Aspose.Cells for .NET használatán, amellyel hatékonyan másolhat több sort egy C# alkalmazásban.
 
-**Elsődleges kulcsszavak:** Aspose.Cells .NET, Excel automatizálás C#-val
-**Másodlagos kulcsszavak:** Adatkezelés, munkalapkezelés
-
 Ebben az oktatóanyagban a következőket fogod megtanulni:
 - Az Aspose.Cells beállítása .NET-hez
 - Sorok másolásának lépései az Aspose.Cells használatával egy C# alkalmazásban

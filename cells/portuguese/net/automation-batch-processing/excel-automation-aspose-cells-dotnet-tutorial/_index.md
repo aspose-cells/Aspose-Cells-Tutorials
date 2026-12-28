@@ -230,8 +230,3 @@ Por fim, salve sua pasta de trabalho configurada como um arquivo Excel.
 ## Conclusão
 
 Agora você aprendeu a automatizar tarefas repetitivas no Excel usando o Aspose.Cells para .NET. Este guia abordou a leitura de imagens, a configuração de pastas de trabalho, a adição de cabeçalhos estilizados, a inserção de marcadores inteligentes, a criação de fontes de dados, o processamento de marcadores inteligentes e o salvamento da pasta de trabalho como um arquivo do Excel. Com essas habilidades, você poderá otimizar seus fluxos de trabalho do Excel com eficiência.
-
-## Recomendações de palavras-chave
-- "Automação do Excel com Aspose.Cells"
-- "Aspose.Cells .NET"
-- "Processamento de Marcadores Inteligentes no Excel"

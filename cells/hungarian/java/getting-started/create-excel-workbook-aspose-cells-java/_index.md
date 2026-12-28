@@ -185,8 +185,3 @@ Az útmutató követésével egy robusztus megoldást kapsz Excel-munkafüzetek 
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells)
-
-### Kulcsszóajánlások
-- "Aspose.Cells Java-hoz"
-- "Excel munkafüzet automatizálás"
-- "Java Excel integráció"

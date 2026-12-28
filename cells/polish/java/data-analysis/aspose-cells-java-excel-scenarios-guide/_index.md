@@ -12,9 +12,6 @@
 
 Czy chcesz zautomatyzować złożone scenariusze danych w arkuszach kalkulacyjnych programu Excel? Niezależnie od tego, czy jesteś analitykiem finansowym, kierownikiem projektu czy programistą, efektywne tworzenie i zarządzanie scenariuszami może znacznie usprawnić procesy podejmowania decyzji. Ten przewodnik przeprowadzi Cię przez proces korzystania z *Aspose.Cells dla Javy* aby uprościć to zadanie.
 
-**Główne słowa kluczowe**: Aspose.Cells Java, scenariusze Excela
-**Słowa kluczowe drugorzędne**: Automatyzacja, Zarządzanie danymi, Analiza scenariuszy
-
 Ten samouczek koncentruje się na tworzeniu i zarządzaniu scenariuszami w skoroszytach programu Excel za pomocą potężnej biblioteki Aspose.Cells. Do końca tego przewodnika będziesz w stanie:
 - Konfiguracja i używanie Aspose.Cells dla Java
 - Programowe tworzenie i zarządzanie scenariuszami w arkuszach programu Excel

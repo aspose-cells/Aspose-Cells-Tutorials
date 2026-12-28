@@ -12,9 +12,6 @@
 
 En el panorama digital actual, las páginas web suelen incluir hipervínculos que dirigen a los usuarios a recursos adicionales. Una gestión eficiente de hipervínculos es esencial para optimizar tanto el SEO como la experiencia del usuario. ¿Ha necesitado modificar el comportamiento de un hipervínculo en un archivo de Excel al exportarlo como documento HTML? Nuestra solución utiliza Aspose.Cells para Java para ofrecer una forma robusta de ajustar el comportamiento de los hipervínculos en sus exportaciones HTML.
 
-**Palabras clave principales:** Aspose.Cells Java, cambiar los destinos de los enlaces HTML
-**Palabras clave secundarias:** Gestión de hipervínculos, exportación HTML desde Excel
-
 Este tutorial te guiará a través del proceso de usar Aspose.Cells para Java para cambiar los tipos de destino de los hipervínculos. Al finalizar, comprenderás cómo:
 - Configure su entorno Java con Aspose.Cells
 - Modificar el comportamiento de los hipervínculos en Excel al exportar a HTML

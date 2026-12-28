@@ -12,9 +12,6 @@
 
 Trabalhar com arquivos do Excel programaticamente permite o gerenciamento dinâmico de dados, essencial para tarefas como geração automatizada de relatórios ou criação de painéis interativos. Este tutorial demonstra como usar o Aspose.Cells para .NET para criar e personalizar pastas de trabalho e comentários de forma eficaz.
 
-**Palavras-chave primárias**: Aspose.Cells .NET, Personalização da pasta de trabalho
-**Palavras-chave secundárias**: Personalização de Comentários, Manipulação Programática do Excel
-
 Neste guia, você aprenderá:
 - Como instanciar e configurar uma nova pasta de trabalho
 - Insira texto nas células com precisão

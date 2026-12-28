@@ -73,9 +73,6 @@ weight: 1
 ## 介紹
 在當今以資料為驅動的世界中，高效管理與處理試算表資料至關重要。無論是自動化報告、分析龐大資料集，或將 Excel 與其他系統整合，程式化**迭代欄位**的能力都能顯著簡化工作流程。在本教學中，您將學會如何**載入 Excel 工作簿 Java**、讀取欄位資料，甚至將欄位轉換為清單——同時保持記憶體使用量受控。
 
-**主要關鍵字：** handle large excel files  
-**次要關鍵字：** how to iterate columns, read excel column data, convert column to list, load excel workbook java  
-
 ### 您將學習
 - 如何設定與使用 Aspose.Cells for Java。  
 - 一步一步**迭代欄位**於 Excel 試算表中。  

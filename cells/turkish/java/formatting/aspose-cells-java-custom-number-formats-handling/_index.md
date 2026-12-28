@@ -11,9 +11,6 @@
 ## giriiş
 Java kullanarak Excel çalışma kitaplarınızdaki özel sayı biçimlerini yönetmekte zorluk mu çekiyorsunuz? Yalnız değilsiniz! Birçok geliştirici karmaşık Excel işlemlerini programatik olarak yönetirken zorluklarla karşılaşıyor. Bu kapsamlı eğitim, özel sayı biçimlerini verimli bir şekilde işlemeye odaklanarak Aspose.Cells for Java kullanarak bir çalışma kitabı oluşturma ve yapılandırma konusunda size rehberlik edecektir.
 
-**Birincil Anahtar Kelime**: Aspose.Cells Java Çalışma Kitabı
-**İkincil Anahtar Sözcükler**: Özel Sayı Biçimleri, Çalışma Kitabı Yapılandırması
-
 ### Ne Öğreneceksiniz:
 - Aspose.Cells ile bir Excel çalışma kitabı oluşturma ve yapılandırma.
 - Değerleri ayarlamak için çalışma sayfalarına ve hücrelere erişim.

@@ -75,9 +75,6 @@ Aspose.Cells for Java와 함께 Excel 스프레드시트에서 데이터 조작�
 ## 소개
 오늘날 데이터 중심의 세계에서 스프레드시트 데이터를 효율적으로 관리하고 처리하는 것은 매우 중요합니다. 보고서를 자동화하거나, 방대한 데이터 세트를 분석하거나, Excel을 다른 시스템과 통합하든, 프로그래밍 방식으로 **열을 반복**하는 능력은 작업 흐름을 크게 간소화할 수 있습니다. 이 튜토리얼에서는 **load excel workbook java** 방법을 배우고, 열 데이터를 읽으며, 열을 리스트로 변환하는 방법까지 알아볼 수 있습니다—모두 메모리 사용량을 제어하면서.
 
-**주요 키워드:** handle large excel files  
-**보조 키워드:** how to iterate columns, read excel column data, convert column to list, load excel workbook java  
-
 ### 배울 내용
 - Aspose.Cells for Java를 설정하고 사용하는 방법.  
 - Excel 스프레드시트에서 **열을 반복하는 방법**을 단계별로.  

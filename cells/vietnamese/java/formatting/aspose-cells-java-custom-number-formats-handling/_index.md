@@ -11,9 +11,6 @@
 ## Giới thiệu
 Bạn đang gặp khó khăn trong việc quản lý các định dạng số tùy chỉnh trong sổ làm việc Excel của mình bằng Java? Bạn không đơn độc! Nhiều nhà phát triển gặp phải những thách thức khi quản lý các hoạt động Excel phức tạp theo chương trình. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách tạo và cấu hình sổ làm việc bằng Aspose.Cells for Java, tập trung vào việc xử lý các định dạng số tùy chỉnh một cách hiệu quả.
 
-**Từ khóa chính**: Sổ làm việc Java Aspose.Cells
-**Từ khóa phụ**: Định dạng số tùy chỉnh, Cấu hình sổ làm việc
-
 ### Những gì bạn sẽ học được:
 - Tạo và cấu hình bảng tính Excel bằng Aspose.Cells.
 - Truy cập vào bảng tính và ô để đặt giá trị.

@@ -185,8 +185,3 @@ Aspose.Cells는 다른 시스템과 원활하게 통합되어 Java 애플리케�
 - [무료 체험](https://releases.aspose.com/cells/java/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/cells)
-
-### 키워드 추천
-- "자바용 Aspose.Cells"
-- "Excel 통합 문서 자동화"
-- "Java Excel 통합"

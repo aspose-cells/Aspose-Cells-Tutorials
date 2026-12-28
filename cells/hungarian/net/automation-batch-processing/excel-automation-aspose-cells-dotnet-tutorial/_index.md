@@ -230,8 +230,3 @@ Végül mentse el a konfigurált munkafüzetet Excel-fájlként.
 ## Következtetés
 
 Most már megtanultad, hogyan automatizálhatod az ismétlődő feladatokat Excelben az Aspose.Cells for .NET használatával. Ez az útmutató a képek olvasását, a munkafüzetek konfigurálását, a formázott fejlécek hozzáadását, az intelligens jelölők beszúrását, az adatforrások létrehozását, az intelligens jelölők feldolgozását és a munkafüzet Excel-fájlként való mentését tárgyalta. Ezekkel a készségekkel hatékonyan egyszerűsítheted az Excel-munkafolyamataidat.
-
-## Kulcsszóajánlások
-- "Excel automatizálás Aspose.Cells segítségével"
-- "Aspose.Cells .NET"
-- "Intelligens jelölőfeldolgozás Excelben"

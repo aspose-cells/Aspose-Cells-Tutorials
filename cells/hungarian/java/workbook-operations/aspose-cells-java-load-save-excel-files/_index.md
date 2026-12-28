@@ -12,8 +12,6 @@
 
 Szeretnéd egyszerűsíteni az adatfeldolgozási feladataidat az Excel-fájlok Java használatával történő hatékony betöltésével, kezelésével és mentésével? Ez az oktatóanyag végigvezet a folyamaton, amit a Java használatán keresztül mutat be. **Aspose.Cells Java-hoz**, egy hatékony könyvtár, amely leegyszerűsíti az Excel-dokumentumokkal való munkát. Akár jelentéseket automatizál, akár Excel-alapú munkafolyamatokat integrál alkalmazásaiba, az Aspose.Cells robusztus, fejlesztőkre szabott megoldásokat kínál.
 
-**Kulcsszavak:** Aspose.Cells Java, Excel fájlok betöltése és mentése
-
 **Amit tanulni fogsz:**
 - Az Aspose.Cells beállítása egy Java projektben
 - Meglévő Excel fájl betöltése az Aspose.Cells használatával

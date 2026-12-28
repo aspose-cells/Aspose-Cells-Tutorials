@@ -75,9 +75,6 @@ Aspose.Cells for Java ile Excel elektronik tablolarında veri manipülasyonunun 
 ## Giriş
 Bugünün veri odaklı dünyasında, elektronik tablo verilerini verimli bir şekilde yönetmek ve işlemek çok önemlidir. Raporları otomatikleştiriyor, devasa veri setlerini analiz ediyor ya da Excel'i diğer sistemlerle entegre ediyor olun, programlı olarak **sütunları yinelemek** yeteneği iş akışınızı büyük ölçüde hızlandırabilir. Bu öğreticide **load excel workbook java** nasıl yapılacağını, sütun verilerini nasıl okuyacağınızı ve hatta bir sütunu listeye nasıl dönüştüreceğinizi keşfedeceksiniz—bütün bunları bellek kullanımını kontrol altında tutarak.
 
-**Primary keyword:** handle large excel files  
-**Secondary keywords:** how to iterate columns, read excel column data, convert column to list, load excel workbook java  
-
 ### Öğrenecekleriniz
 - Aspose.Cells for Java'ı nasıl kurup kullanacağınızı.  
 - Adım adım **sütunları nasıl yineleyeceğinizi** bir Excel elektronik tablosunda.  

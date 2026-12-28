@@ -76,9 +76,6 @@ Sblocca il potere della manipolazione dei dati nei fogli di calcolo Excel con As
 ## Introduzione
 Nel mondo odierno guidato dai dati, gestire ed elaborare efficientemente i dati dei fogli di calcolo è fondamentale. Che tu stia automatizzando report, analizzando dataset massivi o integrando Excel con altri sistemi, la capacità di **iterare colonne** programmaticamente può semplificare notevolmente il tuo flusso di lavoro. In questo tutorial scoprirai come **caricare excel workbook java**, leggere i dati delle colonne e persino convertire una colonna in una lista—tutto mantenendo l'uso della memoria sotto controllo.
 
-**Primary keyword:** gestire file excel di grandi dimensioni  
-**Secondary keywords:** come iterare colonne, leggere dati colonna excel, convertire colonna in lista, caricare excel workbook java  
-
 ### Cosa imparerai
 - Come configurare e utilizzare Aspose.Cells per Java.  
 - Passo‑passo **come iterare colonne** in un foglio Excel.  

@@ -235,8 +235,3 @@ Finally, save your configured workbook as an Excel file.
 ## Conclusion
 
 You've now learned how to automate repetitive tasks in Excel using Aspose.Cells for .NET. This guide covered reading images, configuring workbooks, adding styled headers, inserting smart markers, creating data sources, processing smart markers, and saving the workbook as an Excel file. With these skills, you can streamline your Excel workflows efficiently.
-
-## Keyword Recommendations
-- "Excel Automation with Aspose.Cells"
-- "Aspose.Cells .NET"
-- "Smart Marker Processing in Excel"

@@ -185,8 +185,3 @@ saver.saveWorkbook(wb);
 - [Δωρεάν δοκιμή](https://releases.aspose.com/cells/java/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells)
-
-### Προτάσεις λέξεων-κλειδιών
-- "Aspose.Cells για Java"
-- "Αυτοματοποίηση βιβλίου εργασίας Excel"
-- "Ενσωμάτωση Java Excel"

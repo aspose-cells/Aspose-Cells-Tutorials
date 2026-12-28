@@ -202,8 +202,3 @@ Bạn có thể chọn phiên bản dùng thử miễn phí, yêu cầu giấy p
 
 **Tôi có thể tìm thêm tài nguyên và hỗ trợ ở đâu?**  
 Khám phá [Tài liệu chính thức của Aspose](https://docs.aspose.com/cells/net/) và tham gia diễn đàn cộng đồng để được hỗ trợ thêm.
-
-## Khuyến nghị từ khóa
-- "Tạo PivotTable với Aspose.Cells"
-- "Định dạng dữ liệu Excel bằng Aspose.Cells"
-- "Phân tích dữ liệu trong các ứng dụng .NET với Aspose.Cells"

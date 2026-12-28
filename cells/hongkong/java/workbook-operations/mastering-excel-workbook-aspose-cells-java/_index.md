@@ -246,8 +246,3 @@ Aspose.Cells for Java 為以程式設計方式處理 Excel 檔案開闢了無限
 
 **我可以在商業應用中使用這個函式庫嗎？**  
 是的，但一定要從 Aspose 獲得適當的許可證。
-
-## 關鍵字推薦
-- 主要關鍵字：“Aspose.Cells Java”
-- 次要關鍵字 1：“Excel 工作簿建立”
-- 次要關鍵字 2：“使用 Java 來設定 Excel 儲存格的樣式”

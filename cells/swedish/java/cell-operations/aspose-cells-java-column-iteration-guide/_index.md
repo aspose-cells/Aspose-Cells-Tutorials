@@ -75,9 +75,6 @@ Lås upp kraften i datamanipulering i Excel-kalkylblad med Aspose.Cells för Jav
 ## Introduktion
 I dagens datadrivna värld är det avgörande att effektivt hantera och bearbeta kalkylbladsdata. Oavsett om du automatiserar rapporter, analyserar enorma dataset eller integrerar Excel med andra system, kan förmågan att **iterate columns** programatiskt dramatiskt förenkla ditt arbetsflöde. I den här handledningen kommer du att upptäcka hur du **load excel workbook java**, läser kolumndata och till och med konverterar en kolumn till en lista—allt medan minnesanvändningen hålls under kontroll.
 
-**Primärt nyckelord:** handle large excel files  
-**Sekundära nyckelord:** how to iterate columns, read excel column data, convert column to list, load excel workbook java  
-
 ### Vad du kommer att lära dig
 - Hur du installerar och använder Aspose.Cells för Java.  
 - Steg‑för‑steg **how to iterate columns** i ett Excel‑kalkylblad.  

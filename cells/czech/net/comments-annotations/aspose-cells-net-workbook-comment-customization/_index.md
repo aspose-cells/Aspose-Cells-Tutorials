@@ -12,9 +12,6 @@
 
 Práce s excelovými soubory programově umožňuje dynamickou správu dat, což je nezbytné pro úkoly, jako je automatizované generování sestav nebo vytváření interaktivních dashboardů. Tento tutoriál ukazuje, jak efektivně používat Aspose.Cells pro .NET k vytváření a úpravě sešitů a komentářů.
 
-**Primární klíčová slova**Aspose.Cells .NET, Úpravy sešitů
-**Sekundární klíčová slova**Přizpůsobení komentářů, programová manipulace s Excelem
-
 V této příručce se dozvíte:
 - Jak vytvořit instanci a nakonfigurovat nový sešit
 - Vkládejte text do buněk přesně

@@ -11,9 +11,6 @@
 ## Bevezetés
 Kesulitan mengelola format angka kustom di buku kerja Excel Anda menggunakan Java? Anda tidak sendirian! Banyak pengembang menghadapi tantangan saat mengelola operasi Excel yang rumit secara terprogram. Tutorial komprehensif ini akan memandu Anda membuat dan mengonfigurasi buku kerja menggunakan Aspose.Cells untuk Java, dengan fokus pada penanganan format angka kustom secara efisien.
 
-**Elsődleges kulcsszó**: Buku Kerja Java Aspose.Cells
-**Kata Kunci Sekunder**: Format Angka Kustom, Konfigurasi Buku Kerja
-
 ### Amit tanulni fogsz:
 - Membuat dan mengonfigurasi buku kerja Excel dengan Aspose.Cells.
 - Mengakses lembar kerja dan sel untuk menetapkan nilai.

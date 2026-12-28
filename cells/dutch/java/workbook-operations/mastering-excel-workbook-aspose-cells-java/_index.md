@@ -246,8 +246,3 @@ Het is getest op JDK 8 en later; controleer echter altijd de compatibiliteit met
 
 **Kan ik deze bibliotheek gebruiken in commerciële toepassingen?**  
 Ja, maar zorg ervoor dat u de juiste licentie van Aspose verkrijgt.
-
-## Aanbevelingen voor trefwoorden
-- Primair trefwoord: "Aspose.Cells Java"
-- Secundair trefwoord 1: "Excel-werkmap maken"
-- Secundair trefwoord 2: "Excelcellen stylen met Java"

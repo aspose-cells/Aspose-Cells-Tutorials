@@ -10,8 +10,6 @@
 ## Bevezetés
 Szeretnéd fejleszteni adatelemzési képességeidet Excel-fájljaidban található pivot-táblázatok Java használatával történő optimalizálásával? Ha igen, ez az oktatóanyag ezt a problémát hivatott megoldani azáltal, hogy bemutatja, hogyan használhatod ki az Aspose.Cells for Java hatékony funkcióit. A mai adatvezérelt világban a pivot-táblázatok hatékony kezelése és frissítése jelentősen javíthatja a munkafolyamatodat.
 
-**Kulcsszavak:** Aspose.Cells Java, Pivot tábla optimalizálás
-
 Ebben az útmutatóban megtudhatja, hogyan:
 - Munkafüzet betöltése egy megadott könyvtárból
 - Hozzáférési munkalapok és a hozzájuk tartozó kimutatástáblák gyűjteményei

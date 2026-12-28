@@ -12,9 +12,6 @@
 
 Att arbeta med Excel-filer programmatiskt möjliggör dynamisk datahantering, vilket är avgörande för uppgifter som automatiserad rapportgenerering eller att bygga interaktiva dashboards. Den här handledningen visar hur man använder Aspose.Cells för .NET för att effektivt skapa och anpassa arbetsböcker och kommentarer.
 
-**Primära nyckelord**Aspose.Cells .NET, Anpassning av arbetsböcker
-**Sekundära sökord**Anpassning av kommentarer, programmatisk Excel-manipulation
-
 I den här guiden får du lära dig:
 - Hur man instansierar och konfigurerar en ny arbetsbok
 - Infoga text i celler korrekt

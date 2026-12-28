@@ -12,9 +12,6 @@
 
 Automatizar a tarefa de copiar linhas em uma planilha do Excel é uma necessidade comum em tarefas como migração de dados, processos de backup ou geração de relatórios. Este guia mostrará como usar o Aspose.Cells para .NET para copiar várias linhas com eficiência em um aplicativo C#.
 
-**Palavras-chave primárias:** Aspose.Cells .NET, automação do Excel com C#
-**Palavras-chave secundárias:** Manipulação de dados, gerenciamento de planilhas
-
 Neste tutorial, você aprenderá:
 - Como configurar o Aspose.Cells para .NET
 - As etapas para copiar linhas usando Aspose.Cells em um aplicativo C#

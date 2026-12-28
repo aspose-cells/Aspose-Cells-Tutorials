@@ -12,9 +12,6 @@
 
 Stai cercando di automatizzare scenari di dati complessi nei tuoi fogli di calcolo Excel? Che tu sia un analista finanziario, un project manager o uno sviluppatore software, creare e gestire scenari in modo efficiente può migliorare significativamente i processi decisionali. Questa guida ti guiderà nell'utilizzo di *Aspose.Cells per Java* per semplificare questo compito.
 
-**Parole chiave primarie**: Aspose.Cells Java, scenari Excel
-**Parole chiave secondarie**: Automazione, gestione dei dati, analisi degli scenari
-
 Questo tutorial si concentra sulla creazione e gestione di scenari nelle cartelle di lavoro di Excel con la potente libreria Aspose.Cells. Al termine di questa guida, sarai in grado di:
 - Configurare e utilizzare Aspose.Cells per Java
 - Creare e gestire in modo programmatico scenari all'interno di fogli Excel

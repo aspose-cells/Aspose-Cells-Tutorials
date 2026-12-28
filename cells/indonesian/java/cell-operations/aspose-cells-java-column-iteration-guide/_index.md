@@ -77,9 +77,6 @@ Buka kekuatan manipulasi data dalam spreadsheet Excel dengan Aspose.Cells untuk 
 
 Di dunia yang didorong oleh data saat ini, mengelola dan memproses data spreadsheet secara efisien sangat penting. Baik Anda mengotomatisasi laporan, menganalisis dataset besar, atau mengintegrasikan Excel dengan sistem lain, kemampuan untuk **mengiterasi kolom** secara programatik dapat secara dramatis menyederhanakan alur kerja Anda. Dalam tutorial ini Anda akan menemukan cara **memuat workbook excel java**, membaca data kolom, dan bahkan mengonversi kolom menjadi daftar—semua sambil menjaga penggunaan memori tetap terkendali.
 
-**Kata kunci utama:** menangani file excel besar  
-**Kata kunci sekunder:** cara mengiterasi kolom, membaca data kolom excel, mengonversi kolom menjadi daftar, memuat workbook excel java  
-
 ### Apa yang akan Anda pelajari
 
 - Cara menyiapkan dan menggunakan Aspose.Cells untuk Java.  

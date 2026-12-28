@@ -12,9 +12,6 @@
 
 在当今的数字环境中，网页通常包含引导用户访问其他资源的超链接。高效的超链接管理对于优化SEO和用户体验至关重要。您是否需要在将Excel文件导出为HTML文档时修改其内部超链接的目标行为？我们的解决方案利用Aspose.Cells for Java，提供了一种强大的方法来调整HTML导出中超链接的行为。
 
-**主要关键词：** Aspose.Cells Java，更改 HTML 链接目标
-**次要关键词：** 超链接管理、从 Excel 导出 HTML
-
 本教程将指导您使用 Aspose.Cells for Java 更改超链接目标类型的过程。最后，您将了解如何：
 - 使用 Aspose.Cells 设置您的 Java 环境
 - 导出为 HTML 时修改 Excel 中的超链接行为

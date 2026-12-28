@@ -222,8 +222,3 @@ Aspose.Cells를 사용하면 원형 차트 외에도 막대형 차트, 선형 �
 
 **Aspose.Cells는 모든 버전의 .NET과 호환됩니까?**  
 네, 다양한 .NET Frameworks 및 .NET Core 버전과 호환됩니다.
-
-## 키워드 추천
-- ".NET용 Aspose.Cells"
-- "Excel 통합 문서 만들기"
-- "엑셀 파이 차트"

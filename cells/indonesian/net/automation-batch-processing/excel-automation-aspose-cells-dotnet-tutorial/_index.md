@@ -230,8 +230,3 @@ Terakhir, simpan buku kerja yang Anda konfigurasikan sebagai berkas Excel.
 ## Következtetés
 
 Anda kini telah mempelajari cara mengotomatiskan tugas berulang di Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup membaca gambar, mengonfigurasi buku kerja, menambahkan tajuk bergaya, menyisipkan penanda cerdas, membuat sumber data, memproses penanda cerdas, dan menyimpan buku kerja sebagai file Excel. Dengan keterampilan ini, Anda dapat menyederhanakan alur kerja Excel secara efisien.
-
-## Rekomendasi Kata Kunci
-- "Otomatisasi Excel dengan Aspose.Cells"
-- "Aspose.Cells.NET"
-- “Pemrosesan Penanda Cerdas di Excel”

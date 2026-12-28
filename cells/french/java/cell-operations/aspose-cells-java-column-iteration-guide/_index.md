@@ -76,9 +76,6 @@ Débloquez la puissance de la manipulation de données dans les feuilles de calc
 ## Introduction
 Dans le monde actuel axé sur les données, gérer et traiter efficacement les données de feuilles de calcul est crucial. Que vous automatisiez des rapports, analysiez d'énormes ensembles de données ou intégriez Excel à d'autres systèmes, la capacité à **itérer les colonnes** programmaticalement peut considérablement rationaliser votre flux de travail. Dans ce tutoriel, vous découvrirez comment **charger un classeur Excel en Java**, lire les données d'une colonne et même convertir une colonne en liste—tout en maintenant la consommation de mémoire sous contrôle.
 
-**Mot‑clé principal :** gérer de gros fichiers Excel  
-**Mots‑clés secondaires :** comment itérer les colonnes, lire les données d'une colonne Excel, convertir une colonne en liste, charger un classeur Excel java  
-
 ### Ce que vous apprendrez
 - Comment installer et utiliser Aspose.Cells pour Java.  
 - Étape par étape **comment itérer les colonnes** dans une feuille de calcul Excel.  

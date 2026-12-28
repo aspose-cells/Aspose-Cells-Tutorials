@@ -246,8 +246,3 @@ Es wurde auf JDK 8 und höher getestet. Überprüfen Sie jedoch immer die Kompat
 
 **Kann ich diese Bibliothek in kommerziellen Anwendungen verwenden?**  
 Ja, aber stellen Sie sicher, dass Sie die entsprechende Lizenz von Aspose erhalten.
-
-## Keyword-Empfehlungen
-- Primäres Schlüsselwort: "Aspose.Cells Java"
-- Sekundärschlüsselwort 1: „Excel-Arbeitsmappe erstellen“
-- Sekundärschlüsselwort 2: „Excel-Zellen mit Java stylen“

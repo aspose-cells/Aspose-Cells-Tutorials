@@ -14,7 +14,6 @@ Die Erstellung klarer und effektiver Diagramme ist für die Datenvisualisierung 
 
 In dieser Anleitung erfahren Sie, wie Sie mit Aspose.Cells für .NET die Ausrichtung der Teilstrichbeschriftungen Ihres Diagramms anpassen und so Ihre Datenpräsentation verbessern. Folgendes lernen Sie:
 
-- **Primäres Schlüsselwort:** Ändern Sie die Richtung der Diagramm-Tick-Beschriftung mit Aspose.Cells für .NET
 - Einrichten und Konfigurieren von Aspose.Cells in einer .NET-Umgebung
 - Schritt-für-Schritt-Anleitung zum Ändern der Richtungen der Teilstrichbeschriftungen im Diagramm
 - Praktische Anwendungen dieser Funktion

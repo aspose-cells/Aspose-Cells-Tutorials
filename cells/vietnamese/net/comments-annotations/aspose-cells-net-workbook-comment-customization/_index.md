@@ -12,9 +12,6 @@
 
 Làm việc với các tệp Excel theo chương trình cho phép quản lý dữ liệu động, cần thiết cho các tác vụ như tạo báo cáo tự động hoặc xây dựng bảng điều khiển tương tác. Hướng dẫn này trình bày cách sử dụng Aspose.Cells cho .NET để tạo và tùy chỉnh sổ làm việc và chú thích hiệu quả.
 
-**Từ khóa chính**: Aspose.Cells .NET, Tùy chỉnh sổ làm việc
-**Từ khóa phụ**: Tùy chỉnh bình luận, Thao tác Excel theo chương trình
-
 Trong hướng dẫn này, bạn sẽ học được:
 - Cách khởi tạo và cấu hình một bảng tính mới
 - Chèn văn bản vào ô một cách chính xác

@@ -78,9 +78,6 @@ weight: 1
 
 En el mundo impulsado por datos de hoy, gestionar y procesar eficientemente los datos de hojas de cálculo es crucial. Ya sea que estés automatizando informes, analizando conjuntos de datos masivos o integrando Excel con otros sistemas, la capacidad de **iterar columnas** programáticamente puede simplificar drásticamente tu flujo de trabajo. En este tutorial descubrirás cómo **cargar excel workbook java**, leer datos de columnas y hasta convertir una columna en una lista, todo mientras mantienes el uso de memoria bajo control.
 
-**Palabra clave principal:** handle large excel files  
-**Palabras clave secundarias:** how to iterate columns, read excel column data, convert column to list, load excel workbook java  
-
 ### Lo que aprenderás
 - Cómo configurar y usar Aspose.Cells para Java.  
 - Paso a paso **cómo iterar columnas** en una hoja de cálculo Excel.  

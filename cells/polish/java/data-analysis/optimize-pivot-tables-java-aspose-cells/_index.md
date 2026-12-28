@@ -10,8 +10,6 @@
 ## Wstęp
 Czy chcesz zwiększyć swoje możliwości analizy danych, optymalizując tabele przestawne w plikach Excela przy użyciu Javy? Jeśli tak, ten samouczek został zaprojektowany, aby rozwiązać ten problem, pokazując, jak wykorzystać potężne funkcje Aspose.Cells dla Javy. W dzisiejszym świecie zorientowanym na dane, efektywne zarządzanie i aktualizowanie tabel przestawnych może znacznie usprawnić Twój przepływ pracy.
 
-**Słowa kluczowe:** Aspose.Cells Java, optymalizacja tabeli przestawnej
-
 W tym przewodniku dowiesz się, jak:
 - Załaduj skoroszyt z określonego katalogu
 - Uzyskaj dostęp do arkuszy kalkulacyjnych i ich zbiorów tabel przestawnych

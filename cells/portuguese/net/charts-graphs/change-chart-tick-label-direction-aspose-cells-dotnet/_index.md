@@ -14,7 +14,6 @@ Criar gráficos claros e eficazes é essencial na visualização de dados. Um de
 
 Neste guia, exploraremos como usar o Aspose.Cells para .NET para ajustar a orientação dos rótulos de escala do seu gráfico, aprimorando suas habilidades de apresentação de dados. Veja o que você aprenderá:
 
-- **Palavra-chave primária:** Alterar a direção do rótulo do gráfico com Aspose.Cells para .NET
 - Configurando e configurando Aspose.Cells em um ambiente .NET
 - Instruções passo a passo para modificar as direções dos rótulos de marcação do gráfico
 - Aplicações práticas deste recurso

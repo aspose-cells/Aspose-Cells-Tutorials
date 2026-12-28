@@ -246,8 +246,3 @@ Sử dụng phương pháp phát trực tuyến và đảm bảo bạn quản l�
 
 **Tôi có thể sử dụng thư viện này trong các ứng dụng thương mại không?**  
 Có, nhưng hãy đảm bảo bạn có được giấy phép phù hợp từ Aspose.
-
-## Khuyến nghị từ khóa
-- Từ khóa chính: "Aspose.Cells Java"
-- Từ khóa phụ 1: "Tạo bảng tính Excel"
-- Từ khóa phụ 2: "tạo kiểu cho ô Excel bằng Java"

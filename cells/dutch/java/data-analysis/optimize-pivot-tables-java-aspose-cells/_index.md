@@ -10,8 +10,6 @@
 ## Invoering
 Wilt u uw data-analysemogelijkheden verbeteren door draaitabellen in uw Excel-bestanden te optimaliseren met Java? Zo ja, dan is deze tutorial ontworpen om dat probleem op te lossen door te laten zien hoe u de krachtige functies van Aspose.Cells voor Java kunt benutten. In de huidige datagedreven wereld kan het efficiënt beheren en bijwerken van draaitabellen uw workflow aanzienlijk verbeteren.
 
-**Trefwoorden:** Aspose.Cells Java, draaitabeloptimalisatie
-
 In deze handleiding leert u het volgende:
 - Een werkmap laden vanuit een opgegeven directory
 - Toegang tot werkbladen en hun verzamelingen draaitabellen

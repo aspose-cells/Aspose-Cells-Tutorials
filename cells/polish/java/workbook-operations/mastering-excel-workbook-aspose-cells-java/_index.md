@@ -246,8 +246,3 @@ Rozwiązanie zostało przetestowane na JDK 8 i nowszych wersjach. Należy jednak
 
 **Czy mogę używać tej biblioteki w aplikacjach komercyjnych?**  
 Tak, ale pamiętaj o uzyskaniu odpowiedniej licencji od Aspose.
-
-## Rekomendacje słów kluczowych
-- Główne słowo kluczowe: „Aspose.Cells Java”
-- Słowo kluczowe drugorzędne 1: „Tworzenie skoroszytu programu Excel”
-- Słowo kluczowe drugorzędne 2: „stylizacja komórek Excela za pomocą języka Java”

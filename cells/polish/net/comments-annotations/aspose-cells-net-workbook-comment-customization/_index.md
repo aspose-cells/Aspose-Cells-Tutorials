@@ -12,9 +12,6 @@
 
 Praca z plikami Excel programowo umożliwia dynamiczne zarządzanie danymi, co jest niezbędne do zadań takich jak automatyczne generowanie raportów lub budowanie interaktywnych pulpitów nawigacyjnych. Ten samouczek pokazuje, jak używać Aspose.Cells dla .NET do efektywnego tworzenia i dostosowywania skoroszytów i komentarzy.
 
-**Główne słowa kluczowe**: Aspose.Cells .NET, dostosowywanie skoroszytu
-**Słowa kluczowe drugorzędne**: Komentarze Dostosowywanie, Programowa Manipulacja Excelem
-
 W tym przewodniku dowiesz się:
 - Jak utworzyć i skonfigurować nowy skoroszyt
 - Wstawiaj tekst do komórek dokładnie

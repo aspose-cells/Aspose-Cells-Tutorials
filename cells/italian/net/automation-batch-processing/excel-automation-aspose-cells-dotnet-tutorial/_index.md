@@ -230,8 +230,3 @@ Infine, salva la cartella di lavoro configurata come file Excel.
 ## Conclusione
 
 Ora hai imparato come automatizzare le attività ripetitive in Excel utilizzando Aspose.Cells per .NET. Questa guida ha trattato la lettura di immagini, la configurazione di cartelle di lavoro, l'aggiunta di intestazioni con stili, l'inserimento di indicatori intelligenti, la creazione di origini dati, l'elaborazione di indicatori intelligenti e il salvataggio della cartella di lavoro come file Excel. Grazie a queste competenze, puoi semplificare i flussi di lavoro di Excel in modo efficiente.
-
-## Consigli per le parole chiave
-- "Automazione di Excel con Aspose.Cells"
-- "Aspose.Cells .NET"
-- "Elaborazione intelligente dei marcatori in Excel"

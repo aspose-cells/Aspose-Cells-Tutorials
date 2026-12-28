@@ -14,7 +14,6 @@ Chuyển đổi tệp Excel sang PDF là một tác vụ phổ biến thường 
 
 Trong hướng dẫn toàn diện này, chúng tôi sẽ trình bày cách thiết lập Aspose.Cells trong môi trường C# .NET và triển khai các tính năng cho phép chuyển đổi Excel sang PDF không có lỗi. Sau đây là những gì bạn sẽ học:
 
-- **Từ khóa chính**: Bỏ qua lỗi trong quá trình chuyển đổi Excel sang PDF
 - Thiết lập thư viện Aspose.Cells cho .NET bằng các trình quản lý gói khác nhau
 - Triển khai tùy chọn lưu PDF để bỏ qua các sự cố hiển thị
 - Tối ưu hóa hiệu suất ứng dụng của bạn khi xử lý các tập dữ liệu lớn

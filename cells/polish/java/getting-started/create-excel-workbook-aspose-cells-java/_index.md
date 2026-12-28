@@ -185,8 +185,3 @@ Postępując zgodnie z tym przewodnikiem, masz teraz solidne rozwiązanie do two
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells)
-
-### Rekomendacje słów kluczowych
-- „Aspose.Cells dla Javy”
-- „Automatyzacja skoroszytu programu Excel”
-- „Integracja Java Excel”

@@ -273,10 +273,3 @@ public class ExcelDemo {
 ## Conclusion
 
 You've successfully learned how to add a text box and set line spacing in an Excel workbook using Aspose.Cells for Java. This enhances your ability to create dynamic, visually appealing reports.
-
-## Keyword Recommendations
-- "Aspose.Cells for Java"
-- "Add Text Box in Excel"
-- "Set Line Spacing in Excel"
-- "Excel Workbook with Styled Text"
-- "Java and Aspose.Cells"

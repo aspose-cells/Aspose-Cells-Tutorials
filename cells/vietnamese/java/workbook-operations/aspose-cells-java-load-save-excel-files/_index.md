@@ -12,8 +12,6 @@
 
 Bạn có muốn sắp xếp hợp lý các tác vụ xử lý dữ liệu của mình bằng cách tải, thao tác và lưu các tệp Excel một cách hiệu quả bằng Java không? Hướng dẫn này sẽ hướng dẫn bạn qua quy trình sử dụng **Aspose.Cells cho Java**, một thư viện mạnh mẽ giúp đơn giản hóa việc làm việc với các tài liệu Excel. Cho dù bạn đang tự động hóa báo cáo hay tích hợp quy trình làm việc dựa trên Excel vào ứng dụng của mình, Aspose.Cells đều cung cấp các giải pháp mạnh mẽ dành riêng cho nhà phát triển.
 
-**Từ khóa:** Aspose.Cells Java, Tải và Lưu Tệp Excel
-
 **Những gì bạn sẽ học được:**
 - Cách thiết lập Aspose.Cells trong một dự án Java
 - Tải tệp Excel hiện có bằng Aspose.Cells
