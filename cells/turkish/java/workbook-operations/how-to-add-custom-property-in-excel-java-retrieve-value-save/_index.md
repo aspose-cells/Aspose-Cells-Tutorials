@@ -51,8 +51,6 @@ Kapsam:
 
 Aspose.Cells'ı daha önce hiç kullanmadıysanız endişelenmeyin. API basittir ve aşağıdaki kod, JAR dosyasını sınıf yolunuza ekledikten sonra çalıştırılmaya hazırdır.
 
-![Excel'de Java kullanarak özel özellik ekleme](image-url-placeholder "Excel'de Java kullanarak özel özellik ekleme")
-
 ---
 
 ## Özel Özellik Ekleme – Adım 1

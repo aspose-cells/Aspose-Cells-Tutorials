@@ -37,8 +37,6 @@ Het goede nieuws? Met een paar regels C# en de Aspose.Cells‑bibliotheek kun je
 
 > **Pro tip:** Als je nog geen licentie hebt, biedt Aspose een gratis tijdelijke sleutel waarmee je alle functies kunt testen zonder watermerken.
 
-![voorbeeld van word maken vanuit excel](image-placeholder.png "voorbeeld van word maken vanuit excel")
-
 ## Stap 1: Word maken vanuit Excel – Laad de werkmap
 
 Het eerste wat we doen is een `Workbook`‑object instantieren dat naar de bron‑`.xlsx` wijst. Beschouw de werkmap als de *bron‑datacontainer*; alles wat we later exporteren, bevindt zich erin.

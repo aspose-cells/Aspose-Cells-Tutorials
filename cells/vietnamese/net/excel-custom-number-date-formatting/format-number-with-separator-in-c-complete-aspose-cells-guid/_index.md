@@ -224,5 +224,3 @@ Tiếp theo, bạn có thể khám phá:
 * Tích hợp các chuỗi đã định dạng vào báo cáo PDF với Aspose.Words.
 
 Hãy thử những điều trên, và bạn sẽ nhanh chóng trở thành người được tin cậy cho việc định dạng bảng tính trong nhóm của mình. Chúc lập trình vui vẻ!  
-
-![Ảnh chụp màn hình hiển thị số đã định dạng có dấu phân cách trong Aspose.Cells](image-placeholder.png){alt="Số đã định dạng có dấu phân cách hiển thị trong đầu ra của Aspose.Cells"}

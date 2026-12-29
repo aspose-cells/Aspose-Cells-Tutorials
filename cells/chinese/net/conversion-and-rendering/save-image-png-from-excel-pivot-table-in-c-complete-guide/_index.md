@@ -200,8 +200,6 @@ namespace PivotToPngDemo
 
 打开 `pivot.png`，你会看到源数据透视表的完整视觉布局，包括行/列标题、合计以及所有应用的格式。
 
-![Resulting PNG after save image png operation](image-placeholder.png "Resulting PNG after save image png operation")
-
 *图片替代文字：* **保存 PNG 图像操作的结果，展示导出的数据透视表**。
 
 ## 常见陷阱与技巧  

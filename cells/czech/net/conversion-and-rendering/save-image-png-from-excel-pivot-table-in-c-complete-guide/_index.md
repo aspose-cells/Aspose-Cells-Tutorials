@@ -202,8 +202,6 @@ namespace PivotToPngDemo
 
 Pokud otevřete `pivot.png`, uvidíte přesné vizuální rozložení zdrojové kontingenční tabulky, včetně záhlaví řádků/sloupců, součtů a veškerého použitého formátování.
 
-![Výsledný PNG po operaci save image png](image-placeholder.png "Výsledný PNG po operaci save image png")
-
 *Text alternativy obrázku:* **Výsledek operace save image png zobrazující exportovanou kontingenční tabulku**.
 
 ## Časté úskalí a tipy

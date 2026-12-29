@@ -274,5 +274,3 @@ Ensuite, essayez d’étendre l’exemple pour copier les couleurs d’arrière�
 Des questions ? Laissez un commentaire ou explorez des sujets connexes comme « dynamic Excel‑to‑UI binding » et « theme‑aware colour conversion ». Bon codage !
 
 ---
-
-![exemple de copie de police](placeholder-image.jpg "comment copier la police d’une cellule Excel vers une TextBox")

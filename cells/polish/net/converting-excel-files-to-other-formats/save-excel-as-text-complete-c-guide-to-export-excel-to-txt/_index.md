@@ -183,8 +183,6 @@ To szybka kontrola poprawności jest przydatna w pipeline'ach CI, gdzie chcesz u
 
 ## Ilustracja
 
-![przykład zapisu excel jako tekst](image-placeholder.png){:alt="przykład zapisu excel jako tekst"}
-
 Powyższy zrzut ekranu pokazuje typowy widok Notatnika wygenerowanego pliku `.txt`, potwierdzający, że liczby są zaokrąglone do czterech cyfr znaczących.
 
 ---

@@ -186,8 +186,6 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 
 ## Image Illustration
 
-![save excel as text example](image-placeholder.png){:alt="παράδειγμα αποθήκευσης excel ως κείμενο"}
-
 Το screenshot παραπάνω δείχνει μια τυπική προβολή Notepad του παραγόμενου αρχείου `.txt`, επιβεβαιώνοντας ότι οι αριθμοί στρογγυλοποιούνται σε τέσσερα σημαντικά ψηφία.
 
 ---

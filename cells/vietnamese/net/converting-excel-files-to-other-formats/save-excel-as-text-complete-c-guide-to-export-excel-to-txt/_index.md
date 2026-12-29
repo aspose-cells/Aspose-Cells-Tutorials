@@ -185,8 +185,6 @@ Kiểm tra nhanh này rất hữu ích trong các pipeline CI khi bạn muốn k
 
 ## Minh Họa Hình Ảnh
 
-![ví dụ lưu excel dưới dạng văn bản](image-placeholder.png){:alt="ví dụ lưu excel dưới dạng văn bản"}
-
 Ảnh chụp màn hình trên cho thấy một cửa sổ Notepad điển hình của file `.txt` đã tạo, xác nhận rằng các số đã được làm tròn tới bốn chữ số có nghĩa.
 
 ---

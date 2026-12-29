@@ -64,8 +64,6 @@ Chỉ vậy—một dòng và bạn đã có một file Excel mới trong bộ n
 
 > **Mẹo chuyên nghiệp:** Nếu bạn cần nhiều sheet, có thể gọi `workbook.Worksheets.Add()` trước khi bắt đầu điền ô.
 
-![ví dụ tạo workbook excel](image-placeholder.png "ảnh chụp màn hình tạo workbook excel")
-
 *Văn bản thay thế ảnh: ví dụ tạo workbook excel hiển thị một sheet Excel trống trong IDE.*
 
 ## Áp Dụng Định Dạng Số Tùy Chỉnh cho Ô

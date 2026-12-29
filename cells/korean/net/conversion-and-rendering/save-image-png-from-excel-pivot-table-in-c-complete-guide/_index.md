@@ -200,8 +200,6 @@ namespace PivotToPngDemo
 
 `pivot.png`를 열면 원본 피벗 테이블의 시각적 레이아웃(행/열 헤더, 합계, 적용된 서식 등)이 그대로 표시됩니다.
 
-![Resulting PNG after save image png operation](image-placeholder.png "Resulting PNG after save image png operation")
-
 *Image alt text:* **save image png 작업 결과, 내보낸 피벗 테이블을 보여줍니다**.
 
 ## Common Pitfalls and Tips  

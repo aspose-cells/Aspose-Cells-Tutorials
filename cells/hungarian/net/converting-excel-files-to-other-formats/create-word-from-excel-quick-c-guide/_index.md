@@ -39,8 +39,6 @@ A jó hír? Néhány C# sorral és az Aspose.Cells könyvtárral **convert excel
 
 > **Pro tipp:** Ha még nincs licenced, az Aspose egy ingyenes ideiglenes kulcsot kínál, amely lehetővé teszi az összes funkció tesztelését vízjel nélkül.
 
-![create word from excel example](image-placeholder.png "create word from excel example")
-
 ## 1. lépés: Word létrehozása Excelből – A munkafüzet betöltése
 
 Az első lépés, hogy példányosítunk egy `Workbook` objektumot, amely a forrás `.xlsx` fájlra mutat. Tekintsd a munkafüzetet a *forrás adatkonténernek*; minden, amit később exportálunk, benne található.

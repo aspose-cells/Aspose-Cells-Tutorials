@@ -64,8 +64,6 @@ Itu saja—satu baris dan Anda memiliki file Excel baru di memori. Konstruktor `
 
 > **Tips pro:** Jika Anda membutuhkan beberapa sheet, Anda dapat memanggil `workbook.Worksheets.Add()` sebelum mulai mengisi sel.
 
-![Create excel workbook example](image-placeholder.png "Create excel workbook screenshot")
-
 *Image alt text: contoh membuat workbook excel yang menampilkan lembar Excel kosong di IDE.*
 
 ## Terapkan Format Angka Kustom ke Sel

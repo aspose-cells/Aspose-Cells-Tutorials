@@ -72,8 +72,6 @@ Du får också tips om hur du hanterar stora datamängder, flera kalkylblad och 
 
 Om du saknar någon av dessa, hämta dem nu—annars, låt oss dyka in.
 
-![aspose cells smart markers arbetsflödesdiagram](image-url-placeholder.png)
-
 ## Steg 1 – Ladda och spara arbetsbok
 
 Det första vi gör är att **load and save workbook**. Aspose.Cells abstraherar filformatet, så du kan arbeta med `.xlsx`, `.xls` eller till och med `.csv` utan att ändra en enda rad kod.

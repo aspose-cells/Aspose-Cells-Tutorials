@@ -72,8 +72,6 @@ Otrzymasz także wskazówki dotyczące obsługi dużych zestawów danych, wielu 
 
 Jeśli czegoś brakuje, zdobądź to teraz — w przeciwnym razie przejdźmy do działania.
 
-![diagram przepływu aspose cells smart markers](image-url-placeholder.png)
-
 ## Krok 1 – Załaduj i zapisz skoroszyt
 
 Pierwszą rzeczą, którą robimy, jest **load and save workbook**. Aspose.Cells abstrahuje format pliku, więc możesz pracować z `.xlsx`, `.xls` czy nawet `.csv` bez zmiany żadnej linii kodu.

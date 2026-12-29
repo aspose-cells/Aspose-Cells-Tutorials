@@ -64,8 +64,6 @@ C’est tout – une ligne et vous avez un tout nouveau fichier Excel en mémoir
 
 > **Astuce :** Si vous avez besoin de plusieurs feuilles, vous pouvez appeler `workbook.Worksheets.Add()` avant de commencer à remplir les cellules.
 
-![Exemple de création de classeur Excel](image-placeholder.png "Capture d’écran de création de classeur Excel")
-
 *Texte alternatif de l’image : exemple de création de classeur Excel montrant une feuille Excel vierge dans l’IDE.*
 
 ## Appliquer un format numérique personnalisé à une cellule

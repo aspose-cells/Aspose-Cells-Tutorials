@@ -215,5 +215,3 @@ C# を使って **Excel を XPS に変換**するために必要なすべてを�
 ---
 
 *ドキュメント ワークフローの自動化を始めませんか？コメントでユースケースを共有したり、サイドバーの GitHub gist をフォークしたりしてみてください。Happy coding!*
-
-![Excel を XPS に変換する図](placeholder-image.png "Excel → XPS 変換フローを示す図")

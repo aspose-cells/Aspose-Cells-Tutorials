@@ -215,5 +215,3 @@ Wypróbuj, dostosuj ustawienia strony i ewentualnie połącz konwersję w więks
 ---
 
 *Gotowy, aby zautomatyzować przepływ dokumentów? Dodaj komentarz poniżej, podziel się swoim przypadkiem użycia lub forknij gist na GitHubie podlinkowany w pasku bocznym. Szczęśliwego kodowania!*
-
-![diagram konwertowania excel do xps](placeholder-image.png "Diagram przedstawiający przepływ konwersji Excel → XPS")

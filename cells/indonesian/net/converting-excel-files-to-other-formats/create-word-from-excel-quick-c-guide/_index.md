@@ -38,8 +38,6 @@ Berita baik? Dengan beberapa baris C# dan perpustakaan Aspose.Cells Anda dapat *
 
 > **Pro tip:** Jika Anda belum memiliki lisensi, Aspose menawarkan kunci sementara gratis yang memungkinkan Anda menguji semua fitur tanpa watermark.
 
-![create word from excel example](image-placeholder.png "create word from excel example")
-
 ## Langkah 1: Buat Word dari Excel – Muat Workbook
 
 Hal pertama yang kita lakukan adalah menginstansiasi objek `Workbook` yang menunjuk ke file sumber `.xlsx`. Anggap workbook sebagai *kontainer data sumber*; semua yang nanti kami ekspor berada di dalamnya.

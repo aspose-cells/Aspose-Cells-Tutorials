@@ -199,8 +199,6 @@ namespace PivotToPngDemo
 
 `pivot.png` を開くと、元のピボットテーブルと同じ視覚レイアウトが表示されます。行/列ヘッダー、合計、および適用された書式設定がすべて含まれます。
 
-![save image png 操作後の結果 PNG](image-placeholder.png "save image png 操作後の結果 PNG")
-
 *画像の代替テキスト:* **エクスポートされたピボットテーブルを示す save image png 操作の結果**。
 
 ## よくある落とし穴とヒント  

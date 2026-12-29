@@ -65,8 +65,6 @@ Workbook workbook = new Workbook();
 
 > **Consiglio:** Se ti servono più fogli, puoi chiamare `workbook.Worksheets.Add()` prima di iniziare a riempire le celle.
 
-![Esempio di creazione cartella di lavoro Excel](image-placeholder.png "Screenshot della creazione della cartella di lavoro Excel")
-
 *Testo alternativo dell'immagine: esempio di creazione di una cartella di lavoro Excel che mostra un foglio Excel vuoto nell'IDE.*
 
 ## Applica un formato numerico personalizzato a una cella

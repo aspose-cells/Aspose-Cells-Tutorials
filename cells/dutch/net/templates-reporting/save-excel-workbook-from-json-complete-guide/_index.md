@@ -205,5 +205,3 @@ Je weet nu hoe je **save Excel workbook** kunt doen door **exporting JSON to Exc
 Wat is het volgende? Probeer de JSON‑bron te vervangen door een live‑API, voeg voorwaardelijke opmaak toe in het sjabloon, of embed grafieken die per blad worden bijgewerkt. De mogelijkheden zijn eindeloos, en hetzelfde patroon geldt of je nu een dagelijkse rapportage, een factuurgenerator, of een data‑dump‑utility bouwt.
 
 Heb je vragen of wil je je eigen variaties delen? Laat een reactie achter—veel plezier met coderen! 
-
-![Diagram van de SmartMarker-werkstroom die JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="save excel workbook voorbeeld"}

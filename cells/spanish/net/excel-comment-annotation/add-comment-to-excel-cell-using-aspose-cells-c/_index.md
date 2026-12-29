@@ -70,8 +70,6 @@ Antes de comenzar, asegúrate de tener:
 
 ¡Eso es todo—no se requieren paquetes NuGet adicionales más allá de `Aspose.Cells`!
 
-![Ejemplo de añadir comentario a una celda de Excel](image-placeholder.png "Captura de pantalla que muestra un comentario añadido a una celda de Excel")  
-
 *Texto alternativo de la imagen: añadir comentario a una celda de Excel usando Aspose.Cells Smart Marker*
 
 ## Paso 1: Cargar el libro de trabajo – la primera pieza del rompecabezas

@@ -64,8 +64,6 @@ Das war’s – eine Zeile und Sie haben eine brandneue Excel‑Datei im Speiche
 
 > **Pro‑Tipp:** Wenn Sie mehrere Arbeitsblätter benötigen, können Sie `workbook.Worksheets.Add()` aufrufen, bevor Sie mit dem Befüllen der Zellen beginnen.
 
-![Beispiel für das Erstellen einer Excel-Arbeitsmappe](image-placeholder.png "Screenshot zum Erstellen einer Excel-Arbeitsmappe")
-
 *Bildbeschreibung: Beispiel für das Erstellen einer Excel-Arbeitsmappe, das ein leeres Excel‑Blatt in der IDE zeigt.*
 
 ## Benutzerdefiniertes Zahlenformat auf eine Zelle anwenden

@@ -64,8 +64,6 @@ Hepsi bu—tek bir satır ve bellekte yepyeni bir Excel dosyanız var. `Workbook
 
 > **Pro ipucu:** Birden fazla sayfa ihtiyacınız varsa, hücreleri doldurmaya başlamadan önce `workbook.Worksheets.Add()` çağırabilirsiniz.
 
-![excel çalışma kitabı oluşturma örneği](image-placeholder.png "excel çalışma kitabı oluşturma ekran görüntüsü")
-
 *Görsel alt metni: IDE içinde boş bir Excel sayfasını gösteren excel çalışma kitabı oluşturma örneği.*
 
 ## Bir Hücreye Özel Sayı Biçimi Uygula

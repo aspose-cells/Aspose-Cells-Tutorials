@@ -42,8 +42,6 @@ Dalam panduan ini kami akan menelusuri solusi lengkap yang siap dijalankan yang 
 
 ---
 
-![Contoh Ekspor Excel ke HTML dengan baris yang dibekukan](image-placeholder.png "Tangkapan layar menunjukkan HTML yang diekspor dengan baris yang dibekukan – export excel to html")
-
 ## Langkah 1: Muat Workbook Excel – Ekspor Excel ke HTML
 
 Hal pertama yang harus Anda lakukan adalah memuat workbook ke memori. Aspose.Cells membuat ini menjadi satu baris kode, tetapi ada baiknya mengetahui apa yang terjadi di balik layar.

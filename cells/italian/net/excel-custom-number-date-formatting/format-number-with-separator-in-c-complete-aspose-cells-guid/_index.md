@@ -225,4 +225,4 @@ Successivamente, potresti esplorare:
 * Automatizzare esportazioni di massa dove ogni colonna necessita di una maschera diversa.  
 * Integrare le stringhe formattate in report PDF con Aspose.Words.
 
-Prova queste, e diventerai rapidamente la persona di riferimento per la formattazione dei fogli di calcolo nel tuo team. Buon coding!   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Formatted number with separator displayed in Aspose.Cells output"} )
+Prova queste, e diventerai rapidamente la persona di riferimento per la formattazione dei fogli di calcolo nel tuo team. Buon coding!

@@ -168,8 +168,6 @@ Ahora que dominas **crear un nuevo libro de trabajo**, **establecer el valor de 
 
 Cada uno de estos temas introduce nuevas palabras clave secundarias como “bulk import Excel data” o “CSV delimiter options”, que puedes explorar en tutoriales posteriores.
 
-![Screenshot of a C# console app creating a workbook and saving as CSV](image-placeholder.png "create new workbook in C# screenshot")
-
 *Texto alternativo: “crear un nuevo libro de trabajo en una aplicación de consola C# que muestra la exportación a CSV”*
 
 ## Conclusión

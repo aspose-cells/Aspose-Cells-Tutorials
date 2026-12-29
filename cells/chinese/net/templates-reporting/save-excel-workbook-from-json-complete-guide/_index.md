@@ -218,6 +218,4 @@ class Program
 
 有问题或想分享自己的实现方式吗？欢迎在下方留言——祝编码愉快！
 
-![Diagram of the SmartMarker workflow showing JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="save excel workbook example"}
-
 ---

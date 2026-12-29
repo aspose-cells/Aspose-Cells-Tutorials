@@ -64,8 +64,6 @@ Dat is alles—één regel en je hebt een gloednieuwe Excel‑file in het geheug
 
 > **Pro tip:** Als je meerdere werkbladen nodig hebt, kun je `workbook.Worksheets.Add()` aanroepen voordat je begint met het vullen van cellen.
 
-![Voorbeeld van het maken van een Excel-werkmap](image-placeholder.png "Schermafbeelding van het maken van een Excel-werkmap")
-
 *Afbeeldingsalt‑tekst: voorbeeld van het maken van een Excel-werkmap die een leeg Excel‑blad in de IDE toont.*
 
 ## Aangepast getalformaat toepassen op een cel

@@ -69,8 +69,6 @@ In diesem Leitfaden führen wir Sie durch ein vollständig ausführbares Beispie
 
 Das war’s – keine zusätzlichen NuGet‑Pakete über `Aspose.Cells` hinaus werden benötigt.
 
-![Beispiel für das Hinzufügen eines Kommentars zu einer Excel-Zelle](image-placeholder.png "Screenshot, der einen zu einer Excel‑Zelle hinzugefügten Kommentar zeigt")  
-
 *Bildbeschreibung: Kommentar zu Excel-Zelle hinzufügen mit Aspose.Cells Smart Marker*
 
 ## Schritt 1: Arbeitsmappe laden – das erste Puzzleteil

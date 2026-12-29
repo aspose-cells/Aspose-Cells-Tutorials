@@ -185,8 +185,6 @@ Esta rápida verificación es útil en pipelines de CI donde deseas asegurar que
 
 ## Ilustración de Imagen
 
-![save excel as text example](image-placeholder.png){:alt="ejemplo de guardar excel como texto"}
-
 La captura de pantalla anterior muestra una vista típica de Notepad del archivo `.txt` generado, confirmando que los números están redondeados a cuatro dígitos significativos.
 
 ---

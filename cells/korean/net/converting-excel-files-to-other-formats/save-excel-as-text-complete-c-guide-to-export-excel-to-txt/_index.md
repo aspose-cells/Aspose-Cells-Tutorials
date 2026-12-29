@@ -184,8 +184,6 @@ CI 파이프라인에서 파일이 비어 있지 않은지 단순히 확인하�
 
 ## Image Illustration
 
-![save excel as text example](image-placeholder.png){:alt="Excel을 텍스트로 저장 예시"}
-
 위 스크린샷은 생성된 `.txt` 파일을 메모장으로 열었을 때의 전형적인 모습이며, 숫자가 네 자리 유효숫자로 반올림된 것을 확인할 수 있습니다.
 
 ---

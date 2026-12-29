@@ -273,5 +273,3 @@ Next, try extending the example to copy background colours, borders, or even ent
 Got more questions? Drop a comment or explore related topics such as “dynamic Excel‑to‑UI binding” and “theme‑aware colour conversion”. Happy coding!
 
 ---
-
-![ejemplo de cómo copiar la fuente](placeholder-image.jpg "cómo copiar la fuente de una celda de Excel a un TextBox")

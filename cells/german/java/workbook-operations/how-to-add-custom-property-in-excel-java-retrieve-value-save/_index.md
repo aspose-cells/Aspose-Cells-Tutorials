@@ -53,8 +53,6 @@ Wir behandeln:
 
 Wenn Sie Aspose.Cells noch nie verwendet haben, keine Sorge. Die API ist unkompliziert, und der untenstehende Code ist sofort ausführbar, sobald Sie das JAR zu Ihrem Klassenpfad hinzugefügt haben.
 
-![wie man benutzerdefinierte Eigenschaft in Excel mit Java hinzufügt](image-url-placeholder "wie man benutzerdefinierte Eigenschaft in Excel mit Java hinzufügt")
-
 ---
 
 ## Wie man benutzerdefinierte Eigenschaft hinzufügt – Schritt 1

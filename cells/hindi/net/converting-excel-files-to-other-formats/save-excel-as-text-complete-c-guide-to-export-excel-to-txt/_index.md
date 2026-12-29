@@ -187,8 +187,6 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 
 ## Image Illustration
 
-![save excel as text example](image-placeholder.png){:alt="excel को टेक्स्ट के रूप में सहेजने का उदाहरण"}
-
 ऊपर का स्क्रीनशॉट जनरेटेड `.txt` फ़ाइल का एक सामान्य Notepad दृश्य दिखाता है, जिससे पुष्टि होती है कि संख्याएँ चार महत्वपूर्ण अंकों तक राउंड की गई हैं।
 
 ---

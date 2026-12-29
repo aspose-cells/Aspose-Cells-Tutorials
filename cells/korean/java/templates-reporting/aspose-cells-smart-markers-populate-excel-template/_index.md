@@ -71,8 +71,6 @@ url: /ko/java/templates-reporting/aspose-cells-smart-markers-populate-excel-temp
 
 이 중 누락된 것이 있다면 지금 바로 확보하세요—그렇지 않다면, 바로 시작해 봅시다.
 
-![Aspose Cells 스마트 마커 워크플로우 다이어그램](image-url-placeholder.png)
-
 ## Step 1 – 워크북 로드 및 저장
 
 우리가 처음 하는 일은 **워크북을 로드하고 저장하는** 것입니다. Aspose.Cells는 파일 형식을 추상화하므로 `.xlsx`, `.xls`, 혹은 `.csv` 파일도 코드를 한 줄도 수정하지 않고 작업할 수 있습니다.

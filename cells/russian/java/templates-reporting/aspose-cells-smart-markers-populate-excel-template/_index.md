@@ -72,8 +72,6 @@ url: /ru/java/templates-reporting/aspose-cells-smart-markers-populate-excel-temp
 
 Если чего‑то не хватает, возьмите это сейчас — иначе, давайте приступим.
 
-![aspose cells smart markers workflow diagram](image-url-placeholder.png)
-
 ## Шаг 1 – Загрузка и сохранение книги
 
 Первое, что мы делаем, — **load and save workbook**. Aspose.Cells абстрагирует формат файла, поэтому вы можете работать с `.xlsx`, `.xls` или даже `.csv`, не меняя ни одной строки кода.

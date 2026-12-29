@@ -202,8 +202,6 @@ namespace PivotToPngDemo
 
 Se você abrir `pivot.png` verá o layout visual exato da tabela dinâmica de origem, incluindo cabeçalhos de linha/coluna, totais e qualquer formatação aplicada.
 
-![PNG resultante após operação de salvar imagem png](image-placeholder.png "PNG resultante após operação de salvar imagem png")
-
 *Texto alternativo da imagem:* **Resultado da operação de salvar imagem png mostrando a tabela dinâmica exportada**.
 
 ## Armadilhas Comuns e Dicas

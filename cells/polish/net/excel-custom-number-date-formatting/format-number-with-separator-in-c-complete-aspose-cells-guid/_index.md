@@ -239,4 +239,4 @@ Następnie możesz zbadać:
 * Automatyzację masowych eksportów, w których każda kolumna wymaga innej maski.  
 * Integrację sformatowanych ciągów znaków w raportach PDF przy użyciu Aspose.Words.
 
-Wypróbuj je, a szybko staniesz się osobą, do której zespół zwróci się po pomoc w formatowaniu arkuszy kalkulacyjnych. Szczęśliwego kodowania!   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Sformatowana liczba z separatorem wyświetlona w wyniku Aspose.Cells"} )
+Wypróbuj je, a szybko staniesz się osobą, do której zespół zwróci się po pomoc w formatowaniu arkuszy kalkulacyjnych. Szczęśliwego kodowania!

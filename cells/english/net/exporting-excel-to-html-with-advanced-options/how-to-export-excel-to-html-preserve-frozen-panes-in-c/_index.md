@@ -41,8 +41,6 @@ Before we dive in, make sure you have the following:
 
 That’s it. No extra libraries, no COM interop, just pure managed code.
 
-![How to export Excel to HTML with frozen panes](image-placeholder.png "how to export excel to HTML screenshot showing frozen panes preserved")
-
 ## Step 1: Set Up the Project and Add Aspose.Cells
 
 ### Create a Console Application

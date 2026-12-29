@@ -46,8 +46,6 @@ Usaremos el motor Smart Marker de Aspose.Cells, que trata los arreglos JSON como
 
 Si ya cuentas con eso, vamos a sumergirnos.
 
-![create excel workbook c# example](image-placeholder.png "create excel workbook c# example")
-
 ## Crear libro de Excel C# con Smart Marker
 
 Lo primero que necesitamos es un objeto `Workbook` nuevo que será el contenedor de nuestros datos. Piensa en el libro como una libreta vacía; el motor Smart Marker escribirá las notas por nosotros más adelante.

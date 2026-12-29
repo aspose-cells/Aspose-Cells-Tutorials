@@ -64,8 +64,6 @@ Eso es todo—una sola línea y tienes un nuevo archivo de Excel en memoria. El 
 
 > **Consejo profesional:** Si necesitas varias hojas, puedes llamar a `workbook.Worksheets.Add()` antes de empezar a rellenar celdas.
 
-![Create excel workbook example](image-placeholder.png "Create excel workbook screenshot")
-
 *Texto alternativo de la imagen: ejemplo de creación de libro de Excel que muestra una hoja en blanco en el IDE.*
 
 ## Aplicar formato numérico personalizado a una celda

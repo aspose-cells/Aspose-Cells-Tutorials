@@ -42,8 +42,6 @@ Dans ce guide, nous allons parcourir une solution complète, prête à l’emplo
 
 ---
 
-![Exemple d'exportation Excel vers HTML avec lignes figées](image-placeholder.png "Capture d'écran montrant le HTML exporté avec des lignes figées – export excel to html")
-
 ## Étape 1 : Charger le classeur Excel – Export Excel to HTML
 
 La première chose à faire est de charger le classeur en mémoire. Aspose.Cells le fait en une seule ligne, mais il est bon de savoir ce qui se passe en coulisses.

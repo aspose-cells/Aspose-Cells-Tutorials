@@ -168,8 +168,6 @@ Artık **yeni çalışma kitabı oluşturma**, **hücre değerini ayarlama**, **
 
 Bu konular “bulk import Excel data” veya “CSV delimiter options” gibi yeni ikincil anahtar kelimeler getirir; bunları sonraki öğreticilerde keşfedebilirsiniz.
 
-![Screenshot of a C# console app creating a workbook and saving as CSV](image-placeholder.png "create new workbook in C# screenshot")
-
 *Alt metin: “C# konsol uygulamasında yeni çalışma kitabı oluşturma ve CSV dışa aktarımı gösteren ekran görüntüsü”*
 
 ## Sonuç

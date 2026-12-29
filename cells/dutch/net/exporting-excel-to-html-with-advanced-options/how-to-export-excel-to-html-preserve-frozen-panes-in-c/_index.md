@@ -40,8 +40,6 @@ In deze tutorial lopen we een complete, kant‑klaar oplossing door die **xlsx n
 
 Dat is alles. Geen extra libraries, geen COM‑interop, alleen pure managed code.
 
-![Hoe Excel naar HTML exporteren met bevroren rijen](image-placeholder.png "screenshot van hoe je Excel naar HTML exporteert met bevroren rijen behouden")
-
 ## Stap 1: Het project opzetten en Aspose.Cells toevoegen
 
 ### Een console‑applicatie maken

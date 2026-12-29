@@ -40,8 +40,6 @@ url: /hi/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-t
 
 बस इतना ही। कोई अतिरिक्त लाइब्रेरी नहीं, कोई COM इंटरऑप नहीं, सिर्फ़ शुद्ध मैनेज्ड कोड।
 
-![Excel को HTML में निर्यात करने के साथ फ्रीज़्ड पेन](image-placeholder.png "Excel को HTML में निर्यात करने का स्क्रीनशॉट, जिसमें फ्रीज़्ड पेन संरक्षित दिखाए गए हैं")
-
 ## चरण 1: प्रोजेक्ट सेट अप करें और Aspose.Cells जोड़ें
 
 ### एक कंसोल एप्लिकेशन बनाएं

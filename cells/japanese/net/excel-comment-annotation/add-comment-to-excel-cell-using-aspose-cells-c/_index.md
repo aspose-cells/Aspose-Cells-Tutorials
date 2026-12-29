@@ -67,8 +67,6 @@ url: /ja/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cel
 
 以上だけです。`Aspose.Cells` 以外の NuGet パッケージは不要です。
 
-![Add comment to Excel cell example](image-placeholder.png "Screenshot showing a comment added to an Excel cell")  
-
 *画像の代替テキスト: Aspose.Cells Smart Marker を使用して Excel セルにコメントを追加する例*
 
 ## 手順 1: ワークブックを読み込む – パズルの最初のピース

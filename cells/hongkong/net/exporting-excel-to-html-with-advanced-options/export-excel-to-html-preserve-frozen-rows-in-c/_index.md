@@ -40,8 +40,6 @@ url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/export-excel-to-
 
 ---
 
-![匯出 Excel 為 HTML 範例（含凍結列）](image-placeholder.png "螢幕截圖顯示匯出 HTML 後的凍結列 – export excel to html")
-
 ## 步驟 1：載入 Excel 活頁簿 – 匯出 Excel 為 HTML
 
 首先要做的事就是將活頁簿載入記憶體。Aspose.Cells 只需一行程式碼即可完成，但了解背後的運作仍然很重要。

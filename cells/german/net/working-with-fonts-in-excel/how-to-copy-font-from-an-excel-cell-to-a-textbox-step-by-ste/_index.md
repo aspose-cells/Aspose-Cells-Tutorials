@@ -272,5 +272,3 @@ Versuchen Sie jetzt, das Beispiel zu erweitern, um Hintergrundfarben, Rahmen ode
 Noch Fragen? Hinterlassen Sie einen Kommentar oder schauen Sie sich verwandte Themen wie „dynamisches Excel‑zu‑UI‑Binding“ und „themenbewusste Farbkonvertierung“ an. Viel Spaß beim Coden!
 
 ---
-
-![how to copy font example](placeholder-image.jpg "how to copy font from Excel cell to TextBox")

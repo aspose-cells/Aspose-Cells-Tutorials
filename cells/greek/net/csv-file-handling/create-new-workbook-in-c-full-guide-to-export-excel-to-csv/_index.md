@@ -166,8 +166,6 @@ class Program
 
 Κάθε ένα από αυτά τα θέματα εισάγει νέες δευτερεύουσες λέξεις-κλειδιά όπως “bulk import Excel data” ή “CSV delimiter options”, που μπορείτε να εξερευνήσετε σε επόμενα tutorials.
 
-![Στιγμιότυπο οθόνης μιας C# console εφαρμογής που δημιουργεί ένα workbook και το αποθηκεύει ως CSV](image-placeholder.png "δημιουργία νέου workbook σε C# screenshot")
-
 *Κείμενο alt: “δημιουργία νέου workbook σε C# console application που δείχνει εξαγωγή CSV”*
 
 ## Συμπέρασμα

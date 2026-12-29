@@ -40,8 +40,6 @@ url: /hi/net/converting-excel-files-to-other-formats/create-word-from-excel-quic
 
 > **Pro tip:** यदि आपके पास अभी लाइसेंस नहीं है, तो Aspose एक मुफ्त टेम्पररी की प्रदान करता है जो सभी फीचर्स को वॉटरमार्क के बिना टेस्ट करने देता है।
 
-![Excel से Word बनाने का उदाहरण](image-placeholder.png "Excel से Word बनाने का उदाहरण")
-
 ## Step 1: Create Word from Excel – Load the Workbook
 
 सबसे पहला काम हम `Workbook` ऑब्जेक्ट को इनस्टैंशिएट करना है जो स्रोत `.xlsx` की ओर इशारा करता है। वर्कबुक को *स्रोत डेटा कंटेनर* समझें; बाद में जो कुछ भी एक्सपोर्ट करेंगे, वह इसके अंदर रहता है।

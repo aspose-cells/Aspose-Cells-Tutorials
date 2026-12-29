@@ -68,8 +68,6 @@ Dalam panduan ini kami akan membahas contoh yang dapat dijalankan sepenuhnya yan
 
 Itu saja—tidak ada paket NuGet tambahan selain `Aspose.Cells` yang diperlukan.
 
-![Contoh menambahkan komentar ke sel Excel](image-placeholder.png "Tangkapan layar yang menunjukkan komentar ditambahkan ke sel Excel")  
-
 *Image alt text: add comment to excel cell using Aspose.Cells Smart Marker*
 
 ## Langkah 1: Muat Workbook – Potongan Pertama dari Puzzle

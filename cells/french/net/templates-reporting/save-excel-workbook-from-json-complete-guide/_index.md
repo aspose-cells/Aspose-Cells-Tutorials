@@ -222,6 +222,4 @@ Et après ? Essayez de remplacer la source JSON par une API en direct, ajoutez
 
 Des questions ou envie de partager vos propres variantes ? Laissez un commentaire ci‑dessous—bon codage ! 
 
-![Diagramme du flux de travail SmartMarker montrant JSON → Processeur → Feuilles numérotées (enregistrer le classeur Excel)](image-placeholder.png){alt="exemple d’enregistrement du classeur Excel"}
-
 ---

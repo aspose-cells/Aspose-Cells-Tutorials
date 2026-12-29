@@ -47,8 +47,6 @@ url: /zh-hant/java/workbook-operations/how-to-add-custom-property-in-excel-java-
 
 如果你從未使用過 Aspose.Cells，也不必擔心。API 設計直觀，以下程式碼在將 JAR 加入 classpath 後即可直接執行。
 
-![如何在 Excel 使用 Java 新增自訂屬性](image-url-placeholder "如何在 Excel 使用 Java 新增自訂屬性")
-
 ---
 
 ## 新增自訂屬性 – 步驟 1

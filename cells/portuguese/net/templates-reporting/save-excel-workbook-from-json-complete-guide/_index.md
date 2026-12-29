@@ -222,6 +222,4 @@ O que vem a seguir? Experimente substituir a fonte JSON por uma API ao vivo, adi
 
 Tem perguntas ou quer compartilhar suas próprias variações? Deixe um comentário abaixo — feliz codificação! 
 
-![Diagrama do fluxo de trabalho SmartMarker mostrando JSON → Processador → Planilhas Numeradas (save excel workbook)](image-placeholder.png){alt="exemplo de salvar pasta de trabalho excel"}
-
 ---

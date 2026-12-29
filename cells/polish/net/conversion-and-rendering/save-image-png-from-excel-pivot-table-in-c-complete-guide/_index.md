@@ -202,8 +202,6 @@ namespace PivotToPngDemo
 
 Jeśli otworzysz `pivot.png`, zobaczysz dokładny układ wizualny źródłowej tabeli przestawnej, w tym nagłówki wierszy/kolumn, sumy oraz wszelkie zastosowane formatowanie.
 
-![Wynikowy PNG po operacji zapisu obrazu PNG](image-placeholder.png "Wynikowy PNG po operacji zapisu obrazu PNG")
-
 *Tekst alternatywny obrazu:* **Wynik operacji zapisu obrazu PNG pokazujący wyeksportowaną tabelę przestawną**.
 
 ## Częste problemy i wskazówki

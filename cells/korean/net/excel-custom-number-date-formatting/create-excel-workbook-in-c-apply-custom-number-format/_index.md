@@ -62,8 +62,6 @@ Workbook workbook = new Workbook();
 
 > **팁:** 여러 시트가 필요하면 셀을 채우기 전에 `workbook.Worksheets.Add()`를 호출하면 됩니다.
 
-![Excel 워크북 생성 예시](image-placeholder.png "Excel 워크북 생성 스크린샷")
-
 *이미지 대체 텍스트: IDE에서 빈 Excel 시트를 보여주는 Excel 워크북 생성 예시.*
 
 ## 셀에 사용자 지정 숫자 형식 적용

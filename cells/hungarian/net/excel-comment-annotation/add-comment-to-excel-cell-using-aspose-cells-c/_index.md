@@ -68,8 +68,6 @@ Ebben az útmutatóban egy teljesen futtatható példán keresztül mutatjuk be,
 
 Ennyi—nem szükséges további NuGet csomag a `Aspose.Cells`-en kívül.
 
-![Példa a megjegyzés hozzáadására Excel cellához](image-placeholder.png "Képernyőkép, amely egy Excel cellához hozzáadott megjegyzést mutat")  
-
 *Image alt text: megjegyzés hozzáadása Excel cellához Aspose.Cells Smart Marker használatával*
 
 ## 1. lépés: A munkafüzet betöltése – a puzzle első darabja

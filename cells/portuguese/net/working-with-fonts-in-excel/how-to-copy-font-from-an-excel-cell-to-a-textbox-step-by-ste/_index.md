@@ -273,5 +273,3 @@ Em seguida, tente estender o exemplo para copiar cores de fundo, bordas ou até 
 Tem mais perguntas? Deixe um comentário ou explore tópicos relacionados como “binding dinâmico Excel‑para‑UI” e “conversão de cor consciente de tema”. Feliz codificação!
 
 ---
-
-![exemplo de como copiar fonte](placeholder-image.jpg "como copiar fonte de célula do Excel para TextBox")

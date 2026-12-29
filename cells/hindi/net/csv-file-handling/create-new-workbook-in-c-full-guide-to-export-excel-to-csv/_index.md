@@ -168,8 +168,6 @@ class Program
 
 इनमें से प्रत्येक विषय नई द्वितीयक कीवर्ड्स जैसे “bulk import Excel data” या “CSV delimiter options” पेश करता है, जिन्हें आप आगे के ट्यूटोरियल्स में खोज सकते हैं।
 
-![Screenshot of a C# console app creating a workbook and saving as CSV](image-placeholder.png "create new workbook in C# screenshot")
-
 *Alt text: “create new workbook in C# console application showing CSV export”*
 
 ## Conclusion

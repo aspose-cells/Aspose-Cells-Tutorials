@@ -239,4 +239,4 @@ Em seguida, você pode explorar:
 * Automatizar exportações em massa onde cada coluna precisa de uma máscara diferente.  
 * Integrar as strings formatadas em relatórios PDF com Aspose.Words.
 
-Experimente isso, e você rapidamente se tornará a pessoa de referência para formatação de planilhas em sua equipe. Feliz codificação! (Imagem: ![Captura de tela mostrando número formatado com separador no Aspose.Cells](image-placeholder.png){alt="Número formatado com separador exibido na saída do Aspose.Cells"} )
+Experimente isso, e você rapidamente se tornará a pessoa de referência para formatação de planilhas em sua equipe. Feliz codificação!

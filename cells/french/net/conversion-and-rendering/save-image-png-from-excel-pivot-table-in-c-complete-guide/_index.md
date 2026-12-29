@@ -204,8 +204,6 @@ namespace PivotToPngDemo
 
 Si vous ouvrez `pivot.png`, vous verrez exactement la mise en page visuelle du tableau croisé dynamique source, y compris les en‑têtes de lignes/colonnes, les totaux et tout format appliqué.
 
-![Resulting PNG after save image png operation](image-placeholder.png "Resulting PNG after save image png operation")
-
 *Texte alternatif de l'image :* **Résultat de l'opération de sauvegarde d'image PNG montrant le tableau croisé dynamique exporté**.
 
 ## Problèmes courants et astuces  

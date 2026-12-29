@@ -217,5 +217,3 @@ Pruébalo, ajusta la configuración de página y quizá encadena la conversión 
 ---
 
 *¿Listo para automatizar tu flujo de trabajo documental? Deja un comentario abajo, comparte tu caso de uso o bifurca el gist de GitHub enlazado en la barra lateral. ¡Feliz codificación!*
-
-![convert excel to xps diagram](placeholder-image.png "Diagrama que muestra el flujo de conversión de Excel → XPS")

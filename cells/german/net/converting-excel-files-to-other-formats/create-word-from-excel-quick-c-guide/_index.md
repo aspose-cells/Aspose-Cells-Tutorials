@@ -38,8 +38,6 @@ Die gute Nachricht? Mit ein paar Zeilen C# und der Aspose.Cells‑Bibliothek kö
 
 > **Pro Tipp:** Wenn Sie noch keine Lizenz haben, bietet Aspose einen kostenlosen temporären Schlüssel, mit dem Sie alle Funktionen ohne Wasserzeichen testen können.
 
-![create word from excel example](image-placeholder.png "create word from excel example")
-
 ## Schritt 1: Word aus Excel erstellen – Arbeitsmappe laden
 
 Das erste, was wir tun, ist ein `Workbook`‑Objekt zu instanziieren, das auf die Quell‑`.xlsx`‑Datei zeigt. Betrachten Sie die Arbeitsmappe als *Quell‑Datencontainer*; alles, was wir später exportieren, befindet sich darin.

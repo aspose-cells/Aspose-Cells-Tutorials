@@ -50,8 +50,6 @@ Sebelum Anda mulai, pastikan Anda memiliki:
 
 > **Pro tip:** Jika Anda lebih suka alternatif gratis, logika yang sama berlaku untuk pustaka `ClosedXML`; cukup ganti tipe `Workbook` dan `CsvSaveOptions` dengan yang setara di ClosedXML.
 
-![Ilustrasi program C# yang menyimpan workbook sebagai CSV](image-placeholder.png "diagram menyimpan workbook sebagai csv")
-
 ## Langkah 1: Instal Aspose.Cells
 
 Buka terminal di folder proyek Anda dan jalankan:

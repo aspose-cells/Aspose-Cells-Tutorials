@@ -41,8 +41,6 @@ Ebben az útmutatóban végigvezetünk egy teljes, azonnal futtatható megoldás
 
 Ennyi. Nincs szükség extra könyvtárakra, COM interopra, csak tiszta managed kód.
 
-![How to export Excel to HTML with frozen panes](image-placeholder.png "how to export excel to HTML screenshot showing frozen panes preserved")
-
 ## 1. lépés: A projekt beállítása és az Aspose.Cells hozzáadása
 
 ### Konzolalkalmazás létrehozása

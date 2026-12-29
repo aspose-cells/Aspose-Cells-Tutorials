@@ -134,8 +134,6 @@ Jeśli chcesz zobaczyć sformatowany skoroszyt w Excelu, po prostu zapisz go na 
 
 Otwórz wygenerowany **JapaneseEraDate.xlsx** i zobaczysz, że komórka **A1** wyświetla `R02年4月1日` (dokładny format japońskiej ery, który ustawiliśmy).
 
-![przykład ustawienia niestandardowego formatu komórki](image-placeholder.png "Komórka Excel pokazująca datę w japońskiej erze – ustaw niestandardowy format komórki")
-
 *Tekst alternatywny powyżej zawiera główne słowo kluczowe, spełniając wymóg SEO dla obrazu.*
 
 ## Typowe warianty i przypadki brzegowe  

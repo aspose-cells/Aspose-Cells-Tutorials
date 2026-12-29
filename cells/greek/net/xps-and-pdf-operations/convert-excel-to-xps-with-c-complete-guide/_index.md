@@ -218,5 +218,3 @@ namespace ExcelToXpsDemo
 ---
 
 *Έτοιμοι να αυτοματοποιήσετε τη ροή εργασίας εγγράφων; Αφήστε ένα σχόλιο παρακάτω, μοιραστείτε το σενάριό σας ή κάντε fork το GitHub gist που συνδέεται στην πλευρική μπάρα. Καλό προγραμματισμό!*
-
-![convert excel to xps diagram](placeholder-image.png "Diagram showing Excel → XPS conversion flow")

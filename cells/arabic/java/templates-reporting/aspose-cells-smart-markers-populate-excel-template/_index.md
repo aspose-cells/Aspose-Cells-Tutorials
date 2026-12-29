@@ -71,8 +71,6 @@ url: /ar/java/templates-reporting/aspose-cells-smart-markers-populate-excel-temp
 
 إذا كنت تفتقد أيًا منها، احصل عليها الآن—وإلا، لنبدأ.
 
-![مخطط سير عمل علامات Aspose Cells الذكية](image-url-placeholder.png)
-
 ## الخطوة 1 – تحميل وحفظ المصنف
 
 أول شيء نقوم به هو **load and save workbook**. Aspose.Cells ي抽象 تنسيق الملف، لذا يمكنك العمل مع `.xlsx`، `.xls`، أو حتى `.csv` دون تعديل سطر واحد من الكود.

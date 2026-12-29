@@ -72,8 +72,6 @@ Ayrıca büyük veri setlerini, birden çok çalışma sayfasını ve yaygın tu
 
 Eğer bunlardan birine sahip değilseniz, şimdi edinin—aksi takdirde, hemen başlayalım.
 
-![aspose cells smart markers workflow diagram](image-url-placeholder.png)
-
 ## Adım 1 – Çalışma Kitabını Yükleme ve Kaydetme
 
 İlk yaptığımız şey **çalışma kitabını yüklemek ve kaydetmek**. Aspose.Cells dosya formatını soyutlar, böylece `.xlsx`, `.xls` ya da hatta `.csv` ile bir satır kod değiştirmeden çalışabilirsiniz.

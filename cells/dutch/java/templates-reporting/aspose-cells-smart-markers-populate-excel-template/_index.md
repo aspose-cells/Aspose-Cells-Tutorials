@@ -73,8 +73,6 @@ Je krijgt ook tips over het omgaan met grote datasets, meerdere werkbladen en ve
 
 Als je een van deze mist, haal ze dan nu op—anders, laten we beginnen.
 
-![aspose cells smart markers workflow-diagram](image-url-placeholder.png)
-
 ## Stap 1 – Werkmap laden en opslaan
 
 Het eerste wat we doen is **werkmap laden en opslaan**. Aspose.Cells abstraheert het bestandsformaat, zodat je kunt werken met `.xlsx`, `.xls` of zelfs `.csv` zonder een regel code te wijzigen.

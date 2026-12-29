@@ -202,8 +202,6 @@ namespace PivotToPngDemo
 
 Если открыть `pivot.png`, вы увидите точную визуальную раскладку исходной сводной таблицы, включая заголовки строк/столбцов, итоги и любую применённую форматировку.
 
-![Resulting PNG after save image png operation](image-placeholder.png "Resulting PNG after save image png operation")
-
 *Текст alt изображения:* **Result of save image png operation showing exported pivot table**.
 
 ## Распространённые подводные камни и советы  

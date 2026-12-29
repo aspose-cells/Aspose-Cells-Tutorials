@@ -166,8 +166,6 @@ Miután elsajátítottad a **új munkafüzet létrehozását**, a **cell érték
 
 Ezek a témák új, másodlagos kulcsszavakat vezetnek be, mint a „bulk import Excel data” vagy a „CSV delimiter options”, amelyeket későbbi útmutatókban fedezhetsz fel.
 
-![Képernyőkép egy C# konzolalkalmazásról, amely munkafüzetet hoz létre és CSV‑ként ment](image-placeholder.png "új munkafüzet létrehozása C#‑ban képernyőkép")
-
 *Alt szöveg: “új munkafüzet létrehozása C# konzolalkalmazásban, CSV export bemutatása”*
 
 ## Következtetés

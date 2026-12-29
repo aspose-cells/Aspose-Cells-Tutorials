@@ -169,8 +169,6 @@ Agora que você dominou **criar nova pasta de trabalho**, **definir valor da cé
 
 Cada um desses tópicos introduz novas palavras‑chave secundárias como “bulk import Excel data” ou “CSV delimiter options”, que você pode explorar em tutoriais futuros.
 
-![Screenshot of a C# console app creating a workbook and saving as CSV](image-placeholder.png "create new workbook in C# screenshot")
-
 *Texto alternativo: “criar nova pasta de trabalho em aplicação console C# mostrando exportação CSV”*
 
 ## Conclusão

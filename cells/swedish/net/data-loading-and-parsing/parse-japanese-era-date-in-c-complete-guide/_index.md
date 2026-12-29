@@ -135,8 +135,6 @@ När programmet körs får du:
 
 Det är den **format datetime yyyy-mm-dd** du efterfrågade, redo för JSON‑payloads, SQL‑insättningar eller något annat downstream‑system.
 
-![parse japanese era date example](placeholder.png){alt="exempel på parsning av japanskt era datum"}
-
 ## Handling Other Eras and Edge Cases
 
 ### Multiple Eras

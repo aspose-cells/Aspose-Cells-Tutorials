@@ -38,8 +38,6 @@ La buona notizia? Con poche righe di C# e la libreria Aspose.Cells puoi **conver
 
 > **Pro tip:** Se non hai ancora una licenza, Aspose offre una chiave temporanea gratuita che ti consente di testare tutte le funzionalità senza filigrane.
 
-![create word from excel example](image-placeholder.png "create word from excel example")
-
 ## Passo 1: Crea Word da Excel – Carica la Cartella di Lavoro
 
 La prima cosa che facciamo è istanziare un oggetto `Workbook` che punta al file `.xlsx` di origine. Considera la cartella di lavoro come il *contenitore dei dati di origine*; tutto ciò che esportiamo successivamente vive al suo interno.

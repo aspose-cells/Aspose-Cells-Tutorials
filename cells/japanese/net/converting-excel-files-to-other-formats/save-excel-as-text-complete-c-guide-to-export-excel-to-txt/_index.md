@@ -181,8 +181,6 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 
 ## 画像イラスト
 
-![Excel をテキストとして保存する例](image-placeholder.png){:alt="Excel をテキストとして保存する例"}
-
 上のスクリーンショットは生成された `.txt` ファイルの典型的な Notepad 表示を示しており、数値が四桁に丸められていることを確認できます。
 
 ---

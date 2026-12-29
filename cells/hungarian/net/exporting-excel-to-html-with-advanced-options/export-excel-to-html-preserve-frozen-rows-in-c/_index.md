@@ -42,8 +42,6 @@ Ebben az útmutatóban végigvezetünk egy teljes, azonnal futtatható megoldás
 
 ---
 
-![Excel exportálása HTML-be példa rögzített sorokkal](image-placeholder.png "Képernyőkép, amely a rögzített sorokkal exportált HTML-t mutatja – export excel to html")
-
 ## 1. lépés: Az Excel munkafüzet betöltése – Excel exportálása HTML-be
 
 Az első dolog, amit tenned kell, hogy a munkafüzetet memóriába töltöd. Az Aspose.Cells ezt egyetlen sorban megoldja, de jó tudni, mi történik a háttérben.

@@ -42,8 +42,6 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một giải pháp hoàn ch�
 
 ---
 
-![Export Excel to HTML example with frozen rows](image-placeholder.png "Screenshot showing exported HTML with frozen rows – export excel to html")
-
 ## Step 1: Load the Excel Workbook – Export Excel to HTML
 
 Điều đầu tiên bạn phải làm là đưa workbook vào bộ nhớ. Aspose.Cells làm việc này chỉ trong một dòng, nhưng việc hiểu những gì đang diễn ra phía sau sẽ hữu ích.

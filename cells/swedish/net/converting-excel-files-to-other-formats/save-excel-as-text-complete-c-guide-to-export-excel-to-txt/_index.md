@@ -181,8 +181,6 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 
 ## Bildillustration
 
-![exempel på att spara excel som text](image-placeholder.png){:alt="exempel på att spara excel som text"}
-
 Skärmdumpen ovan visar en typisk Notepad‑vy av den genererade `.txt`‑filen, vilket bekräftar att siffrorna är avrundade till fyra signifikanta siffror.
 
 ---

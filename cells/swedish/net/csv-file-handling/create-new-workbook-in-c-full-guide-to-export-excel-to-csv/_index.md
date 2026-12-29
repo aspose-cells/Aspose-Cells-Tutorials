@@ -166,8 +166,6 @@ Nu när du har bemästrat **create new workbook**, **set cell value**, **format 
 
 Varje av dessa ämnen introducerar nya sekundära nyckelord som “bulk import Excel data” eller “CSV delimiter options”, som du kan utforska i senare handledningar.
 
-![Skärmdump av en C#‑konsolapp som skapar en arbetsbok och sparar som CSV](image-placeholder.png "skapa ny arbetsbok i C# skärmdump")
-
 *Alt‑text: “skapa ny arbetsbok i C#‑konsolapplikation som visar CSV‑export”*
 
 ## Slutsats

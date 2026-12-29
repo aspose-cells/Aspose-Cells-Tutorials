@@ -49,8 +49,6 @@ La guía también cubre tareas relacionadas como **convert Excel to CSV**, **exp
 
 > **Consejo profesional:** Si prefieres una alternativa gratuita, la misma lógica se aplica a la biblioteca `ClosedXML`; simplemente reemplaza los tipos `Workbook` y `CsvSaveOptions` por sus equivalentes de ClosedXML.
 
-![Ilustración de un programa C# que guarda un libro de trabajo como CSV](image-placeholder.png "diagrama de guardar libro de trabajo como csv")
-
 ## Paso 1: Instalar Aspose.Cells
 
 Abre una terminal en la carpeta de tu proyecto y ejecuta:

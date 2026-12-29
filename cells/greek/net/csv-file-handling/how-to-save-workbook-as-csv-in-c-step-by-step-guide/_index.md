@@ -52,8 +52,6 @@ url: /el/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-gui
 
 > **Συμβουλή:** Αν προτιμάτε μια δωρεάν εναλλακτική, η ίδια λογική ισχύει για τη βιβλιοθήκη `ClosedXML`; απλώς αντικαταστήστε τους τύπους `Workbook` και `CsvSaveOptions` με τα αντίστοιχα ClosedXML.
 
-![Illustration of a C# program saving a workbook as CSV](image-placeholder.png "save workbook as csv diagram")
-
 ## Βήμα 1: Εγκατάσταση Aspose.Cells
 
 Ανοίξτε ένα τερματικό στον φάκελο του έργου σας και εκτελέστε:

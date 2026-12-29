@@ -250,5 +250,3 @@ notesTextBox.Style["color"] = hex; // for web‑based grids
 接下来，尝试扩展示例以复制背景颜色、边框，甚至整个单元格内容。如果你使用的 data‑grid 库支持丰富的单元格渲染，现在可以将从 Excel 提取的完全相同的样式信息提供给它，从而保持 UI 与报表的完美同步。  
 
 还有其他问题吗？留下评论或探索相关主题，如“动态 Excel‑到‑UI 绑定”和“主题感知颜色转换”。祝编码愉快！
-
-![如何复制字体示例](placeholder-image.jpg "如何从 Excel 单元格复制字体到 TextBox")

@@ -67,8 +67,6 @@ url: /zh/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cel
 
 就这些——无需额外的 NuGet 包，只需 `Aspose.Cells` 即可。
 
-![Add comment to Excel cell example](image-placeholder.png "Screenshot showing a comment added to an Excel cell")  
-
 *图片替代文字：使用 Aspose.Cells Smart Marker 为 Excel 单元格添加批注*
 
 ## 第一步：加载工作簿 – 拼图的第一块

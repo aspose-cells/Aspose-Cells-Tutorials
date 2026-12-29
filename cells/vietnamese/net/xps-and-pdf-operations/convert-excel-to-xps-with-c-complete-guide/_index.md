@@ -216,5 +216,3 @@ Hãy thử, điều chỉnh cài đặt trang, và có thể nối chuyển đ�
 ---
 
 *Sẵn sàng tự động hoá quy trình tài liệu của bạn? Để lại bình luận bên dưới, chia sẻ trường hợp sử dụng của bạn, hoặc fork gist trên GitHub được liên kết trong thanh bên. Chúc lập trình vui vẻ!*
-
-![convert excel to xps diagram](placeholder-image.png "Diagram showing Excel → XPS conversion flow")

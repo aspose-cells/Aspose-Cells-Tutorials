@@ -69,8 +69,6 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 
 Dat is alles—geen extra NuGet‑pakketten naast `Aspose.Cells` zijn nodig.
 
-![Add comment to Excel cell example](image-placeholder.png "Screenshot showing a comment added to an Excel cell")  
-
 *Afbeelding alt‑tekst: add comment to excel cell using Aspose.Cells Smart Marker*
 
 ## Stap 1: Laad de Werkmap – het eerste puzzelstukje

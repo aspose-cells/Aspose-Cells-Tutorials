@@ -64,8 +64,6 @@ To wszystko — jedna linijka i masz nowy plik Excel w pamięci. Konstruktor `Wo
 
 > **Wskazówka:** Jeśli potrzebujesz wielu arkuszy, możesz wywołać `workbook.Worksheets.Add()` przed rozpoczęciem wypełniania komórek.
 
-![Przykład tworzenia skoroszytu Excel](image-placeholder.png "Zrzut ekranu tworzenia skoroszytu Excel")
-
 *Tekst alternatywny obrazu: przykład tworzenia skoroszytu Excel pokazujący pusty arkusz Excel w IDE.*
 
 ## Zastosuj własny format liczbowy do komórki

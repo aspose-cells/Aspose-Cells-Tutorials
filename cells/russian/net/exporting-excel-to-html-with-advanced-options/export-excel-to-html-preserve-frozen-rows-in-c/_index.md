@@ -42,8 +42,6 @@ url: /ru/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-
 
 ---
 
-![Экспорт Excel в HTML пример с замороженными строками](image-placeholder.png "Скриншот, показывающий экспортированный HTML с замороженными строками – export excel to html")
-
 ## Шаг 1: Загрузка книги Excel – Export Excel to HTML
 
 Первое, что нужно сделать, — загрузить книгу в память. Aspose.Cells делает это в одну строку, но полезно понять, что происходит «под капотом».

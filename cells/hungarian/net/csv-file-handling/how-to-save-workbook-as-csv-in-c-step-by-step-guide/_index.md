@@ -49,8 +49,6 @@ Az útmutató emellett érinti a kapcsolódó feladatokat, mint a **convert Exce
 
 > **Pro tip:** Ha ingyenes alternatívát részesít előnyben, ugyanaz a logika alkalmazható a `ClosedXML` könyvtárra; csak cserélje le a `Workbook` és `CsvSaveOptions` típusokat a ClosedXML megfelelőire.
 
-![Illustration of a C# program saving a workbook as CSV](image-placeholder.png "save workbook as csv diagram")
-
 ## 1. lépés: Aspose.Cells telepítése
 
 Nyisson egy terminált a projekt mappájában, és futtassa:

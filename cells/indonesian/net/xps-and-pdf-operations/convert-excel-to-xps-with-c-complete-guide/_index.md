@@ -217,5 +217,3 @@ Cobalah, sesuaikan pengaturan halaman, dan mungkin rangkaikan konversi ini ke da
 ---
 
 *Siap mengotomatisasi alur kerja dokumen Anda? Tinggalkan komentar di bawah, bagikan kasus penggunaan Anda, atau fork gist GitHub yang terhubung di sidebar. Selamat coding!*
-
-![convert excel to xps diagram](placeholder-image.png "Diagram showing Excel → XPS conversion flow")

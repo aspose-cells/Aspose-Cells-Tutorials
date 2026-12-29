@@ -40,8 +40,6 @@ url: /th/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-t
 
 เท่านี้เอง ไม่มีไลบรารีเพิ่มเติม ไม่มี COM interop เพียงแค่โค้ดที่จัดการโดย .NET เท่านั้น
 
-![วิธีส่งออก Excel เป็น HTML พร้อม frozen panes](image-placeholder.png "ภาพหน้าจอการส่งออก excel เป็น HTML ที่แสดงการคง frozen panes ไว้")
-
 ## ขั้นตอนที่ 1: ตั้งค่าโปรเจกต์และเพิ่ม Aspose.Cells
 
 ### สร้าง Console Application

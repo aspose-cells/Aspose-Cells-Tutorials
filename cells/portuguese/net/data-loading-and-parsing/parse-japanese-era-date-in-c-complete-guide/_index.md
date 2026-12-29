@@ -135,8 +135,6 @@ Executando o programa, a saída será:
 
 Esse é o **format datetime yyyy-mm-dd** que você precisava, pronto para payloads JSON, inserções SQL ou qualquer sistema downstream.
 
-![parse japanese era date example](placeholder.png){alt="exemplo de análise de data da era japonesa"}
-
 ## Tratamento de outras eras e casos limites
 
 ### Múltiplas Eras

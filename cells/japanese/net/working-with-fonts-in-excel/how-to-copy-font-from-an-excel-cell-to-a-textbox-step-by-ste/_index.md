@@ -268,5 +268,3 @@ notesTextBox.Style["color"] = hex; // for web‑based grids
 質問があればコメントを残すか、関連記事「動的 Excel‑to‑UI バインディング」や「テーマ対応カラー変換」もぜひご覧ください。Happy coding!
 
 ---
-
-![Excel のセルからフォントをコピーして TextBox に適用する例](placeholder-image.jpg "Excel のセルからフォントをコピーして TextBox に適用する方法")

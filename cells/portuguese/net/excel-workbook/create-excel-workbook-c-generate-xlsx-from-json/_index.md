@@ -47,8 +47,6 @@ Usaremos o motor Smart Marker do Aspose.Cells, que trata arrays JSON como uma ú
 
 Se você tem tudo isso, vamos mergulhar.
 
-![exemplo de criação de pasta de trabalho excel c#](image-placeholder.png "exemplo de criação de pasta de trabalho excel c#")
-
 ## Criar Pasta de Trabalho Excel C# com Smart Marker
 
 A primeira coisa que precisamos é um novo objeto `Workbook` que se tornará o contêiner para nossos dados. Pense na pasta de trabalho como um caderno vazio; o motor Smart Marker escreverá as notas para nós mais tarde.

@@ -136,8 +136,6 @@ Het uitvoeren van het programma geeft het volgende weer:
 
 Dat is de **format datetime yyyy-mm-dd** die je zocht, klaar voor JSON‑payloads, SQL‑inserts of elk downstream‑systeem.
 
-![parse japanese era date example](placeholder.png){alt="voorbeeld van Japanse era-datum parseren"}
-
 ## Omgaan met andere era's en randgevallen
 
 ### Meerdere era's

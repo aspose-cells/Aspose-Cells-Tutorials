@@ -51,8 +51,6 @@ Omówimy:
 
 Jeśli nigdy nie używałeś Aspose.Cells, nie martw się. API jest proste, a poniższy kod jest gotowy do uruchomienia po dodaniu JAR‑a do classpath.
 
-![how to add custom property in Excel using Java](image-url-placeholder "How to add custom property in Excel using Java")
-
 ---
 
 ## Jak dodać własną właściwość – Krok 1

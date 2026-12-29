@@ -182,8 +182,6 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 
 ## 圖示說明
 
-![將 Excel 儲存為文字範例](image-placeholder.png){:alt="將 Excel 儲存為文字範例"}
-
 上圖顯示了在 Notepad 中看到的典型 `.txt` 檔案畫面，證明數字已四捨五入至四位有效數字。
 
 ---

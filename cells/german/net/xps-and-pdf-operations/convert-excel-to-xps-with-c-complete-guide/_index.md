@@ -218,5 +218,3 @@ Probieren Sie es aus, passen Sie die Seiteneinstellungen an und verknüpfen Sie 
 ---
 
 *Bereit, Ihren Dokumenten‑Workflow zu automatisieren? Hinterlassen Sie einen Kommentar unten, teilen Sie Ihren Anwendungsfall oder forken Sie das GitHub‑Gist im Seitenbereich. Viel Spaß beim Coden!*
-
-![Excel in XPS Diagramm](placeholder-image.png "Diagramm, das den Fluss Excel → XPS zeigt")

@@ -254,5 +254,3 @@ Dále zkuste rozšířit příklad o kopírování barev pozadí, okrajů nebo d
 Máte další otázky? Zanechte komentář nebo prozkoumejte související témata jako „dynamické vazby Excel‑na‑UI“ a „konverze barev s ohledem na téma“. Šťastné programování!
 
 ---
-
-![příklad kopírování písma](placeholder-image.jpg "jak kopírovat písmo z buňky Excel do TextBoxu")

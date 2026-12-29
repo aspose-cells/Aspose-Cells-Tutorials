@@ -40,8 +40,6 @@ I den här handledningen går vi igenom en komplett, färdigkörbar lösning som
 
 Det är allt. Inga extra bibliotek, ingen COM‑interop, bara ren hanterad kod.
 
-![Hur man exporterar Excel till HTML med frysta rutor](image-placeholder.png "skärmdump som visar export av excel till HTML med frysta rutor bevarade")
-
 ## Steg 1: Ställ in projektet och lägg till Aspose.Cells
 
 ### Skapa en konsolapplikation

@@ -222,6 +222,4 @@ Sırada ne var? JSON kaynağını canlı bir API ile değiştirin, şablona koş
 
 Sorularınız mı var ya da kendi varyasyonlarınızı paylaşmak mı istiyorsunuz? Aşağıya bir yorum bırakın — mutlu kodlamalar!
 
-![JSON → Processor → Numbered Sheets (save excel workbook) gösteren SmartMarker iş akışı diyagramı](image-placeholder.png){alt="save excel workbook örneği"}
-
 ---

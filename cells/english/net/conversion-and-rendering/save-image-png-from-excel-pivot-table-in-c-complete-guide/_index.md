@@ -200,8 +200,6 @@ namespace PivotToPngDemo
 
 If you open `pivot.png` you’ll see the exact visual layout of the source pivot table, including row/column headers, totals, and any applied formatting.
 
-![Resulting PNG after save image png operation](image-placeholder.png "Resulting PNG after save image png operation")
-
 *Image alt text:* **Result of save image png operation showing exported pivot table**.
 
 ## Common Pitfalls and Tips  

@@ -167,8 +167,6 @@ Nu je **een nieuwe werkmap maken**, **celwaarde instellen**, **significante cijf
 
 Elk van deze onderwerpen introduceert nieuwe secundaire trefwoorden zoals “bulk import Excel data” of “CSV delimiter options”, die je in latere tutorials kunt verkennen.
 
-![Screenshot van een C# console‑applicatie die een werkmap maakt en opslaat als CSV](image-placeholder.png "maak nieuwe werkmap in C# screenshot")
-
 *Alt‑tekst: “maak nieuwe werkmap in C# console‑applicatie die CSV‑export toont”*
 
 ## Conclusie

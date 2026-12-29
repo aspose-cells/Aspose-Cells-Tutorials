@@ -38,8 +38,6 @@ Dobrá zpráva? S několika řádky C# a knihovnou Aspose.Cells můžete **conve
 
 > **Tip:** Pokud ještě nemáte licenci, Aspose nabízí zdarma dočasný klíč, který vám umožní testovat všechny funkce bez vodoznaků.
 
-![create word from excel example](image-placeholder.png "create word from excel example")
-
 ## Krok 1: Vytvoření Wordu z Excelu – Načtení sešitu
 
 Prvním krokem je vytvořit objekt `Workbook`, který ukazuje na zdrojový `.xlsx`. Považujte sešit za *kontejner zdrojových dat*; vše, co později exportujeme, se v něm nachází.

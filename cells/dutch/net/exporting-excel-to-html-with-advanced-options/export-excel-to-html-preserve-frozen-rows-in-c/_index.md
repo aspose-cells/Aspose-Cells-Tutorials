@@ -42,8 +42,6 @@ In deze gids lopen we een complete, kant‑klaar oplossing door die **export Exc
 
 ---
 
-![Export Excel naar HTML voorbeeld met bevroren rijen](image-placeholder.png "Schermafbeelding die geëxporteerde HTML met bevroren rijen toont – export excel to html")
-
 ## Stap 1: Laad de Excel‑werkmap – Export Excel to HTML
 
 Het eerste wat je moet doen is de werkmap in het geheugen laden. Aspose.Cells maakt dit een één‑regel‑code, maar het is goed om te weten wat er onder de motorkap gebeurt.

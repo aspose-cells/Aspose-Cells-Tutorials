@@ -40,8 +40,6 @@ V tomto tutoriálu projdeme kompletním, připraveným řešením, které **pře
 
 A to je vše. Žádné další knihovny, žádný COM interop, jen čistý spravovaný kód.
 
-![Jak exportovat Excel do HTML se zmraženými panely](image-placeholder.png "snímek obrazovky ukazující export Excel do HTML se zachovanými zmraženými panely")
-
 ## Krok 1: Nastavení projektu a přidání Aspose.Cells
 
 ### Vytvoření konzolové aplikace

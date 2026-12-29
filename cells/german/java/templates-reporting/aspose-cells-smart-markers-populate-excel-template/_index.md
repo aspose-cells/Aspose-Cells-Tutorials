@@ -73,8 +73,6 @@ Sie erhalten außerdem Tipps zum Umgang mit großen Datenmengen, mehreren Arbeit
 
 Wenn Ihnen etwas davon fehlt, holen Sie es jetzt – andernfalls können wir loslegen.
 
-![aspose cells smart markers workflow diagram](image-url-placeholder.png)
-
 ## Schritt 1 – Arbeitsbuch laden und speichern
 
 Das Erste, was wir tun, ist **load and save workbook**. Aspose.Cells abstrahiert das Dateiformat, sodass Sie mit `.xlsx`, `.xls` oder sogar `.csv` arbeiten können, ohne eine Codezeile zu ändern.

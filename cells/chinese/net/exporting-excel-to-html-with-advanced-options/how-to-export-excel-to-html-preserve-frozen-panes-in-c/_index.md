@@ -38,8 +38,6 @@ url: /zh/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-t
 
 就这些。无需额外库、无需 COM 互操作，仅使用纯托管代码。
 
-![如何导出带冻结窗格的 Excel 为 HTML](image-placeholder.png "how to export excel to HTML screenshot showing frozen panes preserved")
-
 ## 第一步：创建项目并添加 Aspose.Cells
 
 ### 创建控制台应用

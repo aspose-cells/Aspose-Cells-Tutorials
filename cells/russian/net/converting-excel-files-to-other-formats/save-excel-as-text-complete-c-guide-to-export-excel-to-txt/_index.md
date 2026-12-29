@@ -185,8 +185,6 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 
 ## Image Illustration
 
-![save excel as text example](image-placeholder.png){:alt="пример сохранения excel как текст"}
-
 На скриншоте показан типичный вид Notepad с сгенерированным файлом `.txt`, подтверждающий, что числа округлены до четырёх значимых цифр.
 
 ---

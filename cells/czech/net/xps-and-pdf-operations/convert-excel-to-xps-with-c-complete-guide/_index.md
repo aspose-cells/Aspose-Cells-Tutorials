@@ -216,5 +216,3 @@ Vyzkoušejte to, upravte nastavení stránky a případně zakomponujte převod 
 ---
 
 *Chcete automatizovat svůj dokumentační workflow? Zanechte komentář níže, podělte se o svůj případ použití nebo forkujte GitHub gist odkazovaný v postranním panelu. Šťastné kódování!*
-
-![převod excel na xps diagram](placeholder-image.png "Diagram ukazující tok převodu Excel → XPS")

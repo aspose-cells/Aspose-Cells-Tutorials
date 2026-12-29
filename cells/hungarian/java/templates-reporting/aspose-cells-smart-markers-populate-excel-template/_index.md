@@ -73,8 +73,6 @@ Emellett tippeket kapsz a nagy adathalmazok kezelésére, több munkalapra és a
 
 Ha valamelyik hiányzik, szerezd be most – egyébként merüljünk el benne.
 
-![aspose cells smart markers workflow diagram](image-url-placeholder.png)
-
 ## 1. lépés – Munkafüzet betöltése és mentése
 
 Az első dolog, amit csinálunk, **load and save workbook**. Az Aspose.Cells elrejti a fájlformátumot, így `.xlsx`, `.xls`, vagy akár `.csv` fájlokkal is dolgozhatsz anélkül, hogy egy sor kódot is módosítanál.

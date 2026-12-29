@@ -135,8 +135,6 @@ Running the program prints:
 
 That’s the **format datetime yyyy-mm-dd** you were after, ready for JSON payloads, SQL inserts, or any downstream system.
 
-![parse japanese era date example](placeholder.png){alt="parse japanese era date example"}
-
 ## Handling Other Eras and Edge Cases
 
 ### Multiple Eras

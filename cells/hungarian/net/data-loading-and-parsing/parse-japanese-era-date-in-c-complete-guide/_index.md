@@ -136,8 +136,6 @@ A program futtatása kiírja:
 
 Ez a **format datetime yyyy-mm-dd**, amit kerestél, készen áll JSON terheltekhez, SQL beszúrásokhoz vagy bármely downstream rendszerhez.
 
-![japán korszak dátum példa](placeholder.png){alt="japán korszak dátum példája"}
-
 ## Egyéb korszakok és széljegyek kezelése
 
 ### Több korszak

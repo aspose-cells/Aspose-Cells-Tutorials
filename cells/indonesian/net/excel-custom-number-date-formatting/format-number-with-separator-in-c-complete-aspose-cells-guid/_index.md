@@ -239,4 +239,4 @@ Selanjutnya, Anda dapat menjelajahi:
 * Mengotomatiskan ekspor massal di mana setiap kolom memerlukan mask yang berbeda.  
 * Mengintegrasikan string yang diformat ke dalam laporan PDF dengan Aspose.Words.
 
-Cobalah, dan Anda akan cepat menjadi orang yang diandalkan untuk pemformatan spreadsheet di tim Anda. Selamat coding!   ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Nomor yang diformat dengan pemisah ditampilkan di output Aspose.Cells"} 
+Cobalah, dan Anda akan cepat menjadi orang yang diandalkan untuk pemformatan spreadsheet di tim Anda. Selamat coding!    

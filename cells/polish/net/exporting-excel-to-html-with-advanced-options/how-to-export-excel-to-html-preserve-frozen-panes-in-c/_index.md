@@ -40,8 +40,6 @@ W tym samouczku przeprowadzimy Cię przez kompletną, gotową do uruchomienia r
 
 To wszystko. Bez dodatkowych bibliotek, bez interfejsu COM, tylko czysty kod zarządzany.
 
-![Jak wyeksportować Excel do HTML z zamrożonymi okienkami](image-placeholder.png "zrzut ekranu jak wyeksportować excel do HTML pokazujący zachowane zamrożone okienka")
-
 ## Krok 1: Konfiguracja projektu i dodanie Aspose.Cells
 
 ### Utwórz aplikację konsolową

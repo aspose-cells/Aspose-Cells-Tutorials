@@ -50,8 +50,6 @@ url: /ar/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-gui
 
 > **نصيحة احترافية:** إذا كنت تفضل بديلًا مجانيًا، فإن نفس المنطق ينطبق على مكتبة `ClosedXML`؛ فقط استبدل الأنواع `Workbook` و `CsvSaveOptions` بما يعادلها في ClosedXML.
 
-![رسم توضيحي لبرنامج C# يحفظ المصنف كملف CSV](image-placeholder.png "مخطط حفظ المصنف كملف CSV")
-
 ## الخطوة 1: تثبيت Aspose.Cells
 
 افتح طرفية في مجلد المشروع وشغّل الأمر التالي:

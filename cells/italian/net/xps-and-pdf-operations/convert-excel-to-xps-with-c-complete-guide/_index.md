@@ -218,5 +218,3 @@ Provalo, modifica le impostazioni di pagina e, perché no, integra la conversion
 ---
 
 *Pronto a automatizzare il tuo flusso di documenti? Lascia un commento qui sotto, condividi il tuo caso d’uso o fork il gist GitHub collegato nella barra laterale. Buon coding!*
-
-![convert excel to xps diagram](placeholder-image.png "Diagramma che mostra il flusso di conversione da Excel a XPS")

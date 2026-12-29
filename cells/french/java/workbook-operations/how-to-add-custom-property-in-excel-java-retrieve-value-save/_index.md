@@ -53,8 +53,6 @@ Nous couvrirons :
 
 Si vous n’avez jamais utilisé Aspose.Cells auparavant, ne vous inquiétez pas. L’API est simple, et le code ci‑dessous est prêt à être exécuté après avoir ajouté le JAR à votre classpath.
 
-![comment ajouter une propriété personnalisée dans Excel avec Java](image-url-placeholder "Comment ajouter une propriété personnalisée dans Excel avec Java")
-
 ---
 
 ## Comment ajouter une propriété personnalisée – Étape 1

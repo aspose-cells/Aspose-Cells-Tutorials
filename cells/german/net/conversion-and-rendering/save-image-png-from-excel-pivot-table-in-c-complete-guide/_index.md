@@ -202,8 +202,6 @@ namespace PivotToPngDemo
 
 Wenn Sie `pivot.png` öffnen, sehen Sie das genaue visuelle Layout der Quell‑Pivot‑Tabelle, einschließlich Zeilen‑/Spalten‑Header, Summen und aller angewendeten Formatierungen.
 
-![Resultierendes PNG nach dem Vorgang save image png](image-placeholder.png "Resultierendes PNG nach dem Vorgang save image png")
-
 *Bild‑Alt‑Text:* **Ergebnis des save image png Vorgangs, der die exportierte Pivot‑Tabelle zeigt**.
 
 ## Häufige Fallstricke und Tipps  

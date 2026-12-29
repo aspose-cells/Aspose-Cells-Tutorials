@@ -217,5 +217,3 @@ Prova det, justera sidinställningarna, och kanske kedja konverteringen i en st�
 ---
 
 *Redo att automatisera ditt dokumentflöde? Lämna en kommentar nedan, dela ditt användningsfall, eller forka GitHub‑gisten som länkas i sidofältet. Lycka till med kodandet!*
-
-![convert excel to xps diagram](placeholder-image.png "Diagram som visar Excel → XPS konverteringsflöde")

@@ -272,5 +272,3 @@ Selanjutnya, coba perpanjang contoh untuk menyalin warna latar belakang, border,
 Ada pertanyaan lain? Tinggalkan komentar atau jelajahi topik terkait seperti “dynamic Excel‑to‑UI binding” dan “theme‑aware colour conversion”. Selamat coding!
 
 ---
-
-![contoh cara menyalin font](placeholder-image.jpg "cara menyalin font dari sel Excel ke TextBox")

@@ -239,4 +239,4 @@ class Program
 * أتمتة تصدير مجموعات كبيرة حيث يحتاج كل عمود إلى قناع مختلف.  
 * دمج السلاسل المنسقة في تقارير PDF باستخدام Aspose.Words.
 
-جرّب ذلك وستصبح الشخص المرجعي لتنسيق الجداول في فريقك. برمجة سعيدة! (صورة: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="رقم منسق بفاصل معروض في مخرجات Aspose.Cells"} )
+جرّب ذلك وستصبح الشخص المرجعي لتنسيق الجداول في فريقك. برمجة سعيدة!

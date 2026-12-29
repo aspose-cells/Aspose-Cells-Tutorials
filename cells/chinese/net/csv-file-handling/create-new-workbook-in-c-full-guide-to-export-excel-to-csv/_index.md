@@ -165,8 +165,6 @@ class Program
 
 这些主题会引入诸如 “bulk import Excel data” 或 “CSV delimiter options” 等二级关键词，后续教程会进一步探讨。
 
-![C# 控制台应用创建工作簿并保存为 CSV 的截图](image-placeholder.png "C# 中创建新工作簿的截图")
-
 *Alt text: “C# 控制台应用创建工作簿并保存为 CSV 的截图”*
 
 ## 结论

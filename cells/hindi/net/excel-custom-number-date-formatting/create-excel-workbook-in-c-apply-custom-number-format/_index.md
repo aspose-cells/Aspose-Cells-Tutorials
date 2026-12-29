@@ -64,8 +64,6 @@ Workbook workbook = new Workbook();
 
 > **Pro tip:** यदि आपको कई शीट्स चाहिए, तो आप सेल्स भरना शुरू करने से पहले `workbook.Worksheets.Add()` कॉल कर सकते हैं।
 
-![Excel वर्कबुक बनाने का उदाहरण](image-placeholder.png "Excel वर्कबुक स्क्रीनशॉट")
-
 *Image alt text: Excel वर्कबुक बनाने का उदाहरण दिखाता है कि IDE में एक खाली Excel शीट है।*
 
 ## सेल पर कस्टम नंबर फ़ॉर्मेट लागू करें

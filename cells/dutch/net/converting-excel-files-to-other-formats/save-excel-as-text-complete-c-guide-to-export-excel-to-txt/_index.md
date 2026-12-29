@@ -182,8 +182,6 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 
 ## Illustratie
 
-![save excel as text example](image-placeholder.png){:alt="voorbeeld van excel opslaan als tekst"}
-
 De bovenstaande screenshot toont een typische Notepad‑weergave van het gegenereerde `.txt`‑bestand, wat bevestigt dat getallen zijn afgerond op vier significante cijfers.
 
 ---

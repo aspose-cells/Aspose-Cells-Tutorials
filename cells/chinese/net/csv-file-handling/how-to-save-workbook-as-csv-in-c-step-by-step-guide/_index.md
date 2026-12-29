@@ -46,8 +46,6 @@ url: /zh/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-gui
 
 > **技巧提示：** 如果您更倾向于使用免费替代方案，同样的逻辑适用于 `ClosedXML` 库；只需将 `Workbook` 和 `CsvSaveOptions` 类型替换为对应的 ClosedXML 类型。
 
-![C# 程序将工作簿保存为 CSV 的示意图](image-placeholder.png "保存工作簿为 CSV 的示意图")
-
 ## 步骤 1：安装 Aspose.Cells
 
 在项目文件夹中打开终端并运行：

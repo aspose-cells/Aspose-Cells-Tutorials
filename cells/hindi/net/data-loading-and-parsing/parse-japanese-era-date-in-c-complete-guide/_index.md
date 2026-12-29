@@ -137,8 +137,6 @@ class Program
 
 यही वह **format datetime yyyy-mm-dd** है जिसकी आपको आवश्यकता थी, JSON पेलोड, SQL इन्सर्ट या किसी भी डाउनस्ट्रीम सिस्टम के लिए तैयार।
 
-![parse japanese era date example](placeholder.png){alt="जापानी युग तिथि उदाहरण"}
-
 ## अन्य युग और किनारी मामलों को संभालना
 
 ### कई युग

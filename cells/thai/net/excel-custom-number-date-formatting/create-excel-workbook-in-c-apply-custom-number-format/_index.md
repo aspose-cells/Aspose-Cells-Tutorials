@@ -63,8 +63,6 @@ Workbook workbook = new Workbook();
 
 > **เคล็ดลับ:** หากต้องการหลายชีต คุณสามารถเรียก `workbook.Worksheets.Add()` ก่อนเริ่มเติมเซลล์ได้
 
-![Create excel workbook example](image-placeholder.png "Create excel workbook screenshot")
-
 *ข้อความแทนภาพ: ตัวอย่างการสร้าง excel workbook ที่แสดงแผ่นงาน Excel ว่างใน IDE.*
 
 ## ใช้รูปแบบตัวเลขแบบกำหนดเองกับเซลล์

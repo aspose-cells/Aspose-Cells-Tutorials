@@ -201,8 +201,6 @@ namespace PivotToPngDemo
 
 यदि आप `pivot.png` खोलते हैं तो आपको स्रोत पिवट टेबल का बिल्कुल वही विज़ुअल लेआउट दिखेगा, जिसमें रो/कॉलम हेडर, टोटल्स, और लागू फ़ॉर्मेटिंग शामिल हैं।
 
-![Resulting PNG after save image png operation](image-placeholder.png "Resulting PNG after save image png operation")
-
 *Image alt text:* **Result of save image png operation showing exported pivot table**.
 
 ## Common Pitfalls and Tips  

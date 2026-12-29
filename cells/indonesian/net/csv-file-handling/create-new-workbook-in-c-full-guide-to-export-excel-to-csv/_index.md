@@ -168,8 +168,6 @@ Sekarang Anda telah menguasai **membuat workbook baru**, **menetapkan nilai sel*
 
 Setiap topik ini memperkenalkan kata kunci sekunder baru seperti “bulk import Excel data” atau “CSV delimiter options,” yang dapat Anda jelajahi di tutorial selanjutnya.
 
-![Screenshot of a C# console app creating a workbook and saving as CSV](image-placeholder.png "create new workbook in C# screenshot")
-
 *Alt text: “membuat workbook baru di aplikasi konsol C# yang menampilkan ekspor CSV”*
 
 ## Kesimpulan

@@ -47,8 +47,6 @@ We gebruiken de Smart Marker‑engine van Aspose.Cells, die JSON‑arrays behand
 
 Als je dat hebt, laten we erin duiken.
 
-![voorbeeld van excel workbook c# example](image-placeholder.png "voorbeeld van excel workbook c# example")
-
 ## Excel-werkmap maken C# met Smart Marker
 
 Het eerste wat we nodig hebben is een nieuw `Workbook`‑object dat de container voor onze gegevens wordt. Beschouw de werkmap als een leeg notitieboek; de Smart Marker‑engine zal later de notities voor ons schrijven.

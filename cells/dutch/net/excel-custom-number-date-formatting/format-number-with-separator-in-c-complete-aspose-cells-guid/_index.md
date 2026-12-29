@@ -240,4 +240,4 @@ Vervolgens kun je verkennen:
 * Bulk‑exports automatiseren waarbij elke kolom een ander masker nodig heeft.  
 * De geformatteerde strings integreren in PDF‑rapporten met Aspose.Words.
 
-Probeer het uit, en je wordt snel de go‑to persoon voor spreadsheet‑formattering in je team. Happy coding!   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Geformatteerd getal met scheidingsteken weergegeven in Aspose.Cells-uitvoer"} )
+Probeer het uit, en je wordt snel de go‑to persoon voor spreadsheet‑formattering in je team. Happy coding!

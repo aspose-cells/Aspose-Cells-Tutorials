@@ -223,4 +223,4 @@ Sonra şu konuları keşfedebilirsiniz:
 * Her sütunun farklı bir maske gerektirdiği toplu dışa aktarmaları otomatikleştirme.  
 * Biçimlendirilmiş dizeleri Aspose.Words ile PDF raporlarına entegre etme.
 
-Bunları deneyin, ve ekibinizde elektronik tablo biçimlendirme konusunda başvurulacak kişi haline geleceksiniz. Kodlamanın tadını çıkarın!   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Aspose.Cells çıktısında ayırıcıyla biçimlendirilmiş sayının görüntüsü"} )
+Bunları deneyin, ve ekibinizde elektronik tablo biçimlendirme konusunda başvurulacak kişi haline geleceksiniz. Kodlamanın tadını çıkarın!

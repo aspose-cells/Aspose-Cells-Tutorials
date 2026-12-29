@@ -184,8 +184,6 @@ This quick sanity check is handy in CI pipelines where you want to assert that t
 
 ## Image Illustration
 
-![save excel as text example](image-placeholder.png){:alt="save excel as text example"}
-
 The screenshot above shows a typical Notepad view of the generated `.txt` file, confirming that numbers are rounded to four significant digits.
 
 ---

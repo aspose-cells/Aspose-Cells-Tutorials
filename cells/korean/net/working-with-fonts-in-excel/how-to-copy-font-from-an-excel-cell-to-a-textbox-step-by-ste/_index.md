@@ -270,5 +270,3 @@ notesTextBox.Style["color"] = hex; // for web‑based grids
 추가 질문이 있나요? 댓글을 남기거나 “동적 Excel‑to‑UI 바인딩”, “테마 인식 색상 변환” 같은 관련 주제를 탐색해 보세요. 즐거운 코딩 되세요!
 
 ---
-
-![how to copy font example](placeholder-image.jpg "how to copy font from Excel cell to TextBox")

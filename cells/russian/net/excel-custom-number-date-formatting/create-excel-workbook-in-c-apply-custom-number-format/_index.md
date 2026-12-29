@@ -65,8 +65,6 @@ Workbook workbook = new Workbook();
 
 > **Pro tip:** Если нужны несколько листов, вызовите `workbook.Worksheets.Add()` перед тем, как заполнять ячейки.
 
-![Create excel workbook example](image-placeholder.png "Create excel workbook screenshot")
-
 *Image alt text: пример создания Excel workbook, показывающий пустой лист Excel в IDE.*
 
 ## Применение пользовательского числового формата к ячейке

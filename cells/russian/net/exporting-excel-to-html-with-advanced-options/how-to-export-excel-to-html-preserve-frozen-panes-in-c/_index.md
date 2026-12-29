@@ -40,8 +40,6 @@ url: /ru/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-t
 
 Вот и всё. Никаких дополнительных библиотек, без COM‑interop, только чистый управляемый код.
 
-![Как экспортировать Excel в HTML с сохранёнными замороженными областями](image-placeholder.png "скриншот экспорта Excel в HTML с сохранёнными замороженными областями")
-
 ## Шаг 1: Настройка проекта и добавление Aspose.Cells
 
 ### Создание консольного приложения

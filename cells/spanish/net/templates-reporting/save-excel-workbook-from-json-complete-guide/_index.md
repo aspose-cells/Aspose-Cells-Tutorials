@@ -219,6 +219,4 @@ Ahora sabes cómo **save Excel workbook** mediante **exporting JSON to Excel**, 
 
 ¿Tienes preguntas o quieres compartir tus propias variaciones? Deja un comentario abajo—¡feliz codificación! 
 
-![Diagrama del flujo de trabajo SmartMarker que muestra JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="ejemplo de save excel workbook"}
-
 ---

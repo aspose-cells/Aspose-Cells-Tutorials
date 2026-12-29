@@ -69,8 +69,6 @@ You’ll also get tips on handling large data sets, multiple worksheets, and com
 
 If you’re missing any of these, grab them now—otherwise, let’s dive in.
 
-![aspose cells smart markers workflow diagram](image-url-placeholder.png)
-
 ## 第一步 – 加载并保存工作簿
 
 The first thing we do is **load and save workbook**. Aspose.Cells abstracts the file format, so you can work with `.xlsx`, `.xls`, or even `.csv` without changing a line of code.

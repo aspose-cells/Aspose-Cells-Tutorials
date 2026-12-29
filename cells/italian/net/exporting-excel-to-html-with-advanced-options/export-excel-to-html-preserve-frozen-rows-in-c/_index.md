@@ -42,8 +42,6 @@ In questa guida percorreremo una soluzione completa, pronta all'uso, che **espor
 
 ---
 
-![Esempio di esportazione di Excel in HTML con righe bloccate](image-placeholder.png "Screenshot che mostra l'HTML esportato con righe bloccate – export excel to html")
-
 ## Passo 1: Carica la cartella di lavoro Excel – Esporta Excel in HTML
 
 La prima cosa da fare è caricare la cartella di lavoro in memoria. Aspose.Cells lo rende una singola riga di codice, ma è utile sapere cosa succede dietro le quinte.

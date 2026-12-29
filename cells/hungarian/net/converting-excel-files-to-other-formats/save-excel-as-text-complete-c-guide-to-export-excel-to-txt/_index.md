@@ -165,8 +165,6 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 
 ## Képi illusztráció
 
-![excel mentése szövegként példa](image-placeholder.png){:alt="excel mentése szövegként példa"}
-
 A fenti képernyőkép egy tipikus Notepad nézetet mutat a generált `.txt` fájlról, megerősítve, hogy a számok négy jelentős számjegyre vannak kerekítve.
 
 ## Összefoglalás és következő lépések

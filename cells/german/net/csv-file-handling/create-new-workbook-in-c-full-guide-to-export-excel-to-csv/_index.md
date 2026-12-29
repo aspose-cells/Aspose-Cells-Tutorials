@@ -167,8 +167,6 @@ Jetzt, wo Sie **create new workbook**, **set cell value**, **format significant 
 
 Jedes dieser Themen führt neue sekundäre Schlüsselwörter ein, wie „bulk import Excel data“ oder „CSV delimiter options“, die Sie in späteren Tutorials erkunden können.
 
-![Screenshot einer C# Konsolenanwendung, die ein Arbeitsbuch erstellt und als CSV speichert](image-placeholder.png "Neues Arbeitsbuch in C# Screenshot")
-
 *Alt-Text: “Neues Arbeitsbuch in C# Konsolenanwendung, das den CSV‑Export zeigt”*
 
 ## Fazit

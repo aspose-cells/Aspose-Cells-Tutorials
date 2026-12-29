@@ -135,8 +135,6 @@ Si deseas ver el libro formateado en Excel, simplemente guárdalo en disco.
 
 Abre el **JapaneseEraDate.xlsx** generado y verás la celda **A1** mostrando `R02年4月1日` (el formato exacto de era japonesa que establecimos).
 
-![ejemplo de formato personalizado de celda](image-placeholder.png "Celda de Excel que muestra la fecha de era japonesa – formato personalizado de celda")
-
 *El texto alternativo anterior contiene la palabra clave principal, cumpliendo con el requisito de SEO para imágenes.*
 
 ## Variaciones comunes y casos límite  

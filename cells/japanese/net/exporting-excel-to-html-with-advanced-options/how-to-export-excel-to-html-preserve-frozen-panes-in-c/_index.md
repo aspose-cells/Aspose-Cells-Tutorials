@@ -37,8 +37,6 @@ url: /ja/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-t
 
 以上です。余計なライブラリや COM インタープ、純粋なマネージドコードだけです。
 
-![How to export Excel to HTML with frozen panes](image-placeholder.png "how to export excel to HTML screenshot showing frozen panes preserved")
-
 ## 手順 1: プロジェクトを設定し Aspose.Cells を追加する
 
 ### コンソール アプリケーションの作成

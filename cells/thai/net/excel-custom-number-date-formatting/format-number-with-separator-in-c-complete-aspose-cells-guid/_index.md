@@ -238,5 +238,3 @@ A: แน่นอน. ใช้ `Workbook.Save("output.csv", SaveFormat.CSV);` 
 * ผสานสตริงที่จัดรูปแบบแล้วเข้ากับรายงาน PDF ด้วย Aspose.Words  
 
 ลองทำตามดู แล้วคุณจะกลายเป็นผู้เชี่ยวชาญด้านการจัดรูปแบบสเปรดชีตในทีมของคุณได้อย่างรวดเร็ว Happy coding!  
-
-![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="ตัวเลขที่จัดรูปแบบด้วยตัวคั่นแสดงในผลลัพธ์ของ Aspose.Cells"}

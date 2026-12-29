@@ -46,8 +46,6 @@ Použijeme engine Smart Marker z Aspose.Cells, který zachází s JSON poli jako
 
 Pokud máte vše připravené, pojďme na to.
 
-![create excel workbook c# example](image-placeholder.png "create excel workbook c# example")
-
 ## Vytvořte Excel sešit C# pomocí Smart Marker
 
 Prvním, co potřebujeme, je čerstvý objekt `Workbook`, který se stane kontejnerem pro naše data. Představte si sešit jako prázdný zápisník; engine Smart Marker do něj později zapíše poznámky.

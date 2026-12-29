@@ -220,6 +220,4 @@ Co dál? Vyzkoušejte výměnu JSON zdroje za živé API, přidejte podmíněné
 
 Máte otázky nebo chcete sdílet vlastní varianty? Zanechte komentář níže — šťastné kódování! 
 
-![Diagram workflowu SmartMarker ukazující JSON → Processor → Číslované listy (uložit excel sešit)](image-placeholder.png){alt="příklad uložení excel sešitu"}
-
 ---

@@ -221,6 +221,4 @@ class Program
 
 कोई सवाल है या अपनी वैरिएशन शेयर करना चाहते हैं? नीचे कमेंट करें—हैप्पी कोडिंग! 
 
-![Diagram of the SmartMarker workflow showing JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="save excel workbook example"}
-
 ---

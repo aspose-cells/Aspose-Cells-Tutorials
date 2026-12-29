@@ -167,8 +167,6 @@ Teraz, gdy opanowałeś **create new workbook**, **set cell value**, **format si
 
 Każdy z tych tematów wprowadza nowe, drugorzędne słowa kluczowe, takie jak „bulk import Excel data” czy „CSV delimiter options”, które możesz zgłębić w kolejnych samouczkach.
 
-![Screenshot of a C# console app creating a workbook and saving as CSV](image-placeholder.png "zrzut ekranu tworzenia nowego skoroszytu w C#")
-
 *Alt text: “Zrzut ekranu aplikacji konsolowej C# tworzącej skoroszyt i zapisującej jako CSV”*
 
 ## Conclusion

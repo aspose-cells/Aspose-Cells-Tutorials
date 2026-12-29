@@ -42,8 +42,6 @@ V tomto průvodci projdeme kompletní, připravené řešení, které **exportuj
 
 ---
 
-![Export Excel to HTML example with frozen rows](image-placeholder.png "Screenshot showing exported HTML with frozen rows – export excel to html")
-
 ## Krok 1: Načtení Excel sešitu – Export Excel do HTML
 
 První věc, kterou musíte udělat, je načíst sešit do paměti. Aspose.Cells to zvládne jedním řádkem, ale je dobré vědět, co se děje pod kapotou.

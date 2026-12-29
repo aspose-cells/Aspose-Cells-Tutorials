@@ -131,8 +131,6 @@ Excel에는 ID 14(`mm-dd-yy`)라는 내장 날짜 형식이 있습니다. 이�
 
 생성된 **JapaneseEraDate.xlsx** 파일을 열면 셀 **A1**에 `R02年4月1日`(우리가 설정한 정확한 일본 연호 형식)으로 표시되는 것을 볼 수 있습니다.
 
-![셀 사용자 지정 형식 예시](image-placeholder.png "Excel 셀에 일본 연호 날짜 표시 – 셀 사용자 지정 형식")
-
 *위의 alt 텍스트는 주요 키워드를 포함하고 있어 이미지‑SEO 요구 사항을 만족합니다.*
 
 ## Common Variations & Edge Cases  

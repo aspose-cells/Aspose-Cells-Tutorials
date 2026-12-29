@@ -64,8 +64,6 @@ A to je vše – jeden řádek a máte v paměti zbrusu nový Excel soubor. Kons
 
 > **Tip:** Pokud potřebujete více listů, můžete zavolat `workbook.Worksheets.Add()` předtím, než začnete vyplňovat buňky.
 
-![Příklad vytvoření Excel workbook](image-placeholder.png "Snímek obrazovky vytvoření Excel workbook")
-
 *Text alternativy obrázku: příklad vytvoření Excel workbook ukazující prázdný Excel list v IDE.*
 
 ## Použití vlastního číselného formátu na buňku

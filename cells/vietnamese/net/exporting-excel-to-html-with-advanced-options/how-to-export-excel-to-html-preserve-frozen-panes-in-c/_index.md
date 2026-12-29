@@ -42,8 +42,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có những thứ sau
 
 Đó là tất cả. Không cần thư viện phụ, không cần COM interop, chỉ cần mã quản lý thuần túy.
 
-![Cách xuất Excel sang HTML với các vùng cố định](image-placeholder.png "ảnh chụp màn hình cách xuất excel sang HTML hiển thị các vùng cố định được giữ nguyên")
-
 ## Bước 1: Thiết lập dự án và thêm Aspose.Cells
 
 ### Tạo một Ứng dụng Console

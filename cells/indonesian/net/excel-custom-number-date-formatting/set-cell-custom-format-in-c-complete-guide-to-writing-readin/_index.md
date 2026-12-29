@@ -134,8 +134,6 @@ Jika Anda ingin melihat workbook yang diformat di Excel, cukup simpan ke disk.
 
 Buka **JapaneseEraDate.xlsx** yang dihasilkan dan Anda akan melihat sel **A1** menampilkan `R02年4月1日` (format era Jepang tepat yang kami atur).
 
-![contoh set format kustom sel](image-placeholder.png "Sel Excel menampilkan tanggal era Jepang – set format kustom sel")
-
 *Teks alt di atas berisi kata kunci utama, memenuhi persyaratan SEO gambar.*
 
 ## Variasi Umum & Kasus Tepi  

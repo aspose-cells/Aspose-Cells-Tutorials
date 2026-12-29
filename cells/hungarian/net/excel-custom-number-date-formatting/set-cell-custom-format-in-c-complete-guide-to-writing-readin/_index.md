@@ -135,8 +135,6 @@ Ha szeretnéd megtekinteni a formázott munkafüzetet Excelben, egyszerűen ment
 
 Nyisd meg a generált **JapaneseEraDate.xlsx** fájlt, és látni fogod, hogy az **A1** cella `R02年4月1日` értéket jeleníti meg (az általunk beállított pontos japán era formátum).
 
-![cellák egyéni formátumának beállítása példa](image-placeholder.png "Excel cella, amely japán era dátumot mutat – cellák egyéni formátumának beállítása")
-
 *A fenti alt szöveg tartalmazza a fő kulcsszót, ezzel teljesítve a kép‑SEO követelményt.*
 
 ## Gyakori változatok és szélsőséges esetek  

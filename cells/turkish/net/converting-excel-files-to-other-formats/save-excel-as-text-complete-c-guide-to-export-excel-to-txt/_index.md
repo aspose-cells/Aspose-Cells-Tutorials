@@ -185,8 +185,6 @@ Bu hızlı bütünlük kontrolü, CI hat hatlarında (sürekli entegrasyon) dosy
 
 ## Görsel Açıklama
 
-![excel'i metin olarak kaydet örneği](image-placeholder.png){:alt="excel'i metin olarak kaydet örneği"}
-
 Yukarıdaki ekran görüntüsü, oluşturulan `.txt` dosyasının tipik bir Notepad görünümünü gösterir; sayılar dört anlamlı basamağa yuvarlanmıştır.
 
 ---

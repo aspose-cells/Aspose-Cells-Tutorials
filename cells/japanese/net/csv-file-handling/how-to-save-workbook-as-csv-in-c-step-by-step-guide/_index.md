@@ -49,8 +49,6 @@ Before you start, make sure you have:
 
 > **プロチップ:** 無料の代替手段を好む場合、同じロジックを `ClosedXML` ライブラリに適用できます。`Workbook` と `CsvSaveOptions` の型を ClosedXML の対応する型に置き換えるだけです。
 
-![C# プログラムがブックを CSV として保存する様子のイラスト](image-placeholder.png "ブックを CSV として保存する図")
-
 ## 手順 1: Aspose.Cells のインストール
 
 Open a terminal in your project folder and run:

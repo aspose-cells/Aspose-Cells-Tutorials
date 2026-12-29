@@ -63,8 +63,6 @@ That’s it—one line and you have a brand‑new Excel file in memory. The `Wor
 
 > **Pro tip:** If you need multiple sheets, you can call `workbook.Worksheets.Add()` before you start filling cells.
 
-![Create excel workbook example](image-placeholder.png "Create excel workbook screenshot")
-
 *Image alt text: create excel workbook example showing a blank Excel sheet in the IDE.*
 
 ## Apply Custom Number Format to a Cell

@@ -184,8 +184,6 @@ Tento rychlý sanity check je užitečný v CI pipeline, kde chcete ověřit, ž
 
 ## Ilustrace
 
-![save excel as text example](image-placeholder.png){:alt="save excel as text example"}
-
 Na screenshotu výše je typický pohled v Poznámkovém bloku na vygenerovaný `.txt` soubor, který potvrzuje, že čísla jsou zaokrouhlena na čtyři významné číslice.
 
 ---

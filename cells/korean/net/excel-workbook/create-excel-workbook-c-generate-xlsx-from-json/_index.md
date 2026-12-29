@@ -46,8 +46,6 @@ JSON 페이로드에서 **create excel workbook c#** 를 만들어야 할 때, �
 
 위 조건을 갖추셨다면, 바로 시작해봅시다.
 
-![create excel workbook c# example](image-placeholder.png "create excel workbook c# example")
-
 ## Create Excel Workbook C# with Smart Marker
 
 먼저 데이터 컨테이너가 될 새 `Workbook` 객체가 필요합니다. 워크북을 빈 노트북이라고 생각하면 됩니다; 이후 Smart Marker 엔진이 우리 대신 내용을 채워줄 것입니다.

@@ -41,8 +41,6 @@ In this guide we’ll walk through a complete, ready‑to‑run solution that **
 
 ---
 
-![Export Excel to HTML example with frozen rows](image-placeholder.png "Screenshot showing exported HTML with frozen rows – export excel to html")
-
 ## Step 1: Load the Excel Workbook – Export Excel to HTML
 
 The first thing you have to do is get the workbook into memory. Aspose.Cells makes this a one‑liner, but it’s good to know what’s happening under the hood.

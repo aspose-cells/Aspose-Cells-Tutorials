@@ -237,4 +237,4 @@ A: 물론 가능합니다. 각 셀에 서식을 지정한 뒤 `Workbook.Save("ou
 * 각 열마다 다른 마스크가 필요한 대량 내보내기 자동화.  
 * Aspose.Words와 연계해 포맷된 문자열을 PDF 보고서에 삽입.
 
-시도해 보시고 팀 내 스프레드시트 서식 담당자로 빠르게 자리매김하세요. Happy coding!   (Image: ![Aspose.Cells에서 구분 기호가 포함된 형식화된 숫자 스크린샷](image-placeholder.png){alt="Aspose.Cells 출력에 표시된 구분 기호가 포함된 형식화된 숫자"} )
+시도해 보시고 팀 내 스프레드시트 서식 담당자로 빠르게 자리매김하세요. Happy coding!

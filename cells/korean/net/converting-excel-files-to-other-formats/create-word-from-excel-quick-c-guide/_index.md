@@ -39,8 +39,6 @@ Excel에서 Word를 **create word from excel** 해야 할 때가 있었지만 �
 
 > **Pro tip:** 아직 라이선스가 없으시다면, Aspose에서 워터마크 없이 모든 기능을 테스트할 수 있는 무료 임시 키를 제공합니다.
 
-![create word from excel example](image-placeholder.png "create word from excel example")
-
 ## 단계 1: Excel에서 Word 만들기 – 워크북 로드
 
 먼저 수행하는 작업은 소스 `.xlsx` 를 가리키는 `Workbook` 객체를 인스턴스화하는 것입니다. 워크북을 *소스 데이터 컨테이너* 로 생각하면 됩니다; 이후 내보내는 모든 내용이 그 안에 들어 있습니다.

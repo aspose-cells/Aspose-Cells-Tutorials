@@ -68,8 +68,6 @@ url: /th/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cel
 
 เท่านี้—ไม่ต้องมี NuGet package เพิ่มเติมนอกจาก `Aspose.Cells`.
 
-![เพิ่มคอมเมนต์ในเซลล์ Excel ตัวอย่าง](image-placeholder.png "ภาพหน้าจอแสดงคอมเมนต์ที่เพิ่มในเซลล์ Excel")  
-
 *ข้อความแทนภาพ: เพิ่มคอมเมนต์ในเซลล์ Excel ด้วย Aspose.Cells Smart Marker*
 
 ## Step 1: Load the Workbook – the First Piece of the Puzzle

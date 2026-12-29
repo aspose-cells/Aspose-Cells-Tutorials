@@ -52,8 +52,6 @@ Vi kommer att gå igenom:
 
 Om du aldrig har använt Aspose.Cells tidigare, oroa dig inte. API‑et är rakt på sak, och koden nedan är klar att köras så snart du har lagt till JAR‑filen i din classpath.
 
-![hur man lägger till en anpassad egenskap i Excel med Java](image-url-placeholder "Hur man lägger till en anpassad egenskap i Excel med Java")
-
 ---
 
 ## Så lägger du till en anpassad egenskap – Steg 1

@@ -42,8 +42,6 @@ I den här guiden går vi igenom en komplett, färdigkörbar lösning som **expo
 
 ---
 
-![Exportera Excel till HTML‑exempel med frysta rader](image-placeholder.png "Skärmbild som visar exporterad HTML med frysta rader – export excel to html")
-
 ## Steg 1: Ladda Excel‑arbetsboken – Exportera Excel till HTML
 
 Det första du måste göra är att få arbetsboken i minnet. Aspose.Cells gör detta till en enkel rad, men det är bra att veta vad som händer under huven.

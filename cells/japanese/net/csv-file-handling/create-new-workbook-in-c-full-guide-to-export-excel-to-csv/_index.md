@@ -163,8 +163,6 @@ class Program
 
 これらのトピックは「bulk import Excel data」や「CSV delimiter options」などの新しいサブキーワードを導入します。後続のチュートリアルで詳しく学べます。
 
-![C# コンソールアプリでワークブックを作成し、CSV として保存するスクリーンショット](image-placeholder.png "C# で新しいワークブックを作成するスクリーンショット")
-
 *Alt text: “C# コンソールアプリケーションで新しいワークブックを作成し、CSV エクスポートを示す”*
 
 ## 結論

@@ -42,8 +42,6 @@ Prima di immergerci, assicurati di avere quanto segue:
 
 È tutto. Nessuna libreria aggiuntiva, nessun interop COM, solo puro codice gestito.
 
-![Come esportare Excel in HTML con righe bloccate](image-placeholder.png "screenshot di come esportare excel in HTML mostrando le righe bloccate preservate")
-
 ## Passo 1: Configura il progetto e aggiungi Aspose.Cells
 
 ### Crea un'applicazione console

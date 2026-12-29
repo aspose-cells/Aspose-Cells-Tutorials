@@ -42,8 +42,6 @@ url: /hi/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-
 
 ---
 
-![फ्रीज़्ड रोज़ के साथ Export Excel to HTML उदाहरण](image-placeholder.png "स्क्रीनशॉट जिसमें फ्रीज़्ड रोज़ के साथ निर्यातित HTML दिखाया गया है – export excel to html")
-
 ## चरण 1: Excel वर्कबुक लोड करें – Export Excel to HTML
 
 पहला काम यह है कि वर्कबुक को मेमोरी में लाया जाए। Aspose.Cells इसे एक‑लाइनर बनाता है, लेकिन यह जानना अच्छा है कि पर्दे के पीछे क्या हो रहा है।

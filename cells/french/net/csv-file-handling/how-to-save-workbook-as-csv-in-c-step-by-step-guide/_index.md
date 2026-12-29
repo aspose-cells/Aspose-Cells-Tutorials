@@ -52,8 +52,6 @@ Avant de commencer, assurez‑vous d’avoir :
 
 > **Astuce :** Si vous préférez une alternative gratuite, la même logique s'applique à la bibliothèque `ClosedXML` ; il suffit de remplacer les types `Workbook` et `CsvSaveOptions` par leurs équivalents ClosedXML.
 
-![Illustration d'un programme C# enregistrant un classeur au format CSV](image-placeholder.png "diagramme d'enregistrement d'un classeur au format CSV")
-
 ## Étape 1 : Installer Aspose.Cells
 
 Ouvrez un terminal dans le dossier de votre projet et exécutez :

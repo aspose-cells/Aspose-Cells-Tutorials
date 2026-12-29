@@ -223,4 +223,4 @@ Ensuite, vous pourriez explorer :
 * Automatiser les exportations en masse où chaque colonne nécessite un masque différent.  
 * Intégrer les chaînes formatées dans des rapports PDF avec Aspose.Words.
 
-Essayez-les, et vous deviendrez rapidement la référence en matière de formatage de feuilles de calcul dans votre équipe. Bon codage !   (Image: ![Capture d’écran montrant un nombre formaté avec séparateur dans Aspose.Cells](image-placeholder.png){alt="Nombre formaté avec séparateur affiché dans la sortie d’Aspose.Cells"} )
+Essayez-les, et vous deviendrez rapidement la référence en matière de formatage de feuilles de calcul dans votre équipe. Bon codage !

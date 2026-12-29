@@ -40,8 +40,6 @@ Excel을 **HTML** 형식으로 내보내면서 고정된 행이나 열을 유지
 
 이것만 있으면 됩니다. 추가 라이브러리나 COM 인터옵도 필요 없으며, 순수 관리 코드만 사용합니다.
 
-![How to export Excel to HTML with frozen panes](image-placeholder.png "how to export excel to HTML screenshot showing frozen panes preserved")
-
 ## Step 1: 프로젝트 설정 및 Aspose.Cells 추가
 
 ### 콘솔 애플리케이션 만들기

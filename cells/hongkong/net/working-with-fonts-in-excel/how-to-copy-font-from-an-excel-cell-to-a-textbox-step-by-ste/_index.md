@@ -268,5 +268,3 @@ notesTextBox.Style["color"] = hex; // for web‑based grids
 還有其他問題嗎？歡迎留言或探索相關主題，例如「動態 Excel‑to‑UI 綁定」與「支援佈景主題的顏色轉換」。祝開發順利！
 
 ---
-
-![字型複製範例](placeholder-image.jpg "從 Excel 儲存格複製字型到 TextBox")

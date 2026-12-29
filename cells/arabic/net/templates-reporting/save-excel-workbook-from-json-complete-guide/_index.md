@@ -204,6 +204,4 @@ class Program
 
 هل لديك أسئلة أو تريد مشاركة تنويعاتك؟ اترك تعليقًا أدناه—برمجة سعيدة! 
 
-![مخطط تدفق عمل SmartMarker يُظهر JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="save excel workbook example"}
-
 ---

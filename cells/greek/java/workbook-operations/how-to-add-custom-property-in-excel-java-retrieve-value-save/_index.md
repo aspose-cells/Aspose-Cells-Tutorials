@@ -52,8 +52,6 @@ url: /el/java/workbook-operations/how-to-add-custom-property-in-excel-java-retri
 
 Αν δεν έχετε χρησιμοποιήσει ποτέ το Aspose.Cells, μην ανησυχείτε. Το API είναι απλό, και ο κώδικας παρακάτω είναι έτοιμος‑για‑εκτέλεση αφού προσθέσετε το JAR στο classpath σας.
 
-![how to add custom property in Excel using Java](image-url-placeholder "How to add custom property in Excel using Java")
-
 ---
 
 ## Πώς να Προσθέσετε Προσαρμοσμένη Ιδιότητα – Βήμα 1

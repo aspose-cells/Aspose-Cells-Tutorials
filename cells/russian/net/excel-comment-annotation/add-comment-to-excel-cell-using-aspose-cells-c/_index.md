@@ -68,8 +68,6 @@ url: /ru/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cel
 
 Это всё — никаких дополнительных пакетов NuGet, кроме `Aspose.Cells`, не требуется.
 
-![Пример добавления комментария в ячейку Excel](image-placeholder.png "Снимок экрана, показывающий добавленный комментарий в ячейку Excel")  
-
 *Текст alt изображения: добавить комментарий в ячейку Excel с помощью Aspose.Cells Smart Marker*
 
 ## Шаг 1: Загрузка рабочей книги — первый элемент головоломки

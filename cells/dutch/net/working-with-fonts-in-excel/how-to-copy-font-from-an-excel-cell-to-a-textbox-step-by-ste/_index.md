@@ -273,5 +273,3 @@ Probeer nu het voorbeeld uit te breiden naar het kopiëren van achtergrondkleure
 Meer vragen? Laat een reactie achter of verken gerelateerde onderwerpen zoals “dynamic Excel‑to‑UI binding” en “theme‑aware colour conversion”. Happy coding!
 
 ---
-
-![hoe je lettertype voorbeeld](placeholder-image.jpg "hoe je lettertype van Excel-cel naar TextBox kopieert")

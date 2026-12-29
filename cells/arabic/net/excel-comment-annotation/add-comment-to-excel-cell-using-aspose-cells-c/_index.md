@@ -67,8 +67,6 @@ url: /ar/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cel
 
 هذا كل شيء—لا تحتاج إلى حزم NuGet إضافية بخلاف `Aspose.Cells`.
 
-![Add comment to Excel cell example](image-placeholder.png "Screenshot showing a comment added to an Excel cell")  
-
 *نص بديل للصورة: add comment to excel cell using Aspose.Cells Smart Marker*
 
 ## الخطوة 1: تحميل المصنف – القطعة الأولى من اللغز

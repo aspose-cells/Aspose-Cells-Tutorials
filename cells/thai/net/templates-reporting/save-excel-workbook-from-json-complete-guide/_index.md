@@ -219,6 +219,4 @@ class Program
 
 มีคำถามหรืออยากแชร์วิธีของคุณ? แสดงความคิดเห็นด้านล่าง — Happy coding! 
 
-![Diagram of the SmartMarker workflow showing JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="ตัวอย่างการบันทึก Excel workbook"}
-
 ---

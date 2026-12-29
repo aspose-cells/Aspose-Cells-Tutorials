@@ -135,8 +135,6 @@ Si vous souhaitez voir le classeur formaté dans Excel, enregistrez‑le simplem
 
 Ouvrez le fichier généré **JapaneseEraDate.xlsx** et vous verrez la cellule **A1** afficher `R02年4月1日` (le format exact de l’ère japonaise que nous avons défini).
 
-![exemple de format personnalisé de cellule](image-placeholder.png "Cellule Excel affichant une date de l’ère japonaise – format personnalisé de cellule")
-
 *Le texte alt ci‑dessus contient le mot‑clé principal, satisfaisant l’exigence SEO de l’image.*
 
 ## Variations courantes et cas limites  

@@ -166,7 +166,6 @@ Maintenant que vous avez maîtrisé **create new workbook**, **set cell value**,
 
 Chacun de ces sujets introduit de nouveaux mots‑clés secondaires comme « bulk import Excel data » ou « CSV delimiter options », que vous pourrez explorer dans des tutoriels ultérieurs.
 
-![Capture d’écran d’une application console C# créant un classeur et l’enregistrant en CSV](image-placeholder.png "capture d’écran de création d’un nouveau classeur en C#")
 *Texte alternatif : « création d’un nouveau classeur dans une application console C# montrant l’exportation CSV »*
 
 ## Conclusion

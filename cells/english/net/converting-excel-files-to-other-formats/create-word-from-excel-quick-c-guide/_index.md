@@ -39,8 +39,6 @@ Before we dive, make sure you have the following prerequisites (nothing exotic, 
 
 > **Pro tip:** If you don’t have a license yet, Aspose offers a free temporary key that lets you test all features without watermarks.
 
-![create word from excel example](image-placeholder.png "create word from excel example")
-
 ## Step 1: Create Word from Excel – Load the Workbook
 
 The first thing we do is instantiate a `Workbook` object that points at the source `.xlsx`. Think of the workbook as the *source data container*; everything we later export lives inside it.

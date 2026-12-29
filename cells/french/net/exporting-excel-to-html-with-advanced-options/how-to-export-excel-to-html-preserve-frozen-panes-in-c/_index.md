@@ -38,8 +38,6 @@ Dans ce tutoriel, nous allons parcourir une solution complète, prête à l’em
 - Un **environnement de développement .NET** – Visual Studio Community, Rider, ou même VS Code avec l'extension C#.
 - Un fichier **input.xlsx** contenant au moins un volet figé (vous pouvez le définir dans Excel via *Affichage → Volets figés*).
 
-![Comment exporter Excel vers HTML avec volets figés](image-placeholder.png "capture d'écran montrant l'exportation d'Excel vers HTML avec les volets figés préservés")
-
 ## Étape 1 : Configurer le projet et ajouter Aspose.Cells
 
 ### Créer une application console

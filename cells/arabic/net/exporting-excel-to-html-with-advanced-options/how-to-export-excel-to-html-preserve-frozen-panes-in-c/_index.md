@@ -41,8 +41,6 @@ url: /ar/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-t
 
 هذا كل ما تحتاجه. لا مكتبات إضافية، لا تفاعل COM، مجرد كود مُدار بحت.
 
-![كيفية تصدير Excel إلى HTML مع تجميد الألواح](image-placeholder.png "how to export excel to HTML screenshot showing frozen panes preserved")
-
 ## الخطوة 1: إعداد المشروع وإضافة Aspose.Cells
 
 ### إنشاء تطبيق Console

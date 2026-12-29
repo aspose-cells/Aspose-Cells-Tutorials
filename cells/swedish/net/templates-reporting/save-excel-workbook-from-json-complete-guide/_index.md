@@ -204,6 +204,4 @@ Vad blir nästa steg? Prova att byta ut JSON‑källan mot ett live‑API, lägg
 
 Har du frågor eller vill dela dina egna variationer? Lägg en kommentar nedan—lycka till med kodandet! 
 
-![Diagram över SmartMarker‑arbetsflödet som visar JSON → Processor → Numrerade blad (save excel workbook)](image-placeholder.png){alt="save excel workbook exempel"}
-
 ---

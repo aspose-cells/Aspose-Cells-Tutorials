@@ -200,8 +200,6 @@ namespace PivotToPngDemo
 
 Nếu bạn mở `pivot.png` sẽ thấy bố cục hình ảnh chính xác của pivot table nguồn, bao gồm tiêu đề hàng/cột, tổng cộng, và bất kỳ định dạng nào đã áp dụng.
 
-![Resulting PNG after save image png operation](image-placeholder.png "Resulting PNG after save image png operation")
-
 *Image alt text:* **Result of save image png operation showing exported pivot table**.
 
 ## Những lỗi thường gặp và mẹo  

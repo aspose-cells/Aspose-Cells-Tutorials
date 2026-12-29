@@ -134,8 +134,6 @@ Als je het geformatteerde workbook in Excel wilt bekijken, sla het dan gewoon op
 
 Open het gegenereerde **JapaneseEraDate.xlsx** en je ziet dat cel **A1** `R02年4月1日` weergeeft (exact het Japanse era‑formaat dat we hebben ingesteld).
 
-![stel cel aangepast formaat voorbeeld](image-placeholder.png "Excelcel die Japanse era‑datum toont – stel cel aangepast formaat in")
-
 *De alt‑tekst hierboven bevat het primaire zoekwoord, wat voldoet aan de image‑SEO‑vereiste.*
 
 ## Veelvoorkomende variaties & randgevallen  

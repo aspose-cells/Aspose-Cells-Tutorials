@@ -167,8 +167,6 @@ Nyní, když ovládáte **create new workbook**, **set cell value**, **format si
 
 Každé z těchto témat zavádí nová sekundární klíčová slova jako „bulk import Excel data“ nebo „CSV delimiter options“, která můžete prozkoumat v dalších tutoriálech.
 
-![Screenshot of a C# console app creating a workbook and saving as CSV](image-placeholder.png "vytvoření nového sešitu v C# screenshot")
-
 *Alt text: “Snímek obrazovky C# konzolové aplikace, která vytváří sešit a ukládá jej jako CSV”*
 
 ## Závěr

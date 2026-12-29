@@ -135,8 +135,6 @@ Uruchomienie programu wypisuje:
 
 To jest **format datetime yyyy-mm-dd**, którego szukałeś, gotowy do payloadów JSON, wstawień SQL lub dowolnego systemu downstream.
 
-![parse japanese era date example](placeholder.png){alt="przykład parsowania daty japońskiej ery"}
-
 ## Obsługa innych er i przypadków brzegowych
 
 ### Wiele er

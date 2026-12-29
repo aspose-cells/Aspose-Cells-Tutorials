@@ -38,8 +38,6 @@ Dobra wiadomość? Kilka linijek C# i biblioteka Aspose.Cells pozwalają **konwe
 
 > **Wskazówka:** Jeśli nie masz jeszcze licencji, Aspose oferuje darmowy tymczasowy klucz, który pozwala przetestować wszystkie funkcje bez znaków wodnych.
 
-![utwórz dokument word z excel przykładowy](image-placeholder.png "utwórz dokument word z excel przykładowy")
-
 ## Krok 1: Utwórz Word z Excela – Załaduj skoroszyt
 
 Pierwszą rzeczą, którą robimy, jest utworzenie obiektu `Workbook`, który wskazuje na źródłowy plik `.xlsx`. Traktuj skoroszyt jako *kontener danych źródłowych*; wszystko, co później wyeksportujemy, znajduje się w nim.

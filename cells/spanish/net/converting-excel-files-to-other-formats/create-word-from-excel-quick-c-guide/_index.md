@@ -40,8 +40,6 @@ Antes de sumergirnos, asegúrate de tener los siguientes requisitos (nada exóti
 
 > **Consejo profesional:** Si aún no tienes una licencia, Aspose ofrece una clave temporal gratuita que te permite probar todas las funciones sin marcas de agua.
 
-![ejemplo de crear word desde excel](image-placeholder.png "ejemplo de crear word desde excel")
-
 ## Paso 1: Crear Word desde Excel – Cargar el Libro de Trabajo
 
 Lo primero que hacemos es instanciar un objeto `Workbook` que apunta al archivo fuente `.xlsx`. Piensa en el libro de trabajo como el *contenedor de datos fuente*; todo lo que exportaremos más adelante vive dentro de él.

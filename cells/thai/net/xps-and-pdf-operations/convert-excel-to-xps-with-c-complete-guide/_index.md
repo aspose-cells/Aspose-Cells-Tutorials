@@ -216,5 +216,3 @@ namespace ExcelToXpsDemo
 ---
 
 *พร้อมที่จะอัตโนมัติ workflow เอกสารของคุณหรือยัง? แสดงความคิดเห็นด้านล่าง, แบ่งปันกรณีการใช้งานของคุณ, หรือ fork gist บน GitHub ที่เชื่อมในแถบด้านข้าง. Happy coding!*
-
-![แผนภาพการแปลง Excel → XPS](placeholder-image.png "แผนภาพแสดงกระบวนการแปลง Excel → XPS")

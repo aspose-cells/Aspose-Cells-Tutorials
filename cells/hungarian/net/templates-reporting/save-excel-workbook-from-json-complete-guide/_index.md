@@ -204,6 +204,4 @@ Mi a következő? Próbáld meg a JSON forrást élő API-ra cserélni, adj hozz
 
 Van kérdésed vagy szeretnéd megosztani a saját variációidat? Hagyj egy megjegyzést alább — jó kódolást! 
 
-![SmartMarker munkafolyamat diagramja, amely a JSON → Processor → Numbered Sheets (save excel workbook) mutatja](image-placeholder.png){alt="save excel workbook példa"}
-
 ---

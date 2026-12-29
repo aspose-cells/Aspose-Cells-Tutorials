@@ -52,8 +52,6 @@ Képzeld el, hogy egy jelentéskészítő motoron dolgozol, amely minden este tu
 
 Ha még sosem használtad az Aspose.Cells‑t, ne aggódj. Az API egyértelmű, és az alábbi kód készen áll a futtatásra, miután a JAR‑t hozzáadtad az osztályútvonalhoz.
 
-![how to add custom property in Excel using Java](image-url-placeholder "How to add custom property in Excel using Java")
-
 ---
 
 ## Hogyan adjunk hozzá egyéni tulajdonságot – 1. lépés

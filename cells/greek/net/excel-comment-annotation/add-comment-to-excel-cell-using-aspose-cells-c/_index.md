@@ -70,8 +70,6 @@ url: /el/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cel
 
 Αυτό είναι όλο—δεν απαιτούνται επιπλέον πακέτα NuGet πέρα από το `Aspose.Cells`.
 
-![Παράδειγμα προσθήκης σχολίου σε κελί Excel](image-placeholder.png "Στιγμιότυπο οθόνης που δείχνει ένα σχόλιο που προστέθηκε σε κελί Excel")  
-
 *Image alt text: add comment to excel cell using Aspose.Cells Smart Marker*
 
 ## Βήμα 1: Φόρτωση του βιβλίου εργασίας – το πρώτο κομμάτι του παζλ

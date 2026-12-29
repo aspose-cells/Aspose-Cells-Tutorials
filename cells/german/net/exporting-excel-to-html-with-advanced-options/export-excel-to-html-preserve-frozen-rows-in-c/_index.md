@@ -42,8 +42,6 @@ In diesem Leitfaden gehen wir Schritt für Schritt durch eine komplette, sofort 
 
 ---
 
-![Export Excel to HTML example with frozen rows](image-placeholder.png "Screenshot, der exportiertes HTML mit gefrorenen Zeilen zeigt – export excel to html")
-
 ## Schritt 1: Excel‑Arbeitsmappe laden – Export Excel to HTML
 
 Der erste Schritt besteht darin, die Arbeitsmappe in den Speicher zu laden. Aspose.Cells macht das mit einer einzigen Zeile möglich, aber es ist gut zu verstehen, was im Hintergrund passiert.

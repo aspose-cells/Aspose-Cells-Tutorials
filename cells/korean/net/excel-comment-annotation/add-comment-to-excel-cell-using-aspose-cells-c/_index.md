@@ -68,8 +68,6 @@ url: /ko/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cel
 
 이 외에 `Aspose.Cells` 외의 추가 NuGet 패키지는 필요하지 않습니다.
 
-![Excel 셀에 주석을 추가한 예시](image-placeholder.png "Excel 셀에 주석이 추가된 스크린샷")  
-
 *Image alt text: Aspose.Cells Smart Marker를 사용하여 Excel 셀에 주석 추가*
 
 ## Step 1: Load the Workbook – the First Piece of the Puzzle

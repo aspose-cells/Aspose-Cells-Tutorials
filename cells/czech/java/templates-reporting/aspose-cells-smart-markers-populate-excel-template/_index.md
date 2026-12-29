@@ -72,8 +72,6 @@ Také získáte tipy na práci s velkými datovými sadami, více listy a běžn
 
 Pokud vám něco chybí, pořiďte si to nyní – jinak se ponořme dál.
 
-![aspose cells smart markers workflow diagram](image-url-placeholder.png)
-
 ## Krok 1 – Načtení a uložení sešitu
 
 První věc, kterou uděláme, je **načtení a uložení sešitu**. Aspose.Cells abstrahuje formát souboru, takže můžete pracovat s `.xlsx`, `.xls` nebo dokonce `.csv` bez změny jediného řádku kódu.

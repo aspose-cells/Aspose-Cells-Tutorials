@@ -48,8 +48,6 @@ Az Aspose.Cells Smart Marker motorját fogjuk használni, amely a JSON tömböke
 
 Ha ezek megvannak, vágjunk bele.
 
-![excel munkafüzet létrehozása c# példa](image-placeholder.png "excel munkafüzet létrehozása c# példa")
-
 ## Excel munkafüzet létrehozása C#‑ban Smart Marker‑rel
 
 Az első dolog, amire szükségünk van, egy új `Workbook` objektum, amely az adataink tárolójává válik. Gondolj a munkafüzetre, mint egy üres jegyzetfüzetre; a Smart Marker motor később beírja a jegyzeteket helyettünk.

@@ -44,8 +44,6 @@ Aspose.Cells の Smart Marker エンジンを使用します。このエンジ�
 
 これらが揃っているなら、さっそく始めましょう。
 
-![Excel ワークブック作成 C# 例](image-placeholder.png "Excel ワークブック作成 C# 例")
-
 ## Smart Marker を使用した C# での Excel ワークブック作成
 
 最初に必要なのは、データのコンテナとなる新しい `Workbook` オブジェクトです。ワークブックは空のノートブックと考えてください。Smart Marker エンジンが後でノートを書き込んでくれます。

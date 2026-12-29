@@ -166,8 +166,6 @@ class Program
 
 이러한 주제들은 “bulk import Excel data” 또는 “CSV delimiter options”와 같은 새로운 보조 키워드를 소개하며, 이후 튜토리얼에서 살펴볼 수 있습니다.
 
-![C# 콘솔 애플리케이션에서 워크북을 생성하고 CSV로 저장하는 화면](image-placeholder.png "C#에서 새 워크북 만들기 스크린샷")
-
 *Alt text: “C# 콘솔 애플리케이션에서 CSV 내보내기를 보여주는 새 워크북 만들기”*
 
 ## 결론

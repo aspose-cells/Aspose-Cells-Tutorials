@@ -216,5 +216,3 @@ namespace ExcelToXpsDemo
 ---
 
 *هل أنت مستعد لأتمتة سير عمل المستندات؟ اترك تعليقًا أدناه، شارك حالتك، أو استنسخ المقتطف من GitHub المرتبط في الشريط الجانبي. Happy coding!*
-
-![مخطط تحويل Excel إلى XPS](placeholder-image.png "مخطط يوضح تدفق تحويل Excel → XPS")

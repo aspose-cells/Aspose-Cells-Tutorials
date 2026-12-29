@@ -239,4 +239,4 @@ Dále můžete zkusit:
 * Automatizovat hromadné exporty, kde každá sloupec potřebuje jinou masku.  
 * Integrovat formátované řetězce do PDF reportů pomocí Aspose.Words.
 
-Vyzkoušejte to a rychle se stanete osobou, na kterou se tým obrací ohledně formátování tabulek. Šťastné kódování!   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Formátované číslo s oddělovačem zobrazené v Aspose.Cells výstupu"} )
+Vyzkoušejte to a rychle se stanete osobou, na kterou se tým obrací ohledně formátování tabulek. Šťastné kódování!

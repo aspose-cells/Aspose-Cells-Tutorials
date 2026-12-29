@@ -42,8 +42,6 @@ En esta guía recorreremos una solución completa y lista‑para‑ejecutar que 
 
 ---
 
-![Ejemplo de exportar Excel a HTML con filas congeladas](image-placeholder.png "Captura de pantalla que muestra HTML exportado con filas congeladas – export excel to html")
-
 ## Paso 1: Cargar el libro de Excel – Exportar Excel a HTML
 
 Lo primero que debes hacer es cargar el libro en memoria. Aspose.Cells lo convierte en una sola línea, pero es bueno saber qué ocurre bajo el capó.

@@ -223,4 +223,4 @@ A continuación, podrías explorar:
 * Automatizar exportaciones masivas donde cada columna necesita una máscara diferente.  
 * Integrar las cadenas formateadas en informes PDF con Aspose.Words.
 
-Prueba eso, y pronto serás la persona de referencia para el formateo de hojas de cálculo en tu equipo. ¡Feliz codificación!   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Número formateado con separador mostrado en la salida de Aspose.Cells"} )
+Prueba eso, y pronto serás la persona de referencia para el formateo de hojas de cálculo en tu equipo. ¡Feliz codificación!

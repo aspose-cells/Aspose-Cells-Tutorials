@@ -48,8 +48,6 @@ url: /th/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-gui
 
 > **เคล็ดลับ:** หากคุณต้องการทางเลือกฟรีเดียวกัน การทำงานนี้ใช้ได้กับไลบรารี `ClosedXML`; เพียงเปลี่ยนประเภท `Workbook` และ `CsvSaveOptions` ให้เป็นแบบเทียบเท่าของ ClosedXML.
 
-![ภาพประกอบของโปรแกรม C# ที่บันทึก workbook เป็น CSV](image-placeholder.png "แผนภาพบันทึก workbook เป็น csv")
-
 ## ขั้นตอนที่ 1: ติดตั้ง Aspose.Cells
 
 เปิดเทอร์มินัลในโฟลเดอร์โปรเจกต์ของคุณและรัน:

@@ -46,8 +46,6 @@ Użyjemy silnika Smart Marker z Aspose.Cells, który traktuje tablice JSON jako 
 
 Jeśli masz to wszystko, zanurzmy się.
 
-![przykład tworzenia skoroszytu Excel w C#](image-placeholder.png "przykład tworzenia skoroszytu Excel w C#")
-
 ## Create Excel Workbook C# with Smart Marker
 
 Pierwszą rzeczą, której potrzebujemy, jest nowy obiekt `Workbook`, który stanie się kontenerem dla naszych danych. Myśl o skoroszycie jak o pustym notesie; silnik Smart Marker później zapisze w nim notatki.

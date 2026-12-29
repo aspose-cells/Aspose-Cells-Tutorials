@@ -48,8 +48,6 @@ Průvodce také pokrývá související úkoly, jako jsou **convert Excel to CSV
 
 > **Tip:** Pokud dáváte přednost bezplatné alternativě, stejná logika platí pro knihovnu `ClosedXML`; stačí nahradit typy `Workbook` a `CsvSaveOptions` jejich ekvivalenty z ClosedXML.
 
-![Ilustrace programu C# ukládajícího sešit jako CSV](image-placeholder.png "diagram ukládání sešitu jako csv")
-
 ## Krok 1: Nainstalujte Aspose.Cells
 
 Otevřete terminál ve složce projektu a spusťte:

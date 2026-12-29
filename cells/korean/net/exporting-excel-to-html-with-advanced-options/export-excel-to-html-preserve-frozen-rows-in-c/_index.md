@@ -40,8 +40,6 @@ Excel을 HTML로 **export Excel to HTML**하고, 수시간 동안 설정한 고�
 
 ---
 
-![고정 행이 있는 Excel을 HTML로 내보낸 예시](image-placeholder.png "고정 행이 포함된 내보낸 HTML을 보여주는 스크린샷 – export excel to html")
-
 ## 단계 1: Excel 워크북 로드 – Export Excel to HTML
 
 먼저 해야 할 일은 워크북을 메모리로 로드하는 것입니다. Aspose.Cells는 이를 한 줄 코드로 처리하지만, 내부에서 무슨 일이 일어나는지 아는 것이 좋습니다.

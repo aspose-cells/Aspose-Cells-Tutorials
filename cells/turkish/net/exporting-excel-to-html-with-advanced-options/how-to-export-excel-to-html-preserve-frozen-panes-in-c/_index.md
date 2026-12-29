@@ -42,8 +42,6 @@ Başlamadan önce aşağıdakilere sahip olduğunuzdan emin olun:
 
 Hepsi bu. Ek bir kütüphane, COM interop yok; sadece saf yönetilen kod.
 
-![Excel'i dondurulmuş bölmelerle HTML'e nasıl dışa aktarılır](image-placeholder.png "Excel'i HTML'e dışa aktarma ekran görüntüsü, dondurulmuş bölmeler korunmuş olarak gösteriliyor")
-
 ## Adım 1: Projeyi Oluşturun ve Aspose.Cells'i Ekleyin
 
 ### Konsol Uygulaması Oluşturun

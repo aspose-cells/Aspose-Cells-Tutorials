@@ -46,8 +46,6 @@ url: /ru/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 
 Если всё это у вас есть, приступаем.
 
-![create excel workbook c# example](image-placeholder.png "create excel workbook c# example")
-
 ## Создание Excel‑книги C# с помощью Smart Marker
 
 Первое, что нам нужно — это свежий объект `Workbook`, который станет контейнером для наших данных. Представьте книгу как пустой блокнот; Smart Marker‑движок позже запишет в него нужные записи.

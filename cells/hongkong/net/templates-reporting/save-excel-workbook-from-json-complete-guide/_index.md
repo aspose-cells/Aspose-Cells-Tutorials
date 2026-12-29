@@ -216,6 +216,4 @@ class Program
 
 有任何問題或想分享自己的變化嗎？歡迎在下方留言——祝編程愉快！
 
-![SmartMarker 工作流程圖，顯示 JSON → 處理器 → 編號工作表（save excel workbook）](image-placeholder.png){alt="儲存 Excel 工作簿範例"}
-
 ---

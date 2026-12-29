@@ -64,8 +64,6 @@ Klart—en rad och du har en helt ny Excel‑fil i minnet. `Workbook`‑konstruk
 
 > **Proffstips:** Om du behöver flera blad kan du anropa `workbook.Worksheets.Add()` innan du börjar fylla i celler.
 
-![Skapa excel arbetsbok exempel som visar ett tomt Excel‑blad i IDE:n](image-placeholder.png "Skärmdump av skapa excel arbetsbok")
-
 ## Applicera anpassat talformat på en cell
 
 Nu när arbetsboken finns, låt oss lägga in ett tal i cell **A1** och ge den ett anpassat format. Anpassade talformat låter dig styra hur siffror visas—valuta, procent, datum eller, i vårt fall, vetenskaplig notation.

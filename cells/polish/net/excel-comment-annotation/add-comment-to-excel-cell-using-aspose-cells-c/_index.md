@@ -70,8 +70,6 @@ Przed rozpoczęciem upewnij się, że masz:
 
 To wszystko — nie są wymagane dodatkowe pakiety NuGet poza `Aspose.Cells`.
 
-![Add comment to Excel cell example](image-placeholder.png "Screenshot showing a comment added to an Excel cell")  
-
 *Image alt text: dodaj komentarz do komórki excel przy użyciu Aspose.Cells Smart Marker*
 
 ## Krok 1: Załaduj skoroszyt — pierwszy element układanki

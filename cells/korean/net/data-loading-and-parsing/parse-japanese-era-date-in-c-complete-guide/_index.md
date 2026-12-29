@@ -135,8 +135,6 @@ class Program
 
 이것이 바로 **format datetime yyyy-mm-dd** 형태이며, JSON 페이로드, SQL 삽입, 혹은 다른 하위 시스템에 바로 사용할 수 있습니다.
 
-![parse japanese era date example](placeholder.png){alt="일본 연호 날짜 파싱 예시"}
-
 ## Handling Other Eras and Edge Cases
 
 ### Multiple Eras

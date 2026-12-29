@@ -38,8 +38,6 @@ url: /ja/net/converting-excel-files-to-other-formats/create-word-from-excel-quic
 
 > **Pro tip:** まだライセンスを持っていない場合、Aspose は透かしなしで全機能をテストできる無料の一時キーを提供しています。
 
-![create word from excel example](image-placeholder.png "create word from excel example")
-
 ## ステップ 1: Excel から Word を作成 – ワークブックのロード
 
 最初に行うのは、ソースの `.xlsx` を指す `Workbook` オブジェクトをインスタンス化することです。ワークブックは *ソースデータコンテナ* と考えてください。後でエクスポートするすべてのデータはその中に格納されます。

@@ -40,8 +40,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã chuẩn bị cá
 
 > **Mẹo chuyên nghiệp:** Nếu bạn chưa có giấy phép, Aspose cung cấp một khóa tạm thời miễn phí cho phép bạn thử tất cả các tính năng mà không có watermark.
 
-![ví dụ tạo word từ excel](image-placeholder.png "ví dụ tạo word từ excel")
-
 ## Bước 1: Tạo Word từ Excel – Tải Workbook
 
 Điều đầu tiên chúng ta làm là khởi tạo một đối tượng `Workbook` trỏ tới file `.xlsx` nguồn. Hãy nghĩ về workbook như *bộ chứa dữ liệu nguồn*; mọi thứ chúng ta sẽ xuất sau này đều nằm bên trong nó.

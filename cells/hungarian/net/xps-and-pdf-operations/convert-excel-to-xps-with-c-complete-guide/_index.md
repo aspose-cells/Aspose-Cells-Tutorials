@@ -218,5 +218,3 @@ Próbáld ki, finomítsd az oldalbeállításokat, és esetleg láncolj be a kon
 ---
 
 *Készen állsz a dokumentumfolyamat automatizálására? Hagyj megjegyzést alább, oszd meg a felhasználási esetet, vagy forkold a sidebarban lévő GitHub gist‑et. Boldog kódolást!*
-
-![Excel → XPS konvertálás diagram](placeholder-image.png "Diagram, amely az Excel → XPS konvertálási folyamatot mutatja")

@@ -223,4 +223,4 @@ Következő lépésként érdemes lehet felfedezni:
 * Tömeges exportok automatizálása, ahol minden oszlopnak más maszkra van szüksége.  
 * A formázott karakterláncok integrálása PDF jelentésekbe az Aspose.Words segítségével.
 
-Próbáld ki őket, és hamarosan te leszel a csapatod első számú szakértője a táblázat formázásában. Boldog kódolást!   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Formázott szám elválasztóval megjelenítve az Aspose.Cells kimenetében"} )
+Próbáld ki őket, és hamarosan te leszel a csapatod első számú szakértője a táblázat formázásában. Boldog kódolást!

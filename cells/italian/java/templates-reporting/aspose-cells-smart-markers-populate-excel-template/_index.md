@@ -73,8 +73,6 @@ Riceverai anche consigli su come gestire grandi insiemi di dati, più fogli di l
 
 Se ti manca qualcuno di questi, procuratelo subito—altrimenti, immergiamoci.
 
-![aspose cells smart markers workflow diagram](image-url-placeholder.png)
-
 ## Passo 1 – Caricare e salvare la cartella di lavoro
 
 La prima cosa che facciamo è **load and save workbook**. Aspose.Cells astrae il formato del file, così puoi lavorare con `.xlsx`, `.xls` o anche `.csv` senza modificare una sola riga di codice.

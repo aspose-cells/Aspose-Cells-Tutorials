@@ -64,8 +64,6 @@ Ennyi – egy sor, és már van egy vadonatúj Excel fájl a memóriában. A `Wo
 
 > **Pro tip:** Ha több lapra van szükséged, meghívhatod a `workbook.Worksheets.Add()`‑t, mielőtt elkezdenéd feltölteni a cellákat.
 
-![Excel munkafüzet létrehozása példa](image-placeholder.png "Excel munkafüzet létrehozása képernyőkép")
-
 *Kép alternatív szöveg: Excel munkafüzet létrehozása példa, amely egy üres Excel lapot mutat az IDE‑ben.*
 
 ## Egyéni számformátum alkalmazása egy cellára

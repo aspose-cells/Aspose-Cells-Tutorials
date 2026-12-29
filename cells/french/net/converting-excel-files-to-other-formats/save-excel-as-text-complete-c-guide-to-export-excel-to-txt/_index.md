@@ -186,8 +186,6 @@ Ce contrôle rapide est pratique dans les pipelines CI où vous voulez vous assu
 
 ## Illustration
 
-![exemple d'enregistrement d'excel en texte](image-placeholder.png){:alt="exemple d'enregistrement d'excel en texte"}
-
 La capture d’écran ci‑dessus montre une vue typique de Notepad du fichier `.txt` généré, confirmant que les nombres sont arrondis à quatre chiffres significatifs.
 
 ---

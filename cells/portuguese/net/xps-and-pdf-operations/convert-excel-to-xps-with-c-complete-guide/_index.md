@@ -218,5 +218,3 @@ Experimente, ajuste a configuração de página e, quem sabe, encadeie a convers
 ---
 
 *Pronto para automatizar seu fluxo de documentos? Deixe um comentário abaixo, compartilhe seu caso de uso ou faça fork do gist no GitHub vinculado na barra lateral. Boa codificação!*
-
-![diagrama de conversão de excel para xps](placeholder-image.png "Diagrama mostrando o fluxo de conversão Excel → XPS")

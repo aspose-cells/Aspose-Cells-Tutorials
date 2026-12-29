@@ -42,8 +42,6 @@ Antes de mergulharmos, certifique‑se de que tem o seguinte:
 
 É só isso. Sem bibliotecas extras, sem interop COM, apenas código gerenciado puro.
 
-![Como exportar Excel para HTML com painéis congelados](image-placeholder.png "captura de tela mostrando exportação de excel para HTML com painéis congelados preservados")
-
 ## Etapa 1: Configurar o Projeto e Adicionar Aspose.Cells
 
 ### Criar um Aplicativo de Console

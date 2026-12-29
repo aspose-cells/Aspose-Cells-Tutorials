@@ -69,7 +69,6 @@ url: /hi/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cel
 
 बस इतना ही—`Aspose.Cells` के अलावा कोई अतिरिक्त NuGet पैकेज आवश्यक नहीं है।
 
-![Add comment to Excel cell example](image-placeholder.png "Screenshot showing a comment added to an Excel cell")  
 *Image alt text: Aspose.Cells Smart Marker का उपयोग करके Excel सेल में टिप्पणी जोड़ें*
 
 ## Step 1: Load the Workbook – the First Piece of the Puzzle

@@ -70,8 +70,6 @@ Bạn cũng sẽ nhận được các mẹo về việc xử lý tập dữ li�
 
 Nếu bạn thiếu bất kỳ mục nào trong số này, hãy tải về ngay—nếu không, chúng ta cùng bắt đầu.
 
-![lưu đồ quy trình Aspose Cells Smart Markers](image-url-placeholder.png)
-
 ## Bước 1 – Tải và Lưu Workbook
 
 Điều đầu tiên chúng ta làm là **load and save workbook**. Aspose.Cells trừu tượng hoá định dạng tệp, vì vậy bạn có thể làm việc với `.xlsx`, `.xls`, hoặc thậm chí `.csv` mà không cần thay đổi một dòng mã nào.

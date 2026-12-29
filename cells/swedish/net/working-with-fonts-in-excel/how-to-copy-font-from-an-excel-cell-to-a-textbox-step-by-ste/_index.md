@@ -272,5 +272,3 @@ Nästa steg är att utöka exemplet för att kopiera bakgrundsfärger, kantlinje
 Har du fler frågor? Lämna en kommentar eller utforska relaterade ämnen som “dynamisk Excel‑till‑UI‑bindning” och “temabaserad färgkonvertering”. Lycka till med kodandet!
 
 ---
-
-![exempel på att kopiera teckensnitt](placeholder-image.jpg "hur man kopierar teckensnitt från Excel‑cell till TextBox")

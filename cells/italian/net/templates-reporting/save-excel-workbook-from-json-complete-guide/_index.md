@@ -206,6 +206,4 @@ Qual è il prossimo passo? Prova a sostituire la fonte JSON con un'API live, agg
 
 Hai domande o vuoi condividere le tue varianti? Lascia un commento qui sotto—buona programmazione! 
 
-![Diagramma del flusso SmartMarker che mostra JSON → Processor → Fogli Numerati (salva cartella di lavoro Excel)](image-placeholder.png){alt="esempio di salvataggio della cartella di lavoro Excel"}
-
 ---

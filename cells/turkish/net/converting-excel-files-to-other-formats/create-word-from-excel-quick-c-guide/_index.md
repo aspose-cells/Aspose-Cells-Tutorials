@@ -40,8 +40,6 @@ Başlamadan önce, aşağıdaki önkoşullara sahip olduğunuzdan emin olun (hi�
 
 > **İpucu:** Henüz bir lisansınız yoksa, Aspose tüm özellikleri filigran olmadan test etmenizi sağlayan ücretsiz geçici bir anahtar sunar.
 
-![excel'den word oluşturma örneği](image-placeholder.png "excel'den word oluşturma örneği")
-
 ## Adım 1: Excel'den Word Oluşturma – Çalışma Kitabını Yükleme
 
 İlk olarak, kaynak `.xlsx` dosyasına işaret eden bir `Workbook` nesnesi oluştururuz. Çalışma kitabını *kaynak veri konteyneri* olarak düşünün; daha sonra dışa aktaracağımız her şey onun içinde bulunur.

@@ -216,5 +216,3 @@ Give it a try, tweak the page setup, and perhaps chain the conversion into a lar
 ---
 
 *Ready to automate your document workflow? Drop a comment below, share your use‑case, or fork the GitHub gist linked in the sidebar. Happy coding!*
-
-![convert excel to xps diagram](placeholder-image.png "Diagram showing Excel → XPS conversion flow")

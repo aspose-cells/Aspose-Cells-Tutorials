@@ -130,8 +130,6 @@ Nếu bạn muốn xem workbook đã định dạng trong Excel, chỉ cần lư
 
 Mở tệp **JapaneseEraDate.xlsx** đã tạo và bạn sẽ thấy ô **A1** hiển thị `R02年4月1日` (định dạng niên hiệu Nhật Bản chính xác mà chúng ta đã đặt).
 
-![ví dụ đặt định dạng tùy chỉnh cho ô](image-placeholder.png "Ô Excel hiển thị ngày theo niên hiệu Nhật Bản – đặt định dạng tùy chỉnh cho ô")
-
 *Văn bản alt ở trên chứa từ khóa chính, đáp ứng yêu cầu SEO cho hình ảnh.*
 
 ## Các Biến thể Thông thường & Trường hợp Cạnh  

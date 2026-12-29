@@ -46,8 +46,6 @@ Vi kommer att använda Aspose.Cells Smart Marker‑motor, som behandlar JSON‑a
 
 Om du har det, låt oss dyka ner.
 
-![create excel workbook c# example](image-placeholder.png "create excel workbook c# example")
-
 ## Skapa Excel‑arbetsbok C# med Smart Marker
 
 Det första vi behöver är ett nytt `Workbook`‑objekt som kommer att bli behållaren för vår data. Tänk på arbetsboken som en tom anteckningsbok; Smart Marker‑motorn kommer senare att skriva noterna åt oss.

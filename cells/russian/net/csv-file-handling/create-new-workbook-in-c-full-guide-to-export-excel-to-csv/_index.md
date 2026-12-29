@@ -168,8 +168,6 @@ class Program
 
 Каждая из этих тем вводит новые второстепенные ключевые слова, такие как «массовый импорт данных Excel» или «опции разделителей CSV», которые вы сможете изучить в последующих руководствах.
 
-![Screenshot of a C# console app creating a workbook and saving as CSV](image-placeholder.png "create new workbook in C# screenshot")
-
 *Alt text: “создание новой книги в C# консольном приложении с экспортом в CSV”*
 
 ## Заключение

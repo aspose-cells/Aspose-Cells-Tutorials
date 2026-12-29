@@ -202,6 +202,4 @@ class Program
 
 質問がある、または独自のバリエーションを共有したい方は、下にコメントを残してください—ハッピーコーディング！
 
-![SmartMarker ワークフローの図（JSON → プロセッサ → 番号付きシート（Excel ワークブックを保存））](image-placeholder.png){alt="Excel ワークブックを保存 の例"}
-
 ---

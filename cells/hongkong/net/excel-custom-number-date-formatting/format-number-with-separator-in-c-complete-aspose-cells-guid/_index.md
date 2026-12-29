@@ -220,4 +220,4 @@ A: 完全可以。在每個儲存格設定格式後，使用 `Workbook.Save("out
 * 自動化大量匯出，讓每一欄位使用不同的遮罩。  
 * 將格式化字串整合至使用 Aspose.Words 的 PDF 報告中。
 
-試試看這些範例，你將很快成為團隊中負責試算表格式化的首選人物。祝開發愉快！   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Formatted number with separator displayed in Aspose.Cells output"} )
+試試看這些範例，你將很快成為團隊中負責試算表格式化的首選人物。祝開發愉快！

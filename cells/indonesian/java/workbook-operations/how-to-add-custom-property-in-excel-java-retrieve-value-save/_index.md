@@ -52,8 +52,6 @@ Kami akan membahas:
 
 Jika Anda belum pernah menggunakan Aspose.Cells sebelumnya, jangan khawatir. API‑nya sederhana, dan kode di bawah siap dijalankan setelah Anda menambahkan JAR ke classpath Anda.
 
-![cara menambahkan properti khusus di Excel menggunakan Java](image-url-placeholder "cara menambahkan properti khusus di Excel menggunakan Java")
-
 ---
 
 ## Cara Menambahkan Properti Kustom – Langkah 1

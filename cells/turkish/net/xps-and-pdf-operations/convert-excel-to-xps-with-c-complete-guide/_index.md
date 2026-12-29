@@ -218,5 +218,3 @@ Deneyin, sayfa ayarlarını özelleştirin ve belki de dönüşümü daha büyü
 ---
 
 *Belge iş akışınızı otomatikleştirmeye hazır mısınız? Aşağıya yorum bırakın, kullanım senaryonuzu paylaşın veya kenar çubuğundaki GitHub gist'ini fork edin. Mutlu kodlamalar!*
-
-![excel'i xps'e dönüştür diagramı](placeholder-image.png "Excel → XPS dönüşüm akışını gösteren diyagram")

@@ -52,8 +52,6 @@ url: /ru/java/workbook-operations/how-to-add-custom-property-in-excel-java-retri
 
 Если вы никогда не работали с Aspose.Cells, не переживайте. API прост, а код ниже готов к запуску после добавления JAR‑файла в classpath.
 
-![как добавить пользовательское свойство в Excel с помощью Java](image-url-placeholder "Как добавить пользовательское свойство в Excel с помощью Java")
-
 ---
 
 ## Как добавить пользовательское свойство – Шаг 1

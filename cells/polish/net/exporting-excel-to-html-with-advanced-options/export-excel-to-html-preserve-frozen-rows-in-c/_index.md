@@ -42,8 +42,6 @@ W tym przewodniku przejdziemy krok po kroku przez kompletną, gotową do uruchom
 
 ---
 
-![Przykład eksportu Excel do HTML z zamrożonymi wierszami](image-placeholder.png "Zrzut ekranu pokazujący wyeksportowany HTML z zamrożonymi wierszami – eksport excel do html")
-
 ## Krok 1: Załaduj skoroszyt Excel – Eksport Excel do HTML
 
 Pierwszą rzeczą, którą musisz zrobić, jest wczytanie skoroszytu do pamięci. Aspose.Cells robi to w jednej linii, ale warto wiedzieć, co dzieje się pod maską.

@@ -48,8 +48,6 @@ Nous utiliserons le moteur Smart Marker d’Aspose.Cells, qui traite les tableau
 
 Si vous avez tout cela, plongeons‑y.
 
-![exemple de création de classeur Excel c#](image-placeholder.png "exemple de création de classeur Excel c#")
-
 ## Créer un classeur Excel C# avec Smart Marker
 
 La première chose dont nous avons besoin est un nouvel objet `Workbook` qui deviendra le conteneur de nos données. Pensez au classeur comme à un cahier vierge ; le moteur Smart Marker écrira les notes pour nous plus tard.

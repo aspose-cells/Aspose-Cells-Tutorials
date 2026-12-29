@@ -202,8 +202,6 @@ namespace PivotToPngDemo
 
 Ha megnyitod a `pivot.png`-t, a forrás pivot tábla pontos vizuális elrendezését fogod látni, beleértve a sor/oszlop fejléceket, összesítőket és az alkalmazott formázásokat.
 
-![Az eredmény PNG a save image png művelet után](image-placeholder.png "Az eredmény PNG a save image png művelet után")
-
 *Kép alternatív szöveg:* **A save image png művelet eredménye, amely a exportált pivot táblát mutatja**.
 
 ## Gyakori buktatók és tippek  

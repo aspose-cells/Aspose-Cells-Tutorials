@@ -60,8 +60,6 @@ Workbook workbook = new Workbook();
 
 > **プロのコツ:** 複数シートが必要な場合は、セルにデータを書き込む前に `workbook.Worksheets.Add()` を呼び出してください。
 
-![Create excel workbook example](image-placeholder.png "Create excel workbook screenshot")
-
 *Image alt text: create excel workbook example showing a blank Excel sheet in the IDE.*
 
 ## セルにカスタム数値書式を適用

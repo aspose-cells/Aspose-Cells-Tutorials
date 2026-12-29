@@ -185,8 +185,6 @@ Questo rapido controllo di integrità è utile nelle pipeline CI dove vuoi verif
 
 ## Illustrazione
 
-![save excel as text example](image-placeholder.png){:alt="esempio di salvataggio di Excel come testo"}
-
 Lo screenshot sopra mostra una tipica visualizzazione in Notepad del file `.txt` generato, confermando che i numeri sono arrotondati a quattro cifre significative.
 
 ---

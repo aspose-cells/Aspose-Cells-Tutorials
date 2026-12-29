@@ -136,8 +136,6 @@ Programı çalıştırdığınızda şu çıktı alınır:
 
 Bu, **format datetime yyyy-mm-dd** istediğiniz ve JSON yükleri, SQL eklemeleri veya herhangi bir downstream sistem için hazır olan formattır.
 
-![Japon dönem tarihini ayrıştırma örneği](placeholder.png){alt="Japon dönem tarihini ayrıştırma örneği"}
-
 ## Diğer Dönemler ve Kenar Durumlarını Ele Alma
 
 ### Birden Çok Dönem

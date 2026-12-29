@@ -167,8 +167,6 @@ class Program
 
 หัวข้อเหล่านี้จะนำเสนอคีย์เวิร์ดรองใหม่ เช่น “bulk import Excel data” หรือ “CSV delimiter options” ซึ่งคุณสามารถสำรวจต่อในบทแนะนำต่อไป
 
-![Screenshot of a C# console app creating a workbook and saving as CSV](image-placeholder.png "สร้าง workbook ใหม่ใน C# screenshot")
-
 *ข้อความแทนภาพ: “สร้าง workbook ใหม่ในแอปพลิเคชันคอนโซล C# ที่แสดงการส่งออก CSV”*
 
 ## สรุป

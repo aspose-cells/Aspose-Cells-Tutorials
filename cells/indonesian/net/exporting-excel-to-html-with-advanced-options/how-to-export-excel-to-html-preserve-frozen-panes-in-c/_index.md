@@ -40,8 +40,6 @@ Dalam tutorial ini kami akan membahas solusi lengkap yang siap dijalankan yang *
 
 Itu saja. Tidak ada pustaka tambahan, tidak ada interop COM, hanya kode managed murni.
 
-![How to export Excel to HTML with frozen panes](image-placeholder.png "how to export excel to HTML screenshot showing frozen panes preserved")
-
 ## Langkah 1: Siapkan Proyek dan Tambahkan Aspose.Cells
 
 ### Buat Aplikasi Konsol

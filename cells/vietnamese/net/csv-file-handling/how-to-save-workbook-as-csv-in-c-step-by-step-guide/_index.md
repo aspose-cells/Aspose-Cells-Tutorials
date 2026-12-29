@@ -48,8 +48,6 @@ Hướng dẫn cũng bao gồm các nhiệm vụ liên quan như **convert Excel
 
 > **Pro tip:** Nếu bạn thích một giải pháp miễn phí, cùng một logic áp dụng cho thư viện `ClosedXML`; chỉ cần thay thế các kiểu `Workbook` và `CsvSaveOptions` bằng các tương đương của ClosedXML.
 
-![Illustration of a C# program saving a workbook as CSV](image-placeholder.png "save workbook as csv diagram")
-
 ## Bước 1: Cài đặt Aspose.Cells
 
 Mở terminal trong thư mục dự án của bạn và chạy:

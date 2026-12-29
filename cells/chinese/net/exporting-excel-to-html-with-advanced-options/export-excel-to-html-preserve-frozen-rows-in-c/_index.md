@@ -40,8 +40,6 @@ url: /zh/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-
 
 ---
 
-![导出 Excel 为 HTML 示例（带冻结行）](image-placeholder.png "截图显示导出 HTML 后的冻结行 – export excel to html")
-
 ## 步骤 1：加载 Excel 工作簿 – 导出 Excel 为 HTML
 
 首先需要做的事是将工作簿加载到内存中。Aspose.Cells 只需一行代码即可完成，但了解其内部工作原理也很有帮助。

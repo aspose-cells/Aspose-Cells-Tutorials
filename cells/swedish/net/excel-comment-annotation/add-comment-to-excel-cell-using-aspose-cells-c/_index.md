@@ -68,8 +68,6 @@ I den här guiden går vi igenom ett fullt körbart exempel som **lägger till e
 
 Det är allt—inga extra NuGet‑paket utöver `Aspose.Cells` behövs.
 
-![Lägg till kommentar i Excel cell exempel](image-placeholder.png "Skärmbild som visar en kommentar tillagd i en Excel‑cell")  
-
 *Bildtext: lägg till kommentar i excel cell med Aspose.Cells Smart Marker*
 
 ## Steg 1: Ladda arbetsboken – den första delen av pusslet

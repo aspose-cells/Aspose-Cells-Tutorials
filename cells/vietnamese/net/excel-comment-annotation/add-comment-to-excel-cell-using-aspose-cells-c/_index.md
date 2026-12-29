@@ -69,8 +69,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 Đó là tất cả—không cần thêm gói NuGet nào ngoài `Aspose.Cells`.
 
-![Ví dụ thêm bình luận vào ô Excel](image-placeholder.png "Ảnh chụp màn hình cho thấy một bình luận đã được thêm vào ô Excel")  
-
 *Văn bản thay thế ảnh: thêm bình luận vào ô excel bằng Aspose.Cells Smart Marker*
 
 ## Bước 1: Tải Workbook – Mảnh Đầu Tiên Của Bức Hình

@@ -47,8 +47,6 @@ Useremo il motore Smart Marker di Aspose.Cells, che tratta gli array JSON come u
 
 Se hai tutto questo, immergiamoci.
 
-![crea cartella di lavoro excel c# esempio](image-placeholder.png "crea cartella di lavoro excel c# esempio")
-
 ## Crea Excel Workbook C# con Smart Marker
 
 La prima cosa di cui abbiamo bisogno è un nuovo oggetto `Workbook` che diventerà il contenitore per i nostri dati. Pensa al workbook come a un quaderno vuoto; il motore Smart Marker scriverà le note per noi in seguito.

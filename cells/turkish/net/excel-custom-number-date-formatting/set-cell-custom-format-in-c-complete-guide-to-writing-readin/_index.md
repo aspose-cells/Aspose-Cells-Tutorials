@@ -130,8 +130,6 @@ Biçimlendirilmiş workbook'u Excel'de görmek istiyorsanız, sadece diske kayde
 
 Oluşturulan **JapaneseEraDate.xlsx** dosyasını açın ve **A1** hücresinin `R02年4月1日` (ayarladığımız tam Japon dönemi biçimi) gösterdiğini göreceksiniz.
 
-![hücre özel biçim ayarlama örneği](image-placeholder.png "Japon dönemi tarihini gösteren Excel hücresi – hücre özel biçim ayarlama")
-
 *Yukarıdaki alt metin birincil anahtar kelimeyi içerir, görüntü‑SEO gereksinimini karşılar.*
 
 ## Ortak Varyasyonlar ve Kenar Durumları  

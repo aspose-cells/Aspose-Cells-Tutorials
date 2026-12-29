@@ -135,8 +135,6 @@ class Program
 
 นั่นคือ **format datetime yyyy-mm-dd** ที่คุณต้องการ พร้อมใช้ใน JSON payloads, การแทรก SQL, หรือระบบ downstream ใด ๆ
 
-![parse japanese era date example](placeholder.png){alt="ตัวอย่างการแยกวันที่ตามยุคญี่ปุ่น"}
-
 ## การจัดการยุคอื่นและกรณีขอบ
 
 ### หลายยุค

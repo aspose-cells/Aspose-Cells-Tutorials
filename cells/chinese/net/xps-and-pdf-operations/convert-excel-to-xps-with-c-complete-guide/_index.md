@@ -216,5 +216,3 @@ namespace ExcelToXpsDemo
 ---
 
 *准备好自动化你的文档工作流了吗？在下方留言，分享你的使用场景，或在侧边栏的 GitHub gist 中 Fork 代码。祝编码愉快！*
-
-![convert excel to xps diagram](placeholder-image.png "Diagram showing Excel → XPS conversion flow")

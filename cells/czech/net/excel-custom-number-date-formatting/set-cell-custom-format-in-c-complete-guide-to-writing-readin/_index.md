@@ -130,8 +130,6 @@ Pokud chcete vidět formátovaný workbook v Excelu, stačí jej uložit na disk
 
 Otevřete vygenerovaný soubor **JapaneseEraDate.xlsx** a uvidíte buňku **A1**, která zobrazuje `R02年4月1日` (přesný formát japonské éry, který jsme nastavili).
 
-![příklad nastavení vlastního formátu buňky](image-placeholder.png "Buňka Excelu zobrazující datum japonské éry – nastavení vlastního formátu buňky")
-
 *Alt text výše obsahuje hlavní klíčové slovo, splňující požadavek SEO pro obrázek.*
 
 ## Běžné varianty a okrajové případy  

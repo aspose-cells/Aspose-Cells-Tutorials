@@ -69,8 +69,6 @@ url: /zh-hant/java/templates-reporting/aspose-cells-smart-markers-populate-excel
 
 如果您缺少上述任何項目，請立即取得——否則，讓我們開始吧。
 
-![aspose cells smart markers workflow diagram](image-url-placeholder.png)
-
 ## 第一步 – 載入並儲存工作簿
 
 我們首先要做的是 **load and save workbook**。Aspose.Cells 抽象化檔案格式，您可以使用 `.xlsx`、`.xls`，甚至 `.csv`，而無需更改任何程式碼。

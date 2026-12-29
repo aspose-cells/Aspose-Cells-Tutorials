@@ -64,8 +64,6 @@ Workbook workbook = new Workbook();
 
 > **Dica profissional:** Se precisar de várias planilhas, você pode chamar `workbook.Worksheets.Add()` antes de começar a preencher as células.
 
-![Exemplo de criação de pasta de trabalho Excel](image-placeholder.png "Captura de tela da criação de pasta de trabalho Excel")
-
 *Texto alternativo da imagem: exemplo de criação de pasta de trabalho Excel mostrando uma planilha Excel em branco na IDE.*
 
 ## Aplicar Formato Numérico Personalizado a uma Célula

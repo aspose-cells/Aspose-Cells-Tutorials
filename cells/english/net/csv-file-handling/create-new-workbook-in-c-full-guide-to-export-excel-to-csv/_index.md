@@ -167,8 +167,6 @@ Now that you’ve mastered **create new workbook**, **set cell value**, **format
 
 Each of these topics introduces new secondary keywords like “bulk import Excel data” or “CSV delimiter options,” which you can explore in later tutorials.
 
-![Screenshot of a C# console app creating a workbook and saving as CSV](image-placeholder.png "create new workbook in C# screenshot")
-
 *Alt text: “create new workbook in C# console application showing CSV export”*
 
 ## Conclusion

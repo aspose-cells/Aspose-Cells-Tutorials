@@ -135,8 +135,6 @@ Chạy chương trình sẽ in ra:
 
 Đó là **format datetime yyyy-mm-dd** mà bạn cần, sẵn sàng cho payload JSON, câu lệnh INSERT SQL, hoặc bất kỳ hệ thống downstream nào.
 
-![parse japanese era date example](placeholder.png){alt="ví dụ phân tích ngày theo niên hiệu Nhật"}
-
 ## Xử lý các niên hiệu và trường hợp biên khác
 
 ### Nhiều niên hiệu

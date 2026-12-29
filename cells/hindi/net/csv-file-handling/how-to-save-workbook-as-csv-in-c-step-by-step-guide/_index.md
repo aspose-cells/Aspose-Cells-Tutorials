@@ -50,8 +50,6 @@ url: /hi/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-gui
 
 > **प्रो टिप:** यदि आप एक मुफ्त विकल्प पसंद करते हैं, तो वही लॉजिक `ClosedXML` लाइब्रेरी पर लागू होता है; बस `Workbook` और `CsvSaveOptions` टाइप्स को उनके ClosedXML समकक्षों से बदल दें।
 
-![C# प्रोग्राम द्वारा वर्कबुक को CSV के रूप में सहेजने का चित्रण](image-placeholder.png "वर्कबुक को CSV के रूप में सहेजने का आरेख")
-
 ## चरण 1: Aspose.Cells स्थापित करें
 
 अपने प्रोजेक्ट फ़ोल्डर में एक टर्मिनल खोलें और चलाएँ:

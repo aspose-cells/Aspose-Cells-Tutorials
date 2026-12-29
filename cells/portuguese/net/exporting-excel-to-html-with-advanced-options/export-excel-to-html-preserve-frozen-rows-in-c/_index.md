@@ -42,8 +42,6 @@ Neste guia, percorreremos uma solução completa e pronta‑para‑executar que 
 
 ---
 
-![Exemplo de exportação de Excel para HTML com linhas congeladas](image-placeholder.png "Captura de tela mostrando HTML exportado com linhas congeladas – exportar excel para html")
-
 ## Etapa 1: Carregar a Pasta de Trabalho Excel – Exportar Excel para HTML
 
 A primeira coisa que você precisa fazer é carregar a pasta de trabalho na memória. Aspose.Cells torna isso uma única linha, mas é bom saber o que está acontecendo nos bastidores.

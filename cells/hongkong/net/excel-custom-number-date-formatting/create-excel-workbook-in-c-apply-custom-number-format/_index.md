@@ -60,8 +60,6 @@ Workbook workbook = new Workbook();
 
 > **小技巧：** 若需要多個工作表，可在填寫儲存格之前呼叫 `workbook.Worksheets.Add()`。
 
-![建立 Excel 工作簿範例](image-placeholder.png "建立 Excel 工作簿螢幕截圖")
-
 *圖片說明：顯示在 IDE 中的空白 Excel 工作表範例*
 
 ## 為儲存格套用自訂數字格式

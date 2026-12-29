@@ -274,5 +274,3 @@ Tam çözüm—çalışma kitabını yükleme, hücre stilini alma ve metin kutu
 Daha fazla sorunuz mu var? Yorum bırakın ya da “dinamik Excel‑to‑UI bağlama” ve “tema‑duyarlı renk dönüşümü” gibi ilgili konuları keşfedin. Kodlamanın tadını çıkarın!
 
 ---
-
-![yazı tipini kopyalama örneği](placeholder-image.jpg "Excel hücresinden TextBox'a yazı tipini kopyalama")

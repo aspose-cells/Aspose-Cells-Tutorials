@@ -133,8 +133,6 @@ class Program
 
 這就是你想要的 **format datetime yyyy-mm-dd**，可直接用於 JSON 載荷、SQL 插入或任何下游系統。
 
-![parse japanese era date example](placeholder.png){alt="parse japanese era date example"}
-
 ## 處理其他元號與邊緣案例
 
 ### 多個元號

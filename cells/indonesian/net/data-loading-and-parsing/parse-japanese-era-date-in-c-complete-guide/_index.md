@@ -136,8 +136,6 @@ Menjalankan program akan mencetak:
 
 Itulah **format datetime yyyy-mm-dd** yang Anda cari, siap untuk payload JSON, penyisipan SQL, atau sistem hilir manapun.
 
-![parse japanese era date example](placeholder.png){alt="contoh mengurai tanggal era Jepang"}
-
 ## Menangani Era Lain dan Kasus Tepi
 
 ### Beberapa Era

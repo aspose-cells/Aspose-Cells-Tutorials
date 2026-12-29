@@ -46,8 +46,6 @@ url: /ar/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 
 إذا كان لديك ذلك، لنبدأ.
 
-![مثال إنشاء دفتر عمل Excel C#](image-placeholder.png "مثال إنشاء دفتر عمل Excel C#")
-
 ## إنشاء دفتر عمل Excel C# باستخدام Smart Marker
 
 أول شيء نحتاجه هو كائن `Workbook` جديد سيصبح حاوية لبياناتنا. فكر في دفتر العمل كدفتر ملاحظات فارغ؛ سيقوم محرك Smart Marker لاحقاً بكتابة الملاحظات لنا.

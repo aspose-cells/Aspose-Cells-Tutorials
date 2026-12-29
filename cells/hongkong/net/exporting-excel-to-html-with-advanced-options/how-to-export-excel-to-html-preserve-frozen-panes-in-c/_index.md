@@ -36,8 +36,6 @@ url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/how-to-export-ex
 
 就這樣。沒有額外的函式庫，沒有 COM interop，只有純粹的受管理程式碼。
 
-![如何將 Excel 匯出為 HTML 並保留凍結窗格](image-placeholder.png "展示凍結窗格已保留的 Excel 匯出為 HTML 截圖")
-
 ## 步驟 1：設定專案並加入 Aspose.Cells
 
 ### 建立 Console 應用程式

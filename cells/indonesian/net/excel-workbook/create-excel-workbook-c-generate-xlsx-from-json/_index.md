@@ -48,8 +48,6 @@ Kami akan menggunakan mesin Smart Marker dari Aspose.Cells, yang memperlakukan a
 
 Jika Anda sudah memiliki semua itu, mari kita mulai.
 
-![contoh membuat workbook excel c#](image-placeholder.png "contoh membuat workbook excel c#")
-
 ## Buat Workbook Excel C# dengan Smart Marker
 
 Hal pertama yang kita butuhkan adalah objek `Workbook` baru yang akan menjadi wadah bagi data kita. Anggap workbook sebagai buku catatan kosong; mesin Smart Marker nanti akan menulis catatan untuk kita.

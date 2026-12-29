@@ -136,8 +136,6 @@ Po spuštění programu se vypíše:
 
 To je **format datetime yyyy-mm-dd**, který jste hledali, připravený pro JSON payloady, SQL insert nebo jakýkoli downstream systém.
 
-![parse japanese era date example](placeholder.png){alt="příklad parsování japonského data éry"}
-
 ## Řešení dalších epoch a okrajových případů
 
 ### Více epoch

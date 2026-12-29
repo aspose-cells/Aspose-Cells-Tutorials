@@ -222,6 +222,4 @@ Apa selanjutnya? Cobalah mengganti sumber JSON dengan API live, tambahkan pemfor
 
 Punya pertanyaan atau ingin berbagi variasi Anda? Tinggalkan komentar di bawah—selamat coding! 
 
-![Diagram alur kerja SmartMarker yang menunjukkan JSON → Processor → Lembar Bernomor (simpan workbook excel)](image-placeholder.png){alt="contoh menyimpan workbook excel"}
-
 ---

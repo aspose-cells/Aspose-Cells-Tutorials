@@ -37,8 +37,6 @@ Den goda nyheten? Med några få rader C# och Aspose.Cells‑biblioteket kan du 
 
 > **Proffstips:** Om du ännu inte har en licens erbjuder Aspose en gratis temporär nyckel som låter dig testa alla funktioner utan vattenstämplar.
 
-![Skapa word från excel exempel](image-placeholder.png "Skapa word från excel exempel")
-
 ## Steg 1: Skapa Word från Excel – Ladda arbetsboken
 
 Det första vi gör är att instansiera ett `Workbook`‑objekt som pekar på käll‑`.xlsx`. Tänk på arbetsboken som *källans databehållare*; allt vi senare exporterar finns inuti den.

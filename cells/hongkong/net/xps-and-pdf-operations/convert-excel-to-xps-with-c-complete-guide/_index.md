@@ -216,5 +216,3 @@ A: 在 64 位元的程序中載入，並考慮在 `LoadOptions` 中提升 `Memor
 ---
 
 *準備好自動化文件工作流程了嗎？在下方留下評論，分享你的使用案例，或是 Fork 側欄連結的 GitHub gist。祝開發愉快！*
-
-![Excel 轉 XPS 圖示](placeholder-image.png "顯示 Excel → XPS 轉換流程的圖示")

@@ -40,8 +40,6 @@ Excel を **HTML にエクスポート** したとき、何時間もかけて設
 
 ---
 
-![エクスポートされた HTML に固定行がある Excel の例](image-placeholder.png "エクスポートされた HTML に固定行があるスクリーンショット – export excel to html")
-
 ## Step 1: Load the Excel Workbook – Export Excel to HTML
 
 最初に行うべきことは、ワークブックをメモリに読み込むことです。Aspose.Cells ならワンライナーで可能ですが、内部で何が起きているかを理解しておくと安心です。

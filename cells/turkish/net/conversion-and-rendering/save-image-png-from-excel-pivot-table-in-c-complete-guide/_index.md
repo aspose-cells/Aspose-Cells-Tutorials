@@ -202,8 +202,6 @@ namespace PivotToPngDemo
 
 `pivot.png` dosyasını açtığınızda, kaynak pivot tablosunun satır/kolon başlıkları, toplamları ve uygulanmış biçimlendirmeleri dahil tam görsel düzenini göreceksiniz.
 
-![Resulting PNG after save image png operation](image-placeholder.png "Resulting PNG after save image png operation")
-
 *Görsel alt metni:* **save image png işleminin sonucunda dışa aktarılan pivot tablosunu gösteren PNG**.
 
 ## Yaygın Tuzaklar ve İpuçları  

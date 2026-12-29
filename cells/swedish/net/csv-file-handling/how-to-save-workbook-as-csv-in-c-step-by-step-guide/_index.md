@@ -50,8 +50,6 @@ Innan du börjar, se till att du har:
 
 > **Pro tip:** Om du föredrar ett gratis alternativ gäller samma logik för `ClosedXML`‑biblioteket; byt bara ut typerna `Workbook` och `CsvSaveOptions` mot deras ClosedXML‑motsvarigheter.
 
-![Illustration av ett C#‑program som sparar en arbetsbok som CSV](image-placeholder.png "save workbook as csv diagram")
-
 ## Steg 1: Installera Aspose.Cells
 
 Öppna en terminal i din projektmapp och kör:

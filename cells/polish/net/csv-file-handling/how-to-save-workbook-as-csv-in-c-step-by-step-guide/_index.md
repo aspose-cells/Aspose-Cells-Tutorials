@@ -49,8 +49,6 @@ Poradnik obejmuje również powiązane zadania, takie jak **convert Excel to CSV
 
 > **Pro tip:** Jeśli wolisz darmową alternatywę, ta sama logika ma zastosowanie do biblioteki `ClosedXML`; po prostu zamień typy `Workbook` i `CsvSaveOptions` na ich odpowiedniki w ClosedXML.
 
-![Ilustracja programu C# zapisującego skoroszyt jako CSV](image-placeholder.png "diagram zapisu skoroszytu jako csv")
-
 ## Krok 1: Zainstaluj Aspose.Cells
 
 Otwórz terminal w folderze projektu i uruchom:

@@ -42,8 +42,6 @@ Bevor wir loslegen, stellen Sie sicher, dass Sie Folgendes haben:
 
 Das war’s. Keine zusätzlichen Bibliotheken, kein COM‑Interop, nur reiner Managed Code.
 
-![Wie man Excel nach HTML mit gefrorenen Bereichen exportiert](image-placeholder.png "Screenshot zum Export von Excel nach HTML mit erhaltenen Freeze‑Panes")
-
 ## Schritt 1: Projekt einrichten und Aspose.Cells hinzufügen
 
 ### Konsolenanwendung erstellen

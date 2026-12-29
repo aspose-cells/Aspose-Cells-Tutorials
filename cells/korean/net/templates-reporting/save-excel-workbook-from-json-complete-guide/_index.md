@@ -220,6 +220,4 @@ class Program
 
 질문이 있거나 자신만의 변형을 공유하고 싶다면 아래 댓글을 남겨 주세요—행복한 코딩 되세요! 
 
-![Diagram of the SmartMarker workflow showing JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="save excel workbook 예시"}
-
 ---

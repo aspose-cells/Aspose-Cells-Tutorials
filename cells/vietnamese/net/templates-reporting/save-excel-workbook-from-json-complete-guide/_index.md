@@ -220,6 +220,4 @@ Bước tiếp theo? Hãy thử thay nguồn JSON bằng một API thực, thêm
 
 Có câu hỏi hoặc muốn chia sẻ biến thể của bạn? Để lại bình luận bên dưới — chúc bạn lập trình vui! 
 
-![Diagram of the SmartMarker workflow showing JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="save excel workbook example"}
-
 ---

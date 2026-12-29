@@ -273,5 +273,3 @@ Most próbáld meg kiterjeszteni a példát háttérszínek, szegélyek vagy ak�
 Van még kérdésed? Hagyj kommentet, vagy nézd meg a kapcsolódó témákat, például a „dinamikus Excel‑to‑UI binding” és a „téma‑érzékeny színkonverzió” cikkeket. Boldog kódolást!
 
 ---
-
-![betűtípus másolás példája](placeholder-image.jpg "betűtípust másolni Excel cellából TextBoxba")

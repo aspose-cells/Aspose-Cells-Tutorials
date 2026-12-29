@@ -42,8 +42,6 @@ url: /el/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-
 
 ---
 
-![Παράδειγμα εξαγωγής Excel σε HTML με παγωμένες γραμμές](image-placeholder.png "Στιγμιότυπο που δείχνει το εξαγόμενο HTML με παγωμένες γραμμές – export excel to html")
-
 ## Βήμα 1: Φόρτωση του Βιβλίου Εργασίας Excel – Export Excel to HTML
 
 Το πρώτο πράγμα που πρέπει να κάνετε είναι να φορτώσετε το βιβλίο εργασίας στη μνήμη. Το Aspose.Cells το κάνει αυτό με μία γραμμή κώδικα, αλλά είναι καλό να γνωρίζετε τι συμβαίνει στο παρασκήνιο.

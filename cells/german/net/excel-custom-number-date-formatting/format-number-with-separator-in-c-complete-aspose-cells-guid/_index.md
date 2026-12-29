@@ -240,4 +240,4 @@ Als Nächstes könnten Sie:
 * Bulk‑Exporte automatisieren, bei denen jede Spalte eine andere Maske benötigt.  
 * Die formatierten Zeichenketten in PDF‑Berichte mit Aspose.Words integrieren.
 
-Probieren Sie das aus, und Sie werden schnell zur Ansprechperson für Tabellen‑Formatierung in Ihrem Team. Viel Spaß beim Coden!   ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Formatiertes Zahl mit Trennzeichen angezeigt in Aspose.Cells Ausgabe"}
+Probieren Sie das aus, und Sie werden schnell zur Ansprechperson für Tabellen‑Formatierung in Ihrem Team. Viel Spaß beim Coden!   

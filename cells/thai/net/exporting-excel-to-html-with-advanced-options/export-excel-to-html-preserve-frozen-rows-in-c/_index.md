@@ -41,8 +41,6 @@ url: /th/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-
 
 ---
 
-![ตัวอย่างการส่งออก Excel เป็น HTML พร้อมแถวที่ตรึงไว้](image-placeholder.png "ภาพหน้าจอแสดง HTML ที่ส่งออกพร้อมแถวที่ตรึงไว้ – export excel to html")
-
 ## ขั้นตอนที่ 1: โหลด Excel Workbook – Export Excel to HTML
 
 สิ่งแรกที่คุณต้องทำคือโหลดเวิร์กบุ๊กเข้าสู่หน่วยความจำ Aspose.Cells ทำให้ขั้นตอนนี้เป็นบรรทัดเดียว แต่การเข้าใจสิ่งที่เกิดขึ้นภายในก็สำคัญ

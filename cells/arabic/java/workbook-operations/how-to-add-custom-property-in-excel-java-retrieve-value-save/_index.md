@@ -49,8 +49,6 @@ url: /ar/java/workbook-operations/how-to-add-custom-property-in-excel-java-retri
 
 إذا لم تستخدم Aspose.Cells من قبل، لا تقلق. الـ API بسيط، والكود أدناه جاهز للتنفيذ بمجرد إضافة ملف الـ JAR إلى مسار الفئات الخاص بك.
 
-![كيفية إضافة خاصية مخصصة في Excel باستخدام Java](image-url-placeholder "كيفية إضافة خاصية مخصصة في Excel باستخدام Java")
-
 ---
 
 ## كيفية إضافة خاصية مخصصة – الخطوة 1

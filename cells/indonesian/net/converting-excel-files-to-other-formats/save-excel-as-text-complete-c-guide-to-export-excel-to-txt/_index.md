@@ -165,8 +165,6 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 
 ## Ilustrasi Gambar
 
-![contoh menyimpan excel sebagai teks](image-placeholder.png){:alt="contoh menyimpan excel sebagai teks"}
-
 Tangkapan layar di atas menunjukkan tampilan Notepad tipikal dari file `.txt` yang dihasilkan, mengonfirmasi bahwa angka-angka dibulatkan menjadi empat digit signifikan.
 
 ## Ringkasan & Langkah Selanjutnya

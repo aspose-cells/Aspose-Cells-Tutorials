@@ -61,8 +61,6 @@ Workbook workbook = new Workbook();
 
 > **专业提示：** 如果需要多个工作表，可以在填充单元格之前调用 `workbook.Worksheets.Add()`。
 
-![创建 Excel 工作簿示例](image-placeholder.png "创建 Excel 工作簿截图")
-
 *图片替代文字：在 IDE 中显示空白 Excel 工作表的创建 Excel 工作簿示例。*
 
 ## 为单元格应用自定义数字格式

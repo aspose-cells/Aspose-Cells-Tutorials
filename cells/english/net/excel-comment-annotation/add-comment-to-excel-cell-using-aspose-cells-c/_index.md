@@ -69,8 +69,6 @@ Before we dive in, make sure you have:
 
 That’s it—no extra NuGet packages beyond `Aspose.Cells` are required.
 
-![Add comment to Excel cell example](image-placeholder.png "Screenshot showing a comment added to an Excel cell")  
-
 *Image alt text: add comment to excel cell using Aspose.Cells Smart Marker*
 
 ## Step 1: Load the Workbook – the First Piece of the Puzzle

@@ -48,8 +48,6 @@ Aspose.Cells'in Smart Marker motorunu kullanacağız, bu motor JSON dizilerini t
 
 Eğer bunlara sahipseniz, başlayalım.
 
-![create excel workbook c# example](image-placeholder.png "create excel workbook c# example")
-
 ## Smart Marker ile Excel Çalışma Kitabı C# Oluşturma
 
 İlk olarak ihtiyacımız olan, verilerimiz için konteyner olacak yeni bir `Workbook` nesnesidir. Çalışma kitabını boş bir not defteri gibi düşünün; Smart Marker motoru daha sonra notları bizim için yazacak.

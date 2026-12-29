@@ -272,5 +272,3 @@ Tiếp theo, hãy thử mở rộng ví dụ để sao chép màu nền, viền,
 Có câu hỏi nào thêm? Hãy để lại bình luận hoặc khám phá các chủ đề liên quan như “ràng buộc Excel‑to‑UI động” và “chuyển đổi màu theme‑aware”. Chúc bạn lập trình vui vẻ!
 
 ---
-
-![cách sao chép phông chữ ví dụ](placeholder-image.jpg "cách sao chép phông chữ từ ô Excel sang TextBox")

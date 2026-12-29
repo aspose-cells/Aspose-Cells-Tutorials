@@ -67,8 +67,6 @@ Bu rehberde, `SmartMarkerProcessor` kullanarak **Excel hücresine yorum ekleme**
 
 Hepsi bu kadar—`Aspose.Cells` dışındaki ekstra NuGet paketlerine gerek yok.
 
-![Aspose.Cells Smart Marker kullanarak Excel hücresine yorum ekleme örneği](image-placeholder.png "Excel hücresine yorum eklenmiş bir ekran görüntüsü")  
-
 *Görsel alt metni: Aspose.Cells Smart Marker kullanarak Excel hücresine yorum ekleme*
 
 ## Adım 1: Çalışma Kitabını Yükleme – Bulmacanın İlk Parçası

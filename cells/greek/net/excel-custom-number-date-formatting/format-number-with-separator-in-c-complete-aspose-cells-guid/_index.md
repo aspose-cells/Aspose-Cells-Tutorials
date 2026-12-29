@@ -243,4 +243,4 @@ A: Απόλυτα. Χρησιμοποιήστε `Workbook.Save("output.csv", Sav
 
 Δοκιμάστε τα και θα γίνετε γρήγορα το άτομο-αναφορά για μορφοποίηση υπολογιστικών φύλλων στην ομάδα σας. Καλή προγραμματιστική!
 
-(Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Formatted number with separator displayed in Aspose.Cells output"} )
+

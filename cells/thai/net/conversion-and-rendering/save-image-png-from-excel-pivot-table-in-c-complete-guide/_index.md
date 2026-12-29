@@ -200,8 +200,6 @@ namespace PivotToPngDemo
 
 ถ้าคุณเปิด `pivot.png` จะเห็นเลย์เอาต์ภาพเดียวกับ Pivot ต้นฉบับ รวมถึงหัวแถว/คอลัมน์, ผลรวม, และการจัดรูปแบบที่ใช้
 
-![Resulting PNG after save image png operation](image-placeholder.png "Resulting PNG after save image png operation")
-
 *ข้อความแทนภาพ:* **ผลลัพธ์ของการบันทึกภาพ PNG แสดง Pivot Table ที่ส่งออกแล้ว**.
 
 ## Common Pitfalls and Tips  

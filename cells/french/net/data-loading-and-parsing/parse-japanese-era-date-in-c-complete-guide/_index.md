@@ -136,8 +136,6 @@ L'exécution du programme affiche :
 
 C'est le **format datetime yyyy-mm-dd** que vous recherchiez, prêt pour les charges JSON, les insertions SQL ou tout système en aval.
 
-![parse japanese era date example](placeholder.png){alt="exemple d'analyse de date d'ère japonaise"}
-
 ## Gestion des autres ères et des cas limites
 
 ### Plusieurs ères

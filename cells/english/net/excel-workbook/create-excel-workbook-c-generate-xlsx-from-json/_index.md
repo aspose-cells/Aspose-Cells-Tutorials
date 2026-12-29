@@ -46,8 +46,6 @@ We'll use Aspose.Cells’ Smart Marker engine, which treats JSON arrays as a sin
 
 If you’ve got those, let’s dive in.
 
-![create excel workbook c# example](image-placeholder.png "create excel workbook c# example")
-
 ## Create Excel Workbook C# with Smart Marker
 
 The first thing we need is a fresh `Workbook` object that will become the container for our data. Think of the workbook as an empty notebook; the Smart Marker engine will later write the notes for us.

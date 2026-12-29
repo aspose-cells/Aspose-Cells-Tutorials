@@ -39,8 +39,6 @@ url: /zh/net/converting-excel-files-to-other-formats/create-word-from-excel-quic
 
 > **Pro tip:** 如果还没有许可证，Aspose 提供免费的临时密钥，允许你在不出现水印的情况下测试所有功能。
 
-![create word from excel example](image-placeholder.png "create word from excel example")
-
 ## 步骤 1：Create Word from Excel – 加载工作簿
 
 首先我们实例化一个指向源 `.xlsx` 的 `Workbook` 对象。可以把工作簿看作 *source data container*；我们随后导出的所有内容都位于其中。

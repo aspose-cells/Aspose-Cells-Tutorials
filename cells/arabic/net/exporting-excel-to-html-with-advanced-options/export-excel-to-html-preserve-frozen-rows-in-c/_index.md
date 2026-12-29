@@ -41,8 +41,6 @@ url: /ar/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-
 
 ---
 
-![مثال لتصدير Excel إلى HTML مع الصفوف المثبتة](image-placeholder.png "لقطة شاشة تُظهر HTML المُصدّر مع الصفوف المثبتة – export excel to html")
-
 ## الخطوة 1: تحميل مصنف Excel – Export Excel to HTML
 
 أول شيء عليك القيام به هو تحميل المصنف إلى الذاكرة. تجعل Aspose.Cells ذلك بسطر واحد، لكن من الجيد معرفة ما يحدث في الخلفية.

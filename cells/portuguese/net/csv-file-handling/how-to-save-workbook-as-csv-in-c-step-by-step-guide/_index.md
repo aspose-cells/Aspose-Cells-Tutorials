@@ -48,8 +48,6 @@ O guia também cobre tarefas relacionadas, como **convert Excel to CSV**, **expo
 
 > **Dica profissional:** Se você prefere uma alternativa gratuita, a mesma lógica se aplica à biblioteca `ClosedXML`; basta substituir os tipos `Workbook` e `CsvSaveOptions` pelos equivalentes do ClosedXML.
 
-![Ilustração de um programa C# salvando uma pasta de trabalho como CSV](image-placeholder.png "diagrama de salvar pasta de trabalho como csv")
-
 ## Etapa 1: Instalar Aspose.Cells
 
 Abra um terminal na pasta do seu projeto e execute:

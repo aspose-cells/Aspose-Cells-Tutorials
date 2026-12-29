@@ -274,5 +274,3 @@ Come passo successivo, prova ad estendere l’esempio per copiare colori di sfon
 Hai altre domande? Lascia un commento o esplora argomenti correlati come “dynamic Excel‑to‑UI binding” e “theme‑aware colour conversion”. Buon coding!
 
 ---
-
-![how to copy font example](placeholder-image.jpg "how to copy font from Excel cell to TextBox")

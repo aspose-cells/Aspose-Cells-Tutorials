@@ -272,5 +272,3 @@ notesTextBox.Style["color"] = hex; // for web‑based grids
 और सवाल हैं? कमेंट करें या “dynamic Excel‑to‑UI binding” और “theme‑aware colour conversion” जैसे संबंधित टॉपिक्स देखें। Happy coding!
 
 ---
-
-![how to copy font example](placeholder-image.jpg "how to copy font from Excel cell to TextBox")

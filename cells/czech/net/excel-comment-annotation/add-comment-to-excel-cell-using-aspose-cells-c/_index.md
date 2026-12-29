@@ -70,8 +70,6 @@ Než se pustíme dál, ujistěte se, že máte:
 
 To je vše — žádné další NuGet balíčky kromě `Aspose.Cells` nejsou potřeba.
 
-![Přidání komentáře do buňky Excel příklad](image-placeholder.png "Screenshot zobrazující komentář přidaný do buňky Excel")  
-
 *Alternativní text obrázku: přidání komentáře do buňky Excel pomocí Aspose.Cells Smart Marker*
 
 ## Krok 1: Načtení sešitu — první část skládačky

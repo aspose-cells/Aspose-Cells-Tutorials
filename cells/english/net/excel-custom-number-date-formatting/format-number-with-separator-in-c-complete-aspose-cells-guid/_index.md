@@ -239,4 +239,4 @@ Next, you might explore:
 * Automating bulk exports where each column needs a different mask.  
 * Integrating the formatted strings into PDF reports with Aspose.Words.
 
-Give those a try, and you’ll quickly become the go‑to person for spreadsheet formatting in your team. Happy coding!   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Formatted number with separator displayed in Aspose.Cells output"} )
+Give those a try, and you’ll quickly become the go‑to person for spreadsheet formatting in your team. Happy coding!

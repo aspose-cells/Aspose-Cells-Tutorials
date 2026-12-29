@@ -218,5 +218,3 @@ Probeer het, pas de paginainstellingen aan, en koppel de conversie eventueel aan
 ---
 
 *Klaar om je document‑workflow te automatiseren? Laat een reactie achter, deel je use‑case, of fork de GitHub‑gist die in de zijbalk staat. Happy coding!*
-
-![convert excel to xps diagram](placeholder-image.png "Diagram showing Excel → XPS conversion flow")

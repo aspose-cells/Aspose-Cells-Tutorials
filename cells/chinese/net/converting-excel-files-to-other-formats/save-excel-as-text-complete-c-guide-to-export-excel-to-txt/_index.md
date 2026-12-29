@@ -182,8 +182,6 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 
 ## 图片说明
 
-![将 Excel 保存为文本示例](image-placeholder.png){:alt="将 Excel 保存为文本示例"}
-
 上图展示了生成的 `.txt` 文件在记事本中的典型视图，验证了数字已四舍五入为四位有效数字。
 
 ---

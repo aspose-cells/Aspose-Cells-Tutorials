@@ -201,8 +201,6 @@ namespace PivotToPngDemo
 
 Om du öppnar `pivot.png` kommer du att se exakt den visuella layouten av käll‑pivot‑tabellen, inklusive rad‑/kolumnrubriker, totaler och eventuell tillämpad formatering.
 
-![Resultat-PNG efter save image png‑operation](image-placeholder.png "Resultat-PNG efter save image png‑operation")
-
 *Bild alt‑text:* **Resultat av save image png‑operation som visar exporterad pivot‑tabell**.
 
 ## Vanliga fallgropar och tips

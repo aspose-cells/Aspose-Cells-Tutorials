@@ -73,8 +73,6 @@ url: /el/java/templates-reporting/aspose-cells-smart-markers-populate-excel-temp
 
 Αν σας λείπει κάποιο από αυτά, αποκτήστε το τώρα—διαφορετικά, ας ξεκινήσουμε.
 
-![aspose cells smart markers workflow diagram](image-url-placeholder.png)
-
 ## Βήμα 1 – Φόρτωση και Αποθήκευση Βιβλίου Εργασίας
 
 Το πρώτο πράγμα που κάνουμε είναι **load and save workbook**. Το Aspose.Cells αφαιρεί την εξάρτηση από τη μορφή αρχείου, ώστε να μπορείτε να δουλέψετε με `.xlsx`, `.xls`, ή ακόμη και `.csv` χωρίς να αλλάξετε ούτε μια γραμμή κώδικα.

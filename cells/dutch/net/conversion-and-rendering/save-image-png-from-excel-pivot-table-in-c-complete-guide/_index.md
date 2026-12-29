@@ -200,8 +200,6 @@ namespace PivotToPngDemo
 
 Als je `pivot.png` opent, zie je de exacte visuele lay-out van de bron‑draaitabel, inclusief rij‑/kolom‑koppen, totalen en eventuele toegepaste opmaak.
 
-![Resulterende PNG na save image png operatie](image-placeholder.png "Resulterende PNG na save image png operatie")
-
 *Afbeeldings‑alt‑tekst:* **Resultaat van save image png operatie die de geëxporteerde draaitabel toont**.
 
 ## Veelvoorkomende valkuilen en tips  

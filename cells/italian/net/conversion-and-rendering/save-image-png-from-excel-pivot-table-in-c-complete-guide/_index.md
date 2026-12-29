@@ -202,8 +202,6 @@ namespace PivotToPngDemo
 
 Se apri `pivot.png` vedrai esattamente il layout visivo della tabella pivot di origine, incluse intestazioni di righe/colonne, totali e qualsiasi formattazione applicata.
 
-![Resulting PNG after save image png operation](image-placeholder.png "Resulting PNG after save image png operation")
-
 *Testo alternativo immagine:* **Risultato dell'operazione save image png che mostra la tabella pivot esportata**.
 
 ## Problemi comuni e consigli  

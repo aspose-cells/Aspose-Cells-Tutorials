@@ -185,8 +185,6 @@ Essa verificação rápida é útil em pipelines de CI onde você deseja garanti
 
 ## Ilustração da Imagem
 
-![exemplo de salvar excel como texto](image-placeholder.png){:alt="exemplo de salvar excel como texto"}
-
 A captura de tela acima mostra a visualização típica no Bloco de Notas do arquivo `.txt` gerado, confirmando que os números foram arredondados para quatro dígitos significativos.
 
 ---

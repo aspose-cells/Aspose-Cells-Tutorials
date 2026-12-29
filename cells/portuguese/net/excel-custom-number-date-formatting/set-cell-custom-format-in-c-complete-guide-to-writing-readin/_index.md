@@ -135,8 +135,6 @@ Se quiser ver a planilha formatada no Excel, basta salvá‑la no disco.
 
 Abra o **JapaneseEraDate.xlsx** gerado e você verá a célula **A1** exibindo `R02年4月1日` (o formato exato de era japonesa que definimos).
 
-![definir formato personalizado de célula exemplo](image-placeholder.png "Célula do Excel mostrando data da era japonesa – definir formato personalizado de célula")
-
 *O texto alternativo acima contém a palavra‑chave principal, atendendo ao requisito de SEO da imagem.*
 
 ## Variações Comuns & Casos de Borda  

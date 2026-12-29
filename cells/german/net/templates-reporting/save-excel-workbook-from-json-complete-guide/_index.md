@@ -222,6 +222,4 @@ Was kommt als Nächstes? Versuchen Sie, die JSON‑Quelle durch eine Live‑API 
 
 Haben Sie Fragen oder möchten Sie Ihre eigenen Varianten teilen? Hinterlassen Sie unten einen Kommentar – happy coding! 
 
-![Diagram of the SmartMarker workflow showing JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="save excel workbook example"}
-
 ---

@@ -184,8 +184,6 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 
 ## توضيح صورة
 
-![مثال حفظ Excel كنص](image-placeholder.png){:alt="مثال حفظ Excel كنص"}
-
 الصورة أعلاه تُظهر عرضًا نموذجيًا في Notepad للملف `.txt` المُولد، مؤكدة أن الأرقام مُقربة إلى أربعة أرقام معنوية.
 
 ---

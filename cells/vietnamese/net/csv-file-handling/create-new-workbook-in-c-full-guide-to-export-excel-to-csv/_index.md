@@ -167,8 +167,6 @@ Bây giờ bạn đã thành thạo **create new workbook**, **set cell value**,
 
 Mỗi chủ đề này giới thiệu các từ khóa phụ mới như “bulk import Excel data” hoặc “CSV delimiter options”, bạn có thể khám phá trong các tutorial tiếp theo.
 
-![Ảnh chụp màn hình của một ứng dụng console C# tạo workbook và lưu dưới dạng CSV](image-placeholder.png "tạo workbook mới trong C# screenshot")
-
 *Alt text: “Ảnh chụp màn hình của một ứng dụng console C# tạo workbook và lưu dưới dạng CSV”*
 
 ## Kết Luận

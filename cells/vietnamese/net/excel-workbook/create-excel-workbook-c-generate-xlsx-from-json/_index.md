@@ -46,8 +46,6 @@ Chúng tôi sẽ sử dụng engine Smart Marker của Aspose.Cells, nó xử l�
 
 Nếu bạn đã có những thứ trên, hãy bắt đầu.
 
-![ví dụ tạo excel workbook c#](image-placeholder.png "ví dụ tạo excel workbook c#")
-
 ## Tạo Excel Workbook C# với Smart Marker
 
 Điều đầu tiên chúng ta cần là một đối tượng `Workbook` mới sẽ trở thành container cho dữ liệu của chúng ta. Hãy nghĩ tới workbook như một cuốn sổ trống; engine Smart Marker sẽ ghi các ghi chú vào sau.

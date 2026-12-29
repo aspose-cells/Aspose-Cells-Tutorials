@@ -202,8 +202,6 @@ namespace PivotToPngDemo
 
 Jika Anda membuka `pivot.png` Anda akan melihat tata letak visual tepat dari tabel pivot sumber, termasuk header baris/kolom, total, dan semua format yang diterapkan.
 
-![PNG Hasil setelah operasi save image png](image-placeholder.png "PNG Hasil setelah operasi save image png")
-
 *Teks alt gambar:* **Hasil operasi save image png yang menampilkan tabel pivot yang diekspor**.
 
 ## Kesalahan Umum dan Tips

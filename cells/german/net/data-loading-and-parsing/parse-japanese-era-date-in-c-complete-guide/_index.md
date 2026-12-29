@@ -136,8 +136,6 @@ Beim Ausführen des Programms wird ausgegeben:
 
 Das ist das **format datetime yyyy-mm-dd**, das Sie gesucht haben, bereit für JSON‑Payloads, SQL‑Einfügungen oder jedes nachgelagerte System.
 
-![Beispiel für das Parsen eines japanischen Ära-Datums](placeholder.png){alt="Beispiel für das Parsen eines japanischen Ära-Datums"}
-
 ## Umgang mit anderen Äras und Randfällen
 
 ### Mehrere Äras

@@ -47,8 +47,6 @@ Wir werden die Smart‑Marker‑Engine von Aspose.Cells verwenden, die JSON‑Ar
 
 Wenn Sie das haben, lassen Sie uns loslegen.
 
-![create excel workbook c# example](image-placeholder.png "create excel workbook c# example")
-
 ## Excel-Arbeitsmappe mit C# und Smart Marker erstellen
 
 Das erste, was wir benötigen, ist ein frisches `Workbook`‑Objekt, das zum Container für unsere Daten wird. Denken Sie an die Arbeitsmappe wie an ein leeres Notizbuch; die Smart‑Marker‑Engine wird später die Notizen für uns schreiben.

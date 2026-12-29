@@ -200,8 +200,6 @@ namespace PivotToPngDemo
 
 開啟 `pivot.png` 後，你會看到與來源樞紐表完全相同的視覺版面，包括列/欄標題、總計以及所有套用的格式。
 
-![Resulting PNG after save image png operation](image-placeholder.png "Resulting PNG after save image png operation")
-
 *圖片替代文字:* **save image png 操作的結果，顯示已匯出的樞紐表**。
 
 ## 常見問題與技巧  

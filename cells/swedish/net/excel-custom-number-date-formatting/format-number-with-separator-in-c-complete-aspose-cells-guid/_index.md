@@ -223,4 +223,4 @@ Nästa steg du kan utforska:
 * Automatisera massexport där varje kolumn behöver en annan mask.  
 * Integrera de formaterade strängarna i PDF‑rapporter med Aspose.Words.
 
-Prova dem, så blir du snabbt go‑to‑personen för kalkylbladsformatering i ditt team. Lycka till med kodandet!   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Formaterat tal med avgränsare visas i Aspose.Cells‑utdata"} )
+Prova dem, så blir du snabbt go‑to‑personen för kalkylbladsformatering i ditt team. Lycka till med kodandet!

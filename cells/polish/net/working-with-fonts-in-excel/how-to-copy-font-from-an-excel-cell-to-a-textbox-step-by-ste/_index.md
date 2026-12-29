@@ -273,5 +273,3 @@ Następnie spróbuj rozszerzyć przykład o kopiowanie kolorów tła, obramowań
 Masz więcej pytań? zostaw komentarz lub zagłęb się w powiązane tematy, takie jak „dynamiczne powiązanie Excel‑UI” i „konwersja kolorów świadoma tematu”. Szczęśliwego kodowania!
 
 ---
-
-![how to copy font example](placeholder-image.jpg "how to copy font from Excel cell to TextBox")

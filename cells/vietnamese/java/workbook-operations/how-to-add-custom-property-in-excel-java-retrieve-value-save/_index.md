@@ -51,8 +51,6 @@ Chúng ta sẽ đề cập tới:
 
 Nếu bạn chưa từng dùng Aspose.Cells, đừng lo. API rất đơn giản, và đoạn code dưới đây đã sẵn sàng chạy ngay sau khi bạn thêm JAR vào classpath.
 
-![cách thêm thuộc tính tùy chỉnh trong Excel bằng Java](image-url-placeholder "Cách thêm thuộc tính tùy chỉnh trong Excel bằng Java")
-
 ---
 
 ## Cách Thêm Thuộc Tính Tùy Chỉnh – Bước 1

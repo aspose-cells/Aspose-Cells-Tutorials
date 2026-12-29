@@ -170,8 +170,6 @@ class Program
 
 上述每個主題都會引入新的次要關鍵字，例如「bulk import Excel data」或「CSV delimiter options」，您可於後續教學中深入探討。
 
-![在 C# 主控台應用程式中建立工作簿並儲存為 CSV 的螢幕截圖](image-placeholder.png "在 C# 中建立新工作簿的螢幕截圖")
-
 *Alt text: 「在 C# 主控台應用程式中建立新工作簿並顯示 CSV 匯出」*
 
 ## 結論

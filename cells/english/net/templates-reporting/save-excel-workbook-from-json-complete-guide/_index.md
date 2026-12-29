@@ -220,6 +220,4 @@ What’s next? Try swapping the JSON source for a live API, add conditional form
 
 Got questions or want to share your own variations? Drop a comment below—happy coding! 
 
-![Diagram of the SmartMarker workflow showing JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="save excel workbook example"}
-
 ---

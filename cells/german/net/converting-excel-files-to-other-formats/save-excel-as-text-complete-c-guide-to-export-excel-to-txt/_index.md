@@ -171,8 +171,6 @@ Diese schnelle Plausibilitätsprüfung ist praktisch in CI‑Pipelines, in denen
 
 ## Bildillustration
 
-![Beispiel für Excel als Text speichern](image-placeholder.png){:alt="Beispiel für Excel als Text speichern"}
-
 Der obige Screenshot zeigt eine typische Notepad‑Ansicht der erzeugten `.txt`‑Datei und bestätigt, dass die Zahlen auf vier signifikante Stellen gerundet wurden.
 
 ## Zusammenfassung & nächste Schritte

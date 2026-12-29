@@ -65,8 +65,6 @@ url: /zh-hant/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspos
 
 就這樣——除了 `Aspose.Cells` 之外不需要額外的 NuGet 套件。
 
-![在 Excel 儲存格新增註解範例](image-placeholder.png "顯示已在 Excel 儲存格加入註解的螢幕截圖")  
-
 *圖片說明文字：使用 Aspose.Cells Smart Marker 為 Excel 儲存格新增註解*
 
 ## 步驟 1：載入活頁簿 – 拼圖的第一塊

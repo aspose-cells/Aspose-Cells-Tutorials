@@ -39,8 +39,6 @@ url: /zh-hant/net/converting-excel-files-to-other-formats/create-word-from-excel
 
 > **專業小技巧：** 若尚未取得授權金鑰，Aspose 提供免費的暫時金鑰，讓你在不加浮水印的情況下測試全部功能。
 
-![從 Excel 建立 Word 範例](image-placeholder.png "從 Excel 建立 Word 範例")
-
 ## 步驟 1：建立 Word from Excel – 載入活頁簿
 
 首先，我們會建立一個指向來源 `.xlsx` 的 `Workbook` 物件。把活頁簿想像成 *來源資料容器*；之後要匯出的所有內容都在裡面。

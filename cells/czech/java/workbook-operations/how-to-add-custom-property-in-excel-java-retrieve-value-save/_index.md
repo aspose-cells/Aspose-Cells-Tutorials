@@ -50,8 +50,6 @@ Probereme:
 
 Pokud jste s Aspose.Cells nikdy nepracovali, nebojte se. API je přehledné a níže uvedený kód je připravený ke spuštění po přidání JAR souboru do classpath.
 
-![jak přidat vlastní vlastnost v Excelu pomocí Javy](image-url-placeholder "Jak přidat vlastní vlastnost v Excelu pomocí Javy")
-
 ---
 
 ## Jak přidat vlastní vlastnost – Krok 1

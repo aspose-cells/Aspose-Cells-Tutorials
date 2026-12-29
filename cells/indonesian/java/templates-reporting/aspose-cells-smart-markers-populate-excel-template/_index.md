@@ -73,8 +73,6 @@ Anda juga akan mendapatkan tips tentang menangani kumpulan data besar, banyak le
 
 Jika Anda belum memiliki salah satu dari ini, dapatkan sekarang—jika tidak, mari kita mulai.
 
-![aspose cells smart markers workflow diagram](image-url-placeholder.png)
-
 ## Langkah 1 – Muat dan Simpan Workbook
 
 Hal pertama yang kita lakukan adalah **load and save workbook**. Aspose.Cells mengabstraksi format file, sehingga Anda dapat bekerja dengan `.xlsx`, `.xls`, atau bahkan `.csv` tanpa mengubah satu baris kode.

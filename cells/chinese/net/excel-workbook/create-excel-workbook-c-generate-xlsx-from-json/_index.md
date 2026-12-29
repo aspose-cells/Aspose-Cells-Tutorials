@@ -44,8 +44,6 @@ url: /zh/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 
 如果你已经具备以上条件，下面开始吧。
 
-![创建 Excel 工作簿 C# 示例](image-placeholder.png "创建 Excel 工作簿 C# 示例")
-
 ## Create Excel Workbook C# with Smart Marker
 
 我们首先需要一个全新的 `Workbook` 对象，它将成为数据的容器。可以把工作簿想象成一本空白笔记本，Smart Marker 引擎随后会为我们写入内容。

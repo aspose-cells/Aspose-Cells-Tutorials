@@ -43,8 +43,6 @@ In this guide we’ll walk through a complete, ready‑to‑run solution that **
 
 ---
 
-![Export Excel to HTML example with frozen rows](image-placeholder.png "Screenshot showing exported HTML with frozen rows – export excel to html")
-
 ## Adım 1: Excel Çalışma Kitabını Yükle – Export Excel to HTML
 
 İlk yapmanız gereken şey, çalışma kitabını belleğe almak. Aspose.Cells bunu tek satırda yapar, ancak arka planda neler olduğunu bilmek iyidir.

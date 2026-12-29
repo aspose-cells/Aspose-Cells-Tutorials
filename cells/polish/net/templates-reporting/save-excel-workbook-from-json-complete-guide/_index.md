@@ -206,6 +206,4 @@ Co dalej? Spróbuj podmienić źródło JSON na żywe API, dodaj formatowanie wa
 
 Masz pytania lub chcesz podzielić się własnymi wariacjami? zostaw komentarz poniżej — miłego kodowania! 
 
-![Diagram przepływu SmartMarker pokazujący JSON → Procesor → Numerowane arkusze (zapisz skoroszyt Excel)](image-placeholder.png){alt="przykład zapisu skoroszytu Excel"}
-
 ---
