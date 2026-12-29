@@ -160,9 +160,9 @@ Ja. Na het wijzigen van celwaarden hoef je alleen het werkboek opnieuw op te sla
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested with:** Aspose.Cells voor Java (latest)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-09-02  
+**Getest met:** Aspose.Cells voor Java (latest)  
+**Auteur:** Aspose  
 
 ```java
 import com.aspose.cells.*;

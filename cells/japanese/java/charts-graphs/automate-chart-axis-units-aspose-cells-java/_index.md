@@ -209,9 +209,9 @@ A: 固定間隔を定義するには `chart.getCategoryAxis().setMajorUnit(10.0)
 
 ---
 
-**Last Updated:** 2026-07-02  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**最終更新日:** 2026-07-02  
+**テスト環境:** Aspose.Cells 25.3 for Java  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

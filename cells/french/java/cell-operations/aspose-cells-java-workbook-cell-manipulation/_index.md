@@ -256,9 +256,9 @@ Dans ce guide, nous avons couvert tout ce dont vous avez besoin pour **lire un f
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-06-17  
+**Testé avec :** Aspose.Cells for Java 25.3  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

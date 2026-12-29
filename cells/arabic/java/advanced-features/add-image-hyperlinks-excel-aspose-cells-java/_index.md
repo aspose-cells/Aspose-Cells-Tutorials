@@ -237,9 +237,9 @@ workbook.save("AIHyperlinks_out.xls");
 
 ---
 
-**Last updated:** 2026-09-02  
-**Tested with:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-02  
+**تم الاختبار مع:** Aspose.Cells for Java 25.3  
+**المؤلف:** Aspose
 
 ## الدروس ذات الصلة
 

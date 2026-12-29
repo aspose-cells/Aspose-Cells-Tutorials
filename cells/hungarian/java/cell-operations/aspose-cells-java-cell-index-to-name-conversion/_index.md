@@ -248,9 +248,9 @@ V: Igen – különösen, ha a nagy adathalmazokra tervezett streaming API‑kat
 **K: Hol kaphatok segítséget, ha problémám van?**  
 V: Az Aspose egy dedikált [support forum](https://forum.aspose.com/c/cells/9)‑ot biztosít a közösségi és személyzeti támogatáshoz.
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-17  
+**Tesztelve:** Aspose.Cells 25.3 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

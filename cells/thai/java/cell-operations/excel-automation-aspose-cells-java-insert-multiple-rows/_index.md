@@ -147,9 +147,9 @@ A: เพิ่มการพึ่งพา Maven/Gradle, กำหนดค�
 
 ---
 
-**Last Updated:** 2026-03-17  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-17  
+**ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
+**ผู้เขียน:** Aspose  
 
 ## แหล่งข้อมูล
 - [เอกสาร Aspose.Cells](https://reference.aspose.com/cells/java/)

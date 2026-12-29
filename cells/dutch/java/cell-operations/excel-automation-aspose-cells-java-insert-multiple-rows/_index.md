@@ -148,9 +148,9 @@ A: Neem de Maven/Gradle‑afhankelijkheid op, configureer de licentie als een be
 
 ---
 
-**Last Updated:** 2026-03-17  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-17  
+**Getest met:** Aspose.Cells 25.3 for Java  
+**Auteur:** Aspose  
 
 **Bronnen**
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

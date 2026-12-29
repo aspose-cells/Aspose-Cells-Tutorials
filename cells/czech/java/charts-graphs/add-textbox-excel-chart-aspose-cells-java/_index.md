@@ -237,6 +237,6 @@ Dodržením tohoto průvodce můžete efektivně integrovat Aspose.Cells do vaš
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Cells Java 25.3  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-04-05  
+**Testováno s:** Aspose.Cells Java 25.3  
+**Autor:** Aspose

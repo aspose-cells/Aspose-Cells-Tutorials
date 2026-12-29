@@ -217,8 +217,8 @@ Java アプリケーションに強力な Excel チャート自動化を導入�
 ---
 
 **最終更新日:** 2026-10-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**テスト環境:** Aspose.Cells 25.3 for Java  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

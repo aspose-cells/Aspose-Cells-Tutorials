@@ -301,9 +301,9 @@ A: En Aspose.Cells‑licens tar bort utvärderingsbegränsningar och låser upp 
 **Q: Är Java 8 den minsta versionen som krävs?**  
 A: Ja, Aspose.Cells for Java stödjer Java 8 och nyare versioner, inklusive Java 11, 17 och senare.
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-07  
+**Testad med:** Aspose.Cells 25.3 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

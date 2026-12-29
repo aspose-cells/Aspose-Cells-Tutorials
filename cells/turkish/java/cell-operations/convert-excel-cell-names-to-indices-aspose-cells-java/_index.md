@@ -180,9 +180,9 @@ Artık Aspose.Cells for Java kullanarak herhangi bir Excel hücre adını **exce
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-15  
+**Test Edilen Versiyon:** Aspose.Cells 25.3 for Java  
+**Yazar:** Aspose  
 
 **Resources**  
 - [Dokümantasyon](https://reference.aspose.com/cells/java/)  

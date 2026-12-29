@@ -238,6 +238,6 @@ A: มี—ดึงค่าซีรีส์ผ่าน `chart.getNSeries()
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-04-11  
+**ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
+**ผู้เขียน:** Aspose  

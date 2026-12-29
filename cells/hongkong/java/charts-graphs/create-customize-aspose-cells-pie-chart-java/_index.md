@@ -257,9 +257,9 @@ A: 必須，合法授權可移除評估水印並解鎖全部功能。
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested with:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose
+**最後更新：** 2026-09-27  
+**測試環境：** Aspose.Cells 24.10 for Java  
+**作者：** Aspose
 
 ## 相關教學
 

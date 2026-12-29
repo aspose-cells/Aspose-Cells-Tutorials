@@ -235,6 +235,6 @@ Llame a `RefreshData()` en el objeto `PivotTable` para recalcular según el rang
 **Q: ¿Hay límites en el tamaño de datos que Aspose.Cells puede manejar?**  
 Aspose.Cells puede procesar millones de filas, limitado principalmente por la memoria disponible; considere las API de streaming para archivos muy grandes.
 
-**Last Updated:** 2026-02-22  
-**Tested With:** la última versión estable de Aspose.Cells  
-**Author:** Aspose
+**Última actualización:** 2026-02-22  
+**Probado con:** la última versión estable de Aspose.Cells  
+**Autor:** Aspose

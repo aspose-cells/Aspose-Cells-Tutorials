@@ -237,9 +237,9 @@ Bây giờ bạn đã biết cách thêm siêu liên kết vào hình ảnh tron
 
 ---
 
-**Last updated:** 2026-09-02  
-**Tested with:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-02  
+**Kiểm tra với:** Aspose.Cells for Java 25.3  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

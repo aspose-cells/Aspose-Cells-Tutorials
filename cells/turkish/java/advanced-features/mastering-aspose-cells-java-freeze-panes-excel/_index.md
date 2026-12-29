@@ -172,9 +172,9 @@ Daha derin keşifler için—örneğin grafik oluşturma, veri doğrulama veya p
 - [Ücretsiz Deneme ve Geçici Lisanslar](https://purchase.aspose.com/temporary-license/)
 - [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-23  
+**Test Edilen Versiyon:** Aspose.Cells 25.3 (Java)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 - [Java'da Çalışma Kitabı İşlemlerini Ustalaştırma: Excel Dosyalarını Yükleme ve Adlandırılmış Aralıkları Aspose.Cells ile Yönetme](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)

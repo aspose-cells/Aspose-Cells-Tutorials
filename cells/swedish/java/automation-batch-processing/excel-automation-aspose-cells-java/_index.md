@@ -320,9 +320,9 @@ A: Köp en evig licens, ett abonnemang eller begär en förlängd tillfällig li
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-21  
+**Testad med:** Aspose.Cells 25.3 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

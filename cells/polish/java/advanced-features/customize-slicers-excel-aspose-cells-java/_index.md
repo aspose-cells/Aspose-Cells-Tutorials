@@ -313,9 +313,9 @@ Rozpocznij swoją podróż w opanowaniu dostosowywania wycinków Excel przy uży
 
 ---
 
-**Last Updated:** 2026-12-05  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-12-05  
+**Testowano z:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

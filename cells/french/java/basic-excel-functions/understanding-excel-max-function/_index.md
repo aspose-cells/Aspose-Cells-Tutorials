@@ -115,6 +115,6 @@ Vous pouvez consulter la documentation d’Aspose.Cells for Java à [here](https
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Cells for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-07  
+**Testé avec :** Aspose.Cells for Java 24.12  
+**Auteur :** Aspose  

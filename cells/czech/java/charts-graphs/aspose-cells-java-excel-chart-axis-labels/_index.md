@@ -177,6 +177,6 @@ A: Oficiální dokumentace a ukázkové projekty obsahují mnoho dalších scén
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-08  
+**Testováno s:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  

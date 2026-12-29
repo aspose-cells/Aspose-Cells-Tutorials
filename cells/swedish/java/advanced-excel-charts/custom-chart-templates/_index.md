@@ -212,9 +212,9 @@ Genom att behärska **dynamic chart generation** med Aspose.Cells for Java kan d
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Cells for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-17  
+**Testad med:** Aspose.Cells for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

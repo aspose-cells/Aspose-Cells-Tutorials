@@ -219,9 +219,9 @@ A: Visite a [documentação oficial](https://reference.aspose.com/cells/java/) p
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-10-23  
+**Testado com:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

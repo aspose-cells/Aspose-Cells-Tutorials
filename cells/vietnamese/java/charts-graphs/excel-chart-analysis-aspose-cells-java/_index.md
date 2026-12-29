@@ -274,9 +274,9 @@ Bằng cách làm theo tutorial này, bạn đã biết cách **tạo báo cáo 
 
 Để khám phá sâu hơn, hãy xem [tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) cho các chủ đề nâng cao như định dạng biểu đồ, thao tác PivotTable và chuyển đổi PDF.
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Cells 24.11 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-10-12  
+**Kiểm tra với:** Aspose.Cells 24.11 for Java  
+**Tác giả:** Aspose  
 
 ```java
 Worksheet worksheet = workbook.getWorksheets().get(0);

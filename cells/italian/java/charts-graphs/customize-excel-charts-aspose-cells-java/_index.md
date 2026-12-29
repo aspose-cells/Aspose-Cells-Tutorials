@@ -267,7 +267,7 @@ A7: Sì—accedi al titolo del grafico tramite `chart.getTitle()` e imposta il c
 
 **Ultimo aggiornamento:** 2026-10-02  
 **Testato con:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Autore:** Aspose
 
 ## Tutorial correlati
 

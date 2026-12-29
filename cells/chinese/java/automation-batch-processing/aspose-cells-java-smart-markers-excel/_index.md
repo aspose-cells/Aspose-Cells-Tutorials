@@ -220,9 +220,9 @@ A: 虽然 Aspose.Cells 能高效处理大文件，但建议仅处理必需的工
 
 ---
 
-**Last Updated:** 2026-06-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-06-27  
+**测试环境：** Aspose.Cells 25.3 for Java  
+**作者：** Aspose  
 
 ## 相关教程
 

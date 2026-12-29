@@ -275,9 +275,9 @@ A: 전체 참조 가이드와 추가 코드 샘플을 위해 [Aspose.Cells for J
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-05-23  
+**테스트 환경:** Aspose.Cells 25.3 for Java  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

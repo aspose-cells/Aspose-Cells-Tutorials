@@ -235,9 +235,9 @@ Ahora sabes cómo añadir un hipervínculo a imágenes en Excel usando Aspose.Ce
 
 ---
 
-**Last updated:** 2026-09-02  
-**Tested with:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**Última actualización:** 2026-09-02  
+**Probado con:** Aspose.Cells for Java 25.3  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

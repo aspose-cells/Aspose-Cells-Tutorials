@@ -256,9 +256,9 @@ A: จำเป็น, ใบอนุญาตที่ถูกต้องจ
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested with:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-27  
+**ทดสอบด้วย:** Aspose.Cells 24.10 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

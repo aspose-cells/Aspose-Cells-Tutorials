@@ -291,9 +291,9 @@ A: Verifiera att datakällans intervall är korrekt, säkerställ att diagramtyp
 **Q: Fungerar Aspose.Cells med Java 17?**  
 A: Ja, biblioteket är fullt kompatibelt med Java 8 till Java 17 och stödjer både Maven‑ och Gradle‑byggnader.
 
-**Last Updated:** 2026-06-22  
+**Senast uppdaterad:** 2026-06-22  
 **Testad med:** Aspose.Cells 24.10 för Java  
-**Author:** Aspose  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

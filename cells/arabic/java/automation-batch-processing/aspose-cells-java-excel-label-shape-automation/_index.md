@@ -264,9 +264,9 @@ workbook.save(outDir + "/AddingLabelControl_out.xls");
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**آخر تحديث:** 2026-05-23  
+**تم الاختبار مع:** Aspose.Cells for Java 25.3  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

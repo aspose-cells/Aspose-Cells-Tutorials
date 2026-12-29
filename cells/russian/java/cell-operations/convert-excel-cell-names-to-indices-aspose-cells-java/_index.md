@@ -181,9 +181,9 @@ A: Пробная версия включает весь функционал, �
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-15  
+**Тестировано с:** Aspose.Cells 25.3 for Java  
+**Автор:** Aspose  
 
 ## Ресурсы
 - [Документация](https://reference.aspose.com/cells/java/)  

@@ -201,6 +201,6 @@ A: Çalışma kitabını `Workbook(String fileName, LoadOptions options)` ile ş
 
 ---
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-03  
+**Test Edilen Versiyon:** Aspose.Cells for Java 25.3  
+**Yazar:** Aspose  

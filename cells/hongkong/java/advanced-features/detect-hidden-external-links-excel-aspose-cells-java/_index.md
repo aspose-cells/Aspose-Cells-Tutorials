@@ -200,6 +200,6 @@ A: 使用 `Workbook(String fileName, LoadOptions options)` 以密碼載入工作
 
 ---
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**最後更新：** 2026-05-03  
+**測試環境：** Aspose.Cells for Java 25.3  
+**作者：** Aspose  

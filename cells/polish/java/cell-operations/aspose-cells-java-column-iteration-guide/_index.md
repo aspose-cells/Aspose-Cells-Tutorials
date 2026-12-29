@@ -243,9 +243,9 @@ A: Upewnij się, że plik JAR jest uwzględniony w zależnościach projektu i ż
 
 ---
 
-**Last Updated:** 2026-10-28  
-**Tested With:** Aspose.Cells 25.3 (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-28  
+**Testowano z:** Aspose.Cells 25.3 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

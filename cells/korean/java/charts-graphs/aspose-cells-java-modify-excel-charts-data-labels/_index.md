@@ -245,9 +245,9 @@ A: 예, Maven/Gradle 의존성을 추가하고 워크북 처리 코드를 Spring
 
 ---
 
-**Last Updated:** 2026-06-22  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-06-22  
+**테스트 환경:** Aspose.Cells 24.12 for Java  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

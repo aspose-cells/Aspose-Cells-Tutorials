@@ -227,6 +227,6 @@ A: Tak – możesz tworzyć lub zachować makra VBA w skoroszytach XLSM.
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-11  
+**Testowano z:** Aspose.Cells 25.3 (Java)  
+**Autor:** Aspose  

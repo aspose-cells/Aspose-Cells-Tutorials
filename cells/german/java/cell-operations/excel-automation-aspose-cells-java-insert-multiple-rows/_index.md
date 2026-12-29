@@ -149,9 +149,9 @@ A: Fügen Sie die Maven/Gradle‑Abhängigkeit hinzu, konfigurieren Sie die Lize
 
 ---
 
-**Last Updated:** 2026-03-17  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-17  
+**Getestet mit:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  
 
 **Resources**
 - [Aspose.Cells Dokumentation](https://reference.aspose.com/cells/java/)

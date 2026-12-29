@@ -174,9 +174,9 @@ workbook.save(outDir + "FreezePanes_out.xls");
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose
+**最后更新：** 2026-05-23  
+**测试环境：** Aspose.Cells 25.3 (Java)  
+**作者：** Aspose
 
 ## 相关教程
 

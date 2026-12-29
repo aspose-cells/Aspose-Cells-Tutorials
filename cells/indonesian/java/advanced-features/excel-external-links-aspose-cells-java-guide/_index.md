@@ -220,9 +220,9 @@ A: Panggil `setAbsolutePath()` dengan jalur dasar yang benar untuk menyelesaikan
 
 ---
 
-**Last Updated:** 2026-11-16  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-11-16  
+**Diuji Dengan:** Aspose.Cells 25.3 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

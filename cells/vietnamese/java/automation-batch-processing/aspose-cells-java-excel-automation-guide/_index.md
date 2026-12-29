@@ -229,6 +229,6 @@ A: Có, nó thuần Java và chạy trên Windows, Linux, và macOS với bất 
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-04  
+**Kiểm tra với:** Aspose.Cells 25.3 for Java  
+**Tác giả:** Aspose  

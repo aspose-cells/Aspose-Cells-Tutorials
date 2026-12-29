@@ -207,9 +207,9 @@ A: Fortgeschrittene Tutorials und Dokumentationen für Aspose.Cells für Java fi
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Cells 24.11 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-16  
+**Getestet mit:** Aspose.Cells 24.11 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

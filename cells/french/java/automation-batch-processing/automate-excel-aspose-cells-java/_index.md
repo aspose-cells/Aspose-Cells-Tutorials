@@ -300,9 +300,9 @@ Vous avez maintenant exploré les étapes essentielles pour **create Excel workb
 
 ---
 
-**Last Updated:** 2026-06-12  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-06-12  
+**Testé avec :** Aspose.Cells for Java 25.3  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

@@ -237,9 +237,9 @@ A: 배치 업데이트를 활용하고 불필요한 스타일 변경을 피하�
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells for Java 25.3 (or later)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-06-07  
+**테스트 환경:** Aspose.Cells for Java 25.3 (or later)  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

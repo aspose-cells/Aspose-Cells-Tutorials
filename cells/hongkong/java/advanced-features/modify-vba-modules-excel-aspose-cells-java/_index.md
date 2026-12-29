@@ -208,6 +208,6 @@ workbook.save(outDir + "/MVBAorMacroCode_out.xlsm");
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**最後更新：** 2026-03-04  
+**測試環境：** Aspose.Cells 25.3 for Java  
+**作者：** Aspose

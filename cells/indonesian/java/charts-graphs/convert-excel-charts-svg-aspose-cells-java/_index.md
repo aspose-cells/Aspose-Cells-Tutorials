@@ -239,9 +239,9 @@ A: Beli lisensi melalui [halaman pembelian](https://purchase.aspose.com/buy) ata
 
 ---
 
-**Last Updated:** 2026-07-07  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-07  
+**Diuji Dengan:** Aspose.Cells 24.12 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

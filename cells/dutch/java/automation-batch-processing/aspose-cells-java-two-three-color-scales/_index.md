@@ -220,6 +220,6 @@ Voor meer gedetailleerde informatie:
 
 ---
 
-**Last Updated:** 2026-03-09  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-09  
+**Getest met:** Aspose.Cells 25.3 for Java  
+**Auteur:** Aspose  

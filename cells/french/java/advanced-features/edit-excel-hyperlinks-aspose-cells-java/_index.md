@@ -248,9 +248,9 @@ A: Vérifiez régulièrement le statut de votre abonnement sur le tableau de bor
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-23  
+**Testé avec :** Aspose.Cells 25.3 for Java  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

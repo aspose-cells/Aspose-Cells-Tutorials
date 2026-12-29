@@ -264,9 +264,9 @@ C: Resmi destek forumunu ziyaret edin veya aşağıdaki kapsamlı dokümantasyon
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-09-22  
+**Test Edilen Versiyon:** Aspose.Cells 25.3 for Java  
+**Yazar:** Aspose  
 
 ## Kaynaklar
 

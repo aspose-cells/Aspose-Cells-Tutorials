@@ -181,9 +181,9 @@ A: Хотя VLOOKUP возвращает первое совпадение, вы
 
 ---
 
-**Last Updated:** 2026-08-10  
-**Tested With:** Aspose.Cells for Java 23.12  
-**Author:** Aspose  
+**Последнее обновление:** 2026-08-10  
+**Тестировано с:** Aspose.Cells for Java 23.12  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

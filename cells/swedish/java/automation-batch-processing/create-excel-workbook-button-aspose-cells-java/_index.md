@@ -200,9 +200,9 @@ Känn dig fri att utforska dessa resurser för ytterligare vägledning, exempelp
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-02  
+**Testad med:** Aspose.Cells 25.3 for Java  
+**Författare:** Aspose  
 
 ```java
 import com.aspose.cells.SaveFormat;

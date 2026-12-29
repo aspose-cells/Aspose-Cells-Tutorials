@@ -240,6 +240,6 @@ public class RetrieveChartPointTypes {
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-04-11  
+**Testado com:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  

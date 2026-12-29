@@ -223,9 +223,9 @@ A: Bár az Aspose.Cells hatékonyan kezeli a nagy fájlokat, csak a szükséges 
 
 ---
 
-**Last Updated:** 2026-06-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-27  
+**Tesztelve:** Aspose.Cells 25.3 for Java  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

@@ -167,9 +167,9 @@ Aspose.Cells 让您在任何服务器、CI 管道或桌面上生成 Excel 图表
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested with:** Aspose.Cells for Java (latest)  
-**Author:** Aspose  
+**最后更新：** 2026-09-02  
+**测试环境：** Aspose.Cells for Java (latest)  
+**作者：** Aspose  
 
 ```java
 import com.aspose.cells.*;

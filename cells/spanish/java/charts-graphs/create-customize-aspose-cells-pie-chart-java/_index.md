@@ -259,9 +259,9 @@ Ahora tienes una receta completa, de extremo a extremo, para **create pie chart 
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested with:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-09-27  
+**Probado con:** Aspose.Cells 24.10 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

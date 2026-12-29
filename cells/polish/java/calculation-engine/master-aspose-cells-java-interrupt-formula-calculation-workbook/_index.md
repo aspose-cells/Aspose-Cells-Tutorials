@@ -196,9 +196,9 @@ W tym samouczku nauczyłeś się, jak **interrupt excel calculation java** przy 
 
 ---
 
-**Last updated:** 2026-08-16  
-**Tested with:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-16  
+**Testowano z:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

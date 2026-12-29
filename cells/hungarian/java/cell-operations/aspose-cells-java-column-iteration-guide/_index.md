@@ -240,9 +240,9 @@ A: Győződjön meg róla, hogy a JAR a projekt függőségei között szerepel,
 
 ---
 
-**Last Updated:** 2026-10-28  
-**Tested With:** Aspose.Cells 25.3 (legújabb a írás időpontjában)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-28  
+**Tesztelve:** Aspose.Cells 25.3 (legújabb a írás időpontjában)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

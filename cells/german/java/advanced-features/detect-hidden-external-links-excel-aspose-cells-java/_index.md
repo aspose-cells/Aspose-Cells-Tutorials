@@ -201,6 +201,6 @@ A: Laden Sie die Arbeitsmappe mit dem Passwort über `Workbook(String fileName, 
 
 ---
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-05-03  
+**Getestet mit:** Aspose.Cells for Java 25.3  
+**Autor:** Aspose  

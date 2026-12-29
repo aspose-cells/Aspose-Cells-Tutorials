@@ -312,9 +312,9 @@ A: เยี่ยมชม [Aspose forum](https://forum.aspose.com/c/cells/9) �
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-17  
+**ทดสอบด้วย:** Aspose.Cells 24.10 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

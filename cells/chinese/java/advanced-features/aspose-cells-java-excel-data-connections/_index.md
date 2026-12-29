@@ -278,9 +278,9 @@ Ready to put your new skills to work? Start implementing these techniques in you
 
 ---
 
-**Last Updated:** 2026-12-11  
-**Tested With:** Aspose.Cells for Java 25.12  
-**Author:** Aspose
+**最后更新：** 2026-12-11  
+**测试环境：** Aspose.Cells for Java 25.12  
+**作者：** Aspose
 
 ## 相关教程
 

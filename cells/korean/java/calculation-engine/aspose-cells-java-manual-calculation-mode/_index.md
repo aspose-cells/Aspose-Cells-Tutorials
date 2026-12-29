@@ -204,9 +204,9 @@ A: 공식 문서는 [Aspose Documentation](https://reference.aspose.com/cells/ja
 
 ---
 
-**Last Updated:** 2026-08-10  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-08-10  
+**테스트 환경:** Aspose.Cells 25.3 for Java  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

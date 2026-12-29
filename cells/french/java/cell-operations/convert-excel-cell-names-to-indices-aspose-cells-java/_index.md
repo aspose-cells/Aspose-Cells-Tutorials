@@ -180,9 +180,9 @@ Vous disposez maintenant d’une méthode claire et prête pour la production af
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-15  
+**Testé avec :** Aspose.Cells 25.3 for Java  
+**Auteur :** Aspose  
 
 **Resources**  
 - [Documentation](https://reference.aspose.com/cells/java/)  

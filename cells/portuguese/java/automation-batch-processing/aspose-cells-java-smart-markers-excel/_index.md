@@ -221,9 +221,9 @@ A: Embora o Aspose.Cells lide eficientemente com arquivos grandes, você deve pr
 
 ---
 
-**Last Updated:** 2026-06-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-06-27  
+**Testado com:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

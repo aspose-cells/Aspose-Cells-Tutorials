@@ -312,9 +312,9 @@ A: 커뮤니티 기반 솔루션 및 추가 코드 샘플은 [Aspose forum](http
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-17  
+**테스트 환경:** Aspose.Cells 24.10 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

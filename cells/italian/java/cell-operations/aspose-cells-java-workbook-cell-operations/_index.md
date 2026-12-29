@@ -203,6 +203,6 @@ R: Assolutamente. Dopo aver inserito i dati grezzi, puoi assegnare formule come 
 
 ---
 
-**Last Updated:** 2026-03-09  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-09  
+**Testato con:** Aspose.Cells 25.3 for Java  
+**Autore:** Aspose  

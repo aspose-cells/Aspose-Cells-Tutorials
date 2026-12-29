@@ -201,9 +201,9 @@ Ora sai come **cambiare il sistema di data di Excel** a 1904 usando Aspose.Cells
 
 ---
 
-**Last Updated:** 2026-10-28  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-10-28  
+**Testato con:** Aspose.Cells 25.3 for Java  
+**Autore:** Aspose  
 
 **Documentazione:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)  
 **Download:** [Aspose.Cells Releases](https://releases.aspose.com/cells/java/)  

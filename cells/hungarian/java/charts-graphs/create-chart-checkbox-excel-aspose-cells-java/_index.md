@@ -332,9 +332,9 @@ A: Gyakorlatilag tucatokat adhat hozzá; a teljesítmény stabil marad akár 200
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-22  
+**Tesztelve:** Aspose.Cells 25.3 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

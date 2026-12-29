@@ -191,9 +191,9 @@ Je hebt nu geleerd hoe je **een knop aan Excel toevoegt**, een dynamische kolomg
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested with:** Aspose.Cells for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-21  
+**Getest met:** Aspose.Cells for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

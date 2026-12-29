@@ -255,9 +255,9 @@ Most már rendelkezik egy teljes, termelésre kész recepttel a **xlsx fájl Jav
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-27  
+**Tesztelve:** Aspose.Cells 24.12 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

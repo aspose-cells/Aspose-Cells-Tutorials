@@ -268,9 +268,9 @@ Commencez dès aujourd’hui à utiliser Aspose.Cells pour Java pour **personnal
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-27  
+**Testé avec :** Aspose.Cells 25.3 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

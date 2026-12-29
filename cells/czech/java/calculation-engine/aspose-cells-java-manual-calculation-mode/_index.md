@@ -213,7 +213,7 @@ A: Prozkoumejte oficiální dokumentaci na [Aspose Documentation](https://refere
 
 ---
 
-**Last Updated:** 2026-08-10  
+**Poslední aktualizace:** 2026-08-10  
 **Testováno s:** Aspose.Cells 25.3 pro Java  
 **Autor:** Aspose  
 

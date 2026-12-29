@@ -267,9 +267,9 @@ A: 파일 경로가 정확한지 확인하고, 파일이 손상되지 않았는�
 
 ---
 
-**Last Updated:** 2026-06-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-27  
+**테스트 환경:** Aspose.Cells 25.3 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

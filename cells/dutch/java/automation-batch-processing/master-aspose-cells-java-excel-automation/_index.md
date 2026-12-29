@@ -291,9 +291,9 @@ A: Geen harde limiet, maar zeer grote werkboeken (meer dan 1.000 bladen) kunnen 
 **Q: Heb ik een aparte licentie nodig voor elke implementatie‑omgeving?**  
 A: Eén licentie dekt alle omgevingen waarin de bibliotheek wordt gebruikt, zolang je voldoet aan de licentievoorwaarden van Aspose.
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-09-12  
+**Getest met:** Aspose.Cells 25.3 for Java  
+**Auteur:** Aspose  
 
 ```java
    // Load the Aspose.Cells for Java library

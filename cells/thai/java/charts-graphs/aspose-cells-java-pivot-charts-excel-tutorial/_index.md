@@ -212,9 +212,9 @@ A: ใช่, ไลเซนส์ที่ซื้อจะลบข้อจ
 
 ---
 
-**Last Updated:** 2026-07-07  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-07-07  
+**ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
+**ผู้เขียน:** Aspose  
 
 ## แหล่งข้อมูล
 

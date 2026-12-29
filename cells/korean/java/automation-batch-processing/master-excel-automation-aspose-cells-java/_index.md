@@ -237,9 +237,9 @@ A: 공식 [Aspose.Cells documentation](https://reference.aspose.com/cells/java/)
 
 ---
 
-**Last Updated:** 2026-07-26  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-07-26  
+**테스트 환경:** Aspose.Cells for Java 25.3  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

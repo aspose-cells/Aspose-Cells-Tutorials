@@ -202,9 +202,9 @@ A: Aspose.Cells 문서와 공식 GitHub 저장소에 슬라이서, 피벗 테이
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-05-18  
+**테스트 환경:** Aspose.Cells 25.3 for Java  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

@@ -268,9 +268,9 @@ Aspose.Cells for Java'ı bugün kullanmaya başlayın ve **Excel grafiğini öze
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-27  
+**Test Edilen Versiyon:** Aspose.Cells 25.3 for Java  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

@@ -228,9 +228,9 @@ A: Yes. Add the Maven/Gradle dependency, inject the processing logic into a serv
 
 ---
 
-**Last Updated:** 2026-06-27  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-27  
+**Kiểm tra với:** Aspose.Cells for Java 25.3  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

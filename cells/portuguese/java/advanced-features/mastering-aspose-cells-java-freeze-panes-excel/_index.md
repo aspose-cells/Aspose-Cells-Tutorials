@@ -173,9 +173,9 @@ Para uma exploração mais aprofundada — como criação de gráficos, validaç
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose
+**Última atualização:** 2026-05-23  
+**Testado com:** Aspose.Cells 25.3 (Java)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 - [Dominando Operações de Pasta de Trabalho em Java: Carregar Arquivos Excel e Gerenciar Intervalos Nomeados com Aspose.Cells](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)

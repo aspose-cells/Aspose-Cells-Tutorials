@@ -216,6 +216,6 @@ A5: Iterasi melalui setiap sel kolom, hitung panjang karakter maksimum, dan pang
 
 ---  
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.Cells Java 25.3  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-21  
+**Diuji Dengan:** Aspose.Cells Java 25.3  
+**Penulis:** Aspose  

@@ -234,9 +234,9 @@ Ora sai come aggiungere un hyperlink alle immagini in Excel usando Aspose.Cells 
 
 ---
 
-**Last updated:** 2026-09-02  
-**Tested with:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-02  
+**Testato con:** Aspose.Cells for Java 25.3  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

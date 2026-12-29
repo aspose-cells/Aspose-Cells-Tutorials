@@ -226,9 +226,9 @@ A5: Verify that the cell reference and URL are correct. If problems persist, con
 - **Download:** [Aspose.Cells Releases](https://releases.aspose.com/cells/java/)  
 - **Purchase license:** [Buy Aspose.Cells for Java](https://purchase.aspose.com/aspose-cells-for-java)
 
-**Last Updated:** 2026-12-05  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-12-05  
+**Testováno s:** Aspose.Cells for Java 25.3  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

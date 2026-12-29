@@ -248,9 +248,9 @@ Tutorial ini telah memberikan pemahaman mendalam tentang fungsi tanggal Excel da
 
 ---
 
-**Last Updated:** 2026-07-26  
-**Tested With:** Aspose.Cells 24.11 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-26  
+**Diuji Dengan:** Aspose.Cells 24.11 for Java  
+**Penulis:** Aspose  
 **Related Resources:** API Reference [here](https://reference.aspose.com/cells/java/) | Download Free Trial [here](https://releases.aspose.com/cells/java/)
 
 ## Tutorial Terkait

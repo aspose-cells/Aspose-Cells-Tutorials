@@ -172,6 +172,6 @@ A: The official documentation and sample projects contain many additional scenar
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-04-08  
+**Тестировано с:** Aspose.Cells 25.3 for Java  
+**Автор:** Aspose  

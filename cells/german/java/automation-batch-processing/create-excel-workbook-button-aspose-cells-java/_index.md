@@ -200,7 +200,7 @@ Fühlen Sie sich frei, diese Ressourcen für zusätzliche Anleitungen, Beispielp
 
 ---
 
-**Last Updated:** 2026-06-02  
+**Zuletzt aktualisiert:** 2026-06-02  
 **Getestet mit:** Aspose.Cells 25.3 für Java  
 **Autor:** Aspose  
 

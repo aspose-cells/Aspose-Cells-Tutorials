@@ -134,6 +134,6 @@ A: Call `worksheet.freezePanes(0, 0)` to clear any existing freeze configuration
 
 ---
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.Cells for Java (latest)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-02-14  
+**Getestet mit:** Aspose.Cells for Java (latest)  
+**Autor:** Aspose  

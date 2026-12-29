@@ -259,9 +259,9 @@ Dit tutorial heeft je een diepgaand overzicht gegeven van Excel‑datumfuncties 
 
 ---
 
-**Last Updated:** 2026-07-26  
-**Tested With:** Aspose.Cells 24.11 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-26  
+**Getest met:** Aspose.Cells 24.11 for Java  
+**Auteur:** Aspose  
 **Related Resources:** API Reference [here](https://reference.aspose.com/cells/java/) | Download Free Trial [here](https://releases.aspose.com/cells/java/)
 
 ## Gerelateerde tutorials

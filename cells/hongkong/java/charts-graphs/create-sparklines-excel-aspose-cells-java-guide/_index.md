@@ -254,9 +254,9 @@ A: 此函式庫能有效處理大型工作簿；對於最多 100 萬列的檔案
 **Q: 如何取得 Aspose.Cells 的技術支援？**  
 A: 請前往官方支援論壇或參考下方的完整文件說明。
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**最後更新：** 2026-09-22  
+**測試環境：** Aspose.Cells 25.3 for Java  
+**作者：** Aspose  
 
 ## 資源
 

@@ -283,9 +283,9 @@ ExternalConnection connection = workbook.getDataConnections().get(0);
 
 ---
 
-**Last Updated:** 2026-12-11  
-**Tested With:** Aspose.Cells for Java 25.12  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-12-11  
+**Δοκιμάστηκε με:** Aspose.Cells for Java 25.12  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά tutorials
 

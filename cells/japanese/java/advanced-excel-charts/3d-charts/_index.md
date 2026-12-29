@@ -169,9 +169,9 @@ A: `chart.toImage()` を呼び出す前に、`ImageOrPrintOptions` オブジェ�
 **Q: チャートを直接 PDF ファイルにエクスポートできますか？**  
 A: はい。`chart.toImage("chart.pdf", ImageFormat.getPdf())` を使用するか、`workbook.save("output.pdf", SaveFormat.Pdf)` でワークブック全体を PDF として保存すれば、チャートが PDF に埋め込まれます。
 
-**Last Updated:** 2026-12-22  
-**Tested With:** Aspose.Cells for Java 24.12 (latest)  
-**Author:** Aspose
+**最終更新日:** 2026-12-22  
+**テスト環境:** Aspose.Cells for Java 24.12 (latest)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

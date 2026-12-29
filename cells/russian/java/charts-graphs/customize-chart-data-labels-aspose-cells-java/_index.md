@@ -223,9 +223,9 @@ A: Итеративно пройдитесь по `ws.getCharts()` и приме
 
 ---  
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-10-17  
+**Тестировано с:** Aspose.Cells 25.3 for Java  
+**Автор:** Aspose  
 
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");

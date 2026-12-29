@@ -189,9 +189,9 @@ Ellenőrizd, hogy minden függő cella helyesen van hivatkozva, növeld az iter�
 
 ---
 
-**Last Updated:** 2026-08-10  
-**Tested With:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-08-10  
+**Tesztelve:** Aspose.Cells 24.10 for Java  
+**Szerző:** Aspose  
 
 ```java
 CalculationOptions opts = new CalculationOptions();

@@ -215,6 +215,6 @@ A5: Iterate through each column’s cells, calculate the maximum character lengt
 
 ---  
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.Cells Java 25.3  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-04-21  
+**ทดสอบด้วย:** Aspose.Cells Java 25.3  
+**ผู้เขียน:** Aspose  

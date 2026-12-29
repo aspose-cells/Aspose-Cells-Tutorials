@@ -256,9 +256,9 @@ W tym przewodniku omówiliśmy wszystko, co potrzebne do **odczytu pliku Excel w
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-17  
+**Testowano z:** Aspose.Cells for Java 25.3  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

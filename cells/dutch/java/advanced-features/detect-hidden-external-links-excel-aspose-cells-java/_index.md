@@ -201,6 +201,6 @@ A: Laad het werkboek met het wachtwoord via `Workbook(String fileName, LoadOptio
 
 ---
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-03  
+**Getest met:** Aspose.Cells for Java 25.3  
+**Auteur:** Aspose  

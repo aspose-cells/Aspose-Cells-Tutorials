@@ -255,9 +255,9 @@ Aspose.Cells for Java проявляет себя в реальных сцена
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-17  
+**Тестировано с:** Aspose.Cells for Java 25.3  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

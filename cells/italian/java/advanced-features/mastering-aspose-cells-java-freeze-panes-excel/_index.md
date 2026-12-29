@@ -174,9 +174,9 @@ Per approfondimenti—come la creazione di grafici, la convalida dei dati o le t
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-23  
+**Testato con:** Aspose.Cells 25.3 (Java)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

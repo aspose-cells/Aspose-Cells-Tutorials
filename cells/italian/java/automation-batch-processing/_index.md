@@ -133,6 +133,6 @@ A: Sì—usa `PdfSaveOptions options = new PdfSaveOptions(); workbook.save("outp
 
 ---
 
-**Last Updated:** 2026-03-01  
-**Tested With:** Aspose.Cells for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-01  
+**Testato con:** Aspose.Cells for Java 24.12  
+**Autore:** Aspose  

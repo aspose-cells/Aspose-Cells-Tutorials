@@ -158,6 +158,6 @@ workbook.save(dataDir + "CTNDatatoNumber_out.xlsx");
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-20  
+**Diuji Dengan:** Aspose.Cells 25.3 for Java  
+**Penulis:** Aspose  

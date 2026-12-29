@@ -195,9 +195,9 @@ A: Anda dapat menyesuaikan tampilan sel dengan mengubah font, warna, dan gaya me
 **Q: Di mana saya dapat mengakses fitur lanjutan Aspose.Cells untuk Java?**  
 A: Untuk daftar lengkap fitur dan fungsionalitas lanjutan, lihat dokumentasi Aspose.Cells untuk Java.
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-21  
+**Diuji Dengan:** Aspose.Cells 24.12 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -201,6 +201,6 @@ public class SetCellValuesByRow {
 
 ---
 
-**Last Updated:** 2026-03-09  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**آخر تحديث:** 2026-03-09  
+**تم الاختبار مع:** Aspose.Cells 25.3 for Java  
+**المؤلف:** Aspose  

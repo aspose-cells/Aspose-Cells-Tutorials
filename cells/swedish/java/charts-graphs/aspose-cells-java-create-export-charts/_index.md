@@ -185,9 +185,9 @@ A: Absolut. `Chart`‑klassen erbjuder metoder som `setTitle()`, `setLegend()` o
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-05  
+**Testad med:** Aspose.Cells for Java 25.3  
+**Författare:** Aspose  
 
 **Resurser**
 - [Documentation](https://reference.aspose.com/cells/java/)

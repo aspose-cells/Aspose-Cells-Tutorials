@@ -197,6 +197,6 @@ R: Usa `dbConn.setCommand("NEW SQL QUERY")` e poi salva la cartella di lavoro pe
 
 ---
 
-**Last Updated:** 2026-03-17  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-17  
+**Testato con:** Aspose.Cells for Java 25.3  
+**Autore:** Aspose  

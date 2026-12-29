@@ -256,9 +256,9 @@ In questa guida abbiamo coperto tutto ciò che ti serve per **leggere file Excel
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-17  
+**Testato con:** Aspose.Cells for Java 25.3  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

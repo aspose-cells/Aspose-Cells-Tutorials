@@ -250,9 +250,9 @@ A: Aktivera beräkningskedjor, bearbeta blad individuellt och öka JVM‑heapen 
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-07  
+**Testad med:** Aspose.Cells 25.3 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

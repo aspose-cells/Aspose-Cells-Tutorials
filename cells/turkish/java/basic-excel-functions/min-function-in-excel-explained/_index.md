@@ -166,9 +166,9 @@ C: MIN formülünü `IFERROR(MIN(...), "N/A")` ile sararak hata kodu yerine öze
 
 ---
 
-**Last Updated:** 2026-08-05  
-**Tested With:** Aspose.Cells for Java 24.11  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-08-05  
+**Test Edilen Versiyon:** Aspose.Cells for Java 24.11  
+**Yazar:** Aspose  
 
 ```java
 // Get the result from cell B1

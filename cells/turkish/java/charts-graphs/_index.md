@@ -233,8 +233,8 @@ Cevap: Sütun, çizgi, pasta, balon, radar, hisse senedi ve pivot grafikler dahi
 
 ---
 
-**Last Updated:** 2026-03-25  
-**Tested With:** Aspose.Cells for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-25  
+**Test Edilen Versiyon:** Aspose.Cells for Java 24.12  
+**Yazar:** Aspose  
 
 ---

@@ -191,9 +191,9 @@ Ora sai come **add button to Excel**, costruire un grafico a colonne dinamico e 
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested with:** Aspose.Cells for Java 24.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-21  
+**Testato con:** Aspose.Cells for Java 24.12  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

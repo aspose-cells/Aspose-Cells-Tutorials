@@ -238,7 +238,7 @@ Sie wissen jetzt, wie Sie mit Aspose.Cells für Java Hyperlinks zu Bildern in Ex
 
 **Zuletzt aktualisiert:** 2026-09-02  
 **Getestet mit:** Aspose.Cells für Java 25.3  
-**Author:** Aspose
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

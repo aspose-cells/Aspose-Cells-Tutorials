@@ -275,9 +275,9 @@ A: ดูเอกสารอย่างเป็นทางการขอ�
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Cells 24.11 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-10-12  
+**ทดสอบด้วย:** Aspose.Cells 24.11 for Java  
+**ผู้เขียน:** Aspose  
 
 ```java
 Worksheet worksheet = workbook.getWorksheets().get(0);

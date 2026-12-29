@@ -212,9 +212,9 @@ A: Puede acceder a documentación completa y recursos adicionales para Aspose.Ce
 
 ---
 
-**Last Updated:** 2026-07-31  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-07-31  
+**Probado con:** Aspose.Cells 24.12 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

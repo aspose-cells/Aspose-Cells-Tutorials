@@ -181,9 +181,9 @@ Masz teraz jasny, gotowy do produkcji sposób na przekształcenie dowolnej nazwy
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-15  
+**Testowano z:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  
 
 **Zasoby**  
 - [Dokumentacja](https://reference.aspose.com/cells/java/)  

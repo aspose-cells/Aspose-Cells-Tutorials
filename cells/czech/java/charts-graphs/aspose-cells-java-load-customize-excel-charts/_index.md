@@ -244,9 +244,9 @@ Ovládnutím těchto kroků můžete spolehlivě **exportovat graf do PNG** a in
 
 ---
 
-**Last Updated:** 2026-06-12  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-12  
+**Testováno s:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

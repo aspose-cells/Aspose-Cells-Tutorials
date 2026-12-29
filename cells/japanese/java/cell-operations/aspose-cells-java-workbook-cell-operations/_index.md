@@ -200,6 +200,6 @@ A: Absolutely. After inserting the raw data, you can assign formulas like `cells
 
 ---
 
-**Last Updated:** 2026-03-09  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-03-09  
+**テスト環境:** Aspose.Cells 25.3 for Java  
+**作者:** Aspose  

@@ -196,6 +196,6 @@ Aspose.Cells의 스트리밍 기능을 활용하면 전체 파일을 메모리�
 
 ---
 
-**Last Updated:** 2026-03-25  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-25  
+**테스트 환경:** Aspose.Cells 25.3 for Java  
+**작성자:** Aspose

@@ -184,9 +184,9 @@ A: 물론입니다. `Chart` 클래스는 `setTitle()`, `setLegend()`, `setSeries
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-05  
+**테스트 환경:** Aspose.Cells for Java 25.3  
+**작성자:** Aspose  
 
 **리소스**
 - [문서](https://reference.aspose.com/cells/java/)

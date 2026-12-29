@@ -260,9 +260,9 @@ A: Besuchen Sie das offizielle Support‑Forum oder konsultieren Sie die umfasse
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-09-22  
+**Getestet mit:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  
 
 ## Ressourcen
 

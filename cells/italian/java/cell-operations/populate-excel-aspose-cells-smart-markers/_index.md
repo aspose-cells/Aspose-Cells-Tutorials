@@ -194,6 +194,6 @@ Ora hai una soluzione completa, end‑to‑end per **connettere java a un databa
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-23  
+**Testato con:** Aspose.Cells 25.3 for Java  
+**Autore:** Aspose  

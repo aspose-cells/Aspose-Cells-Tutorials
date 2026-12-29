@@ -183,6 +183,6 @@ R: Visita su [documentación](https://reference.aspose.com/cells/java/) para gu�
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-03-28  
+**Probado con:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  

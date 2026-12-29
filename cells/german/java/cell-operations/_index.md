@@ -114,6 +114,6 @@ Wie man eine Excel‑Arbeitsmappe erstellt und ein Datum in eine Zelle schreibt 
 
 ---
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Cells für Java (neueste Version)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-02-19  
+**Getestet mit:** Aspose.Cells für Java (neueste Version)  
+**Autor:** Aspose

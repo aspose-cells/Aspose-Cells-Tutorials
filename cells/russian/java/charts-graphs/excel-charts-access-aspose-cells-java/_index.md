@@ -219,9 +219,9 @@ Aspose.Cells поддерживает обработку **более 100 фор
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-23  
+**Тестировано с:** Aspose.Cells 25.3 for Java  
+**Автор:** Aspose
 
 ## Связанные учебники
 

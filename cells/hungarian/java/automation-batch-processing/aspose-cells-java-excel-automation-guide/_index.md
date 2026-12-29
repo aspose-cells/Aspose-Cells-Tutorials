@@ -228,6 +228,6 @@ A: Igen, tisztán Java, és fut Windows, Linux és macOS rendszereken bármely J
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-04  
+**Tesztelve:** Aspose.Cells 25.3 for Java  
+**Szerző:** Aspose  

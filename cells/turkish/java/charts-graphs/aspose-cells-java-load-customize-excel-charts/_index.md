@@ -245,9 +245,9 @@ Bu adımları ustalıkla uygulayarak **export chart to PNG** işlemini güvenili
 
 ---
 
-**Last Updated:** 2026-06-12  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-12  
+**Test Edilen Versiyon:** Aspose.Cells 25.3 for Java  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

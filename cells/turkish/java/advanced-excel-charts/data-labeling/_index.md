@@ -235,9 +235,9 @@ Artık **Excel'den PDF oluşturma**, anlamlı veri etiketleri ekleme, hücreleri
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.Cells for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-16  
+**Test Edilen Versiyon:** Aspose.Cells for Java 24.12 (latest at time of writing)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

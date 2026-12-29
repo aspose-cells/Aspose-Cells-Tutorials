@@ -160,9 +160,9 @@ Apprenez à créer des graphiques interactifs en utilisant Aspose.Cells pour Jav
 
 ---
 
-**Last updated:** 2026-12-22  
-**Tested with:** Aspose.Cells for Java 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-12-22  
+**Testé avec :** Aspose.Cells for Java 24.11  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

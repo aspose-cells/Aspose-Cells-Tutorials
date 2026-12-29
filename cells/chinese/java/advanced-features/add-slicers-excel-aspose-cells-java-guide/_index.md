@@ -266,9 +266,9 @@ A: 使用 `worksheet.getSlicers().removeAt(index)`，其中 `index` 对应切片
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-09-02  
+**测试环境：** Aspose.Cells 25.3 for Java  
+**作者：** Aspose  
 
 ```java
 import com.aspose.cells.*;

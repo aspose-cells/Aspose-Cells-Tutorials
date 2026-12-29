@@ -194,6 +194,6 @@ Du har nu en komplett, end‑to‑end‑lösning för **connect java to access d
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-23  
+**Testad med:** Aspose.Cells 25.3 for Java  
+**Författare:** Aspose  

@@ -229,6 +229,6 @@ workbook.save(outDir + "/ABToRange_out.xls");
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**آخر تحديث:** 2026-03-04  
+**تم الاختبار مع:** Aspose.Cells 25.3 for Java  
+**المؤلف:** Aspose  

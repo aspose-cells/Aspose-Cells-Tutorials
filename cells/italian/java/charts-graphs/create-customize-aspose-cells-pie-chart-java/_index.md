@@ -259,9 +259,9 @@ Ora hai una ricetta completa, end‑to‑end, per **creare un grafico a torta ja
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested with:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-27  
+**Testato con:** Aspose.Cells 24.10 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

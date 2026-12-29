@@ -252,9 +252,9 @@ Wykorzystaj te narzędzia, aby opanować projekty **tworzenia skoroszytu Excel w
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-07  
+**Testowano z:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

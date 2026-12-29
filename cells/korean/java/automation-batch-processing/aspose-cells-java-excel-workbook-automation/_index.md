@@ -253,9 +253,9 @@ A: 공식 [Aspose Support Forum](https://forum.aspose.com/c/cells/9)에서 제�
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-06-07  
+**테스트 환경:** Aspose.Cells 25.3 for Java  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

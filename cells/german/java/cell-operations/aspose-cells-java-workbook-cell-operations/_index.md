@@ -203,4 +203,4 @@ A: Absolut. Nach dem Einfügen der Rohdaten können Sie Formeln zuweisen, z. B
 
 **Zuletzt aktualisiert:** 2026-03-09  
 **Getestet mit:** Aspose.Cells 25.3 für Java  
-**Author:** Aspose  
+**Autor:** Aspose  

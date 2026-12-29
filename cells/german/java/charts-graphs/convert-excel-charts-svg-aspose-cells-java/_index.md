@@ -241,9 +241,9 @@ A: Kaufen Sie eine Lizenz über die [purchase page](https://purchase.aspose.com/
 
 ---
 
-**Last Updated:** 2026-07-07  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-07  
+**Getestet mit:** Aspose.Cells 24.12 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

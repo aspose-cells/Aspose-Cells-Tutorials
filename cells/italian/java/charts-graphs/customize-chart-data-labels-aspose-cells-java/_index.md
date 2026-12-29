@@ -223,9 +223,9 @@ A: Itera su `ws.getCharts()` e applica la stessa logica `setShapeType` alla coll
 
 ---  
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-10-17  
+**Testato con:** Aspose.Cells 25.3 for Java  
+**Autore:** Aspose  
 
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");

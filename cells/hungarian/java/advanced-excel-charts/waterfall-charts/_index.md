@@ -161,9 +161,9 @@ Igen. A cellaértékek módosítása után egyszerűen mentse újra a munkafüze
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested with:** Aspose.Cells for Java (latest)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-09-02  
+**Tesztelve:** Aspose.Cells for Java (latest)  
+**Szerző:** Aspose  
 
 ```java
 import com.aspose.cells.*;

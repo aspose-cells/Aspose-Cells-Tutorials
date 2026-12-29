@@ -224,6 +224,6 @@ A: Igen – létrehozhat vagy megőrizhet VBA makrókat XLSM munkafüzetekben.
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-04-11  
+**Tesztelve:** Aspose.Cells 25.3 (Java)  
+**Szerző:** Aspose  

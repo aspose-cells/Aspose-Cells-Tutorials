@@ -258,9 +258,9 @@ A: Sử dụng `WorkbookSettings` để bật tải tối ưu bộ nhớ, và c�
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-17  
+**Kiểm tra với:** Aspose.Cells 24.12 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

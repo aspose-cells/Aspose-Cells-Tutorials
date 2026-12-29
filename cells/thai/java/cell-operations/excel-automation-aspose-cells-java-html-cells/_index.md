@@ -206,6 +206,6 @@ Yes, Aspose.Cells is available for .NET, Python, and other platforms.
 
 ---
 
-**Last Updated:** 2026-03-17  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-03-17  
+**ทดสอบด้วย:** Aspose.Cells for Java 25.3  
+**ผู้เขียน:** Aspose

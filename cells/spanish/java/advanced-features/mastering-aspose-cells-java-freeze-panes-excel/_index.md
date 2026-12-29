@@ -174,9 +174,9 @@ Para una exploración más profunda—como creación de gráficos, validación d
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose
+**Última actualización:** 2026-05-23  
+**Probado con:** Aspose.Cells 25.3 (Java)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

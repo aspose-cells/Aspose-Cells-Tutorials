@@ -247,9 +247,9 @@ Kezdje el kihasználni az Aspose.Cells for Java erejét, hogy ma javítsa az Exc
 
 ---
 
-**Last Updated:** 2026-07-31  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-31  
+**Tesztelve:** Aspose.Cells 25.3 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

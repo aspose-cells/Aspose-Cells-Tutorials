@@ -190,9 +190,9 @@ A: Alle hier gebruikte functies zijn beschikbaar sinds Aspose.Cells 20.9; we heb
 
 ---
 
-**Last Updated:** 2026-07-31  
-**Tested With:** Aspose.Cells for Java 23.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-31  
+**Getest met:** Aspose.Cells for Java 23.12  
+**Auteur:** Aspose
 
 ```java
 // Concatenate text from cells A1, B1, and C1 into D1 without using formulas

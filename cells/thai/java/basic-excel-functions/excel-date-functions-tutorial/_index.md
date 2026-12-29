@@ -250,9 +250,9 @@ A: ฟังก์ชันทั้งหมดพร้อมใช้งา�
 
 ---
 
-**Last Updated:** 2026-07-26  
-**Tested With:** Aspose.Cells 24.11 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-07-26  
+**ทดสอบด้วย:** Aspose.Cells 24.11 for Java  
+**ผู้เขียน:** Aspose  
 **Related Resources:** API Reference [here](https://reference.aspose.com/cells/java/) | Download Free Trial [here](https://releases.aspose.com/cells/java/)
 
 ## บทแนะนำที่เกี่ยวข้อง

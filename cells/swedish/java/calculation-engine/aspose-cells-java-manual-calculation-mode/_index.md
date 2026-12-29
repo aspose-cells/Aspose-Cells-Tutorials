@@ -206,9 +206,9 @@ A: Utforska den officiella dokumentationen på [Aspose Documentation](https://re
 
 ---
 
-**Last Updated:** 2026-08-10  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-10  
+**Testad med:** Aspose.Cells 25.3 for Java  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

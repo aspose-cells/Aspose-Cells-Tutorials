@@ -276,9 +276,9 @@ Klaar om je nieuwe vaardigheden toe te passen? Begin vandaag nog met het impleme
 - **Tijdelijke licentie**: [Aspose.Cells for Java temporary license request](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuning**: [Aspose.Cells Java community forum](https://forum.aspose.com/c/cells/9)
 
-**Last Updated:** 2026-12-11  
-**Tested With:** Aspose.Cells for Java 25.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-12-11  
+**Getest met:** Aspose.Cells for Java 25.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -280,9 +280,9 @@ För djupare utforskning, se den officiella [Aspose.Cells documentation](https:/
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Cells 24.11 för Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-10-12  
+**Testad med:** Aspose.Cells 24.11 för Java  
+**Författare:** Aspose  
 
 ```java
 Worksheet worksheet = workbook.getWorksheets().get(0);

@@ -219,9 +219,9 @@ A: Lặp qua `ws.getCharts()` và áp dụng logic `setShapeType` tương tự c
 
 ---  
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-10-17  
+**Kiểm tra với:** Aspose.Cells 25.3 for Java  
+**Tác giả:** Aspose  
 
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");

@@ -255,9 +255,9 @@ Nyní máte kompletní, připravený recept na **vytvoření souboru xlsx v Jav�
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-27  
+**Testováno s:** Aspose.Cells 24.12 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -266,9 +266,9 @@ workbook.save(outDir + "/HTCCustomChart_out.xls", SaveFormat.EXCEL_97_TO_2003);
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**最后更新：** 2026-09-27  
+**测试环境：** Aspose.Cells 25.3 for Java  
+**作者：** Aspose
 
 ## 相关教程
 

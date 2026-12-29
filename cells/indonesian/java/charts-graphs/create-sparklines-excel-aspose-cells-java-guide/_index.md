@@ -264,9 +264,9 @@ A: Kunjungi forum dukungan resmi atau konsultasikan dokumentasi lengkap yang dit
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-09-22  
+**Diuji Dengan:** Aspose.Cells 25.3 for Java  
+**Penulis:** Aspose  
 
 ## Sumber Daya
 

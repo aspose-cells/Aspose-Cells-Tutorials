@@ -146,6 +146,6 @@ A: Absolutamente. Ofrece operaciones seguras para subprocesos, amplio soporte de
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-03-20  
+**Probado con:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  

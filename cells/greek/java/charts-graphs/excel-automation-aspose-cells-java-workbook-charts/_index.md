@@ -316,9 +316,9 @@ A: Επισκεφθείτε το [Aspose forum](https://forum.aspose.com/c/cells
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-17  
+**Δοκιμάστηκε με:** Aspose.Cells 24.10 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

@@ -246,6 +246,6 @@ A: मेमोरी उपयोग को अनुकूलित करन�
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-27  
+**परीक्षित संस्करण:** Aspose.Cells for Java 25.3  
+**लेखक:** Aspose  

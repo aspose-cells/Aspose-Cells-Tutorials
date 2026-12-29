@@ -314,9 +314,9 @@ A: Bezoek het [Aspose‑forum](https://forum.aspose.com/c/cells/9) voor door de 
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-17  
+**Getest met:** Aspose.Cells 24.10 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

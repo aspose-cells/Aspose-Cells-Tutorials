@@ -221,9 +221,9 @@ A: Aspose.Cells는 대용량 파일을 효율적으로 처리하지만, 필요�
 
 ---
 
-**Last Updated:** 2026-06-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-06-27  
+**테스트 환경:** Aspose.Cells 25.3 for Java  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

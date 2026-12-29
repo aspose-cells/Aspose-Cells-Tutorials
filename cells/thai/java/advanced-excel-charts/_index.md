@@ -158,9 +158,9 @@ A: แม้ Aspose.Cells จะตั้งค่าคุณสมบัติ
 
 ---
 
-**Last updated:** 2026-12-22  
-**Tested with:** Aspose.Cells for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-12-22  
+**ทดสอบด้วย:** Aspose.Cells for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

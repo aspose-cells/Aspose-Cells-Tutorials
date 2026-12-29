@@ -190,9 +190,9 @@ V: Igen. A könyvtár nagy teljesítményű képletszámítást kínál, több m
 
 ---
 
-**Last updated:** 2026-08-05  
-**Tested with:** Aspose.Cells 24.11 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-05  
+**Tesztelve:** Aspose.Cells 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

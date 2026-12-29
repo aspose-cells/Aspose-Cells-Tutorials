@@ -201,6 +201,6 @@ A: A CSV‑t streaming módban dolgozza fel, sorokat kötegelt módon írja, és
 **Q: Is it possible to add formulas after populating data from CSV?**  
 A: Természetesen. A nyers adatok beillesztése után képleteket is hozzárendelhet, például `cells.get("C1").setFormula("=A1+B1")`.
 
-**Last Updated:** 2026-03-09  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-09  
+**Tesztelve:** Aspose.Cells 25.3 for Java  
+**Szerző:** Aspose  

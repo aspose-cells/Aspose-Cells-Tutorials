@@ -190,9 +190,9 @@ R: Sì. La libreria offre calcolo di formule ad alte prestazioni, supporta oltre
 
 ---
 
-**Last updated:** 2026-08-05  
-**Tested with:** Aspose.Cells 24.11 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-05  
+**Testato con:** Aspose.Cells 24.11 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

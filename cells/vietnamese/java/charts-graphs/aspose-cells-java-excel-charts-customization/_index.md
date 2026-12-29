@@ -291,9 +291,9 @@ A: Kiểm tra lại các phạm vi nguồn dữ liệu, đảm bảo loại bi�
 **Q: Aspose.Cells có hoạt động với Java 17 không?**  
 A: Có, thư viện hoàn toàn tương thích với Java 8 đến Java 17 và hỗ trợ cả Maven và Gradle.
 
-**Last Updated:** 2026-06-22  
-**Tested With:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-22  
+**Kiểm tra với:** Aspose.Cells 24.10 for Java  
+**Tác giả:** Aspose  
 
 ## Các hướng dẫn liên quan
 

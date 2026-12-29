@@ -221,6 +221,6 @@ A: Nie. Wykres automatycznie odzwierciedla zmiany, ponieważ serie danych są po
 **Q: Jak zabezpieczyć arkusz, zachowując jednocześnie funkcjonalność ComboBox?**  
 A: Użyj `Worksheet.getProtection().setAllowEditObject(true)`, aby zezwolić na interakcję z kształtami przy jednoczesnym zabezpieczaniu innych komórek.
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-08  
+**Testowano z:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  

@@ -256,9 +256,9 @@ A: In modo trascurabile. La libreria cerca la stringa solo durante il rendering 
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-16  
+**Testato con:** Aspose.Cells 25.3 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

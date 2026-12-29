@@ -240,6 +240,6 @@ R : Oui—extraites les valeurs de série via `chart.getNSeries().get(i).getVa
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-04-11  
+**Testé avec :** Aspose.Cells 25.3 for Java  
+**Auteur :** Aspose  

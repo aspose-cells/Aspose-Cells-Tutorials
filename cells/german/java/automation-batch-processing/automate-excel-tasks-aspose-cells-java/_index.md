@@ -228,9 +228,9 @@ A: Ja. Fügen Sie die Maven/Gradle‑Abhängigkeit hinzu, injizieren Sie die Ver
 
 ---
 
-**Last Updated:** 2026-06-27  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-27  
+**Getestet mit:** Aspose.Cells for Java 25.3  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

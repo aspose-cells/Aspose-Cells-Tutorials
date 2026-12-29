@@ -173,9 +173,9 @@ A: 免費臨時授權可用於開發與測試；正式部署則需付費授權�
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.Cells for Java 24.12  
-**Author:** Aspose  
+**最後更新：** 2026-07-16  
+**測試環境：** Aspose.Cells for Java 24.12  
+**作者：** Aspose  
 
 ## 相關教學
 

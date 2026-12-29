@@ -198,6 +198,6 @@ Aspose.Cells for Java เป็นไลบรารีที่ช่วยใ�
 
 ---
 
-**Last Updated:** 2026-03-25  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-03-25  
+**ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
+**ผู้เขียน:** Aspose

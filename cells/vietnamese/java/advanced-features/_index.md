@@ -134,6 +134,6 @@ A: Gọi `worksheet.freezePanes(0, 0)` để xóa bất kỳ cấu hình freeze 
 
 ---
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.Cells for Java (latest)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-14  
+**Kiểm tra với:** Aspose.Cells for Java (latest)  
+**Tác giả:** Aspose  

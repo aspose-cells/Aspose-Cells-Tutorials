@@ -189,9 +189,9 @@ A: Ja. Je kunt de DPI specificeren bij het aanroepen van `chart.toImage()` en ve
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Cells for Java latest (supports 50+ file formats and processes workbooks with up to 2 million rows without full memory load)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-27  
+**Getest met:** Aspose.Cells for Java latest (supports 50+ file formats and processes workbooks with up to 2 million rows without full memory load)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

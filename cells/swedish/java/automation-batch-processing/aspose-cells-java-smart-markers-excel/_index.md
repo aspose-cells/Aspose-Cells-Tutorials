@@ -221,9 +221,9 @@ A: Även om Aspose.Cells hanterar stora filer effektivt bör du bara bearbeta de
 
 ---
 
-**Last Updated:** 2026-06-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-27  
+**Testad med:** Aspose.Cells 25.3 for Java  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

@@ -223,9 +223,9 @@ V: Iterálj a `ws.getCharts()` gyűjteményen, és alkalmazd ugyanazt a `setShap
 
 ---  
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-10-17  
+**Tesztelve:** Aspose.Cells 25.3 for Java  
+**Szerző:** Aspose  
 
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");

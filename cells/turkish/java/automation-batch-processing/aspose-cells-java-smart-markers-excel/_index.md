@@ -220,9 +220,9 @@ C: Aspose.Cells büyük dosyaları verimli bir şekilde işlese de, yalnızca ge
 - **Geçici Lisans**: Uzatılmış test için [buradan](https://purchase.aspose.com/temporary-license/) talep edin.  
 - **Destek**: Sorularınızı Aspose forumunda [forum.aspose.com/c/cells/9](https://forum.aspose.com/c/cells/9) adresinde sorabilirsiniz.
 
-**Last Updated:** 2026-06-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-27  
+**Test Edilen Versiyon:** Aspose.Cells 25.3 for Java  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

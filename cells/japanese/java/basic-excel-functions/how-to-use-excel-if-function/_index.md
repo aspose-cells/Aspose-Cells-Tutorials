@@ -188,9 +188,9 @@ A: はい。高性能な数式計算を提供し、50 以上のファイル形�
 
 ---
 
-**Last updated:** 2026-08-05  
-**Tested with:** Aspose.Cells 24.11 for Java  
-**Author:** Aspose
+**最終更新日:** 2026-08-05  
+**テスト環境:** Aspose.Cells 24.11 for Java  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

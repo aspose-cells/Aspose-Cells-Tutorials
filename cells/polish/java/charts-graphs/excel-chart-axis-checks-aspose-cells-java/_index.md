@@ -256,9 +256,9 @@ A: Zmodyfikuj właściwości osi (np. `setMaximum`, `setMinimum`, `setTitle`) po
 **Q: Co zrobić, gdy moja aplikacja przetwarza bardzo duże skoroszyty?**  
 A: Użyj `WorkbookSettings`, aby włączyć ładowanie zoptymalizowane pod kątem pamięci, i rozważ przetwarzanie arkuszy równolegle przy użyciu `ExecutorService` w Javie.
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-17  
+**Testowano z:** Aspose.Cells 24.12 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

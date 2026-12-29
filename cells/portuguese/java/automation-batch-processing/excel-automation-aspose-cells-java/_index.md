@@ -320,9 +320,9 @@ A: Adquira uma licença perpétua, uma assinatura, ou solicite uma licença temp
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-07-21  
+**Testado com:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

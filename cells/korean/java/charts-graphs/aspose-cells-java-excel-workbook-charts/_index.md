@@ -223,6 +223,6 @@ A: Call `book.getSettings().setPassword("yourPassword")` before saving.
 **Q: Does Aspose.Cells support macro‑enabled files?**  
 A: Yes – you can create or preserve VBA macros in XLSM workbooks.  
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-11  
+**테스트 환경:** Aspose.Cells 25.3 (Java)  
+**작성자:** Aspose  

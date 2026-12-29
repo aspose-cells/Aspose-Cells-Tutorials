@@ -236,6 +236,6 @@ A: `wb.getWorksheets()` をイテレートし、出会う各 `Chart` オブジ�
 **Q: チャートデータを CSV にエクスポートする方法はありますか？**  
 A: はい、`chart.getNSeries().get(i).getValues()` で系列値を取得し、標準的な Java I/O を使って書き出すことができます。
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-04-11  
+**テスト環境:** Aspose.Cells 25.3 for Java  
+**作者:** Aspose  

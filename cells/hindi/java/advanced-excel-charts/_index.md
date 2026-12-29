@@ -156,9 +156,9 @@ A: `Workbook.render` एक मेथड है जो वर्कशीट य
 **Q: क्या सेल वैल्यू बदलने पर एनीमेशन ट्रिगर करना संभव है?**  
 A: जबकि Aspose.Cells एनीमेशन प्रॉपर्टी सेट कर सकता है, रनटाइम डेटा परिवर्तन पर उन्हें ट्रिगर करने के लिए Excel की मूल VBA या Office Scripts की आवश्यकता होती है; आप API के माध्यम से उन स्क्रिप्ट्स को एम्बेड कर सकते हैं।
 
-**Last updated:** 2026-12-22  
-**Tested with:** Aspose.Cells for Java 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-12-22  
+**परीक्षित संस्करण:** Aspose.Cells for Java 24.11  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 - [Aspose.Cells for Java के साथ Excel वर्कबुक और चार्ट बनाएं: एक व्यापक गाइड](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)

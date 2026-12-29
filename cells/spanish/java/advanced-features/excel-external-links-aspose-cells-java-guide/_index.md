@@ -222,9 +222,9 @@ A: Llama a `setAbsolutePath()` con la ruta base correcta para resolver todos los
 
 ---
 
-**Last Updated:** 2026-11-16  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-11-16  
+**Probado con:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

@@ -216,6 +216,6 @@ A: แน่นอน. ใช้การเรียก `setResizeShapeToFitTex
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-31  
+**ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
+**ผู้เขียน:** Aspose  

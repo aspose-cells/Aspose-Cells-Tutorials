@@ -226,6 +226,6 @@ A : Oui – vous pouvez créer ou conserver des macros VBA dans les classeurs XL
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-04-11  
+**Testé avec :** Aspose.Cells 25.3 (Java)  
+**Auteur :** Aspose  

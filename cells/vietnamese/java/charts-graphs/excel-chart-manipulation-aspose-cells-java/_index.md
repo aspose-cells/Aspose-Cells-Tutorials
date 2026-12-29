@@ -248,9 +248,9 @@ A: Truy cập [official documentation](https://reference.aspose.com/cells/java/)
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-23  
+**Kiểm tra với:** Aspose.Cells 25.3 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

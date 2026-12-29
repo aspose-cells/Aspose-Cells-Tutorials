@@ -303,9 +303,9 @@ A: Ano, Aspose.Cells for Java podporuje Java 8 a novější verze, včetně Ja
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-10-07  
+**Testováno s:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -210,6 +210,6 @@ Assicurati che la tua applicazione abbia permessi di lettura/scrittura per le di
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-03-04  
+**Testato con:** Aspose.Cells 25.3 for Java  
+**Autore:** Aspose

@@ -183,9 +183,9 @@ Anda dapat menemukan lebih banyak tutorial dan dokumentasi tentang Aspose.Cells 
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Cells for Java 24.12 (latest)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-02  
+**Diuji Dengan:** Aspose.Cells for Java 24.12 (latest)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

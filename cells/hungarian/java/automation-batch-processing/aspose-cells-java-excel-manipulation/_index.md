@@ -238,9 +238,9 @@ A: Használd a kötegelt frissítéseket, kerüld a felesleges stílusváltoztat
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells for Java 25.3 (or later)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-07  
+**Tesztelve:** Aspose.Cells for Java 25.3 (or later)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

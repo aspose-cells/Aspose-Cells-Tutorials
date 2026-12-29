@@ -189,9 +189,9 @@ workbook.save("InteractiveDashboard.pdf", SaveFormat.PDF);
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested with:** Aspose.Cells for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-21  
+**테스트 환경:** Aspose.Cells for Java 24.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

@@ -230,6 +230,6 @@ While Aspose.Cells is thread‑safe, ensure your implementation manages concurre
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Cells 25.3  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-07  
+**Testé avec :** Aspose.Cells 25.3  
+**Auteur :** Aspose  

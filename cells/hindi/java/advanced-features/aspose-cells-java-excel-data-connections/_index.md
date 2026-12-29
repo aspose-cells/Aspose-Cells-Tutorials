@@ -282,9 +282,9 @@ A: स्ट्रीमिंग मेथड्स का उपयोग क�
 
 ---
 
-**Last Updated:** 2026-12-11  
-**Tested With:** Aspose.Cells for Java 25.12  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-12-11  
+**परीक्षित संस्करण:** Aspose.Cells for Java 25.12  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

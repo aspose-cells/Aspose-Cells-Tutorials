@@ -180,6 +180,6 @@ A: Εντοπίστε το σχήμα με το όνομά του ή το δεί
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-28  
+**Δοκιμάστηκε με:** Aspose.Cells 25.3 for Java  
+**Συγγραφέας:** Aspose  

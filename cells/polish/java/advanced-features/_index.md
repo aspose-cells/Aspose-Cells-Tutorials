@@ -136,6 +136,6 @@ A: Wywołaj `worksheet.freezePanes(0, 0)`, aby usunąć istniejącą konfiguracj
 
 ---
 
-**Last Updated:** 2026-02-14  
+**Ostatnia aktualizacja:** 2026-02-14  
 **Testowano z:** Aspose.Cells for Java (latest)  
 **Autor:** Aspose  

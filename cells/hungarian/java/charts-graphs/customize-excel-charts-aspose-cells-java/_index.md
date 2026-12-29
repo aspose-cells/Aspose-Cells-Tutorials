@@ -262,9 +262,9 @@ A7: Yes—access the chart title via `chart.getTitle()` and set its `Font` color
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-02  
+**Tesztelve:** Aspose.Cells 25.3 for Java  
+**Szerző:** Aspose
 
 ## Related Tutorials
 

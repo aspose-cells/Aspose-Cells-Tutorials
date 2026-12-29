@@ -253,9 +253,9 @@ Bây giờ bạn đã có một công thức hoàn chỉnh, sẵn sàng cho môi
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-27  
+**Kiểm tra với:** Aspose.Cells 24.12 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

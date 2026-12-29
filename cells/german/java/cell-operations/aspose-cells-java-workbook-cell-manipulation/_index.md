@@ -256,9 +256,9 @@ In diesem Leitfaden haben wir alles behandelt, was Sie benötigen, um **Excel‑
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-17  
+**Getestet mit:** Aspose.Cells for Java 25.3  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

@@ -220,6 +220,6 @@ Részletes információkért:
 
 ---
 
-**Last Updated:** 2026-03-09  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-09  
+**Tesztelve:** Aspose.Cells 25.3 for Java  
+**Szerző:** Aspose  

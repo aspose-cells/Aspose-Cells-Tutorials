@@ -167,6 +167,6 @@ Prozkoumejte více o Aspose Cells pro Java:
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose Cells 25.3 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-31  
+**Testováno s:** Aspose Cells 25.3 for Java  
+**Autor:** Aspose  

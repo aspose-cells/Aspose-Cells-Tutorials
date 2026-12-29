@@ -181,6 +181,6 @@ A: 포괄적인 가이드는 [documentation](https://reference.aspose.com/cells/
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-28  
+**테스트 환경:** Aspose.Cells 25.3 for Java  
+**작성자:** Aspose  

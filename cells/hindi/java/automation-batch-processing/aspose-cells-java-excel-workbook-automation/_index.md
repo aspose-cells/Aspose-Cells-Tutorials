@@ -255,9 +255,9 @@ A: आधिकारिक [Aspose Support Forum](https://forum.aspose.com/c/ce
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-06-07  
+**परीक्षित संस्करण:** Aspose.Cells 25.3 for Java  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

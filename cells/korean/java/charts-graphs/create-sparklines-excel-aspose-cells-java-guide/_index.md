@@ -258,8 +258,8 @@ A: 공식 지원 포럼을 방문하거나 아래 링크된 포괄적인 문서�
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Cells 25.3 for Java  
+**마지막 업데이트:** 2026-09-22  
+**테스트 환경:** Aspose.Cells 25.3 for Java  
 **작성자:** Aspose  
 
 ## 리소스

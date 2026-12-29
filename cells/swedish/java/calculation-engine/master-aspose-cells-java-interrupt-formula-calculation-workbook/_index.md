@@ -200,7 +200,7 @@ I den här handledningen har du lärt dig hur du **interrupt excel calculation j
 
 **Senast uppdaterad:** 2026-08-16  
 **Testad med:** Aspose.Cells 25.3 för Java  
-**Author:** Aspose
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

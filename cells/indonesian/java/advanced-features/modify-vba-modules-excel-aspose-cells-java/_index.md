@@ -210,6 +210,6 @@ Pastikan aplikasi Anda memiliki izin baca/tulis untuk direktori target dan bahwa
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-03-04  
+**Diuji Dengan:** Aspose.Cells 25.3 for Java  
+**Penulis:** Aspose

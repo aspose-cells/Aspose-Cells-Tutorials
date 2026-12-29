@@ -161,9 +161,9 @@ Ja. Nach dem Ändern von Zellwerten speichern Sie die Arbeitsmappe einfach erneu
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested with:** Aspose.Cells für Java (latest)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-09-02  
+**Getestet mit:** Aspose.Cells für Java (latest)  
+**Autor:** Aspose  
 
 ```java
 import com.aspose.cells.*;

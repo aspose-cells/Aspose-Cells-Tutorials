@@ -255,9 +255,9 @@ A: Περιηγηθείτε στην πλήρη αναφορά στη [official 
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-27  
+**Δοκιμάστηκε με:** Aspose.Cells 24.12 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

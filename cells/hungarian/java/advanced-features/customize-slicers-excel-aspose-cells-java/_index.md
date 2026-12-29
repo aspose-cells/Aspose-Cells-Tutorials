@@ -312,9 +312,9 @@ Indulj el az Excel szeletelő testreszabásának elsajátításához az Aspose.C
 
 ---
 
-**Last Updated:** 2026-12-05  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-12-05  
+**Tesztelve:** Aspose.Cells 25.3 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó bemutatók
 

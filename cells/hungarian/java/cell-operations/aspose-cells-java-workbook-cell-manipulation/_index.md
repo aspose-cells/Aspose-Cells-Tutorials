@@ -254,9 +254,9 @@ Ebben az útmutatóban mindent áttekintettünk, ami a **read Excel file Java** 
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-17  
+**Tesztelve:** Aspose.Cells for Java 25.3  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

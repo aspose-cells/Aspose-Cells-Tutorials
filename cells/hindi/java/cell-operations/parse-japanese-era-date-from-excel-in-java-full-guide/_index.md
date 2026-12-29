@@ -265,9 +265,9 @@ A: हाँ, एक वैध Aspose.Cells लाइसेंस मूल्�
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-10-07  
+**परीक्षित संस्करण:** Aspose.Cells 24.12 for Java  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 

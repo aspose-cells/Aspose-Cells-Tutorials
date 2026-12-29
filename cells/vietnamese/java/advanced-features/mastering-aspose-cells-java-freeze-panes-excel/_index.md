@@ -171,9 +171,9 @@ Bằng cách làm theo tutorial này, bạn đã biết **cách sử dụng aspo
 - [Free Trial and Temporary Licenses](https://purchase.aspose.com/temporary-license/)
 - [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-23  
+**Kiểm tra với:** Aspose.Cells 25.3 (Java)  
+**Tác giả:** Aspose
 
 ## Hướng Dẫn Liên Quan
 

@@ -175,6 +175,6 @@ A: Oui, Aspose.Cells prend en charge les types de graphiques 3D ; l’extracti
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-04-08  
+**Testé avec :** Aspose.Cells 25.3 for Java  
+**Auteur :** Aspose  

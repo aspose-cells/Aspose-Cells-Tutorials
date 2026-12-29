@@ -252,9 +252,9 @@ A: Το επίσημο [Aspose Support Forum](https://forum.aspose.com/c/cells/9
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-07  
+**Δοκιμάστηκε με:** Aspose.Cells 25.3 for Java  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

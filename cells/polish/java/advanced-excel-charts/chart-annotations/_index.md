@@ -182,9 +182,9 @@ Więcej samouczków i dokumentacji o Aspose.Cells for Java znajdziesz pod adrese
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Cells for Java 24.12 (latest)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-02  
+**Testowano z:** Aspose.Cells for Java 24.12 (latest)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

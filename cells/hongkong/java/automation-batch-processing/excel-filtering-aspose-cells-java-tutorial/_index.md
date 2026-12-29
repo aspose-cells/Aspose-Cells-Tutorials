@@ -243,9 +243,9 @@ A: Aspose.Cells 支援 JDK 8 至 JDK 21；請於發行說明中確認特定�
 
 ---
 
-**Last Updated:** 2026-07-31  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**最後更新：** 2026-07-31  
+**測試環境：** Aspose.Cells 25.3 for Java  
+**作者：** Aspose
 
 ## 相關教學
 

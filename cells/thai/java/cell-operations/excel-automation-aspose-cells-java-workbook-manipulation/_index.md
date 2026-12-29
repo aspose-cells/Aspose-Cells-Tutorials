@@ -242,6 +242,6 @@ A: ใช่, จำเป็นต้องมีใบอนุญาตเช
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-20  
+**ทดสอบด้วย:** Aspose.Cells 25.3 (Java)  
+**ผู้เขียน:** Aspose  

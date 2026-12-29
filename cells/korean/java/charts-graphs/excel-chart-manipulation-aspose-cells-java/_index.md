@@ -246,9 +246,9 @@ A: [official documentation](https://reference.aspose.com/cells/java/) 및 커뮤
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-23  
+**테스트 환경:** Aspose.Cells 25.3 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

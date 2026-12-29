@@ -209,6 +209,6 @@ Ukázali jsme, jak **aspose cells vba** umožňuje načíst sešit Excel, získa
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-03-04  
+**Testováno s:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose

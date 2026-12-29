@@ -160,9 +160,9 @@ Aspose.Cells позволяет генерировать Excel‑диаграм�
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested with:** Aspose.Cells for Java (latest)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-09-02  
+**Тестировано с:** Aspose.Cells for Java (latest)  
+**Автор:** Aspose  
 
 ```java
 import com.aspose.cells.*;

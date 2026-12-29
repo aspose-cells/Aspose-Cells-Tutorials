@@ -254,9 +254,9 @@ A: सभी फ़ंक्शन **Aspose.Cells 23.9** से उपलब्�
 
 ---
 
-**Last Updated:** 2026-07-26  
-**Tested With:** Aspose.Cells 24.11 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-07-26  
+**परीक्षित संस्करण:** Aspose.Cells 24.11 for Java  
+**लेखक:** Aspose  
 **Related Resources:** API Reference [here](https://reference.aspose.com/cells/java/) | Download Free Trial [here](https://releases.aspose.com/cells/java/)
 
 ## संबंधित ट्यूटोरियल्स

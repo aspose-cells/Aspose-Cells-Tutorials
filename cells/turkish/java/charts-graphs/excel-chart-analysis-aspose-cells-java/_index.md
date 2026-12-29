@@ -278,9 +278,9 @@ Daha derin keşifler için resmi [Aspose.Cells belgelerine](https://reference.as
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Cells 24.11 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-10-12  
+**Test Edilen Versiyon:** Aspose.Cells 24.11 for Java  
+**Yazar:** Aspose  
 
 ```java
 Worksheet worksheet = workbook.getWorksheets().get(0);

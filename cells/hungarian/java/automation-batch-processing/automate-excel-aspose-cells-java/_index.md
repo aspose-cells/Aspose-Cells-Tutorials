@@ -301,9 +301,9 @@ Most megismerte a **create Excel workbook Java** alapvető lépéseit az Aspose.
 
 ---
 
-**Last Updated:** 2026-06-12  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-12  
+**Tesztelve:** Aspose.Cells for Java 25.3  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

@@ -261,9 +261,9 @@ Fedezze fel ezeket a linkeket, hogy mélyítse tudását, és további diagram�
 
 ---
 
-**Last Updated:** 2026-06-22  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-22  
+**Tesztelve:** Aspose.Cells 24.12 for Java  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

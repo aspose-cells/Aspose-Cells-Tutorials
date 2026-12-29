@@ -227,9 +227,9 @@ A: Választhat ideiglenes értékelési licencet, örökös licencet vagy előfi
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-07  
+**Tesztelve:** Aspose.Cells 24.12 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

@@ -115,6 +115,6 @@ System.out.println("The maximum sales value is: " + maxSales);
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Cells for Java 24.12  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-07  
+**Δοκιμάστηκε με:** Aspose.Cells for Java 24.12  
+**Συγγραφέας:** Aspose  

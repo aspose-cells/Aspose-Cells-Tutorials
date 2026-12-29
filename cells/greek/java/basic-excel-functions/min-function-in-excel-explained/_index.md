@@ -167,9 +167,9 @@ workbook.calculateFormula();
 
 ---
 
-**Last Updated:** 2026-08-05  
-**Tested With:** Aspose.Cells for Java 24.11  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-08-05  
+**Δοκιμάστηκε με:** Aspose.Cells for Java 24.11  
+**Συγγραφέας:** Aspose  
 
 ```java
 // Get the result from cell B1

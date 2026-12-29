@@ -235,6 +235,6 @@ A: `dbConn.setCommand("NEW SQL QUERY")` を呼び出し、ブックを保存す�
 
 ---
 
-**Last Updated:** 2026-03-17  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**最終更新日:** 2026-03-17  
+**テスト環境:** Aspose.Cells for Java 25.3  
+**作者:** Aspose  

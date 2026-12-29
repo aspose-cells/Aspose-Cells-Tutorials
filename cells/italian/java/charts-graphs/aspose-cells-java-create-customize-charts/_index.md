@@ -226,9 +226,9 @@ A: Popola le celle usando `cells.importArray()` e riduci i ridisegni del grafico
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-08  
+**Testato con:** Aspose.Cells 25.3 for Java  
+**Autore:** Aspose  
 
 ## Risorse
 

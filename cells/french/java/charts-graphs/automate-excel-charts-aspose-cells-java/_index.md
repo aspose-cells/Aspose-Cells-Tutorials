@@ -199,9 +199,9 @@ R : Le [Aspose Forum](https://forum.aspose.com/c/cells/9) est une communauté 
 
 ---
 
-**Last Updated:** 2026-07-07  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-07-07  
+**Testé avec :** Aspose.Cells for Java 25.3  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

@@ -226,6 +226,6 @@ A: Ya – Anda dapat membuat atau mempertahankan makro VBA dalam workbook XLSM.
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-11  
+**Diuji Dengan:** Aspose.Cells 25.3 (Java)  
+**Penulis:** Aspose  

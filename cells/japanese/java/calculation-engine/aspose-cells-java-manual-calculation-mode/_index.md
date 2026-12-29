@@ -205,9 +205,9 @@ A: 公式ドキュメントは [Aspose Documentation](https://reference.aspose.c
 
 ---
 
-**Last Updated:** 2026-08-10  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-08-10  
+**テスト環境:** Aspose.Cells 25.3 for Java  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

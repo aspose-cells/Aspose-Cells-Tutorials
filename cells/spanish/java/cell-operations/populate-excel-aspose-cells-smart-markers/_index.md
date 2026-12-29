@@ -194,6 +194,6 @@ Ahora tiene una solución completa, de extremo a extremo, para **conectar Java a
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-03-23  
+**Probado con:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  

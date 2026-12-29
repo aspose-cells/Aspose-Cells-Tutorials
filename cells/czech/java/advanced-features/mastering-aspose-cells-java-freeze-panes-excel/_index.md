@@ -170,9 +170,9 @@ Pro hlubší průzkum—např. tvorbu grafů, validaci dat nebo kontingenční t
 - [Bezplatná zkušební verze a dočasné licence](https://purchase.aspose.com/temporary-license/)
 - [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-05-23  
+**Testováno s:** Aspose.Cells 25.3 (Java)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -176,9 +176,9 @@ Durch das Befolgen dieser Schritte wissen Sie jetzt, wie Sie **animate chart** u
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.Cells for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-07-16  
+**Getestet mit:** Aspose.Cells for Java 24.12  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

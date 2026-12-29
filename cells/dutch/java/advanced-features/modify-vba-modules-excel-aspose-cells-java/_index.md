@@ -210,6 +210,6 @@ Zorg ervoor dat je applicatie lees‑/schrijfrechten heeft voor de doel‑mappen
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-03-04  
+**Getest met:** Aspose.Cells 25.3 for Java  
+**Auteur:** Aspose

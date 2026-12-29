@@ -197,9 +197,9 @@ A: Voor een volledige lijst van functies en geavanceerde mogelijkheden, raadplee
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-21  
+**Getest met:** Aspose.Cells 24.12 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

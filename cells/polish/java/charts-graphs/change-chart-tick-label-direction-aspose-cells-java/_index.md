@@ -215,7 +215,7 @@ Zapraszamy do zapoznania się z tymi linkami, aby uzyskać bardziej szczegółow
 
 ---
 
-**Last Updated:** 2026-09-17  
+**Ostatnia aktualizacja:** 2026-09-17  
 **Testowano z:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose
 

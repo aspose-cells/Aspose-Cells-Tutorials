@@ -148,9 +148,9 @@ A: Maven/Gradle 의존성을 포함하고, 라이선스를 빈으로 구성한 �
 
 ---
 
-**Last Updated:** 2026-03-17  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-17  
+**테스트 환경:** Aspose.Cells 25.3 for Java  
+**작성자:** Aspose  
 
 **Resources**
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

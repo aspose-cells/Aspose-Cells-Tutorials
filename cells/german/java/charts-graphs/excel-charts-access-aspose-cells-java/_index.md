@@ -218,9 +218,9 @@ A: Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/cell
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-23  
+**Getestet mit:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

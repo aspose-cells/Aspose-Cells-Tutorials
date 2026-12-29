@@ -192,6 +192,6 @@ wb.save(outDir + "/outputAutoPopulateSmartMarkerDataToOtherWorksheets.xlsx");
 
 คุณตอนนี้มีโซลูชันครบวงจรจากต้นจนจบสำหรับ **connect java to access database** และ **populate excel using java** ด้วย smart markers ของ Aspose.Cells อย่าลังเลที่จะปรับโค้ดให้เข้ากับสคีมาของคุณเอง เพิ่มแผ่นงานเพิ่มเติม หรือรวมเข้ากับบริการ Java ขนาดใหญ่
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-23  
+**ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
+**ผู้เขียน:** Aspose  

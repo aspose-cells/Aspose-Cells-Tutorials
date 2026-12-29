@@ -228,9 +228,9 @@ A: Ja. Voeg de Maven/Gradle‑afhankelijkheid toe, injecteer de verwerkingslogic
 
 ---
 
-**Last Updated:** 2026-06-27  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-27  
+**Getest met:** Aspose.Cells for Java 25.3  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

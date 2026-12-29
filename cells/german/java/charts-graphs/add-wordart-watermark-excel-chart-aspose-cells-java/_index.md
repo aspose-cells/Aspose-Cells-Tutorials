@@ -183,6 +183,6 @@ A: Besuchen Sie ihre [Dokumentation](https://reference.aspose.com/cells/java/) f
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-28  
+**Getestet mit:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  

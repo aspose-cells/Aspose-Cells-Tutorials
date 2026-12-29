@@ -217,9 +217,9 @@ A: Besök den [officiella dokumentationen](https://reference.aspose.com/cells/ja
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-23  
+**Testad med:** Aspose.Cells 25.3 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

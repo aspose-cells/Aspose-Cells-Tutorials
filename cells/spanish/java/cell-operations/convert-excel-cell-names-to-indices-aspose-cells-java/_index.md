@@ -180,9 +180,9 @@ Ahora tienes una forma clara y lista para producción de convertir cualquier nom
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-03-15  
+**Probado con:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  
 
 **Resources**  
 - [Documentación](https://reference.aspose.com/cells/java/)  

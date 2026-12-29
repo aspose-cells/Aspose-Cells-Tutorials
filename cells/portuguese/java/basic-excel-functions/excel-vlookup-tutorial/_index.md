@@ -176,9 +176,9 @@ R: Embora o VLOOKUP retorne a primeira correspondência, você pode combinar `Ce
 
 ---
 
-**Last Updated:** 2026-08-10  
-**Tested With:** Aspose.Cells for Java 23.12  
-**Author:** Aspose  
+**Última atualização:** 2026-08-10  
+**Testado com:** Aspose.Cells for Java 23.12  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

@@ -252,9 +252,9 @@ C: Hesaplama zincirlerini etkinleştirin, sayfaları ayrı ayrı işleyin ve ger
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-07  
+**Test Edilen Versiyon:** Aspose.Cells 25.3 for Java  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

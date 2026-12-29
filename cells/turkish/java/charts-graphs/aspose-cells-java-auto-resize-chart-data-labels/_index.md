@@ -211,6 +211,6 @@ C: Kesinlikle. Grafik oluşturduktan sonra aynı `setResizeShapeToFitText(true)`
 
 ---
 
-**Last Updated:** 2026-03-31  
+**Son Güncelleme:** 2026-03-31  
 **Test Edilen Versiyon:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Yazar:** Aspose  

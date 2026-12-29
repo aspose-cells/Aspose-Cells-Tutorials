@@ -312,8 +312,8 @@ A: एक परपेचुअल लाइसेंस, सब्सक्र�
 ---
 
 **अंतिम अपडेट:** 2026-07-21  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**परीक्षित संस्करण:** Aspose.Cells 25.3 for Java  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

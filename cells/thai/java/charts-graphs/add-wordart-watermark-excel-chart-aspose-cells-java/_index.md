@@ -156,9 +156,9 @@ A: การเพิ่มขนาดไฟล์เป็นเพียง�
 **Q: ฉันจะลบลายน้ำภายหลังอย่างไร?**  
 A: ค้นหารูปร่างโดยชื่อหรือดัชนีใน `chart.getShapes()` แล้วเรียก `shape.delete()`.
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-28  
+**ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
+**ผู้เขียน:** Aspose  
 
 **Q: Aspose.Cells คืออะไร?**  
 A: ไลบรารีที่มีประสิทธิภาพสำหรับการจัดการไฟล์ Excel ใน Java.  

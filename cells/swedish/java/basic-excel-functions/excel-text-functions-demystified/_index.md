@@ -243,9 +243,9 @@ A: En tillfällig utvärderingslicens räcker för utveckling och testning; en f
 
 ---
 
-**Last updated:** 2026-08-05  
-**Tested with:** Aspose.Cells for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-05  
+**Testad med:** Aspose.Cells for Java 24.12  
+**Författare:** Aspose  
 
 ```java
 Cell cell = worksheet.getCells().get("A3");

@@ -254,9 +254,9 @@ A: เปิดใช้งาน calculation chains, ประมวลผล�
 - **Temporary license:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support forum:** [Aspose.Cells Community](https://forum.aspose.com/c/cells/9)
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-07  
+**ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

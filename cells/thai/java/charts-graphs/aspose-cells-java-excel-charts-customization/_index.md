@@ -291,9 +291,9 @@ A: ตรวจสอบว่าช่วงแหล่งข้อมูล�
 **Q: Aspose.Cells ทำงานกับ Java 17 หรือไม่?**  
 A: ใช่, ไลบรารีเข้ากันได้เต็มที่กับ Java 8 ถึง Java 17 และรองรับการสร้างด้วย Maven และ Gradle ทั้งสองแบบ.
 
-**Last Updated:** 2026-06-22  
-**Tested With:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-22  
+**ทดสอบด้วย:** Aspose.Cells 24.10 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

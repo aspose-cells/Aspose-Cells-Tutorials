@@ -265,9 +265,9 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-10-07  
+**Testováno s:** Aspose.Cells 24.12 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

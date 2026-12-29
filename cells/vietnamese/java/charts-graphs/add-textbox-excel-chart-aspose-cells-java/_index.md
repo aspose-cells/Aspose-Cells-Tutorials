@@ -237,6 +237,6 @@ Bằng cách theo dõi hướng dẫn này, bạn có thể tích hợp Aspose.C
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Cells Java 25.3  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-04-05  
+**Kiểm tra với:** Aspose.Cells Java 25.3  
+**Tác giả:** Aspose

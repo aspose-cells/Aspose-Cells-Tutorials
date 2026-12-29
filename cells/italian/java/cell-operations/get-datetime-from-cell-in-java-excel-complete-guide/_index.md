@@ -252,9 +252,9 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Cells 23.9.0  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-07  
+**Testato con:** Aspose.Cells 23.9.0  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

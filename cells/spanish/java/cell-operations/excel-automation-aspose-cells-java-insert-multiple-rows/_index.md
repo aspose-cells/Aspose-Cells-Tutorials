@@ -149,9 +149,9 @@ A: Include the Maven/Gradle dependency, configure the license as a bean, and use
 
 ---
 
-**Last Updated:** 2026-03-17  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-03-17  
+**Probado con:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  
 
 **Resources**
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

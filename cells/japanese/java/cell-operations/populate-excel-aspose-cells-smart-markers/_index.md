@@ -194,6 +194,6 @@ A: 必要な列だけを取得する選択的な SQL クエリを使用し、JDB
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-03-23  
+**テスト環境:** Aspose.Cells 25.3 for Java  
+**作者:** Aspose  

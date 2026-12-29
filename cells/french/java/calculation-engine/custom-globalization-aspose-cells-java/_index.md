@@ -289,9 +289,9 @@ R : De façon négligeable. La bibliothèque ne recherche la chaîne que lors du
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-16  
+**Testé avec :** Aspose.Cells 25.3 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

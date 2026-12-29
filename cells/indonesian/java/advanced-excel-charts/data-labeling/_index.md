@@ -235,9 +235,9 @@ Anda kini memiliki panduan lengkap end‑to‑end untuk **membuat PDF dari file 
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.Cells for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-16  
+**Diuji Dengan:** Aspose.Cells for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -203,9 +203,9 @@ Siap menerapkan teknik ini dalam proyek Anda sendiri? Cobalah hari ini!
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Cells 25.3 untuk Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-05-18  
+**Diuji Dengan:** Aspose.Cells 25.3 untuk Java  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

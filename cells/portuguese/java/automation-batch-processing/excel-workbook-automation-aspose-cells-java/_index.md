@@ -267,9 +267,9 @@ R: Certifique‑se de que o caminho do arquivo está correto, verifique se o arq
 
 ---
 
-**Last Updated:** 2026-06-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-06-27  
+**Testado com:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

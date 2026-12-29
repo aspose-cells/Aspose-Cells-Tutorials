@@ -229,6 +229,6 @@ While Aspose.Cells is thread‑safe, ensure your implementation manages concurre
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Cells 25.3  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-07  
+**Testowano z:** Aspose.Cells 25.3  
+**Autor:** Aspose  

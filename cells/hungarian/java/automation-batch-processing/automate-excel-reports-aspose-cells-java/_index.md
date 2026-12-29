@@ -216,6 +216,6 @@ A5: Iteráljon az egyes oszlopok cellái között, számolja ki a maximális kar
 
 ---  
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.Cells Java 25.3  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-04-21  
+**Tesztelve:** Aspose.Cells Java 25.3  
+**Szerző:** Aspose  

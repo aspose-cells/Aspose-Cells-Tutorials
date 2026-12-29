@@ -223,6 +223,6 @@ A: Sử dụng `Worksheet.getProtection().setAllowEditObject(true)` để cho ph
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-08  
+**Kiểm tra với:** Aspose.Cells 25.3 for Java  
+**Tác giả:** Aspose  

@@ -256,9 +256,9 @@ A: Aspose.Cells ไม่กำหนดขีดจำกัดที่แน�
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-07  
+**ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

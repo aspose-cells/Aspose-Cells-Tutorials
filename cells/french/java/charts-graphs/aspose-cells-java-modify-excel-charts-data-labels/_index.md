@@ -261,9 +261,9 @@ Explorez ces liens pour approfondir votre expertise et découvrir d'autres API l
 
 ---
 
-**Last Updated:** 2026-06-22  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-06-22  
+**Testé avec :** Aspose.Cells 24.12 for Java  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

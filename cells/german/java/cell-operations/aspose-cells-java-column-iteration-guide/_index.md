@@ -240,9 +240,9 @@ A: Stellen Sie sicher, dass das JAR in den Abhängigkeiten Ihres Projekts enthal
 
 ---
 
-**Last Updated:** 2026-10-28  
-**Tested With:** Aspose.Cells 25.3 (latest at time of writing)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-28  
+**Getestet mit:** Aspose.Cells 25.3 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

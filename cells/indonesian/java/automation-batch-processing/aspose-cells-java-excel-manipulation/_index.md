@@ -238,9 +238,9 @@ A: Manfaatkan pembaruan batch, hindari perubahan gaya yang tidak perlu, dan ting
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells for Java 25.3 (or later)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-07  
+**Diuji Dengan:** Aspose.Cells for Java 25.3 (or later)  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

@@ -167,6 +167,6 @@ A: 支持多种 Excel 文件格式，包括 XLSX、XLS、CSV 等。
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**最后更新：** 2026-03-15  
+**测试环境：** Aspose.Cells 25.3 for Java  
+**作者：** Aspose

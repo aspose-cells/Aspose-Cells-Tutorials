@@ -278,9 +278,9 @@ A: 使用串流方式、設定適當的記憶體選項，並在處理完畢後�
 
 ---
 
-**Last Updated:** 2026-12-11  
-**Tested With:** Aspose.Cells for Java 25.12  
-**Author:** Aspose
+**最後更新：** 2026-12-11  
+**測試環境：** Aspose.Cells for Java 25.12  
+**作者：** Aspose
 
 ## 相關教學
 

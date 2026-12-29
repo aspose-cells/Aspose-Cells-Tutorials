@@ -189,9 +189,9 @@ Anda kini telah mempelajari cara **menambahkan tombol ke Excel**, membuat diagra
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested with:** Aspose.Cells for Java 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-21  
+**Diuji Dengan:** Aspose.Cells for Java 24.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

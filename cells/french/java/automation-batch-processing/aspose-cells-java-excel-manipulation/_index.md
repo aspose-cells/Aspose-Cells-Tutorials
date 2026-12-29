@@ -239,9 +239,9 @@ R : Exploitez les mises à jour par lots, évitez les changements de style inu
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells for Java 25.3 (or later)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-06-07  
+**Testé avec :** Aspose.Cells for Java 25.3 (or later)  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

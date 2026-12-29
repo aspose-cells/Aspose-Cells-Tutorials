@@ -224,9 +224,9 @@ A: बिल्कुल—चार्ट ऑब्जेक्ट्स प्
 - [फ्री ट्रायल और अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [Aspose सपोर्ट फ़ोरम](https://forum.aspose.com/c/cells/9)
 
-**Last Updated:** 2026-07-02  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-07-02  
+**परीक्षित संस्करण:** Aspose.Cells 25.3 for Java  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

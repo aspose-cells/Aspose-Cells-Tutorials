@@ -262,9 +262,9 @@ fntSetting.getFont().setBold(true);
 
 ---
 
-**Last Updated:** 2026-06-22  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-22  
+**Δοκιμάστηκε με:** Aspose.Cells 24.12 for Java  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

@@ -194,9 +194,9 @@ C: Özelliklerin kapsamlı bir listesi ve gelişmiş işlevsellik için Aspose.C
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-21  
+**Test Edilen Versiyon:** Aspose.Cells 24.12 for Java  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

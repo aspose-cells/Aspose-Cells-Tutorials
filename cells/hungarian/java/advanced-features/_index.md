@@ -136,6 +136,6 @@ A: Hívd meg a `worksheet.freezePanes(0, 0)` metódust a meglévő rögzítési 
 
 ---
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.Cells for Java (latest)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-14  
+**Tesztelve:** Aspose.Cells for Java (latest)  
+**Szerző:** Aspose  

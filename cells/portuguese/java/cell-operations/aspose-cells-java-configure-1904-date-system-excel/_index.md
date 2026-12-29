@@ -200,9 +200,9 @@ Agora você sabe como **alterar o sistema de datas do Excel** para 1904 usando A
 
 ---
 
-**Last Updated:** 2026-10-28  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-10-28  
+**Testado com:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  
 
 **Recursos**
 - **Documentação:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

@@ -214,9 +214,9 @@ workbook.save("output.xlsx", SaveFormat.XLSX);
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-17  
+**تم الاختبار مع:** Aspose.Cells 25.3 for Java  
+**المؤلف:** Aspose
 
 ```xml
 <dependency>

@@ -237,6 +237,6 @@ A: Хотя данное руководство ориентировано на 
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Cells Java 25.3  
-**Author:** Aspose
+**Последнее обновление:** 2026-04-05  
+**Тестировано с:** Aspose.Cells Java 25.3  
+**Автор:** Aspose

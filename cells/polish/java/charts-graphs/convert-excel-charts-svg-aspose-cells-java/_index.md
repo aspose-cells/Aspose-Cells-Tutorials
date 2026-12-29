@@ -240,9 +240,9 @@ A: Purchase a license via the [purchase page](https://purchase.aspose.com/buy) o
 
 ---
 
-**Last Updated:** 2026-07-07  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-07  
+**Testowano z:** Aspose.Cells 24.12 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

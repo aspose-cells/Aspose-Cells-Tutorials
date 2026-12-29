@@ -200,9 +200,9 @@ J: Gunakan `workbook.save("output.html", SaveFormat.HTML)`. File yang dihasilkan
 **T: Bagaimana saya dapat menegakkan aturan validasi data dalam spreadsheet yang dihasilkan?**  
 J: Buat objek `Validation`, atur `Type`, `Operator`, dan pesan error, lalu terapkan pada rentang sel—memenuhi kebutuhan **excel data validation java**.
 
-**Last Updated:** 2026-12-17  
-**Tested With:** Aspose.Cells for Java 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-12-17  
+**Diuji Dengan:** Aspose.Cells for Java 24.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

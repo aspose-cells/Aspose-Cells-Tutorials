@@ -256,9 +256,9 @@ A: すべての関数は **Aspose.Cells 23.9** 以降で利用可能です。最
 
 ---
 
-**Last Updated:** 2026-07-26  
-**Tested With:** Aspose.Cells 24.11 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-07-26  
+**テスト環境:** Aspose.Cells 24.11 for Java  
+**作者:** Aspose  
 **Related Resources:** API リファレンス [こちら](https://reference.aspose.com/cells/java/) | 無料トライアルをダウンロード [こちら](https://releases.aspose.com/cells/java/)
 
 ## 関連チュートリアル

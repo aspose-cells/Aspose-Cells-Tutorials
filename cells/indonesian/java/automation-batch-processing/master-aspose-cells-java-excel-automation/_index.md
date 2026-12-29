@@ -293,9 +293,9 @@ A: Tidak ada batas keras, tetapi workbook yang sangat besar (lebih dari 1.000 sh
 **Q: Apakah saya memerlukan lisensi terpisah untuk setiap lingkungan penyebaran?**  
 A: Satu lisensi mencakup semua lingkungan tempat perpustakaan digunakan, selama Anda mematuhi ketentuan lisensi Aspose.
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-09-12  
+**Diuji Dengan:** Aspose.Cells 25.3 for Java  
+**Penulis:** Aspose  
 
 ```java
    // Load the Aspose.Cells for Java library

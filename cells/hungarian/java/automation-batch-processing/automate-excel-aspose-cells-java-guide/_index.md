@@ -236,7 +236,7 @@ When working with sizable spreadsheets, keep these tips in mind:
 
 By following this guide, you now have the tools to **excel automation with java** efficiently using Aspose.Cells. Happy coding!
 
-**Last Updated:** 2026-09-12  
+**Utoljára frissítve:** 2026-09-12  
 **Tesztelve:** Aspose.Cells 25.3 (kompatibilis újabb kiadásokkal)  
 **Szerző:** Aspose
 

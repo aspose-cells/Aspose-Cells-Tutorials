@@ -253,9 +253,9 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Cells 23.9.0  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-07  
+**Testé avec :** Aspose.Cells 23.9.0  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

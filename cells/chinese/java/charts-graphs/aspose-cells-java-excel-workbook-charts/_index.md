@@ -223,6 +223,6 @@ A: 在保存之前调用 `book.getSettings().setPassword("yourPassword")`。
 **Q: Aspose.Cells 是否支持宏启用文件？**  
 A: 支持——您可以在 XLSM 工作簿中创建或保留 VBA 宏。
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**最后更新：** 2026-04-11  
+**测试环境：** Aspose.Cells 25.3 (Java)  
+**作者：** Aspose  

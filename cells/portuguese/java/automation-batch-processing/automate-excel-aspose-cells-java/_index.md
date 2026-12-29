@@ -299,9 +299,9 @@ Você agora explorou as etapas principais para **criar Excel workbook Java** usa
 
 ---
 
-**Last Updated:** 2026-06-12  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**Última atualização:** 2026-06-12  
+**Testado com:** Aspose.Cells for Java 25.3  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

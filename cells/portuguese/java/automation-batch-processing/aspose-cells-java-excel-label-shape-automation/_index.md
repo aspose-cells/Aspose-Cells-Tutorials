@@ -270,9 +270,9 @@ Seguindo este guia, você agora tem uma base sólida para **criar pasta de traba
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**Última atualização:** 2026-05-23  
+**Testado com:** Aspose.Cells for Java 25.3  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

@@ -180,9 +180,9 @@ workbook.dispose();
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-15  
+**Δοκιμάστηκε με:** Aspose.Cells 25.3 for Java  
+**Συγγραφέας:** Aspose  
 
 **Πόροι**  
 - [Τεκμηρίωση](https://reference.aspose.com/cells/java/)  

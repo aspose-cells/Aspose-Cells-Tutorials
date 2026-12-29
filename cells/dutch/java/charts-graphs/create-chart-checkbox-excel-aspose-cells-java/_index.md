@@ -330,9 +330,9 @@ A: Ja, maak een checkbox voor elke reeks, koppel elke aan een aparte hulpcel, en
 **Q: Is er een limiet aan het aantal checkboxen per grafiek?**  
 A: Praktisch kun je tientallen toevoegen; de prestaties blijven stabiel tot ongeveer 200 besturingselementen per werkblad op typische serverhardware.
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-22  
+**Getest met:** Aspose.Cells 25.3 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

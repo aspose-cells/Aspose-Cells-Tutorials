@@ -196,6 +196,6 @@ Happy coding!
 
 ---
 
-**Last Updated:** 2026-03-25  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-03-25  
+**Diuji Dengan:** Aspose.Cells 25.3 for Java  
+**Penulis:** Aspose

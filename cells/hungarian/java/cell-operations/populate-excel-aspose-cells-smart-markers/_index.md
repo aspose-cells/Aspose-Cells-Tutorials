@@ -193,6 +193,6 @@ wb.save(outDir + "/outputAutoPopulateSmartMarkerDataToOtherWorksheets.xlsx");
 
 Most már rendelkezik egy teljes, vég‑től‑végig megoldással a **java csatlakoztatásához egy access adatbázishoz** és az **excel automatikus feltöltéséhez java-val** az Aspose.Cells okos jelölőkkel. Nyugodtan alakítsa a kódot saját sémáihoz, adjon hozzá több munkalapot, vagy integrálja nagyobb Java szolgáltatásokba.
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-23  
+**Tesztelve:** Aspose.Cells 25.3 for Java  
+**Szerző:** Aspose  

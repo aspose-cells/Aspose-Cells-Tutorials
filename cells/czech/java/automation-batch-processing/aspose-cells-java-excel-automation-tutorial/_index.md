@@ -277,9 +277,9 @@ Další kroky zahrnují prozkoumání pokročilých funkcí, jako jsou kontingen
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-05-23  
+**Testováno s:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

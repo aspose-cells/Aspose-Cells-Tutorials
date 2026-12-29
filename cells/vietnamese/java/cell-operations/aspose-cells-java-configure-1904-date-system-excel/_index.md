@@ -201,9 +201,9 @@ Bây giờ bạn đã biết cách **thay đổi hệ thống ngày Excel** sang
 
 ---
 
-**Last Updated:** 2026-10-28  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-10-28  
+**Kiểm tra với:** Aspose.Cells 25.3 for Java  
+**Tác giả:** Aspose  
 
 **Resources**
 - **Documentation:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

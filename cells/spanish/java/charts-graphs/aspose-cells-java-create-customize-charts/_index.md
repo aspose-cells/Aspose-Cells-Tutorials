@@ -225,9 +225,9 @@ A: Poblar celdas usando `cells.importArray()` y minimizar los redibujos del grá
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-04-08  
+**Probado con:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  
 
 ## Recursos
 

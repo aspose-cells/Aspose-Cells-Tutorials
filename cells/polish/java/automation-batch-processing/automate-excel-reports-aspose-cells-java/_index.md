@@ -215,6 +215,6 @@ A5: Przejdź przez komórki każdej kolumny, oblicz maksymalną długość znak�
 
 ---  
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.Cells Java 25.3  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-21  
+**Testowano z:** Aspose.Cells Java 25.3  
+**Autor:** Aspose  

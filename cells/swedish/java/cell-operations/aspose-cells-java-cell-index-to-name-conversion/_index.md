@@ -248,9 +248,9 @@ A: Aspose tillhandahåller ett dedikerat [supportforum](https://forum.aspose.com
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-17  
+**Testad med:** Aspose.Cells 25.3 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

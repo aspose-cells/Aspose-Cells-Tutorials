@@ -278,9 +278,9 @@ Les prochaines étapes incluent l'exploration de fonctionnalités avancées tell
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-23  
+**Testé avec :** Aspose.Cells 25.3 for Java  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

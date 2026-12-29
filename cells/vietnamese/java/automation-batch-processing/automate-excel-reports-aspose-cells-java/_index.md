@@ -216,6 +216,6 @@ A5: Duyệt qua các ô của mỗi cột, tính độ dài ký tự tối đa v
 
 ---  
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.Cells Java 25.3  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-21  
+**Kiểm tra với:** Aspose.Cells Java 25.3  
+**Tác giả:** Aspose  

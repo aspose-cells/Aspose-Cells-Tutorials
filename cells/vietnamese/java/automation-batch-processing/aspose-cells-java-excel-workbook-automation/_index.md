@@ -255,9 +255,9 @@ A: Diễn đàn [Aspose Support Forum](https://forum.aspose.com/c/cells/9) chín
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-07  
+**Kiểm tra với:** Aspose.Cells 25.3 for Java  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

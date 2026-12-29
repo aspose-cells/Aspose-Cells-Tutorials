@@ -196,4 +196,4 @@ A: Bezoek de [tijdelijke licentiepagina van Aspose](https://purchase.aspose.com/
 
 **Laatst bijgewerkt:** 2026-04-02  
 **Getest met:** Aspose.Cells 25.3 voor Java  
-**Author:** Aspose  
+**Auteur:** Aspose  

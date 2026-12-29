@@ -225,6 +225,6 @@ A: Посетите [документацию Aspose](https://reference.aspose.c
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-28  
+**Тестировано с:** Aspose.Cells 25.3 (Java)  
+**Автор:** Aspose  

@@ -255,9 +255,9 @@ Dalam panduan ini kami membahas semua yang Anda perlukan untuk **read Excel file
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-17  
+**Diuji Dengan:** Aspose.Cells for Java 25.3  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

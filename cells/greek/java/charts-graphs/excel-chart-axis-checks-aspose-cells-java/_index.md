@@ -257,9 +257,9 @@ A: Modify axis properties (e.g., `setMaximum`, `setMinimum`, `setTitle`) via the
 
 **Q: What if my application processes very large workbooks?**  
 A: Use `WorkbookSettings` to enable memory‑optimized loading, and consider processing sheets in parallel with Java’s `ExecutorService`.  
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-17  
+**Δοκιμάστηκε με:** Aspose.Cells 24.12 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά tutorials
 

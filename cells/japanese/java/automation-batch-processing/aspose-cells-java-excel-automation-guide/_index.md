@@ -229,6 +229,6 @@ A: Yes, it is pure Java and runs on Windows, Linux, and macOS with any JDK 8+.
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-03-04  
+**テスト環境:** Aspose.Cells 25.3 for Java  
+**作者:** Aspose  

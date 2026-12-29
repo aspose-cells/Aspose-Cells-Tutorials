@@ -301,9 +301,9 @@ A: 是，Aspose.Cells for Java 支援 Java 8 及更新版本，包括 Java 1
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**最後更新：** 2026-10-07  
+**測試環境：** Aspose.Cells 25.3 for Java  
+**作者：** Aspose
 
 ## 相關教學
 

@@ -256,9 +256,9 @@ A: 所有函数自 **Aspose.Cells 23.9** 起均可使用；截至 2026 年的最
 
 ---
 
-**Last Updated:** 2026-07-26  
-**Tested With:** Aspose.Cells 24.11 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-07-26  
+**测试环境：** Aspose.Cells 24.11 for Java  
+**作者：** Aspose  
 **Related Resources:** API Reference [here](https://reference.aspose.com/cells/java/) | Download Free Trial [here](https://releases.aspose.com/cells/java/)
 
 ## 相关教程

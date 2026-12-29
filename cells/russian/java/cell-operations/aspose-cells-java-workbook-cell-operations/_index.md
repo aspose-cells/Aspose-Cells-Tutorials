@@ -203,6 +203,6 @@ A: Конечно. После вставки сырых данных вы мож
 
 ---
 
-**Last Updated:** 2026-03-09  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-09  
+**Тестировано с:** Aspose.Cells 25.3 for Java  
+**Автор:** Aspose  

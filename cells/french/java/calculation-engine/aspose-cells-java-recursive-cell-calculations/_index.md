@@ -190,9 +190,9 @@ R : Vérifiez que toutes les cellules dépendantes sont correctement référen
 
 ---
 
-**Last Updated:** 2026-08-10  
-**Tested With:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-08-10  
+**Testé avec :** Aspose.Cells 24.10 for Java  
+**Auteur :** Aspose  
 
 ```java
 CalculationOptions opts = new CalculationOptions();

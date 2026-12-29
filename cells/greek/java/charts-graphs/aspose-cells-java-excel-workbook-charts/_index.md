@@ -221,6 +221,6 @@ A: Καλέστε `book.getSettings().setPassword("yourPassword")` πριν απ
 **Q: Υποστηρίζει το Aspose.Cells αρχεία με ενεργοποιημένα μακροεντολές;**  
 A: Ναι – μπορείτε να δημιουργήσετε ή να διατηρήσετε VBA μακροεντολές σε βιβλία εργασίας XLSM.
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-11  
+**Δοκιμάστηκε με:** Aspose.Cells 25.3 (Java)  
+**Συγγραφέας:** Aspose  

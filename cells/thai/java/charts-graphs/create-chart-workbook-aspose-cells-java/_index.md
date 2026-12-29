@@ -253,9 +253,9 @@ A: ดูอ้างอิงเต็มที่ [official documentation](htt
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-27  
+**ทดสอบด้วย:** Aspose.Cells 24.12 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

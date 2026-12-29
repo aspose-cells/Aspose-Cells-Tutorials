@@ -168,6 +168,6 @@ A: XLSX, XLS, CSV 등 다양한 Excel 파일 형식을 지원합니다.
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-15  
+**테스트 환경:** Aspose.Cells 25.3 for Java  
+**작성자:** Aspose

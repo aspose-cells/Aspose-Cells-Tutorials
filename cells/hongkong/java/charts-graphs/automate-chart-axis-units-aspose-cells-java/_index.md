@@ -203,9 +203,9 @@ Aspose.Cells 提供超過 **150** 個可設定的圖表屬性，讓您從顏色�
 
 ---
 
-**Last Updated:** 2026-07-02  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**最後更新：** 2026-07-02  
+**測試環境：** Aspose.Cells 25.3 for Java  
+**作者：** Aspose
 
 ## 相關教學
 

@@ -268,9 +268,9 @@ Korzystając z tego przewodnika, masz teraz solidne podstawy do **create excel w
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-05-23  
+**Testowano z:** Aspose.Cells for Java 25.3  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

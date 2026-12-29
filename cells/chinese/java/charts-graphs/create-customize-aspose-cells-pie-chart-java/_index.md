@@ -257,9 +257,9 @@ A: 必须，合法许可证可去除评估水印并解锁全部功能。
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested with:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose
+**最后更新：** 2026-09-27  
+**测试环境：** Aspose.Cells 24.10 for Java  
+**作者：** Aspose
 
 ## 相关教程
 

@@ -241,9 +241,9 @@ A: Aspose.Cells は JDK 8 から JDK 21 までをサポートしています
 
 今すぐ Aspose.Cells for Java の力を活用して、Excel データ操作タスクを強化しましょう！
 
-**Last Updated:** 2026-07-31  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**最終更新日:** 2026-07-31  
+**テスト環境:** Aspose.Cells 25.3 for Java  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

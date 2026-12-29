@@ -199,8 +199,8 @@ In diesem Tutorial haben Sie gelernt, wie Sie **interrupt excel calculation java
 
 ---
 
-**Last updated:** 2026-08-16  
-**Tested with:** Aspose.Cells 25.3 für Java  
+**Zuletzt aktualisiert:** 2026-08-16  
+**Getestet mit:** Aspose.Cells 25.3 für Java  
 **Autor:** Aspose
 
 ## Verwandte Tutorials

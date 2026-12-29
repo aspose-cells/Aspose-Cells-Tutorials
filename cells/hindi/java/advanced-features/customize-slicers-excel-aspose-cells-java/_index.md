@@ -313,9 +313,9 @@ Aspose.Cells for Java के साथ Excel स्लाइसर कस्ट�
 
 ---
 
-**Last Updated:** 2026-12-05  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-12-05  
+**परीक्षित संस्करण:** Aspose.Cells 25.3 for Java  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

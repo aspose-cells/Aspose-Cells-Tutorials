@@ -248,9 +248,9 @@ A: 有効な Aspose.Cells ライセンスは評価制限を解除し、フル機
 
 ---
 
-**Last Updated:** 2026-11-16  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose
+**最終更新日:** 2026-11-16  
+**テスト環境:** Aspose.Cells 25.3 (Java)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

@@ -157,7 +157,7 @@ A: `Workbook.render` je metoda, která generuje obrázkový náhled listu nebo g
 **Q: Je možné spustit animace při změně hodnoty buňky?**  
 A: I když Aspose.Cells může nastavit vlastnosti animace, jejich spuštění při změně dat za běhu vyžaduje nativní VBA nebo Office Scripts v Excelu; tyto skripty můžete vložit pomocí API.
 
-**Last updated:** 2026-12-22  
+**Poslední aktualizace:** 2026-12-22  
 **Testováno s:** Aspose.Cells for Java 24.11  
 **Autor:** Aspose
 

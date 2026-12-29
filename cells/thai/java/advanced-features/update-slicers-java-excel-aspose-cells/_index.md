@@ -240,6 +240,6 @@ A: เปิดใช้งาน `WorkbookSettings.setMemorySetting(MemorySetti
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-27  
+**ทดสอบด้วย:** Aspose.Cells for Java 25.3  
+**ผู้เขียน:** Aspose  

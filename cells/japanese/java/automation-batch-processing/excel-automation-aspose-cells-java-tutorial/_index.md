@@ -195,9 +195,9 @@ A: XLS、XLSX、CSV、ODS、HTML など、70 以上のフォーマットを完�
 
 ---
 
-**Last Updated:** 2026-06-12  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-06-12  
+**テスト環境:** Aspose.Cells 24.12 for Java  
+**作者:** Aspose  
 
 ## リソース
 - **ドキュメンテーション:** 詳細なガイドは [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/) で確認してください。  

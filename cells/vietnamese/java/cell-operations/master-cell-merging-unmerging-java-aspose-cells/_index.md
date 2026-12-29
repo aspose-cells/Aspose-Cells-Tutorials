@@ -228,6 +228,6 @@ A: Sau khi hợp nhất, lấy ô trên cùng bên trái và sửa thuộc tính
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-28  
+**Kiểm tra với:** Aspose.Cells 25.3 (Java)  
+**Tác giả:** Aspose  

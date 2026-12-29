@@ -228,9 +228,9 @@ A: आप एक अस्थायी मूल्यांकन लाइस�
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-07  
+**परीक्षित संस्करण:** Aspose.Cells 24.12 for Java  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

@@ -185,9 +185,9 @@ C: Kesinlikle. `Chart` sınıfı `setTitle()`, `setLegend()` ve `setSeries()` gi
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-05  
+**Test Edilen Versiyon:** Aspose.Cells for Java 25.3  
+**Yazar:** Aspose  
 
 **Resources**
 - [Dokümantasyon](https://reference.aspose.com/cells/java/)

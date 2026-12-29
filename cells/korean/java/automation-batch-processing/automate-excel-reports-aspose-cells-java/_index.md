@@ -214,6 +214,6 @@ A5: 각 열의 셀을 순회하여 최대 문자 길이를 계산하고, 적절�
 
 ---  
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.Cells Java 25.3  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-21  
+**테스트 환경:** Aspose.Cells Java 25.3  
+**작성자:** Aspose  

@@ -312,9 +312,9 @@ Entamez votre parcours pour maîtriser la personnalisation des segments Excel av
 
 ---
 
-**Last Updated:** 2026-12-05  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-12-05  
+**Testé avec :** Aspose.Cells 25.3 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

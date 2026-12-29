@@ -247,9 +247,9 @@ Beginnen Sie noch heute, die Leistungsfähigkeit von Aspose.Cells für Java zu n
 
 ---
 
-**Last Updated:** 2026-07-31  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-31  
+**Getestet mit:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

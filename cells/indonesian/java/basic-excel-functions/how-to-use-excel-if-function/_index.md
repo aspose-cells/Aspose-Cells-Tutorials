@@ -189,9 +189,9 @@ A: Ya. Perpustakaan ini menawarkan perhitungan formula berperforma tinggi, mendu
 
 ---
 
-**Last updated:** 2026-08-05  
-**Tested with:** Aspose.Cells 24.11 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-05  
+**Diuji Dengan:** Aspose.Cells 24.11 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

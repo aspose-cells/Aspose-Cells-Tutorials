@@ -147,9 +147,9 @@ A: Inkludera Maven/Gradle‑beroendet, konfigurera licensen som en bean och anv�
 
 ---
 
-**Last Updated:** 2026-03-17  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-17  
+**Testad med:** Aspose.Cells 25.3 for Java  
+**Författare:** Aspose  
 
 **Resurser**
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

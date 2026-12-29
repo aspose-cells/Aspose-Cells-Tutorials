@@ -233,9 +233,9 @@ A: Absolut—lägg bara till Maven/Gradle‑beroendet och injicera biblioteket d
 **Q: Var kan jag hitta mer avancerade exempel?**  
 A: Utforska den officiella [Aspose.Cells documentation](https://reference.aspose.com/cells/java/) för djupare ämnen som pivottabeller, diagram och formelberäkning.
 
-**Last Updated:** 2026-07-26  
+**Senast uppdaterad:** 2026-07-26  
 **Testad med:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

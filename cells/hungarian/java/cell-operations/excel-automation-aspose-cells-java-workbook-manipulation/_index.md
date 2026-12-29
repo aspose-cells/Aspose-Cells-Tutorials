@@ -244,6 +244,6 @@ A: Yes, a commercial license is required for production deployments. A free tria
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-20  
+**Tesztelve:** Aspose.Cells 25.3 (Java)  
+**Szerző:** Aspose  

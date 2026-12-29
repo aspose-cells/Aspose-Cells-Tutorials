@@ -203,6 +203,6 @@ Absolut. Efter att ha infogat rådata kan du tilldela formler som `cells.get("C1
 
 ---
 
-**Last Updated:** 2026-03-09  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-09  
+**Testad med:** Aspose.Cells 25.3 for Java  
+**Författare:** Aspose  

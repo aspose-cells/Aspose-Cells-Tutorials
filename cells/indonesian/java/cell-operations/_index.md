@@ -91,6 +91,6 @@ Pelajari cara membuat workbook Excel dan menulis tanggal ke sel menggunakan Aspo
 
 ---
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Cells for Java (latest release)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-02-19  
+**Diuji Dengan:** Aspose.Cells for Java (latest release)  
+**Penulis:** Aspose

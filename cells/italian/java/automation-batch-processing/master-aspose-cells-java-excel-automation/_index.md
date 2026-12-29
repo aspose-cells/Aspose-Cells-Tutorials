@@ -291,9 +291,9 @@ A: Nessun limite rigido, ma workbook estremamente grandi (oltre 1.000 fogli) pot
 **Q: Ho bisogno di una licenza separata per ogni ambiente di distribuzione?**  
 A: Una singola licenza copre tutti gli ambienti in cui la libreria è utilizzata, purché tu rispetti i termini di licenza di Aspose.
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-09-12  
+**Testato con:** Aspose.Cells 25.3 for Java  
+**Autore:** Aspose  
 
 ```java
    // Load the Aspose.Cells for Java library

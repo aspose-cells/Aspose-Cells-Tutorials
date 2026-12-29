@@ -220,9 +220,9 @@ A: Sebbene Aspose.Cells gestisca file di grandi dimensioni in modo efficiente, d
 
 ---
 
-**Last Updated:** 2026-06-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-27  
+**Testato con:** Aspose.Cells 25.3 for Java  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

@@ -254,9 +254,9 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 --- 
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Cells 23.9.0  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-07  
+**Kiểm tra với:** Aspose.Cells 23.9.0  
+**Tác giả:** Aspose
 
 ## Related Tutorials
 

@@ -224,9 +224,9 @@ A: Az ingyenes próba a kiértékeléshez megfelelő, de a termelési környezet
 **Q: Hogyan javíthatom a renderelés sebességét több ezer sor esetén?**  
 A: Töltse fel a cellákat a `cells.importArray()` segítségével, és minimalizálja a diagram újrarajzolását úgy, hogy a diagramot az összes adat betöltése után hozza létre.
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-04-08  
+**Tesztelve:** Aspose.Cells 25.3 for Java  
+**Szerző:** Aspose  
 
 ## Erőforrások
 

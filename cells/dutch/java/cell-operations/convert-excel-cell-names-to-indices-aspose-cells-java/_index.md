@@ -180,9 +180,9 @@ Je beschikt nu over een duidelijke, productie‑klare manier om elke Excel‑cel
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-15  
+**Getest met:** Aspose.Cells 25.3 for Java  
+**Auteur:** Aspose  
 
 **Resources**  
 - [Documentation](https://reference.aspose.com/cells/java/)  

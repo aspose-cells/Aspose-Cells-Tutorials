@@ -200,9 +200,9 @@ A: 保存したファイルを Excel で開き、**ファイル → オプ�
 
 ---
 
-**Last Updated:** 2026-10-28  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-10-28  
+**テスト環境:** Aspose.Cells 25.3 for Java  
+**作者:** Aspose  
 
 **Resources**
 - **ドキュメント:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

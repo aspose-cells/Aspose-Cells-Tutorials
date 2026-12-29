@@ -185,9 +185,9 @@ textFrame.getText().getCharacters().setColor(Color.getRed());
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Cells for Java 24.12 (latest)  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-02  
+**Тестировано с:** Aspose.Cells for Java 24.12 (latest)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

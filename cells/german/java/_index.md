@@ -202,9 +202,9 @@ A: Erstellen Sie ein `Validation`‑Objekt, setzen Sie dessen `Type`, `Operator`
 
 ---
 
-**Last Updated:** 2026-12-17  
-**Tested With:** Aspose.Cells for Java 24.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-17  
+**Getestet mit:** Aspose.Cells for Java 24.12  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

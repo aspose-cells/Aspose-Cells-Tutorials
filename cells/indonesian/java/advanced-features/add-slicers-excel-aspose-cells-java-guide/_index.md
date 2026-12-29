@@ -269,9 +269,9 @@ A: Gunakan `worksheet.getSlicers().removeAt(index)`, di mana `index` mengacu pad
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-09-02  
+**Diuji Dengan:** Aspose.Cells 25.3 for Java  
+**Penulis:** Aspose  
 
 ```java
 import com.aspose.cells.*;

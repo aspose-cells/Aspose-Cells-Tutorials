@@ -245,6 +245,6 @@ A: Có, cần giấy phép thương mại cho các triển khai production. Bả
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-20  
+**Kiểm tra với:** Aspose.Cells 25.3 (Java)  
+**Tác giả:** Aspose  

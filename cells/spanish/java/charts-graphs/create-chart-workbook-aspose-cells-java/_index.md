@@ -255,9 +255,9 @@ Ahora tienes una receta completa y lista para producción para **create xlsx fil
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-09-27  
+**Probado con:** Aspose.Cells 24.12 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

@@ -268,9 +268,9 @@ Aspose.Cells for Java का उपयोग करके **Excel चार्�
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-27  
+**परीक्षित संस्करण:** Aspose.Cells 25.3 for Java  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

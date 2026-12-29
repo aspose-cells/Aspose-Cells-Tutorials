@@ -169,6 +169,6 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-08  
+**Δοκιμάστηκε με:** Aspose.Cells 25.3 for Java  
+**Συγγραφέας:** Aspose  

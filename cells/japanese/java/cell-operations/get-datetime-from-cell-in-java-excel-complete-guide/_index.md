@@ -250,9 +250,9 @@ The following tutorials cover closely related topics that build on the technique
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Cells 23.9.0  
-**Author:** Aspose
+**最終更新日:** 2026-10-07  
+**テスト環境:** Aspose.Cells 23.9.0  
+**作者:** Aspose
 
 ## Related Tutorials
 

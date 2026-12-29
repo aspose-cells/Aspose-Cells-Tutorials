@@ -221,9 +221,9 @@ A: हालांकि Aspose.Cells बड़े फ़ाइलों को 
 
 ---
 
-**Last Updated:** 2026-06-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-06-27  
+**परीक्षित संस्करण:** Aspose.Cells 25.3 for Java  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

@@ -252,9 +252,9 @@ Trong hướng dẫn này chúng tôi đã trình bày mọi thứ bạn cần �
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-17  
+**Kiểm tra với:** Aspose.Cells for Java 25.3  
+**Tác giả:** Aspose  
 
 ## Các Hướng dẫn Liên quan
 

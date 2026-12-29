@@ -102,6 +102,6 @@ A: Ya – Anda dapat mengontrol rekursi dengan memeriksa stack panggilan di dala
 **Q: Apakah mesin perhitungan menghormati pengaturan lokal Excel?**  
 A: Secara default mesin menggunakan lokal workbook; Anda dapat menggantinya dengan `WorkbookSettings.setCultureInfo(CultureInfo)`.
 
-**Last Updated:** 2026-01-27  
-**Tested With:** Aspose.Cells for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-01-27  
+**Diuji Dengan:** Aspose.Cells for Java 24.12  
+**Penulis:** Aspose  

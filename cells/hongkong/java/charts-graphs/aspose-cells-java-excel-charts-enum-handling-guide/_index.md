@@ -237,6 +237,6 @@ A: 有，透過 `chart.getNSeries().get(i).getValues()` 取得系列值，並使
 
 ---
 
-**Last Updated:** 2026-04-11  
+**最後更新：** 2026-04-11  
 **測試於:** Aspose.Cells 25.3 for Java  
 **作者:** Aspose  

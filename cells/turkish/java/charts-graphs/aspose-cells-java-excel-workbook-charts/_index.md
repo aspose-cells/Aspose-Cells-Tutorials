@@ -225,6 +225,6 @@ C: Kaydetmeden önce `book.getSettings().setPassword("yourPassword")` çağırı
 **S: Aspose.Cells makro‑etkin dosyaları destekliyor mu?**  
 C: Evet – XLSM çalışma kitaplarında VBA makrolarını oluşturabilir veya koruyabilirsiniz.
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-11  
+**Test Edilen Versiyon:** Aspose.Cells 25.3 (Java)  
+**Yazar:** Aspose  

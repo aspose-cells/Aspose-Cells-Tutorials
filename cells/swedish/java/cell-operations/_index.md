@@ -93,6 +93,6 @@ Lär dig hur du skapar en Excel-arbetsbok och skriver ett datum till en cell med
 
 ---
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Cells for Java (latest release)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-02-19  
+**Testad med:** Aspose.Cells for Java (latest release)  
+**Författare:** Aspose

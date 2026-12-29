@@ -306,9 +306,9 @@ Du har nu gått igenom de grundläggande stegen för att **create Excel workbook
 
 ---
 
-**Last Updated:** 2026-06-12  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-12  
+**Testad med:** Aspose.Cells for Java 25.3  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

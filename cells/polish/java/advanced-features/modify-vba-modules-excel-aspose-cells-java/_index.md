@@ -209,6 +209,6 @@ Upewnij się, że Twoja aplikacja ma uprawnienia odczytu/zapisu do docelowych ka
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-03-04  
+**Testowano z:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose

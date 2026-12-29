@@ -226,6 +226,6 @@ A: Po scaleniu pobierz lewą‑górną komórkę i zmodyfikuj jej właściwość
 - **Licencja tymczasowa:** Uzyskaj tymczasową licencję poprzez [temporary license page](https://purchase.aspose.com/temporary-license/).  
 - **Wsparcie i fora:** Dołącz do społeczności na [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-28  
+**Testowano z:** Aspose.Cells 25.3 (Java)  
+**Autor:** Aspose  

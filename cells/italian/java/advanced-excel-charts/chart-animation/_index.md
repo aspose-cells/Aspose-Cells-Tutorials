@@ -176,9 +176,9 @@ Seguendo questi passaggi ora sai **come animare un grafico** e **come aggiungere
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.Cells for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-16  
+**Testato con:** Aspose.Cells for Java 24.12  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

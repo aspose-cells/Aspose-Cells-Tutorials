@@ -108,6 +108,6 @@ Hướng dẫn chi tiết cách phân tích và chuyển đổi ngày theo thờ
 
 ---
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Cells for Java (latest release)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-02-19  
+**Kiểm tra với:** Aspose.Cells for Java (latest release)  
+**Tác giả:** Aspose

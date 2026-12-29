@@ -212,9 +212,9 @@ Al dominar **dynamic chart generation** con Aspose.Cells for Java, puedes automa
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Cells for Java 24.12  
-**Author:** Aspose
+**Última actualización:** 2026-09-17  
+**Probado con:** Aspose.Cells for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

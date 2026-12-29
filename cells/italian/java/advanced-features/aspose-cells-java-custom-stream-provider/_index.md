@@ -202,9 +202,9 @@ Se hai bisogno di ulteriore assistenza, visita il [forum di supporto Aspose](htt
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-09-07  
+**Testato con:** Aspose.Cells 25.3 (Java)  
+**Autore:** Aspose  
 
 ```java
 import java.io.File;

@@ -310,9 +310,9 @@ workbook.save("outputChangeSlicerProperties.xlsx", SaveFormat.XLSX);
 
 ---
 
-**Last Updated:** 2026-12-05  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-12-05  
+**تم الاختبار مع:** Aspose.Cells 25.3 for Java  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

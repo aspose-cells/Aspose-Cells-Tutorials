@@ -237,9 +237,9 @@ A: आधिकारिक [Aspose.Cells दस्तावेज़ीकर�
 
 ---
 
-**Last Updated:** 2026-07-26  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-07-26  
+**परीक्षित संस्करण:** Aspose.Cells for Java 25.3  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

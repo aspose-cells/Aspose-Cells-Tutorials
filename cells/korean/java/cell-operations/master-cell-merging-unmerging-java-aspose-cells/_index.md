@@ -225,6 +225,6 @@ A: [Aspose documentation](https://reference.aspose.com/cells/java/)을 방문하
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-28  
+**테스트 환경:** Aspose.Cells 25.3 (Java)  
+**작성자:** Aspose  

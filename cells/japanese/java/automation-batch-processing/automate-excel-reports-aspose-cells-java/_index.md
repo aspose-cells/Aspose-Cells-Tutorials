@@ -214,6 +214,6 @@ A5: 各列のセルを走査して最大文字数を算出し、適切な幅で 
 
 ---  
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.Cells Java 25.3  
-**Author:** Aspose  
+**最終更新日:** 2026-04-21  
+**テスト環境:** Aspose.Cells Java 25.3  
+**作者:** Aspose  

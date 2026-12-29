@@ -207,6 +207,6 @@ A: बिल्कुल। लाइब्रेरी शुद्ध Java ह
 
 ---
 
-**Last Updated:** 2026-03-17  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-03-17  
+**परीक्षित संस्करण:** Aspose.Cells for Java 25.3  
+**लेखक:** Aspose

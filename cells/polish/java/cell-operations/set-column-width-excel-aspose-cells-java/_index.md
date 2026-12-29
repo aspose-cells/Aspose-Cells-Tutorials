@@ -197,6 +197,6 @@ Miłego kodowania!
 
 ---
 
-**Last Updated:** 2026-03-25  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-03-25  
+**Testowano z:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose

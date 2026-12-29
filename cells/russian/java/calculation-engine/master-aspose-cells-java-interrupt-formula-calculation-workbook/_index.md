@@ -197,9 +197,9 @@ A: Посетите [Aspose documentation](https://reference.aspose.com/cells/ja
 
 ---
 
-**Last updated:** 2026-08-16  
-**Tested with:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-16  
+**Тестировано с:** Aspose.Cells 25.3 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

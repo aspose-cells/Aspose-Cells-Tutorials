@@ -201,6 +201,6 @@ A: Verwerk de CSV in streaming‑modus, schrijf rijen in batches, en overweeg de
 **Q: Is het mogelijk om formules toe te voegen nadat de gegevens uit CSV zijn ingevoerd?**  
 A: Absoluut. Na het invoegen van de ruwe gegevens kun je formules toewijzen zoals `cells.get("C1").setFormula("=A1+B1")`.
 
-**Last Updated:** 2026-03-09  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-09  
+**Getest met:** Aspose.Cells 25.3 for Java  
+**Auteur:** Aspose  

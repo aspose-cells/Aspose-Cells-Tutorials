@@ -268,9 +268,9 @@ Rozpocznij korzystanie z Aspose.Cells dla Javy już dziś, aby **customize Excel
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-27  
+**Testowano z:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

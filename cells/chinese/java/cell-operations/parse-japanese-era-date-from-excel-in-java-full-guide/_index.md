@@ -263,9 +263,9 @@ A: 需要，合法的 Aspose.Cells 许可证可去除评估限制并提供完整
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**最后更新：** 2026-10-07  
+**测试环境：** Aspose.Cells 24.12 for Java  
+**作者：** Aspose
 
 ## 相关教程
 

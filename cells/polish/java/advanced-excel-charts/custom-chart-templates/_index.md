@@ -210,9 +210,9 @@ Opanowując **dynamiczne generowanie wykresów** z Aspose.Cells dla Javy, możes
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Cells for Java 24.12  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-17  
+**Testowano z:** Aspose.Cells for Java 24.12  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

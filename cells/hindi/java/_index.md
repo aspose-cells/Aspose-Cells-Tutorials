@@ -198,9 +198,9 @@ A: `workbook.save("output.html", SaveFormat.HTML)` उपयोग करें�
 **Q: उत्पन्न स्प्रेडशीट में डेटा वैलिडेशन नियम कैसे लागू करूँ?**  
 A: एक `Validation` ऑब्जेक्ट बनाएं, उसका `Type`, `Operator` और त्रुटि संदेश सेट करें, फिर उसे एक सेल रेंज पर लागू करें—जिससे **excel data validation java** आवश्यकता पूरी होती है।
 
-**Last Updated:** 2026-12-17  
-**Tested With:** Aspose.Cells for Java 24.12  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-12-17  
+**परीक्षित संस्करण:** Aspose.Cells for Java 24.12  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 

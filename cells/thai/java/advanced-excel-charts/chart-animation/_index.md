@@ -175,9 +175,9 @@ A: ลิขสิทธิ์ชั่วคราวฟรีใช้ได�
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.Cells for Java 24.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-07-16  
+**ทดสอบด้วย:** Aspose.Cells for Java 24.12  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

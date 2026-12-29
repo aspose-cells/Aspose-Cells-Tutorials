@@ -215,6 +215,6 @@ A5: Пройдитесь по ячейкам каждого столбца, вы
 
 ---  
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.Cells Java 25.3  
-**Author:** Aspose  
+**Последнее обновление:** 2026-04-21  
+**Тестировано с:** Aspose.Cells Java 25.3  
+**Автор:** Aspose  

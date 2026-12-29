@@ -226,9 +226,9 @@ A: 可以。添加 Maven/Gradle 依赖，将处理逻辑注入到服务 Bean 中
 
 ---
 
-**Last Updated:** 2026-06-27  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**最后更新：** 2026-06-27  
+**测试环境：** Aspose.Cells for Java 25.3  
+**作者：** Aspose
 
 ## 相关教程
 

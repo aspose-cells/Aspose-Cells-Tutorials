@@ -259,9 +259,9 @@ Anda kini memiliki resep lengkap, end‑to‑end untuk **create pie chart java**
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested with:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-27  
+**Diuji Dengan:** Aspose.Cells 24.10 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

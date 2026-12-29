@@ -306,9 +306,9 @@ Anda kini telah mengeksplorasi langkah-langkah inti untuk **create Excel workboo
 
 ---
 
-**Last Updated:** 2026-06-12  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-12  
+**Diuji Dengan:** Aspose.Cells for Java 25.3  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

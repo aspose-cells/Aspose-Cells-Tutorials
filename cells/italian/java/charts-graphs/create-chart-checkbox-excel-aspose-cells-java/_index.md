@@ -332,9 +332,9 @@ R: Praticamente, è possibile aggiungere decine; le prestazioni rimangono stabil
 
 ---
 
-**Last Updated:** 2026-09-22  
+**Ultimo aggiornamento:** 2026-09-22  
 **Testato con:** Aspose.Cells 25.3 per Java  
-**Author:** Aspose
+**Autore:** Aspose
 
 ## Tutorial correlati
 

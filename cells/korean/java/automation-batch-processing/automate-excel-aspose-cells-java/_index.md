@@ -297,9 +297,9 @@ A: 예, API는 `ConditionalFormattingCollection`을 제공해 값에 따라 자�
 
 ---
 
-**Last Updated:** 2026-06-12  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-12  
+**테스트 환경:** Aspose.Cells for Java 25.3  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

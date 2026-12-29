@@ -312,9 +312,9 @@ Begin aan je reis om Excel-sliceraanpassing te beheersen met Aspose.Cells voor J
 
 ---
 
-**Last Updated:** 2026-12-05  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-12-05  
+**Getest met:** Aspose.Cells 25.3 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -298,9 +298,9 @@ A: Purchase a perpetual license, a subscription, or request an extended temporar
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**最終更新日:** 2026-07-21  
+**テスト環境:** Aspose.Cells 25.3 for Java  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

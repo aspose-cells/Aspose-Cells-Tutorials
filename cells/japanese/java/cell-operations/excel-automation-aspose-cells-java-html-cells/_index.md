@@ -207,6 +207,6 @@ A: 完全に対応しています。ライブラリは純粋な Java で実装�
 
 ---
 
-**Last Updated:** 2026-03-17  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**最終更新日:** 2026-03-17  
+**テスト環境:** Aspose.Cells for Java 25.3  
+**作者:** Aspose

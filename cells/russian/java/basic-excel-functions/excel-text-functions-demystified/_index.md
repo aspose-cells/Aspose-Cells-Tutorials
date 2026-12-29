@@ -241,9 +241,9 @@ A: Для разработки и тестирования достаточно 
 
 ---
 
-**Last updated:** 2026-08-05  
-**Tested with:** Aspose.Cells for Java 24.12  
-**Author:** Aspose  
+**Последнее обновление:** 2026-08-05  
+**Тестировано с:** Aspose.Cells for Java 24.12  
+**Автор:** Aspose  
 
 ```java
 Cell cell = worksheet.getCells().get("A3");

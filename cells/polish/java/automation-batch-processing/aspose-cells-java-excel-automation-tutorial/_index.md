@@ -277,9 +277,9 @@ Kolejne kroki obejmują eksplorację zaawansowanych funkcji, takich jak tabele p
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-23  
+**Testowano z:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

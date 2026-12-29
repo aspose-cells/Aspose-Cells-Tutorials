@@ -250,9 +250,9 @@ A: Bật chuỗi tính toán, xử lý các sheet riêng lẻ, và tăng kích t
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-07  
+**Kiểm tra với:** Aspose.Cells 25.3 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

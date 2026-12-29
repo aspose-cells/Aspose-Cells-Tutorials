@@ -266,9 +266,9 @@ Starten Sie noch heute mit Aspose.Cells f√ºr Java, um **customize Excel chart**‚
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-27  
+**Getestet mit:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

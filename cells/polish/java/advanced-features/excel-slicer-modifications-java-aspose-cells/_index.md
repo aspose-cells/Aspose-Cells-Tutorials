@@ -204,9 +204,9 @@ Gotowy, aby wdrożyć te techniki w swoim projekcie? Spróbuj już dziś!
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-18  
+**Testowano z:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

@@ -265,9 +265,9 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Cells 24.12 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-07  
+**Testowano z:** Aspose.Cells 24.12 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

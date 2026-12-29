@@ -267,9 +267,9 @@ A: Aspose のサポートフォーラム [Aspose's Support Forum](https://forum.
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**最終更新日:** 2026-05-23  
+**テスト環境:** Aspose.Cells for Java 25.3  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

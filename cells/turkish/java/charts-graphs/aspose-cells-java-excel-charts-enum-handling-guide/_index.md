@@ -243,6 +243,6 @@ C: Evet—`chart.getNSeries().get(i).getValues()` ile seri değerlerini çıkar�
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-11  
+**Test Edilen Versiyon:** Aspose.Cells 25.3 for Java  
+**Yazar:** Aspose  

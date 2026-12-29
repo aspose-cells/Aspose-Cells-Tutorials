@@ -179,9 +179,9 @@ A: The trial version includes full functionality, but a commercial license is re
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-15  
+**ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
+**ผู้เขียน:** Aspose  
 
 **Resources**  
 - [Documentation](https://reference.aspose.com/cells/java/)  

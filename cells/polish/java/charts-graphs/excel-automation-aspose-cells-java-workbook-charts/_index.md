@@ -312,9 +312,9 @@ A: Odwiedź [Aspose forum](https://forum.aspose.com/c/cells/9) w celu uzyskania 
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-17  
+**Testowano z:** Aspose.Cells 24.10 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -268,9 +268,9 @@ Mulailah menggunakan Aspose.Cells untuk Java hari ini untuk **customize Excel ch
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-27  
+**Diuji Dengan:** Aspose.Cells 25.3 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -260,9 +260,9 @@ Most már rendelkezik egy teljes, vég‑től‑végig útmutatóval a **create 
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested with:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-27  
+**Tesztelve:** Aspose.Cells 24.10 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

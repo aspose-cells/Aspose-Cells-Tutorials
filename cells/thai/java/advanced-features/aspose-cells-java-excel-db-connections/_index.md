@@ -196,6 +196,6 @@ A: ใช้ `dbConn.setCommand("NEW SQL QUERY")` แล้วบันทึก
 
 ---
 
-**Last Updated:** 2026-03-17  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-17  
+**ทดสอบด้วย:** Aspose.Cells for Java 25.3  
+**ผู้เขียน:** Aspose  

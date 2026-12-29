@@ -275,9 +275,9 @@ Next steps include exploring advanced features such as pivot tables, chart gener
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-05-23  
+**テスト環境:** Aspose.Cells 25.3 for Java  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

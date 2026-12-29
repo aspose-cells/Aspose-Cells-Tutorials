@@ -150,9 +150,9 @@ A: Sertakan dependensi Maven/Gradle, konfigurasikan lisensi sebagai bean, dan gu
 
 ---
 
-**Last Updated:** 2026-03-17  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-17  
+**Diuji Dengan:** Aspose.Cells 25.3 for Java  
+**Penulis:** Aspose  
 
 **Resources**
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

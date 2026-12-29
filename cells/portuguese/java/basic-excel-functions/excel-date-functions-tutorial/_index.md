@@ -259,9 +259,9 @@ Este tutorial ofereceu uma imersão profunda nas funções de data do Excel e de
 
 ---
 
-**Last Updated:** 2026-07-26  
-**Tested With:** Aspose.Cells 24.11 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-07-26  
+**Testado com:** Aspose.Cells 24.11 for Java  
+**Autor:** Aspose  
 **Related Resources:** API Reference [here](https://reference.aspose.com/cells/java/) | Download Free Trial [here](https://releases.aspose.com/cells/java/)
 
 ## Tutoriais Relacionados

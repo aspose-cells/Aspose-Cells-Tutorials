@@ -314,9 +314,9 @@ Beginnen Sie Ihre Reise, die Excel‑Slicer‑Anpassung mit Aspose.Cells für Ja
 
 ---
 
-**Last Updated:** 2026-12-05  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-05  
+**Getestet mit:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

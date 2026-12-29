@@ -190,9 +190,9 @@ A: Επαληθεύστε ότι όλα τα εξαρτώμενα κελιά έ�
 
 ---
 
-**Last Updated:** 2026-08-10  
-**Tested With:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-08-10  
+**Δοκιμάστηκε με:** Aspose.Cells 24.10 for Java  
+**Συγγραφέας:** Aspose  
 
 ```java
 CalculationOptions opts = new CalculationOptions();

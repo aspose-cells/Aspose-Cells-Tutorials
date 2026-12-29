@@ -312,9 +312,9 @@ workbook.save(dataDir + "/HTCLChart_out.xls", SaveFormat.EXCEL_97_TO_2003);
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Cells 24.10 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-17  
+**Тестировано с:** Aspose.Cells 24.10 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

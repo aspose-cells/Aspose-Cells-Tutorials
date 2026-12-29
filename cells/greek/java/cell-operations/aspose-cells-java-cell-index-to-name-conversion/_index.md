@@ -247,9 +247,9 @@ public class IndexToName {
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-17  
+**Δοκιμάστηκε με:** Aspose.Cells 25.3 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

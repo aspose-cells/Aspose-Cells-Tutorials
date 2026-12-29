@@ -244,6 +244,6 @@ A: Enable `WorkbookSettings.setMemorySetting(MemorySetting.MEMORY_PREFERENCE)` t
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-27  
+**Testad med:** Aspose.Cells for Java 25.3  
+**Författare:** Aspose  

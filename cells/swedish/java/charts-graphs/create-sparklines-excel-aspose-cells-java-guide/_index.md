@@ -262,9 +262,9 @@ A: Besök det officiella supportforumet eller konsultera den omfattande dokument
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-09-22  
+**Testad med:** Aspose.Cells 25.3 for Java  
+**Författare:** Aspose  
 
 ## Resurser
 

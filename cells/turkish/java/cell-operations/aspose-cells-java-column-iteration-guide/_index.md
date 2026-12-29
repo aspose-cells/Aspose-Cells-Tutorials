@@ -239,9 +239,9 @@ Massif elektronik tablolarla çalışırken aşağıdaki en iyi uygulamaları ak
 
 ---
 
-**Last Updated:** 2026-10-28  
-**Tested With:** Aspose.Cells 25.3 (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-28  
+**Test Edilen Versiyon:** Aspose.Cells 25.3 (latest at time of writing)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

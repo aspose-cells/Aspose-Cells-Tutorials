@@ -228,6 +228,6 @@ A: 使用 `LoadOptions.setLoadFilter(new LoadFilter())` 指定所需的列與欄
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Cells 25.3  
-**Author:** Aspose  
+**最後更新：** 2026-03-07  
+**測試環境：** Aspose.Cells 25.3  
+**作者：** Aspose  

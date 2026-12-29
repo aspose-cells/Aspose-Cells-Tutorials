@@ -234,9 +234,9 @@ Je hebt nu een volledige, end‑to‑end gids voor **PDF maken vanuit Excel**‑
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.Cells for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-16  
+**Getest met:** Aspose.Cells for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

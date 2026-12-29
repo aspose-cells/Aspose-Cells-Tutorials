@@ -293,9 +293,9 @@ A: Δεν υπάρχει σκληρό όριο, αλλά εξαιρετικά μ
 **Q: Do I need a separate license for each deployment environment?**  
 A: Μία άδεια καλύπτει όλα τα περιβάλλοντα όπου χρησιμοποιείται η βιβλιοθήκη, εφόσον τηρείτε τους όρους αδειοδότησης της Aspose.
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-09-12  
+**Δοκιμάστηκε με:** Aspose.Cells 25.3 for Java  
+**Συγγραφέας:** Aspose  
 
 ```java
    // Load the Aspose.Cells for Java library

@@ -282,9 +282,9 @@ Dodając własną funkcję, pamiętaj o następujących wskazówkach:
 
 ---
 
-**Last Updated:** 2026-08-10  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-10  
+**Testowano z:** Aspose.Cells for Java 25.3  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

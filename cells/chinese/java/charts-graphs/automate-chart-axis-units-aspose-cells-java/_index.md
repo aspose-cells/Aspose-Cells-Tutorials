@@ -202,9 +202,9 @@ A: 调用 `chart.getCategoryAxis().setMajorUnit(10.0)`（或 `setMinorUnit`）�
 - [临时许可证](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
-**Last Updated:** 2026-07-02  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**最后更新：** 2026-07-02  
+**测试环境：** Aspose.Cells 25.3 for Java  
+**作者：** Aspose
 
 ## 相关教程
 

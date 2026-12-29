@@ -278,9 +278,9 @@ Per approfondire, consulta la documentazione ufficiale di [Aspose.Cells](https:/
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Cells 24.11 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-10-12  
+**Testato con:** Aspose.Cells 24.11 for Java  
+**Autore:** Aspose  
 
 ```java
 Worksheet worksheet = workbook.getWorksheets().get(0);

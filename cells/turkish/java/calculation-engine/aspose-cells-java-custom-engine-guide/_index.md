@@ -283,9 +283,9 @@ C: `calculate` içinde (ör. `java.util.logging` kullanarak) günlükleme ifadel
 
 ---
 
-**Last Updated:** 2026-08-10  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-10  
+**Test Edilen Versiyon:** Aspose.Cells for Java 25.3  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

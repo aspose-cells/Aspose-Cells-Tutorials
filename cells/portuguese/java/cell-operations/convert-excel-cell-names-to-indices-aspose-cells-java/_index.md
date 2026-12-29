@@ -179,9 +179,9 @@ Agora você tem uma maneira clara e pronta para produção de transformar qualqu
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-03-15  
+**Testado com:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  
 
 **Recursos**  
 - [Documentação](https://reference.aspose.com/cells/java/)  

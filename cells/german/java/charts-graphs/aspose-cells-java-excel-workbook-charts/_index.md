@@ -226,6 +226,6 @@ A: Ja – Sie können VBA‑Makros in XLSM‑Arbeitsmappen erstellen oder erhalt
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Cells 25.3 (Java)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-04-11  
+**Getestet mit:** Aspose.Cells 25.3 (Java)  
+**Autor:** Aspose  

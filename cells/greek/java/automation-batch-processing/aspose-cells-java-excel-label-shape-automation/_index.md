@@ -265,9 +265,9 @@ A: Επισκεφθείτε το φόρουμ κοινότητας στο [Aspos
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-05-23  
+**Δοκιμάστηκε με:** Aspose.Cells for Java 25.3  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

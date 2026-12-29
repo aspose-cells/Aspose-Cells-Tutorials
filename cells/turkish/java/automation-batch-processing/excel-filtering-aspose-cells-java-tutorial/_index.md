@@ -247,9 +247,9 @@ Aspose.Cells for Java'in gücünden yararlanmaya başlayarak Excel veri işleme 
 
 ---
 
-**Last Updated:** 2026-07-31  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-31  
+**Test Edilen Versiyon:** Aspose.Cells 25.3 for Java  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

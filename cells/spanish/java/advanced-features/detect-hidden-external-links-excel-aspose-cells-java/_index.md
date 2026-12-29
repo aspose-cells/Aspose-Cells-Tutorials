@@ -203,6 +203,6 @@ A: Carga el libro de trabajo con la contraseña usando `Workbook(String fileName
 
 ---
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Última actualización:** 2026-05-03  
+**Probado con:** Aspose.Cells for Java 25.3  
+**Autor:** Aspose  

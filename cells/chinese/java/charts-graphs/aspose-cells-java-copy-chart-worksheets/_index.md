@@ -211,6 +211,6 @@ A: 兼容的 Java SDK 和支持 Java 开发的 IDE。
 
 ---
 
-**Last Updated:** 2026-04-05  
+**最后更新：** 2026-04-05  
 **测试使用:** Aspose.Cells 25.3 for Java  
 **作者:** Aspose  

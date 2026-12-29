@@ -227,9 +227,9 @@ A: 프로덕션에서는 평가 제한을 해제하고 전체 기술 지원을 �
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Cells 25.3 (compatible with newer releases)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-12  
+**테스트 환경:** Aspose.Cells 25.3 (compatible with newer releases)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

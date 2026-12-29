@@ -203,6 +203,6 @@ A: बिल्कुल। कच्चा डेटा डालने के 
 
 ---
 
-**Last Updated:** 2026-03-09  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-09  
+**परीक्षित संस्करण:** Aspose.Cells 25.3 for Java  
+**लेखक:** Aspose  

@@ -219,9 +219,9 @@ A: Anropa `setAbsolutePath()` med rätt basväg för att lösa alla länkar korr
 
 ---
 
-**Last Updated:** 2026-11-16  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-11-16  
+**Testad med:** Aspose.Cells 25.3 for Java  
+**Författare:** Aspose
 
 ## Related Tutorials
 

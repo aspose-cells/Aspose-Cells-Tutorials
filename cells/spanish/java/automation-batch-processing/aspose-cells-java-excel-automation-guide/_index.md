@@ -230,6 +230,6 @@ R: Sí, es puramente Java y se ejecuta en Windows, Linux y macOS con cualquier J
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-03-04  
+**Probado con:** Aspose.Cells 25.3 for Java  
+**Autor:** Aspose  

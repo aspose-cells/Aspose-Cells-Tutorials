@@ -213,9 +213,9 @@ A: Diễn đàn [Aspose Forum](https://forum.aspose.com/c/cells/9) là cộng đ
 
 ---
 
-**Last Updated:** 2026-07-07  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-07  
+**Kiểm tra với:** Aspose.Cells for Java 25.3  
+**Tác giả:** Aspose  
 
 ## Các hướng dẫn liên quan
 

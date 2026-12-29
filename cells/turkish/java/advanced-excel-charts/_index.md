@@ -157,7 +157,7 @@ Aspose.Cells for Java kullanarak etkileşimli grafikler oluşturmayı öğrenin.
 **Q:** Hücre değer değişikliklerinde animasyonları tetiklemek mümkün mü?  
 **A:** Aspose.Cells animasyon özelliklerini ayarlayabilir, ancak çalışma zamanında veri değişikliklerinde tetiklemek için Excel’in yerel VBA veya Office Scripts’ine ihtiyaç vardır; bu betikleri API aracılığıyla gömebilirsiniz.
 
-**Last updated:** 2026-12-22  
+**Son Güncelleme:** 2026-12-22  
 **Test edildiği sürüm:** Aspose.Cells for Java 24.11  
 **Yazar:** Aspose
 

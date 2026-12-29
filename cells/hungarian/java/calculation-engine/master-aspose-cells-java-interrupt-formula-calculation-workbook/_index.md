@@ -201,9 +201,9 @@ Ebben az oktatóanyagban megtanultad, hogyan **interrupt excel calculation java*
 
 ---
 
-**Last updated:** 2026-08-16  
-**Tested with:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-16  
+**Tesztelve:** Aspose.Cells 25.3 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

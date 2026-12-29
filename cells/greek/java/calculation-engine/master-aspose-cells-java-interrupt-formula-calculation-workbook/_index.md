@@ -200,9 +200,9 @@ A: Visit the [Aspose documentation](https://reference.aspose.com/cells/java/) fo
 
 ---
 
-**Last updated:** 2026-08-16  
-**Tested with:** Aspose.Cells 25.3 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-16  
+**Δοκιμάστηκε με:** Aspose.Cells 25.3 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
