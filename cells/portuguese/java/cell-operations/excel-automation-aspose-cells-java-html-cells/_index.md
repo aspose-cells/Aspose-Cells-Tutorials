@@ -12,17 +12,6 @@ url: /pt/java/cell-operations/excel-automation-aspose-cells-java-html-cells/
 weight: 1
 ---
 
-25.3  
-**Author:** Aspose
-
-Now translate each piece.
-
-Be careful with bold formatting and code formatting.
-
-Also note the instruction: "For Portuguese, ensure proper RTL formatting if needed" Not needed.
-
-Proceed to produce final markdown.
-
 # Como Criar Workbook com Aspose.Cells para Java: Incorporando HTML em Células
 
 ## Introdução

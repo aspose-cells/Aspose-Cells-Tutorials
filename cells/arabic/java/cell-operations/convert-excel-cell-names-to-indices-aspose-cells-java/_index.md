@@ -12,10 +12,6 @@ url: /ar/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-j
 weight: 1
 ---
 
- syntax.
-
-Let's craft Arabic translation.
-
 # تحويل مؤشرات صف وعمود خلية إكسل باستخدام Aspose.Cells للغة Java
 
 ## المقدمة

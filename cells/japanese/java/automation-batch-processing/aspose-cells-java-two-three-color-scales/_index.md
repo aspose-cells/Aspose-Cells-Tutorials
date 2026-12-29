@@ -12,14 +12,6 @@ url: /ja/java/automation-batch-processing/aspose-cells-java-two-three-color-scal
 weight: 1
 ---
 
- unchanged.
-
-Now ensure we didn't miss any code block placeholders: CODE_BLOCK_0-7. Keep them.
-
-Check that we preserved all markdown formatting.
-
-Now produce final output with translated content.
-
 # Aspose.Cells JavaでExcelレポートを自動化する
 
 ## はじめに

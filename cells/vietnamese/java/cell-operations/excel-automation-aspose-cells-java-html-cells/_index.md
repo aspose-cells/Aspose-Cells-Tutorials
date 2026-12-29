@@ -11,8 +11,6 @@ url: /vi/java/cell-operations/excel-automation-aspose-cells-java-html-cells/
 weight: 1
 ---
 
-Let's craft translation.
-
 # Cách Tạo Workbook với Aspose.Cells cho Java: Nhúng HTML vào Ô
 
 ## Giới thiệu
