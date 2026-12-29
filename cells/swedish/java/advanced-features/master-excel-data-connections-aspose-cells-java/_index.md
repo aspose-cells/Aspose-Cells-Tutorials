@@ -267,9 +267,9 @@ A: Utvärderingsversionen lägger till vattenmärken i genererade filer och kan 
 
 ---
 
-**Last Updated:** 2026-11-16  
-**Tested With:** Aspose.Cells Java 25.3  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-11-16  
+**Testad med:** Aspose.Cells Java 25.3  
+**Författare:** Aspose  
 
 ---
 

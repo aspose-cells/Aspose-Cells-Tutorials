@@ -262,9 +262,9 @@ A: Đảm bảo tên marker khớp chính xác với tên nguồn dữ liệu v�
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-07  
+**Kiểm tra với:** Aspose.Cells for Java 25.3  
+**Tác giả:** Aspose  
 
 ---
 

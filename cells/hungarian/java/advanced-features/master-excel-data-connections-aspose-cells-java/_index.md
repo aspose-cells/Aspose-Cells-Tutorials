@@ -267,9 +267,9 @@ A: A kiértékelő verzió vízjeleket ad a generált fájlokhoz, és korlátozh
 
 ---
 
-**Last Updated:** 2026-11-16  
-**Tested With:** Aspose.Cells Java 25.3  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-11-16  
+**Tesztelve:** Aspose.Cells Java 25.3  
+**Szerző:** Aspose  
 
 ---
 

@@ -267,9 +267,9 @@ J: Versi evaluasi menambahkan watermark pada file yang dihasilkan dan mungkin me
 
 ---
 
-**Last Updated:** 2026-11-16  
-**Tested With:** Aspose.Cells Java 25.3  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-11-16  
+**Diuji Dengan:** Aspose.Cells Java 25.3  
+**Penulis:** Aspose  
 
 ---
 

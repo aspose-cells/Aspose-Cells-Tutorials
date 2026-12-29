@@ -259,9 +259,9 @@ A: ตรวจสอบให้แน่ใจว่าชื่อ marker ต
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-07  
+**ทดสอบด้วย:** Aspose.Cells for Java 25.3  
+**ผู้เขียน:** Aspose  
 
 ---
 

@@ -262,9 +262,9 @@ A: Zorg ervoor dat de marker‑naam exact overeenkomt met de naam van de gegeven
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-07  
+**Getest met:** Aspose.Cells for Java 25.3  
+**Auteur:** Aspose  
 
 ---
 

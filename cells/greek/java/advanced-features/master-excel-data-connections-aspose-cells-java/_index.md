@@ -268,9 +268,9 @@ workbook.save(outDir + "MESQLDataConnection_out.xlsx");
 
 ---
 
-**Last Updated:** 2026-11-16  
-**Tested With:** Aspose.Cells Java 25.3  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-11-16  
+**Δοκιμάστηκε με:** Aspose.Cells Java 25.3  
+**Συγγραφέας:** Aspose  
 
 ---
 

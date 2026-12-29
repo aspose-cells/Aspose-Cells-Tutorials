@@ -259,9 +259,9 @@ C: İşaretçi adının veri kaynağı adıyla tam olarak eşleştiğinden ve i�
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-07  
+**Test Edilen Versiyon:** Aspose.Cells for Java 25.3  
+**Yazar:** Aspose  
 
 ---
 

@@ -260,9 +260,9 @@ A: 确保标记名称与数据源名称完全匹配，且标记语法遵循 `&=$
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**最后更新：** 2026-06-07  
+**测试环境：** Aspose.Cells for Java 25.3  
+**作者：** Aspose  
 
 ---
 

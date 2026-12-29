@@ -262,9 +262,9 @@ A: Stellen Sie sicher, dass der Marker‑Name exakt dem Namen der Datenquelle en
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-07  
+**Getestet mit:** Aspose.Cells for Java 25.3  
+**Autor:** Aspose  
 
 ---
 
