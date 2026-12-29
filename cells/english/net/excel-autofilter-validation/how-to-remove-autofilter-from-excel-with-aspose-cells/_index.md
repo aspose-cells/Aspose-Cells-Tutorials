@@ -30,7 +30,7 @@ tags:
 - Aspose.Cells
 - C#
 - Excel automation
-title: How to remove autofilter from Excel with Aspose.Cells
+title: How to remove autofilter from Excel with Aspose.Cells using C#
 url: /net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-with-aspose-cells/
 ---
 
@@ -65,7 +65,7 @@ Add the Aspose.Cells package to your project:
 dotnet add package Aspose.Cells
 ```
 
-Or use the NuGet Package Manager UI in Visual Studio. The package provides the `Workbook`, `Worksheet`, and `Table` classes needed to manipulate Excel files.
+Or use the NuGet Package Manager UI in Visual Studio. The package provides the `Workbook`, `Worksheet`, and `ListObject` classes needed to manipulate Excel files.
 
 ## Step 1: Load the workbook that contains the table with an AutoFilter
 
@@ -97,7 +97,7 @@ Worksheet worksheet = workbook.Worksheets["DataSheet"];
 
 ```csharp
 // The first ListObject on the sheet is accessed with index 0
-Table table = worksheet.ListObjects[0];
+ListObject table = worksheet.ListObjects[0];
 ```
 
 *Tip*: When a sheet contains several tables, iterate through `worksheet.ListObjects` and pick the one whose `DisplayName` matches your target.
@@ -118,7 +118,7 @@ The code above **turns off autofilter** for the selected table without deleting 
 ### How to delete autofilter from multiple tables
 
 ```csharp
-foreach (Table tbl in worksheet.ListObjects)
+foreach (ListObject tbl in worksheet.ListObjects)
 {
     if (tbl.AutoFilter != null)
     {
@@ -171,7 +171,7 @@ namespace RemoveAutoFilterDemo
             }
 
             // 4. Access the first table (ListObject)
-            Table table = worksheet.ListObjects[0];
+            ListObject table = worksheet.ListObjects[0];
 
             // 5. Remove the AutoFilter – this **turns off autofilter** for the table
             if (table.AutoFilter != null)
@@ -180,7 +180,7 @@ namespace RemoveAutoFilterDemo
             }
 
             // Optional: remove autofilter from all tables on the sheet
-            // foreach (Table tbl in worksheet.ListObjects)
+            // foreach (ListObject tbl in worksheet.ListObjects)
             // {
             //     if (tbl.AutoFilter != null) tbl.AutoFilter.FilterColumns.Clear();
             // }
@@ -206,7 +206,7 @@ Opening the resulting Excel file shows the table without any filter arrows, conf
 ## Common questions and
 
 
-## What Should You Learn Next?
+## What should you learn next?
 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

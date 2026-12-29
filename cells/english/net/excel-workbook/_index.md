@@ -1,6 +1,6 @@
 ---
-title: Excel Workbook
-linktitle: Excel Workbook
+title: Manipulate Excel Workbook with Aspose.Cells for .NET
+linktitle: Manipulate Excel Workbook with Aspose.Cells for .NET
 second_title: Aspose.Cells for .NET API Reference
 description: Explore Aspose.Cells for .NET tutorials to master working with Excel workbooks using step-by-step code examples.
 weight: 15
@@ -17,39 +17,52 @@ url: /net/excel-workbook/
 
 Are you tired of struggling with Excel file management? If you've ever faced the challenge of adding signatures or extracting data from complex files, you're in the right place. Aspose.Cells for .NET is a powerful library that empowers developers to manipulate Excel files programmatically. We have a list of handy tutorials that break down a variety of tasks in a clear and engaging way.
 
-## Accessing Web Extension Information
+Here is a simple example that demonstrates how to load, modify, and save an Excel workbook using Aspose.Cells for .NET:
+
+```csharp
+// Load an existing workbook
+var workbook = new Aspose.Cells.Workbook("input.xlsx");
+
+// Add a new worksheet
+var sheet = workbook.Worksheets.Add("MySheet");
+
+// Save the workbook
+workbook.Save("output.xlsx");
+```
+
+## Accessing web extension information
 
 Understanding how to access web extension information can open up new possibilities in your Excel spreadsheets. It allows for enhanced interactivity within your files. Our tutorial on [Access Web Extension Information](./access-web-extension-information/) provides a step-by-step walkthrough to make this process easy, even for those who are new to Aspose.Cells.
 
-## Adding Digital Signatures
+## Adding digital signatures
 
 Have you ever needed to add a digital signature to a signed Excel file? Discover how to do this with our guide on [Add Digital Signature To An Already Signed Excel File](./add-digital-signature-to-an-already-signed-excel-file/). Digital signatures ensure authenticity and integrity, making your Excel files not just functional but also secure.
 
-## Creating Shared Workbooks
+## Creating shared workbooks
 
 Collaboration is key in today’s workplace, and our tutorial on [Create Shared Workbook](./create-shared-workbook/) lets you set up shared workbooks effortlessly. This is perfect for teams who need to work together on data analysis or project management in Excel. 
 
-## Extracting Embedded Files
+## Extracting embedded files
 
 Did you know that Excel can contain embedded files? If you've ever needed to dig deeper into your spreadsheets to extract an embedded MOL file, you'll want to check out our tutorial on [Extract Embedded MOL File](./extract-embedded-mol-file/). This guide walks you through the straightforward process of retrieving these files, ensuring you never lose important data hidden within your Excel workbooks.
 
-## Handling External Connections in XLSB Files
+## Handling external connections in XLSB files
 
 Managing external connections—especially in XLSB files—can be tricky. But fear not! Our detailed guide on [Read And Write External Connection Of XLSB File](./read-and-write-external-connection-of-xlsb-file/) simplifies this task for you. This tutorial provides clear coding examples and insights, enabling you to effectively manage how your Excel interacts with outside data sources. 
 
-## Enhancing Security with Password Protection
+## Enhancing security with password protection
 
 Security is essential, particularly for shared workbooks containing sensitive information. Our tutorial on [Password Protect Or Unprotect Shared Workbook](./password-protect-or-unprotect-shared-workbook/) details the steps to lock your workbooks down so only the right people can access them. You'll feel more confident sharing files when you know they’re secure.
 
-## Boosting Productivity with Regex
+## Boosting productivity with regex
 
 Are you a fan of regex? If not, you might want to become one! Regular expressions can significantly streamline your tasks, especially when working with large datasets in Excel. Our tutorial on [Regex Replace](./regex-replace/) teaches you to implement regex replace functions in your spreadsheets, empowering you to boost both productivity and accuracy.
 
-## Updating Power Query Items
+## Updating power query items
 
 Power Queries can be a real game-changer in data manipulation, enabling you to streamline how information is imported into your Excel files. If you’re wondering how to update Power Query formula items in Excel using Aspose.Cells for .NET, our tutorial on [Update Power Query Formula Item](./update-power-query-formula-item/) is just the ticket. It provides a simple, step-by-step approach to modifying these formula items, allowing you to keep your data fresh and accurately reflected in your workbooks.
 
-## Managing Print Previews
+## Managing print previews
 
 Every once in a while, you need to present your data in the most professional way possible. Learning how to create print previews can be a vital skill. In our tutorial on [Workbook Print Preview](./workbook-print-preview/), you’ll discover how to format your data correctly before hitting print. This process can save you from embarrassing mistakes and ensure that your reports look as good on paper as they do on screen.
 

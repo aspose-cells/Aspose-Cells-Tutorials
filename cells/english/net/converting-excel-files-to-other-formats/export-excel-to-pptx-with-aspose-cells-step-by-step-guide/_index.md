@@ -53,7 +53,7 @@ tags:
 - Aspose.Cells
 - C#
 - PowerPoint automation
-title: Export Excel to PPTX with Aspose.Cells – step‑by‑step guide
+title: How to Export Excel to PPTX using Aspose.Cells for .NET – step‑by‑step guide
 url: /net/converting-excel-files-to-other-formats/export-excel-to-pptx-with-aspose-cells-step-by-step-guide/
 ---
 
@@ -191,13 +191,45 @@ Below is the complete `Program.cs` file that you can copy, paste, and run direct
 ```csharp
 using System;
 using Aspose.Cells;
-using Aspose.Slides;   // required for PPTX output
+using Aspose.Slides; // required for PPTX output
 
-namespace ExcelTo
+namespace ExcelToPptxDemo
+{
+    class Program
+    {
+        static void Main()
+        {
+            // Load workbook
+            Workbook workbook = new Workbook("input.xlsx");
+            Worksheet sheet = workbook.Worksheets[0];
 
+            // Set print area and fit to one slide
+            sheet.PageSetup.PrintArea = "A1:G20";
+            sheet.PageSetup.FitToPages(1, 1);
 
-## What Should You Learn Next?
+            // Export options
+            ImageOrPrintOptions exportOptions = new ImageOrPrintOptions
+            {
+                SaveFormat = SaveFormat.Pptx,
+                ExportEditableShapes = true
+            };
 
+            // Export to PPTX
+            sheet.Cells.ExportToImage(
+                startRow: 0,
+                startColumn: 0,
+                totalRows: sheet.Cells.MaxDataRow + 1,
+                totalColumns: sheet.Cells.MaxDataColumn + 1,
+                exportOptions,
+                "output.pptx");
+
+            Console.WriteLine("Export completed: output.pptx");
+        }
+    }
+}
+```
+
+## What should you learn next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
