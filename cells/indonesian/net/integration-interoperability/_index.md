@@ -24,8 +24,5 @@ Pelajari cara mengekstrak informasi versi dari file Excel secara efisien menggun
 ### [Menghubungkan Properti Dokumen di Excel dengan Aspose.Cells .NET](./link-document-properties-excel-aspose-cells-net)
 Kód oktatóanyag az Aspose.Cells Nethez
 
-### [Menguasai Aspose.Cells .NET untuk Ekstensi Web Excel: Panduan Lengkap](./master-aspose-cells-net-web-extensions-excel)
-Pelajari cara mengakses dan mengelola informasi ekstensi web di Excel menggunakan Aspose.Cells for .NET. Sempurnakan aplikasi Excel Anda dengan fitur otomatisasi yang canggih.
-
 ### [Cara Mendapatkan Koneksi SQL di Excel Menggunakan Aspose.Cells untuk .NET](./retrieve-sql-connections-excel-aspose-cells-net)
 Pelajari cara mengambil detail koneksi SQL secara efisien dari file Excel menggunakan Aspose.Cells untuk .NET, yang meningkatkan kemampuan manajemen data Anda.

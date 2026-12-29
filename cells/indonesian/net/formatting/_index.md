@@ -37,12 +37,6 @@ Dengan tutorial ini, Anda akan belajar cara:
 ### [Cara Menambahkan Batas ke Excel Menggunakan Aspose.Cells .NET untuk Pemformatan yang Disempurnakan](./add-borders-excel-aspose-cells-net)
 Pelajari cara menambahkan batas pada rentang Excel menggunakan Aspose.Cells .NET. Panduan ini mencakup penyiapan, contoh kode, dan aplikasi praktis untuk membuat lembar kerja yang tampak profesional dengan batas khusus.
 
-### [Cara Menambahkan Batas pada Sel Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](./add-borders-excel-cells-aspose-cells-dotnet)
-Pelajari cara menambahkan batas pada sel Excel dengan Aspose.Cells for .NET menggunakan C#. Tingkatkan tampilan visual dan keterbacaan lembar kerja Anda dengan batas yang disesuaikan untuk meningkatkan penyajian data.
-
-### [Cara Menerapkan Bayangan Teks di Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](./apply-text-shadow-aspose-cells-net)
-Pelajari cara menambahkan efek bayangan teks dalam laporan Excel menggunakan Aspose.Cells for .NET. Panduan langkah demi langkah ini mencakup penyiapan, konfigurasi, dan contoh kode untuk meningkatkan daya tarik visual lembar kerja Anda.
-
 ### [Aspose.Cells untuk .NET: Menguasai Penggabungan dan Penataan Sel di Buku Kerja Excel](./aspose-cells-dotnet-cell-merging-styling-guide)
 Pelajari cara menggabungkan sel dan menerapkan gaya menggunakan Aspose.Cells untuk .NET. Tingkatkan otomatisasi Excel Anda dengan font, warna, dan fungsi sel gabungan khusus untuk presentasi dan tata letak data yang lebih baik.
 
@@ -57,9 +51,6 @@ Pelajari cara menerapkan pemformatan bersyarat untuk baris alternatif menggunaka
 
 ### [Aspose.Cells .NET: Cara Membuat & Menata Buku Kerja Excel Secara Terprogram](./aspose-cells-net-create-style-excel-workbooks)
 Pelajari cara membuat dan menata buku kerja Excel menggunakan Aspose.Cells for .NET. Kuasai pembuatan buku kerja otomatis dengan panduan langkah demi langkah ini untuk pembuatan dokumen profesional tanpa instalasi Excel.
-
-### [Membuat Spreadsheet dengan Font Kustom Menggunakan Aspose.Cells .NET: Panduan Lengkap](./aspose-cells-net-custom-font-rendering-spreadsheets)
-Pelajari cara merender spreadsheet dengan font khusus menggunakan Aspose.Cells .NET. Panduan ini mencakup pengaturan font default, penyesuaian dimensi, dan memastikan format yang konsisten di seluruh platform untuk tampilan dokumen yang profesional.
 
 ### [Menguasai Aspose.Cells .NET untuk Pemformatan Bersyarat Excel: Panduan Lengkap](./aspose-cells-net-excel-conditional-formatting-guide)
 Pelajari cara menggunakan Aspose.Cells for .NET untuk menerapkan pemformatan bersyarat tingkat lanjut di Excel. Panduan ini mencakup pembuatan buku kerja, penerapan aturan, dan penyempurnaan penyajian data dengan pemformatan dinamis.
@@ -97,9 +88,6 @@ Pelajari cara mengatur batas sel secara kondisional dengan Aspose.Cells untuk .N
 ### [Kuasai Pemformatan Bersyarat dengan Font Kustom di Excel menggunakan Aspose.Cells untuk .NET dan C#](./conditional-formatting-custom-fonts-aspose-csharp)
 Pelajari cara menerapkan format bersyarat dengan font khusus dalam file Excel menggunakan Aspose.Cells untuk .NET dan C#. Tingkatkan keterbacaan dan daya tarik profesional lembar kerja Anda dengan perubahan font yang dinamis.
 
-### [Cara Mengatur Perataan Teks di Excel menggunakan Aspose.Cells untuk .NET (Panduan Langkah demi Langkah)](./configure-text-alignment-excel-aspose-cells-dot-net)
-Pelajari cara mengonfigurasi perataan teks di sel Excel dengan Aspose.Cells for .NET. Panduan langkah demi langkah ini mencakup pengaturan perataan horizontal dan vertikal, yang meningkatkan keterbacaan dan tampilan profesional laporan Excel Anda.
-
 ### [Konfigurasikan Spasi Baris Kotak Teks di Excel dengan Aspose.Cells .NET: Panduan Langkah demi Langkah](./configure-text-box-line-spacing-aspose-cells-net)
 Pelajari cara mengonfigurasi spasi baris untuk kotak teks di Excel menggunakan Aspose.Cells .NET. Panduan ini mencakup pengaturan, pemformatan teks, dan penyimpanan perubahan Anda untuk meningkatkan keterbacaan teks dalam bentuk Excel.
 
@@ -117,9 +105,6 @@ Pelajari cara mengatur font khusus di kotak teks Excel menggunakan Aspose.Cells 
 
 ### [Cara Menggunakan Format Angka Kustom di .NET dengan Aspose.Cells: Panduan Langkah demi Langkah](./custom-number-formats-net-aspose-cells-guide)
 Pelajari cara menerapkan format angka kustom di .NET menggunakan Aspose.Cells untuk presentasi data Excel yang akurat. Panduan ini mencakup pengaturan, pemformatan tanggal, persentase, dan mata uang dengan pola tampilan khusus.
-
-### [Menyesuaikan Tema Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap untuk Programmer](./customize-excel-themes-aspose-cells-dotnet)
-Pelajari cara menyempurnakan berkas Excel Anda dengan tema khusus menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pengaturan, penyesuaian tema, dan aplikasi praktis untuk menciptakan tampilan dokumen yang konsisten.
 
 ### [Cara Menyesuaikan Ukuran Font di Sel Excel Menggunakan Aspose.Cells .NET | Panduan Lengkap](./customize-font-size-excel-aspose-cells-dotnet)
 Pelajari cara menyesuaikan ukuran font secara terprogram di sel Excel menggunakan Aspose.Cells for .NET. Tingkatkan estetika dokumen dan sederhanakan alur kerja Anda dengan panduan langkah demi langkah kami untuk mengatur ukuran teks.
@@ -142,9 +127,6 @@ Pelajari cara menyesuaikan tinggi baris secara dinamis dalam file Excel mengguna
 ### [Mengotomatiskan Penyesuaian Tinggi Baris Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](./excel-row-heights-aspose-cells-net-guide)
 Pelajari cara menyesuaikan semua tinggi baris di Excel secara efisien dengan Aspose.Cells .NET menggunakan C#. Sempurna untuk menstandardisasi laporan dan menyempurnakan penyajian data dengan tinggi baris yang seragam atau berdasarkan konten.
 
-### [Kuasai Gaya Excel & Ekspor HTML dengan Aspose.Cells .NET](./excel-styles-html-export-aspose-cells-net)
-Pelajari cara menerapkan dan mempertahankan gaya Excel saat mengekspor ke format HTML menggunakan Aspose.Cells untuk .NET. Buat konten spreadsheet yang siap untuk web dengan format yang konsisten.
-
 ### [Menguasai Penataan dan Manajemen Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap](./excel-styling-management-aspose-cells-net)
 Pelajari cara membuat dan menerapkan gaya di Excel menggunakan Aspose.Cells for .NET. Kelola direktori file secara efisien dengan panduan terperinci ini, yang dirancang untuk pengguna pemula dan pengguna tingkat lanjut dalam gaya spreadsheet.
 
@@ -166,9 +148,6 @@ Pelajari cara menyesuaikan pesan kesalahan dan nilai boolean untuk buku kerja Ex
 ### [Menyembunyikan Garis Kisi di Excel menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](./hide-gridlines-excel-aspose-cells-dotnet)
 Pelajari cara menyembunyikan garis kisi dalam lembar kerja Excel menggunakan Aspose.Cells for .NET. Ikuti panduan langkah demi langkah ini untuk menyempurnakan presentasi data Anda dan membuat laporan yang lebih rapi.
 
-### [Menyembunyikan Nilai Nol di Lembar Excel Menggunakan Aspose.Cells untuk .NET](./hide-zero-values-excel-aspose-cells-dotnet)
-Pelajari cara menyembunyikan nilai nol di Excel dengan Aspose.Cells untuk .NET, meningkatkan kejelasan data dan manajemen spreadsheet dengan menghilangkan gangguan visual dari tampilan numerik.
-
 ### [Cara Menerapkan Garis Diagonal Terbalik di Excel Menggunakan Aspose.Cells untuk .NET](./implement-reverse-diagonal-stripes-aspose-cells-net)
 Pelajari cara menerapkan garis diagonal terbalik di Excel menggunakan Aspose.Cells for .NET. Tutorial ini mencakup pengaturan, penerapan, dan aplikasi praktis pemformatan bersyarat dengan isian pola.
 
@@ -186,9 +165,6 @@ Pelajari cara menerapkan format angka bawaan menggunakan Aspose.Cells untuk .NET
 
 ### [Kuasai Pemformatan Pola Kustom di Aspose.Cells untuk .NET: Tingkatkan Laporan Excel](./master-custom-pattern-formatting-aspose-cells-net)
 Pelajari cara menerapkan format pola kustom menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup contoh dan teknik praktis untuk pelaporan keuangan dan pembuatan laporan otomatis dengan pola latar belakang kustom.
-
-### [Menguasai Presisi Angka dengan Aspose.Cells untuk .NET](./master-number-precision-aspose-cells-dotnet)
-Pelajari cara mengontrol presisi desimal dan format numerik di Excel dengan Aspose.Cells for .NET. Buat laporan keuangan profesional dengan tampilan angka yang akurat.
 
 ### [Kuasai Pembaruan Rich Text di Excel Menggunakan Aspose.Cells untuk .NET](./master-rich-text-updates-excel-aspose-cells-net)
 Pelajari cara mengotomatiskan pembaruan teks kaya di Excel dengan Aspose.Cells untuk .NET, menyederhanakan alur kerja Anda, dan meningkatkan presentasi data secara efisien dengan teks yang diformat dalam sel.
@@ -229,23 +205,11 @@ Pelajari cara memutar teks di sel Excel menggunakan Aspose.Cells untuk .NET. Pan
 ### [Cara Mengatur Lebar Kolom di Excel Menggunakan Aspose.Cells untuk .NET - Panduan Lengkap](./set-column-width-excel-aspose-cells-net)
 Kuasai pengaturan lebar kolom dalam file Excel menggunakan Aspose.Cells untuk .NET dengan panduan lengkap ini. Pelajari cara mengotomatiskan pemformatan lembar kerja dan meningkatkan keterbacaan data dengan ukuran kolom yang tepat.
 
-### [Cara Mengatur Lebar Kolom Excel dalam Piksel Menggunakan Aspose.Cells .NET | Panduan untuk Pengembang](./set-column-width-pixels-aspose-cells-dotnet)
-Pelajari cara mengatur lebar kolom dalam piksel menggunakan Aspose.Cells .NET dengan panduan lengkap ini. Sempurna untuk pengembang yang mengerjakan aplikasi berbasis data yang memerlukan pengukuran kolom yang tepat.
-
 ### [Mengatur Lebar Kolom Excel dalam Piksel Menggunakan Aspose.Cells untuk .NET | Panduan Langkah demi Langkah](./set-excel-column-width-pixels-aspose-cells-net)
 Pelajari cara mengatur lebar kolom dalam piksel secara tepat menggunakan Aspose.Cells for .NET dengan panduan lengkap ini. Sempurnakan laporan Excel otomatis Anda hari ini dengan ukuran kolom yang akurat.
 
 ### [Mengatur Warna Font di .NET Excel dengan Aspose.Cells](./set-font-color-net-excel-aspose-cells)
 Kuasai format warna teks di Excel menggunakan Aspose.Cells for .NET. Pelajari cara mengatur warna font secara terprogram untuk visualisasi dan pelaporan data yang lebih baik.
-
-### [Cara Menerapkan Teks Coretan di Excel Menggunakan Aspose.Cells .NET dengan C# - Panduan Pemformatan](./strikeout-text-excel-aspose-cells-net)
-Pelajari cara menerapkan efek coretan secara terprogram di Excel menggunakan Aspose.Cells for .NET. Panduan ini mencakup pengaturan, penerapan, dan aplikasi praktis untuk pemformatan teks yang dicoret.
-
-### [Cara Menata Tabel Excel sebagai HTML Menggunakan Aspose.Cells .NET](./style-excel-tables-html-aspose-cells-net)
-Pelajari cara mengonversi dan menata tabel Excel menjadi HTML yang menarik secara visual menggunakan Aspose.Cells untuk .NET. Sempurnakan penyajian data di web dengan CSS khusus dan format Excel yang dipertahankan.
-
-### [Cara Memvalidasi Format Angka Kustom di Excel dengan Aspose.Cells .NET](./validate-custom-number-formats-aspose-cells-net)
-Pelajari cara menerapkan dan memvalidasi format angka kustom menggunakan Aspose.Cells untuk .NET, memastikan integritas data dalam aplikasi keuangan dan proyek Excel Anda dengan validasi pola angka yang tepat.
 
 ### [Cara Membungkus Teks di Excel Menggunakan Aspose.Cells untuk .NET | Tutorial Pemformatan](./wrap-text-excel-aspose-cells-net)
 Pelajari cara membungkus teks dalam file Excel menggunakan Aspose.Cells untuk .NET, memastikan pemformatan profesional dan keterbacaan yang ditingkatkan dengan menjaga konten sel tetap terlihat tanpa memperluas lebar kolom.

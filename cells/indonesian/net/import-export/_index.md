@@ -30,9 +30,6 @@ Pelajari cara mengintegrasikan data secara efisien ke dalam lembar kerja Excel m
 ### [Petakan XML ke Excel dengan Aspose.Cells .NET](./create-workbook-add-xml-map-aspose-cells-net)
 Kód oktatóanyag az Aspose.Cells Nethez
 
-### [Cara Menerapkan Penyedia Aliran Kustom untuk Ekspor HTML di Aspose.Cells .NET](./custom-stream-provider-html-export-aspose-cells-net)
-Pelajari cara menerapkan penyedia aliran kustom untuk mengekspor buku kerja Excel ke HTML menggunakan Aspose.Cells .NET. Panduan ini mencakup penyiapan, konfigurasi, dan aplikasi di dunia nyata.
-
 ### [Tingkatkan Excel dengan XML dan Aspose.Cells](./excel-customization-aspose-cells-xml)
 Kód oktatóanyag az Aspose.Cells Nethez
 
@@ -47,9 +44,6 @@ Pelajari cara mengekspor sel tertentu dari lembar kerja Excel ke gambar mengguna
 
 ### [Ekspor Bagan Excel ke SVG dengan Aspose.Cells untuk .NET: Panduan Lengkap](./export-excel-charts-svg-aspose-cells-net)
 Pelajari cara mengekspor grafik Excel sebagai grafik vektor yang dapat diskalakan menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, konfigurasi, dan aplikasi praktis.
-
-### [Ekspor Komentar Excel ke HTML Menggunakan Aspose.Cells untuk .NET](./export-excel-comments-to-html-aspose-cells-net)
-Pelajari cara mengekspor komentar dari file Excel ke HTML menggunakan Aspose.Cells untuk .NET, memastikan semua anotasi dipertahankan.
 
 ### [Ekspor Data Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap untuk Ekspor Data yang Lancar](./export-excel-data-aspose-cells-net-guide)
 Pelajari cara mengekspor data dari file Excel menggunakan Aspose.Cells .NET dengan panduan lengkap ini. Kuasai inisialisasi buku kerja, akses lembar kerja, dan ekstraksi data yang dapat disesuaikan.
@@ -71,9 +65,6 @@ Pelajari cara mengekstrak file molekul tertanam (.mol) secara efisien dari buku 
 
 ### [Cara Mengekstrak Detail OData Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](./extract-odata-details-aspose-cells-dotnet)
 Pelajari cara mengekstrak detail OData dengan Aspose.Cells for .NET menggunakan C#. Panduan ini mencakup penyiapan, implementasi, dan aplikasi praktis.
-
-### [Cara Menemukan Nama Elemen Root XML di Excel Menggunakan Aspose.Cells untuk .NET](./find-xml-root-element-name-excel-aspose-cells-net)
-Pelajari cara mengekstrak nama elemen akar dari peta XML di Excel secara efisien menggunakan Aspose.Cells for .NET. Panduan langkah demi langkah ini menyempurnakan alur kerja pemrosesan data Anda.
 
 ### [Cara Menerapkan Penyedia Aliran Kustom di Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](./implement-custom-stream-provider-aspose-cells-dotnet)
 Pelajari cara mengelola sumber daya eksternal di buku kerja Excel dengan Aspose.Cells menggunakan penyedia aliran kustom. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis.
@@ -104,9 +95,6 @@ Pelajari cara mengimpor DataTables ke Excel secara efisien menggunakan Aspose.Ce
 
 ### [Mengimpor JSON ke Excel dengan Mudah menggunakan Aspose.Cells untuk .NET](./import-json-excel-aspose-cells-net)
 Pelajari cara mengimpor data JSON ke Excel secara efisien dengan Aspose.Cells untuk .NET, yang meningkatkan kemampuan analisis data Anda.
-
-### [Cara Mengimpor Data XML ke Excel dengan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](./import-xml-data-net-aspose-cells-guide)
-Pelajari cara mengimpor data XML ke Excel dengan mudah menggunakan Aspose.Cells untuk .NET. Panduan langkah demi langkah ini mencakup penyiapan, contoh kode, dan praktik terbaik.
 
 ### [Menghubungkan Sel Excel ke Data XML Menggunakan Aspose.Cells .NET: Panduan Lengkap](./link-excel-cells-xml-data-aspose-cells-net)
 Pelajari cara mengintegrasikan data XML dinamis ke Excel dengan mudah menggunakan Aspose.Cells untuk .NET. Tutorial ini mencakup penyiapan, teknik penautan, dan aplikasi praktis.

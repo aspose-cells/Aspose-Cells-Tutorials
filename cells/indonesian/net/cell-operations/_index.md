@@ -18,10 +18,8 @@ Kumpulan tutorial ini mencakup semuanya, mulai dari akses dan manipulasi sel das
 ## Bekerja dengan Sel di Excel
 
 ### [Cara Mengakses Sel Excel Berdasarkan Nama Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](./access-cell-by-name-aspose-cells-net)
-### [Mengakses Sel Excel berdasarkan Indeks Baris dan Kolom Menggunakan Aspose.Cells untuk .NET](./access-excel-cells-by-index-aspose-cells-dotnet)
 ### [Mengakses Sel Excel dengan Indeks Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](./access-excel-cells-index-aspose-cells-dotnet)
 ### [Cara Menyesuaikan Ukuran Sel Excel dalam Piksel Menggunakan Aspose.Cells untuk .NET](./adjust-cell-size-pixels-aspose-cells-dotnet)
-### [Cara Mengisi Sel Excel dengan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](./aspose-cells-dotnet-populate-excel-data)
 ### [Mengakses dan Memvalidasi Properti Sel Excel dengan Aspose.Cells untuk .NET](./aspose-cells-net-access-validate-excel-cell-properties)
 ### [Menguasai Penyesuaian Otomatis Baris dalam Sel yang Digabungkan Menggunakan Aspose.Cells untuk .NET](./aspose-cells-net-autofit-rows-merged-cells)
 ### [Menyesuaikan Baris Secara Otomatis di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](./auto-fit-rows-excel-aspose-cells-dotnet-guide)
@@ -34,7 +32,6 @@ Kumpulan tutorial ini mencakup semuanya, mulai dari akses dan manipulasi sel das
 ### [Konversi Referensi Sel Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap](./excel-cell-reference-conversion-aspose-cells-net)
 ### [Menguasai Pencarian Sel Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap](./excel-cell-search-aspose-cells-dotnet)
 ### [Pencarian Sel Excel dengan Aspose.Cells di .NET](./excel-cell-searches-aspose-cells-dotnet)
-### [Mengatur Lebar Kolom di Excel dengan Aspose.Cells .NET](./excel-column-width-aspose-cells-net)
 ### [Menguasai Ekstraksi Data Excel Menggunakan Aspose.Cells untuk .NET | Panduan C#](./excel-data-extraction-aspose-cells-net-guide)
 ### [Pencarian Data Efisien di Excel Menggunakan Aspose.Cells dan C# untuk Pengembang .NET](./master-data-search-excel-aspose-cells-net-csharp)
 Pelajari cara menerapkan fungsi pencarian data yang efektif di Excel menggunakan Aspose.Cells dengan C#. Tingkatkan aplikasi Anda dengan menguasai manajemen data Excel dengan pendekatan dioptimalkan untuk menemukan konten tertentu dalam lembar kerja yang besar.

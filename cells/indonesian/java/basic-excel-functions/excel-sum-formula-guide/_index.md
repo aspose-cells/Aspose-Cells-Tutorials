@@ -220,4 +220,3 @@ A: Anda dapat mengakses dokumentasi komprehensif dan sumber daya tambahan untuk 
 
 - [How to Automate Excel with Aspose.Cells for Java - A Comprehensive Guide](/cells/java/automation-batch-processing/aspose-cells-java-excel-automation-tutorial/)
 - [Master Excel Cell Styling in Java with Aspose.Cells&#58; A Comprehensive Guide](/cells/java/formatting/mastering-cell-styling-aspose-cells-java/)
-- [Master Dynamic Excel Sheets in Java with Aspose.Cells&#58; A Comprehensive Guide](/cells/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)

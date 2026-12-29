@@ -20,9 +20,6 @@ Pelajari cara menambahkan gambar ke bagan di .NET menggunakan Aspose.Cells. Semp
 ### [Tambahkan Kontrol Label ke Bagan menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](./add-label-control-charts-aspose-cells-net)
 Sempurnakan bagan Excel Anda dengan kontrol label menggunakan Aspose.Cells for .NET. Ikuti panduan langkah demi langkah ini untuk menambahkan anotasi yang bermakna dan meningkatkan visualisasi data.
 
-### [Menambahkan Tanda Air WordArt ke Bagan Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](./add-wordart-watermarks-excel-charts-aspose-cells-net)
-Pelajari cara menyempurnakan bagan Excel Anda dengan tanda air WordArt menggunakan Aspose.Cells for .NET. Amankan dan beri merek pada data Anda secara efektif.
-
 ### [Cara Menerapkan Warna Tema dalam Rangkaian Bagan Menggunakan Aspose.Cells untuk .NET](./apply-theme-colors-charts-aspose-cells-dotnet)
 Pelajari cara menyempurnakan bagan Excel Anda dengan warna tema menggunakan Aspose.Cells for .NET. Sederhanakan kustomisasi bagan dan tingkatkan penyajian data.
 
@@ -110,9 +107,6 @@ Pelajari cara membuat dan menyesuaikan grafik Excel yang menakjubkan menggunakan
 ### [Cara Membuat Bagan Waterfall di .NET menggunakan Aspose.Cells: Panduan Langkah demi Langkah](./create-waterfall-chart-aspose-cells-net)
 Pelajari cara membuat dan menyesuaikan diagram waterfall dengan Aspose.Cells untuk .NET. Ikuti panduan langkah demi langkah ini untuk meningkatkan keterampilan visualisasi data Anda.
 
-### [Menyesuaikan Bentuk Label Data Bagan Excel Menggunakan Aspose.Cells .NET - Panduan Lengkap](./customize-chart-data-labels-excel-aspose-cells-net)
-Pelajari cara menyempurnakan bagan Excel Anda dengan menyesuaikan bentuk label data menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup semuanya mulai dari pengaturan hingga aplikasi praktis.
-
 ### [Menyesuaikan Label Bagan Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap](./customize-chart-labels-aspose-cells-dotnet)
 Pelajari cara menyesuaikan label bagan di Excel menggunakan Aspose.Cells for .NET. Sempurnakan presentasi data Anda dengan menyesuaikan bagan dengan konteks budaya yang berbeda.
 
@@ -136,9 +130,6 @@ Pelajari cara mengotomatiskan buku kerja Excel menggunakan Aspose.Cells for .NET
 
 ### [Cara Memfilter Bagan dari Buku Kerja Excel Menggunakan Aspose.Cells .NET untuk Pemrosesan Data yang Ditingkatkan](./excel-chart-filtering-aspose-cells-dotnet)
 Pelajari cara memfilter bagan secara efisien dari buku kerja Excel menggunakan Aspose.Cells .NET, memastikan pemrosesan data yang lancar dan kinerja yang optimal.
-
-### [Otomatisasi Manipulasi Bagan Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap](./excel-chart-manipulation-aspose-cells-net)
-Pelajari cara mengotomatiskan manipulasi bagan di Excel menggunakan Aspose.Cells untuk .NET. Sederhanakan alur kerja Anda dan tingkatkan produktivitas dengan panduan lengkap ini.
 
 ### [Optimasi Bagan Excel dengan Aspose.Cells .NET: Panduan Lengkap](./excel-chart-optimization-aspose-cells-net-guide)
 Kuasai pengoptimalan bagan Excel menggunakan Aspose.Cells .NET untuk mengubah ukuran label data, meningkatkan manajemen buku kerja, dan menyempurnakan presentasi.
@@ -190,6 +181,3 @@ Pelajari cara membaca label sumbu grafik menggunakan Aspose.Cells for .NET denga
 
 ### [Mengonversi Grafik Excel ke PDF Menggunakan Aspose.Cells .NET: Panduan Lengkap](./render-excel-charts-as-pdfs-with-aspose-cells-dotnet)
 Pelajari cara mengotomatiskan konversi grafik Excel menjadi dokumen PDF berkualitas tinggi dengan Aspose.Cells for .NET. Temukan panduan langkah demi langkah dan aplikasi praktis.
-
-### [Mengubah Sumber Data Bagan Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap](./update-excel-chart-data-source-aspose-cells-net)
-Pelajari cara memperbarui sumber data bagan Excel Anda menggunakan Aspose.Cells for .NET dengan panduan terperinci ini. Sempurna untuk mengotomatiskan kumpulan data dinamis.

@@ -45,17 +45,11 @@ Pelajari cara menyalin satu kolom ke beberapa kolom dalam file Excel secara efis
 ### [Panduan Menyalin Baris Excel dengan Aspose.Cells untuk .NET](./aspose-cells-net-copy-excel-rows-guide)
 Kuasai teknik menyalin baris Excel dengan Aspose.Cells untuk .NET. Tutorial ini membahas berbagai pendekatan untuk menduplikasi baris dengan format, rumus, dan data yang tepat sambil tetap menjaga integritas dokumen Excel Anda.
 
-### [Cara Menyembunyikan Baris dan Kolom di Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap](./aspose-cells-net-hide-rows-columns-excel)
-Pelajari cara menyembunyikan baris dan kolom di Excel dengan Aspose.Cells for .NET. Panduan ini mencakup pengaturan, penerapan, dan praktik terbaik untuk mengendalikan visibilitas konten lembar kerja secara terprogram.
-
 ### [Menyesuaikan Kolom Excel Secara Otomatis Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](./autofit-excel-columns-aspose-cells-net)
 Pelajari cara menyesuaikan kolom Excel secara otomatis menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pengaturan, penerapan kode dalam C#, dan aplikasi praktis untuk memastikan data Anda ditampilkan secara optimal tanpa penyesuaian lebar kolom secara manual.
 
 ### [Menyalin Beberapa Kolom di Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap](./copy-multiple-columns-excel-aspose-cells-net-guide)
 Pelajari cara menyalin beberapa kolom di Excel secara efisien menggunakan Aspose.Cells for .NET dengan panduan terperinci ini. Tingkatkan tugas pengelolaan data Anda dan tingkatkan produktivitas melalui duplikasi kolom terprogram.
-
-### [Menyalin Rentang Bernama di C# Menggunakan Aspose.Cells: Panduan Langkah demi Langkah](./copy-named-ranges-csharp-aspose-cells-guide)
-Pelajari cara menyalin rentang bernama dalam file Excel secara efisien menggunakan Aspose.Cells untuk .NET dengan panduan lengkap ini. Kuasai manajemen rentang dan tingkatkan keterampilan manipulasi data Anda dengan menduplikasi rentang bernama beserta nilai dan formatnya.
 
 ### [Cara Membuat dan Menata Rentang Bernama di Excel Menggunakan Aspose.Cells .NET | Panduan Langkah demi Langkah](./create-style-named-ranges-excel-aspose-cells-net)
 Pelajari cara membuat dan menata rentang bernama di Excel dengan Aspose.Cells untuk .NET. Tingkatkan keterampilan pengelolaan data Anda dengan mudah dengan mendefinisikan rentang bernama dengan gaya khusus, sehingga referensi data dan rumus lebih mudah dibaca.
@@ -90,9 +84,6 @@ Pelajari cara mengelola data secara efisien dalam buku kerja Excel yang kompleks
 ### [Menyorot Rentang yang Berpotongan di Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap](./highlight-intersections-aspose-cells-net)
 Pelajari cara mudah menyorot rentang yang berpotongan di Excel dengan Aspose.Cells for .NET. Panduan ini mencakup instalasi, implementasi kode, dan aplikasi praktis untuk mengidentifikasi secara visual di mana rentang saling tumpang tindih.
 
-### [Cara Mengidentifikasi Sel dalam Rentang Bernama Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](./identify-cells-named-range-aspose-cells-net)
-Pelajari cara mengidentifikasi dan mengelola sel dalam rentang bernama secara efisien menggunakan Aspose.Cells untuk .NET, meningkatkan tugas otomatisasi Excel Anda dengan menentukan sel mana yang termasuk dalam rentang bernama tertentu.
-
 ### [Menerapkan Rentang Non-Berurutan dengan Aspose.Cells untuk .NET](./implement-non-sequenced-ranges-aspose-cells-net)
 Kuasai penerapan rentang yang tidak bersebelahan di Excel menggunakan Aspose.Cells untuk .NET. Tutorial ini menunjukkan cara bekerja dengan beberapa rentang terpisah sebagai satu unit untuk pemrosesan data tingkat lanjut.
 
@@ -102,14 +93,8 @@ Pelajari cara membuat dan mengelola 'Izinkan Edit Rentang' di Excel dengan Aspos
 ### [Buat dan Kelola Rentang Excel Secara Efisien dengan Aspose.Cells untuk .NET](./manage-excel-ranges-aspose-cells-net)
 Pelajari cara membuat, memberi nama, dan mengelola rentang Excel secara efisien menggunakan Aspose.Cells untuk .NET. Sederhanakan alur kerja Anda dengan tugas Excel otomatis dalam C# dengan mendefinisikan dan memanipulasi kelompok sel yang logis.
 
-### [Entri Data Efisien di Excel: Menguasai Aspose.Cells .NET untuk Input Rentang Sel](./master-aspose-cells-net-data-input-cell-ranges)
-Otomatiskan entri data ke dalam rentang sel menggunakan Aspose.Cells .NET. Panduan ini mencakup penyiapan, teknik input data, dan pembuatan rentang bernama untuk meningkatkan produktivitas saat mengisi dokumen Excel secara terprogram.
-
 ### [Menggabungkan Rentang di Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap](./master-union-ranges-aspose-cells-net)
 Pelajari cara menyatukan dan menata rentang secara efisien di Excel menggunakan Aspose.Cells for .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis untuk bekerja dengan beberapa rentang sebagai satu kesatuan.
-
-### [Menguasai Penempelan Baris dan Kolom di .NET dengan Aspose.Cells untuk Manajemen Data Excel](./mastering-row-column-pasting-aspose-cells-net)
-Pelajari cara mengelola data Excel secara efisien di aplikasi .NET Anda menggunakan Aspose.Cells. Tutorial ini mencakup teknik penempelan baris dan kolom, pengoptimalan kinerja, dan aplikasi dunia nyata untuk mentransfer data antara berbagai bagian lembar kerja.
 
 ### [Cara Menghapus Panel di Excel Menggunakan Aspose.Cells untuk .NET (Panduan C#)](./remove-excel-panes-aspose-cells-dotnet)
 Pelajari cara menghapus panel terpisah dari buku kerja Excel menggunakan Aspose.Cells untuk .NET. Sederhanakan lembar kerja Anda dengan panduan C# langkah demi langkah ini untuk mengelola tampilan lembar kerja dan panel beku secara terprogram.

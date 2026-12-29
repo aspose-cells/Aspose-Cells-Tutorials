@@ -42,17 +42,11 @@ Pelajari cara mengotomatiskan konfigurasi perintah cetak dalam file Excel menggu
 ### [Mengotomatiskan Pencetakan Excel di Java: Panduan Lengkap Menggunakan Aspose.Cells untuk Header & Footer](./automate-excel-printing-aspose-cells-java/)
 Pelajari cara mengotomatiskan pencetakan Excel dengan Aspose.Cells untuk Java. Panduan ini mencakup pembuatan buku kerja, akses lembar kerja, dan otomatisasi pencetakan untuk menyederhanakan alur kerja dokumen Anda.
 
-### [Cara Menghapus Page Break di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](./clear-page-breaks-excel-aspose-cells-java/)
-Pelajari cara menghapus pemisah halaman horizontal dan vertikal di Excel dengan Aspose.Cells untuk Java. Sederhanakan persiapan dokumen Anda dengan panduan terperinci ini.
-
 ### [Menyalin Pengaturan Pengaturan Halaman Antar Lembar Kerja di Excel Menggunakan Aspose.Cells Java](./copy-page-setup-excel-aspose-cells-java/)
 Pelajari cara menyalin pengaturan pengaturan halaman antar lembar kerja menggunakan Aspose.Cells untuk Java. Sederhanakan pemformatan dokumen Excel Anda dengan panduan lengkap ini.
 
 ### [Membuat Buku Kerja dan Mengatur Ukuran Kertas Kustom Menggunakan Aspose.Cells untuk Java](./create-workbook-custom-paper-size-aspose-cells-java/)
 Pelajari cara mengotomatiskan tugas Excel dengan Aspose.Cells di Java, termasuk membuat buku kerja dan mengatur ukuran kertas khusus.
-
-### [Aktifkan Pratinjau Hentian Halaman di Excel dengan Aspose.Cells untuk Java](./enable-page-break-preview-excel-aspose-cells-java/)
-Tutorial kode untuk Aspose.Words Java
 
 ### [Menguasai Opsi Pencetakan Komentar Excel di Java dengan Aspose.Cells: Panduan Lengkap](./excel-comment-printing-aspose-cells-java/)
 Pelajari cara mencetak komentar Excel menggunakan Aspose.Cells untuk Java. Konfigurasikan opsi seperti No Comments, In Place, dan End of Sheet secara efektif.

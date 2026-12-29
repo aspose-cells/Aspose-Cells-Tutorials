@@ -30,9 +30,6 @@ Pelajari cara menggunakan Aspose.Cells untuk Java untuk mengelola rumus tautan e
 ### [Mengelola Rumus Rentang Bernama dalam Lokal Jerman dengan Aspose.Cells Java](./aspose-cells-java-german-named-ranges/)
 Pelajari cara mengelola rumus rentang bernama menggunakan Aspose.Cells untuk Java, yang dirancang khusus untuk bahasa Jerman. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis.
 
-### [Menguasai Aspose.Cells Java: Menambahkan Gambar dan Rumus di Buku Kerja Excel](./aspose-cells-java-images-formulas-excel/)
-Pelajari cara menggunakan Aspose.Cells untuk Java untuk menambahkan gambar dan rumus ke buku kerja Excel, meningkatkan keterampilan kustomisasi spreadsheet Anda.
-
 ### [Mempertahankan Presisi untuk Angka Besar Menggunakan Aspose.Cells di Java: Panduan Lengkap](./aspose-cells-java-large-numbers-precision/)
 Pelajari cara menggunakan Aspose.Cells untuk Java guna mempertahankan presisi dengan angka-angka besar dalam file Excel. Panduan ini mencakup pengaturan, konfigurasi, dan aplikasi praktis.
 
@@ -63,14 +60,8 @@ Kuasai pendeteksian rumus tertentu dalam file Excel dengan Aspose.Cells untuk Ja
 ### [Cara Menampilkan Rumus Lembar Kerja Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](./display-formula-aspose-cells-java-tutorial/)
 Pelajari cara menggunakan Aspose.Cells untuk Java guna menampilkan rumus dalam lembar kerja Excel dengan tutorial langkah demi langkah ini. Sempurna bagi pengembang yang mengotomatiskan tugas Excel.
 
-### [Kuasai Lembar Excel Dinamis di Java dengan Aspose.Cells: Panduan Lengkap](./dynamic-excel-sheets-aspose-cells-java-guide/)
-Pelajari cara mengotomatiskan tugas Excel di Java menggunakan Aspose.Cells. Panduan ini mencakup pembuatan buku kerja, penataan sel, dan penyimpanan dokumen secara efisien.
-
 ### [Kuasai Fungsi Add-In Excel dengan Aspose.Cells untuk Java](./excel-addin-functions-aspose-cells-java/)
 Tutorial kode untuk Aspose.Words Java
-
-### [Otomatisasi Excel di Java: Memuat Buku Kerja & Menerapkan Rumus Bersama dengan Aspose.Cells](./excel-automation-aspose-cells-java-load-formulas/)
-Pelajari cara mengotomatiskan tugas Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup cara memuat buku kerja dan menerapkan rumus bersama secara efisien.
 
 ### [Cara Menerapkan FormulaText di Aspose.Cells untuk Java: Panduan Langkah demi Langkah](./implementing-formula-text-aspose-cells-java-guide/)
 Pelajari cara mengekstrak teks rumus dari sel Excel menggunakan Aspose.Cells dengan Java. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis.

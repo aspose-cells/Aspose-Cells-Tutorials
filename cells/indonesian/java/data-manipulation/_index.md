@@ -27,9 +27,6 @@ Pelajari cara menggunakan Aspose.Cells untuk Java untuk mengakses dan memproses 
 ### [Cara Menghapus Baris Kosong dari File Excel menggunakan Aspose.Cells untuk Java](./delete-blank-rows-aspose-cells-java/)
 Pelajari cara menghapus baris kosong dalam file Excel secara efisien dengan Aspose.Cells untuk Java. Ikuti panduan langkah demi langkah ini yang dirancang khusus untuk pengembang dan analis data.
 
-### [Kuasai Manajemen Data Excel di Java dengan Aspose.Cells: Panduan Lengkap](./excel-data-management-java-aspose-cells/)
-Pelajari cara mengelola dan memanipulasi data Excel secara efisien menggunakan Aspose.Cells untuk Java. Panduan ini mencakup pemuatan buku kerja, akses sel, dan iterasi melalui kumpulan data.
-
 ### [Menguasai Manipulasi Excel dengan Aspose.Cells di Java: Memuat, Menyimpan, dan Mengelola Bentuk](./excel-manipulation-aspose-cells-java-guide/)
 Pelajari cara memuat, menyimpan, dan memanipulasi bentuk dalam file Excel secara efisien menggunakan Aspose.Cells untuk Java. Tutorial ini mencakup semuanya mulai dari menyiapkan lingkungan hingga manajemen bentuk tingkat lanjut.
 
@@ -50,9 +47,6 @@ Pelajari cara mengotomatiskan penggabungan data di Excel menggunakan Aspose.Cell
 
 ### [Mengisi Excel dengan Data Bertingkat Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](./populate-excel-nested-data-aspose-cells-java/)
 Pelajari cara mengisi lembar Excel secara efisien dengan data bertingkat menggunakan Aspose.Cells untuk Java. Panduan ini mencakup pengaturan buku kerja, penerapan penanda cerdas, dan pemrosesan kumpulan data yang kompleks.
-
-### [Cara Melakukan Penggantian Regex di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](./regex-replacement-excel-aspose-cells-java-guide/)
-Pelajari cara mengotomatiskan penggantian teks dalam file Excel menggunakan regex dengan Aspose.Cells untuk Java. Panduan langkah demi langkah ini mencakup inisialisasi, konfigurasi, dan aplikasi praktis.
 
 ### [Cara Membagi Kolom di Java dengan Aspose.Cells – panduan langkah demi langkah](./how-to-split-columns-in-java-with-aspose-cells-step-by-step/)
 Pelajari cara membagi kolom dalam file Excel menggunakan Aspose.Cells untuk Java dengan panduan langkah demi langkah.

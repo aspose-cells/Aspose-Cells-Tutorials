@@ -27,7 +27,6 @@ Bagian ini berisi tutorial tentang mengotomatiskan tugas-tugas Excel dan mempros
 
 ### Operasi Baris dan Kolom
 - [Otomatisasi Standardisasi Tinggi Baris](./automate-row-height-standardization-aspose-cells-net) Standarisasi tinggi baris secara efisien
-- [Manipulasi Baris Excel dengan Aspose.Cells .NET](./excel-row-manipulation-aspose-cells-net-guide) - Otomatisasi penyalinan baris dengan retensi pemformatan
 
 ## Skenario Otomasi Tingkat Lanjut
 
@@ -48,8 +47,6 @@ Bagian ini berisi tutorial tentang mengotomatiskan tugas-tugas Excel dan mempros
 ## Pemrosesan Batch Beberapa File
 
 ### Direktori dan Manajemen File
-- [Direktori Master dan Manajemen Excel](./mastering-directory-excel-management-aspose-cells-net) - Otomatisasi pembuatan direktori dan kelola beberapa file Excel
-- [Menerapkan Manajemen Direktori dan Excel](./implement-directory-excel-management-aspose-cells-dotnet) - Integrasikan manajemen file ke dalam aplikasi .NET
 - [Siapkan Direktori dan Buat Buku Kerja](./set-up-directories-create-workbooks-aspose-cells-dotnet) - Pembuatan direktori dasar dan buku kerja
 
 ### Pemrosesan File yang Efisien
@@ -85,9 +82,6 @@ Kód oktatóanyag az Aspose.Cells Nethez
 
 ### [Mengotomatiskan Tugas Excel di .NET Menggunakan Aspose.Cells: Panduan Lengkap](./automate-excel-aspose-cells-dotnet)
 Pelajari cara mengotomatiskan tugas Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pembuatan buku kerja, penerapan rumus, dan banyak lagi.
-
-### [Otomatiskan Excel dengan Aspose.Cells untuk .NET](./automate-excel-aspose-cells-dotnet-guide)
-Kód oktatóanyag az Aspose.Cells Nethez
 
 ### [Mengotomatiskan Tugas Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap](./automate-excel-aspose-cells-net)
 Pelajari cara mengotomatiskan dan memanipulasi tugas Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup manipulasi buku kerja, sumber data kustom, dan praktik terbaik.
@@ -140,9 +134,6 @@ Pelajari cara mengotomatiskan Excel dengan Aspose.Cells untuk .NET dengan membua
 ### [Menguasai Otomatisasi Excel di .NET dengan Aspose.Cells: Panduan Lengkap untuk Pemrosesan Batch yang Efisien](./excel-automation-dotnet-aspose-cells-guide)
 Pelajari cara mengotomatiskan tugas Excel secara efisien menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup operasi file, manipulasi lembar kerja, dan praktik terbaik.
 
-### [Otomatisasi Penyalinan Baris Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap](./excel-row-manipulation-aspose-cells-net-guide)
-Kuasai penyalinan baris di Excel dengan Aspose.Cells untuk .NET. Pelajari cara mengotomatiskan tugas, mempertahankan format, dan menyempurnakan alur kerja Anda menggunakan C#.
-
 ### [Otomatisasi Buku Kerja Excel dengan Aspose.Cells .NET: Menguasai Buku Kerja Excel dalam C#](./excel-workbook-automation-aspose-cells-net)
 Pelajari cara mengotomatiskan dan memanipulasi buku kerja Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pembuatan buku kerja, pemformatan sel kustom, penerapan rumus, dan banyak lagi.
 
@@ -154,12 +145,6 @@ Kód oktatóanyag az Aspose.Cells Nethez
 
 ### [Cara Menerapkan Penanda Cerdas Aspose.Cells di C# untuk Pelaporan Excel Dinamis](./implement-aspose-cells-smart-markers-with-csharp)
 Pelajari cara mengotomatiskan pembuatan laporan Excel yang dinamis menggunakan penanda cerdas Aspose.Cells dengan panduan lengkap ini. Kuasai pengaturan dan konfigurasi WorkbookDesigner dalam C#.
-
-### [Kuasai Direktori dan Manajemen Excel di .NET dengan Aspose.Cells untuk .NET](./implement-directory-excel-management-aspose-cells-dotnet)
-Pelajari cara mengelola direktori dan mengotomatiskan tugas Excel secara efisien menggunakan Aspose.Cells untuk .NET. Tingkatkan produktivitas dengan mengintegrasikan manajemen file yang lancar ke dalam aplikasi .NET Anda.
-
-### [Direktori Master dan Manajemen File Excel di .NET dengan Aspose.Cells](./mastering-directory-excel-management-aspose-cells-net)
-Pelajari cara mengotomatiskan pembuatan direktori dan mengelola file Excel menggunakan Aspose.Cells for .NET. Tingkatkan efisiensi pemrosesan data dengan panduan lengkap ini.
 
 ### [Mengotomatiskan Laporan Excel Menggunakan Smart Markers dan Aspose.Cells untuk .NET](./mastering-smart-markers-custom-data-aspose-cells-net)
 Pelajari cara mengotomatiskan laporan Excel yang rumit dengan penanda cerdas menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup sumber data khusus, pemrosesan yang efisien, dan aplikasi di dunia nyata.

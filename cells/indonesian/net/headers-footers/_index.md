@@ -21,9 +21,6 @@ Pelajari cara mengontrol tampilan file Excel dengan menyesuaikan lebar bilah tab
 ### [Cara Menambahkan Hentian Halaman di Excel Menggunakan Aspose.Cells untuk .NET - Panduan Lengkap](./aspose-cells-net-add-page-breaks-excel-workbook)
 Kuasai penambahan pemisah halaman di Excel dengan Aspose.Cells untuk .NET. Pelajari cara meningkatkan keterbacaan laporan dengan menyiapkan dan menggunakan pustaka canggih ini.
 
-### [Cara Mengatur Ukuran Kertas Kustom di Aspose.Cells .NET untuk Rendering PDF](./aspose-cells-net-custom-paper-size)
-Pelajari cara menyesuaikan ukuran kertas untuk lembar kerja menggunakan Aspose.Cells .NET, memastikan dokumen Anda memenuhi persyaratan bisnis tertentu.
-
 ### [Mengatur Margin Halaman di Excel menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](./aspose-cells-net-excel-page-margins-setup)
 Pelajari cara mengatur margin halaman, memusatkan konten, dan menyesuaikan header/footer di Excel dengan Aspose.Cells untuk .NET. Sempurna untuk membuat laporan profesional.
 
@@ -84,20 +81,11 @@ Pelajari cara menggunakan Aspose.Cells untuk .NET untuk mengotomatiskan pengatur
 ### [Kuasai Pencetakan Excel dalam .NET dengan Aspose.Cells: Panduan Lengkap](./mastering-excel-printing-net-aspose-cells)
 Pelajari cara mengelola dan mencetak buku kerja Excel secara efisien menggunakan Aspose.Cells for .NET. Panduan ini mencakup pemuatan, rendering, dan pencetakan lembar kerja dengan pengaturan khusus.
 
-### [Cara Menghapus Hentian Halaman Tertentu dalam Buku Kerja .NET Menggunakan Aspose.Cells untuk File Excel](./remove-page-breaks-net-workbook-aspose-cells)
-Pelajari cara menghapus pemisah halaman tertentu dari buku kerja Excel secara efisien menggunakan Aspose.Cells untuk .NET. Sempurnakan tata letak dan presentasi dokumen Anda dengan panduan langkah demi langkah ini.
-
 ### [Mengatur Header & Footer di Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](./set-headers-footers-excel-aspose-cells-net)
 Pelajari cara mengatur header dan footer secara terprogram di Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup instalasi, konfigurasi, dan aplikasi praktis.
-
-### [Cara Mengatur dan Menyesuaikan Ukuran Kertas di Excel Menggunakan Aspose.Cells .NET](./set-paper-sizes-excel-aspose-cells-net)
-Pelajari cara mengatur ukuran kertas khusus seperti A4, Letter, A3, dan A2 di Excel dengan Aspose.Cells untuk .NET. Ikuti panduan langkah demi langkah kami untuk pemformatan dokumen yang lancar.
 
 ### [Cara Mengatur Area Cetak di Excel Menggunakan Aspose.Cells untuk .NET](./set-print-area-excel-aspose-cells-net)
 Pelajari cara mengatur area cetak tertentu di Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik.
 
 ### [Cara Menentukan Nama Pekerjaan Saat Mencetak File Excel Menggunakan Aspose.Cells untuk .NET](./specify-job-name-printing-excel-aspose-cells-net)
 Pelajari cara menentukan nama pekerjaan saat mencetak file Excel dengan Aspose.Cells untuk .NET. Panduan ini mencakup pengaturan, penyesuaian pekerjaan cetak, dan aplikasi praktis.
-
-### [Cara Mengatur Ukuran Kertas di .NET Excel Menggunakan Aspose.Cells untuk Pencetakan yang Akurat](./tutorial-set-paper-size-net-excel-aspose-cells)
-Pelajari cara menyesuaikan pengaturan ukuran kertas dalam dokumen .NET Excel dengan Aspose.Cells, memastikan format cetak yang tepat seperti A4 atau Letter.

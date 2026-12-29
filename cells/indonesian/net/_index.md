@@ -33,9 +33,6 @@ Terapkan aturan validasi data Excel yang kuat menggunakan Aspose.Cells untuk .NE
 ### [Otomasi & Pemrosesan Batch](./automation-batch-processing/)
 Otomatisasi tugas Excel dan proses beberapa file secara efisien dengan Aspose.Cells untuk .NET.
 
-### [Template & Pelaporan](./templates-reporting/)
-Buat laporan Excel yang dinamis menggunakan penanda pintar, pengikatan data, dan pembuatan berbasis templat.
-
 ### [Mesin Kalkulasi](./calculation-engine/)
 Optimalkan perhitungan rumus Excel dan terapkan logika perhitungan khusus dalam aplikasi .NET.
 
@@ -63,14 +60,8 @@ Sesuaikan pengaturan halaman, header, footer, dan pengaturan cetak dalam dokumen
 ### [Komentar & Anotasi](./comments-annotations/)
 Tambahkan, edit, dan kelola komentar dan diskusi berulir di buku kerja Excel.
 
-### [Keamanan & Perlindungan](./security-protection/)
-Terapkan fitur keamanan dokumen Excel, enkripsi, dan kontrol akses.
-
 ### [Gambar & Bentuk](./images-shapes/)
 Membuat, memanipulasi, dan mengoptimalkan elemen visual dalam lembar kerja Excel.
-
-### [Tabel & Referensi Terstruktur](./tables-structured-references/)
-Bekerja dengan tabel Excel, objek daftar, dan rentang data terstruktur.
 
 ### [Adatelemzés](./data-analysis/)
 Lakukan analisis data tingkat lanjut menggunakan PivotTable, pemfilteran, dan pemrosesan data kompleks.
@@ -100,24 +91,16 @@ Jelajahi tutorial Aspose.Cells untuk .NET untuk menguasai cara bekerja dengan bu
 Pelajari cara menyalin dan menyesuaikan lembar kerja Excel dengan Aspose.Cells untuk .NET. Tutorial terperinci untuk menguasai manipulasi dan pemformatan data.
 ### [Hentian Halaman Excel](./excel-page-breaks/)
 Lihat tutorial terperinci tentang pemisah halaman Excel dengan Aspose.Cells untuk .NET. Sempurnakan tata letak buku kerja Excel Anda dengan mudah.
-### [Excel-tábla védelmének feloldása](./unprotect-excel-sheet/)
-Ismerd meg, hogyan oldhatod fel egy Excel-táblázat védelmét az Aspose.Cells for .NET használatával. Részletes oktatóanyagok fejlesztőknek C#-ban.
 ### [Keamanan Excel](./excel-security/)
 Temukan tutorial keamanan Excel yang komprehensif dengan Aspose.Cells untuk .NET. Lindungi file Excel Anda dan kendalikan akses ke data sensitif.
-### [Excel-tábla védelmének feloldása](./unprotect-excel-sheet/)
-Ismerd meg, hogyan oldhatod fel egy Excel-táblázat védelmét az Aspose.Cells for .NET használatával. Részletes oktatóanyagok fejlesztőknek C#-ban.
 ### [Memasukkan Kontrol ke dalam Bagan](./inserting-controls-in-charts/)
 Temukan tutorial Aspose.Cells untuk .NET tentang menyisipkan kontrol dalam bagan, termasuk menambahkan label, gambar, kotak teks, dan kotak centang untuk menyempurnakan visualisasi data.
 ### [Memanipulasi Jenis Bagan](./manipulating-chart-types/)
 Temukan tutorial manipulasi bagan Aspose.Cells for .NET yang penting, termasuk membuat bagan garis, bagan pai, dan bagan khusus. Pelajari cara memodifikasi bagan dan menerapkan warna tema Microsoft.
-### [Beállítási táblázat megjelenése](./setting-chart-appearance/)
-xplore Aspose.Cells untuk tutorial .NET tentang pengaturan tampilan bagan. Pelajari cara menerapkan tema, mengubah garis kisi, mengatur area bagan, judul, sumbu, dan banyak lagi dengan panduan mudah.
 ### [Operasi Grafik Lanjutan](./advanced-chart-operations/)
 Jelajahi tutorial operasi bagan tingkat lanjut untuk Aspose.Cells for .NET, termasuk bagan 3D, ukuran bagan, label centang, dan banyak lagi, dengan panduan yang mudah diikuti.
 ### [Pembuatan dan Konversi Grafik](./chart-rendering-and-conversion/)
 Jelajahi tutorial Aspose.Cells untuk .NET tentang rendering bagan, konversi, dan pembuatan PDF dengan ukuran halaman yang diinginkan. Panduan langkah demi langkah untuk penanganan bagan Excel yang lancar.
-### [Diagramadatokkal való munka](./working-with-chart-data/)
-Fedezz fel átfogó Aspose.Cells for .NET oktatóanyagokat, amelyek a diagramadatokkal való munkára összpontosítanak. Tanulj meg diagramokat létrehozni és testreszabni.
 ### [Menyesuaikan Sumbu dan Unit Bagan](./customizing-chart-axes-and-units/)
 Kuasai kustomisasi sumbu grafik di Aspose.Cells untuk .NET dengan tutorial mudah. Pelajari cara menangani unit otomatis dan membaca label sumbu seperti seorang profesional Excel.
 ### [Bekerja dengan Hyperlink di Excel](./excel-working-with-hyperlinks/)
@@ -182,22 +165,14 @@ Buka kemampuan Aspose.Cells untuk .NET dengan tutorial komprehensif kami tentang
 Jelajahi tutorial Aspose.Cells untuk .NET yang menampilkan panduan tingkat lanjut tentang mengonversi dan merender file Excel ke berbagai format dengan mudah.
 ### [Keamanan dan Enkripsi](./security-and-encryption/)
 Manfaatkan kekuatan Aspose.Cells untuk .NET dengan tutorial kami tentang keamanan dan enkripsi. Pelajari cara mendeteksi dan mengenkripsi file dengan mudah.
-### [Munkalap műveletek](./worksheet-operations/)
-Engedd szabadjára az Aspose.Cells for .NET teljes potenciálját ezekkel a gyakorlati oktatóanyagokkal, amelyek a munkalapműveleteket és az Excel-fájlok fejlesztését ismertetik.
 ### [Konversi ke PDF](./conversion-to-pdf/)
 Ubah file Excel dan bagan Anda menjadi PDF yang lancar dengan tutorial Aspose.Cells untuk .NET yang mudah diikuti.
 ### [Operasi Gambar dan Bagan](./image-and-chart-operations/)
 Jelajahi panduan lengkap tentang tutorial Aspose.Cells untuk .NET. Pelajari tentang operasi gambar dan bagan untuk meningkatkan produktivitas Anda.
-### [XPS és PDF műveletek](./xps-and-pdf-operations/)
-Fedezze fel az Aspose.Cells for .NET átfogó XPS és PDF műveletekkel kapcsolatos oktatóanyagait, amelyekkel egyszerűsítheti a fájlkonvertálást.
 ### [Operasi Tautan dan Konfigurasi](./link-and-configuration-operations/)
 Temukan tutorial lengkap tentang Aspose.Cells untuk .NET, termasuk konfigurasi tautan dan banyak lagi. Sempurna bagi pengembang yang ingin menyempurnakan aplikasi Excel mereka.
-### [Betűtípusok használata táblázatokban](./working-with-fonts-in-spreadsheets/)
-Ismerkedjen meg az Aspose.Cells .NET-hez való használatáról szóló alapvető oktatóanyagokkal, amelyek a táblázatokban a betűtípus-kezelésre és az optimális dokumentummegjelenítés biztosítására összpontosítanak.
 ### [Pemformatan dan Gaya Excel](./excel-formatting-and-styling/)
 Temukan tutorial penting Aspose.Cells untuk .NET tentang pemformatan dan gaya Excel. Tingkatkan lembar kerja Anda dengan panduan praktis langkah demi langkah.
-### [Betűtípusok használata az Excelben](./working-with-fonts-in-excel/)
-Engedd szabadjára az Aspose.Cells for .NET erejét az Excelben használt betűtípusok használatáról szóló oktatóanyagokkal, a színek beállításától a stílusok alkalmazásáig a lenyűgöző táblázatokhoz.
 ### [Tema dan Pemformatan Excel](./excel-themes-and-formatting/)
 Jelajahi tutorial Aspose.Cells untuk .NET tentang cara menyesuaikan tema Excel, mengatur warna tema, dan memanfaatkan warna tema secara terprogram. Tingkatkan keterampilan Excel Anda.
 ### [Memformat Baris dan Kolom di Excel](./formatting-rows-and-columns-in-excel/)
@@ -234,33 +209,7 @@ Tingkatkan keterampilan Anda dengan Aspose.Cells untuk .NET. Pelajari tutorial u
 Tutorial Aspose.Cells untuk .NET tentang merender add-in Office di Excel ke PDF dan mengabaikan kesalahan selama konversi Excel ke PDF. Sederhanakan tugas dokumen Anda.
 ### [Manajemen Baris dan Kolom](./row-and-column-management/)
 Manfaatkan kekuatan Aspose.Cells untuk .NET dengan tutorial lengkap kami tentang manajemen baris dan kolom untuk meningkatkan keterampilan Excel Anda dengan mudah.
-### [Méret és térköz testreszabása](./size-and-spacing-customization/)
-Javítsa Excel-fájljait az Aspose.Cells for .NET segítségével. Fedezzen fel könnyen követhető oktatóanyagokat a méret és a térköz testreszabásához, az oszlopszélességek és a sormagasságok egyszerű beállításához.
 ### [Penyesuaian Otomatis Baris dan Kolom](./row-column-autofit-conversion/)
 Kuasai penyesuaian baris dan kolom secara otomatis di Excel dengan Aspose.Cells untuk .NET. Sempurnakan tampilan data dengan tutorial langkah demi langkah untuk lembar kerja yang jelas dan profesional.
 ### [Manajemen Pemotong Excel](./excel-slicers-management/)
 Jelajahi tutorial lengkap tentang mengelola pemotong Excel dengan Aspose.Cells untuk .NET. Pelajari cara membuat, memperbarui, memformat, dan mengekspor pemotong dengan mudah.
-### [Intelligens jelölők az Aspose.Cells-ben dinamikus adatokhoz](./smart-markers-dynamic-data/)
-Fedezd fel az Aspose.Cells for .NET intelligens jelölőit bemutató oktatóanyagokat dinamikus Excel-jelentések létrehozásához. Tanuld meg, hogyan adhatsz hozzá címkéket, hogyan töltsd ki automatikusan az adatokat, hogyan használj képleteket és sok mást.
-### [Táblázatok és listák](./tables-and-lists/)
-Fedezze fel az átfogó Aspose.Cells for .NET oktatóanyagokat, hogy hatékonyan kezelhesse az Excel-adatokat, táblázatokat hozhasson létre, és könnyen követhető útmutatókkal fejlessze készségeit.
-### [Aspose.Cells munkafüzet-műveletek](./workbook-operations/)
-Ismerkedjen meg az Aspose.Cells for .NET munkafüzet oktatóanyagaival, amelyek az adathozzáférést, az XML testreszabását, az aláírásokat, a webbővítményeket és egyebeket tárgyalják. Könnyen fejlesztheti Excel automatizálási készségeit.
-### [Munkafüzet beállításai](./workbook-settings/)
-Fedezd fel az átfogó Aspose.Cells for .NET oktatóanyagokat, amelyek a munkafüzetek beállításait, külső forrásokat és egyebeket tárgyalnak.
-### [Munkafüzet VBA projekt](./workbook-vba-project/)
-Engedd szabadjára az Excel erejét az Aspose.Cells for .NET segítségével. Fedezz fel átfogó oktatóanyagokat a VBA-projektek védelméről, a felhasználói űrlapok másolásáról és a munkafüzet biztonságossá tételéről.
-### [Munkalap megjelenítése](./worksheet-display/)
-Fedezze fel az Aspose.Cells for .NET oktatóanyagok átfogó listáját. Fejlessze Excel-ismereteit a munkalapok főbb funkcióit bemutató lépésenkénti útmutatókkal.
-### [Munkalapkezelés](./worksheet-management/)
-Buka kekuatan Aspose.Cells untuk .NET dengan tutorial komprehensif kami yang memandu Anda melalui manajemen lembar kerja dengan petunjuk langkah demi langkah.
-### [Munkalap Oldalbeállítási funkciók](./worksheet-page-setup-features/)
-Ismerd meg az Aspose.Cells for .NET munkalapbeállítási oktatóanyagait, beleértve az oldalbeállítások másolását, a papírméret kezelését és a nyomtatási minőség beállítását Excel-munkalapokon.
-### [Munkalap biztonság](./worksheet-security/)
-Fedezze fel az Excel biztonságának titkait. Fedezze fel átfogó Aspose.Cells for .NET oktatóanyagainkat, hogy könnyedén megvédhesse, szerkeszthesse és kezelhesse munkalapjait.
-### [Munkalap Értékműveletek](./worksheet-value-operations/)
-Fedezze fel az Aspose.Cells for .NET alapvető oktatóanyagait, amelyek a munkalap értékműveleteit ismertetik az Excel-projektek fejlesztése érdekében.
-### [Munkalap műveletek](./worksheet-operations/)
-Ismerkedjen meg az Aspose.Cells for .NET munkafüzet oktatóanyagaival, amelyek az adathozzáférést, az XML testreszabását, az aláírásokat, a webbővítményeket és egyebeket tárgyalják. Könnyen fejlesztheti Excel automatizálási készségeit.
-### [XML térképműveletek](./xml-map-operations/)
-Fedezz fel átfogó Aspose.Cells for .NET oktatóanyagokat, amelyek XML map műveleteket ismertetnek, hogy könnyedén fejleszthesd Excel-készségeidet.

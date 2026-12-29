@@ -11,9 +11,6 @@ Analisis data merupakan landasan pengambilan keputusan yang matang, dan Excel me
 
 ## Tutorial Analisis Data
 
-### [Mengakses Sumber Data Eksternal Tabel Pivot di .NET menggunakan Aspose.Cells](./access-pivot-table-data-aspose-cells-dotnet)
-Pelajari cara mengakses sumber data eksternal tabel pivot dengan Aspose.Cells untuk .NET, mengoptimalkan alur kerja analisis data Anda, dan meningkatkan kemampuan pengambilan keputusan.
-
 ### [Cara Mengakses Informasi Penyegaran Tabel Pivot dengan Aspose.Cells .NET untuk Analisis Data](./access-pivot-table-refresh-info-aspose-cells-net)
 Pelajari cara menggunakan Aspose.Cells .NET untuk mengakses dan menampilkan informasi penyegaran tabel pivot secara efisien, meningkatkan proses analisis data Anda.
 
@@ -44,12 +41,6 @@ Pelajari cara mengotomatiskan penghitungan subtotal di Excel dengan Aspose.Cells
 ### [Mengotomatiskan Tabel Pivot di Excel menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](./automate-pivot-tables-aspose-cells-dotnet)
 Pelajari cara mengotomatiskan modifikasi tabel pivot di buku kerja Excel dengan Aspose.Cells untuk .NET. Panduan ini mencakup cara memuat, mengonfigurasi, dan menyimpan perubahan secara efisien.
 
-### [Mengubah Tata Letak Tabel Pivot Excel Secara Efisien Menggunakan Aspose.Cells untuk .NET](./change-excel-pivot-table-layouts-aspose-cells-net)
-Pelajari cara mengubah tata letak PivotTable Excel menggunakan Aspose.Cells for .NET dalam C#. Kuasai formulir Compact, Outline, dan Tabular dengan panduan langkah demi langkah kami.
-
-### [Cara Mengubah Sumber Data Tabel Pivot Menggunakan Aspose.Cells untuk .NET | Panduan Analisis Data](./change-pivot-table-source-aspose-cells-net)
-Pelajari cara memperbarui data sumber tabel pivot secara efisien di Excel menggunakan Aspose.Cells untuk .NET. Ikuti panduan langkah demi langkah ini untuk mengotomatiskan tugas analisis data Anda.
-
 ### [Membuat Tabel Pivot dalam File ODS Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](./create-pivot-tables-ods-aspose-cells-dotnet)
 Pelajari cara membuat dan mengelola tabel pivot dalam file OpenDocument Spreadsheet (ODS) menggunakan Aspose.Cells untuk .NET. Panduan ini menyediakan tutorial langkah demi langkah dengan contoh kode.
 
@@ -61,9 +52,6 @@ Pelajari cara menyesuaikan subtotal dalam lembar kerja Excel menggunakan Aspose.
 
 ### [Menyesuaikan Label Tabel Pivot di .NET Menggunakan Aspose.Cells: Panduan Lengkap](./customize-pivot-table-labels-aspose-cells-net)
 Pelajari cara menyesuaikan label tabel pivot dengan Aspose.Cells untuk .NET. Panduan ini mencakup penggantian pengaturan default, penerapan fitur globalisasi, dan penyimpanan sebagai PDF.
-
-### [Menonaktifkan Pita PivotTable di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](./disable-pivottable-ribbon-aspose-cells-net)
-Pelajari cara menonaktifkan pita tabel pivot di Excel menggunakan Aspose.Cells untuk .NET, meningkatkan keamanan data dan kesederhanaan UI.
 
 ### [Pengelompokan Buku Kerja Excel dengan Aspose.Cells .NET](./excel-aspose-cells-net-workbook-grouping)
 Kód oktatóanyag az Aspose.Cells Nethez
@@ -88,9 +76,6 @@ Pelajari cara mengelola skenario Excel secara terprogram menggunakan Aspose.Cell
 
 ### [Cara Menerapkan Aspose.Cells .NET untuk Penyortiran Data Numerik di Excel](./implement-aspose-cells-dotnet-sort-data-numerically)
 Pelajari cara mengurutkan data secara numerik menggunakan Aspose.Cells dengan C#. Tingkatkan efisiensi dan akurasi analisis data Anda.
-
-### [Cara Menerapkan Autofilter Excel 'EndsWith' Menggunakan Aspose.Cells untuk .NET](./implement-autofilter-endswith-aspose-cells-dotnet)
-Pelajari cara menggunakan Aspose.Cells for .NET untuk menerapkan filter 'EndsWith' di Excel, yang akan menyederhanakan alur kerja analisis data Anda. Sempurna untuk pengembang dan bisnis.
 
 ### [Cara Menerapkan Filter Otomatis di Excel menggunakan Aspose.Cells untuk .NET (Panduan Analisis Data)](./implement-autofilter-excel-aspose-cells-dotnet)
 Pelajari cara menerapkan filter otomatis secara terprogram di Excel dengan Aspose.Cells for .NET. Panduan ini mencakup instalasi, manipulasi buku kerja, dan aplikasi praktis.

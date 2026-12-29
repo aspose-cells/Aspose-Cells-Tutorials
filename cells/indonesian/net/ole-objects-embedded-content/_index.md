@@ -33,9 +33,6 @@ Pelajari cara mengekspor sertifikat VBA dari file Excel dengan aman menggunakan 
 ### [Ekstrak Objek OLE dari Excel Menggunakan Aspose.Cells](./extract-ole-objects-excel-aspose-cells-dotnet)
 Kód oktatóanyag az Aspose.Cells Nethez
 
-### [Panduan untuk Mengelola Objek OLE di Excel Menggunakan Aspose.Cells untuk .NET](./managing-ole-objects-excel-aspose-cells-net)
-Pelajari cara mengelola objek OLE yang tertanam di Excel menggunakan Aspose.Cells. Panduan ini mencakup pengaturan dan perolehan pengenal kelas, yang ideal untuk meningkatkan sistem manajemen dokumen.
-
 ### [Cara Memodifikasi Label Objek OLE di Excel Menggunakan Aspose.Cells untuk .NET](./modify-ole-object-labels-excel-aspose-cells-net)
 Pelajari cara mengakses dan memodifikasi label objek OLE di Excel secara efisien dengan Aspose.Cells for .NET. Sempurna untuk mengotomatiskan manajemen konten tertanam.
 

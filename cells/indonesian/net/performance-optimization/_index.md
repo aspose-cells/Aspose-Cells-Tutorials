@@ -27,12 +27,6 @@ Pelajari cara meningkatkan kinerja dengan membaca nilai sel secara bersamaan men
 ### [Benchmark File Excel Besar dengan Aspose.Cells .NET untuk Optimasi Performa](./benchmark-large-excel-files-aspose-cells-net)
 Pelajari cara melakukan benchmark pemuatan file Excel berukuran besar menggunakan Aspose.Cells for .NET. Optimalkan tugas pemrosesan data Anda secara efisien dengan panduan langkah demi langkah ini.
 
-### [Meningkatkan Kinerja Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](./boost-excel-performance-aspose-cells-dotnet)
-Pelajari cara meningkatkan kecepatan pembuatan file Excel secara signifikan menggunakan Aspose.Cells for .NET. Panduan ini mencakup teknik penyiapan, penerapan, dan pengoptimalan kinerja.
-
-### [Cara Membuat dan Mengoptimalkan File Excel Besar Menggunakan Aspose.Cells .NET untuk Efisiensi Kinerja](./create-optimize-excel-aspose-cells-dotnet)
-Pelajari cara membuat dan mengoptimalkan file Excel berukuran besar secara efisien dengan Aspose.Cells .NET. Panduan ini mencakup penyiapan, pengisian data, dan pembandingan kinerja dalam lingkungan .NET.
-
 ### [Membaca File Excel Besar Secara Efisien dengan Aspose.Cells .NET: Panduan untuk Optimasi Kinerja](./efficiently-read-large-excel-files-aspose-cells-dot-net)
 Pelajari cara membaca file Excel besar secara efisien menggunakan Aspose.Cells untuk .NET, mengoptimalkan penggunaan memori dan meningkatkan kinerja dalam aplikasi Anda.
 
@@ -59,15 +53,6 @@ Pelajari cara mengelola pengaturan Excel AutoRecovery menggunakan Aspose.Cells u
 
 ### [Mengoptimalkan Buku Kerja Excel dengan Mengatur Perhitungan Rumus Manual di Aspose.Cells untuk .NET](./optimize-excel-manual-formula-calculation-aspose-cells-net)
 Pelajari cara meningkatkan kinerja buku kerja Excel dengan menyetel mode perhitungan rumus ke manual menggunakan Aspose.Cells untuk .NET. Tingkatkan efisiensi dan kendali atas lembar kerja Anda.
-
-### [Optimalkan Pemrosesan Excel di .NET dengan Aspose.Cells: Panduan Kinerja](./optimize-excel-processing-aspose-cells-net)
-Pelajari cara meningkatkan kinerja saat memproses file Excel berukuran besar menggunakan Aspose.Cells for .NET. Panduan ini mencakup pemuatan buku kerja yang efisien dan pengoptimalan perhitungan rumus.
-
-### [Optimalkan Rendering Excel dengan Aspose.Cells .NET: Kuasai Penyelarasan dan Ketepatan Teks](./optimize-excel-rendering-aspose-cells-net)
-Pelajari cara mengoptimalkan tampilan Excel menggunakan Aspose.Cells untuk .NET. Tingkatkan perataan dan ketepatan teks dalam PDF dan gambar dengan TextCrossType.
-
-### [Mengoptimalkan Penggunaan Memori di Buku Kerja Excel .NET dengan Aspose.Cells](./optimize-memory-aspose-cells-net)
-Pelajari cara mengelola memori secara efisien dalam aplikasi .NET menggunakan Aspose.Cells untuk buku kerja Excel. Tingkatkan kinerja dan kurangi konsumsi sumber daya.
 
 ### [Mengoptimalkan Awalan Kutipan dalam Lembar Kerja .NET Menggunakan Aspose.Cells](./optimize-quote-prefix-aspose-cells-net)
 Pelajari cara mengoptimalkan awalan kutipan dalam lembar kerja .NET dengan Aspose.Cells untuk pemformatan dan konsistensi data yang lebih baik.

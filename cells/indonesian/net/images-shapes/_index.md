@@ -22,9 +22,6 @@ Pelajari cara menyempurnakan lembar kerja Excel Anda dengan menambahkan kontrol 
 ### [Menambahkan Bentuk Oval ke Excel dengan Aspose.Cells untuk .NET | Panduan Langkah demi Langkah](./add-oval-shapes-excel-aspose-cells-dotnet)
 Pelajari cara menambahkan dan menyesuaikan bentuk oval di Excel menggunakan Aspose.Cells for .NET. Sempurnakan presentasi data Anda dengan mudah.
 
-### [Cara Menambahkan Gambar ke Excel menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah untuk Pengembang](./add-pictures-excel-aspose-cells-net)
-Pelajari cara menambahkan gambar ke berkas Excel secara terprogram dengan mudah menggunakan Aspose.Cells untuk .NET. Ikuti panduan lengkap kami yang menampilkan contoh kode C#.
-
 ### [Cara Menambahkan Kontrol Persegi Panjang di Excel Menggunakan Aspose.Cells untuk .NET](./add-rectangle-control-aspose-cells-net)
 Pelajari cara menambahkan dan menyesuaikan kontrol persegi panjang di Excel dengan Aspose.Cells for .NET. Ikuti panduan langkah demi langkah ini untuk menyempurnakan lembar kerja Anda.
 
@@ -70,14 +67,8 @@ Pelajari cara membaca efek cahaya bentuk di Excel menggunakan Aspose.Cells for .
 ### [Aspose.Cells .NET: Menyegarkan Bentuk Terkait Bagan Excel Secara Efisien dengan C#](./aspose-cells-net-refresh-linked-shapes-excel-charts)
 Pelajari cara menyegarkan bentuk yang ditautkan dalam bagan Excel menggunakan Aspose.Cells untuk .NET dan C#. Sempurnakan keterampilan representasi data dinamis Anda.
 
-### [Cara Mengidentifikasi SmartArt di Excel menggunakan Aspose.Cells .NET](./aspose-cells-net-smartart-identification-excel)
-Pelajari cara mengidentifikasi bentuk SmartArt dalam file Excel dengan Aspose.Cells untuk .NET. Sederhanakan tugas visualisasi data Anda dengan panduan lengkap ini.
-
 ### [Mengubah Lembar Excel menjadi Gambar Menggunakan Aspose.Cells .NET: Panduan Lengkap](./convert-excel-sheets-to-images-aspose-cells-net)
 Pelajari cara mengonversi lembar Excel menjadi gambar menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pemuatan buku kerja, merender lembar sebagai JPEG atau PNG, dan menyimpannya secara efisien.
-
-### [Mengubah SmartArt menjadi Bentuk Grup di Excel Menggunakan Aspose.Cells .NET](./convert-smartart-group-shapes-aspose-cells-net)
-Pelajari cara mengonversi objek SmartArt ke dalam bentuk grup di file Excel menggunakan pustaka Aspose.Cells for .NET yang canggih. Sederhanakan alur kerja dokumen Anda dengan panduan lengkap ini.
 
 ### [Menyalin Gambar Antar Lembar Kerja Excel Menggunakan Aspose.Cells untuk .NET](./copy-pictures-between-worksheets-aspose-cells-net)
 Pelajari cara menyalin gambar antar lembar kerja di Excel secara efisien menggunakan Aspose.Cells for .NET. Panduan ini menyediakan petunjuk langkah demi langkah dan praktik terbaik.
@@ -109,17 +100,11 @@ Pelajari cara mengekstrak dan menyimpan gambar latar belakang ODS menggunakan As
 ### [Ekstrak Titik Koneksi Bentuk Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](./extract-shape-connection-points-aspose-cells-dotnet)
 Pelajari cara mengekstrak titik koneksi bentuk di Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, penerapan kode, dan aplikasi praktis.
 
-### [Cara Mengekstrak Teks dari SmartArt di Excel Menggunakan Aspose.Cells untuk .NET](./extract-smartart-text-excel-aspose-cells-net)
-Pelajari cara mengekstrak teks secara terprogram dari bentuk SmartArt di Microsoft Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pemuatan file, akses lembar kerja, dan pengoptimalan kinerja.
-
 ### [Membuat Bar Data di .NET Menggunakan Aspose.Cells: Panduan Lengkap](./generate-databar-images-net-aspose-cells)
 Pelajari cara membuat bilah data dinamis dengan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis untuk visualisasi data yang lebih baik.
 
 ### [Membuat Thumbnail Lembar Kerja Excel Menggunakan Aspose.Cells untuk .NET | Panduan Langkah demi Langkah](./generate-excel-worksheet-thumbnails-aspose-cells-net)
 Pelajari cara membuat gambar mini lembar kerja Excel berkualitas tinggi dengan Aspose.Cells for .NET. Ikuti panduan langkah demi langkah ini untuk menyempurnakan presentasi data Anda.
-
-### [Cara Menerapkan Efek Bayangan ke Bentuk di Excel Menggunakan Aspose.Cells .NET](./implement-shadow-effects-excel-shapes-aspose-cells-dotnet)
-Pelajari cara menyempurnakan lembar kerja Excel Anda dengan menerapkan efek bayangan pada bentuk menggunakan Aspose.Cells .NET. Ikuti panduan langkah demi langkah kami untuk visual presentasi yang lebih baik.
 
 ### [Cara Memasukkan Gambar ke Excel menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](./insert-image-into-excel-aspose-cells-net)
 Pelajari cara mengunduh dan menyisipkan gambar ke dalam buku kerja Excel menggunakan Aspose.Cells untuk .NET. Panduan ini menyediakan langkah-langkah terperinci, contoh kode dalam Java dan C#, serta aplikasi praktis.
@@ -162,9 +147,6 @@ Pelajari cara memutar teks dalam bentuk di Excel menggunakan Aspose.Cells for .N
 
 ### [Mengatur Gambar Latar Belakang di Excel dengan Aspose.Cells .NET](./set-background-picture-excel-aspose-cells-dotnet)
 Kód oktatóanyag az Aspose.Cells Nethez
-
-### [Cara Menyusun Gambar sebagai Tekstur di Dalam Bentuk Menggunakan Aspose.Cells .NET | Panduan Langkah demi Langkah](./tile-picture-texture-shapes-aspose-cells-net)
-Pelajari cara menyempurnakan dokumen Excel Anda dengan menyusun gambar sebagai tekstur di dalam bentuk menggunakan Aspose.Cells for .NET. Ikuti panduan langkah demi langkah ini untuk penyempurnaan pencitraan merek dan estetika.
 
 ### [Cara Mengotomatiskan Pembaruan Teks SmartArt di Excel Menggunakan Aspose.Cells .NET](./update-smartart-text-aspose-cells-net)
 Pelajari cara mengotomatiskan pembaruan teks SmartArt di buku kerja Excel dengan Aspose.Cells untuk .NET, menghemat waktu dan mengurangi kesalahan.

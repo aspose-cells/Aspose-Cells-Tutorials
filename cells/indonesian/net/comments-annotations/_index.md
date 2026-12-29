@@ -26,20 +26,11 @@ Pelajari cara menyesuaikan buku kerja dan komentar di Excel menggunakan Aspose.C
 ### [Mengubah Arah Teks di Komentar Excel Menggunakan Aspose.Cells .NET](./change-text-direction-excel-comments-aspose-cells-net)
 Pelajari cara mengubah arah teks dalam komentar Excel dengan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik.
 
-### [Membuat Buku Kerja dengan Komentar Berulir Menggunakan Aspose.Cells .NET API](./create-excel-workbook-threaded-comments-aspose-cells-net)
-Pelajari cara membuat dan mengelola komentar berulir dengan mudah di buku kerja Excel menggunakan pustaka Aspose.Cells .NET. Sempurna untuk manajemen proyek, pelaporan keuangan, dan penyuntingan kolaboratif.
-
 ### [Edit Komentar Berulir Excel dengan Aspose.Cells .NET](./edit-excel-threaded-comments-aspose-cells-net)
 Kód oktatóanyag az Aspose.Cells Nethez
 
 ### [Cara Menerapkan dan Memformat Komentar Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](./implement-format-excel-comments-aspose-cells-net)
 Kuasai penambahan dan pemformatan komentar dalam file Excel dengan Aspose.Cells untuk .NET. Ikuti panduan lengkap kami untuk menyempurnakan spreadsheet Anda secara terprogram.
-
-### [Cara Mengontrol Komentar dalam Ekspor HTML .NET Menggunakan Aspose.Cells](./net-html-export-comment-control-aspose-cells)
-Pelajari cara mengontrol komentar selama ekspor Excel ke HTML dengan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, konfigurasi, dan praktik terbaik.
-
-### [Mencetak Komentar Excel dalam PDF Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](./print-excel-comments-pdf-aspose-cells-net)
-Pelajari cara mencetak komentar Excel dalam PDF dengan Aspose.Cells for .NET. Panduan ini mencakup proses penyiapan, konfigurasi, dan konversi.
 
 ### [Membaca Komentar Berulir di Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap](./read-threaded-comments-excel-aspose-cells-dotnet)
 Pelajari cara membaca komentar berulir dari file Excel secara efisien menggunakan Aspose.Cells untuk .NET, yang akan meningkatkan keterampilan kolaborasi dan manajemen data Anda.

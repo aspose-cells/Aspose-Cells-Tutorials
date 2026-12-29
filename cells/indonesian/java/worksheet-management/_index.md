@@ -21,23 +21,11 @@ Kuasai manipulasi lembar kerja dengan tutorial Java Aspose.Cells kami yang terpe
 ### [Mengakses Lembar Kerja Excel secara Efisien berdasarkan Nama Menggunakan Aspose.Cells di Java](./access-excel-sheets-name-aspose-cells-java/)
 Pelajari cara mengakses lembar kerja tertentu berdasarkan nama menggunakan Aspose.Cells untuk Java. Sederhanakan penanganan data Anda dengan panduan lengkap ini.
 
-### [Cara Menambahkan Lembar Kerja di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](./add-spreadsheets-excel-aspose-cells-java/)
-Pelajari cara menambahkan lembar kerja ke berkas Excel secara terprogram menggunakan Aspose.Cells untuk Java. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis.
-
 ### [Buat Beberapa Lembar di Excel dengan Java – Panduan Lengkap Berbasis Template](./create-multiple-sheets-in-excel-with-java-complete-template/)
 Pelajari cara membuat banyak lembar kerja di Excel secara otomatis menggunakan Java dengan template lengkap dari Aspose.Cells.
 
-### [Cara Memasukkan Kolom di Excel Menggunakan Aspose.Cells untuk Java - Panduan Lengkap](./aspose-cells-java-insert-column-excel/)
-Kuasai cara memasukkan kolom ke dalam lembar kerja Excel Anda dengan Aspose.Cells untuk Java. Ikuti panduan terperinci ini untuk mengotomatiskan pembuatan laporan dan meningkatkan pengelolaan data.
-
-### [Sisipkan Baris dengan Pemformatan di Excel menggunakan Aspose.Cells Java](./aspose-cells-java-insert-row-formatting/)
-Pelajari cara menyisipkan baris dengan format di file Excel menggunakan pustaka Aspose.Cells untuk Java. Ikuti panduan langkah demi langkah ini untuk manajemen lembar kerja yang lancar.
-
 ### [Cara Memasukkan Baris ke Buku Kerja Excel Menggunakan Aspose.Cells untuk Java](./aspose-cells-java-insert-rows-excel-workbooks/)
 Tutorial kode untuk Aspose.Words Java
-
-### [Memuat Lembar Tertentu secara Efisien dalam Buku Kerja Excel Menggunakan Aspose.Cells untuk Java](./aspose-cells-java-load-specific-sheets/)
-Pelajari cara memuat lembar tertentu dari file Excel besar menggunakan Aspose.Cells untuk Java, mengoptimalkan kinerja dan penggunaan sumber daya.
 
 ### [Memindahkan Lembar Excel dengan Mudah di Java dengan Aspose.Cells: Panduan Lengkap](./aspose-cells-java-move-excel-sheets/)
 Pelajari cara memindahkan, mengakses, dan mengelola lembar Excel dengan mudah menggunakan Aspose.Cells untuk Java. Kuasai manipulasi buku kerja dengan panduan langkah demi langkah kami.

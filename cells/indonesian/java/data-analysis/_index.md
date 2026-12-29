@@ -18,9 +18,6 @@ Tutorial analisis data kami menunjukkan kepada Anda cara mengimplementasikan fit
 
 ## Tutorial yang Tersedia
 
-### [Mengotomatiskan Pemfilteran Excel dengan Aspose.Cells di Java: Panduan Lengkap Implementasi AutoFilter](./aspose-cells-java-apply-autofilter-excel/)
-Pelajari cara mengotomatiskan penyaringan Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup inisialisasi buku kerja, penerapan penyaringan otomatis, dan penyimpanan data yang difilter secara efisien.
-
 ### [Menerapkan Filter Otomatis 'Berakhir Dengan' di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](./aspose-cells-java-autofilter-ends-with/)
 Pelajari cara mengotomatiskan penyaringan Excel dengan fungsi 'Ends With' menggunakan Aspose.Cells untuk Java. Tingkatkan alur kerja analisis data Anda secara efisien.
 
@@ -152,9 +149,6 @@ Tutorial kode untuk Aspose.Words Java
 
 ### [Menguasai Optimasi Tabel Pivot di Java dengan Aspose.Cells: Teknik Refresh dan Sort](./mastering-aspose-cells-java-pivot-tables/)
 Pelajari cara memuat, menyegarkan, mengurutkan, dan menyembunyikan baris dalam tabel pivot secara efisien menggunakan Aspose.Cells untuk Java. Tingkatkan keterampilan analisis data Anda hari ini.
-
-### [Mengoptimalkan Pemuatan Tabel Pivot di Java menggunakan Aspose.Cells: Panduan Lengkap](./optimize-pivot-table-loading-aspose-cells-java/)
-Pelajari cara mengoptimalkan pemuatan tabel pivot dengan Aspose.Cells untuk Java. Panduan ini mencakup pemrosesan data yang efisien, penyegaran tabel dinamis, dan peningkatan kinerja.
 
 ### [Mengoptimalkan Tabel Pivot di Java Menggunakan Aspose.Cells: Panduan Lengkap](./optimize-pivot-tables-java-aspose-cells/)
 Pelajari cara mengoptimalkan tabel pivot dalam file Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup semuanya mulai dari menyiapkan lingkungan hingga memodifikasi dan menyegarkan bidang data.

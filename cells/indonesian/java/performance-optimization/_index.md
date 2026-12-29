@@ -42,14 +42,8 @@ Pelajari cara menggunakan LightCellsDataHandler dengan Aspose.Cells di Java untu
 ### [Optimalkan Pemuatan Java Excel dengan Aspose.Cells: Terapkan Filter Lembar Kerja Kustom untuk Peningkatan Kinerja](./java-excel-optimization-aspose-cells-filters/)
 Pelajari cara meningkatkan kinerja dan mengelola sumber daya secara efisien dengan mengoptimalkan pemuatan Java Excel menggunakan Aspose.Cells. Temukan bagaimana filter lembar kerja kustom dapat menyederhanakan pemrosesan data Anda.
 
-### [Manajemen Excel yang Efisien di Java dengan Aspose.Cells: Panduan Lengkap](./master-aspose-cells-java-excel-management/)
-Pelajari cara menyederhanakan pengelolaan berkas Excel menggunakan Aspose.Cells untuk Java. Tutorial ini mencakup cara memuat, memodifikasi, dan menyimpan buku kerja secara efisien.
-
 ### [Mengoptimalkan Kompresi XLSB di Java Menggunakan Aspose.Cells: Panduan Lengkap](./master-xlsb-compression-java-aspose-cells/)
 Pelajari cara mengompres file XLSB secara efisien dengan Java menggunakan Aspose.Cells. Kuasai tingkat kompresi dan optimalkan kinerja untuk kumpulan data Excel yang besar.
-
-### [Optimalkan File Excel: Hapus Gaya yang Tidak Digunakan Menggunakan Aspose.Cells Java untuk Performa yang Lebih Baik](./optimize-excel-aspose-cells-java-remove-styles/)
-Pelajari cara menghapus gaya yang tidak digunakan secara efisien dari file Excel menggunakan Aspose.Cells Java, meningkatkan kinerja dan mengurangi ukuran file.
 
 ### [Mengoptimalkan Rendering Excel di Java dengan Aspose.Cells: Tips Performa dan Contoh Kode](./optimize-excel-rendering-aspose-cells-java/)
 Pelajari cara mengoptimalkan rendering Excel menggunakan Aspose.Cells untuk Java. Tingkatkan kinerja, kualitas gambar, dan temukan praktik terbaik untuk manipulasi Excel yang lancar.

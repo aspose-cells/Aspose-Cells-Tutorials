@@ -27,9 +27,6 @@ Pelajari cara menyederhanakan alur kerja Excel Anda menggunakan Aspose.Cells unt
 ### [Aspose.Cells Java: Menguasai Koneksi Buku Kerja Excel untuk Integrasi dan Analisis Data](./aspose-cells-java-excel-connections/)
 Pelajari cara mengelola dan menganalisis koneksi eksternal di buku kerja Excel menggunakan Aspose.Cells untuk Java. Sederhanakan alur kerja integrasi data Anda dengan panduan lengkap ini.
 
-### [Ekspor Data Mudah dari Excel menggunakan Aspose.Cells untuk Java](./aspose-cells-java-excel-data-export/)
-Kuasai ekspor data yang lancar dari file Excel dengan Aspose.Cells untuk Java. Pelajari cara menyiapkan dan menerapkan alur kerja data yang efisien.
-
 ### [Cara Mengekspor Data Excel ke HTML5 Menggunakan Aspose.Cells Java](./aspose-cells-java-export-excel-html5/)
 Pelajari cara mengonversi file Excel ke format HTML5 menggunakan Aspose.Cells untuk Java, yang meningkatkan kemampuan pelaporan web dan berbagi data.
 

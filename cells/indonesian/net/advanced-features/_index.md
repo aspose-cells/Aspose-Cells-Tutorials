@@ -51,9 +51,6 @@ Pelajari cara membuat, mengelola, dan mengotomatiskan buku kerja Excel menggunak
 ### [Menguasai Tautan Eksternal Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap](./excel-external-links-aspose-cells-dotnet-guide)
 Pelajari cara mengelola dan menampilkan tautan eksternal di buku kerja Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, pemuatan buku kerja, dan pengulangan melalui tautan.
 
-### [Menguasai Tautan Eksternal Excel Menggunakan C# dan Aspose.Cells: Panduan Lengkap untuk Pengembang .NET](./excel-external-links-csharp-aspose-cells-guide)
-Pelajari cara mengelola tautan eksternal di Excel dengan C# menggunakan Aspose.Cells. Panduan ini mencakup penyiapan, pengambilan rentang yang ditautkan, dan pengoptimalan kinerja.
-
 ### [Menguasai Manajemen Hyperlink Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](./excel-hyperlink-management-aspose-cells-dotnet)
 Pelajari cara mengelola dan mengotomatiskan hyperlink di Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pengaturan, pengambilan, modifikasi, dan penghapusan hyperlink secara efisien.
 
@@ -72,14 +69,8 @@ Pelajari cara memuat dan memodifikasi modul VBA di Excel menggunakan Aspose.Cell
 ### [Menguasai Tautan Eksternal di Excel dengan Aspose.Cells .NET: Panduan Lengkap untuk Pengembang](./manage-excel-external-links-aspose-cells-net)
 Pelajari cara mengelola tautan eksternal di Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pemuatan, modifikasi, dan pembaruan sumber data secara efisien.
 
-### [Mengelola Koneksi Eksternal dalam File XLSB dengan Aspose.Cells .NET: Panduan Lengkap](./manage-external-connections-aspose-cells-net-xlsb)
-Pelajari cara mengelola koneksi eksternal dalam file XLSB menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup cara membaca, memodifikasi, dan menyimpan koneksi basis data secara efisien.
-
 ### [Menguasai Fitur .NET Excel Menggunakan Aspose.Cells: Panduan Lengkap](./master-net-excel-features-aspose-cells-guide)
 Tingkatkan aplikasi .NET Anda dengan fitur Excel tingkat lanjut menggunakan Aspose.Cells. Pelajari pengaturan direktori, manajemen lembar kerja, dan perlindungan data.
-
-### [Koneksi Buku Kerja Master dengan Aspose.Cells untuk .NET: Penanganan Data Lanjutan di Excel](./master-workbook-connections-aspose-cells-net)
-Pelajari cara mengelola dan mengekstrak data dari buku kerja Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pemuatan, pemeriksaan, dan pencetakan detail koneksi buku kerja.
 
 ### [Instansiasi Buku Kerja Utama & Hyperlink di Aspose.Cells](./mastering-workbook-instantiation-hyperlink-management-aspose-cells-net)
 Kód oktatóanyag az Aspose.Cells Nethez
@@ -92,12 +83,6 @@ Pelajari cara mengotomatiskan dan memodifikasi makro VBA di Excel dengan Aspose.
 
 ### [Kuasai Otomatisasi Excel .NET dengan Aspose.Cells untuk Hyperlink](./net-excel-automation-aspose-cells-hyperlinks)
 Kód oktatóanyag az Aspose.Cells Nethez
-
-### [Mengoptimalkan Pemotong Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](./optimize-excel-slicers-aspose-cells-net)
-Pelajari cara mengoptimalkan pemotong Excel dengan Aspose.Cells untuk .NET. Panduan ini mencakup pemuatan buku kerja, konfigurasi properti pemotong, dan penyimpanan file.
-
-### [Hapus Slicer dari File Excel Secara Efisien Menggunakan Aspose.Cells untuk .NET](./remove-slicers-excel-aspose-cells-dotnet)
-Pelajari cara menyederhanakan buku kerja Excel Anda dengan menghapus pemotong menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, contoh kode, dan praktik terbaik.
 
 ### [Cara Memperbarui Item Pemotong Excel Menggunakan Aspose.Cells untuk .NET](./update-excel-slicers-aspose-cells-net)
 Pelajari cara memperbarui item pemotong Excel secara terprogram menggunakan Aspose.Cells untuk .NET, dengan panduan langkah demi langkah tentang penyiapan, penerapan, dan penyimpanan perubahan.

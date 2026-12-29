@@ -32,9 +32,6 @@ Pelajari cara menetapkan nama pada sel di Excel dengan Java menggunakan Aspose.C
 ### [Buat rentang bernama dan deteksi nama duplikat di Excel](./create-a-named-range-and-detect-duplicate-name-in-excel/)
 Mendeteksi dan menangani nama rentang duplikat dalam file Excel.
 
-### [Mengakses Rentang Tampilan Maksimum di Buku Kerja Excel menggunakan Aspose.Cells Java](./aspose-cells-java-max-display-range/)
-Pelajari cara mengakses rentang tampilan maksimum lembar kerja di Excel menggunakan Aspose.Cells untuk Java. Kuasai fitur ini dengan panduan langkah demi langkah kami.
-
 ### [Cara Memilih Rentang Sel di Excel Menggunakan Aspose.Cells untuk Java (Panduan 2023)](./aspose-cells-java-select-cell-ranges-excel/)
 Kuasai pemilihan rentang sel di Excel dengan Aspose.Cells untuk Java. Panduan ini mencakup penyiapan, contoh kode, dan kiat performa.
 
@@ -82,9 +79,6 @@ Tutorial kode untuk Aspose.Words Java
 
 ### [Kuasai Manajemen Rentang Excel dengan Aspose.Cells untuk Java: Panduan Lengkap](./mastering-excel-range-management-aspose-cells-java/)
 Pelajari cara mengelola dan memanipulasi rentang data secara efisien di Excel menggunakan Aspose.Cells untuk Java. Ideal untuk mengotomatiskan laporan dan membangun aplikasi berbasis data.
-
-### [Memisahkan Sel Excel di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah](./unmerge-excel-cells-aspose-cells-java-guide/)
-Pelajari cara memisahkan sel dalam file Excel secara efisien menggunakan Aspose.Cells untuk Java. Panduan ini mencakup pengaturan, deteksi, dan pemisahan sel yang digabungkan dengan contoh kode.
 
 ### [Menyalin rentang antar buku kerja di Java – panduan langkah demi langkah](./copy-range-between-workbooks-in-java-step-by-step-guide/)
 Pelajari cara menyalin rentang sel antara buku kerja Excel menggunakan Aspose.Cells untuk Java dengan panduan langkah demi langkah.
