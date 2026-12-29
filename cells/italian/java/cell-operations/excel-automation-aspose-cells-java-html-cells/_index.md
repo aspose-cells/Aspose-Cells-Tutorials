@@ -12,10 +12,6 @@ url: /it/java/cell-operations/excel-automation-aspose-cells-java-html-cells/
 weight: 1
 ---
 
-" inside Q. Keep as is.
-
-Now produce final content.
-
 # Come creare una cartella di lavoro con Aspose.Cells per Java: incorporare HTML nelle celle
 
 ## Introduzione

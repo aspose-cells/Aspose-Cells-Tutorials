@@ -14,10 +14,6 @@ url: /tr/java/automation-batch-processing/aspose-cells-java-two-three-color-scal
 weight: 1
 ---
 
--by-step in order - do not skip sections". We'll keep order.
-
-Now produce final content.
-
 # Aspose.Cells Java ile Excel Raporlarını Otomatikleştirin
 
 ## Giriş
