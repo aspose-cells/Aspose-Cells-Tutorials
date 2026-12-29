@@ -146,20 +146,20 @@ Készen állsz mélyebbre merülni? Próbáld ki ezeket a technikákat a projekt
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
-V1: Igen, elkezdheti egy [ingyenes próba](https://releases.aspose.com/cells/net/), amely teljes hozzáférést biztosít az összes funkcióhoz.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, elkezdheti egy [ingyenes próba](https://releases.aspose.com/cells/net/), amely teljes hozzáférést biztosít az összes funkcióhoz.
 
-**2. kérdés: Hogyan konvertálhatok több diagramot egy Excel fájlból PDF formátumba?**
-A2: Ismételje át a következőt: `Charts` gyűjtemény a munkalapodban, és alkalmazd a `ToPdf()` metódust minden exportálni kívánt diagramhoz.
+**Hogyan konvertálhatok több diagramot egy Excel fájlból PDF formátumba?**  
+Ismételje át a következőt: `Charts` gyűjtemény a munkalapodban, és alkalmazd a `ToPdf()` metódust minden exportálni kívánt diagramhoz.
 
-**3. kérdés: Milyen gyakori problémák merülhetnek fel az Aspose.Cells telepítésével kapcsolatban?**
+**Milyen gyakori problémák merülhetnek fel az Aspose.Cells telepítésével kapcsolatban?**  
 3. válasz: Győződjön meg arról, hogy minden függőség megfelelően telepítve van. Használja a csomagkezelő parancsait a hiányzó összetevők ellenőrzéséhez és javításához.
 
-**4. kérdés: Lehetséges a PDF kimeneti beállítások testreszabása diagramok exportálásakor?**
-V4: Igen, az Aspose.Cells lehetővé teszi a PDF exportálási folyamatának különböző beállításainak konfigurálását további metódusok és paraméterek segítségével.
+**Lehetséges a PDF kimeneti beállítások testreszabása diagramok exportálásakor?**  
+Igen, az Aspose.Cells lehetővé teszi a PDF exportálási folyamatának különböző beállításainak konfigurálását további metódusok és paraméterek segítségével.
 
-**5. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-A5: Csak a szükséges adatokat dolgozza fel adott munkalapok vagy tartományok elérésével. Ez csökkenti a memóriahasználatot és javítja a teljesítményt.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+Csak a szükséges adatokat dolgozza fel adott munkalapok vagy tartományok elérésével. Ez csökkenti a memóriahasználatot és javítja a teljesítményt.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

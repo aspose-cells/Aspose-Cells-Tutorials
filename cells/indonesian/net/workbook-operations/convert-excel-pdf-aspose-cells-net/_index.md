@@ -122,20 +122,20 @@ Készen állsz a továbbiakra? Fedezd fel az Aspose.Cells további funkcióit, v
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells-t a .NET-en kívül más programozási nyelvekkel is?**
-V1: Igen, az Aspose különféle platformokhoz kínál könyvtárakat, beleértve a Java, C++ és Python nyelveket is.
+**Használhatom az Aspose.Cells-t a .NET-en kívül más programozási nyelvekkel is?**  
+Igen, az Aspose különféle platformokhoz kínál könyvtárakat, beleértve a Java, C++ és Python nyelveket is.
 
-**2. kérdés: Van-e korlátozás arra vonatkozóan, hogy egyszerre hány fájlt konvertálhatok?**
-A2: Nincsenek inherens korlátok, de a nagy kötegek feldolgozása megkövetelheti a memóriahasználat optimalizálását.
+**Van-e korlátozás arra vonatkozóan, hogy egyszerre hány fájlt konvertálhatok?**  
+Nincsenek inherens korlátok, de a nagy kötegek feldolgozása megkövetelheti a memóriahasználat optimalizálását.
 
-**3. kérdés: Hogyan oldhatom meg a fájlkonvertálás során fellépő hibákat?**
+**Hogyan oldhatom meg a fájlkonvertálás során fellépő hibákat?**  
 3. válasz: Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy az Aspose.Cells megfelelően telepítve van. Tekintse át a konkrét problémákkal kapcsolatos hibaüzeneteket.
 
-**4. kérdés: Testreszabhatom a PDF kimeneti formátumát?**
-V4: Igen, az Aspose.Cells beállításokat kínál a PDF megjelenésének módosításához, például az oldalmérethez és a tájoláshoz.
+**Testreszabhatom a PDF kimeneti formátumát?**  
+Igen, az Aspose.Cells beállításokat kínál a PDF megjelenésének módosításához, például az oldalmérethez és a tájoláshoz.
 
-**5. kérdés: Mi van, ha ezen az oktatóanyagon túl is szükségem van segítségre?**
-A5: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) további segítséget kérhetnek a közösségüktől és a támogató csapatuktól.
+**Mi van, ha ezen az oktatóanyagon túl is szükségem van segítségre?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) további segítséget kérhetnek a közösségüktől és a támogató csapatuktól.
 
 ## Erőforrás
 

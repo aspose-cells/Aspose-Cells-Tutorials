@@ -139,19 +139,19 @@ Készen állsz, hogy továbbmenj? Merülj el benne! [Az Aspose dokumentációja]
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells-t nem .NET környezetekben?**  
+**Használhatom az Aspose.Cells-t nem .NET környezetekben?**  
 Igen, az Aspose többek között Java, C++ és Python könyvtárakat biztosít. Ellenőrizze [Aspose dokumentáció](https://reference.aspose.com/cells/net/) további részletekért.
 
-**2. kérdés: Milyen gyakori problémák merülnek fel a termékcsaládok formázásakor?**  
+**Milyen gyakori problémák merülnek fel a termékcsaládok formázásakor?**  
 Győződjön meg arról, hogy a stílusattribútumok helyesen vannak beállítva és alkalmazhatók a következő használatával: `StyleFlag`.
 
-**3. kérdés: Hogyan kezelhetek hatékonyan nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+**Hogyan kezelhetek hatékonyan nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
 Az Aspose által biztosított streaming API-k használata a memóriahasználat kezeléséhez.
 
-**4. kérdés: Van mód feltételes formázás alkalmazására?**  
+**Van mód feltételes formázás alkalmazására?**  
 Igen, az Aspose.Cells támogatja az összetett feltételes formátumokat. Példákat a dokumentációban talál.
 
-**5. kérdés: Integrálhatom az Aspose.Cells-t felhőszolgáltatásokkal?**  
+**Integrálhatom az Aspose.Cells-t felhőszolgáltatásokkal?**  
 Feltétlenül! Fedezd fel [Aspose Cloud API-k](https://products.aspose.cloud/cells/family/) a zökkenőmentes integráció érdekében.
 
 ## Erőforrás

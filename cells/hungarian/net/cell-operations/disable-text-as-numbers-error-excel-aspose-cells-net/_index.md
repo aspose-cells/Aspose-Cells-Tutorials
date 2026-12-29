@@ -145,20 +145,20 @@ Ezzel az oktatóanyaggal megtanultad, hogyan tilthatod le programozottan a „Sz
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells?**
-A1: Az Aspose.Cells egy hatékony függvénykönyvtár Excel-táblázatok programozott kezeléséhez .NET alkalmazásokban.
+**Mi az Aspose.Cells?**  
+Az Aspose.Cells egy hatékony függvénykönyvtár Excel-táblázatok programozott kezeléséhez .NET alkalmazásokban.
 
-**2. kérdés: Hogyan alkalmazhatom a módosításokat több munkalapra?**
-A2: Ismételje át az egyes munkalapokat, és alkalmazza a hibaellenőrzési beállításokat a fentiekhez hasonlóan.
+**Hogyan alkalmazhatom a módosításokat több munkalapra?**  
+Ismételje át az egyes munkalapokat, és alkalmazza a hibaellenőrzési beállításokat a fentiekhez hasonlóan.
 
-**3. kérdés: Vissza lehet-e fordítani ezt a funkciót, ha szükséges?**
+**Vissza lehet-e fordítani ezt a funkciót, ha szükséges?**  
 3. válasz: Igen, újra engedélyezheti a „Szöveg számként” funkciót a következő beállítással: `SetErrorCheck(ErrorCheckType.TextNumber, true)`.
 
-**4. kérdés: Milyen gyakori hibák fordulhatnak elő az Aspose.Cells for .NET használatakor?**
+**Milyen gyakori hibák fordulhatnak elő az Aspose.Cells for .NET használatakor?**  
 4. válasz: Gyakori problémák lehetnek a helytelen fájlelérési utak vagy az elavult függvénytár-verziók. Mindig győződjön meg arról, hogy a környezete megfelelően van beállítva.
 
-**5. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-A5: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért mind a közösség tagjaitól, mind az Aspose munkatársaitól.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért mind a közösség tagjaitól, mind az Aspose munkatársaitól.
 
 ## Erőforrás
 

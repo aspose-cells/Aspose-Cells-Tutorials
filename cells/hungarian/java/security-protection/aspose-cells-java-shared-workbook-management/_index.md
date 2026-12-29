@@ -119,20 +119,21 @@ Ez az útmutató az Aspose.Cells for Java használatával megosztott munkafüzet
 - Próbálja meg megvalósítani ezeket a megoldásokat a projektjeiben, hogy valós előnyöket tapasztaljon.
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for Java programot?**
+
+**Hogyan telepíthetem az Aspose.Cells for Java programot?**  
 1. válasz: Használjon Mavent vagy Gradle-t a függőség projektbe való felvételéhez. Részletes utasításokért lásd a fenti beállítási részt.
 
-**2. kérdés: Használhatom az Aspose.Cells-t licenc nélkül?**
-A2: Igen, korlátozásokkal. Fontolja meg ideiglenes licenc igénylését a teljes funkciók feloldásához a fejlesztés során.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, korlátozásokkal. Fontolja meg ideiglenes licenc igénylését a teljes funkciók feloldásához a fejlesztés során.
 
-**3. kérdés: Melyek a megosztott munkafüzetek használatának fő előnyei?**
-A3: A megosztott munkafüzetek valós idejű együttműködést és hatékony módosításkövetést tesznek lehetővé több felhasználó között.
+**Melyek a megosztott munkafüzetek használatának fő előnyei?**  
+A megosztott munkafüzetek valós idejű együttműködést és hatékony módosításkövetést tesznek lehetővé több felhasználó között.
 
-**4. kérdés: Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**
-A4: Az Aspose.Cells által biztosított memóriahatékony metódusok használata nagy adathalmazok hatékony kezeléséhez.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**  
+Az Aspose.Cells által biztosított memóriahatékony metódusok használata nagy adathalmazok hatékony kezeléséhez.
 
-**5. kérdés: Kompatibilis az Aspose.Cells más Java keretrendszerekkel?**
-A5: Igen, jól integrálható olyan népszerű keretrendszerekkel, mint a Spring és a Hibernate.
+**Kompatibilis az Aspose.Cells más Java keretrendszerekkel?**  
+Igen, jól integrálható olyan népszerű keretrendszerekkel, mint a Spring és a Hibernate.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/)

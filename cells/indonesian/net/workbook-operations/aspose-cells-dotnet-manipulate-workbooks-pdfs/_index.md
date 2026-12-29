@@ -206,25 +206,20 @@ Készen áll a következő lépésre? Implementálja ezeket a megoldásokat a pr
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan állítsam be az Aspose.Cells-t, ha a Visual Studio-tól eltérő IDE-t használok?**
-
+**Hogyan állítsam be az Aspose.Cells-t, ha a Visual Studio-tól eltérő IDE-t használok?**  
 1. válasz: Az Aspose.Cells a legtöbb .NET-kompatibilis IDE-ben konfigurálható a könyvtár helyes hivatkozásának biztosításával, hasonlóan a NuGet csomagok telepítési lépéseihez.
 
-**2. kérdés: Módosíthatom a meglévő PDF-könyvjelzőket az Aspose.Cells segítségével?**
+**Módosíthatom a meglévő PDF-könyvjelzőket az Aspose.Cells segítségével?**  
+Bár az Aspose.Cells kiválóan alkalmas könyvjelzők létrehozására PDF-ek létrehozásakor, előfordulhat, hogy az Aspose.PDF-et kell használnia a dokumentumban lévő meglévő könyvjelzők szerkesztéséhez.
 
-A2: Bár az Aspose.Cells kiválóan alkalmas könyvjelzők létrehozására PDF-ek létrehozásakor, előfordulhat, hogy az Aspose.PDF-et kell használnia a dokumentumban lévő meglévő könyvjelzők szerkesztéséhez.
+**Mi történik, ha a munkafüzetem képleteket tartalmaz?**  
+Az Aspose.Cells kiszámítja és figyelembe veszi a képletek eredményeit a munkafüzet PDF formátumban történő mentésekor. Konvertálás előtt győződjön meg arról, hogy minden képlet helyesen van beállítva.
 
-**3. kérdés: Mi történik, ha a munkafüzetem képleteket tartalmaz?**
+**Lehetséges képeket hozzáadni Excel cellákhoz az Aspose.Cells használatával?**  
+Igen, képeket szúrhat be cellákba az Aspose.Cells for .NET-ben elérhető további metódusok kihasználásával, például `Worksheet.Pictures`.
 
-A3: Az Aspose.Cells kiszámítja és figyelembe veszi a képletek eredményeit a munkafüzet PDF formátumban történő mentésekor. Konvertálás előtt győződjön meg arról, hogy minden képlet helyesen van beállítva.
-
-**4. kérdés: Lehetséges képeket hozzáadni Excel cellákhoz az Aspose.Cells használatával?**
-
-A4: Igen, képeket szúrhat be cellákba az Aspose.Cells for .NET-ben elérhető további metódusok kihasználásával, például `Worksheet.Pictures`.
-
-**5. kérdés: Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells segítségével?**
-
-V5: Használjon streamelési és kötegelt feldolgozási technikákat a memóriahasználat hatékony kezeléséhez. A nagy adathalmazok kezelésével kapcsolatos konkrét útmutatásért lásd az Aspose dokumentációját.
+**Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells segítségével?**  
+Használjon streamelési és kötegelt feldolgozási technikákat a memóriahasználat hatékony kezeléséhez. A nagy adathalmazok kezelésével kapcsolatos konkrét útmutatásért lásd az Aspose dokumentációját.
 
 ## Erőforrás
 

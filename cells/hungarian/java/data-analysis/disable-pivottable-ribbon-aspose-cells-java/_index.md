@@ -134,20 +134,20 @@ Nyugodtan próbáld ki ezt a megoldást, és nézd meg, hogyan javíthatja a mun
 
 ## GYIK szekció
 
-**1. kérdés: Mi a kimutatástábla menüszalagjának letiltásának fő előnye?**
-A1: Leegyszerűsíti a felhasználói felületet azáltal, hogy eltávolítja a felesleges interaktív elemeket, így az automatizálás egyszerűbbé válik.
+**Mi a kimutatástábla menüszalagjának letiltásának fő előnye?**  
+A: Leegyszerűsíti a felhasználói felületet azáltal, hogy eltávolítja a felesleges interaktív elemeket, így az automatizálás egyszerűbbé válik.
 
-**2. kérdés: Használhatom az Aspose.Cells for Java-t más programozási nyelvekkel?**
-A2: Igen, az Aspose.Cells több nyelven is elérhető, beleértve a .NET-et és a C++-t is.
+**Használhatom az Aspose.Cells for Java-t más programozási nyelvekkel?**  
+A: Igen, az Aspose.Cells több nyelven is elérhető, beleértve a .NET-et és a C++-t is.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat Javában?**
-A3: Optimalizálja a memóriakezelést az adatok darabokban történő feldolgozásával vagy hatékony algoritmusok használatával az erőforrás-fogyasztás csökkentése érdekében.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat Javában?**  
+A: Optimalizálja a memóriakezelést az adatok darabokban történő feldolgozásával vagy hatékony algoritmusok használatával az erőforrás-fogyasztás csökkentése érdekében.
 
-**4. kérdés: Van mód a PivotTable-ok generálásának automatizálására az Aspose.Cells segítségével?**
-A4: Természetesen programozottan is létrehozhat és kezelhet kimutatástáblákat, beleértve a tulajdonságaik szükség szerinti beállítását is.
+**Van mód a PivotTable-ok generálásának automatizálására az Aspose.Cells segítségével?**  
+A: Természetesen programozottan is létrehozhat és kezelhet kimutatástáblákat, beleértve a tulajdonságaik szükség szerinti beállítását is.
 
-**5. kérdés: Hol találok részletesebb dokumentációt az Aspose.Cells for Java-ról?**
-A5: Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+**Hol találok részletesebb dokumentációt az Aspose.Cells for Java-ról?**  
+A: Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

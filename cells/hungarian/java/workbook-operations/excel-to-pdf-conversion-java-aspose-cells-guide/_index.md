@@ -105,19 +105,20 @@ Az Excel dokumentumok PDF-be konvertálása az Aspose.Cells segítségével Java
 A következő lépések magukban foglalhatják az Aspose.Cells további funkcióinak felfedezését, vagy fejlett dokumentumfeldolgozási munkafolyamatok integrálását az alkalmazásaiba. Alkalmazza a ma tanultakat a dokumentumkezelési folyamatok egyszerűsítése érdekében!
 
 ## GYIK szekció
-**1. kérdés: Konvertálhatok egyszerre több Excel-fájlt PDF-be?**
-V1: Igen, fájlelérési utak egy gyűjteményén iterálva, és mindegyikre alkalmazva a konverziós folyamatot.
 
-**2. kérdés: Az Aspose.Cells for Java kompatibilis az Excel összes verziójával?**
-A2: Az Aspose.Cells számos Excel formátumot támogat, beleértve a régebbi verziókat is, mint például `.xls` és az újabbak, mint például `.xlsx`.
+**Konvertálhatok egyszerre több Excel-fájlt PDF-be?**  
+Igen, fájlelérési utak egy gyűjteményén iterálva, és mindegyikre alkalmazva a konverziós folyamatot.
 
-**3. kérdés: Hogyan kezelhetem a nagyméretű Excel-fájlokat memóriaproblémák nélkül?**
+**Az Aspose.Cells for Java kompatibilis az Excel összes verziójával?**  
+Az Aspose.Cells számos Excel formátumot támogat, beleértve a régebbi verziókat is, mint például `.xls` és az újabbak, mint például `.xlsx`.
+
+**Hogyan kezelhetem a nagyméretű Excel-fájlokat memóriaproblémák nélkül?**  
 3. válasz: Fontolja meg nagy fájlok lebontását vagy az adatok optimalizálását a konvertálás előtt. A hatékony erőforrás-gazdálkodás kulcsfontosságú.
 
-**4. kérdés: Vannak testreszabási lehetőségek a PDF kimenethez?**
-V4: Igen, az Aspose.Cells különféle konfigurációs beállításokat biztosít a létrehozott PDF-ek megjelenésének és funkcionalitásának testreszabásához.
+**Vannak testreszabási lehetőségek a PDF kimenethez?**  
+Igen, az Aspose.Cells különféle konfigurációs beállításokat biztosít a létrehozott PDF-ek megjelenésének és funkcionalitásának testreszabásához.
 
-**5. kérdés: Mi van, ha hibákba ütközöm a konvertálás során?**
+**Mi van, ha hibákba ütközöm a konvertálás során?**  
 5. válasz: Ellenőrizze a fájlelérési utakat, győződjön meg arról, hogy rendelkezik a megfelelő jogosultságokkal, és hibaelhárítási tippekért tekintse meg az Aspose dokumentációját vagy fórumait.
 
 ## Erőforrás

@@ -151,20 +151,20 @@ Készen állsz, hogy próbára tedd új készségeidet? Próbáld ki ezeket a te
 
 ## GYIK szekció
 
-**1. kérdés: Formázhatok egyszerre több kimutatástáblát?**
-V: Igen, végigmehetek a munkalap összes kimutatástábláján, és szükség szerint formázhatom őket.
+**Formázhatok egyszerre több kimutatástáblát?**  
+Igen, végigmehetek a munkalap összes kimutatástábláján, és szükség szerint formázhatom őket.
 
-**2. kérdés: Hogyan kezeljem a kivételeket a fájlműveletek során?**
-A: A try-catch blokkok segítségével szabályosan kezelheti a fájlok betöltésekor vagy mentésekor fellépő hibákat.
+**Hogyan kezeljem a kivételeket a fájlműveletek során?**  
+A try-catch blokkok segítségével szabályosan kezelheti a fájlok betöltésekor vagy mentésekor fellépő hibákat.
 
-**3. kérdés: Mit tegyek, ha megváltozik az adatforrásom?**
-A: Frissítse a pivot táblát a következővel: `pivotTable.RefreshData()` formázás alkalmazása előtt.
+**Mit tegyek, ha megváltozik az adatforrásom?**  
+Frissítse a pivot táblát a következővel: `pivotTable.RefreshData()` formázás alkalmazása előtt.
 
-**4. kérdés: Vannak-e korlátozások az Aspose.Cells for .NET használatában?**
-V: Bár hatékonyak, előfordulhat, hogy egyes összetett Excel-funkciók nem teljesen támogatottak. Mindig tekintse meg a következőt: [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) részletes információkért.
+**Vannak-e korlátozások az Aspose.Cells for .NET használatában?**  
+Bár hatékonyak, előfordulhat, hogy egyes összetett Excel-funkciók nem teljesen támogatottak. Mindig tekintse meg a következőt: [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) részletes információkért.
 
-**5. kérdés: Használhatom ezt a függvénytárat ASP.NET alkalmazásokhoz?**
-V: Teljesen! Az Aspose.Cells kompatibilis az ASP.NET-tel, lehetővé téve az Excel-fájlok szerveroldali feldolgozását.
+**Használhatom ezt a függvénytárat ASP.NET alkalmazásokhoz?**  
+Teljesen! Az Aspose.Cells kompatibilis az ASP.NET-tel, lehetővé téve az Excel-fájlok szerveroldali feldolgozását.
 
 ## Erőforrás
 

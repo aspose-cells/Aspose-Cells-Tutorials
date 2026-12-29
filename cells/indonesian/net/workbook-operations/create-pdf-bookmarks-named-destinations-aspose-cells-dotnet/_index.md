@@ -154,20 +154,20 @@ Az Aspose.Cells képességeinek további megismeréséhez érdemes lehet megteki
 
 ## GYIK szekció
 
-**1. kérdés: Létrehozhatok több szintű alkönyvjelzőt?**
-V1: Igen, az Aspose.Cells lehetővé teszi a hierarchikus könyvjelzőstruktúrákat. A könyvjelzőket szükség szerint beágyazhatja a dokumentum összetettségének megfelelően.
+**Létrehozhatok több szintű alkönyvjelzőt?**  
+Igen, az Aspose.Cells lehetővé teszi a hierarchikus könyvjelzőstruktúrákat. A könyvjelzőket szükség szerint beágyazhatja a dokumentum összetettségének megfelelően.
 
-**2. kérdés: Mi van, ha lejárt vagy nincs megfelelően beállítva a licencem?**
-A2: Győződjön meg róla, hogy helyesen alkalmazta a licencet a következővel: `License` osztálymetódusok az Aspose.Cells-ben. Frissítések keresése a következőn: [Aspose támogatás](https://forum.aspose.com/c/cells/9).
+**Mi van, ha lejárt vagy nincs megfelelően beállítva a licencem?**  
+Győződjön meg róla, hogy helyesen alkalmazta a licencet a következővel: `License` osztálymetódusok az Aspose.Cells-ben. Frissítések keresése a következőn: [Aspose támogatás](https://forum.aspose.com/c/cells/9).
 
-**3. kérdés: Hogyan kezelhetem a PDF generálása során fellépő hibákat?**
-A3: Implementáljon try-catch blokkokat a kód köré a kivételek rögzítésére és naplózására, ami segít a problémák hatékony diagnosztizálásában.
+**Hogyan kezelhetem a PDF generálása során fellépő hibákat?**  
+Implementáljon try-catch blokkokat a kód köré a kivételek rögzítésére és naplózására, ami segít a problémák hatékony diagnosztizálásában.
 
-**4. kérdés: Az Aspose.Cells kompatibilis az összes .NET verzióval?**
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
 4. válasz: Igen, a .NET keretrendszerek széles skáláját támogatja, beleértve a Core és a Standard kiadásokat is. Ellenőrizze a kompatibilitást a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 
-**5. kérdés: Használhatom az Aspose.Cells-t több fájl kötegelt feldolgozására?**
-V5: Természetesen! Végigmehetsz a könyvtárakon, és az egyes fájlokat hasonló logikával dolgozhatod fel, mint amit itt felvázoltunk.
+**Használhatom az Aspose.Cells-t több fájl kötegelt feldolgozására?**  
+Természetesen! Végigmehetsz a könyvtárakon, és az egyes fájlokat hasonló logikával dolgozhatod fel, mint amit itt felvázoltunk.
 
 ## Erőforrás
 

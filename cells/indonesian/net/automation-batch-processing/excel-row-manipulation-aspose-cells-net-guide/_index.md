@@ -125,20 +125,20 @@ Langkah selanjutnya? Jelajahi lebih banyak fitur yang ditawarkan oleh Aspose.Cel
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
-A1: Ya, Anda dapat memulai dengan uji coba gratis. Untuk pengujian dan penggunaan produksi yang lebih lama, pertimbangkan untuk memperoleh lisensi sementara atau penuh.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+A: Ya, Anda dapat memulai dengan uji coba gratis. Untuk pengujian dan penggunaan produksi yang lebih lama, pertimbangkan untuk memperoleh lisensi sementara atau penuh.
 
-**Q2: Apakah Aspose.Cells mendukung semua format Excel?**
-A2: Ya, ini mendukung XLS, XLSX, dan beberapa format lain termasuk CSV dan HTML.
+**Apakah Aspose.Cells mendukung semua format Excel?**  
+A: Ya, ini mendukung XLS, XLSX, dan beberapa format lain termasuk CSV dan HTML.
 
-**3. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-A3: Gunakan metode yang hemat memori seperti memproses data dalam potongan atau memanfaatkan kemampuan streaming Aspose.
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+A: Gunakan metode yang hemat memori seperti memproses data dalam potongan atau memanfaatkan kemampuan streaming Aspose.
 
-**Q4: Bagaimana jika operasi penyalinan baris saya gagal tanpa pemberitahuan?**
-A4: Pastikan indeks Anda benar, dan periksa setiap pengecualian yang muncul selama operasi untuk mendiagnosis masalah.
+**Bagaimana jika operasi penyalinan baris saya gagal tanpa pemberitahuan?**  
+A: Pastikan indeks Anda benar, dan periksa setiap pengecualian yang muncul selama operasi untuk mendiagnosis masalah.
 
-**Q5: Apakah ada perbedaan kinerja antara .NET Framework dan .NET Core dengan Aspose.Cells?**
-A5: Kinerjanya secara umum serupa, tetapi pengujian di lingkungan spesifik Anda disarankan.
+**Apakah ada perbedaan kinerja antara .NET Framework dan .NET Core dengan Aspose.Cells?**  
+A: Kinerjanya secara umum serupa, tetapi pengujian di lingkungan spesifik Anda disarankan.
 
 ## Erőforrás
 

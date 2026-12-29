@@ -161,20 +161,20 @@ Készen állsz arra, hogy Excel automatizálási készségeidet a következő sz
 
 ## GYIK szekció
 
-**1. kérdés: Mi az az elnevezett tartomány az Excelben, és miért érdemes használni?**
-A1: Az elnevezett tartományok nevet rendelnek egy cellához vagy cellacsoporthoz. Leegyszerűsítik a képleteket azáltal, hogy olvashatóbbá és könnyebben karbantarthatóvá teszik azokat.
+**Mi az az elnevezett tartomány az Excelben, és miért érdemes használni?**  
+Az elnevezett tartományok nevet rendelnek egy cellához vagy cellacsoporthoz. Leegyszerűsítik a képleteket azáltal, hogy olvashatóbbá és könnyebben karbantarthatóvá teszik azokat.
 
-**2. kérdés: Hogyan alkalmazhatok több stílust ugyanazon tartomány különböző részeire?**
-A2: Minden egyes részhez külön stílusobjektumokat definiálhat, és feltételesen alkalmazhatja azokat a ciklusstruktúrán belül.
+**Hogyan alkalmazhatok több stílust ugyanazon tartomány különböző részeire?**  
+Minden egyes részhez külön stílusobjektumokat definiálhat, és feltételesen alkalmazhatja azokat a ciklusstruktúrán belül.
 
-**3. kérdés: Mi van, ha a formázott munkafüzetem mentés után helytelenül néz ki?**
-A3: Ellenőrizze kétszer, hogy minden cellához explicit módon lett-e stilizálva, és győződjön meg arról, hogy nincsenek ütköző stílusok a korábbi műveletekből.
+**Mi van, ha a formázott munkafüzetem mentés után helytelenül néz ki?**  
+Ellenőrizze kétszer, hogy minden cellához explicit módon lett-e stilizálva, és győződjön meg arról, hogy nincsenek ütköző stílusok a korábbi műveletekből.
 
-**4. kérdés: Használhatom az Aspose.Cells-t Java-ban webes alkalmazásokban?**
+**Használhatom az Aspose.Cells-t Java-ban webes alkalmazásokban?**  
 4. válasz: Igen, az Aspose.Cells for Java alkalmas szerveroldali Excel-feldolgozásra webes alkalmazásokban. Győződjön meg arról, hogy a környezete támogatja a szükséges függőségeket.
 
-**5. kérdés: Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-A5: Használjon hatékony memóriakezelési gyakorlatokat, és fontolja meg az adatok kezelhető méretű darabokra bontását, ha teljesítményproblémák merülnek fel.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Használjon hatékony memóriakezelési gyakorlatokat, és fontolja meg az adatok kezelhető méretű darabokra bontását, ha teljesítményproblémák merülnek fel.
 
 ## Erőforrás
 

@@ -137,20 +137,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengimpor data JSON secara efekt
 Cobalah menerapkan solusi ini dalam proyek yang sedang Anda kerjakan atau bereksperimen dengan fitur tambahan yang ditawarkan oleh Aspose.Cells untuk menyempurnakan tugas pemrosesan Excel Anda.
 
 ## GYIK szekció
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
-A1: Ya, tersedia uji coba gratis. Untuk fitur yang lebih lengkap, pertimbangkan untuk mendapatkan lisensi sementara atau permanen.
 
-**Q2: Bagaimana cara menangani file JSON besar dengan Aspose.Cells?**
-A2: Optimalkan kinerja dengan mengelola penggunaan memori dan memproses data dalam potongan-potongan jika perlu.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+A: Ya, tersedia uji coba gratis. Untuk fitur yang lebih lengkap, pertimbangkan untuk mendapatkan lisensi sementara atau permanen.
 
-**Q3: Apakah mungkin untuk menyesuaikan tampilan data yang diimpor?**
-A3: Tentu saja! Gunakan `JsonLayoutOptions` dan konfigurasi gaya untuk menyesuaikan hasil Excel Anda.
+**Bagaimana cara menangani file JSON besar dengan Aspose.Cells?**  
+A: Optimalkan kinerja dengan mengelola penggunaan memori dan memproses data dalam potongan-potongan jika perlu.
 
-**Q4: Dapatkah saya mengimpor struktur JSON bersarang?**
-A4: Ya, Aspose.Cells mendukung struktur JSON yang kompleks. Pastikan opsi tata letak Anda dikonfigurasi dengan benar.
+**Apakah mungkin untuk menyesuaikan tampilan data yang diimpor?**  
+A: Tentu saja! Gunakan `JsonLayoutOptions` dan konfigurasi gaya untuk menyesuaikan hasil Excel Anda.
 
-**Q5: Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells?**
-A5: Periksa [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) dan menjelajahi forum komunitas untuk mendapatkan dukungan.
+**Dapatkah saya mengimpor struktur JSON bersarang?**  
+A: Ya, Aspose.Cells mendukung struktur JSON yang kompleks. Pastikan opsi tata letak Anda dikonfigurasi dengan benar.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells?**  
+A: Periksa [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) dan menjelajahi forum komunitas untuk mendapatkan dukungan.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

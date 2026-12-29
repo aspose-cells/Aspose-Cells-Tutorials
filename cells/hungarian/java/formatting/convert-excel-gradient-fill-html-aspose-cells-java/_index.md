@@ -112,20 +112,20 @@ Következő lépésként érdemes lehet az Aspose.Cells egyéb funkcióit is meg
 
 ## GYIK szekció
 
-**1. kérdés: Milyen rendszerkövetelmények vonatkoznak az Aspose.Cells for Java használatára?**
-V1: Szükséged van JDK 8+ verzióra és egy kompatibilis build eszközre, mint például a Maven vagy a Gradle.
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.Cells for Java használatára?**  
+Szükséged van JDK 8+ verzióra és egy kompatibilis build eszközre, mint például a Maven vagy a Gradle.
 
-**2. kérdés: Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-A2: Igen, ingyenes próbalicenccel kezdheti a funkcióinak felfedezését.
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, ingyenes próbalicenccel kezdheti a funkcióinak felfedezését.
 
-**3. kérdés: A konverziós folyamat módosítja a cellaadatokat?**
-A3: Nem, a tartalom változatlan marad, miközben megőrzik a vizuális stílusokat, például a színátmenetes kitöltést.
+**A konverziós folyamat módosítja a cellaadatokat?**  
+Nem, a tartalom változatlan marad, miközben megőrzik a vizuális stílusokat, például a színátmenetes kitöltést.
 
-**4. kérdés: Hogyan kezelhetek hatékonyan nagyméretű Excel fájlokat Java-ban az Aspose.Cells használatával?**
-A4: Optimalizálja a kódját a memóriakezelés szempontjából, és ahol lehetséges, használjon aszinkron feldolgozást.
+**Hogyan kezelhetek hatékonyan nagyméretű Excel fájlokat Java-ban az Aspose.Cells használatával?**  
+Optimalizálja a kódját a memóriakezelés szempontjából, és ahol lehetséges, használjon aszinkron feldolgozást.
 
-**5. kérdés: Használható ez a módszer több Excel-fájl egyidejű konvertálására?**
-V5: Igen, ismételje meg az Excel-fájlok egy könyvtárát, és iteratívan alkalmazza a konverziós logikát.
+**Használható ez a módszer több Excel-fájl egyidejű konvertálására?**  
+Igen, ismételje meg az Excel-fájlok egy könyvtárát, és iteratívan alkalmazza a konverziós logikát.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

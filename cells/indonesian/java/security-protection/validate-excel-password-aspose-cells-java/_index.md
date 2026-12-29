@@ -151,20 +151,20 @@ Siap untuk mempraktikkan pengetahuan ini? Cobalah menerapkan solusi ini dalam pr
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
-A1: Ya, Anda bisa memulai dengan [ingyenes próba](https://releases.aspose.com/cells/java/) yang menyediakan akses penuh ke semua fitur.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+A: Ya, Anda bisa memulai dengan [ingyenes próba](https://releases.aspose.com/cells/java/) yang menyediakan akses penuh ke semua fitur.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
-A2: Gunakan praktik manajemen memori Java dan segera tutup aliran data. Pertimbangkan untuk memecah tugas atau menggunakan pemrosesan batch demi efisiensi.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+A: Gunakan praktik manajemen memori Java dan segera tutup aliran data. Pertimbangkan untuk memecah tugas atau menggunakan pemrosesan batch demi efisiensi.
 
-**Q3: Apa saja pilihan lisensi yang tersedia?**
-A3: Anda dapat memilih lisensi sementara untuk menjelajahi fitur, atau membeli lisensi penuh untuk penggunaan jangka panjang dari [Situs web Aspose](https://purchase.aspose.com/buy).
+**Apa saja pilihan lisensi yang tersedia?**  
+A: Anda dapat memilih lisensi sementara untuk menjelajahi fitur, atau membeli lisensi penuh untuk penggunaan jangka panjang dari [Situs web Aspose](https://purchase.aspose.com/buy).
 
-**Q4: Bisakah Aspose.Cells memvalidasi kata sandi dalam mode batch?**
-A4: Ya, dengan mengulangi beberapa file dan menerapkan logika validasi kata sandi secara individual.
+**Bisakah Aspose.Cells memvalidasi kata sandi dalam mode batch?**  
+A: Ya, dengan mengulangi beberapa file dan menerapkan logika validasi kata sandi secara individual.
 
-**Q5: Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells?**
-A5: Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
+**Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells?**  
+A: Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 

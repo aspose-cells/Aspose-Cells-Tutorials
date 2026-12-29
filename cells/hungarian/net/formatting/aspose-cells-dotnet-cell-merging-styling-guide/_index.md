@@ -203,17 +203,17 @@ Készen állsz arra, hogy Excel automatizálási készségeidet a következő sz
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan egyesíthetek nem összefüggő cellákat az Aspose.Cells for .NET használatával?**
-V1: Míg az Aspose.Cells támogatja a szomszédos cellatartományok egyesítését, a nem szomszédos cellatartományok egyesítéséhez minden egyes tartományt külön kell kezelni.
+**Hogyan egyesíthetek nem összefüggő cellákat az Aspose.Cells for .NET használatával?**  
+Míg az Aspose.Cells támogatja a szomszédos cellatartományok egyesítését, a nem szomszédos cellatartományok egyesítéséhez minden egyes tartományt külön kell kezelni.
 
-**2. kérdés: Alkalmazhatok feltételes formázást az Aspose.Cells segítségével?**
-A2: Igen, az Aspose.Cells robusztus feltételes formázási lehetőségeket kínál a cellák adatértékek alapján történő dinamikus formázásához.
+**Alkalmazhatok feltételes formázást az Aspose.Cells segítségével?**  
+Igen, az Aspose.Cells robusztus feltételes formázási lehetőségeket kínál a cellák adatértékek alapján történő dinamikus formázásához.
 
-**3. kérdés: Mennyibe kerül a Aspose.Cells használatának licencelése?**
+**Mennyibe kerül a Aspose.Cells használatának licencelése?**  
 3. válasz: A licencelés a felhasználási körtől függően változik. Látogassa meg a következőt: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) részletes árinformációkért.
 
-**4. kérdés: Van mód a módosítások előnézetére az Excel-fájl mentése előtt?**
+**Van mód a módosítások előnézetére az Excel-fájl mentése előtt?**  
 4. válasz: Bár a közvetlen előnézetek nem érhetők el, a fejlesztés során mentheti és megnyithatja a köztes verziókat a módosítások ellenőrzéséhez.
 
-**5. kérdés: Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells segítségével?**
+**Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells segítségével?**  
 5. válasz: Nagy adathalmazok esetén az optimális teljesítmény érdekében érdemes memóriahatékony technikákat, például folyamatos adatfeldolgozást használni.

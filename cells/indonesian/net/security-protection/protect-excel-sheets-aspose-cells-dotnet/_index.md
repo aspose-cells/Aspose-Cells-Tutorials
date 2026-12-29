@@ -114,19 +114,19 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatod be a munkalap védelmi
 Készen állsz kipróbálni? Implementáld a megoldást a következő projektedbe, és nézd meg, hogyan javítja az Aspose.Cells az adatvédelmi képességeidet!
 ## GYIK szekció
 
-**1. kérdés: Hogyan szabhatom testre, hogy mely műveletek engedélyezettek vagy tiltottak?**  
+**Hogyan szabhatom testre, hogy mely műveletek engedélyezettek vagy tiltottak?**  
 Engedélyek testreszabása a következővel: `Worksheet.Protection` olyan tulajdonságok, mint `AllowFormattingCell`, `AllowDeletingRow`, stb.
 
-**2. kérdés: Alkalmazhatom ezeket a beállításokat egy munkafüzet összes munkalapjára?**  
+**Alkalmazhatom ezeket a beállításokat egy munkafüzet összes munkalapjára?**  
 Igen, minden munkalapon végig kell menni, és szükség szerint be kell állítani a védelmet.
 
-**3. kérdés: Mi van, ha később szeretném feloldani egy munkalap védelmét?**  
+**Mi van, ha később szeretném feloldani egy munkalap védelmét?**  
 Használja a `Unprotect` metódus a munkalap objektumon.
 
-**4. kérdés: Vannak-e korlátozások az Aspose.Cells ingyenes próbaverziójának?**  
+**Vannak-e korlátozások az Aspose.Cells ingyenes próbaverziójának?**  
 4. válasz: A próbaverzió rendelkezhet használati korlátozásokkal vagy vízjelekkel.
 
-**5. kérdés: Hogyan kezeljem a fájlok mentésekor fellépő hibákat?**  
+**Hogyan kezeljem a fájlok mentésekor fellépő hibákat?**  
 Implementáljon try-catch blokkokat a fájlműveletek köré a kivételek szabályos kezelése érdekében.
 
 ## Erőforrás

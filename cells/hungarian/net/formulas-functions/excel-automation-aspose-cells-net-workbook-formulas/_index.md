@@ -155,19 +155,18 @@ Készségeid további fejlesztéséhez érdemes lehet az Aspose.Cells fejlettebb
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
-V1: Igen, letölthet és kipróbálhat egy ingyenes próbaverziót. A folyamatos használathoz licencet kell vásárolnia.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, letölthet és kipróbálhat egy ingyenes próbaverziót. A folyamatos használathoz licencet kell vásárolnia.
 
-**2. kérdés: Mi a teendő, ha hibákba ütközöm a képletek hozzárendelése során?**
-A2: Győződjön meg arról, hogy a képlet szintaxisa pontosan megfelel az Excel követelményeinek. Használja `try-catch` blokkok C#-ban a kivételek szabályos kezeléséhez.
+**Mi a teendő, ha hibákba ütközöm a képletek hozzárendelése során?**  
+Győződjön meg arról, hogy a képlet szintaxisa pontosan megfelel az Excel követelményeinek. Használja `try-catch` blokkok C#-ban a kivételek szabályos kezeléséhez.
 
-**3. kérdés: Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells segítségével?**
-A3: Kötegelt feldolgozási és memóriakezelési technikák alkalmazása, például a munkafüzet-objektumok azonnali megsemmisítése.
+**Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells segítségével?**  
+Kötegelt feldolgozási és memóriakezelési technikák alkalmazása, például a munkafüzet-objektumok azonnali megsemmisítése.
 
-**4. kérdés: Integrálható-e az Aspose.Cells meglévő .NET projektekbe?**
-A4: Teljes mértékben. Zökkenőmentesen integrálható bármilyen .NET projektbe, lehetővé téve a meglévő alkalmazások Excel automatizálási képességekkel való fejlesztését.
+**Integrálható-e az Aspose.Cells meglévő .NET projektekbe?**  
+Teljes mértékben. Zökkenőmentesen integrálható bármilyen .NET projektbe, lehetővé téve a meglévő alkalmazások Excel automatizálási képességekkel való fejlesztését.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**
-A5: Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) és tippekért és támogatásért böngésszen a közösségi fórumokon.
-
+**Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) és tippekért és támogatásért böngésszen a közösségi fórumokon.
 Készen állsz arra, hogy automatizáld az Excel-feladataidat az Aspose.Cells segítségével? Merülj el a kísérletezésben, és nézd meg, mennyi hatékonyságot tudsz vinni az adatkezelési folyamataidba!

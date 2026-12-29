@@ -209,17 +209,17 @@ A következő lépések közé tartozik az Aspose.Cells további funkcióinak fe
 
 ## GYIK szekció
 
-**1. kérdés: Milyen előfeltételei vannak az Aspose.Cells használatának a projektemben?**  
+**Milyen előfeltételei vannak az Aspose.Cells használatának a projektemben?**  
 Telepítenie kell a Java-t a gépére, valamint Maven vagy Gradle beállítást a függőségek kezeléséhez.
 
-**2. kérdés: Hogyan kezeljek több munkalapot sorok/oszlopok felfedésekor?**  
+**Hogyan kezeljek több munkalapot sorok/oszlopok felfedésekor?**  
 Használjon ciklust az összes munkalapon való végighaladáshoz, ha a módosításokat több munkalapon is alkalmazni szeretné.
 
-**3. kérdés: Testreszabhatom a sormagasságokat és az oszlopszélességeket?**  
+**Testreszabhatom a sormagasságokat és az oszlopszélességeket?**  
 Igen, az Aspose.Cells metódusokat biztosít a méretek tartalomalapú dinamikus beállításához.
 
-**4. kérdés: Milyen korlátai vannak az Aspose.Cells Java-ban való használatának?**  
+**Milyen korlátai vannak az Aspose.Cells Java-ban való használatának?**  
 Bár rendkívül hatékony, teljesítménykorlátai lehetnek a rendkívül nagy Excel-fájlok esetén.
 
-**5. kérdés: Hogyan tudom elhárítani az Aspose.Cells használata során felmerülő gyakori problémákat?**  
+**Hogyan tudom elhárítani az Aspose.Cells használata során felmerülő gyakori problémákat?**  
 Lásd a [dokumentáció](https://reference.aspose.com/cells/java) és közösségi fórumokon támogatást kaphatnak.

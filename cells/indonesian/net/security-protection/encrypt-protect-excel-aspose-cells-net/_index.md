@@ -130,20 +130,21 @@ Dalam tutorial ini, kami mempelajari cara mengenkripsi dan melindungi file Excel
 Langkah selanjutnya dapat mencakup penjelajahan kemampuan Aspose.Cells yang lebih canggih atau penerapan teknik serupa ke format file lain.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Cells for .NET-et licenc nélkül?**
-A1: Ya, tetapi ada batasannya. Uji coba gratis menyediakan fungsionalitas terbatas, dan Anda dapat memperoleh lisensi sementara untuk akses penuh selama evaluasi.
 
-**Q2: Apa perbedaan antara enkripsi XOR dan Penyedia Kriptografi Kuat?**
-A2: XOR kurang aman dengan panjang kunci yang lebih pendek, sedangkan Penyedia Kriptografi Kuat menawarkan keamanan yang ditingkatkan menggunakan enkripsi RC4.
+**Használhatom az Aspose.Cells for .NET-et licenc nélkül?**  
+A: Ya, tetapi ada batasannya. Uji coba gratis menyediakan fungsionalitas terbatas, dan Anda dapat memperoleh lisensi sementara untuk akses penuh selama evaluasi.
 
-**Q3: Bagaimana cara menangani pengecualian saat mengenkripsi file dengan Aspose.Cells?**
-A3: Gunakan blok try-catch dalam kode Anda untuk mengelola dengan baik potensi kesalahan selama operasi file.
+**Apa perbedaan antara enkripsi XOR dan Penyedia Kriptografi Kuat?**  
+A: XOR kurang aman dengan panjang kunci yang lebih pendek, sedangkan Penyedia Kriptografi Kuat menawarkan keamanan yang ditingkatkan menggunakan enkripsi RC4.
 
-**Q4: Bisakah Aspose.Cells hanya melindungi lembar tertentu dalam file Excel?**
-A4: Sementara Aspose.Cells menerapkan pengaturan keamanan pada tingkat buku kerja, Anda dapat secara terprogram mengontrol izin akses untuk lembar individual menggunakan fitur .NET tambahan.
+**Bagaimana cara menangani pengecualian saat mengenkripsi file dengan Aspose.Cells?**  
+A: Gunakan blok try-catch dalam kode Anda untuk mengelola dengan baik potensi kesalahan selama operasi file.
 
-**Q5: Berapa panjang kata sandi maksimum yang diizinkan oleh Aspose.Cells untuk enkripsi?**
-A5: Aspose.Cells mendukung kata sandi yang kuat hingga panjang 255 karakter.
+**Bisakah Aspose.Cells hanya melindungi lembar tertentu dalam file Excel?**  
+A: Sementara Aspose.Cells menerapkan pengaturan keamanan pada tingkat buku kerja, Anda dapat secara terprogram mengontrol izin akses untuk lembar individual menggunakan fitur .NET tambahan.
+
+**Berapa panjang kata sandi maksimum yang diizinkan oleh Aspose.Cells untuk enkripsi?**  
+A: Aspose.Cells mendukung kata sandi yang kuat hingga panjang 255 karakter.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

@@ -119,19 +119,20 @@ Mematuhi praktik terbaik ini memastikan aplikasi Anda berjalan lancar dan efisie
 Dengan mengikuti panduan ini, Anda telah mempelajari cara mengotomatiskan pembuatan dan konversi bagan menggunakan Aspose.Cells for .NET. Kemampuan ini menghemat waktu dan meningkatkan visualisasi data dalam aplikasi Anda. Untuk menjelajahi lebih banyak fitur, pertimbangkan untuk mempelajari jenis bagan yang rumit atau mengotomatiskan fungsi Excel tambahan.
 
 ## GYIK szekció
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
 Ya, Anda dapat mencoba versi uji coba gratis untuk mengevaluasi fitur-fiturnya.
 
-**Q2: Bagaimana cara menangani kumpulan data besar di Aspose.Cells?**
+**Bagaimana cara menangani kumpulan data besar di Aspose.Cells?**  
 Pastikan manajemen memori yang efisien dan pertimbangkan pemrosesan potongan untuk set data yang sangat besar.
 
-**Q3: Apakah kustomisasi grafik dimungkinkan dengan Aspose.Cells?**
+**Apakah kustomisasi grafik dimungkinkan dengan Aspose.Cells?**  
 Tentu saja. Anda dapat menyesuaikan jenis bagan, gaya, dan rentang data sesuai kebutuhan.
 
-**Q4: Dapatkah Aspose.Cells terintegrasi dengan aplikasi .NET lainnya?**
+**Dapatkah Aspose.Cells terintegrasi dengan aplikasi .NET lainnya?**  
 Ya, ini terintegrasi secara mulus dalam lingkungan .NET apa pun, memungkinkan otomatisasi yang luas.
 
-**Q5: Format apa saja yang bisa saya ekspor grafiknya?**
+**Format apa saja yang bisa saya ekspor grafiknya?**  
 Grafik dapat diekspor ke berbagai format gambar seperti EMF, PNG, JPEG, dan lainnya.
 
 ## Erőforrás

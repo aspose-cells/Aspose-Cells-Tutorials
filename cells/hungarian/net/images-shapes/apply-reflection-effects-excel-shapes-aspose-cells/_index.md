@@ -160,19 +160,19 @@ Próbáld ki ezt a megoldást a következő Excel-projektedben, és nézd meg, h
 
 ## GYIK szekció
 
-**1. kérdés: Alkalmazhatok tükröződéseffektusokat egy munkafüzet összes alakzatára?**
+**Alkalmazhatok tükröződéseffektusokat egy munkafüzet összes alakzatára?**  
 1. válasz: Igen, egy ciklus segítségével végigmehetsz az összes alakzaton egy munkalapon, és ugyanazokat az effektusbeállításokat alkalmazhatod.
 
-**2. kérdés: Mi van, ha az alakzatomhoz nincs beállítva a ReflectionEffect tulajdonság?**
-A2: Győződjön meg arról, hogy az alakzatai támogatják a tükröződési effekteket a típusuk ellenőrzésével és a tulajdonságok megfelelő konfigurálásával.
+**Mi van, ha az alakzatomhoz nincs beállítva a ReflectionEffect tulajdonság?**  
+Győződjön meg arról, hogy az alakzatai támogatják a tükröződési effekteket a típusuk ellenőrzésével és a tulajdonságok megfelelő konfigurálásával.
 
-**3. kérdés: Hogyan oldhatom meg a munkafüzet mentésével kapcsolatos problémákat?**
+**Hogyan oldhatom meg a munkafüzet mentésével kapcsolatos problémákat?**  
 3. válasz: Ellenőrizze a fájlelérési utakat, gondoskodjon a megfelelő jogosultságokról, és ellenőrizze az írási hozzáférést ahhoz a könyvtárhoz, ahová a munkafüzetet menteni próbálja.
 
-**4. kérdés: Milyen gyakori teljesítménybeli buktatók vannak az Aspose.Cells használatakor?**
+**Milyen gyakori teljesítménybeli buktatók vannak az Aspose.Cells használatakor?**  
 4. válasz: Ügyeljen a memóriavesztésre az objektumok megfelelő megsemmisítésével, és ügyeljen a nagyon nagy munkafüzetek feldolgozási idejére.
 
-**5. kérdés: Hol találok további példákat vagy közösségi támogatást az Aspose.Cells-hez?**
+**Hol találok további példákat vagy közösségi támogatást az Aspose.Cells-hez?**  
 5. válasz: További példák megtekintéséhez és a közösség támogatásának kéréséhez látogassa meg az Aspose fórumot és a források részben található dokumentációs linkeket.
 
 ## Erőforrás

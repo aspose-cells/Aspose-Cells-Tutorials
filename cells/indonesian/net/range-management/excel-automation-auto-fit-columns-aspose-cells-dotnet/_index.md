@@ -157,17 +157,17 @@ Siap untuk mengotomatisasi lebih banyak lagi? Cobalah menerapkan solusi ini dala
 
 ## GYIK szekció
 
-**1. kérdés:** Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?
-- **V:** Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) atau meminta lisensi sementara melalui portal dukungan mereka.
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) atau meminta lisensi sementara melalui portal dukungan mereka.
 
-**2. kérdés:** Bisakah saya menyesuaikan otomatis beberapa kolom sekaligus?
-- **V:** Ya, ulangi indeks kolom yang diinginkan menggunakan `AutoFitColumn`.
+**Bisakah saya menyesuaikan otomatis beberapa kolom sekaligus?**  
+Ya, ulangi indeks kolom yang diinginkan menggunakan `AutoFitColumn`.
 
-**3. kérdés:** Az Aspose.Cells kompatibilis az összes .NET verzióval?
-- **V:** Aspose.Cells mendukung berbagai versi .NET Framework dan .NET Core.
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Aspose.Cells mendukung berbagai versi .NET Framework dan .NET Core.
 
-**4. negyedév:** Bagaimana jika berkas Excel saya dilindungi kata sandi?
-- **V:** Anda dapat membuka buku kerja yang dilindungi kata sandi dengan meneruskan kata sandi ke `Workbook` konstruktőr.
+**Bagaimana jika berkas Excel saya dilindungi kata sandi?**  
+Anda dapat membuka buku kerja yang dilindungi kata sandi dengan meneruskan kata sandi ke `Workbook` konstruktőr.
 
 **5. kérdés:** Hogyan kezelhetek nagyméretű Excel fájlokat teljesítményproblémák nélkül?
 - **V:** Gunakan opsi Aspose.Cells untuk mengoptimalkan kinerja, seperti hanya membaca data yang diperlukan dan mengurangi jejak memori.

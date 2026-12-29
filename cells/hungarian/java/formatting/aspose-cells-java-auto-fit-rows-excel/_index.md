@@ -132,20 +132,21 @@ Megtanultad, hogyan használhatod az Aspose.Cells for Java függvénykönyvtára
 Következő lépésként fedezze fel az Aspose.Cells egyéb funkcióit, például a cellaformázást, a képletszámításokat és a diagramgenerálást. Alkalmazza ezeket a technikákat a projektjeiben a dinamikusabb Excel-fájlkezelés érdekében.
 
 ## GYIK szekció
-**1. kérdés: Automatikusan illeszthetem az oszlopokat az Aspose.Cells használatával?**
-V1: Igen! Használja a `autoFitColumn` a módszer hasonló ahhoz, ahogyan te használtad `autoFitRow`.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
-A2: Fontolja meg a darabokban történő feldolgozást és a Java memóriakezelési funkcióinak kihasználását.
+**Automatikusan illeszthetem az oszlopokat az Aspose.Cells használatával?**  
+Igen! Használja a `autoFitColumn` a módszer hasonló ahhoz, ahogyan te használtad `autoFitRow`.
 
-**3. kérdés: Lehetséges a sorok automatikus illesztési beállításainak további testreszabása?**
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+Fontolja meg a darabokban történő feldolgozást és a Java memóriakezelési funkcióinak kihasználását.
+
+**Lehetséges a sorok automatikus illesztési beállításainak további testreszabása?**  
 3. válasz: Igen, tekintse át az Aspose.Cells dokumentációját a speciális beállításokért, például az egyéni oszlopszélességekért az automatikus illesztés során.
 
-**4. kérdés: Milyen formátumokban menthetem el az Excel fájljaimat az Aspose.Cells használatával?**
-A4: Az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX, CSV, PDF és egyebeket.
+**Milyen formátumokban menthetem el az Excel fájljaimat az Aspose.Cells használatával?**  
+Az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX, CSV, PDF és egyebeket.
 
-**5. kérdés: Hogyan szerezhetek állandó licencet az Aspose.Cellshez?**
-A5: Látogassa meg a [Aspose vásárlási oldal](https://purchase.aspose.com/buy) kereskedelmi engedély megszerzéséhez.
+**Hogyan szerezhetek állandó licencet az Aspose.Cellshez?**  
+Látogassa meg a [Aspose vásárlási oldal](https://purchase.aspose.com/buy) kereskedelmi engedély megszerzéséhez.
 
 ## Erőforrás
 Az Aspose.Cells további megismeréséhez:

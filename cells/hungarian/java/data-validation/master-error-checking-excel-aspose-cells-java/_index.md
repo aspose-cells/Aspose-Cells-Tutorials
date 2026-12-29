@@ -152,20 +152,20 @@ Készségeid további fejlesztéséhez fedezd fel az Aspose.Cells további funkc
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a különböző típusú hibákat az Excelben Java használatával?**
-A1: Konfigurálja az Aspose.Cells-ben elérhető különféle hibaellenőrzési beállításokat az adatinkonzisztenciák kezelésére.
+**Hogyan kezelhetem a különböző típusú hibákat az Excelben Java használatával?**  
+Konfigurálja az Aspose.Cells-ben elérhető különféle hibaellenőrzési beállításokat az adatinkonzisztenciák kezelésére.
 
-**2. kérdés: Alkalmazhatok hibaellenőrzést adott tartományokra a teljes munkalapok helyett?**
-A2: Igen, adjon meg bármilyen cellatartományt a hibaellenőrzések alkalmazásához a következővel: `CellArea`.
+**Alkalmazhatok hibaellenőrzést adott tartományokra a teljes munkalapok helyett?**  
+Igen, adjon meg bármilyen cellatartományt a hibaellenőrzések alkalmazásához a következővel: `CellArea`.
 
-**3. kérdés: Mi van, ha a módosításaim nem kerülnek mentésre?**
-A3: Győződjön meg arról, hogy a kimeneti útvonal helyes, és hívja a `save()` módszer a módosítások után.
+**Mi van, ha a módosításaim nem kerülnek mentésre?**  
+Győződjön meg arról, hogy a kimeneti útvonal helyes, és hívja a `save()` módszer a módosítások után.
 
-**4. kérdés: Hogyan telepíthetem az Aspose.Cells-t egy nem Maven/Gradle projektre?**
-A4: Töltsd le a JAR fájlt az Aspose weboldaláról, és illeszd be manuálisan a projekted osztályútvonalába.
+**Hogyan telepíthetem az Aspose.Cells-t egy nem Maven/Gradle projektre?**  
+Töltsd le a JAR fájlt az Aspose weboldaláról, és illeszd be manuálisan a projekted osztályútvonalába.
 
-**5. kérdés: Van-e támogatás az .xls formátumtól eltérő Excel-fájlokhoz?**
-V5: Igen, az Aspose.Cells több formátumot is támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
+**Van-e támogatás az .xls formátumtól eltérő Excel-fájlokhoz?**  
+Igen, az Aspose.Cells több formátumot is támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
 
 ## Erőforrás
 

@@ -142,20 +142,20 @@ Jelajahi berbagai jenis bagan dan fitur yang ditawarkan oleh Aspose.Cells. Perti
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
-A1: Instal melalui manajer paket NuGet menggunakan `dotnet add package Aspose.Cells` atau melalui Konsol Manajer Paket dengan `Install-Package Aspose.Cells`.
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
+A: Instal melalui manajer paket NuGet menggunakan `dotnet add package Aspose.Cells` atau melalui Konsol Manajer Paket dengan `Install-Package Aspose.Cells`.
 
-**Q2: Dapatkah saya memodifikasi grafik Excel secara terprogram?**
-A2: Ya, Anda dapat mengakses dan memperbarui properti bagan seperti judul dan seri data.
+**Dapatkah saya memodifikasi grafik Excel secara terprogram?**  
+A: Ya, Anda dapat mengakses dan memperbarui properti bagan seperti judul dan seri data.
 
-**Q3: Apakah ada versi gratis Aspose.Cells?**
-A3: Versi uji coba tersedia untuk pengujian awal. Pertimbangkan untuk membeli lisensi atau memperoleh lisensi sementara untuk penggunaan jangka panjang.
+**Apakah ada versi gratis Aspose.Cells?**  
+A: Versi uji coba tersedia untuk pengujian awal. Pertimbangkan untuk membeli lisensi atau memperoleh lisensi sementara untuk penggunaan jangka panjang.
 
-**Q4: Bagaimana cara menyimpan perubahan pada file Excel?**
-A4: Gunakan `Save` módszer a `Workbook` objek dengan jalur dan nama file yang Anda inginkan.
+**Bagaimana cara menyimpan perubahan pada file Excel?**  
+A: Gunakan `Save` módszer a `Workbook` objek dengan jalur dan nama file yang Anda inginkan.
 
-**Q5: Apa sajakah tips kinerja untuk menangani file Excel berukuran besar?**
-A5: Batasi pemuatan data, proses hanya elemen yang diperlukan, dan kelola memori secara efisien.
+**Apa sajakah tips kinerja untuk menangani file Excel berukuran besar?**  
+A: Batasi pemuatan data, proses hanya elemen yang diperlukan, dan kelola memori secara efisien.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

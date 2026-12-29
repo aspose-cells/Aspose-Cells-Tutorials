@@ -189,20 +189,20 @@ Anda telah menguasai penerapan pembungkusan teks dalam sel Excel menggunakan Asp
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells for .NET-et licenc nélkül?**
-A1: Ya, Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fitur pustaka. Namun, mungkin ada batasan hingga Anda memperoleh lisensi sementara atau komersial.
+**Használhatom az Aspose.Cells for .NET-et licenc nélkül?**  
+A: Ya, Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fitur pustaka. Namun, mungkin ada batasan hingga Anda memperoleh lisensi sementara atau komersial.
 
-**Q2: Apakah pembungkusan teks didukung di semua versi Excel?**
-A2: Pembungkusan teks didukung secara luas di berbagai versi Excel, memastikan kompatibilitas bagi sebagian besar pengguna.
+**Apakah pembungkusan teks didukung di semua versi Excel?**  
+A: Pembungkusan teks didukung secara luas di berbagai versi Excel, memastikan kompatibilitas bagi sebagian besar pengguna.
 
-**Q3: Bagaimana jika saya mengalami masalah kinerja dengan buku kerja yang besar?**
-A3: Optimalkan kode Anda dengan mengurangi perubahan gaya yang tidak perlu dan mengelola memori secara efektif. Pertimbangkan untuk memproses data secara berkelompok guna meningkatkan kinerja.
+**Bagaimana jika saya mengalami masalah kinerja dengan buku kerja yang besar?**  
+A: Optimalkan kode Anda dengan mengurangi perubahan gaya yang tidak perlu dan mengelola memori secara efektif. Pertimbangkan untuk memproses data secara berkelompok guna meningkatkan kinerja.
 
-**Q4: Dapatkah Aspose.Cells diintegrasikan dengan framework atau bahasa .NET lainnya?**
-A4: Ya, Aspose.Cells untuk .NET dapat digunakan bersama berbagai teknologi .NET, termasuk C#, VB.NET, dan banyak lagi.
+**Dapatkah Aspose.Cells diintegrasikan dengan framework atau bahasa .NET lainnya?**  
+A: Ya, Aspose.Cells untuk .NET dapat digunakan bersama berbagai teknologi .NET, termasuk C#, VB.NET, dan banyak lagi.
 
-**Q5: Di mana saya bisa mendapatkan dukungan jika saya menghadapi masalah dengan Aspose.Cells?**
-A5: Anda dapat mencari bantuan dari forum Aspose di mana anggota komunitas dan pakar memberikan bantuan.
+**Di mana saya bisa mendapatkan dukungan jika saya menghadapi masalah dengan Aspose.Cells?**  
+A: Anda dapat mencari bantuan dari forum Aspose di mana anggota komunitas dan pakar memberikan bantuan.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

@@ -119,9 +119,8 @@ Untuk lebih meningkatkan keterampilan Anda:
 Cobalah menerapkan teknik ini dalam proyek Anda untuk melihat manfaatnya secara langsung!
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
 A: Gunakan .NET CLI atau NuGet Package Manager seperti yang diuraikan di atas. [Letöltés itt](https://releases.aspose.com/cells/net/).
-
 **Apa itu penanda pintar di Aspose.Cells?**  
 A: Penanda pintar adalah tempat penampung yang menyisipkan data secara dinamis selama pemrosesan.
 
@@ -130,7 +129,6 @@ A: Ya, tetapi optimalkan penggunaan memori dan pemrosesan batch untuk kinerja te
 
 **Di mana saya bisa mendapatkan bantuan jika saya menemui masalah?**  
 A: Kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
-
 **Apakah ada batasan dengan Aspose.Cells untuk .NET?**  
 A: Meskipun serbaguna, mungkin ada batasan berdasarkan kompatibilitas versi Excel. Periksa dokumentasi untuk detailnya.
 

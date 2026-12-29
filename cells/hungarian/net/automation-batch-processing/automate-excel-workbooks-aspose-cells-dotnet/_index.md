@@ -168,20 +168,20 @@ Az útmutató követésével megtanultad, hogyan állíthatsz be könyvtárakat,
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan szerezhetek ingyenes próbaverziós licencet az Aspose.Cellshez?**
-A1: Látogassa meg a [Ingyenes próbaverzió oldal](https://releases.aspose.com/cells/net/) hogy ideiglenes jogosítvánnyal kezdhessek.
+**Hogyan szerezhetek ingyenes próbaverziós licencet az Aspose.Cellshez?**  
+Látogassa meg a [Ingyenes próbaverzió oldal](https://releases.aspose.com/cells/net/) hogy ideiglenes jogosítvánnyal kezdhessek.
 
-**2. kérdés: Használhatom az Aspose.Cells-t más .NET nyelvekkel is a C#-on kívül?**
-A2: Igen, az Aspose.Cells kompatibilis számos .NET nyelvvel, beleértve a VB.NET-et és az F#-ot.
+**Használhatom az Aspose.Cells-t más .NET nyelvekkel is a C#-on kívül?**  
+Igen, az Aspose.Cells kompatibilis számos .NET nyelvvel, beleértve a VB.NET-et és az F#-ot.
 
-**3. kérdés: Mit tegyek, ha a munkafüzetem nem menti el megfelelően?**
+**Mit tegyek, ha a munkafüzetem nem menti el megfelelően?**  
 3. válasz: Győződjön meg arról, hogy a könyvtár létezik, vagy hogy az alkalmazás rendelkezik írási jogosultságokkal. Ellenőrizze, hogy nem történt-e kivétel a folyamat során. `Save` művelet.
 
-**4. kérdés: Hogyan szabhatom testre a hibaüzeneteket az adatellenőrzés során?**
-A4: Használja a `ErrorTitle`, `ErrorMessage`, és `InputMessage` a tulajdonságai `Validation` objektum a visszajelzés felhasználókhoz szabásához.
+**Hogyan szabhatom testre a hibaüzeneteket az adatellenőrzés során?**  
+Használja a `ErrorTitle`, `ErrorMessage`, és `InputMessage` a tulajdonságai `Validation` objektum a visszajelzés felhasználókhoz szabásához.
 
-**5. kérdés: Hol találok további, haladóbb használati példákat az Aspose.Cells-hez?**
-A5: Felfedezés [Aspose dokumentációja](https://reference.aspose.com/cells/net/) vagy csatlakozz a közösségi fórumukhoz részletes útmutatókért és beszélgetésekért.
+**Hol találok további, haladóbb használati példákat az Aspose.Cells-hez?**  
+Felfedezés [Aspose dokumentációja](https://reference.aspose.com/cells/net/) vagy csatlakozz a közösségi fórumukhoz részletes útmutatókért és beszélgetésekért.
 
 ## Erőforrás
 

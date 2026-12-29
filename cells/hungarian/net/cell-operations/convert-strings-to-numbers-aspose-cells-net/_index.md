@@ -118,20 +118,21 @@ Sikeresen megtanultad, hogyan konvertálhatsz karakterláncokat numerikus adatt�
 Ezután érdemes lehet további Aspose.Cells funkciókat is felfedezni, mint például a formázást vagy a fejlett adatkezelést, hogy még jobban gazdagítsd projektjeidet. Miért ne próbálnád ki még ma?
 
 ## GYIK szekció
-**1. kérdés: Hogyan működik `ConvertStringToNumericValue` Kezeli a különböző numerikus formátumokat?**
-A1: Felismeri a szabványos numerikus formátumokat, például az egész számokat és a tizedesjegyeket, de kihagyja a nem megfelelően formázott karakterláncokat.
 
-**2. kérdés: Visszaalakíthatom az értékeket numerikusból karakterlánccá a feldolgozás után?**
-A2: Igen, szükség esetén formázhatja a cellákat karakterláncként az Aspose.Cells formázási beállításaival.
+**Hogyan működik `ConvertStringToNumericValue` Kezeli a különböző numerikus formátumokat?**  
+Felismeri a szabványos numerikus formátumokat, például az egész számokat és a tizedesjegyeket, de kihagyja a nem megfelelően formázott karakterláncokat.
 
-**3. kérdés: Van-e korlátozás az egyszerre feldolgozható lapok vagy sorok számára?**
+**Visszaalakíthatom az értékeket numerikusból karakterlánccá a feldolgozás után?**  
+Igen, szükség esetén formázhatja a cellákat karakterláncként az Aspose.Cells formázási beállításaival.
+
+**Van-e korlátozás az egyszerre feldolgozható lapok vagy sorok számára?**  
 3. válasz: Bár nincs explicit korlát, a teljesítmény a rendszer erőforrásaitól függ. Nagy adathalmazok esetén kötegelt feldolgozást végezzen.
 
-**4. kérdés: Mit tegyek, ha a konvertálás formázási hibák miatt sikertelen?**
-A4: Előzetesen tekintse át és tisztítsa meg az adatait, ügyelve arra, hogy minden numerikus karakterlánc megfelelően legyen formázva.
+**Mit tegyek, ha a konvertálás formázási hibák miatt sikertelen?**  
+Előzetesen tekintse át és tisztítsa meg az adatait, ügyelve arra, hogy minden numerikus karakterlánc megfelelően legyen formázva.
 
-**5. kérdés: Ez a funkció képes kezelni a lokalizált számformátumokat (pl. vesszőket tizedesvesszőként)?**
-A5: Az Aspose.Cells számos területi beállítást támogat; a helyes értelmezéshez ügyeljen a megfelelő beállításokra.
+**Ez a funkció képes kezelni a lokalizált számformátumokat (pl. vesszőket tizedesvesszőként)?**  
+Az Aspose.Cells számos területi beállítást támogat; a helyes értelmezéshez ügyeljen a megfelelő beállításokra.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

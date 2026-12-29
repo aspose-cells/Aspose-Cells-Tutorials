@@ -115,19 +115,19 @@ Gratulálunk! Megtanultad, hogyan használhatod az Aspose.Cells for Java-t egyé
 - Fedezzen fel további könyvtárakat, amelyek kiegészíthetik a munkafolyamatát.
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a különböző dátumformátumokat a különböző Excel-táblázatokban?**  
+**Hogyan kezelhetem a különböző dátumformátumokat a különböző Excel-táblázatokban?**  
 1. válasz: A munkafüzet PDF formátumba mentése előtt biztosítsa a dátumformátum-beállítások egységességét. A dátumformátumok testreszabása cellastílus-konfigurációk segítségével.
 
-**2. kérdés: Mi van, ha a PDF-kimenetem másképp néz ki, mint az Excel-fájlom?**  
+**Mi van, ha a PDF-kimenetem másképp néz ki, mint az Excel-fájlom?**  
 Ellenőrizze, hogy az egyéni dátumformátumok helyesen vannak-e alkalmazva, és ellenőrizze az Aspose.Cells megjelenítési beállításait eltérések szempontjából.
 
-**3. kérdés: Konvertálhatok egyszerre több Excel fájlt?**  
+**Konvertálhatok egyszerre több Excel fájlt?**  
 3. válasz: Igen, végigmegyek egy sor Excel-fájlon, és mindegyikre külön-külön alkalmazom a konvertálási folyamatot.
 
-**4. kérdés: Lehetséges-e automatizálni ezt az átalakítást kötegelt feldolgozásban?**  
+**Lehetséges-e automatizálni ezt az átalakítást kötegelt feldolgozásban?**  
 Teljes mértékben. Integrálja ezt a Java kódot nagyobb kötegelt feldolgozó rendszerekbe ütemezők vagy feladatautomatizáló eszközök segítségével.
 
-**5. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
 5. válasz: Közösségi segítségért látogassa meg az Aspose fórumokat, vagy vegye fel a kapcsolatot közvetlenül az ügyfélszolgálattal az erőforrásokban található vásárlási oldalak linkjein keresztül.
 
 ## Erőforrás

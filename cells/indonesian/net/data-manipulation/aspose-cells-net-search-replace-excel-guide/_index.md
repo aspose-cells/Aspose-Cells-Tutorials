@@ -162,20 +162,20 @@ Siap untuk membawa manipulasi .NET Excel Anda ke tingkat berikutnya? Pelajari do
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-A1: Manfaatkan praktik hemat memori seperti streaming dan pemrosesan batch untuk mengelola kumpulan data besar secara efektif.
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+A: Manfaatkan praktik hemat memori seperti streaming dan pemrosesan batch untuk mengelola kumpulan data besar secara efektif.
 
-**Q2: Dapatkah Aspose.Cells mendukung beberapa lembar kerja secara bersamaan?**
-A2: Ya, Anda dapat mengakses dan memanipulasi data di beberapa lembar kerja dalam satu contoh buku kerja.
+**Dapatkah Aspose.Cells mendukung beberapa lembar kerja secara bersamaan?**  
+A: Ya, Anda dapat mengakses dan memanipulasi data di beberapa lembar kerja dalam satu contoh buku kerja.
 
-**Q3: Bagaimana jika saya menemukan kesalahan selama proses cari-ganti?**
-A3: Pastikan istilah pencarian Anda didefinisikan dengan benar dan rentang sel secara akurat mencerminkan area target Anda.
+**Bagaimana jika saya menemukan kesalahan selama proses cari-ganti?**  
+A: Pastikan istilah pencarian Anda didefinisikan dengan benar dan rentang sel secara akurat mencerminkan area target Anda.
 
-**4. kérdés: Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-A4: Mendukung .NET Framework, .NET Core, dan Xamarin. Periksa kompatibilitas untuk versi tertentu dalam dokumentasi resmi.
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+A: Mendukung .NET Framework, .NET Core, dan Xamarin. Periksa kompatibilitas untuk versi tertentu dalam dokumentasi resmi.
 
-**Q5: Bagaimana cara mengotomatiskan pembuatan file Excel menggunakan Aspose.Cells?**
-A5: Manfaatkan kemampuan Aspose.Cells untuk membuat, memanipulasi, dan menyimpan file Excel secara terprogram dalam aplikasi .NET Anda.
+**Bagaimana cara mengotomatiskan pembuatan file Excel menggunakan Aspose.Cells?**  
+A: Manfaatkan kemampuan Aspose.Cells untuk membuat, memanipulasi, dan menyimpan file Excel secara terprogram dalam aplikasi .NET Anda.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

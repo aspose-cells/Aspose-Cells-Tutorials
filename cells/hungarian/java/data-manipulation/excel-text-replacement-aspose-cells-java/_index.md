@@ -100,16 +100,22 @@ Kihasználva `Aspose.Cells for Java`, automatizálhatja a szövegcserét bizonyo
 - Kísérletezzen különböző keresési és csere forgatókönyvekkel
 Cselekedjen még ma, és próbálja ki a megoldást, amely egyszerűsíti Excel-feladatait!
 ## GYIK szekció
-**1. kérdés:** Hogyan kezeljem a kis- és nagybetűk megkülönböztetését a szövegcsere során?
-- **V:** Beállítás `opts` beállításokat tartalmaznia `setCaseSensitive(true)` ha szükséges.
-**2. kérdés:** Lecserélhetek egyszerre több különböző karakterláncot?
-- **V:** Implementáljon külön ciklusokat minden egyes karakterlánchoz, vagy szabja testre a logikát, hogy több cserét kezeljen egyetlen menetben.
-**3. kérdés:** Mit tegyek, ha túl nagy az Excel fájlom?
-- **V:** Fontold meg a fájl kisebb részekre osztását, vagy optimalizáld a memóriabeállításokat Java-ban.
-**4. negyedév:** Van mód a változtatások előnézetére mentés előtt?
-- **V:** Használat `workbook.save("temp.xlsx")` ideiglenes másolat mentéséhez és manuális ellenőrzéséhez.
-**5. kérdés:** Hogyan alkalmazhatom ezt a funkciót több munkalapon?
-- **V:** Járja végig a munkafüzet munkalapjait, és alkalmazza a keresési és csere logikát egyenként.
+
+**Hogyan kezeljem a kis- és nagybetűk megkülönböztetését a szövegcsere során?**  
+Beállítás `opts` beállításokat tartalmaznia `setCaseSensitive(true)` ha szükséges.
+
+**Lecserélhetek egyszerre több különböző karakterláncot?**  
+Implementáljon külön ciklusokat minden egyes karakterlánchoz, vagy szabja testre a logikát, hogy több cserét kezeljen egyetlen menetben.
+
+**Mit tegyek, ha túl nagy az Excel fájlom?**  
+Fontold meg a fájl kisebb részekre osztását, vagy optimalizáld a memóriabeállításokat Java-ban.
+
+**Van mód a változtatások előnézetére mentés előtt?**  
+Használat `workbook.save("temp.xlsx")` ideiglenes másolat mentéséhez és manuális ellenőrzéséhez.
+
+**Hogyan alkalmazhatom ezt a funkciót több munkalapon?**  
+Járja végig a munkafüzet munkalapjait, és alkalmazza a keresési és csere logikát egyenként.
+
 ## Erőforrás
 További kutatáshoz:
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

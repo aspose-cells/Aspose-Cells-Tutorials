@@ -121,19 +121,19 @@ Az útmutató követésével megtanultad, hogyan tölthetsz be, kezelhetsz és m
 Következő lépésként fedezd fel az Aspose.Cells fejlettebb funkcióit, például a diagramkezelést vagy a képletszámítást. Jó programozást!
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
 Nagy fájlok esetén érdemes kisebb darabokban feldolgozni őket, és az objektumok gyors megsemmisítésével biztosítani a hatékony memóriahasználatot.
 
-**2. kérdés: Formázhatom a cellákat egy munkalap védelmének feloldásakor?**  
+**Formázhatom a cellákat egy munkalap védelmének feloldásakor?**  
 Igen, a cellaformázás alkalmazható a munkalap védelem nélküli állapota után az Aspose.Cells kiterjedt formázási funkcióinak használatával.
 
-**3. kérdés: Az Aspose.Cells kompatibilis az Excel összes verziójával?**  
+**Az Aspose.Cells kompatibilis az Excel összes verziójával?**  
 Támogatja a leggyakoribb formátumokat (.xls, .xlsx), de ellenőrizze az egyes verziók kompatibilitását.
 
-**4. kérdés: Hogyan alkalmazhatok ideiglenes licencet a projektemben?**  
+**Hogyan alkalmazhatok ideiglenes licencet a projektemben?**  
 Helyezze a licencfájlt a projektkönyvtárába, és állítsa be futásidőben a következővel: `License.SetLicense("Aspose.Cells.lic")`.
 
-**5. kérdés: Melyek a munkafüzetek biztonságos mentésének ajánlott gyakorlati módszerei?**  
+**Melyek a munkafüzetek biztonságos mentésének ajánlott gyakorlati módszerei?**  
 5. válasz: A munkafüzeteket mindig megbízható könyvtárakba mentse, és szükség esetén használjon titkosítást vagy biztonságos átviteli módszereket.
 
 ## Erőforrás

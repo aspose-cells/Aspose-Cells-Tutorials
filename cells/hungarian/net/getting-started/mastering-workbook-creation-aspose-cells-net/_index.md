@@ -207,20 +207,20 @@ Készen áll a következő lépésre? Próbálja ki ezeket a megoldásokat még 
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan telepíthetem az Aspose.Cells-t, ha a projektem nem támogatja a .NET CLI-t?
-**A1:** Használja a NuGet csomagkezelőt a Visual Studio-ban, vagy töltse le közvetlenül a [Aspose weboldal](https://releases.aspose.com/cells/net/).
+**Hogyan telepíthetem az Aspose.Cells-t, ha a projektem nem támogatja a .NET CLI-t?**  
+**A:** Használja a NuGet csomagkezelőt a Visual Studio-ban, vagy töltse le közvetlenül a [Aspose weboldal](https://releases.aspose.com/cells/net/).
 
-**2. kérdés:** Alkalmazhatok több stílust ugyanazon a munkafüzeten belüli különböző tartományokra?
-**A2:** Igen, hozz létre egyént `Style` objektumokat, és alkalmazza azokat különálló tartománykijelölésekkel.
+**Alkalmazhatok több stílust ugyanazon a munkafüzeten belüli különböző tartományokra?**  
+**A:** Igen, hozz létre egyént `Style` objektumokat, és alkalmazza azokat különálló tartománykijelölésekkel.
 
-**3. kérdés:** Mi van, ha a stílusos tartományom nem jelenik meg helyesen másolva?
-**A3:** Győződjön meg róla, hogy a megfelelő beállításokat konfigurálta `StyleFlag` beállítások; másolás előtt ellenőrizze, hogy az összes stílusattribútum engedélyezve van-e.
+**Mi van, ha a stílusos tartományom nem jelenik meg helyesen másolva?**  
+**A:** Győződjön meg róla, hogy a megfelelő beállításokat konfigurálta `StyleFlag` beállítások; másolás előtt ellenőrizze, hogy az összes stílusattribútum engedélyezve van-e.
 
-**4. negyedév:** Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?
-**A4:** Használja a kötegelt feldolgozást és korlátozza a memóriahasználatot a nem használt objektumok azonnali törlésével.
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+**A:** Használja a kötegelt feldolgozást és korlátozza a memóriahasználatot a nem használt objektumok azonnali törlésével.
 
-**5. kérdés:** Hol találok további példákat az Aspose.Cells .NET használatára?
-**A5:** A [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókat és kódmintákat kínál.
+**Hol találok további példákat az Aspose.Cells .NET használatára?**  
+**A:** A [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókat és kódmintákat kínál.
 
 ## Erőforrás
 - **Dokumentáció**Merüljön el mélyebben a könyvtár lehetőségeibe a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).

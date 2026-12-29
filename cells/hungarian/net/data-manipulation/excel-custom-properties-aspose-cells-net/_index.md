@@ -132,20 +132,21 @@ Ebben az oktatóanyagban azt tárgyaltuk, hogyan férhet hozzá és hogyan módo
 Következő lépésként érdemes lehet az Aspose.Cells fejlettebb funkcióit is felfedezni, vagy különböző típusú Excel-dokumentumokkal kísérletezni, hogy tovább bővítsd a készségeidet.
 
 ## GYIK szekció (H2)
-**1. kérdés: Hozzáférhetek a beépített dokumentumtulajdonságokhoz is?**
-V1: Igen, az Aspose.Cells lehetővé teszi mind az egyéni, mind a beépített dokumentumtulajdonságokkal való interakciót. Használja a `BuiltInDocumentProperties` gyűjtés erre a célra.
 
-**2. kérdés: Mi van, ha egy tulajdonság nem létezik az Excel-fájlomban?**
-A2: Egy nem létező tulajdonság elérésére tett kísérlet kivételt eredményez. Az ilyen esetek szabályos kezelése érdekében implementálja a try-catch blokkokat.
+**Hozzáférhetek a beépített dokumentumtulajdonságokhoz is?**  
+Igen, az Aspose.Cells lehetővé teszi mind az egyéni, mind a beépített dokumentumtulajdonságokkal való interakciót. Használja a `BuiltInDocumentProperties` gyűjtés erre a célra.
 
-**3. kérdés: Hogyan módosíthatok egy meglévő egyéni tulajdonságot?**
-A3: A tulajdonság lekérése az indexe vagy neve alapján, majd a frissítése `Value` attribútumot, és mentse el a munkafüzetet a következővel: `workbook.Save()` módszer.
+**Mi van, ha egy tulajdonság nem létezik az Excel-fájlomban?**  
+Egy nem létező tulajdonság elérésére tett kísérlet kivételt eredményez. Az ilyen esetek szabályos kezelése érdekében implementálja a try-catch blokkokat.
 
-**4. kérdés: Van-e korlátozás a beállítható egyéni tulajdonságok számára?**
-A4: Az Excel akár 4000 egyéni tulajdonságot is engedélyez. A hibák elkerülése érdekében ügyeljen arra, hogy ezen a korláton belül maradjon.
+**Hogyan módosíthatok egy meglévő egyéni tulajdonságot?**  
+A tulajdonság lekérése az indexe vagy neve alapján, majd a frissítése `Value` attribútumot, és mentse el a munkafüzetet a következővel: `workbook.Save()` módszer.
 
-**5. kérdés: Hogyan biztosíthatom, hogy az alkalmazásom helyesen kezelje a tulajdonságok különböző adattípusait?**
-A5: Mindig ellenőrizze a `Type` egy tulajdonság attribútumát, mielőtt hozzáférnénk az értékéhez, és szükség szerint megfelelően konvertáljuk.
+**Van-e korlátozás a beállítható egyéni tulajdonságok számára?**  
+Az Excel akár 4000 egyéni tulajdonságot is engedélyez. A hibák elkerülése érdekében ügyeljen arra, hogy ezen a korláton belül maradjon.
+
+**Hogyan biztosíthatom, hogy az alkalmazásom helyesen kezelje a tulajdonságok különböző adattípusait?**  
+Mindig ellenőrizze a `Type` egy tulajdonság attribútumát, mielőtt hozzáférnénk az értékéhez, és szükség szerint megfelelően konvertáljuk.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

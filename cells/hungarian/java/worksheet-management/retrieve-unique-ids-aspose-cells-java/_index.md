@@ -153,20 +153,20 @@ Készen áll a megvalósításra? Próbáljon meg egyedi azonosítókat lekérni
 
 ## GYIK szekció
 
-**1. kérdés: Mi a munkalap egyedi azonosítója az Aspose.Cells fájlban?**
-A1: Ez egy karakterlánc, amely egyedileg azonosítja a munkalapot egy Excel-munkafüzeten belül, hasznos programozott hivatkozásokhoz.
+**Mi a munkalap egyedi azonosítója az Aspose.Cells fájlban?**  
+Ez egy karakterlánc, amely egyedileg azonosítja a munkalapot egy Excel-munkafüzeten belül, hasznos programozott hivatkozásokhoz.
 
-**2. kérdés: Hogyan kezelhetek több munkafüzetet az Aspose.Cells segítségével?**
-A2: Használjon különálló `Workbook` példányokat minden fájlhoz, és szükség szerint külön-külön vagy együttesen kezelheti őket.
+**Hogyan kezelhetek több munkafüzetet az Aspose.Cells segítségével?**  
+Használjon különálló `Workbook` példányokat minden fájlhoz, és szükség szerint külön-külön vagy együttesen kezelheti őket.
 
-**3. kérdés: Módosulhatnak-e az egyedi azonosítók a munkamenetek között?**
-A3: Az egyedi azonosítók ugyanazon a munkafüzet-munkameneten belül konzisztensek, de szükség esetén manuálisan beállíthatók vagy módosíthatók.
+**Módosulhatnak-e az egyedi azonosítók a munkamenetek között?**  
+Az egyedi azonosítók ugyanazon a munkafüzet-munkameneten belül konzisztensek, de szükség esetén manuálisan beállíthatók vagy módosíthatók.
 
-**4. kérdés: Milyen gyakori hibák fordulnak elő a munkalap-azonosítók lekérésekor?**
+**Milyen gyakori hibák fordulnak elő a munkalap-azonosítók lekérésekor?**  
 4. válasz: Gyakori problémák lehetnek a helytelen fájlelérési utak és az engedélyezési problémák. Győződjön meg arról, hogy a beállítások engedélyezik a hozzáférést azokhoz az Excel-fájlokhoz, amelyekkel dolgozik.
 
-**5. kérdés: Hogyan viszonyul az Aspose.Cells for Java más könyvtárakhoz?**
-A5: Robusztus funkciókat kínál, beleértve a platformfüggetlen támogatást és a kiterjedt dokumentációt, így számos fejlesztő számára kedvelt választás.
+**Hogyan viszonyul az Aspose.Cells for Java más könyvtárakhoz?**  
+Robusztus funkciókat kínál, beleértve a platformfüggetlen támogatást és a kiterjedt dokumentációt, így számos fejlesztő számára kedvelt választás.
 
 ## Erőforrás
 Részletesebb információkért:

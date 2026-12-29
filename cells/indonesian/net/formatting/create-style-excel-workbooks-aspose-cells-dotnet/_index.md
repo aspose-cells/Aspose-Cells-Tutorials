@@ -188,20 +188,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.Cells for .N
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan fungsi tambahan atau mengintegrasikan Aspose.Cells ke dalam proyek Anda yang sudah ada.
 
 ## GYIK szekció
-**Q1: Dapatkah saya menggunakan Aspose.Cells untuk .NET dalam aplikasi web?**
-A1: Ya, Aspose.Cells dapat diintegrasikan ke dalam aplikasi web. Pastikan lisensi dan manajemen sumber daya yang tepat untuk kinerja yang optimal.
 
-**Q2: Apa saja format file Excel yang didukung?**
-A2: Aspose.Cells mendukung berbagai format, termasuk XLSX, ODS, CSV, PDF, dan banyak lagi.
+**Dapatkah saya menggunakan Aspose.Cells untuk .NET dalam aplikasi web?**  
+A: Ya, Aspose.Cells dapat diintegrasikan ke dalam aplikasi web. Pastikan lisensi dan manajemen sumber daya yang tepat untuk kinerja yang optimal.
 
-**Q3: Bagaimana cara menerapkan gaya khusus ke sel?**
-A3: Használja a `Style` objek untuk menentukan font, warna, batas, dll. khusus, dan menerapkannya ke sel tertentu menggunakan `SetStyle()`.
+**Apa saja format file Excel yang didukung?**  
+A: Aspose.Cells mendukung berbagai format, termasuk XLSX, ODS, CSV, PDF, dan banyak lagi.
 
-**Q4: Apakah ada cara untuk menangani kumpulan data besar secara efisien dengan Aspose.Cells?**
-A4: Ya, gunakan teknik pengoptimalan memori seperti mengatur opsi cache dan mengelola siklus hidup buku kerja.
+**Bagaimana cara menerapkan gaya khusus ke sel?**  
+A: Használja a `Style` objek untuk menentukan font, warna, batas, dll. khusus, dan menerapkannya ke sel tertentu menggunakan `SetStyle()`.
 
-**5. kérdés: Hol találok további példákat az Aspose.Cells .NET-hez való használatára?**
-A5: Itu [Repositori GitHub Aspose.Cells](https://github.com/aspose-cells) menyediakan contoh dan contoh kode yang komprehensif.
+**Apakah ada cara untuk menangani kumpulan data besar secara efisien dengan Aspose.Cells?**  
+A: Ya, gunakan teknik pengoptimalan memori seperti mengatur opsi cache dan mengelola siklus hidup buku kerja.
+
+**Hol találok további példákat az Aspose.Cells .NET-hez való használatára?**  
+A: Itu [Repositori GitHub Aspose.Cells](https://github.com/aspose-cells) menyediakan contoh dan contoh kode yang komprehensif.
 
 ## Erőforrás
 - **Dokumentáció**:Jelajahi semua fitur di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

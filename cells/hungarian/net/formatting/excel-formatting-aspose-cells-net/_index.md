@@ -163,25 +163,20 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezeket a megoldásokat a
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek hatékonyan nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
+**Hogyan kezelhetek hatékonyan nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon memóriahatékony módszereket, például streamelést és kötegelt frissítéseket az erőforrás-felhasználás minimalizálása érdekében.
 
-A1: Használjon memóriahatékony módszereket, például streamelést és kötegelt frissítéseket az erőforrás-felhasználás minimalizálása érdekében.
-
-**2. kérdés: Az Aspose.Cells formázhatja a cellákat feltételek alapján?**
-
+**Az Aspose.Cells formázhatja a cellákat feltételek alapján?**  
 2. válasz: Igen, a feltételes formázás támogatott. Stílusokat alkalmazhat cellaértékek vagy kritériumok alapján.
 
-**3. kérdés: Lehetséges Excel-adatokat exportálni más formátumokba az Aspose.Cells használatával?**
+**Lehetséges Excel-adatokat exportálni más formátumokba az Aspose.Cells használatával?**  
+Teljesen biztos! Az Aspose.Cells támogatja a PDF, CSV és más formátumokba történő exportálást.
 
-A3: Teljesen biztos! Az Aspose.Cells támogatja a PDF, CSV és más formátumokba történő exportálást.
+**Hogyan biztosíthatom a kompatibilitást az Excel különböző verzióival?**  
+Teszteld az alkalmazásaidat az Excel különböző verzióiban. Az Aspose.Cells célja a magas kompatibilitás, de mindig ellenőrizd a kritikus funkciókat.
 
-**4. kérdés: Hogyan biztosíthatom a kompatibilitást az Excel különböző verzióival?**
-
-A4: Teszteld az alkalmazásaidat az Excel különböző verzióiban. Az Aspose.Cells célja a magas kompatibilitás, de mindig ellenőrizd a kritikus funkciókat.
-
-**5. kérdés: Milyen támogatás érhető el, ha problémákba ütközöm?**
-
-A5: Átfogó hozzáférést kaphat [támogató fórum](https://forum.aspose.com/c/cells/9) és részletes dokumentációt a [Aspose weboldal](https://reference.aspose.com/cells/net/).
+**Milyen támogatás érhető el, ha problémákba ütközöm?**  
+Átfogó hozzáférést kaphat [támogató fórum](https://forum.aspose.com/c/cells/9) és részletes dokumentációt a [Aspose weboldal](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 

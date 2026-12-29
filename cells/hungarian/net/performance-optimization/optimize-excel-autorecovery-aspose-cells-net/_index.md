@@ -112,20 +112,21 @@ Az útmutató követésével megtanulta, hogyan kezelheti az automatikus helyre�
 Fontolja meg az Aspose.Cells további funkcióinak felfedezését, hogy tovább javítsa alkalmazása Excel integrációs képességeit. Próbálja ki ezeket a megoldásokat még ma!
 
 ## GYIK szekció
-**1. kérdés: Mit ér el az AutoRecover hamis értékre állítása?**
-A1: Megakadályozza, hogy a munkafüzet automatikus helyreállítási fájlokat hozzon létre, amelyek hasznosak lehetnek a teljesítmény optimalizálása és a megfelelőség szempontjából.
 
-**2. kérdés: Visszaállíthatom az automatikus helyreállítás engedélyezését a letiltása után?**
-A2: Igen, egyszerűen beállítható `workbook.Settings.AutoRecover = true;` a funkció újbóli engedélyezéséhez.
+**Mit ér el az AutoRecover hamis értékre állítása?**  
+Megakadályozza, hogy a munkafüzet automatikus helyreállítási fájlokat hozzon létre, amelyek hasznosak lehetnek a teljesítmény optimalizálása és a megfelelőség szempontjából.
 
-**3. kérdés: Az automatikus helyreállítás letiltása hatással van a mentett munkafüzetekre?**
-V3: Nem, ez csak a váratlan leállások során megakadályozza az automatikus mentési fájlok létrehozását.
+**Visszaállíthatom az automatikus helyreállítás engedélyezését a letiltása után?**  
+Igen, egyszerűen beállítható `workbook.Settings.AutoRecover = true;` a funkció újbóli engedélyezéséhez.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel az Aspose.Cells for .NET használatakor?**
+**Az automatikus helyreállítás letiltása hatással van a mentett munkafüzetekre?**  
+Nem, ez csak a váratlan leállások során megakadályozza az automatikus mentési fájlok létrehozását.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Cells for .NET használatakor?**  
 4. válasz: Győződjön meg arról, hogy minden függőség megfelelően telepítve van, és a fájlok elérési útja pontos. Ellenőrizze a hivatalos dokumentációt, ha konkrét hibákat tapasztal.
 
-**5. kérdés: Hogyan kaphatok további segítséget az Aspose.Cells-szel kapcsolatban?**
-A5: Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/cells/9) közösségi segítségért, vagy vegye fel a kapcsolatot közvetlenül a támogató csapatukkal.
+**Hogyan kaphatok további segítséget az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/cells/9) közösségi segítségért, vagy vegye fel a kapcsolatot közvetlenül a támogató csapatukkal.
 
 ## Erőforrás
 - **Dokumentáció:** Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) hogy elmélyítsd a megértésedet.

@@ -133,20 +133,20 @@ Készen állsz a kezdésre? Próbáld ki ezeket a technikákat a következő pro
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET-et a gépemre?**
-A1: Használja a .NET CLI parancsot `dotnet add package Aspose.Cells` vagy a Csomagkezelő parancs `Install-Package Aspose.Cells`.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et a gépemre?**  
+A: Használja a .NET CLI parancsot `dotnet add package Aspose.Cells` vagy a Csomagkezelő parancs `Install-Package Aspose.Cells`.
 
-**2. kérdés: Testreszabhatom a szegélystílusokat a vastagságon és a színen túl is?**
-A2: Igen, további tulajdonságokat, például a kötőjel stílusát és az átlátszóságot is meg kell vizsgálni.
+**Testreszabhatom a szegélystílusokat a vastagságon és a színen túl is?**  
+A: Igen, további tulajdonságokat, például a kötőjel stílusát és az átlátszóságot is meg kell vizsgálni.
 
-**3. kérdés: Mi van, ha az Excel-fájlom több munkalapot tartalmaz?**
-A3: Minden egyes munkalap eléréséhez használja az indexét vagy nevét a `wvagykbook.Worksheets[index]` or `workbook.Worksheets["SheetName"]`.
+**Mi van, ha az Excel-fájlom több munkalapot tartalmaz?**  
+A: Minden egyes munkalap eléréséhez használja az indexét vagy nevét a `wvagykbook.Worksheets[index]` or `workbook.Worksheets["SheetName"]`.
 
-**4. kérdés: Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells segítségével?**
-A4: Optimalizálás a memória kezelésével és csak a szükséges adatok feldolgozásával.
+**Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells segítségével?**  
+A: Optimalizálás a memória kezelésével és csak a szükséges adatok feldolgozásával.
 
-**5. kérdés: Van az Aspose.Cells ingyenes verziója tesztelésre?**
-A5: Igen, a próbaverzióval vásárlás előtt felfedezheti a funkciókat.
+**Van az Aspose.Cells ingyenes verziója tesztelésre?**  
+A: Igen, a próbaverzióval vásárlás előtt felfedezheti a funkciókat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

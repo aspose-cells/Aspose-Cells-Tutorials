@@ -119,20 +119,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan forradalmasíthatja az Aspo
 Következő lépésként érdemes lehet felfedezni az Aspose.Cells által kínált további funkciókat, például az adatkezelési és formázási lehetőségeket. További segítségért vagy kérdésekkel kapcsolatban látogasson el a következő oldalra: [Aspose támogatói fóruma](https://forum.aspose.com/c/cells/9).
 
 ## GYIK szekció
-**1. kérdés: Kombinálhatok különböző formátumú munkafüzeteket?**
-V1: Igen, amennyiben az Aspose.Cells által felismert kompatibilis Excel fájlformátumokról van szó.
 
-**2. kérdés: Hogyan kezeljem az egyesített cellákat az egyesítési folyamat során?**
-A2: Az egyesített cellák eredeti állapotukban megmaradnak az egyesített munkalapokon. Győződjön meg arról, hogy az adatok igazítása megfelelő az egyesítés után.
+**Kombinálhatok különböző formátumú munkafüzeteket?**  
+Igen, amennyiben az Aspose.Cells által felismert kompatibilis Excel fájlformátumokról van szó.
 
-**3. kérdés: Lehetséges-e olyan munkafüzeteket kombinálni, amelyek diagramokat és képleteket tartalmaznak?**
-A3: Természetesen! Az Aspose.Cells megőrzi az összes elemet, beleértve a diagramokat és a képleteket is, a munkafüzet egyesítési folyamata során.
+**Hogyan kezeljem az egyesített cellákat az egyesítési folyamat során?**  
+Az egyesített cellák eredeti állapotukban megmaradnak az egyesített munkalapokon. Győződjön meg arról, hogy az adatok igazítása megfelelő az egyesítés után.
 
-**4. kérdés: Hogyan javíthatom a teljesítményt nagy fájlokkal való munka közben?**
+**Lehetséges-e olyan munkafüzeteket kombinálni, amelyek diagramokat és képleteket tartalmaznak?**  
+Természetesen! Az Aspose.Cells megőrzi az összes elemet, beleértve a diagramokat és a képleteket is, a munkafüzet egyesítési folyamata során.
+
+**Hogyan javíthatom a teljesítményt nagy fájlokkal való munka közben?**  
 4. válasz: Fontolja meg a memóriahasználat optimalizálását kisebb kötegekben történő feldolgozással vagy hatékony adatszerkezetek használatával a manipulációhoz.
 
-**5. kérdés: Mit tegyek, ha az alkalmazásom összeomlik a munkafüzetek egyesítése közben?**
-V5: Ellenőrizze a hibanaplókat az esetleges kivételekért, győződjön meg arról, hogy az Aspose.Cells legújabb verziójával rendelkezik, és ellenőrizze, hogy a fájlelérési utak helyesek-e.
+**Mit tegyek, ha az alkalmazásom összeomlik a munkafüzetek egyesítése közben?**  
+Ellenőrizze a hibanaplókat az esetleges kivételekért, győződjön meg arról, hogy az Aspose.Cells legújabb verziójával rendelkezik, és ellenőrizze, hogy a fájlelérési utak helyesek-e.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

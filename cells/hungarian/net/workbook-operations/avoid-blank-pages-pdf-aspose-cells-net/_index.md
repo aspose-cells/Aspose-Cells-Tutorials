@@ -136,16 +136,13 @@ Ezzel az oktatóanyaggal megtanultad, hogyan használhatod hatékonyan az Aspose
 
 ## GYIK szekció
 
-**1. kérdés: Mi a teendő, ha a beállítás után is üres oldalakat látok? `OutputBlankPageWhenNothingToPrint` hamisnak lenni?**
-
+**Mi a teendő, ha a beállítás után is üres oldalakat látok? `OutputBlankPageWhenNothingToPrint` hamisnak lenni?**  
 Győződjön meg arról, hogy nincsenek rejtett sorok vagy oszlopok, amelyeket tartalomként lehetne értelmezni. Ellenőrizze a munkafüzet beállításait, és ennek megfelelően módosítsa azokat.
 
-**2. kérdés: Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével teljesítményproblémák nélkül?**
-
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével teljesítményproblémák nélkül?**  
 Fontold meg az adatok kisebb darabokra bontását, a kód optimalizálását a memóriahatékonyság érdekében, és a .NET szemétgyűjtési funkcióinak kihasználását.
 
-**3. kérdés: Integrálhatom az Aspose.Cells-t más dokumentumfeldolgozó eszközökkel?**
-
+**Integrálhatom az Aspose.Cells-t más dokumentumfeldolgozó eszközökkel?**  
 Igen, az Aspose.Cells integrálható különféle rendszerekkel, például adatbázisokkal vagy webszolgáltatásokkal, hogy fokozza a dokumentum-munkafolyamatok automatizálását.
 
 ## Erőforrás

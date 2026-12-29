@@ -155,19 +155,19 @@ Készen állsz arra, hogy automatizálási készségeidet a következő szintre 
 
 ## GYIK szekció
 
-**1. kérdés: Beállíthatok több nyomtatási területet egyetlen munkalapon az Aspose.Cells Java használatával?**  
+**Beállíthatok több nyomtatási területet egyetlen munkalapon az Aspose.Cells Java használatával?**  
 Igen, több nyomtatási területet is meghatározhat úgy, hogy egymás után különböző tartományokat állít be nekik.
 
-**2. kérdés: Lehetséges-e a diagramok nyomtatási beállításait kifejezetten módosítani?**  
+**Lehetséges-e a diagramok nyomtatási beállításait kifejezetten módosítani?**  
 Míg a fő hangsúly a munkalapokon van, az Aspose.Cells lehetővé teszi a diagramelemek finomhangolását a következők segítségével: `PageSetup`.
 
-**3. kérdés: Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells használatával?**  
+**Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells használatával?**  
 Töltsön be adatokat darabokban, és használjon memóriakezelési gyakorlatokat, például az objektumok használat utáni megsemmisítését.
 
-**4. kérdés: Használható az Aspose.Cells többplatformos Java alkalmazásokhoz?**  
+**Használható az Aspose.Cells többplatformos Java alkalmazásokhoz?**  
 Teljesen egyetértek. Az Aspose.Cells platformfüggetlen, így ideális a változatos környezetekhez.
 
-**5. kérdés: Mi történik, ha a nyomtatási területet az aktuális munkalap tartományán kívülre próbálom beállítani?**  
+**Mi történik, ha a nyomtatási területet az aktuális munkalap tartományán kívülre próbálom beállítani?**  
 A művelet sikertelen lesz, ezért győződjön meg arról, hogy a megadott tartományok a meglévő adatkorlátokon belül esnek.
 
 ## Erőforrás

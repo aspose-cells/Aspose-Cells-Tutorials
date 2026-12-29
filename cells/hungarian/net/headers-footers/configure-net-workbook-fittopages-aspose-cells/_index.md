@@ -150,20 +150,20 @@ Készen állsz arra, hogy Excel-kezelési készségeidet a következő szintre e
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells .NET-hez?**
-A1: Ez egy hatékony függvénytár az Excel-fájlok programozott kezeléséhez, amely olyan funkciókat kínál, mint a munkafüzetek létrehozása, szerkesztése és nyomtatása .NET-alkalmazásokban.
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy hatékony függvénytár az Excel-fájlok programozott kezeléséhez, amely olyan funkciókat kínál, mint a munkafüzetek létrehozása, szerkesztése és nyomtatása .NET-alkalmazásokban.
 
-**2. kérdés: Használhatom az Aspose.Cells-t meglévő projektekkel?**
-A2: Igen, integrálható bármilyen .NET alkalmazásba NuGet segítségével, vagy közvetlenül letölthető a webhelyről. [kiadások oldala](https://releases.aspose.com/cells/net/).
+**Használhatom az Aspose.Cells-t meglévő projektekkel?**  
+Igen, integrálható bármilyen .NET alkalmazásba NuGet segítségével, vagy közvetlenül letölthető a webhelyről. [kiadások oldala](https://releases.aspose.com/cells/net/).
 
-**3. kérdés: Hogyan javítja a nyomtatást a FitToPages funkció?**
-A3: A tartalmat a megadott magasságú és szélességű oldalakhoz igazítja, biztosítva, hogy nyomtatás közben ne csonkolódjon az adat.
+**Hogyan javítja a nyomtatást a FitToPages funkció?**  
+A tartalmat a megadott magasságú és szélességű oldalakhoz igazítja, biztosítva, hogy nyomtatás közben ne csonkolódjon az adat.
 
-**4. kérdés: Mi a teendő, ha teljesítményproblémákba ütközöm?**
+**Mi a teendő, ha teljesítményproblémákba ütközöm?**  
 4. válasz: Ellenőrizze a felesleges műveleteket, és biztosítsa a hatékony memóriahasználatot; lásd: [teljesítménytippek](https://reference.aspose.com/cells/net/) a dokumentációban.
 
-**K5: Hol kaphatok segítséget, ha szükségem van rá?**
-A5: Az Aspose támogatási fórum elérhető a következő címen: [Aspose Fórum](https://forum.aspose.com/c/cells/9) bármilyen felmerülő kérdés vagy probléma esetén.
+**Hol kaphatok segítséget, ha szükségem van rá?**  
+Az Aspose támogatási fórum elérhető a következő címen: [Aspose Fórum](https://forum.aspose.com/c/cells/9) bármilyen felmerülő kérdés vagy probléma esetén.
 
 ## Erőforrás
 

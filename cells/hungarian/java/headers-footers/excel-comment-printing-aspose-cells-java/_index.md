@@ -168,20 +168,21 @@ Az Excel-megjegyzések nyomtatási beállításainak elsajátításával **Aspos
 Készen állsz a megvalósításra? Kezdd az Aspose.Cells ingyenes próbaverziójának letöltésével, és kísérletezz különböző megjegyzésnyomtatási beállításokkal!
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Cells for Java-t több platformon?**
-V1: Igen, platformfüggetlen és különböző operációs rendszereken működik.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
-A2: Az Aspose.Cells által biztosított memóriakezelési technikák használata nagy adathalmazok hatékony kezeléséhez.
+**Használhatom az Aspose.Cells for Java-t több platformon?**  
+Igen, platformfüggetlen és különböző operációs rendszereken működik.
 
-**3. kérdés: Lehetséges a megjegyzések feltételes kinyomtatása?**
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+Az Aspose.Cells által biztosított memóriakezelési technikák használata nagy adathalmazok hatékony kezeléséhez.
+
+**Lehetséges a megjegyzések feltételes kinyomtatása?**  
 3. válasz: Bár a közvetlen feltételes nyomtatás nem támogatott, a beállítások megadása előtt implementáljon egyéni logikát.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel az Aspose.Cells Java telepítésével kapcsolatban?**
+**Milyen gyakori problémák merülnek fel az Aspose.Cells Java telepítésével kapcsolatban?**  
 4. válasz: Győződjön meg a helyes függőségi konfigurációról a Maven/Gradle nyelven, és ellenőrizze az összes környezeti beállítást.
 
-**5. kérdés: Hogyan kezeli az Aspose.Cells a különböző Excel formátumokat?**
-A5: Számos formátumot támogat, beleértve az XLS-t és az XLSX-et is, így biztosítva a sokoldalúságot.
+**Hogyan kezeli az Aspose.Cells a különböző Excel formátumokat?**  
+Számos formátumot támogat, beleértve az XLS-t és az XLSX-et is, így biztosítva a sokoldalúságot.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

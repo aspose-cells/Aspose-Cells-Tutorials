@@ -142,20 +142,20 @@ Javasoljuk, hogy alkalmazza ezt a megoldást a projektjeiben, biztosítva a tisz
 
 ## GYIK szekció (H2)
 
-**1. kérdés: Törölhetek üres sorokat több munkalapról egyszerre?**
-V1: Igen, ismételje meg a `WorksheetCollection` és alkalmazza `DeleteBlankRows()` minden egyes munkalapon külön-külön.
+**Törölhetek üres sorokat több munkalapról egyszerre?**  
+Igen, ismételje meg a `WorksheetCollection` és alkalmazza `DeleteBlankRows()` minden egyes munkalapon külön-külön.
 
-**2. kérdés: Visszavonhatók az Aspose.Cells műveletek által végrehajtott módosítások?**
-A2: A módosítások nem vonhatók vissza automatikusan. A műveletek végrehajtása előtt mindig készítsen biztonsági másolatot az eredeti fájlokról.
+**Visszavonhatók az Aspose.Cells műveletek által végrehajtott módosítások?**  
+A módosítások nem vonhatók vissza automatikusan. A műveletek végrehajtása előtt mindig készítsen biztonsági másolatot az eredeti fájlokról.
 
-**3. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells for .NET segítségével?**
-A3: Használjon memóriahatékony gyakorlatokat, és fontolja meg a feldolgozás kisebb feladatokra bontását.
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells for .NET segítségével?**  
+Használjon memóriahatékony gyakorlatokat, és fontolja meg a feldolgozás kisebb feladatokra bontását.
 
-**4. kérdés: Használhatom ezt a könyvtárat webes alkalmazásokban?**
-V4: Teljesen egyetértek. Az Aspose.Cells for .NET teljes mértékben kompatibilis az ASP.NET alkalmazásokkal.
+**Használhatom ezt a könyvtárat webes alkalmazásokban?**  
+Teljesen egyetértek. Az Aspose.Cells for .NET teljes mértékben kompatibilis az ASP.NET alkalmazásokkal.
 
-**5. kérdés: Hol találok további példákat az Aspose.Cells használatára?**
-A5: Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) és böngésszen az interneten elérhető különféle kódminták között.
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) és böngésszen az interneten elérhető különféle kódminták között.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatókat és API-referenciákat itt tekinthet meg: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).

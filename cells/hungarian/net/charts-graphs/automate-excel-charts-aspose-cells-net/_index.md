@@ -142,20 +142,20 @@ Fedezze fel az Aspose.Cells által kínált különböző diagramtípusokat és 
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
-V1: Telepítés a NuGet csomagkezelőn keresztül a következővel: `dotnet add package Aspose.Cells` vagy a Package Manager Console-on keresztül `Install-Package Aspose.Cells`.
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
+Telepítés a NuGet csomagkezelőn keresztül a következővel: `dotnet add package Aspose.Cells` vagy a Package Manager Console-on keresztül `Install-Package Aspose.Cells`.
 
-**2. kérdés: Módosíthatom programozottan az Excel-diagramokat?**
-A2: Igen, hozzáférhet és frissítheti a diagram tulajdonságait, például a címeket és az adatsorokat.
+**Módosíthatom programozottan az Excel-diagramokat?**  
+Igen, hozzáférhet és frissítheti a diagram tulajdonságait, például a címeket és az adatsorokat.
 
-**3. kérdés: Létezik az Aspose.Cells ingyenes verziója?**
+**Létezik az Aspose.Cells ingyenes verziója?**  
 3. válasz: A kezdeti teszteléshez próbaverzió áll rendelkezésre. Érdemes lehet megfontolni egy licenc megvásárlását, vagy egy ideiglenes licenc beszerzését a hosszabb távú használathoz.
 
-**4. kérdés: Hogyan menthetem el a módosításokat egy Excel-fájlba?**
-A4: Használja a `Save` módszer a `Workbook` objektumot a kívánt fájlnévvel és elérési úttal.
+**Hogyan menthetem el a módosításokat egy Excel-fájlba?**  
+Használja a `Save` módszer a `Workbook` objektumot a kívánt fájlnévvel és elérési úttal.
 
-**5. kérdés: Milyen teljesítménynövelő tippeket adhatunk a nagyméretű Excel-fájlok kezeléséhez?**
-A5: Korlátozza az adatbetöltést, csak a szükséges elemeket dolgozza fel, és hatékonyan kezelje a memóriát.
+**Milyen teljesítménynövelő tippeket adhatunk a nagyméretű Excel-fájlok kezeléséhez?**  
+Korlátozza az adatbetöltést, csak a szükséges elemeket dolgozza fel, és hatékonyan kezelje a memóriát.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

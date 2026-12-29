@@ -144,20 +144,20 @@ Következő lépésként érdemes lehet az Aspose.Cells további funkcióit is f
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem a kivételeket egy Excel fájl Aspose.Cells .NET-tel történő betöltésekor?**
+**Hogyan kezeljem a kivételeket egy Excel fájl Aspose.Cells .NET-tel történő betöltésekor?**  
 1. válasz: A munkafüzet inicializálási kódjában található try-catch blokkok segítségével kezelheti az esetleges IO- vagy formátummal kapcsolatos kivételeket.
 
-**2. kérdés: Hozzáadhatok új egyéni tulajdonságokat az Aspose.Cells használatával?**
+**Hozzáadhatok új egyéni tulajdonságokat az Aspose.Cells használatával?**  
 2. válasz: Igen, új DocumentProperties tulajdonságokat hozhat létre és állíthat be hasonló módon, mint ahogyan eltávolíthatja őket.
 
-**3. kérdés: Milyen long tail kulcsszavak kapcsolódnak ehhez a funkcióhoz?**
+**Milyen long tail kulcsszavak kapcsolódnak ehhez a funkcióhoz?**  
 3. válasz: „Hogyan automatizálható az Excel metaadat-kezelése az Aspose.Cells segítségével”, vagy „Aspose.Cells .NET egyéni tulajdonságok kezeléséhez”.
 
-**4. kérdés: Lehetséges az Aspose.Cells használata licenc vásárlása nélkül?**
-A4: Ideiglenes licenc áll rendelkezésre értékeléshez, amelyet az Aspose weboldalán igényelhet.
+**Lehetséges az Aspose.Cells használata licenc vásárlása nélkül?**  
+Ideiglenes licenc áll rendelkezésre értékeléshez, amelyet az Aspose weboldalán igényelhet.
 
-**5. kérdés: Hogyan kezeli az Aspose.Cells a különböző Excel formátumokat, például az .xls és az .xlsx fájlokat?**
-A5: Az Aspose.Cells zökkenőmentesen támogatja mind a régi (.xls), mind a modern (.xlsx) Excel formátumokat.
+**Hogyan kezeli az Aspose.Cells a különböző Excel formátumokat, például az .xls és az .xlsx fájlokat?**  
+Az Aspose.Cells zökkenőmentesen támogatja mind a régi (.xls), mind a modern (.xlsx) Excel formátumokat.
 
 ## Erőforrás
 

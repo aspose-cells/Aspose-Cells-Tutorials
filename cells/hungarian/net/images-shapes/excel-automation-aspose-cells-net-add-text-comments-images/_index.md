@@ -167,17 +167,17 @@ Az Aspose.Cells for .NET integrálásával hatékonyan automatizálhatja az Exce
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan telepíthetem az Aspose.Cells for .NET-et?
-- **A1:** A .NET CLI vagy a csomagkezelő segítségével add hozzá az Aspose.Cells csomagot a projektedhez.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+A .NET CLI vagy a csomagkezelő segítségével add hozzá az Aspose.Cells csomagot a projektedhez.
 
-**2. kérdés:** Tartalmazhatnak a hozzászólások képeket?
-- **A2:** Igen, beállíthatsz egy képet egy hozzászólás háttereként az Aspose.Cells használatával.
+**Tartalmazhatnak a hozzászólások képeket?**  
+Igen, beállíthatsz egy képet egy hozzászólás háttereként az Aspose.Cells használatával.
 
-**3. kérdés:** Milyen teljesítménynövelő hatásai vannak sok megjegyzés és kép hozzáadásának?
-- **A3:** A teljesítmény túlzott használat esetén romolhat; optimalizáljon az erőforrás-felhasználás hatékony kezelésével.
+**Milyen teljesítménynövelő hatásai vannak sok megjegyzés és kép hozzáadásának?**  
+A teljesítmény túlzott használat esetén romolhat; optimalizáljon az erőforrás-felhasználás hatékony kezelésével.
 
-**4. negyedév:** Lehetséges a betűtípusok testreszabása a hozzászólásokban?
-- **A4:** Igen, beállíthatsz különböző tulajdonságokat, például `Font.Name` a testreszabáshoz.
+**Lehetséges a betűtípusok testreszabása a hozzászólásokban?**  
+Igen, beállíthatsz különböző tulajdonságokat, például `Font.Name` a testreszabáshoz.
 
 **5. kérdés:** Hol találok további példákat az Aspose.Cells funkcióira?
 - **A5:** Ellenőrizze a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) és fórumok széleskörű erőforrások és közösségi támogatás számára.

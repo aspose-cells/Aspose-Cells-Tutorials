@@ -127,20 +127,20 @@ Próbáljon meg más interaktív elemeket, például gombokat vagy jelölőnégy
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells .NET-hez?**
-A1: Ez egy hatékony függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel-fájlokat hozzanak létre, kezeljenek és konvertáljanak programozottan a .NET alkalmazásokban.
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy hatékony függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel-fájlokat hozzanak létre, kezeljenek és konvertáljanak programozottan a .NET alkalmazásokban.
 
-**2. kérdés: Hogyan csatolhatok más vezérlőket az Aspose.Cells használatával?**
-A2: A tárcsához hasonlóan gombokat vagy jelölőnégyzeteket adhat hozzá az Alakzatok gyűjtemény használatával, és adott cellákhoz kapcsolásával.
+**Hogyan csatolhatok más vezérlőket az Aspose.Cells használatával?**  
+A tárcsához hasonlóan gombokat vagy jelölőnégyzeteket adhat hozzá az Alakzatok gyűjtemény használatával, és adott cellákhoz kapcsolásával.
 
-**3. kérdés: Használható ez webes alkalmazásokban?**
-A3: Igen, megfelelő háttérkezeléssel az Aspose.Cells integrálható webes alkalmazásokkal a dinamikus Excel-fájlok generálásához és kezeléséhez.
+**Használható ez webes alkalmazásokban?**  
+Igen, megfelelő háttérkezeléssel az Aspose.Cells integrálható webes alkalmazásokkal a dinamikus Excel-fájlok generálásához és kezeléséhez.
 
-**4. kérdés: Vannak-e korlátozások a hozzáadható vezérlők számára vonatkozóan?**
-A4: Nincsenek konkrét korlátok, de a teljesítmény a bonyolultságtól és a munkafüzet méretétől függően változhat.
+**Vannak-e korlátozások a hozzáadható vezérlők számára vonatkozóan?**  
+Nincsenek konkrét korlátok, de a teljesítmény a bonyolultságtól és a munkafüzet méretétől függően változhat.
 
-**5. kérdés: Hogyan kezeljem a hibákat a vezérlők hozzáadásakor?**
-V5: Biztosítsa a kód megfelelő hibakezelését, hogy az alakzatok hozzáadásával vagy cellaösszekapcsolásokkal kapcsolatos kivételeket kiszűrje.
+**Hogyan kezeljem a hibákat a vezérlők hozzáadásakor?**  
+Biztosítsa a kód megfelelő hibakezelését, hogy az alakzatok hozzáadásával vagy cellaösszekapcsolásokkal kapcsolatos kivételeket kiszűrje.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

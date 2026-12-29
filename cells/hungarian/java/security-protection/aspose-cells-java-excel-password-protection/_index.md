@@ -109,19 +109,20 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be és validálhatsz jel
 Próbáljon meg egy olyan funkciót bevezetni a következő projektjében, amely automatikusan generálja és védi az Excel-jelentéseket. Ha kérdése van, vagy segítségre van szüksége, látogasson el a következő oldalra: [Aspose fórum](https://forum.aspose.com/c/cells/9).
 
 ## GYIK szekció
-**1. kérdés: Hogyan tudom feloldani egy teljes munkafüzet zárolását az Aspose.Cells használatával?**
-V1: A fájl betöltése után el kell távolítania a jelszóvédelmet úgy, hogy null értékre állítja.
 
-**2. kérdés: Van-e korlátozás az Excel fájlméretre az Aspose.Cells for Java használatakor?**
+**Hogyan tudom feloldani egy teljes munkafüzet zárolását az Aspose.Cells használatával?**  
+A fájl betöltése után el kell távolítania a jelszóvédelmet úgy, hogy null értékre állítja.
+
+**Van-e korlátozás az Excel fájlméretre az Aspose.Cells for Java használatakor?**  
 2. válasz: Bár nincs explicit korlát, a teljesítmény rendkívül nagy fájlok esetén romolhat a memóriakorlátok miatt.
 
-**3. kérdés: Módosíthatom a cellákat egy jelszóval védett munkafüzetben?**
-V3: Igen, de a módosítások végrehajtása előtt először érvényesítenie kell a módosító jelszót.
+**Módosíthatom a cellákat egy jelszóval védett munkafüzetben?**  
+Igen, de a módosítások végrehajtása előtt először érvényesítenie kell a módosító jelszót.
 
-**4. kérdés: Hol találok részletesebb dokumentációt az Aspose.Cells-ről?**
-A4: Részletes dokumentáció áll rendelkezésre [itt](https://reference.aspose.com/cells/java/).
+**Hol találok részletesebb dokumentációt az Aspose.Cells-ről?**  
+Részletes dokumentáció áll rendelkezésre [itt](https://reference.aspose.com/cells/java/).
 
-**5. kérdés: Mit tegyek, ha a licencfájlomat nem ismeri fel a rendszer?**
+**Mit tegyek, ha a licencfájlomat nem ismeri fel a rendszer?**  
 5. válasz: Győződjön meg arról, hogy a licencfájl elérési útja helyes, és hogy az alkalmazás hozzáférhet.
 
 ## Erőforrás

@@ -123,19 +123,20 @@ Megtanultad, hogyan lehet XML elérési utakat kinyerni egy Excel-táblázatból
 Következő lépésként fedezze fel az Aspose.Cells további funkcióit, vagy fontolja meg további adatforrások integrálását a munkafolyamatába. További kérdésekkel kapcsolatban tekintse meg a mellékelt forrásokat a részletes dokumentációért és a támogatási lehetőségekért.
 
 ## GYIK szekció
-**1. kérdés: Mi az XML Map az Aspose.Cells-ben?**
+
+**Mi az XML Map az Aspose.Cells-ben?**  
 Az XML-megfeleltetés meghatározza, hogy egy XML-fájlból származó adatok hogyan képezhetők le egy listaobjektumra (táblázatra) egy Excel-munkafüzetben.
 
-**2. kérdés: Használhatom ezt a kódot a Java bármely verziójával?**
+**Használhatom ezt a kódot a Java bármely verziójával?**  
 Igen, de a JDK 8 vagy újabb verzió ajánlott kompatibilitási és teljesítménybeli okokból.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
 Optimalizálja a memóriahasználatot a munkafüzetek feldolgozás utáni törlésével és az egyszerre betöltött objektumok számának korlátozásával.
 
-**4. kérdés: Mi van, ha az XML-adataim nem megfelelően vannak kötve a listaobjektumhoz?**
+**Mi van, ha az XML-adataim nem megfelelően vannak kötve a listaobjektumhoz?**  
 Győződjön meg arról, hogy az XML-térkép megfelelően van beállítva, és ellenőrizze, hogy a fájlelérési utak pontosak-e. Tekintse át a `getListObjects()` módszer az esetleges eltérések kijavítására.
 
-**5. kérdés: Hol találok további példákat az Aspose.Cells Java-ban való használatára?**
+**Hol találok további példákat az Aspose.Cells Java-ban való használatára?**  
 Fedezze fel a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás

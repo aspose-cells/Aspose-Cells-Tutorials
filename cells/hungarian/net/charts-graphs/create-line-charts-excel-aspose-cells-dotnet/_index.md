@@ -173,19 +173,19 @@ Készen állsz arra, hogy elkezdd megvalósítani ezt a projektjeidben? Merülj 
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
 A NuGet csomagkezelő vagy a .NET CLI parancsok használatával add hozzá az Aspose.Cells-t a projektedhez.
 
-**2. kérdés: Használhatom az Aspose.Cells-t licenc nélkül?**  
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
 Igen, de korlátozásokba ütközhet. Fontolja meg egy ideiglenes licenc igénylését a teljes hozzáférés érdekében a fejlesztés során.
 
-**3. kérdés: Milyen diagramtípusokat tud létrehozni az Aspose.Cells?**  
+**Milyen diagramtípusokat tud létrehozni az Aspose.Cells?**  
 Különféle diagramokat támogat, mint például a kör-, sáv-, vonal-, szórásdiagramok stb., széleskörű testreszabási lehetőségekkel.
 
-**4. kérdés: Hogyan szabhatom testre a diagramjaim megjelenését?**  
+**Hogyan szabhatom testre a diagramjaim megjelenését?**  
 Használjon olyan tulajdonságokat, mint `Chart.Style`, `PlotArea.Area.ForegroundColor`, és az adatjelölők beállításait a diagramok személyre szabásához.
 
-**5. kérdés: Milyen gyakori problémák merülnek fel az Aspose.Cells diagramkészítéshez való használatakor?**  
+**Milyen gyakori problémák merülnek fel az Aspose.Cells diagramkészítéshez való használatakor?**  
 Gyakori problémák lehetnek a helytelen adattartomány-hivatkozások vagy a stílusok helytelen konfigurációja. Győződjön meg arról, hogy az összes tartomány és stílus helyesen van beállítva a kódban.
 
 ## Erőforrás

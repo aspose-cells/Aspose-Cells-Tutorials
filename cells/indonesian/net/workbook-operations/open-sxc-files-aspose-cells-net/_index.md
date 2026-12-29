@@ -113,20 +113,21 @@ Megtanultad, hogyan nyithatsz meg SXC fájlokat az Aspose.Cells segítségével,
 Fedezd fel a témát az Aspose dokumentációjának alapos áttanulmányozásával, vagy kísérletezz további funkciókkal, például a cellaformázással vagy a fájlkonvertálással.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezeljem a kivételeket egy SXC fájl megnyitásakor?**
-A1: A try-catch blokkok segítségével kezelheti a lehetséges hibákat, például a hiányzó fájlokat vagy a helytelen elérési utakat.
 
-**2. kérdés: Megnyithatok több SXC fájlt egyszerre?**
-A2: Igen, az Aspose.Cells támogatja több munkafüzet kezelését. Hozzon létre különálló `Workbook` példányok minden fájlhoz.
+**Hogyan kezeljem a kivételeket egy SXC fájl megnyitásakor?**  
+A: A try-catch blokkok segítségével kezelheti a lehetséges hibákat, például a hiányzó fájlokat vagy a helytelen elérési utakat.
 
-**3. kérdés: Milyen előnyei vannak az ideiglenes engedély használatának?**
-A3: Az ideiglenes licenc korlátozások nélküli hozzáférést biztosít a funkciókhoz a próbaidőszak alatt.
+**Megnyithatok több SXC fájlt egyszerre?**  
+A: Igen, az Aspose.Cells támogatja több munkafüzet kezelését. Hozzon létre különálló `Workbook` példányok minden fájlhoz.
 
-**4. kérdés: Hogyan optimalizálhatom a teljesítményt nagy SXC fájlok feldolgozásakor?**
-A4: Használja az Aspose hatékony olvasási módszereit, és kezelje gondosan a memóriahasználatot. Bontsa le a feladatokat kisebb műveletekre, ha lehetséges.
+**Milyen előnyei vannak az ideiglenes engedély használatának?**  
+A: Az ideiglenes licenc korlátozások nélküli hozzáférést biztosít a funkciókhoz a próbaidőszak alatt.
 
-**5. kérdés: Hol találok haladóbb példákat az Aspose.Cells for .NET használatára?**
-A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
+**Hogyan optimalizálhatom a teljesítményt nagy SXC fájlok feldolgozásakor?**  
+A: Használja az Aspose hatékony olvasási módszereit, és kezelje gondosan a memóriahasználatot. Bontsa le a feladatokat kisebb műveletekre, ha lehetséges.
+
+**Hol találok haladóbb példákat az Aspose.Cells for .NET használatára?**  
+A: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó információk a funkciókról és a használatról. Látogassa meg a következőt: [itt](https://reference.aspose.com/cells/net/).

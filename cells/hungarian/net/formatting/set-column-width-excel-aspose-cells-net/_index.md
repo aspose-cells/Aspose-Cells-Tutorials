@@ -127,19 +127,19 @@ Következő lépések: Kísérletezzen különböző konfigurációkkal, és fed
 
 ## GYIK szekció
 
-**1. kérdés: Mi a minimális oszlopszélesség, amit beállíthatok?**  
+**Mi a minimális oszlopszélesség, amit beállíthatok?**  
 Az oszlopszélességet bármilyen pozitív számra beállíthatja; azonban a túl kicsi érték olvashatatlanná teheti a tartalmat.
 
-**2. kérdés: Hogyan befolyásolja a fájlfolyam-kezelés a teljesítményt?**  
+**Hogyan befolyásolja a fájlfolyam-kezelés a teljesítményt?**  
 A hatékony fájlfolyam-kezelés megakadályozza a memóriaszivárgásokat és optimalizálja az alkalmazások sebességét.
 
-**3. kérdés: Az Aspose.Cells képes kezelni a nagyméretű Excel fájlokat?**  
+**Az Aspose.Cells képes kezelni a nagyméretű Excel fájlokat?**  
 Igen, az Aspose.Cells úgy lett kialakítva, hogy hatékonyan kezelje a nagy adathalmazokat, miközben fenntartja a magas teljesítményt.
 
-**4. kérdés: Vannak-e korlátozások a módosítható oszlopok számára vonatkozóan?**  
+**Vannak-e korlátozások a módosítható oszlopok számára vonatkozóan?**  
 A könyvtár képességeinek nincsenek gyakorlati korlátai; azonban a nagyon nagy táblázatok kezelése befolyásolhatja az olvashatóságot és a használhatóságot.
 
-**5. kérdés: Hogyan biztosíthatom a kompatibilitást a régebbi Excel verziókkal?**  
+**Hogyan biztosíthatom a kompatibilitást a régebbi Excel verziókkal?**  
 Az Aspose.Cells számos Excel formátumot támogat. Mindig tesztelje a kimeneteket a célzott Excel verzióban a kompatibilitás megerősítése érdekében.
 
 ## Erőforrás

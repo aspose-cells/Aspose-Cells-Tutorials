@@ -195,20 +195,20 @@ További kutatás céljából érdemes lehet mélyebben is megismerkedni az Aspo
 
 ## GYIK szekció
 
-**1. kérdés: Módosíthatom az alakzatokat az Excel fájlokban az Excel megnyitása nélkül?**
-V1: Igen, az Aspose.Cells lehetővé teszi a háttérbeli módosításokat az Excel telepítése nélkül.
+**Módosíthatom az alakzatokat az Excel fájlokban az Excel megnyitása nélkül?**  
+Igen, az Aspose.Cells lehetővé teszi a háttérbeli módosításokat az Excel telepítése nélkül.
 
-**2. kérdés: Milyen alakzattípusokat támogat az Aspose.Cells?**
-A2: Az Aspose.Cells különféle alakzatokat támogat, beleértve a téglalapokat, ellipsziseket és összetettebb formákat.
+**Milyen alakzattípusokat támogat az Aspose.Cells?**  
+Az Aspose.Cells különféle alakzatokat támogat, beleértve a téglalapokat, ellipsziseket és összetettebb formákat.
 
-**3. kérdés: Hogyan kezelhetek hatékonyan nagyméretű munkafüzeteket az Aspose.Cells segítségével?**
-A3: Nagy fájlokkal végzett munka során optimalizáljon úgy, hogy csak a szükséges munkalapokat vagy adattartományokat tölti be.
+**Hogyan kezelhetek hatékonyan nagyméretű munkafüzeteket az Aspose.Cells segítségével?**  
+Nagy fájlokkal végzett munka során optimalizáljon úgy, hogy csak a szükséges munkalapokat vagy adattartományokat tölti be.
 
-**4. kérdés: Testreszabhatom a diagramokat az Aspose.Cells segítségével?**
-A4: Természetesen! A diagram elemeit, például a címeket, a jelmagyarázatokat és az adatfeliratokat programozottan módosíthatja.
+**Testreszabhatom a diagramokat az Aspose.Cells segítségével?**  
+Természetesen! A diagram elemeit, például a címeket, a jelmagyarázatokat és az adatfeliratokat programozottan módosíthatja.
 
-**5. kérdés: Van-e korlátja annak, hogy hány alakzatot módosíthatok egyszerre?**
-V5: Bár nincsenek szigorú korlátok, a teljesítmény változhat nagyon nagyszámú összetett alakzatművelet esetén.
+**Van-e korlátja annak, hogy hány alakzatot módosíthatok egyszerre?**  
+Bár nincsenek szigorú korlátok, a teljesítmény változhat nagyon nagyszámú összetett alakzatművelet esetén.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

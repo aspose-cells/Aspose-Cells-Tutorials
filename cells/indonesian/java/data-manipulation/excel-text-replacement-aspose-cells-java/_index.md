@@ -100,16 +100,22 @@ Dengan memanfaatkan `Aspose.Cells for Java`, Anda dapat mengotomatiskan penggant
 - Bereksperimen dengan berbagai skenario pencarian dan penggantian
 Ambil tindakan hari ini dengan mencoba solusi untuk menyederhanakan tugas Excel Anda!
 ## GYIK szekció
-**1. kérdés:** Bagaimana cara menangani kepekaan huruf besar/kecil dalam penggantian teks?
-- **V:** Beállítás `opts` pengaturan untuk menyertakan `setCaseSensitive(true)` ha szükséges.
-**2. kérdés:** Bisakah saya mengganti beberapa string yang berbeda sekaligus?
-- **V:** Terapkan loop terpisah untuk setiap string atau sesuaikan logika untuk menangani beberapa penggantian sekaligus.
-**3. kérdés:** Apa yang harus saya lakukan jika berkas Excel saya terlalu besar?
-- **V:** Pertimbangkan untuk membagi berkas Anda menjadi beberapa bagian yang lebih kecil atau mengoptimalkan pengaturan memori di Java.
-**4. negyedév:** Van mód a változtatások előnézetére mentés előtt?
-- **V:** Használat `workbook.save("temp.xlsx")` untuk menyimpan salinan sementara dan meninjaunya secara manual.
-**5. kérdés:** Bagaimana cara menerapkan fitur ini di beberapa lembar?
-- **V:** Ulangi lembar kerja buku kerja dan terapkan logika cari dan ganti satu per satu.
+
+**Bagaimana cara menangani kepekaan huruf besar/kecil dalam penggantian teks?**  
+Beállítás `opts` pengaturan untuk menyertakan `setCaseSensitive(true)` ha szükséges.
+
+**Bisakah saya mengganti beberapa string yang berbeda sekaligus?**  
+Terapkan loop terpisah untuk setiap string atau sesuaikan logika untuk menangani beberapa penggantian sekaligus.
+
+**Apa yang harus saya lakukan jika berkas Excel saya terlalu besar?**  
+Pertimbangkan untuk membagi berkas Anda menjadi beberapa bagian yang lebih kecil atau mengoptimalkan pengaturan memori di Java.
+
+**Van mód a változtatások előnézetére mentés előtt?**  
+Használat `workbook.save("temp.xlsx")` untuk menyimpan salinan sementara dan meninjaunya secara manual.
+
+**Bagaimana cara menerapkan fitur ini di beberapa lembar?**  
+Ulangi lembar kerja buku kerja dan terapkan logika cari dan ganti satu per satu.
+
 ## Erőforrás
 További kutatáshoz:
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

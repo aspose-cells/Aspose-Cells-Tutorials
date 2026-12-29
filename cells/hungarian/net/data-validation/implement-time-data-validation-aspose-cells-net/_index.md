@@ -149,20 +149,20 @@ Készen állsz arra, hogy továbbfejlesszd a képességeidet? Próbálj ki tová
 
 ## GYIK szekció
 
-**1. kérdés: Ezzel a módszerrel ellenőrizhetem az időpontokat különböző időzónákban?**
-V1: Igen, módosíthatja az érvényesítési képleteket (`Formula1` és `Formula2`) a különböző időzónák figyelembevételével, megfelelő átváltással.
+**Ezzel a módszerrel ellenőrizhetem az időpontokat különböző időzónákban?**  
+Igen, módosíthatja az érvényesítési képleteket (`Formula1` és `Formula2`) a különböző időzónák figyelembevételével, megfelelő átváltással.
 
-**2. kérdés: Hogyan kezelhetem programozottan az érvénytelen bejegyzéseket?**
-A2: Használjon eseménykezelőket az Aspose.Cells-ben a futásidejű érvényesítési hibák észleléséhez és megválaszolásához.
+**Hogyan kezelhetem programozottan az érvénytelen bejegyzéseket?**  
+Használjon eseménykezelőket az Aspose.Cells-ben a futásidejű érvényesítési hibák észleléséhez és megválaszolásához.
 
-**3. kérdés: Mi van, ha az Excel-fájlom már tartalmaz olyan adatokat, amelyeket ellenőrizni kell?**
-A3: A meglévő munkafüzet betöltése után is alkalmazhat érvényesítéseket, így biztosítva, hogy az új vagy módosított cellák megfeleljenek a szabályoknak.
+**Mi van, ha az Excel-fájlom már tartalmaz olyan adatokat, amelyeket ellenőrizni kell?**  
+A meglévő munkafüzet betöltése után is alkalmazhat érvényesítéseket, így biztosítva, hogy az új vagy módosított cellák megfeleljenek a szabályoknak.
 
-**4. kérdés: Van mód egy meglévő érvényesítési szabály eltávolítására?**
-A4: Igen, hozzáférhet a `ValidationCollection` és használd a `RemoveAt` metódus a megfelelő indexszel.
+**Van mód egy meglévő érvényesítési szabály eltávolítására?**  
+Igen, hozzáférhet a `ValidationCollection` és használd a `RemoveAt` metódus a megfelelő indexszel.
 
-**5. kérdés: Alkalmazhatok érvényesítéseket több munkalapon egyetlen munkafüzetben?**
-A5: Feltétlenül. Ismételd át az egyes munkalapokon `Validations` gyűjtemény a szükséges szabályok meghatározásához.
+**Alkalmazhatok érvényesítéseket több munkalapon egyetlen munkafüzetben?**  
+Feltétlenül. Ismételd át az egyes munkalapokon `Validations` gyűjtemény a szükséges szabályok meghatározásához.
 
 ## Erőforrás
 

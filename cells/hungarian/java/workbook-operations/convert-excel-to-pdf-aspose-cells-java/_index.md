@@ -167,19 +167,20 @@ A készségeid fejlesztéséhez fedezd fel az Aspose.Cells további funkcióit, 
 Készen állsz a konverzió megkezdésére? Merülj el mélyebben a részletek felfedezésével [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és próbáld meg magad megvalósítani a megoldást!
 
 ## GYIK szekció
-**1. kérdés: Milyen rendszerkövetelmények vonatkoznak az Aspose.Cells for Java futtatásához?**
-V1: Egy szabványos Java fejlesztői környezet telepített JDK-val elegendő. Győződjön meg arról, hogy a rendszer elegendő memória-erőforrással rendelkezik, különösen nagy fájlok kezelésekor.
 
-**2. kérdés: Több Excel-táblázatot egyetlen PDF-fájllá konvertálhatok?**
-A2: Igen, beállítással `pdfSaveOptions.setOnePagePerSheet(false);`, az összes munkalapot egyetlen PDF dokumentumba állíthatja össze.
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.Cells for Java futtatásához?**  
+Egy szabványos Java fejlesztői környezet telepített JDK-val elegendő. Győződjön meg arról, hogy a rendszer elegendő memória-erőforrással rendelkezik, különösen nagy fájlok kezelésekor.
 
-**3. kérdés: Hogyan kezeljem a kivételeket az átalakítás során?**
+**Több Excel-táblázatot egyetlen PDF-fájllá konvertálhatok?**  
+Igen, beállítással `pdfSaveOptions.setOnePagePerSheet(false);`, az összes munkalapot egyetlen PDF dokumentumba állíthatja össze.
+
+**Hogyan kezeljem a kivételeket az átalakítás során?**  
 3. válasz: Használjon try-catch blokkokat a kódjában a potenciális hibák szabályos kezeléséhez és naplózásához hibakeresési célokra.
 
-**4. kérdés: Lehetséges a PDF kimenet testreszabása, például vízjelek vagy fejlécek/láblécek hozzáadása?**
-A4: Az Aspose.Cells olyan fejlett funkciókat kínál, mint a vízjelek hozzáadása. Lásd a [dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatást a PDF-kimenetek testreszabásáról.
+**Lehetséges a PDF kimenet testreszabása, például vízjelek vagy fejlécek/láblécek hozzáadása?**  
+Az Aspose.Cells olyan fejlett funkciókat kínál, mint a vízjelek hozzáadása. Lásd a [dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatást a PDF-kimenetek testreszabásáról.
 
-**5. kérdés: Milyen gyakori problémák merülnek fel az Excel PDF-be konvertálásakor az Aspose.Cells segítségével?**
+**Milyen gyakori problémák merülnek fel az Excel PDF-be konvertálásakor az Aspose.Cells segítségével?**  
 5. válasz: Gyakori problémák lehetnek a helytelen fájlelérési utak, a nem megfelelő jogosultságok vagy a nem megfelelő rendszererőforrások. Győződjön meg arról, hogy minden függőség megfelelően van beállítva, és hogy a környezet megfelelően van konfigurálva.
 
 ## Erőforrás

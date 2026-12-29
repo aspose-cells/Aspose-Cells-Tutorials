@@ -161,20 +161,21 @@ Ez az oktatóanyag egy ODS-fájl grafikus hátterének beállítását mutatta b
 Kísérletezz különböző képekkel és beállításokkal, hogy megtaláld, mi működik a legjobban az igényeidnek. Merülj el mélyebben az Aspose.Cells egyéb funkcióiban.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezdhetem el használni az Aspose.Cells Java-t?**
-A1: Adja hozzá a könyvtárat a projekthez Maven vagy Gradle segítségével a jelen oktatóanyagban leírtak szerint.
 
-**2. kérdés: Használhatom az Aspose.Cells-t más táblázatformátumokhoz?**
-A2: Igen, több formátumot is támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
+**Hogyan kezdhetem el használni az Aspose.Cells Java-t?**  
+Adja hozzá a könyvtárat a projekthez Maven vagy Gradle segítségével a jelen oktatóanyagban leírtak szerint.
 
-**3. kérdés: Milyen típusú grafikák használhatók háttérként?**
-A3: A Java ImageIO osztálya által támogatott bármely képformátum használható.
+**Használhatom az Aspose.Cells-t más táblázatformátumokhoz?**  
+Igen, több formátumot is támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
 
-**4. kérdés: Hogyan kezelhetem a nagy képeket a háttérben?**
+**Milyen típusú grafikák használhatók háttérként?**  
+A Java ImageIO osztálya által támogatott bármely képformátum használható.
+
+**Hogyan kezelhetem a nagy képeket a háttérben?**  
 4. válasz: A teljesítmény javítása érdekében érdemes átméretezni a képeket, mielőtt háttérképként beállítaná őket.
 
-**5. kérdés: Vannak-e korlátozások az Aspose.Cells ingyenes próbaverziójának?**
-V5: Az ingyenes próbaverzió értékelési vízjeleket és használati korlátokat tartalmaz, amelyek licenc megvásárlásával feloldhatók.
+**Vannak-e korlátozások az Aspose.Cells ingyenes próbaverziójának?**  
+Az ingyenes próbaverzió értékelési vízjeleket és használati korlátokat tartalmaz, amelyek licenc megvásárlásával feloldhatók.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)

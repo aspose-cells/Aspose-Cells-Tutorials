@@ -115,19 +115,20 @@ Aspose.Cells .NET-hez történő használata esetén:
 Most már alaposan ismered az Aspose.Cells használatát biztonságos munkalapnevek létrehozásához .NET alkalmazásokban. Ez a készség biztosítja a hibamentes Excel-fájlok kompatibilitását a különböző rendszerek között. Ezután további funkciókat is megismerhetsz, mint például az adatkezelés és a fájlkonvertálás.
 
 ## GYIK szekció
-**1. kérdés: Mi történik, ha a munkalap neve meghaladja a 31 karaktert?**
-A1: A `CreateSafeSheetName` A metódus automatikusan csonkolja, hogy a korláton belül legyen.
 
-**2. kérdés: Hogyan kezeljem a szóközöket a munkalapok nevében?**
-A2: A szóközök megengedettek, de az aláhúzásjelek gyakran megbízhatóbb rendszerek közötti kompatibilitást biztosítanak.
+**Mi történik, ha a munkalap neve meghaladja a 31 karaktert?**  
+A `CreateSafeSheetName` A metódus automatikusan csonkolja, hogy a korláton belül legyen.
 
-**3. kérdés: Lecserélhetem az érvénytelen karaktereken kívüli karaktereket aláhúzásjelre?**
-V3: Igen, paraméterként átadva adja meg a lecserélendő karaktereket a következőnek: `CreateSafeSheetName`.
+**Hogyan kezeljem a szóközöket a munkalapok nevében?**  
+A szóközök megengedettek, de az aláhúzásjelek gyakran megbízhatóbb rendszerek közötti kompatibilitást biztosítanak.
 
-**4. kérdés: Van-e korlátozás a létrehozható lapok számára ezzel a módszerrel?**
-A4: A korlátot maga az Excel szabja meg (255 munkalap munkafüzetenként), nem az Aspose.Cells.
+**Lecserélhetem az érvénytelen karaktereken kívüli karaktereket aláhúzásjelre?**  
+Igen, paraméterként átadva adja meg a lecserélendő karaktereket a következőnek: `CreateSafeSheetName`.
 
-**5. kérdés: Hogyan oldhatom meg a munkalapnevek ismétlődésével kapcsolatos problémákat?**
+**Van-e korlátozás a létrehozható lapok számára ezzel a módszerrel?**  
+A korlátot maga az Excel szabja meg (255 munkalap munkafüzetenként), nem az Aspose.Cells.
+
+**Hogyan oldhatom meg a munkalapnevek ismétlődésével kapcsolatos problémákat?**  
 5. válasz: További logika megvalósítása az ismétlődő nevek egyedi azonosítóinak hozzáfűzéséhez.
 
 ## Erőforrás

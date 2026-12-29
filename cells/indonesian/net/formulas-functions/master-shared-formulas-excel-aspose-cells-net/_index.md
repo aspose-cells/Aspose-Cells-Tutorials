@@ -144,20 +144,20 @@ Siap untuk meningkatkan keterampilan Anda? Terapkan teknik-teknik ini dalam proy
 
 ## GYIK szekció (H2)
 
-**1. kérdés:** Apa itu formula bersama, dan mengapa menggunakannya?
-**A1:** Rumus bersama memungkinkan Anda menerapkan perhitungan yang sama di beberapa sel secara efisien. Rumus ini mengurangi kesalahan dan memperbarui semua sel secara bersamaan saat data berubah.
+**Apa itu formula bersama, dan mengapa menggunakannya?**  
+**A:** Rumus bersama memungkinkan Anda menerapkan perhitungan yang sama di beberapa sel secara efisien. Rumus ini mengurangi kesalahan dan memperbarui semua sel secara bersamaan saat data berubah.
 
-**2. kérdés:** Bagaimana cara menginstal Aspose.Cells untuk .NET di proyek saya?
-**A2:** Gunakan perintah .NET CLI atau Konsol Manajer Paket yang disediakan di bagian pengaturan untuk menambahkan pustaka ke proyek Anda.
+**Bagaimana cara menginstal Aspose.Cells untuk .NET di proyek saya?**  
+**A:** Gunakan perintah .NET CLI atau Konsol Manajer Paket yang disediakan di bagian pengaturan untuk menambahkan pustaka ke proyek Anda.
 
-**3. kérdés:** Képes az Aspose.Cells nagy Excel fájlokat kezelni?
-**A3:** Ya, ia secara efisien mengelola dan memproses kumpulan data besar dengan kinerja optimal.
+**Képes az Aspose.Cells nagy Excel fájlokat kezelni?**  
+**A:** Ya, ia secara efisien mengelola dan memproses kumpulan data besar dengan kinerja optimal.
 
-**4. negyedév:** Apakah ada biaya lisensi untuk menggunakan Aspose.Cells?
-**A4:** Meskipun uji coba gratis tersedia, penggunaan produksi memerlukan perolehan lisensi. Periksa [opsi pembelian](https://purchase.aspose.com/buy).
+**Apakah ada biaya lisensi untuk menggunakan Aspose.Cells?**  
+**A:** Meskipun uji coba gratis tersedia, penggunaan produksi memerlukan perolehan lisensi. Periksa [opsi pembelian](https://purchase.aspose.com/buy).
 
-**5. kérdés:** Hogyan kaphatok támogatást, ha problémákba ütközöm?
-**A5:** Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk dukungan komunitas dan pakar.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+**A:** Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk dukungan komunitas dan pakar.
 
 ## Erőforrás
 

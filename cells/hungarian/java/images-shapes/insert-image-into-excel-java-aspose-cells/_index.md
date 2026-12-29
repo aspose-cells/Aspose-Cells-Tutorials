@@ -214,17 +214,17 @@ A következő lépések magukban foglalhatják az összetettebb műveletek, pél
 
 ## GYIK szekció
 
-**1. kérdés: Beszúrhatok több képet egy munkalapba?**
-V1: Igen, használom `pictures.add()` ismételten különböző pozíciókhoz.
+**Beszúrhatok több képet egy munkalapba?**  
+Igen, használom `pictures.add()` ismételten különböző pozíciókhoz.
 
-**2. kérdés: Hogyan méretezhetek át egy képet beszúrás előtt?**
-A2: Az Aspose.Cells használata `Picture` objektum a méretek beállításához a kép hozzáadása után.
+**Hogyan méretezhetek át egy képet beszúrás előtt?**  
+Az Aspose.Cells használata `Picture` objektum a méretek beállításához a kép hozzáadása után.
 
-**3. kérdés: Van mód helyi fájlokból származó képek beszúrására URL-ek helyett?**
-A3: Igen, használom `FileInputStream` helyett `URL`.
+**Van mód helyi fájlokból származó képek beszúrására URL-ek helyett?**  
+Igen, használom `FileInputStream` helyett `URL`.
 
-**4. kérdés: Mi van, ha fájlútvonal-hibákba ütközöm mentéskor?**
-A4: Győződjön meg arról, hogy a könyvtár elérési utak léteznek, és rendelkeznek megfelelő írási jogosultságokkal.
+**Mi van, ha fájlútvonal-hibákba ütközöm mentéskor?**  
+Győződjön meg arról, hogy a könyvtár elérési utak léteznek, és rendelkeznek megfelelő írási jogosultságokkal.
 
-**5. kérdés: Az Aspose.Cells képes kezelni a különböző képformátumokat?**
-A5: Igen, különféle formátumokat támogat, beleértve a JPEG, PNG, BMP, GIF és másokat.
+**Az Aspose.Cells képes kezelni a különböző képformátumokat?**  
+Igen, különféle formátumokat támogat, beleértve a JPEG, PNG, BMP, GIF és másokat.

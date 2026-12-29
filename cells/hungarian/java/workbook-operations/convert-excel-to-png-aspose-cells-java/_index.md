@@ -119,19 +119,19 @@ Most, hogy megtanultad, hogyan konvertálhatsz Excel-fájlokat PNG-képekké az 
 Készen állsz az Excel-fájljaid konvertálására? Alkalmazd ezt a megoldást a következő projektedben, és nézd meg, hogyan javítja az adatmegosztást!
 ## GYIK szekció
 
-**1. kérdés: Az Aspose.Cells hatékonyan tudja kezelni a nagyméretű Excel fájlokat?**  
+**Az Aspose.Cells hatékonyan tudja kezelni a nagyméretű Excel fájlokat?**  
 Igen, megfelelő memóriakezeléssel és kötegelt feldolgozással az Aspose.Cells hatékonyan tudja kezelni a nagy fájlokat.
 
-**2. kérdés: Van-e korlátja annak, hogy hány képet generálhatok egyetlen munkalapról?**  
+**Van-e korlátja annak, hogy hány képet generálhatok egyetlen munkalapról?**  
 A korlát a rendszer erőforrásaitól függ; azonban az Aspose.Cells szükség esetén képes kiterjedt munkalapokat több PNG formátumba renderelni.
 
-**3. kérdés: Hogyan állíthatom be a képfelbontást Excel-táblázatok konvertálásakor?**  
+**Hogyan állíthatom be a képfelbontást Excel-táblázatok konvertálásakor?**  
 Használat `ImageOrPrintOptions.setResolution()` a képek kívánt DPI-értékének meghatározásához.
 
-**4. kérdés: Ez a módszer képes egyszerre konvertálni egy munkafüzet összes munkalapját?**  
+**Ez a módszer képes egyszerre konvertálni egy munkafüzet összes munkalapját?**  
 Az egyes munkalapokon végigmehet a következővel: `book.getWorksheets().get(i)` és ugyanazt a renderelési folyamatot alkalmazza.
 
-**5. kérdés: Mi van, ha nem PNG formátumban szeretném menteni?**  
+**Mi van, ha nem PNG formátumban szeretném menteni?**  
 Az Aspose.Cells különféle formátumokat támogat, például JPEG, BMP vagy TIFF. Állítsa be `setImageType()` ennek megfelelően.
 
 ## Erőforrás

@@ -193,20 +193,20 @@ Javasoljuk, hogy próbáld ki ezeket a technikákat a saját projektjeidben is!
 
 ## GYIK szekció
 
-**1. kérdés: Mi a legjobb módja a nagyméretű Excel-fájlok kezelésének az Aspose.Cells segítségével?**
-A1: Használja az Aspose.Cells által biztosított streaming API-kat a nagy adathalmazok hatékony kezeléséhez.
+**Mi a legjobb módja a nagyméretű Excel-fájlok kezelésének az Aspose.Cells segítségével?**  
+Használja az Aspose.Cells által biztosított streaming API-kat a nagy adathalmazok hatékony kezeléséhez.
 
-**2. kérdés: Használhatom az Aspose.Cells-t kereskedelmi alkalmazásban?**
-A2: Igen, de licencet kell vásárolnia. Ideiglenes licencet igényelhet a funkciók teszteléséhez.
+**Használhatom az Aspose.Cells-t kereskedelmi alkalmazásban?**  
+Igen, de licencet kell vásárolnia. Ideiglenes licencet igényelhet a funkciók teszteléséhez.
 
-**3. kérdés: Hogyan alkalmazhatok különböző színátmenet típusokat az Aspose.Cells használatával?**
-A3: Használja a `setTwoColorGradient` módszer különböző `GradientStyleType` olyan értékek, mint a FÜGGŐLEGES vagy az ÁTLÓS_LE.
+**Hogyan alkalmazhatok különböző színátmenet típusokat az Aspose.Cells használatával?**  
+Használja a `setTwoColorGradient` módszer különböző `GradientStyleType` olyan értékek, mint a FÜGGŐLEGES vagy az ÁTLÓS_LE.
 
-**4. kérdés: Vannak-e korlátozások a cellaformázásra az Aspose.Cells ingyenes verzióiban?**
+**Vannak-e korlátozások a cellaformázásra az Aspose.Cells ingyenes verzióiban?**  
 4. válasz: A próbaverzió vízjelkorlátozásokkal rendelkezhet. A próbaverzió teljes funkcionalitásának eléréséhez érdemes lehet ideiglenes licencet vásárolni a próbaverzió idejére.
 
-**5. kérdés: Mit tegyek, ha a munkafüzetem nem menti el megfelelően?**
-V5: Győződjön meg arról, hogy a helyes fájlelérési utat használja, és hogy az alkalmazás rendelkezik írási jogosultságokkal a megadott könyvtárhoz.
+**Mit tegyek, ha a munkafüzetem nem menti el megfelelően?**  
+Győződjön meg arról, hogy a helyes fájlelérési utat használja, és hogy az alkalmazás rendelkezik írási jogosultságokkal a megadott könyvtárhoz.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

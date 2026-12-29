@@ -160,20 +160,21 @@ Az Aspose.Cells Java használatával könnyedén betölthetsz, elérhetsz, form�
 Készen állsz? Próbáld ki ezt a megoldást a projektedben még ma!
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezelhetek nagyszámú kimutatástáblát egy Excel-fájlban az Aspose.Cells használatával?**
-A1: Minden egyes kimutatástáblát külön kell feldolgozni, és figyelembe kell venni a memóriakezelési technikákat, például az objektumok eltávolítását, amikor már nincs rájuk szükség.
 
-**2. kérdés: Az Aspose.Cells Java tud egyszerre több munkalapot formázni?**
-A2: Igen, a munkafüzetben található munkalapok gyűjteményén végighaladva formázást alkalmazhat mindegyikre.
+**Hogyan kezelhetek nagyszámú kimutatástáblát egy Excel-fájlban az Aspose.Cells használatával?**  
+A: Minden egyes kimutatástáblát külön kell feldolgozni, és figyelembe kell venni a memóriakezelési technikákat, például az objektumok eltávolítását, amikor már nincs rájuk szükség.
 
-**3. kérdés: Mi a teendő, ha kompatibilitási problémákba ütközöm a régebbi Excel verziókkal?**
-A3: Győződjön meg arról, hogy kompatibilis automatikus formázási típusokat és stílusokat választ. Használjon feltételes logikát a különböző formátumok szükség szerinti kezeléséhez.
+**Az Aspose.Cells Java tud egyszerre több munkalapot formázni?**  
+A: Igen, a munkafüzetben található munkalapok gyűjteményén végighaladva formázást alkalmazhat mindegyikre.
 
-**4. kérdés: Hogyan járulhatok hozzá az Excel fájl teljesítményének javításához az Aspose.Cells használatával?**
-A4: Rendszeresen frissítse a könyvtár verzióját, okosan kezelje a memóriát, és használja az Aspose.Cells beépített optimalizálási funkcióit.
+**Mi a teendő, ha kompatibilitási problémákba ütközöm a régebbi Excel verziókkal?**  
+A: Győződjön meg arról, hogy kompatibilis automatikus formázási típusokat és stílusokat választ. Használjon feltételes logikát a különböző formátumok szükség szerinti kezeléséhez.
 
-**5. kérdés: Milyen támogatás érhető el, ha problémákba ütközöm az Aspose.Cells Java használatával?**
-A5: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi segítségért, vagy vegye fel a kapcsolatot közvetlenül a támogató csapatukkal.
+**Hogyan járulhatok hozzá az Excel fájl teljesítményének javításához az Aspose.Cells használatával?**  
+A: Rendszeresen frissítse a könyvtár verzióját, okosan kezelje a memóriát, és használja az Aspose.Cells beépített optimalizálási funkcióit.
+
+**Milyen támogatás érhető el, ha problémákba ütközöm az Aspose.Cells Java használatával?**  
+A: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi segítségért, vagy vegye fel a kapcsolatot közvetlenül a támogató csapatukkal.
 
 ## Erőforrás
 - **Dokumentáció**Részletes API-referenciákat itt talál: [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/).

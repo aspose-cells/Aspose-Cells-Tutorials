@@ -130,19 +130,19 @@ Készen állsz a kipróbálásra? Kezdj el kísérletezni a diagramjelmagyaráza
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells for .NET használatának fő előnye Java alkalmazásokban?**  
+**Mi az Aspose.Cells for .NET használatának fő előnye Java alkalmazásokban?**  
 Az Aspose.Cells lehetővé teszi az Excel fájlok zökkenőmentes kezelését, és kiterjedt funkciókat kínál az Excel telepítése nélkül.
 
-**2. kérdés: Hogyan kezelhetek hatékonyan nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+**Hogyan kezelhetek hatékonyan nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
 Adatok feldolgozása darabokban, és a könyvtár hatékony memóriakezelési gyakorlatának kihasználása a nagy adathalmazok hatékony kezeléséhez.
 
-**3. kérdés: Módosíthatok egyszerre több jelmagyarázatot az Aspose.Cells segítségével?**  
+**Módosíthatok egyszerre több jelmagyarázatot az Aspose.Cells segítségével?**  
 Igen, a jelmagyarázat-bejegyzéseken keresztül is végighaladhat, hogy a módosításokat egy diagramon belül több jelmagyarázatra is alkalmazhassa.
 
-**4. kérdés: Lehetséges-e felhasználói beavatkozás nélkül automatizálni az Excel-feladatokat az Aspose.Cells használatával?**  
+**Lehetséges-e felhasználói beavatkozás nélkül automatizálni az Excel-feladatokat az Aspose.Cells használatával?**  
 Teljesen! Az Aspose.Cells támogatja az adatkezelés és a jelentéskészítés teljesen automatizált műveleteit.
 
-**5. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm az Aspose.Cells használatával?**  
+**Hogyan kaphatok támogatást, ha problémákba ütközöm az Aspose.Cells használatával?**  
 Látogassa meg a hivatalos [Aspose fórum](https://forum.aspose.com/c/cells/9) kérjen útmutatást a közösségtől, vagy vegye fel a kapcsolatot közvetlenül az Aspose ügyfélszolgálatával.
 
 ## Erőforrás

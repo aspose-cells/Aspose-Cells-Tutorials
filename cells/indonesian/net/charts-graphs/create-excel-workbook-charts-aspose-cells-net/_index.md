@@ -189,20 +189,20 @@ Siap untuk mencobanya? Mulailah menerapkan teknik ini dalam aplikasi .NET Anda h
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
-A1: Ya, Anda dapat memulai dengan uji coba 30 hari yang berfungsi penuh. Untuk akses berkelanjutan setelah periode ini, pertimbangkan untuk mendapatkan lisensi.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+A: Ya, Anda dapat memulai dengan uji coba 30 hari yang berfungsi penuh. Untuk akses berkelanjutan setelah periode ini, pertimbangkan untuk mendapatkan lisensi.
 
-**Q2: Bagaimana cara memperbarui data dalam file Excel yang ada?**
-A2: Muat buku kerja menggunakan `Workbook` kelas dan memodifikasi nilai sel sesuai kebutuhan sebelum menyimpannya kembali.
+**Bagaimana cara memperbarui data dalam file Excel yang ada?**  
+A: Muat buku kerja menggunakan `Workbook` kelas dan memodifikasi nilai sel sesuai kebutuhan sebelum menyimpannya kembali.
 
-**Q3: Dapatkah Aspose.Cells menangani kumpulan data besar secara efisien?**
-A3: Ya, dengan praktik manajemen memori yang tepat, Anda dapat memproses sejumlah besar data secara efektif.
+**Dapatkah Aspose.Cells menangani kumpulan data besar secara efisien?**  
+A: Ya, dengan praktik manajemen memori yang tepat, Anda dapat memproses sejumlah besar data secara efektif.
 
-**4. kérdés: Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-A4: Mendukung beberapa versi .NET Framework dan .NET Core. Selalu periksa kompatibilitas dalam dokumentasi.
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+A: Mendukung beberapa versi .NET Framework dan .NET Core. Selalu periksa kompatibilitas dalam dokumentasi.
 
-**Q5: Bagaimana cara menambahkan gambar khusus ke latar belakang bagan?**
-A5: Penggunaan `PlotArea.Area.FillFormat.ImageData` properti, yang memastikan Anda menyediakan array byte gambar yang valid.
+**Bagaimana cara menambahkan gambar khusus ke latar belakang bagan?**  
+A: Penggunaan `PlotArea.Area.FillFormat.ImageData` properti, yang memastikan Anda menyediakan array byte gambar yang valid.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

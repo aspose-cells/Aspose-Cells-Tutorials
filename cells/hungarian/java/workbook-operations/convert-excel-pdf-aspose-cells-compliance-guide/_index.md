@@ -115,20 +115,21 @@ Elsajátítottad a munkafüzetek Aspose.Cells használatával történő létreh
 **Cselekvésre ösztönzés:** Próbálja meg alkalmazni ezeket a megoldásokat a projektjeiben még ma!
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Cells elsődleges felhasználási módja Java-ban?**
-A1: Excel dokumentumok Java alkalmazásokon belüli létrehozására, módosítására és konvertálására szolgál.
 
-**2. kérdés: Konvertálhatok Excel fájlokat PDF-en kívül más formátumba az Aspose.Cells segítségével?**
-A2: Igen, az Aspose.Cells különféle kimeneti formátumokat támogat, beleértve az XLSX, CSV, HTML és egyebeket.
+**Mi az Aspose.Cells elsődleges felhasználási módja Java-ban?**  
+Excel dokumentumok Java alkalmazásokon belüli létrehozására, módosítására és konvertálására szolgál.
 
-**3. kérdés: Hogyan kezelhetek nagy adathalmazokat Excelben az Aspose.Cells használatával?**
-A3: Használjon hatékony memóriakezelési gyakorlatokat, és optimalizálja a kódját a nagy fájlok zökkenőmentes feldolgozása érdekében.
+**Konvertálhatok Excel fájlokat PDF-en kívül más formátumba az Aspose.Cells segítségével?**  
+Igen, az Aspose.Cells különféle kimeneti formátumokat támogat, beleértve az XLSX, CSV, HTML és egyebeket.
 
-**4. kérdés: A PDFA-1a az egyetlen elérhető megfelelőségi lehetőség?**
-A4: Nem, más megfelelőségi igényekhez más opciók, például a PDFA-1b és a PDF/A-2 is rendelkezésre állnak.
+**Hogyan kezelhetek nagy adathalmazokat Excelben az Aspose.Cells használatával?**  
+Használjon hatékony memóriakezelési gyakorlatokat, és optimalizálja a kódját a nagy fájlok zökkenőmentes feldolgozása érdekében.
 
-**5. kérdés: Használhatom az Aspose.Cells-t kereskedelmi alkalmazásban?**
-V5: Igen, megfelelő licenc megvásárlásával vagy próbaverzióval. Győződjön meg róla, hogy betartja a kereskedelmi célú felhasználásra vonatkozó licencfeltételeket.
+**A PDFA-1a az egyetlen elérhető megfelelőségi lehetőség?**  
+Nem, más megfelelőségi igényekhez más opciók, például a PDFA-1b és a PDF/A-2 is rendelkezésre állnak.
+
+**Használhatom az Aspose.Cells-t kereskedelmi alkalmazásban?**  
+Igen, megfelelő licenc megvásárlásával vagy próbaverzióval. Győződjön meg róla, hogy betartja a kereskedelmi célú felhasználásra vonatkozó licencfeltételeket.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

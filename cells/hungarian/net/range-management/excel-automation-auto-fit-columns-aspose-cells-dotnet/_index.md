@@ -157,17 +157,17 @@ Készen áll a további automatizálásra? Próbálja ki ezeket a megoldásokat 
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan szerezhetek licencet az Aspose.Cells-hez?
-- **V:** Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) vagy kérjen ideiglenes licencet a támogatási portáljukon keresztül.
+**Hogyan szerezhetek licencet az Aspose.Cells-hez?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) vagy kérjen ideiglenes licencet a támogatási portáljukon keresztül.
 
-**2. kérdés:** Több oszlopot is be tudok illeszteni automatikusan egyszerre?
-- **V:** Igen, végigmegyek a kívánt oszlopok indexein a következő használatával: `AutoFitColumn`.
+**Több oszlopot is be tudok illeszteni automatikusan egyszerre?**  
+Igen, végigmegyek a kívánt oszlopok indexein a következő használatával: `AutoFitColumn`.
 
-**3. kérdés:** Az Aspose.Cells kompatibilis az összes .NET verzióval?
-- **V:** Az Aspose.Cells számos .NET Framework és .NET Core verziót támogat.
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Az Aspose.Cells számos .NET Framework és .NET Core verziót támogat.
 
-**4. negyedév:** Mi van, ha az Excel fájlom jelszóval védett?
-- **V:** Jelszóval védett munkafüzetet úgy nyithat meg, hogy átadja a jelszót a `Workbook` konstruktőr.
+**Mi van, ha az Excel fájlom jelszóval védett?**  
+Jelszóval védett munkafüzetet úgy nyithat meg, hogy átadja a jelszót a `Workbook` konstruktőr.
 
 **5. kérdés:** Hogyan kezelhetek nagyméretű Excel fájlokat teljesítményproblémák nélkül?
 - **V:** Az Aspose.Cells beállításait használhatja a teljesítmény optimalizálására, például csak a szükséges adatok beolvasására és a memóriahasználat csökkentésére.

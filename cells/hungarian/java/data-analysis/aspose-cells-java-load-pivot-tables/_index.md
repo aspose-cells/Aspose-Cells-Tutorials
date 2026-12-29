@@ -187,8 +187,8 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for J
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells használatával?**
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells használatával?**  
 1. válasz: Nagy fájlok esetén érdemes lehet optimalizálni a memóriahasználatot a munkafüzetnek csak a szükséges részeinek betöltésével.
 
-**2. kérdés: Használhatom az Aspose.Cells for Java-t felhőszolgáltatásokkal?**
-A2: Igen, az Aspose.Cells integrálható különféle felhőplatformokon üzemeltetett alkalmazásokba.
+**Használhatom az Aspose.Cells for Java-t felhőszolgáltatásokkal?**  
+Igen, az Aspose.Cells integrálható különféle felhőplatformokon üzemeltetett alkalmazásokba.

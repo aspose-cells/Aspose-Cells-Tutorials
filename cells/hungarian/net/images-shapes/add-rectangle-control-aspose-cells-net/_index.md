@@ -118,20 +118,21 @@ Mostanra már alaposan ismernie kell a téglalap vezérlők Excel-munkafüzetekb
 A további lépésekhez fedezze fel az Aspose.Cells által kínált egyéb alakzatokat és funkciókat, hogy átfogó, az Ön igényeire szabott adatkezelési megoldásokat hozzon létre.
 
 ## GYIK szekció
-**1. kérdés: Hogyan módosíthatom egy téglalap vezérlőelem színét?**
-A1: Használat `rectangle.FillFormat.FillType` és állítsa be a tulajdonságait, például `Color`.
 
-**2. kérdés: Beilleszthetek szöveget a téglalapba?**
-A2: Igen, használja a `TextBody` tulajdonság szöveg beszúrásához.
+**Hogyan módosíthatom egy téglalap vezérlőelem színét?**  
+Használat `rectangle.FillFormat.FillType` és állítsa be a tulajdonságait, például `Color`.
 
-**3. kérdés: Lehetséges különböző fájlformátumokban menteni?**
-A3: Teljesen egyetértek! Az Aspose.Cells több formátumot is támogat, például az XLSX-et és a PDF-et.
+**Beilleszthetek szöveget a téglalapba?**  
+Igen, használja a `TextBody` tulajdonság szöveg beszúrásához.
 
-**4. kérdés: Mi van, ha a téglalapom átfedésben van más alakzatokkal?**
-A4: Elhelyezési paraméterek módosítása vagy alakzatok manuális átrendezése a `Shapes` gyűjtemény.
+**Lehetséges különböző fájlformátumokban menteni?**  
+Teljesen egyetértek! Az Aspose.Cells több formátumot is támogat, például az XLSX-et és a PDF-et.
 
-**5. kérdés: Hogyan kezeljem a licencelési problémákat a fejlesztés során?**
-V5: Győződjön meg róla, hogy érvényes licencfájlt állított be a projektjében a korlátozások elkerülése érdekében.
+**Mi van, ha a téglalapom átfedésben van más alakzatokkal?**  
+Elhelyezési paraméterek módosítása vagy alakzatok manuális átrendezése a `Shapes` gyűjtemény.
+
+**Hogyan kezeljem a licencelési problémákat a fejlesztés során?**  
+Győződjön meg róla, hogy érvényes licencfájlt állított be a projektjében a korlátozások elkerülése érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

@@ -127,20 +127,20 @@ Készen állsz egy lépéssel továbbmenni? Alkalmazd ezeket a megoldásokat a k
 
 ## GYIK szekció
 
-**1. kérdés: Mi a minimálisan szükséges .NET verzió az Aspose.Cells használatához?**
-V1: Az Aspose.Cells támogatja a .NET Framework 4.0-s és újabb verzióit, valamint a .NET Core 2.0-s és újabb verzióit.
+**Mi a minimálisan szükséges .NET verzió az Aspose.Cells használatához?**  
+Az Aspose.Cells támogatja a .NET Framework 4.0-s és újabb verzióit, valamint a .NET Core 2.0-s és újabb verzióit.
 
-**2. kérdés: Aláírhatok több Excel-fájlt kötegelt feldolgozással?**
-A2: Igen, több fájlon keresztül is végigmehet, és mindegyikre digitális aláírást adhat a fent vázolt megközelítéssel.
+**Aláírhatok több Excel-fájlt kötegelt feldolgozással?**  
+Igen, több fájlon keresztül is végigmehet, és mindegyikre digitális aláírást adhat a fent vázolt megközelítéssel.
 
-**3. kérdés: Mi történik, ha a tanúsítvány jelszava helytelen?**
-A3: A kód kivételt dob. A folytatás előtt győződjön meg arról, hogy a tanúsítványfájl és a hozzá tartozó jelszó helyes.
+**Mi történik, ha a tanúsítvány jelszava helytelen?**  
+A kód kivételt dob. A folytatás előtt győződjön meg arról, hogy a tanúsítványfájl és a hozzá tartozó jelszó helyes.
 
-**4. kérdés: Hogyan kezeljem a lejárt tanúsítványokat dokumentumok aláírásakor?**
+**Hogyan kezeljem a lejárt tanúsítványokat dokumentumok aláírásakor?**  
 4. válasz: Fájlok aláírása előtt mindig ellenőrizze a tanúsítvány érvényességi idejét. Hibakezeléssel észlelje a tanúsítvány lejáratával kapcsolatos problémákat.
 
-**5. kérdés: Van mód a digitális aláírások eltávolítására egy Excel-fájlból?**
-V5: Bár az Aspose.Cells nem támogatja közvetlenül a digitális aláírások eltávolítását, a dokumentumok új verzióit aláírás nélkül is létrehozhatja.
+**Van mód a digitális aláírások eltávolítására egy Excel-fájlból?**  
+Bár az Aspose.Cells nem támogatja közvetlenül a digitális aláírások eltávolítását, a dokumentumok új verzióit aláírás nélkül is létrehozhatja.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

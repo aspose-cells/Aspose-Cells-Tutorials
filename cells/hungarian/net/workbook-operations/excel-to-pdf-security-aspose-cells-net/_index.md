@@ -170,25 +170,20 @@ Fedezze fel az Aspose.Cells további fejlett funkcióit a következő címen: [d
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
-
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
 1. válasz: Telepítse a .NET CLI vagy a csomagkezelő használatával a jelen útmutatóban leírtak szerint.
 
-**2. kérdés: Konvertálhatok Excel fájlokat PDF-be licenc nélkül?**
+**Konvertálhatok Excel fájlokat PDF-be licenc nélkül?**  
+Igen, de korlátozásokkal. Az ingyenes próbaverzió ideiglenes hozzáférést biztosít; hosszú távú használatra érdemes licencet vásárolni.
 
-V2: Igen, de korlátozásokkal. Az ingyenes próbaverzió ideiglenes hozzáférést biztosít; hosszú távú használatra érdemes licencet vásárolni.
+**Hogyan állíthatom be a biztonsági beállításokat a PDF-ben?**  
+Használat `PdfSecurityOptions` és rendelje hozzá a `PdfSaveOptions`.
 
-**3. kérdés: Hogyan állíthatom be a biztonsági beállításokat a PDF-ben?**
+**Milyen teljesítménynövelő tippeket adhatunk az Aspose.Cells használatakor?**  
+Optimalizálja a fájlelérési utakat, hatékonyan kezelje a memóriát, és vegye figyelembe az aszinkron műveleteket.
 
-A3: Használat `PdfSecurityOptions` és rendelje hozzá a `PdfSaveOptions`.
-
-**4. kérdés: Milyen teljesítménynövelő tippeket adhatunk az Aspose.Cells használatakor?**
-
-A4: Optimalizálja a fájlelérési utakat, hatékonyan kezelje a memóriát, és vegye figyelembe az aszinkron műveleteket.
-
-**5. kérdés: Hol kaphatok támogatást, ha problémákba ütközöm?**
-
-A5: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
 
 ## Erőforrás
 

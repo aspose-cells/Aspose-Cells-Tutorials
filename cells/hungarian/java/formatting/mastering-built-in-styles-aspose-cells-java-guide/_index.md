@@ -133,20 +133,20 @@ Következő lépésként érdemes lehet bonyolultabb formázási lehetőségeket
 
 ## GYIK szekció
 
-**1. kérdés: Alkalmazhatok több beépített stílust egyetlen munkafüzetre?**
-V1: Igen, az Aspose.Cells lehetővé teszi különféle beépített stílusok alkalmazását különböző cellákon és munkalapokon, szükség szerint.
+**Alkalmazhatok több beépített stílust egyetlen munkafüzetre?**  
+Igen, az Aspose.Cells lehetővé teszi különféle beépített stílusok alkalmazását különböző cellákon és munkalapokon, szükség szerint.
 
-**2. kérdés: Hogyan kezeljem a nem támogatott formátumú fájlok mentésekor fellépő hibákat?**
-A2: Győződjön meg arról, hogy a megadott formátum `save` metódus támogatottságát az Aspose dokumentációjában található kompatibilis formátumok listájának ellenőrzésével lehet ellenőrizni.
+**Hogyan kezeljem a nem támogatott formátumú fájlok mentésekor fellépő hibákat?**  
+Győződjön meg arról, hogy a megadott formátum `save` metódus támogatottságát az Aspose dokumentációjában található kompatibilis formátumok listájának ellenőrzésével lehet ellenőrizni.
 
-**3. kérdés: Van mód a stílusok előnézetére az alkalmazásuk előtt?**
+**Van mód a stílusok előnézetére az alkalmazásuk előtt?**  
 3. válasz: Bár a Java-ban nem lehet közvetlenül megtekinteni az előnézetet, mentse el az ideiglenes fájlokat, és tekintse át őket Excelben vagy más táblázatkezelő szoftverben.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel az Aspose.Cells for Java használatakor?**
+**Milyen gyakori problémák merülnek fel az Aspose.Cells for Java használatakor?**  
 4. válasz: Gyakori problémák közé tartoznak a helytelen fájlelérési utak, a mentés során nem támogatott formátumok és a memóriakezelési hibák.
 
-**5. kérdés: Hogyan optimalizálhatom a teljesítményt nagyméretű táblázatok kezelésekor?**
-A5: Kötegelt feldolgozás és hatékony stílusalkalmazási technikák alkalmazása az erőforrás-felhasználás hatékony kezelésére.
+**Hogyan optimalizálhatom a teljesítményt nagyméretű táblázatok kezelésekor?**  
+Kötegelt feldolgozás és hatékony stílusalkalmazási technikák alkalmazása az erőforrás-felhasználás hatékony kezelésére.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

@@ -162,20 +162,20 @@ Ezután fedezze fel az Aspose.Cells további funkcióit a következő címen: [d
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells Java-hoz?**
-A1: Ez egy hatékony függvénykönyvtár, amely lehetővé teszi Excel-táblázatok programozott létrehozását, módosítását és kezelését Java használatával.
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy hatékony függvénykönyvtár, amely lehetővé teszi Excel-táblázatok programozott létrehozását, módosítását és kezelését Java használatával.
 
-**2. kérdés: Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
 2. válasz: Igen, ingyenes próbaverzióval kezdheti. Bővített funkciókért érdemes lehet ideiglenes vagy állandó licencet vásárolni.
 
-**3. kérdés: Lehetséges egyszerre több munkalapot hozzáadni?**
-A3: Míg a `add()` A metódus egyszerre egy munkalapot ad hozzá, de meghívhatja ezt a metódust egy ciklusban, hogy szükség szerint több munkalapot is hozzáadjon.
+**Lehetséges egyszerre több munkalapot hozzáadni?**  
+Míg a `add()` A metódus egyszerre egy munkalapot ad hozzá, de meghívhatja ezt a metódust egy ciklusban, hogy szükség szerint több munkalapot is hozzáadjon.
 
-**4. kérdés: Hogyan kezelhetek hatékonyan nagyméretű táblázatokat?**
-A4: Optimalizálás a felesleges számítások csökkentésével és az erőforrások bölcs kezelésével. A legjobb gyakorlatokért lásd a teljesítményszempontokat.
+**Hogyan kezelhetek hatékonyan nagyméretű táblázatokat?**  
+Optimalizálás a felesleges számítások csökkentésével és az erőforrások bölcs kezelésével. A legjobb gyakorlatokért lásd a teljesítményszempontokat.
 
-**5. kérdés: Hol találok további példákat az Aspose.Cells használatára?**
-A5: Nézd meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és mintakód elérhető a hivatalos weboldalukon.
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Nézd meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és mintakód elérhető a hivatalos weboldalukon.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose referenciaoldala](https://reference.aspose.com/cells/java/).

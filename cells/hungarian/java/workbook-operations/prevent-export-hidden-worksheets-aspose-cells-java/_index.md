@@ -151,20 +151,20 @@ További kutatáshoz érdemes lehet az Aspose.Cells egyéb funkcióit is megvizs
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom ezt a funkciót más exportálási formátumokkal?**
+**Használhatom ezt a funkciót más exportálási formátumokkal?**  
 1. válasz: Igen, a rejtett munkalapok exportálásának megakadályozására szolgáló beállítás több formátumra is vonatkozik, beleértve a PDF és a CSV formátumot is.
 
-**2. kérdés: Mit tegyek, ha a munkafüzetem sok munkalapot tartalmaz?**
-A2: Győződjön meg arról, hogy a rendszer elegendő memóriával rendelkezik, és fontolja meg a lapok kötegelt feldolgozását.
+**Mit tegyek, ha a munkafüzetem sok munkalapot tartalmaz?**  
+Győződjön meg arról, hogy a rendszer elegendő memóriával rendelkezik, és fontolja meg a lapok kötegelt feldolgozását.
 
-**3. kérdés: Hogyan szerezhetem meg az Aspose.Cells ingyenes próbaverzióját?**
-A3: Látogassa meg a [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/java/) oldal ideiglenes licenc letöltéséhez.
+**Hogyan szerezhetem meg az Aspose.Cells ingyenes próbaverzióját?**  
+Látogassa meg a [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/java/) oldal ideiglenes licenc letöltéséhez.
 
-**4. kérdés: Van-e elérhető támogatás, ha problémákba ütközöm?**
-A4: Igen, felveheti velünk a kapcsolatot a következőn keresztül: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
+**Van-e elérhető támogatás, ha problémákba ütközöm?**  
+Igen, felveheti velünk a kapcsolatot a következőn keresztül: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
 
-**5. kérdés: Az Aspose.Cells képes kezelni az összetett Excel-képleteket exportálás közben?**
-A5: Teljesen egyetértek. Az Aspose.Cells hatékonyan kezeli és exportálja a bonyolult képletszámításokat tartalmazó munkalapokat.
+**Az Aspose.Cells képes kezelni az összetett Excel-képleteket exportálás közben?**  
+Teljesen egyetértek. Az Aspose.Cells hatékonyan kezeli és exportálja a bonyolult képletszámításokat tartalmazó munkalapokat.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).

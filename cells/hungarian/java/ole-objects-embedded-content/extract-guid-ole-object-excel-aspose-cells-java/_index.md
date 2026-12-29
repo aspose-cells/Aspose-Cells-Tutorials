@@ -164,20 +164,21 @@ Most már megtanultad, hogyan tölthetsz be egy Excel-munkafüzetet, hogyan érh
 - Fedezze fel az Aspose.Cells további funkcióit a következő oldalon található információkkal: [hivatalos dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## GYIK szekció
-**1. kérdés: Kinyerhetem a GUID-kat egy munkafüzet összes OLE-objektumából?**
-V1: Igen, ismételje meg `ws.getOleObjects()` és alkalmazza a kinyerési logikát minden objektumra.
 
-**2. kérdés: Mi a teendő, ha a munkafüzetem nem tartalmaz OLE objektumokat?**
-A2: Győződjön meg arról, hogy az adatforrás tartalmaz beágyazott OLE objektumokat. Ha nem, akkor lehet, hogy módosítania kell az adat-előkészítési lépéseket.
+**Kinyerhetem a GUID-kat egy munkafüzet összes OLE-objektumából?**  
+Igen, ismételje meg `ws.getOleObjects()` és alkalmazza a kinyerési logikát minden objektumra.
 
-**3. kérdés: Hogyan kezeljem a nem létező munkalapok vagy OLE-objektumok elérésekor fellépő hibákat?**
-A3: A kritikus kódrészletek köré try-catch blokkokat kell implementálni a kivételek gördülékeny kezelése és az informatív hibaüzenetek megjelenítése érdekében.
+**Mi a teendő, ha a munkafüzetem nem tartalmaz OLE objektumokat?**  
+Győződjön meg arról, hogy az adatforrás tartalmaz beágyazott OLE objektumokat. Ha nem, akkor lehet, hogy módosítania kell az adat-előkészítési lépéseket.
 
-**4. kérdés: Vannak-e korlátozások a GUID-ok kinyerésében OLE objektumokból az Aspose.Cells for Java használatával?**
-A4: Az Aspose.Cells számos fájlformátumot támogat, de győződjön meg arról, hogy a munkafüzet verziója kompatibilis a könyvtár támogatott funkcióival.
+**Hogyan kezeljem a nem létező munkalapok vagy OLE-objektumok elérésekor fellépő hibákat?**  
+A kritikus kódrészletek köré try-catch blokkokat kell implementálni a kivételek gördülékeny kezelése és az informatív hibaüzenetek megjelenítése érdekében.
 
-**5. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-A5: Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai segítségért.
+**Vannak-e korlátozások a GUID-ok kinyerésében OLE objektumokból az Aspose.Cells for Java használatával?**  
+Az Aspose.Cells számos fájlformátumot támogat, de győződjön meg arról, hogy a munkafüzet verziója kompatibilis a könyvtár támogatott funkcióival.
+
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai segítségért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java API referencia](https://reference.aspose.com/cells/java/)

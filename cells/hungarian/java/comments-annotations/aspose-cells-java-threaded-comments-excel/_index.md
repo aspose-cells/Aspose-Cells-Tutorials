@@ -153,11 +153,11 @@ Az Aspose.Cells képességeinek további felfedezéséhez érdemes lehet belemer
 Készen áll a megoldás megvalósítására? Látogasson el a következő oldalra: [Aspose dokumentáció](https://reference.aspose.com/cells/java/) további tanulási forrásokért és példákért.
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells Java-hoz?**  
+**Mi az Aspose.Cells Java-hoz?**  
 A: Ez egy olyan függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel-fájlokat hozzanak létre, módosítsanak és kezeljenek programozottan Java-alkalmazásokban.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Cells-t a projektemhez?**  
+**Hogyan telepíthetem az Aspose.Cells-t a projektemhez?**  
 A: Használja a Maven vagy Gradle függőségeket a korábban bemutatott módon, és győződjön meg arról, hogy rendelkezik a megfelelő JDK beállítással.
 
-**3. kérdés: Hozzáadhatok több szerzőt a megjegyzésekhez?**  
+**Hozzáadhatok több szerzőt a megjegyzésekhez?**  
 A: Igen, több szerzőt is hozzáadhat a különböző hozzászólók kezeléséhez az Excel-munkafüzetében.

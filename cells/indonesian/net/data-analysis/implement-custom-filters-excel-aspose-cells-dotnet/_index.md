@@ -134,20 +134,21 @@ Jelajahi lebih banyak fitur Aspose.Cells untuk .NET guna membuka potensi penuhny
 Siap untuk mencobanya? Mulailah menerapkan filter Excel khusus Anda hari ini!
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
-A1: Gunakan `.NET CLI` vagy `Package Manager` perintah yang disediakan di atas untuk menambahkan Aspose.Cells sebagai dependensi.
 
-**Q2: Dapatkah saya memfilter data di beberapa kolom secara bersamaan?**
-A2: Ya, Anda dapat menerapkan filter di berbagai kolom menggunakan metode dan kriteria khusus.
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
+A: Gunakan `.NET CLI` vagy `Package Manager` perintah yang disediakan di atas untuk menambahkan Aspose.Cells sebagai dependensi.
 
-**Q3: Bagaimana jika kriteria penyaringan saya peka huruf besar/kecil?**
-A3: Secara default, `Contains` operator mungkin tidak peka huruf besar/kecil. Periksa dokumentasi untuk opsi peka huruf besar/kecil atau terapkan logika tambahan.
+**Dapatkah saya memfilter data di beberapa kolom secara bersamaan?**  
+A: Ya, Anda dapat menerapkan filter di berbagai kolom menggunakan metode dan kriteria khusus.
 
-**Q4: Bagaimana cara memecahkan masalah kesalahan selama penerapan filter?**
-A4: Pastikan rentang dan data Anda ditentukan dengan benar. Gunakan blok try-catch untuk menangani pengecualian dengan baik.
+**Bagaimana jika kriteria penyaringan saya peka huruf besar/kecil?**  
+A: Secara default, `Contains` operator mungkin tidak peka huruf besar/kecil. Periksa dokumentasi untuk opsi peka huruf besar/kecil atau terapkan logika tambahan.
 
-**Q5: Apakah ada dampak kinerja saat memfilter kumpulan data besar?**
-A5: Memfilter kumpulan data besar dapat menghabiskan banyak sumber daya. Optimalkan dengan mempersempit rentang dan memastikan manajemen memori yang efisien.
+**Bagaimana cara memecahkan masalah kesalahan selama penerapan filter?**  
+A: Pastikan rentang dan data Anda ditentukan dengan benar. Gunakan blok try-catch untuk menangani pengecualian dengan baik.
+
+**Apakah ada dampak kinerja saat memfilter kumpulan data besar?**  
+A: Memfilter kumpulan data besar dapat menghabiskan banyak sumber daya. Optimalkan dengan mempersempit rentang dan memastikan manajemen memori yang efisien.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

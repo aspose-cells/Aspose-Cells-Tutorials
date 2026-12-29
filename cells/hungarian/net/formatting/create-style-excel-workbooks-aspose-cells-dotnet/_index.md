@@ -188,20 +188,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for .
 Készen állsz arra, hogy továbbfejlesszd a képességeidet? Próbálj meg további funkciókat bevezetni, vagy integrálni az Aspose.Cells-t a meglévő projektjeidbe.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Cells for .NET-et webalkalmazásban?**
-V1: Igen, az Aspose.Cells integrálható webes alkalmazásokba. Az optimális teljesítmény érdekében gondoskodjon a megfelelő licencelésről és erőforrás-kezelésről.
 
-**2. kérdés: Melyek a támogatott Excel fájlformátumok?**
-A2: Az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX, ODS, CSV, PDF és egyebeket.
+**Használhatom az Aspose.Cells for .NET-et webalkalmazásban?**  
+Igen, az Aspose.Cells integrálható webes alkalmazásokba. Az optimális teljesítmény érdekében gondoskodjon a megfelelő licencelésről és erőforrás-kezelésről.
 
-**3. kérdés: Hogyan alkalmazhatok egyéni stílusokat cellákra?**
-A3: Használja a `Style` objektum egyéni betűtípus, szín, szegélyek stb. meghatározásához, és adott cellákra alkalmazásához a `SetStyle()`.
+**Melyek a támogatott Excel fájlformátumok?**  
+Az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX, ODS, CSV, PDF és egyebeket.
 
-**4. kérdés: Van mód a nagy adathalmazok hatékony kezelésére az Aspose.Cells segítségével?**
+**Hogyan alkalmazhatok egyéni stílusokat cellákra?**  
+Használja a `Style` objektum egyéni betűtípus, szín, szegélyek stb. meghatározásához, és adott cellákra alkalmazásához a `SetStyle()`.
+
+**Van mód a nagy adathalmazok hatékony kezelésére az Aspose.Cells segítségével?**  
 4. válasz: Igen, használjon memóriaoptimalizálási technikákat, például a gyorsítótár-beállítások megadását és a munkafüzet életciklusának kezelését.
 
-**5. kérdés: Hol találok további példákat az Aspose.Cells .NET-hez való használatára?**
-A5: A [Aspose.Cells GitHub adattár](https://github.com/aspose-cells) átfogó kódmintákat és példákat kínál.
+**Hol találok további példákat az Aspose.Cells .NET-hez való használatára?**  
+A [Aspose.Cells GitHub adattár](https://github.com/aspose-cells) átfogó kódmintákat és példákat kínál.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az összes funkciót itt: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

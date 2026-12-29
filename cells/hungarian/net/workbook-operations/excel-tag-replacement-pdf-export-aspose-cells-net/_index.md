@@ -170,20 +170,20 @@ Készen állsz az Aspose.Cells for .NET implementálására? Csapj bele most, é
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells fő felhasználási módja .NET-ben?**
-A1: Excel-táblázatok programozott létrehozására, kezelésére és konvertálására szolgál.
+**Mi az Aspose.Cells fő felhasználási módja .NET-ben?**  
+Excel-táblázatok programozott létrehozására, kezelésére és konvertálására szolgál.
 
-**2. kérdés: Hogyan kezelhetek hatékonyan nagyméretű munkafüzeteket az Aspose.Cells segítségével?**
-A2: Fontolja meg az adatok kisebb kötegekben történő feldolgozását és a memóriahasználat gondos kezelését.
+**Hogyan kezelhetek hatékonyan nagyméretű munkafüzeteket az Aspose.Cells segítségével?**  
+Fontolja meg az adatok kisebb kötegekben történő feldolgozását és a memóriahasználat gondos kezelését.
 
-**3. kérdés: Testreszabhatom a PDF kimeneti formátumát az Aspose.Cells segítségével?**
-V3: Igen, módosíthatja a beállításokat, például a margókat, a tájolást és egyebeket a következővel: `PdfSaveOptions`.
+**Testreszabhatom a PDF kimeneti formátumát az Aspose.Cells segítségével?**  
+Igen, módosíthatja a beállításokat, például a margókat, a tájolást és egyebeket a következővel: `PdfSaveOptions`.
 
-**4. kérdés: Vannak-e költségek az Aspose.Cells for .NET használatának?**
+**Vannak-e költségek az Aspose.Cells for .NET használatának?**  
 4. válasz: Bár ingyenes próbaverzió érhető el, a teljes funkciók használatához licencvásárlás szükséges.
 
-**5. kérdés: Hogyan cserélhetek ki több címkét egyszerre?**
-A5: Ossza szét a címkeláncot, és ismételje meg az egyes komponenseket a cserék szekvenciális végrehajtásához.
+**Hogyan cserélhetek ki több címkét egyszerre?**  
+Ossza szét a címkeláncot, és ismételje meg az egyes komponenseket a cserék szekvenciális végrehajtásához.
 
 ## Erőforrás
 

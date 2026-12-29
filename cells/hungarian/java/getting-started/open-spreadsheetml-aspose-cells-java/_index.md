@@ -117,20 +117,21 @@ Az útmutató követésével megtanultad, hogyan nyithatsz meg SpreadsheetML fá
 Készen áll arra, hogy újonnan megszerzett tudását a gyakorlatban is alkalmazza? Vezesse be ezt a megoldást még ma, és egyszerűsítse adatkezelési feladatait!
 
 ## GYIK szekció
-**1. kérdés: Mi a SpreadsheetML?**
-A1: A SpreadsheetML egy XML-alapú fájlformátum, amelyet táblázatok megjelenítésére használnak. Kevésbé elterjedt, mint a modern Excel formátumok, de bizonyos helyzetekben továbbra is hasznos.
 
-**2. kérdés: Használhatom az Aspose.Cells-t SpreadsheetML fájlok más formátumokba konvertálására?**
-A2: Igen, az Aspose.Cells támogatja a különféle táblázatkezelő formátumok közötti konvertálást, beleértve a SpreadsheetML-t a szélesebb körben használt formátumokba, például az XLSX-be vagy a CSV-be.
+**Mi a SpreadsheetML?**  
+A SpreadsheetML egy XML-alapú fájlformátum, amelyet táblázatok megjelenítésére használnak. Kevésbé elterjedt, mint a modern Excel formátumok, de bizonyos helyzetekben továbbra is hasznos.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagy SpreadsheetML fájlokat Javában?**
-A3: Használjon memóriahatékony adatszerkezeteket, és vegye figyelembe a kötegelt feldolgozási technikákat az erőforrás-felhasználás hatékony kezelése érdekében.
+**Használhatom az Aspose.Cells-t SpreadsheetML fájlok más formátumokba konvertálására?**  
+Igen, az Aspose.Cells támogatja a különféle táblázatkezelő formátumok közötti konvertálást, beleértve a SpreadsheetML-t a szélesebb körben használt formátumokba, például az XLSX-be vagy a CSV-be.
 
-**4. kérdés: Vannak-e korlátozások a régebbi SpreadsheetML fájlok Aspose.Cells segítségével történő megnyitásakor?**
+**Hogyan kezelhetem hatékonyan a nagy SpreadsheetML fájlokat Javában?**  
+Használjon memóriahatékony adatszerkezeteket, és vegye figyelembe a kötegelt feldolgozási technikákat az erőforrás-felhasználás hatékony kezelése érdekében.
+
+**Vannak-e korlátozások a régebbi SpreadsheetML fájlok Aspose.Cells segítségével történő megnyitásakor?**  
 4. válasz: Bár az Aspose.Cells nagymértékben kompatibilis, a rendkívül elavult vagy sérült fájlok problémát jelenthetnek. Mindig tesztelje a saját adatkészleteivel.
 
-**5. kérdés: Hol találok további példákat a különböző táblázatformátumok használatára Java nyelven?**
-A5: Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és további információkért és példákért böngésszen a közösségi fórumokon.
+**Hol találok további példákat a különböző táblázatformátumok használatára Java nyelven?**  
+Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és további információkért és példákért böngésszen a közösségi fórumokon.
 
 ## Erőforrás
 - **Dokumentáció**: [Tudjon meg többet az Aspose.Cells Java-hoz való használatáról](https://reference.aspose.com/cells/java/)

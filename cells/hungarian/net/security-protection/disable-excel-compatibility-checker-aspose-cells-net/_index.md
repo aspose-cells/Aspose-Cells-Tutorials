@@ -144,20 +144,20 @@ Most már alaposan megértetted, hogyan tilthatod le az Excel kompatibilitás-el
 
 ## GYIK szekció
 
-**1. kérdés: Mi a kompatibilitás-ellenőrző letiltásának fő előnye az Excel-fájlokban?**
-A1: Megakadályozza, hogy a felhasználók figyelmeztetéseket kapjanak a nem támogatott funkciókról, így zökkenőmentesebb felhasználói élményt biztosít.
+**Mi a kompatibilitás-ellenőrző letiltásának fő előnye az Excel-fájlokban?**  
+Megakadályozza, hogy a felhasználók figyelmeztetéseket kapjanak a nem támogatott funkciókról, így zökkenőmentesebb felhasználói élményt biztosít.
 
-**2. kérdés: Újra engedélyezhetem a kompatibilitás-ellenőrzőt, miután letiltottam az Aspose.Cells segítségével?**
-A2: Igen, beállíthatja `workbook.Settings.CheckCompatibility` vissza a `true` ha szükséges.
+**Újra engedélyezhetem a kompatibilitás-ellenőrzőt, miután letiltottam az Aspose.Cells segítségével?**  
+Igen, beállíthatja `workbook.Settings.CheckCompatibility` vissza a `true` ha szükséges.
 
-**3. kérdés: Van-e teljesítménybeli hatása a kompatibilitás-ellenőrző kikapcsolásának?**
+**Van-e teljesítménybeli hatása a kompatibilitás-ellenőrző kikapcsolásának?**  
 3. válasz: Magának az ellenőrzőnek a letiltása minimális teljesítménybeli hatással van; azonban az optimális teljesítmény érdekében mindig vegye figyelembe az általános fájlkezelési gyakorlatot.
 
-**4. kérdés: Hogyan kezeli az Aspose.Cells az Excel azon funkcióit, amelyeket a régebbi verziók nem támogatnak?**
-A4: A fájlokat az aktuális verzió képességei alapján dolgozza fel, miközben lehetőséget biztosít a kompatibilitási beállítások manuális kezelésére.
+**Hogyan kezeli az Aspose.Cells az Excel azon funkcióit, amelyeket a régebbi verziók nem támogatnak?**  
+A fájlokat az aktuális verzió képességei alapján dolgozza fel, miközben lehetőséget biztosít a kompatibilitási beállítások manuális kezelésére.
 
-**5. kérdés: Mit tegyek, ha hibákat tapasztalok a módosított Excel fájl mentése során?**
-V5: Ellenőrizze a könyvtárengedélyeket, győződjön meg arról, hogy a helyes elérési utak vannak megadva, és győződjön meg arról, hogy az Aspose.Cells licenc megfelelően van beállítva.
+**Mit tegyek, ha hibákat tapasztalok a módosított Excel fájl mentése során?**  
+Ellenőrizze a könyvtárengedélyeket, győződjön meg arról, hogy a helyes elérési utak vannak megadva, és győződjön meg arról, hogy az Aspose.Cells licenc megfelelően van beállítva.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

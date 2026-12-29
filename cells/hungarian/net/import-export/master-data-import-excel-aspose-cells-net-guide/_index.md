@@ -160,20 +160,20 @@ Készen állsz arra, hogy Excel automatizálási készségeidet a következő sz
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells for .NET, és miért érdemes használnom?**
-A1: Az Aspose.Cells for .NET egy robusztus függvénytár, amely lehetővé teszi a fejlesztők számára Excel-fájlok létrehozását, kezelését és konvertálását C#-ban. Ideális az adatfeladatok automatizálásához anélkül, hogy telepíteni kellene a Microsoft Office-t.
+**Mi az Aspose.Cells for .NET, és miért érdemes használnom?**  
+Az Aspose.Cells for .NET egy robusztus függvénytár, amely lehetővé teszi a fejlesztők számára Excel-fájlok létrehozását, kezelését és konvertálását C#-ban. Ideális az adatfeladatok automatizálásához anélkül, hogy telepíteni kellene a Microsoft Office-t.
 
-**2. kérdés: Importálhatok adatokat más forrásokból is az egyéni objektumokon kívül?**
-A2: Igen, az Aspose.Cells támogatja az adatok importálását különféle forrásokból, például adatbázisokból, XML, JSON és CSV fájlokból.
+**Importálhatok adatokat más forrásokból is az egyéni objektumokon kívül?**  
+Igen, az Aspose.Cells támogatja az adatok importálását különféle forrásokból, például adatbázisokból, XML, JSON és CSV fájlokból.
 
-**3. kérdés: Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-A3: Nagy adathalmazok kezelése esetén érdemes lehet folyamfeldolgozást használni, vagy az adatokat kisebb kötegekre osztani a teljesítmény javítása érdekében.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Nagy adathalmazok kezelése esetén érdemes lehet folyamfeldolgozást használni, vagy az adatokat kisebb kötegekre osztani a teljesítmény javítása érdekében.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel az adatok importálása során?**
+**Milyen gyakori problémák merülnek fel az adatok importálása során?**  
 4. válasz: Gyakori problémák közé tartoznak az eltérő oszlopfejlécek és a helytelen adattípusok. Importálás előtt győződjön meg arról, hogy az adatai jól strukturáltak.
 
-**5. kérdés: Az Aspose.Cells kompatibilis az Excel összes verziójával?**
-V5: Igen, az Aspose.Cells számos Excel formátumot támogat, beleértve a régebbi verziókat, mint például az XLS, és az újabbakat, mint például az XLSX.
+**Az Aspose.Cells kompatibilis az Excel összes verziójával?**  
+Igen, az Aspose.Cells számos Excel formátumot támogat, beleértve a régebbi verziókat, mint például az XLS, és az újabbakat, mint például az XLSX.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

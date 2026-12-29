@@ -173,7 +173,7 @@ Siap untuk mulai menerapkan ini di proyek Anda? Pelajari lebih lanjut dokumentas
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
 Gunakan perintah NuGet Package Manager atau .NET CLI untuk menambahkan Aspose.Cells ke proyek Anda.
 
 **Dapatkah saya menggunakan Aspose.Cells tanpa lisensi?**  
@@ -184,7 +184,6 @@ Mendukung berbagai grafik seperti pai, batang, garis, sebar, dsb., dengan opsi p
 
 **Bagaimana cara menyesuaikan tampilan grafik saya?**  
 Gunakan properti seperti `Chart.Style`, `PlotArea.Area.ForegroundColor`, dan pengaturan penanda data untuk mempersonalisasi bagan Anda.
-
 **Apa saja masalah umum saat menggunakan Aspose.Cells untuk membuat grafik?**  
 Masalah umum meliputi referensi rentang data yang salah atau kesalahan konfigurasi gaya. Pastikan semua rentang dan gaya ditetapkan dengan benar dalam kode.
 

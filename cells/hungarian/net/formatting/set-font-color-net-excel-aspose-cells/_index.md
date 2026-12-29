@@ -148,20 +148,20 @@ Az Aspose.Cells további felfedezéséhez érdemes lehet más formázási funkci
 
 ## GYIK szekció
 
-**1. kérdés: Megváltoztathatom egyszerre több cella betűszínét?**
-V1: Igen, végigmehet egy cellatartományon, és stílusokat alkalmazhat mindegyikre.
+**Megváltoztathatom egyszerre több cella betűszínét?**  
+Igen, végigmehet egy cellatartományon, és stílusokat alkalmazhat mindegyikre.
 
-**2. kérdés: Hogyan használhatom az Aspose.Cells függvényt egy ASP.NET alkalmazásban?**
-A2: Telepítse az Aspose.Cells-t NuGet csomagként, és inicializálja a projektjén belül, mint bármely más .NET könyvtárat.
+**Hogyan használhatom az Aspose.Cells függvényt egy ASP.NET alkalmazásban?**  
+Telepítse az Aspose.Cells-t NuGet csomagként, és inicializálja a projektjén belül, mint bármely más .NET könyvtárat.
 
-**3. kérdés: Vannak-e korlátozások az ingyenes próbaverziónak?**
-A3: Az ingyenes próbaverzió teljes hozzáférést biztosít a funkciókhoz, de vízjeleket ad a dokumentumokhoz.
+**Vannak-e korlátozások az ingyenes próbaverziónak?**  
+Az ingyenes próbaverzió teljes hozzáférést biztosít a funkciókhoz, de vízjeleket ad a dokumentumokhoz.
 
-**4. kérdés: Beállíthatom a betűszíneket régebbi Excel formátumokban?**
-A4: Igen, az Aspose.Cells számos fájlformátumot támogat, beleértve az Excel97-2003-at is.
+**Beállíthatom a betűszíneket régebbi Excel formátumokban?**  
+Igen, az Aspose.Cells számos fájlformátumot támogat, beleértve az Excel97-2003-at is.
 
-**5. kérdés: Mit tegyek, ha a módosítások nem láthatók a mentés után?**
-A5: Győződjön meg arról, hogy helyesen alkalmazza a stílust, és hogy a munkafüzet a megfelelő formátumban van mentve.
+**Mit tegyek, ha a módosítások nem láthatók a mentés után?**  
+Győződjön meg arról, hogy helyesen alkalmazza a stílust, és hogy a munkafüzet a megfelelő formátumban van mentve.
 
 ## Erőforrás
 

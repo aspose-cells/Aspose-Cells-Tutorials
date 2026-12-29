@@ -129,20 +129,20 @@ Anda kini telah mempelajari cara memuat, menyimpan, dan memodifikasi file Excel 
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
-A1: Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk mengevaluasi kemampuan penuhnya. 
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+A: Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk mengevaluasi kemampuan penuhnya. 
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
-A2: Gunakan aliran dan muat hanya bagian buku kerja yang diperlukan.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+A: Gunakan aliran dan muat hanya bagian buku kerja yang diperlukan.
 
-**Q3: Apa saja masalah umum saat memodifikasi bentuk?**
-A3: Pastikan badan teks bentuk ada sebelum mengakses properti perataan teks untuk menghindari pengecualian referensi nol.
+**Apa saja masalah umum saat memodifikasi bentuk?**  
+A: Pastikan badan teks bentuk ada sebelum mengakses properti perataan teks untuk menghindari pengecualian referensi nol.
 
-**Q4: Dapatkah Aspose.Cells terintegrasi dengan perangkat lunak lain?**
-A4: Ya, dapat diintegrasikan ke sistem yang memerlukan otomatisasi Excel seperti solusi CRM dan ERP.
+**Dapatkah Aspose.Cells terintegrasi dengan perangkat lunak lain?**  
+A: Ya, dapat diintegrasikan ke sistem yang memerlukan otomatisasi Excel seperti solusi CRM dan ERP.
 
-**Q5: Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
-A5: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk dukungan komunitas atau hubungi Aspose langsung melalui portal pembelian mereka.
+**Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
+A: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk dukungan komunitas atau hubungi Aspose langsung melalui portal pembelian mereka.
 
 ## Erőforrás
 - **Dokumentáció:** Panduan lengkap dan referensi API di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

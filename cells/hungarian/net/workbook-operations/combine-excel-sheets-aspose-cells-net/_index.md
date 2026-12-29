@@ -156,20 +156,20 @@ További kutatás céljából érdemes lehet ezt a funkciót más rendszerekkel 
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells for .NET-et 2003-nál régebbi Excel fájlokkal?**
-V1: Igen, az Aspose.Cells számos formátumot támogat, beleértve a következőket: `.xls`.
+**Használhatom az Aspose.Cells for .NET-et 2003-nál régebbi Excel fájlokkal?**  
+Igen, az Aspose.Cells számos formátumot támogat, beleértve a következőket: `.xls`.
 
-**2. kérdés: Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához a gépemen?**
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához a gépemen?**  
 2. válasz: Telepítenie kell a .NET Framework vagy a .NET Core kompatibilis verzióját.
 
-**3. kérdés: Hogyan kezelhetem a nagyméretű Excel fájlokat ezzel a módszerrel?**
-A3: Minden egyes munkalapot külön-külön dolgozzon fel, és gondosan kezelje a memóriát az erőforrások túlzott felhasználásának elkerülése érdekében.
+**Hogyan kezelhetem a nagyméretű Excel fájlokat ezzel a módszerrel?**  
+Minden egyes munkalapot külön-külön dolgozzon fel, és gondosan kezelje a memóriát az erőforrások túlzott felhasználásának elkerülése érdekében.
 
-**4. kérdés: Vannak-e korlátozások az összevonható munkalapok számára vonatkozóan?**
+**Vannak-e korlátozások az összevonható munkalapok számára vonatkozóan?**  
 4. válasz: Nincsenek szigorú korlátok, de a teljesítmény romolhat rendkívül nagy munkafüzetek vagy nagyon sok munkalap esetén.
 
-**5. kérdés: Lehetséges a TxtSaveOptions-ben az elválasztót testreszabni?**
-A5: Teljesen. Beállíthatod `opts.Separator` bármelyik karakterre, amelyet az adott felhasználási esethez preferálsz.
+**Lehetséges a TxtSaveOptions-ben az elválasztót testreszabni?**  
+Teljesen. Beállíthatod `opts.Separator` bármelyik karakterre, amelyet az adott felhasználási esethez preferálsz.
 
 ## Erőforrás
 További információkért és forrásokért:

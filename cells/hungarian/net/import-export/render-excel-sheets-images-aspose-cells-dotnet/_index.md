@@ -181,25 +181,20 @@ Ha szeretnél többet megtudni az Aspose.Cells-ről, vagy további segítségre 
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells-t, ha a projektem .NET Core-t használ?**
+**Hogyan telepíthetem az Aspose.Cells-t, ha a projektem .NET Core-t használ?**  
+Hozzáadhatod a NuGet segítségével a következővel: `dotnet add package Aspose.Cells` terminálban vagy a parancssorban.
 
-V: Hozzáadhatod a NuGet segítségével a következővel: `dotnet add package Aspose.Cells` terminálban vagy a parancssorban.
+**Képként jeleníthetem meg az Excel-diagramokat?**  
+Igen, az Aspose.Cells támogatja mind a munkalapok, mind az egyes diagramok képformátumokba történő renderelését.
 
-**2. kérdés: Képként jeleníthetem meg az Excel-diagramokat?**
+**Van-e korlátozás a feldolgozható Excel-fájlok méretére vonatkozóan?**  
+Nincs szigorú korlát; azonban a nagyobb fájlok feldolgozása több memóriát és feldolgozási teljesítményt igényelhet.
 
-V: Igen, az Aspose.Cells támogatja mind a munkalapok, mind az egyes diagramok képformátumokba történő renderelését.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cellshez?**  
+Látogassa meg a vásárlási oldalukat, hogy ideiglenes licencet igényeljen kiértékelési célokra.
 
-**3. kérdés: Van-e korlátozás a feldolgozható Excel-fájlok méretére vonatkozóan?**
-
-V: Nincs szigorú korlát; azonban a nagyobb fájlok feldolgozása több memóriát és feldolgozási teljesítményt igényelhet.
-
-**4. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Cellshez?**
-
-A: Látogassa meg a vásárlási oldalukat, hogy ideiglenes licencet igényeljen kiértékelési célokra.
-
-**5. kérdés: Megjeleníthetek adott cellákat vagy tartományokat a teljes munkalap helyett?**
-
-V: Igen, a beállítással `OnlyArea` opcióval a képmegjelenítési konfigurációban adott területekre koncentrálhat.
+**Megjeleníthetek adott cellákat vagy tartományokat a teljes munkalap helyett?**  
+Igen, a beállítással `OnlyArea` opcióval a képmegjelenítési konfigurációban adott területekre koncentrálhat.
 
 ## Erőforrás
 

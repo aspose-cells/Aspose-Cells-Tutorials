@@ -162,20 +162,20 @@ A nem használt stílusok eltávolításának művészetének elsajátításáva
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells Java-hoz?**
-A1: Az Aspose.Cells for Java egy hatékony függvénykönyvtár, amely lehetővé teszi Excel-fájlok programozott létrehozását, módosítását és konvertálását Java alkalmazásokban.
+**Mi az Aspose.Cells Java-hoz?**  
+Az Aspose.Cells for Java egy hatékony függvénykönyvtár, amely lehetővé teszi Excel-fájlok programozott létrehozását, módosítását és konvertálását Java alkalmazásokban.
 
-**2. kérdés: Hogyan távolíthatok el nem használt stílusokat egy Excel-fájlból az Aspose.Cells segítségével?**
-A2: Töltse be a munkafüzetet, hívja meg `workbook.removeUnusedStyles()`, és mentse el. Ez eltávolítja az összes olyan stílust, amely jelenleg nincs alkalmazva egyetlen cellára sem.
+**Hogyan távolíthatok el nem használt stílusokat egy Excel-fájlból az Aspose.Cells segítségével?**  
+Töltse be a munkafüzetet, hívja meg `workbook.removeUnusedStyles()`, és mentse el. Ez eltávolítja az összes olyan stílust, amely jelenleg nincs alkalmazva egyetlen cellára sem.
 
-**3. kérdés: Az Aspose.Cells hatékonyan tudja kezelni a nagyméretű Excel fájlokat?**
-V3: Igen, az olyan funkciókkal, mint a nem használt stílusok eltávolítása és a memóriahasználat optimalizálása, az Aspose.Cells még nagy fájlok esetén is teljesítményre lett tervezve.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagyméretű Excel fájlokat?**  
+Igen, az olyan funkciókkal, mint a nem használt stílusok eltávolítása és a memóriahasználat optimalizálása, az Aspose.Cells még nagy fájlok esetén is teljesítményre lett tervezve.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel az Aspose.Cells Java-ban történő használatakor?**
+**Milyen gyakori problémák merülnek fel az Aspose.Cells Java-ban történő használatakor?**  
 4. válasz: Gyakori problémák lehetnek a fájlelérési útvonal hibák és a könyvtárkompatibilitási hibák. Győződjön meg arról, hogy a környezete megfelel a szükséges specifikációknak.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-A5: Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/java/) átfogó útmutatókért és támogatási lehetőségekért.
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/java/) átfogó útmutatókért és támogatási lehetőségekért.
 
 ## Erőforrás
 

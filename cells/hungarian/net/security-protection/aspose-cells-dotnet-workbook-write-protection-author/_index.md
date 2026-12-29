@@ -133,20 +133,20 @@ Tedd meg a következő lépést, és valósítsd meg ezt a megoldást a projektj
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan tudom megváltoztatni a jelszót a beállítás után?**
-A1: A jelszó módosításához állítsa alaphelyzetbe `WriteProtection.Password` és mentse el újra a munkafüzetet.
+**Hogyan tudom megváltoztatni a jelszót a beállítás után?**  
+A jelszó módosításához állítsa alaphelyzetbe `WriteProtection.Password` és mentse el újra a munkafüzetet.
 
-**2. kérdés: Több szerző is megadható egy védett munkafüzethez?**
-A2: Nem, egyszerre csak egy szerző adható meg a következő használatával: `WriteProtection.Author`.
+**Több szerző is megadható egy védett munkafüzethez?**  
+Nem, egyszerre csak egy szerző adható meg a következő használatával: `WriteProtection.Author`.
 
-**3. kérdés: Mi történik, ha elfelejtem a védelmi jelszót?**
-A3: Az Aspose.Cells helyreállító eszközeit kell használnod, vagy az Excel felületén keresztül kell eltávolítanod az írásvédelmet.
+**Mi történik, ha elfelejtem a védelmi jelszót?**  
+Az Aspose.Cells helyreállító eszközeit kell használnod, vagy az Excel felületén keresztül kell eltávolítanod az írásvédelmet.
 
-**4. kérdés: Van-e korlátozás a munkafüzet méretére az Aspose.Cells használatakor?**
+**Van-e korlátozás a munkafüzet méretére az Aspose.Cells használatakor?**  
 4. válasz: Az Aspose.Cells általában hatékonyan kezeli a nagy fájlokat; a teljesítmény azonban a rendszer erőforrásaitól függően változhat.
 
-**5. kérdés: Integrálhatom az Aspose.Cells-t más .NET könyvtárakkal?**
-V5: Igen, zökkenőmentesen integrálható különféle .NET-összetevőkkel a robusztus alkalmazásbeállítás érdekében.
+**Integrálhatom az Aspose.Cells-t más .NET könyvtárakkal?**  
+Igen, zökkenőmentesen integrálható különféle .NET-összetevőkkel a robusztus alkalmazásbeállítás érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

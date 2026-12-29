@@ -126,19 +126,18 @@ Javasoljuk, hogy próbálja meg megvalósítani ezt a megoldást a következő p
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells segítségével?**
-A1: Optimalizálja a memóriahasználatot a nem használt objektumok eltávolításával és az adatok kötegelt feldolgozásával.
+**Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells segítségével?**  
+A: Optimalizálja a memóriahasználatot a nem használt objektumok eltávolításával és az adatok kötegelt feldolgozásával.
 
-**2. kérdés: Módosíthatok egy meglévő elnevezett tartományt?**
-A2: Igen, egy elnevezett tartomány tulajdonságait a nevével érheti el és frissítheti.
+**Módosíthatok egy meglévő elnevezett tartományt?**  
+A: Igen, egy elnevezett tartomány tulajdonságait a nevével érheti el és frissítheti.
 
-**3. kérdés: Mi a különbség a helyi és a munkafüzet hatóköre között a tartományok esetében?**
-A3: A helyi hatókör arra a munkalapra korlátozódik, amelyen definiálva van, míg a munkafüzet hatóköre a fájlban található összes munkalapra kiterjed.
+**Mi a különbség a helyi és a munkafüzet hatóköre között a tartományok esetében?**  
+A: A helyi hatókör arra a munkalapra korlátozódik, amelyen definiálva van, míg a munkafüzet hatóköre a fájlban található összes munkalapra kiterjed.
 
-**4. kérdés: Hogyan telepíthetem az Aspose.Cells-t a rendszeremre?**
-A4: Használjon függőségkezelő eszközöket, például a Mavent vagy a Gradle-t a fent látható módon.
+**Hogyan telepíthetem az Aspose.Cells-t a rendszeremre?**  
+A: Használjon függőségkezelő eszközöket, például a Mavent vagy a Gradle-t a fent látható módon.
 
-**5. kérdés: Vannak-e korlátozások a névvel ellátott tartományok munkafüzet-hatókörrel történő használatakor?**
-A5: Az ütközések elkerülése érdekében győződjön meg arról, hogy a tartománynevek egyediek és érvényesek a teljes munkafüzetben.
-
+**Vannak-e korlátozások a névvel ellátott tartományok munkafüzet-hatókörrel történő használatakor?**  
+A: Az ütközések elkerülése érdekében győződjön meg arról, hogy a tartománynevek egyediek és érvényesek a teljes munkafüzetben.
 További információkért tekintse meg a következő forrásokat: [Aspose letöltések](https://releases.aspose.com/cells/java/) és fontolja meg egy ideiglenes licenc beszerzését a teljes funkcionalitású hozzáféréshez.

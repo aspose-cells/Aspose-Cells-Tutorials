@@ -172,20 +172,20 @@ Siap untuk mencobanya? Terapkan teknik ini pada proyek Anda berikutnya!
 
 ## GYIK szekció
 
-**Q1: Apa itu Aspose.Cells untuk Java?**
-A1: Ini adalah pustaka yang memungkinkan Anda membuat, memodifikasi, dan mengonversi file Excel secara terprogram menggunakan Java.
+**Apa itu Aspose.Cells untuk Java?**  
+A: Ini adalah pustaka yang memungkinkan Anda membuat, memodifikasi, dan mengonversi file Excel secara terprogram menggunakan Java.
 
-**Q2: Dapatkah saya menggunakan Aspose.Cells tanpa membeli lisensi?**
-A2: Ya, Anda dapat memulai dengan uji coba gratis, tetapi ada batasannya. Lisensi sementara atau penuh direkomendasikan untuk penggunaan yang lebih luas.
+**Dapatkah saya menggunakan Aspose.Cells tanpa membeli lisensi?**  
+A: Ya, Anda dapat memulai dengan uji coba gratis, tetapi ada batasannya. Lisensi sementara atau penuh direkomendasikan untuk penggunaan yang lebih luas.
 
-**Q3: Bagaimana cara menginstal Aspose.Cells di proyek Maven saya?**
-A3: Tambahkan ketergantungan ke `pom.xml` seperti yang ditunjukkan sebelumnya.
+**Bagaimana cara menginstal Aspose.Cells di proyek Maven saya?**  
+A: Tambahkan ketergantungan ke `pom.xml` seperti yang ditunjukkan sebelumnya.
 
-**4. kérdés: Milyen gyakori problémák merülhetnek fel az Aspose.Cells használatakor?**
-A4: Ketergantungan yang hilang dan pengaturan lisensi yang salah adalah hal yang umum. Pastikan konfigurasi build Anda sudah benar dan Anda telah menyiapkan file lisensi yang valid.
+**Milyen gyakori problémák merülhetnek fel az Aspose.Cells használatakor?**  
+A: Ketergantungan yang hilang dan pengaturan lisensi yang salah adalah hal yang umum. Pastikan konfigurasi build Anda sudah benar dan Anda telah menyiapkan file lisensi yang valid.
 
-**Q5: Apakah ada pertimbangan kinerja saat menggunakan Aspose.Cells untuk file besar?**
-A5: Ya, mengelola memori secara efisien dan menerapkan efek hanya bila diperlukan dapat membantu mengoptimalkan kinerja.
+**Apakah ada pertimbangan kinerja saat menggunakan Aspose.Cells untuk file besar?**  
+A: Ya, mengelola memori secara efisien dan menerapkan efek hanya bila diperlukan dapat membantu mengoptimalkan kinerja.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

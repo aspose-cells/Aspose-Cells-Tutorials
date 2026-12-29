@@ -200,11 +200,11 @@ Ebben az oktatóanyagban megtanultad, hogyan ellenőrizheted az Aspose.Cells Jav
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan oldhatom meg az Aspose.Cells különböző verzióival kapcsolatos kompatibilitási problémákat?**
-V1: Mindig ellenőrizze az aktuális verziót a következővel: `CellsHelper.getVersion()` és hasonlítsa össze a kiadási megjegyzésekkel, hogy azonosítsa az esetlegesen felmerülő változásokat vagy új funkciókat.
+**Hogyan oldhatom meg az Aspose.Cells különböző verzióival kapcsolatos kompatibilitási problémákat?**  
+Mindig ellenőrizze az aktuális verziót a következővel: `CellsHelper.getVersion()` és hasonlítsa össze a kiadási megjegyzésekkel, hogy azonosítsa az esetlegesen felmerülő változásokat vagy új funkciókat.
 
-**2. kérdés: Mi van, ha az XML-megfeleltetésem nem töltődik be megfelelően az Excelben?**
+**Mi van, ha az XML-megfeleltetésem nem töltődik be megfelelően az Excelben?**  
 2. válasz: Győződjön meg arról, hogy a fájl elérési útja helyes, és az XML-séma megfelel a várt formátumnak. A hibakereső eszközök segíthetnek az esetleges eltérések felderítésében.
 
-**3. kérdés: Használhatom az Aspose.Cells-t licenc nélkül termelési környezetekben?**
+**Használhatom az Aspose.Cells-t licenc nélkül termelési környezetekben?**  
 3. válasz: Az éles környezetben a kiértékelési korlátok megszüntetéséhez elengedhetetlen egy ideiglenes vagy megvásárolt licenc.

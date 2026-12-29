@@ -152,20 +152,20 @@ Készen állsz arra, hogy új készségeidet a gyakorlatban is alkalmazd? Prób�
 
 ## GYIK szekció
 
-**1. kérdés: Mire használják az Aspose.Cells .NET-et?**
-A1: Az Aspose.Cells .NET egy hatékony függvénykönyvtár Excel-fájlok kezeléséhez, amely lehetővé teszi táblázatok programozott létrehozását, kezelését és mentését.
+**Mire használják az Aspose.Cells .NET-et?**  
+A: Az Aspose.Cells .NET egy hatékony függvénykönyvtár Excel-fájlok kezeléséhez, amely lehetővé teszi táblázatok programozott létrehozását, kezelését és mentését.
 
-**2. kérdés: Formázhatok egyszerre több sorozatot is?**
-A2: Igen, ismételje meg a következőt: `NSeries` gyűjteményt, és szükség szerint formázza az egyes sorozatokat.
+**Formázhatok egyszerre több sorozatot is?**  
+A: Igen, ismételje meg a következőt: `NSeries` gyűjteményt, és szükség szerint formázza az egyes sorozatokat.
 
-**3. kérdés: Hogyan kezeljem a kivételeket a munkafüzet feldolgozása során?**
-A3: A kritikus műveletek, például a fájlok betöltése vagy mentése körül try-catch blokkokat kell használni a hibák szabályos kezelése érdekében.
+**Hogyan kezeljem a kivételeket a munkafüzet feldolgozása során?**  
+A: A kritikus műveletek, például a fájlok betöltése vagy mentése körül try-catch blokkokat kell használni a hibák szabályos kezelése érdekében.
 
-**4. kérdés: Lehetséges-e az értékek formázása a tartalmuk megváltoztatása nélkül?**
-A4: Teljesen egyetértek, `ValuesFormatCode` csak a számok megjelenítését változtatja meg, nem magát az adatot.
+**Lehetséges-e az értékek formázása a tartalmuk megváltoztatása nélkül?**  
+A: Teljesen egyetértek, `ValuesFormatCode` csak a számok megjelenítését változtatja meg, nem magát az adatot.
 
-**5. kérdés: Hol találok további példákat és dokumentációt az Aspose.Cells .NET-ről?**
-A5: Részletes útmutatók és kódpéldák megtekintése itt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
+**Hol találok további példákat és dokumentációt az Aspose.Cells .NET-ről?**  
+A: Részletes útmutatók és kódpéldák megtekintése itt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Cells for .NET dokumentáció](https://reference.aspose.com/cells/net/)

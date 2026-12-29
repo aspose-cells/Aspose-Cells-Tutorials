@@ -127,19 +127,20 @@ Most már megtanultad, hogyan használhatod az Aspose.Cells for .NET-et az Excel
 Következő lépések? Próbáld meg ezeket a technikákat megvalósítani az adathalmazaiddal, vagy merülj el mélyebben az Aspose.Cells kiterjedt dokumentációjában.
 
 ## GYIK szekció
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
-V1: Letölthet egy próbaverziót, amely ideiglenesen teljes funkcionalitást kínál. Hosszú távú használathoz licencet kell vásárolnia.
 
-**2. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-A2: Használat `CountLarge` a pontos cellaszám érdekében, és vegye figyelembe a memóriakezelési gyakorlatokat a teljesítmény optimalizálása érdekében.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Letölthet egy próbaverziót, amely ideiglenesen teljes funkcionalitást kínál. Hosszú távú használathoz licencet kell vásárolnia.
 
-**3. kérdés: Kompatibilis az Aspose.Cells .NET más programozási nyelvekkel?**
-A3: Igen, több platformon is elérhető, beleértve a Java, C++, Python stb. verziókat. Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) a részletekért.
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+Használat `CountLarge` a pontos cellaszám érdekében, és vegye figyelembe a memóriakezelési gyakorlatokat a teljesítmény optimalizálása érdekében.
 
-**4. kérdés: Milyen gyakori problémák merülhetnek fel Excel fájlok betöltésekor?**
+**Kompatibilis az Aspose.Cells .NET más programozási nyelvekkel?**  
+Igen, több platformon is elérhető, beleértve a Java, C++, Python stb. verziókat. Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) a részletekért.
+
+**Milyen gyakori problémák merülhetnek fel Excel fájlok betöltésekor?**  
 4. válasz: Gyakori problémák a helytelen fájlelérési utak és a nem támogatott formátumok. Győződjön meg arról, hogy a környezete megfelelően van beállítva, és tekintse meg az útmutatóban található hibaelhárítási tippeket.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**
+**Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**  
 5. válasz: Fedezze fel az API-ját az adatbázisokkal, felhőszolgáltatásokkal és más szoftverökoszisztémákkal való zökkenőmentes integráció érdekében.
 
 ## Erőforrás

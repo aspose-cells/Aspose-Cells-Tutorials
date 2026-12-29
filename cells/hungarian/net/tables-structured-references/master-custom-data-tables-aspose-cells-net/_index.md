@@ -197,25 +197,20 @@ Mostanra már alaposan ismernie kell az egyéni adattáblák megvalósításána
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells segítségével?**
+**Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells segítségével?**  
+**Egy**Használjon kötegelt műveleteket és kezelje hatékonyan a memóriát a már nem szükséges objektumok eltávolításával.
 
-- **Egy**Használjon kötegelt műveleteket és kezelje hatékonyan a memóriát a már nem szükséges objektumok eltávolításával.
+**Importálhatok adatokat egy adott tartományba az Excelben?**  
+**Egy**Igen, a `ImportData` A metódus a megadott kezdő sor- és oszlopindexekkel együtt lehetővé teszi az adatok importálásának pontos szabályozását.
 
-**2. kérdés: Importálhatok adatokat egy adott tartományba az Excelben?**
+**Lehetséges a cellaformázás testreszabása az adatimportálás során?**  
+**Egy**Abszolút! Az Aspose.Cells lehetőséget biztosít a stílusok testreszabására az importálási folyamat részeként.
 
-- **Egy**Igen, a `ImportData` A metódus a megadott kezdő sor- és oszlopindexekkel együtt lehetővé teszi az adatok importálásának pontos szabályozását.
+**Mit tegyek, ha az alkalmazásom teljesítményproblémákat tapasztal?**  
+**Egy**Készítsen profilt az alkalmazásáról a szűk keresztmetszetek azonosítása, a memóriahasználat optimalizálása és az aszinkron metódusok használata érdekében, ahol alkalmazható.
 
-**3. kérdés: Lehetséges a cellaformázás testreszabása az adatimportálás során?**
-
-- **Egy**Abszolút! Az Aspose.Cells lehetőséget biztosít a stílusok testreszabására az importálási folyamat részeként.
-
-**4. kérdés: Mit tegyek, ha az alkalmazásom teljesítményproblémákat tapasztal?**
-
-- **Egy**Készítsen profilt az alkalmazásáról a szűk keresztmetszetek azonosítása, a memóriahasználat optimalizálása és az aszinkron metódusok használata érdekében, ahol alkalmazható.
-
-**5. kérdés: Alkalmazhatok feltételes formázást az Aspose.Cells segítségével történő adatimportálás során?**
-
-- **Egy**Igen, beállíthat feltételes formázási szabályokat az Excelben, amelyek automatikusan érvényesülnek az új adatok importálásakor.
+**Alkalmazhatok feltételes formázást az Aspose.Cells segítségével történő adatimportálás során?**  
+**Egy**Igen, beállíthat feltételes formázási szabályokat az Excelben, amelyek automatikusan érvényesülnek az új adatok importálásakor.
 
 ## Erőforrás
 

@@ -167,19 +167,19 @@ Készen áll a következő lépésre? Próbálja ki még ma ezt a megoldást, é
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem a kivételeket egy munkafüzet mentésekor?**
-V1: Használjon try-catch blokkokat a fájlműveletek körül a kivételek szabályos kezeléséhez, szükség szerint naplózva a hibákat.
+**Hogyan kezeljem a kivételeket egy munkafüzet mentésekor?**  
+Használjon try-catch blokkokat a fájlműveletek körül a kivételek szabályos kezeléséhez, szükség szerint naplózva a hibákat.
 
-**2. kérdés: Működik-e az Aspose.Cells for .NET régebbi Excel formátumokkal, például XLS-szel?**
-A2: Igen, támogatja a különféle formátumokat, beleértve az XLS-t és az újabbakat, például az XLSX-et. Mentéskor adja meg a kívánt formátumot.
+**Működik-e az Aspose.Cells for .NET régebbi Excel formátumokkal, például XLS-szel?**  
+Igen, támogatja a különféle formátumokat, beleértve az XLS-t és az újabbakat, például az XLSX-et. Mentéskor adja meg a kívánt formátumot.
 
-**3. kérdés: Mi van, ha több megjegyzést kell hozzáadnom különböző cellákhoz?**
-A3: Hívhatsz `worksheet.Comments.Add(cellReference)` minden cellához, ahová megjegyzést szeretne hozzáadni.
+**Mi van, ha több megjegyzést kell hozzáadnom különböző cellákhoz?**  
+Hívhatsz `worksheet.Comments.Add(cellReference)` minden cellához, ahová megjegyzést szeretne hozzáadni.
 
-**4. kérdés: Lehetséges-e a meglévő munkafüzeteket módosítani az Aspose.Cells segítségével?**
-A4: Természetesen! Töltsön be egy meglévő munkafüzetet, és végezzen módosításokat a megadott API-k használatával.
+**Lehetséges-e a meglévő munkafüzeteket módosítani az Aspose.Cells segítségével?**  
+Természetesen! Töltsön be egy meglévő munkafüzetet, és végezzen módosításokat a megadott API-k használatával.
 
-**5. kérdés: Hogyan kezdhetem el az Aspose.Cells használatát Linux vagy macOS rendszeren?**
+**Hogyan kezdhetem el az Aspose.Cells használatát Linux vagy macOS rendszeren?**  
 5. válasz: Az Aspose.Cells for .NET többplatformos, így bármely olyan operációs rendszeren futtatható, amely támogatja a .NET Core-t vagy újabb verziókat.
 
 ## Erőforrás

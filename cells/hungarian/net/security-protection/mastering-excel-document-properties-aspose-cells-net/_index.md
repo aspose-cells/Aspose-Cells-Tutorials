@@ -145,19 +145,19 @@ Készen állsz mélyebbre merülni? [Próbálja meg megvalósítani ezt a megold
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET-et, ha nincs telepítve a .NET CLI?**
+**Hogyan telepíthetem az Aspose.Cells for .NET-et, ha nincs telepítve a .NET CLI?**  
 1. válasz: Használja a Visual Studio csomagkezelő konzolját a következő futtatásával: `Install-Package Aspose.Cells`.
 
-**2. kérdés: Kezelhetem egyszerre több Excel-fájlban lévő dokumentumtulajdonságokat?**
-A2: Igen, végig kell haladni az Excel-fájlok könyvtárain, és minden fájlra ugyanazt a logikát kell alkalmazni.
+**Kezelhetem egyszerre több Excel-fájlban lévő dokumentumtulajdonságokat?**  
+Igen, végig kell haladni az Excel-fájlok könyvtárain, és minden fájlra ugyanazt a logikát kell alkalmazni.
 
-**3. kérdés: Mi a teendő, ha hibát tapasztalok egy módosított munkafüzet mentése közben?**
-A3: Győződjön meg arról, hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz, és hogy nincsenek elnevezési ütközések a meglévő fájlokkal.
+**Mi a teendő, ha hibát tapasztalok egy módosított munkafüzet mentése közben?**  
+Győződjön meg arról, hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz, és hogy nincsenek elnevezési ütközések a meglévő fájlokkal.
 
-**4. kérdés: Az egyéni dokumentumtulajdonságok az Excel összes verziójában láthatók?**
-A4: Előfordulhat, hogy a régebbi verziókban nem szerkeszthetők közvetlenül, de az Aspose.Cells for .NET segítségével továbbra is elérhetők.
+**Az egyéni dokumentumtulajdonságok az Excel összes verziójában láthatók?**  
+Előfordulhat, hogy a régebbi verziókban nem szerkeszthetők közvetlenül, de az Aspose.Cells for .NET segítségével továbbra is elérhetők.
 
-**5. kérdés: Hogyan kérhetek le rendszer által definiált tulajdonságokat az Aspose.Cells használatával?**
+**Hogyan kérhetek le rendszer által definiált tulajdonságokat az Aspose.Cells használatával?**  
 5. válasz: Bár ez az útmutató az egyéni tulajdonságokra összpontosít, használja `workbook.BuiltInDocumentProperties` a beépítettek, például a szerző és a cím eléréséhez.
 
 ## Erőforrás

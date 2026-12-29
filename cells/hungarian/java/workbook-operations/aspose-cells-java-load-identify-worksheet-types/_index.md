@@ -163,20 +163,20 @@ Készen állsz arra, hogy ezeket az elképzeléseket a gyakorlatba is átültesd
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezdhetem el az Aspose.Cells for Java használatát?**
-V: Kezdje a könyvtár beállításával Maven vagy Gradle használatával, és szükség esetén szerezzen be egy ideiglenes licencet.
+**Hogyan kezdhetem el az Aspose.Cells for Java használatát?**  
+Kezdje a könyvtár beállításával Maven vagy Gradle használatával, és szükség esetén szerezzen be egy ideiglenes licencet.
 
-**2. kérdés: Milyen különböző típusú munkalapokat támogat az Aspose.Cells?**
-A: A támogatott típusok közé tartoznak a Munkalap, Diagram és Párbeszédpanel lapok.
+**Milyen különböző típusú munkalapokat támogat az Aspose.Cells?**  
+A támogatott típusok közé tartoznak a Munkalap, Diagram és Párbeszédpanel lapok.
 
-**3. kérdés: Hatékonyan feldolgozhatok nagyméretű Excel fájlokat az Aspose.Cells for Java segítségével?**
-V: Igen, a streamek és a megfelelő memóriakezelési technikák használata segít a nagy fájlok hatékony kezelésében.
+**Hatékonyan feldolgozhatok nagyméretű Excel fájlokat az Aspose.Cells for Java segítségével?**  
+Igen, a streamek és a megfelelő memóriakezelési technikák használata segít a nagy fájlok hatékony kezelésében.
 
-**4. kérdés: Hogyan frissíthetek az Aspose.Cells újabb verziójára?**
-V: Egyszerűen módosítsa a verziószámot a Maven vagy Gradle konfigurációs fájljában.
+**Hogyan frissíthetek az Aspose.Cells újabb verziójára?**  
+Egyszerűen módosítsa a verziószámot a Maven vagy Gradle konfigurációs fájljában.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.Cells for Java-ról?**
-V: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és a letöltőközpontban részletes útmutatókat és példákat talál.
+**Hol találok további forrásokat az Aspose.Cells for Java-ról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és a letöltőközpontban részletes útmutatókat és példákat talál.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

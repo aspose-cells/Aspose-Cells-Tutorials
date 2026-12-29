@@ -130,20 +130,20 @@ Készen állsz arra, hogy ezt a megoldást bevezesd a projektjeidbe? Tapasztald 
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells-t Java-ban anélkül, hogy azonnal licencet vásárolnék?**
-V1: Igen, kezdje egy ingyenes próbaverzióval, vagy szerezzen be egy ideiglenes licencet kiértékelési célokra.
+**Használhatom az Aspose.Cells-t Java-ban anélkül, hogy azonnal licencet vásárolnék?**  
+Igen, kezdje egy ingyenes próbaverzióval, vagy szerezzen be egy ideiglenes licencet kiértékelési célokra.
 
-**2. kérdés: Milyen gyakori problémák merülnek fel az Excel HTML-be konvertálásakor?**
+**Milyen gyakori problémák merülnek fel az Excel HTML-be konvertálásakor?**  
 2. válasz: Gyakori problémák lehetnek a helytelen fájlelérési utak és a helytelenül konfigurált mentési beállítások. A konvertálási folyamat megkezdése előtt győződjön meg róla, hogy a beállítások megfelelőek.
 
-**3. kérdés: Hogyan javítják az eszköztippek a HTML-konverziókat?**
-A3: Az elemleírások további információkat nyújtanak az egérrel való rámutatásról, így az adatok könnyebben hozzáférhetővé válnak anélkül, hogy elárasztanák a felületet.
+**Hogyan javítják az eszköztippek a HTML-konverziókat?**  
+Az elemleírások további információkat nyújtanak az egérrel való rámutatásról, így az adatok könnyebben hozzáférhetővé válnak anélkül, hogy elárasztanák a felületet.
 
-**4. kérdés: Lehetséges egyszerre több Excel fájlt konvertálni?**
-V4: Igen, automatizálja a kötegelt feldolgozást egy könyvtáron belüli iterációval és az egyes fájlok Aspose.Cells használatával történő konvertálásával.
+**Lehetséges egyszerre több Excel fájlt konvertálni?**  
+Igen, automatizálja a kötegelt feldolgozást egy könyvtáron belüli iterációval és az egyes fájlok Aspose.Cells használatával történő konvertálásával.
 
-**5. kérdés: Milyen teljesítménybeli szempontokat kell figyelembe venni nagy adathalmazok esetén?**
-A5: Optimalizálja a Java memóriabeállításait és dolgozza fel a fájlokat egymás után az erőforrás-felhasználás hatékony kezelése érdekében.
+**Milyen teljesítménybeli szempontokat kell figyelembe venni nagy adathalmazok esetén?**  
+Optimalizálja a Java memóriabeállításait és dolgozza fel a fájlokat egymás után az erőforrás-felhasználás hatékony kezelése érdekében.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/).

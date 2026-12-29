@@ -156,17 +156,17 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan teknik ini dalam proyek And
 
 ## GYIK szekció
 
-**1. kérdés:** Bagaimana cara menerapkan format tebal ke sel?
-- **V:** Használat `style.Font.IsBold = true;` sebelum mengatur gaya dengan `cell.SetStyle(style);`.
+**Bagaimana cara menerapkan format tebal ke sel?**  
+Használat `style.Font.IsBold = true;` sebelum mengatur gaya dengan `cell.SetStyle(style);`.
 
-**2. kérdés:** Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?
-- **V:** Ya, ini dioptimalkan untuk kinerja. Namun, pertimbangkan untuk memproses data dalam potongan-potongan untuk kumpulan data yang sangat besar.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, ini dioptimalkan untuk kinerja. Namun, pertimbangkan untuk memproses data dalam potongan-potongan untuk kumpulan data yang sangat besar.
 
-**3. kérdés:** Format apa yang dapat saya gunakan untuk menyimpan buku kerja saya?
-- **V:** Anda dapat menyimpan dalam berbagai format termasuk `.xls`, `.xlsx`dan lain-lain. Lihat `SaveFormat` opciók.
+**Format apa yang dapat saya gunakan untuk menyimpan buku kerja saya?**  
+Anda dapat menyimpan dalam berbagai format termasuk `.xls`, `.xlsx`dan lain-lain. Lihat `SaveFormat` opciók.
 
-**4. negyedév:** Apakah ada cara untuk mengotomatisasi Excel tanpa menginstal Microsoft Office?
-- **V:** Tentu saja, Aspose.Cells dirancang untuk lingkungan server di mana Office mungkin tidak diinstal.
+**Apakah ada cara untuk mengotomatisasi Excel tanpa menginstal Microsoft Office?**  
+Tentu saja, Aspose.Cells dirancang untuk lingkungan server di mana Office mungkin tidak diinstal.
 
 **5. kérdés:** Bagaimana cara memecahkan masalah kesalahan umum pada jalur file?
 - **V:** Pastikan jalur direktori Anda benar dan dapat diakses. Gunakan `Path.Combine` untuk membangun jalur yang dapat diandalkan.

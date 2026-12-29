@@ -125,20 +125,20 @@ Következő lépésként próbáld ki ezeket a technikákat a saját projektjeid
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells for .NET-et bármilyen operációs rendszeren?**
-V1: Igen, az Aspose.Cells többplatformos, és használható Windows, Linux vagy macOS rendszereken.
+**Használhatom az Aspose.Cells for .NET-et bármilyen operációs rendszeren?**  
+Igen, az Aspose.Cells többplatformos, és használható Windows, Linux vagy macOS rendszereken.
 
-**2. kérdés: Milyen típusú adatkapcsolatokat támogat az Aspose.Cells?**
-A2: Az Aspose.Cells különféle külső adatforrásokat támogat, beleértve a webes lekérdezéseket, az ODBC-t és egyebeket.
+**Milyen típusú adatkapcsolatokat támogat az Aspose.Cells?**  
+Az Aspose.Cells különféle külső adatforrásokat támogat, beleértve a webes lekérdezéseket, az ODBC-t és egyebeket.
 
-**3. kérdés: Hogyan kezeljem a webes lekérdezések végrehajtása során fellépő hibákat?**
+**Hogyan kezeljem a webes lekérdezések végrehajtása során fellépő hibákat?**  
 3. válasz: Használjon try-catch blokkokat a kivételek kezelésére, és biztosítsa, hogy a kódja szabályosan kezelje a hálózati problémákat.
 
-**4. kérdés: Lehetséges automatizálni a webes lekérdezések frissítését az Excel fájlokban?**
+**Lehetséges automatizálni a webes lekérdezések frissítését az Excel fájlokban?**  
 4. válasz: Igen, a frissítéseket a .NET feladatütemezési funkcióival vagy külső cron feladatokkal ütemezheti.
 
-**5. kérdés: Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**
-A5: Természetesen! Korlátlan felhasználásra kereskedelmi licencet vásárolhat az Aspose-tól.
+**Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**  
+Természetesen! Korlátlan felhasználásra kereskedelmi licencet vásárolhat az Aspose-tól.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

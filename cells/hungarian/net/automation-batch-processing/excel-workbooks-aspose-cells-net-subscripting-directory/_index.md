@@ -156,17 +156,17 @@ Készen állsz mélyebbre merülni? Próbáld ki ezeket a technikákat a projekt
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan alkalmazhatok félkövér formázást a cellákra?
-- **V:** Használat `style.Font.IsBold = true;` mielőtt beállítaná a stílust a `cell.SetStyle(style);`.
+**Hogyan alkalmazhatok félkövér formázást a cellákra?**  
+Használat `style.Font.IsBold = true;` mielőtt beállítaná a stílust a `cell.SetStyle(style);`.
 
-**2. kérdés:** Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?
-- **V:** Igen, teljesítményre van optimalizálva. Nagyon nagy adathalmazok esetén azonban érdemes lehet darabokban feldolgozni az adatokat.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, teljesítményre van optimalizálva. Nagyon nagy adathalmazok esetén azonban érdemes lehet darabokban feldolgozni az adatokat.
 
-**3. kérdés:** Milyen formátumban menthetem el a munkafüzetemet?
-- **V:** Több formátumban is menthetsz, beleértve `.xls`, `.xlsx`és mások. Lásd: `SaveFormat` opciók.
+**Milyen formátumban menthetem el a munkafüzetemet?**  
+Több formátumban is menthetsz, beleértve `.xls`, `.xlsx`és mások. Lásd: `SaveFormat` opciók.
 
-**4. negyedév:** Van mód az Excel automatizálására Microsoft Office telepítése nélkül?
-- **V:** Az Aspose.Cells abszolút olyan szerverkörnyezetekhez készült, ahol az Office nem telepíthető.
+**Van mód az Excel automatizálására Microsoft Office telepítése nélkül?**  
+Az Aspose.Cells abszolút olyan szerverkörnyezetekhez készült, ahol az Office nem telepíthető.
 
 **5. kérdés:** Hogyan oldhatom meg a fájlelérési utakkal kapcsolatos gyakori hibákat?
 - **V:** Győződjön meg arról, hogy a könyvtár elérési útjai helyesek és elérhetők. `Path.Combine` megbízható ösvények építéséhez.

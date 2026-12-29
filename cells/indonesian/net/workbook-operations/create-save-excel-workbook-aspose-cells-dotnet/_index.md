@@ -141,20 +141,20 @@ Készségeid további fejlesztéséhez fedezd fel az Aspose.Cells által kínál
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
-A1: Használja a .NET CLI parancsot `dotnet add package Aspose.Cells` vagy a Csomagkezelőt a `NuGet\Install-Package Aspose.Cells`.
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
+A: Használja a .NET CLI parancsot `dotnet add package Aspose.Cells` vagy a Csomagkezelőt a `NuGet\Install-Package Aspose.Cells`.
 
-**2. kérdés: Létrehozhatok munkafüzeteket licenc nélkül?**
-A2: Igen, de csak kiértékelési vízjelekkel ellátott dokumentumokat hozhat létre.
+**Létrehozhatok munkafüzeteket licenc nélkül?**  
+A: Igen, de csak kiértékelési vízjelekkel ellátott dokumentumokat hozhat létre.
 
-**3. kérdés: Milyen formátumokban mentheti az Aspose.Cells a munkafüzeteket?**
-A3: Különböző formátumokat támogat, többek között az XLSX, CSV és PDF formátumokat.
+**Milyen formátumokban mentheti az Aspose.Cells a munkafüzeteket?**  
+A: Különböző formátumokat támogat, többek között az XLSX, CSV és PDF formátumokat.
 
-**4. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
-A4: Az Aspose.Cells által biztosított streamelési metódusok használata nagy adathalmazok feldolgozásához túlzott memóriafelhasználás nélkül.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+A: Az Aspose.Cells által biztosított streamelési metódusok használata nagy adathalmazok feldolgozásához túlzott memóriafelhasználás nélkül.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-A5: Látogassa meg a hivatalos dokumentációjukat a következő címen: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+A: Látogassa meg a hivatalos dokumentációjukat a következő címen: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 

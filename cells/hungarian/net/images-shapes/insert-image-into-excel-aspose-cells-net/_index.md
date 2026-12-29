@@ -146,14 +146,15 @@ public class InsertImageIntoExcel {
 Az útmutató követésével megtanultad, hogyan tölthetsz le egy képet URL-címről Java használatával, és hogyan illeszd be egy Excel-munkafüzetbe az Aspose.Cells for .NET segítségével. Ezek a készségek lehetővé teszik a dokumentumkészítés egyes aspektusainak automatizálását, időt takarítva meg és javítva a kimenetek minőségét. Ha jobban meg szeretnéd ismerni az Aspose.Cells előnyeit, érdemes alaposabban megvizsgálnod a kiterjedt dokumentációját.
 
 ## GYIK szekció
-**1. kérdés: Beszúrhatok több képet egyszerre?**
-V1: Igen, kép URL-ek vagy bájttömbök tömbjének iterálásával több képet is beszúrhat egy ciklusstruktúra segítségével a .NET kódjában.
 
-**2. kérdés: Hogyan kezelhetem a nagy képfájlokat anélkül, hogy elfogyna a memória?**
-A2: A memóriahasználat hatékony kezelése érdekében pufferelt adatfolyamokat és adatcsonkokban történő olvasást/írást használjon a Java részben bemutatott módon.
+**Beszúrhatok több képet egyszerre?**  
+Igen, kép URL-ek vagy bájttömbök tömbjének iterálásával több képet is beszúrhat egy ciklusstruktúra segítségével a .NET kódjában.
 
-**3. kérdés: Lehetséges a képek pontos elhelyezése a munkalapon?**
-A3: Természetesen, az Aspose.Cells részletes elhelyezési beállításokat tesz lehetővé, beleértve a sor- és oszlopindexeket, a skálázási tényezőket és egyebeket a funkcióin keresztül. `Pictures` gyűjtési módszerek.
+**Hogyan kezelhetem a nagy képfájlokat anélkül, hogy elfogyna a memória?**  
+A memóriahasználat hatékony kezelése érdekében pufferelt adatfolyamokat és adatcsonkokban történő olvasást/írást használjon a Java részben bemutatott módon.
 
-**4. kérdés: Mit tegyek, ha egy kép letöltése vagy beszúrása sikertelen?**
-A4: Implementáljon hibakezelési mechanizmusokat a kódjában. Ellenőrizze a hálózati kapcsolatot letöltési problémák szempontjából, és a beszúrás előtt ellenőrizze a képformátum-kompatibilitást.
+**Lehetséges a képek pontos elhelyezése a munkalapon?**  
+Természetesen, az Aspose.Cells részletes elhelyezési beállításokat tesz lehetővé, beleértve a sor- és oszlopindexeket, a skálázási tényezőket és egyebeket a funkcióin keresztül. `Pictures` gyűjtési módszerek.
+
+**Mit tegyek, ha egy kép letöltése vagy beszúrása sikertelen?**  
+Implementáljon hibakezelési mechanizmusokat a kódjában. Ellenőrizze a hálózati kapcsolatot letöltési problémák szempontjából, és a beszúrás előtt ellenőrizze a képformátum-kompatibilitást.

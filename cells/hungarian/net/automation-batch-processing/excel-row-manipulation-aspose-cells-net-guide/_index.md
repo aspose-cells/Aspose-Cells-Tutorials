@@ -125,20 +125,20 @@ Következő lépések? Fedezze fel az Aspose.Cells által kínált további funk
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
+**Ingyenesen használhatom az Aspose.Cells-t?**  
 1. válasz: Igen, ingyenes próbaverzióval kezdheti. Hosszabb teszteléshez és éles használathoz érdemes lehet ideiglenes vagy teljes licencet vásárolni.
 
-**2. kérdés: Az Aspose.Cells támogatja az összes Excel formátumot?**
-A2: Igen, támogatja az XLS, XLSX és számos más formátumot, beleértve a CSV-t és a HTML-t.
+**Az Aspose.Cells támogatja az összes Excel formátumot?**  
+Igen, támogatja az XLS, XLSX és számos más formátumot, beleértve a CSV-t és a HTML-t.
 
-**3. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-A3: Használjon memóriahatékony módszereket, például az adatok darabokban történő feldolgozását vagy az Aspose streamelési képességeinek kihasználását.
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon memóriahatékony módszereket, például az adatok darabokban történő feldolgozását vagy az Aspose streamelési képességeinek kihasználását.
 
-**4. kérdés: Mi van, ha a sormásolási műveletem hibajelzés nélkül meghiúsul?**
+**Mi van, ha a sormásolási műveletem hibajelzés nélkül meghiúsul?**  
 4. válasz: Győződjön meg arról, hogy az indexek helyesek, és ellenőrizze a művelet során felmerülő kivételeket a problémák diagnosztizálása érdekében.
 
-**5. kérdés: Vannak-e teljesítménybeli különbségek a .NET Framework és a .NET Core között Aspose.Cells használatával?**
-A5: A teljesítmény általában hasonló, de ajánlott az adott környezetben tesztelni.
+**Vannak-e teljesítménybeli különbségek a .NET Framework és a .NET Core között Aspose.Cells használatával?**  
+A teljesítmény általában hasonló, de ajánlott az adott környezetben tesztelni.
 
 ## Erőforrás
 

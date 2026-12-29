@@ -135,20 +135,20 @@ Fedezze fel az Aspose.Cells további funkcióit, például a diagramkezelést va
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells?**
-A1: Egy olyan függvénytár, amely lehetővé teszi Excel-fájlok programozott létrehozását, módosítását és konvertálását .NET-alkalmazásokban.
+**Mi az Aspose.Cells?**  
+Egy olyan függvénytár, amely lehetővé teszi Excel-fájlok programozott létrehozását, módosítását és konvertálását .NET-alkalmazásokban.
 
-**2. kérdés: Hogyan adhatok hozzá több képet egyszerre?**
-A2: Végigmegyünk a képútvonalak listáján, és a következőt használjuk: `Pictures.Add` módszer mindegyikhez.
+**Hogyan adhatok hozzá több képet egyszerre?**  
+Végigmegyünk a képútvonalak listáján, és a következőt használjuk: `Pictures.Add` módszer mindegyikhez.
 
-**3. kérdés: Használható az Aspose.Cells más programozási nyelvekkel?**
-A3: Igen, elérhető többek között Java, Python, C++ nyelven.
+**Használható az Aspose.Cells más programozási nyelvekkel?**  
+Igen, elérhető többek között Java, Python, C++ nyelven.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel képek hozzáadásakor?**
+**Milyen gyakori problémák merülnek fel képek hozzáadásakor?**  
 4. válasz: Gyakori problémák a helytelen fájlelérési utak és a nem megfelelő jogosultságok. Ezeket mindig először ellenőrizze.
 
-**5. kérdés: Van-e méretkorlátozás a hozzáadható képekre vonatkozóan?**
-V5: Az Aspose.Cells nem szab explicit korlátokat, de teljesítménybeli okokból érdemes lehet optimalizálni a képméreteket.
+**Van-e méretkorlátozás a hozzáadható képekre vonatkozóan?**  
+Az Aspose.Cells nem szab explicit korlátokat, de teljesítménybeli okokból érdemes lehet optimalizálni a képméreteket.
 
 ## Erőforrás
 További kutatáshoz:

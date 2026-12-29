@@ -135,21 +135,20 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Alkalmazd ezeket a 
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells-t licenc nélkül?**
-V: Igen, ingyenes próbaverzióval kezdheti a funkcióinak kiértékelését.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, ingyenes próbaverzióval kezdheti a funkcióinak kiértékelését.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
-A: Kötegelt feldolgozást használjon, és optimalizálja a memóriahasználatot a munkafüzetek azonnali bezárásával.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+Kötegelt feldolgozást használjon, és optimalizálja a memóriahasználatot a munkafüzetek azonnali bezárásával.
 
-**3. kérdés: Lehetséges cellákat formázni egyéni stílusokkal az Aspose.Cells-ben?**
-V: Természetesen! Szabja testre a számformátumokat, betűtípusokat, színeket és egyebeket a `Style` osztály.
+**Lehetséges cellákat formázni egyéni stílusokkal az Aspose.Cells-ben?**  
+Természetesen! Szabja testre a számformátumokat, betűtípusokat, színeket és egyebeket a `Style` osztály.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel Excel fájlok mentésekor?**
-A: Fájlok írása előtt győződjön meg arról, hogy léteznek könyvtárak. Ellenőrizze azt is, hogy a fájlelérési utak és az engedélyek helyesen vannak-e beállítva.
+**Milyen gyakori problémák merülnek fel Excel fájlok mentésekor?**  
+Fájlok írása előtt győződjön meg arról, hogy léteznek könyvtárak. Ellenőrizze azt is, hogy a fájlelérési utak és az engedélyek helyesen vannak-e beállítva.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.Cells-t más adatforrásokkal?**
-A: Adatbázisokból vagy API-kból kérhet le adatokat, és töltheti fel a munkafüzetet az Aspose.Cells metódusaival.
-
+**Hogyan integrálhatom az Aspose.Cells-t más adatforrásokkal?**  
+Adatbázisokból vagy API-kból kérhet le adatokat, és töltheti fel a munkafüzetet az Aspose.Cells metódusaival.
 Részletesebb segítségért látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
 
 ## Erőforrás

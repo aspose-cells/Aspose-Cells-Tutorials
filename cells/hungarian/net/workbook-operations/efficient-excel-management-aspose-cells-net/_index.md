@@ -100,19 +100,19 @@ Fedezze fel az Aspose.Cells további funkcióit, például az adatérvényesít�
 Javasoljuk, hogy próbálja ki ezen megoldások megvalósítását, és fedezze fel az Aspose.Cells for .NET teljes potenciálját projektjeiben.
 ## GYIK szekció
 
-**1. kérdés: Mi az a névvel ellátott tartomány?**  
+**Mi az a névvel ellátott tartomány?**  
 Egy elnevezett tartomány lehetővé teszi, hogy egy könnyen megjegyezhető nevet rendeljen egy adott cellatartományhoz, leegyszerűsítve a képleteken vagy makrókon belüli hivatkozásokat.
 
-**2. kérdés: Kezelhetek több munkalapot egyszerre?**  
+**Kezelhetek több munkalapot egyszerre?**  
 Igen, az Aspose.Cells támogatja a műveleteket több munkalapon, lehetővé téve az adatok hatékony kezelését a különböző munkalapokon.
 
-**3. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
 Használj streamelési funkciókat és optimalizáld a memóriahasználatot az objektumok használat utáni megsemmisítésével. Fontold meg a feladatok kisebb részekre bontását.
 
-**4. kérdés: Az XLSX-en kívül más fájlformátumok is támogatottak?**  
+**Az XLSX-en kívül más fájlformátumok is támogatottak?**  
 Az Aspose.Cells számos táblázatkezelő formátumot támogat, beleértve a CSV-t, az ODS-t és egyebeket.
 
-**5. kérdés: Hogyan kezeljem a kivételeket az Aspose.Cells műveletekben?**  
+**Hogyan kezeljem a kivételeket az Aspose.Cells műveletekben?**  
 Implementálj try-catch blokkokat a kódod köré a potenciális hibák szabályos kezeléséhez és naplózásukhoz hibakeresési célokra.
 
 ## Erőforrás

@@ -151,20 +151,20 @@ Pertimbangkan untuk mengeksplorasi fungsionalitas Aspose.Cells lebih lanjut, sep
 
 ## GYIK szekció (H2)
 
-**1. kérdés: Hogyan kezeljem a nagyméretű Excel fájlokat a konvertálás során?**
-A1: Tingkatkan ukuran heap Java dengan parameter JVM seperti `-Xmx1024m` dan secara selektif menyajikan halaman tertentu jika keluaran buku kerja lengkap tidak diperlukan.
+**Hogyan kezeljem a nagyméretű Excel fájlokat a konvertálás során?**  
+A: Tingkatkan ukuran heap Java dengan parameter JVM seperti `-Xmx1024m` dan secara selektif menyajikan halaman tertentu jika keluaran buku kerja lengkap tidak diperlukan.
 
-**Q2: Bisakah Aspose.Cells mengonversi format lain selain TIFF?**
-A2: Ya, mendukung berbagai jenis gambar termasuk JPEG, PNG, BMP, dan lainnya. Cukup ubah `ImageType` dalam pengaturan pilihan Anda.
+**Bisakah Aspose.Cells mengonversi format lain selain TIFF?**  
+A: Ya, mendukung berbagai jenis gambar termasuk JPEG, PNG, BMP, dan lainnya. Cukup ubah `ImageType` dalam pengaturan pilihan Anda.
 
-**Q3: Bagaimana jika saya menemukan kesalahan selama konversi?**
-A3: Pastikan semua dependensi dikonfigurasi dengan benar dan jalur ke file valid. Tinjau dokumentasi Aspose untuk kiat pemecahan masalah.
+**Bagaimana jika saya menemukan kesalahan selama konversi?**  
+A: Pastikan semua dependensi dikonfigurasi dengan benar dan jalur ke file valid. Tinjau dokumentasi Aspose untuk kiat pemecahan masalah.
 
-**Q4: Apakah ada versi gratis Aspose.Cells yang tersedia untuk pengujian?**
-A4: Lisensi uji coba yang berfungsi penuh tersedia, memungkinkan Anda menguji semua fitur tanpa batasan sementara.
+**Apakah ada versi gratis Aspose.Cells yang tersedia untuk pengujian?**  
+A: Lisensi uji coba yang berfungsi penuh tersedia, memungkinkan Anda menguji semua fitur tanpa batasan sementara.
 
-**Q5: Dapatkah saya mengintegrasikan Aspose.Cells dengan kerangka kerja atau pustaka Java lainnya?**
-A5: Tentu saja! Kompatibel dengan sebagian besar sistem berbasis Java dan dapat diintegrasikan ke dalam proyek yang sudah ada dengan mudah.
+**Dapatkah saya mengintegrasikan Aspose.Cells dengan kerangka kerja atau pustaka Java lainnya?**  
+A: Tentu saja! Kompatibel dengan sebagian besar sistem berbasis Java dan dapat diintegrasikan ke dalam proyek yang sudah ada dengan mudah.
 
 ## Sumber Daya (H2)
 

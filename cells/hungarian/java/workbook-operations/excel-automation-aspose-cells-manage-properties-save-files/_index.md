@@ -175,20 +175,21 @@ Az útmutató követésével megtanultad, hogyan kezelheted az Excel-fájlok tul
 Készen állsz a következő lépésre? Próbáld ki ezeket a megoldásokat a saját projektjeidben még ma!
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Cells Java-ban való használatának fő előnye?**
-A1: Leegyszerűsíti az Excel-fájlok kezelését, lehetővé téve a dokumentumok tulajdonságainak hatékony automatizálását és testreszabását.
 
-**2. kérdés: Menthetek fájlokat az XLSX-től eltérő formátumban az Aspose.Cells segítségével?**
-A2: Igen, az Aspose.Cells több formátumot is támogat, például CSV-t, PDF-et és egyebeket.
+**Mi az Aspose.Cells Java-ban való használatának fő előnye?**  
+Leegyszerűsíti az Excel-fájlok kezelését, lehetővé téve a dokumentumok tulajdonságainak hatékony automatizálását és testreszabását.
 
-**3. kérdés: Hogyan oldhatom meg a dokumentumtulajdonságok beállításakor felmerülő hibákat?**
-A3: Győződjön meg arról, hogy a tulajdonságnevek helyesen vannak leírva, és az Excel támogatja azokat.
+**Menthetek fájlokat az XLSX-től eltérő formátumban az Aspose.Cells segítségével?**  
+Igen, az Aspose.Cells több formátumot is támogat, például CSV-t, PDF-et és egyebeket.
 
-**4. kérdés: Van teljesítménybeli különbség a 25.3-as és az újabb verziók között?**
+**Hogyan oldhatom meg a dokumentumtulajdonságok beállításakor felmerülő hibákat?**  
+Győződjön meg arról, hogy a tulajdonságnevek helyesen vannak leírva, és az Excel támogatja azokat.
+
+**Van teljesítménybeli különbség a 25.3-as és az újabb verziók között?**  
 4. válasz: Az újabb verziók jobb teljesítményt és további funkciókat kínálhatnak, ezért a frissítés ajánlott, ha lehetséges.
 
-**5. kérdés: Hol találok részletesebb dokumentációt az Aspose.Cells Java-ról?**
-A5: Látogatás [Aspose dokumentációja](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+**Hol találok részletesebb dokumentációt az Aspose.Cells Java-ról?**  
+Látogatás [Aspose dokumentációja](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells Java referencia](https://reference.aspose.com/cells/java/)

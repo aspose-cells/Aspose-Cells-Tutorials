@@ -133,20 +133,20 @@ Siap untuk mempraktikkan pengetahuan ini? Coba tambahkan kontrol label ke diagra
 
 ## GYIK szekció
 
-**Q1: Dapatkah saya menggunakan Aspose.Cells untuk Java juga?**
-A1: Ya, Aspose menawarkan pustaka untuk berbagai platform. Periksa dokumentasi untuk panduan khusus Java.
+**Dapatkah saya menggunakan Aspose.Cells untuk Java juga?**  
+A: Ya, Aspose menawarkan pustaka untuk berbagai platform. Periksa dokumentasi untuk panduan khusus Java.
 
-**2. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-A2: Untuk menangani berkas besar secara efisien, pertimbangkan untuk memecahnya menjadi segmen-segmen yang lebih kecil dan memprosesnya secara individual.
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+A: Untuk menangani berkas besar secara efisien, pertimbangkan untuk memecahnya menjadi segmen-segmen yang lebih kecil dan memprosesnya secara individual.
 
-**Q3: Apa saja masalah umum saat menambahkan label ke bagan?**
-A3: Masalah umum meliputi penempatan yang salah atau teks yang tumpang tindih. Pastikan koordinat dan dimensi sesuai dengan batas bagan.
+**Apa saja masalah umum saat menambahkan label ke bagan?**  
+A: Masalah umum meliputi penempatan yang salah atau teks yang tumpang tindih. Pastikan koordinat dan dimensi sesuai dengan batas bagan.
 
-**Q4: Apakah mungkin untuk menyesuaikan font dan warna label di Aspose.Cells?**
-A4: Ya, Anda dapat mengatur gaya font, ukuran, dan warna untuk label Anda menggunakan properti tambahan `Label` osztály.
+**Apakah mungkin untuk menyesuaikan font dan warna label di Aspose.Cells?**  
+A: Ya, Anda dapat mengatur gaya font, ukuran, dan warna untuk label Anda menggunakan properti tambahan `Label` osztály.
 
-**Q5: Dapatkah saya menambahkan label secara dinamis berdasarkan kondisi data?**
-A5: Tentu saja. Gunakan logika kondisional dalam kode C# Anda untuk menempatkan label secara dinamis sesuai nilai data atau kriteria.
+**Dapatkah saya menambahkan label secara dinamis berdasarkan kondisi data?**  
+A: Tentu saja. Gunakan logika kondisional dalam kode C# Anda untuk menempatkan label secara dinamis sesuai nilai data atau kriteria.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

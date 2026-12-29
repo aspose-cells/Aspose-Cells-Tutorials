@@ -121,20 +121,21 @@ Megtanultad, hogyan érheted el az Excel cellákat sor- és oszlopindexük alapj
 Kezdje el megvalósítani ezt a funkciót a projektjeiben még ma!
 
 ## GYIK szekció
-**1. kérdés: Dinamikusan hozzáférhetek a cellákhoz feltételek alapján?**
-V1: Igen, ciklusok és feltételes utasítások segítségével dinamikusan kijelölheti és elérheti a cellákat.
 
-**2. kérdés: Ingyenesen használható az Aspose.Cells for .NET?**
-A2: Ingyenes próbaverzió érhető el; hosszú távú kereskedelmi használathoz licenc szükséges. Igényeljen ideiglenes licencet, vagy vásároljon egyet, ha szükséges.
+**Dinamikusan hozzáférhetek a cellákhoz feltételek alapján?**  
+Igen, ciklusok és feltételes utasítások segítségével dinamikusan kijelölheti és elérheti a cellákat.
 
-**3. kérdés: Hogyan kezeljem a kivételeket nem létező cellák elérésekor?**
-A3: A futásidejű hibák elkerülése érdekében mindig ellenőrizze a cellaindexeket a munkalap dimenzióival, mielőtt hozzáférne a cellaindexekhez.
+**Ingyenesen használható az Aspose.Cells for .NET?**  
+Ingyenes próbaverzió érhető el; hosszú távú kereskedelmi használathoz licenc szükséges. Igényeljen ideiglenes licencet, vagy vásároljon egyet, ha szükséges.
 
-**4. kérdés: Használható az Aspose.Cells más .NET alkalmazásokkal, például az ASP.NET-tel?**
-A4: Teljesen biztos! Az Aspose.Cells jól integrálható különféle .NET alkalmazástípusokkal, beleértve az ASP.NET-et is.
+**Hogyan kezeljem a kivételeket nem létező cellák elérésekor?**  
+A futásidejű hibák elkerülése érdekében mindig ellenőrizze a cellaindexeket a munkalap dimenzióival, mielőtt hozzáférne a cellaindexekhez.
 
-**5. kérdés: Milyen fájlformátumokat támogat az Aspose.Cells?**
-A5: Számos formátumot támogat, beleértve az XLS, XLSX, CSV és egyebeket. Látogassa meg a [dokumentáció](https://reference.aspose.com/cells/net/) a részletekért.
+**Használható az Aspose.Cells más .NET alkalmazásokkal, például az ASP.NET-tel?**  
+Teljesen biztos! Az Aspose.Cells jól integrálható különféle .NET alkalmazástípusokkal, beleértve az ASP.NET-et is.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Számos formátumot támogat, beleértve az XLS, XLSX, CSV és egyebeket. Látogassa meg a [dokumentáció](https://reference.aspose.com/cells/net/) a részletekért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

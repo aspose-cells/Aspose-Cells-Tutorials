@@ -139,20 +139,20 @@ Készen állsz egy lépéssel továbbmenni? Fontold meg további funkciók felfe
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET-et a projektemre?**
-A1: Használja a .NET parancssori felületet a következővel: `dotnet add package Aspose.Cells` vagy a Csomagkezelő konzolon `Install-Package Aspose.Cells`.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et a projektemre?**  
+A: Használja a .NET parancssori felületet a következővel: `dotnet add package Aspose.Cells` vagy a Csomagkezelő konzolon `Install-Package Aspose.Cells`.
 
-**2. kérdés: Az Aspose.Cells képes kezelni az Excel összes verziójából származó diagramokat?**
-A2: Igen, az Excel diagramtípusok széles skáláját támogatja a különböző verziókban.
+**Az Aspose.Cells képes kezelni az Excel összes verziójából származó diagramokat?**  
+A: Igen, az Excel diagramtípusok széles skáláját támogatja a különböző verziókban.
 
-**3. kérdés: Létezik az Aspose.Cells ingyenes verziója?**
-A3: A könyvtár képességeinek kipróbálására ingyenes próbaverzió áll rendelkezésre.
+**Létezik az Aspose.Cells ingyenes verziója?**  
+A: A könyvtár képességeinek kipróbálására ingyenes próbaverzió áll rendelkezésre.
 
-**4. kérdés: Hogyan frissíthetem dinamikusan a diagram címét?**
-A4: Hozzáférés az egyes diagramokhoz `Title.Text` tulajdonságot, és állítsa be a bemutatóban bemutatott módon.
+**Hogyan frissíthetem dinamikusan a diagram címét?**  
+A: Hozzáférés az egyes diagramokhoz `Title.Text` tulajdonságot, és állítsa be a bemutatóban bemutatott módon.
 
-**5. kérdés: Mit tegyek, ha teljesítményproblémákat tapasztalok?**
-A5: Optimalizálás csak a szükséges adatok feldolgozásával, hatékony memóriakezelési gyakorlatok alkalmazásával, és az Aspose dokumentációjának áttekintésével a legjobb gyakorlatok kidolgozása érdekében.
+**Mit tegyek, ha teljesítményproblémákat tapasztalok?**  
+A: Optimalizálás csak a szükséges adatok feldolgozásával, hatékony memóriakezelési gyakorlatok alkalmazásával, és az Aspose dokumentációjának áttekintésével a legjobb gyakorlatok kidolgozása érdekében.
 
 ## Erőforrás
 

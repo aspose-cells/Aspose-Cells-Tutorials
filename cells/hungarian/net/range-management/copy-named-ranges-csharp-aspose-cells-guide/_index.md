@@ -136,20 +136,20 @@ Készen állsz egy lépéssel továbbmenni? Kísérletezz különböző tartomá
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET-et, ha nem használok NuGetet?**
-V1: Letöltheti a DLL-t innen [Az Aspose kiadási oldala](https://releases.aspose.com/cells/net/) és manuálisan adja hozzá a projekthivatkozásokhoz.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et, ha nem használok NuGetet?**  
+Letöltheti a DLL-t innen [Az Aspose kiadási oldala](https://releases.aspose.com/cells/net/) és manuálisan adja hozzá a projekthivatkozásokhoz.
 
-**2. kérdés: Másolhatok tartományokat különböző munkafüzetek között az Aspose.Cells használatával?**
-A2: Igen, több munkafüzetet is betölthet, és tartományműveleteket végezhet rajtuk.
+**Másolhatok tartományokat különböző munkafüzetek között az Aspose.Cells használatával?**  
+Igen, több munkafüzetet is betölthet, és tartományműveleteket végezhet rajtuk.
 
-**3. kérdés: Mi van, ha a névvel ellátott tartomány már létezik a munkafüzetemben?**
+**Mi van, ha a névvel ellátott tartomány már létezik a munkafüzetemben?**  
 3. válasz: Egy meglévő tartomány elnevezésére tett kísérlet hibát eredményez. Győződjön meg arról, hogy minden tartománynak egyedi neve van.
 
-**4. kérdés: Vannak-e korlátozások a létrehozható tartományok számára vonatkozóan?**
-A4: Az Aspose.Cells nagyszámú elnevezett tartományt támogat, ami a legtöbb gyakorlati alkalmazáshoz elegendő.
+**Vannak-e korlátozások a létrehozható tartományok számára vonatkozóan?**  
+Az Aspose.Cells nagyszámú elnevezett tartományt támogat, ami a legtöbb gyakorlati alkalmazáshoz elegendő.
 
-**5. kérdés: Hogyan kezeljem a hibákat a tartományműveletek során?**
-A5: Implementáljon try-catch blokkokat a kód köré a kivételek szabályos kezelése érdekében.
+**Hogyan kezeljem a hibákat a tartományműveletek során?**  
+Implementáljon try-catch blokkokat a kód köré a kivételek szabályos kezelése érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

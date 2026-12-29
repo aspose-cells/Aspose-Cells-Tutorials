@@ -162,19 +162,19 @@ Következő lépésként érdemes lehet összetettebb makrófunkciókat is kipr�
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezdhetem el az Aspose.Cells for .NET használatát?**  
+**Hogyan kezdhetem el az Aspose.Cells for .NET használatát?**  
 Töltse le a könyvtárat a NuGet segítségével, és kövesse az útmutatóban található telepítési utasításokat.
 
-**2. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**  
+**Ingyenesen használhatom az Aspose.Cells-t?**  
 Igen, kipróbálhatod egy próbaverzióval, hogy felfedezd a funkcióit. Érdemes lehet ideiglenes licencet beszerezni a teljes funkcionalitásért az értékelés idejére.
 
-**3. kérdés: Milyen fájlformátumokat támogat az Aspose.Cells?**  
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
 Különböző Excel formátumokat támogat, beleértve az XLS, XLSX és XLTM (makróbarát) formátumokat.
 
-**4. kérdés: Lehetséges-e automatizálni a feladatokat nem .NET környezetekben?**  
+**Lehetséges-e automatizálni a feladatokat nem .NET környezetekben?**  
 Bár ez az útmutató a .NET-re összpontosít, az Aspose más nyelvekhez, például Java-hoz és Pythonhoz is kínál könyvtárakat.
 
-**5. kérdés: Hogyan oldhatom meg a makróvégrehajtással kapcsolatos problémákat?**  
+**Hogyan oldhatom meg a makróvégrehajtással kapcsolatos problémákat?**  
 Győződjön meg arról, hogy a munkafüzet makróbarát formátumban van mentve. Ellenőrizze az Excel biztonsági beállításait, ha a makrók futtatása nem sikerül.
 
 ## Erőforrás

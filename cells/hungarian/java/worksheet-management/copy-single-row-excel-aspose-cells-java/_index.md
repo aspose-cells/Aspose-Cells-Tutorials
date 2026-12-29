@@ -139,20 +139,20 @@ Következő lépésként érdemes lehet megfontolni az Aspose.Cells által kín�
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem a kivételeket sorok másolásakor?**
-A1: Csomagolja be a kódját egy try-catch blokkba, hogy szabályosan kezelje az esetleges `IndexOutOfBoundsException` vagy fájlokkal kapcsolatos hibák.
+**Hogyan kezeljem a kivételeket sorok másolásakor?**  
+Csomagolja be a kódját egy try-catch blokkba, hogy szabályosan kezelje az esetleges `IndexOutOfBoundsException` vagy fájlokkal kapcsolatos hibák.
 
-**2. kérdés: Másolhatok egyszerre több, nem egymást követő sort?**
-A2: Igen, ismételje meg a kívánt sorindexeket, és alkalmazza a `copyRow()` módszer mindegyikhez.
+**Másolhatok egyszerre több, nem egymást követő sort?**  
+Igen, ismételje meg a kívánt sorindexeket, és alkalmazza a `copyRow()` módszer mindegyikhez.
 
-**3. kérdés: Lehetséges csak bizonyos cellákat másolni egy soron belül?**
-A3: Miközben `copyRow()` Ha egy teljes sort másol, cellaspecifikus metódusokkal másolhatja az egyes értékeket az adatok memóriába való betöltése után.
+**Lehetséges csak bizonyos cellákat másolni egy soron belül?**  
+Miközben `copyRow()` Ha egy teljes sort másol, cellaspecifikus metódusokkal másolhatja az egyes értékeket az adatok memóriába való betöltése után.
 
-**4. kérdés: Hogyan biztosíthatom a kompatibilitást a különböző Excel formátumokkal?**
-A4: Az Aspose.Cells számos Excel formátumot támogat, például az XLSX-et és az XLS-t. Szükség esetén adja meg a formátumot a munkafüzet mentésekor.
+**Hogyan biztosíthatom a kompatibilitást a különböző Excel formátumokkal?**  
+Az Aspose.Cells számos Excel formátumot támogat, például az XLSX-et és az XLS-t. Szükség esetén adja meg a formátumot a munkafüzet mentésekor.
 
-**5. kérdés: Milyen gyakori teljesítménybeli szűk keresztmetszetek vannak az Aspose.Cells esetében?**
-V5: A nagy fájlok és az összetett műveletek növelhetik a memóriahasználatot. Optimalizáljon adattömbökben történő feldolgozással vagy hatékony adatszerkezetek használatával.
+**Milyen gyakori teljesítménybeli szűk keresztmetszetek vannak az Aspose.Cells esetében?**  
+A nagy fájlok és az összetett műveletek növelhetik a memóriahasználatot. Optimalizáljon adattömbökben történő feldolgozással vagy hatékony adatszerkezetek használatával.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java-referenciához](https://reference.aspose.com/cells/java/)

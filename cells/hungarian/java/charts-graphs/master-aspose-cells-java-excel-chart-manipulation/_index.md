@@ -160,19 +160,19 @@ Készen állsz arra, hogy Excel automatizálási készségeidet a következő sz
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a nem támogatott diagramtípusokat?**  
+**Hogyan kezelhetem a nem támogatott diagramtípusokat?**  
 Győződjön meg arról, hogy minden használni kívánt diagramtípushoz naprakész leképezések tartoznak. Tekintse meg a következőt: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) a támogatott diagramok teljes listájáért.
 
-**2. kérdés: A diagramokon kívül módosíthatom az Excel-fájl más aspektusait is?**  
+**A diagramokon kívül módosíthatom az Excel-fájl más aspektusait is?**  
 Igen, az Aspose.Cells kiterjedt funkciókat kínál, beleértve a cellaadatok kezelését és a munkafüzet-struktúra módosítását.
 
-**3. kérdés: Milyen licencelési lehetőségek állnak rendelkezésre az Aspose.Cells esetében?**  
+**Milyen licencelési lehetőségek állnak rendelkezésre az Aspose.Cells esetében?**  
 Ingyenes próbaverzióval kezdheted, vagy teljes licencet vásárolhatsz. Ideiglenes licenc is elérhető tesztelési célokra.
 
-**4. kérdés: Van-e támogatás, ha problémákba ütközöm?**  
+**Van-e támogatás, ha problémákba ütközöm?**  
 Igen, a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és hivatalos támogatást nyújt Önnek.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.Cells-t más Java keretrendszerekkel?**  
+**Hogyan integrálhatom az Aspose.Cells-t más Java keretrendszerekkel?**  
 Az Aspose.Cells könnyen integrálható Maven vagy Gradle projektekbe. További integrációs lehetőségekért lásd a [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## Erőforrás

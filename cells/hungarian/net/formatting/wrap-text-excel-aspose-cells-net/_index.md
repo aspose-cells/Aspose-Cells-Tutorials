@@ -141,20 +141,20 @@ Készen állsz a következő lépésre? Próbáld ki ezeket a technikákat a pro
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells for .NET-et több platformon?**
-V1: Igen, támogatja a .NET Framework és a .NET Core/5+/6+ rendszereket, így sokoldalúan használható különböző fejlesztési környezetekben.
+**Használhatom az Aspose.Cells for .NET-et több platformon?**  
+Igen, támogatja a .NET Framework és a .NET Core/5+/6+ rendszereket, így sokoldalúan használható különböző fejlesztési környezetekben.
 
-**2. kérdés: Hogyan kezelhetem a licenceket az Aspose.Cells segítségével?**
+**Hogyan kezelhetem a licenceket az Aspose.Cells segítségével?**  
 2. válasz: Kezdje ingyenes próbaverzióval vagy ideiglenes licenccel. Éles környezetben vásároljon licencet a korlátozások nélküli teljes funkciók eléréséhez.
 
-**3. kérdés: Mi van, ha a szöveg körbefuttatása nem a várt módon jelenik meg?**
-A3: Győződjön meg arról, hogy a stílusbeállítások helyesen vannak alkalmazva, és hogy a kívánt konfigurációkat támogató megfelelő formátumban menti a fájlt.
+**Mi van, ha a szöveg körbefuttatása nem a várt módon jelenik meg?**  
+Győződjön meg arról, hogy a stílusbeállítások helyesen vannak alkalmazva, és hogy a kívánt konfigurációkat támogató megfelelő formátumban menti a fájlt.
 
-**4. kérdés: Vannak-e teljesítményproblémák a nagyméretű Excel-fájlok esetén?**
-A4: Az Aspose.Cells teljesítményre van optimalizálva, de mindig vegye figyelembe a legjobb gyakorlatokat, például a hatékony memóriakezelést és az adatok darabokban történő feldolgozását, ha alkalmazható.
+**Vannak-e teljesítményproblémák a nagyméretű Excel-fájlok esetén?**  
+Az Aspose.Cells teljesítményre van optimalizálva, de mindig vegye figyelembe a legjobb gyakorlatokat, például a hatékony memóriakezelést és az adatok darabokban történő feldolgozását, ha alkalmazható.
 
-**5. kérdés: Integrálhatom az Aspose.Cells-t más .NET könyvtárakkal?**
-V5: Teljesen. Jól működik különféle .NET keretrendszerekkel, és zökkenőmentesen integrálható szélesebb körű alkalmazásokba vagy szolgáltatásokba.
+**Integrálhatom az Aspose.Cells-t más .NET könyvtárakkal?**  
+Teljesen. Jól működik különféle .NET keretrendszerekkel, és zökkenőmentesen integrálható szélesebb körű alkalmazásokba vagy szolgáltatásokba.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -146,20 +146,20 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan teknik ini dalam proyek And
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
-A1: Ya, Anda bisa memulai dengan [ingyenes próba](https://releases.aspose.com/cells/net/), yang mencakup akses penuh ke semua fitur.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+A: Ya, Anda bisa memulai dengan [ingyenes próba](https://releases.aspose.com/cells/net/), yang mencakup akses penuh ke semua fitur.
 
-**Q2: Bagaimana cara mengonversi beberapa grafik dari berkas Excel ke PDF?**
-A2: Ulangi lagi `Charts` koleksi di lembar kerja Anda dan terapkan `ToPdf()` metode untuk setiap bagan yang ingin diekspor.
+**Bagaimana cara mengonversi beberapa grafik dari berkas Excel ke PDF?**  
+A: Ulangi lagi `Charts` koleksi di lembar kerja Anda dan terapkan `ToPdf()` metode untuk setiap bagan yang ingin diekspor.
 
-**Q3: Apa saja masalah umum dengan instalasi Aspose.Cells?**
-A3: Pastikan semua dependensi terpasang dengan benar. Gunakan perintah pengelola paket untuk memverifikasi dan mengatasi komponen yang hilang.
+**Apa saja masalah umum dengan instalasi Aspose.Cells?**  
+A: Pastikan semua dependensi terpasang dengan benar. Gunakan perintah pengelola paket untuk memverifikasi dan mengatasi komponen yang hilang.
 
-**Q4: Apakah mungkin untuk menyesuaikan pengaturan keluaran PDF saat mengekspor grafik?**
-A4: Ya, Aspose.Cells memungkinkan Anda mengonfigurasi berbagai opsi untuk proses ekspor PDF melalui metode dan parameter tambahan.
+**Apakah mungkin untuk menyesuaikan pengaturan keluaran PDF saat mengekspor grafik?**  
+A: Ya, Aspose.Cells memungkinkan Anda mengonfigurasi berbagai opsi untuk proses ekspor PDF melalui metode dan parameter tambahan.
 
-**Q5: Bagaimana saya dapat menangani file Excel besar secara efisien dengan Aspose.Cells?**
-A5: Memproses hanya data yang diperlukan dengan mengakses lembar kerja atau rentang tertentu. Ini mengurangi jejak memori dan meningkatkan kinerja.
+**Bagaimana saya dapat menangani file Excel besar secara efisien dengan Aspose.Cells?**  
+A: Memproses hanya data yang diperlukan dengan mengakses lembar kerja atau rentang tertentu. Ini mengurangi jejak memori dan meningkatkan kinerja.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

@@ -106,13 +106,13 @@ Az Aspose.Cells képességeinek további felfedezéséhez:
 - Fedezze fel az adatfeldolgozással kapcsolatos teljes munkafolyamatok automatizálását Excel formátumokban.
 ## GYIK szekció
 
-**1. kérdés: Alkalmazhatok több effektust egyetlen alakzatra?**  
+**Alkalmazhatok több effektust egyetlen alakzatra?**  
 Igen, az Aspose.Cells által biztosított megfelelő metódusok elérésével különböző vizuális effektusokat adhatsz hozzá az alakzatokhoz.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
 2. válasz: A memóriafelhasználás hatékony kezelése érdekében használjon streamelési API-kat, vagy a fájl kisebb részeinek kötegelt feldolgozásával dolgozza fel azokat.
 
-**3. kérdés: Az Excelen kívül más táblázatformátumok is támogatottak?**  
+**Az Excelen kívül más táblázatformátumok is támogatottak?**  
 Igen, az Aspose.Cells sokoldalú API-ján keresztül számos formátumot támogat, például CSV-t, ODS-t és egyebeket.
 
 ## Erőforrás

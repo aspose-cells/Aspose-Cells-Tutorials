@@ -129,19 +129,20 @@ További kutatáshoz érdemes lehet az Aspose.Cells egyéb funkcióit is megisme
 Készen állsz alkalmazni ezeket a technikákat? Próbáld ki őket a következő projektedben!
 
 ## GYIK szekció
-**1. kérdés: Eltávolíthatok egyszerre több munkalapot az Aspose.Cells segítségével?**
-V1: Igen, végigmehet a munkalapgyűjteményen, és eltávolíthatja az egyes lapokat név vagy index alapján.
 
-**2. kérdés: Van mód a változtatások előnézetére a mentés előtt az Aspose.Cells fájlban?**
-A2: Bár az Aspose.Cells nem támogatja közvetlenül az előnézeteket, a munkafüzetet klónozhatja a műveletek első teszteléséhez.
+**Eltávolíthatok egyszerre több munkalapot az Aspose.Cells segítségével?**  
+Igen, végigmehet a munkalapgyűjteményen, és eltávolíthatja az egyes lapokat név vagy index alapján.
 
-**3. kérdés: Hogyan kezeljem a kivételeket lapok eltávolításakor?**
+**Van mód a változtatások előnézetére a mentés előtt az Aspose.Cells fájlban?**  
+Bár az Aspose.Cells nem támogatja közvetlenül az előnézeteket, a munkafüzetet klónozhatja a műveletek első teszteléséhez.
+
+**Hogyan kezeljem a kivételeket lapok eltávolításakor?**  
 3. válasz: A try-catch blokkok segítségével kezelheti a lehetséges hibákat, például a fájlhozzáférési problémákat vagy az érvénytelen munkalapneveket.
 
-**4. kérdés: Az Aspose.Cells el tud távolítani munkalapokat jelszóval védett Excel fájlokból?**
-A4: Igen, de először fel kell oldania a munkafüzetet a helyes jelszó megadásával.
+**Az Aspose.Cells el tud távolítani munkalapokat jelszóval védett Excel fájlokból?**  
+Igen, de először fel kell oldania a munkafüzetet a helyes jelszó megadásával.
 
-**5. kérdés: Milyen gyakori buktatók vannak az Aspose.Cells használatával végzett munkalap-eltávolítás során?**
+**Milyen gyakori buktatók vannak az Aspose.Cells használatával végzett munkalap-eltávolítás során?**  
 5. válasz: Gyakori problémák a helytelen fájlelérési utak és az eltérő munkalapnevek – ezeket mindig ellenőrizze a műveletek végrehajtása előtt.
 
 ## Erőforrás

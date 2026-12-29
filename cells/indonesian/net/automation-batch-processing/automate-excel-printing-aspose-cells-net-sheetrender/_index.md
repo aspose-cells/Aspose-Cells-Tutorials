@@ -165,25 +165,20 @@ Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan solusi ini dalam pr
 
 ## GYIK szekció
 
-**Q1: Dapatkah saya mencetak beberapa lembar sekaligus menggunakan SheetRender?**
+**Dapatkah saya mencetak beberapa lembar sekaligus menggunakan SheetRender?**  
+A: Ya, Anda dapat membuat `SheetRender` contoh untuk setiap lembar dan panggilan `ToPrinter` metode berurutan untuk pencetakan batch.
 
-A1: Ya, Anda dapat membuat `SheetRender` contoh untuk setiap lembar dan panggilan `ToPrinter` metode berurutan untuk pencetakan batch.
+**Apa yang terjadi jika printer yang ditentukan tidak tersedia?**  
+A: Pengecualian akan terjadi. Pastikan nama printer Anda sama persis dengan salah satu printer yang terpasang di sistem Anda.
 
-**Q2: Apa yang terjadi jika printer yang ditentukan tidak tersedia?**
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+A: Használat `MemoryStream` untuk mengelola konsumsi memori secara efektif, dan pertimbangkan untuk membagi buku kerja besar menjadi bagian yang lebih kecil jika memungkinkan.
 
-A2: Pengecualian akan terjadi. Pastikan nama printer Anda sama persis dengan salah satu printer yang terpasang di sistem Anda.
+**Apakah ada cara untuk menyesuaikan pengaturan cetak lebih lanjut?**  
+A: Ya, itu `ImageOrPrintOptions` kelas menawarkan berbagai properti yang dapat disesuaikan, seperti kualitas gambar dan orientasi halaman.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
-
-A3: Használat `MemoryStream` untuk mengelola konsumsi memori secara efektif, dan pertimbangkan untuk membagi buku kerja besar menjadi bagian yang lebih kecil jika memungkinkan.
-
-**Q4: Apakah ada cara untuk menyesuaikan pengaturan cetak lebih lanjut?**
-
-A4: Ya, itu `ImageOrPrintOptions` kelas menawarkan berbagai properti yang dapat disesuaikan, seperti kualitas gambar dan orientasi halaman.
-
-**Q5: Dapatkah saya menggunakan SheetRender dengan format file lain yang didukung oleh Aspose.Cells?**
-
-A5: Sementara `SheetRender` dirancang untuk lembar Excel, Anda dapat mencoba mengonversi format lain ke Excel sebelum mencetaknya.
+**Dapatkah saya menggunakan SheetRender dengan format file lain yang didukung oleh Aspose.Cells?**  
+A: Sementara `SheetRender` dirancang untuk lembar Excel, Anda dapat mencoba mengonversi format lain ke Excel sebelum mencetaknya.
 
 ## Erőforrás
 

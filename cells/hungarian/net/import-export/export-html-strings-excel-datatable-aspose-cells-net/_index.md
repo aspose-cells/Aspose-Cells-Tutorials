@@ -107,19 +107,19 @@ Ez az oktatóanyag az Excel-cellákból származó HTML-karakterlánc-értékek 
 További információkért érdemes lehet más funkciókat is megfontolni, például az Excel-fájlok programozott formázását és formázását.
 ## GYIK szekció
 
-**1. kérdés: Exportálhatok HTML karakterláncokat több munkalapról?**  
+**Exportálhatok HTML karakterláncokat több munkalapról?**  
 Igen, menjen végig minden egyes munkalapon a munkafüzetben, és alkalmazza a `ExportDataTable` módszer módosított tartományokkal.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
 Dolgozd fel az adatokat darabokban, vagy használd az Aspose.Cells streamelési képességeit a memóriahasználat hatékony kezeléséhez.
 
-**3. kérdés: Mi van, ha az Excel-fájlom képleteket tartalmaz?**  
+**Mi van, ha az Excel-fájlom képleteket tartalmaz?**  
 Az Aspose.Cells kiértékeli a képleteket, és HTML-sztringekként exportálja az eredményeket, biztosítva, hogy a tényleges értékek kerüljenek exportálásra.
 
-**4. kérdés: Vannak-e korlátozások a cellatartomány méretére vonatkozóan az exportálás során?**  
+**Vannak-e korlátozások a cellatartomány méretére vonatkozóan az exportálás során?**  
 Bár az Aspose.Cells nagy adathalmazokat is támogat, optimalizálja az adattartományokat az alkalmazás igényei és erőforrásai alapján.
 
-**5. kérdés: Hogyan tudom tovább testreszabni a HTML karakterlánc kimenetét?**  
+**Hogyan tudom tovább testreszabni a HTML karakterlánc kimenetét?**  
 További információkért látogasson el a következő oldalra: `ExportTableOptions` beállításokat a kimenet testreszabásához az adott követelményekhez, például a cellaformázáshoz vagy a formátummegőrzéshez.
 
 ## Erőforrás

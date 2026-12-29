@@ -115,20 +115,20 @@ Fedezze fel az Aspose.Cells for .NET által kínált egyéb funkciókat különb
 
 ## GYIK szekció
 
-**1. kérdés: Ezzel a módszerrel átmenetes kitöltések nélkül is konvertálhatok Excel fájlokat?**
-V1: Igen, a folyamat minden Excel-fájlra vonatkozik, függetlenül a stílusbeli részletektől, például a színátmenetektől.
+**Ezzel a módszerrel átmenetes kitöltések nélkül is konvertálhatok Excel fájlokat?**  
+Igen, a folyamat minden Excel-fájlra vonatkozik, függetlenül a stílusbeli részletektől, például a színátmenetektől.
 
-**2. kérdés: Milyen gyakori problémák merülnek fel az átalakítás során?**
+**Milyen gyakori problémák merülnek fel az átalakítás során?**  
 2. válasz: Gyakori problémák a helytelen fájlelérési utak és a teljesítménybeli késések nagy fájlok esetén. Konvertálás előtt győződjön meg arról, hogy az elérési utak helyesek, és optimalizálja az adatokat.
 
-**3. kérdés: Hogyan javíthatom a konverziós sebességet nagy adathalmazok esetén?**
-A3: Az Excel-fájl előfeldolgozása a felesleges elemek eltávolításához, vagy a fájl kezelhető részekre osztása.
+**Hogyan javíthatom a konverziós sebességet nagy adathalmazok esetén?**  
+Az Excel-fájl előfeldolgozása a felesleges elemek eltávolításához, vagy a fájl kezelhető részekre osztása.
 
-**4. kérdés: Integrálható ez a módszer más .NET alkalmazásokkal?**
+**Integrálható ez a módszer más .NET alkalmazásokkal?**  
 4. válasz: Igen, az Aspose.Cells for .NET zökkenőmentes integrációra készült különféle .NET alapú alkalmazásokkal.
 
-**5. kérdés: Szükséges licenc az Aspose.Cells használatához?**
-V5: Az értékeléshez elegendő egy ingyenes próbaverzió vagy egy ideiglenes licenc. A próbaidőszakon túli kereskedelmi felhasználáshoz teljes licenc szükséges.
+**Szükséges licenc az Aspose.Cells használatához?**  
+Az értékeléshez elegendő egy ingyenes próbaverzió vagy egy ideiglenes licenc. A próbaidőszakon túli kereskedelmi felhasználáshoz teljes licenc szükséges.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

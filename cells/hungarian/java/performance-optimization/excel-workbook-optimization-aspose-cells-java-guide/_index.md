@@ -162,20 +162,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan optimalizálhatók az Excel
 Kísérletezz az Aspose.Cells különböző funkcióival, például a diagramok manipulálásával vagy az összetett számításokkal. A haladóbb funkciókért érdemes lehet mélyebben is elmerülni a könyvtár dokumentációjában.
 
 ## GYIK szekció
-**1. kérdés:** Hogyan oldhatom meg a regisztrált hivatkozás hozzáadásakor felmerülő problémákat? 
-**A1:** Győződjön meg arról, hogy a fájlelérési utak helyesek és elérhetők. Ha hibákat tapasztal, tekintse meg az Aspose.Cells fórumokat hasonló esetek vagy hibakódokért.
 
-**2. kérdés:** Használhatom az Aspose.Cells-t a Java régebbi verzióival?
-**A2:** Az Aspose.Cells kompatibilis a Java legújabb verzióival. Régebbi verziók esetén a kompatibilitási megjegyzéseket a dokumentációban találja.
+**Hogyan oldhatom meg a regisztrált hivatkozás hozzáadásakor felmerülő problémákat?**  
+**A:** Győződjön meg arról, hogy a fájlelérési utak helyesek és elérhetők. Ha hibákat tapasztal, tekintse meg az Aspose.Cells fórumokat hasonló esetek vagy hibakódokért.
 
-**3. kérdés:** Milyen gyakori hibák fordulnak elő egy VBA projekt inicializálása során?
-**A3:** Gyakori problémák lehetnek a helytelen elérési út meghatározások és a hiányzó függőségek. Győződjön meg arról, hogy az osztályútvonal minden szükséges könyvtárat tartalmaz.
+**Használhatom az Aspose.Cells-t a Java régebbi verzióival?**  
+**A:** Az Aspose.Cells kompatibilis a Java legújabb verzióival. Régebbi verziók esetén a kompatibilitási megjegyzéseket a dokumentációban találja.
 
-**4. negyedév:** Lehetséges diagramokat manipulálni az Aspose.Cells segítségével?
-**A4:** Igen, az Aspose.Cells API segítségével létrehozhat és módosíthat diagramokat az Excel-munkafüzetekben.
+**Milyen gyakori hibák fordulnak elő egy VBA projekt inicializálása során?**  
+**A:** Gyakori problémák lehetnek a helytelen elérési út meghatározások és a hiányzó függőségek. Győződjön meg arról, hogy az osztályútvonal minden szükséges könyvtárat tartalmaz.
 
-**5. kérdés:** Hogyan kaphatok támogatást, ha problémákba ütközöm?
-**A5:** Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért mind a közösség tagjaitól, mind a hivatalos támogató személyzettől.
+**Lehetséges diagramokat manipulálni az Aspose.Cells segítségével?**  
+**A:** Igen, az Aspose.Cells API segítségével létrehozhat és módosíthat diagramokat az Excel-munkafüzetekben.
+
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+**A:** Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért mind a közösség tagjaitól, mind a hivatalos támogató személyzettől.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

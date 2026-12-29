@@ -130,20 +130,21 @@ Kövesd ezeket a bevált gyakorlatokat, hogy az alkalmazásod zökkenőmentesen 
 Az útmutató követésével megtanultad, hogyan zárolhatod hatékonyan a cellákat egy Excel-munkafüzetben az Aspose.Cells for Java segítségével. Ez a készség felbecsülhetetlen értékű az adatok integritásának megőrzése és a kritikus információk védelme szempontjából. További információkért érdemes lehet mélyebben is megismerkedni az Aspose.Cells egyéb funkcióival, vagy integrálni a meglévő rendszereiddel a fokozott automatizálás érdekében.
 
 ## GYIK szekció
-**1. kérdés: Hogyan oldhatok fel egy cellát egy Excel-munkafüzetben?**
-A1: Állítsa be a `setLocked` módszer `false` a kívánt cellastíluson.
 
-**2. kérdés: Zárolhatok egyszerre több cellát?**
-A2: Igen, iterálja a cellatartományt, és szükség szerint alkalmazzon zárolást.
+**Hogyan oldhatok fel egy cellát egy Excel-munkafüzetben?**  
+Állítsa be a `setLocked` módszer `false` a kívánt cellastíluson.
 
-**3. kérdés: Milyen fájlformátumokat támogat az Aspose.Cells for Java?**
-A3: Különböző formátumokat támogat, többek között az XLSX, CSV és PDF formátumokat.
+**Zárolhatok egyszerre több cellát?**  
+Igen, iterálja a cellatartományt, és szükség szerint alkalmazzon zárolást.
 
-**4. kérdés: Lehetséges-e teljes munkalapokat zárolni az egyes cellák helyett?**
+**Milyen fájlformátumokat támogat az Aspose.Cells for Java?**  
+Különböző formátumokat támogat, többek között az XLSX, CSV és PDF formátumokat.
+
+**Lehetséges-e teljes munkalapokat zárolni az egyes cellák helyett?**  
 4. válasz: Igen, a védelmi beállításokat munkalapszinten állíthatja be.
 
-**5. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-A5: Használja a streamelési funkciókat és dolgozza fel az adatokat darabokban a memóriahasználat hatékony kezelése érdekében.
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+Használja a streamelési funkciókat és dolgozza fel az adatokat darabokban a memóriahasználat hatékony kezelése érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)

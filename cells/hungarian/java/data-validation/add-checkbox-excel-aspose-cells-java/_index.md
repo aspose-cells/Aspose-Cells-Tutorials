@@ -205,14 +205,14 @@ Arra biztatunk, hogy alkalmazd ezeket a megoldásokat a projektjeidben. Jó prog
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek több jelölőnégyzetet?**  
+**Hogyan kezelhetek több jelölőnégyzetet?**  
 Több jelölőnégyzet hozzáadása a `add` metódust, amelyben minden jelölőnégyzethez különböző pozíciók vannak, majd az indexeiken keresztül kezeli őket.
 
-**2. kérdés: Használható az Aspose.Cells nagyméretű Excel fájlokhoz?**  
+**Használható az Aspose.Cells nagyméretű Excel fájlokhoz?**  
 Igen, az Aspose.Cells optimalizálva van a nagy munkafüzetek hatékony kezelésére. Szükség szerint használhat streamelési és memóriaoptimalizálási technikákat.
 
-**3. kérdés: Milyen fájlformátumokban menthetem el a munkafüzetemet az Aspose.Cells használatával?**  
+**Milyen fájlformátumokban menthetem el a munkafüzetemet az Aspose.Cells használatával?**  
 Az Aspose.Cells számos Excel fájlformátumot támogat, beleértve az XLS, XLSX, CSV, PDF és egyebeket.
 
-**4. kérdés: Hogyan kezelhetem a jelölőnégyzeteket a megosztott munkafüzetekben?**  
+**Hogyan kezelhetem a jelölőnégyzeteket a megosztott munkafüzetekben?**  
 Győződjön meg a megfelelő jogosultságokról, és fontolja meg bizonyos cellák zárolását a nem kívánt módosítások elkerülése érdekében, amikor megosztott környezetekben jelölőnégyzeteket használ.

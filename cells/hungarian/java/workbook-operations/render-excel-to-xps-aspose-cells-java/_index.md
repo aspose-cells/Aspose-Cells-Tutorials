@@ -162,20 +162,20 @@ Készen állsz kipróbálni? Látogass el az alábbi források részlegbe, ahol 
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat Aspose.Cells Java-val?**
-A1: Használjon hatékony memóriakezelési gyakorlatokat, például az objektumok használat utáni felszabadítását. Ha lehetséges, fontolja meg a kisebb darabokban történő feldolgozást.
+**Hogyan kezelhetek nagyméretű Excel fájlokat Aspose.Cells Java-val?**  
+Használjon hatékony memóriakezelési gyakorlatokat, például az objektumok használat utáni felszabadítását. Ha lehetséges, fontolja meg a kisebb darabokban történő feldolgozást.
 
-**2. kérdés: Konvertálhatok egyszerre több munkalapot XPS formátumba?**
-A2: Igen, minden munkalapon végig kell menni, és a renderelési logikát külön-külön kell alkalmazni.
+**Konvertálhatok egyszerre több munkalapot XPS formátumba?**  
+Igen, minden munkalapon végig kell menni, és a renderelési logikát külön-külön kell alkalmazni.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel az Aspose.Cells Java-ban történő használatakor?**
+**Milyen gyakori problémák merülnek fel az Aspose.Cells Java-ban történő használatakor?**  
 3. válasz: Gyakori problémák lehetnek a fájlelérési útvonal hibák, a verzióeltérések és a nagy fájlok memóriakorlátai. Győződjön meg arról, hogy a környezete megfelelően van beállítva, és az elérési utak ellenőrizve vannak.
 
-**4. kérdés: Lehetséges a kimeneti XPS dokumentum további testreszabása?**
-V4: Igen, `ImageOrPrintOptions` számos testreszabási beállítást kínál a kimeneti minőség és a formátum sajátosságainak módosításához.
+**Lehetséges a kimeneti XPS dokumentum további testreszabása?**  
+Igen, `ImageOrPrintOptions` számos testreszabási beállítást kínál a kimeneti minőség és a formátum sajátosságainak módosításához.
 
-**5. kérdés: Hogyan szerezhetek ideiglenes licencet a teljes funkcionalitás teszteléséhez?**
-A5: Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
+**Hogyan szerezhetek ideiglenes licencet a teljes funkcionalitás teszteléséhez?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
 
 ## Erőforrás
 - **Dokumentáció:** Tekintse meg az átfogó API dokumentációt a következő címen: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/).

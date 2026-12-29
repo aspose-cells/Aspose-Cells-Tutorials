@@ -134,19 +134,19 @@ Elsajátítottad a rejtett munkalapok HTML-be exportálását az Aspose.Cells fo
 
 ## GYIK szekció
 
-**1. kérdés: Exportálhatok egyszerre több rejtett munkalapot?**
-A1: Igen, beállítás `ExportHiddenWorksheet` Az „igaz” beállítás az összes rejtett munkalapot exportálja.
+**Exportálhatok egyszerre több rejtett munkalapot?**  
+Igen, beállítás `ExportHiddenWorksheet` Az „igaz” beállítás az összes rejtett munkalapot exportálja.
 
-**2. kérdés: Az Aspose.Cells kompatibilis a .NET Core alkalmazásokkal?**
-A2: Teljesen egyetértek. Az Aspose.Cells for .NET számos .NET verziót támogat, beleértve a .NET Core-t is.
+**Az Aspose.Cells kompatibilis a .NET Core alkalmazásokkal?**  
+Teljesen egyetértek. Az Aspose.Cells for .NET számos .NET verziót támogat, beleértve a .NET Core-t is.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
-A3: Optimalizálja a fájlolvasási és -írási műveleteket a memóriahasználat hatékony kezelése érdekében.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+Optimalizálja a fájlolvasási és -írási műveleteket a memóriahasználat hatékony kezelése érdekében.
 
-**4. kérdés: Testreszabhatom tovább a HTML kimeneti formátumot?**
-V4: Igen, `HtmlSaveOptions` számos tulajdonságot kínál az exportálási igények testreszabásához.
+**Testreszabhatom tovább a HTML kimeneti formátumot?**  
+Igen, `HtmlSaveOptions` számos tulajdonságot kínál az exportálási igények testreszabásához.
 
-**5. kérdés: Mit tegyek, ha a jogosítványomat nem ismerik fel?**
+**Mit tegyek, ha a jogosítványomat nem ismerik fel?**  
 5. válasz: Az alkalmazás futtatása előtt győződjön meg arról, hogy a licencelési beállítások helyesek, és hogy érvényes licencet alkalmazott.
 
 ## Erőforrás

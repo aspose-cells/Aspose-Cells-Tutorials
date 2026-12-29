@@ -133,20 +133,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatban is alkalmazd? Próbáld k
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells-t Java-ban is?**
-V1: Igen, az Aspose több platformra is kínál könyvtárakat. A Java-specifikus útmutatókért tekintse meg a dokumentációt.
+**Használhatom az Aspose.Cells-t Java-ban is?**  
+Igen, az Aspose több platformra is kínál könyvtárakat. A Java-specifikus útmutatókért tekintse meg a dokumentációt.
 
-**2. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-A2: A nagy fájlok hatékony kezeléséhez érdemes azokat kisebb szegmensekre bontani, és külön-külön feldolgozni.
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+A nagy fájlok hatékony kezeléséhez érdemes azokat kisebb szegmensekre bontani, és külön-külön feldolgozni.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel a címkék diagramokhoz való hozzáadásakor?**
-A3: Gyakori problémák közé tartozik a helytelen elhelyezés vagy a szöveg átfedés. Győződjön meg arról, hogy a koordináták és a méretek illeszkednek a diagram határaihoz.
+**Milyen gyakori problémák merülnek fel a címkék diagramokhoz való hozzáadásakor?**  
+Gyakori problémák közé tartozik a helytelen elhelyezés vagy a szöveg átfedés. Győződjön meg arról, hogy a koordináták és a méretek illeszkednek a diagram határaihoz.
 
-**4. kérdés: Lehetséges a címke betűtípusainak és színeinek testreszabása az Aspose.Cells-ben?**
+**Lehetséges a címke betűtípusainak és színeinek testreszabása az Aspose.Cells-ben?**  
 4. válasz: Igen, a címkékhez további tulajdonságok használatával beállíthatja a betűtípusokat, méreteket és színeket. `Label` osztály.
 
-**5. kérdés: Dinamikusan hozzáadhatok címkéket az adatfeltételek alapján?**
-V5: Teljesen egyetértek. Használj feltételes logikát a C# kódodban, hogy dinamikusan elhelyezhesd a címkéket az adatértékek vagy kritériumok alapján.
+**Dinamikusan hozzáadhatok címkéket az adatfeltételek alapján?**  
+Teljesen egyetértek. Használj feltételes logikát a C# kódodban, hogy dinamikusan elhelyezhesd a címkéket az adatértékek vagy kritériumok alapján.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

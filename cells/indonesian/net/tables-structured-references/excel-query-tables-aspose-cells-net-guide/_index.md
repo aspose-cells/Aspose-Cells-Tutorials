@@ -134,20 +134,21 @@ Most már megtanultad, hogyan olvashatsz, módosíthatsz és menthetsz Excel lek
 Készen állsz arra, hogy Excel automatizálási készségeidet a következő szintre emeld? Kezdd el alkalmazni ezeket a technikákat még ma!
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
+
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
 1. válasz: Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a beállítási részben leírtak szerint.
 
-**2. kérdés: Használhatom az Aspose.Cells ingyenes próbaverzióját?**
+**Használhatom az Aspose.Cells ingyenes próbaverzióját?**  
 2. válasz: Igen, töltsön le egy ideiglenes licencet az összes funkció korlátozás nélküli teszteléséhez.
 
-**3. kérdés: Mi az a lekérdezési tábla az Excelben?**
-A3: A lekérdezési tábla külső adatbázisokból kéri le az adatokat egy Excel-munkalapra.
+**Mi az a lekérdezési tábla az Excelben?**  
+A lekérdezési tábla külső adatbázisokból kéri le az adatokat egy Excel-munkalapra.
 
-**4. kérdés: Hogyan módosíthatom egy lekérdezési tábla tulajdonságait?**
-A4: Hozzáférés a `QueryTable` objektumot, és beállítjuk a tulajdonságait, például `PreserveFormatting`.
+**Hogyan módosíthatom egy lekérdezési tábla tulajdonságait?**  
+Hozzáférés a `QueryTable` objektumot, és beállítjuk a tulajdonságait, például `PreserveFormatting`.
 
-**5. kérdés: Vannak-e teljesítménybeli szempontok az Aspose.Cells használatakor?**
-V5: Igen, érdemes megfontolni a memóriakezelést és a kötegelt feldolgozást nagy adathalmazok esetén.
+**Vannak-e teljesítménybeli szempontok az Aspose.Cells használatakor?**  
+Igen, érdemes megfontolni a memóriakezelést és a kötegelt feldolgozást nagy adathalmazok esetén.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

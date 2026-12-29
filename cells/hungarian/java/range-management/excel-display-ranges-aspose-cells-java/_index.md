@@ -180,14 +180,14 @@ További felfedezéshez érdemes lehet az Aspose.Cells fejlettebb funkcióinak m
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan állíthatok be ideiglenes licencet az Aspose.Cellshez?**  
+**Hogyan állíthatok be ideiglenes licencet az Aspose.Cellshez?**  
 Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) és kérjen ideiglenes engedélyt.
 
-**2. kérdés: Milyen rendszerkövetelmények vonatkoznak az Aspose.Cells Java-val való használatához?**  
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.Cells Java-val való használatához?**  
 Egy kompatibilis JDK verzió és egy IDE, mint például az IntelliJ IDEA vagy az Eclipse.
 
-**3. kérdés: Használhatom az Aspose.Cells-t az Excelen kívül más fájlformátumok kezelésére is?**  
+**Használhatom az Aspose.Cells-t az Excelen kívül más fájlformátumok kezelésére is?**  
 Igen, az Aspose.Cells különféle formátumokat támogat, beleértve a CSV-t, PDF-et és egyebeket.
 
-**4. kérdés: Mi van, ha az adatkészletem túl nagy a JVM memóriájához képest?**  
+**Mi van, ha az adatkészletem túl nagy a JVM memóriájához képest?**  
 Fontolja meg olyan technikák használatát, mint az adatok streamelése vagy a kód optimalizálása.

@@ -164,14 +164,14 @@ Következő lépésként fedezze fel az Aspose.Cells által kínált egyéb funk
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells Java-t több Excel fájl kötegelt feldolgozására?**
+**Használhatom az Aspose.Cells Java-t több Excel fájl kötegelt feldolgozására?**  
 Igen, automatizálhatja a feltételes formázás alkalmazásának folyamatát több munkafüzetben egy ciklusstruktúra használatával a Java-alkalmazásában.
 
-**2. kérdés: Hogyan kezeljem a hibákat feltételes formázás alkalmazásakor?**
+**Hogyan kezeljem a hibákat feltételes formázás alkalmazásakor?**  
 Győződjön meg arról, hogy a kifejezések helyesen vannak megírva és érvényesek az Excel kontextusában. Használjon try-catch blokkokat a formázási folyamat során előforduló kivételek elkapására a hibaelhárítás érdekében.
 
-**3. kérdés: Lehetséges feltételes formázást alkalmazni más munkalapok cellaértékei alapján az Aspose.Cells Java-ban?**
+**Lehetséges feltételes formázást alkalmazni más munkalapok cellaértékei alapján az Aspose.Cells Java-ban?**  
 Igen, a különböző munkalapokon található cellákra a szokásos Excel-hivatkozásokkal hivatkozhat, például `Sheet2!A1` a kifejezéseidben.
 
-**4. kérdés: Hogyan biztosíthatom a kompatibilitást az Excel régebbi verzióival a munkafüzetek mentésekor?**
+**Hogyan biztosíthatom a kompatibilitást az Excel régebbi verzióival a munkafüzetek mentésekor?**  
 Adja meg a kívánt mentési formátumot (pl. XLS vagy XLSX) a különböző Excel-verziókkal való kompatibilitás megőrzése érdekében. Az Aspose.Cells több formátumot támogat.

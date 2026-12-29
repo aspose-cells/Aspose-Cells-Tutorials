@@ -132,20 +132,21 @@ Anda telah mempelajari cara memanfaatkan Aspose.Cells untuk Java guna menyempurn
 Sebagai langkah selanjutnya, jelajahi fitur-fitur Aspose.Cells lainnya seperti pemformatan sel, perhitungan rumus, dan pembuatan bagan. Terapkan teknik-teknik ini ke dalam proyek Anda untuk manajemen berkas Excel yang lebih dinamis.
 
 ## GYIK szekció
-**Q1: Bisakah saya menyesuaikan kolom secara otomatis menggunakan Aspose.Cells?**
-A1: Ya! Gunakan `autoFitColumn` metode yang sama dengan yang Anda gunakan `autoFitRow`.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
-A2: Pertimbangkan pemrosesan dalam potongan dan memanfaatkan fitur manajemen memori Java.
+**Bisakah saya menyesuaikan kolom secara otomatis menggunakan Aspose.Cells?**  
+A: Ya! Gunakan `autoFitColumn` metode yang sama dengan yang Anda gunakan `autoFitRow`.
 
-**Q3: Apakah mungkin untuk menyesuaikan pengaturan penyesuaian baris otomatis lebih lanjut?**
-A3: Ya, jelajahi dokumentasi Aspose.Cells untuk opsi lanjutan seperti lebar kolom khusus selama penyesuaian otomatis.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+A: Pertimbangkan pemrosesan dalam potongan dan memanfaatkan fitur manajemen memori Java.
 
-**Q4: Format apa yang dapat saya gunakan untuk menyimpan file Excel saya menggunakan Aspose.Cells?**
-A4: Aspose.Cells mendukung berbagai format, termasuk XLSX, CSV, PDF, dan banyak lagi.
+**Apakah mungkin untuk menyesuaikan pengaturan penyesuaian baris otomatis lebih lanjut?**  
+A: Ya, jelajahi dokumentasi Aspose.Cells untuk opsi lanjutan seperti lebar kolom khusus selama penyesuaian otomatis.
 
-**Q5: Bagaimana cara memperoleh lisensi permanen untuk Aspose.Cells?**
-A5: Látogassa meg a [Aspose vásárlási oldal](https://purchase.aspose.com/buy) untuk mendapatkan lisensi komersial.
+**Format apa yang dapat saya gunakan untuk menyimpan file Excel saya menggunakan Aspose.Cells?**  
+A: Aspose.Cells mendukung berbagai format, termasuk XLSX, CSV, PDF, dan banyak lagi.
+
+**Bagaimana cara memperoleh lisensi permanen untuk Aspose.Cells?**  
+A: Látogassa meg a [Aspose vásárlási oldal](https://purchase.aspose.com/buy) untuk mendapatkan lisensi komersial.
 
 ## Erőforrás
 Az Aspose.Cells további megismeréséhez:

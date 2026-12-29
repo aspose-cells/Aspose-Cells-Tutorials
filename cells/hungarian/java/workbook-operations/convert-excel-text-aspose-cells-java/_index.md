@@ -205,24 +205,19 @@ Ezután érdemes lehet megfontolni az Aspose.Cells fejlettebb funkcióinak felfe
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a nagyméretű Excel-fájlokat?**
+**Hogyan kezelhetem a nagyméretű Excel-fájlokat?**  
+Nagyobb fájlok esetén módosítsa a JVM memóriabeállításait, és pufferelt adatfolyamokat használjon a teljesítmény optimalizálása érdekében.
 
-V1: Nagyobb fájlok esetén módosítsa a JVM memóriabeállításait, és pufferelt adatfolyamokat használjon a teljesítmény optimalizálása érdekében.
+**Testreszabhatom a szövegelválasztót?**  
+Igen, bármilyen karaktert beállíthat elválasztóként a következő használatával: `opts.setSeparator(character);`.
 
-**2. kérdés: Testreszabhatom a szövegelválasztót?**
+**A szövegen kívül milyen más formátumokba exportálható az Aspose.Cells?**  
+Az Aspose.Cells számos formátumot támogat, beleértve a PDF-et, CSV-t, HTML-t és egyebeket.
 
-A2: Igen, bármilyen karaktert beállíthat elválasztóként a következő használatával: `opts.setSeparator(character);`.
-
-**3. kérdés: A szövegen kívül milyen más formátumokba exportálható az Aspose.Cells?**
-
-A3: Az Aspose.Cells számos formátumot támogat, beleértve a PDF-et, CSV-t, HTML-t és egyebeket.
-
-**4. kérdés: Van mód több fájl konvertálásának automatizálására?**
-
+**Van mód több fájl konvertálásának automatizálására?**  
 4. válasz: Igen, kötegelt módban is végigmehet az Excel-fájlokat tartalmazó könyvtárakon, és alkalmazhatja a fenti folyamatot.
 
-**5. kérdés: Hogyan javíthatom ki a konvertálás során felmerülő hibákat?**
-
+**Hogyan javíthatom ki a konvertálás során felmerülő hibákat?**  
 5. válasz: Ellenőrizze a gyakori problémákat, például a fájlelérési út hibáit, a nem megfelelő jogosultságokat vagy a nem támogatott formátumokat.
 
 ## Erőforrás

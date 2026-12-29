@@ -120,19 +120,19 @@ Ezzel az oktatóanyaggal megtanultad, hogyan bővítheted az osztályokat Java-b
 Próbáld meg megvalósítani ezeket a koncepciókat a mai projektjeidben, és fedezd fel őket tovább a rendelkezésre álló források segítségével!
 ## GYIK szekció
 
-**1. kérdés: Mi az OOP Javában?**  
+**Mi az OOP Javában?**  
 A: A Java objektumorientált programozása (OOP) lehetővé teszi moduláris programok létrehozását újrafelhasználható komponensekkel, például osztályokkal és objektumokkal.
 
-**2. kérdés: Hogyan kezelhetek több függőséget Mavenben/Gradle-ben?**  
+**Hogyan kezelhetek több függőséget Mavenben/Gradle-ben?**  
 A: Győződjön meg arról, hogy minden szükséges függőség helyesen szerepel a listában. `pom.xml` vagy `build.gradle`.
 
-**3. kérdés: Mi az a szuperosztály konstruktorhívása?**  
+**Mi az a szuperosztály konstruktorhívása?**  
 A: Ez a szülő osztály inicializálása (`Person`) az alosztályán belülről (`Individual`).
 
-**4. kérdés: Hogyan optimalizálhatom a Java memóriakezelést az Aspose.Cells segítségével?**  
+**Hogyan optimalizálhatom a Java memóriakezelést az Aspose.Cells segítségével?**  
 A: Használjon hatékony adatszerkezeteket és kezelje bölcsen a nagy adathalmazokat a memóriahasználat minimalizálása érdekében.
 
-**5. kérdés: Használhatom az Aspose.Cells-t kereskedelmi célokra vásárlási licenc nélkül?**  
+**Használhatom az Aspose.Cells-t kereskedelmi célokra vásárlási licenc nélkül?**  
 A: Ingyenes próbaverzióval kezdheti, de kereskedelmi célú felhasználáshoz megfelelő licencet kell beszereznie.
 
 ## Erőforrás

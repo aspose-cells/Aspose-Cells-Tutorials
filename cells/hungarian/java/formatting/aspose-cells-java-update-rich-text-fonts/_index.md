@@ -170,20 +170,21 @@ Nagy Excel-fájlok kezelésekor tartsa szem előtt a következő tippeket:
 Gratulálunk! Megtanultad, hogyan frissítheted a rich text cellákat és kezelheted a betűtípus-beállításokat az Aspose.Cells for Java segítségével. Ez a tudás felhatalmazza az Excel-fájlok dinamikus testreszabását, javítva mind a funkcionalitást, mind a megjelenítést. További felfedezéshez érdemes lehet további funkciókkal, például cellaegyesítéssel vagy feltételes formázással kísérletezni. Jó kódolást!
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezelhetek több betűtípust egyetlen rich text cellában?**
-V1: Használja a `getCharacters()` metódus az összes betűtípus-beállítás lekéréséhez, és azok iterálásához a szükséges módosítások alkalmazásához.
 
-**2. kérdés: Az Aspose.Cells a cellákon kívül más Excel elemeket is tud kezelni?**
-A2: Igen, támogatja a diagramokat, táblázatokat és egyebeket. Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) az átfogó részletekért.
+**Hogyan kezelhetek több betűtípust egyetlen rich text cellában?**  
+Használja a `getCharacters()` metódus az összes betűtípus-beállítás lekéréséhez, és azok iterálásához a szükséges módosítások alkalmazásához.
 
-**3. kérdés: Vannak-e költségek az Aspose.Cells használatához?**
+**Az Aspose.Cells a cellákon kívül más Excel elemeket is tud kezelni?**  
+Igen, támogatja a diagramokat, táblázatokat és egyebeket. Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) az átfogó részletekért.
+
+**Vannak-e költségek az Aspose.Cells használatához?**  
 3. válasz: Bár az ingyenes próbaverzióval tesztelheti a funkciókat, a korlátozások nélküli teljes funkcionalitáshoz licenc szükséges.
 
-**4. kérdés: Hogyan oldhatom meg a cellákban található betűtípus-frissítésekkel kapcsolatos problémákat?**
-A4: Ellenőrizze a bemeneti fájl elérési útját, biztosítsa a metódusok megfelelő használatát, és kezelje hatékonyan a kivételeket a problémák diagnosztizálása érdekében.
+**Hogyan oldhatom meg a cellákban található betűtípus-frissítésekkel kapcsolatos problémákat?**  
+Ellenőrizze a bemeneti fájl elérési útját, biztosítsa a metódusok megfelelő használatát, és kezelje hatékonyan a kivételeket a problémák diagnosztizálása érdekében.
 
-**5. kérdés: Milyen gyakori integrációs forgatókönyvek vannak az Aspose.Cells esetében?**
-A5: Integrálja Java-alapú webalkalmazásokkal vagy adatfeldolgozó szkriptekkel az Excel-jelentések generálásának automatizálásához.
+**Milyen gyakori integrációs forgatókönyvek vannak az Aspose.Cells esetében?**  
+Integrálja Java-alapú webalkalmazásokkal vagy adatfeldolgozó szkriptekkel az Excel-jelentések generálásának automatizálásához.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

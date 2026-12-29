@@ -142,20 +142,20 @@ Megtanultad, hogyan használhatod az Aspose.Cells for Java függvényt egy Excel
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan frissíthetem az Aspose.Cells for Java legújabb verziójára?**
-A: Módosítsd a Maven-edet `pom.xml` vagy Gradle `build.gradle` fájlt, hogy az tükrözze az új verziószámot.
+**Hogyan frissíthetem az Aspose.Cells for Java legújabb verziójára?**  
+Módosítsd a Maven-edet `pom.xml` vagy Gradle `build.gradle` fájlt, hogy az tükrözze az új verziószámot.
 
-**2. kérdés: Mi van, ha az Excel-fájlom jelszóval védett?**
-A: Az Aspose.Cells jelszóbetöltési képességeinek használata a jelszó megadásával egy fájl létrehozásakor. `Workbook` objektum.
+**Mi van, ha az Excel-fájlom jelszóval védett?**  
+Az Aspose.Cells jelszóbetöltési képességeinek használata a jelszó megadásával egy fájl létrehozásakor. `Workbook` objektum.
 
-**3. kérdés: Ellenőrizhetek egyszerre több fájlt aláírt VBA-projektek esetén?**
-V: Igen, haladj végig egy Excel-fájlokból álló könyvtáron, és alkalmazd ezt a módszert mindegyikre.
+**Ellenőrizhetek egyszerre több fájlt aláírt VBA-projektek esetén?**  
+Igen, haladj végig egy Excel-fájlokból álló könyvtáron, és alkalmazd ezt a módszert mindegyikre.
 
-**4. kérdés: Milyen gyakori hibák fordulnak elő az Aspose.Cells Java-ban való használatakor?**
-V: Gyakori problémák közé tartozik a helytelen fájlelérési út és a licenc helytelen beállítása. Megoldásokért tekintse meg a dokumentációt vagy a támogatási fórumokat.
+**Milyen gyakori hibák fordulnak elő az Aspose.Cells Java-ban való használatakor?**  
+Gyakori problémák közé tartozik a helytelen fájlelérési út és a licenc helytelen beállítása. Megoldásokért tekintse meg a dokumentációt vagy a támogatási fórumokat.
 
-**5. kérdés: Hogyan kezdhetek hozzá az Excel-feladatok automatizálásához Java nyelven?**
-V: Kezdjük az Aspose.Cells átfogó funkciókönyvtárának felfedezésével, kezdve az olyan alapvető műveletekkel, mint a fájlok betöltése és az aláírások ellenőrzése.
+**Hogyan kezdhetek hozzá az Excel-feladatok automatizálásához Java nyelven?**  
+Kezdjük az Aspose.Cells átfogó funkciókönyvtárának felfedezésével, kezdve az olyan alapvető műveletekkel, mint a fájlok betöltése és az aláírások ellenőrzése.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)

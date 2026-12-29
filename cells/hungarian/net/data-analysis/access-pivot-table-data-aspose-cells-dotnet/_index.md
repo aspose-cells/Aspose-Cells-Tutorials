@@ -111,19 +111,19 @@ További felfedezéshez integrálja az Aspose.Cells-t más rendszerekkel, vagy f
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells for .NET elsődleges funkciója?**
-A1: Lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és kezeljenek Excel-fájlokat .NET-alkalmazásokban.
+**Mi az Aspose.Cells for .NET elsődleges funkciója?**  
+Lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és kezeljenek Excel-fájlokat .NET-alkalmazásokban.
 
-**2. kérdés: Használhatom az Aspose.Cells-t Windows és Linux környezetben is?**
-A2: Igen, támogatja a platformfüggetlen fejlesztést mind Windows, mind Linux rendszeren a .NET Core használatával.
+**Használhatom az Aspose.Cells-t Windows és Linux környezetben is?**  
+Igen, támogatja a platformfüggetlen fejlesztést mind Windows, mind Linux rendszeren a .NET Core használatával.
 
-**3. kérdés: Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-A3: Hatékony adatszerkezetek és memóriakezelési technikák alkalmazása a teljesítmény optimalizálása érdekében.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Hatékony adatszerkezetek és memóriakezelési technikák alkalmazása a teljesítmény optimalizálása érdekében.
 
-**4. kérdés: Van-e támogatás a pivot táblák SQL adatbázisokhoz való csatlakoztatásához?**
-A4: Igen, a pivot táblákat különféle külső forrásokhoz, például SQL adatbázisokhoz is csatlakoztathatja.
+**Van-e támogatás a pivot táblák SQL adatbázisokhoz való csatlakoztatásához?**  
+Igen, a pivot táblákat különféle külső forrásokhoz, például SQL adatbázisokhoz is csatlakoztathatja.
 
-**5. kérdés: Mit tegyek, ha hibákat tapasztalok a külső kapcsolatok elérésekor?**
+**Mit tegyek, ha hibákat tapasztalok a külső kapcsolatok elérésekor?**  
 5. válasz: Ellenőrizze a fájlelérési utakat és a hálózati engedélyeket. Az Aspose dokumentációjában vagy fórumain talál konkrét hibaelhárítási tippeket.
 
 ## Erőforrás

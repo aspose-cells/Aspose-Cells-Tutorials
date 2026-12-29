@@ -166,20 +166,20 @@ Most már alaposan ismered a HTML kereszttípus-beállítások konfigurálását
 
 ## GYIK szekció
 
-**1. kérdés:** Mi a HTML kereszttípus az Aspose.Cells-ben?
-**A1:** Ez szabályozza, hogy az Excel-fájlokból származó szöveg hogyan oszlik fel és formázódik a HTML-be konvertálás során.
+**Mi a HTML kereszttípus az Aspose.Cells-ben?**  
+**A:** Ez szabályozza, hogy az Excel-fájlokból származó szöveg hogyan oszlik fel és formázódik a HTML-be konvertálás során.
 
-**2. kérdés:** Kipróbálhatom az Aspose.Cells for .NET-et megvásárlás nélkül?
-**A2:** Igen, kezdje egy ingyenes próbaverzióval a következő címen: [Aspose kiadások](https://releases.aspose.com/cells/net/).
+**Kipróbálhatom az Aspose.Cells for .NET-et megvásárlás nélkül?**  
+**A:** Igen, kezdje egy ingyenes próbaverzióval a következő címen: [Aspose kiadások](https://releases.aspose.com/cells/net/).
 
-**3. kérdés:** Hogyan működik a `FitToCell` A HTML Cross-Type beállításokban működik az opció?
-**A3:** Biztosítja, hogy a tartalom a cellahatárokon belül maradjon, ami ideális széles táblázatokhoz.
+**Hogyan működik a `FitToCell` A HTML Cross-Type beállításokban működik az opció?**  
+**A:** Biztosítja, hogy a tartalom a cellahatárokon belül maradjon, ami ideális széles táblázatokhoz.
 
-**4. negyedév:** Vannak korlátozások az Aspose.Cells próbaverziójának használatára?
-**A4:** Az ingyenes próbaverzió teljes funkcionalitást biztosít, de időben korlátozott. Egy ideiglenes licenc meghosszabbíthatja ezt az időszakot.
+**Vannak korlátozások az Aspose.Cells próbaverziójának használatára?**  
+**A:** Az ingyenes próbaverzió teljes funkcionalitást biztosít, de időben korlátozott. Egy ideiglenes licenc meghosszabbíthatja ezt az időszakot.
 
-**5. kérdés:** Hol találok támogatást, ha problémákba ütközöm az Aspose.Cells használatával?
-**A5:** Használd a [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
+**Hol találok támogatást, ha problémákba ütközöm az Aspose.Cells használatával?**  
+**A:** Használd a [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
 
 ## Erőforrás
 

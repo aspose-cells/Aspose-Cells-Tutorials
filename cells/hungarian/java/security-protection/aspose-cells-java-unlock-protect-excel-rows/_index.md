@@ -153,20 +153,21 @@ Ezen funkciók beépítése a vállalati rendszerekbe, például az ERP vagy CRM
 Megtanultad, hogyan oldhatod fel és védheted meg az Excel munkalap sorait az Aspose.Cells for Java segítségével. Ezek a készségek elengedhetetlenek az adatok integritásának és biztonságának megőrzéséhez az alkalmazásaidban. Kísérletezz különböző védelmi típusokkal, és fedezd fel a könyvtárban elérhető további funkciókat, például a feltételes formázást és a diagramkezelést.
 
 ## GYIK szekció
-**1. kérdés: Feloldhatom bizonyos cellák zárolását teljes sorok helyett?**
+
+**Feloldhatom bizonyos cellák zárolását teljes sorok helyett?**  
 1. válasz: Igen, a zárolt tulajdonságot az egyes cellastílusokra is beállíthatja, hasonlóan ahhoz, ahogyan azt a sorok esetében teszi.
 
-**2. kérdés: Milyen gyakori hibák fordulnak elő sorvédelem Aspose.Cells használatával történő alkalmazásakor?**
-A2: Gyakori problémák közé tartozik az érvényes jogosítvány hiánya vagy a jogosítvány helytelen használata. `StyleFlag` tárgyakat. Győződjön meg a helyes beállításokról, és tekintse meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) a hibaelhárításhoz.
+**Milyen gyakori hibák fordulnak elő sorvédelem Aspose.Cells használatával történő alkalmazásakor?**  
+Gyakori problémák közé tartozik az érvényes jogosítvány hiánya vagy a jogosítvány helytelen használata. `StyleFlag` tárgyakat. Győződjön meg a helyes beállításokról, és tekintse meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) a hibaelhárításhoz.
 
-**3. kérdés: Hogyan alkalmazhatok különböző védelmi típusokat a munkalapomra?**
-A3: Használat `sheet.protect(ProtectionType.XXX)`, ahol `XXX` olyan opciók lehetnek, mint `CONTENTS`, `OBJECTS`, vagy `ALL`.
+**Hogyan alkalmazhatok különböző védelmi típusokat a munkalapomra?**  
+Használat `sheet.protect(ProtectionType.XXX)`, ahol `XXX` olyan opciók lehetnek, mint `CONTENTS`, `OBJECTS`, vagy `ALL`.
 
-**4. kérdés: Lehetséges-e egy munkalapot sorok zárolása nélkül védeni?**
+**Lehetséges-e egy munkalapot sorok zárolása nélkül védeni?**  
 4. válasz: Igen, alkalmazhat védelmet a munkalap szintjén, miközben az összes sorstílus zárolva marad.
 
-**K5: Meddig érvényes a próbaverzió?**
-V5: Az ingyenes próbaverzió teljes hozzáférést biztosít, de vízjelet ad hozzá. Ideiglenes licenc igénylése [itt](https://purchase.aspose.com/temporary-license/) korlátozások nélkül tesztelni.
+**Meddig érvényes a próbaverzió?**  
+Az ingyenes próbaverzió teljes hozzáférést biztosít, de vízjelet ad hozzá. Ideiglenes licenc igénylése [itt](https://purchase.aspose.com/temporary-license/) korlátozások nélkül tesztelni.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók és API-hivatkozások a következő címen: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/).

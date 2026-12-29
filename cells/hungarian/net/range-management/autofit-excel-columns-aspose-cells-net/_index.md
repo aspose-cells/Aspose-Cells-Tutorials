@@ -97,19 +97,19 @@ Ebben az oktatóanyagban megtanultad, hogyan illeszthetsz automatikusan oszlopok
 Készen állsz kipróbálni? Alkalmazd a megoldást a következő projektedben, és tapasztald meg a gördülékeny Excel-feldolgozást!
 ## GYIK szekció
 
-**1. kérdés: Hogyan biztosíthatom, hogy az oszlopaim tökéletesen illeszkedjenek az összes adathoz?**  
+**Hogyan biztosíthatom, hogy az oszlopaim tökéletesen illeszkedjenek az összes adathoz?**  
 Használat `AutoFitColumn()` adott tartományokhoz. Állítsa be a kezdő és a záró indexeket az igényeinek megfelelően.
 
-**2. kérdés: Mi van, ha az Aspose.Cells nem a várt módon illeszkedik az oszlopszélességhez?**  
+**Mi van, ha az Aspose.Cells nem a várt módon illeszkedik az oszlopszélességhez?**  
 Győződjön meg arról, hogy az egyéni stílusok vagy az egyesített cellák nem zavarják az automatikus illesztési folyamatot.
 
-**3. kérdés: Van-e korlátja annak, hogy egyszerre hány oszlopot tudok automatikusan illeszteni?**  
+**Van-e korlátja annak, hogy egyszerre hány oszlopot tudok automatikusan illeszteni?**  
 Bár nincs szigorú korlát, a teljesítmény rendkívül nagy adathalmazok esetén csökkenhet.
 
-**4. kérdés: Az Aspose.Cells képes kezelni a különböző Excel formátumokat, például az .xls és .xlsx fájlokat?**  
+**Az Aspose.Cells képes kezelni a különböző Excel formátumokat, például az .xls és .xlsx fájlokat?**  
 Igen, zökkenőmentesen támogatja a több Excel fájlformátumot.
 
-**5. kérdés: Hogyan oldhatom meg az Aspose.Cells hibáit?**  
+**Hogyan oldhatom meg az Aspose.Cells hibáit?**  
 5. válasz: Ellenőrizze a fájlelérési utakkal vagy jogosultságokkal kapcsolatos gyakori hibákat. Szükség esetén használja a támogatási fórumokat.
 
 ## Erőforrás

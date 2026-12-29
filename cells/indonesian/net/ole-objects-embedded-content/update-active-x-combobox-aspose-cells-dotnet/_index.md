@@ -143,20 +143,21 @@ Anda kini telah mempelajari cara memperbarui kontrol ActiveX ComboBox di Excel m
 Siap untuk mempraktikkan keterampilan baru Anda? Mulailah menerapkan teknik ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-**Q1: Untuk apa Aspose.Cells for .NET digunakan?**
-A1: Ini adalah pustaka yang hebat untuk membuat, memodifikasi, dan mengonversi file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
 
-**2. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-A2: Gunakan fitur seperti `LoadOptions` untuk mengelola memori secara efektif dan operasi batch saat memperbarui beberapa kontrol atau titik data.
+**Untuk apa Aspose.Cells for .NET digunakan?**  
+A: Ini adalah pustaka yang hebat untuk membuat, memodifikasi, dan mengonversi file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
 
-**Q3: Dapatkah saya menggunakan Aspose.Cells untuk proyek komersial?**
-A3: Ya, cocok untuk aplikasi pribadi dan perusahaan. Lisensi diperlukan untuk penggunaan komersial di luar uji coba gratis.
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+A: Gunakan fitur seperti `LoadOptions` untuk mengelola memori secara efektif dan operasi batch saat memperbarui beberapa kontrol atau titik data.
 
-**Q4: Bagaimana cara memperbarui kontrol ActiveX lain selain ComboBox?**
-A4: Prinsip serupa berlaku. Akses kontrol melalui bentuknya, periksa jenisnya, dan ubah propertinya sesuai kebutuhan.
+**Dapatkah saya menggunakan Aspose.Cells untuk proyek komersial?**  
+A: Ya, cocok untuk aplikasi pribadi dan perusahaan. Lisensi diperlukan untuk penggunaan komersial di luar uji coba gratis.
 
-**Q5: Apakah ada batasan dalam memperbarui file Excel dengan Aspose.Cells?**
-A5: Meskipun sangat serbaguna, pastikan versi Anda mendukung semua fitur yang ingin Anda gunakan, khususnya yang terkait dengan kontrol ActiveX di versi Excel yang lebih baru.
+**Bagaimana cara memperbarui kontrol ActiveX lain selain ComboBox?**  
+A: Prinsip serupa berlaku. Akses kontrol melalui bentuknya, periksa jenisnya, dan ubah propertinya sesuai kebutuhan.
+
+**Apakah ada batasan dalam memperbarui file Excel dengan Aspose.Cells?**  
+A: Meskipun sangat serbaguna, pastikan versi Anda mendukung semua fitur yang ingin Anda gunakan, khususnya yang terkait dengan kontrol ActiveX di versi Excel yang lebih baru.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

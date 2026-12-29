@@ -201,16 +201,16 @@ Most már elsajátítottad az Excel-munkafüzetek betöltését és külső adat
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan kezelhetem az Excel fájlokat külső kapcsolatok nélkül?
-- **V:** Egyszerűen hagyja ki az iterációt `workbook.DataConnections` ha üres.
+**Hogyan kezelhetem az Excel fájlokat külső kapcsolatok nélkül?**  
+Egyszerűen hagyja ki az iterációt `workbook.DataConnections` ha üres.
 
-**2. kérdés:** Milyen gyakori problémák merülnek fel nagy Excel fájlok Aspose.Cells használatával történő olvasásakor?
-- **V:** A nagy fájlok több memóriát igényelhetnek. Fontolja meg a kód optimalizálását vagy a rendszererőforrások növelését.
+**Milyen gyakori problémák merülnek fel nagy Excel fájlok Aspose.Cells használatával történő olvasásakor?**  
+A nagy fájlok több memóriát igényelhetnek. Fontolja meg a kód optimalizálását vagy a rendszererőforrások növelését.
 
-**3. kérdés:** Módosíthatom az adatokat külső kapcsolatokon belül?
-- **V:** Igen, de győződjön meg róla, hogy megértette a következményeket, és rendelkezik a megfelelő engedélyekkel ezen kapcsolatok szerkesztéséhez.
+**Módosíthatom az adatokat külső kapcsolatokon belül?**  
+Igen, de győződjön meg róla, hogy megértette a következményeket, és rendelkezik a megfelelő engedélyekkel ezen kapcsolatok szerkesztéséhez.
 
-**4. negyedév:** Hol találok további dokumentációt az Aspose.Cells funkcióiról?
+**Hol találok további dokumentációt az Aspose.Cells funkcióiról?**  
 [Aspose dokumentáció](https://reference.aspose.com/cells/net/)
 
 **5. kérdés:** Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?

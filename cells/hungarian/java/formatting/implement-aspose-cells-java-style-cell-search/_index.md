@@ -168,19 +168,18 @@ Készen áll a megoldás bevezetésére? Merüljön el a részletekben! [Aspose 
 
 ## GYIK szekció
 
-**1. kérdés: Mire használják az Aspose.Cells for Java-t?**
-A1: Az Aspose.Cells for Java egy robusztus függvénytár Excel fájlok programozott olvasásához, írásához és kezeléséhez.
+**Mire használják az Aspose.Cells for Java-t?**  
+Az Aspose.Cells for Java egy robusztus függvénytár Excel fájlok programozott olvasásához, írásához és kezeléséhez.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-A2: Hozzáadhatod Maven vagy Gradle függőségként a fenti kódrészletek segítségével.
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Hozzáadhatod Maven vagy Gradle függőségként a fenti kódrészletek segítségével.
 
-**3. kérdés: Használhatom ezt a könyvtárat licenc vásárlása nélkül?**
-A3: Igen, vásárlás előtt ingyenes próbaverzióval tesztelheti a funkcióit.
+**Használhatom ezt a könyvtárat licenc vásárlása nélkül?**  
+Igen, vásárlás előtt ingyenes próbaverzióval tesztelheti a funkcióit.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel a cellák stílus szerinti keresésekor?**
+**Milyen gyakori problémák merülnek fel a cellák stílus szerinti keresésekor?**  
 4. válasz: Győződjön meg arról, hogy a cellastílusok pontosan megegyeznek, és a munkalap megfelelően van betöltve. Ellenőrizze a keresési logikában a null mutatókat.
 
-**5. kérdés: Hogyan menthetem el a módosításokat egy Excel-fájlba az Aspose.Cells használatával?**
-A5: Használja a `save()` módszer egy `Workbook` objektum, megadva a kimeneti útvonalat.
-
+**Hogyan menthetem el a módosításokat egy Excel-fájlba az Aspose.Cells használatával?**  
+Használja a `save()` módszer egy `Workbook` objektum, megadva a kimeneti útvonalat.
 További forrásokért látogasson el a következő oldalra: [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/java/)vagy ha konkrét kérdései vannak, forduljon hozzájuk [támogató fórum](https://forum.aspose.com/c/cells/9)Jó kódolást!

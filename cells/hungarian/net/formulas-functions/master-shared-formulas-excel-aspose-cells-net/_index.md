@@ -144,20 +144,20 @@ Készen állsz a készségeid fejlesztésére? Alkalmazd ezeket a technikákat a
 
 ## GYIK szekció (H2)
 
-**1. kérdés:** Mi az a megosztott képlet, és miért érdemes használni?
-**A1:** Egy megosztott képlet lehetővé teszi, hogy ugyanazt a számítást hatékonyan alkalmazd több cellára. Csökkenti a hibákat, és az adatok változásakor egyszerre frissíti az összes cellát.
+**Mi az a megosztott képlet, és miért érdemes használni?**  
+**A:** Egy megosztott képlet lehetővé teszi, hogy ugyanazt a számítást hatékonyan alkalmazd több cellára. Csökkenti a hibákat, és az adatok változásakor egyszerre frissíti az összes cellát.
 
-**2. kérdés:** Hogyan telepíthetem az Aspose.Cells for .NET-et a projektembe?
-**A2:** A beállítási részben megadott .NET CLI vagy Package Manager Console parancsokkal adhatja hozzá a függvénytárat a projekthez.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et a projektembe?**  
+**A:** A beállítási részben megadott .NET CLI vagy Package Manager Console parancsokkal adhatja hozzá a függvénytárat a projekthez.
 
-**3. kérdés:** Képes az Aspose.Cells nagy Excel fájlokat kezelni?
-**A3:** Igen, hatékonyan kezeli és dolgozza fel a nagy adathalmazokat optimális teljesítménnyel.
+**Képes az Aspose.Cells nagy Excel fájlokat kezelni?**  
+**A:** Igen, hatékonyan kezeli és dolgozza fel a nagy adathalmazokat optimális teljesítménnyel.
 
-**4. negyedév:** Vannak licencdíjak az Aspose.Cells használatáért?
-**A4:** Bár elérhető egy ingyenes próbaverzió, az éles használathoz licenc szükséges. Ellenőrizze a licencüket. [vásárlási lehetőségek](https://purchase.aspose.com/buy).
+**Vannak licencdíjak az Aspose.Cells használatáért?**  
+**A:** Bár elérhető egy ingyenes próbaverzió, az éles használathoz licenc szükséges. Ellenőrizze a licencüket. [vásárlási lehetőségek](https://purchase.aspose.com/buy).
 
-**5. kérdés:** Hogyan kaphatok támogatást, ha problémákba ütközöm?
-**A5:** Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakértői támogatásért.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+**A:** Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakértői támogatásért.
 
 ## Erőforrás
 

@@ -126,20 +126,20 @@ Következő lépésként érdemes lehet más funkciókkal is kísérletezni, pé
 
 ## GYIK szekció
 
-**1. kérdés: Beállíthatom a sorok magasságát egyes sorokhoz?**
-V1: Igen, használom `worksheet.Cells.SetRowHeight(rowIndex, height)` az egyes sorok index szerinti beállításához.
+**Beállíthatom a sorok magasságát egyes sorokhoz?**  
+Igen, használom `worksheet.Cells.SetRowHeight(rowIndex, height)` az egyes sorok index szerinti beállításához.
 
-**2. kérdés: Hogyan állíthatom vissza a sorok magasságát az alapértelmezett beállításokra?**
-A2: Állítsa be a `StandardHeight` visszaállítja az ingatlan eredeti értékét, vagy `0`.
+**Hogyan állíthatom vissza a sorok magasságát az alapértelmezett beállításokra?**  
+Állítsa be a `StandardHeight` visszaállítja az ingatlan eredeti értékét, vagy `0`.
 
-**3. kérdés: Lehetséges az Aspose.Cells integrálása más .NET alkalmazásokkal?**
-A3: Teljesen egyetértek. Az Aspose.Cells zökkenőmentesen integrálható különféle .NET környezetekbe, és nagyobb rendszerek részévé válhat.
+**Lehetséges az Aspose.Cells integrálása más .NET alkalmazásokkal?**  
+Teljesen egyetértek. Az Aspose.Cells zökkenőmentesen integrálható különféle .NET környezetekbe, és nagyobb rendszerek részévé válhat.
 
-**4. kérdés: Mi van, ha hibákba ütközöm a fájl mentése során?**
+**Mi van, ha hibákba ütközöm a fájl mentése során?**  
 4. válasz: Győződjön meg arról, hogy rendelkezik írási jogosultságokkal, és ellenőrizze, hogy nincsenek-e problémák a megadott kimeneti elérési úttal vagy fájlnév-ütközéssel.
 
-**5. kérdés: Hogyan kezeli az Aspose.Cells a nagyméretű Excel fájlokat?**
-A5: Úgy tervezték, hogy hatékonyan kezelje a nagy adathalmazokat optimalizált memóriahasználati technikák révén.
+**Hogyan kezeli az Aspose.Cells a nagyméretű Excel fájlokat?**  
+Úgy tervezték, hogy hatékonyan kezelje a nagy adathalmazokat optimalizált memóriahasználati technikák révén.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

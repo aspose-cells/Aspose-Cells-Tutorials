@@ -127,20 +127,21 @@ Anda kini telah mempelajari cara memanfaatkan Aspose.Cells for .NET untuk memuat
 Langkah selanjutnya? Coba terapkan teknik ini dengan kumpulan data Anda atau pelajari lebih lanjut dokumentasi Aspose.Cells yang lengkap.
 
 ## GYIK szekció
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
-A1: Anda dapat mengunduh versi uji coba, yang menawarkan fungsionalitas penuh untuk sementara. Untuk penggunaan jangka panjang, Anda perlu membeli lisensi.
 
-**2. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-A2: Penggunaan `CountLarge` untuk jumlah sel yang akurat dan mempertimbangkan praktik manajemen memori untuk mengoptimalkan kinerja.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+A: Anda dapat mengunduh versi uji coba, yang menawarkan fungsionalitas penuh untuk sementara. Untuk penggunaan jangka panjang, Anda perlu membeli lisensi.
 
-**Q3: Apakah Aspose.Cells .NET kompatibel dengan bahasa pemrograman lain?**
-A3: Ya, tersedia di berbagai platform termasuk Java, C++, Python, dll. Periksa [Aspose dokumentáció](https://reference.aspose.com/cells/net/) untuk mengetahui secara spesifik.
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+A: Penggunaan `CountLarge` untuk jumlah sel yang akurat dan mempertimbangkan praktik manajemen memori untuk mengoptimalkan kinerja.
 
-**Q4: Apa saja masalah umum saat memuat file Excel?**
-A4: Masalah umum meliputi jalur file yang salah dan format yang tidak didukung. Pastikan lingkungan Anda telah diatur dengan benar dan lihat kiat pemecahan masalah yang tersedia dalam panduan ini.
+**Apakah Aspose.Cells .NET kompatibel dengan bahasa pemrograman lain?**  
+A: Ya, tersedia di berbagai platform termasuk Java, C++, Python, dll. Periksa [Aspose dokumentáció](https://reference.aspose.com/cells/net/) untuk mengetahui secara spesifik.
 
-**Q5: Bagaimana saya dapat mengintegrasikan Aspose.Cells dengan sistem lain?**
-A5: Jelajahi API-nya untuk integrasi yang mulus dengan basis data, layanan cloud, dan ekosistem perangkat lunak lainnya.
+**Apa saja masalah umum saat memuat file Excel?**  
+A: Masalah umum meliputi jalur file yang salah dan format yang tidak didukung. Pastikan lingkungan Anda telah diatur dengan benar dan lihat kiat pemecahan masalah yang tersedia dalam panduan ini.
+
+**Bagaimana saya dapat mengintegrasikan Aspose.Cells dengan sistem lain?**  
+A: Jelajahi API-nya untuk integrasi yang mulus dengan basis data, layanan cloud, dan ekosistem perangkat lunak lainnya.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

@@ -201,16 +201,16 @@ Anda kini telah menguasai cara memuat buku kerja Excel dan memeriksa koneksi dat
 
 ## GYIK szekció
 
-**1. kérdés:** Bagaimana cara menangani file Excel tanpa koneksi eksternal?
-- **V:** Lewati saja iterasinya `workbook.DataConnections` jika kosong.
+**Bagaimana cara menangani file Excel tanpa koneksi eksternal?**  
+Lewati saja iterasinya `workbook.DataConnections` jika kosong.
 
-**2. kérdés:** Apa saja masalah umum saat membaca file Excel berukuran besar menggunakan Aspose.Cells?
-- **V:** File berukuran besar mungkin memerlukan lebih banyak memori. Pertimbangkan untuk mengoptimalkan kode Anda atau menambah sumber daya sistem.
+**Apa saja masalah umum saat membaca file Excel berukuran besar menggunakan Aspose.Cells?**  
+File berukuran besar mungkin memerlukan lebih banyak memori. Pertimbangkan untuk mengoptimalkan kode Anda atau menambah sumber daya sistem.
 
-**3. kérdés:** Bisakah saya mengubah data dalam koneksi eksternal?
-- **V:** Ya, tetapi pastikan Anda memahami implikasinya dan memiliki izin yang tepat untuk mengedit koneksi ini.
+**Bisakah saya mengubah data dalam koneksi eksternal?**  
+Ya, tetapi pastikan Anda memahami implikasinya dan memiliki izin yang tepat untuk mengedit koneksi ini.
 
-**4. negyedév:** Di mana saya dapat menemukan dokumentasi tambahan untuk fitur Aspose.Cells?
+**Di mana saya dapat menemukan dokumentasi tambahan untuk fitur Aspose.Cells?**  
 [Aspose dokumentáció](https://reference.aspose.com/cells/net/)
 
 **5. kérdés:** Pilihan dukungan apa yang tersedia jika saya mengalami masalah?

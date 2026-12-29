@@ -145,20 +145,21 @@ Ez az útmutató átfogó áttekintést nyújtott a munkafüzetek beállításá
 Alkalmazza ezeket a technikákat projektjeiben a munkafolyamatok egyszerűsítése és a termelékenység javítása érdekében. Ha kérdése van, vagy segítségre van szüksége, látogassa meg a következőt: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) útmutatásért a közösségtől.
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Cells?**
-A1: Az Aspose.Cells egy .NET könyvtár, amelyet különféle formátumú táblázatokkal való munkára terveztek, beleértve az Excel és ODS fájlokat.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
+**Mi az Aspose.Cells?**  
+Az Aspose.Cells egy .NET könyvtár, amelyet különféle formátumú táblázatokkal való munkára terveztek, beleértve az Excel és ODS fájlokat.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
 2. válasz: Használja a NuGet csomagkezelőt vagy a .NET CLI parancsokat a fent leírtak szerint.
 
-**3. kérdés: Használhatom az Aspose.Cells-t licenc nélkül?**
-A3: Igen, kipróbálhatja ingyenes próbaverzióval, de egyes funkciók korlátozottak lehetnek.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, kipróbálhatja ingyenes próbaverzióval, de egyes funkciók korlátozottak lehetnek.
 
-**4. kérdés: Milyen fájlformátumokat támogat az Aspose.Cells?**
-A4: Támogatja az Excel (XLS/XLSX), ODS és más táblázatkezelő formátumokat.
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Támogatja az Excel (XLS/XLSX), ODS és más táblázatkezelő formátumokat.
 
-**5. kérdés: Hogyan szabhatom testre a munkafüzet tulajdonságait az Aspose.Cells fájlban?**
-A5: Használja a `Workbook` osztálymetódusok különféle tulajdonságok, például szerző neve, cím stb. beállításához.
+**Hogyan szabhatom testre a munkafüzet tulajdonságait az Aspose.Cells fájlban?**  
+Használja a `Workbook` osztálymetódusok különféle tulajdonságok, például szerző neve, cím stb. beállításához.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

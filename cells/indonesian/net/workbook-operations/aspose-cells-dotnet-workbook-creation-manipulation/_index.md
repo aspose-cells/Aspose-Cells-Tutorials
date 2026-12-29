@@ -139,19 +139,19 @@ Az útmutató követésével megtanultad, hogyan használhatod ki az Aspose.Cell
 
 ## GYIK szekció
 
-**1. kérdés: Mi a legjobb módja a nagy adathalmazok kezelésének az Aspose.Cells-ben?**  
+**Mi a legjobb módja a nagy adathalmazok kezelésének az Aspose.Cells-ben?**  
 Használjon hatékony adatszerkezeteket, és azonnal selejtezzen objektumokat.
 
-**2. kérdés: Használhatom az Aspose.Cells for .NET-et felhőalapú tárolási megoldásokkal?**  
+**Használhatom az Aspose.Cells for .NET-et felhőalapú tárolási megoldásokkal?**  
 Igen, integrálható különféle API-kkal a felhőszolgáltatásokból való közvetlen olvasás/írás érdekében.
 
-**3. kérdés: Hogyan alkalmazhatok stílusokat cellákra az Aspose.Cells használatával?**  
+**Hogyan alkalmazhatok stílusokat cellákra az Aspose.Cells használatával?**  
 Használd ki a `Style` tulajdonság a cellaobjektumokon a betűtípusok és színek testreszabásához.
 
-**4. kérdés: Vannak-e korlátozások a munkafüzetek programozott létrehozásában?**  
+**Vannak-e korlátozások a munkafüzetek programozott létrehozásában?**  
 Bár kiterjedt, egyes összetett Excel-funkciók manuális módosításokat igényelhetnek.
 
-**5. kérdés: Mit tegyek, ha a munkafüzetem műveletei sikertelenek?**  
+**Mit tegyek, ha a munkafüzetem műveletei sikertelenek?**  
 Implementáljon robusztus hibakezelést try-catch blokkok használatával, a fent bemutatott módon.
 
 ## Erőforrás

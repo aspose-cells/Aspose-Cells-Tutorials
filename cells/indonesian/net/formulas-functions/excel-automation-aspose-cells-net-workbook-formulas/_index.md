@@ -155,19 +155,18 @@ Untuk lebih meningkatkan keterampilan Anda, pertimbangkan untuk menjelajahi fitu
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
-A1: Ya, Anda dapat mengunduh dan menguji versi uji coba gratis. Untuk penggunaan berkelanjutan, Anda perlu memperoleh lisensi.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+A: Ya, Anda dapat mengunduh dan menguji versi uji coba gratis. Untuk penggunaan berkelanjutan, Anda perlu memperoleh lisensi.
 
-**Q2: Bagaimana jika saya menemukan kesalahan saat menetapkan rumus?**
-A2: Pastikan sintaks rumus Anda sesuai dengan persyaratan Excel. Gunakan `try-catch` blok dalam C# untuk menangani pengecualian dengan baik.
+**Bagaimana jika saya menemukan kesalahan saat menetapkan rumus?**  
+A: Pastikan sintaks rumus Anda sesuai dengan persyaratan Excel. Gunakan `try-catch` blok dalam C# untuk menangani pengecualian dengan baik.
 
-**Q3: Bagaimana cara menangani kumpulan data besar secara efisien dengan Aspose.Cells?**
-A3: Memanfaatkan pemrosesan batch dan teknik manajemen memori, seperti membuang objek buku kerja dengan segera.
+**Bagaimana cara menangani kumpulan data besar secara efisien dengan Aspose.Cells?**  
+A: Memanfaatkan pemrosesan batch dan teknik manajemen memori, seperti membuang objek buku kerja dengan segera.
 
-**Q4: Dapatkah Aspose.Cells diintegrasikan ke dalam proyek .NET yang ada?**
-A4: Tentu saja. Aplikasi ini terintegrasi dengan lancar dengan proyek .NET apa pun, sehingga Anda dapat menyempurnakan aplikasi yang sudah ada dengan kemampuan otomatisasi Excel.
+**Dapatkah Aspose.Cells diintegrasikan ke dalam proyek .NET yang ada?**  
+A: Tentu saja. Aplikasi ini terintegrasi dengan lancar dengan proyek .NET apa pun, sehingga Anda dapat menyempurnakan aplikasi yang sudah ada dengan kemampuan otomatisasi Excel.
 
-**Q5: Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk .NET?**
-A5: Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) dan menjelajahi forum komunitas untuk mendapatkan tips dan dukungan.
-
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk .NET?**  
+A: Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) dan menjelajahi forum komunitas untuk mendapatkan tips dan dukungan.
 Siap untuk mulai mengotomatiskan tugas Excel Anda dengan Aspose.Cells? Terjunlah, bereksperimen, dan lihat seberapa besar efisiensi yang dapat Anda hasilkan dalam proses pengelolaan data Anda!

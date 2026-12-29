@@ -150,20 +150,20 @@ Elsajátítottad az egyszerű képletek tartományokkal való beállítását az
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan javíthatom ki a számítási hibákat elnevezett tartományok használatakor?**
-A1: Győződjön meg arról, hogy minden hivatkozott cella helyesen van megadva, és ellenőrizze a képletekben a körkörös hivatkozásokat.
+**Hogyan javíthatom ki a számítási hibákat elnevezett tartományok használatakor?**  
+A: Győződjön meg arról, hogy minden hivatkozott cella helyesen van megadva, és ellenőrizze a képletekben a körkörös hivatkozásokat.
 
-**2. kérdés: Használhatom az Aspose.Cells-t .xls fájlok és .xlsx fájlok kezelésére is?**
-A2: Igen, mindkét formátumot támogatja. Ellenőrizze a kompatibilitást azzal a fájltípussal, amellyel dolgozni szeretne.
+**Használhatom az Aspose.Cells-t .xls fájlok és .xlsx fájlok kezelésére is?**  
+A: Igen, mindkét formátumot támogatja. Ellenőrizze a kompatibilitást azzal a fájltípussal, amellyel dolgozni szeretne.
 
-**3. kérdés: Milyen gyakori buktatók vannak az elnevezett tartományok használatakor?**
-A3: Figyeljen az átfedésben lévő nevekre és a helytelen cellahivatkozásokra, amelyek váratlan eredményekhez vagy hibákhoz vezethetnek a számításokban.
+**Milyen gyakori buktatók vannak az elnevezett tartományok használatakor?**  
+A: Figyeljen az átfedésben lévő nevekre és a helytelen cellahivatkozásokra, amelyek váratlan eredményekhez vagy hibákhoz vezethetnek a számításokban.
 
-**4. kérdés: Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells segítségével?**
-A4: Kötegelt műveletek használata és a memóriahasználat optimalizálása az objektumok használat utáni azonnali megsemmisítésével.
+**Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells segítségével?**  
+A: Kötegelt műveletek használata és a memóriahasználat optimalizálása az objektumok használat utáni azonnali megsemmisítésével.
 
-**5. kérdés: Van olyan közösségi fórum, ahol segítséget kaphatok az Aspose.Cells-szel kapcsolatos problémákkal kapcsolatban?**
-A5: Igen, látogassa meg [Aspose Fórum](https://forum.aspose.com/c/cells/9) a közösség és az Aspose munkatársainak támogatásáért.
+**Van olyan közösségi fórum, ahol segítséget kaphatok az Aspose.Cells-szel kapcsolatos problémákkal kapcsolatban?**  
+A: Igen, látogassa meg [Aspose Fórum](https://forum.aspose.com/c/cells/9) a közösség és az Aspose munkatársainak támogatásáért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [reference.aspose.com/cells/net/](https://reference.aspose.com/cells/net/)

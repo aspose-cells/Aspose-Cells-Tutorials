@@ -133,20 +133,21 @@ Mostanra már alaposan ismernie kell az Aspose.Cells használatát a hiperhivatk
 - Csatlakozz a beszélgetésekhez a következőn: [Aspose fóruma](https://forum.aspose.com/c/cells/9) további információkért és tippekért a közösségtől.
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Cells használatának fő előnye?**
-A1: Átfogó megoldást kínál az Excel-fájlok programozott kezelésére, olyan gazdag funkciókkal, mint a hivatkozások észlelése.
 
-**2. kérdés: Használhatom az Aspose.Cells-t Windows és Linux platformon is?**
-A2: Igen, több platformon is kompatibilis a .NET keretrendszer integrációjának köszönhetően.
+**Mi az Aspose.Cells használatának fő előnye?**  
+Átfogó megoldást kínál az Excel-fájlok programozott kezelésére, olyan gazdag funkciókkal, mint a hivatkozások észlelése.
 
-**3. kérdés: Mi van, ha problémákba ütközöm a beállítás vagy a végrehajtás során?**
-A3: Ellenőrizze a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) más felhasználóktól származó hibaelhárítási tanácsokért és megoldásokért.
+**Használhatom az Aspose.Cells-t Windows és Linux platformon is?**  
+Igen, több platformon is kompatibilis a .NET keretrendszer integrációjának köszönhetően.
 
-**4. kérdés: Vannak-e korlátozások a nagy Excel fájlok Aspose.Cells segítségével történő feldolgozásakor?**
+**Mi van, ha problémákba ütközöm a beállítás vagy a végrehajtás során?**  
+Ellenőrizze a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) más felhasználóktól származó hibaelhárítási tanácsokért és megoldásokért.
+
+**Vannak-e korlátozások a nagy Excel fájlok Aspose.Cells segítségével történő feldolgozásakor?**  
 4. válasz: Bár általában hatékony, a teljesítményt a nagyon nagy adathalmazok befolyásolhatják. Fontolja meg a fájlkezelési stratégiák optimalizálását a korábban tárgyaltak szerint.
 
-**5. kérdés: Hogyan kezeljem a különböző típusú hiperhivatkozásokat (pl. e-mail linkek vs. webes URL-ek)?**
-A5: Használja a `LinkType` tulajdonság az egyes hiperhivatkozások megkülönböztetéséhez és ennek megfelelő feldolgozásához.
+**Hogyan kezeljem a különböző típusú hiperhivatkozásokat (pl. e-mail linkek vs. webes URL-ek)?**  
+Használja a `LinkType` tulajdonság az egyes hiperhivatkozások megkülönböztetéséhez és ennek megfelelő feldolgozásához.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

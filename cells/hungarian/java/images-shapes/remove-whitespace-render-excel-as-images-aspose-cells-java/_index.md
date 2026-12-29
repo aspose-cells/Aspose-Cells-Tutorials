@@ -176,11 +176,12 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan tudja az Aspose.Cells for J
 
 Használd ki az alábbi forrásokat, hogy tovább fejleszd a képességeidet:
 ## GYIK szekció (H2)
-**1. kérdés: Hogyan kezelhetem a nagyméretű Excel-fájlokat anélkül, hogy elfogyna a memória?**
-V1: Növelje a Java heap méretét a következővel: `-Xmx` jelzőt az alkalmazás indításakor. Fontolja meg az adatok darabokban történő feldolgozását.
 
-**2. kérdés: Az Aspose.Cells képes több munkalapot egyetlen képfájlba renderelni?**
-A2: Alapértelmezés szerint minden egyes munkalap különálló képként jelenik meg. Szükség esetén a képek utólagos kombinálása lehetséges.
+**Hogyan kezelhetem a nagyméretű Excel-fájlokat anélkül, hogy elfogyna a memória?**  
+Növelje a Java heap méretét a következővel: `-Xmx` jelzőt az alkalmazás indításakor. Fontolja meg az adatok darabokban történő feldolgozását.
 
-**3. kérdés: Milyen képformátumokat támogat az Aspose.Cells for Java?**
-A3: A támogatott formátumok közé tartozik az EMF, PNG, JPEG, BMP és GIF.
+**Az Aspose.Cells képes több munkalapot egyetlen képfájlba renderelni?**  
+Alapértelmezés szerint minden egyes munkalap különálló képként jelenik meg. Szükség esetén a képek utólagos kombinálása lehetséges.
+
+**Milyen képformátumokat támogat az Aspose.Cells for Java?**  
+A támogatott formátumok közé tartozik az EMF, PNG, JPEG, BMP és GIF.

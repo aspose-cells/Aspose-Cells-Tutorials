@@ -137,20 +137,20 @@ Fedezze fel az Aspose.Cells által kínált további funkciókat, például a ki
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET-et a Visual Studio-ban?**
+**Hogyan telepíthetem az Aspose.Cells for .NET-et a Visual Studio-ban?**  
 1. válasz: A futtatáshoz használja a NuGet csomagkezelő konzolt `Install-Package Aspose.Cells`.
 
-**2. kérdés: Testreszabhatom az összes diagramtípust az Aspose.Cells használatával?**
-A2: Igen, az Aspose.Cells a diagramtípusok széles skáláját támogatja, kiterjedt testreszabási lehetőségekkel.
+**Testreszabhatom az összes diagramtípust az Aspose.Cells használatával?**  
+Igen, az Aspose.Cells a diagramtípusok széles skáláját támogatja, kiterjedt testreszabási lehetőségekkel.
 
-**3. kérdés: Mi van, ha a munkafüzetem túl nagy, és ez befolyásolja a teljesítményt?**
-A3: Optimalizáljon úgy, hogy csak a szükséges munkalapokat/diagramokat éri el, és fontolja meg a munkafüzet kisebb fájlokra bontását.
+**Mi van, ha a munkafüzetem túl nagy, és ez befolyásolja a teljesítményt?**  
+Optimalizáljon úgy, hogy csak a szükséges munkalapokat/diagramokat éri el, és fontolja meg a munkafüzet kisebb fájlokra bontását.
 
-**4. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Cellshez?**
-A4: Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cellshez?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.Cells használatával kapcsolatban?**
-A5: A hivatalos dokumentáció a következő címen: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/) kiváló forrás a továbbtanuláshoz.
+**Hol találok további forrásokat az Aspose.Cells használatával kapcsolatban?**  
+A hivatalos dokumentáció a következő címen: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/) kiváló forrás a továbbtanuláshoz.
 
 ## Erőforrás
 

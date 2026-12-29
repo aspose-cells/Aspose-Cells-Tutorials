@@ -129,20 +129,20 @@ Most már megtanultad, hogyan tölthetsz be, menthetsz és módosíthatsz Excel 
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
-V1: Igen, kipróbálhatja egy ingyenes próbalicenccel, hogy kiértékelje a teljes funkcióit. 
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, kipróbálhatja egy ingyenes próbalicenccel, hogy kiértékelje a teljes funkcióit. 
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
-A2: Használjon adatfolyamokat, és csak a munkafüzet szükséges részeit töltse be.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+Használjon adatfolyamokat, és csak a munkafüzet szükséges részeit töltse be.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel az alakzatok módosításakor?**
-A3: A szövegigazítási tulajdonságok elérése előtt győződjön meg arról, hogy az alakzat szövegtörzse létezik, hogy elkerülje a nullhivatkozási kivételeket.
+**Milyen gyakori problémák merülnek fel az alakzatok módosításakor?**  
+A szövegigazítási tulajdonságok elérése előtt győződjön meg arról, hogy az alakzat szövegtörzse létezik, hogy elkerülje a nullhivatkozási kivételeket.
 
-**4. kérdés: Integrálható-e az Aspose.Cells más szoftverekkel?**
-A4: Igen, integrálható olyan rendszerekbe, amelyek Excel automatizálást igényelnek, mint például a CRM és az ERP megoldások.
+**Integrálható-e az Aspose.Cells más szoftverekkel?**  
+Igen, integrálható olyan rendszerekbe, amelyek Excel automatizálást igényelnek, mint például a CRM és az ERP megoldások.
 
-**5. kérdés: Hol találok támogatást, ha problémákba ütközöm?**
-A5: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért, vagy vegye fel a kapcsolatot közvetlenül az Aspose-szal a vásárlási portáljukon keresztül.
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért, vagy vegye fel a kapcsolatot közvetlenül az Aspose-szal a vásárlási portáljukon keresztül.
 
 ## Erőforrás
 - **Dokumentáció:** Átfogó útmutatók és API-referenciák a következő címen: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

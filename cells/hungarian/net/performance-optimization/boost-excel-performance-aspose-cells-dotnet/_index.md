@@ -119,20 +119,21 @@ Most már megtanultad, hogyan használhatod az Aspose.Cells for .NET-et Excel-mu
 Fedezze fel az Aspose.Cells további lehetőségeit a gazdag funkció- és funkciókészletének megismerésével.
 
 ## GYIK szekció
-**1. kérdés:** Hogyan viszonyul az Aspose.Cells az Excel Interophoz teljesítmény szempontjából?
-**A1:** Az Aspose.Cells sokkal gyorsabb, különösen nagy adatműveletek esetén, mivel képes a memóriában lévő fájlokat kezelni anélkül, hogy Excel-példányt kellene elindítani.
 
-**2. kérdés:** Használhatom az Aspose.Cells-t szerverkörnyezetben?
-**A2:** Igen, szerverkörnyezetekhez készült, és nem igényli a Microsoft Office telepítését.
+**Hogyan viszonyul az Aspose.Cells az Excel Interophoz teljesítmény szempontjából?**  
+**A:** Az Aspose.Cells sokkal gyorsabb, különösen nagy adatműveletek esetén, mivel képes a memóriában lévő fájlokat kezelni anélkül, hogy Excel-példányt kellene elindítani.
 
-**3. kérdés:** Van támogatás a különböző Excel formátumokhoz?
-**A3:** Abszolút! Támogatja az XLS, XLSX, CSV és egyebeket.
+**Használhatom az Aspose.Cells-t szerverkörnyezetben?**  
+**A:** Igen, szerverkörnyezetekhez készült, és nem igényli a Microsoft Office telepítését.
 
-**4. negyedév:** Milyen licencelési lehetőségek állnak rendelkezésre az Aspose.Cells-hez?
-**A4:** Ingyenes próbaverzióval kezdheted, vagy teljes licencet vásárolhatsz, igényeidtől függően.
+**Van támogatás a különböző Excel formátumokhoz?**  
+**A:** Abszolút! Támogatja az XLS, XLSX, CSV és egyebeket.
 
-**5. kérdés:** Hogyan kezeljem a hibákat az Aspose.Cells használatakor?
-**A5:** Használjon try-catch blokkokat a kivételek kezelésére és a robusztus hibakezelés biztosítására az alkalmazásaiban.
+**Milyen licencelési lehetőségek állnak rendelkezésre az Aspose.Cells-hez?**  
+**A:** Ingyenes próbaverzióval kezdheted, vagy teljes licencet vásárolhatsz, igényeidtől függően.
+
+**Hogyan kezeljem a hibákat az Aspose.Cells használatakor?**  
+**A:** Használjon try-catch blokkokat a kivételek kezelésére és a robusztus hibakezelés biztosítására az alkalmazásaiban.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

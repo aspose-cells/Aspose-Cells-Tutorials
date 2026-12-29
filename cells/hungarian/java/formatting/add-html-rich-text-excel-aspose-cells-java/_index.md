@@ -118,20 +118,20 @@ A következő lépések közé tartozik a bonyolultabb HTML-formázásokkal val�
 
 ## GYIK szekció
 
-**1. kérdés: Használhatok bármilyen HTML-címkét az Excel cellákban?**
-V: Bár sok gyakori HTML-címke működik, előfordulhat, hogy néhányat az Excel korlátai miatt nem támogatnak. Mindig tesztelje a HTML-karakterláncok kompatibilitását.
+**Használhatok bármilyen HTML-címkét az Excel cellákban?**  
+Bár sok gyakori HTML-címke működik, előfordulhat, hogy néhányat az Excel korlátai miatt nem támogatnak. Mindig tesztelje a HTML-karakterláncok kompatibilitását.
 
-**2. kérdés: Van-e korlátozás arra vonatkozóan, hogy mennyi HTML-t lehet hozzáadni egy cellához?**
-V: Nincs szigorú korlátozás, de a túlzott HTML-tartalom befolyásolhatja a teljesítményt.
+**Van-e korlátozás arra vonatkozóan, hogy mennyi HTML-t lehet hozzáadni egy cellához?**  
+Nincs szigorú korlátozás, de a túlzott HTML-tartalom befolyásolhatja a teljesítményt.
 
-**3. kérdés: Hogyan biztosíthatom, hogy a stílusom minden Excel-verzióban helyesen jelenjen meg?**
-A: Teszteld a munkafüzetedet az Excel különböző verzióiban, mivel az egyes stílusok vagy címkék támogatása eltérő lehet.
+**Hogyan biztosíthatom, hogy a stílusom minden Excel-verzióban helyesen jelenjen meg?**  
+Teszteld a munkafüzetedet az Excel különböző verzióiban, mivel az egyes stílusok vagy címkék támogatása eltérő lehet.
 
-**4. kérdés: Mi a teendő, ha hibákat tapasztalok a `setHtmlString` módszer?**
-A: Győződjön meg róla, hogy a HTML-karakterlánc megfelelően van formázva, és ellenőrizze, hogy az Aspose.Cells kompatibilis verzióját használja-e.
+**Mi a teendő, ha hibákat tapasztalok a `setHtmlString` módszer?**  
+Győződjön meg róla, hogy a HTML-karakterlánc megfelelően van formázva, és ellenőrizze, hogy az Aspose.Cells kompatibilis verzióját használja-e.
 
-**5. kérdés: Formázhatok számokat vagy dátumokat HTML-lel az Excelben?**
-V: Bár a HTML képes szöveg formázására, bizonyos formázásokhoz, például pénznem- vagy dátumstílusokhoz érdemes az Excel beépített formázási beállításait használni.
+**Formázhatok számokat vagy dátumokat HTML-lel az Excelben?**  
+Bár a HTML képes szöveg formázására, bizonyos formázásokhoz, például pénznem- vagy dátumstílusokhoz érdemes az Excel beépített formázási beállításait használni.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

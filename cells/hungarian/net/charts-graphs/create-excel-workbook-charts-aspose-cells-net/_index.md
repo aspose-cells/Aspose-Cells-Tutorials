@@ -189,20 +189,20 @@ Készen állsz kipróbálni? Kezdd el bevezetni ezeket a technikákat a .NET alk
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
+**Ingyenesen használhatom az Aspose.Cells-t?**  
 1. válasz: Igen, kérhet egy 30 napos, teljes funkcionalitású próbaverziót. Ha ezen időszakon túl is szeretne hozzáférni, érdemes licencet vásárolnia.
 
-**2. kérdés: Hogyan frissíthetem az adatokat egy meglévő Excel-fájlban?**
-A2: Töltse be a munkafüzetet a következővel: `Workbook` osztályt, és szükség szerint módosítsa a cellaértékeket a mentés előtt.
+**Hogyan frissíthetem az adatokat egy meglévő Excel-fájlban?**  
+Töltse be a munkafüzetet a következővel: `Workbook` osztályt, és szükség szerint módosítsa a cellaértékeket a mentés előtt.
 
-**3. kérdés: Az Aspose.Cells hatékonyan tudja kezelni a nagy adathalmazokat?**
-A3: Igen, megfelelő memóriakezelési gyakorlatokkal jelentős mennyiségű adatot lehet hatékonyan feldolgozni.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy adathalmazokat?**  
+Igen, megfelelő memóriakezelési gyakorlatokkal jelentős mennyiségű adatot lehet hatékonyan feldolgozni.
 
-**4. kérdés: Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-A4: Több .NET Framework és .NET Core verziót támogat. Mindig ellenőrizze a kompatibilitást a dokumentációban.
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Több .NET Framework és .NET Core verziót támogat. Mindig ellenőrizze a kompatibilitást a dokumentációban.
 
-**5. kérdés: Hogyan adhatok hozzá egyéni képeket a diagram hátteréhez?**
-A5: Használat `PlotArea.Area.FillFormat.ImageData` tulajdonság, ügyelve arra, hogy érvényes képbájt-tömböt adjon meg.
+**Hogyan adhatok hozzá egyéni képeket a diagram hátteréhez?**  
+Használat `PlotArea.Area.FillFormat.ImageData` tulajdonság, ügyelve arra, hogy érvényes képbájt-tömböt adjon meg.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

@@ -175,20 +175,20 @@ Készen áll Excel-műveletei automatizálására? Vezesse be a megoldást még 
 
 ## GYIK szekció
 
-**1. kérdés: Mi az az intelligens jelölő az Aspose.Cells-ben?**
-A1: Az intelligens jelölők helyőrzők az Excel fájlokban, amelyeket a feldolgozás során a tényleges adatokkal cserél a rendszer.
+**Mi az az intelligens jelölő az Aspose.Cells-ben?**  
+Az intelligens jelölők helyőrzők az Excel fájlokban, amelyeket a feldolgozás során a tényleges adatokkal cserél a rendszer.
 
-**2. kérdés: Használhatom az Aspose.Cells-t Java-ban licenc nélkül?**
+**Használhatom az Aspose.Cells-t Java-ban licenc nélkül?**  
 2. válasz: Igen, de korlátozásokba ütközhet. A teljes funkcionalitás eléréséhez licencet kell vásárolnia.
 
-**3. kérdés: Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**  
 3. válasz: A teljesítmény optimalizálása érdekében érdemes lehet streamelési API-kat használni, és fokozatosan feldolgozni az adatokat.
 
-**4. kérdés: Lehetséges a létrehozott Excel fájlformátum testreszabása?**
-A4: Természetesen! Programozottan beállíthat különféle formázási beállításokat, például betűtípusokat, színeket és stílusokat.
+**Lehetséges a létrehozott Excel fájlformátum testreszabása?**  
+Természetesen! Programozottan beállíthat különféle formázási beállításokat, például betűtípusokat, színeket és stílusokat.
 
-**5. kérdés: Hol találok további példákat az Aspose.Cells használatára?**
-A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

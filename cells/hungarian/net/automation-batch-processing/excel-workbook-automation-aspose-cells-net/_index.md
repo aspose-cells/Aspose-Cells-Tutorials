@@ -167,14 +167,14 @@ Az útmutató követésével felvértezve magát az Excel-munkafüzetek hatékon
 - Fontolja meg egy éles használatra szánt licenc megvásárlását, ha ezt az eszközt nélkülözhetetlennek tartja.
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells-t a projektemre?**  
+**Hogyan telepíthetem az Aspose.Cells-t a projektemre?**  
 Használja a `.NET CLI` vagy `Package Manager Console` parancsok az Aspose.Cells függőségként való hozzáadásához a .NET projektedben.
 
-**2. kérdés: Testreszabhatom a cellaformázást képletekkel az Aspose.Cells használatával?**  
+**Testreszabhatom a cellaformázást képletekkel az Aspose.Cells használatával?**  
 Igen, egyéni stílusokat alkalmazhat és képleteket használhat egyszerre a kívánt eredmények eléréséhez.
 
-**3. kérdés: Hogyan kereshetek értékeket az egyéni formázással rendelkező cellákban?**  
+**Hogyan kereshetek értékeket az egyéni formázással rendelkező cellákban?**  
 Használat `FindOptions` a `LookInType = LookInType.OriginalValues` lehetőség az értékek eredeti tartalmuk alapján történő megkeresésére.
 
-**4. kérdés: Milyen gyakorlati tanácsokat lehet használni a teljesítmény optimalizálására nagyméretű Excel-fájlok használatakor?**  
+**Milyen gyakorlati tanácsokat lehet használni a teljesítmény optimalizálására nagyméretű Excel-fájlok használatakor?**  
 Hatékony memóriakezelési technikák alkalmazása, a felesleges újraszámítások minimalizálása és az Aspose.Cells metódusainak kihasználása a big data kezeléséhez.

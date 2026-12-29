@@ -125,20 +125,22 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan lehet digitális aláírások
 - Fedezze fel az Aspose.Cells további funkcióit, mint például a diagramkezelés vagy az adatok importálása/exportálása.
 Készen áll a digitális aláírások bevezetésére? Próbálja ki ingyenesen még ma!
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Cells for .NET-et a Visual Studio bármely verzióján?**
+
+**Használhatom az Aspose.Cells for .NET-et a Visual Studio bármely verzióján?**  
 Igen, amennyiben támogatja az Aspose.Cells által célzott szükséges .NET-keretrendszer-verziókat.
 
-**2. kérdés: Mi az az önaláírt tanúsítvány, és hogyan hozhatok létre egyet?**
+**Mi az az önaláírt tanúsítvány, és hogyan hozhatok létre egyet?**  
 Az önaláírt tanúsítvány úgy működik, mint egy személyi igazolvány. Létrehozhat egyet olyan eszközökkel, mint az OpenSSL, vagy a Microsoft... `makecert` hasznosság.
 
-**3. kérdés: Hogyan működik a digitális aláírás-érvényesítés lejárt tanúsítványokkal?**
+**Hogyan működik a digitális aláírás-érvényesítés lejárt tanúsítványokkal?**  
 lejárt tanúsítványok nem mennek át az ellenőrzéseken, ami azt jelzi, hogy a dokumentum már nem megbízható.
 
-**4. kérdés: Több Excel fájlt is aláírhatok egyszerre?**
+**Több Excel fájlt is aláírhatok egyszerre?**  
 Igen, automatizálhatja az aláírási folyamatot a dokumentumkötegek hatékonyságnövelő kezelése érdekében.
 
-**5. kérdés: Milyen alternatívái vannak az Aspose.Cells-nek a digitális aláírások kezelésére .NET-ben?**
+**Milyen alternatívái vannak az Aspose.Cells-nek a digitális aláírások kezelésére .NET-ben?**  
 Más könyvtárak, mint például az EPPlus és az NPOI, hasonló funkciókat kínálnak, de előfordulhat, hogy hiányoznak belőlük az Aspose.Cells által biztosított átfogó szolgáltatások.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - **Aspose.Cells letöltése:** [Kiadások oldala](https://releases.aspose.com/cells/net/)

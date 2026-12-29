@@ -200,20 +200,20 @@ Készen állsz, hogy a következő szintre emeld a képességeidet? Kísérletez
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells-t egy nem Maven projekthez?**
-A: Töltsd le a JAR fájlt innen [Az Aspose kiadási oldala](https://releases.aspose.com/cells/java/) és add hozzá a projekted építési útvonalához.
+**Hogyan telepíthetem az Aspose.Cells-t egy nem Maven projekthez?**  
+Töltsd le a JAR fájlt innen [Az Aspose kiadási oldala](https://releases.aspose.com/cells/java/) és add hozzá a projekted építési útvonalához.
 
-**2. kérdés: Alkalmazhatok feltételes formázást több cellára?**
-V: Igen, definiáljon több `CellArea` tárgyak a tiédben `FormatConditionCollection`.
+**Alkalmazhatok feltételes formázást több cellára?**  
+Igen, definiáljon több `CellArea` tárgyak a tiédben `FormatConditionCollection`.
 
-**3. kérdés: Milyen korlátai vannak a képletek Aspose.Cells-szel való használatának?**
-V: Bár átfogó, előfordulhat, hogy egyes haladó Excel-függvények nem támogatottak. Lásd: [Az Aspose dokumentációja](https://reference.aspose.com/cells/java/) a részletekért.
+**Milyen korlátai vannak a képletek Aspose.Cells-szel való használatának?**  
+Bár átfogó, előfordulhat, hogy egyes haladó Excel-függvények nem támogatottak. Lásd: [Az Aspose dokumentációja](https://reference.aspose.com/cells/java/) a részletekért.
 
-**4. kérdés: Hogyan oldhatom meg a feltételes formázás helytelen alkalmazásával kapcsolatos problémákat?**
-A: Győződjön meg arról, hogy a képlet szintaxisa helyes, és hogy a cellaterület megfelelően van definiálva a munkalap határain belül.
+**Hogyan oldhatom meg a feltételes formázás helytelen alkalmazásával kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a képlet szintaxisa helyes, és hogy a cellaterület megfelelően van definiálva a munkalap határain belül.
 
-**5. kérdés: Az Aspose.Cells hatékonyan tudja kezelni a nagyméretű Excel fájlokat?**
-V: Igen, a streamelési API használata segít hatékonyan kezelni a nagy adathalmazok memóriahasználatát.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagyméretű Excel fájlokat?**  
+Igen, a streamelési API használata segít hatékonyan kezelni a nagy adathalmazok memóriahasználatát.
 
 ## Erőforrás
 

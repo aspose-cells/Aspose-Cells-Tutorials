@@ -143,19 +143,20 @@ Most már megtanultad, hogyan frissíthetsz egy ActiveX ComboBox vezérlőt az E
 Készen állsz arra, hogy új készségeidet a gyakorlatba is átültesd? Kezdd el alkalmazni ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-**1. kérdés: Mire használják az Aspose.Cells for .NET-et?**
-A1: Ez egy hatékony könyvtár Excel-fájlok programozott létrehozásához, módosításához és konvertálásához anélkül, hogy telepíteni kellene a Microsoft Office-t.
 
-**2. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-A2: Használjon olyan funkciókat, mint `LoadOptions` a memória hatékony kezelésére és a kötegelt műveletek végrehajtására több vezérlő vagy adatpont frissítésekor.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ez egy hatékony könyvtár Excel-fájlok programozott létrehozásához, módosításához és konvertálásához anélkül, hogy telepíteni kellene a Microsoft Office-t.
 
-**3. kérdés: Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**
-V3: Igen, alkalmas mind személyes, mind vállalati szintű alkalmazásokhoz. Az ingyenes próbaidőszakon túli kereskedelmi használathoz licenc szükséges.
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon olyan funkciókat, mint `LoadOptions` a memória hatékony kezelésére és a kötegelt műveletek végrehajtására több vezérlő vagy adatpont frissítésekor.
 
-**4. kérdés: Hogyan frissíthetem a ComboBox-okon kívül más ActiveX-vezérlőket?**
-A4: Hasonló elvek érvényesek. A vezérlőelemhez az alakján keresztül férhet hozzá, ellenőrizze a típusát, és ennek megfelelően módosítsa a tulajdonságokat.
+**Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**  
+Igen, alkalmas mind személyes, mind vállalati szintű alkalmazásokhoz. Az ingyenes próbaidőszakon túli kereskedelmi használathoz licenc szükséges.
 
-**5. kérdés: Vannak-e korlátozások az Excel-fájlok Aspose.Cells segítségével történő frissítésére vonatkozóan?**
+**Hogyan frissíthetem a ComboBox-okon kívül más ActiveX-vezérlőket?**  
+Hasonló elvek érvényesek. A vezérlőelemhez az alakján keresztül férhet hozzá, ellenőrizze a típusát, és ennek megfelelően módosítsa a tulajdonságokat.
+
+**Vannak-e korlátozások az Excel-fájlok Aspose.Cells segítségével történő frissítésére vonatkozóan?**  
 5. válasz: Bár rendkívül sokoldalú, győződjön meg arról, hogy a verziója támogatja az összes olyan funkciót, amelyet használni tervez, különösen azokat, amelyek az újabb Excel-verziókban található ActiveX-vezérlőkkel kapcsolatosak.
 
 ## Erőforrás

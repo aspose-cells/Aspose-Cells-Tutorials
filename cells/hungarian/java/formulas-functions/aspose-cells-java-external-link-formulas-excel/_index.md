@@ -158,19 +158,20 @@ Fedezze fel az Aspose.Cells könyvtár további funkcióit, mint például a dia
 Reméljük, hasznosnak találta ezt az oktatóanyagot! Próbálja ki ezeket a technikákat a következő projektjében, hogy első kézből tapasztalja meg az előnyöket. További segítségért vagy kérdésekért látogasson el a következő oldalra: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Cells for Java-t Linux környezetben?**
-V1: Igen, az Aspose.Cells teljes mértékben kompatibilis a Linuxon futó Java alkalmazásokkal.
 
-**2. kérdés: Hogyan kezeljem a külső hivatkozásokat, ha a forrásfájl helye megváltozik?**
-A2: Frissítse a képlet elérési útját az új fájlhelynek megfelelően, és gondoskodjon a munkafüzet ennek megfelelően történő mentéséről.
+**Használhatom az Aspose.Cells for Java-t Linux környezetben?**  
+Igen, az Aspose.Cells teljes mértékben kompatibilis a Linuxon futó Java alkalmazásokkal.
 
-**3. kérdés: Milyen gyakori problémák merülhetnek fel külső hivatkozások beállításakor?**
-A3: Győződjön meg arról, hogy az elérési utak helyesek, a fájlok a megadott helyeken léteznek, és az Aspose.Cells könyvtár verziója megegyezik a projekt beállításával.
+**Hogyan kezeljem a külső hivatkozásokat, ha a forrásfájl helye megváltozik?**  
+Frissítse a képlet elérési útját az új fájlhelynek megfelelően, és gondoskodjon a munkafüzet ennek megfelelően történő mentéséről.
 
-**4. kérdés: Használhatok külső hivatkozás-képleteket más táblázatformátumokkal, például .xlsx-szel?**
-A4: Igen, az Aspose.Cells több Excel fájlformátumot is támogat, beleértve az XLSX-et is.
+**Milyen gyakori problémák merülhetnek fel külső hivatkozások beállításakor?**  
+Győződjön meg arról, hogy az elérési utak helyesek, a fájlok a megadott helyeken léteznek, és az Aspose.Cells könyvtár verziója megegyezik a projekt beállításával.
 
-**5. kérdés: Van-e korlátja annak, hogy hány külső hivatkozás állítható be egy munkafüzetben?**
+**Használhatok külső hivatkozás-képleteket más táblázatformátumokkal, például .xlsx-szel?**  
+Igen, az Aspose.Cells több Excel fájlformátumot is támogat, beleértve az XLSX-et is.
+
+**Van-e korlátja annak, hogy hány külső hivatkozás állítható be egy munkafüzetben?**  
 5. válasz: A korlát az Excel verziójától és a rendszer erőforrásaitól függ. Nagy adathalmazok esetén érdemes lehet a képleteket a teljesítmény érdekében optimalizálni.
 
 ## Erőforrás

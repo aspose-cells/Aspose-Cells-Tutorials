@@ -212,19 +212,19 @@ Az itt tárgyalt technikák szilárd alapot biztosítanak olyan alkalmazások fe
 
 ## GYIK szekció
 
-**1. kérdés: Létrehozhatok Excel fájlokat régebbi formátumokban, például XLS-ben ezzel a módszerrel?**  
+**Létrehozhatok Excel fájlokat régebbi formátumokban, például XLS-ben ezzel a módszerrel?**  
 Igen, mentéskor egyszerűen adja meg a formátumot: `workbook.Save(outputDir + "/output.xls", SaveFormat.Excel97To2003);`
 
-**2. kérdés: Hogyan kezeljem a kivételeket könyvtárak létrehozásakor?**  
+**Hogyan kezeljem a kivételeket könyvtárak létrehozásakor?**  
 A könyvtárlétrehozást try-catch blokkokba kell csomagolni az engedélyezési problémák vagy más I/O kivételek kezelése érdekében.
 
-**3. kérdés: Levédhetem jelszavakkal a létrehozott Excel fájlokat?**  
+**Levédhetem jelszavakkal a létrehozott Excel fájlokat?**  
 Igen, az Aspose.Cells munkalap- és munkafüzetvédelmi funkciókat biztosít a védelmi osztályain keresztül.
 
-**4. kérdés: Hogyan alkalmazhatok formázást a munkalap celláira?**  
+**Hogyan alkalmazhatok formázást a munkalap celláira?**  
 A Style objektummal formázást alkalmazhatsz: `worksheet.Cells["A1"].Style.Font.IsBold = true;`
 
-**5. kérdés: Létrehozhatok Excel fájlokat Microsoft Office nélküli szervereken?**  
+**Létrehozhatok Excel fájlokat Microsoft Office nélküli szervereken?**  
 Igen, ez az Aspose.Cells egyik fő előnye – a Microsoft Office-tól függetlenül működik.
 
 ## Erőforrás

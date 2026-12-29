@@ -107,19 +107,19 @@ Ezzel az oktatóanyaggal megtanultad, hogyan tölthetsz be, érhetsz el, helyezh
 Próbáld ki ezeket a megoldásokat a következő projektedben, és légy tanúja annak, hogyan egyszerűsítheti az Aspose.Cells az Excel kezelését a Java alkalmazásokban. Kezdd el még ma!
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
 1. válasz: Optimalizálja a memóriahasználatot az erőforrás-kezelés ajánlott gyakorlatainak követésével, és fontolja meg a kötegelt műveletek használatát a teljesítmény javítása érdekében.
 
-**2. kérdés: Áthelyezhetek több munkalapot egyszerre?**  
+**Áthelyezhetek több munkalapot egyszerre?**  
 Bár nem lehet közvetlenül több munkalapot egyszerre áthelyezni, végigmehetsz a munkalapok gyűjteményén, és egyenként áthelyezheted őket.
 
-**3. kérdés: Milyen előnyei vannak az Aspose.Cells for Java használatának más könyvtárakkal szemben?**  
+**Milyen előnyei vannak az Aspose.Cells for Java használatának más könyvtárakkal szemben?**  
 Az Aspose.Cells átfogó szolgáltatásokat kínál az Excel fájlok kezeléséhez, nagy teljesítmény és megbízhatóság mellett, így ideális vállalati alkalmazásokhoz.
 
-**4. kérdés: Hogyan telepíthetem az Aspose.Cells-t egy nem Maven/Gradle projektben?**  
+**Hogyan telepíthetem az Aspose.Cells-t egy nem Maven/Gradle projektben?**  
 Töltse le a JAR fájlt a következő helyről: [Aspose weboldal](https://releases.aspose.com/cells/java/) és manuálisan add hozzá a projekted osztályútvonalához.
 
-**5. kérdés: Van-e elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**  
+**Van-e elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**  
 Igen, igénybe veheti a támogatást a következő címen: [Aspose fórum](https://forum.aspose.com/c/cells/9) vagy forduljon ügyfélszolgálatukhoz segítségért.
 
 ## Erőforrás

@@ -124,19 +124,19 @@ Készen állsz kipróbálni? Alkalmazd a megoldást a következő projektedben!
 
 ## GYIK szekció
 
-**1. kérdés: Elrejthetek nullákat több munkalapon egyszerre?**
+**Elrejthetek nullákat több munkalapon egyszerre?**  
 Igen, ismételje meg az összes munkalapot, és állítsa be `DisplayZeros` mindegyikért.
 
-**2. kérdés: A nulla értékek elrejtése befolyásolja az adatszámításokat?**
+**A nulla értékek elrejtése befolyásolja az adatszámításokat?**  
 Nem, ez pusztán egy megjelenítési funkció; az alapul szolgáló adatok vagy számítások változatlanok maradnak.
 
-**3. kérdés: Hogyan vonhatom vissza a módosításokat, ha szükséges?**
+**Hogyan vonhatom vissza a módosításokat, ha szükséges?**  
 Készlet `DisplayZeros` vissza a `true` és mentse el újra a munkafüzetet.
 
-**4. kérdés: Van-e bármilyen teljesítménybeli hatása a nulla értékek elrejtésének?**
+**Van-e bármilyen teljesítménybeli hatása a nulla értékek elrejtésének?**  
 Minimális. A nagyon nagy fájlok memóriájának kezelése további technikák alkalmazásával.
 
-**5. kérdés: Integrálható ez a funkció más .NET könyvtárakkal?**
+**Integrálható ez a funkció más .NET könyvtárakkal?**  
 Abszolút! Az Aspose.Cells más .NET könyvtárakkal együttműködve bővíti a képességeit.
 
 ## Erőforrás

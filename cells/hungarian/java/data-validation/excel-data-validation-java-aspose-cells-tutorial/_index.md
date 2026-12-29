@@ -164,20 +164,20 @@ Készen állsz kipróbálni ezeknek a megoldásoknak a megvalósítását? Merü
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezdhetem el az Aspose.Cells használatát Java-ban Excel-validációhoz?**
-V1: Kezdje a projektkörnyezet beállításával Maven vagy Gradle függőségekkel, a korábban bemutatott módon.
+**Hogyan kezdhetem el az Aspose.Cells használatát Java-ban Excel-validációhoz?**  
+Kezdje a projektkörnyezet beállításával Maven vagy Gradle függőségekkel, a korábban bemutatott módon.
 
-**2. kérdés: Érvényesíthetem az egyes oszlopokon túlmutató adattartományokat?**
-A2: Természetesen, állítsa be a `CellArea` a kezdő és vég tulajdonságok több sort és oszlopot is magukban foglalnak.
+**Érvényesíthetem az egyes oszlopokon túlmutató adattartományokat?**  
+Természetesen, állítsa be a `CellArea` a kezdő és vég tulajdonságok több sort és oszlopot is magukban foglalnak.
 
-**3. kérdés: Mi történik, ha egy felhasználó érvénytelen adatot ír be egy érvényesített cellába?**
-A3: Az Aspose.Cells egy hibaüzenetet jelenít meg, amelyet a következő határoz meg: `setErrorMessage`.
+**Mi történik, ha egy felhasználó érvénytelen adatot ír be egy érvényesített cellába?**  
+Az Aspose.Cells egy hibaüzenetet jelenít meg, amelyet a következő határoz meg: `setErrorMessage`.
 
-**4. kérdés: Van-e korlátja annak, hogy hány érvényesítést állíthatok be egy munkafüzetben?**
-A4: Nincs szigorú korlát, de minden egyes érvényesítés erőforrásokat fogyaszt – okosan kell kezelni őket.
+**Van-e korlátja annak, hogy hány érvényesítést állíthatok be egy munkafüzetben?**  
+Nincs szigorú korlát, de minden egyes érvényesítés erőforrásokat fogyaszt – okosan kell kezelni őket.
 
-**5. kérdés: Hogyan szabhatom testre a különböző típusú adathibákhoz tartozó hibaüzeneteket?**
-A5: Használjon eltérő `Validation` objektumok, amelyek egyéni üzeneteket tartalmaznak, és adott szabályokhoz és tartományokhoz vannak igazítva.
+**Hogyan szabhatom testre a különböző típusú adathibákhoz tartozó hibaüzeneteket?**  
+Használjon eltérő `Validation` objektumok, amelyek egyéni üzeneteket tartalmaznak, és adott szabályokhoz és tartományokhoz vannak igazítva.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

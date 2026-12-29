@@ -189,20 +189,20 @@ Elsajátítottad a szövegkörnyezet kialakítását az Excel cellákban az Aspo
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells for .NET-et licenc nélkül?**
-V1: Igen, ingyenes próbaverzióval tesztelheti a könyvtár funkcióit. Azonban lehetnek korlátozások, amíg nem szerez be ideiglenes vagy kereskedelmi licencet.
+**Használhatom az Aspose.Cells for .NET-et licenc nélkül?**  
+Igen, ingyenes próbaverzióval tesztelheti a könyvtár funkcióit. Azonban lehetnek korlátozások, amíg nem szerez be ideiglenes vagy kereskedelmi licencet.
 
-**2. kérdés: A szöveg tördelése támogatott az Excel összes verziójában?**
-A2: A szöveg körbefuttatása széles körben támogatott az Excel különböző verzióiban, így a legtöbb felhasználó számára biztosítva a kompatibilitást.
+**A szöveg tördelése támogatott az Excel összes verziójában?**  
+A szöveg körbefuttatása széles körben támogatott az Excel különböző verzióiban, így a legtöbb felhasználó számára biztosítva a kompatibilitást.
 
-**3. kérdés: Mi a teendő, ha teljesítményproblémákba ütközöm nagyméretű munkafüzetek esetén?**
+**Mi a teendő, ha teljesítményproblémákba ütközöm nagyméretű munkafüzetek esetén?**  
 3. válasz: Optimalizálja kódját a felesleges stílusváltoztatások csökkentésével és a memória hatékony kezelésével. Fontolja meg az adatok kötegelt feldolgozását a teljesítmény javítása érdekében.
 
-**4. kérdés: Integrálható-e az Aspose.Cells más .NET keretrendszerekkel vagy nyelvekkel?**
+**Integrálható-e az Aspose.Cells más .NET keretrendszerekkel vagy nyelvekkel?**  
 4. válasz: Igen, az Aspose.Cells for .NET különféle .NET technológiákkal együtt használható, beleértve a C#-ot, a VB.NET-et és egyebeket.
 
-**5. kérdés: Hol kaphatok támogatást, ha problémákba ütközöm az Aspose.Cells használatával?**
-V5: Segítséget kérhet az Aspose fórumon, ahol a közösség tagjai és szakértők nyújtanak segítséget.
+**Hol kaphatok támogatást, ha problémákba ütközöm az Aspose.Cells használatával?**  
+Segítséget kérhet az Aspose fórumon, ahol a közösség tagjai és szakértők nyújtanak segítséget.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

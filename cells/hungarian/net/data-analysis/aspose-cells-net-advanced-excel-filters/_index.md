@@ -141,19 +141,19 @@ Ebben az oktatóanyagban áttekintettük, hogyan integrálhatod az Aspose.Cells-
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells?**
+**Mi az Aspose.Cells?**  
 Az Aspose.Cells egy .NET könyvtár, amely Excel fájlok kezelésére szolgál anélkül, hogy a gépen telepítve kellene lennie a Microsoft Office-nak.
 
-**2. kérdés: Használhatom az Aspose.Cells-t kereskedelmi alkalmazásokban?**
+**Használhatom az Aspose.Cells-t kereskedelmi alkalmazásokban?**  
 Igen, de győződjön meg róla, hogy rendelkezik a megfelelő licenccel. Kezdheti egy ingyenes próbaverzióval, vagy vásárolhat teljes licencet.
 
-**3. kérdés: Az Aspose támogatja mind a .NET Frameworköt, mind a .NET Core-t?**
+**Az Aspose támogatja mind a .NET Frameworköt, mind a .NET Core-t?**  
 Igen, az Aspose.Cells kompatibilis a .NET ökoszisztéma több verziójával is.
 
-**4. kérdés: Hogyan kezeljem a kivételeket a szűrőműveletekben?**
+**Hogyan kezeljem a kivételeket a szűrőműveletekben?**  
 try-catch blokkok segítségével kezelheti a fájlműveletek vagy szűrési folyamatok során előforduló lehetséges futásidejű hibákat.
 
-**5. kérdés: Lehetséges-e hatékonyan szűrőket alkalmazni nagy adathalmazokon?**
+**Lehetséges-e hatékonyan szűrőket alkalmazni nagy adathalmazokon?**  
 Az Aspose.Cells teljesítményre van optimalizálva, de nagyon nagy fájlok kezelésekor mindig vegye figyelembe a tartományspecifikációkat és az erőforrás-kezelést.
 
 ## Erőforrás

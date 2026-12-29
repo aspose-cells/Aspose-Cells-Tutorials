@@ -165,20 +165,20 @@ Cobalah menerapkan solusi ini dalam proyek Anda hari ini dan lihat bagaimana ini
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez? 
-**A1:** Kunjungi situs web Aspose dan ajukan permohonan lisensi sementara untuk menghapus batasan evaluasi.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+**A:** Kunjungi situs web Aspose dan ajukan permohonan lisensi sementara untuk menghapus batasan evaluasi.
 
-**2. kérdés:** Használhatom az Aspose.Cells-t más programozási nyelvekkel?
-**A2:** Ya, Aspose menawarkan pustaka untuk .NET, C++, Python, dan lainnya. Periksa dokumentasi resmi mereka untuk detailnya.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+**A:** Ya, Aspose menawarkan pustaka untuk .NET, C++, Python, dan lainnya. Periksa dokumentasi resmi mereka untuk detailnya.
 
-**3. kérdés:** Apa keuntungan menggunakan Aspose.Cells untuk ekspor HTML?
-**A3:** Menyediakan kontrol terperinci atas pengaturan ekspor, meningkatkan SEO dan pengalaman pengguna.
+**Apa keuntungan menggunakan Aspose.Cells untuk ekspor HTML?**  
+**A:** Menyediakan kontrol terperinci atas pengaturan ekspor, meningkatkan SEO dan pengalaman pengguna.
 
-**4. negyedév:** Bagaimana saya dapat memecahkan masalah umum dengan konfigurasi hyperlink?
-**A4:** Pastikan Anda melamar `HtmlSaveOptions` dengan benar selama proses penyimpanan. Lihat dokumentasi Aspose untuk panduan terperinci.
+**Bagaimana saya dapat memecahkan masalah umum dengan konfigurasi hyperlink?**  
+**A:** Pastikan Anda melamar `HtmlSaveOptions` dengan benar selama proses penyimpanan. Lihat dokumentasi Aspose untuk panduan terperinci.
 
-**5. kérdés:** Apakah ada batasan saat mengubah target tautan dalam file Excel berukuran besar?
-**A5:** Kinerja mungkin terpengaruh; pertimbangkan untuk mengoptimalkan kode Anda dan mengelola memori secara efektif.
+**Apakah ada batasan saat mengubah target tautan dalam file Excel berukuran besar?**  
+**A:** Kinerja mungkin terpengaruh; pertimbangkan untuk mengoptimalkan kode Anda dan mengelola memori secara efektif.
 
 ## Erőforrás
 

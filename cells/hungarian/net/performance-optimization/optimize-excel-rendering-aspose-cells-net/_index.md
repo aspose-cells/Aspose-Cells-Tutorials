@@ -171,24 +171,19 @@ Készen állsz kipróbálni? Alkalmazd a megoldást a projektjeidben, és győz�
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells-t .NET Core-ral?**
-
+**Használhatom az Aspose.Cells-t .NET Core-ral?**  
 Igen, az Aspose.Cells kompatibilis mind a .NET Framework, mind a .NET Core rendszerrel. Győződjön meg róla, hogy a megfelelő verzió van telepítve.
 
-**2. kérdés: Mit csinál a TextCrossType.StrictInCell?**
-
+**Mit csinál a TextCrossType.StrictInCell?**  
 Ez biztosítja, hogy a szöveg szigorúan a cellahatárokon belül illeszkedjen, megőrzve az elrendezés hűségét a különböző formátumokban.
 
-**3. kérdés: Hogyan kezelhetem a nagyméretű Excel-fájlokat teljesítményproblémák nélkül?**
-
+**Hogyan kezelhetem a nagyméretű Excel-fájlokat teljesítményproblémák nélkül?**  
 Optimalizálás fájlok kötegelt feldolgozásával és az erőforrások hatékony kezelésével.
 
-**4. kérdés: A PDF és a PNG mellett más fájlformátumok is támogatottak?**
-
+**A PDF és a PNG mellett más fájlformátumok is támogatottak?**  
 Igen, az Aspose.Cells számos fájlformátumot támogat, beleértve az XLSX, CSV, HTML és egyebeket.
 
-**5. kérdés: Hol találok speciális dokumentációt az Aspose.Cells-ről?**
-
+**Hol találok speciális dokumentációt az Aspose.Cells-ről?**  
 Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás

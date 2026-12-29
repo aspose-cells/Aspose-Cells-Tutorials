@@ -120,19 +120,19 @@ Ezzel az oktatóanyaggal megtanultad, hogyan konvertálhatsz Excel fájlokat PDF
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem a nagyméretű Excel fájlokat a konvertálás során?**  
+**Hogyan kezeljem a nagyméretű Excel fájlokat a konvertálás során?**  
 Érdemes lehet a munkafüzetet kisebb részekre osztani, mielőtt ideiglenesen konvertálnánk vagy növelnénk a rendszererőforrásokat.
 
-**2. kérdés: Dinamikusan módosíthatom a képminőségi beállításokat a tartalom típusa alapján?**  
+**Dinamikusan módosíthatom a képminőségi beállításokat a tartalom típusa alapján?**  
 Igen, módosítás `PdfSaveOptions` az alkalmazáslogikájának konkrét igényei szerint.
 
-**3. kérdés: Mi van, ha a PDF kimenet másképp néz ki, mint az Excel fájl?**  
+**Mi van, ha a PDF kimenet másképp néz ki, mint az Excel fájl?**  
 Konvertálás előtt ellenőrizze, hogy minden vizuális elem megfelelően van-e konfigurálva. Szükség esetén módosítsa a nyomtatási beállításokat.
 
-**4. kérdés: Lehetséges ez a folyamat automatizálni több fájl esetében?**  
+**Lehetséges ez a folyamat automatizálni több fájl esetében?**  
 Természetesen létrehozhatsz kötegelt szkripteket C# ciklusok vagy más automatizálási eszközök használatával.
 
-**5. kérdés: Hol találok további példákat az Aspose.Cells használatára?**  
+**Hol találok további példákat az Aspose.Cells használatára?**  
 További forrásokért és támogatásért látogassa meg a hivatalos dokumentációt és a közösségi fórumokat.
 
 ## Erőforrás

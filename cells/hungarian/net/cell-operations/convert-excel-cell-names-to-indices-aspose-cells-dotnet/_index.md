@@ -127,19 +127,19 @@ A következő lépések közé tartozik az Aspose.Cells által kínált egyéb f
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells-t .NET Core-ral?**
-V1: Igen, az Aspose.Cells kompatibilis a .NET Standard 2.0-val és újabb verziókkal, így használható a .NET Core alkalmazásokban.
+**Használhatom az Aspose.Cells-t .NET Core-ral?**  
+Igen, az Aspose.Cells kompatibilis a .NET Standard 2.0-val és újabb verziókkal, így használható a .NET Core alkalmazásokban.
 
-**2. kérdés: Mi van, ha az átváltott indexeim nem egyeznek a várt értékekkel?**
-A2: Győződjön meg arról, hogy a cellanevek helyesen vannak formázva (pl. „C4”, nem pedig „c4”). Az Excel nagybetűket használ az oszlopok jelölésére.
+**Mi van, ha az átváltott indexeim nem egyeznek a várt értékekkel?**  
+Győződjön meg arról, hogy a cellanevek helyesen vannak formázva (pl. „C4”, nem pedig „c4”). Az Excel nagybetűket használ az oszlopok jelölésére.
 
-**3. kérdés: Van mód a nagy adathalmazok hatékony kezelésére az Aspose.Cells segítségével?**
-A3: Használja az Aspose kötegelt feldolgozási funkcióit, és biztosítsa az optimális memóriahasználatot a már nem szükséges objektumok felszabadításával.
+**Van mód a nagy adathalmazok hatékony kezelésére az Aspose.Cells segítségével?**  
+Használja az Aspose kötegelt feldolgozási funkcióit, és biztosítsa az optimális memóriahasználatot a már nem szükséges objektumok felszabadításával.
 
-**4. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-A4: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai támogatási lehetőségekért.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai támogatási lehetőségekért.
 
-**5. kérdés: Vannak-e korlátozások az ingyenes próbaverzióra vonatkozóan?**
+**Vannak-e korlátozások az ingyenes próbaverzióra vonatkozóan?**  
 5. válasz: A próbaverzió tartalmazza az összes funkciót, de vízjeleket ad a kimenetekhez. Vízjelmentes dokumentumokhoz ideiglenes vagy kereskedelmi licenc szükséges.
 
 ## Erőforrás

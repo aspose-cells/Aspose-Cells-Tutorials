@@ -183,20 +183,20 @@ Készen áll a kipróbálásra? Implementálja ezt a megoldást, és nézze meg,
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells-t anélkül, hogy azonnal licencet vásárolnék?**
-V1: Igen, próbálja ki az ingyenes próbaverziót a funkcióinak kiértékeléséhez.
+**Használhatom az Aspose.Cells-t anélkül, hogy azonnal licencet vásárolnék?**  
+Igen, próbálja ki az ingyenes próbaverziót a funkcióinak kiértékeléséhez.
 
-**2. kérdés: Lehetséges csak bizonyos munkalapokat HTML formátumban exportálni?**
-A2: Bár ez az útmutató a teljes munkafüzet exportálására összpontosít, a kódot módosíthatja úgy, hogy csak bizonyos munkalapokat exportáljon.
+**Lehetséges csak bizonyos munkalapokat HTML formátumban exportálni?**  
+Bár ez az útmutató a teljes munkafüzet exportálására összpontosít, a kódot módosíthatja úgy, hogy csak bizonyos munkalapokat exportáljon.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel az Aspose.Cells Java-hoz való beállításakor?**
+**Milyen gyakori problémák merülnek fel az Aspose.Cells Java-hoz való beállításakor?**  
 3. válasz: Győződjön meg arról, hogy a projekt függőségei megfelelően vannak konfigurálva. Ellenőrizze a verziószámokat a `pom.xml` vagy `build.gradle` egyezzenek meg a megadottakkal.
 
-**4. kérdés: Hogyan optimalizálhatom a teljesítményt nagyméretű Excel-fájlok használatakor?**
+**Hogyan optimalizálhatom a teljesítményt nagyméretű Excel-fájlok használatakor?**  
 4. válasz: A memóriahasználat hatékony kezelése érdekében érdemes az adatokat darabokban olvasni és feldolgozni.
 
-**5. kérdés: Az Aspose.Cells képes kezelni a titkosított Excel fájlokat?**
-V5: Igen, támogatja a titkosított fájlok megnyitását, ha megadja a helyes jelszót.
+**Az Aspose.Cells képes kezelni a titkosított Excel fájlokat?**  
+Igen, támogatja a titkosított fájlok megnyitását, ha megadja a helyes jelszót.
 
 ## Erőforrás
 

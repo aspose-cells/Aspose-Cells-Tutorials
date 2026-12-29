@@ -97,19 +97,20 @@ Az útmutató követésével megtanultad, hogyan kezelheted a titkosított Excel
 - Fontolja meg ennek a megoldásnak az integrálását nagyobb rendszerekbe, amelyek biztonságos adatkezelést igényelnek.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Cells-t .NET Core-ral?**
+
+**Használhatom az Aspose.Cells-t .NET Core-ral?**  
 Igen, az Aspose.Cells kompatibilis mind a .NET Framework, mind a .NET Core alkalmazásokkal.
 
-**2. kérdés: Hogyan kezeljem a titkosított fájlok megnyitásakor fellépő hibákat?**
+**Hogyan kezeljem a titkosított fájlok megnyitásakor fellépő hibákat?**  
 Mindig figyeld a fájlhozzáféréssel vagy helytelen jelszavakkal kapcsolatos kivételeket. Használj try-catch blokkokat a munkafüzet betöltési logikája körül a jobb hibakezelés érdekében.
 
-**3. kérdés: Van-e teljesítménybeli különbség a nagy Excel fájlok Aspose.Cells és más könyvtárak általi olvasása között?**
+**Van-e teljesítménybeli különbség a nagy Excel fájlok Aspose.Cells és más könyvtárak általi olvasása között?**  
 Az Aspose.Cells teljesítményre van optimalizálva, különösen nagy adathalmazok esetén, hatékony memóriakezelést és gyorsabb feldolgozási időket kínálva néhány alternatívához képest.
 
-**4. kérdés: Testreszabhatom az Aspose.Cells által használt titkosítási algoritmust?**
+**Testreszabhatom az Aspose.Cells által használt titkosítási algoritmust?**  
 Jelenleg csak jelszót adhat meg. Ha speciális titkosítási algoritmusokra van szüksége, érdemes lehet az adatokat az Excelen kívül előzetesen titkosítani az Aspose.Cells használata előtt.
 
-**5. kérdés: Hol találok további példákat és dokumentációt az Aspose.Cells-hez?**
+**Hol találok további példákat és dokumentációt az Aspose.Cells-hez?**  
 Fedezze fel tovább itt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és [Aspose támogatási fórumok](https://forum.aspose.com/c/cells/9) hogy mélyebben belemerüljünk a képességeibe.
 
 ## Erőforrás

@@ -145,20 +145,21 @@ Dengan menguasai perubahan tata letak di PivotTable menggunakan Aspose.Cells .NE
 **Cselekvésre ösztönzés**:Coba terapkan solusi ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
-A1: Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan di atas.
 
-**Q2: Dapatkah saya menggunakan Aspose.Cells dengan .NET Core?**
-A2: Ya, kompatibel dengan .NET Framework dan .NET Core.
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
+A: Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan di atas.
 
-**Q3: Format apa yang dapat saya ubah dari PivotTable menggunakan Aspose.Cells?**
-A3: Bentuk Kompak, Garis Besar, dan Tabular didukung.
+**Dapatkah saya menggunakan Aspose.Cells dengan .NET Core?**  
+A: Ya, kompatibel dengan .NET Framework dan .NET Core.
 
-**Q4: Apakah ada batasan kinerja saat menangani file Excel berukuran besar?**
-A4: Dengan manajemen memori yang tepat, Aspose.Cells menangani file besar secara efisien.
+**Format apa yang dapat saya ubah dari PivotTable menggunakan Aspose.Cells?**  
+A: Bentuk Kompak, Garis Besar, dan Tabular didukung.
 
-**Q5: Bagaimana cara mengajukan permohonan lisensi sementara?**
-A5: Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**Apakah ada batasan kinerja saat menangani file Excel berukuran besar?**  
+A: Dengan manajemen memori yang tepat, Aspose.Cells menangani file besar secara efisien.
+
+**Bagaimana cara mengajukan permohonan lisensi sementara?**  
+A: Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
 ## Erőforrás
 Untuk bacaan dan sumber daya lebih lanjut:

@@ -109,9 +109,8 @@ Untuk mengeksplorasi lebih jauh kemampuan Aspose.Cells:
 **Dapatkah saya menerapkan beberapa efek pada satu bentuk?**  
 A: Ya, Anda dapat menumpuk efek visual berbeda pada bentuk dengan mengakses metode masing-masing yang disediakan oleh Aspose.Cells.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
 A: Gunakan API streaming atau proses batch pada bagian file yang lebih kecil untuk mengelola penggunaan memori secara efektif.
-
 **Apakah ada dukungan untuk format lembar kerja lain selain Excel?**  
 A: Ya, Aspose.Cells mendukung berbagai format seperti CSV, ODS, dan lainnya melalui API yang serbaguna.
 

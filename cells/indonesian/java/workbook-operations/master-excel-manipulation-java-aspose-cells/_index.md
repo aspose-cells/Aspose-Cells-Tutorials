@@ -188,12 +188,11 @@ Coba terapkan solusi ini di proyek Anda berikutnya, dan jelajahi lebih banyak fu
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
 Gunakan metode yang menghemat memori dan buang benda-benda yang tidak lagi dibutuhkan.
 
 **Dapatkah saya memperbarui beberapa kontrol ActiveX sekaligus?**  
 Ulangi bentuk untuk mengakses dan memodifikasi setiap kontrol sesuai kebutuhan.
-
 **Apa saja masalah umum saat memuat buku kerja?**  
 Pastikan jalur berkas benar, dan berkas tidak rusak atau sedang digunakan.
 

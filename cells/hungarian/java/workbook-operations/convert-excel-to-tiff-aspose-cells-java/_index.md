@@ -151,20 +151,20 @@ Ebből az oktatóanyagból megtanultad, hogyan állíthatod be és valósíthato
 
 ## GYIK szekció (H2)
 
-**1. kérdés: Hogyan kezeljem a nagyméretű Excel fájlokat a konvertálás során?**
-A1: Növelje a Java heap méretét JVM paraméterekkel, például `-Xmx1024m` és szelektíven jelenítsen meg bizonyos oldalakat, ha a teljes munkafüzet kimenete nem szükséges.
+**Hogyan kezeljem a nagyméretű Excel fájlokat a konvertálás során?**  
+Növelje a Java heap méretét JVM paraméterekkel, például `-Xmx1024m` és szelektíven jelenítsen meg bizonyos oldalakat, ha a teljes munkafüzet kimenete nem szükséges.
 
-**2. kérdés: Az Aspose.Cells a TIFF-en kívül más formátumokat is konvertálhat?**
-A2: Igen, különféle képtípusokat támogat, beleértve a JPEG, PNG, BMP és egyebeket. Csak változtassa meg a `ImageType` beállítási lehetőségek között.
+**Az Aspose.Cells a TIFF-en kívül más formátumokat is konvertálhat?**  
+Igen, különféle képtípusokat támogat, beleértve a JPEG, PNG, BMP és egyebeket. Csak változtassa meg a `ImageType` beállítási lehetőségek között.
 
-**3. kérdés: Mi van, ha hibákba ütközöm a konvertálás során?**
+**Mi van, ha hibákba ütközöm a konvertálás során?**  
 3. válasz: Győződjön meg arról, hogy minden függőség megfelelően van konfigurálva, és a fájlok elérési útja érvényes. Hibaelhárítási tippekért tekintse át az Aspose dokumentációját.
 
-**4. kérdés: Van az Aspose.Cells ingyenes verziója tesztelésre?**
-A4: Teljes funkcionalitású próbalicenc érhető el, amely lehetővé teszi az összes funkció korlátozás nélküli ideiglenes tesztelését.
+**Van az Aspose.Cells ingyenes verziója tesztelésre?**  
+Teljes funkcionalitású próbalicenc érhető el, amely lehetővé teszi az összes funkció korlátozás nélküli ideiglenes tesztelését.
 
-**5. kérdés: Integrálhatom az Aspose.Cells-t más Java keretrendszerekkel vagy könyvtárakkal?**
-A5: Teljesen egyetértek! Kompatibilis a legtöbb Java alapú rendszerrel, és zökkenőmentesen integrálható a meglévő projektekbe.
+**Integrálhatom az Aspose.Cells-t más Java keretrendszerekkel vagy könyvtárakkal?**  
+Teljesen egyetértek! Kompatibilis a legtöbb Java alapú rendszerrel, és zökkenőmentesen integrálható a meglévő projektekbe.
 
 ## Erőforrások (H2)
 

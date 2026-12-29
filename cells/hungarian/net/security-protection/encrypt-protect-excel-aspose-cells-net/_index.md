@@ -130,20 +130,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan titkosíthatjuk és védhet
 A következő lépések magukban foglalhatják az Aspose.Cells fejlettebb képességeinek feltárását, vagy hasonló technikák alkalmazását más fájlformátumokra.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Cells for .NET-et licenc nélkül?**
-V1: Igen, de korlátozásokkal. Az ingyenes próbaverzió korlátozott funkciókat biztosít, és a kiértékelés idejére ideiglenes licencet szerezhet a teljes hozzáféréshez.
 
-**2. kérdés: Mi a különbség az XOR és a Strong Cryptographic Provider titkosítás között?**
-A2: Az XOR kevésbé biztonságos rövidebb kulcshosszakkal, míg az Erős Kriptográfiai Szolgáltató fokozott biztonságot kínál az RC4 titkosítás használatával.
+**Használhatom az Aspose.Cells for .NET-et licenc nélkül?**  
+Igen, de korlátozásokkal. Az ingyenes próbaverzió korlátozott funkciókat biztosít, és a kiértékelés idejére ideiglenes licencet szerezhet a teljes hozzáféréshez.
 
-**3. kérdés: Hogyan kezeljem a kivételeket fájlok Aspose.Cells-szel történő titkosítása során?**
+**Mi a különbség az XOR és a Strong Cryptographic Provider titkosítás között?**  
+Az XOR kevésbé biztonságos rövidebb kulcshosszakkal, míg az Erős Kriptográfiai Szolgáltató fokozott biztonságot kínál az RC4 titkosítás használatával.
+
+**Hogyan kezeljem a kivételeket fájlok Aspose.Cells-szel történő titkosítása során?**  
 3. válasz: Használjon try-catch blokkokat a kódjában a fájlműveletek során esetlegesen előforduló hibák szabályos kezeléséhez.
 
-**4. kérdés: Az Aspose.Cells csak bizonyos munkalapokat tud védeni egy Excel fájlon belül?**
+**Az Aspose.Cells csak bizonyos munkalapokat tud védeni egy Excel fájlon belül?**  
 4. válasz: Bár az Aspose.Cells a biztonsági beállításokat a munkafüzet szintjén alkalmazza, programozottan szabályozhatja az egyes munkalapok hozzáférési engedélyeit további .NET-funkciók használatával.
 
-**5. kérdés: Mi a maximális jelszóhossz, amelyet az Aspose.Cells engedélyez titkosításhoz?**
-A5: Az Aspose.Cells támogatja a legfeljebb 255 karakter hosszúságú robusztus jelszavakat.
+**Mi a maximális jelszóhossz, amelyet az Aspose.Cells engedélyez titkosításhoz?**  
+Az Aspose.Cells támogatja a legfeljebb 255 karakter hosszúságú robusztus jelszavakat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

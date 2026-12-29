@@ -146,24 +146,19 @@ Készen áll a megoldás bevezetésére? Kezdje el még ma, és egyszerűsítse 
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells-t nagy fájlokban lévő hiperhivatkozások szerkesztésére?**
-
+**Használhatom az Aspose.Cells-t nagy fájlokban lévő hiperhivatkozások szerkesztésére?**  
 Igen, az Aspose.Cells úgy lett kialakítva, hogy hatékonyan kezelje a nagy fájlokat. Az optimális eredmény elérése érdekében használja a fent említett teljesítménynövelő tippeket.
 
-**2. kérdés: Szükségem van licencre az Aspose.Cells összes funkciójának használatához?**
-
+**Szükségem van licencre az Aspose.Cells összes funkciójának használatához?**  
 A próbaverzió korlátain túlmutató teljes funkcionalitás eléréséhez ideiglenes vagy megvásárolt licenc szükséges.
 
-**3. kérdés: Hogyan frissíthetek csak bizonyos hiperhivatkozásokat bizonyos kritériumok alapján?**
-
+**Hogyan frissíthetek csak bizonyos hiperhivatkozásokat bizonyos kritériumok alapján?**  
 Feltételes logikát adhatsz hozzá a cikluson belül, amely végigmegy a hiperhivatkozásokon, hogy a frissítésekhez meghatározott hivatkozásokat célozzon meg.
 
-**4. kérdés: Lehetséges-e automatizálni ezt a folyamatot egy könyvtárban lévő több fájlra kiterjedően?**
-
+**Lehetséges-e automatizálni ezt a folyamatot egy könyvtárban lévő több fájlra kiterjedően?**  
 Igen, kiterjesztheti ezt a szkriptet úgy, hogy több Excel-fájlon is végighaladjon egy könyvtáron belül, és szükség szerint hiperhivatkozás-szerkesztéseket alkalmazzon.
 
-**5. kérdés: Milyen gyakori problémák merülhetnek fel a hiperhivatkozások szerkesztésekor, és hogyan javíthatom ki őket?**
-
+**Milyen gyakori problémák merülhetnek fel a hiperhivatkozások szerkesztésekor, és hogyan javíthatom ki őket?**  
 Győződjön meg arról, hogy minden fájlelérési út helyes. Ha a hibák továbbra is fennállnak, ellenőrizze a munkafüzet formátumkompatibilitását az Aspose.Cells fájllal.
 
 ## Erőforrás

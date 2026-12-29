@@ -145,20 +145,21 @@ Az Aspose.Cells .NET segítségével a PivotTables elrendezési módosításaina
 **Cselekvésre ösztönzés**Próbáld meg megvalósítani ezeket a megoldásokat a projektjeidben még ma!
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
+
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
 1. válasz: Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a fent látható módon.
 
-**2. kérdés: Használhatom az Aspose.Cells-t .NET Core-ral?**
-A2: Igen, kompatibilis mind a .NET Framework, mind a .NET Core rendszerrel.
+**Használhatom az Aspose.Cells-t .NET Core-ral?**  
+Igen, kompatibilis mind a .NET Framework, mind a .NET Core rendszerrel.
 
-**3. kérdés: Milyen formátumokba konvertálhatom a PivotTable-okat az Aspose.Cells használatával?**
-A3: A kompakt, a vázlatos és a táblázatos űrlapok támogatottak.
+**Milyen formátumokba konvertálhatom a PivotTable-okat az Aspose.Cells használatával?**  
+A kompakt, a vázlatos és a táblázatos űrlapok támogatottak.
 
-**4. kérdés: Vannak-e teljesítménykorlátozások nagyméretű Excel-fájlok kezelésekor?**
-A4: Megfelelő memóriakezeléssel az Aspose.Cells hatékonyan kezeli a nagy fájlokat.
+**Vannak-e teljesítménykorlátozások nagyméretű Excel-fájlok kezelésekor?**  
+Megfelelő memóriakezeléssel az Aspose.Cells hatékonyan kezeli a nagy fájlokat.
 
-**K5: Hogyan igényelhetek ideiglenes engedélyt?**
-A5: Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**Hogyan igényelhetek ideiglenes engedélyt?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
 ## Erőforrás
 További olvasmányokért és forrásokért:

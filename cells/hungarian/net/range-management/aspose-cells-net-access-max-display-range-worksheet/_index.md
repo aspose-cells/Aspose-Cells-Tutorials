@@ -144,20 +144,20 @@ Az Aspose.Cells további felfedezéséhez kísérletezzen olyan funkciókkal, mi
 
 ## GYIK szekció
 
-**1. kérdés: Mi a maximális megjelenítési tartomány?**
-A1: Az Excel-munkalap képernyőn jelenleg látható részére utal.
+**Mi a maximális megjelenítési tartomány?**  
+A: Az Excel-munkalap képernyőn jelenleg látható részére utal.
 
-**2. kérdés: Használhatom az Aspose.Cells for .NET-et egy kereskedelmi projektben?**
-A2: Igen, de hosszú távú használathoz licencet kell vásárolnia.
+**Használhatom az Aspose.Cells for .NET-et egy kereskedelmi projektben?**  
+A: Igen, de hosszú távú használathoz licencet kell vásárolnia.
 
-**3. kérdés: Hogyan kezelhetek hatékonyan nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-A3: Csak a szükséges adattartományokat dolgozza fel, és az objektumokat megfelelően semmisítse meg.
+**Hogyan kezelhetek hatékonyan nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+A: Csak a szükséges adattartományokat dolgozza fel, és az objektumokat megfelelően semmisítse meg.
 
-**4. kérdés: Mi van, ha a megjelenített tartomány null?**
-A4: Győződjön meg arról, hogy a munkalap látható adatokat tartalmaz, vagy módosítsa a nézetbeállításokat az Excelben, mielőtt programozottan hozzáférne.
+**Mi van, ha a megjelenített tartomány null?**  
+A: Győződjön meg arról, hogy a munkalap látható adatokat tartalmaz, vagy módosítsa a nézetbeállításokat az Excelben, mielőtt programozottan hozzáférne.
 
-**5. kérdés: Hogyan integrálhatom ezt a funkciót más rendszerekkel?**
-A5: Az Aspose.Cells kiterjedt API-ját használhatja az adatok exportálásához, importálásához és manipulálásához az integrációs feladatokhoz szükséges módon.
+**Hogyan integrálhatom ezt a funkciót más rendszerekkel?**  
+A: Az Aspose.Cells kiterjedt API-ját használhatja az adatok exportálásához, importálásához és manipulálásához az integrációs feladatokhoz szükséges módon.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

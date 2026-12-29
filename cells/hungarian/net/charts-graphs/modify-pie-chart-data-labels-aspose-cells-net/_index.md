@@ -129,20 +129,20 @@ Megtanultad, hogyan módosíthatod a kördiagram adatfeliratait az Aspose.Cells 
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells-t, ha nem használok .NET CLI-t?**
+**Hogyan telepíthetem az Aspose.Cells-t, ha nem használok .NET CLI-t?**  
 1. válasz: A Visual Studio csomagkezelő konzolját a fent látható módon használhatja. Alternatív megoldásként közvetlenül is letöltheti innen: [Aspose letöltések](https://releases.aspose.com/cells/net/).
 
-**2. kérdés: Módosíthatok más típusú diagramokat az Aspose.Cells segítségével?**
-A2: Igen, az Aspose.Cells különféle diagramtípusokat támogat, például sáv-, oszlop- és vonaldiagramokat.
+**Módosíthatok más típusú diagramokat az Aspose.Cells segítségével?**  
+Igen, az Aspose.Cells különféle diagramtípusokat támogat, például sáv-, oszlop- és vonaldiagramokat.
 
-**3. kérdés: Hogyan kezeljem az adatcímkék módosítása során fellépő hibákat?**
+**Hogyan kezeljem az adatcímkék módosítása során fellépő hibákat?**  
 3. válasz: Győződjön meg arról, hogy a fájlelérési utak helyesek, a diagram létezik a célmunkalapon, és a licencelés beállítása befejeződött, ha alkalmazható. További hibaelhárításért lásd: [Aspose fórumok](https://forum.aspose.com/c/cells/9).
 
-**4. kérdés: Az Aspose.Cells .NET kompatibilis az Excel összes verziójával?**
-A4: Igen, számos Excel formátumot támogat, beleértve az XLSX-et, az XLSM-et és egyebeket.
+**Az Aspose.Cells .NET kompatibilis az Excel összes verziójával?**  
+Igen, számos Excel formátumot támogat, beleértve az XLSX-et, az XLSM-et és egyebeket.
 
-**5. kérdés: Hogyan szabhatom testre az adatfeliratokat több adatsorhoz egy kördiagramban?**
-A5: Végigfutjuk mindegyiken `NSeries` a diagramon, és alkalmazza a bemutatotthoz hasonló lépéseket az egyes pontok módosításához.
+**Hogyan szabhatom testre az adatfeliratokat több adatsorhoz egy kördiagramban?**  
+Végigfutjuk mindegyiken `NSeries` a diagramon, és alkalmazza a bemutatotthoz hasonló lépéseket az egyes pontok módosításához.
 
 ## Erőforrás
 

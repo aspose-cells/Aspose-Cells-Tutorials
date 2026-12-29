@@ -180,20 +180,20 @@ Az Aspose.Cells képességeinek további felfedezéséhez érdemes lehet más fu
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezdhetem el az Aspose.Cells for Java használatát?**
+**Hogyan kezdhetem el az Aspose.Cells for Java használatát?**  
 1. válasz: Először is, add hozzá a könyvtárat függőségként a projektedhez Maven vagy Gradle használatával. Ezután ismerkedj meg az alapvető műveletekkel, például a munkafüzetek betöltésével és a munkalapok elérésével.
 
-**2. kérdés: Kezelhetem az Excel fájlokat anélkül, hogy telepítve lenne az Excel?**
-A2: Igen, az Aspose.Cells for Java a Microsoft Exceltől függetlenül működik, lehetővé téve az Excel-fájlok programozott olvasását, írását és módosítását.
+**Kezelhetem az Excel fájlokat anélkül, hogy telepítve lenne az Excel?**  
+Igen, az Aspose.Cells for Java a Microsoft Exceltől függetlenül működik, lehetővé téve az Excel-fájlok programozott olvasását, írását és módosítását.
 
-**3. kérdés: Milyen licencelési lehetőségek állnak rendelkezésre az Aspose.Cells esetében?**
+**Milyen licencelési lehetőségek állnak rendelkezésre az Aspose.Cells esetében?**  
 3. válasz: Kezdésként használhat egy 30 napos ingyenes próbalicencet. Hosszabbított használathoz igényeljen ideiglenes licencet, vagy vásároljon előfizetést.
 
-**4. kérdés: Hogyan kezelhetek hatékonyan nagy adathalmazokat Java-ban az Aspose.Cells használatával?**
-A4: Alkalmazzon bevált gyakorlatokat, például optimalizálja az adatszerkezeteket és kezelje hatékonyan a memóriát a nagyméretű Excel-fájlokkal való zökkenőmentes munka érdekében.
+**Hogyan kezelhetek hatékonyan nagy adathalmazokat Java-ban az Aspose.Cells használatával?**  
+Alkalmazzon bevált gyakorlatokat, például optimalizálja az adatszerkezeteket és kezelje hatékonyan a memóriát a nagyméretű Excel-fájlokkal való zökkenőmentes munka érdekében.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.Cells Java-ban való használatáról?**
-A5: Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) és további segítségért tekintse meg a támogatási fórumokat, a letöltési részt és a vásárlási lehetőségeket.
+**Hol találok további forrásokat az Aspose.Cells Java-ban való használatáról?**  
+Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) és további segítségért tekintse meg a támogatási fórumokat, a letöltési részt és a vásárlási lehetőségeket.
 
 ## Erőforrás
 

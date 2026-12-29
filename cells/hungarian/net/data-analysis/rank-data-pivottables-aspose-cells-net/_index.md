@@ -157,24 +157,19 @@ Próbáld meg megvalósítani ezeket a lépéseket a projektjeidben, és nézd m
 
 ## GYIK szekció
 
-**1. kérdés: Rangsorolhatom az adatokat a legkisebbtől a legnagyobbig az Aspose.Cells használatával?**
-
+**Rangsorolhatom az adatokat a legkisebbtől a legnagyobbig az Aspose.Cells használatával?**  
 Igen, beállíthatja `PivotFieldDataDisplayFormat.RankSmallestToLargest` fordított rangsorrend esetén.
 
-**2. kérdés: Hogyan kezelhetek több kimutatástáblát egy munkafüzetben?**
-
+**Hogyan kezelhetek több kimutatástáblát egy munkafüzetben?**  
 Minden egyes kimutatástáblához iterációval férhet hozzá a `worksheet.PivotTables` konfigurációk gyűjtése és alkalmazása szükség szerint.
 
-**3. kérdés: Mi van, ha az adatmezőmben nincsenek rangsorolható értékek?**
-
+**Mi van, ha az adatmezőmben nincsenek rangsorolható értékek?**  
 rangsoroló függvények alkalmazása előtt győződjön meg arról, hogy a forrásadatok érvényes numerikus bejegyzéseket tartalmaznak.
 
-**4. kérdés: Az Aspose.Cells kompatibilis az Excel összes verziójával?**
-
+**Az Aspose.Cells kompatibilis az Excel összes verziójával?**  
 Az Aspose.Cells számos Excel fájlformátumot támogat, beleértve az .xls és .xlsx fájlokat is. Mindig ellenőrizze a kompatibilitást az egyes funkciókhoz.
 
-**5. kérdés: Használhatom ezt a funkciót egy webes alkalmazásban?**
-
+**Használhatom ezt a funkciót egy webes alkalmazásban?**  
 Igen, az Aspose.Cells integrálható C#-ban vagy más kompatibilis, .NET keretrendszereket támogató nyelven írt webes alkalmazásokba.
 
 ## Erőforrás

@@ -175,20 +175,20 @@ Siap mengotomatiskan operasi Excel Anda? Terapkan solusinya hari ini, dan rasaka
 
 ## GYIK szekció
 
-**Q1: Apa itu Smart Marker di Aspose.Cells?**
-A1: Penanda Cerdas merupakan tempat penampung dalam berkas Excel yang diganti dengan data aktual selama pemrosesan.
+**Apa itu Smart Marker di Aspose.Cells?**  
+A: Penanda Cerdas merupakan tempat penampung dalam berkas Excel yang diganti dengan data aktual selama pemrosesan.
 
-**Q2: Dapatkah saya menggunakan Aspose.Cells untuk Java tanpa lisensi?**
-A2: Ya, tetapi Anda akan menemui keterbatasan. Untuk fungsionalitas penuh, dapatkan lisensi.
+**Dapatkah saya menggunakan Aspose.Cells untuk Java tanpa lisensi?**  
+A: Ya, tetapi Anda akan menemui keterbatasan. Untuk fungsionalitas penuh, dapatkan lisensi.
 
-**Q3: Bagaimana cara menangani kumpulan data besar di Aspose.Cells?**
-A3: Pertimbangkan untuk menggunakan API streaming dan memproses data secara bertahap untuk mengoptimalkan kinerja.
+**Bagaimana cara menangani kumpulan data besar di Aspose.Cells?**  
+A: Pertimbangkan untuk menggunakan API streaming dan memproses data secara bertahap untuk mengoptimalkan kinerja.
 
-**Q4: Apakah mungkin untuk menyesuaikan format file Excel yang dihasilkan?**
-A4: Tentu saja! Anda dapat mengatur berbagai opsi pemformatan seperti font, warna, dan gaya secara terprogram.
+**Apakah mungkin untuk menyesuaikan format file Excel yang dihasilkan?**  
+A: Tentu saja! Anda dapat mengatur berbagai opsi pemformatan seperti font, warna, dan gaya secara terprogram.
 
-**5. kérdés: Hol találok további példákat az Aspose.Cells használatára?**
-A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
+**Hol találok további példákat az Aspose.Cells használatára?**  
+A: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

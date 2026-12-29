@@ -139,25 +139,20 @@ Javasoljuk, hogy próbálja ki ezeket a megoldásokat, és nézze meg, hogyan tu
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan távolíthatom el az összes oldaltörést egy munkalapon?**
+**Hogyan távolíthatom el az összes oldaltörést egy munkalapon?**  
+A: Végigmegyünk minden egyes gyűjteményen (`HorizontalPageBreaks` és `VerticalPageBreaks`) és használd a `RemoveAt` módszer minden elemhez.
 
-A1: Végigmegyünk minden egyes gyűjteményen (`HorizontalPageBreaks` és `VerticalPageBreaks`) és használd a `RemoveAt` módszer minden elemhez.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagyméretű Excel fájlokat?**  
+A: Igen, teljesítményre van optimalizálva. Azonban mindig ügyeljen a memória hatékony kezelésére.
 
-**2. kérdés: Az Aspose.Cells hatékonyan tudja kezelni a nagyméretű Excel fájlokat?**
+**Van-e támogatás más programozási nyelvekhez is a C#-on kívül?**  
+A: Teljesen biztos! Az Aspose.Cells számos nyelvet támogat, az egyes környezetekhez igazított különböző könyvtárakon keresztül.
 
-A2: Igen, teljesítményre van optimalizálva. Azonban mindig ügyeljen a memória hatékony kezelésére.
+**Mi van, ha az Excel-fájl jelszóval védett?**  
+A: Az Aspose.Cells metódusokat biztosít a védett fájlok feloldásához és kezeléséhez, biztosítva, hogy szükség szerint manipulálhassa azokat.
 
-**3. kérdés: Van-e támogatás más programozási nyelvekhez is a C#-on kívül?**
-
-A3: Teljesen biztos! Az Aspose.Cells számos nyelvet támogat, az egyes környezetekhez igazított különböző könyvtárakon keresztül.
-
-**4. kérdés: Mi van, ha az Excel-fájl jelszóval védett?**
-
-A4: Az Aspose.Cells metódusokat biztosít a védett fájlok feloldásához és kezeléséhez, biztosítva, hogy szükség szerint manipulálhassa azokat.
-
-**5. kérdés: Hogyan tudhatok meg többet az Aspose.Cells speciális funkcióiról?**
-
-A5: Tekintse meg az átfogó [dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
+**Hogyan tudhatok meg többet az Aspose.Cells speciális funkcióiról?**  
+A: Tekintse meg az átfogó [dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 

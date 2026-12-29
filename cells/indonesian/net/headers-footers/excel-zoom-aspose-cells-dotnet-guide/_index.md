@@ -130,20 +130,21 @@ Anda telah menguasai pengaturan zoom lembar kerja menggunakan Aspose.Cells untuk
 Siap untuk meningkatkan keterampilan manajemen berkas Excel Anda? Terapkan teknik-teknik ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-**Q1: Dapatkah saya menyesuaikan zoom pada beberapa lembar kerja sekaligus?**
-A1: Ya, ulangi setiap objek lembar kerja dalam buku kerja menggunakan `workbook.Worksheets` gyűjtemény.
 
-**Q2: Bagaimana jika pengaturan zoom saya tidak diterapkan dengan benar?**
-A2: Pastikan aliran berkas dibuka dalam mode baca/tulis dan tidak ada pengecualian yang terjadi selama pemrosesan.
+**Dapatkah saya menyesuaikan zoom pada beberapa lembar kerja sekaligus?**  
+A: Ya, ulangi setiap objek lembar kerja dalam buku kerja menggunakan `workbook.Worksheets` gyűjtemény.
 
-**Q3: Apakah Aspose.Cells kompatibel dengan semua versi .NET?**
-A3: Aspose.Cells mendukung berbagai kerangka kerja .NET, termasuk Core dan Framework. Selalu periksa kompatibilitas untuk versi tertentu.
+**Bagaimana jika pengaturan zoom saya tidak diterapkan dengan benar?**  
+A: Pastikan aliran berkas dibuka dalam mode baca/tulis dan tidak ada pengecualian yang terjadi selama pemrosesan.
 
-**4. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
-A4: Gunakan fitur pengoptimalan memori yang disediakan oleh Aspose.Cells untuk mengelola kumpulan data besar secara efektif.
+**Apakah Aspose.Cells kompatibel dengan semua versi .NET?**  
+A: Aspose.Cells mendukung berbagai kerangka kerja .NET, termasuk Core dan Framework. Selalu periksa kompatibilitas untuk versi tertentu.
 
-**Q5: Apakah ada batasan pada tingkat zoom?**
-A5: Tingkat pembesaran biasanya berkisar antara 10% hingga 400%. Pastikan tingkat yang Anda inginkan berada dalam rentang ini agar dapat diaplikasikan dengan tepat.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+A: Gunakan fitur pengoptimalan memori yang disediakan oleh Aspose.Cells untuk mengelola kumpulan data besar secara efektif.
+
+**Apakah ada batasan pada tingkat zoom?**  
+A: Tingkat pembesaran biasanya berkisar antara 10% hingga 400%. Pastikan tingkat yang Anda inginkan berada dalam rentang ini agar dapat diaplikasikan dengan tepat.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

@@ -149,19 +149,19 @@ Következő lépésként érdemes lehet az Aspose.Cells egyéb funkcióit is meg
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells-t Java 11-ben?**  
+**Használhatom az Aspose.Cells-t Java 11-ben?**  
 Igen, az Aspose.Cells támogatja a JDK összes újabb verzióját, beleértve a 11-es és újabb verziókat is.
 
-**2. kérdés: Mi van, ha a HTML-kódom képeket tartalmaz?**  
+**Mi van, ha a HTML-kódom képeket tartalmaz?**  
 Az Aspose.Cells elsősorban szöveges adatokat kezel. Összetett HTML esetén érdemes lehet előfeldolgozással kinyerni a csak szöveges tartalmat.
 
-**3. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
 Használja ki a könyvtárban elérhető memóriaoptimalizálási beállításokat az erőforrás-felhasználás hatékony kezeléséhez.
 
-**4. kérdés: Van-e korlátozás az automatikusan illeszthető sorok/oszlopok számára?**  
+**Van-e korlátozás az automatikusan illeszthető sorok/oszlopok számára?**  
 Bár nincsenek explicit sor-/oszlopkorlátok, a teljesítmény romolhat a túlzottan nagy táblázatok esetén. 
 
-**5. kérdés: Testreszabhatom-e tovább a cellák megjelenését?**  
+**Testreszabhatom-e tovább a cellák megjelenését?**  
 Abszolút! Az Aspose.Cells széleskörű stílusbeállításokat kínál betűtípusokhoz, színekhez, szegélyekhez és egyebekhez.
 
 ## Erőforrás

@@ -186,19 +186,19 @@ Tudásod további bővítéséhez érdemes lehet felfedezni az Aspose.Cells fejl
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells elsődleges felhasználási módja Java-ban?**
-A1: Java alkalmazásokban Excel-fájlok programozott létrehozására, kezelésére és formázására szolgál.
+**Mi az Aspose.Cells elsődleges felhasználási módja Java-ban?**  
+Java alkalmazásokban Excel-fájlok programozott létrehozására, kezelésére és formázására szolgál.
 
-**2. kérdés: Használhatom az Aspose.Cells-t licenc nélkül?**
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
 2. válasz: Igen, de korlátozásokkal. Ingyenes próbalicenc vásárolható a teljes funkciók ideiglenes eléréséhez.
 
-**3. kérdés: Hogyan kezelhetek nagy adathalmazokat Excelben az Aspose.Cells használatával?**
-A3: Használjon tömeges műveletekhez tervezett beépített metódusokat a teljesítmény javítása és az erőforrások hatékony kezelése érdekében.
+**Hogyan kezelhetek nagy adathalmazokat Excelben az Aspose.Cells használatával?**  
+Használjon tömeges műveletekhez tervezett beépített metódusokat a teljesítmény javítása és az erőforrások hatékony kezelése érdekében.
 
-**4. kérdés: Lehetséges teljes oszlopokat vagy sorokat formázni az Aspose.Cells segítségével?**
+**Lehetséges teljes oszlopokat vagy sorokat formázni az Aspose.Cells segítségével?**  
 4. válasz: Igen, a stílusokat sor- vagy oszlopszinten is alkalmazhatja, nem csak az egyes cellák szintjén.
 
-**5. kérdés: Mi a teendő, ha hibákba ütközöm a munkafüzet mentése közben?**
+**Mi a teendő, ha hibákba ütközöm a munkafüzet mentése közben?**  
 5. válasz: Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik írási jogosultságokkal a könyvtárhoz. A további hibaelhárítás érdekében ellenőrizze a kódjában található kivételeket.
 
 ## Erőforrás

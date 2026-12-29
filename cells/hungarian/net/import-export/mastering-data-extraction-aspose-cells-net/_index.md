@@ -161,19 +161,20 @@ A készségeid további fejlesztéséhez:
 Miért ne próbálnád meg alkalmazni a ma tanultakat? Töltsd le az ingyenes próbaverziót, és kezdj el kísérletezni az Aspose.Cells for .NET-tel. Merülj el mélyebben, fedezz fel több funkciót, és nézd meg, hogyan alakíthatja át az adatkezelési folyamataidat!
 
 ## GYIK szekció
-**1. kérdés: Mire használják az Aspose.Cells for .NET-et?**  
+
+**Mire használják az Aspose.Cells for .NET-et?**  
 V: Ez egy olyan függvénykönyvtár, amely Excel-táblázatok programozott kezelésére szolgál .NET alkalmazásokban.
 
-**2. kérdés: Hogyan kezelhetem a különböző adattípusokat a cellákban az Aspose.Cells használatával?**  
+**Hogyan kezelhetem a különböző adattípusokat a cellákban az Aspose.Cells használatával?**  
 V: Használja a `Cell.Type` tulajdonság és a megfelelő módszerek, mint például `StringValue`, `DoubleValue`stb., adott adattípusok lekéréséhez.
 
-**3. kérdés: Használhatom az Aspose.Cells-t nagyméretű Excel-fájlokhoz?**  
+**Használhatom az Aspose.Cells-t nagyméretű Excel-fájlokhoz?**  
 V: Igen, de az optimális teljesítmény érdekében érdemes megfontolni a memóriakezelési technikákat és a adattömbök feldolgozását.
 
-**4. kérdés: Van elérhető ingyenes verziója az Aspose.Cells-nek?**  
+**Van elérhető ingyenes verziója az Aspose.Cells-nek?**  
 V: Elérhető egy próbaverzió, amely lehetővé teszi a könyvtár funkcióinak korlátozás nélküli tesztelését.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.Cells for .NET-ről?**  
+**Hol találok további forrásokat az Aspose.Cells for .NET-ről?**  
 V: Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és a támogató fórumuk átfogó útmutatókat és közösségi beszélgetéseket kínál.
 
 ## Erőforrás

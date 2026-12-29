@@ -150,20 +150,20 @@ Készen állsz kipróbálni? Alkalmazd ezeket a technikákat a projektjeidben, �
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a nagyméretű Excel-fájlokat a metaadatok kezelésekor?**
-A1: Optimalizálja a teljesítményt a fájlok kötegelt feldolgozásával és a memória hatékony kezelésének biztosításával.
+**Hogyan kezelhetem a nagyméretű Excel-fájlokat a metaadatok kezelésekor?**  
+A: Optimalizálja a teljesítményt a fájlok kötegelt feldolgozásával és a memória hatékony kezelésének biztosításával.
 
-**2. kérdés: Módosíthatom több munkalap tulajdonságait egy munkafüzeten belül?**
-A2: Igen, az Aspose.Cells lehetővé teszi a tulajdonságok kezelését mind munkafüzet, mind munkalap szinten.
+**Módosíthatom több munkalap tulajdonságait egy munkafüzeten belül?**  
+A: Igen, az Aspose.Cells lehetővé teszi a tulajdonságok kezelését mind munkafüzet, mind munkalap szinten.
 
-**3. kérdés: Mi van, ha hibákba ütközöm a metaadatok betöltése során?**
-A3: Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy az Aspose.Cells támogatja a fájlformátumot.
+**Mi van, ha hibákba ütközöm a metaadatok betöltése során?**  
+A: Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy az Aspose.Cells támogatja a fájlformátumot.
 
-**4. kérdés: Vannak-e korlátozások az egyéni dokumentumtulajdonságok típusára vonatkozóan?**
-A4: Bár a legtöbb adattípus támogatott, mindig ügyeljen az Excel tulajdonságkorlátaival való kompatibilitásra.
+**Vannak-e korlátozások az egyéni dokumentumtulajdonságok típusára vonatkozóan?**  
+A: Bár a legtöbb adattípus támogatott, mindig ügyeljen az Excel tulajdonságkorlátaival való kompatibilitásra.
 
-**5. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-A5: Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/cells/9) közösségi és szakmai segítségért.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+A: Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/cells/9) közösségi és szakmai segítségért.
 
 ## Erőforrás
 - **Dokumentáció:** Fedezze fel az átfogó [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/) hogy többet megtudjon.

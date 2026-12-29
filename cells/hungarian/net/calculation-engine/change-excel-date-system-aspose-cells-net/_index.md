@@ -123,19 +123,19 @@ Készen állsz kipróbálni? Vezesd be a megoldást a projektjeidbe, és tapaszt
 
 ## GYIK szekció
 
-**1. kérdés: Visszaválthatok az 1904-es dátumrendszerről az 1899-esre az Aspose.Cells .NET használatával?**
+**Visszaválthatok az 1904-es dátumrendszerről az 1899-esre az Aspose.Cells .NET használatával?**  
 A1. Igen, beállítva `workbook.Settings.Date1904` hogy `false` a változtatások visszavonásához.
 
-**2. kérdés: Melyek a leggyakoribb hibák a dátumrendszer Excel-munkafüzetekben történő módosításakor?**
+**Melyek a leggyakoribb hibák a dátumrendszer Excel-munkafüzetekben történő módosításakor?**  
 A2. Tipikus problémák lehetnek a fájlelérési útvonal hibák vagy a helytelen fájlkiterjesztések. Győződjön meg arról, hogy az elérési utak és a formátumok helyesek.
 
-**3. kérdés: Hogyan kezeli az Aspose.Cells a nagyméretű Excel fájlokat a konvertálás során?**
+**Hogyan kezeli az Aspose.Cells a nagyméretű Excel fájlokat a konvertálás során?**  
 A3. Hatékonyan kezeli a memóriát, de rendkívül nagy fájlok esetén érdemes lehet kisebb részekre bontani őket.
 
-**4. kérdés: Van-e teljesítménybeli különbség az 1899-es és az 1904-es dátumrendszer között?**
+**Van-e teljesítménybeli különbség az 1899-es és az 1904-es dátumrendszer között?**  
 4. válasz. A teljesítmény hasonló; azonban a kompatibilitás a regionális beállításoktól függően javulhat.
 
-**5. kérdés: Az Aspose.Cells automatizálhatja az Excel-feladatokat a dátumrendszer módosításán túl is?**
+**Az Aspose.Cells automatizálhatja az Excel-feladatokat a dátumrendszer módosításán túl is?**  
 A5. Teljesen! Funkciókat kínál Excel-fájlok programozott létrehozásához, szerkesztéséhez, konvertálásához és elemzéséhez.
 
 ## Erőforrás

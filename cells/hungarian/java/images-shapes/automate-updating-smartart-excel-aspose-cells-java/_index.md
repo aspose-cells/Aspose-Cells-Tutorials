@@ -147,20 +147,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.Cel
 
 ## GYIK szekció (H2)
 
-**1. kérdés: Frissíthetek egyszerre több SmartArt-grafikát?**
+**Frissíthetek egyszerre több SmartArt-grafikát?**  
 1. válasz: Igen, az alakzatokon való végighaladással frissítéseket alkalmazhat több SmartArt-összetevőre is egy munkafüzeten belül.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
-A2: Optimalizálja kódját a teljesítmény érdekében a memóriahasználat és a feldolgozási idők hatékony kezelésével.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+Optimalizálja kódját a teljesítmény érdekében a memóriahasználat és a feldolgozási idők hatékony kezelésével.
 
-**3. kérdés: Vissza lehet-e állítani az Aspose.Cells segítségével végrehajtott módosításokat?**
-V3: Igen, a frissítések alkalmazása előtt készítsen biztonsági másolatot az eredeti fájlokról, hogy szükség esetén könnyen visszaállíthassa azokat.
+**Vissza lehet-e állítani az Aspose.Cells segítségével végrehajtott módosításokat?**  
+Igen, a frissítések alkalmazása előtt készítsen biztonsági másolatot az eredeti fájlokról, hogy szükség esetén könnyen visszaállíthassa azokat.
 
-**4. kérdés: Mi az előnye az alakzatokban elhelyezett helyettesítő szövegnek?**
-A4: Az alternatív szöveg javítja az akadálymentesítést és kontextust biztosít a képernyőolvasó felhasználók számára.
+**Mi az előnye az alakzatokban elhelyezett helyettesítő szövegnek?**  
+Az alternatív szöveg javítja az akadálymentesítést és kontextust biztosít a képernyőolvasó felhasználók számára.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.Cells for Java-hoz?**
-A5: Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/cells/java/) vagy további útmutatásért látogasson el a támogatási fórumokra.
+**Hol találok további forrásokat az Aspose.Cells for Java-hoz?**  
+Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/cells/java/) vagy további útmutatásért látogasson el a támogatási fórumokra.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).

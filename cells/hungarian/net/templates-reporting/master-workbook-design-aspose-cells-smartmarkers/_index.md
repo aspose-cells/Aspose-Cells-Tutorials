@@ -190,11 +190,11 @@ Következő lépésként érdemes lehet az Aspose.Cells fejlettebb funkcióit fe
 
 ## GYIK szekció
 
-**1. kérdés: Mik azok a SmartMarkerek az Aspose.Cells-ben?**
+**Mik azok a SmartMarkerek az Aspose.Cells-ben?**  
 A SmartMarkerek lehetővé teszik az Excel sabloncellák közvetlen összekapcsolását az adatforrás mezőivel, így a dinamikus frissítések zökkenőmentesek.
 
-**2. kérdés: Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
 Fontolja meg a munkafüzetek kisebb kötegekben történő feldolgozását, és hatékony adatszerkezetek használatát a memóriahasználat hatékony kezelése érdekében.
 
-**3. kérdés: Használhatom a SmartMarkereket nem Excel fájlformátumokhoz?**
+**Használhatom a SmartMarkereket nem Excel fájlformátumokhoz?**  
 Az Aspose.Cells elsősorban Excel fájlokhoz készült; azonban más fájlformátumokat is konvertálhat Excel formátumba a SmartMarkers alkalmazása előtt.

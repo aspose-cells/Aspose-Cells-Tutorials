@@ -191,14 +191,14 @@ Siap untuk meningkatkan keterampilan integrasi Java dan Excel Anda? Cobalah mene
 
 ## GYIK szekció
 
-**1. kérdés:** Bagaimana cara menangani pengecualian saat menggunakan Aspose.Cells?
-- **A1:** Gunakan blok try-catch di sekitar operasi kritis. Periksa [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk jenis pengecualian tertentu.
+**Bagaimana cara menangani pengecualian saat menggunakan Aspose.Cells?**  
+Gunakan blok try-catch di sekitar operasi kritis. Periksa [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk jenis pengecualian tertentu.
 
-**2. kérdés:** Ingyenesen használhatom az Aspose.Cells-t?
-- **A2:** Ya, unduh uji coba gratis dari [Halaman Uji Coba Gratis](https://releases.aspose.com/cells/java/)Untuk penggunaan yang lebih lama tanpa batasan, pertimbangkan untuk memperoleh lisensi sementara atau penuh.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, unduh uji coba gratis dari [Halaman Uji Coba Gratis](https://releases.aspose.com/cells/java/)Untuk penggunaan yang lebih lama tanpa batasan, pertimbangkan untuk memperoleh lisensi sementara atau penuh.
 
-**3. kérdés:** Apa saja masalah umum saat mengintegrasikan Java dengan Aspose.Cells?
-- **A3:** Masalah umum termasuk versi dependensi yang salah dan lisensi yang salah dikonfigurasi. Pastikan Anda `pom.xml` vagy `build.gradle` berkas telah diatur dengan benar.
+**Apa saja masalah umum saat mengintegrasikan Java dengan Aspose.Cells?**  
+Masalah umum termasuk versi dependensi yang salah dan lisensi yang salah dikonfigurasi. Pastikan Anda `pom.xml` vagy `build.gradle` berkas telah diatur dengan benar.
 
 **4. negyedév:** Bagaimana cara menyesuaikan keluaran data di Excel menggunakan Aspose.Cells?
 - **A4:** Gunakan opsi gaya sel yang disediakan oleh Aspose.Cells untuk memformat angka, teks, dan lainnya.

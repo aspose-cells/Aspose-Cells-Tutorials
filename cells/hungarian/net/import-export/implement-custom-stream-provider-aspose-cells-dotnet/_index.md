@@ -141,20 +141,20 @@ Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat a projekt
 
 ## GYIK szekció
 
-**1. kérdés: Mi az elsődleges felhasználási esete egy egyéni streamszolgáltatónak az Aspose.Cells-ben?**
-A1: Külső erőforrások, például Excel-munkafüzeten belül összekapcsolt képek vagy dokumentumok hatékony kezelése.
+**Mi az elsődleges felhasználási esete egy egyéni streamszolgáltatónak az Aspose.Cells-ben?**  
+A: Külső erőforrások, például Excel-munkafüzeten belül összekapcsolt képek vagy dokumentumok hatékony kezelése.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET-et a projektembe?**
-A2: Használja a .NET parancssori felületet a következővel: `dotnet add package Aspose.Cells` vagy a Csomagkezelőt a `PM> NuGet\Install-Package Aspose.Cells`.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et a projektembe?**  
+A: Használja a .NET parancssori felületet a következővel: `dotnet add package Aspose.Cells` vagy a Csomagkezelőt a `PM> NuGet\Install-Package Aspose.Cells`.
 
-**3. kérdés: Használhatom az Aspose.Cells-t anélkül, hogy azonnal licencet vásárolnék?**
-A3: Igen, ingyenes próbaverzióval kezdheti a funkcióinak kiértékelését.
+**Használhatom az Aspose.Cells-t anélkül, hogy azonnal licencet vásárolnék?**  
+A: Igen, ingyenes próbaverzióval kezdheti a funkcióinak kiértékelését.
 
-**4. kérdés: Milyen ajánlott eljárások vannak a streamszolgáltatók használatához nagyméretű Excel-fájlokban?**
-A4: A teljesítmény optimalizálása adatfolyamok gyorsítótárazásával és hatékony memóriakezelési technikák alkalmazásával.
+**Milyen ajánlott eljárások vannak a streamszolgáltatók használatához nagyméretű Excel-fájlokban?**  
+A: A teljesítmény optimalizálása adatfolyamok gyorsítótárazásával és hatékony memóriakezelési technikák alkalmazásával.
 
-**5. kérdés: Hol találok további információt az Aspose.Cells .NET API-ról?**
-A5: Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
+**Hol találok további információt az Aspose.Cells .NET API-ról?**  
+A: Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

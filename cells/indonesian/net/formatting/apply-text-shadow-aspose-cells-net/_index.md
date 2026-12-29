@@ -113,20 +113,21 @@ Anda telah berhasil mempelajari cara menerapkan efek bayangan teks di Excel meng
 Jelajahi fitur Aspose.Cells lainnya, seperti kustomisasi bagan dan manipulasi data, untuk lebih menyempurnakan aplikasi Excel Anda.
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
-A: Gunakan manajer paket NuGet dengan `Install-Package Aspose.Cells`.
 
-**Q2: Dapatkah saya menerapkan efek teks ke bentuk selain Kotak Teks?**
-A: Ya, metode serupa dapat diterapkan pada jenis bentuk lainnya.
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
+Gunakan manajer paket NuGet dengan `Install-Package Aspose.Cells`.
 
-**Q3: Bagaimana jika efek bayangan saya tidak muncul seperti yang diharapkan?**
-A: Pastikan Anda `PresetShadowType` diatur dengan benar dan warna font kontras dengan latar belakang.
+**Dapatkah saya menerapkan efek teks ke bentuk selain Kotak Teks?**  
+Ya, metode serupa dapat diterapkan pada jenis bentuk lainnya.
 
-**Q4: Apakah ada persyaratan lisensi untuk Aspose.Cells?**
-A: Ya, lisensi diperlukan untuk penggunaan komersial. Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara.
+**Bagaimana jika efek bayangan saya tidak muncul seperti yang diharapkan?**  
+Pastikan Anda `PresetShadowType` diatur dengan benar dan warna font kontras dengan latar belakang.
 
-**Q5: Di mana saya dapat menemukan dokumentasi lebih lanjut tentang fitur Aspose.Cells?**
-V: Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
+**Apakah ada persyaratan lisensi untuk Aspose.Cells?**  
+Ya, lisensi diperlukan untuk penggunaan komersial. Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara.
+
+**Di mana saya dapat menemukan dokumentasi lebih lanjut tentang fitur Aspose.Cells?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose Cells dokumentáció](https://reference.aspose.com/cells/net/).

@@ -118,20 +118,21 @@ Mostanra már alaposan ismernie kell, hogyan konvertálhat Excel fájlokat DOCX 
 Javasoljuk, hogy próbáld meg megvalósítani ezt a megoldást a projektjeidben. Jó programozást!
 
 ## GYIK szekció
-**1. kérdés: Konvertálhatok egyszerre több Excel fájlt?**
-V1: Igen, végigmegyek egy fájlelérési utak gyűjteményén, és alkalmazom a konverziós logikát ebben a ciklusban.
 
-**2. kérdés: Lehetséges-e megőrizni az összetett formázást a konvertálás során?**
-A2: Az Aspose.Cells mindent megtesz a formázás megőrzése érdekében. Egyes bonyolult stílusok azonban manuális módosításokat igényelhetnek a konvertálás után.
+**Konvertálhatok egyszerre több Excel fájlt?**  
+Igen, végigmegyek egy fájlelérési utak gyűjteményén, és alkalmazom a konverziós logikát ebben a ciklusban.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
+**Lehetséges-e megőrizni az összetett formázást a konvertálás során?**  
+Az Aspose.Cells mindent megtesz a formázás megőrzése érdekében. Egyes bonyolult stílusok azonban manuális módosításokat igényelhetnek a konvertálás után.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
 3. válasz: Fontolja meg a fájl kisebb részekre bontását, vagy a .NET alkalmazás memóriahasználatának optimalizálását.
 
-**4. kérdés: Mi van, ha a konvertált DOCX fájlom nem nyílik meg megfelelően a Wordben?**
+**Mi van, ha a konvertált DOCX fájlom nem nyílik meg megfelelően a Wordben?**  
 4. válasz: Győződjön meg róla, hogy az Aspose.Cells könyvtár naprakész. Kompatibilitási problémák adódhatnak az elavult verziókból.
 
-**5. kérdés: Használható ez a módszer kötegelt feldolgozási feladatokhoz?**
-A5: Feltétlenül! Automatizálja a konverziós folyamatot egy ütemezőeszközzel vagy szkripttel való integrálással.
+**Használható ez a módszer kötegelt feldolgozási feladatokhoz?**  
+Feltétlenül! Automatizálja a konverziós folyamatot egy ütemezőeszközzel vagy szkripttel való integrálással.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

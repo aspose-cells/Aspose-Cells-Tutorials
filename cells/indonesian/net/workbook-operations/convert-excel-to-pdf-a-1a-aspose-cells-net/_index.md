@@ -138,20 +138,20 @@ Készen állsz a kezdésre? Implementáld ezt a megoldást a projektedbe még ma
 
 ## GYIK szekció
 
-**1. kérdés: Mit jelent a PDF/A-1a megfelelőség?**
-A1: A PDF/A-1a az elektronikus dokumentumok hosszú távú megőrzésére szolgáló szabvány, amely biztosítja, hogy azok hosszú távon is hozzáférhetőek maradjanak.
+**Mit jelent a PDF/A-1a megfelelőség?**  
+A PDF/A-1a az elektronikus dokumentumok hosszú távú megőrzésére szolgáló szabvány, amely biztosítja, hogy azok hosszú távon is hozzáférhetőek maradjanak.
 
-**2. kérdés: Konvertálhatok egyszerre több Excel fájlt?**
-A2: Igen, a fájlelérési utak listájának iterálásával és a konverziós logika mindegyikre történő alkalmazásával.
+**Konvertálhatok egyszerre több Excel fájlt?**  
+Igen, a fájlelérési utak listájának iterálásával és a konverziós logika mindegyikre történő alkalmazásával.
 
-**3. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-A3: Hatékony memóriakezelési technikákat használjon, például az objektumok azonnali megsemmisítését használat után.
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+Hatékony memóriakezelési technikákat használjon, például az objektumok azonnali megsemmisítését használat után.
 
-**4. kérdés: Vannak-e korlátozások az Aspose.Cells ingyenes próbaverziójának használatára vonatkozóan?**
+**Vannak-e korlátozások az Aspose.Cells ingyenes próbaverziójának használatára vonatkozóan?**  
 4. válasz: Az ingyenes próbaverzióhoz tartozhatnak értékelési vízjelek vagy fájlméret-korlátok; szükség esetén érdemes lehet ideiglenes licencet kérni.
 
-**5. kérdés: Testreszabhatom tovább a PDF kimenetet?**
-V5: Igen, az Aspose.Cells széleskörű lehetőségeket kínál a PDF dokumentumok megjelenésének és metaadatainak testreszabására.
+**Testreszabhatom tovább a PDF kimenetet?**  
+Igen, az Aspose.Cells széleskörű lehetőségeket kínál a PDF dokumentumok megjelenésének és metaadatainak testreszabására.
 
 ## Erőforrás
 

@@ -162,20 +162,20 @@ Készen állsz, hogy a .NET Excel-manipulációidat a következő szintre emeld?
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-A1: Használjon memóriahatékony gyakorlatokat, például streamelést és kötegelt feldolgozást a nagy adathalmazok hatékony kezeléséhez.
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+A: Használjon memóriahatékony gyakorlatokat, például streamelést és kötegelt feldolgozást a nagy adathalmazok hatékony kezeléséhez.
 
-**2. kérdés: Az Aspose.Cells tud több munkalapot egyszerre támogatni?**
-A2: Igen, egyetlen munkafüzet-példányon belül több munkalapon is elérheti és módosíthatja az adatokat.
+**Az Aspose.Cells tud több munkalapot egyszerre támogatni?**  
+A: Igen, egyetlen munkafüzet-példányon belül több munkalapon is elérheti és módosíthatja az adatokat.
 
-**3. kérdés: Mi a teendő, ha hibákba ütközöm a keresés-csere folyamat során?**
-A3: Győződjön meg arról, hogy a keresési kifejezések helyesen vannak definiálva, és hogy a cellatartományok pontosan tükrözik a célzott területeket.
+**Mi a teendő, ha hibákba ütközöm a keresés-csere folyamat során?**  
+A: Győződjön meg arról, hogy a keresési kifejezések helyesen vannak definiálva, és hogy a cellatartományok pontosan tükrözik a célzott területeket.
 
-**4. kérdés: Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-A4: Támogatja a .NET Framework, a .NET Core és a Xamarin rendszereket. Az egyes verziók kompatibilitását a hivatalos dokumentációban ellenőrizheti.
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+A: Támogatja a .NET Framework, a .NET Core és a Xamarin rendszereket. Az egyes verziók kompatibilitását a hivatalos dokumentációban ellenőrizheti.
 
-**5. kérdés: Hogyan automatizálhatom az Excel fájlok generálását az Aspose.Cells használatával?**
-A5: Használja ki az Aspose.Cells képességeit Excel-fájlok programozott létrehozásához, kezeléséhez és mentéséhez a .NET-alkalmazásaiban.
+**Hogyan automatizálhatom az Excel fájlok generálását az Aspose.Cells használatával?**  
+A: Használja ki az Aspose.Cells képességeit Excel-fájlok programozott létrehozásához, kezeléséhez és mentéséhez a .NET-alkalmazásaiban.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

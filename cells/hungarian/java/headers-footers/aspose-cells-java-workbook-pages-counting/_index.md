@@ -166,20 +166,21 @@ Fedezze fel az Aspose.Cells további funkcióit, például az adatkezelési vagy
 Próbálja ki a megoldás bevezetését a projektjeiben még ma, és nézze meg, hogyan egyszerűsítheti a munkafolyamatát!
 
 ## GYIK szekció
-**1. kérdés: Kiszámíthatom az oldalak számát egy munkalapon belüli adott tartományokra vonatkozóan?**
-A1: Az Aspose.Cells jelenleg támogatja a teljes munkafüzetek vagy munkalapok oldalszámának kiszámítását. Tartományspecifikus számításokhoz érdemes lehet az adatokat külön lapokra osztani.
 
-**2. kérdés: Hogyan befolyásolják a nyomtatási beállítások az oldalak számát?**
-A2: A nyomtatási beállítások, mint például a papírméret és a tájolás, közvetlenül befolyásolják a kiszámított oldalszámot. A pontos eredmények érdekében győződjön meg arról, hogy ezek megfelelnek a kívánt kimenetnek.
+**Kiszámíthatom az oldalak számát egy munkalapon belüli adott tartományokra vonatkozóan?**  
+Az Aspose.Cells jelenleg támogatja a teljes munkafüzetek vagy munkalapok oldalszámának kiszámítását. Tartományspecifikus számításokhoz érdemes lehet az adatokat külön lapokra osztani.
 
-**3. kérdés: Van-e korlátozás a munkafüzet vagy a munkalap méretére az oldalak számlálásakor?**
+**Hogyan befolyásolják a nyomtatási beállítások az oldalak számát?**  
+A nyomtatási beállítások, mint például a papírméret és a tájolás, közvetlenül befolyásolják a kiszámított oldalszámot. A pontos eredmények érdekében győződjön meg arról, hogy ezek megfelelnek a kívánt kimenetnek.
+
+**Van-e korlátozás a munkafüzet vagy a munkalap méretére az oldalak számlálásakor?**  
 3. válasz: Az Aspose.Cells hatékonyan kezeli a nagy fájlokat, de a teljesítmény a rendszer erőforrásaitól függően változhat. Működés közben rendszeresen figyelje a memóriahasználatot.
 
-**4. kérdés: Mennyibe kerül az Aspose.Cells licencelése?**
-A4: A licencelési költségek az Ön konkrét felhasználási esetétől és a feldolgozott dokumentumok mennyiségétől függenek. Személyre szabott árajánlatért forduljon az Aspose-hoz.
+**Mennyibe kerül az Aspose.Cells licencelése?**  
+A licencelési költségek az Ön konkrét felhasználási esetétől és a feldolgozott dokumentumok mennyiségétől függenek. Személyre szabott árajánlatért forduljon az Aspose-hoz.
 
-**5. kérdés: Integrálhatom az Aspose.Cells-t más Java keretrendszerekkel vagy könyvtárakkal?**
-V5: Igen, az Aspose.Cells könnyen integrálható Maven vagy Gradle használatával készült projektekbe, így kompatibilis a legtöbb Java alapú alkalmazással.
+**Integrálhatom az Aspose.Cells-t más Java keretrendszerekkel vagy könyvtárakkal?**  
+Igen, az Aspose.Cells könnyen integrálható Maven vagy Gradle használatával készült projektekbe, így kompatibilis a legtöbb Java alapú alkalmazással.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java-hoz](https://reference.aspose.com/cells/java/)

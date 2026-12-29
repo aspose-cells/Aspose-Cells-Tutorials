@@ -141,25 +141,20 @@ Készen állsz a következő lépésre? Próbáld ki ezeket a technikákat a saj
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells for .NET-et licenc nélkül?**
+**Használhatom az Aspose.Cells for .NET-et licenc nélkül?**  
+Igen, használhatja próbaverziós korlátozásokkal. Teljes hozzáféréshez érdemes lehet ideiglenes vagy állandó licencet vásárolni.
 
-V1: Igen, használhatja próbaverziós korlátozásokkal. Teljes hozzáféréshez érdemes lehet ideiglenes vagy állandó licencet vásárolni.
+**Van mód arra, hogy csak bizonyos füleket jelenítsek meg, a többit pedig elrejtsem?**  
+Miközben `ShowTabs` Az összes lap láthatóságát ki- és bekapcsolja, az egyes lapok tulajdonságait programozottan kezelheti a részletesebb szabályozás érdekében.
 
-**2. kérdés: Van mód arra, hogy csak bizonyos füleket jelenítsek meg, a többit pedig elrejtsem?**
+**Hogyan kezeli az Aspose.Cells a nagyméretű Excel fájlokat?**  
+Hatékonyan kezeli a nagy fájlokat, de mindig teszteli a teljesítményt az adott adatkészlettel a zökkenőmentes működés biztosítása érdekében.
 
-A2: Miközben `ShowTabs` Az összes lap láthatóságát ki- és bekapcsolja, az egyes lapok tulajdonságait programozottan kezelheti a részletesebb szabályozás érdekében.
+**Integrálhatom ezt a megoldást meglévő .NET alkalmazásokba?**  
+Teljesen biztos! Az Aspose.Cells zökkenőmentesen integrálódik, lehetővé téve a funkciók bővítését a meglévő projekteken belül.
 
-**3. kérdés: Hogyan kezeli az Aspose.Cells a nagyméretű Excel fájlokat?**
-
-A3: Hatékonyan kezeli a nagy fájlokat, de mindig teszteli a teljesítményt az adott adatkészlettel a zökkenőmentes működés biztosítása érdekében.
-
-**4. kérdés: Integrálhatom ezt a megoldást meglévő .NET alkalmazásokba?**
-
-A4: Teljesen biztos! Az Aspose.Cells zökkenőmentesen integrálódik, lehetővé téve a funkciók bővítését a meglévő projekteken belül.
-
-**5. kérdés: Hol találok további példákat az Aspose.Cells .NET-hez való használatára?**
-
-A5: Ellenőrizze a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) és fedezzen fel példakódot a GitHub repójukon.
+**Hol találok további példákat az Aspose.Cells .NET-hez való használatára?**  
+Ellenőrizze a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) és fedezzen fel példakódot a GitHub repójukon.
 
 ## Erőforrás
 

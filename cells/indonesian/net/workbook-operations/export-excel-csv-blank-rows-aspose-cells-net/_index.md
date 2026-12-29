@@ -103,19 +103,19 @@ Készségeid további fejlesztéséhez fedezd fel az Aspose.Cells által kínál
 
 ## GYIK szekció (H2)
 
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**  
+**Ingyenesen használhatom az Aspose.Cells-t?**  
 Igen, elkezdheti egy ingyenes próbaverzióval, majd később választhat ideiglenes vagy teljes licencet.
 
-**2. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
 Használjon .NET-re jellemző teljesítményoptimalizálási technikákat, például az Aspose által biztosított memóriakezelési stratégiákat.
 
-**3. kérdés: Vannak-e korlátozások a CSV formátumban az Aspose.Cells használatakor?**  
+**Vannak-e korlátozások a CSV formátumban az Aspose.Cells használatakor?**  
 Bár az Aspose.Cells számos funkciót támogat, az Excel egyes funkciói egyszerűbb jellege miatt nem feltétlenül fordíthatók le közvetlenül CSV formátumba.
 
-**4. kérdés: Milyen más formátumokba exportálhatok az Aspose.Cells használatával?**  
+**Milyen más formátumokba exportálhatok az Aspose.Cells használatával?**  
 A CSV mellett PDF, HTML és különféle képformátumokba is exportálhat a szélesebb körű kompatibilitás érdekében.
 
-**5. kérdés: Hogyan oldhatom meg a mentési folyamat során előforduló hibákat?**  
+**Hogyan oldhatom meg a mentési folyamat során előforduló hibákat?**  
 5. válasz: Ellenőrizze a fájlelérési utakat, gondoskodjon a megfelelő licencelésről, és a hibaelhárítási útmutatókat az Aspose dokumentációjában találja.
 
 ## Erőforrás

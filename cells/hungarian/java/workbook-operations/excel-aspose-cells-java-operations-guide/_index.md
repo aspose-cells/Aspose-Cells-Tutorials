@@ -186,20 +186,20 @@ Megtanultad, hogyan hozhatsz létre, tölthetsz be, kezelhetsz és menthetsz Exc
 
 ## GYIK szekció
 
-**1. kérdés:** Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?
-**A1:** Igen, támogatja a nagy munkafüzetek kezelését, és streamelési lehetőségeket kínál az optimális teljesítmény érdekében.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+**A:** Igen, támogatja a nagy munkafüzetek kezelését, és streamelési lehetőségeket kínál az optimális teljesítmény érdekében.
 
-**2. kérdés:** Hogyan konvertálhatok különböző Excel fájlformátumok között?
-**A2:** Használd a `save` metódus, a paramétereiben megadott megfelelő formátummal.
+**Hogyan konvertálhatok különböző Excel fájlformátumok között?**  
+**A:** Használd a `save` metódus, a paramétereiben megadott megfelelő formátummal.
 
-**3. kérdés:** Az Aspose.Cells kompatibilis mind az XLS, mind az XLSX formátumokkal?
-**A3:** Természetesen számos Excel formátumot támogat, beleértve az XLS-t és az XLSX-et is.
+**Az Aspose.Cells kompatibilis mind az XLS, mind az XLSX formátumokkal?**  
+**A:** Természetesen számos Excel formátumot támogat, beleértve az XLS-t és az XLSX-et is.
 
-**4. negyedév:** Milyen típusú adatokat tudok manipulálni az Aspose.Cells segítségével?
-**A4:** Dolgozhat cellaértékekkel, formázással, képekkel, diagramokkal és egyebekkel.
+**Milyen típusú adatokat tudok manipulálni az Aspose.Cells segítségével?**  
+**A:** Dolgozhat cellaértékekkel, formázással, képekkel, diagramokkal és egyebekkel.
 
-**5. kérdés:** Hogyan kezdjem el az Aspose.Cells tesztelését a projektjeimben?
-**A5:** Kezdésként szerezz be egy ingyenes próbalicencet a következő címről: [Aspose weboldala](https://releases.aspose.com/cells/java/).
+**Hogyan kezdjem el az Aspose.Cells tesztelését a projektjeimben?**  
+**A:** Kezdésként szerezz be egy ingyenes próbalicencet a következő címről: [Aspose weboldala](https://releases.aspose.com/cells/java/).
 
 ## Erőforrás
 

@@ -186,20 +186,20 @@ Anda telah mempelajari cara membuat, memuat, memanipulasi, dan menyimpan buku ke
 
 ## GYIK szekció
 
-**1. kérdés:** Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?
-**A1:** Ya, ini mendukung penanganan buku kerja besar dan menawarkan opsi streaming untuk kinerja optimal.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+**A:** Ya, ini mendukung penanganan buku kerja besar dan menawarkan opsi streaming untuk kinerja optimal.
 
-**2. kérdés:** Bagaimana cara mengonversi antara berbagai format file Excel?
-**A2:** Használd a `save` metode dengan format yang sesuai yang ditentukan dalam parameternya.
+**Bagaimana cara mengonversi antara berbagai format file Excel?**  
+**A:** Használd a `save` metode dengan format yang sesuai yang ditentukan dalam parameternya.
 
-**3. kérdés:** Apakah Aspose.Cells kompatibel dengan format XLS dan XLSX?
-**A3:** Tentu saja, ia mendukung berbagai format Excel termasuk XLS dan XLSX.
+**Apakah Aspose.Cells kompatibel dengan format XLS dan XLSX?**  
+**A:** Tentu saja, ia mendukung berbagai format Excel termasuk XLS dan XLSX.
 
-**4. negyedév:** Jenis data apa yang dapat saya manipulasi menggunakan Aspose.Cells?
-**A4:** Anda dapat bekerja dengan nilai sel, pemformatan, gambar, bagan, dan banyak lagi.
+**Jenis data apa yang dapat saya manipulasi menggunakan Aspose.Cells?**  
+**A:** Anda dapat bekerja dengan nilai sel, pemformatan, gambar, bagan, dan banyak lagi.
 
-**5. kérdés:** Bagaimana cara memulai pengujian Aspose.Cells di proyek saya?
-**A5:** Mulailah dengan memperoleh lisensi uji coba gratis dari [Aspose weboldala](https://releases.aspose.com/cells/java/).
+**Bagaimana cara memulai pengujian Aspose.Cells di proyek saya?**  
+**A:** Mulailah dengan memperoleh lisensi uji coba gratis dari [Aspose weboldala](https://releases.aspose.com/cells/java/).
 
 ## Erőforrás
 

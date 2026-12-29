@@ -183,19 +183,19 @@ Az útmutató követésével megtanultad, hogyan fejlesztheted Excel-munkafüzet
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan biztosíthatom, hogy a hiperhivatkozás különböző képelhelyezésekkel működjön?**  
+**Hogyan biztosíthatom, hogy a hiperhivatkozás különböző képelhelyezésekkel működjön?**  
 Biztosítsa a `PlacementType` helyesen van beállítva, hogy a kép pozíciójától függetlenül megőrizze a hiperhivatkozás funkcionalitását.
 
-**2. kérdés: Használhatom az Aspose.Cells for .NET-et Linux környezetben?**  
+**Használhatom az Aspose.Cells for .NET-et Linux környezetben?**  
 Igen, az Aspose.Cells támogatja a platformfüggetlen használatot a .NET Core-on keresztül.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel képek munkafüzetekbe való hozzáadásakor?**  
+**Milyen gyakori problémák merülnek fel képek munkafüzetekbe való hozzáadásakor?**  
 Gyakori problémák lehetnek a helytelen fájlelérési útvonalak vagy a nem támogatott képformátumok. Győződjön meg arról, hogy a forráskönyvtár és a képtípusok (pl. JPEG) érvényesek.
 
-**4. kérdés: Hogyan optimalizálhatom a munkafüzet teljesítményét nagyszámú hivatkozással?**  
+**Hogyan optimalizálhatom a munkafüzet teljesítményét nagyszámú hivatkozással?**  
 Minimalizálja a cellánkénti műveletek számát, lehetőség szerint kötegelt frissítéseket végezzen, és hatékonyan kezelje az erőforrás-felhasználást.
 
-**5. kérdés: Mit tegyek, ha a hivatkozásom nem jelenít meg képernyőleírást?**  
+**Mit tegyek, ha a hivatkozásom nem jelenít meg képernyőleírást?**  
 Ellenőrizze, hogy a `ScreenTip` tulajdonság helyesen van beállítva, és hogy az Aspose.Cells könyvtár verziója támogatja ezt a funkciót.
 
 ## Erőforrás

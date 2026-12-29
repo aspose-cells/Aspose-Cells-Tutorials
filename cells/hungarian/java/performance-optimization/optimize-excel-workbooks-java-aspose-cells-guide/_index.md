@@ -185,10 +185,14 @@ Az útmutató követésével megtanultad, hogyan kezelheted és optimalizálhato
 Készen állsz az indulásra? Alkalmazd ezt a megoldást a következő projektedben, és tapasztald meg az optimalizált Excel-kezelés erejét!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy hatékony könyvtár az Excel-fájlok programozott kezeléséhez, amely kiterjedt funkciókat kínál a munkafüzetek létrehozásához, módosításához és mentéséhez.
-2. **Hogyan javítja a LightCellsDataProvider a teljesítményt?**
-   - Memóriahatékony módot kínál nagy adathalmazok kezelésére azáltal, hogy az adatokat streameli ahelyett, hogy mindent egyszerre töltene be a memóriába.
-3. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, letölthet ideiglenes licencet kiértékelési célokra, vagy vásárolhat teljes licencet kereskedelmi használatra.
-4. **Mik a fő előnyei**
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy hatékony könyvtár az Excel-fájlok programozott kezeléséhez, amely kiterjedt funkciókat kínál a munkafüzetek létrehozásához, módosításához és mentéséhez.
+
+**Hogyan javítja a LightCellsDataProvider a teljesítményt?**  
+Memóriahatékony módot kínál nagy adathalmazok kezelésére azáltal, hogy az adatokat streameli ahelyett, hogy mindent egyszerre töltene be a memóriába.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, letölthet ideiglenes licencet kiértékelési célokra, vagy vásárolhat teljes licencet kereskedelmi használatra.
+
+**Mik a fő előnyei**

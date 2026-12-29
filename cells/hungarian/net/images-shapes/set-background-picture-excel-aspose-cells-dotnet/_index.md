@@ -162,17 +162,17 @@ Készen állsz a megvalósításra? Próbáld meg megvalósítani a következő 
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan adhatok hozzá háttérképet több munkalaphoz?
-- Használjon ciklust az iterációhoz `Worksheets` gyűjtemény, a fentiek szerinti eljárást alkalmazva minden lapra.
+**Hogyan adhatok hozzá háttérképet több munkalaphoz?**  
+Használjon ciklust az iterációhoz `Worksheets` gyűjtemény, a fentiek szerinti eljárást alkalmazva minden lapra.
 
-**2. kérdés:** Ingyenesen használhatom az Aspose.Cells-t?
-- Igen, elkezdheti egy ingyenes próbaverzióval, vagy szerezhet ideiglenes licencet kiértékelési célokra.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, vagy szerezhet ideiglenes licencet kiértékelési célokra.
 
-**3. kérdés:** Milyen formátumok támogatottak a háttérképek esetében?
-- Az olyan elterjedt képformátumok támogatottak, mint a JPEG, PNG és BMP.
+**Milyen formátumok támogatottak a háttérképek esetében?**  
+Az olyan elterjedt képformátumok támogatottak, mint a JPEG, PNG és BMP.
 
-**4. negyedév:** Lehetséges utólag eltávolítani a háttérképet?
-- Igen, egyszerűen beállítható `sheet.BackgroundImage` hogy `null`.
+**Lehetséges utólag eltávolítani a háttérképet?**  
+Igen, egyszerűen beállítható `sheet.BackgroundImage` hogy `null`.
 
 **5. kérdés:** Hogyan tudom elhárítani a hibákat a megvalósítás során?
 - Ellenőrizze a fájlelérési utakat, győződjön meg a helyes függvénytár-verziókról, és tekintse át a hibaüzeneteket a részletekért.

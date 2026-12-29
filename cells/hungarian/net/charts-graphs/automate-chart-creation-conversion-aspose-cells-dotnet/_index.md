@@ -119,19 +119,20 @@ Ezen ajánlott gyakorlatok betartása biztosítja az alkalmazás zökkenőmentes
 Az útmutató követésével megtanulta, hogyan automatizálhatja a diagramok létrehozását és konvertálását az Aspose.Cells for .NET használatával. Ez a képesség időt takarít meg és javítja az adatvizualizációt az alkalmazásaiban. További funkciók felfedezéséhez érdemes lehet elmélyülni az összetett diagramtípusokban, vagy automatizálni további Excel-funkciókat.
 
 ## GYIK szekció
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
 Igen, kipróbálhatja az ingyenes próbaverziót, hogy megismerkedhessen a funkcióival.
 
-**2. kérdés: Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**  
 Biztosítson hatékony memóriakezelést, és vegye figyelembe a darabfeldolgozást nagyon nagy adathalmazok esetén.
 
-**3. kérdés: Lehetséges a diagram testreszabása az Aspose.Cells segítségével?**
+**Lehetséges a diagram testreszabása az Aspose.Cells segítségével?**  
 Teljesen. A diagramtípusokat, stílusokat és adattartományokat szükség szerint testreszabhatja.
 
-**4. kérdés: Integrálható-e az Aspose.Cells más .NET alkalmazásokkal?**
+**Integrálható-e az Aspose.Cells más .NET alkalmazásokkal?**  
 Igen, zökkenőmentesen integrálható bármilyen .NET környezetbe, lehetővé téve a széleskörű automatizálást.
 
-**5. kérdés: Milyen formátumokba exportálhatok diagramokat?**
+**Milyen formátumokba exportálhatok diagramokat?**  
 A diagramok különféle képformátumokba exportálhatók, például EMF, PNG, JPEG és egyebek.
 
 ## Erőforrás

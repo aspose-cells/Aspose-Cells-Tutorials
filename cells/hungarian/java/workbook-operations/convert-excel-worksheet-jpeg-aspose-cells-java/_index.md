@@ -148,19 +148,18 @@ További információkért és támogatásért látogassa meg a [Aspose dokument
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan konvertálhatok több munkalapot képpé?**
-A1: Iterálja át a munkafüzet minden egyes munkalapját a következő használatával: `book.getWorksheets().get(i)`, és alkalmazza az egyesekhez tartozó renderelési folyamatot.
+**Hogyan konvertálhatok több munkalapot képpé?**  
+Iterálja át a munkafüzet minden egyes munkalapját a következő használatával: `book.getWorksheets().get(i)`, és alkalmazza az egyesekhez tartozó renderelési folyamatot.
 
-**2. kérdés: Megváltoztathatom a képformátumot PNG-re vagy BMP-re?**
-A2: Igen, beállítással `imgOptions.setImageType(ImageType.PNG)` vagy `ImageType.BMP` illetőleg.
+**Megváltoztathatom a képformátumot PNG-re vagy BMP-re?**  
+Igen, beállítással `imgOptions.setImageType(ImageType.PNG)` vagy `ImageType.BMP` illetőleg.
 
-**3. kérdés: Mi a teendő, ha a munkafüzetem jelszóval védett?**
-A3: A védett munkafüzetet a jelszó megadásával töltheti be a Munkafüzet konstruktorában, így: `new Workbook(dataDir + "/book1.xlsx", password)`. 
+**Mi a teendő, ha a munkafüzetem jelszóval védett?**  
+A védett munkafüzetet a jelszó megadásával töltheti be a Munkafüzet konstruktorában, így: `new Workbook(dataDir + "/book1.xlsx", password)`. 
 
-**4. kérdés: Lehetséges a képminőség testreszabása?**
-V4: Igen, a JPEG tömörítési szint beállítása a következővel: `imgOptions.setJpegQuality(int value)` ahol az érték 0-tól (legalacsonyabb minőség) 100-ig (legmagasabb minőség) terjed.
+**Lehetséges a képminőség testreszabása?**  
+Igen, a JPEG tömörítési szint beállítása a következővel: `imgOptions.setJpegQuality(int value)` ahol az érték 0-tól (legalacsonyabb minőség) 100-ig (legmagasabb minőség) terjed.
 
-**5. kérdés: Hol tudom letölteni az Aspose.Cells legújabb verzióját Java-hoz?**
-A5: Megtalálható a következő helyen: [Aspose letöltési oldal](https://releases.aspose.com/cells/java/)Győződjön meg arról, hogy érvényes licenccel vagy próbaverzióval rendelkezik.
-
+**Hol tudom letölteni az Aspose.Cells legújabb verzióját Java-hoz?**  
+Megtalálható a következő helyen: [Aspose letöltési oldal](https://releases.aspose.com/cells/java/)Győződjön meg arról, hogy érvényes licenccel vagy próbaverzióval rendelkezik.
 Ezzel az útmutatóval most már zökkenőmentesen konvertálhatod Excel-adataidat képekké az Aspose.Cells for Java használatával. Kezdd el felfedezni és integrálni ezeket a technikákat a projektjeidbe!

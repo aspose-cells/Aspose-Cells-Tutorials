@@ -173,20 +173,20 @@ Készen állsz a belevágásra? Próbáld ki ezt a megoldást a következő proj
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells-t nem .NET keretrendszerekkel?**
-V1: Nem, az Aspose.Cells kifejezetten .NET alkalmazásokhoz készült. Más környezetekben érdemes lehet egyenértékű könyvtárakat használni.
+**Használhatom az Aspose.Cells-t nem .NET keretrendszerekkel?**  
+Nem, az Aspose.Cells kifejezetten .NET alkalmazásokhoz készült. Más környezetekben érdemes lehet egyenértékű könyvtárakat használni.
 
-**2. kérdés: Hogyan oldhatom meg a hibát, ha a képeim nem jelennek meg az Excelben?**
-A2: Győződjön meg arról, hogy a képútvonalak helyesek, és hogy az intelligens jelölők megfelelően vannak konfigurálva a sablonfájlban.
+**Hogyan oldhatom meg a hibát, ha a képeim nem jelennek meg az Excelben?**  
+Győződjön meg arról, hogy a képútvonalak helyesek, és hogy az intelligens jelölők megfelelően vannak konfigurálva a sablonfájlban.
 
-**3. kérdés: Lehetséges több munkalapot is feldolgozni az Aspose.Cells segítségével?**
-A3: Igen, az Aspose.Cells API-k segítségével több munkalapot is elérhet és kezelhet egy munkafüzeten belül.
+**Lehetséges több munkalapot is feldolgozni az Aspose.Cells segítségével?**  
+Igen, az Aspose.Cells API-k segítségével több munkalapot is elérhet és kezelhet egy munkafüzeten belül.
 
-**4. kérdés: Integrálhatom ezt a megoldást egy meglévő Excel alkalmazásba?**
-A4: Teljes mértékben. Ez a módszer rendkívül jól integrálható olyan meglévő projektekbe, amelyek képadatok kezelését igénylik Excelben.
+**Integrálhatom ezt a megoldást egy meglévő Excel alkalmazásba?**  
+Teljes mértékben. Ez a módszer rendkívül jól integrálható olyan meglévő projektekbe, amelyek képadatok kezelését igénylik Excelben.
 
-**5. kérdés: Milyen fájlformátumokat támogat az Aspose.Cells képek esetén?**
-A5: Az olyan elterjedt képformátumok, mint a JPEG, PNG és BMP, feldolgozhatók az Aspose.Cells segítségével.
+**Milyen fájlformátumokat támogat az Aspose.Cells képek esetén?**  
+Az olyan elterjedt képformátumok, mint a JPEG, PNG és BMP, feldolgozhatók az Aspose.Cells segítségével.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

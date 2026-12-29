@@ -134,20 +134,21 @@ Fedezze fel az Aspose.Cells for .NET további funkcióit, hogy kiaknázhassa a b
 Készen állsz a belevágásra? Kezdd el az egyéni Excel-szűrők megvalósítását még ma!
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
-V1: Használja a `.NET CLI` vagy `Package Manager` fent megadott parancsok az Aspose.Cells függőségként való hozzáadásához.
 
-**2. kérdés: Szűrhetek adatokat több oszlopban egyszerre?**
-A2: Igen, egyéni metódusok és feltételek használatával szűrőket alkalmazhat különböző oszlopokra.
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
+Használja a `.NET CLI` vagy `Package Manager` fent megadott parancsok az Aspose.Cells függőségként való hozzáadásához.
 
-**3. kérdés: Mi van, ha a szűrési feltételek megkülönböztetik a kis- és nagybetűket?**
-A3: Alapértelmezés szerint a `Contains` Az operátor esetleg nem megkülönbözteti a kis- és nagybetűket. A kis- és nagybetűérzékeny beállításokért tekintse meg a dokumentációt, vagy valósítson meg további logikát.
+**Szűrhetek adatokat több oszlopban egyszerre?**  
+Igen, egyéni metódusok és feltételek használatával szűrőket alkalmazhat különböző oszlopokra.
 
-**4. kérdés: Hogyan oldhatom meg a szűrő alkalmazása során fellépő hibákat?**
-A4: Győződjön meg arról, hogy a tartomány és az adatok helyesen vannak megadva. Használjon try-catch blokkokat a kivételek szabályos kezeléséhez.
+**Mi van, ha a szűrési feltételek megkülönböztetik a kis- és nagybetűket?**  
+Alapértelmezés szerint a `Contains` Az operátor esetleg nem megkülönbözteti a kis- és nagybetűket. A kis- és nagybetűérzékeny beállításokért tekintse meg a dokumentációt, vagy valósítson meg további logikát.
 
-**5. kérdés: Van-e teljesítménybeli hatása a nagy adathalmazok szűrésének?**
-V5: A nagy adathalmazok szűrése erőforrás-igényes lehet. Optimalizáljon a tartomány szűkítésével és a hatékony memóriakezelés biztosításával.
+**Hogyan oldhatom meg a szűrő alkalmazása során fellépő hibákat?**  
+Győződjön meg arról, hogy a tartomány és az adatok helyesen vannak megadva. Használjon try-catch blokkokat a kivételek szabályos kezeléséhez.
+
+**Van-e teljesítménybeli hatása a nagy adathalmazok szűrésének?**  
+A nagy adathalmazok szűrése erőforrás-igényes lehet. Optimalizáljon a tartomány szűkítésével és a hatékony memóriakezelés biztosításával.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

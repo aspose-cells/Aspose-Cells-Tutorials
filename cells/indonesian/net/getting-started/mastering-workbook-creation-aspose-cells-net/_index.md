@@ -207,20 +207,20 @@ Siap untuk melangkah ke tahap berikutnya? Cobalah terapkan solusi ini hari ini!
 
 ## GYIK szekció
 
-**1. kérdés:** Bagaimana cara menginstal Aspose.Cells jika proyek saya tidak mendukung .NET CLI?
-**A1:** Gunakan NuGet Package Manager di Visual Studio atau unduh langsung dari [Aspose weboldal](https://releases.aspose.com/cells/net/).
+**Bagaimana cara menginstal Aspose.Cells jika proyek saya tidak mendukung .NET CLI?**  
+**A:** Gunakan NuGet Package Manager di Visual Studio atau unduh langsung dari [Aspose weboldal](https://releases.aspose.com/cells/net/).
 
-**2. kérdés:** Bisakah saya menerapkan beberapa gaya ke rentang yang berbeda dalam buku kerja yang sama?
-**A2:** Ya, buat individu `Style` objek dan menerapkannya menggunakan pilihan rentang yang berbeda.
+**Bisakah saya menerapkan beberapa gaya ke rentang yang berbeda dalam buku kerja yang sama?**  
+**A:** Ya, buat individu `Style` objek dan menerapkannya menggunakan pilihan rentang yang berbeda.
 
-**3. kérdés:** Bagaimana jika rentang gaya saya tidak tampak disalin dengan benar?
-**A3:** Pastikan Anda telah mengonfigurasi yang benar `StyleFlag` pengaturan; verifikasi semua atribut gaya diaktifkan sebelum menyalin.
+**Bagaimana jika rentang gaya saya tidak tampak disalin dengan benar?**  
+**A:** Pastikan Anda telah mengonfigurasi yang benar `StyleFlag` pengaturan; verifikasi semua atribut gaya diaktifkan sebelum menyalin.
 
-**4. negyedév:** Bagaimana cara menangani kumpulan data besar secara efisien dengan Aspose.Cells?
-**A4:** Manfaatkan pemrosesan batch dan batasi penggunaan memori dengan segera menghapus objek yang tidak digunakan.
+**Bagaimana cara menangani kumpulan data besar secara efisien dengan Aspose.Cells?**  
+**A:** Manfaatkan pemrosesan batch dan batasi penggunaan memori dengan segera menghapus objek yang tidak digunakan.
 
-**5. kérdés:** Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells .NET?
-**A5:** A [Aspose dokumentáció](https://reference.aspose.com/cells/net/) menawarkan panduan lengkap dan contoh kode.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells .NET?**  
+**A:** A [Aspose dokumentáció](https://reference.aspose.com/cells/net/) menawarkan panduan lengkap dan contoh kode.
 
 ## Erőforrás
 - **Dokumentáció**:Selami lebih dalam kemampuan perpustakaan di [Aspose dokumentáció](https://reference.aspose.com/cells/net/).

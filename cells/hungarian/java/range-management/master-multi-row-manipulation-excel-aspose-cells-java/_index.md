@@ -163,20 +163,20 @@ Következő lépésként érdemes lehet ezeket a funkciókat nagyobb adatfeldolg
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem a kivételeket sorok másolásakor?**
-A1: Használj try-catch blokkokat a `copyRows` metódushívás a potenciális hibák szabályos kezelésére.
+**Hogyan kezeljem a kivételeket sorok másolásakor?**  
+Használj try-catch blokkokat a `copyRows` metódushívás a potenciális hibák szabályos kezelésére.
 
-**2. kérdés: Másolhatok sorokat különböző munkalapok között az Aspose.Cells for Java használatával?**
-A2: Igen, bármelyik munkalapról elérheti a cellákat, és használhatja a `copyRows` módszer közöttük.
+**Másolhatok sorokat különböző munkalapok között az Aspose.Cells for Java használatával?**  
+Igen, bármelyik munkalapról elérheti a cellákat, és használhatja a `copyRows` módszer közöttük.
 
-**3. kérdés: A sorok másolása megőrzi a formázást?**
-V3: Igen, a sorok másolása az Aspose.Cells-ben megőrzi az összes cellaformázást és stílust.
+**A sorok másolása megőrzi a formázást?**  
+Igen, a sorok másolása az Aspose.Cells-ben megőrzi az összes cellaformázást és stílust.
 
-**4. kérdés: Mi van, ha csak bizonyos oszlopokat kell másolnom a sorokon belül?**
-A4: A másolni kívánt cellatartományon belül manuálisan is végighaladhat, miután visszakereste őket a következő paranccsal: `getCells`.
+**Mi van, ha csak bizonyos oszlopokat kell másolnom a sorokon belül?**  
+A másolni kívánt cellatartományon belül manuálisan is végighaladhat, miután visszakereste őket a következő paranccsal: `getCells`.
 
-**5. kérdés: Hogyan ellenőrizhetem a sormásolási művelet sikerességét?**
-A5: Mentse és nyissa meg a munkafüzetet az Excelben a módosítások vizuális ellenőrzéséhez, vagy programozottan ellenőrizze a cellaértékeket.
+**Hogyan ellenőrizhetem a sormásolási művelet sikerességét?**  
+Mentse és nyissa meg a munkafüzetet az Excelben a módosítások vizuális ellenőrzéséhez, vagy programozottan ellenőrizze a cellaértékeket.
 
 ## Erőforrás
 

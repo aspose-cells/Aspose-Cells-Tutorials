@@ -191,14 +191,14 @@ Készen állsz fejleszteni Java és Excel integrációs készségeidet? Próbál
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan kezeljem a kivételeket az Aspose.Cells használatakor?
-- **A1:** Használj try-catch blokkokat kritikus műveletek körül. [Aspose dokumentáció](https://reference.aspose.com/cells/java/) meghatározott kivételtípusok esetén.
+**Hogyan kezeljem a kivételeket az Aspose.Cells használatakor?**  
+Használj try-catch blokkokat kritikus műveletek körül. [Aspose dokumentáció](https://reference.aspose.com/cells/java/) meghatározott kivételtípusok esetén.
 
-**2. kérdés:** Ingyenesen használhatom az Aspose.Cells-t?
-- **A2:** Igen, letöltök egy ingyenes próbaverziót innen: [Ingyenes próbaoldal](https://releases.aspose.com/cells/java/)Korlátozások nélküli, hosszabb távú használathoz érdemes lehet ideiglenes vagy teljes licencet vásárolni.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, letöltök egy ingyenes próbaverziót innen: [Ingyenes próbaoldal](https://releases.aspose.com/cells/java/)Korlátozások nélküli, hosszabb távú használathoz érdemes lehet ideiglenes vagy teljes licencet vásárolni.
 
-**3. kérdés:** Milyen gyakori problémák merülnek fel a Java és az Aspose.Cells integrálásakor?
-- **A3:** Gyakori problémák a helytelen függőségi verziók és a helytelenül konfigurált licencek. Győződjön meg róla, hogy a `pom.xml` vagy `build.gradle` fájlok megfelelően vannak beállítva.
+**Milyen gyakori problémák merülnek fel a Java és az Aspose.Cells integrálásakor?**  
+Gyakori problémák a helytelen függőségi verziók és a helytelenül konfigurált licencek. Győződjön meg róla, hogy a `pom.xml` vagy `build.gradle` fájlok megfelelően vannak beállítva.
 
 **4. negyedév:** Hogyan szabhatom testre az adatkimenetet az Excelben az Aspose.Cells használatával?
 - **A4:** Az Aspose.Cells által biztosított cellastílus-beállítások segítségével formázhatja a számokat, a szöveget és egyebeket.

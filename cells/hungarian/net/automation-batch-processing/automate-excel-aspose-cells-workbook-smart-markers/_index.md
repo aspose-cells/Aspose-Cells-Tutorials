@@ -119,19 +119,19 @@ A készségeid további fejlesztéséhez:
 Próbáld meg alkalmazni ezeket a technikákat a projektjeidben, hogy első kézből tapasztald meg az előnyöket!
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
 1. válasz: Használja a .NET CLI-t vagy a NuGet csomagkezelőt a fent leírtak szerint. [Letöltés itt](https://releases.aspose.com/cells/net/).
 
-**2. kérdés: Mi az az intelligens jelölő az Aspose.Cells-ben?**  
+**Mi az az intelligens jelölő az Aspose.Cells-ben?**  
 Az intelligens jelölők olyan helyőrzők, amelyek dinamikusan szúrnak be adatokat a feldolgozás során.
 
-**3. kérdés: Feldolgozhatok nagy adathalmazokat az Aspose.Cells segítségével?**  
+**Feldolgozhatok nagy adathalmazokat az Aspose.Cells segítségével?**  
 Igen, de a legjobb teljesítmény érdekében optimalizálja a memóriahasználatot és a kötegelt feldolgozást.
 
-**4. kérdés: Hol kaphatok segítséget, ha problémákba ütközöm?**  
+**Hol kaphatok segítséget, ha problémákba ütközöm?**  
 Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
 
-**5. kérdés: Vannak-e korlátozások az Aspose.Cells for .NET használatában?**  
+**Vannak-e korlátozások az Aspose.Cells for .NET használatában?**  
 Bár sokoldalú, az Excel verziókompatibilitása miatt korlátozások vonatkozhatnak rá. A részletekért lásd a dokumentációt.
 
 ## Erőforrás

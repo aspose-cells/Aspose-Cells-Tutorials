@@ -204,17 +204,17 @@ Javasoljuk, hogy valósítsa meg ezeket a megoldásokat, és fejlessze Java-alap
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells-t egy új projekthez?**
-A1: Használjon Maven vagy Gradle függőségi konfigurációkat a beállítási részben látható módon az Aspose.Cells projektbe való felvételéhez.
+**Hogyan telepíthetem az Aspose.Cells-t egy új projekthez?**  
+Használjon Maven vagy Gradle függőségi konfigurációkat a beállítási részben látható módon az Aspose.Cells projektbe való felvételéhez.
 
-**2. kérdés: Testreszabhatom egy Excel-diagram minden elemét Java használatával?**
-A2: Igen, az Aspose.Cells széleskörű testreszabási lehetőségeket kínál, beleértve a színeket, betűtípusokat és az adattartományokat a diagramokhoz.
+**Testreszabhatom egy Excel-diagram minden elemét Java használatával?**  
+Igen, az Aspose.Cells széleskörű testreszabási lehetőségeket kínál, beleértve a színeket, betűtípusokat és az adattartományokat a diagramokhoz.
 
-**3. kérdés: Van-e korlátozás a munkalaphoz hozzáadható diagramok számára?**
-V3: Bár a gyakorlati korlátok a rendszer erőforrásaitól függenek, az Aspose.Cells lehetővé teszi több diagram hozzáadását, amennyiben a memória engedi.
+**Van-e korlátozás a munkalaphoz hozzáadható diagramok számára?**  
+Bár a gyakorlati korlátok a rendszer erőforrásaitól függenek, az Aspose.Cells lehetővé teszi több diagram hozzáadását, amennyiben a memória engedi.
 
-**4. kérdés: Hogyan alkalmazhatok témákat vagy stílusokat a diagramjaimon programozott módon?**
-A4: Használjon előre definiált stílusazonosítókat, vagy hozzon létre egyéni stílusokat az API formázási módszereivel a munkafüzet egységes vizuális megjelenése érdekében.
+**Hogyan alkalmazhatok témákat vagy stílusokat a diagramjaimon programozott módon?**  
+Használjon előre definiált stílusazonosítókat, vagy hozzon létre egyéni stílusokat az API formázási módszereivel a munkafüzet egységes vizuális megjelenése érdekében.
 
-**5. kérdés: Melyek a nagyméretű Excel-fájlok Aspose.Cells segítségével történő kezelésének ajánlott gyakorlatai Java-ban?**
-A5: Optimalizálja az adattartományokat, minimalizálja a diagramok bonyolultságát, és hatékonyan kezelje a memóriát a nem szükséges objektumok eltávolításával.
+**Melyek a nagyméretű Excel-fájlok Aspose.Cells segítségével történő kezelésének ajánlott gyakorlatai Java-ban?**  
+Optimalizálja az adattartományokat, minimalizálja a diagramok bonyolultságát, és hatékonyan kezelje a memóriát a nem szükséges objektumok eltávolításával.

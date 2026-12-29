@@ -155,9 +155,8 @@ Ya, Aspose.Cells mendukung semua versi JDK terbaru, termasuk 11 dan di atasnya.
 **Bagaimana jika HTML saya berisi gambar?**  
 Aspose.Cells terutama menangani data tekstual. Untuk HTML yang kompleks, pertimbangkan praproses untuk mengekstrak konten teks saja.
 
-**3. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
 Memanfaatkan pengaturan pengoptimalan memori yang tersedia di perpustakaan untuk mengelola penggunaan sumber daya secara efektif.
-
 **Apakah ada batasan jumlah baris/kolom yang dapat saya sesuaikan secara otomatis?**  
 Meskipun tidak ada batasan baris/kolom yang jelas, kinerja dapat menurun jika tabel terlalu besar. 
 

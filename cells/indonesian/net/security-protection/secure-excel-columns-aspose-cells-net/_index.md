@@ -127,19 +127,20 @@ Az útmutató követésével megtanulta, hogyan védheti hatékonyan az Excel-mu
 További kutatás céljából érdemes lehet az Aspose.Cells-t más rendszerekkel integrálni, vagy további funkciókkal, például munkafüzet-védelemmel és stílus-testreszabással kísérletezni.
 
 ## GYIK szekció
-**1. kérdés: Zárolhatok több, nem egymást követő oszlopot?**
+
+**Zárolhatok több, nem egymást követő oszlopot?**  
 Igen, a zárolási módszert minden egyes védeni kívánt oszlopra külön-külön alkalmazza.
 
-**2. kérdés: Hogyan oldhatok fel egy korábban zárolt oszlopot?**
+**Hogyan oldhatok fel egy korábban zárolt oszlopot?**  
 Készlet `style.IsLocked = false` az adott oszlophoz, és alkalmazza újra a stílust.
 
-**3. kérdés: Az Aspose.Cells támogatja a munkalapok jelszavas védelmét?**
+**Az Aspose.Cells támogatja a munkalapok jelszavas védelmét?**  
 munkalapvédelem jelenleg nem tartalmaz jelszavakat. Ehhez a funkcióhoz más metódusokat vagy könyvtárakat használjon.
 
-**4. kérdés: Milyen gyakori problémák merülhetnek fel az Aspose.Cells használatakor?**
+**Milyen gyakori problémák merülhetnek fel az Aspose.Cells használatakor?**  
 Győződjön meg arról, hogy az összes függőség megfelelően telepítve van, és ellenőrizze a kompatibilitást a .NET verziójával.
 
-**5. kérdés: Hol találok további információt az Aspose.Cells képességeiről?**
+**Hol találok további információt az Aspose.Cells képességeiről?**  
 Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) a funkcióinak átfogó leírásáért.
 
 ## Erőforrás

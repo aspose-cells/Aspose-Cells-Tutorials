@@ -138,20 +138,20 @@ A következő lépések közé tartozik az Aspose.Cells könyvtár további funk
 
 ## GYIK szekció
 
-**1. kérdés: Betölthetek HTML fájlokat közvetlenül anélkül, hogy karakterláncokká konvertálnám őket?**
-V1: Igen, beolvashat egy HTML fájlt közvetlenül egy `MemoryStream` majd töltse be egy munkafüzetbe a leírt módszerekkel.
+**Betölthetek HTML fájlokat közvetlenül anélkül, hogy karakterláncokká konvertálnám őket?**  
+Igen, beolvashat egy HTML fájlt közvetlenül egy `MemoryStream` majd töltse be egy munkafüzetbe a leírt módszerekkel.
 
-**2. kérdés: Hogyan befolyásolják az automatikus illesztési beállítások a teljesítményt?**
-A2: Az automatikus illesztési funkciók kissé növelhetik a feldolgozási időt az oszlopszélességekre és sormagasságokra vonatkozó további számítások miatt.
+**Hogyan befolyásolják az automatikus illesztési beállítások a teljesítményt?**  
+Az automatikus illesztési funkciók kissé növelhetik a feldolgozási időt az oszlopszélességekre és sormagasságokra vonatkozó további számítások miatt.
 
-**3. kérdés: Az Aspose.Cells kompatibilis az összes Excel verzióval?**
-A3: Igen, az Excel fájlformátumok széles skáláját támogatja, beleértve az .xls, .xlsx és egyebeket.
+**Az Aspose.Cells kompatibilis az összes Excel verzióval?**  
+Igen, az Excel fájlformátumok széles skáláját támogatja, beleértve az .xls, .xlsx és egyebeket.
 
-**4. kérdés: Testreszabhatom a cellastílusokat a HTML importálási folyamat során?**
-A4: Természetesen. A munkafüzet betöltése után egyéni stílusokat alkalmazhat a cellákra az Aspose.Cells formázási funkcióival.
+**Testreszabhatom a cellastílusokat a HTML importálási folyamat során?**  
+Természetesen. A munkafüzet betöltése után egyéni stílusokat alkalmazhat a cellákra az Aspose.Cells formázási funkcióival.
 
-**5. kérdés: Mit tegyek, ha a HTML-em összetett CSS-t tartalmaz?**
-V5: Bonyolult CSS esetén érdemes lehet egyszerűsíteni a HTML-t, vagy manuálisan módosítani a cellaformátumokat az importálás után a jobb kompatibilitás érdekében.
+**Mit tegyek, ha a HTML-em összetett CSS-t tartalmaz?**  
+Bonyolult CSS esetén érdemes lehet egyszerűsíteni a HTML-t, vagy manuálisan módosítani a cellaformátumokat az importálás után a jobb kompatibilitás érdekében.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

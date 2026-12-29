@@ -133,20 +133,20 @@ Készen állsz arra, hogy alkalmazása Excel-integrációját a következő szin
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek hatékonyan nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-A1: Használat `ParsingPivotCachedRecords` a hatékony elemzéshez és a memória kezeléséhez az objektumok eldobásával, amikor kész.
+**Hogyan kezelhetek hatékonyan nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+Használat `ParsingPivotCachedRecords` a hatékony elemzéshez és a memória kezeléséhez az objektumok eldobásával, amikor kész.
 
-**2. kérdés: Használhatom az Aspose.Cells-t licenc nélkül?**
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
 2. válasz: Igen, de a kimenet tartalmazni fog értékelési vízjeleket. A teljes funkcionalitás érdekében érdemes lehet ideiglenes vagy teljes licencet beszerezni.
 
-**3. kérdés: Milyen gyakori buktatók vannak a .NET-ben, Aspose.Cells használatával végzett pivot táblák használatakor?**
+**Milyen gyakori buktatók vannak a .NET-ben, Aspose.Cells használatával végzett pivot táblák használatakor?**  
 3. válasz: Biztosítsa a megfelelő fájlelérési utakat és indexkezelést. Emellett figyelje az erőforrás-felhasználást nagyméretű műveletek során.
 
-**4. kérdés: Lehetséges az Aspose.Cells integrálása más rendszerekkel, például adatbázisokkal vagy felhőszolgáltatásokkal?**
-A4: Teljesen igaz! Az Aspose.Cells különféle integrációs lehetőségeket kínál, így alkalmassá teszi vállalati szintű alkalmazásokhoz.
+**Lehetséges az Aspose.Cells integrálása más rendszerekkel, például adatbázisokkal vagy felhőszolgáltatásokkal?**  
+Teljesen igaz! Az Aspose.Cells különféle integrációs lehetőségeket kínál, így alkalmassá teszi vállalati szintű alkalmazásokhoz.
 
-**5. kérdés: Hogyan tudom elhárítani a .NET alkalmazásom teljesítményével kapcsolatos problémákat az Aspose.Cells használatával?**
-A5: Elemezze a kódját a szűk keresztmetszetek azonosítása érdekében. Használja a profilkészítő eszközöket, és optimalizálja a betöltési beállításokat szükség szerint.
+**Hogyan tudom elhárítani a .NET alkalmazásom teljesítményével kapcsolatos problémákat az Aspose.Cells használatával?**  
+Elemezze a kódját a szűk keresztmetszetek azonosítása érdekében. Használja a profilkészítő eszközöket, és optimalizálja a betöltési beállításokat szükség szerint.
 
 ## Erőforrás
 

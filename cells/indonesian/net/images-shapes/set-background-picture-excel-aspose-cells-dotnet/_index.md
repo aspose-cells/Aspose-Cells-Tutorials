@@ -162,17 +162,17 @@ Siap untuk menerapkannya? Cobalah menerapkannya pada proyek Anda berikutnya!
 
 ## GYIK szekció
 
-**1. kérdés:** Bagaimana cara menambahkan gambar latar belakang ke beberapa lembar?
-- Gunakan loop untuk mengulangi `Worksheets` koleksi, menerapkan proses yang sama seperti di atas pada setiap lembar.
+**Bagaimana cara menambahkan gambar latar belakang ke beberapa lembar?**  
+Gunakan loop untuk mengulangi `Worksheets` koleksi, menerapkan proses yang sama seperti di atas pada setiap lembar.
 
-**2. kérdés:** Ingyenesen használhatom az Aspose.Cells-t?
-- Ya, Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara untuk tujuan evaluasi.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara untuk tujuan evaluasi.
 
-**3. kérdés:** Format apa yang didukung untuk gambar latar belakang?
-- Format gambar umum seperti JPEG, PNG, dan BMP didukung.
+**Format apa yang didukung untuk gambar latar belakang?**  
+Format gambar umum seperti JPEG, PNG, dan BMP didukung.
 
-**4. negyedév:** Apakah mungkin untuk menghapus gambar latar belakang nanti?
-- Ya, cukup atur saja `sheet.BackgroundImage` hogy `null`.
+**Apakah mungkin untuk menghapus gambar latar belakang nanti?**  
+Ya, cukup atur saja `sheet.BackgroundImage` hogy `null`.
 
 **5. kérdés:** Bagaimana saya dapat memecahkan masalah kesalahan selama implementasi?
 - Periksa jalur berkas, pastikan versi pustaka yang benar, dan tinjau pesan kesalahan untuk hal-hal spesifik.

@@ -139,20 +139,20 @@ Bármilyen kérdés vagy speciális támogatás esetén látogassa meg a követk
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells Java-hoz?**
-A1: Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel fájlokkal dolgozzanak Java alkalmazásokban, olyan funkciókat biztosítva, mint a létrehozás, szerkesztés és konvertálás.
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel fájlokkal dolgozzanak Java alkalmazásokban, olyan funkciókat biztosítva, mint a létrehozás, szerkesztés és konvertálás.
 
-**2. kérdés: Hogyan kezeljem a kivételeket az InterruptMonitor használatakor?**
-A2: Implementáljon try-catch blokkokat a megszakítható műveletek köré, ahogy az a ábrán is látható. `save` módszer példa.
+**Hogyan kezeljem a kivételeket az InterruptMonitor használatakor?**  
+Implementáljon try-catch blokkokat a megszakítható műveletek köré, ahogy az a ábrán is látható. `save` módszer példa.
 
-**3. kérdés: Megszakíthatok bármilyen hosszan futó feladatot az Aspose.Cells segítségével?**
-V3: Igen, minden olyan művelet, amely támogatja a beállítást `InterruptMonitor` potenciálisan megszakadhat.
+**Megszakíthatok bármilyen hosszan futó feladatot az Aspose.Cells segítségével?**  
+Igen, minden olyan művelet, amely támogatja a beállítást `InterruptMonitor` potenciálisan megszakadhat.
 
-**4. kérdés: Milyen teljesítményvonzatai vannak az InterruptMonitor használatának?**
-A4: Bölcs használata segít az erőforrások hatékony kezelésében, de gondos felügyeletet igényel a szükségtelen megszakítások elkerülése érdekében.
+**Milyen teljesítményvonzatai vannak az InterruptMonitor használatának?**  
+Bölcs használata segít az erőforrások hatékony kezelésében, de gondos felügyeletet igényel a szükségtelen megszakítások elkerülése érdekében.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.Cells-t más Java keretrendszerekkel?**
-A5: Zökkenőmentesen integrálódik az API-ján keresztül, támogatva a gyakori Java könyvtárakat és keretrendszereket a továbbfejlesztett funkcionalitás érdekében.
+**Hogyan integrálhatom az Aspose.Cells-t más Java keretrendszerekkel?**  
+Zökkenőmentesen integrálódik az API-ján keresztül, támogatva a gyakori Java könyvtárakat és keretrendszereket a továbbfejlesztett funkcionalitás érdekében.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

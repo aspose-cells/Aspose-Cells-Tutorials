@@ -137,20 +137,20 @@ A következő lépések magukban foglalhatják az Aspose.Cells egyéb funkcióin
 
 ## GYIK szekció
 
-**1. kérdés: Beállíthatok több sor automatikus illesztését egyszerre?**
-V1: Igen, ciklus a kívánt sorindexeken keresztül, majd hívás `AutoFitRow` mindegyikre külön-külön.
+**Beállíthatok több sor automatikus illesztését egyszerre?**  
+Igen, ciklus a kívánt sorindexeken keresztül, majd hívás `AutoFitRow` mindegyikre külön-külön.
 
-**2. kérdés: Ingyenesen használható az Aspose.Cells for .NET?**
+**Ingyenesen használható az Aspose.Cells for .NET?**  
 2. válasz: Próbaverzió érhető el kiértékeléshez. A teljes funkcionalitás eléréséhez licencvásárlás vagy ideiglenes licencigénylés szükséges.
 
-**3. kérdés: Hogyan kezeli az automatikus illesztés az egyesített cellákat?**
-A3: Az automatikus illesztés figyelembe veszi az egyesített cellák tartalmát, és ennek megfelelően módosítja a sorok magasságát.
+**Hogyan kezeli az automatikus illesztés az egyesített cellákat?**  
+Az automatikus illesztés figyelembe veszi az egyesített cellák tartalmát, és ennek megfelelően módosítja a sorok magasságát.
 
-**4. kérdés: Mi van, ha hibákba ütközöm a megvalósítás során?**
+**Mi van, ha hibákba ütközöm a megvalósítás során?**  
 4. válasz: Ellenőrizze a fájlelérési utakat, győződjön meg arról, hogy az összes függőség megfelelően telepítve van, és tekintse át a hibaüzeneteket a megoldási javaslatokért.
 
-**5. kérdés: Használható az Aspose.Cells webes alkalmazásban?**
-A5: Igen, elég sokoldalú ahhoz, hogy különféle alkalmazásokba integrálható legyen, beleértve a webes alkalmazásokat is.
+**Használható az Aspose.Cells webes alkalmazásban?**  
+Igen, elég sokoldalú ahhoz, hogy különféle alkalmazásokba integrálható legyen, beleértve a webes alkalmazásokat is.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

@@ -169,21 +169,19 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatba is átültesd? Merülj el 
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells-t a .NET alkalmazásomba?**
-A1: Használja a NuGet csomagkezelőt a következő paranccsal: `Install-Package Aspose.Cells`.
+**Hogyan telepíthetem az Aspose.Cells-t a .NET alkalmazásomba?**  
+Használja a NuGet csomagkezelőt a következő paranccsal: `Install-Package Aspose.Cells`.
 
-**2. kérdés: Milyen fájlformátumokat támogat az Aspose.Cells az Excel fájlok mentéséhez?**
-A2: Az Aspose.Cells több formátumot is támogat, beleértve az XLSX, XLS, CSV és egyebeket.
+**Milyen fájlformátumokat támogat az Aspose.Cells az Excel fájlok mentéséhez?**  
+Az Aspose.Cells több formátumot is támogat, beleértve az XLSX, XLS, CSV és egyebeket.
 
-**3. kérdés: Hozzáadhatok képeket a megjegyzéseken kívüli cellákhoz az Aspose.Cells-ben?**
-A3: Igen, használhatja a `Picture` gyűjtemény egy munkalapon belül, hogy képeket közvetlenül a cellákba adhasson.
+**Hozzáadhatok képeket a megjegyzéseken kívüli cellákhoz az Aspose.Cells-ben?**  
+Igen, használhatja a `Picture` gyűjtemény egy munkalapon belül, hogy képeket közvetlenül a cellákba adhasson.
 
-**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány megjegyzést fűzhetek egyetlen cellához?**
-A4: Bár az Aspose.Cells lehetővé teszi több megjegyzés hozzáadását cellánként, a gyakorlati korlátok a munkafüzet méretétől és a teljesítménybeli szempontoktól függenek.
+**Van-e korlátozás arra vonatkozóan, hogy hány megjegyzést fűzhetek egyetlen cellához?**  
+Bár az Aspose.Cells lehetővé teszi több megjegyzés hozzáadását cellánként, a gyakorlati korlátok a munkafüzet méretétől és a teljesítménybeli szempontoktól függenek.
 
-**5. kérdés: Hogyan kezeljem az Aspose.Cells licencelését az alkalmazásomban?**
+**Hogyan kezeljem az Aspose.Cells licencelését az alkalmazásomban?**  
 5. válasz: Szerezze be a licencét ingyenes próbaverzióval vagy vásárlással, majd inicializálja azt az alkalmazás indításakor a következővel: `License.SetLicense`.
-
 További információkért lásd a [Aspose.Cells erőforrások](https://reference.aspose.com/cells/net/). 
-
 Jó kódolást!

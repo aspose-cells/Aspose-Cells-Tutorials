@@ -178,14 +178,15 @@ Az útmutató követésével megtanultad, hogyan észlelheted a körkörös hiva
 Készen állsz mélyebbre merülni? Próbáld ki ezeket a koncepciókat a projektjeidben még ma!
 
 ## GYIK szekció
-**1. kérdés: Mi az a körhivatkozás az Excelben?**
+
+**Mi az a körhivatkozás az Excelben?**  
 Körhivatkozásról akkor beszélünk, amikor egy képlet közvetlenül vagy közvetve a saját cellájára hivatkozik vissza, végtelen ciklusokat és hibákat okozva.
 
-**2. kérdés: Hogyan kezeli az Aspose.Cells a nagyméretű Excel fájlokat?**
+**Hogyan kezeli az Aspose.Cells a nagyméretű Excel fájlokat?**  
 Az Aspose.Cells hatékonyan kezeli a memóriahasználatot, lehetővé téve a nagy Excel-fájlok feldolgozását jelentős teljesítményromlás nélkül.
 
-**3. kérdés: Érzékelhetek körkörös hivatkozásokat egyszerre több munkalapon?**
+**Érzékelhetek körkörös hivatkozásokat egyszerre több munkalapon?**  
 A `CircularMonitor` Az osztály nyomon követheti a körkörös hivatkozásokat ugyanazon munkafüzet különböző munkalapjai között.
 
-**4. kérdés: Mik az iteratív számítások az Aspose.Cells-ben?**
+**Mik az iteratív számítások az Aspose.Cells-ben?**  
 Az iteratív számítások lehetővé teszik, hogy a más számított celláktól függő képleteket ismételten kiértékeljük, amíg az eredmény stabil nem lesz, vagy el nem érjük az iterációk maximális számát.

@@ -162,20 +162,21 @@ Dalam tutorial ini, kami mempelajari cara mengoptimalkan buku kerja Excel menggu
 Bereksperimenlah dengan berbagai fitur Aspose.Cells, seperti manipulasi bagan atau kalkulasi yang rumit. Pertimbangkan untuk mempelajari lebih dalam dokumentasi pustaka untuk fungsi yang lebih canggih.
 
 ## GYIK szekció
-**1. kérdés:** Bagaimana cara memecahkan masalah saat menambahkan referensi terdaftar? 
-**A1:** Pastikan jalur berkas Anda benar dan dapat diakses. Jika Anda mengalami kesalahan, periksa forum Aspose.Cells untuk kasus serupa atau kode kesalahan.
 
-**2. kérdés:** Bisakah saya menggunakan Aspose.Cells dengan versi Java yang lama?
-**A2:** Aspose.Cells kompatibel dengan sebagian besar versi Java terbaru. Untuk versi lama, lihat dokumentasi untuk catatan kompatibilitas khusus.
+**Bagaimana cara memecahkan masalah saat menambahkan referensi terdaftar?**  
+**A:** Pastikan jalur berkas Anda benar dan dapat diakses. Jika Anda mengalami kesalahan, periksa forum Aspose.Cells untuk kasus serupa atau kode kesalahan.
 
-**3. kérdés:** Apa saja kesalahan umum saat menginisialisasi proyek VBA?
-**A3:** Masalah umum meliputi spesifikasi jalur yang salah dan dependensi yang hilang. Pastikan semua pustaka yang diperlukan disertakan dalam classpath Anda.
+**Bisakah saya menggunakan Aspose.Cells dengan versi Java yang lama?**  
+**A:** Aspose.Cells kompatibel dengan sebagian besar versi Java terbaru. Untuk versi lama, lihat dokumentasi untuk catatan kompatibilitas khusus.
 
-**4. negyedév:** Apakah mungkin untuk memanipulasi grafik menggunakan Aspose.Cells?
-**A4:** Ya, Anda dapat membuat dan memodifikasi bagan dalam buku kerja Excel menggunakan API Aspose.Cells.
+**Apa saja kesalahan umum saat menginisialisasi proyek VBA?**  
+**A:** Masalah umum meliputi spesifikasi jalur yang salah dan dependensi yang hilang. Pastikan semua pustaka yang diperlukan disertakan dalam classpath Anda.
 
-**5. kérdés:** Hogyan kaphatok támogatást, ha problémákba ütközöm?
-**A5:** Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari anggota masyarakat dan staf pendukung resmi.
+**Apakah mungkin untuk memanipulasi grafik menggunakan Aspose.Cells?**  
+**A:** Ya, Anda dapat membuat dan memodifikasi bagan dalam buku kerja Excel menggunakan API Aspose.Cells.
+
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+**A:** Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari anggota masyarakat dan staf pendukung resmi.
 
 ## Erőforrás
 - **Dokumentáció:** Jelajahi panduan terperinci di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

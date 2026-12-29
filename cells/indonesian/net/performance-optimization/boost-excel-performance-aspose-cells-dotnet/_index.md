@@ -119,20 +119,21 @@ Anda kini telah mempelajari cara menggunakan Aspose.Cells for .NET untuk membuat
 Jelajahi lebih jauh apa yang dapat dilakukan Aspose.Cells dengan menyelami serangkaian fitur dan fungsinya yang kaya.
 
 ## GYIK szekció
-**1. kérdés:** Bagaimana Aspose.Cells dibandingkan dengan Excel Interop dalam hal kinerja?
-**A1:** Aspose.Cells jauh lebih cepat, terutama untuk operasi data besar, karena kemampuannya menangani file dalam memori tanpa memulai contoh Excel.
 
-**2. kérdés:** Dapatkah saya menggunakan Aspose.Cells di lingkungan server?
-**A2:** Ya, ini dirancang untuk lingkungan server dan tidak memerlukan Microsoft Office untuk diinstal.
+**Bagaimana Aspose.Cells dibandingkan dengan Excel Interop dalam hal kinerja?**  
+**A:** Aspose.Cells jauh lebih cepat, terutama untuk operasi data besar, karena kemampuannya menangani file dalam memori tanpa memulai contoh Excel.
 
-**3. kérdés:** Apakah ada dukungan untuk format Excel yang berbeda?
-**A3:** Tentu saja! Mendukung format XLS, XLSX, CSV, dan lainnya.
+**Dapatkah saya menggunakan Aspose.Cells di lingkungan server?**  
+**A:** Ya, ini dirancang untuk lingkungan server dan tidak memerlukan Microsoft Office untuk diinstal.
 
-**4. negyedév:** Apa saja pilihan lisensi yang tersedia untuk Aspose.Cells?
-**A4:** Anda dapat memulai dengan uji coba gratis atau membeli lisensi penuh tergantung kebutuhan Anda.
+**Apakah ada dukungan untuk format Excel yang berbeda?**  
+**A:** Tentu saja! Mendukung format XLS, XLSX, CSV, dan lainnya.
 
-**5. kérdés:** Bagaimana cara menangani kesalahan saat menggunakan Aspose.Cells?
-**A5:** Manfaatkan blok try-catch untuk mengelola pengecualian dan memastikan penanganan kesalahan yang kuat dalam aplikasi Anda.
+**Apa saja pilihan lisensi yang tersedia untuk Aspose.Cells?**  
+**A:** Anda dapat memulai dengan uji coba gratis atau membeli lisensi penuh tergantung kebutuhan Anda.
+
+**Bagaimana cara menangani kesalahan saat menggunakan Aspose.Cells?**  
+**A:** Manfaatkan blok try-catch untuk mengelola pengecualian dan memastikan penanganan kesalahan yang kuat dalam aplikasi Anda.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

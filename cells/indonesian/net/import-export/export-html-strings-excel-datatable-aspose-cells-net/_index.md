@@ -110,12 +110,11 @@ Untuk eksplorasi lebih lanjut, pertimbangkan fitur lain seperti penataan gaya da
 **Dapatkah saya mengekspor string HTML dari beberapa lembar?**  
 Ya, ulangi setiap lembar kerja di buku kerja dan terapkan `ExportDataTable` metode dengan rentang yang disesuaikan.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
 Memproses data dalam potongan atau menggunakan kemampuan streaming Aspose.Cells untuk mengelola penggunaan memori secara efektif.
 
 **Bagaimana jika file Excel saya berisi rumus?**  
 Aspose.Cells mengevaluasi rumus dan mengekspor hasilnya sebagai string HTML, memastikan nilai aktual diekspor.
-
 **Apakah ada batasan ukuran rentang sel untuk diekspor?**  
 Sementara Aspose.Cells mendukung kumpulan data besar, optimalkan rentang data berdasarkan kebutuhan dan sumber daya aplikasi.
 

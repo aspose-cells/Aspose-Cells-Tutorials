@@ -163,19 +163,20 @@ Most már magabiztosan hozhat létre, módosíthat és menthet ODS fájlokat az 
 További felfedezéshez érdemes lehet további funkciókat is kipróbálni, például diagramokat készíteni vagy speciális formázást végezni. Ossza meg visszajelzéseit vagy tegyen fel kérdéseket a [Aspose Közösségi Fórum](https://forum.aspose.com/c/cells/9).
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Cells for .NET-et más táblázatkezelő formátumokkal?**
+
+**Használhatom az Aspose.Cells for .NET-et más táblázatkezelő formátumokkal?**  
 Igen, támogatja az Excel (XLS/XLSX), CSV és egyebeket.
 
-**2. kérdés: Milyen rendszerkövetelmények szükségesek az Aspose.Cells futtatásához?**
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells futtatásához?**  
 .NET Core 3.1+ verziójú gép szükséges.
 
-**3. kérdés: Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells-ben?**
+**Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells-ben?**  
 Használja a streamelést az adatok fokozatos feldolgozásához.
 
-**4. kérdés: Lehetséges-e módosítani a meglévő ODS fájlokat anélkül, hogy újra létre kellene hozni őket a semmiből?**
+**Lehetséges-e módosítani a meglévő ODS fájlokat anélkül, hogy újra létre kellene hozni őket a semmiből?**  
 Természetesen töltsd be a fájlt, és közvetlenül alkalmazd a változtatásokat.
 
-**5. kérdés: Hol találok további példákat az Aspose.Cells .NET-hez való használatára?**
+**Hol találok további példákat az Aspose.Cells .NET-hez való használatára?**  
 Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás

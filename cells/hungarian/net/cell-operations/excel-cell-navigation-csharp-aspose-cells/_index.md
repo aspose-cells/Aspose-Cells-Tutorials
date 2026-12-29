@@ -127,20 +127,22 @@ Az optimális teljesítmény biztosítása érdekében vegye figyelembe a követ
 Az Aspose.Cells for .NET segítségével a felsoroló függvények használatának elsajátításával jelentősen leegyszerűsítheti az Excel adatkezelési feladatait. Ez az útmutató részletesen bemutatja a különféle felsoroló alkalmazásokat, az egyszerű cellabejárástól az összetettebb műveletekig, mint például a tartományfelsorolás és a sor/oszlop iteráció. 
 Készségeid további fejlesztéséhez érdemes lehet további Aspose.Cells funkciókat felfedezni, vagy a könyvtárat nagyobb projektekbe integrálni. Ne felejtsd el kihasználni a rendelkezésre álló támogatási és dokumentációs forrásokat.
 ## GYIK szekció
-**1. kérdés: Használhatok felsorolóprogramokat nagyméretű Excel-fájlokkal?**
-V1: Igen, a felsorolók használata még nagy adathalmazok esetén is hatékony, mivel lehetővé teszik az adatok bejárását anélkül, hogy azokat teljes egészében a memóriába kellene tölteni.
 
-**2. kérdés: Hogyan kezeljem a kivételeket a felsorolás során?**
-A2: A felsorolási logikát try-catch blokkokba kell foglalni a hiányzó fájlokhoz vagy érvénytelen tartományokhoz hasonló hibák szabályos kezelése érdekében.
+**Használhatok felsorolóprogramokat nagyméretű Excel-fájlokkal?**  
+Igen, a felsorolók használata még nagy adathalmazok esetén is hatékony, mivel lehetővé teszik az adatok bejárását anélkül, hogy azokat teljes egészében a memóriába kellene tölteni.
 
-**3. kérdés: Vannak-e korlátozások a felsorolható cellatípusok tekintetében?**
-A3: A felsoroló függvények minden cellatípussal működnek, de biztosítják, hogy az adott adattípusokon (például képleteken) végzett műveletek megfelelően legyenek kezelve.
+**Hogyan kezeljem a kivételeket a felsorolás során?**  
+A felsorolási logikát try-catch blokkokba kell foglalni a hiányzó fájlokhoz vagy érvénytelen tartományokhoz hasonló hibák szabályos kezelése érdekében.
 
-**4. kérdés: Használhatók a felsorolóprogramok többszálú környezetekben?**
-A4: Bár az Aspose.Cells általában szálbiztos az írásvédett műveletekhez, a cellák egyidejű módosításakor ügyeljen a megfelelő szinkronizációra.
+**Vannak-e korlátozások a felsorolható cellatípusok tekintetében?**  
+A felsoroló függvények minden cellatípussal működnek, de biztosítják, hogy az adott adattípusokon (például képleteken) végzett műveletek megfelelően legyenek kezelve.
 
-**5. kérdés: Hol találok a felsorolóprogram használatának további, haladóbb példáit?**
-A5: Fedezd fel a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) és fórumok további információkért és kódmintákért.
+**Használhatók a felsorolóprogramok többszálú környezetekben?**  
+Bár az Aspose.Cells általában szálbiztos az írásvédett műveletekhez, a cellák egyidejű módosításakor ügyeljen a megfelelő szinkronizációra.
+
+**Hol találok a felsorolóprogram használatának további, haladóbb példáit?**  
+Fedezd fel a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) és fórumok további információkért és kódmintákért.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Aspose.Cells kiadások](https://releases.aspose.com/cells/net/)

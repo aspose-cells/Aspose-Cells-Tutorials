@@ -144,20 +144,20 @@ Ez az oktatóanyag felvértezte Önt a munkafüzet- és munkalaplapok Aspose.Cel
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for Java programot?**
-A1: A fent látható módon használja a Maven vagy Gradle függőségi konfigurációkat az Aspose.Cells hozzáadásához a projekthez.
+**Hogyan telepíthetem az Aspose.Cells for Java programot?**  
+A: A fent látható módon használja a Maven vagy Gradle függőségi konfigurációkat az Aspose.Cells hozzáadásához a projekthez.
 
-**2. kérdés: Konfigurálhatok oldalbeállításokat több munkalaphoz egyszerre?**
-A2: Igen, ismételje meg a következőt: `WorksheetCollection` és az oldalbeállításokat egyenként alkalmazza minden egyes munkalapra.
+**Konfigurálhatok oldalbeállításokat több munkalaphoz egyszerre?**  
+A: Igen, ismételje meg a következőt: `WorksheetCollection` és az oldalbeállításokat egyenként alkalmazza minden egyes munkalapra.
 
-**3. kérdés: Mi van, ha a munkafüzetem túl nagy, és memóriaproblémákat okoz?**
-A3: Fontolja meg a nagy munkafüzetek kisebbekre bontását, vagy az adatfeldolgozási lépések optimalizálását.
+**Mi van, ha a munkafüzetem túl nagy, és memóriaproblémákat okoz?**  
+A: Fontolja meg a nagy munkafüzetek kisebbekre bontását, vagy az adatfeldolgozási lépések optimalizálását.
 
-**4. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Cellshez?**
-A4: Látogassa meg a hivatalos [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cellshez?**  
+A: Látogassa meg a hivatalos [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
 
-**5. kérdés: Hol találok további példákat az Aspose.Cells Java-ban való használatára?**
-A5: Fedezze fel az átfogó [dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és kódmintákért.
+**Hol találok további példákat az Aspose.Cells Java-ban való használatára?**  
+A: Fedezze fel az átfogó [dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és kódmintákért.
 
 ## Erőforrás
 

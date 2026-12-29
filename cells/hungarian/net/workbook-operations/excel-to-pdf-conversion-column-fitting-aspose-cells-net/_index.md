@@ -115,19 +115,19 @@ Próbáljon ki különböző konfigurációkat a `PdfSaveOptions` hogy a kimenet
 
 ## GYIK szekció
 
-**1. kérdés: Mi van, ha licencelési hibába ütközöm?**  
+**Mi van, ha licencelési hibába ütközöm?**  
 Győződjön meg róla, hogy helyesen állította be a licencfájlt. Szükség esetén töltsön le egy ideiglenes licencet. [itt](https://purchase.aspose.com/temporary-license/).
 
-**2. kérdés: Ez a folyamat hatékonyan tudja kezelni a nagyméretű Excel-fájlokat?**  
+**Ez a folyamat hatékonyan tudja kezelni a nagyméretű Excel-fájlokat?**  
 Igen, de a teljesítmény a rendszer erőforrásaitól függően változhat. Fontolja meg a munkafüzet optimalizálását a konvertálás előtt.
 
-**3. kérdés: Hogyan módosíthatom tovább a kimeneti PDF megjelenését?**  
+**Hogyan módosíthatom tovább a kimeneti PDF megjelenését?**  
 Fedezzen fel további ingatlanokat itt: `PdfSaveOptions` a speciális testreszabáshoz, például az oldalmargók és a tájolás beállításához.
 
-**4. kérdés: Lehetséges csak bizonyos munkalapokat PDF formátumba konvertálni?**  
+**Lehetséges csak bizonyos munkalapokat PDF formátumba konvertálni?**  
 Igen, kijelölhet bizonyos munkalapokat a munkafüzet lapgyűjteményén keresztül, mielőtt mentené.
 
-**5. kérdés: Hol találok részletesebb dokumentációt az Aspose.Cells funkcióiról?**  
+**Hol találok részletesebb dokumentációt az Aspose.Cells funkcióiról?**  
 Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás

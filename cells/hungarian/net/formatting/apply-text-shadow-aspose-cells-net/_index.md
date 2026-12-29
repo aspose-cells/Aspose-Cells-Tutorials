@@ -113,20 +113,21 @@ Sikeresen megtanultad, hogyan implementálhatsz szövegárnyék effekteket Excel
 Fedezze fel az Aspose.Cells további funkcióit, például a diagramok testreszabását és az adatkezelést, hogy továbbfejlessze Excel-alkalmazásait.
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
-A: Használja a NuGet csomagkezelőt a következővel: `Install-Package Aspose.Cells`.
 
-**2. kérdés: Alkalmazhatok szövegeffektusokat a szövegdobozokon kívül más alakzatokra is?**
-V: Igen, hasonló módszerek alkalmazhatók más alakzattípusokra is.
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
+Használja a NuGet csomagkezelőt a következővel: `Install-Package Aspose.Cells`.
 
-**3. kérdés: Mi van, ha az árnyékeffektus nem a várt módon jelenik meg?**
-V: Győződjön meg róla, hogy `PresetShadowType` helyesen van beállítva, és hogy a betűszín jól kontrasztos-e a háttérrel.
+**Alkalmazhatok szövegeffektusokat a szövegdobozokon kívül más alakzatokra is?**  
+Igen, hasonló módszerek alkalmazhatók más alakzattípusokra is.
 
-**4. kérdés: Vannak-e licencelési követelmények az Aspose.Cells használatához?**
-V: Igen, kereskedelmi célú felhasználáshoz licenc szükséges. Ingyenes próbaverzióval kezdheti, vagy ideiglenes licencet kérhet.
+**Mi van, ha az árnyékeffektus nem a várt módon jelenik meg?**  
+Győződjön meg róla, hogy `PresetShadowType` helyesen van beállítva, és hogy a betűszín jól kontrasztos-e a háttérrel.
 
-**5. kérdés: Hol találok további dokumentációt az Aspose.Cells funkcióiról?**
-V: Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
+**Vannak-e licencelési követelmények az Aspose.Cells használatához?**  
+Igen, kereskedelmi célú felhasználáshoz licenc szükséges. Ingyenes próbaverzióval kezdheti, vagy ideiglenes licencet kérhet.
+
+**Hol találok további dokumentációt az Aspose.Cells funkcióiról?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose Cells dokumentáció](https://reference.aspose.com/cells/net/).

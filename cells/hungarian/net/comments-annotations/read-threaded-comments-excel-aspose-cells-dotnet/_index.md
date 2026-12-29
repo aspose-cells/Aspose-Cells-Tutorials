@@ -111,19 +111,19 @@ Mostanra már tisztában kell lenned azzal, hogyan kell hozzászólásláncokhoz
 
 ## GYIK szekció
 
-**1. kérdés: Mi az a hozzászólásláncként használt megjegyzés az Excelben?**  
+**Mi az a hozzászólásláncként használt megjegyzés az Excelben?**  
 A hozzászólásláncok lehetővé teszik a felhasználók számára, hogy egyetlen cellában folytassanak beszélgetéseket, így szervezett módon nyomon követhetik a visszajelzéseket és javaslatokat.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
 Telepítse a .NET CLI vagy a csomagkezelő használatával a fent látható módon. Letöltheti innen is: [Az Aspose kiadási oldala](https://releases.aspose.com/cells/net/).
 
-**3. kérdés: Szükségem van licencre az Aspose.Cells használatához?**  
+**Szükségem van licencre az Aspose.Cells használatához?**  
 Ingyenes próbaverzió érhető el, de a korlátozások nélküli teljes funkcionalitáshoz ideiglenes vagy megvásárolt licencre van szükség.
 
-**4. kérdés: Olvashatok egyszerre több cellából származó megjegyzéseket?**  
+**Olvashatok egyszerre több cellából származó megjegyzéseket?**  
 Igen, a kívánt cellatartományon keresztüli iterációval, és mindegyikhez kapcsolódó hozzászólások lekérésével.
 
-**5. kérdés: Milyen gyakori problémák merülnek fel Excel fájlok Aspose.Cells segítségével történő olvasásakor?**  
+**Milyen gyakori problémák merülnek fel Excel fájlok Aspose.Cells segítségével történő olvasásakor?**  
 Győződjön meg arról, hogy a fájl elérési útja helyes, és kezelje a kivételeket szabályosan, hogy kezelni tudja azokat a forgatókönyveket, amikor egy munkalap vagy megjegyzés nem létezik.
 
 ## Erőforrás

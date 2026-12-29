@@ -238,20 +238,20 @@ Készen állsz a következő lépésre? Próbáld ki ezeket a megoldásokat a pr
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Cells for Java programot?**
-A1: Telepítse Maven vagy Gradle függőségekkel, az előfeltételek részben látható módon.
+**Hogyan telepíthetem az Aspose.Cells for Java programot?**  
+Telepítse Maven vagy Gradle függőségekkel, az előfeltételek részben látható módon.
 
-**2. kérdés: Mi az az elnevezett stílus az Excelben?**
-A2: Az elnevezett stílusok lehetővé teszik, hogy egyszerűen alkalmazzon egységes formázást több cellában és munkalapon.
+**Mi az az elnevezett stílus az Excelben?**  
+Az elnevezett stílusok lehetővé teszik, hogy egyszerűen alkalmazzon egységes formázást több cellában és munkalapon.
 
-**3. kérdés: Módosíthatom a meglévő munkafüzeteket az Aspose.Cells segítségével?**
-A3: Igen, megnyithatja, módosíthatja és mentheti a meglévő Excel-fájlokat az Aspose.Cells for Java segítségével.
+**Módosíthatom a meglévő munkafüzeteket az Aspose.Cells segítségével?**  
+Igen, megnyithatja, módosíthatja és mentheti a meglévő Excel-fájlokat az Aspose.Cells for Java segítségével.
 
-**4. kérdés: Hogyan optimalizálhatom a munkafüzet teljesítményét az Aspose.Cellsben?**
-A4: Hatékony memóriakezelési technikákat, kötegelt feldolgozást alkalmazzon, és minimalizálja a felesleges stílusok létrehozását.
+**Hogyan optimalizálhatom a munkafüzet teljesítményét az Aspose.Cellsben?**  
+Hatékony memóriakezelési technikákat, kötegelt feldolgozást alkalmazzon, és minimalizálja a felesleges stílusok létrehozását.
 
-**5. kérdés: Mire használják a HTMLSaveOptions objektumot?**
-V5: A HtmlSaveOptions objektum konfigurálja az Excel-fájlok HTML-ként való mentésének módját, beleértve olyan beállításokat is, mint a nem használt stílusok kizárása a kimenet optimalizálása érdekében.
+**Mire használják a HTMLSaveOptions objektumot?**  
+A HtmlSaveOptions objektum konfigurálja az Excel-fájlok HTML-ként való mentésének módját, beleértve olyan beállításokat is, mint a nem használt stílusok kizárása a kimenet optimalizálása érdekében.
 
 ## Erőforrás
 

@@ -144,20 +144,20 @@ Ne habozzon bevezetni ezeket a megoldásokat a projektjeiben. További segítsé
 
 ## GYIK szekció
 
-**1. kérdés: Megnyithatok Excel fájlokat egy távoli szerverről?**
-V1: Igen, adatfolyamok vagy hálózati elérési utak használatával a fájlok távoli eléréséhez.
+**Megnyithatok Excel fájlokat egy távoli szerverről?**  
+Igen, adatfolyamok vagy hálózati elérési utak használatával a fájlok távoli eléréséhez.
 
-**2. kérdés: Hogyan kezelhetem a különböző fájlformátumokat?**
-A2: Használja a `LoadOptions` osztályt a használt formátum megadásához (pl. XLSX, CSV).
+**Hogyan kezelhetem a különböző fájlformátumokat?**  
+Használja a `LoadOptions` osztályt a használt formátum megadásához (pl. XLSX, CSV).
 
-**3. kérdés: Mi van, ha az Excel-fájlom jelszóval védett?**
-A3: Jelszó beállítása itt: `LoadOptions` egy munkafüzet-példány létrehozásakor.
+**Mi van, ha az Excel-fájlom jelszóval védett?**  
+Jelszó beállítása itt: `LoadOptions` egy munkafüzet-példány létrehozásakor.
 
-**4. kérdés: Vannak-e korlátozások a fájlméretre vonatkozóan?**
+**Vannak-e korlátozások a fájlméretre vonatkozóan?**  
 4. válasz: Az Aspose.Cells hatékonyan kezeli a nagy fájlokat. Azonban érdemes megfontolni a teljesítményoptimalizálást nagyon nagy adathalmazok esetén.
 
-**5. kérdés: Használhatom az Aspose.Cells-t .NET Core-ral?**
-V5: Igen, az Aspose.Cells teljes mértékben kompatibilis mind a .NET Framework, mind a .NET Core alkalmazásokkal.
+**Használhatom az Aspose.Cells-t .NET Core-ral?**  
+Igen, az Aspose.Cells teljes mértékben kompatibilis mind a .NET Framework, mind a .NET Core alkalmazásokkal.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

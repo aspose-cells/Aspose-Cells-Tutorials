@@ -113,20 +113,21 @@ Most már elsajátítottad az alakzatok ragyogásának effektusainak olvasását
 - Oszd meg a megvalósításaidat fórumokon visszajelzések és új ötletekért.
 
 ## GYIK szekció
-**1. kérdés: Hogyan módosíthatom a ragyogás effektus színét az Aspose.Cells használatával?**
-V1: Bár ez az oktatóanyag az olvasási effektusokra összpontosít, ezeket a következő módosításával állíthatja be: `GlowEffect` tulajdonságok közvetlenül a kódban.
 
-**2. kérdés: Milyen gyakori problémák merülnek fel Excel fájlok Aspose.Cells segítségével történő betöltésekor?**
-A2: Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy a fájl létrehozásához használt Excel-verzió kompatibilis a könyvtár képességeivel.
+**Hogyan módosíthatom a ragyogás effektus színét az Aspose.Cells használatával?**  
+Bár ez az oktatóanyag az olvasási effektusokra összpontosít, ezeket a következő módosításával állíthatja be: `GlowEffect` tulajdonságok közvetlenül a kódban.
 
-**3. kérdés: Használhatom az Aspose.Cells for .NET-et Linux vagy macOS rendszeren?**
-A3: Igen, amennyiben támogatott .NET futtatókörnyezetet használ.
+**Milyen gyakori problémák merülnek fel Excel fájlok Aspose.Cells segítségével történő betöltésekor?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy a fájl létrehozásához használt Excel-verzió kompatibilis a könyvtár képességeivel.
 
-**4. kérdés: Hogyan befolyásolja a licencelés az Aspose.Cells alkalmazások futtatásának képességét?**
+**Használhatom az Aspose.Cells for .NET-et Linux vagy macOS rendszeren?**  
+Igen, amennyiben támogatott .NET futtatókörnyezetet használ.
+
+**Hogyan befolyásolja a licencelés az Aspose.Cells alkalmazások futtatásának képességét?**  
 4. válasz: Érvényes licenc nélkül az alkalmazás korlátozásokba ütközhet, például értékelési figyelmeztetésekbe vagy korlátozott funkciókba.
 
-**5. kérdés: Van közösségi támogatás az Aspose.Cells problémák elhárításához?**
-V5: Igen, az Aspose fórum kiváló forrás, ha segítséget keresünk mind a kollégáktól, mind az Aspose csapatától.
+**Van közösségi támogatás az Aspose.Cells problémák elhárításához?**  
+Igen, az Aspose fórum kiváló forrás, ha segítséget keresünk mind a kollégáktól, mind az Aspose csapatától.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -195,8 +195,9 @@ Most már elsajátítottad az Aspose.Cells Java legfontosabb funkcióit a munkaf
 következő lépéshez fedezze fel az Aspose.Cells által kínált további funkciókat, például diagramok létrehozását vagy Excel-képletek programozott kezelését. Fontolja meg ezen információk integrálását nagyobb rendszerekbe, hogy teljes mértékben kihasználhassa a bennük rejlő lehetőségeket.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Cells for Java-t felhőalapú tárhellyel?**
+
+**Használhatom az Aspose.Cells for Java-t felhőalapú tárhellyel?**  
 Igen, integrálható felhőszolgáltatásokkal, például az AWS S3-mal vagy az Azure Blob Storage-szal a fájlhozzáférési logika módosításával.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű munkafüzeteket?**
+**Hogyan kezelhetem hatékonyan a nagyméretű munkafüzeteket?**  
 A memóriahasználat hatékony kezelése érdekében érdemes lehet streamelési API-kat használni, és a feldolgozást kisebb feladatokra bontani.

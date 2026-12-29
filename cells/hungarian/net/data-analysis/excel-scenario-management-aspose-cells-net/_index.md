@@ -126,19 +126,19 @@ Készen állsz arra, hogy az Excel-kezelésedet a következő szintre emeld? Kez
 
 ## GYIK szekció
 
-**1. kérdés: Mi az a forgatókönyv az Excelben, és hogyan segít?**
+**Mi az a forgatókönyv az Excelben, és hogyan segít?**  
 Egy forgatókönyv lehetővé teszi bemeneti értékek halmazainak létrehozását és kezelését, amelyek különböző eseteket vagy feltételeket képviselnek.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
 A korábban bemutatott módon könnyen telepíthető a .NET CLI vagy a Package Manager segítségével.
 
-**3. kérdés: Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
 Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel a forgatókönyvek Excelben történő kezelésekor?**
+**Milyen gyakori problémák merülnek fel a forgatókönyvek Excelben történő kezelésekor?**  
 A tipikus kihívások közé tartoznak a helytelen cellahivatkozások és a nagy adathalmazok hatékony kezelése.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**
+**Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**  
 Nézd meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) vagy a támogatói fórumokon részletes útmutatókat és közösségi segítséget találhat.
 
 ## Erőforrás

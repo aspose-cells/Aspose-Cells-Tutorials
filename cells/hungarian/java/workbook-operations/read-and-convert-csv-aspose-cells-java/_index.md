@@ -128,20 +128,21 @@ Ez az oktatóanyag bemutatta, hogyan olvashat hatékonyan és konvertálhat töb
 További információkért és haladó témákért tekintse meg [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## GYIK szekció
-**1. kérdés: Olvashatok különböző kódolású CSV fájlokat az Aspose.Cells Java használatával?**
-V1: Igen, beállítással `options.setMultiEncoded(true)`Az Aspose.Cells hatékonyan képes kezelni a különféle kódolási formátumokat.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Cells-t egy Maven projekthez?**
-A2: Függőség hozzáadása a következőhöz: `pom.xml` fájlt az előfeltételek részben látható módon. Győződjön meg arról, hogy aktív internetkapcsolattal rendelkezik, hogy a Maven lekérhesse a függvénykönyvtárat.
+**Olvashatok különböző kódolású CSV fájlokat az Aspose.Cells Java használatával?**  
+Igen, beállítással `options.setMultiEncoded(true)`Az Aspose.Cells hatékonyan képes kezelni a különféle kódolási formátumokat.
 
-**3. kérdés: Mit tegyek, ha a CSV-adataim nem jelennek meg helyesen a konvertálás után?**
-A3: Ellenőrizze a kódolási problémákat, és győződjön meg arról, hogy `setMultiEncoded(true)` be van állítva. Ellenőrizze a CSV struktúráját az esetleges szabálytalanságok, például az inkonzisztens elválasztójelek vagy sortörések szempontjából.
+**Hogyan telepíthetem az Aspose.Cells-t egy Maven projekthez?**  
+Függőség hozzáadása a következőhöz: `pom.xml` fájlt az előfeltételek részben látható módon. Győződjön meg arról, hogy aktív internetkapcsolattal rendelkezik, hogy a Maven lekérhesse a függvénykönyvtárat.
 
-**4. kérdés: Van az Aspose.Cells kereskedelmi használatra szánt ingyenes verziója?**
-A4: Ideiglenes jogosítvánnyal kezdheti [Aspose](https://purchase.aspose.com/temporary-license/) hosszabb teszteléshez. Éles környezetben érdemes lehet teljes licencet vásárolni.
+**Mit tegyek, ha a CSV-adataim nem jelennek meg helyesen a konvertálás után?**  
+Ellenőrizze a kódolási problémákat, és győződjön meg arról, hogy `setMultiEncoded(true)` be van állítva. Ellenőrizze a CSV struktúráját az esetleges szabálytalanságok, például az inkonzisztens elválasztójelek vagy sortörések szempontjából.
 
-**5. kérdés: Hol kaphatok támogatást, ha problémákba ütközöm az Aspose.Cells Java használata során?**
-A5: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) kérdéseket feltenni és segítséget kérni a közösségtől vagy az Aspose támogató csapatától.
+**Van az Aspose.Cells kereskedelmi használatra szánt ingyenes verziója?**  
+Ideiglenes jogosítvánnyal kezdheti [Aspose](https://purchase.aspose.com/temporary-license/) hosszabb teszteléshez. Éles környezetben érdemes lehet teljes licencet vásárolni.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm az Aspose.Cells Java használata során?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) kérdéseket feltenni és segítséget kérni a közösségtől vagy az Aspose támogató csapatától.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes API-referenciákért látogasson el a következő oldalra: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).

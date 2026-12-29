@@ -151,20 +151,20 @@ Az Aspose.Cells hatékony funkcióinak további felfedezéséhez tekintse meg a 
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Cells for .NET-et az Excel régebbi verzióival?**
-V1: Igen, az Excel formátumok széles skáláját támogatja, beleértve a régebbi formátumokat is.
+**Használhatom az Aspose.Cells for .NET-et az Excel régebbi verzióival?**  
+Igen, az Excel formátumok széles skáláját támogatja, beleértve a régebbi formátumokat is.
 
-**2. kérdés: Van-e korlátja a hozzáadható sparkline-ok számának?**
-A2: Bár technikailag a rendszer erőforrásai korlátozzák, a gyakorlati korlátok a legtöbb alkalmazáshoz elég magasak.
+**Van-e korlátja a hozzáadható sparkline-ok számának?**  
+Bár technikailag a rendszer erőforrásai korlátozzák, a gyakorlati korlátok a legtöbb alkalmazáshoz elég magasak.
 
-**3. kérdés: Hogyan szabhatom testre az egyes értékgörbe-sorozatok színét?**
-A3: Használat `CellsColor` csoporton belüli sorozatonként különböző színek beállításához.
+**Hogyan szabhatom testre az egyes értékgörbe-sorozatok színét?**  
+Használat `CellsColor` csoporton belüli sorozatonként különböző színek beállításához.
 
-**4. kérdés: Az Aspose.Cells hatékonyan tudja kezelni a nagyméretű Excel fájlokat?**
-A4: Igen, nagy adathalmazokkal és összetett munkalapokkal való teljesítményre van optimalizálva.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagyméretű Excel fájlokat?**  
+Igen, nagy adathalmazokkal és összetett munkalapokkal való teljesítményre van optimalizálva.
 
-**5. kérdés: Vannak-e alternatívák az Aspose.Cells használatára a sparkline-ok kezelésére?**
-V5: Léteznek más könyvtárak is, de az Aspose.Cells átfogó funkciókat és egyszerű integrációt kínál a .NET alkalmazásokkal.
+**Vannak-e alternatívák az Aspose.Cells használatára a sparkline-ok kezelésére?**  
+Léteznek más könyvtárak is, de az Aspose.Cells átfogó funkciókat és egyszerű integrációt kínál a .NET alkalmazásokkal.
 
 ## Erőforrás
 

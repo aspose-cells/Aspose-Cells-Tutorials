@@ -147,20 +147,20 @@ Dalam tutorial ini, kami telah menjelajahi cara menggunakan Aspose.Cells untuk J
 
 ## GYIK szekció (H2)
 
-**Q1: Dapatkah saya memperbarui beberapa grafik SmartArt sekaligus?**
-A1: Ya, dengan mengulangi bentuk, Anda dapat menerapkan pembaruan di beberapa komponen SmartArt dalam buku kerja.
+**Dapatkah saya memperbarui beberapa grafik SmartArt sekaligus?**  
+A: Ya, dengan mengulangi bentuk, Anda dapat menerapkan pembaruan di beberapa komponen SmartArt dalam buku kerja.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
-A2: Optimalkan kode Anda untuk kinerja dengan mengelola penggunaan memori dan waktu pemrosesan secara efektif.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+A: Optimalkan kode Anda untuk kinerja dengan mengelola penggunaan memori dan waktu pemrosesan secara efektif.
 
-**Q3: Apakah mungkin untuk mengembalikan perubahan yang dibuat dengan Aspose.Cells?**
-A3: Ya, simpan cadangan file asli sebelum menerapkan pembaruan agar mudah dikembalikan jika perlu.
+**Apakah mungkin untuk mengembalikan perubahan yang dibuat dengan Aspose.Cells?**  
+A: Ya, simpan cadangan file asli sebelum menerapkan pembaruan agar mudah dikembalikan jika perlu.
 
-**Q4: Apa manfaat pengaturan teks alternatif dalam bentuk?**
-A4: Teks alternatif meningkatkan aksesibilitas dan menyediakan konteks bagi pengguna pembaca layar.
+**Apa manfaat pengaturan teks alternatif dalam bentuk?**  
+A: Teks alternatif meningkatkan aksesibilitas dan menyediakan konteks bagi pengguna pembaca layar.
 
-**Q5: Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?**
-A5: Kunjungi [Az Aspose dokumentációja](https://reference.aspose.com/cells/java/) atau forum dukungan mereka untuk panduan tambahan.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?**  
+A: Kunjungi [Az Aspose dokumentációja](https://reference.aspose.com/cells/java/) atau forum dukungan mereka untuk panduan tambahan.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).

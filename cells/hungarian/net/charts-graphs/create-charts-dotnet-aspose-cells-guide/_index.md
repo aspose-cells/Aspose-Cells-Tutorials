@@ -211,11 +211,12 @@ Ebben az útmutatóban megtanulta, hogyan hozhat létre és szabhat testre diagr
 Készen állsz mélyebbre merülni? Látogass el a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletesebb információkért és példákért.
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Cells .NET-hez?**
-A1: Ez egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és konvertáljanak Excel-fájlokat .NET-alkalmazásokban.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Cells for .NET programot?**
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és konvertáljanak Excel-fájlokat .NET-alkalmazásokban.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET programot?**  
 2. válasz: A korábban bemutatott módon telepítheti a NuGet csomagkezelőn vagy a .NET parancssori felületen keresztül.
 
-**3. kérdés: Használhatom az Aspose.Cells-t licenc nélkül?**
-A3: Igen, de korlátozásokkal. Ingyenes próbaverzióval kezdheti a funkcióinak kiértékelését.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. Ingyenes próbaverzióval kezdheti a funkcióinak kiértékelését.

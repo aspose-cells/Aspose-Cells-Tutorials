@@ -165,20 +165,20 @@ Próbálja ki ezt a megoldást a projektjeiben még ma, és nézze meg, hogyan j
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez? 
-**A1:** Látogasson el az Aspose weboldalára, és igényeljen ideiglenes licencet az értékelési korlátozások feloldásához.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+**A:** Látogasson el az Aspose weboldalára, és igényeljen ideiglenes licencet az értékelési korlátozások feloldásához.
 
-**2. kérdés:** Használhatom az Aspose.Cells-t más programozási nyelvekkel?
-**A2:** Igen, az Aspose kínál könyvtárakat .NET, C++, Python és más nyelvekhez. A részletekért tekintse meg a hivatalos dokumentációjukat.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+**A:** Igen, az Aspose kínál könyvtárakat .NET, C++, Python és más nyelvekhez. A részletekért tekintse meg a hivatalos dokumentációjukat.
 
-**3. kérdés:** Milyen előnyei vannak az Aspose.Cells használatának HTML exportáláshoz?
-**A3:** Részletesen szabályozható az exportbeállítások, ami javítja a keresőoptimalizálást (SEO) és a felhasználói élményt is.
+**Milyen előnyei vannak az Aspose.Cells használatának HTML exportáláshoz?**  
+**A:** Részletesen szabályozható az exportbeállítások, ami javítja a keresőoptimalizálást (SEO) és a felhasználói élményt is.
 
-**4. negyedév:** Hogyan oldhatom meg a hiperhivatkozások konfigurációjával kapcsolatos gyakori problémákat?
-**A4:** Győződjön meg róla, hogy jelentkezik `HtmlSaveOptions` helyesen a mentési folyamat során. Részletes útmutatásért lásd az Aspose dokumentációját.
+**Hogyan oldhatom meg a hiperhivatkozások konfigurációjával kapcsolatos gyakori problémákat?**  
+**A:** Győződjön meg róla, hogy jelentkezik `HtmlSaveOptions` helyesen a mentési folyamat során. Részletes útmutatásért lásd az Aspose dokumentációját.
 
-**5. kérdés:** Vannak-e korlátozások a hivatkozások célpontjainak módosításakor nagy Excel-fájlokban?
-**A5:** A teljesítmény csökkenhet; érdemes lehet optimalizálni a kódot és hatékonyan kezelni a memóriát.
+**Vannak-e korlátozások a hivatkozások célpontjainak módosításakor nagy Excel-fájlokban?**  
+**A:** A teljesítmény csökkenhet; érdemes lehet optimalizálni a kódot és hatékonyan kezelni a memóriát.
 
 ## Erőforrás
 

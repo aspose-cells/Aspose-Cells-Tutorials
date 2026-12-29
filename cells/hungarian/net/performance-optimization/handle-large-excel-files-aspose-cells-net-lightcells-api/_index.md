@@ -189,20 +189,20 @@ Próbálja ki ezeket a megoldásokat a projektjeiben még ma, és nézze meg a k
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells .NET-hez?**
-A1: Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal, és olyan kiterjedt funkciókat kínál, mint a nagy adathalmazok hatékony kezelése.
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal, és olyan kiterjedt funkciókat kínál, mint a nagy adathalmazok hatékony kezelése.
 
-**2. kérdés: Hogyan javítja a LightCells API a teljesítményt?**
-A2: Azáltal, hogy az adatokat teljes munkalapok memóriába való betöltése nélkül dolgozza fel, jelentősen csökkenti az erőforrás-felhasználást és felgyorsítja a nagy fájlokon végzett műveleteket.
+**Hogyan javítja a LightCells API a teljesítményt?**  
+Azáltal, hogy az adatokat teljes munkalapok memóriába való betöltése nélkül dolgozza fel, jelentősen csökkenti az erőforrás-felhasználást és felgyorsítja a nagy fájlokon végzett műveleteket.
 
-**3. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
+**Ingyenesen használhatom az Aspose.Cells-t?**  
 3. válasz: Igen, ingyenes próbaverzióval kezdheti. A folyamatos használathoz érdemes lehet licencet vásárolni a beállítási részben leírtak szerint.
 
-**4. kérdés: Milyen adatformátumokat támogat az Aspose.Cells?**
-A4: Támogatja az olyan Excel fájlformátumokat, mint az XLSX és az XLS, így sokoldalúan használható különféle alkalmazásokhoz.
+**Milyen adatformátumokat támogat az Aspose.Cells?**  
+Támogatja az olyan Excel fájlformátumokat, mint az XLSX és az XLS, így sokoldalúan használható különféle alkalmazásokhoz.
 
-**5. kérdés: Hol találok további forrásokat vagy segítséget?**
-A5: Nézd meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és csatlakozz a támogatói fórumukhoz, hogy segítséget kapj a közösségtől.
+**Hol találok további forrásokat vagy segítséget?**  
+Nézd meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és csatlakozz a támogatói fórumukhoz, hogy segítséget kapj a közösségtől.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

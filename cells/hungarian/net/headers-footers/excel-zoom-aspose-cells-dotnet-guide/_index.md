@@ -130,20 +130,21 @@ Elsajátítottad a munkalap nagyításának beállítását az Aspose.Cells for 
 Készen állsz fejleszteni Excel fájlkezelési készségeidet? Alkalmazd ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-**1. kérdés: Beállíthatom a nagyítást több munkalapon egyszerre?**
-V1: Igen, minden egyes munkalap-objektumon végighaladva egy munkafüzeten belül, `workbook.Worksheets` gyűjtemény.
 
-**2. kérdés: Mi van, ha a nagyítási beállításom nem megfelelően érvényesül?**
-A2: Győződjön meg arról, hogy a fájlfolyam írási/olvasási módban van megnyitva, és a feldolgozás során nem történik kivétel.
+**Beállíthatom a nagyítást több munkalapon egyszerre?**  
+Igen, minden egyes munkalap-objektumon végighaladva egy munkafüzeten belül, `workbook.Worksheets` gyűjtemény.
 
-**3. kérdés: Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-A3: Az Aspose.Cells számos .NET keretrendszert támogat, beleértve a Core-t és a Framework-öt is. Mindig ellenőrizze az adott verziók kompatibilitását.
+**Mi van, ha a nagyítási beállításom nem megfelelően érvényesül?**  
+Győződjön meg arról, hogy a fájlfolyam írási/olvasási módban van megnyitva, és a feldolgozás során nem történik kivétel.
 
-**4. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
-A4: Az Aspose.Cells által biztosított memóriaoptimalizálási funkciók használata a nagy adathalmazok hatékony kezeléséhez.
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Az Aspose.Cells számos .NET keretrendszert támogat, beleértve a Core-t és a Framework-öt is. Mindig ellenőrizze az adott verziók kompatibilitását.
 
-**5. kérdés: Vannak korlátozások a nagyítási szintekre vonatkozóan?**
-V5: A nagyítási szintek jellemzően 10% és 400% között mozognak. A megfelelő alkalmazás érdekében győződjön meg arról, hogy a kívánt szint ebbe a tartományba esik.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+Az Aspose.Cells által biztosított memóriaoptimalizálási funkciók használata a nagy adathalmazok hatékony kezeléséhez.
+
+**Vannak korlátozások a nagyítási szintekre vonatkozóan?**  
+A nagyítási szintek jellemzően 10% és 400% között mozognak. A megfelelő alkalmazás érdekében győződjön meg arról, hogy a kívánt szint ebbe a tartományba esik.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

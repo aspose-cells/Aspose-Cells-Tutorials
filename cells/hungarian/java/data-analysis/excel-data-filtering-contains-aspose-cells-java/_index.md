@@ -165,20 +165,20 @@ Készen állsz arra, hogy a következő szintre emeld a képességeidet? Próbá
 
 ## GYIK szekció
 
-**1. kérdés: Mire használják az Aspose.Cells for Java-t?**
-A1: Ez egy olyan könyvtár, amely Excel-fájlok programozott kezelésére szolgál, és olyan funkciókat kínál, mint az adatok olvasása, írása és szűrése.
+**Mire használják az Aspose.Cells for Java-t?**  
+Ez egy olyan könyvtár, amely Excel-fájlok programozott kezelésére szolgál, és olyan funkciókat kínál, mint az adatok olvasása, írása és szűrése.
 
-**2. kérdés: Használhatom az Aspose.Cells-t más Java könyvtárakkal?**
-A2: Igen, jól integrálható különféle Java keretrendszerekkel, ami növeli a sokoldalúságát az alkalmazásokban.
+**Használhatom az Aspose.Cells-t más Java könyvtárakkal?**  
+Igen, jól integrálható különféle Java keretrendszerekkel, ami növeli a sokoldalúságát az alkalmazásokban.
 
-**3. kérdés: Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells használatával?**
-A3: Használjon memóriakezelési technikákat, például folyamatos átvitelt és a nem használt objektumok rendszeres törlését a memóriából.
+**Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells használatával?**  
+Használjon memóriakezelési technikákat, például folyamatos átvitelt és a nem használt objektumok rendszeres törlését a memóriából.
 
-**4. kérdés: Milyen alternatívái vannak az Aspose.Cells függvénynek Excel-műveletekhez?**
-V4: Léteznek más könyvtárak is, mint például az Apache POI, de az Aspose.Cells fejlettebb funkciókat és bizonyos esetekben jobb teljesítményt kínál.
+**Milyen alternatívái vannak az Aspose.Cells függvénynek Excel-műveletekhez?**  
+Léteznek más könyvtárak is, mint például az Apache POI, de az Aspose.Cells fejlettebb funkciókat és bizonyos esetekben jobb teljesítményt kínál.
 
-**5. kérdés: Hogyan szerezhetek ideiglenes licencet teljes hozzáféréshez?**
-A5: Látogassa meg a [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) hogy jelentkezzen egyre.
+**Hogyan szerezhetek ideiglenes licencet teljes hozzáféréshez?**  
+Látogassa meg a [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) hogy jelentkezzen egyre.
 
 ## Erőforrás
 

@@ -180,19 +180,19 @@ kimutatástáblázatok címkéinek testreszabása az Aspose.Cells for .NET segí
 
 ## GYIK szekció
 
-**1. kérdés: Testreszabhatom az összes Excel elem címkéit az Aspose.Cells használatával?**
-V1: Igen, az Aspose.Cells széleskörű testreszabást tesz lehetővé a különféle Excel-összetevők, például a diagramok és táblázatok esetében.
+**Testreszabhatom az összes Excel elem címkéit az Aspose.Cells használatával?**  
+Igen, az Aspose.Cells széleskörű testreszabást tesz lehetővé a különféle Excel-összetevők, például a diagramok és táblázatok esetében.
 
-**2. kérdés: Hogyan kezeljem a hibákat az egyéni beállítások alkalmazásakor?**
-A2: Ellenőrizze a fájlelérési utakat, a pivot tábla indexeit, és győződjön meg arról, hogy rendelkezik a megfelelő licenccel a futásidejű problémák elkerülése érdekében.
+**Hogyan kezeljem a hibákat az egyéni beállítások alkalmazásakor?**  
+Ellenőrizze a fájlelérési utakat, a pivot tábla indexeit, és győződjön meg arról, hogy rendelkezik a megfelelő licenccel a futásidejű problémák elkerülése érdekében.
 
-**3. kérdés: Dinamikusan alkalmazhatók ezek a beállítások egy webalkalmazásban?**
-A3: Az Aspose.Cells jól integrálható a .NET alapú webes alkalmazásokkal a dinamikus testreszabás érdekében.
+**Dinamikusan alkalmazhatók ezek a beállítások egy webalkalmazásban?**  
+Az Aspose.Cells jól integrálható a .NET alapú webes alkalmazásokkal a dinamikus testreszabás érdekében.
 
-**4. kérdés: Vannak-e korlátozások a címke hosszára vagy tartalmára vonatkozóan?**
-A4: Az olvashatóság megőrzése érdekében győződjön meg arról, hogy a címkék illeszkednek az Excel megjelenítési korlátaihoz.
+**Vannak-e korlátozások a címke hosszára vagy tartalmára vonatkozóan?**  
+Az olvashatóság megőrzése érdekében győződjön meg arról, hogy a címkék illeszkednek az Excel megjelenítési korlátaihoz.
 
-**5. kérdés: Hogyan frissíthetem a meglévő licencemet az új funkciókhoz?**
+**Hogyan frissíthetem a meglévő licencemet az új funkciókhoz?**  
 5. válasz: A frissítési lehetőségek megismeréséhez vegye fel a kapcsolatot az Aspose ügyfélszolgálatával, és adja meg jelenlegi licencadatait.
 
 ## Erőforrás

@@ -167,17 +167,17 @@ Dengan mengintegrasikan Aspose.Cells untuk .NET ke dalam alur kerja Anda, Anda d
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan telepíthetem az Aspose.Cells for .NET-et?
-- **A1:** Gunakan .NET CLI atau Manajer Paket untuk menambahkan Aspose.Cells sebagai paket dalam proyek Anda.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan .NET CLI atau Manajer Paket untuk menambahkan Aspose.Cells sebagai paket dalam proyek Anda.
 
-**2. kérdés:** Apakah komentar bisa menyertakan gambar?
-- **A2:** Ya, Anda dapat menetapkan gambar sebagai latar belakang komentar menggunakan Aspose.Cells.
+**Apakah komentar bisa menyertakan gambar?**  
+Ya, Anda dapat menetapkan gambar sebagai latar belakang komentar menggunakan Aspose.Cells.
 
-**3. kérdés:** Apa dampak kinerja jika menambahkan banyak komentar dan gambar?
-- **A3:** Kinerja mungkin menurun karena penggunaan berlebihan; optimalkan dengan mengelola penggunaan sumber daya secara efektif.
+**Apa dampak kinerja jika menambahkan banyak komentar dan gambar?**  
+Kinerja mungkin menurun karena penggunaan berlebihan; optimalkan dengan mengelola penggunaan sumber daya secara efektif.
 
-**4. negyedév:** Apakah mungkin untuk menyesuaikan gaya font di komentar?
-- **A4:** Ya, Anda dapat mengatur berbagai properti seperti `Font.Name` untuk penyesuaian.
+**Apakah mungkin untuk menyesuaikan gaya font di komentar?**  
+Ya, Anda dapat mengatur berbagai properti seperti `Font.Name` untuk penyesuaian.
 
 **5. kérdés:** Di mana saya dapat menemukan lebih banyak contoh fitur Aspose.Cells?
 - **A5:** Ellenőrizze a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) dan forum untuk sumber daya yang luas dan dukungan komunitas.

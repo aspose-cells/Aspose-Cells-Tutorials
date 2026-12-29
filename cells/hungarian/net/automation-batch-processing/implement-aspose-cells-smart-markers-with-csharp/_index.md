@@ -129,20 +129,21 @@ Az útmutató követésével megtanultad, hogyan állíthatsz be könyvtárakat 
 Készen állsz arra, hogy ezeket a megoldásokat megvalósítsd a projektjeidben? Próbálj ki kísérletezni a mellékelt kóddal, és nézd meg, hogyan egyszerűsítheti a jelentéskészítési folyamataidat!
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Cells for .NET-et adatbázis-kapcsolat nélkül?**
-V1: Igen, a C#-ban közvetlenül objektumként vagy gyűjteményként is beállíthatja az adatforrásokat.
 
-**2. kérdés: Mik azok az intelligens markerek az Aspose.Cells-ben?**
-A2: Az intelligens jelölők helyőrzők az Excel-sablonokban, amelyeket a feldolgozás során a rendszer az adatforrásból származó tényleges értékekkel cserél le.
+**Használhatom az Aspose.Cells for .NET-et adatbázis-kapcsolat nélkül?**  
+Igen, a C#-ban közvetlenül objektumként vagy gyűjteményként is beállíthatja az adatforrásokat.
 
-**3. kérdés: Hogyan kezeljem a hibákat egy munkafüzet feldolgozása során?**
-A3: A kritikus műveletek, például az adatbázis-kapcsolatok és a fájlkezelés köré implementáljon try-catch blokkokat a kivételek szabályos kezelése érdekében.
+**Mik azok az intelligens markerek az Aspose.Cells-ben?**  
+Az intelligens jelölők helyőrzők az Excel-sablonokban, amelyeket a feldolgozás során a rendszer az adatforrásból származó tényleges értékekkel cserél le.
 
-**4. kérdés: Alkalmas-e az Aspose.Cells nagy adathalmazokhoz?**
-A4: Igen, de ügyeljen arra, hogy optimalizálja az adatforrásokat és a memóriakezelési gyakorlatokat a nagyobb adathalmazok jobb teljesítménye érdekében.
+**Hogyan kezeljem a hibákat egy munkafüzet feldolgozása során?**  
+A kritikus műveletek, például az adatbázis-kapcsolatok és a fájlkezelés köré implementáljon try-catch blokkokat a kivételek szabályos kezelése érdekében.
 
-**5. kérdés: Testreszabhatom az intelligens jelölők segítségével létrehozott jelentések kimeneti formátumát?**
-A5: Természetesen. Az Aspose.Cells különféle funkcióit használhatod a végső Excel-jelentés igény szerinti formázásához és stílusának beállításához.
+**Alkalmas-e az Aspose.Cells nagy adathalmazokhoz?**  
+Igen, de ügyeljen arra, hogy optimalizálja az adatforrásokat és a memóriakezelési gyakorlatokat a nagyobb adathalmazok jobb teljesítménye érdekében.
+
+**Testreszabhatom az intelligens jelölők segítségével létrehozott jelentések kimeneti formátumát?**  
+Természetesen. Az Aspose.Cells különféle funkcióit használhatod a végső Excel-jelentés igény szerinti formázásához és stílusának beállításához.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

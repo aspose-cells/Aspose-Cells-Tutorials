@@ -123,19 +123,20 @@ Anda telah mempelajari cara mengekstrak jalur XML dari tabel Excel menggunakan A
 Sebagai langkah selanjutnya, jelajahi lebih banyak fitur Aspose.Cells atau pertimbangkan untuk mengintegrasikan sumber data tambahan ke dalam alur kerja Anda. Untuk pertanyaan lebih lanjut, rujuk sumber daya yang disediakan untuk dokumentasi terperinci dan opsi dukungan.
 
 ## GYIK szekció
-**Q1: Apa itu Peta XML di Aspose.Cells?**
+
+**Apa itu Peta XML di Aspose.Cells?**  
 Peta XML mendefinisikan bagaimana data dari file XML dipetakan ke objek daftar (tabel) dalam buku kerja Excel.
 
-**Q2: Dapatkah saya menggunakan kode ini dengan versi Java apa pun?**
+**Dapatkah saya menggunakan kode ini dengan versi Java apa pun?**  
 Ya, tetapi JDK 8 atau lebih tinggi direkomendasikan untuk alasan kompatibilitas dan kinerja.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
 Optimalkan penggunaan memori dengan membuang buku kerja setelah diproses dan batasi jumlah objek yang dimuat sekaligus.
 
-**Q4: Bagaimana jika data XML saya tidak terikat dengan benar ke objek daftar?**
+**Bagaimana jika data XML saya tidak terikat dengan benar ke objek daftar?**  
 Pastikan peta XML Anda telah disiapkan dengan benar, dan verifikasi bahwa jalur file akurat. Tinjau `getListObjects()` metode untuk setiap ketidaksesuaian.
 
-**Q5: Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells dengan Java?**
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells dengan Java?**  
 Fedezze fel a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás

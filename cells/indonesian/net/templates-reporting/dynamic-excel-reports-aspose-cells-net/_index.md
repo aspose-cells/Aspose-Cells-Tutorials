@@ -158,13 +158,13 @@ Megtanultad, hogyan hozhatsz létre dinamikus Excel-jelentéseket az Aspose.Cell
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan adhatok hozzá ideiglenes licencet az Aspose.Cellshez?**
-A1: Ideiglenes engedély kérése [Aspose weboldala](https://purchase.aspose.com/temporary-license/) korlátozás nélkül értékelni az összes funkciót.
+**Hogyan adhatok hozzá ideiglenes licencet az Aspose.Cellshez?**  
+Ideiglenes engedély kérése [Aspose weboldala](https://purchase.aspose.com/temporary-license/) korlátozás nélkül értékelni az összes funkciót.
 
-**2. kérdés: Képesek az intelligens jelölők összetett adattípusokat kezelni?**
-A2: Igen, képesek különféle adattípusokat, például karakterláncokat és számokat feldolgozni. Szükség szerint testreszabhatja a formázást.
+**Képesek az intelligens jelölők összetett adattípusokat kezelni?**  
+Igen, képesek különféle adattípusokat, például karakterláncokat és számokat feldolgozni. Szükség szerint testreszabhatja a formázást.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel nagy adathalmazok feldolgozásakor?**
+**Milyen gyakori problémák merülnek fel nagy adathalmazok feldolgozásakor?**  
 3. válasz: A kihívások közé tartozik a memóriafelhasználás és a lassú teljesítmény. Optimalizáljon az adatok darabokban történő feldolgozásával és az erőforrások hatékony kezelésével.
 
 ## Erőforrás

@@ -151,20 +151,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatba is átültesd? Próbáld k
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
-V1: Igen, elkezdheti egy [ingyenes próba](https://releases.aspose.com/cells/java/) amely teljes hozzáférést biztosít az összes funkcióhoz.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, elkezdheti egy [ingyenes próba](https://releases.aspose.com/cells/java/) amely teljes hozzáférést biztosít az összes funkcióhoz.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
-A2: Használja a Java memóriakezelési gyakorlatát, és zárja le a streameket azonnal. A hatékonyság érdekében fontolja meg a feladatok lebontását vagy a kötegelt feldolgozás használatát.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+Használja a Java memóriakezelési gyakorlatát, és zárja le a streameket azonnal. A hatékonyság érdekében fontolja meg a feladatok lebontását vagy a kötegelt feldolgozás használatát.
 
-**3. kérdés: Milyen licencelési lehetőségek állnak rendelkezésre?**
+**Milyen licencelési lehetőségek állnak rendelkezésre?**  
 3. válasz: Választhat ideiglenes licencet a funkciók felfedezéséhez, vagy vásárolhat teljes licencet hosszú távú használatra a következő címen: [Aspose weboldala](https://purchase.aspose.com/buy).
 
-**4. kérdés: Az Aspose.Cells kötegelt módban is tudja érvényesíteni a jelszavakat?**
-V4: Igen, több fájlon keresztüli iterációval és a jelszó-érvényesítési logika egyenkénti alkalmazásával.
+**Az Aspose.Cells kötegelt módban is tudja érvényesíteni a jelszavakat?**  
+Igen, több fájlon keresztüli iterációval és a jelszó-érvényesítési logika egyenkénti alkalmazásával.
 
-**5. kérdés: Hol találok további információt az Aspose.Cells-ről?**
-A5: Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
+**Hol találok további információt az Aspose.Cells-ről?**  
+Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 

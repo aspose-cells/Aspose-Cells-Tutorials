@@ -136,19 +136,20 @@ Az útmutató követésével megtanultad, hogyan adhatsz meg feladatneveket Exce
 Következő lépések? Próbáljon ki további lehetőségeket a következőben: `ImageOrPrintOptions` vagy fedezze fel az Aspose.Cells további funkcióit!
 
 ## GYIK szekció
-**1. kérdés: Nyomtathatok hálózati nyomtatóra az Aspose.Cells használatával?**
-V1: Igen, a helyi nyomtató neve helyett a hálózati nyomtató nevét adja meg.
 
-**2. kérdés: Hogyan kezeljem a nyomtatási hibákat?**
-A2: Használjon try-catch blokkokat a nyomtatási kód körül a kivételek hatékony elkapásához és kezeléséhez.
+**Nyomtathatok hálózati nyomtatóra az Aspose.Cells használatával?**  
+Igen, a helyi nyomtató neve helyett a hálózati nyomtató nevét adja meg.
 
-**3. kérdés: Mi van, ha az Excel-fájlom több munkalapból áll, de csak néhányat kell kinyomtatni?**
-A3: Hozzáférés adott munkalapokhoz a következő használatával: `Workbook.Worksheets[index]` és használja `SheetRender` célzott feladatokhoz.
+**Hogyan kezeljem a nyomtatási hibákat?**  
+Használjon try-catch blokkokat a nyomtatási kód körül a kivételek hatékony elkapásához és kezeléséhez.
 
-**4. kérdés: Az Aspose.Cells kompatibilis a régebbi .NET verziókkal?**
+**Mi van, ha az Excel-fájlom több munkalapból áll, de csak néhányat kell kinyomtatni?**  
+Hozzáférés adott munkalapokhoz a következő használatával: `Workbook.Worksheets[index]` és használja `SheetRender` célzott feladatokhoz.
+
+**Az Aspose.Cells kompatibilis a régebbi .NET verziókkal?**  
 4. válasz: Bár az újabb verziók ajánlottak, az Aspose.Cells számos .NET környezetet támogat. A részletekért tekintse meg a dokumentációt.
 
-**5. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat az Aspose.Cells-ben?**
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat az Aspose.Cells-ben?**  
 5. válasz: Fontolja meg a darabokban történő olvasást és nyomtatást, vagy memóriahatékony adatszerkezetek használatát nagy adathalmazok kezeléséhez.
 
 ## Erőforrás

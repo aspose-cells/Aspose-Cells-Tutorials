@@ -188,19 +188,19 @@ Próbálja meg megvalósítani ezeket a megoldásokat a következő projektjébe
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
 Használjon memóriahatékony módszereket, és szabaduljon meg az objektumoktól, amikor már nincs rájuk szükség.
 
-**2. kérdés: Frissíthetek egyszerre több ActiveX-vezérlőt?**  
+**Frissíthetek egyszerre több ActiveX-vezérlőt?**  
 Igény szerint lépkedjen végig az alakzatokon, és férjen hozzá az egyes vezérlőkhöz, majd módosítsa azokat.
 
-**3. kérdés: Milyen gyakori problémák merülhetnek fel a munkafüzetek betöltésével kapcsolatban?**  
+**Milyen gyakori problémák merülhetnek fel a munkafüzetek betöltésével kapcsolatban?**  
 Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy a fájl nem sérült vagy használatban van.
 
-**4. kérdés: Hogyan biztosíthatom a kompatibilitást a különböző Excel-verziók között?**  
+**Hogyan biztosíthatom a kompatibilitást a különböző Excel-verziók között?**  
 Tesztelje a munkafüzetét az Excel különböző verzióiban a működés ellenőrzéséhez.
 
-**5. kérdés: Hol találok további példákat az Aspose.Cells funkcióira?**  
+**Hol találok további példákat az Aspose.Cells funkcióira?**  
 Felfedezés [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódrészletekért.
 
 ## Erőforrás

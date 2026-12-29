@@ -162,17 +162,17 @@ Következő lépésként érdemes lehet további funkciókat is kipróbálni, p�
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells által támogatott maximális CSV-méret?**
+**Mi az Aspose.Cells által támogatott maximális CSV-méret?**  
 1. válasz: Bár nincs konkrét korlát, a teljesítmény a rendszer erőforrásaitól és a JVM beállításaitól függően változhat.
 
-**2. kérdés: Használhatom az Aspose.Cells for Java-t kereskedelmi alkalmazásban?**
-A2: Igen, de ehhez engedélyt kell beszereznie. Ellenőrizze a [vásárlási lehetőségek](https://purchase.aspose.com/buy).
+**Használhatom az Aspose.Cells for Java-t kereskedelmi alkalmazásban?**  
+Igen, de ehhez engedélyt kell beszereznie. Ellenőrizze a [vásárlási lehetőségek](https://purchase.aspose.com/buy).
 
-**3. kérdés: Hogyan kezelhetem a különböző kódolású CSV fájlokat?**
-A3: Használat `TxtLoadOptions` karakterkódolás megadásához, ha szükséges.
+**Hogyan kezelhetem a különböző kódolású CSV fájlokat?**  
+Használat `TxtLoadOptions` karakterkódolás megadásához, ha szükséges.
 
-**4. kérdés: Az Aspose.Cells kompatibilis az összes Java verzióval?**
+**Az Aspose.Cells kompatibilis az összes Java verzióval?**  
 4. válasz: Igen, de az optimális teljesítmény és kompatibilitás érdekében győződjön meg arról, hogy a JDK verziója 8-as vagy újabb.
 
-**5. kérdés: Automatizálhatom a CSV-importálásokat ütemterv szerint?**
-V5: Teljes mértékben. Integrálja ezt a folyamatot egy ütemezett feladatba vagy szolgáltatásba az adatfrissítések automatizálása érdekében.
+**Automatizálhatom a CSV-importálásokat ütemterv szerint?**  
+Teljes mértékben. Integrálja ezt a folyamatot egy ütemezett feladatba vagy szolgáltatásba az adatfrissítések automatizálása érdekében.

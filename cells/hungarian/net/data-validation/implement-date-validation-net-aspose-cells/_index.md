@@ -143,20 +143,21 @@ Az Aspose.Cells használatakor a teljesítmény optimalizálása a következőke
 Az Aspose.Cells segítségével történő dátumérvényesítés .NET-ben történő megvalósítása hatékony módja annak, hogy biztosítsa az adatok pontosságát az Excel-fájlokban. Ezt az útmutatót követve magabiztosan állíthat be olyan érvényesítéseket, amelyek összhangban vannak az alkalmazása igényeivel. Fedezze fel a témát az Aspose.Cells dokumentációjának elolvasásával vagy a speciális funkcióinak kipróbálásával.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezelhetem a különböző területi beállításokból származó dátumformátumokat?**
-A1: A következetesség érdekében szabványosítsa a dátumbevitelt, vagy használjon kultúraspecifikus dátumelemzési módszereket.
 
-**2. kérdés: Alkalmazhatok több érvényesítést ugyanarra a cellatartományra?**
-A2: Igen, az Aspose.Cells több érvényesítési szabályt is engedélyez egyetlen cellaterületen.
+**Hogyan kezelhetem a különböző területi beállításokból származó dátumformátumokat?**  
+A következetesség érdekében szabványosítsa a dátumbevitelt, vagy használjon kultúraspecifikus dátumelemzési módszereket.
 
-**3. kérdés: Mi van, ha az ellenőrzési beállításaim nem a várt hibákat okozzák?**
-A3: Ellenőrizze még egyszer a `CellArea` és győződjön meg arról, hogy a képletek helyesen vannak beállítva.
+**Alkalmazhatok több érvényesítést ugyanarra a cellatartományra?**  
+Igen, az Aspose.Cells több érvényesítési szabályt is engedélyez egyetlen cellaterületen.
 
-**4. kérdés: Van-e korlátozás az hozzáadható érvényesítések számára?**
-A4: Nincs explicit korlát, de a túlzott érvényesítések esetén vegye figyelembe a teljesítményre gyakorolt hatásokat.
+**Mi van, ha az ellenőrzési beállításaim nem a várt hibákat okozzák?**  
+Ellenőrizze még egyszer a `CellArea` és győződjön meg arról, hogy a képletek helyesen vannak beállítva.
 
-**5. kérdés: Az Aspose.Cells képes valós idejű adatellenőrzésre webes alkalmazásokban?**
-V5: Igen, integrálja a háttérrendszer logikájába a dinamikus felhasználói bevitel érvényesítése érdekében.
+**Van-e korlátozás az hozzáadható érvényesítések számára?**  
+Nincs explicit korlát, de a túlzott érvényesítések esetén vegye figyelembe a teljesítményre gyakorolt hatásokat.
+
+**Az Aspose.Cells képes valós idejű adatellenőrzésre webes alkalmazásokban?**  
+Igen, integrálja a háttérrendszer logikájába a dinamikus felhasználói bevitel érvényesítése érdekében.
 
 ## Erőforrás
 - **Dokumentáció:** Átfogó útmutató az Aspose.Cells használatához [itt](https://reference.aspose.com/cells/net/).

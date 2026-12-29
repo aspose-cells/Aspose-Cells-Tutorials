@@ -137,20 +137,21 @@ Ebben az oktatóanyagban megtanultad, hogyan importálhatsz hatékonyan JSON-ada
 Próbáld meg megvalósítani ezt a megoldást egy projektben, amin dolgozol, vagy kísérletezz az Aspose.Cells által kínált további funkciókkal az Excel feldolgozási feladataid fejlesztése érdekében.
 
 ## GYIK szekció
-**1. kérdés: Ingyenesen használhatom az Aspose.Cells-t?**
-V1: Igen, van ingyenes próbaverzió. Bővített funkciókhoz érdemes lehet ideiglenes vagy állandó licencet vásárolni.
 
-**2. kérdés: Hogyan kezelhetek nagy JSON fájlokat az Aspose.Cells segítségével?**
-A2: Optimalizálja a teljesítményt a memóriahasználat kezelésével és szükség esetén az adatok darabokban történő feldolgozásával.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, van ingyenes próbaverzió. Bővített funkciókhoz érdemes lehet ideiglenes vagy állandó licencet vásárolni.
 
-**3. kérdés: Lehetséges az importált adatok megjelenésének testreszabása?**
-A3: Feltétlenül! Használd `JsonLayoutOptions` és stíluskonfigurációkat az Excel-kimenet testreszabásához.
+**Hogyan kezelhetek nagy JSON fájlokat az Aspose.Cells segítségével?**  
+Optimalizálja a teljesítményt a memóriahasználat kezelésével és szükség esetén az adatok darabokban történő feldolgozásával.
 
-**4. kérdés: Importálhatok beágyazott JSON struktúrákat?**
-V4: Igen, az Aspose.Cells támogatja az összetett JSON struktúrákat. Győződjön meg arról, hogy az elrendezési beállítások megfelelően vannak konfigurálva.
+**Lehetséges az importált adatok megjelenésének testreszabása?**  
+Feltétlenül! Használd `JsonLayoutOptions` és stíluskonfigurációkat az Excel-kimenet testreszabásához.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.Cells használatával kapcsolatban?**
-A5: Nézd meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) és keressen közösségi fórumokat támogatásért.
+**Importálhatok beágyazott JSON struktúrákat?**  
+Igen, az Aspose.Cells támogatja az összetett JSON struktúrákat. Győződjön meg arról, hogy az elrendezési beállítások megfelelően vannak konfigurálva.
+
+**Hol találok további forrásokat az Aspose.Cells használatával kapcsolatban?**  
+Nézd meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) és keressen közösségi fórumokat támogatásért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

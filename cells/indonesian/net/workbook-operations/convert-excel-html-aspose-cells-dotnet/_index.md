@@ -117,20 +117,21 @@ Most már elsajátítottad, hogyan konvertálhatsz Excel-fájlokat HTML-be az As
 Készen állsz kipróbálni? Kísérletezz különböző beállításokkal, és nézd meg, hogyan teheted még jobbá az adatprezentációidat!
 
 ## GYIK szekció
-**1. kérdés: Konvertálhatok egyszerre több Excel fájlt az Aspose.Cells segítségével?**
-V1: Igen, kötegelt feldolgozással több fájlt is feldolgozhat fájlelérési utak egy gyűjteményén keresztül.
 
-**2. kérdés: Lehetséges a HTML-kimenet további testreszabása?**
-A2: Természetesen! A stílusokat és az elrendezéseket a következővel módosíthatja: `HtmlSaveOptions` tulajdonságok.
+**Konvertálhatok egyszerre több Excel fájlt az Aspose.Cells segítségével?**  
+Igen, kötegelt feldolgozással több fájlt is feldolgozhat fájlelérési utak egy gyűjteményén keresztül.
 
-**3. kérdés: Mi van, ha az Excel-fájlom összetett képleteket vagy makrókat tartalmaz?**
-A3: Az Aspose.Cells a legtöbb képletet kezeli. A HTML-konvertálás azonban nem támogatja a makrókat.
+**Lehetséges a HTML-kimenet további testreszabása?**  
+Természetesen! A stílusokat és az elrendezéseket a következővel módosíthatja: `HtmlSaveOptions` tulajdonságok.
 
-**4. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**
-A4: Fontolja meg a fájl kisebb részekre bontását és azok egymás utáni feldolgozását.
+**Mi van, ha az Excel-fájlom összetett képleteket vagy makrókat tartalmaz?**  
+Az Aspose.Cells a legtöbb képletet kezeli. A HTML-konvertálás azonban nem támogatja a makrókat.
 
-**5. kérdés: Automatizálható ez a folyamat egy CI/CD folyamaton belül?**
-V5: Igen, integrálja a .NET-megoldását build szerverekkel az Excel HTML-re konvertálásának automatizálásához.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel-fájlokat?**  
+Fontolja meg a fájl kisebb részekre bontását és azok egymás utáni feldolgozását.
+
+**Automatizálható ez a folyamat egy CI/CD folyamaton belül?**  
+Igen, integrálja a .NET-megoldását build szerverekkel az Excel HTML-re konvertálásának automatizálásához.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

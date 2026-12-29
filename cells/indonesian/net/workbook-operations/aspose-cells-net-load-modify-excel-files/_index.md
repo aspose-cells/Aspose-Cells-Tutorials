@@ -215,17 +215,17 @@ További felfedezéshez érdemes lehet elmélyülni a haladó funkciókban, mint
 
 ## GYIK szekció
 
-**1. kérdés: Mi a legjobb módja a nagyméretű Excel-fájlok kezelésének az Aspose.Cells-ben?**
-A1: Adatok feldolgozása darabokban és a memóriahasználat optimalizálása az objektumok használat utáni megsemmisítésével.
+**Mi a legjobb módja a nagyméretű Excel-fájlok kezelésének az Aspose.Cells-ben?**  
+Adatok feldolgozása darabokban és a memóriahasználat optimalizálása az objektumok használat utáni megsemmisítésével.
 
-**2. kérdés: Módosíthatok egyszerre több munkalapot az Aspose.Cells segítségével?**
-A2: Igen, ismételje meg a `Worksheets` gyűjtemény a módosítások több munkalapon történő alkalmazásához.
+**Módosíthatok egyszerre több munkalapot az Aspose.Cells segítségével?**  
+Igen, ismételje meg a `Worksheets` gyűjtemény a módosítások több munkalapon történő alkalmazásához.
 
-**3. kérdés: Hogyan kezeljem a kivételeket, ha egy fájl nem található?**
-A3: Használjon try-catch blokkokat, és ellenőrizze a fájl létezését, mielőtt megpróbálná megnyitni.
+**Hogyan kezeljem a kivételeket, ha egy fájl nem található?**  
+Használjon try-catch blokkokat, és ellenőrizze a fájl létezését, mielőtt megpróbálná megnyitni.
 
-**4. kérdés: Van-e támogatás az .xls vagy .xlsx formátumtól eltérő Excel-fájlok olvasásához?**
-A4: Az Aspose.Cells számos Excel fájlformátumot támogat, beleértve a régebbi verziókat, például az .xlsb-t is.
+**Van-e támogatás az .xls vagy .xlsx formátumtól eltérő Excel-fájlok olvasásához?**  
+Az Aspose.Cells számos Excel fájlformátumot támogat, beleértve a régebbi verziókat, például az .xlsb-t is.
 
-**5. kérdés: Létrehozhatok diagramokat az Aspose.Cells for .NET használatával?**
-V5: Igen, az Aspose.Cells átfogó diagramkészítési lehetőségeket biztosít az adatok hatékony megjelenítéséhez.
+**Létrehozhatok diagramokat az Aspose.Cells for .NET használatával?**  
+Igen, az Aspose.Cells átfogó diagramkészítési lehetőségeket biztosít az adatok hatékony megjelenítéséhez.

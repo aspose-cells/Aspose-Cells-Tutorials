@@ -142,19 +142,19 @@ Készen állsz arra, hogy ezt a hatékony eszközt bevezesd a projektjeidbe? Pr�
 
 ## GYIK szekció
 
-**1. kérdés: Mire használják az Aspose.Cells for .NET-et?**
-A1: Ez egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára az Excel-fájlok programozott kezelését, olyan funkciókat biztosítva, mint az XML-adatok importálása munkafüzetekbe.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ez egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára az Excel-fájlok programozott kezelését, olyan funkciókat biztosítva, mint az XML-adatok importálása munkafüzetekbe.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Cells-t a .NET projektembe?**
-A2: Hozzáadhatja a .NET CLI-n keresztül a következő használatával: `dotnet add package Aspose.Cells` vagy a Csomagkezelőn keresztül `PM> NuGet\Install-Package Aspose.Cells`.
+**Hogyan telepíthetem az Aspose.Cells-t a .NET projektembe?**  
+Hozzáadhatja a .NET CLI-n keresztül a következő használatával: `dotnet add package Aspose.Cells` vagy a Csomagkezelőn keresztül `PM> NuGet\Install-Package Aspose.Cells`.
 
-**3. kérdés: Használhatom az Aspose.Cells-t kereskedelmi célokra?**
-A3: Igen, licencet kell vásárolnia. Kezdheti egy ingyenes próbaverzióval, majd igény szerint választhat ideiglenes vagy teljes licencet.
+**Használhatom az Aspose.Cells-t kereskedelmi célokra?**  
+Igen, licencet kell vásárolnia. Kezdheti egy ingyenes próbaverzióval, majd igény szerint választhat ideiglenes vagy teljes licencet.
 
-**4. kérdés: Vannak-e korlátozások az XML adatok importálásakor?**
+**Vannak-e korlátozások az XML adatok importálásakor?**  
 4. válasz: A folyamat során fellépő hibák elkerülése érdekében győződjön meg arról, hogy az XML-struktúra kompatibilis az importálási megfeleltetéssel.
 
-**5. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű XML fájlokat?**
+**Hogyan kezelhetem hatékonyan a nagyméretű XML fájlokat?**  
 5. válasz: Fontolja meg a fájl darabokban történő feldolgozását és a memóriahasználat optimalizálását az objektumok használat utáni megfelelő megsemmisítésével.
 
 ## Erőforrás

@@ -127,20 +127,21 @@ Mostanra már alaposan ismernie kell az Excel-cellák XML-térképelemekhez val�
 - Fedezzen fel további funkciókat, például a formázást vagy a feltételes formázást a csatolt cellákon.
 
 ## GYIK szekció
-**1. kérdés: Mi a minimális Java verzió, ami az Aspose.Cells használatához szükséges?**
-V1: Java 8 vagy újabb verzió ajánlott az Aspose.Cells összes funkciójával való kompatibilitás biztosítása érdekében.
 
-**2. kérdés: Több XML-megfeleltetést is csatolhatok egyetlen munkafüzetben?**
-A2: Igen, szükség szerint több XML-megfeleltetést is elérhet és összekapcsolhat.
+**Mi a minimális Java verzió, ami az Aspose.Cells használatához szükséges?**  
+Java 8 vagy újabb verzió ajánlott az Aspose.Cells összes funkciójával való kompatibilitás biztosítása érdekében.
 
-**3. kérdés: Hogyan kezeljem a hibákat XML mezők cellákhoz csatolásakor?**
-A3: Győződjön meg arról, hogy az XPath kifejezések helyesek, és hogy az XML struktúra megfelel az elvárásainak. Használjon try-catch blokkokat a hibakezeléshez Java-ban.
+**Több XML-megfeleltetést is csatolhatok egyetlen munkafüzetben?**  
+Igen, szükség szerint több XML-megfeleltetést is elérhet és összekapcsolhat.
 
-**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány cellát csatolhatok egy XML-megfeleltetéshez?**
+**Hogyan kezeljem a hibákat XML mezők cellákhoz csatolásakor?**  
+Győződjön meg arról, hogy az XPath kifejezések helyesek, és hogy az XML struktúra megfelel az elvárásainak. Használjon try-catch blokkokat a hibakezeléshez Java-ban.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány cellát csatolhatok egy XML-megfeleltetéshez?**  
 4. válasz: Nincs szigorú korlát, de a teljesítmény a rendszer erőforrásaitól függően változhat.
 
-**5. kérdés: Használhatom az Aspose.Cells-t kereskedelmi célokra?**
-V5: Igen, licenc megvásárlása után. Az ingyenes próbaverzió korlátozásokkal lehetővé teszi az értékelést.
+**Használhatom az Aspose.Cells-t kereskedelmi célokra?**  
+Igen, licenc megvásárlása után. Az ingyenes próbaverzió korlátozásokkal lehetővé teszi az értékelést.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

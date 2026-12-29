@@ -172,20 +172,20 @@ Készen állsz kipróbálni? Alkalmazd ezeket a technikákat a következő proje
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Cells Java-hoz?**
-A1: Ez egy olyan függvénytár, amely lehetővé teszi Excel-fájlok programozott létrehozását, módosítását és konvertálását Java használatával.
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy olyan függvénytár, amely lehetővé teszi Excel-fájlok programozott létrehozását, módosítását és konvertálását Java használatával.
 
-**2. kérdés: Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
 2. válasz: Igen, elkezdheti egy ingyenes próbaverzióval, de vannak korlátai. Széleskörű használathoz ideiglenes vagy teljes licenc ajánlott.
 
-**3. kérdés: Hogyan telepíthetem az Aspose.Cells-t a Maven projektembe?**
-A3: Függőség hozzáadása a következőhöz: `pom.xml` ahogy korábban látható volt.
+**Hogyan telepíthetem az Aspose.Cells-t a Maven projektembe?**  
+Függőség hozzáadása a következőhöz: `pom.xml` ahogy korábban látható volt.
 
-**4. kérdés: Milyen gyakori problémák merülhetnek fel az Aspose.Cells használatakor?**
+**Milyen gyakori problémák merülhetnek fel az Aspose.Cells használatakor?**  
 4. válasz: A hiányzó függőségek és a helytelen licencbeállítás gyakori probléma. Győződjön meg arról, hogy a build konfigurációja helyes, és hogy érvényes licencfájlt állított be.
 
-**5. kérdés: Vannak-e teljesítménybeli szempontok az Aspose.Cells nagy fájlokhoz történő használatakor?**
-V5: Igen, a memória hatékony kezelése és az effektek csak szükség esetén történő alkalmazása segíthet a teljesítmény optimalizálásában.
+**Vannak-e teljesítménybeli szempontok az Aspose.Cells nagy fájlokhoz történő használatakor?**  
+Igen, a memória hatékony kezelése és az effektek csak szükség esetén történő alkalmazása segíthet a teljesítmény optimalizálásában.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

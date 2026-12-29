@@ -138,19 +138,19 @@ Az útmutató követésével megtanulta, hogyan használhatja az Aspose.Cells fo
 
 ## GYIK szekció
 
-**1. kérdés: Mi az a VBA-projekt?**
+**Mi az a VBA-projekt?**  
 Egy VBA (Visual Basic for Applications) projekt tartalmazza az Excel-fájlban található összes modult, űrlapot és felhasználó által definiált függvényt.
 
-**2. kérdés: Miért kell ellenőrizni, hogy egy VBA-projekt alá van-e írva?**
+**Miért kell ellenőrizni, hogy egy VBA-projekt alá van-e írva?**  
 Az aláírás biztosítja, hogy a kódot ne változtassák meg a legutóbbi jóváhagyás óta, így megőrizve a biztonságot és az integritást.
 
-**3. kérdés: Használhatom ezt a funkciót más típusú Excel-fájlokkal?**
+**Használhatom ezt a funkciót más típusú Excel-fájlokkal?**  
 Az aláírás állapota csak itt ellenőrizhető: `.xlsm` makrókat tartalmazó fájlok.
 
-**4. kérdés: Hogyan kezelhetem az aláíratlan VBA-projekteket?**
+**Hogyan kezelhetem az aláíratlan VBA-projekteket?**  
 Tekintse át és írja alá őket egy megbízható digitális tanúsítvánnyal a hitelesség biztosítása érdekében.
 
-**5. kérdés: Vannak-e korlátozások az Aspose.Cells for .NET használatára vonatkozóan?**
+**Vannak-e korlátozások az Aspose.Cells for .NET használatára vonatkozóan?**  
 Az Aspose.Cells funkciókban gazdag, de a konkrét felhasználási esetekhez, különösen a kereskedelmi alkalmazásokhoz, érdemes áttekinteni a licencfeltételeket.
 
 ## Erőforrás
