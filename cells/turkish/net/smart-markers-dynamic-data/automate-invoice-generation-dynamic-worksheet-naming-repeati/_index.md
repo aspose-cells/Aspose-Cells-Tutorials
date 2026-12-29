@@ -166,8 +166,6 @@ Her sayfa, yer tutuculara sipariş verileri yerleştirilmiş şekilde içerir. �
 
 ![dinamik olarak adlandırılmış üç çalışma sayfası gösteren fatura otomasyon örneği](/images/invoice-automation.png)
 
-> *Görsel alt metni, SEO'yu karşılamak için birincil anahtar kelimeyi içerir.*
-
 ## Adım 5: Kenar Durumları ve Yaygın Varyasyonlar
 
 ### OrderId yasadışı karakterler içerirse ne olur?

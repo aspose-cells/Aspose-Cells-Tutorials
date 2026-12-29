@@ -78,7 +78,7 @@ url: /zh-hant/java/workbook-operations/how-to-add-custom-property-in-excel-using
 
 ## 步驟實作說明
 
-以下我們將流程分為六個清晰步驟。每個步驟都有自己的 H2 標題，且第一個標題實際包含主要關鍵字以符合 SEO 要求。
+以下我們將流程分為六個清晰步驟。
 
 ### 步驟 1：載入現有工作簿（如何新增自訂屬性）
 

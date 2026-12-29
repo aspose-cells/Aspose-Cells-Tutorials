@@ -51,8 +51,6 @@ url: /hi/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spille
 
 ## Step 1: Create a new workbook in C#  
 
-This H2 header contains the **primary keyword** exactly where the SEO checklist demands it.
-
 ```csharp
 using Aspose.Cells;
 

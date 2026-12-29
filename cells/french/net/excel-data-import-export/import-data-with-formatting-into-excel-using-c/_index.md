@@ -181,8 +181,6 @@ Ce repère visuel rend le rapport immédiatement lisible — une petite touc
 
 ![Feuille Excel montrant l'importation de données avec mise en forme – colonne ID en bleu clair, colonne Name en vert clair](excel-screenshot.png "exemple d'importation de données avec mise en forme")
 
-*Le texte alternatif de l’image inclut le mot‑clé principal pour le SEO.*
-
 ---
 
 ## Questions fréquentes & cas particuliers

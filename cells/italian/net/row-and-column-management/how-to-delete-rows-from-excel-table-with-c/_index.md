@@ -72,7 +72,7 @@ Non è necessario avere Microsoft Office installato sulla macchina di sviluppo p
 
 ## Elimina righe da una tabella Excel – passo‑per‑passo
 
-Le sezioni seguenti descrivono ogni passaggio necessario per eliminare righe da una tabella Excel in modo sicuro. La parola chiave principale appare in questo titolo per soddisfare i requisiti SEO.
+Le sezioni seguenti descrivono ogni passaggio necessario per eliminare righe da una tabella Excel in modo sicuro.
 
 ### Passo 1: Aggiungi Aspose.Cells al tuo progetto
 

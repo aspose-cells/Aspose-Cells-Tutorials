@@ -179,8 +179,6 @@ Esa pista visual hace que el informe sea instantáneamente escaneable, un peque�
 
 ![Hoja de Excel que muestra importación de datos con formato – columna ID azul claro, columna Name verde claro](excel-screenshot.png "ejemplo de importación de datos con formato")
 
-*El texto alternativo de la imagen incluye la palabra clave principal para SEO.*
-
 ## Preguntas frecuentes y casos límite
 
 ### ¿Puedo aplicar algo más que colores de fondo?

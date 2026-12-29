@@ -98,8 +98,6 @@ grid.settings.context_menu.custom_items.append({
 > **Ilustracja**  
 > ![Dodaj własne menu kontekstowe – zrzut ekranu pokazujący opcje po kliknięciu prawym przyciskiem](/images/add-custom-context-menu.png "Przykład własnego menu kontekstowego")
 
-Tekst alternatywny powyżej zawiera główne słowo kluczowe, spełniając wymagania SEO.
-
 ## Krok 5: Zarejestruj własne polecenie aktualizujące wartość komórki
 
 Gdy użytkownik wybierze „Oznacz jako sprawdzone”, musimy **zarejestrować własne polecenie**, które zaktualizuje odpowiednią komórkę w Excelu i zapisze plik. Metoda `grid.register_custom_command` wiąże wywoływalny obiekt Pythona z identyfikatorem akcji ustawionym wcześniej.

@@ -181,8 +181,6 @@ public void ImportDataTable(
 
 ![Excel sheet showing import data with formatting – ID column light blue, Name column light green](excel-screenshot.png "फ़ॉर्मेटिंग के साथ डेटा इम्पोर्ट का उदाहरण")
 
-*Image alt text includes the primary keyword for SEO.*
-
 ---
 
 ## सामान्य प्रश्न और एज केस

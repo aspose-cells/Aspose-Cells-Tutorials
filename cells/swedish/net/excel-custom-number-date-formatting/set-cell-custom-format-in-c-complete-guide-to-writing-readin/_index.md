@@ -186,7 +186,7 @@ foreach (var culture in cultures)
 
 ## Sammanfattning  
 
-Vi har visat hur du **anger anpassat cellformat** i C# för att visa japanska era‑datum, hur du **skriver datum till Excel**, **tillämpar anpassat datumformat**, **läser DateTime från Excel** och **skapar arbetsbok och kalkylblad** – allt i ett enda, självständigt program. Huvudnyckelordet förekommer naturligt genom hela texten, medan sekundära nyckelord vävs in i rubriker och brödtext, vilket uppfyller både SEO‑ och AI‑citeringsstandarder.
+Vi har visat hur du **anger anpassat cellformat** i C# för att visa japanska era‑datum, hur du **skriver datum till Excel**, **tillämpar anpassat datumformat**, **läser DateTime från Excel** och **skapar arbetsbok och kalkylblad** – allt i ett enda, självständigt program.
 
 ## Vad blir nästa steg?
 

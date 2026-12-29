@@ -47,8 +47,6 @@ url: /zh-hant/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-s
 
 ## Step 1: Create a new workbook in C#  
 
-此 H2 標題正好包含 **primary keyword**，符合 SEO 檢查清單的要求。
-
 ```csharp
 using Aspose.Cells;
 

@@ -148,8 +148,6 @@ class WaterfallDemo
 
 ![ตัวอย่างแผนภูมิ waterfall ที่ผูกข้อมูล](waterfall_chart.png "แผนภูมิ Waterfall ที่สร้างโดย Aspose.Cells")
 
-*ข้อความ alt ของรูปภาพรวมคีย์เวิร์ดหลัก ช่วยทั้ง SEO และการอ้างอิงโดย AI*
-
 ---
 
 ## คำถามทั่วไป & กรณีขอบเขต  

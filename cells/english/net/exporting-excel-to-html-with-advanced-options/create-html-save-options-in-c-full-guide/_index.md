@@ -180,8 +180,6 @@ Running the program produces `EmbeddedWorkbook.html` in the execution folder. Op
 
 ![Create HTML Save Options diagram](image.png "Diagram showing HTML export flow"){: alt="Create HTML Save Options flowchart"}
 
-*Alt text includes the primary keyword for SEO.*
-
 ## Common Questions & Edge Cases
 
 ### What if the workbook contains many different fonts?

@@ -190,7 +190,7 @@ Quando apri **StyledImport.xlsx**, vedrai:
 - La colonna “Score” con testo **blu**.  
 - Le intestazioni di colonna nello stile predefinito (potresti anche stilizzarle, ma è un altro tutorial).
 
-> **Nota:** L'immagine sopra mostra l'aspetto finale. L'attributo `alt` contiene la parola chiave principale, soddisfacendo i requisiti SEO.
+> **Nota:** L'immagine sopra mostra l'aspetto finale.
 
 ## Domande Frequenti & Casi Limite
 

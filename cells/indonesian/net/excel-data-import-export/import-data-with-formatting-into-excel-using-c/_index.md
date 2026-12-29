@@ -181,8 +181,6 @@ Petunjuk visual ini membuat laporan langsung dapat dipindai—sentuhan kecil yan
 
 ![Lembar Excel yang menunjukkan mengimpor data dengan pemformatan – kolom ID biru muda, kolom Nama hijau muda](excel-screenshot.png "contoh mengimpor data dengan pemformatan")
 
-*Teks alt gambar mencakup kata kunci utama untuk SEO.*
-
 ---
 
 ## Pertanyaan Umum & Kasus Pinggir

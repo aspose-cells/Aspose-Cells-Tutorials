@@ -72,7 +72,7 @@ Nie musisz mieć zainstalowanego Microsoft Office na maszynie deweloperskiej, po
 
 ## Usuwanie wierszy z tabeli Excel – krok po kroku
 
-Poniższe sekcje opisują każdy krok niezbędny do bezpiecznego usunięcia wierszy z tabeli Excel. Główne słowo kluczowe pojawia się w tym nagłówku, aby spełnić wymagania SEO.
+Poniższe sekcje opisują każdy krok niezbędny do bezpiecznego usunięcia wierszy z tabeli Excel.
 
 ### Krok 1: Dodaj Aspose.Cells do swojego projektu
 

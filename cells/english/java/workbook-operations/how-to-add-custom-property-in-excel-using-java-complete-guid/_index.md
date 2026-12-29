@@ -82,7 +82,7 @@ Before diving in, make sure you have:
 
 ## Step‑by‑Step Implementation
 
-Below we break the process into six clear steps. Each step has its own H2 header, and the first header actually contains the primary keyword to satisfy SEO requirements.
+Below we break the process into six clear steps.
 
 ### Step 1: Load the Existing Workbook (How to Add Custom Property)
 

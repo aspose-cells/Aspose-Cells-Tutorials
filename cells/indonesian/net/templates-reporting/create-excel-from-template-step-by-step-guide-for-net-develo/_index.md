@@ -257,8 +257,6 @@ Silakan bereksperimen dengan struktur JSON yang berbeda, pola penamaan ulang, at
 
 ![Create Excel from Template workflow showing JSON → SmartMarker → Dynamic Sheet Naming](/images/create-excel-from-template-workflow.png "Create Excel from Template workflow diagram")
 
-*(Teks alt mencakup kata kunci utama untuk SEO)*
-
 ---
 
 ### Kesimpulan

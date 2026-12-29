@@ -47,8 +47,6 @@ COMインタープロを使わずに **create new workbook C#** を行う方法�
 
 ## ステップ 1: C# で新しいワークブックを作成する  
 
-この H2 見出しは、SEO チェックリストが要求する場所に **primary keyword** を正確に含んでいます。
-
 ```csharp
 using Aspose.Cells;
 

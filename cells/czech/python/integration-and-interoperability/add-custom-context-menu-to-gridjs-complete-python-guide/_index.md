@@ -98,8 +98,6 @@ grid.settings.context_menu.custom_items.append({
 > **Obrázková ilustrace**  
 > ![Přidání vlastního kontextového menu – ukázka možností po kliknutí pravým tlačítkem](/images/add-custom-context-menu.png "Add Custom Context Menu example")
 
-Alt text výše obsahuje primární klíčové slovo, čímž splňuje SEO požadavky.
-
 ## Step 5: Register Custom Command to Update the Cell Value
 
 Když uživatel vybere „Mark as Reviewed“, musíme **register custom command**, který aktualizuje odpovídající buňku v Excelu a soubor uloží. Metoda `grid.register_custom_command` sváže Python callable s identifikátorem akce, který jsme nastavili dříve.

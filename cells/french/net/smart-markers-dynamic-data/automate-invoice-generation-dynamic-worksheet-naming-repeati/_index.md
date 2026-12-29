@@ -176,8 +176,6 @@ Chaque feuille contient les données de la commande substituées aux placeholder
 
 ![exemple d'automatisation de génération de factures montrant trois feuilles nommées dynamiquement](/images/invoice-automation.png)
 
-> *Le texte alternatif de l'image inclut le mot‑clé principal pour satisfaire le SEO.*
-
 ---
 
 ## Étape 5 : Cas limites et variations courantes

@@ -140,8 +140,6 @@ for row_index in range(1, 6):
 - `worksheet.cell(row, column).value` を使用すると、辞書形式のインデックスよりも大きな範囲を扱う際にやや高速です。
 - より見やすい表にしたい場合は、`tabulate` や `pandas.DataFrame` を使って出力を整形すると良いでしょう。
 
-以下は結果シートのスクリーンショットです（画像の alt テキストには SEO 用の主要キーワードが含まれています）：
-
 ![Python を使用して Excel で create multiplication table を作成するスクリーンショット](/images/multiplication-table-excel.png)
 
 ## read excel values python – 行列を抽出してさらに処理する

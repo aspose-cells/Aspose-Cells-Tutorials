@@ -182,8 +182,6 @@ Programı çalıştırdığınızda yürütme klasöründe `EmbeddedWorkbook.htm
 
 ![Create HTML Save Options diagram](image.png "Diagram showing HTML export flow"){: alt="Create HTML Save Options flowchart"}
 
-*Alt metin, SEO için birincil anahtar kelimeyi içerir.*
-
 ## Yaygın Sorular & Kenar Durumlar
 
 ### Çalışma kitabı birçok farklı font içeriyorsa ne olur?

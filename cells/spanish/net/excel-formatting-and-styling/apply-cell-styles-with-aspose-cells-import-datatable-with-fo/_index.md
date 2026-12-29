@@ -204,7 +204,7 @@ Al abrir **StyledImport.xlsx**, verás:
 - La columna “Score” con texto **azul**.  
 - Los encabezados de columna con el estilo predeterminado (puedes estilarlos también, pero eso es otro tutorial).
 
-> **Nota:** La imagen anterior muestra la apariencia final. El atributo `alt` contiene la palabra clave principal, cumpliendo con los requisitos SEO.
+> **Nota:** La imagen anterior muestra la apariencia final.
 
 ---
 

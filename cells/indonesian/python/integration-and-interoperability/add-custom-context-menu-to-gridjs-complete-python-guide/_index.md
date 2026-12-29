@@ -98,8 +98,6 @@ grid.settings.context_menu.custom_items.append({
 > **Ilustrasi gambar**  
 > ![Tangkapan layar Tambahkan Menu Konteks Kustom yang menunjukkan opsi klik kanan](/images/add-custom-context-menu.png "Contoh Tambahkan Menu Konteks Kustom")
 
-Teks alt di atas berisi kata kunci utama, memenuhi persyaratan SEO.
-
 ## Langkah 5: Daftarkan Perintah Kustom untuk Memperbarui Nilai Sel
 
 Ketika pengguna memilih “Mark as Reviewed,” kita perlu **mendaftarkan perintah kustom** yang memperbarui sel Excel yang mendasarinya dan menyimpan file. Metode `grid.register_custom_command` mengikat callable Python ke identifier aksi yang kami tetapkan sebelumnya.

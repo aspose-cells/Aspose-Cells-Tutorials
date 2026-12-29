@@ -94,8 +94,6 @@ grid.settings.context_menu.custom_items.append({
 > **图片示例**  
 > ![Add Custom Context Menu screenshot showing right‑click options](/images/add-custom-context-menu.png "Add Custom Context Menu example")
 
-上图的 alt 文本已包含主要关键词，满足 SEO 要求。
-
 ## 步骤 5：注册自定义命令以更新单元格值
 
 当用户选择 “标记为已审阅” 时，需要 **注册自定义命令** 来更新相应的 Excel 单元格并保存文件。`grid.register_custom_command` 方法将 Python 可调用对象绑定到前面设置的动作标识符。

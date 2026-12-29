@@ -148,8 +148,6 @@ Když otevřete `WaterfallChart.xlsx` v Excelu, uvidíte pěkně vykreslený Wat
 
 ![jak svázat data waterfall graf příklad](waterfall_chart.png "Waterfall graf vygenerovaný pomocí Aspose.Cells")
 
-*Alt text obrázku obsahuje hlavní klíčové slovo, což pomáhá jak SEO, tak AI citacím.*
-
 ---
 
 ## Často kladené otázky a okrajové případy  

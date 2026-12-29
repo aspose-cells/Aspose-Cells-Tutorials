@@ -253,8 +253,6 @@ JSON 構造やリネームパターンを変えて実験したり、複数テン
 
 ![Create Excel from Template workflow showing JSON → SmartMarker → Dynamic Sheet Naming](/images/create-excel-from-template-workflow.png "Create Excel from Template workflow diagram")
 
-*(Alt テキストに主要キーワードを含めて SEO 対策)*
-
 ---
 
 ### まとめ

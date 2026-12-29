@@ -76,7 +76,7 @@ url: /zh-hant/java/excel-import-export/how-to-export-pptx-from-excel-complete-ja
 
 由於 Aspose 會自動將形狀與圖表轉換為 PowerPoint 物件，輸出的檔案完全可編輯——不會出現被鎖定的點陣圖。
 
-以下我們會把這個工作流程拆解成多個易於理解的 H2 小節。主要關鍵字 **how to export pptx** 已出現在第一個標題中，符合 SEO 要求。
+以下我們會把這個工作流程拆解成多個易於理解的 H2 小節。
 
 ---
 

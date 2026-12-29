@@ -130,8 +130,6 @@ Pokud chcete vidět formátovaný workbook v Excelu, stačí jej uložit na disk
 
 Otevřete vygenerovaný soubor **JapaneseEraDate.xlsx** a uvidíte buňku **A1**, která zobrazuje `R02年4月1日` (přesný formát japonské éry, který jsme nastavili).
 
-*Alt text výše obsahuje hlavní klíčové slovo, splňující požadavek SEO pro obrázek.*
-
 ## Běžné varianty a okrajové případy  
 
 ### Zápis jiného formátu data  
@@ -182,7 +180,7 @@ foreach (var culture in cultures)
 
 ## Shrnutí  
 
-Ukázali jsme, jak **nastavit vlastní formát buňky** v C# pro zobrazení dat japonské éry, jak **zapsat datum do Excelu**, **aplikovat vlastní formát data**, **číst DateTime z Excelu** a **vytvořit workbook worksheet** – vše v jednom samostatném programu. Hlavní klíčové slovo se objevuje přirozeně v celém textu, zatímco sekundární klíčová slova jsou zapletena do nadpisů a těla textu, což splňuje jak SEO, tak standardy AI‑citací.
+Ukázali jsme, jak **nastavit vlastní formát buňky** v C# pro zobrazení dat japonské éry, jak **zapsat datum do Excelu**, **aplikovat vlastní formát data**, **číst DateTime z Excelu** a **vytvořit workbook worksheet** – vše v jednom samostatném programu.
 
 ## Co dál?
 

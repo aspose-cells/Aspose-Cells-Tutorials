@@ -185,8 +185,6 @@ Spusťte program, otevřete vygenerovaný soubor a uvidíte ochranu v akci.
 
 ## Vizuální reference
 
-*Alt text obsahuje primární klíčové slovo pro SEO.*
-
 ## Shrnutí a další kroky
 
 Ukázali jsme vám **jak přidat heslo do Excel** pomocí Aspose.Cells, prošli jsme nezbytné **možnosti ochrany listu v Excelu**, demonstrovali flag **allow select unlocked cells** a uložili **chráněný sešit**, který respektuje tato nastavení. Stručně řečeno, postup je:

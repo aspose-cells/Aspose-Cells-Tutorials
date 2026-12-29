@@ -171,8 +171,6 @@ Apri il file e dovresti vedere un foglio ordinatamente formattato:
 
 Le righe 2, 4, 6, … appaiono con uno sfondo giallo chiaro—esattamente l'effetto **apply alternating row colors** che ci siamo prefissati.
 
-*(Il testo alternativo include la parola chiave principale per SEO.)*
-
 ---
 
 ## Gestione dei casi limite e variazioni

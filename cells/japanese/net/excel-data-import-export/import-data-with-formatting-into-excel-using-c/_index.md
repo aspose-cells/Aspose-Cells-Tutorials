@@ -177,8 +177,6 @@ public void ImportDataTable(
 
 ![Excel sheet showing import data with formatting – ID column light blue, Name column light green](excel-screenshot.png "import data with formatting example")
 
-*画像の alt テキストは SEO 用の主要キーワードを含んでいます。*
-
 ---
 
 ## よくある質問とエッジケース

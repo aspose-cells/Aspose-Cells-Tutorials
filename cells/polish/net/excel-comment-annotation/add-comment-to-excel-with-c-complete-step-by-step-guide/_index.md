@@ -192,8 +192,6 @@ Po otwarciu `output.xlsx` w Excelu zobaczysz komentarz „Reviewed by John – �
 
 > ![Zrzut ekranu pokazujący komórkę z komentarzem – przykład dodawania komentarza do Excela](add-comment-to-excel-example.png "add comment to excel example")
 
-*Tekst alternatywny zawiera główne słowo kluczowe, spełniając wymóg SEO.*
-
 ---
 
 ## Obsługa typowych scenariuszy

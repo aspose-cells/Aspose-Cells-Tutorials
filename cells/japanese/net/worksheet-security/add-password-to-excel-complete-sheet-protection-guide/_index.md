@@ -182,8 +182,6 @@ class ProtectSheetDemo
 
 ## ビジュアルリファレンス
 
-*Alt テキストは SEO 用の主要キーワードを含んでいます。*
-
 ## まとめと次のステップ
 
 本稿では **Excel にパスワードを追加** する方法を Aspose.Cells で実装し、重要な **excel sheet protection options** を解説、**ロック解除セルの選択を許可** フラグを示し、設定を保持した **保護された Workbook** の保存手順を紹介しました。流れを簡潔にまとめると:

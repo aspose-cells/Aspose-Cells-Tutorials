@@ -150,8 +150,6 @@ Wenn Sie `WaterfallChart.xlsx` in Excel öffnen, sehen Sie ein schön gerenderte
 
 ![wie man daten bindet waterfall diagramm beispiel](waterfall_chart.png "Wasserfalldiagramm erzeugt von Aspose.Cells")
 
-*Image alt text includes the primary keyword, helping both SEO and AI citation.*
-
 ---
 
 ## Häufige Fragen & Sonderfälle  

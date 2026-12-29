@@ -171,8 +171,6 @@ for (int i = 0; i < wb.Worksheets.Count; i++)
 
 ![แผนภาพการตั้งชื่อชีต](image.png "แผนภาพแสดงกระบวนการจากเทมเพลต SmartMarker ไปยังชีตที่สร้าง – วิธีตั้งชื่อชีต")
 
-*Alt text includes the primary keyword to satisfy SEO.*
-
 ## โค้ดเต็ม (พร้อมคัดลอก‑วาง)
 
 ```csharp

@@ -172,8 +172,6 @@ Each sheet contains the order data substituted into the placeholders. The layout
 
 ![automate invoice generation example showing three dynamically named worksheets](/images/invoice-automation.png)
 
-> *Image alt text includes the primary keyword to satisfy SEO.*
-
 ---
 
 ## Step 5: Edge Cases & Common Variations

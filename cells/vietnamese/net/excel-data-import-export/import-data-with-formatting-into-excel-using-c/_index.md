@@ -179,8 +179,6 @@ Cảm giác trực quan này giúp báo cáo dễ dàng quét nhanh—một chi 
 
 ![Excel sheet showing import data with formatting – ID column light blue, Name column light green](excel-screenshot.png "import data with formatting example")
 
-*Văn bản thay thế hình ảnh bao gồm từ khóa chính cho SEO.*
-
 ---
 
 ## Câu hỏi thường gặp & Trường hợp đặc biệt

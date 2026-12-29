@@ -192,7 +192,7 @@ Gdy otworzysz **StyledImport.xlsx**, zobaczysz:
 - Kolumna „Score” w **niebieskim** tekście.  
 - Nagłówki kolumn w domyślnym stylu (można je również stylizować, ale to kolejny samouczek).
 
-> **Uwaga:** Powyższy obrazek demonstruje ostateczny wygląd. Atrybut `alt` zawiera główne słowo kluczowe, spełniając wymagania SEO.
+> **Uwaga:** Powyższy obrazek demonstruje ostateczny wygląd.
 
 ## Częste pytania i przypadki brzegowe
 

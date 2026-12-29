@@ -70,7 +70,7 @@ No necesitas Microsoft Office instalado en la máquina de desarrollo porque Aspo
 
 ## Eliminar filas de una tabla de Excel – paso a paso
 
-Las siguientes secciones describen cada paso necesario para eliminar filas de una tabla de Excel de forma segura. La palabra clave principal aparece en este encabezado para cumplir con los requisitos de SEO.
+Las siguientes secciones describen cada paso necesario para eliminar filas de una tabla de Excel de forma segura.
 
 ### Paso 1: Añadir Aspose.Cells a tu proyecto
 

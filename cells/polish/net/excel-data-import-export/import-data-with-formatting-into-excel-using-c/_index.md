@@ -180,8 +180,6 @@ To wizualne wyróżnienie sprawia, że raport jest od razu czytelny — mały de
 
 ![Arkusz Excel pokazujący import danych z formatowaniem – kolumna ID w jasnym niebieskim, kolumna Name w jasnym zielonym](excel-screenshot.png "przykład importu danych z formatowaniem")
 
-*Tekst alternatywny obrazu zawiera główne słowo kluczowe pod kątem SEO.*
-
 ## Często zadawane pytania i przypadki brzegowe
 
 ### Czy mogę zastosować coś więcej niż tylko kolory tła?

@@ -135,8 +135,6 @@ Si deseas ver el libro formateado en Excel, simplemente guárdalo en disco.
 
 Abre el **JapaneseEraDate.xlsx** generado y verás la celda **A1** mostrando `R02年4月1日` (el formato exacto de era japonesa que establecimos).
 
-*El texto alternativo anterior contiene la palabra clave principal, cumpliendo con el requisito de SEO para imágenes.*
-
 ## Variaciones comunes y casos límite  
 
 ### Escribir un formato de fecha diferente  
@@ -187,7 +185,7 @@ foreach (var culture in cultures)
 
 ## Recapitulación  
 
-Hemos demostrado cómo **establecer un formato personalizado de celda** en C# para mostrar fechas de era japonesa, cómo **escribir una fecha en Excel**, **aplicar un formato de fecha personalizado**, **leer DateTime desde Excel** y **crear una hoja de cálculo**, todo en un único programa autocontenido. La palabra clave principal aparece de forma natural a lo largo del texto, mientras que las palabras clave secundarias están integradas en los encabezados y el cuerpo, cumpliendo tanto con los estándares SEO como con los de citación AI.
+Hemos demostrado cómo **establecer un formato personalizado de celda** en C# para mostrar fechas de era japonesa, cómo **escribir una fecha en Excel**, **aplicar un formato de fecha personalizado**, **leer DateTime desde Excel** y **crear una hoja de cálculo**, todo en un único programa autocontenido.
 
 ## ¿Qué sigue?
 

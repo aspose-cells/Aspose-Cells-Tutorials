@@ -173,8 +173,6 @@ Jeśli Twój skoroszyt zawiera więcej niż jedną grupę SmartMarker (np. `{{in
 
 ![diagram jak nadawać nazwy arkuszom](image.png "Diagram przedstawiający przepływ od szablonu SmartMarker do wygenerowanych arkuszy – jak nadawać nazwy arkuszom")
 
-*Tekst alternatywny zawiera główne słowo kluczowe w celu spełnienia wymagań SEO.*
-
 ## Pełny kod źródłowy (gotowy do kopiowania i wklejania)
 
 ```csharp

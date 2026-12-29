@@ -72,7 +72,7 @@ Bạn không cần cài đặt Microsoft Office trên máy phát triển vì Asp
 
 ## Xóa hàng khỏi bảng Excel – từng bước
 
-Các phần sau mô tả từng bước cần thiết để xóa hàng khỏi một bảng Excel một cách an toàn. Từ khóa chính xuất hiện trong tiêu đề này để đáp ứng yêu cầu SEO.
+Các phần sau mô tả từng bước cần thiết để xóa hàng khỏi một bảng Excel một cách an toàn.
 
 ### Bước 1: Thêm Aspose.Cells vào dự án của bạn
 

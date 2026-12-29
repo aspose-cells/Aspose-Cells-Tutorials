@@ -203,7 +203,7 @@ When you open **StyledImport.xlsx**, you’ll see:
 - The “Score” column in **blue** text.  
 - Column headers in the default style (you could style them too, but that’s another tutorial).
 
-> **Note:** The image above demonstrates the final appearance. The `alt` attribute contains the primary keyword, satisfying SEO requirements.
+> **Note:** The image above demonstrates the final appearance.
 
 ---
 

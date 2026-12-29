@@ -193,8 +193,6 @@ Lorsque vous ouvrirez `output.xlsx` dans Excel, vous verrez le commentaire « 
 
 > ![Screenshot showing a cell with a comment – add comment to excel example](add-comment-to-excel-example.png "add comment to excel example")
 
-*Le texte alternatif inclut le mot‑clé principal, respectant ainsi la règle SEO.*
-
 ---
 
 ## Gestion des scénarios courants

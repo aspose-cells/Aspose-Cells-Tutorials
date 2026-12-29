@@ -134,8 +134,6 @@ Jika Anda ingin melihat workbook yang diformat di Excel, cukup simpan ke disk.
 
 Buka **JapaneseEraDate.xlsx** yang dihasilkan dan Anda akan melihat sel **A1** menampilkan `R02年4月1日` (format era Jepang tepat yang kami atur).
 
-*Teks alt di atas berisi kata kunci utama, memenuhi persyaratan SEO gambar.*
-
 ## Variasi Umum & Kasus Tepi  
 
 ### Menulis Format Tanggal yang Berbeda  
@@ -186,7 +184,7 @@ foreach (var culture in cultures)
 
 ## Ringkasan  
 
-Kami telah menunjukkan cara **set cell custom format** di C# untuk menampilkan tanggal era Jepang, cara **write date to Excel**, **apply custom date format**, **read DateTime from Excel**, dan **create workbook worksheet**—semua dalam satu program mandiri. Kata kunci utama muncul secara alami di seluruh teks, sementara kata kunci sekunder terjalin dalam judul dan isi, memenuhi standar SEO dan AI‑citation.
+Kami telah menunjukkan cara **set cell custom format** di C# untuk menampilkan tanggal era Jepang, cara **write date to Excel**, **apply custom date format**, **read DateTime from Excel**, dan **create workbook worksheet**—semua dalam satu program mandiri.
 
 ## Apa Selanjutnya?
 

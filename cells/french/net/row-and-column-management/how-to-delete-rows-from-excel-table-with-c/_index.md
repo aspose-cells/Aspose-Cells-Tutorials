@@ -70,7 +70,7 @@ Vous n'avez pas besoin d'installer Microsoft Office sur la machine de développe
 
 ## Supprimer des lignes d'un tableau Excel – étape par étape
 
-Les sections suivantes décrivent chaque étape nécessaire pour supprimer des lignes d'un tableau Excel en toute sécurité. Le mot‑clé principal apparaît dans ce titre pour répondre aux exigences SEO.
+Les sections suivantes décrivent chaque étape nécessaire pour supprimer des lignes d'un tableau Excel en toute sécurité.
 
 ### Étape 1 : Ajouter Aspose.Cells à votre projet
 

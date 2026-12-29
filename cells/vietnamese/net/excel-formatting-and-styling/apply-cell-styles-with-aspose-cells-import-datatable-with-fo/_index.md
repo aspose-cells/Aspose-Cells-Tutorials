@@ -203,7 +203,7 @@ Khi bạn mở **StyledImport.xlsx**, bạn sẽ thấy:
 - Cột “Score” có văn bản **blue**.  
 - Các tiêu đề cột ở kiểu mặc định (bạn cũng có thể định dạng chúng, nhưng đó là một tutorial khác).
 
-> **Lưu ý:** Hình ảnh trên minh họa giao diện cuối cùng. Thuộc tính `alt` chứa từ khóa chính, đáp ứng yêu cầu SEO.
+> **Lưu ý:** Hình ảnh trên minh họa giao diện cuối cùng.
 
 ---
 

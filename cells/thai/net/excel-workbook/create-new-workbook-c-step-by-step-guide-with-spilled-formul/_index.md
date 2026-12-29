@@ -49,8 +49,6 @@ url: /th/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spille
 
 ## ขั้นตอนที่ 1: สร้าง workbook ใหม่ใน C#  
 
-หัวข้อ H2 นี้มี **คีย์เวิร์ดหลัก** ตรงตามที่ SEO เช็คลิสต์ต้องการ
-
 ```csharp
 using Aspose.Cells;
 

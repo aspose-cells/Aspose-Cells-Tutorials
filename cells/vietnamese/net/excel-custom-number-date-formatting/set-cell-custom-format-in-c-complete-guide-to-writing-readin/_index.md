@@ -130,8 +130,6 @@ Nếu bạn muốn xem workbook đã định dạng trong Excel, chỉ cần lư
 
 Mở tệp **JapaneseEraDate.xlsx** đã tạo và bạn sẽ thấy ô **A1** hiển thị `R02年4月1日` (định dạng niên hiệu Nhật Bản chính xác mà chúng ta đã đặt).
 
-*Văn bản alt ở trên chứa từ khóa chính, đáp ứng yêu cầu SEO cho hình ảnh.*
-
 ## Các Biến thể Thông thường & Trường hợp Cạnh  
 
 ### Ghi một Định dạng Ngày Khác  
@@ -182,7 +180,7 @@ foreach (var culture in cultures)
 
 ## Tóm tắt  
 
-Chúng tôi đã trình bày cách **đặt định dạng tùy chỉnh cho ô** trong C# để hiển thị ngày theo niên hiệu Nhật Bản, cách **ghi ngày vào Excel**, **áp dụng định dạng ngày tùy chỉnh**, **đọc DateTime từ Excel**, và **tạo worksheet cho workbook** — tất cả trong một chương trình tự chứa duy nhất. Từ khóa chính xuất hiện tự nhiên xuyên suốt, trong khi các từ khóa phụ được lồng vào tiêu đề và nội dung, đáp ứng cả tiêu chuẩn SEO và chuẩn trích dẫn AI.
+Chúng tôi đã trình bày cách **đặt định dạng tùy chỉnh cho ô** trong C# để hiển thị ngày theo niên hiệu Nhật Bản, cách **ghi ngày vào Excel**, **áp dụng định dạng ngày tùy chỉnh**, **đọc DateTime từ Excel**, và **tạo worksheet cho workbook** — tất cả trong một chương trình tự chứa duy nhất.
 
 ## Tiếp Theo?
 

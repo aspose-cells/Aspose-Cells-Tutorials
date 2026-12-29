@@ -142,8 +142,6 @@ Quelques astuces :
 - Utilisez `worksheet.cell(row, column).value` plutôt que l’indexation de type dictionnaire si vous devez gérer de plus grandes plages ; c’est légèrement plus rapide.
 - Si vous voulez un tableau plus joli, pensez à `tabulate` ou `pandas.DataFrame` pour formater la sortie.
 
-Voici une capture d’écran du classeur résultant (le texte alternatif de l’image inclut le mot‑clé principal pour le SEO) :
-
 ![Capture d’écran montrant la création d’une table de multiplication dans Excel à l’aide de Python](/images/multiplication-table-excel.png)
 
 ## Read excel values python – extraire la matrice pour un traitement ultérieur

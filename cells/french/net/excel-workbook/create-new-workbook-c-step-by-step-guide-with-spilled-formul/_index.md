@@ -51,8 +51,6 @@ Aucun document externe requis — tout ce dont vous avez besoin se trouve ic
 
 ## Étape 1 : Créer un nouveau classeur en C#  
 
-Cet en‑tête H2 contient le **mot‑clé principal** exactement où la checklist SEO l’exige.
-
 ```csharp
 using Aspose.Cells;
 

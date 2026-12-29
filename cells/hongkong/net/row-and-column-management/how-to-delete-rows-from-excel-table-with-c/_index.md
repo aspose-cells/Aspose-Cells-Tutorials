@@ -70,7 +70,7 @@ You do not need Microsoft Office installed on the development machine because As
 
 ## Delete rows from Excel table – step‑by‑step
 
-The following sections describe each step required to delete rows from an Excel table safely. The primary keyword appears in this heading to satisfy SEO requirements.
+The following sections describe each step required to delete rows from an Excel table safely.
 
 ### Step 1: Add Aspose.Cells to your project
 

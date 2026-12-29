@@ -176,8 +176,6 @@ Cada hoja contiene los datos del pedido sustituidos en los marcadores. El diseñ
 
 ![automate invoice generation example showing three dynamically named worksheets](/images/invoice-automation.png)
 
-> *El texto alternativo de la imagen incluye la palabra clave principal para cumplir con SEO.*
-
 ---
 
 ## Paso 5: Casos límite y variaciones comunes

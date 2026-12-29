@@ -187,7 +187,7 @@ foreach (var culture in cultures)
 
 ## Összefoglalás  
 
-Bemutattuk, hogyan **állíts be cella egyéni formátumot** C#‑ban a japán era dátumok megjelenítéséhez, hogyan **írj dátumot Excelbe**, **alkalmazz egyéni dátumformátumot**, **olvass DateTime‑t Excelből**, és **hozz létre munkafüzet munkalapot** – mindezt egyetlen, önálló programban. A fő kulcsszó természetesen megjelenik a szövegben, míg a másodlagos kulcsszavak a címsorokba és a szövegbe vannak szőve, ezzel megfelelve mind az SEO, mind az AI‑idézési szabványoknak.
+Bemutattuk, hogyan **állíts be cella egyéni formátumot** C#‑ban a japán era dátumok megjelenítéséhez, hogyan **írj dátumot Excelbe**, **alkalmazz egyéni dátumformátumot**, **olvass DateTime‑t Excelből**, és **hozz létre munkafüzet munkalapot** – mindezt egyetlen, önálló programban.
 
 ## Mi a következő lépés?
 

@@ -181,8 +181,6 @@ Spuštěním programu se v adresáři spuštění vytvoří `EmbeddedWorkbook.ht
 
 ![Diagram vytvoření možností uložení HTML](image.png "Diagram zobrazující tok exportu HTML"){: alt="Diagram toku exportu HTML – Vytvoření možností uložení HTML"}
 
-*Alt text obsahuje hlavní klíčové slovo pro SEO.*
-
 ## Časté otázky a okrajové případy
 
 ### Co když sešit obsahuje mnoho různých písem?

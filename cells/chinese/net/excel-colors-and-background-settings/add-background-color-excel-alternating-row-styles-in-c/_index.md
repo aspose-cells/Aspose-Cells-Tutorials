@@ -167,8 +167,6 @@ System.Diagnostics.Process.Start("StudentScores.xlsx");
 
 Rows 2, 4, 6, … appear with a light‑yellow background—exactly the **apply alternating row colors** effect we aimed for.
 
-*(Alt 文本包含主要关键词以提升 SEO。)*
-
 ---
 
 ## 处理边缘情况与变体

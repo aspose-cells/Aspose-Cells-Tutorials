@@ -191,8 +191,6 @@ When you open `output.xlsx` in Excel, you’ll see the comment “Reviewed by Jo
 
 > ![Screenshot showing a cell with a comment – add comment to excel example](add-comment-to-excel-example.png "add comment to excel example")
 
-*The alt text includes the primary keyword, satisfying the SEO rule.*
-
 ---
 
 ## Handling Common Scenarios

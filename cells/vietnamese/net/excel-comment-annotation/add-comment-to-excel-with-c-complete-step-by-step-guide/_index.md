@@ -191,8 +191,6 @@ Khi mở `output.xlsx` trong Excel, bạn sẽ thấy bình luận “Reviewed b
 
 > ![Screenshot showing a cell with a comment – add comment to excel example](add-comment-to-excel-example.png "add comment to excel example")
 
-*Văn bản alt bao gồm từ khóa chính, đáp ứng quy tắc SEO.*
-
 ---
 
 ## Xử lý các Kịch bản Thông thường

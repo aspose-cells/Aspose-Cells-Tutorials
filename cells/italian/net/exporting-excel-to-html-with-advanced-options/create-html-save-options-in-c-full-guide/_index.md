@@ -180,8 +180,6 @@ Eseguendo il programma viene generato `EmbeddedWorkbook.html` nella cartella di 
 
 ![Diagramma delle opzioni di salvataggio HTML](image.png "Diagramma del flusso di esportazione HTML"){: alt="Diagramma delle opzioni di salvataggio HTML"}
 
-*Il testo alternativo include la parola chiave principale per SEO.*
-
 ## Domande comuni e casi particolari
 
 ### E se la cartella di lavoro contiene molti caratteri diversi?

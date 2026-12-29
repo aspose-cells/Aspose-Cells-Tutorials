@@ -182,7 +182,7 @@ class Program
 
 ![Create HTML Save Options diagram](image.png "Diagram showing HTML export flow"){: alt="Create HTML Save Options flowchart"}
 
-*Alt text includes the primary keyword for SEO.* → *Alt टेक्स्ट में मुख्य कीवर्ड SEO के लिए शामिल है।*
+→ *Alt टेक्स्ट में मुख्य कीवर्ड SEO के लिए शामिल है।*
 
 ## Common Questions & Edge Cases
 

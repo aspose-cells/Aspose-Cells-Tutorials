@@ -94,8 +94,6 @@ grid.settings.context_menu.custom_items.append({
 > **圖片說明**  
 > ![新增自訂右鍵功能表的螢幕截圖，顯示右鍵選項](/images/add-custom-context-menu.png "新增自訂右鍵功能表範例")
 
-上方的 alt 文字包含主要關鍵字，符合 SEO 要求。
-
 ## 步驟 5：註冊自訂指令以更新儲存格值
 
 當使用者選取「標記為已審核」時，我們需要 **註冊自訂指令**，將底層 Excel 儲存格更新並儲存檔案。`grid.register_custom_command` 方法會將 Python 可呼叫函式綁定至先前設定的動作識別碼。

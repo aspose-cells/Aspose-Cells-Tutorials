@@ -170,8 +170,6 @@ dotnet run
 
 ![automate invoice generation example showing three dynamically named worksheets](/images/invoice-automation.png)
 
-> *画像の alt テキストには主要キーワードを含め、SEO を最適化しています。*
-
 ---
 
 ## 手順 5: エッジケースと一般的なバリエーション

@@ -96,8 +96,6 @@ grid.settings.context_menu.custom_items.append({
 > **Image illustration**  
 > ![사용자 정의 컨텍스트 메뉴 추가 스크린샷 – 오른쪽 클릭 옵션 표시](/images/add-custom-context-menu.png "사용자 정의 컨텍스트 메뉴 예시")
 
-위 alt 텍스트는 주요 키워드를 포함하고 있어 SEO 요구 사항을 충족합니다.
-
 ## Step 5: Register Custom Command to Update the Cell Value
 
 사용자가 “검토됨으로 표시”를 선택하면 **사용자 정의 명령을 등록**하여 해당 Excel 셀을 업데이트하고 파일을 저장해야 합니다. `grid.register_custom_command` 메서드는 앞서 설정한 액션 식별자에 Python 콜러블을 바인딩합니다.

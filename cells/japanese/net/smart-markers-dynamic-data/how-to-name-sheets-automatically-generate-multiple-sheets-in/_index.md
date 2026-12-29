@@ -171,8 +171,6 @@ for (int i = 0; i < wb.Worksheets.Count; i++)
 
 ![シート名付け方法の図](image.png "SmartMarker テンプレートから生成されたシートへのフローを示す図 – how to name sheets")
 
-*Alt text includes the primary keyword to satisfy SEO.*
-
 ## 完全なソースコード（コピー＆ペースト可能）
 
 ```csharp

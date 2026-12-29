@@ -140,8 +140,6 @@ for row_index in range(1, 6):
 - 若需處理較大範圍，建議使用 `worksheet.cell(row, column).value` 取代字典式索引，效能稍佳。
 - 若想要更美觀的表格，可考慮使用 `tabulate` 或 `pandas.DataFrame` 來格式化輸出。
 
-以下是產生後工作表的螢幕截圖（圖片 alt 文字已包含主要關鍵字以利 SEO）：
-
 ![Screenshot showing create multiplication table in Excel using Python](/images/multiplication-table-excel.png)
 
 ## Read excel values python – 把矩陣抽取出來做後續處理

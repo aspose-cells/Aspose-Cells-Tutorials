@@ -51,8 +51,6 @@ Tidak memerlukan dokumen eksternal—semua yang Anda butuhkan ada di sini.
 
 ## Langkah 1: Buat workbook baru di C#  
 
-Header H2 ini berisi **kata kunci utama** tepat di tempat yang dibutuhkan oleh checklist SEO.
-
 ```csharp
 using Aspose.Cells;
 

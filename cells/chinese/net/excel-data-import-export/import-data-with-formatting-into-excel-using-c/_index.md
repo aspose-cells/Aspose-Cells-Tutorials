@@ -177,8 +177,6 @@ public void ImportDataTable(
 
 ![Excel 表格显示 import data with formatting 示例 – ID 列浅蓝色，Name 列浅绿色](excel-screenshot.png "import data with formatting 示例")
 
-*图片 alt 文本包含主要关键词，以提升 SEO 效果。*
-
 ---
 
 ## 常见问题与边缘情况

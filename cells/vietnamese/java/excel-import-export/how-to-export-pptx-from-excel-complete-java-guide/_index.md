@@ -75,7 +75,7 @@ Nếu bất kỳ mục nào trong số này còn lạ, đừng hoảng sợ. Cà
 
 Vì Aspose tự động chuyển đổi các hình dạng và biểu đồ thành đối tượng PowerPoint, tệp đầu ra hoàn toàn có thể chỉnh sửa—không có hình ảnh raster bị cố định.
 
-Dưới đây chúng tôi sẽ chia quy trình này thành các bước nhỏ, mỗi bước được bọc trong một tiêu đề H2 rõ ràng. Từ khóa chính **how to export pptx** xuất hiện trong tiêu đề đầu tiên, đáp ứng yêu cầu SEO của chúng tôi.
+Dưới đây chúng tôi sẽ chia quy trình này thành các bước nhỏ, mỗi bước được bọc trong một tiêu đề H2 rõ ràng.
 
 ---
 

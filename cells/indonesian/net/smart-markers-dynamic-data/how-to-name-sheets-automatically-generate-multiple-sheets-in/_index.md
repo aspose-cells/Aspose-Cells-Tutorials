@@ -174,8 +174,6 @@ Jika workbook Anda berisi lebih dari satu grup SmartMarker (misalnya `{{invoice}
 
 ![diagram cara menamai sheet](image.png "Diagram yang menunjukkan alur dari template SmartMarker ke sheet yang dihasilkan – cara menamai sheet")
 
-*Alt text mencakup kata kunci utama untuk memenuhi SEO.*
-
 ## Kode Sumber Lengkap (Siap Salin‑Tempel)
 
 ```csharp

@@ -94,8 +94,6 @@ grid.settings.context_menu.custom_items.append({
 > **画像イラスト**  
 > ![カスタムコンテキストメニューを追加したスクリーンショット（右クリックオプション）](/images/add-custom-context-menu.png "カスタムコンテキストメニューの例")
 
-上記の alt テキストは主要キーワードを含んでおり、SEO 要件を満たしています。
-
 ## 手順 5: セル値を更新するカスタムコマンドを登録
 
 ユーザーが「Mark as Reviewed」を選択したとき、**カスタムコマンド** を登録して基になる Excel セルを更新し、ファイルを保存します。`grid.register_custom_command` メソッドは、先ほど設定したアクション識別子に Python の呼び出し可能オブジェクトを紐付けます。

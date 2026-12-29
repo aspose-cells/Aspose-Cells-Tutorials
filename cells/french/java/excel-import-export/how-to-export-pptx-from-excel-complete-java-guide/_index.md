@@ -79,7 +79,7 @@ Le concept de base est simple :
 
 Comme Aspose convertit automatiquement les formes et les graphiques en objets PowerPoint, le fichier de sortie est entièrement éditable — aucune image rasterisée bloquée en place.
 
-Ci‑dessous, nous décomposerons ce flux de travail en étapes faciles, chacune encapsulée dans un titre H2 clair. Le mot‑clé principal **how to export pptx** apparaît dans le premier titre, répondant à notre exigence SEO.
+Ci‑dessous, nous décomposerons ce flux de travail en étapes faciles, chacune encapsulée dans un titre H2 clair.
 
 ---
 

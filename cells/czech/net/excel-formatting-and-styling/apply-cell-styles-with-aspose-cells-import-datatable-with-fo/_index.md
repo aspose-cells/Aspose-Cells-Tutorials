@@ -203,7 +203,7 @@ Když otevřete **StyledImport.xlsx**, uvidíte:
 - Sloupec „Score“ v **modrém** textu.  
 - Hlavičky sloupců ve výchozím stylu (můžete je také stylovat, ale to je už další tutoriál).
 
-> **Poznámka:** Obrázek výše ukazuje finální vzhled. Atribut `alt` obsahuje hlavní klíčové slovo, což splňuje SEO požadavky.
+> **Poznámka:** Obrázek výše ukazuje finální vzhled.
 
 ---
 

@@ -206,7 +206,7 @@ Lorsque vous ouvrez **StyledImport.xlsx**, vous verrez :
 - La colonne « Score » en texte **bleu**.  
 - Les en‑têtes de colonne dans le style par défaut (vous pourriez également les styliser, mais cela relève d’un autre tutoriel).
 
-> **Remarque :** L’image ci‑dessus montre l’apparence finale. L’attribut `alt` contient le mot‑clé principal, répondant aux exigences SEO.
+> **Remarque :** L’image ci‑dessus montre l’apparence finale.
 
 ---
 

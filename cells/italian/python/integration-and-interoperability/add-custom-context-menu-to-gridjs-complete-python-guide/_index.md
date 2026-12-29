@@ -99,8 +99,6 @@ grid.settings.context_menu.custom_items.append({
 > **Illustrazione immagine**  
 > ![Add Custom Context Menu screenshot showing right‑click options](/images/add-custom-context-menu.png "Add Custom Context Menu example")
 
-Il testo alternativo sopra contiene la parola chiave principale, soddisfacendo i requisiti SEO.
-
 ## Passo 5: Registrare il Comando Personalizzato per Aggiornare il Valore della Cella
 
 Quando l’utente seleziona “Mark as Reviewed”, dobbiamo **registrare un comando personalizzato** che aggiorna la cella Excel sottostante e salva il file. Il metodo `grid.register_custom_command` associa una callable Python all’identificatore di azione impostato in precedenza.

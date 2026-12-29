@@ -150,8 +150,6 @@ class WaterfallDemo
 
 ![डेटा बाइंड करने वाला Waterfall चार्ट उदाहरण](waterfall_chart.png "Aspose.Cells द्वारा उत्पन्न Waterfall चार्ट")
 
-*Image alt text includes the primary keyword, helping both SEO and AI citation.*
-
 ---
 
 ## Common Questions & Edge Cases  

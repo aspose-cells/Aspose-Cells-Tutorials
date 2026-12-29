@@ -170,8 +170,6 @@ dotnet run
 
 ![自动化发票生成示例，展示三个动态命名的工作表](/images/invoice-automation.png)
 
-> *图片 alt 文本包含主要关键词，以满足 SEO 需求。*
-
 ---
 
 ## 步骤 5：边缘情况与常见变体

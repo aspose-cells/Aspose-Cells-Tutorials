@@ -150,8 +150,6 @@ Lorsque vous ouvrirez `WaterfallChart.xlsx` dans Excel, vous verrez un graphique
 
 ![exemple de graphique waterfall lié aux données](waterfall_chart.png "Graphique Waterfall généré par Aspose.Cells")
 
-*Le texte alternatif de l’image inclut le mot‑clé principal, aidant à la fois le SEO et la citation par l’IA.*
-
 ---
 
 ## Questions fréquentes & cas particuliers  

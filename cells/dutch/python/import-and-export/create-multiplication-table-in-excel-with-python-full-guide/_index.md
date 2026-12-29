@@ -142,8 +142,6 @@ Een paar tips:
 - Gebruik `worksheet.cell(row, column).value` in plaats van de dictionary‑achtige indexering als je grotere bereiken moet afhandelen; dat is een beetje sneller.
 - Als je een nettere tabel wilt, overweeg dan `tabulate` of `pandas.DataFrame` om de output te formatteren.
 
-Hieronder staat een screenshot van het resulterende blad (de alt‑tekst van de afbeelding bevat het primaire trefwoord voor SEO):
-
 ![Screenshot showing create multiplication table in Excel using Python](/images/multiplication-table-excel.png)
 
 ## Read excel values python – de matrix extraheren voor verdere verwerking

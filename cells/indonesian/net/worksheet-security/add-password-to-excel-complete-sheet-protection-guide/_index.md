@@ -184,8 +184,6 @@ class ProtectSheetDemo
 
 ## Referensi Visual
 
-*Teks alt mencakup kata kunci utama untuk SEO.*
-
 ## Ringkasan & Langkah Selanjutnya
 
 Kami baru saja menunjukkan **how to add password to Excel** menggunakan Aspose.Cells, membahas **excel sheet protection options** penting, mendemonstrasikan flag **allow select unlocked cells**, dan menyimpan **protected workbook** yang menghormati pengaturan tersebut. Singkatnya, alurnya adalah:

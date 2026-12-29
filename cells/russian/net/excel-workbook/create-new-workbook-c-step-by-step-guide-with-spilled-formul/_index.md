@@ -51,8 +51,6 @@ url: /ru/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spille
 
 ## Шаг 1: Создать новую книгу в C#  
 
-Этот заголовок H2 содержит **основное ключевое слово** точно там, где того требует SEO‑чеклист.
-
 ```csharp
 using Aspose.Cells;
 

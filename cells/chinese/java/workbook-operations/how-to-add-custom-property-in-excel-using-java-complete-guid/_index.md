@@ -78,7 +78,7 @@ url: /zh/java/workbook-operations/how-to-add-custom-property-in-excel-using-java
 
 ## 步骤实现
 
-下面我们将整个过程拆分为六个清晰的步骤。每个步骤都有自己的 H2 标题，且第一个标题实际包含主要关键词，以满足 SEO 要求。
+下面我们将整个过程拆分为六个清晰的步骤。
 
 ### 步骤 1：加载现有工作簿（How to Add Custom Property）
 

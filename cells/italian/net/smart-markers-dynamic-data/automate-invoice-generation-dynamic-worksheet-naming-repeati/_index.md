@@ -176,8 +176,6 @@ Ogni foglio contiene i dati dell’ordine sostituiti nei segnaposto. Il layout p
 
 ![esempio di automazione della generazione di fatture che mostra tre fogli di lavoro denominati dinamicamente](/images/invoice-automation.png)
 
-> *Il testo alternativo dell’immagine include la parola chiave principale per soddisfare la SEO.*
-
 ---
 
 ## Passo 5: Casi limite e variazioni comuni

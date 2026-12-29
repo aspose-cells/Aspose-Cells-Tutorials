@@ -179,8 +179,6 @@ That visual cue makes the report instantly scannable—a small touch that can dr
 
 ![Excel sheet showing import data with formatting – ID column light blue, Name column light green](excel-screenshot.png "import data with formatting example")
 
-*Image alt text includes the primary keyword for SEO.*
-
 ---
 
 ## Common Questions & Edge Cases

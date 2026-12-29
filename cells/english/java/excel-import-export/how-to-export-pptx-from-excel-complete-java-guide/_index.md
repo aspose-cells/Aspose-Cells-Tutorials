@@ -77,7 +77,7 @@ The core idea is simple:
 
 Because Aspose automatically converts shapes and charts into PowerPoint objects, the output file is fully editable—no rasterized images stuck in place.
 
-Below we’ll break this workflow into bite‑size steps, each wrapped in a clear H2 heading. The primary keyword **how to export pptx** appears in the first heading, satisfying our SEO requirement.
+Below we’ll break this workflow into bite‑size steps, each wrapped in a clear H2 heading.
 
 ---
 

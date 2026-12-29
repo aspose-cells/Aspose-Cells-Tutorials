@@ -178,8 +178,6 @@ class Program
 
 ![建立 HTML 儲存選項示意圖](image.png "顯示 HTML 匯出流程的圖示"){: alt="建立 HTML 儲存選項流程圖"}
 
-*Alt text includes the primary keyword for SEO.*
-
 ## 常見問題與邊緣情況
 
 ### 如果活頁簿包含多種不同字型呢？

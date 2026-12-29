@@ -78,7 +78,7 @@ Ide dasarnya sederhana:
 
 Karena Aspose secara otomatis mengonversi bentuk dan grafik menjadi objek PowerPoint, file output sepenuhnya dapat diedit—tidak ada gambar raster yang menempel.
 
-Di bawah ini kami akan memecah alur kerja menjadi langkah‑langkah kecil, masing‑masing dibungkus dalam heading H2 yang jelas. Kata kunci utama **how to export pptx** muncul di heading pertama, memenuhi persyaratan SEO kami.
+Di bawah ini kami akan memecah alur kerja menjadi langkah‑langkah kecil, masing‑masing dibungkus dalam heading H2 yang jelas.
 
 ---
 

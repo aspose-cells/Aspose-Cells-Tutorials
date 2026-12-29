@@ -256,8 +256,6 @@ Feel free to experiment with different JSON structures, rename patterns, or even
 
 ![Create Excel from Template workflow showing JSON → SmartMarker → Dynamic Sheet Naming](/images/create-excel-from-template-workflow.png "Create Excel from Template workflow diagram")
 
-*(Alt text includes primary keyword for SEO)*
-
 ---
 
 ### Wrap‑Up

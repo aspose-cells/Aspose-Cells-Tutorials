@@ -257,8 +257,6 @@ Hãy thử nghiệm với các cấu trúc JSON khác nhau, mẫu đổi tên, h
 
 ![Quy trình tạo Excel từ mẫu hiển thị JSON → SmartMarker → Đặt tên sheet động](/images/create-excel-from-template-workflow.png "Sơ đồ quy trình tạo Excel từ mẫu")
 
-*(Văn bản thay thế bao gồm từ khóa chính cho SEO)*
-
 ---
 
 ### Kết Luận

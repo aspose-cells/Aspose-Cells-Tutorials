@@ -83,7 +83,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 ## Triển Khai Từng Bước
 
-Dưới đây chúng ta chia quá trình thành sáu bước rõ ràng. Mỗi bước có tiêu đề H2 riêng, và tiêu đề đầu tiên thực sự chứa từ khóa chính để đáp ứng yêu cầu SEO.
+Dưới đây chúng ta chia quá trình thành sáu bước rõ ràng.
 
 ### Bước 1: Tải Workbook Đã Tồn Tại (Cách Thêm Thuộc Tính Tùy Chỉnh)
 

@@ -257,8 +257,6 @@ namespace ExcelTemplateDemo
 
 ![Διαδικασία δημιουργίας Excel από Πρότυπο που δείχνει JSON → SmartMarker → Δυναμική Ονομασία Φύλλου](/images/create-excel-from-template-workflow.png "Διάγραμμα διαδικασίας δημιουργίας Excel από Πρότυπο")
 
-*(Το κείμενο alt περιλαμβάνει την κύρια λέξη-κλειδί για SEO)*
-
 ---
 
 ### Συμπέρασμα

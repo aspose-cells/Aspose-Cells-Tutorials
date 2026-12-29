@@ -182,8 +182,6 @@ Menjalankan program menghasilkan `EmbeddedWorkbook.html` di folder eksekusi. Buk
 
 ![Create HTML Save Options diagram](image.png "Diagram yang menunjukkan alur ekspor HTML"){: alt="Alur Membuat Opsi Penyimpanan HTML"}
 
-*Alt text includes the primary keyword for SEO.*
-
 ## Pertanyaan Umum & Kasus Tepi
 
 ### Bagaimana jika workbook berisi banyak font berbeda?

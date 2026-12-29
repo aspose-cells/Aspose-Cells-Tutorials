@@ -96,8 +96,6 @@ grid.settings.context_menu.custom_items.append({
 > **Image illustration**  
 > ![Ảnh chụp màn hình Thêm Menu Ngữ Cảnh Tùy Chỉnh hiển thị các tùy chọn chuột phải](/images/add-custom-context-menu.png "Ví dụ Thêm Menu Ngữ Cảnh Tùy Chỉnh")
 
-Văn bản alt ở trên chứa từ khóa chính, đáp ứng yêu cầu SEO.
-
 ## Step 5: Register Custom Command to Update the Cell Value
 
 Khi người dùng chọn “Mark as Reviewed”, chúng ta cần **register custom command** để cập nhật ô Excel tương ứng và lưu file. Phương thức `grid.register_custom_command` gắn một callable Python vào identifier hành động mà chúng ta đã đặt trước.

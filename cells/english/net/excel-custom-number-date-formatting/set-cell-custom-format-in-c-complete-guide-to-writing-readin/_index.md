@@ -132,8 +132,6 @@ If you’d like to see the formatted workbook in Excel, just save it to disk.
 
 Open the generated **JapaneseEraDate.xlsx** and you’ll see cell **A1** displaying `R02年4月1日` (the exact Japanese era format we set).
 
-*The alt text above contains the primary keyword, satisfying the image‑SEO requirement.*
-
 ## Common Variations & Edge Cases  
 
 ### Writing a Different Date Format  
@@ -184,7 +182,7 @@ foreach (var culture in cultures)
 
 ## Recap  
 
-We’ve shown how to **set cell custom format** in C# to display Japanese era dates, how to **write date to Excel**, **apply custom date format**, **read DateTime from Excel**, and **create workbook worksheet**—all in a single, self‑contained program. The primary keyword appears naturally throughout, while secondary keywords are woven into headings and body text, meeting both SEO and AI‑citation standards.
+We’ve shown how to **set cell custom format** in C# to display Japanese era dates, how to **write date to Excel**, **apply custom date format**, **read DateTime from Excel**, and **create workbook worksheet**—all in a single, self‑contained program.
 
 ## What’s Next?
 

@@ -140,8 +140,6 @@ for row_index in range(1, 6):
 - Používejte `worksheet.cell(row, column).value` místo indexování ve stylu slovníku, pokud potřebujete pracovat s většími rozsahy; je to o něco rychlejší.
 - Pokud chcete hezčí tabulku, zvažte `tabulate` nebo `pandas.DataFrame` pro formátování výstupu.
 
-Níže je screenshot výsledného listu (alternativní text obrázku obsahuje hlavní klíčové slovo pro SEO):
-
 ![Screenshot showing create multiplication table in Excel using Python](/images/multiplication-table-excel.png)
 
 ## Čtení excel values python – extrakce matice pro další zpracování

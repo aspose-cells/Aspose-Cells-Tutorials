@@ -129,8 +129,6 @@ Excel 内置的日期格式 ID 14（`mm-dd-yy`）告诉引擎该单元格 **�
 
 打开生成的 **JapaneseEraDate.xlsx**，你会看到单元格 **A1** 显示 `R02年4月1日`（即我们设置的日本纪元格式）。
 
-*上述 alt 文本包含主要关键词，满足图片 SEO 要求。*
-
 ## 常见变体与边缘情况  
 
 ### 写入不同的日期格式  
@@ -181,7 +179,7 @@ foreach (var culture in cultures)
 
 ## 小结  
 
-我们展示了如何在 C# 中 **set cell custom format** 以显示日本纪元日期，如何 **write date to Excel**、**apply custom date format**、**read DateTime from Excel**，以及 **create workbook worksheet**——全部在一个单文件、可自行运行的程序中实现。主要关键词自然贯穿全文，次要关键词嵌入标题和正文，兼顾 SEO 与 AI 引用标准。
+我们展示了如何在 C# 中 **set cell custom format** 以显示日本纪元日期，如何 **write date to Excel**、**apply custom date format**、**read DateTime from Excel**，以及 **create workbook worksheet**——全部在一个单文件、可自行运行的程序中实现。
 
 ## 接下来该做什么？
 

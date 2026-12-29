@@ -189,8 +189,6 @@ wb.Save("YOUR_DIRECTORY/output.xlsx");
 
 > ![顯示帶有註解的儲存格 – add comment to excel example](add-comment-to-excel-example.png "add comment to excel example")
 
-*Alt 文字已包含主要關鍵字，符合 SEO 規範。*
-
 ---
 
 ## 常見情境處理

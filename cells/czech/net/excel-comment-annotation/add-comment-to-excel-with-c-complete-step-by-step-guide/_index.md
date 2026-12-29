@@ -192,8 +192,6 @@ Když otevřete `output.xlsx` v Excelu, uvidíte komentář „Reviewed by John 
 
 > ![Snímek obrazovky zobrazující buňku s komentářem – příklad přidání komentáře do Excelu](add-comment-to-excel-example.png "příklad přidání komentáře do Excelu")
 
-*Alt text obsahuje primární klíčové slovo, čímž splňuje SEO pravidlo.*
-
 ---
 
 ## Řešení běžných scénářů

@@ -85,7 +85,7 @@ Prima di immergerti, assicurati di avere:
 
 ## Implementazione passo‑passo
 
-Di seguito suddividiamo il processo in sei passaggi chiari. Ogni passaggio ha il proprio header H2, e il primo header contiene effettivamente la parola chiave principale per soddisfare i requisiti SEO.
+Di seguito suddividiamo il processo in sei passaggi chiari.
 
 ### Step 1: Carica il workbook esistente (How to Add Custom Property)
 

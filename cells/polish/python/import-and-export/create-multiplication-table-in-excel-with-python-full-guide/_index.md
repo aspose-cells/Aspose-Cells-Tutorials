@@ -142,8 +142,6 @@ Kilka wskazówek:
 - Używaj `worksheet.cell(row, column).value` zamiast indeksowania w stylu słownika, jeśli musisz obsłużyć większe zakresy; jest nieco szybsze.
 - Jeśli chcesz ładniejszą tabelę, rozważ `tabulate` lub `pandas.DataFrame` do formatowania wyjścia.
 
-Poniżej znajduje się zrzut ekranu wynikowego arkusza (tekst alternatywny obrazu zawiera główne słowo kluczowe dla SEO):
-
 ![Screenshot showing create multiplication table in Excel using Python](/images/multiplication-table-excel.png)
 
 ## Odczytywanie wartości Excel w Pythonie – wyodrębnianie macierzy do dalszego przetwarzania

@@ -176,8 +176,6 @@ Si votre classeur contient plus d’un groupe SmartMarker (par ex., `{{invoice}}
 
 ![diagramme comment nommer les feuilles](image.png "Diagramme montrant le flux du modèle SmartMarker aux feuilles générées – comment nommer les feuilles")
 
-*Le texte alternatif inclut le mot‑clé principal pour satisfaire le SEO.*
-
 ## Code source complet (prêt à copier‑coller)
 
 ```csharp

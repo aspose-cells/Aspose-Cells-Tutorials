@@ -191,8 +191,6 @@ wb.Save("YOUR_DIRECTORY/output.xlsx");
 
 > ![셀에 주석이 표시된 스크린샷 – add comment to excel 예시](add-comment-to-excel-example.png "add comment to excel example")
 
-*alt 텍스트에 주요 키워드가 포함되어 SEO 규칙을 만족합니다.*
-
 ---
 
 ## 일반적인 시나리오 처리

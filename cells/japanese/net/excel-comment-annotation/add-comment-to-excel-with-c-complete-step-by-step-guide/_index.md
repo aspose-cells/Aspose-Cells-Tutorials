@@ -189,8 +189,6 @@ wb.Save("YOUR_DIRECTORY/output.xlsx");
 
 > ![Screenshot showing a cell with a comment – add comment to excel example](add-comment-to-excel-example.png "add comment to excel example")
 
-*alt テキストは主要キーワードを含んでおり、SEO ルールを満たしています。*
-
 ---
 
 ## 共通シナリオの処理

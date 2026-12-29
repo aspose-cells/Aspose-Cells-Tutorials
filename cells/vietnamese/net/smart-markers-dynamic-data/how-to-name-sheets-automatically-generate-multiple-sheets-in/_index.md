@@ -174,8 +174,6 @@ Nếu workbook của bạn chứa hơn một nhóm SmartMarker (ví dụ `{{invo
 
 ![sơ đồ cách đặt tên các sheet](image.png "Diagram showing the flow from SmartMarker template to generated sheets – how to name sheets")
 
-*Alt text bao gồm từ khóa chính để đáp ứng SEO.*
-
 ## Mã Nguồn Đầy Đủ (Sẵn Sàng Sao Chép)
 
 ```csharp

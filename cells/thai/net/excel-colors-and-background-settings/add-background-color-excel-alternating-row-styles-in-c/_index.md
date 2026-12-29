@@ -169,8 +169,6 @@ System.Diagnostics.Process.Start("StudentScores.xlsx");
 
 แถว 2, 4, 6, … ปรากฏด้วยพื้นหลังสีเหลืองอ่อน — ตรงกับเอฟเฟกต์ **apply alternating row colors** ที่เราตั้งเป้าไว้
 
-*(Alt text includes the primary keyword for SEO.)*
-
 ---
 
 ## Handling Edge Cases & Variations

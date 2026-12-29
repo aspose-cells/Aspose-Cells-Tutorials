@@ -172,8 +172,6 @@ Buka file dan Anda akan melihat lembar yang terformat rapi:
 
 Baris 2, 4, 6, … muncul dengan latar belakang kuning‑terang—tepat efek **apply alternating row colors** yang kami tuju.
 
-*(Alt text includes the primary keyword for SEO.)*
-
 ---
 
 ## Menangani Kasus Tepi & Variasi

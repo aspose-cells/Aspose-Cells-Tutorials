@@ -83,7 +83,7 @@ W tym samouczku przeprowadzimy Cię przez pełny, działający przykład, który
 
 ## Implementacja krok po kroku
 
-Poniżej dzielimy proces na sześć wyraźnych kroków. Każdy krok ma własny nagłówek H2, a pierwszy nagłówek faktycznie zawiera główne słowo kluczowe, aby spełnić wymagania SEO.
+Poniżej dzielimy proces na sześć wyraźnych kroków.
 
 ### Krok 1: Załaduj istniejący skoroszyt (How to Add Custom Property)
 

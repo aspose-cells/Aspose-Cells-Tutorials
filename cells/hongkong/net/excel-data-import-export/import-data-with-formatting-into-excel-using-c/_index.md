@@ -177,8 +177,6 @@ public void ImportDataTable(
 
 ![Excel 工作表顯示匯入資料並保留格式 – ID 欄位淡藍色，Name 欄位淡綠色](excel-screenshot.png "匯入資料並保留格式範例")
 
-*圖片的 alt 文字已包含主要關鍵字以利 SEO。*
-
 ---
 
 ## 常見問題與邊緣案例

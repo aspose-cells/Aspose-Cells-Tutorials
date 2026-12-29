@@ -186,8 +186,6 @@ Esegui il programma, apri il file generato e vedrai la protezione in azione.
 
 ## Riferimento visivo
 
-*Il testo alternativo include la parola chiave principale per SEO.*
-
 ## Riepilogo e prossimi passi
 
 Ti abbiamo appena mostrato **how to add password to Excel** usando Aspose.Cells, coperto le **excel sheet protection options** essenziali, dimostrato il flag **allow select unlocked cells**, e salvato un **protected workbook** che rispetta tali impostazioni. In sintesi, il flusso è:

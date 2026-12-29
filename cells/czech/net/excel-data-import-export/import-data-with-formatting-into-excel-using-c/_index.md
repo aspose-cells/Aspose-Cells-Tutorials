@@ -177,8 +177,6 @@ Otevřete vygenerovaný `Report.xlsx`. Měli byste vidět něco jako:
 
 ![Excel list ukazující import dat s formátováním – sloupec ID světle modrý, sloupec Name světle zelený](excel-screenshot.png "příklad importu dat s formátováním")
 
-*Alt text obrázku obsahuje hlavní klíčové slovo pro SEO.*
-
 ## Časté otázky a okrajové případy
 
 ### Můžu použít více než jen barvy pozadí?

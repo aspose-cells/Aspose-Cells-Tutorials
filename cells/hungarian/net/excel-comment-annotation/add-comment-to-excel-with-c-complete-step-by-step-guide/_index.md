@@ -183,8 +183,6 @@ Amikor megnyitod az `output.xlsx`‑t Excelben, a **A1** cellához csatolt megje
 
 > ![Screenshot showing a cell with a comment – add comment to excel example](add-comment-to-excel-example.png "add comment to excel example")
 
-*Az alt szöveg tartalmazza az elsődleges kulcsszót, ezzel teljesítve az SEO szabályt.*
-
 ## Handling Common Scenarios
 
 ### 1. Több megjegyzés hozzáadása egy lépésben

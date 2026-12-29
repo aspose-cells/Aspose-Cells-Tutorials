@@ -52,8 +52,6 @@ Nincs szükség külső dokumentációra – minden, amire szükséged van, itt 
 
 ## 1. lépés: Új munkafüzet létrehozása C#‑ban  
 
-Ez az H2 fejléc pontosan a **primary keyword**-et tartalmazza, ahogy az SEO ellenőrzőlista megköveteli.
-
 ```csharp
 using Aspose.Cells;
 

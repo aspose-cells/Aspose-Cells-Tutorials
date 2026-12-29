@@ -185,8 +185,6 @@ Chạy chương trình, mở tệp đã tạo, và bạn sẽ thấy bảo vệ 
 
 ## Tham chiếu Hình ảnh
 
-*Văn bản thay thế bao gồm từ khóa chính cho SEO.*
-
 ## Tóm tắt & Các Bước Tiếp Theo
 
 Chúng ta vừa trình bày **cách thêm mật khẩu vào Excel** bằng Aspose.Cells, đề cập đến các **tùy chọn bảo vệ excel sheet** quan trọng, minh họa flag **cho phép chọn các ô không khóa**, và lưu một **workbook đã bảo vệ** tuân theo các cài đặt đó. Tóm lại, quy trình là:

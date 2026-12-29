@@ -182,8 +182,6 @@ L’exécution du programme crée `EmbeddedWorkbook.html` dans le dossier d’ex
 
 ![Diagramme des options d’enregistrement HTML](image.png "Diagramme montrant le flux d’exportation HTML"){: alt="Diagramme des options d’enregistrement HTML"}
 
-*Le texte alternatif inclut le mot‑clé principal pour le SEO.*
-
 ## Questions fréquentes & cas particuliers
 
 ### Que faire si le classeur contient de nombreuses polices différentes ?

@@ -257,8 +257,6 @@ Sentiti libero di sperimentare con diverse strutture JSON, pattern di rinomina o
 
 ![Flusso di lavoro Crea Excel da Template che mostra JSON → SmartMarker → Denominazione Dinamica del Foglio](/images/create-excel-from-template-workflow.png "Diagramma del flusso di lavoro Crea Excel da Template")
 
-*(Il testo alternativo include la parola chiave principale per SEO)*
-
 ### Conclusione
 
 Abbiamo coperto tutto ciò di cui hai bisogno per **create Excel from template**, **map JSON to Excel**, **populate Excel from JSON**, utilizzare **dynamic worksheet naming excel**, e infine **generate Excel using JSON**. Il codice è completo, le spiegazioni ti indicano *perché* ogni riga è importante, e ora disponi di una solida base per costruire pipeline di reporting più ampie.

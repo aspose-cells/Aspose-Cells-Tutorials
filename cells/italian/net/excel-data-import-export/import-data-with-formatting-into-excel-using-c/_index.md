@@ -179,8 +179,6 @@ Questa indicazione visiva rende il report immediatamente leggibile—un piccolo 
 
 ![Foglio Excel che mostra l'importazione di dati con formattazione – colonna ID azzurro chiaro, colonna Name verde chiaro](excel-screenshot.png "esempio di importazione di dati con formattazione")
 
-*Il testo alternativo dell'immagine include la parola chiave principale per la SEO.*
-
 ---
 
 ## Domande frequenti e casi particolari

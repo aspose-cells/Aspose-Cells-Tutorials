@@ -161,8 +161,6 @@ Dosyayı açın ve düzgün biçimlendirilmiş bir sayfa görmelisiniz:
 
 Satır 2, 4, 6, … hafif‑sarı arka planla görünür—tam olarak **apply alternating row colors** etkisini elde ederiz.
 
-*(Alt metin, SEO için birincil anahtar kelimeyi içerir.)*
-
 ## Kenar Durumları ve Varyasyonlarıyla Baş Etme
 
 ### Boş DataTable

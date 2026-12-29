@@ -257,8 +257,6 @@ Uruchomienie tej aplikacji konsolowej wygeneruje `output.xlsx` z przemianowanym 
 
 ![Przepływ pracy Create Excel from Template pokazujący JSON → SmartMarker → Dynamic Sheet Naming](/images/create-excel-from-template-workflow.png "Diagram przepływu Create Excel from Template")
 
-*(Tekst alternatywny zawiera główne słowo kluczowe dla SEO)*
-
 ---
 
 ### Podsumowanie

@@ -140,8 +140,6 @@ for row_index in range(1, 6):
 - ใช้ `worksheet.cell(row, column).value` แทนการเข้าถึงแบบ dictionary‑style หากต้องจัดการช่วงที่ใหญ่กว่า; จะเร็วกว่าเล็กน้อย
 - หากต้องการตารางที่สวยงามขึ้น พิจารณาใช้ `tabulate` หรือ `pandas.DataFrame` เพื่อจัดรูปแบบผลลัพธ์
 
-ด้านล่างเป็นภาพหน้าจอของชีตที่ได้ (ข้อความ alt ของภาพรวมถึงคีย์เวิร์ดหลักสำหรับ SEO):
-
 ![ภาพหน้าจอแสดงการสร้างตารางคูณใน Excel ด้วย Python](/images/multiplication-table-excel.png)
 
 ## Read excel values python – ดึงเมทริกซ์เพื่อประมวลผลต่อ

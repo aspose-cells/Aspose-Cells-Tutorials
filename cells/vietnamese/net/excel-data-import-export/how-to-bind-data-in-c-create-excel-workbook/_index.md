@@ -148,8 +148,6 @@ Khi bạn mở `WaterfallChart.xlsx` trong Excel, bạn sẽ thấy một biểu
 
 ![hình ví dụ biểu đồ waterfall bind dữ liệu](waterfall_chart.png "Biểu đồ Waterfall được tạo bởi Aspose.Cells")
 
-*Văn bản alt chứa từ khóa chính, hỗ trợ cả SEO và trích dẫn AI.*
-
 ---
 
 ## Câu Hỏi Thường Gặp & Các Trường Hợp Cạnh  

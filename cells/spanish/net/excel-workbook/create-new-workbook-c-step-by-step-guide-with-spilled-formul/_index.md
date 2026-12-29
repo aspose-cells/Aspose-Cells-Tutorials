@@ -51,8 +51,6 @@ No se requieren documentos externos—todo lo que necesitas está aquí.
 
 ## Paso 1: Crear un nuevo libro de trabajo en C#  
 
-Este encabezado H2 contiene la **palabra clave principal** exactamente donde la lista de verificación SEO lo requiere.
-
 ```csharp
 using Aspose.Cells;
 

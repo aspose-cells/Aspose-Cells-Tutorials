@@ -177,8 +177,6 @@ public void ImportDataTable(
 
 ![แผ่นงาน Excel แสดง import data with formatting – คอลัมน์ ID สีฟ้าอ่อน, คอลัมน์ Name สีเขียวอ่อน](excel-screenshot.png "ตัวอย่าง import data with formatting")
 
-*ข้อความ alt ของรูปภาพรวมถึงคีย์เวิร์ดหลักสำหรับ SEO*
-
 ## คำถามทั่วไปและกรณีขอบ
 
 ### สามารถใช้ได้มากก่าสีพื้นหลังหรือไม่?

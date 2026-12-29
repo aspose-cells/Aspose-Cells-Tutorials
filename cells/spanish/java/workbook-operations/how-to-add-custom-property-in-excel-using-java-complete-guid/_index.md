@@ -81,7 +81,7 @@ En este tutorial recorreremos un ejemplo completo y ejecutable que muestra exact
 
 ## Implementación paso a paso
 
-Abajo dividimos el proceso en seis pasos claros. Cada paso tiene su propio encabezado H2, y el primer encabezado contiene realmente la palabra clave principal para cumplir con los requisitos de SEO.
+Abajo dividimos el proceso en seis pasos claros.
 
 ### Paso 1: Cargar el libro existente (How to Add Custom Property)
 

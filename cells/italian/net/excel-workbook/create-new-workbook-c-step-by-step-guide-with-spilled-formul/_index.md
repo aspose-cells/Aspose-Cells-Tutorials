@@ -51,8 +51,6 @@ Nessuna documentazione esterna necessaria—tutto ciò che ti serve è qui.
 
 ## Passo 1: Crea un nuovo workbook in C#
 
-This H2 header contains the **primary keyword** exactly where the SEO checklist demands it.
-
 ```csharp
 using Aspose.Cells;
 

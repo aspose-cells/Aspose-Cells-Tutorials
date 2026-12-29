@@ -192,8 +192,6 @@ Cuando abras `output.xlsx` en Excel, verás el comentario “Reviewed by John �
 > **Salida esperada:**  
 > ![Captura de pantalla que muestra una celda con un comentario – add comment to excel example](add-comment-to-excel-example.png "add comment to excel example")
 
-*El texto alternativo incluye la palabra clave principal, cumpliendo la regla SEO.*
-
 ---
 
 ## Manejo de escenarios comunes

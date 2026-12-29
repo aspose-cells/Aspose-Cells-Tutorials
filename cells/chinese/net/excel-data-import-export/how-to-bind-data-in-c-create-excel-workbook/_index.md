@@ -146,8 +146,6 @@ class WaterfallDemo
 
 ![如何绑定数据的瀑布图示例](waterfall_chart.png "Aspose.Cells 生成的瀑布图")
 
-*图片的 alt 文本包含主要关键词，有助于 SEO 与 AI 引用。*
-
 ---
 
 ## 常见问题与边缘情况  

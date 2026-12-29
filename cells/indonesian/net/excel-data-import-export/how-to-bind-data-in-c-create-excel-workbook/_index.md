@@ -150,8 +150,6 @@ Saat Anda membuka `WaterfallChart.xlsx` di Excel, Anda akan melihat diagram Wate
 
 ![contoh diagram waterfall mengikat data](waterfall_chart.png "Diagram Waterfall yang dihasilkan oleh Aspose.Cells")
 
-*Teks alt gambar mencakup kata kunci utama, membantu SEO dan kutipan AI.*
-
 ---
 
 ## Pertanyaan Umum & Kasus Tepi  

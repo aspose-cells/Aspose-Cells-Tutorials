@@ -134,8 +134,6 @@ Jeśli chcesz zobaczyć sformatowany skoroszyt w Excelu, po prostu zapisz go na 
 
 Otwórz wygenerowany **JapaneseEraDate.xlsx** i zobaczysz, że komórka **A1** wyświetla `R02年4月1日` (dokładny format japońskiej ery, który ustawiliśmy).
 
-*Tekst alternatywny powyżej zawiera główne słowo kluczowe, spełniając wymóg SEO dla obrazu.*
-
 ## Typowe warianty i przypadki brzegowe  
 
 ### Zapis innego formatu daty  
@@ -186,7 +184,7 @@ foreach (var culture in cultures)
 
 ## Podsumowanie  
 
-Pokażemy, jak **ustawić niestandardowy format komórki** w C# aby wyświetlać daty w japońskiej erze, jak **zapisać datę do Excela**, **zastosować niestandardowy format daty**, **odczytać DateTime z Excela** oraz **utworzyć arkusz skoroszytu** — wszystko w jednym, samodzielnym programie. Główne słowo kluczowe pojawia się naturalnie w całym tekście, a słowa kluczowe drugorzędne są wplecione w nagłówki i treść, spełniając zarówno wymagania SEO, jak i standardy cytowania AI.
+Pokażemy, jak **ustawić niestandardowy format komórki** w C# aby wyświetlać daty w japońskiej erze, jak **zapisać datę do Excela**, **zastosować niestandardowy format daty**, **odczytać DateTime z Excela** oraz **utworzyć arkusz skoroszytu** — wszystko w jednym, samodzielnym programie.
 
 ## Co dalej?
 

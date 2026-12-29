@@ -52,8 +52,6 @@ Nie potrzebujesz zewnętrznej dokumentacji — wszystko, co potrzebne, znajduje 
 
 ## Krok 1: Utwórz nowy skoroszyt w C#  
 
-Ten nagłówek H2 zawiera **primary keyword** dokładnie tam, gdzie wymaga tego lista SEO.
-
 ```csharp
 using Aspose.Cells;
 

@@ -51,8 +51,6 @@ Ingen extern dokumentation behövs—allt du behöver finns här.
 
 ## Steg 1: Skapa en ny arbetsbok i C#
 
-Denna H2‑rubrik innehåller det **primära nyckelordet** exakt där SEO‑checklistan kräver det.
-
 ```csharp
 using Aspose.Cells;
 

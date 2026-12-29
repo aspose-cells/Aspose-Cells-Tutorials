@@ -51,8 +51,6 @@ Harici belgelere gerek yok—gereken her şey burada.
 
 ## Adım 1: C#'ta yeni bir çalışma kitabı oluşturma  
 
-Bu H2 başlığı, SEO kontrol listesinin istediği yerde **primary keyword**'i tam olarak içerir.
-
 ```csharp
 using Aspose.Cells;
 

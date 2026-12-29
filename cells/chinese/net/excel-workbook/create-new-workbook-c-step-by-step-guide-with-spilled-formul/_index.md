@@ -47,8 +47,6 @@ url: /zh/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spille
 
 ## 第 1 步：在 C# 中创建新工作簿  
 
-此 H2 标题正好包含 **主要关键词**，符合 SEO 检查清单的要求。
-
 ```csharp
 using Aspose.Cells;
 

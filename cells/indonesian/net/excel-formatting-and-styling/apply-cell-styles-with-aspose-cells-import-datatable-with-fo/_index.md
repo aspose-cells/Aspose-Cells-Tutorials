@@ -192,7 +192,7 @@ Ketika Anda membuka **StyledImport.xlsx**, Anda akan melihat:
 - Kolom “Score” dengan teks **biru**.  
 - Header kolom dengan gaya default (Anda dapat memberi gaya pada mereka juga, tetapi itu tutorial lain).
 
-> **Catatan:** Gambar di atas menunjukkan tampilan akhir. Atribut `alt` berisi kata kunci utama, memenuhi persyaratan SEO.
+> **Catatan:** Gambar di atas menunjukkan tampilan akhir.
 
 ## Pertanyaan Umum & Kasus Tepi
 

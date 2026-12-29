@@ -85,7 +85,7 @@ Avant de commencer, assurez‑vous d’avoir :
 
 ## Implémentation étape par étape
 
-Nous décomposons le processus en six étapes claires. Chaque étape possède son propre titre H2, et le premier titre contient le mot‑clé principal pour répondre aux exigences SEO.
+Nous décomposons le processus en six étapes claires.
 
 ### Étape 1 : Charger le classeur existant (Comment ajouter une propriété personnalisée)
 

@@ -148,8 +148,6 @@ Kiedy otworzysz `WaterfallChart.xlsx` w Excelu, zobaczysz ładnie wyrenderowany 
 
 ![przykład wykresu waterfall powiązanie danych](waterfall_chart.png "Wykres Waterfall wygenerowany przez Aspose.Cells")
 
-*Tekst alternatywny obrazu zawiera główne słowo kluczowe, pomagając zarówno SEO, jak i cytowaniu przez AI.*
-
 ---
 
 ## Częste pytania i przypadki brzegowe  

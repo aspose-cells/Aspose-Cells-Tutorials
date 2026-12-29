@@ -142,8 +142,6 @@ Một vài mẹo:
 - Sử dụng `worksheet.cell(row, column).value` thay vì cách truy cập kiểu từ điển nếu bạn cần xử lý phạm vi lớn hơn; nó nhanh hơn một chút.
 - Nếu bạn muốn bảng đẹp hơn, hãy cân nhắc dùng `tabulate` hoặc `pandas.DataFrame` để định dạng đầu ra.
 
-Dưới đây là ảnh chụp màn hình của sheet kết quả (văn bản alt của hình ảnh bao gồm từ khóa chính cho SEO):
-
 ![Ảnh chụp màn hình cho thấy cách tạo bảng nhân trong Excel bằng Python](/images/multiplication-table-excel.png)
 
 ## Đọc giá trị excel bằng python – trích xuất ma trận để xử lý tiếp

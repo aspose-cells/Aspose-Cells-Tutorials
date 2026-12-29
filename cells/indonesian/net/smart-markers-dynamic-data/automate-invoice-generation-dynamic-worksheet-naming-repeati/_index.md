@@ -175,8 +175,6 @@ Setiap sheet berisi data order yang telah menggantikan placeholder. Tata letak y
 
 ![contoh otomatisasi pembuatan faktur menampilkan tiga worksheet dengan nama dinamis](/images/invoice-automation.png)
 
-> *Teks alt gambar mencakup kata kunci utama untuk memenuhi SEO.*
-
 ---
 
 ## Langkah 5: Kasus Pojok & Variasi Umum

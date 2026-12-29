@@ -184,8 +184,6 @@ class ProtectSheetDemo
 
 ## Odniesienie wizualne
 
-*Tekst alternatywny zawiera główne słowo kluczowe dla SEO.*
-
 ## Podsumowanie i kolejne kroki
 
 Właśnie pokazaliśmy Ci **how to add password to Excel** przy użyciu Aspose.Cells, omówiliśmy istotne **excel sheet protection options**, zaprezentowaliśmy flagę **allow select unlocked cells** i zapisaliśmy **protected workbook**, które respektuje te ustawienia. W skrócie, przebieg jest następujący:

@@ -163,8 +163,6 @@ Mỗi sheet chứa dữ liệu order đã được thay thế vào các placehol
 
 ![ví dụ tự động tạo hoá đơn hiển thị ba worksheet được đặt tên động](/images/invoice-automation.png)
 
-> *Văn bản thay thế cho ảnh bao gồm từ khóa chính để đáp ứng SEO.*
-
 ## Bước 5: Các trường hợp góc cạnh & Biến thể phổ biến
 
 ### Nếu OrderId chứa ký tự không hợp lệ thì sao?

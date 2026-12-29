@@ -78,7 +78,7 @@ Temel fikir basit:
 
 Aspose, şekil ve grafikleri otomatik olarak PowerPoint nesnelerine dönüştürdüğü için çıktı dosyası tamamen düzenlenebilir—yerinde raster görüntüler yok.
 
-Aşağıda bu iş akışını, her biri net bir H2 başlığıyla sarılmış, küçük adımlara bölerek inceleyeceğiz. Birincil anahtar kelime **how to export pptx** ilk başlıkta yer alıyor, SEO gereksinimimizi karşılıyor.
+Aşağıda bu iş akışını, her biri net bir H2 başlığıyla sarılmış, küçük adımlara bölerek inceleyeceğiz.
 
 ---
 

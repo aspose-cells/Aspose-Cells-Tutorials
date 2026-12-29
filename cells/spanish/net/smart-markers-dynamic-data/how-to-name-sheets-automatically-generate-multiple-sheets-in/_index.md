@@ -173,8 +173,6 @@ Si tu libro de trabajo contiene más de un grupo de SmartMarker (p.ej., `{{invoi
 
 ![diagrama de cómo nombrar hojas](image.png "Diagrama que muestra el flujo desde la plantilla SmartMarker a las hojas generadas – cómo nombrar hojas")
 
-*El texto alternativo incluye la palabra clave principal para satisfacer SEO.*
-
 ## Código fuente completo (listo para copiar‑pegar)
 
 ```csharp

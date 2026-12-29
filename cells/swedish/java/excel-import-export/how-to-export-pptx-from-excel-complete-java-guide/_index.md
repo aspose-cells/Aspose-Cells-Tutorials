@@ -75,7 +75,7 @@ The core idea is simple:
 
 Eftersom Aspose automatiskt konverterar former och diagram till PowerPoint‑objekt är utdatafilen fullt redigerbar—inga rasteriserade bilder fastlåsta på plats.
 
-Nedan delar vi upp detta arbetsflöde i hanterbara steg, var och en inramad av en tydlig H2‑rubrik. Det primära nyckelordet **how to export pptx** visas i den första rubriken, vilket uppfyller vårt SEO‑krav.
+Nedan delar vi upp detta arbetsflöde i hanterbara steg, var och en inramad av en tydlig H2‑rubrik.
 
 ---
 

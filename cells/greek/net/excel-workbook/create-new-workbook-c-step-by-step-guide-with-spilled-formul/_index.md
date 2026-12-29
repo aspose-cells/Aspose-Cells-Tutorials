@@ -51,8 +51,6 @@ url: /el/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spille
 
 ## Βήμα 1: Δημιουργία νέου βιβλίου εργασίας σε C#  
 
-Αυτή η επικεφαλίδα H2 περιέχει τη **primary keyword** ακριβώς όπου απαιτεί το SEO checklist.
-
 ```csharp
 using Aspose.Cells;
 

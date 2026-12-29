@@ -173,8 +173,6 @@ If your workbook contains more than one SmartMarker group (e.g., `{{invoice}}` a
 
 ![diagram jak pojmenovávat listy](image.png "Diagram ukazující tok od šablony SmartMarker k vygenerovaným listům – jak pojmenovávat listy")
 
-*Alt text obsahuje primární klíčové slovo pro SEO.*
-
 ## Úplný zdrojový kód (připravený ke kopírování)
 
 ```csharp

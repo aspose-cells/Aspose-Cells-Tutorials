@@ -187,7 +187,7 @@ foreach (var culture in cultures)
 
 ## Recapitulação  
 
-Mostramos como **definir formato personalizado de célula** em C# para exibir datas de era japonesa, como **gravar data no Excel**, **aplicar formato de data personalizado**, **ler DateTime do Excel** e **criar planilha de workbook** — tudo em um único programa autocontido. A palavra‑chave principal aparece naturalmente ao longo do texto, enquanto palavras‑chave secundárias são inseridas em títulos e no corpo, atendendo tanto aos requisitos de SEO quanto aos padrões de citação por IA.
+Mostramos como **definir formato personalizado de célula** em C# para exibir datas de era japonesa, como **gravar data no Excel**, **aplicar formato de data personalizado**, **ler DateTime do Excel** e **criar planilha de workbook** — tudo em um único programa autocontido.
 
 ## O que vem a seguir?
 

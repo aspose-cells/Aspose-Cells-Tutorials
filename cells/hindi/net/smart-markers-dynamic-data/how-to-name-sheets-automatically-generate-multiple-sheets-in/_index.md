@@ -173,8 +173,6 @@ for (int i = 0; i < wb.Worksheets.Count; i++)
 
 ![how to name sheets diagram](image.png "Diagram showing the flow from SmartMarker template to generated sheets – how to name sheets")
 
-*Alt text includes the primary keyword to satisfy SEO.*
-
 ## Full Source Code (Copy‑Paste Ready)
 
 ```csharp

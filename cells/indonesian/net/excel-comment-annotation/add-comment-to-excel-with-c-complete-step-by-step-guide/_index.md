@@ -192,8 +192,6 @@ Saat Anda membuka `output.xlsx` di Excel, Anda akan melihat komentar “Reviewed
 
 > ![Tangkapan layar menunjukkan sel dengan komentar – contoh menambahkan komentar ke excel](add-comment-to-excel-example.png "contoh menambahkan komentar ke excel")
 
-*The alt text includes the primary keyword, satisfying the SEO rule.*
-
 ---
 
 ## Handling Common Scenarios

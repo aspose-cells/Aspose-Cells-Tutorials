@@ -130,8 +130,6 @@ Biçimlendirilmiş workbook'u Excel'de görmek istiyorsanız, sadece diske kayde
 
 Oluşturulan **JapaneseEraDate.xlsx** dosyasını açın ve **A1** hücresinin `R02年4月1日` (ayarladığımız tam Japon dönemi biçimi) gösterdiğini göreceksiniz.
 
-*Yukarıdaki alt metin birincil anahtar kelimeyi içerir, görüntü‑SEO gereksinimini karşılar.*
-
 ## Ortak Varyasyonlar ve Kenar Durumları  
 
 ### Farklı Bir Tarih Biçimi Yazma  
@@ -182,7 +180,7 @@ foreach (var culture in cultures)
 
 ## Özet  
 
-C#'ta **set cell custom format**'ı kullanarak Japon dönemi tarihlerini nasıl göstereceğinizi, **write date to Excel**, **apply custom date format**, **read DateTime from Excel** ve **create workbook worksheet**'i nasıl yapacağınızı gösterdik—hepsi tek, bağımsız bir programda. Birincil anahtar kelime doğal olarak metin içinde yer alırken, ikincil anahtar kelimeler başlıklara ve metin gövdesine işlenmiştir; bu da SEO ve AI‑atıf standartlarını karşılar.
+C#'ta **set cell custom format**'ı kullanarak Japon dönemi tarihlerini nasıl göstereceğinizi, **write date to Excel**, **apply custom date format**, **read DateTime from Excel** ve **create workbook worksheet**'i nasıl yapacağınızı gösterdik—hepsi tek, bağımsız bir programda.
 
 ## Sıradaki Adımlar?
 

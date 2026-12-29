@@ -82,7 +82,7 @@ In deze tutorial lopen we een volledig, uitvoerbaar voorbeeld door dat precies l
 
 ## Stapsgewijze Implementatie
 
-Hieronder splitsen we het proces in zes duidelijke stappen. Elke stap heeft zijn eigen H2‑kop, en de eerste kop bevat daadwerkelijk het primaire trefwoord om aan SEO‑vereisten te voldoen.
+Hieronder splitsen we het proces in zes duidelijke stappen.
 
 ### Stap 1: Laad de Bestaande Werkmap (How to Add Custom Property)
 

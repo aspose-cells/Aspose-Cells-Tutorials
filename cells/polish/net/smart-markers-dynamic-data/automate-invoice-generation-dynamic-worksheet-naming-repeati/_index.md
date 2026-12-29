@@ -175,8 +175,6 @@ Każdy arkusz zawiera dane zamówienia wstawione w miejsce placeholderów. Ukła
 
 ![przykład automatyzacji generowania faktur pokazujący trzy dynamicznie nazwane arkusze](/images/invoice-automation.png)
 
-> *Tekst alternatywny obrazu zawiera główne słowo kluczowe, aby spełnić wymagania SEO.*
-
 ---
 
 ## Krok 5: Przypadki brzegowe i typowe wariacje

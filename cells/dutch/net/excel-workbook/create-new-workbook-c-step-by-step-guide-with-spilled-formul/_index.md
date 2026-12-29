@@ -51,8 +51,6 @@ Geen externe documentatie nodig—alles wat je nodig hebt staat hier.
 
 ## Stap 1: Maak een nieuw werkboek in C#  
 
-Deze H2‑kop bevat het **primary keyword** precies waar de SEO‑checklist om vraagt.
-
 ```csharp
 using Aspose.Cells;
 

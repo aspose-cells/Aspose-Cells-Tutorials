@@ -70,7 +70,7 @@ Du behöver inte ha Microsoft Office installerat på utvecklingsmaskinen efterso
 
 ## Ta bort rader från Excel-tabell – steg‑för‑steg
 
-Följande sektioner beskriver varje steg som krävs för att säkert ta bort rader från en Excel-tabell. Det primära nyckelordet visas i denna rubrik för att uppfylla SEO‑krav.
+Följande sektioner beskriver varje steg som krävs för att säkert ta bort rader från en Excel-tabell.
 
 ### Steg 1: Lägg till Aspose.Cells i ditt projekt
 

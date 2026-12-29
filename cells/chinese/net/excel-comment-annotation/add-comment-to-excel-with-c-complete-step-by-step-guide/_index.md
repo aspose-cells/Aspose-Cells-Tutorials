@@ -189,8 +189,6 @@ wb.Save("YOUR_DIRECTORY/output.xlsx");
 
 > ![显示带有批注的单元格的截图 – add comment to excel 示例](add-comment-to-excel-example.png "add comment to excel 示例")
 
-*该 alt 文本包含主要关键词，满足 SEO 规则。*
-
 ---
 
 ## 处理常见场景

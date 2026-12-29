@@ -72,7 +72,7 @@ Anda tidak memerlukan Microsoft Office terpasang di mesin pengembangan karena As
 
 ## Menghapus baris dari tabel Excel – langkah demi langkah
 
-Bagian‑bagian berikut menjelaskan setiap langkah yang diperlukan untuk menghapus baris dari tabel Excel secara aman. Kata kunci utama muncul di judul ini untuk memenuhi persyaratan SEO.
+Bagian‑bagian berikut menjelaskan setiap langkah yang diperlukan untuk menghapus baris dari tabel Excel secara aman.
 
 ### Langkah 1: Tambahkan Aspose.Cells ke proyek Anda
 

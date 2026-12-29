@@ -255,8 +255,6 @@ namespace ExcelTemplateDemo
 
 ![從範本建立 Excel 工作流程，顯示 JSON → SmartMarker → 動態工作表命名](/images/create-excel-from-template-workflow.png "從範本建立 Excel 工作流程圖")
 
-*(替代文字包含主要關鍵字以利 SEO)*
-
 ---
 
 ### 結語

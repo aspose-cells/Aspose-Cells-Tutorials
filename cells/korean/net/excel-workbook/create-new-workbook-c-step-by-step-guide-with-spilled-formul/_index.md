@@ -49,8 +49,6 @@ COM interop과 씨름하지 않고 **create new workbook C#** 하는 방법이 �
 
 ## 단계 1: C#에서 새 워크북 만들기  
 
-This H2 header contains the **primary keyword** exactly where the SEO checklist demands it.
-
 ```csharp
 using Aspose.Cells;
 

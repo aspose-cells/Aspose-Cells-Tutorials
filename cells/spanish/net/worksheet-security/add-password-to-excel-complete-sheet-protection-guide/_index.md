@@ -186,8 +186,6 @@ Ejecuta el programa, abre el archivo generado y verás la protección en acción
 
 ## Referencia visual
 
-*El texto alternativo incluye la palabra clave principal para SEO.*
-
 ## Recapitulación y próximos pasos
 
 Acabamos de mostrarte **cómo agregar contraseña a Excel** usando Aspose.Cells, cubrimos las **opciones de protección de hoja de Excel** esenciales, demostramos la bandera **allow select unlocked cells** y guardamos un **libro protegido** que respeta esas configuraciones. En resumen, el flujo es:

@@ -135,8 +135,6 @@ Si vous souhaitez voir le classeur formaté dans Excel, enregistrez‑le simplem
 
 Ouvrez le fichier généré **JapaneseEraDate.xlsx** et vous verrez la cellule **A1** afficher `R02年4月1日` (le format exact de l’ère japonaise que nous avons défini).
 
-*Le texte alt ci‑dessus contient le mot‑clé principal, satisfaisant l’exigence SEO de l’image.*
-
 ## Variations courantes et cas limites  
 
 ### Écrire un format de date différent  
@@ -187,7 +185,7 @@ foreach (var culture in cultures)
 
 ## Récapitulatif  
 
-Nous avons montré comment **définir le format personnalisé d’une cellule** en C# pour afficher des dates de l’ère japonaise, comment **écrire une date dans Excel**, **appliquer un format de date personnalisé**, **lire un DateTime depuis Excel**, et **créer une feuille de calcul** — le tout dans un seul programme autonome. Le mot‑clé principal apparaît naturellement tout au long du texte, tandis que les mots‑clés secondaires sont intégrés dans les titres et le corps du texte, répondant aux exigences SEO et aux standards de citation IA.
+Nous avons montré comment **définir le format personnalisé d’une cellule** en C# pour afficher des dates de l’ère japonaise, comment **écrire une date dans Excel**, **appliquer un format de date personnalisé**, **lire un DateTime depuis Excel**, et **créer une feuille de calcul** — le tout dans un seul programme autonome.
 
 ## Et après ?
 

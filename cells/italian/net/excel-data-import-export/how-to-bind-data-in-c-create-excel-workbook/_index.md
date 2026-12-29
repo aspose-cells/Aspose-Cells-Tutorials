@@ -150,8 +150,6 @@ Quando apri `WaterfallChart.xlsx` in Excel vedrai un grafico Waterfall ben rende
 
 ![come collegare i dati al grafico a cascata esempio](waterfall_chart.png "Grafico Waterfall generato da Aspose.Cells")
 
-*Il testo alternativo dell’immagine include la parola chiave principale, aiutando sia la SEO sia la citazione da parte dell’AI.*
-
 ---
 
 ## Domande frequenti & casi particolari  

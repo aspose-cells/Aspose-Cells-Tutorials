@@ -171,8 +171,6 @@ Abre el archivo y deberías ver una hoja ordenadamente formateada:
 
 Rows 2, 4, 6, … appear with a light‑yellow background—exactly the **apply alternating row colors** effect we aimed for.
 
-*(El texto alternativo incluye la palabra clave principal para SEO.)*
-
 ---
 
 ## Manejo de casos límite y variaciones

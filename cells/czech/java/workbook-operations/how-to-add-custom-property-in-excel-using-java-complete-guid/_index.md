@@ -82,7 +82,7 @@ Než se ponoříte dál, ujistěte se, že máte:
 
 ## Implementace krok za krokem
 
-Níže rozdělíme proces do šesti jasných kroků. Každý krok má vlastní H2 nadpis a první nadpis skutečně obsahuje primární klíčové slovo pro splnění SEO požadavků.
+Níže rozdělíme proces do šesti jasných kroků.
 
 ### Krok 1: Načtení existujícího sešitu (Jak přidat vlastní vlastnost)
 

@@ -78,7 +78,7 @@ Hlavní myšlenka je jednoduchá:
 
 Protože Aspose automaticky převádí tvary a grafy na PowerPoint objekty, výstupní soubor je plně editovatelný – žádné rasterizované obrázky.
 
-Níže rozdělíme tento postup do jednotlivých kroků, každý s jasným H2 nadpisem. Primární klíčové slovo **how to export pptx** se objevuje v prvním nadpisu, čímž splňujeme SEO požadavek.
+Níže rozdělíme tento postup do jednotlivých kroků, každý s jasným H2 nadpisem.
 
 ---
 

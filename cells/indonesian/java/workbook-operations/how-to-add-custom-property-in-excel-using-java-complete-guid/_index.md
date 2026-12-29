@@ -84,7 +84,7 @@ Sebelum memulai, pastikan Anda memiliki:
 
 ## Implementasi Langkah‑per‑Langkah
 
-Berikut kami membagi proses menjadi enam langkah jelas. Setiap langkah memiliki header H2 sendiri, dan header pertama sebenarnya berisi kata kunci utama untuk memenuhi persyaratan SEO.
+Berikut kami membagi proses menjadi enam langkah jelas.
 
 ### Langkah 1: Memuat Workbook yang Ada (Cara Menambahkan Properti Kustom)
 

@@ -50,8 +50,6 @@ Không cần tài liệu bên ngoài—mọi thứ bạn cần đều có ở đ
 
 ## Bước 1: Tạo workbook mới trong C#  
 
-Tiêu đề H2 này chứa **từ khóa chính** đúng vị trí mà danh sách kiểm tra SEO yêu cầu.
-
 ```csharp
 using Aspose.Cells;
 

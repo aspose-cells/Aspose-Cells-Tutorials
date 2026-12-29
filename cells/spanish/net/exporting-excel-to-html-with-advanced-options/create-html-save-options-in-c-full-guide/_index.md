@@ -182,8 +182,6 @@ Al ejecutar el programa se genera `EmbeddedWorkbook.html` en la carpeta de ejecu
 
 ![Create HTML Save Options diagram](image.png "Diagrama que muestra el flujo de exportación HTML"){: alt="Diagrama de creación de opciones de guardado HTML"}
 
-*El texto alternativo incluye la palabra clave principal para SEO.*
-
 ## Preguntas frecuentes y casos límite
 
 ### ¿Qué pasa si el libro contiene muchas fuentes diferentes?

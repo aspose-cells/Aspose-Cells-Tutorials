@@ -257,8 +257,6 @@ Klidně experimentujte s různými strukturami JSON, vzory přejmenování nebo 
 
 ![Create Excel from Template workflow showing JSON → SmartMarker → Dynamic Sheet Naming](/images/create-excel-from-template-workflow.png "Create Excel from Template workflow diagram")
 
-*(Alt text obsahuje primární klíčové slovo create excel from template pro SEO)*
-
 ---
 
 ### Závěr

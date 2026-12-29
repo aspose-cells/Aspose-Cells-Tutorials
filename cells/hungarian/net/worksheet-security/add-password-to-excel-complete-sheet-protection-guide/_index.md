@@ -186,8 +186,6 @@ Futtasd a programot, nyisd meg a generált fájlt, és láthatod a védelem műk
 
 ## Vizuális referencia
 
-*Az alt szöveg tartalmazza az elsődleges kulcsszót a SEO-hoz.*
-
 ## Összefoglalás és következő lépések
 
 Most bemutattuk, hogyan **add password to Excel** Aspose.Cells segítségével, áttekintettük a lényeges **excel sheet protection options**-t, bemutattuk a **allow select unlocked cells** jelzőt, és elmentettünk egy **protected workbook**-ot, amely tiszteletben tartja ezeket a beállításokat. Röviden a folyamat:

@@ -174,8 +174,6 @@ Se la tua cartella di lavoro contiene più di un gruppo di SmartMarker (ad es., 
 
 ![Diagramma su come nominare i fogli](image.png "Diagramma che mostra il flusso dal modello SmartMarker ai fogli generati – come nominare i fogli")
 
-*Il testo alternativo include la parola chiave principale per soddisfare la SEO.*
-
 ## Codice Sorgente Completo (Pronto per Copia‑Incolla)
 
 ```csharp

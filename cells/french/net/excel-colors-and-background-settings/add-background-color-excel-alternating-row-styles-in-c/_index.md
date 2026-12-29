@@ -173,8 +173,6 @@ Ouvrez le fichier et vous devriez voir une feuille correctement formatée :
 
 Les lignes 2, 4, 6, … apparaissent avec un arrière‑plan jaune‑clair — exactement l’effet **apply alternating row colors** visé.
 
-*(Le texte alternatif inclut le mot‑clé principal pour le SEO.)*
-
 ---
 
 ## Gestion des cas limites & variantes

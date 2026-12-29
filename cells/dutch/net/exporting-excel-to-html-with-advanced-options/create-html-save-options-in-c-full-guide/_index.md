@@ -180,8 +180,6 @@ Het uitvoeren van het programma maakt `EmbeddedWorkbook.html` aan in de uitvoerm
 
 ![Diagram van HTML Save Options](image.png "Diagram dat HTML-export flow toont"){: alt="Diagram van HTML Save Options stroomschema"}
 
-*Alt‑tekst bevat het primaire trefwoord voor SEO.*
-
 ## Veelgestelde vragen & randgevallen
 
 ### Wat als de werkmap veel verschillende lettertypen bevat?

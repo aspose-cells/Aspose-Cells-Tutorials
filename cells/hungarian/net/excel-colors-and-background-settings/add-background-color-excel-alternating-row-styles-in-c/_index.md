@@ -163,8 +163,6 @@ Nyisd meg a fájlt, és egy rendezett táblázatot kell látnod:
 
 A 2., 4., 6., … sorok világos‑sárga háttérrel jelennek meg – pontosan a **apply alternating row colors** hatást elérve.
 
-*(Az alt szöveg tartalmazza az elsődleges kulcsszót a SEO-hoz.)*
-
 ## Szélhelyzetek és változatok kezelése
 
 ### Üres DataTable

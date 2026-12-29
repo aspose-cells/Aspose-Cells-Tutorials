@@ -182,8 +182,6 @@ Chạy chương trình sẽ tạo ra `EmbeddedWorkbook.html` trong thư mục th
 
 ![Sơ đồ Tùy chọn Lưu HTML](image.png "Sơ đồ hiển thị luồng xuất HTML"){: alt="Sơ đồ luồng xuất HTML"}
 
-*Văn bản thay thế bao gồm từ khóa chính cho SEO.*
-
 ## Các câu hỏi thường gặp & các trường hợp đặc biệt
 
 ### Nếu workbook chứa nhiều phông chữ khác nhau thì sao?

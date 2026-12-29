@@ -182,8 +182,6 @@ class ProtectSheetDemo
 
 ## 可视化参考
 
-*Alt 文本已包含主要关键词，利于 SEO。*
-
 ## 小结与后续
 
 我们已经演示了如何使用 Aspose.Cells **为 Excel 添加密码**，涵盖了关键的 **excel sheet protection options**，展示了 **allow select unlocked cells** 标志，并保存了一个遵循这些设置的 **protected workbook**。整体流程如下：

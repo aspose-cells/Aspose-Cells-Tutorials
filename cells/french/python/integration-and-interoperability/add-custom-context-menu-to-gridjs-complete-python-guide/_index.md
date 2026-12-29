@@ -99,8 +99,6 @@ grid.settings.context_menu.custom_items.append({
 > **Illustration**  
 > ![Ajouter un menu contextuel personnalisé capture d'écran montrant les options du clic droit](/images/add-custom-context-menu.png "Exemple de menu contextuel personnalisé")
 
-Le texte alternatif ci‑dessus contient le mot‑clé principal, répondant aux exigences SEO.
-
 ## Étape 5 : Enregistrer la commande personnalisée pour mettre à jour la valeur de la cellule
 
 Lorsque l’utilisateur sélectionne « Marquer comme révisé », nous devons **enregistrer une commande personnalisée** qui met à jour la cellule Excel sous‑jacente et enregistre le fichier. La méthode `grid.register_custom_command` lie un callable Python à l’identifiant d’action que nous avons défini précédemment.

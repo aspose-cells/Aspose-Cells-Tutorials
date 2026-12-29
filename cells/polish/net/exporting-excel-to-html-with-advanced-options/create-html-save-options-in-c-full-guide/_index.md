@@ -182,8 +182,6 @@ Uruchomienie programu tworzy plik `EmbeddedWorkbook.html` w folderze wykonywania
 
 ![Diagram tworzenia opcji zapisu HTML](image.png "Diagram przedstawiający przepływ eksportu HTML"){: alt="Schemat tworzenia opcji zapisu HTML"}
 
-*Tekst alternatywny zawiera główne słowo kluczowe dla SEO.*
-
 ## Często zadawane pytania i przypadki brzegowe
 
 ### Co zrobić, gdy skoroszyt zawiera wiele różnych czcionek?

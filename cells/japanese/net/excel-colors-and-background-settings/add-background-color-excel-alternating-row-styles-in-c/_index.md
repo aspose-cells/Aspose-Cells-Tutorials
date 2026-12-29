@@ -168,8 +168,6 @@ Open the file and you should see a neatly formatted sheet:
 
 Rows 2, 4, 6, … appear with a light‑yellow background—exactly the **apply alternating row colors** effect we aimed for.
 
-*(Alt テキストには SEO 用の主要キーワードが含まれています。)*
-
 ---
 
 ## エッジケースとバリエーションの処理

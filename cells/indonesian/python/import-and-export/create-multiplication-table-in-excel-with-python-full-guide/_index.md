@@ -142,8 +142,6 @@ Beberapa tips:
 - Gunakan `worksheet.cell(row, column).value` alih‑alih pengindeksan gaya kamus jika Anda perlu menangani rentang yang lebih besar; ini sedikit lebih cepat.
 - Jika Anda menginginkan tabel yang lebih cantik, pertimbangkan `tabulate` atau `pandas.DataFrame` untuk memformat output.
 
-Berikut adalah tangkapan layar sheet yang dihasilkan (teks alt gambar mencakup kata kunci utama untuk SEO):
-
 ![Screenshot menunjukkan cara membuat tabel perkalian di Excel menggunakan Python](/images/multiplication-table-excel.png)
 
 ## Membaca nilai excel python – mengekstrak matriks untuk pemrosesan lebih lanjut

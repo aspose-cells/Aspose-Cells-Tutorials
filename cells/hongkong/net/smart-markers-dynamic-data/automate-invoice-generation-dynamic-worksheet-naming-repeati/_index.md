@@ -170,8 +170,6 @@ dotnet run
 
 ![自動化發票產生範例，顯示三個動態命名的工作表](/images/invoice-automation.png)
 
-> *圖片 alt 文字包含主要關鍵字，以符合 SEO 需求。*
-
 ---
 
 ## 步驟 5：邊緣案例與常見變化

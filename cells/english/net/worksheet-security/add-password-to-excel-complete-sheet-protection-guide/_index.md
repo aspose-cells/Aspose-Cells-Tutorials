@@ -184,8 +184,6 @@ Run the program, open the generated file, and you’ll see the protection in act
 
 ## Visual Reference
 
-*Alt text includes the primary keyword for SEO.*
-
 ## Recap & Next Steps
 
 We’ve just shown you **how to add password to Excel** using Aspose.Cells, covered essential **excel sheet protection options**, demonstrated the **allow select unlocked cells** flag, and saved a **protected workbook** that respects those settings. In a nutshell, the flow is:

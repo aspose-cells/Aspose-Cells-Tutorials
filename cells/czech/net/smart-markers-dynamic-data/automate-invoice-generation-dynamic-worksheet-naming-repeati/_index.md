@@ -165,8 +165,6 @@ Každý list obsahuje data objednávky dosazená do zástupných symbolů. Rozvr
 
 ![příklad automatizace generování faktur ukazující tři dynamicky pojmenované listy](/images/invoice-automation.png)
 
-> *Alt text obrázku obsahuje hlavní klíčové slovo pro SEO.*
-
 ## Krok 5: Okrajové případy a běžné varianty
 
 ### Co když OrderId obsahuje nelegální znaky?

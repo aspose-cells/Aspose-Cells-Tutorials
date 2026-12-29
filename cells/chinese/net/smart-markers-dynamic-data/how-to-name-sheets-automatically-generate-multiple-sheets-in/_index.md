@@ -171,8 +171,6 @@ for (int i = 0; i < wb.Worksheets.Count; i++)
 
 ![如何命名工作表示意图](image.png "展示从 SmartMarker 模板到生成工作表的流程 – 如何命名工作表")
 
-*Alt 文本包含主要关键词以满足 SEO。*
-
 ## 完整源码（可直接复制粘贴）
 
 ```csharp

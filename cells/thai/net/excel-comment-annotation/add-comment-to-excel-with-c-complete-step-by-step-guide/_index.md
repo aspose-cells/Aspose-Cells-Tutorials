@@ -191,8 +191,6 @@ wb.Save("YOUR_DIRECTORY/output.xlsx");
 
 > ![ภาพหน้าจอแสดงเซลล์ที่มีคอมเมนต์ – ตัวอย่างการเพิ่มคอมเมนต์ใน Excel](add-comment-to-excel-example.png "ตัวอย่างการเพิ่มคอมเมนต์ใน Excel")
 
-*ข้อความ alt มีคีย์เวิร์ดหลักตามกฎ SEO*
-
 ---
 
 ## Handling Common Scenarios

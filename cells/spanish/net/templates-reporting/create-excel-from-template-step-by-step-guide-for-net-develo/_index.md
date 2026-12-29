@@ -258,8 +258,6 @@ Siéntete libre de experimentar con diferentes estructuras JSON, patrones de ren
 
 ![Flujo de crear Excel a partir de una plantilla mostrando JSON → SmartMarker → Nomenclatura dinámica de hoja](/images/create-excel-from-template-workflow.png "Diagrama del flujo de crear Excel a partir de una plantilla")
 
-*(El texto alternativo incluye la palabra clave principal para SEO)*
-
 ---
 
 ### Conclusión

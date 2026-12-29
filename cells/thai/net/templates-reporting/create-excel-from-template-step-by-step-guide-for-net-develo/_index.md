@@ -254,8 +254,6 @@ namespace ExcelTemplateDemo
 
 ![กระบวนการทำงานสร้าง Excel จากเทมเพลต แสดง JSON → SmartMarker → การตั้งชื่อแผ่นแบบไดนามิก](/images/create-excel-from-template-workflow.png "แผนภาพกระบวนการสร้าง Excel จากเทมเพลต")
 
-*(ข้อความแทนภาพรวมรวมคีย์เวิร์ดหลักสำหรับ SEO)*
-
 ---
 
 ### สรุป

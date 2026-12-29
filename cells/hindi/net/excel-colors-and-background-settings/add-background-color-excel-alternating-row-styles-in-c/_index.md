@@ -171,8 +171,6 @@ System.Diagnostics.Process.Start("StudentScores.xlsx");
 
 पंक्तियाँ 2, 4, 6, … हल्के‑पीले बैकग्राउंड के साथ दिखाई देती हैं—बिल्कुल वही **apply alternating row colors** प्रभाव जिसे हम चाहते थे।  
 
-*(Alt text includes the primary keyword for SEO.)*  
-
 ---
 
 ## किनारे के मामलों और विविधताओं को संभालना

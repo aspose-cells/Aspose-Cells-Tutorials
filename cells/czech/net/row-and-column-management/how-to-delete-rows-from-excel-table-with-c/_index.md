@@ -70,7 +70,7 @@ Nemusíte mít nainstalovaný Microsoft Office na vývojovém počítači, proto
 
 ## Odstranění řádků z tabulky Excel – krok za krokem
 
-Následující sekce popisují každý krok potřebný k bezpečnému odstranění řádků z tabulky Excel. Primární klíčové slovo se objevuje v tomto nadpisu pro splnění SEO požadavků.
+Následující sekce popisují každý krok potřebný k bezpečnému odstranění řádků z tabulky Excel.
 
 ### Krok 1: Přidat Aspose.Cells do projektu
 

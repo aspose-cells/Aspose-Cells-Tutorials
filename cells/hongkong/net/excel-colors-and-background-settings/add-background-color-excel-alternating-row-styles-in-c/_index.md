@@ -167,8 +167,6 @@ System.Diagnostics.Process.Start("StudentScores.xlsx");
 
 第 2、4、6… 列會呈現淡黃色背景——正是我們想要的 **apply alternating row colors** 效果。
 
-*(Alt 文字包含主要關鍵字以利 SEO。)*
-
 ---
 
 ## 處理邊緣情況與變化

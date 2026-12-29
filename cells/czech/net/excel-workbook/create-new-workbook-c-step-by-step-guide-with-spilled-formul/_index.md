@@ -50,8 +50,6 @@ V tomto návodu vám přesně ukážeme, jak na to — pomocí moderní knih
 
 ## Krok 1: Vytvoření nového sešitu v C#  
 
-Tento nadpis H2 obsahuje **primární klíčové slovo** přesně tam, kde to SEO kontrolní seznam vyžaduje.
-
 ```csharp
 using Aspose.Cells;
 
