@@ -12,12 +12,6 @@ url: /th/java/cell-operations/aspose-cells-java-workbook-cell-operations/
 weight: 1
 ---
 
- to keep bold formatting.
-
-Also keep code block placeholders unchanged.
-
-Let's produce final content.
-
 # แปลง CSV เป็น Excel ด้วย Aspose.Cells สำหรับ Java
 
 ## Introduction

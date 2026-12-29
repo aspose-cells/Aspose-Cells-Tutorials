@@ -12,22 +12,6 @@ url: /nl/java/cell-operations/excel-automation-aspose-cells-java-html-cells/
 weight: 1
 ---
 
- Aspose.Cells for Java: Embedding HTML in Cells" translate to Dutch: "# Hoe een Werkmap te Maken met Aspose.Cells voor Java: HTML Invoegen in Cellen"
-
-Similarly other headings.
-
-Proceed paragraph by paragraph.
-
-Be careful with bold **text** keep bold but translate inside.
-
-Also bullet lists.
-
-Don't translate URLs.
-
-Also keep code block placeholders.
-
-Let's produce final translation.
-
 # Hoe een Werkmap te Maken met Aspose.Cells voor Java: HTML Invoegen in Cellen
 
 ## Introductie

@@ -13,10 +13,6 @@ url: /pl/java/cell-operations/aspose-cells-java-workbook-cell-operations/
 weight: 1
 ---
 
- kroku". Keep hyphen.
-
-Let's produce final Polish translation.
-
 # Konwertuj CSV do Excela przy użyciu Aspose.Cells dla Javy
 
 ## Wprowadzenie
