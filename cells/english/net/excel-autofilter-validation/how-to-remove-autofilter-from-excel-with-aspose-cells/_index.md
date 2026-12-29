@@ -30,7 +30,7 @@ tags:
 - Aspose.Cells
 - C#
 - Excel automation
-title: How to remove autofilter from Excel using Aspose.Cells API in C#
+title: Remove AutoFilter from Excel using Aspose.Cells API (C#)
 url: /net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-with-aspose-cells/
 ---
 

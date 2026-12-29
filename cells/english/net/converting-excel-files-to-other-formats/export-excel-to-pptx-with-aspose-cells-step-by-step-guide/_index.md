@@ -53,7 +53,7 @@ tags:
 - Aspose.Cells
 - C#
 - PowerPoint automation
-title: Export Excel to PPTX with Aspose.Cells for .NET – step‑by‑step guide
+title: How to Export Excel to PPTX with Aspose.Cells for .NET – step‑by‑step guide
 url: /net/converting-excel-files-to-other-formats/export-excel-to-pptx-with-aspose-cells-step-by-step-guide/
 ---
 
@@ -233,9 +233,9 @@ namespace ExcelToPptxDemo
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Copy pivot table and export Excel to PPTX with Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
-- [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Copy pivot table and export Excel to PPTX with Aspose.Cells]({{< relref "../copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/_index.md" >}})
+- [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET]({{< relref "../../workbook-operations/export-excel-properties-to-html-aspose-cells-net/_index.md" >}})
+- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET]({{< relref "../../workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/_index.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
