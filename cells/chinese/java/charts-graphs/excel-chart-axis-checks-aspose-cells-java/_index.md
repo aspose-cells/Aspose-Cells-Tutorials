@@ -90,23 +90,7 @@ weight: 1
 
 完成后，您将能够将坐标轴检查集成到数据验证流水线、自动化报告任务或 BI 工具的预处理脚本中。
 
-## 常见问题
-
-**Q: 如何处理单个工作簿中的多个图表？**  
-A: 遍历 `worksheet.getCharts()`，对每个 `Chart` 对象应用相同的坐标轴检查逻辑。
-
-**Q: 如果图表缺少类别或数值坐标轴怎么办？**  
-A: 可以使用 `Chart.getCategoryAxis()` 或 `Chart.getValueAxis()` 方法在代码中创建缺失的坐标轴，然后根据需要进行配置。
-
-**Q: Aspose.Cells 是否支持旧的 Excel 格式，如 `.xls` 或启用宏的 `.xlsm`？**  
-A: 是的——Aspose.Cells 支持 `.xls`、`.xlsx`、`.xlsm` 以及许多其他电子表格格式。
-
-**Q: 验证后如何更新现有图表的坐标轴？**  
-A: 通过 `Axis` 对象修改坐标轴属性（例如 `setMaximum`、`setMinimum`、`setTitle`），然后调用 `chart.updateChartData()` 以应用更改。
-
-**Q: 如果我的应用程序处理非常大的工作簿怎么办？**  
-A: 使用 `WorkbookSettings` 启用内存优化加载，并考虑使用 Java 的 `ExecutorService` 并行处理工作表。
-
+## 常见问题快速解答
 - **“编程检查 Excel 坐标轴”是什么意思？** 这指的是使用代码检查 Excel 图表并确认所需的坐标轴（类别、数值、主坐标轴、次坐标轴）是否存在。  
 - **哪个库可以完成此任务？** Aspose.Cells for Java 提供了丰富的 API 用于图表检查，无需 Microsoft Office。  
 - **我需要许可证吗？** 免费试用许可证可用于开发；生产环境需要商业许可证。  
@@ -252,6 +236,23 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 
 ## 结论
 现在，您已经掌握了使用 Aspose.Cells for Java **编程检查 Excel 坐标轴** 的完整、可投入生产的方案。从加载工作簿到确认每种坐标轴类型，步骤简洁且性能优越。请在 [Aspose.Cells 文档](https://reference.aspose.com/cells/java/) 中探索图表样式、数据系列操作以及导出格式等更多功能。
+
+## 常见问题
+
+**Q: 如何处理单个工作簿中的多个图表？**  
+A: 遍历 `worksheet.getCharts()`，对每个 `Chart` 对象应用相同的坐标轴检查逻辑。
+
+**Q: 如果图表缺少类别或数值坐标轴怎么办？**  
+A: 可以使用 `Chart.getCategoryAxis()` 或 `Chart.getValueAxis()` 方法在代码中创建缺失的坐标轴，然后根据需要进行配置。
+
+**Q: Aspose.Cells 是否支持旧的 Excel 格式，如 `.xls` 或启用宏的 `.xlsm`？**  
+A: 是的——Aspose.Cells 支持 `.xls`、`.xlsx`、`.xlsm` 以及许多其他电子表格格式。
+
+**Q: 验证后如何更新现有图表的坐标轴？**  
+A: 通过 `Axis` 对象修改坐标轴属性（例如 `setMaximum`、`setMinimum`、`setTitle`），然后调用 `chart.updateChartData()` 以应用更改。
+
+**Q: 如果我的应用程序处理非常大的工作簿怎么办？**  
+A: 使用 `WorkbookSettings` 启用内存优化加载，并考虑使用 Java 的 `ExecutorService` 并行处理工作表。
 
 ---
 
