@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan tölthet be HTML-táblázatokat Excel-munkafüzetekbe az Aspose.Cells segítségével, beleértve az automatikus illesztési beállításokat is. Javítsa az olvashatóságot és egyszerűsítse az adatelemzést az Excelben."
 "title": "HTML betöltése Excelbe automatikus illesztéssel az Aspose.Cells for .NET használatával"

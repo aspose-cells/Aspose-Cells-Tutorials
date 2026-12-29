@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengelola dan mengekstrak data dari buku kerja Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pemuatan, pemeriksaan, dan pencetakan detail koneksi buku kerja."
 "title": "Koneksi Buku Kerja Master dengan Aspose.Cells untuk Penanganan Data Lanjutan .NET di Excel"

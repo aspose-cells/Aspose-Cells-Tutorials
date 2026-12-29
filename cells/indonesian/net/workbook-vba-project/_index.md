@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Engedd szabadjára az Excel erejét az Aspose.Cells for .NET segítségével. Fedezz fel átfogó oktatóanyagokat a VBA-projektek védelméről, a felhasználói űrlapok másolásáról és a munkafüzet biztonságossá tételéről."
 "linktitle": "Munkafüzet VBA projekt"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

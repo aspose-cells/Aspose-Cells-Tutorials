@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan automatizálhatja Excel-fájlok Word-dokumentumokká konvertálását az Aspose.Cells for .NET segítségével C#-ban. Egyszerűsítse dokumentumkezelési munkafolyamatait könnyedén."
 "title": "Hogyan konvertáljunk Excel fájlokat DOCX formátumba az Aspose.Cells for .NET használatával C#-ban"

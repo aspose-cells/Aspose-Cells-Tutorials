@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Fedezd fel az Aspose.Cells for .NET intelligens jelölőit bemutató oktatóanyagokat dinamikus Excel-jelentések létrehozásához. Tanuld meg, hogyan adhatsz hozzá címkéket, hogyan töltsd ki automatikusan az adatokat, hogyan használj képleteket és sok mást."
 "linktitle": "Intelligens jelölők az Aspose.Cells-ben dinamikus adatokhoz"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

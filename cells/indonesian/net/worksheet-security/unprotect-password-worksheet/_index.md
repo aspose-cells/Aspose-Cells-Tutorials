@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Nyisd meg a jelszóval védett Excel-táblázatokat az Aspose.Cells útmutatónkkal! Egyszerű lépések a hozzáférés visszaszerzéséhez C# használatával."
 "linktitle": "Jelszóval védett munkalap védelemének feloldása az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

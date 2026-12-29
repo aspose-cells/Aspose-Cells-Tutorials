@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-08"
 "description": "Pelajari cara menggunakan Aspose.Cells untuk Java untuk menambahkan gambar dan rumus ke buku kerja Excel, meningkatkan keterampilan kustomisasi spreadsheet Anda."
 "title": "Menguasai Aspose.Cells Java; Menambahkan Gambar dan Rumus di Buku Kerja Excel"

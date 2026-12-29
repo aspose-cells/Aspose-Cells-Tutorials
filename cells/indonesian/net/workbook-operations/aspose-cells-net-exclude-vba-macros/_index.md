@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan tölthet be hatékonyan Excel-fájlokat VBA-makrók nélkül az Aspose.Cells for .NET használatával. Ez az útmutató a munkafüzetek beállítását, konfigurálását és mentését ismerteti meghatározott formátumokban."
 "title": "Excel fájlok betöltése VBA makrók nélkül az Aspose.Cells for .NET használatával | Munkafüzet-műveletek útmutatója"

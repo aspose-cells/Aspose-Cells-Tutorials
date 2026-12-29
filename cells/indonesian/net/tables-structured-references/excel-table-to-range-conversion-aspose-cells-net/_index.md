@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan konvertálhat hatékonyan Excel-táblázatokat tartományokká az Aspose.Cells for .NET segítségével. Ez az útmutató a beállítást, a konverziós technikákat és a gyakorlati alkalmazásokat ismerteti."
 "title": "Excel-táblázatok tartományokká konvertálása az Aspose.Cells for .NET használatával – Átfogó útmutató"

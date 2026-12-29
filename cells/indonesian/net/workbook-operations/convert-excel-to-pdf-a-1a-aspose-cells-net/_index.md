@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan konvertálhat Excel fájlokat PDFA-1a formátumba az Aspose.Cells for .NET használatával, biztosítva az archiválási szabványoknak való megfelelést."
 "title": "Excel fájlok egyszerű konvertálása PDF/A-1a formátumba az Aspose.Cells .NET használatával"

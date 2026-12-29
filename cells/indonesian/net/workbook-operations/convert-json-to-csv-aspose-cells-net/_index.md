@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan konvertálhatsz JSON fájlokat CSV fájlokká az Aspose.Cells .NET használatával ebből a részletes útmutatóból. Master data transzformáció a fokozott kompatibilitás és elemzés érdekében."
 "title": "JSON konvertálása CSV-vé Aspose.Cells .NET használatával – lépésről lépésre útmutató"

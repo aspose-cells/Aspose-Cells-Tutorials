@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatsz be alapértelmezett betűtípusokat a PDF mentési beállításaihoz az Aspose.Cells for .NET használatával, így biztosítva, hogy dokumentumaid minden alkalommal tökéletesen nézzenek ki."
 "linktitle": "Alapértelmezett betűtípus beállítása PDF mentési beállításokhoz"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

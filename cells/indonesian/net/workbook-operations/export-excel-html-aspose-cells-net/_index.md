@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan konvertálhatsz zökkenőmentesen Excel-fájlokat interaktív HTML-lé az Aspose.Cells for .NET segítségével ebből az átfogó útmutatóból. Tökéletes webes közzétételhez és adatmegosztáshoz."
 "title": "Excel exportálása HTML-be az Aspose.Cells for .NET használatával – Teljes körű útmutató"

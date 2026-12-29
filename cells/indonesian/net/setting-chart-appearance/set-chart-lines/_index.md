@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan szabhatod testre a diagram vonalait Excelben az Aspose.Cells for .NET használatával részletes, lépésről lépésre szóló útmutatónkkal."
 "linktitle": "Diagramvonalak beállítása"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

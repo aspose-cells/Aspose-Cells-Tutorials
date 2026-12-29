@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan másolhatsz munkalapokat Excel munkafüzetek között az Aspose.Cells for .NET használatával ebben a részletes, lépésről lépésre haladó útmutatóban. Tökéletes az Excel folyamatok automatizálásához."
 "linktitle": "Munkalapok másolása két munkafüzet között az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

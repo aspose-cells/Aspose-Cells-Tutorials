@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Engedd szabadjára a hozzászólásláncok szerkesztésének varázsát az Excelben az Aspose.Cells for .NET segítségével! Kövesd lépésről lépésre szóló útmutatónkat, és sajátítsd el könnyedén a dokumentumaid szerkesztését."
 "linktitle": "Hozzászólások menetének szerkesztése a munkalapon"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

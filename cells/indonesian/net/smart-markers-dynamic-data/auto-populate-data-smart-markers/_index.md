@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan töltheti ki automatikusan az adatokat több munkalapon Excelben az Aspose.Cells for .NET könyvtár segítségével. Ismerje meg a lépésről lépésre haladó folyamatot az adatkezelési feladatok egyszerűsítéséhez."
 "linktitle": "Adatok automatikus kitöltése a munkalapok között az Aspose.Cells-ben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

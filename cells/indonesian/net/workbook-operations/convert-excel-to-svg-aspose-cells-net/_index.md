@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan konvertálhat Excel-munkalapokat skálázható vektorgrafikává (SVG) az Aspose.Cells for .NET segítségével. Kövesse ezt a lépésről lépésre szóló útmutatót a dokumentumautomatizálási eszközök fejlesztéséhez."
 "title": "Excel konvertálása SVG-vé az Aspose.Cells for .NET használatával – lépésről lépésre útmutató"

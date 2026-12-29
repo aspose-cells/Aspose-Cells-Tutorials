@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan kezelheti és távolíthatja el az Excel-munkalapokat név szerint az Aspose.Cells segítségével .NET-ben. Ez az útmutató lépésről lépésre bemutatja az utasításokat, a teljesítménynövelő tippeket és a gyakorlati alkalmazásokat."
 "title": "Hogyan távolítsunk el Excel munkalapokat név szerint az Aspose.Cells használatával .NET-ben a hatékony fájlkezelés érdekében"

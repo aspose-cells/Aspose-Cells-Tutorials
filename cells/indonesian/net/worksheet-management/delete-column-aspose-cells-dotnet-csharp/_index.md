@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerd meg, hogyan törölhetsz oszlopokat Excel-munkafüzetekből az Aspose.Cells for .NET használatával C#-alkalmazásaidban. Ez az útmutató a beállítást, a kódpéldákat és a gyakorlati használati eseteket ismerteti."
 "title": "Oszlop törlése Excelben az Aspose.Cells .NET használatával C#-ban - Átfogó útmutató"

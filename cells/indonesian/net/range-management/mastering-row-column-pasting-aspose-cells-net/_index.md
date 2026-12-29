@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengelola data Excel secara efisien di aplikasi .NET Anda menggunakan Aspose.Cells. Tutorial ini mencakup teknik penempelan baris dan kolom, pengoptimalan kinerja, dan aplikasi di dunia nyata."
 "title": "Menguasai Penempelan Baris dan Kolom di .NET dengan Aspose.Cells untuk Manajemen Data Excel"

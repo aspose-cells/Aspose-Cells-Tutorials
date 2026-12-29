@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Védje jelszóval VBA-projektjét Excelben könnyedén az Aspose.Cells for .NET segítségével. Kövesse ezt a lépésről lépésre szóló útmutatót a fokozott biztonság érdekében."
 "linktitle": "Jelszóval védje az Excel munkafüzet VBA projektjét az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

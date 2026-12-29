@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan olvashatsz ODS háttérképeket az Aspose.Cells for .NET segítségével ezzel az átfogó, lépésről lépésre haladó oktatóanyaggal. Tökéletes fejlesztők és rajongók számára."
 "linktitle": "ODS háttérkép olvasása"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

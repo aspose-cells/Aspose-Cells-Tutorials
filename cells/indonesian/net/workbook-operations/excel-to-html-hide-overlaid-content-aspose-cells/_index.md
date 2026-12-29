@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan konvertálhat összetett Excel-fájlokat webbarát HTML-formátumokba az Aspose.Cells for .NET használatával. Ez az útmutató a HtmlSaveOptions segítségével elrejtett átfedésben lévő tartalmakat ismerteti, biztosítva a vizuálisan vonzó és funkcionális kimenetet."
 "title": "Hogyan konvertálhatunk Excel fájlokat HTML-be az Aspose.Cells for .NET használatával? Átfedés elrejtése"

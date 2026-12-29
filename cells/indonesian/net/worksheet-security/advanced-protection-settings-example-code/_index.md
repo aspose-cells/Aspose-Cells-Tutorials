@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan valósíthat meg speciális védelmi beállításokat az Excelben az Aspose.Cells for .NET használatával. Szabályozza hatékonyan, hogy kik szerkeszthetik a fájljait."
 "linktitle": "Speciális védelmi beállítások megvalósítása példakóddal az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

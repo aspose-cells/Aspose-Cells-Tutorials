@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Fedezz fel átfogó Aspose.Cells for .NET oktatóanyagokat, amelyek a diagramadatokkal való munkára összpontosítanak. Tanulj meg diagramokat létrehozni és testreszabni."
 "linktitle": "Diagramadatokkal való munka"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

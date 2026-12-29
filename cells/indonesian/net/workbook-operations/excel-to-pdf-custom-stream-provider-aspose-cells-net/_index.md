@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Kód oktatóanyag az Aspose.Cells Nethez"
 "title": "Excelből PDF-be konvertálás egyéni adatfolyam-szolgáltatóval az Aspose.Cells-ben"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan kérhetsz le és listázhatsz betűtípusokat Excel-táblázatokból az Aspose.Cells for .NET használatával ezzel a könnyen követhető oktatóanyaggal."
 "linktitle": "A táblázatban használt betűtípusok listájának lekérése"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

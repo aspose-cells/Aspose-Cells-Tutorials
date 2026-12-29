@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatod be egy oszlop szélességét egy Excel fájlban az Aspose.Cells for .NET könyvtár segítségével. Kövesd lépésről lépésre szóló útmutatónkat, hogy ezt a funkciót könnyedén beépíthesd az alkalmazásaidba."
 "linktitle": "Oszlopszélesség beállítása Excelben az Aspose.Cells segítségével"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

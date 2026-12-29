@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan használhatsz anonim típusokat intelligens jelölőkkel az Aspose.Cells-ben dinamikus Excel-jelentéskészítéshez .NET-ben. Kövesd az egyszerű útmutatónkat."
 "linktitle": "Névtelen típusok használata intelligens jelölőkkel Aspose.Cells"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Javítsa Excel-fájljait az Aspose.Cells for .NET segítségével. Fedezzen fel könnyen követhető oktatóanyagokat a méret és a térköz testreszabásához, az oszlopszélességek és a sormagasságok egyszerű beállításához."
 "linktitle": "Méret és térköz testreszabása"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

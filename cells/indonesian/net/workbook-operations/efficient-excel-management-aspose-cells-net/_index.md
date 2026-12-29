@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Sajátítsa el a hatékony Excel-kezelést az Aspose.Cells for .NET segítségével. Tanuljon meg munkafüzet-műveleteket, cellakezelést és sok mást ebben a részletes útmutatóban."
 "title": "Hatékony Excel-kezelés az Aspose.Cells .NET segítségével – Átfogó útmutató a munkafüzetek kezeléséhez"

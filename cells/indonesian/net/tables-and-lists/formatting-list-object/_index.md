@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan formázhatsz listaobjektumokat Excelben az Aspose.Cells for .NET használatával. Hozz létre és formázz táblázatokat könnyedén."
 "linktitle": "Formázza a lista objektumot Excelben az Aspose.Cells segítségével"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

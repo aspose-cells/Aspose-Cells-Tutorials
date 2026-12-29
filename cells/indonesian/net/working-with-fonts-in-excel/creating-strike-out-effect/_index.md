@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan alkalmazhatsz áthúzott effektust szövegre Excelben az Aspose.Cells for .NET segítségével ebben a részletes, lépésről lépésre szóló útmutatóban."
 "linktitle": "Áthúzott effektus létrehozása szövegre Excelben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan ellenőrizheted a VBA projekt védelmi állapotát Excelben az Aspose.Cells for .NET használatával, a létrehozástól az ellenőrzésig. Egyszerű útmutató kódpéldákkal."
 "linktitle": "VBA-projekt védettségének ellenőrzése az Aspose.Cells segítségével"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

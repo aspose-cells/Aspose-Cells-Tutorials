@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara merender spreadsheet dengan font khusus menggunakan Aspose.Cells .NET. Panduan ini mencakup pengaturan font default, penyesuaian dimensi, dan memastikan format yang konsisten di seluruh platform."
 "title": "Membuat Spreadsheet dengan Font Kustom Menggunakan Aspose.Cells .NET: Panduan Lengkap"

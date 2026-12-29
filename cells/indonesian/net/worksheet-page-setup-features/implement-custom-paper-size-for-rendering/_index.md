@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanulja meg, hogyan valósíthat meg egyéni papírméretet a munkalapokon az Aspose.Cells for .NET használatával. Egyszerű lépések testreszabott PDF dokumentumok létrehozásához."
 "linktitle": "Egyéni papírméret megvalósítása a munkalapon rendereléshez"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

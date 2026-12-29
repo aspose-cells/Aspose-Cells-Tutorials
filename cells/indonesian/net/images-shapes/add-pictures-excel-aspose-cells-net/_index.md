@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara menambahkan gambar ke berkas Excel secara terprogram dengan mudah menggunakan Aspose.Cells untuk .NET. Ikuti panduan lengkap kami yang menampilkan contoh kode C#."
 "title": "Cara Menambahkan Gambar ke Excel menggunakan Aspose.Cells .NET™ Panduan Langkah demi Langkah untuk Pengembang"

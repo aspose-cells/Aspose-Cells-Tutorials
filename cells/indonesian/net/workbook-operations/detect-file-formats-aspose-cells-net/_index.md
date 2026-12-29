@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Fő fájlformátum-érzékelés Excelben, Wordben és PowerPointban az Aspose.Cells for .NET használatával. Ismerje meg, hogyan automatizálhatja hatékonyan a dokumentumfeldolgozást."
 "title": "Fájlformátumok felismerése az Aspose.Cells .NET segítségével – Átfogó útmutató a munkafüzetek kezeléséhez"

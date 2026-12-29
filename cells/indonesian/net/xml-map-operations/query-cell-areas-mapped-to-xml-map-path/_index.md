@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan kérdezhet le XML-lel leképezett cellaterületeket Excelben az Aspose.Cells for .NET használatával. Ez a lépésről lépésre szóló útmutató segít a strukturált XML-adatok zökkenőmentes kinyerésében."
 "linktitle": "XML-leképezési útvonalhoz rendelt lekérdezési cellaterületek Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

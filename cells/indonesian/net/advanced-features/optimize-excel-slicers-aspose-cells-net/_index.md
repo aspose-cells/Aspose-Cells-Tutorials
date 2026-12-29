@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengoptimalkan pemotong Excel dengan Aspose.Cells untuk .NET. Panduan ini mencakup pemuatan buku kerja, konfigurasi properti pemotong, dan penyimpanan file."
 "title": "Mengoptimalkan Pemotong Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"

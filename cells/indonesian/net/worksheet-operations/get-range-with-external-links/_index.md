@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ebben az átfogó, lépésről lépésre haladó oktatóanyagban megtudhatja, hogyan lehet hatékonyan külső hivatkozásokkal rendelkező tartományokat lekérni Excel-munkafüzetekben az Aspose.Cells for .NET használatával."
 "linktitle": "Tartomány lekérése külső hivatkozásokkal a munkalapon"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

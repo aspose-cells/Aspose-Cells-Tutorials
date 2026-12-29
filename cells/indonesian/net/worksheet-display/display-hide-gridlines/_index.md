@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Engedd szabadjára az Aspose.Cells for .NET erejét. Tanuld meg, hogyan rejtheted el a rácsvonalakat az Excel munkalapokban, így adataid vizuálisan vonzóbbak lesznek."
 "linktitle": "Rácsvonalak megjelenítése vagy elrejtése a munkalapon"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

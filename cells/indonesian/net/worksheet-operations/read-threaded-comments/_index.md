@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Engedd szabadjára a hozzászólásláncokba rendezett megjegyzések olvasásának erejét az Excelben az Aspose.Cells for .NET segítségével. Merülj el ebben a lépésről lépésre szóló útmutatóban az egyszerű dokumentumkezelés érdekében."
 "linktitle": "Hozzászólások olvasása a munkalapban"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

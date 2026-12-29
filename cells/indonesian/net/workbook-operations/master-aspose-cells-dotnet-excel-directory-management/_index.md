@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanulja meg, hogyan automatizálhatja az Excel-műveleteket és kezelheti hatékonyan a könyvtárakat az Aspose.Cells segítségével ezzel az átfogó útmutatóval. Fejlessze .NET-alkalmazásait még ma!"
 "title": "Aspose.Cells .NET elsajátítása Excelhez és könyvtárkezelés C#-ban"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerkedjen meg az Aspose.Cells .NET-hez való használatáról szóló alapvető oktatóanyagokkal, amelyek a táblázatokban a betűtípus-kezelésre és az optimális dokumentummegjelenítés biztosítására összpontosítanak."
 "linktitle": "Betűtípusok használata táblázatokban"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

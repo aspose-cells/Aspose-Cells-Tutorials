@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara menyempurnakan dokumen Excel Anda dengan menyusun gambar sebagai tekstur di dalam bentuk menggunakan Aspose.Cells for .NET. Ikuti panduan langkah demi langkah ini untuk penyempurnaan pencitraan merek dan estetika."
 "title": "Cara Menyusun Gambar sebagai Tekstur di Dalam Bentuk Menggunakan Aspose.Cells .NET | Panduan Langkah demi Langkah"

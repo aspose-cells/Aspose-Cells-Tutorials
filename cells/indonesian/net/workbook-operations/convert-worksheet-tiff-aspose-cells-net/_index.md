@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerd meg, hogyan konvertálhatsz egy Excel-munkafüzetet kiváló minőségű TIFF-képpé az Aspose.Cells for .NET segítségével. Ez a lépésről lépésre haladó útmutató a beállítást, a konfigurációt és a renderelést ismerteti."
 "title": "Excel munkalap konvertálása TIFF képpé az Aspose.Cells for .NET használatával"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan exportálhat Excel-munkafüzeteket XML-alapú SpreadsheetML formátumba az Aspose.Cells for .NET használatával. Egyszerűsítse adatkezelési munkafolyamatát ezzel a részletes útmutatóval."
 "title": "Excel-munkafüzetek exportálása SpreadsheetML-be az Aspose.Cells for .NET használatával – Átfogó útmutató"

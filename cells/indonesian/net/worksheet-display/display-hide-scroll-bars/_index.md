@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan rejtheted el vagy jelenítheted meg hatékonyan a görgetősávokat az Excel-táblázatokban az Aspose.Cells for .NET használatával. Növeld alkalmazásad felhasználói élményét."
 "linktitle": "Görgetősávok megjelenítése vagy elrejtése a munkalapon"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

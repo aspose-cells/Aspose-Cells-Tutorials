@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan adhatsz hozzá munkalapokat egy Excel fájlhoz az Aspose.Cells for .NET segítségével. Lépésről lépésre útmutató kezdőknek, a beállítástól az Excel fájl mentéséig."
 "linktitle": "Munkalapok hozzáadása új Excel fájlhoz az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan másolhat hatékonyan munkalapokat egy munkafüzeten belül az Aspose.Cells for .NET használatával. Egyszerűsítse Excel-automatizálását ezzel az átfogó útmutatóval."
 "title": "Munkalapok másolása munkafüzeten belül az Aspose.Cells for .NET használatával – lépésről lépésre útmutató"

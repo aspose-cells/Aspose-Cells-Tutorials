@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan menthet Excel-fájlokat különböző formátumokban, például XLS, XLSX, PDF és HTML formátumban az Aspose.Cells for .NET használatával. Ez az átfogó útmutató a beállítással, a megvalósítással és a teljesítménnyel kapcsolatos tippeket tartalmazza."
 "title": "Excel fájlok mentése több formátumban az Aspose.Cells .NET használatával (2023-as útmutató)"

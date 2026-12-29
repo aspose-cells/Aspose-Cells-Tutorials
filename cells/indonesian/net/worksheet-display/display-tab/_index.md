@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ebben az átfogó oktatóanyagban megtudhatja, hogyan jeleníthet meg tabulátorokat egy Excel-munkafüzetben az Aspose.Cells for .NET használatával."
 "linktitle": "Tab megjelenítése a munkalapon az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

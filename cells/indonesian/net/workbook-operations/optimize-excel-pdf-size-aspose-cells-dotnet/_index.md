@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan konvertálhatja hatékonyan Excel-fájljait kompakt PDF-ekké minimalizált fájlmérettel az Aspose.Cells for .NET segítségével, növelve a megosztási és tárolási teljesítményt."
 "title": "Hogyan optimalizálhatjuk az Excel fájlméretét PDF-re az Aspose.Cells for .NET használatával?"

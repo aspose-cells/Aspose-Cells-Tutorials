@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan használhatja az Aspose.Cells for .NET-et Excel-fájlok FileStream segítségével történő megnyitásához és kezeléséhez, hogyan konfigurálhat oldaltöréseket, és hogyan fejlesztheti Excel-automatizálási készségeit."
 "title": ".NET Excel fájlkezelés mesteri szinten az Aspose.Cells FileStream és oldaltörések segítségével"

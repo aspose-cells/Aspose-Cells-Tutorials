@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Engedd szabadjára az Aspose.Cells for .NET erejét. Tanuld meg, hogyan kell táblázatokat olvasni és írni lekérdezési adatforrásokkal ebben a részletes, lépésről lépésre haladó útmutatóban."
 "linktitle": "Tábla olvasása és írása lekérdezési adatforrással"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

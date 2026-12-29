@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan konvertálhatsz Excel fájlokat kiváló minőségű PDF fájlokká az Aspose.Cells segítségével .NET-ben, biztosítva a tökéletes képmintavételezést és -megőrzést."
 "title": "Excel konvertálása PDF-be kép újramintavételezéssel az Aspose.Cells for .NET használatával | Lépésről lépésre útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan védheti és oldhatja fel az Excel-táblázatok védelmét .NET-ben az Aspose.Cells használatával. Kövesse ezt a lépésenkénti útmutatót a munkalapjai védelméhez."
 "linktitle": "Védett lap eltávolítása az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

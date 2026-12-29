@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Az Aspose.Cells for .NET segítségével könnyedén konvertálhatsz Excel-táblázatokat tartományokká. Kövesd lépésről lépésre szóló útmutatónkat, hogy az adatkezelés gyerekjáték legyen."
 "linktitle": "Táblázat konvertálása tartományba Excelben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

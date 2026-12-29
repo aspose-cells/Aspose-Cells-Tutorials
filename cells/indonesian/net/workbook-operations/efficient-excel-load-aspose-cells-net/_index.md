@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanulja meg, hogyan optimalizálhatja az Excel fájlok kezelését az Aspose.Cells for .NET segítségével a LoadFilter beállítások használatával. Gyorsítsa fel a betöltési időket és csökkentse hatékonyan a memóriahasználatot."
 "title": "Excel fájlok hatékony betöltése az Aspose.Cells használatával .NET-ben"

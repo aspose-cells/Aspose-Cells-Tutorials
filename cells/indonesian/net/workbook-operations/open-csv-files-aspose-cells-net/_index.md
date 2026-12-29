@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan nyithatja meg és kezelheti hatékonyan a CSV-fájlokat az Aspose.Cells for .NET használatával. Ez az útmutató a beállítást, a használatot és a teljesítményoptimalizálást ismerteti."
 "title": "CSV fájlok megnyitása az Aspose.Cells for .NET használatával – lépésről lépésre útmutató"

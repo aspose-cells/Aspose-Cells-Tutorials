@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara menerapkan dan memvalidasi format angka kustom menggunakan Aspose.Cells untuk .NET, memastikan integritas data dalam aplikasi keuangan dan proyek Excel Anda."
 "title": "Cara Memvalidasi Format Angka Kustom di Excel dengan Aspose.Cells .NET"

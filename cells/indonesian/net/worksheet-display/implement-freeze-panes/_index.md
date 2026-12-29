@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan implementálhatsz ablaktáblákat az Excelben az Aspose.Cells for .NET használatával ezzel a részletes, lépésről lépésre szóló útmutatóval. Növeld hatékonyan a munkalapod használhatóságát."
 "linktitle": "Ablaktáblák rögzítésének megvalósítása a munkalapon"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

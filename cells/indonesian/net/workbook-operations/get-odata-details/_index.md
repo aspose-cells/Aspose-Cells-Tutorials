@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Fedezze fel, hogyan kérhet le OData adatokat Excel-munkafüzetekből az Aspose.Cells for .NET használatával ezzel az átfogó, lépésről lépésre haladó útmutatóval."
 "linktitle": "OData részletek lekérése munkafüzetből az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

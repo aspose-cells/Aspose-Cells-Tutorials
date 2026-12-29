@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Pelajari cara mengubah arah label tanda centang bagan dalam lembar kerja Excel menggunakan Aspose.Cells untuk .NET dengan contoh kode sederhana."
 "title": "Ubah Arah Label Centang Bagan di Excel menggunakan Aspose.Cells"
 "url": "/id/net/charts/change-tick-label-direction/"

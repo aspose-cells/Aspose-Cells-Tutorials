@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan alkalmazhatsz különböző betűstílusokat Excelben az Aspose.Cells for .NET segítségével. Lépésről lépésre bemutató a táblázattervezésed fejlesztéséhez."
 "linktitle": "Különböző betűtípusok alkalmazása Excelben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

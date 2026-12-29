@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatod be könnyedén a sormagasságot Excelben az Aspose.Cells for .NET használatával ezzel a lépésről lépésre szóló útmutatóval."
 "linktitle": "Sormagasság beállítása Excelben az Aspose.Cells segítségével"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

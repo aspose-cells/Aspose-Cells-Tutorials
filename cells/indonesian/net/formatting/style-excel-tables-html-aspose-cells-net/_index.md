@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengonversi dan menata tabel Excel menjadi HTML yang menarik secara visual menggunakan Aspose.Cells untuk .NET. Sempurnakan penyajian data di web dengan CSS khusus."
 "title": "Cara Menata Tabel Excel sebagai HTML Menggunakan Aspose.Cells .NET"

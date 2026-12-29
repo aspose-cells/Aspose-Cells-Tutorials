@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan másolhatja hatékonyan a sormagasságokat a munkalap-tartományok között az Aspose.Cells for .NET használatával, biztosítva az egységes formázást az Excel-fájlokban."
 "title": "Sormagasságok másolása Excelben az Aspose.Cells for .NET használatával | Munkalapkezelési útmutató"

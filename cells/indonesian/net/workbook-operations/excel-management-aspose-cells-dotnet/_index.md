@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan kezelheti könnyedén az Excel-fájlokat .NET-alkalmazásaiban az Aspose.Cells segítségével. Ez az útmutató a beállítást, a munkafüzetek megnyitását és a munkalapok módosítását ismerteti."
 "title": "Excel fájlkezelés elsajátítása .NET-ben az Aspose.Cells segítségével – Átfogó útmutató"

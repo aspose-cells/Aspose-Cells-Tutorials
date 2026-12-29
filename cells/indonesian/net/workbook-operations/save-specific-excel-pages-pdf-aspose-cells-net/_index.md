@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ebből az átfogó útmutatóból megtudhatja, hogyan konvertálhat adott oldalakat egy Excel-munkafüzetből PDF formátumba az Aspose.Cells for .NET használatával."
 "title": "Hogyan menthetünk el egy Excel fájl egyes oldalait PDF formátumban az Aspose.Cells for .NET használatával?"

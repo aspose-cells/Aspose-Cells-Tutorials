@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara menerapkan penyedia aliran kustom untuk mengekspor buku kerja Excel ke HTML menggunakan Aspose.Cells .NET. Panduan ini mencakup penyiapan, konfigurasi, dan aplikasi di dunia nyata."
 "title": "Cara Menerapkan Penyedia Aliran Kustom untuk Ekspor HTML di Aspose.Cells .NET"

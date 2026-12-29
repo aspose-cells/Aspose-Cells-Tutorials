@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan szabhatja testre a felső indexű szöveget Excelben az Aspose.Cells for .NET használatával. Javítsa táblázatait egyszerű lépésekkel."
 "linktitle": "A Super Script effektus testreszabása szövegre Excelben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

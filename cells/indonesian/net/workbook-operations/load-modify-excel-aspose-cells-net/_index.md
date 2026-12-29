@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan tölthet be, módosíthat és menthet programozottan Excel-fájlokat az Aspose.Cells for .NET használatával. Sajátítsa el a munkafüzetek műveleteit ezzel a lépésről lépésre szóló útmutatóval."
 "title": "Excel fájlok betöltése és módosítása az Aspose.Cells for .NET használatával – Átfogó útmutató"

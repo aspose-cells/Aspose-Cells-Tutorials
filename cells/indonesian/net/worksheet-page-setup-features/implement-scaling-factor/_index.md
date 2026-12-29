@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan alkalmazhatsz méretezési tényezőt egy munkalapon az Aspose.Cells for .NET használatával egy lépésről lépésre szóló oktatóanyag, példák és GYIK segítségével. Tökéletes a zökkenőmentes méretezéshez."
 "linktitle": "Méretezési tényező implementálása a munkalapon"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

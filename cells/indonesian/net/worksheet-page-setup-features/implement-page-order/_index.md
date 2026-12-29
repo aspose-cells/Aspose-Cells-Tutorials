@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatod be az oldalak sorrendjét egy Excel-munkafüzetben az Aspose.Cells for .NET használatával egy egyszerű, lépésről lépésre szóló útmutatóban. Tökéletes kezdőknek és haladóknak."
 "linktitle": "Oldalsorrend megvalósítása a munkalapon"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

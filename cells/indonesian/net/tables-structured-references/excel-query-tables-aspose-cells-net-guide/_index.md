@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanulja meg, hogyan olvashat, módosíthat és menthet Excel lekérdezési táblázatokat az Aspose.Cells for .NET segítségével. Egyszerűsítse adatkezelési munkafolyamatát."
 "title": "Excel lekérdezési táblázatok elsajátítása az Aspose.Cells .NET használatával – Átfogó útmutató"

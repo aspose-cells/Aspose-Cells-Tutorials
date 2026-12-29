@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatod be a PDF létrehozási idejét .NET-ben az Aspose.Cells használatával. Kövesd lépésről lépésre szóló útmutatónkat a zökkenőmentes Excel-ből PDF-be konvertáláshoz."
 "linktitle": "PDF létrehozási idejének beállítása .NET-ben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

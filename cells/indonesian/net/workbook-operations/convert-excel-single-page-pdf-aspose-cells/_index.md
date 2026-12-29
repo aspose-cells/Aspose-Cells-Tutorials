@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan konvertálhatsz Excel fájlokat egyoldalas PDF fájlokká az Aspose.Cells for .NET segítségével. Tegye egyszerűbbé az adatprezentációdat ezzel a könnyen követhető útmutatóval."
 "title": "Excel konvertálása egyoldalas PDF-be az Aspose.Cells for .NET használatával – lépésről lépésre útmutató"

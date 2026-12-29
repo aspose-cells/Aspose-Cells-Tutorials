@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan konvertálhatsz Excel-táblázatokat képekké az Aspose.Cells .NET segítségével. Ez az útmutató az Excel-fájlok megnyitásától a renderelt képek mentéséig mindent lefed, így javítva az adatvizualizációs munkafolyamatot."
 "title": "Excel-ből képfájlba konvertálás Aspose.Cells .NET használatával a zökkenőmentes adatvizualizációhoz"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Cells for .NET-et biztonságos, érvényes Excel-munkalapnevek létrehozásához. Sajátítsd el a csonkolás és karaktercsere technikáit gyakorlati kódpéldákkal."
 "title": "Hogyan valósítsuk meg a biztonságos lapnevezést .NET-ben az Aspose.Cells használatával"

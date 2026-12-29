@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ebben a lépésenkénti útmutatóban megtudhatja, hogyan állíthatja be a betűtípus nevét egy Excel-munkalapon az Aspose.Cells for .NET használatával."
 "linktitle": "Betűtípus nevének beállítása Excelben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

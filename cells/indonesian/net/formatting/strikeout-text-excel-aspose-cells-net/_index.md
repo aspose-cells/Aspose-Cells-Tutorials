@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara menerapkan efek coretan secara terprogram di Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
 "title": "Cara Menerapkan Teks Coretan di Excel Menggunakan Aspose.Cells .NET dengan C# - Panduan Pemformatan"

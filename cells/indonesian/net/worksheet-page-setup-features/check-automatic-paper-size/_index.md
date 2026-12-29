@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerd meg részletes, lépésről lépésre szóló útmutatónkban, hogyan ellenőrizheted, hogy egy munkalap papírmérete automatikus-e az Aspose.Cells for .NET segítségével."
 "linktitle": "Ellenőrizze, hogy a munkalap papírmérete automatikus-e"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

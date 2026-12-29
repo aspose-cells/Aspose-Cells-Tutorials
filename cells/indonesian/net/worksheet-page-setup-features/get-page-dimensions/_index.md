@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan tud oldalméreteket lekérni egy Excel-munkalapban az Aspose.Cells for .NET segítségével. Lépésről lépésre útmutató az A2, A3, A4 és Letter papírméretek testreszabásához."
 "linktitle": "Munkalap oldalméreteinek lekérése"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

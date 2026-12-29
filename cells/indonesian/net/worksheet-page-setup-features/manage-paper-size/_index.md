@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatsz be egyéni papírméreteket Excelben az Aspose.Cells for .NET használatával ezzel az egyszerű, lépésről lépésre szóló útmutatóval."
 "linktitle": "A munkalap papírméretének kezelése"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

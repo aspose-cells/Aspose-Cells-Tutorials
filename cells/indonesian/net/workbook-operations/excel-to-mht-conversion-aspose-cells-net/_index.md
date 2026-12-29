@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan konvertálhatsz XLSX fájlokat MHT formátumba az Aspose.Cells for .NET segítségével. Kövesd ezt a lépésről lépésre szóló útmutatót a zökkenőmentes adatkonvertálás érdekében."
 "title": "Hogyan konvertálhatunk Excel fájlokat MHTML-be az Aspose.Cells for .NET használatával? Lépésről lépésre útmutató"

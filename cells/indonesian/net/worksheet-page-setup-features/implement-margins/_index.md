@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatsz be margókat az Excel-munkafüzetekben az Aspose.Cells for .NET használatával ezzel a lépésről lépésre haladó útmutatóval, amely leegyszerűsíti a formázást."
 "linktitle": "Margók implementálása a munkalapon"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

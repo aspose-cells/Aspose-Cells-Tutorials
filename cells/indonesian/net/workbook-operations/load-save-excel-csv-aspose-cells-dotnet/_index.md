@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan konvertálhat hatékonyan Excel-munkafüzeteket CSV-fájlokká az Aspose.Cells for .NET segítségével, beleértve a kezdő szóközök levágását is."
 "title": "Excel konvertálása CSV-vé az Aspose.Cells .NET használatával – Teljes körű útmutató"

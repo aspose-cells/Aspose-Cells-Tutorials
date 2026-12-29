@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan használható az Aspose.Cells for .NET a titkosított Excel-fájlok formátumának teljes visszafejtés nélküli felismerésére. Növelje alkalmazásai biztonságát és hatékonyságát."
 "title": "Titkosított Excel fájlok formátumainak felismerése az Aspose.Cells for .NET használatával"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan konvertálhatsz Excel-táblázatokat ODS-sé az Aspose.Cells for .NET segítségével egyszerű, lépésről lépésre bemutató oktatóanyagunkkal."
 "linktitle": "Táblázat konvertálása ODS-sé az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan kérheti le az XML elérési útját egy listaobjektum-táblából Excelben az Aspose.Cells for .NET használatával. Lépésről lépésre útmutató .NET-fejlesztőknek."
 "linktitle": "XML elérési út lekérése a List Object táblából az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

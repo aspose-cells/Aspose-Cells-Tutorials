@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan jeleníthetsz meg fő rácsvonalakat a diagramokon az Aspose.Cells for .NET használatával ezzel a részletes, lépésről lépésre szóló oktatóanyaggal. Fejleszd Excel-jelentéskészítési készségeidet."
 "linktitle": "A diagram főbb rácsvonalainak lekérése"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

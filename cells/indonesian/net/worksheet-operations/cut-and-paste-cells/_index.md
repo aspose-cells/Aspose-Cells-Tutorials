@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan vághatsz ki és illeszthetsz be cellákat Excelben az Aspose.Cells for .NET használatával ezzel az egyszerű, lépésről lépésre haladó oktatóanyaggal."
 "linktitle": "Cellák kivágása és beillesztése a munkalapon belül"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

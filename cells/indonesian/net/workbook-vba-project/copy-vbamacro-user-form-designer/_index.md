@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan másolhatsz hatékonyan VBA makró felhasználói űrlap-tervezőt az Aspose.Cells for .NET-ben átfogó, lépésről lépésre bemutató oktatóanyagunkkal! Engedd szabadjára az Excelben rejlő lehetőségeket."
 "linktitle": "VBAMacro felhasználói űrlaptervező tároló másolása munkafüzetbe az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ebben az átfogó, lépésről lépésre haladó útmutatóban megtudhatja, hogyan távolíthat el ablaktáblákat a munkalapokról az Aspose.Cells for .NET használatával."
 "linktitle": "Munkalapok eltávolítása az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Sajátítsd el az Excel-táblázatok HTML-be exportálását az Aspose.Cells for .NET használatával. Tanuld meg, hogyan állíthatsz be licenceket, optimalizálhatod a teljesítményt és tarthatod karban a hiperhivatkozásokat zökkenőmentesen."
 "title": "Excel exportálása HTML-be .NET-ben az Aspose.Cells segítségével – lépésről lépésre útmutató"

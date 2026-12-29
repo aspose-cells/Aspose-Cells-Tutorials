@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengontrol komentar selama ekspor Excel ke HTML dengan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, konfigurasi, dan praktik terbaik."
 "title": "Cara Mengontrol Komentar dalam Ekspor HTML .NET Menggunakan Aspose.Cells"

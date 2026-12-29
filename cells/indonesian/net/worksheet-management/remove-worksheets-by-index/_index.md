@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Lépésről lépésre útmutató a munkalapok index szerinti eltávolításához az Aspose.Cells for .NET segítségével. Egyszerűsítse Excel dokumentumkezelését könnyedén."
 "linktitle": "Munkalapok eltávolítása index alapján az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

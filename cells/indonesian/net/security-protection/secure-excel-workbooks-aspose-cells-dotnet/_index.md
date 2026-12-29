@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan védheti és oldhatja fel a munkafüzetek védelmét, kezelheti a tulajdonságokat, és hogyan biztosíthatja az adatok integritását az Aspose.Cells for .NET használatával .NET alkalmazásaiban."
 "title": "Excel-munkafüzetek biztonságossá tétele az Aspose.Cells for .NET segítségével – Átfogó útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Csoportosítsd könnyedén az adatokat intelligens jelölőkkel az Aspose.Cells for .NET-ben. Kövesd átfogó útmutatónkat a lépésenkénti utasításokért."
 "linktitle": "Adatok csoportosítása intelligens jelölőkkel az Aspose.Cells .NET-ben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

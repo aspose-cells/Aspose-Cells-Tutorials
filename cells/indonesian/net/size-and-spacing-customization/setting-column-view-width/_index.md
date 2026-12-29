@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatod be az oszlopnézet szélességét pixelben az Aspose.Cells for .NET segítségével ebben az átfogó, lépésről lépésre haladó oktatóanyagban, amely leegyszerűsíti az Excelben végzett műveleteket."
 "linktitle": "Oszlopnézet szélességének beállítása pixelben az Aspose.Cells for .NET segítségével"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

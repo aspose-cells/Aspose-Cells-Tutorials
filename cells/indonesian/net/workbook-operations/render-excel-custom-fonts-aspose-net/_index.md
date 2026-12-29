@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan renderelhetsz Excel-fájlokat PNG, TIFF és PDF formátumba egyéni betűtípusok használatával az Aspose.Cells for .NET segítségével. Biztosítsd az egységes tipográfiát az összes dokumentumkonverzió során."
 "title": "Excel renderelése PNG, TIFF és PDF formátumba egyéni betűtípusokkal .NET-ben az Aspose.Cells használatával"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan oszthatod fel a munkalappaneleket az Aspose.Cells for .NET használatával egy lépésről lépésre szóló útmutatóban. Tökéletes a jobb adatelemzéshez és a nézetek testreszabásához."
 "linktitle": "Munkalap paneljeinek felosztása az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

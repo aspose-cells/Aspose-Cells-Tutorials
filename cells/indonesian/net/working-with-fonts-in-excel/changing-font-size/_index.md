@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan módosíthatod a betűméreteket Excelben az Aspose.Cells for .NET segítségével. Ez az egyszerű útmutató lépésről lépésre végigvezet a kódoláson, hogy vonzóbbá tedd a táblázataidat."
 "linktitle": "Betűméret módosítása az Excelben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan penyaringan data dalam file Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
 "title": "Menerapkan AutoFilter di .NET C# dengan Aspose.Cells: Panduan Lengkap"

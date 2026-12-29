@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan teheti biztonságossá az Excel-munkafüzet adott oszlopait az Aspose.Cells for .NET használatával. Ez az útmutató a környezet beállítását, az oszlopok zárolását és a munkalapok védelmét ismerteti."
 "title": "Excel oszlopok biztonságossá tétele .NET-ben az Aspose.Cells használatával – lépésről lépésre útmutató"

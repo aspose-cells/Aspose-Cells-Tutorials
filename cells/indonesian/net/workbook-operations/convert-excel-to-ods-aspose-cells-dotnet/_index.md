@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Tanuld meg, hogyan konvertálhatsz Excel-táblázatokat ODS formátumba az Aspose.Cells for .NET segítségével, lépésről lépésre bemutatott útmutatással és gyakorlati alkalmazásokkal."
 "title": "Hogyan konvertálhatunk Excel-táblázatokat ODS formátumba az Aspose.Cells for .NET használatával?"

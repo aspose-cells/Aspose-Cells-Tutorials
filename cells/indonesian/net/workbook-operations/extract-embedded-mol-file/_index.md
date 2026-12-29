@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ebben a részletes, lépésről lépésre bemutató útmutatóban megtudhatja, hogyan kinyerhet beágyazott MOL fájlokat Excel-munkafüzetekből az Aspose.Cells for .NET használatával."
 "linktitle": "Beágyazott Mol fájl kibontása munkafüzetből"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

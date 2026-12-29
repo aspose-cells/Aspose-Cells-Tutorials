@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanulja meg, hogyan használhat dinamikus képleteket a Smart Markersben az Aspose.Cells for .NET segítségével, és hogyan javíthatja Excel-jelentéskészítési folyamatát."
 "linktitle": "Dinamikus képletek használata az intelligens jelölőkben (Aspose.Cells)"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

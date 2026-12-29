@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan másolhat és helyezhet át hatékonyan munkalapokat munkafüzeteken belül és között az Aspose.Cells for .NET használatával. Egyszerűsítse adatkezelési feladatait ezzel az átfogó útmutatóval."
 "title": "Excel táblázatkezelés mesterfokon - táblázatok másolása és áthelyezése Aspose.Cells .NET használatával"

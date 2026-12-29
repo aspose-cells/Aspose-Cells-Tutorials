@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Fedezd fel az Aspose.Cells for .NET oktatóanyagait a diagram megjelenésének beállításáról. Tanuld meg, hogyan alkalmazhatsz témákat, módosíthatod a rácsvonalakat, állíthatsz be diagramterületeket, címeket, tengelyeket és egyebeket egyszerű útmutók segítségével."
 "linktitle": "Beállítási táblázat megjelenése"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

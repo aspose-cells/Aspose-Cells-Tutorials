@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara menonaktifkan pita tabel pivot di Excel menggunakan Aspose.Cells untuk .NET, meningkatkan keamanan data dan kesederhanaan UI."
 "title": "Nonaktifkan Pita PivotTable di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"

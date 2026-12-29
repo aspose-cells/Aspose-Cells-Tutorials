@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Az Aspose.Cells for .NET segítségével könnyedén jelszó nélkül oldhatod fel az Excel-munkafüzetek védelmét. Tanuld meg a beállítást, a kódlépéseket, és mentsd el zökkenőmentesen a kimenetet."
 "linktitle": "Egyszerűen védett munkalap védelmének feloldása az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

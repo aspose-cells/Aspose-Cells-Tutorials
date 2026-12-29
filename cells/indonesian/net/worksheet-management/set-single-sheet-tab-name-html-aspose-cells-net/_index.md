@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerd meg, hogyan állíthatsz be egyéni fülnevet egyetlen Excel-lap HTML-be exportálásakor az Aspose.Cells for .NET használatával. Tökéletes webes jelentéskészítéshez és adatmegosztáshoz."
 "title": "Hogyan testreszabhatjuk az egylapos fülek nevét HTML-ben az Aspose.Cells for .NET használatával"

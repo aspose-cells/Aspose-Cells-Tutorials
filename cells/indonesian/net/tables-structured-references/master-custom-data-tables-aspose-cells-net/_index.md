@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanulja meg, hogyan valósíthat meg és optimalizálhat egyéni adattáblákat Excelben az Aspose.Cells for .NET használatával. Fejlessze hatékonyan üzleti intelligencia eszközeit."
 "title": "Egyéni adattáblák mesterképzése Excelben az Aspose.Cells for .NET segítségével"

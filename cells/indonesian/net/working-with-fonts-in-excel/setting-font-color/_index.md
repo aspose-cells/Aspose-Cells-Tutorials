@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Fedezze fel, hogyan állíthatja be a betűszínt Excelben az Aspose.Cells for .NET használatával ezzel az egyszerű, lépésről lépésre szóló útmutatóval."
 "linktitle": "Betűszín beállítása Excelben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan helyezhetsz át munkalapokat Excel-munkafüzetekben az Aspose.Cells for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. Fejleszd az Excel-fájlkezelésedet."
 "linktitle": "Munkalap áthelyezése a munkafüzeten belül az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

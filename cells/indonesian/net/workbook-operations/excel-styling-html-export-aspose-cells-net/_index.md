@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan formázhatod a cellákat és exportálhatod az Excel-fájlokat CSS-kompatibilis HTML formátumban az Aspose.Cells for .NET használatával. Fejleszd az adatkezelésedet szakértői útmutatókkal."
 "title": "Excel stílusok és HTML exportálás mestere Aspose.Cells for .NET használatával"

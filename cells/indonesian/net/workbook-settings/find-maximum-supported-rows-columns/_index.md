@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Fedezze fel az XLS és XLSX formátumok által támogatott sorok és oszlopok maximális számát az Aspose.Cells for .NET segítségével. Maximalizálja Excel adatkezelését ezzel az átfogó oktatóanyaggal."
 "linktitle": "XLS és XLSX formátumok által támogatott maximális sor- és oszlopszám megkeresése"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

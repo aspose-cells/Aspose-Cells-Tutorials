@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara menyempurnakan lembar kerja Excel Anda dengan menerapkan efek bayangan pada bentuk menggunakan Aspose.Cells .NET. Ikuti panduan langkah demi langkah kami untuk visual presentasi yang lebih baik."
 "title": "Cara Menerapkan Efek Bayangan ke Bentuk di Excel Menggunakan Aspose.Cells .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara menggunakan Aspose.Cells untuk .NET untuk memverifikasi status tanda tangan proyek VBA dalam file Excel, memastikan makro Anda aman dan tepercaya."
 "title": "Cara Memeriksa Apakah Kode VBA Ditandatangani Menggunakan Aspose.Cells untuk .NET | Panduan Keamanan & Perlindungan"

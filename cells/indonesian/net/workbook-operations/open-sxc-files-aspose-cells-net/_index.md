@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan nyithatja meg és kezelheti könnyedén az SXC fájlokat az Aspose.Cells for .NET segítségével. Ez az útmutató a telepítést, az adatok olvasását és a könyvtárkezelést ismerteti."
 "title": "SXC fájlok megnyitása az Aspose.Cells for .NET használatával – lépésről lépésre útmutató"

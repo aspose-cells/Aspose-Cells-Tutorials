@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan egyesíthet hatékonyan több Excel-munkafüzetet egyetlenné az Aspose.Cells for .NET használatával. Kövesse ezt az átfogó útmutatót a zökkenőmentes integráció és automatizálás érdekében."
 "title": "Excel-munkafüzetek egyesítése az Aspose.Cells for .NET használatával – lépésről lépésre útmutató"

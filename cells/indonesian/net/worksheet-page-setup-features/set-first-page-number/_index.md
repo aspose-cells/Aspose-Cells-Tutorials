@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatod be az első oldalszámot az Excel-munkafüzetekben az Aspose.Cells for .NET használatával ezzel a könnyen követhető útmutatóval. Lépésről lépésre útmutató is található."
 "linktitle": "Munkalap első oldalszámának beállítása"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

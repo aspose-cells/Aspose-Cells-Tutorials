@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan automatizálhatod a sorok másolását Excel-táblázatokban az Aspose.Cells for .NET használatával ebből az átfogó C# útmutatóból. Növeld az adatkezelésedet és a termelékenységedet."
 "title": "Sorok másolása Excelben az Aspose.Cells for .NET használatával - Útmutató a .NET AC#-hez"

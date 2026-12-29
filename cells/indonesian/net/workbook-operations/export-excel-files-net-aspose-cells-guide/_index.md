@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan exportálhat hatékonyan Excel-fájlokat az Aspose.Cells for .NET segítségével, beleértve a beállítást, a konfigurációt és a webes alkalmazásokba való integrációt."
 "title": "Excel fájlok exportálása .NET-ben az Aspose.Cells használatával – Átfogó útmutató"

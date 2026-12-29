@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara memperbarui data sumber tabel pivot secara efisien di Excel menggunakan Aspose.Cells untuk .NET. Ikuti panduan langkah demi langkah ini untuk mengotomatiskan tugas analisis data Anda."
 "title": "Cara Mengubah Sumber Data Tabel Pivot Menggunakan Aspose.Cells untuk .NET | Panduan Analisis Data"

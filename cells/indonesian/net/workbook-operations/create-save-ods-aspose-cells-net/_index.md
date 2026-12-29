@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan használható az Aspose.Cells for .NET ODF fájlok létrehozására és mentésére ODF 1.2 és 1.1 specifikációkkal."
 "title": "ODS fájlok létrehozása és mentése az Aspose.Cells használatával .NET-ben (ODF 1.1 és 1.2)"

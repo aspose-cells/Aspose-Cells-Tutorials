@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan exportálhat Excel-munkafüzeteket webbarát HTML-fájlokba, rácsvonalakkal kiegészítve az Aspose.Cells for .NET használatával. Kövesse ezt a lépésenkénti útmutatót az adatok áttekinthető bemutatásához."
 "title": "Hogyan exportálhatunk Excelt HTML-be rácsvonalakkal az Aspose.Cells for .NET használatával"

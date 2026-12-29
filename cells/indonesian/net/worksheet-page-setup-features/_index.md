@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerd meg az Aspose.Cells for .NET munkalapbeállítási oktatóanyagait, beleértve az oldalbeállítások másolását, a papírméret kezelését és a nyomtatási minőség beállítását Excel-munkalapokon."
 "linktitle": "Munkalap Oldalbeállítási funkciók"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

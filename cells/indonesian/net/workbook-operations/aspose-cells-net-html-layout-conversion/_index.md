@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan konvertálhatsz hatékonyan összetett, div címkéket tartalmazó HTML-elrendezéseket rendezett Excel-munkafüzetekké az Aspose.Cells for .NET segítségével. Merülj el a bevált gyakorlatokban és a haladó funkciókban még ma!"
 "title": "HTML-ből Excelbe konvertálás elsajátítása az Aspose.Cells for .NET használatával"

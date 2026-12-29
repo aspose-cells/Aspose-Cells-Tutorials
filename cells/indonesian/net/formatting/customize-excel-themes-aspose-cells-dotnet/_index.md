@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara menyempurnakan file Excel Anda dengan tema khusus menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pengaturan, kustomisasi tema, dan aplikasi praktis."
 "title": "Menyesuaikan Tema Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap untuk Programmer"

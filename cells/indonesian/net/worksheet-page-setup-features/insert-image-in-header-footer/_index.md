@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ebben az átfogó útmutatóban megtudhatod, hogyan szúrhatsz be egyszerűen képet fejlécbe/láblécbe az Aspose.Cells for .NET használatával."
 "linktitle": "Kép beszúrása a munkalap fejlécébe és láblécébe"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

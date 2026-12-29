@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatod be az oszlopszélességet pixelben az Aspose.Cells for .NET használatával. Javítsd Excel-fájljaid teljesítményét ezzel az egyszerű, lépésről lépésre haladó útmutatóval."
 "linktitle": "Oszlopszélesség beállítása pixelben az Aspose.Cells for .NET segítségével"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

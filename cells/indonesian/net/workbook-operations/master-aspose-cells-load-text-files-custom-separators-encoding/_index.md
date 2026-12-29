@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg hatékonyan betölteni a szövegfájlokat egyéni elválasztók és kódolás használatával .NET-ben az Aspose.Cells használatával. Tökéletes CSV-k és más elválasztott formátumok kezelésére."
 "title": "Egyéni elválasztókat tartalmazó szövegfájlok betöltése az Aspose.Cells for .NET használatával – Átfogó útmutató"

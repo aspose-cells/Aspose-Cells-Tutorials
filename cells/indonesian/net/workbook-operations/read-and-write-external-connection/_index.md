@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan olvashatsz és írhatsz külső kapcsolatokat XLSB fájlokban az Aspose.Cells for .NET használatával ebből a lépésről lépésre szóló oktatóanyagból."
 "linktitle": "XLSB fájl külső kapcsolatának olvasása és írása"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Fedezze fel az Aspose.Cells for .NET alapvető oktatóanyagait, amelyek a munkalap értékműveleteit ismertetik az Excel-projektek fejlesztése érdekében."
 "linktitle": "Munkalap Értékműveletek"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

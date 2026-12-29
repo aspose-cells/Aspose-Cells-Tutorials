@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Dinamikus Excel-jelentéseket hozhat létre sablonok, intelligens jelölők és adatkötések segítségével az Aspose.Cells for .NET segítségével. Automatizálja hatékonyan a dokumentumok létrehozását."
 "title": "Excel sablonok és jelentéskészítés az Aspose.Cells for .NET segítségével"
 "url": "/id/net/templates-reporting/"

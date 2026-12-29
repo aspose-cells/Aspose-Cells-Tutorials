@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan automatizálhatja az Excel-címkék cseréjét és exportálhatja a munkafüzeteket kiváló minőségű PDF-ként az Aspose.Cells for .NET használatával. Hatékonyan korszerűsítheti dokumentum-munkafolyamatait."
 "title": "Excel címkecsere és PDF exportálás az Aspose.Cells for .NET használatával – Átfogó útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan távolíthatsz el bizonyos oldaltöréseket az Excel-munkafüzetekben az Aspose.Cells for .NET segítségével ezzel a részletes, lépésről lépésre szóló útmutatóval."
 "linktitle": "Oldaltörés eltávolítása a munkalapról az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

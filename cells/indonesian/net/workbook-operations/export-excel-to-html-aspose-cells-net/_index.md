@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan exportálhatsz Excel-fájlokat letisztult, szkriptek nélküli HTML formátumba az Aspose.Cells for .NET használatával. Ideális webes jelentéskészítéshez és adatmegosztáshoz."
 "title": "Excel exportálása HTML-be keret nélküli szkriptek használatával .NET-hez az Aspose.Cells használatával"

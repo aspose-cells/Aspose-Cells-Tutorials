@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerd meg, hogyan konvertálhatsz Excel-táblázatokat kiváló minőségű TIFF-képekké az Aspose.Cells for .NET segítségével. Ez az útmutató az LZW tömörítéssel történő beállítást, konfigurációt és renderelést ismerteti."
 "title": "Excel-táblázatok konvertálása TIFF-képekké az Aspose.Cells for .NET használatával – lépésről lépésre útmutató"

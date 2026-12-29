@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan hozhat létre és konfigurálhat dinamikus listaobjektumokat Excelben az Aspose.Cells for .NET használatával. Kövesse ezt a lépésenkénti útmutatót az adatelemzés és a jelentéskészítés fejlesztéséhez."
 "title": "Excel listaobjektumok létrehozása az Aspose.Cells .NET használatával – lépésről lépésre útmutató"

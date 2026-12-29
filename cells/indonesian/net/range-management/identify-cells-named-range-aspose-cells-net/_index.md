@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengidentifikasi dan mengelola sel secara efisien dalam rentang bernama menggunakan Aspose.Cells untuk .NET, yang meningkatkan tugas otomatisasi Excel Anda."
 "title": "Cara Mengidentifikasi Sel dalam Rentang Bernama Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"

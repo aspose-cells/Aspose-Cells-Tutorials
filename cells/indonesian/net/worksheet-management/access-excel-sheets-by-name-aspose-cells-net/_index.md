@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan kezelheti és érheti el név szerint az Excel-munkalapokat az Aspose.Cells for .NET segítségével. Egyszerűsítse .NET-alkalmazásait ezzel a hatékony munkalapkezelésről szóló részletes útmutatóval."
 "title": "Excel-táblázatok elérése név szerint .NET-ben az Aspose.Cells használatával – Átfogó útmutató"

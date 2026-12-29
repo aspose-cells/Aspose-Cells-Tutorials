@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan frissítheti a Power Query-képleteket az Excelben az Aspose.Cells for .NET segítségével ebből az átfogó, lépésről lépésre haladó útmutatóból."
 "linktitle": "Power Query képletelem frissítése a munkafüzetben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

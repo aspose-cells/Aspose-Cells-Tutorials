@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ebben az átfogó, lépésről lépésre haladó útmutatóban megtudhatja, hogyan védheti jelszavas védelemmel Excel-munkafüzeteit az Aspose.Cells for .NET használatával."
 "linktitle": "Védje a teljes munkalapot jelszóval az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

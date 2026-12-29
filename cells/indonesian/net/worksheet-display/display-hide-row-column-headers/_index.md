@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan jelenítheti meg vagy rejtheti el a sor- és oszlopfejléceket az Excel-munkafüzetekben az Aspose.Cells for .NET használatával. Kövesse részletes oktatóanyagunkat."
 "linktitle": "Sor- és oszlopfejlécek megjelenítése vagy elrejtése a munkalapon"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

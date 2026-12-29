@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan állíthatja be a nyomtatási területet egy Excel-munkafüzetben az Aspose.Cells for .NET használatával. Lépésről lépésre útmutató a munkafüzet nyomtatott szakaszainak kezeléséhez."
 "linktitle": "Munkalap nyomtatási területének megvalósítása"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

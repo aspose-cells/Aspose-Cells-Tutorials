@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan kezelheti hatékonyan az Excel-munkafüzeteket az Aspose.Cells for .NET használatával. Ez az oktatóanyag a fájlok megnyitását, a sorok/oszlopok csoportosításának felbontását és a környezet optimalizálását ismerteti."
 "title": "Excel munkafüzetek elsajátítása .NET-ben – Sorok és oszlopok megnyitása és csoportosításának felbontása az Aspose.Cells segítségével"

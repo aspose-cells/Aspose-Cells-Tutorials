@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan automatizálhatja az Excel-feladatokat a .NET és az Aspose.Cells használatával. Ez az útmutató a munkafüzetek hatékony megnyitását, írását és mentését ismerteti."
 "title": "Excel automatizálás .NET-ben – Munkafüzetek megnyitása, írása és mentése az Aspose.Cells segítségével"

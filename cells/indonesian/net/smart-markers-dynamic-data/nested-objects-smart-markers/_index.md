@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Az Aspose.Cells segítségével lépésről lépésre haladva könnyedén kezelheted a beágyazott objektumokat intelligens jelölők segítségével, így az Excel-jelentéskészítésben rejlő lehetőségeket is kihasználhatod."
 "linktitle": "Beágyazott objektumok kezelése intelligens jelölőkkel Aspose.Cells"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

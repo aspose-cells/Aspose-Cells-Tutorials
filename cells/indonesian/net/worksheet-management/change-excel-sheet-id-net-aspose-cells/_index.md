@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan módosíthatja az Excel-munkalapok azonosítóit az Aspose.Cells for .NET használatával. Ez az útmutató bemutatja a hatékony munkalapkezelés beállítását, kódpéldáit és ajánlott gyakorlatait."
 "title": "Hogyan módosíthatjuk az Excel-munkalapok azonosítóit .NET-ben az Aspose.Cells használatával? Átfogó útmutató"

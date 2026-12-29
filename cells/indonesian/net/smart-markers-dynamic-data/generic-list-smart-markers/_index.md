@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Sajátítsa el az Aspose.Cells for .NET-et általános listákkal és intelligens jelölőkkel, hogy könnyedén készíthessen dinamikus Excel-jelentéseket. Könnyen használható útmutató fejlesztőknek."
 "linktitle": "Általános lista használata az intelligens markerekben az Aspose.Cells függvényben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Engedd szabadjára az Excel erejét az Aspose.Cells for .NET segítségével. Tanuld meg a munkalap-azonosítók hatékony kezelését lépésről lépésre bemutató útmutatónkkal."
 "linktitle": "Használja az OpenXml Sheet_SheetId tulajdonságát a munkalapon"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

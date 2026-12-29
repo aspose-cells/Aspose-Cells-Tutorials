@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerd meg, hogyan exportálhatsz hatékonyan látható sorokat egy Excel-munkafüzetből az Aspose.Cells for .NET használatával. Egyszerűsítsd az adatkezelést C#-ban ezzel az átfogó útmutatóval."
 "title": "Látható Excel sorok exportálása az Aspose.Cells for .NET használatával – lépésről lépésre útmutató"

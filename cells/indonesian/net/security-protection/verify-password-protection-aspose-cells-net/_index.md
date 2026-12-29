@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan ellenőrizheti az Excel-munkafüzetek jelszavas védelmét az Aspose.Cells for .NET használatával. Ez az útmutató a beállítást, a megvalósítást és a hibaelhárítást ismerteti."
 "title": "Munkalapjelszavak ellenőrzése és védelme az Aspose.Cells for .NET használatával"

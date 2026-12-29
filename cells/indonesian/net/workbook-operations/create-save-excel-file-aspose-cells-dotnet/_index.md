@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerd meg, hogyan hozhatsz létre, szabhatsz testre és menthetsz Excel fájlokat az Aspose.Cells for .NET segítségével. Ez az átfogó útmutató a beállítást, a kódolást és a gyakorlati alkalmazásokat ismerteti."
 "title": "Excel fájlok létrehozása és mentése az Aspose.Cells for .NET segítségével – Teljes körű útmutató"

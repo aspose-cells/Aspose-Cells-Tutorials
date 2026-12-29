@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan kérhet le hatékonyan lekérdezési táblázatok eredményeit Excel-fájlokból az Aspose.Cells for .NET használatával ebből az átfogó útmutatóból."
 "title": "Lekérdezési tábla eredményeinek lekérése az Aspose.Cells for .NET használatával – Átfogó útmutató"

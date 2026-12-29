@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengonversi objek SmartArt ke dalam bentuk grup di file Excel menggunakan pustaka Aspose.Cells for .NET yang canggih. Sederhanakan alur kerja dokumen Anda dengan panduan lengkap ini."
 "title": "Mengubah SmartArt menjadi Bentuk Grup di Excel Menggunakan Aspose.Cells .NET"

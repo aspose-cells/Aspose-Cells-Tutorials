@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Tanulja meg az Excel-munkafüzetek hatékony kezelését az Aspose.Cells for .NET segítségével. Sajátítsa el az Excel-fájlok megnyitását, elérését, áthelyezését és mentését az alkalmazásaiban."
 "title": "Excel munkalapkezelés .NET-ben az Aspose.Cells segítségével – Átfogó útmutató"

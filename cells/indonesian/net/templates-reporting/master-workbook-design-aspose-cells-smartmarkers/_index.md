@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan használhatja az Aspose.Cells .NET-et a SmartMarkers-szel dinamikus Excel-munkafüzetek létrehozásához, a jelentéskészítés automatizálásához és az adatok hatékony kezeléséhez."
 "title": "Mestermunkafüzet-tervezés Aspose.Cells .NET és SmartMarkers használatával a hatékony jelentéskészítéshez"

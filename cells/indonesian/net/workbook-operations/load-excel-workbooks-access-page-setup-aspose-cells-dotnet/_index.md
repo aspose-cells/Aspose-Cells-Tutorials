@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan tölthet be Excel-munkafüzeteket és érheti el az oldalbeállítási tulajdonságokat az Aspose.Cells for .NET segítségével, biztosítva a hatékony munkafüzet-műveleteket."
 "title": "Oldalbeállítás betöltése és elérése Excel-munkafüzetekben az Aspose.Cells .NET használatával"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Kuasai penyalinan baris di Excel dengan Aspose.Cells untuk .NET. Pelajari cara mengotomatiskan tugas, mempertahankan format, dan menyempurnakan alur kerja Anda menggunakan C#."
 "title": "Otomatiskan Penyalinan Baris Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap"

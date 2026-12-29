@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanulja meg, hogyan védheti jelszavasan a megosztott Excel-munkafüzeteket az Aspose.Cells for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. Növelje dokumentumai biztonságát."
 "linktitle": "Megosztott munkafüzet jelszóval való védelme vagy védelem feloldása"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Az Aspose.Cells for .NET segítségével könnyedén hozzáférhet az Excel webbővítmény adataihoz. Lépésről lépésre útmutató automatizálási megoldásokat kereső fejlesztőknek."
 "linktitle": "Az Excel webbővítmény adatainak elérése az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

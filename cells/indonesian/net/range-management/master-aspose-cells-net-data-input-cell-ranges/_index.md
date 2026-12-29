@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Otomatiskan entri data ke dalam rentang sel menggunakan Aspose.Cells .NET. Panduan ini mencakup penyiapan, teknik input data, dan pembuatan rentang bernama untuk meningkatkan produktivitas."
 "title": "Entri Data Efisien di Excel: Menguasai Aspose.Cells .NET untuk Input Rentang Sel"

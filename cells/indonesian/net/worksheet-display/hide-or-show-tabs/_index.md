@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ebben az átfogó, lépésről lépésre haladó oktatóanyagban megtudhatja, hogyan rejtheti el vagy jelenítheti meg a tabulátorokat az Excel-táblázatokban az Aspose.Cells for .NET használatával."
 "linktitle": "Tabulátorok elrejtése vagy megjelenítése a munkalapon az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

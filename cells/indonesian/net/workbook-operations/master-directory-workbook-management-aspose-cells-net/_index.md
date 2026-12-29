@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan kezelheti hatékonyan a könyvtárakat és fejlesztheti Excel-munkafüzeteit az Aspose.Cells segítségével. Egyszerűsítse a könyvtárak létrehozását, szabja testre a színpalettákat, formázza a cellákat és optimalizálja a teljesítményt .NET-ben."
 "title": "Főkönyvtár és munkafüzet kezelése .NET-ben az Aspose.Cells használatával Excel automatizáláshoz"

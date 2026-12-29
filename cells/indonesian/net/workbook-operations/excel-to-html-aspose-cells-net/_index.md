@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Sajátítsd el az Excel fájlok HTML-be konvertálásának mesteri szintjét az Aspose.Cells for .NET segítségével. Ismerd meg a lépésről lépésre történő megvalósítást, a bevált gyakorlati gyakorlati alkalmazásokat ebben a részletes útmutatóban."
 "title": "Excel HTML-lé konvertálása az Aspose.Cells for .NET használatával – Átfogó útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengekstrak teks secara terprogram dari bentuk SmartArt di Microsoft Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pemuatan file, akses lembar kerja, dan pengoptimalan kinerja."
 "title": "Cara Mengekstrak Teks dari SmartArt di Excel Menggunakan Aspose.Cells untuk .NET"

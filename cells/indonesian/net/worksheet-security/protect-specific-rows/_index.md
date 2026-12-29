@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanulja meg, hogyan védheti meg az Excel-munkafüzet adott sorait az Aspose.Cells for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. Biztosítsa adatait hatékonyan."
 "linktitle": "Védje a munkalap egyes sorait az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

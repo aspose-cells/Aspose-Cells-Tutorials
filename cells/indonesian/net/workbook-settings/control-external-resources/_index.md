@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanulja meg, hogyan vezérelheti a külső erőforrásokat az Excelben az Aspose.Cells for .NET használatával átfogó, lépésről lépésre haladó oktatóanyagunkkal."
 "linktitle": "Külső erőforrások vezérlése munkafüzet-beállításokkal"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan szűrheti a definiált neveket egy munkafüzet betöltésekor az Aspose.Cells for .NET segítségével. Lépésről lépésre útmutató az Excel kezelésének javításához."
 "linktitle": "Definiált nevek szűrése munkafüzet betöltése közben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

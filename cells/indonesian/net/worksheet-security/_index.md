@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Fedezze fel az Excel biztonságának titkait. Fedezze fel átfogó Aspose.Cells for .NET oktatóanyagainkat, hogy könnyedén megvédhesse, szerkeszthesse és kezelhesse munkalapjait."
 "linktitle": "Munkalap biztonság"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

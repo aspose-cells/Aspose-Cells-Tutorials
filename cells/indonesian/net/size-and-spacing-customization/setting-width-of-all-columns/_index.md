@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatod be az összes oszlop szélességét egy Excel-táblázatban az Aspose.Cells for .NET használatával lépésről lépésre bemutató oktatóanyagunk segítségével."
 "linktitle": "Az összes oszlop szélességének beállítása az Aspose.Cells for .NET segítségével"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

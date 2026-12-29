@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara meningkatkan kinerja saat memproses file Excel berukuran besar menggunakan Aspose.Cells for .NET. Panduan ini mencakup pemuatan buku kerja yang efisien dan pengoptimalan perhitungan rumus."
 "title": "Mengoptimalkan Pemrosesan Excel di .NET dengan Panduan Kinerja Aspose.Cells"

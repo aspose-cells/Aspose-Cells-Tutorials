@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan másolhatsz oldalbeállításokat munkalapok között az Aspose.Cells for .NET használatával! Gyors és egyszerű útmutató fejlesztőknek."
 "linktitle": "Oldalbeállítások másolása a forráslapról a céllapra"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

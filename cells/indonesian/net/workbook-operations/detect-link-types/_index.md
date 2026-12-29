@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Engedd szabadjára az Aspose.Cells for .NET erejét azzal, hogy megtanulod, hogyan észlelheted hatékonyan a hiperhivatkozások típusait az Excel-táblázatokban ezzel az átfogó útmutatóval."
 "linktitle": "Hivatkozástípusok észlelése a munkafüzetben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

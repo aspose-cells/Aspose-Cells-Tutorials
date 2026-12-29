@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan integrálhat gazdag HTML-tartalmat az Excelbe az Aspose.Cells for .NET használatával, és hogyan állíthatja be automatikusan az oszlopszélességet a letisztultabb prezentáció érdekében."
 "title": "HTML implementálása Excelben és oszlopok automatikus illesztése az Aspose.Cells for .NET használatával"

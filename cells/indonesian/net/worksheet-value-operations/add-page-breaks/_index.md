@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan adhatsz hozzá vízszintes és függőleges oldaltöréseket Excelben az Aspose.Cells for .NET használatával ebből a lépésről lépésre szóló útmutatóból. Tedd Excel-fájljaidat nyomtathatóvá."
 "linktitle": "Oldaltörések hozzáadása a munkalaphoz az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

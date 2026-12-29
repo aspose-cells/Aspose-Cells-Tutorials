@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan implementálhatsz nyomtatási címeket Excel-munkafüzetekben az Aspose.Cells for .NET segítségével ezzel az egyszerű, lépésről lépésre haladó útmutatóval."
 "linktitle": "Cím nyomtatásának megvalósítása a munkalapon"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

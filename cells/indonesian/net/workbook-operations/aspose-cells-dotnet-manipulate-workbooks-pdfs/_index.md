@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-04"
 "description": "Kód oktatóanyag az Aspose.Cells Nethez"
 "title": "Aspose.Cells .NET munkafüzetek és PDF-ek kezelése"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanulja meg, hogyan frissítheti a megosztott munkafüzetek módosítási naplójának előzményeit az Aspose.Cells for .NET használatával. Egyszerűsítse az együttműködést és tartsa karban az átlátható dokumentumnyilvántartást."
 "linktitle": "Verziós napló előzményeinek frissítése a megosztott munkafüzetben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

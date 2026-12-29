@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan exportálhatja zökkenőmentesen az Excel munkafüzetek és munkalapok tulajdonságait HTML-be az Aspose.Cells for .NET használatával. Ez az útmutató lépésről lépésre bemutatja a beállítás részleteit és a gyakorlati alkalmazásokat."
 "title": "Excel munkafüzet és munkalap tulajdonságainak exportálása HTML-be az Aspose.Cells for .NET használatával"

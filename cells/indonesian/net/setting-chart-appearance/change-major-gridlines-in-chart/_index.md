@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan módosíthatod a fő rácsvonalakat az Excel-diagramokban az Aspose.Cells for .NET használatával részletes, lépésről lépésre szóló útmutatónkkal."
 "linktitle": "A diagram fő rácsvonalainak módosítása"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

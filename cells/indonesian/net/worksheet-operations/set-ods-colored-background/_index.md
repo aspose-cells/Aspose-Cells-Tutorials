@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatsz be színes hátteret ODS fájlokban az Aspose.Cells for .NET használatával, lépésről lépésre bemutatott oktatóanyagokkal és tippekkel."
 "linktitle": "Színes háttér beállítása az ODS fájlban"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

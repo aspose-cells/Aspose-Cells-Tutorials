@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Sajátítsa el az Excel-munkafüzetek kezelését az Aspose.Cells for .NET segítségével átfogó oktatóanyagok segítségével, amelyek a munkalapok létrehozását, kezelését és rendezési technikáit ismertetik."
 "linktitle": "Munkalapkezelés"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

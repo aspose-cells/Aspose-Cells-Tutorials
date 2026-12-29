@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Pelajari cara mengakses dan mengelola informasi ekstensi web di Excel menggunakan Aspose.Cells for .NET. Sempurnakan aplikasi Excel Anda dengan fitur otomatisasi yang canggih."
 "title": "Panduan Lengkap untuk Ekstensi Web Aspose.Cells .NET untuk Excel"

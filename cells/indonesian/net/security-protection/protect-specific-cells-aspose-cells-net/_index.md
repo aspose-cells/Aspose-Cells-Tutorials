@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan védhet bizonyos cellákat az Excelben az Aspose.Cells for .NET segítségével. Ez az útmutató a beállítást, a cellák zárolását és a munkalapok jelszóval való védelmét ismerteti."
 "title": "Hogyan védhetünk meg bizonyos cellákat Excelben az Aspose.Cells for .NET használatával? Lépésről lépésre útmutató"

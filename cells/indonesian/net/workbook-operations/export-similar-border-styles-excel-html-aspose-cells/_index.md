@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan őrizheti meg a vizuális konzisztenciát az Excel-fájlok HTML-be konvertálásakor az Aspose.Cells for .NET segítségével. Ez az útmutató a telepítést, a konfigurációt és a gyakorlati használati eseteket ismerteti."
 "title": "Hogyan exportálhatunk hasonló szegélystílusokat Excelből HTML-be az Aspose.Cells for .NET használatával"

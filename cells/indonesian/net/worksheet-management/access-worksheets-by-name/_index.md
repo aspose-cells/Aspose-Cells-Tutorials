@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanulja meg, hogyan érheti el a munkalapokat név szerint az Aspose.Cells for .NET használatával. Kövesse lépésről lépésre szóló útmutatónkat a munkalapadatok hatékony lekéréséhez és megjelenítéséhez."
 "linktitle": "Munkalapok elérése név szerint az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

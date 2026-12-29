@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan menthet hatékonyan Excel-fájlokat streamekbe az Aspose.Cells for .NET segítségével. Ez az útmutató a beállítást, a megvalósítást és a bevált gyakorlatokat ismerteti."
 "title": "Excel fájlok hatékony mentése streambe az Aspose.Cells használatával C#-ban"

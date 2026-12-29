@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan alkalmazhatsz alsó index effektusokat Excelben az Aspose.Cells for .NET használatával ebből az átfogó útmutatóból. Lépésről lépésre útmutató is található."
 "linktitle": "Alszkripteffektusok használata Excelben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

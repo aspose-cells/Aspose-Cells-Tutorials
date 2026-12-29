@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan konvertálhat Excel-munkafüzeteket kompatibilis PDF/A formátumba az Aspose.Cells for .NET segítségével. Biztosítsa a dokumentumok hosszú távú megőrzését ezzel a lépésről lépésre szóló útmutatóval."
 "title": "Hogyan konvertáljunk Excelt PDF/A-vá az Aspose.Cells for .NET használatával (átfogó útmutató)"

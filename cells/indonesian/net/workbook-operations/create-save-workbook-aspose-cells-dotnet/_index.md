@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan hozhat létre, szabhat testre és menthet Excel-munkafüzeteket programozott módon az Aspose.Cells for .NET használatával. Ez az útmutató mindent lefed a beállítástól a munkafüzet mentéséig."
 "title": "Excel-munkafüzetek létrehozása és mentése az Aspose.Cells for .NET segítségével – Teljes körű útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengelola memori secara efisien dalam aplikasi .NET menggunakan Aspose.Cells untuk buku kerja Excel. Tingkatkan kinerja dan kurangi konsumsi sumber daya."
 "title": "Mengoptimalkan Penggunaan Memori di Buku Kerja Excel .NET dengan Aspose.Cells"

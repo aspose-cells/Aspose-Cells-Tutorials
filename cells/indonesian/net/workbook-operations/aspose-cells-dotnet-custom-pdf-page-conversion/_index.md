@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan valósíthat meg egyéni PDF-oldalkonvertálást az Aspose.Cells for .NET használatával. Irányítsa az Excelből PDF-be konvertálásokat precíz oldalkijelölésekkel."
 "title": "Sajátítsd el az egyéni PDF-oldalak konvertálását .NET-ben az Aspose.Cells segítségével"

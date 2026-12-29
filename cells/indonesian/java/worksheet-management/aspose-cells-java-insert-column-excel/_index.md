@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-08"
 "description": "Kuasai cara memasukkan kolom ke dalam lembar kerja Excel Anda dengan Aspose.Cells untuk Java. Ikuti panduan terperinci ini untuk mengotomatiskan pembuatan laporan dan meningkatkan pengelolaan data."
 "title": "Cara Memasukkan Kolom di Excel Menggunakan Aspose.Cells untuk Java - Panduan Lengkap"

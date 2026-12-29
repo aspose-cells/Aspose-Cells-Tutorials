@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara membuat dan mengoptimalkan file Excel berukuran besar secara efisien dengan Aspose.Cells .NET. Panduan ini mencakup penyiapan, pengisian data, dan pembandingan kinerja dalam lingkungan .NET."
 "title": "Cara Membuat dan Mengoptimalkan File Excel Besar Menggunakan Aspose.Cells .NET untuk Efisiensi Kinerja"

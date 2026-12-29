@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Engedd szabadjára az Aspose.Cells erejét. Tanuld meg, hogyan valósíthatsz meg változó tömböket intelligens jelölőkkel lépésről lépésre a zökkenőmentes Excel-jelentéskészítéshez."
 "linktitle": "Változó tömb implementálása intelligens jelölőkkel Aspose.Cells"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

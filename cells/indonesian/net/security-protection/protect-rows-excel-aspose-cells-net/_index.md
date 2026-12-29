@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan védheti a sorokat az Excelben az Aspose.Cells for .NET segítségével. Ez az útmutató a beállítást, a feloldási és zárolási technikákat, a munkalapvédelmet és a valós alkalmazásokat ismerteti."
 "title": "Sorok védelme Excelben az Aspose.Cells for .NET használatával – Teljes körű útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanulja meg, hogyan konvertálhat Excel-fájlokat biztonságos PDF-ekké az Aspose.Cells for .NET segítségével. Védje bizalmas adatait fejlett biztonsági funkciókkal mindössze néhány lépésben."
 "title": "Excel biztonságos konvertálása PDF-be az Aspose.Cells for .NET használatával – lépésről lépésre útmutató"

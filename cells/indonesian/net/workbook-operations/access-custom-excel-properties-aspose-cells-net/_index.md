@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan érheti el és kezelheti hatékonyan az Excel-fájlokban található egyéni dokumentumtulajdonságokat az Aspose.Cells for .NET segítségével. Automatizálja az adatkezelést átfogó útmutatónkkal."
 "title": "Egyéni dokumentumtulajdonságok elérése Excelben az Aspose.Cells for .NET használatával"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Pelajari cara membuat dan mengelola komentar berulir dengan mudah di buku kerja Excel menggunakan pustaka Aspose.Cells .NET. Sempurna untuk manajemen proyek, pelaporan keuangan, dan penyuntingan kolaboratif."
 "title": "Membuat Buku Kerja dengan Komentar Berulir Menggunakan Aspose.Cells .NET API"

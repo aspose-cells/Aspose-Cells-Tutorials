@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg az ICellsDataTableDataSource és az Aspose.Cells for .NET használatát Excel-táblázatok dinamikus feltöltéséhez. Tökéletes az ügyféladatok munkafüzetekben történő automatizálásához."
 "linktitle": "Az ICellsDataTableDataSource használata a Workbook Designerhez"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

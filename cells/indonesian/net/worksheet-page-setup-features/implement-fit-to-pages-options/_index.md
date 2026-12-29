@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan használhatja az Aspose.Cells for .NET Oldalakhoz igazítás opcióját az Excel-munkafüzet formázásának javításához a jobb olvashatóság érdekében."
 "linktitle": "Oldalakhoz igazítás beállítások megvalósítása a munkalapon"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

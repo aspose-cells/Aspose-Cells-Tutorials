@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Tanuld meg, hogyan rejthetsz el hatékonyan tabulátorokat az Excelben az Aspose.Cells for .NET segítségével. Fejleszd táblázatkezelési készségeidet és javítsd a használhatóságot."
 "title": "Excel-lapok elrejtése vagy megjelenítése az Aspose.Cells for .NET használatával – Átfogó útmutató"

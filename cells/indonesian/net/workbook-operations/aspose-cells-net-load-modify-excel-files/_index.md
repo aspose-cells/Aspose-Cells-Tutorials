@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Cells for .NET-et Excel-fájlok hatékony betöltéséhez, módosításához és kezeléséhez. Sajátítsd el a legfontosabb funkciókat, mint például a munkafüzetek megnyitása, a munkalapok elérése, az oszlopszélességek beállítása és a változtatások zökkenőmentes mentése."
 "title": "Excel fájlok hatékony betöltése és módosítása az Aspose.Cells for .NET segítségével"

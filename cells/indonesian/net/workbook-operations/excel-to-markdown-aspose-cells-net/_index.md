@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan konvertálhat hatékonyan Excel-táblázatokat Markdown formátumba az Aspose.Cells for .NET használatával, biztosítva az adatok integritását és optimalizálva a teljesítményt."
 "title": "Excel konvertálása Markdown formátumba az Aspose.Cells .NET segítségével – Átfogó útmutató"

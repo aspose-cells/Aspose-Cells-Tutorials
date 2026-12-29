@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Kód oktatóanyag az Aspose.Cells Nethez"
 "title": "Az Aspose.Cells .NET elsajátítása: Táblázatok eltávolítása és streamek kezelése"

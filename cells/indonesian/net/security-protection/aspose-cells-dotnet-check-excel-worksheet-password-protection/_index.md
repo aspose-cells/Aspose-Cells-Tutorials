@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara memverifikasi apakah lembar kerja Excel dilindungi kata sandi menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
 "title": "Cara Memeriksa Proteksi Kata Sandi Lembar Kerja di Excel menggunakan Aspose.Cells untuk .NET"

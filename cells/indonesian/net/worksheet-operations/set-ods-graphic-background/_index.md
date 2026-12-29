@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatsz be grafikus hátteret ODS fájlokban az Aspose.Cells for .NET használatával ezzel az átfogó, lépésről lépésre haladó útmutatóval."
 "linktitle": "Grafikus háttér beállítása ODS fájlban"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

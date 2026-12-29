@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan tölthet be és kezelhet Excel-munkafüzeteket .NET-ben az Aspose.Cells segítségével, hogyan állíthat be egyéni nyomtatási méreteket, például A3 vagy A5, és hogyan exportálhatja azokat PDF formátumban."
 "title": "Excel munkafüzet betöltése és nyomtatóméretek beállítása az Aspose.Cells for .NET használatával"

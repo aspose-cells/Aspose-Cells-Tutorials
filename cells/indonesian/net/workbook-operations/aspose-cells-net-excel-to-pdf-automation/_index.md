@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan automatizálhatja az Excel-munkafüzetek PDF formátumba konvertálását az Aspose.Cells for .NET segítségével. Egyszerűsítse munkafolyamatait, biztosítsa a számítások pontosságát, és készítsen professzionális dokumentumokat könnyedén."
 "title": "Automatizálja az Excel PDF-be konvertálását az Aspose.Cells .NET használatával a zökkenőmentes munkafüzet-műveletekhez"

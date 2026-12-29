@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg az Aspose.Cells for .NET használatával Excelben a hozzászólásláncok létrehozási idejének olvasását. Lépésről lépésre útmutató kódpéldákkal."
 "linktitle": "A témaként kapcsolódó megjegyzések létrehozási idejének olvasása a munkalapon"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

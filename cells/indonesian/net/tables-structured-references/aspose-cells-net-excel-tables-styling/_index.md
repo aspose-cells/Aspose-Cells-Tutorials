@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan hozhat létre és formázhat hatékonyan Excel-táblázatokat az Aspose.Cells for .NET segítségével. Ez a lépésről lépésre haladó útmutató mindent lefed a beállítástól a haladó formázási technikákig."
 "title": "Excel-táblázatok létrehozása és formázása az Aspose.Cells for .NET használatával | Lépésről lépésre útmutató"

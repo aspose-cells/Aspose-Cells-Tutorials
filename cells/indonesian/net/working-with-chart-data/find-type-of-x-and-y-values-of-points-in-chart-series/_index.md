@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg megkeresni az X és Y értékek típusait diagramsorozatokban az Aspose.Cells for .NET használatával ezzel a részletes, könnyen követhető útmutatóval."
 "linktitle": "Pontok X és Y értékeinek típusának meghatározása diagramsorozatokban"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

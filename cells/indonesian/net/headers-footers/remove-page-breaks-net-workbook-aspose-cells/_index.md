@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Pelajari cara menghapus pemisah halaman tertentu dari buku kerja Excel secara efisien menggunakan Aspose.Cells untuk .NET. Sempurnakan tata letak dan presentasi dokumen Anda dengan panduan langkah demi langkah ini."
 "title": "Cara Menghapus Hentian Halaman Tertentu dalam Buku Kerja .NET Menggunakan Aspose.Cells untuk File Excel"

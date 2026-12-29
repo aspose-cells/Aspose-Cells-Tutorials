@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg a képletparaméterek használatát az intelligens jelölőkben az Aspose.Cells for .NET segítségével. Hozz létre dinamikus táblázatokat könnyedén."
 "linktitle": "Képletparaméter használata az Aspose.Cells intelligens jelölőmezőben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

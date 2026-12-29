@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ebben a lépésenkénti útmutatóban megtudhatja, hogyan adhat meg szerzőt írásvédelemmel ellátott Excel-munkafüzetben az Aspose.Cells for .NET használatával."
 "linktitle": "Szerző megadása írásvédett munkafüzet esetén az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

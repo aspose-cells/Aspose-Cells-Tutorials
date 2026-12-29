@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Engedd szabadjára az Excel diagramkészítésben rejlő lehetőségeket az Aspose.Cells for .NET segítségével. Tanuld meg lépésről lépésre beállítani a diagramterületeket egyszerű oktatóanyagunkban."
 "linktitle": "Diagramterület beállítása"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

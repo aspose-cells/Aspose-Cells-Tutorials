@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan állíthatja be a munkalap tabulátorainak színeit az Excelben az Aspose.Cells for .NET segítségével. Ez az útmutató mindent lefed a fájlok megnyitásától a módosítások mentéséig, és a táblázatok rendszerezésének javításáig."
 "title": "Munkalap fülek színeinek beállítása Excelben az Aspose.Cells .NET használatával - Átfogó útmutató"

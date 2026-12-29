@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Könnyedén másolhat stílusokat és formátumokat egy sablonfájlból a létrehozott Excel-kimenetbe. Ez az átfogó oktatóanyag lépésről lépésre végigvezeti Önt a folyamaton."
 "linktitle": "Stílus másolása Smart Markerrel az Aspose.Cells .NET-ben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

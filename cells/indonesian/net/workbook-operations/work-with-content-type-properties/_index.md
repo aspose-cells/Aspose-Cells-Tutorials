@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanulja meg, hogyan használhatja a tartalomtípus-tulajdonságokat Excelben az Aspose.Cells for .NET használatával. Lépésről lépésre bemutató az adatkezelés fejlesztéséhez."
 "linktitle": "Munkafüzet tartalomtípus-tulajdonságainak használata"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

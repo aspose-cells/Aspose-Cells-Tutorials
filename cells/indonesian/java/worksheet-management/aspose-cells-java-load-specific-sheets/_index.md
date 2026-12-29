@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-08"
 "description": "Pelajari cara memuat lembar tertentu dari file Excel besar menggunakan Aspose.Cells untuk Java, mengoptimalkan kinerja dan penggunaan sumber daya."
 "title": "Memuat Lembar Tertentu secara Efisien dalam Buku Kerja Excel Menggunakan Aspose.Cells untuk Java"

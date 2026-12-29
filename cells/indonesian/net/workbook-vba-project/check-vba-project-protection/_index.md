@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan ellenőrizheted, hogy egy VBA-projekt zárolva van-e az Excelben az Aspose.Cells for .NET segítségével átfogó, lépésről lépésre szóló útmutatónkkal. Engedd szabadjára a benned rejlő lehetőségeket."
 "linktitle": "VBA-projekt védettségének és megtekintésre zároltságának ellenőrzése"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

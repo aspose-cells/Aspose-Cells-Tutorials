@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan védheti meg Excel VBA-projektjeit a jogosulatlan hozzáféréstől az Aspose.Cells for .NET segítségével. Ez az útmutató az integrációt, a megvalósítást és a bevált gyakorlatokat ismerteti."
 "title": "Biztonságos Excel VBA projektek az Aspose.Cells for .NET használatával – Átfogó útmutató"

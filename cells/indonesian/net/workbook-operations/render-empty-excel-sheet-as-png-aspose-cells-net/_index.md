@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan konvertálhatsz üres Excel-munkalapokat PNG-képekké az Aspose.Cells for .NET segítségével. Tökéletes dokumentációhoz és platformkompatibilitáshoz."
 "title": "Üres Excel-lap renderelése PNG-ként az Aspose.Cells for .NET használatával"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan konvertálhat zökkenőmentesen XLSB fájlokat XLSM formátumba az Aspose.Cells for .NET segítségével. Kövesse lépésről lépésre szóló útmutatónkat, és fejlessze Excel-munkafüzetének műveleteit még ma."
 "title": "XLSB konvertálása XLSM-mé az Aspose.Cells for .NET használatával – Átfogó útmutató"

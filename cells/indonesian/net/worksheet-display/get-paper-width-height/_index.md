@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan kaphatod meg a papír szélességét és magasságát a munkalap nyomtatásához az Aspose.Cells for .NET programban ezzel a lépésről lépésre szóló útmutatóval."
 "linktitle": "Papírszélesség és -magasság lekérése munkalapnyomtatáshoz"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

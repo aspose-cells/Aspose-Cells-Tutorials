@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan mentheti az Excel-munkafüzeteket a szigorú ISO 29500-2008 Open XML formátumban az Aspose.Cells for .NET használatával. Ez az útmutató a beállítást, a konfigurációt és a gyakorlati alkalmazásokat ismerteti."
 "title": ".NET munkafüzetek mentése szigorú nyílt XML formátumban az Aspose.Cells használatával"

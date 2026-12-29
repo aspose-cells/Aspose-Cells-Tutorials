@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-07"
 "description": "Pelajari cara mengotomatiskan penyaringan Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup inisialisasi buku kerja, penerapan penyaringan otomatis, dan penyimpanan data yang difilter secara efisien."
 "title": "Mengotomatiskan Pemfilteran Excel dengan Aspose.Cells di Java; Panduan Lengkap Implementasi AutoFilter"

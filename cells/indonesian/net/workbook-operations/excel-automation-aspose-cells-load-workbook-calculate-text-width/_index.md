@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan automatizálhatja az Excel-feladatokat az Aspose.Cells for .NET használatával. Ez az útmutató a munkafüzetek betöltését és a cellákban lévő szöveg szélességének kiszámítását ismerteti."
 "title": "Excel automatizálás az Aspose.Cells for .NET segítségével – Munkafüzet betöltése és a szöveg szélességének kiszámítása"

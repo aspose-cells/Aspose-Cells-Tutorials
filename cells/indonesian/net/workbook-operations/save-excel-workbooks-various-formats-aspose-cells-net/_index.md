@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan menthet Excel-munkafüzeteket XLS, XLSX, PDF és más formátumban az Aspose.Cells for .NET használatával. Optimalizálja hatékonyan adatfolyamatait."
 "title": "Excel-munkafüzetek mentése többféle formátumban az Aspose.Cells .NET segítségével – Átfogó útmutató"

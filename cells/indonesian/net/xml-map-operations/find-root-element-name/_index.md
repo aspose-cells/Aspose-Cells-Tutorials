@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ezzel a lépésről lépésre haladó oktatóanyaggal könnyedén megtalálhatja és megjelenítheti egy XML-megfeleltetés gyökérelemének nevét Excelben az Aspose.Cells for .NET használatával."
 "linktitle": "XML Map gyökérelem nevének megkeresése az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

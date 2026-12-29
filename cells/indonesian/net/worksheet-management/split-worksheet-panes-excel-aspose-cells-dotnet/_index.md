@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan használható az Aspose.Cells for .NET a munkalappanelek felosztására az Excelben, ami javítja az adatnavigációt és az elemzés hatékonyságát."
 "title": "Hogyan oszthatjuk fel a munkalap ablaktábláit Excelben az Aspose.Cells .NET használatával a továbbfejlesztett adatelemzéshez"

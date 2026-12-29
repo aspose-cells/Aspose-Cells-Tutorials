@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatsz be címeket és tengelyeket diagramokban az Aspose.Cells for .NET használatával ebből a lépésről lépésre haladó útmutatóból, amely kódpéldákat és tippeket is tartalmaz."
 "linktitle": "Címek és tengelyek beállítása a diagramban"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

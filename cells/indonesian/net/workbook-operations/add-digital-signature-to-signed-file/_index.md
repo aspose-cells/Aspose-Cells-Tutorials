@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ebben a lépésről lépésre szóló útmutatóban megtudhatja, hogyan adhat hozzá digitális aláírást egy már aláírt Excel-fájlhoz az Aspose.Cells for .NET használatával. Biztosítsa dokumentumait."
 "linktitle": "Digitális aláírás hozzáadása aláírt Excel fájlhoz"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan konvertálhatsz Excel fájlokat XPS formátumba az Aspose.Cells for .NET segítségével mindössze néhány egyszerű lépésben, gyakorlati kódpéldákkal kísérve."
 "linktitle": "XPS-re konvertálás .NET-ben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

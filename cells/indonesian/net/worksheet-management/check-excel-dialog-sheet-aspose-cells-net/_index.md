@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Tanuld meg, hogyan ellenőrizheted egy Excel-munkafüzet párbeszédpanel-e az Aspose.Cells for .NET segítségével. Növeld az automatizálási hatékonyságodat ezzel a részletes útmutatóval."
 "title": "Párbeszédpanelek azonosítása Excelben az Aspose.Cells .NET használatával – Átfogó útmutató"

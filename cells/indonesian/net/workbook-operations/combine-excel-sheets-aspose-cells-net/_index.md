@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan egyesíthet hatékonyan több Excel-táblázatot egyetlen szövegfájlba az Aspose.Cells for .NET segítségével. Ez az útmutató leegyszerűsíti az adatkonszolidációt és a jelentéskészítést."
 "title": "Hogyan egyesíthetünk Excel-táblázatokat egyetlen szövegfájlba az Aspose.Cells for .NET használatával?"

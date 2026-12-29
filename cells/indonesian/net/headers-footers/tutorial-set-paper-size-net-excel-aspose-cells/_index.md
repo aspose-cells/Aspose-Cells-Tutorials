@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Pelajari cara menyesuaikan pengaturan ukuran kertas dalam dokumen .NET Excel dengan Aspose.Cells, memastikan format cetak yang tepat seperti A4 atau Letter."
 "title": "Cara Mengatur Ukuran Kertas di .NET Excel Menggunakan Aspose.Cells untuk Pencetakan yang Akurat"

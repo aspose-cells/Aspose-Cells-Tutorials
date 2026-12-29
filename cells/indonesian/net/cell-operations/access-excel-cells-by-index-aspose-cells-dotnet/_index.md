@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengakses sel Excel secara efisien menggunakan indeks baris dan kolom dengan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
 "title": "Mengakses Sel Excel berdasarkan Indeks Baris dan Kolom Menggunakan Aspose.Cells untuk .NET"

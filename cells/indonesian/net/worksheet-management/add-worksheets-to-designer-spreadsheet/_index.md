@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerd meg, hogyan adhatsz hozzá új munkalapokat meglévő Excel-fájlokhoz az Aspose.Cells for .NET segítségével. Lépésről lépésre útmutató példákkal, GYIK-kel és egyebekkel a kódolási feladatok egyszerűsítéséhez."
 "linktitle": "Munkalapok hozzáadása a Designer Spreadsheethez az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

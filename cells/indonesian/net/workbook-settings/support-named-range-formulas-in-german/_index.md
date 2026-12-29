@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan kezelheti a névvel ellátott tartományképleteket német területi beállításokkal az Aspose.Cells for .NET használatával. Tanulja meg, hogyan hozhat létre, kezelhet és menthet Excel-fájlokat programozottan."
 "linktitle": "Névvel ellátott tartományképletek támogatása német területi beállításokban"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

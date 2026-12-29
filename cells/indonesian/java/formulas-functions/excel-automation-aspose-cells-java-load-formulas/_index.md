@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-08"
 "description": "Pelajari cara mengotomatiskan tugas Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup cara memuat buku kerja dan menerapkan rumus bersama secara efisien."
 "title": "Otomatisasi Excel di Java: Memuat Buku Kerja & Menerapkan Rumus Bersama dengan Aspose.Cells"

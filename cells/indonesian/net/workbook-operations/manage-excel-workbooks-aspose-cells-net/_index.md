@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan kezelheti az Excel-munkafüzeteket .NET-ben az Aspose.Cells használatával. Ez az útmutató a példányosítást, a cellák módosítását, az aktív munkalapok beállítását és az SVG formátumban történő mentést ismerteti."
 "title": "Excel munkafüzet-kezelés elsajátítása az Aspose.Cells for .NET segítségével – lépésről lépésre útmutató"

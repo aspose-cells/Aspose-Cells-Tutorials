@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ezzel a lépésről lépésre haladó útmutatóval könnyedén eltávolíthatja a hozzászólásláncokba rendezett megjegyzéseket az Excel-munkafüzetekből az Aspose.Cells for .NET segítségével. Egyszerűsítse az Excel-kezelést."
 "linktitle": "Hozzászólások menetének eltávolítása a munkalapról"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan tölthetsz be hatékonyan bizonyos munkalapokat Excel-fájlokból az Aspose.Cells for .NET segítségével. Tökéletes adatelemzési és jelentéskészítési feladatokhoz."
 "title": "Hogyan töltsünk be meghatározott munkalapokat az Aspose.Cells for .NET segítségével - Teljes útmutató"

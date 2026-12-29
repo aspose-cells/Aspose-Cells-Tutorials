@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan tölthet be hatékonyan csak a látható munkalapokat az Excelben az Aspose.Cells for .NET használatával, növelve a teljesítményt és optimalizálva a .NET alkalmazásait."
 "title": "Csak látható munkalapok betöltése Excelben az Aspose.Cells for .NET használatával – Átfogó útmutató"

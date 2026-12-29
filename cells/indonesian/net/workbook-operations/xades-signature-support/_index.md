@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan valósíthat meg XAdES aláírás-támogatást Excel-munkafüzetekben az Aspose.Cells for .NET használatával. Kövesse lépésről lépésre szóló útmutatónkat a biztonságos dokumentum-aláíráshoz."
 "linktitle": "XAdESSignature támogatás munkafüzetben Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

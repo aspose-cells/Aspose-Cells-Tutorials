@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ebben a részletes, lépésről lépésre szóló útmutatóban megtudhatja, hogyan távolíthatja el a meglévő nyomtatóbeállításokat az Excel-munkafüzetekből az Aspose.Cells for .NET használatával."
 "linktitle": "Meglévő nyomtatóbeállítások eltávolítása a munkalapokról"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

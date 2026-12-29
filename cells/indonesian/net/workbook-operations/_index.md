@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerkedjen meg az Aspose.Cells for .NET munkafüzet oktatóanyagaival, amelyek az adathozzáférést, az XML testreszabását, az aláírásokat, a webbővítményeket és egyebeket tárgyalják. Könnyen fejlesztheti Excel automatizálási készségeit."
 "linktitle": "Aspose.Cells munkafüzet-műveletek"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

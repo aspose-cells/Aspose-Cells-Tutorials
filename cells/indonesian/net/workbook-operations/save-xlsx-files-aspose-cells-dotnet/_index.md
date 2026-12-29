@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan menthet programozottan Excel-fájlokat az Aspose.Cells for .NET használatával. Ez az átfogó útmutató bemutatja a beállítást, a kódpéldákat és a bevált gyakorlatokat."
 "title": "XLSX fájlok mentése az Aspose.Cells for .NET használatával – lépésről lépésre útmutató"

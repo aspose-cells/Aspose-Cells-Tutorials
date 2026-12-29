@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Fedezz fel átfogó Aspose.Cells for .NET oktatóanyagokat, amelyek XML map műveleteket ismertetnek, hogy könnyedén fejleszthesd Excel-készségeidet."
 "linktitle": "XML térképműveletek"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

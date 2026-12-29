@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengatur lebar kolom dalam piksel menggunakan Aspose.Cells .NET dengan panduan lengkap ini. Sempurna untuk pengembang yang mengerjakan aplikasi berbasis data."
 "title": "Cara Mengatur Lebar Kolom Excel dalam Piksel Menggunakan Aspose.Cells .NET | Panduan untuk Pengembang"

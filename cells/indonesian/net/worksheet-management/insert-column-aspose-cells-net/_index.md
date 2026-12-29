@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan szúrhatsz be hatékonyan oszlopokat Excel fájlokba az Aspose.Cells for .NET segítségével ezzel a lépésről lépésre szóló útmutatóval. Fejleszd táblázatkezelési készségeidet még ma!"
 "title": "Oszlop beszúrása Excelben az Aspose.Cells .NET használatával – Átfogó útmutató"

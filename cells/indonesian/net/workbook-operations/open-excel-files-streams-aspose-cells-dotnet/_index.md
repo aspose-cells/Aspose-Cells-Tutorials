@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan nyithatsz meg és kezelhetsz Excel fájlokat streamek segítségével .NET alkalmazásaidban a hatékony Aspose.Cells könyvtár segítségével."
 "title": "Excel fájlok hatékony megnyitása .NET-es adatfolyamok használatával az Aspose.Cells segítségével"

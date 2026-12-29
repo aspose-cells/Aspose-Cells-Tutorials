@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan használhatja az Aspose.Cells for .NET eszközt Excel-munkafüzetek OpenDocument Spreadsheet (ODS) formátumban történő létrehozásához és mentéséhez. Kövesse ezt az útmutatót a hatékony adatkezeléshez."
 "title": "Excel munkafüzet létrehozása és mentése ODS-ként az Aspose.Cells for .NET használatával"

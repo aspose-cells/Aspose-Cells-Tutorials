@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan konvertálhat Numbers-táblázatokat PDF-fájlokká az Aspose.Cells .NET használatával. Ez az útmutató a beállítást, a megvalósítást és a valós alkalmazásokat ismerteti."
 "title": "Hogyan konvertáljunk Numbers táblázatot PDF-be az Aspose.Cells .NET használatával - Útmutató fejlesztőknek"

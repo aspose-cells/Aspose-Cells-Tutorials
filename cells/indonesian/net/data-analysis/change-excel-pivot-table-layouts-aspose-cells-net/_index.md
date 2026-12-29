@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengubah tata letak PivotTable Excel menggunakan Aspose.Cells for .NET dalam C#. Kuasai formulir Compact, Outline, dan Tabular dengan panduan langkah demi langkah kami."
 "title": "Mengubah Tata Letak Tabel Pivot Excel Secara Efisien Menggunakan Aspose.Cells untuk .NET"

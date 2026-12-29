@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Könnyedén kinyerhet és kezelhet hiperhivatkozásokat Excel-fájlokból az Aspose.Cells for .NET segítségével. Lépésről lépésre útmutató és kódpéldák is találhatók benne."
 "linktitle": "Hiperhivatkozások beolvasása egy tartományban .NET-ben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

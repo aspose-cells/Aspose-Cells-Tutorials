@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Engedd szabadjára az Aspose.Cells for .NET erejét. Tanuld meg, hogyan számolhatod a cellákat egy Excel-munkafüzetben ezzel a lépésről lépésre szóló útmutatóval."
 "linktitle": "A munkalap celláinak száma"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

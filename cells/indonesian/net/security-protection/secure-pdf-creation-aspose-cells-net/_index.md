@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanulja meg, hogyan használhatja az Aspose.Cells for .NET-et biztonságos, jelszóval védett PDF dokumentumok létrehozásához. Növelje a dokumentumok biztonságát erőfeszítés nélkül."
 "title": "Biztonságos PDF-ek létrehozása az Aspose.Cells for .NET jelszóvédelemmel és biztonsági funkciókkal"

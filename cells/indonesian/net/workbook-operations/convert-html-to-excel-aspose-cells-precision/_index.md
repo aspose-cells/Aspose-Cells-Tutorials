@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan konvertálhatsz HTML adatokat Excel-táblázatokba precízen az Aspose.Cells for .NET segítségével. Biztosítsd a számok pontosságát és hatékonyságát a konverziókban."
 "title": "HTML konvertálása Excelbe – a pontosság megőrzése az Aspose.Cells for .NET használatával"

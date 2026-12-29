@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara menyederhanakan buku kerja Excel Anda dengan menghapus pemotong menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, contoh kode, dan praktik terbaik."
 "title": "Hapus Slicer dari File Excel Secara Efisien Menggunakan Aspose.Cells untuk .NET"

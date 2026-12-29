@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerd meg, hogyan exportálhatsz Excel-diagramokat PDF-be az Aspose.Cells for .NET segítségével. Ez az útmutató lépésről lépésre bemutatja az utasításokat, tippeket a teljesítményoptimalizáláshoz és gyakorlati alkalmazásokat kínál."
 "title": "Excel-diagramok PDF-be exportálása az Aspose.Cells for .NET használatával – lépésről lépésre útmutató"

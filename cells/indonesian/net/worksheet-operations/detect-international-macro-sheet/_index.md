@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Fedezze fel, hogyan észlelheti a nemzetközi makrólapokat Excelben az Aspose.Cells for .NET használatával ezzel a részletes, lépésről lépésre szóló útmutatóval. Tökéletes fejlesztők számára."
 "linktitle": "Nemzetközi makrólap észlelése a munkafüzetben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

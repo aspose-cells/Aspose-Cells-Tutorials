@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ebben a lépésről lépésre szóló útmutatóban megtudhatja, hogyan adhat hozzá webbővítményeket Excel-munkafüzeteihez az Aspose.Cells for .NET használatával. Könnyedén oldhatja fel az új funkciókat."
 "linktitle": "Webbővítmény hozzáadása munkafüzethez az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

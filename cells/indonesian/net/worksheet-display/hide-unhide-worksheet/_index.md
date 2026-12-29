@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan rejthet el és jeleníthet meg egyszerűen munkalapokat Excelben az Aspose.Cells for .NET segítségével. Lépésről lépésre útmutató, tele tippekkel és hasznos információkkal."
 "linktitle": "Munkalap elrejtése és megjelenítése az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanulja meg, hogyan hozhat létre és kezelhet Excel-munkafüzeteket az Aspose.Cells for .NET használatával. Automatizálja a feladatokat, növelje a hatékonyságot Microsoft Office nélkül."
 "title": "Excel munkafüzet-kezelés mesteri elsajátítása Aspose.Cells .NET segítségével a zökkenőmentes automatizálás érdekében"

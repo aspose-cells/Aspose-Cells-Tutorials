@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Engedd szabadjára az Aspose.Cells erejét ezzel a lépésről lépésre haladó oktatóanyaggal, amely bemutatja a HTML tulajdonság használatát az intelligens jelölőkben .NET alkalmazásokhoz."
 "linktitle": "HTML tulajdonságok használata intelligens jelölőkben Aspose.Cells .NET"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

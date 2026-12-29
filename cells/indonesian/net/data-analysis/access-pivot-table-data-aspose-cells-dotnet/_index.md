@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengakses sumber data eksternal tabel pivot dengan Aspose.Cells untuk .NET, mengoptimalkan alur kerja analisis data Anda, dan meningkatkan kemampuan pengambilan keputusan."
 "title": "Mengakses Sumber Data Eksternal Tabel Pivot di .NET menggunakan Aspose.Cells"

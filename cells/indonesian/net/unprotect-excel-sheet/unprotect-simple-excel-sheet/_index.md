@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan oldhatod fel egyszerűen az Excel-táblázatok védelmét az Aspose.Cells for .NET segítségével ezzel a lépésről lépésre szóló útmutatóval. Szerezd vissza a hozzáférést az adataidhoz pillanatok alatt."
 "linktitle": "Egyszerű Excel-tábla védelmének feloldása"
 "second_title": "Aspose.Cells .NET API-referencia"

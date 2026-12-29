@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan konvertálhat Excel-munkafüzeteket formázott PDF-ekké az Aspose.Cells for .NET segítségével. Őrizze meg a betűtípusokat és stílusokat zökkenőmentesen az adatprezentációiban."
 "title": "Excel-munkafüzetek PDF-be konvertálása az Aspose.Cells .NET segítségével – Átfogó útmutató"

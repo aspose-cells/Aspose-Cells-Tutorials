@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan adhat hozzá interaktív csoportmezőket és választógombokat az Excelben az Aspose.Cells for .NET segítségével, növelve az adatbevitel hatékonyságát."
 "title": "Csoportmező és választógomb vezérlők implementálása Excelben az Aspose.Cells for .NET használatával"

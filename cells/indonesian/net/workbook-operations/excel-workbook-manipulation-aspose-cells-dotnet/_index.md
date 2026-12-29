@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Sajátítsa el az Excel munkafüzetek kezelését .NET-ben az Aspose.Cells segítségével. Tanulja meg, hogyan töltheti be, érheti el, oldhatja fel a védelmet és mentheti a munkafüzeteket hatékonyan."
 "title": "Teljes útmutató az Excel munkafüzetek kezeléséhez az Aspose.Cells for .NET használatával"

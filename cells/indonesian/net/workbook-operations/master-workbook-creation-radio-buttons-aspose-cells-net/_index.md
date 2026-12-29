@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan hozhatsz létre dinamikus Excel-munkafüzeteket RadioButton vezérlőkkel az Aspose.Cells for .NET segítségével. Bővítsd táblázataidat interaktív elemekkel könnyedén."
 "title": "Hogyan hozhatunk létre Excel-munkafüzeteket rádiógombokkal az Aspose.Cells .NET használatával"

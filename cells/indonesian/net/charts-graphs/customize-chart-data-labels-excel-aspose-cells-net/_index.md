@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara menyempurnakan bagan Excel Anda dengan menyesuaikan bentuk label data menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup semuanya mulai dari pengaturan hingga aplikasi praktis."
 "title": "Menyesuaikan Bentuk Label Data Bagan Excel Menggunakan Aspose.Cells .NET - Panduan Lengkap"

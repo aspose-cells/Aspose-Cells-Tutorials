@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Fedezd fel, hogyan kinyerheted a diagramok feliratait ODS fájlokból az Aspose.Cells for .NET használatával ezzel a részletes, lépésről lépésre szóló útmutatóval. Tökéletes fejlesztők számára."
 "linktitle": "Diagram alcímének beszerzése az ODS-fájlhoz"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

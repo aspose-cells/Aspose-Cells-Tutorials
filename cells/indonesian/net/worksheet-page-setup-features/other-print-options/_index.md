@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ebben az átfogó útmutatóban megtudhatja, hogyan szabhatja testre az Excel-munkalapok nyomtatási beállításait az Aspose.Cells for .NET használatával."
 "linktitle": "Egyéb nyomtatási beállítások a munkalapon"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

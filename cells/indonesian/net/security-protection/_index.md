@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Terapkan fitur keamanan yang tangguh dalam buku kerja Excel dengan Aspose.Cells untuk tutorial .NET tentang enkripsi, tanda tangan digital, dan izin."
 "title": "Keamanan & Perlindungan Excel di Aspose.Cells untuk .NET"
 "url": "/id/net/security-protection/"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan nyithatja meg, módosíthatja és kezelheti egyszerűen az Excel 2007 XLSX fájlokat .NET alkalmazásaiban a hatékony Aspose.Cells könyvtár segítségével."
 "title": "Excel XLSX fájlok megnyitása és kezelése az Aspose.Cells for .NET használatával"

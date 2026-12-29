@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanulja meg, hogyan szabályozhatja a tabulátorsáv szélességét az Excel-munkafüzetekben az Aspose.Cells for .NET használatával – lépésről lépésre bemutatott útmutató hasznos példákkal."
 "linktitle": "A tabulátorsáv szélességének szabályozása a munkalapon az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

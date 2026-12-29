@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan szerezheted meg egy munkalap egyedi azonosítóját az Aspose.Cells for .NET használatával ebből a lépésről lépésre haladó útmutatóból. Kezeld hatékonyabban a táblázataidat."
 "linktitle": "Munkalap egyedi azonosítójának lekérése"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatod be az összes sor magasságát egy Excel-munkalapon az Aspose.Cells for .NET használatával ezzel az átfogó, lépésről lépésre haladó oktatóanyaggal."
 "linktitle": "Az összes sor magasságának beállítása Excelben az Aspose.Cells segítségével"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

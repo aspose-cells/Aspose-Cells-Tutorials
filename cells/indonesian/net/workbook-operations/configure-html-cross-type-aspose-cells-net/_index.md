@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan konfigurálhatja a HTML kereszttípus-beállításait az Aspose.Cells .NET segítségével, biztosítva a pontos és vizuálisan konzisztens Excel-HTML konverziókat."
 "title": "HTML kereszttípus-beállítások konfigurálása az Aspose.Cells .NET-ben Excel-HTML konverzióhoz"

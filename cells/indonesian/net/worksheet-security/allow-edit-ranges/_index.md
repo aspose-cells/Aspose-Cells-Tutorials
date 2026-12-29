@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanulja meg, hogyan hozhat létre szerkeszthető tartományokat Excel-munkafüzetekben az Aspose.Cells for .NET segítségével, lehetővé téve bizonyos cellák szerkeszthetőségét, miközben a többit munkalapvédelemmel védi."
 "linktitle": "A felhasználók szerkeszthetik a munkalap tartományait az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

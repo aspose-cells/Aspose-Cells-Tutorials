@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Fedezze fel az Aspose.Cells for .NET átfogó XPS és PDF műveletekkel kapcsolatos oktatóanyagait, amelyekkel egyszerűsítheti a fájlkonvertálást."
 "linktitle": "XPS és PDF műveletek"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

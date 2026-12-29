@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ebben a kezdőbarát, lépésről lépésre bemutató útmutatóban megtudhatja, hogyan oldhatja fel a védett Excel-táblázatokat az Aspose.Cells for .NET segítségével."
 "linktitle": "Védett Excel-tábla feloldása"
 "second_title": "Aspose.Cells .NET API-referencia"

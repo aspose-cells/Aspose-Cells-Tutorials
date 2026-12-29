@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan nyithatsz meg, olvashatsz és kezelhetsz zökkenőmentesen Excel-munkafüzeteket az Aspose.Cells használatával C#-ban. Master fájl I/O műveletek ebben az átfogó oktatóanyagban."
 "title": "Excel fájlok megnyitása és kezelése az Aspose.Cells for .NET használatával"

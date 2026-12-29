@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengelola direktori dan mengotomatiskan tugas Excel secara efisien menggunakan Aspose.Cells untuk .NET. Tingkatkan produktivitas dengan mengintegrasikan manajemen file yang lancar ke dalam aplikasi .NET Anda."
 "title": "Kuasai Direktori dan Manajemen Excel di .NET dengan Aspose.Cells untuk .NET"

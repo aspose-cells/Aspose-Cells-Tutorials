@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan nyithatja meg és kezelheti egyszerűen a SpreadsheetML fájlokat az Aspose.Cells for .NET segítségével. Ez az útmutató a beállítással, a megvalósítással és a hibaelhárítással kapcsolatos tippeket tartalmazza."
 "title": "SpreadsheetML fájlok megnyitása az Aspose.Cells for .NET használatával – Átfogó útmutató"

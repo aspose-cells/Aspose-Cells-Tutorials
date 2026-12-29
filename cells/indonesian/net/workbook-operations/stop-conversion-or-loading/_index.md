@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatod le a munkafüzet-konvertálást az Aspose.Cells for .NET-ben az Interrupt Monitor használatával, részletes, lépésről lépésre szóló útmutatóval."
 "linktitle": "Konverzió vagy betöltés leállítása az Interrupt Monitor használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

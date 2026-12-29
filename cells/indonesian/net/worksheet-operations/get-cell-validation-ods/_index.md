@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan kérhet le cellaérvényesítést ODS fájlokban az Aspose.Cells for .NET használatával. Lépésről lépésre útmutató fejlesztőknek."
 "linktitle": "Cellaérvényesítés lekérése ODS-fájlban"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

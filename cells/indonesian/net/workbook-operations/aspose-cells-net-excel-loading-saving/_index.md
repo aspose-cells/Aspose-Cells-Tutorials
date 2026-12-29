@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg hatékonyan betölteni és menteni az Excel fájlokat az Aspose.Cells for .NET használatával. Bővítsd alkalmazásad adatkezelési képességeit."
 "title": "Excel fájlok betöltésének és mentésének mesteri lépései .NET-ben az Aspose.Cells segítségével"

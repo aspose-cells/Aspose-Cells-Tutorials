@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan védheti meg a cellákat és tartományokat egy Excel-munkafüzetben az Aspose.Cells for .NET használatával. Kövesse ezt a lépésenkénti útmutatót a táblázatai biztonságossá tételéhez."
 "linktitle": "Cellák és tartományok védelme a munkalapban az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

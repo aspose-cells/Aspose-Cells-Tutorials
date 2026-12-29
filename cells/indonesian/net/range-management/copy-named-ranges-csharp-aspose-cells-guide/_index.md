@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara menyalin rentang bernama secara efisien dalam file Excel menggunakan Aspose.Cells untuk .NET dengan panduan lengkap ini. Kuasai manajemen rentang dan tingkatkan keterampilan manipulasi data Anda."
 "title": "Menyalin Rentang Bernama di C# Menggunakan Aspose.Cells: Panduan Langkah demi Langkah"

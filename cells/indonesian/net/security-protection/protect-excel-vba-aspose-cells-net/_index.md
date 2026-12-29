@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan védheti és kezelheti Excel-munkafüzetének VBA-projektjeit az Aspose.Cells for .NET használatával. Hatékonyan biztosíthatja az adatok integritását és biztonságát."
 "title": "Biztonságos Excel VBA projektek az Aspose.Cells for .NET segítségével – Átfogó útmutató"

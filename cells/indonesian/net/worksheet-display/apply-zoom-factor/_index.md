@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanulja meg az Excel-munkalapok nagyítási tényezőjének beállítását az Aspose.Cells for .NET segítségével. Lépésről lépésre útmutató a jobb olvashatóság és adatmegjelenítés érdekében."
 "linktitle": "Nagyítási tényező alkalmazása a munkalapra"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

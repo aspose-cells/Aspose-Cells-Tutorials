@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan adhat meg egyéni betűtípusokat a munkafüzetek rendereléséhez az Aspose.Cells for .NET használatával. Lépésről lépésre útmutató a tökéletes PDF-kimenet biztosításához."
 "linktitle": "Betűtípusok megadása munkafüzet megjelenítéséhez"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

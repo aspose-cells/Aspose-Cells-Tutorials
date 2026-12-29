@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan konvertálhatsz színátmenetes kitöltésű Excel-fájlokat vizuálisan vonzó HTML formátumba az Aspose.Cells for .NET segítségével. Javítsd az adatmegjelenítést és az akadálymentesítést."
 "title": "Excel színátmenetes kitöltések konvertálása HTML-be az Aspose.Cells for .NET használatával"

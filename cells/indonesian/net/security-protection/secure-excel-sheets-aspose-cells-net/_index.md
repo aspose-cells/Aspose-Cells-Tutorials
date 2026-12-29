@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan teheti biztonságossá Excel-munkafüzeteit az Aspose.Cells for .NET használatával. Ez az útmutató a jelszóvédelem beállítását, megvalósítását és a bevált gyakorlatokat ismerteti."
 "title": "Excel-munkalapok védelme az Aspose.Cells for .NET segítségével – Átfogó útmutató"

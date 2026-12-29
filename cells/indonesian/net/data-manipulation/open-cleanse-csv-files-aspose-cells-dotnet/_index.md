@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara membuka dan membersihkan file CSV secara efisien menggunakan Aspose.Cells untuk .NET. Tutorial ini mencakup penanganan karakter yang tidak valid, pengaturan lingkungan, dan aplikasi praktis."
 "title": "Cara Membuka dan Membersihkan File CSV Menggunakan Aspose.Cells untuk .NET (Tutorial Manipulasi Data)"

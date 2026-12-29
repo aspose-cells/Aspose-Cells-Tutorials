@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerd meg, hogyan törölhetsz sorokat Excel fájlokban az Aspose.Cells for .NET segítségével. Ez a lépésről lépésre haladó útmutató a beállítást, a kód megvalósítását és a gyakorlati alkalmazásokat ismerteti."
 "title": "Hogyan töröljünk egy Excel sort az Aspose.Cells .NET használatával? Átfogó útmutató"

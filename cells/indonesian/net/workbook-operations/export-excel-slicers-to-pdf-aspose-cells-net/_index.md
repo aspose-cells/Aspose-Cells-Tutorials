@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan exportálhat hatékonyan Excel szeletelőket PDF formátumba az Aspose.Cells for .NET segítségével, amivel javíthatja dokumentumkezelési munkafolyamatát."
 "title": "Hogyan exportálhatunk Excel szeletelőket PDF-be az Aspose.Cells for .NET használatával"

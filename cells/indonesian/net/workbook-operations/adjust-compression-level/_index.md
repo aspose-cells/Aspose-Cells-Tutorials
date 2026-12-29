@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanulja meg, hogyan állíthatja be az Excel-munkafüzetek tömörítési szintjét az Aspose.Cells for .NET használatával ebből a lépésenkénti útmutatóból. Optimalizálja a fájlkezelést."
 "linktitle": "Tömörítési szint beállítása a munkafüzetben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

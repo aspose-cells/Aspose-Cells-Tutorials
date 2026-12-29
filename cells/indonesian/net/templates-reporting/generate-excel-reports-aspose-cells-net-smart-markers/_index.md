@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Tanuld meg, hogyan hozhatsz létre dinamikus Excel-jelentéseket az Aspose.Cells .NET segítségével intelligens jelölők használatával. Ez az útmutató az osztálydefiníciókat, az adatkötést és a professzionális táblázatok formázását ismerteti."
 "title": "Dinamikus Excel-jelentések generálása Aspose.Cells .NET intelligens jelölőkkel"

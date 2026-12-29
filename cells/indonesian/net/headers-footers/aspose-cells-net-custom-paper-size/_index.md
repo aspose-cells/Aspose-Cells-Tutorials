@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Pelajari cara menyesuaikan ukuran kertas untuk lembar kerja menggunakan Aspose.Cells .NET, memastikan dokumen Anda memenuhi persyaratan bisnis tertentu."
 "title": "Cara Mengatur Ukuran Kertas Kustom di Aspose.Cells .NET untuk Rendering PDF"

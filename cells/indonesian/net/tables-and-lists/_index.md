@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Fedezze fel az átfogó Aspose.Cells for .NET oktatóanyagokat, hogy hatékonyan kezelhesse az Excel-adatokat, táblázatokat hozhasson létre, és könnyen követhető útmutatókkal fejlessze készségeit."
 "linktitle": "Táblázatok és listák"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

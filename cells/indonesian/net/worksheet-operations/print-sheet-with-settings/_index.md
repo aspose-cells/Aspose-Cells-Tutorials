@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan nyomtathatsz könnyedén Excel-táblázatokat az Aspose.Cells for .NET segítségével ebből a részletes, lépésről lépésre haladó útmutatóból."
 "linktitle": "Lap nyomtatása további beállításokkal"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

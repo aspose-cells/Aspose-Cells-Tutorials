@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan menthet Excel-fájlokat XLSB formátumban az Aspose.Cells for .NET segítségével. Ez az útmutató a telepítést, a kódpéldákat és a gyakorlati alkalmazásokat ismerteti."
 "title": "Excel fájlok mentése XLSB formátumban az Aspose.Cells .NET használatával – Teljes körű útmutató"

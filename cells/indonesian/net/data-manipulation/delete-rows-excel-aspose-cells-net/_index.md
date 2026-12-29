@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara menghapus beberapa baris dari file Excel secara efisien menggunakan Aspose.Cells .NET. Panduan ini mencakup instalasi, implementasi, dan praktik terbaik."
 "title": "Hapus Beberapa Baris di Excel dengan Aspose.Cells .NET: Panduan Lengkap untuk Manipulasi Data"

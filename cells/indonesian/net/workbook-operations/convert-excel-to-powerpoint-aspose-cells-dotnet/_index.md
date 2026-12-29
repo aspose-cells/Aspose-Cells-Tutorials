@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Automatizálja az Excel-fájlok PowerPoint-bemutatókká konvertálását az Aspose.Cells for .NET segítségével, időt takarítva meg és biztosítva a pontosságot."
 "title": "Hogyan konvertáljunk Excelt PowerPointtá az Aspose.Cells for .NET használatával? Teljes körű útmutató"

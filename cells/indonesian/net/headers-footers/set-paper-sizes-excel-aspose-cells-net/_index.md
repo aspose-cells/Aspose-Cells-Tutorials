@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Pelajari cara mengatur ukuran kertas khusus seperti A4, Letter, A3, dan A2 di Excel dengan Aspose.Cells untuk .NET. Ikuti panduan langkah demi langkah kami untuk pemformatan dokumen yang lancar."
 "title": "Cara Mengatur dan Menyesuaikan Ukuran Kertas di Excel Menggunakan Aspose.Cells .NET"

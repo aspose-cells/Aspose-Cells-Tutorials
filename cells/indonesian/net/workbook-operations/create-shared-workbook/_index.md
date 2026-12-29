@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Zökkenőmentes együttműködést érhet el megosztott munkafüzetek létrehozásával az Aspose.Cells for .NET használatával ezzel az egyszerű, lépésről lépésre haladó útmutatóval."
 "linktitle": "Megosztott munkafüzet létrehozása az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

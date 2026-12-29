@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan konvertálhatsz Excel-táblázatokat átlátszó PNG-képekké az Aspose.Cells for .NET segítségével, amivel továbbfejlesztheted az adatprezentációs képességeidet."
 "title": "Átlátszó PNG-k létrehozása Excelből az Aspose.Cells .NET használatával – lépésről lépésre útmutató"

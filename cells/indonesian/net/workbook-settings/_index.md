@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Fedezd fel az átfogó Aspose.Cells for .NET oktatóanyagokat, amelyek a munkafüzetek beállításait, külső forrásokat és egyebeket tárgyalnak."
 "linktitle": "Munkafüzet beállításai"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan oldhatod fel könnyedén az Excel-táblázatok védelmét az Aspose.Cells for .NET használatával ezzel a lépésről lépésre szóló útmutatóval."
 "linktitle": "Egyszerű munkalap védelmének feloldása az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

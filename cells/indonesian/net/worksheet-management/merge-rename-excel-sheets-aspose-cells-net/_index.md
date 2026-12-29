@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan egyesíthet több Excel-fájlt egyetlen fájlba, és hogyan nevezheti át a munkalapokat egymás után az Aspose.Cells for .NET segítségével. Növelje a termelékenységet és egyszerűsítse a munkafolyamatokat ezzel az átfogó útmutatóval."
 "title": "Excel-táblázatok egyesítése és átnevezése az Aspose.Cells for .NET használatával – lépésről lépésre útmutató"

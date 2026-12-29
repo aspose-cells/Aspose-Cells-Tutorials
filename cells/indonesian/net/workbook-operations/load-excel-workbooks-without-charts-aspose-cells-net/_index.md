@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Kód oktatóanyag az Aspose.Cells Nethez"
 "title": "Excel munkafüzetek betöltése diagramadatok nélkül az Aspose.Cells használatával"

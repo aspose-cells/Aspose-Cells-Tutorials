@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan végezhet reguláris kifejezések cseréjét Excel-munkafüzetekben az Aspose.Cells for .NET használatával lépésről lépésre bemutató útmutatónkkal."
 "linktitle": "Regex csere munkafüzetben az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

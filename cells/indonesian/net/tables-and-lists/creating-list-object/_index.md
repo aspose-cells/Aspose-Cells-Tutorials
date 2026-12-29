@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Hozz létre egy lista objektumot Excelben az Aspose.Cells for .NET használatával ezzel a részletes útmutatóval. Sajátítsd el az egyszerű adatkezelést és számításokat."
 "linktitle": "Lista objektum létrehozása Excelben az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

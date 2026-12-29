@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Sajátítsa el az Excel-munkafüzetek létrehozásának és módosításának alapjait az Aspose.Cells .NET segítségével. Ez az útmutató a munkafüzetek létrehozását, a cellakezelést, a szövegeffektusokat (például felső index) és a hatékony mentést tárgyalja."
 "title": "Aspose.Cells .NET oktatóanyag - Hogyan hozhatunk létre és módosíthatunk Excel-munkafüzeteket egyszerűen"

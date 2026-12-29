@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Tanulja meg, hogyan észlelheti és kezelheti a nemzetközi makrólapokat az Aspose.Cells for .NET használatával. Ez az oktatóanyag a beállítást, a megvalósítást és a gyakorlati alkalmazásokat ismerteti."
 "title": "Nemzetközi makrólapok felismerése az Aspose.Cells for .NET segítségével (oktatóanyag)"

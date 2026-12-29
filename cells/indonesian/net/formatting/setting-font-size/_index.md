@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Pelajari cara mengatur ukuran font dalam file Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pembuatan buku kerja, penataan sel, dan penyimpanan file."
 "title": "Mengatur Ukuran Font di Excel Menggunakan Aspose.Cells untuk .NET"
 "url": "/id/net/formatting/setting-font-size/"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan automatizálhatja az Excel-feladatokat az Aspose.Cells for .NET segítségével. Egyszerűsítse munkafolyamatait az Excel-fájlok egyszerű megnyitásával, formázásával és mentésével."
 "title": "Excel automatizálás az Aspose.Cells for .NET segítségével: Excel fájlok hatékony megnyitása, formázása, mentése és kezelése"

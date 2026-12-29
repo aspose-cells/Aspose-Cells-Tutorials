@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara menggunakan Aspose.Cells for .NET untuk menerapkan filter 'EndsWith' di Excel, yang akan menyederhanakan alur kerja analisis data Anda. Sempurna untuk pengembang dan bisnis."
 "title": "Cara Menerapkan Autofilter Excel 'EndsWith' Menggunakan Aspose.Cells untuk .NET"

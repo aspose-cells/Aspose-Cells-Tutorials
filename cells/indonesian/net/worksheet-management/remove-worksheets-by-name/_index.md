@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Sajátítsd el a munkalapok név szerinti eltávolításának lépéseit Excelben az Aspose.Cells for .NET használatával. Kövesd ezt a részletes, kezdőbarát útmutatót a feladataid egyszerűsítéséhez."
 "linktitle": "Munkalapok eltávolítása név szerint az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

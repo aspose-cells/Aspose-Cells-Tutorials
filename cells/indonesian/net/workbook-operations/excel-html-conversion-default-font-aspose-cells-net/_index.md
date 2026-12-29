@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan állíthat be alapértelmezett betűtípust Excel-fájlok HTML-be konvertálásakor az Aspose.Cells for .NET használatával, biztosítva az egységes tipográfiát és a professzionális megjelenítést."
 "title": "Alapértelmezett betűtípus beállítása Excel-HTML konverzió során az Aspose.Cells for .NET segítségével | Munkafüzet-műveletek útmutatója"

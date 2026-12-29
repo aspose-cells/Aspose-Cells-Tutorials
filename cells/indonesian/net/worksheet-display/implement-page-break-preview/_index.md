@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Könnyedén implementálhatsz oldaltörés-előnézeteket Excelben az Aspose.Cells for .NET segítségével. Ez az oktatóanyag lépésről lépésre végigvezet az optimális nyomtatási elrendezésen."
 "linktitle": "Oldaltörés előnézetének megvalósítása a munkalapon"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

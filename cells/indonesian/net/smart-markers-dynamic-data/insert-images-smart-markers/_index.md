@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Fedezd fel, hogyan szúrhatsz be képeket képjelölők segítségével az Aspose.Cells for .NET programban lépésről lépésre bemutató útmutatónkkal! Dobd fel hatékonyan Excel-jelentéseidet vizuális elemekkel."
 "linktitle": "Képek beszúrása képjelölőkkel az Aspose.Cells fájlba"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

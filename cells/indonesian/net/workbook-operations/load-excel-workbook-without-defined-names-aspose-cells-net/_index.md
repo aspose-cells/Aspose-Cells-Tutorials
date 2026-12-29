@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan tölthet be egy Excel-munkafüzetet a definiált nevek kizárásával az Aspose.Cells for .NET segítségével, biztosítva az adatfeldolgozás pontosságát és hatékonyságát."
 "title": "Hogyan töltsünk be egy Excel munkafüzetet definiált nevek nélkül az Aspose.Cells for .NET használatával"

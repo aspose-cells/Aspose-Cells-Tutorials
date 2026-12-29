@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan engedélyezheted a kezdő aposztrófokat az Excelben az Aspose.Cells for .NET használatával. Egyszerű oktatóanyag kódpéldákkal, tippekkel és gyakran ismételt kérdésekkel."
 "linktitle": "Bevezető aposztróf engedélyezése a munkafüzetben az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan exportálhatsz Excel-fájlokat CSV formátumban az üres sorelválasztók megőrzése mellett az Aspose.Cells for .NET segítségével. Ideális adatjelentésekhez és készletgazdálkodáshoz."
 "title": "Excel exportálása CSV-be üres sorokkal az Aspose.Cells for .NET használatával"

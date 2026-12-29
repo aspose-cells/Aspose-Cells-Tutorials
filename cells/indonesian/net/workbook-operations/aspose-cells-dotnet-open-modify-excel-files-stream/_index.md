@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Tanulja meg az Excel-fájlok hatékony megnyitását és módosítását az Aspose.Cells és a FileStream használatával .NET környezetben. Automatizálja adatkezelési feladatait zökkenőmentesen."
 "title": "Az Aspose.Cells .NET stream-alapú Excel fájlkezelésének elsajátítása"

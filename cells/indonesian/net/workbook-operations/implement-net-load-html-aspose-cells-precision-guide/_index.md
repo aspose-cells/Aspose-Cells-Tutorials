@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan tölthet be HTML-fájlokat Excel-munkafüzetekbe az Aspose.Cells for .NET használatával, biztosítva az adatok pontosságát és precizitását a konverziókban."
 "title": "HTML betöltése Excelbe az Aspose.Cells for .NET segítségével – Precíziós útmutató"

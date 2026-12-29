@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan hozhat létre és menthet el egy Excel-munkafüzetet PDF formátumban az Aspose.Cells for .NET használatával, ASP.NET fájlletöltési funkcióval."
 "title": "Excel munkafüzet létrehozása és mentése PDF formátumban ASP.NET-ben az Aspose.Cells használatával"

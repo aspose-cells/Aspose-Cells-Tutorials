@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Használd ki az Aspose.Cells for .NET erejét, hogy egyéni címkéket és intelligens jelölőket adhass Excel-dokumentumaidhoz. Kövesd ezt a lépésről lépésre szóló útmutatót, és készíts dinamikus, vizuálisan vonzó jelentéseket."
 "linktitle": "Egyéni címkék hozzáadása intelligens jelölőkkel az Aspose.Cells-ben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan férhet hozzá az elnevezett tartományokhoz Excel-fájlokban az Aspose.Cells for .NET segítségével. Ez az útmutató lépésről lépésre bemutatja az utasításokat és kódpéldákat."
 "title": "Elnevezett tartományok elérése Excelben az Aspose.Cells for .NET használatával - Teljes útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan ellenőrizheted, hogy egy munkalap párbeszédpanel-e az Aspose.Cells for .NET használatával ezzel a lépésről lépésre bemutató útmutatóval."
 "linktitle": "Ellenőrizze, hogy a Munkalap párbeszédlap-e"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

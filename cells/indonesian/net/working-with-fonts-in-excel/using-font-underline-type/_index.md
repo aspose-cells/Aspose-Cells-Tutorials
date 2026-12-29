@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan használhatod az Aspose.Cells for .NET-et az Excel cellákban lévő szöveg egyszerű aláhúzásához lépésről lépésre szóló útmutatónkkal."
 "linktitle": "Betűtípus aláhúzás használata Excelben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

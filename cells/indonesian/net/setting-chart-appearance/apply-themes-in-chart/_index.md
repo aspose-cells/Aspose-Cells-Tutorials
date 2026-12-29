@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan alkalmazhatsz témákat diagramokra Excelben az Aspose.Cells for .NET használatával a könnyen követhető, lépésről lépésre haladó útmutatónkkal. Tegyél még jobbá az adatprezentációdat."
 "linktitle": "Témák alkalmazása a diagramban"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

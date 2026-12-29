@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanulja meg, hogyan azonosíthatja és kezelheti hatékonyan az üres munkalapokat Excel-fájlokban az Aspose.Cells for .NET használatával ebből az átfogó útmutatóból."
 "title": "Hogyan észlelhetők az üres munkalapok .NET-ben az Aspose.Cells használatával"

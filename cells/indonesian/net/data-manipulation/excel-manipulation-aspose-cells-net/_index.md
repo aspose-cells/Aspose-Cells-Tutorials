@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Kuasai manipulasi file Excel menggunakan Aspose.Cells untuk .NET. Pelajari cara memuat, menyimpan, dan memodifikasi bentuk dalam file Excel dengan mudah."
 "title": "Manipulasi File Excel dengan Aspose.Cells .NET: Memuat, Menyimpan, dan Memodifikasi Bentuk"

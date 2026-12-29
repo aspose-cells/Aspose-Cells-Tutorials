@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerd meg, hogyan valósíthatsz meg egy olyan cellaképletet, amely hasonló a .NET-ben található Aspose.Cells tartományképlet helyi funkcionalitásához. Tanuld meg a beépített Excel függvények nevének testreszabását és egyebeket."
 "linktitle": "Cellaképlet Lokális implementálása Hasonlóan a Tartományképlet Lokálishoz"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

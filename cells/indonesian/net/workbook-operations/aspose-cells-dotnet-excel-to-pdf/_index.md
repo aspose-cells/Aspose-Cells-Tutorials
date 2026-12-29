@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan használhatja az Aspose.Cells for .NET-et Excel-fájlok hatékony PDF-fájlokká konvertálásához. Ez az útmutató a telepítést, a dinamikus fájlkezelést és a hibaelhárítási tippeket ismerteti."
 "title": "Aspose.Cells .NET-hez – Excel konvertálása PDF-be C#-ban – Átfogó útmutató"

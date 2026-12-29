@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Sajátítsa el az Excel-táblázatok és elnevezett tartományok létrehozásának, kezelésének és automatizálásának mesteri szintjét hatékony .NET API-k segítségével."
 "title": "Excel-táblázatok és strukturált hivatkozások – adatkezelés"
 "url": "/id/net/tables-structured-references/"

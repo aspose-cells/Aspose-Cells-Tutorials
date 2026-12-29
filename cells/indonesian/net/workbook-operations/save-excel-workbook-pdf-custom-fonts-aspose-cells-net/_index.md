@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan menthet el egy Excel-munkafüzetet PDF formátumban egyéni betűtípusokkal az Aspose.Cells for .NET használatával. Gondoskodjon arról, hogy dokumentumai megőrizzék a betűtípusok integritását a különböző platformokon."
 "title": "Excel munkafüzet mentése PDF formátumban egyéni betűtípusokkal az Aspose.Cells for .NET használatával"

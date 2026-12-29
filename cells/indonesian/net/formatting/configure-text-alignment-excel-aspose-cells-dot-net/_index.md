@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengonfigurasi perataan teks di sel Excel dengan Aspose.Cells for .NET. Panduan langkah demi langkah ini mencakup pengaturan perataan horizontal dan vertikal, yang meningkatkan keterbacaan laporan Excel Anda."
 "title": "Cara Mengatur Perataan Teks di Excel menggunakan Aspose.Cells untuk .NET (Panduan Langkah demi Langkah)"

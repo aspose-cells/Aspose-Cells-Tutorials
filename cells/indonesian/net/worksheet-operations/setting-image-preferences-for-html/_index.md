@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Engedd szabadjára az Aspose.Cells for .NET erejét. Ismerd meg, hogyan állíthatod be a HTML-konvertálás képbeállításait, hogy Excel-adataid gyönyörűen jelenjenek meg a weben."
 "linktitle": "Képbeállítások megadása HTML-hez .NET-ben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

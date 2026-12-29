@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanulja meg, hogyan állíthatja be az oldal tájolását Excel-munkafüzetekben az Aspose.Cells for .NET használatával. Egyszerű, lépésről lépésre útmutató a dokumentumok jobb megjelenítéséhez."
 "linktitle": "Oldaltájolás implementálása a munkalapban"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

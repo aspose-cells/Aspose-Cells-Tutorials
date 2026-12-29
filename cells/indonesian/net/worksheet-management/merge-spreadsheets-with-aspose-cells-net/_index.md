@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanulja meg, hogyan egyesíthet több munkalapot egyetlen munkalappá az Aspose.Cells for .NET használatával, hogyan egyszerűsítheti az adatkezelést és automatizálhatja hatékonyan az Excel-feladatokat."
 "title": "Munkalapok egyesítése Excelben az Aspose.Cells for .NET használatával – Átfogó útmutató"

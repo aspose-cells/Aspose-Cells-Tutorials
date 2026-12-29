@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengidentifikasi bentuk SmartArt dalam file Excel dengan Aspose.Cells untuk .NET. Sederhanakan tugas visualisasi data Anda dengan panduan lengkap ini."
 "title": "Cara Mengidentifikasi SmartArt di Excel menggunakan Aspose.Cells .NET"

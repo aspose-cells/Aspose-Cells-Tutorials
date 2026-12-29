@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan automatizálhat dinamikus Excel-jelentéseket az Aspose.Cells for .NET segítségével, intelligens jelölőkkel és hatékony diagramokkal."
 "title": "Sajátítsa el a dinamikus Excel-jelentéskészítést: intelligens jelölőket és diagramokat az Aspose.Cells for .NET segítségével"

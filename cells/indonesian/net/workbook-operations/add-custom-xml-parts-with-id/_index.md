@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ebben az átfogó, lépésről lépésre haladó oktatóanyagban megtudhatja, hogyan adhat hozzá egyéni XML-részeket azonosítókkal egy Excel-munkafüzethez az Aspose.Cells for .NET használatával."
 "linktitle": "Egyéni XML-alkatrészek hozzáadása azonosítókkal a munkafüzethez"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

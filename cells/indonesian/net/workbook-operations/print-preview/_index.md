@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Javítsa Excel nyomtatási munkafolyamatát. Tanulja meg, hogyan hozhat létre nyomtatási előnézeteket az Aspose.Cells for .NET használatával részletes oktatóanyagunk segítségével."
 "linktitle": "Munkafüzet nyomtatási előnézete az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

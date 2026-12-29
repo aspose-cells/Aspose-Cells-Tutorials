@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan exportálhatsz rejtett munkalapokat Excel-fájlokból HTML-be az Aspose.Cells for .NET használatával. Biztosítsd az adatok teljes láthatóságát ezzel a részletes útmutatóval."
 "title": "Rejtett munkalapok exportálása HTML-be az Aspose.Cells for .NET használatával – Átfogó útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan javíthatja Excel-jelentéseit elnevezett célhelyekkel rendelkező PDF-könyvjelzők hozzáadásával az Aspose.Cells for .NET használatával. Ez az útmutató a telepítést, a beállítást és a gyakorlati kódpéldákat is bemutatja."
 "title": "PDF könyvjelzők létrehozása elnevezett célhelyekkel az Aspose.Cells .NET használatával – lépésről lépésre útmutató"

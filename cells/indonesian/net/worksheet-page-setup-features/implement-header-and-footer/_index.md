@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatsz be fejléceket és lábléceket Excel-munkafüzetekben az Aspose.Cells for .NET használatával egy lépésről lépésre bemutató oktatóanyag, gyakorlati példák és hasznos tippek segítségével."
 "linktitle": "Fejléc és lábléc megvalósítása a munkalapon"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

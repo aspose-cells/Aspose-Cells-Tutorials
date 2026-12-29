@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan hozhatsz létre adatjelölőkkel ellátott vonaldiagramot Excelben az Aspose.Cells for .NET használatával. Kövesd ezt a lépésről lépésre szóló útmutatót a diagramok egyszerű létrehozásához és testreszabásához."
 "linktitle": "Vonaldiagram létrehozása adatjelölővel"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan állíthatsz be megjegyzéseket táblázatokhoz Excelben az Aspose.Cells for .NET használatával egyszerű, lépésről lépésre bemutató útmutatónkkal."
 "linktitle": "Táblázat vagy lista megjegyzésének beállítása Excelben"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

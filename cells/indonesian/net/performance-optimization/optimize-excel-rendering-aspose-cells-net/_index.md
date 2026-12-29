@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengoptimalkan tampilan Excel menggunakan Aspose.Cells untuk .NET. Tingkatkan perataan dan ketepatan teks dalam PDF dan gambar dengan TextCrossType."
 "title": "Optimalkan Rendering Excel dengan Aspose.Cells .NET: Kuasai Penyelarasan dan Ketepatan Teks"

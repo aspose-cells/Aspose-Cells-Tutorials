@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengekspor komentar dari file Excel ke HTML menggunakan Aspose.Cells untuk .NET, memastikan semua anotasi dipertahankan."
 "title": "Ekspor Komentar Excel ke HTML Menggunakan Aspose.Cells untuk .NET"

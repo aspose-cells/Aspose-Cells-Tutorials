@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan kezelheti hatékonyan az Excel munkafüzeteket és munkalapokat az Aspose.Cells for .NET segítségével. Ez az oktatóanyag a munkafüzet-példányosítást, a cellaegyesítést, a szövegkörnyezetbe csomagolt szövegeket és egyebeket tárgyalja."
 "title": "Mester munkafüzet-manipuláció az Aspose.Cells for .NET segítségével – Átfogó útmutató a munkalapkezeléshez"

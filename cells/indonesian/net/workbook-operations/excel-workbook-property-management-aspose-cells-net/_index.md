@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan kezelheti az Excel-munkafüzetek tulajdonságait az Aspose.Cells .NET segítségével, beleértve az inicializálást, a lekérést és az egyéni tulajdonságok módosítását."
 "title": "Excel munkafüzet egyéni tulajdonságkezelése Aspose.Cells .NET használatával"

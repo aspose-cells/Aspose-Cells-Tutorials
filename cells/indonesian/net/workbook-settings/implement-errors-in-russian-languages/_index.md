@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Fedezze fel, hogyan valósíthat meg egyéni hibaértékeket és logikai értékeket egy adott nyelven, például oroszul, az Aspose.Cells for .NET használatával."
 "linktitle": "Hibakezelés és logikai érték implementálása orosz vagy más nyelveken"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

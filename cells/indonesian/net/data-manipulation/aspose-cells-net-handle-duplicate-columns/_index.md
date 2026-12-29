@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara menangani kolom duplikat di Excel menggunakan Aspose.Cells untuk .NET. Otomatiskan pembuatan buku kerja, kelola data, dan ekspor dengan mudah."
 "title": "Aspose.Cells .NET: Mengelola Kolom Duplikat di Buku Kerja Excel Secara Efisien"

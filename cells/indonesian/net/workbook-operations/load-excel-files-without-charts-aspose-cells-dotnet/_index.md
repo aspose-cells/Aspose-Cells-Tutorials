@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan tölthetsz be Excel fájlokat diagramadatok nélkül az Aspose.Cells for .NET használatával, amivel növelheted a teljesítményt és megtakaríthatod az erőforrásokat."
 "title": "Hatékony Excel fájlkezelés – Fájlok betöltése diagramok nélkül az Aspose.Cells .NET használatával"

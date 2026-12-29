@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan védheti bizalmas adatait Excel-fájlokban erős titkosítással az Aspose.Cells for .NET segítségével. Biztosítsa dokumentumai hatékony védelmét."
 "title": "Excel-fájlok védelme erős titkosítással az Aspose.Cells for .NET használatával – Átfogó útmutató"

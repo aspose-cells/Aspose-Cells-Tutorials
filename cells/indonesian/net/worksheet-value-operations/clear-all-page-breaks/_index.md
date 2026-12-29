@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Az Aspose.Cells for .NET segítségével könnyedén eltávolíthatod az összes oldaltörést egy Excel-munkalapon. Kövesd lépésről lépésre szóló útmutatónkat a zökkenőmentes, nyomtatásra kész munkalap-elrendezésért."
 "linktitle": "Törölje az összes oldaltörést a munkalapról az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

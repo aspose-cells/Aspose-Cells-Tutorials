@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengelola objek OLE yang tertanam di Excel menggunakan Aspose.Cells. Panduan ini mencakup pengaturan dan perolehan pengenal kelas, yang ideal untuk meningkatkan sistem manajemen dokumen."
 "title": "Panduan untuk Mengelola Objek OLE di Excel Menggunakan Aspose.Cells untuk .NET"

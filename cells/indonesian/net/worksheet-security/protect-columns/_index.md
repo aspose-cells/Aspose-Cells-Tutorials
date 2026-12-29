@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Ismerje meg, hogyan védheti meg az oszlopokat az Excelben az Aspose.Cells for .NET használatával. Kövesse ezt a részletes oktatóanyagot az Excel-táblázatok oszlopainak hatékony zárolásához."
 "linktitle": "Oszlopok védelme a munkalapban az Aspose.Cells használatával"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

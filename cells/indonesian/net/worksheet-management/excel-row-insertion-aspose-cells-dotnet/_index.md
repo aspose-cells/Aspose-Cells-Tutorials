@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan szúrhatsz be és tölthetsz ki hatékonyan sorokat Excelben az Aspose.Cells for .NET használatával, fejlesztve ezzel adatkezelési készségeidet."
 "title": "Sorok beszúrása és feltöltése Excelben az Aspose.Cells .NET segítségével – Átfogó útmutató"

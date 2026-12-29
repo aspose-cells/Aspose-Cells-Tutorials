@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tanuld meg, hogyan adhatsz hozzá menetes megjegyzéseket Excel-munkafüzetekhez az Aspose.Cells for .NET használatával ezzel a lépésről lépésre haladó oktatóanyaggal. Erőfeszítéseiddel fokozhatod az együttműködést."
 "linktitle": "Hozzáfűzött megjegyzések hozzáadása a munkalaphoz"
 "second_title": "Aspose.Cells .NET Excel feldolgozási API"

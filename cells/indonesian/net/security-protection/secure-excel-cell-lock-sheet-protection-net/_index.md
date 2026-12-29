@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan védheti Excel-adatait cellák zárolásával és munkalapok védelmével az Aspose.Cells for .NET segítségével. Kövesse átfogó útmutatónkat, hogy a bizalmas információk változatlanok maradjanak."
 "title": "Cellák zárolása és munkalapok védelme Excelben az Aspose.Cells for .NET használatával"
