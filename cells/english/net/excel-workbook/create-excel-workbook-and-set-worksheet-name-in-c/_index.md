@@ -52,7 +52,7 @@ tags:
 - C#
 - Aspose.Cells
 - Excel automation
-title: Create Excel workbook and set worksheet name in C# using Aspose.Cells
+title: Create a workbook and set worksheet name in C# using Aspose.Cells
 url: /net/excel-workbook/create-excel-workbook-and-set-worksheet-name-in-c/
 ---
 
@@ -60,7 +60,7 @@ url: /net/excel-workbook/create-excel-workbook-and-set-worksheet-name-in-c/
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Create Excel workbook and set worksheet name in C# using Aspose.Cells
+# Create a workbook and set worksheet name in C# using Aspose.Cells
 
 If you need to **create excel workbook** programmatically, this guide shows you exactly how. You’ll learn to set the worksheet name, add custom metadata, and save the file as a binary XLSB workbook—all in a few concise steps.
 

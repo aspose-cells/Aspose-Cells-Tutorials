@@ -1,6 +1,6 @@
 ---
-title: Apply Excel Autofilter and Validation with Aspose.Cells for .NET
-linktitle: Apply Excel Autofilter and Validation with Aspose.Cells for .NET
+title: Apply Excel Autofilter and Validation using Aspose.Cells API for .NET
+linktitle: Apply Excel Autofilter and Validation using Aspose.Cells API for .NET
 second_title: Aspose.Cells .NET Excel Processing API
 description: Unlock Excel data management with Aspose.Cells for .NET tutorials. Learn autofiltering and decimal validation to enhance your spreadsheets.
 weight: 32

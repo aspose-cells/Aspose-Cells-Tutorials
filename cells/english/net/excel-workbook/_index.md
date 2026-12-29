@@ -1,7 +1,7 @@
 ---
-title: Manipulate Excel Workbook with Aspose.Cells for .NET
-linktitle: Manipulate Excel Workbook with Aspose.Cells for .NET
-second_title: Aspose.Cells for .NET API Reference
+title: Create and Modify Excel Workbooks Using .NET
+linktitle: Create and Modify Excel Workbooks Using .NET
+second_title: Excel Workbook API Reference for .NET
 description: Explore Aspose.Cells for .NET tutorials to master working with Excel workbooks using step-by-step code examples.
 weight: 15
 url: /net/excel-workbook/

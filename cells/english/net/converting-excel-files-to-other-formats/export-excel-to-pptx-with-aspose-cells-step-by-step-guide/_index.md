@@ -53,7 +53,7 @@ tags:
 - Aspose.Cells
 - C#
 - PowerPoint automation
-title: How to Export Excel to PPTX using Aspose.Cells for .NET – step‑by‑step guide
+title: Export Excel to PPTX with Aspose.Cells for .NET – step‑by‑step guide
 url: /net/converting-excel-files-to-other-formats/export-excel-to-pptx-with-aspose-cells-step-by-step-guide/
 ---
 
