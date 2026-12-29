@@ -158,25 +158,20 @@ Gelişmiş özellikleri keşfedin [Aspose belgeleri](https://reference.aspose.co
 
 ## SSS Bölümü
 
-****  
-Java için Aspose.Cells'i nasıl yüklerim?
-- **A:** Kurulum bölümünde gösterildiği gibi Maven veya Gradle kullanarak bağımlılık olarak ekleyin.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Kurulum bölümünde gösterildiği gibi Maven veya Gradle kullanarak bağımlılık olarak ekleyin.
 
-****  
-Lisans olmadan Aspose.Cells'i kullanabilir miyim?
-- **A:** Evet, ancak bazı sınırlamalarla. Ücretsiz bir deneme, özelliklerini tam olarak değerlendirmenize yardımcı olabilir.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak bazı sınırlamalarla. Ücretsiz bir deneme, özelliklerini tam olarak değerlendirmenize yardımcı olabilir.
 
-****  
-Excel dosyalarını hangi formatlarda kaydedebilirim?
-- **A:** Aspose.Cells, XLS, XLSX ve CSV dahil olmak üzere çeşitli formatları destekler.
+**Excel dosyalarını hangi formatlarda kaydedebilirim?**  
+Aspose.Cells, XLS, XLSX ve CSV dahil olmak üzere çeşitli formatları destekler.
 
-****  
-Hücre stillerini nasıl daha fazla özelleştirebilirim?
-- **A:** Keşfedin `Style` yazı tipi boyutu veya rengi gibi ek yapılandırmalar için sınıf yöntemleri.
+**Hücre stillerini nasıl daha fazla özelleştirebilirim?**  
+Keşfedin `Style` yazı tipi boyutu veya rengi gibi ek yapılandırmalar için sınıf yöntemleri.
 
-****  
-Aspose.Cells büyük ölçekli uygulamalar için uygun mudur?
-- **A:** Evet, performans için optimize edilmiştir ve büyük veri kümelerini verimli bir şekilde işleyebilir.
+**Aspose.Cells büyük ölçekli uygulamalar için uygun mudur?**  
+Evet, performans için optimize edilmiştir ve büyük veri kümelerini verimli bir şekilde işleyebilir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

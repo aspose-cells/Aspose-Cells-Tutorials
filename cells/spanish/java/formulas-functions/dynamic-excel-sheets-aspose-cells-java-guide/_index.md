@@ -158,25 +158,20 @@ Explora las funciones avanzadas en el [Documentación de Aspose](https://referen
 
 ## Sección de preguntas frecuentes
 
-****  
-¿Cómo instalo Aspose.Cells para Java?
-- **A:** Agréguelo como una dependencia usando Maven o Gradle como se muestra en la sección de configuración.
+**¿Cómo instalo Aspose.Cells para Java?**  
+Agréguelo como una dependencia usando Maven o Gradle como se muestra en la sección de configuración.
 
-****  
-¿Puedo utilizar Aspose.Cells sin una licencia?
-- **A:** Sí, pero con algunas limitaciones. Una prueba gratuita te permitirá evaluar sus funciones a fondo.
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con algunas limitaciones. Una prueba gratuita te permitirá evaluar sus funciones a fondo.
 
-****  
-¿En qué formatos puedo guardar archivos de Excel?
-- **A:** Aspose.Cells admite varios formatos, incluidos XLS, XLSX y CSV.
+**¿En qué formatos puedo guardar archivos de Excel?**  
+Aspose.Cells admite varios formatos, incluidos XLS, XLSX y CSV.
 
-****  
-¿Cómo puedo personalizar aún más los estilos de celda?
-- **A:** Explora el `Style` Métodos de clase para configuraciones adicionales como tamaño o color de fuente.
+**¿Cómo puedo personalizar aún más los estilos de celda?**  
+Explora el `Style` Métodos de clase para configuraciones adicionales como tamaño o color de fuente.
 
-****  
-¿Es Aspose.Cells adecuado para aplicaciones a gran escala?
-- **A:** Sí, está optimizado para el rendimiento y puede manejar grandes conjuntos de datos de manera eficiente.
+**¿Es Aspose.Cells adecuado para aplicaciones a gran escala?**  
+Sí, está optimizado para el rendimiento y puede manejar grandes conjuntos de datos de manera eficiente.
 
 ## Recursos
 - **Documentación:** [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)
