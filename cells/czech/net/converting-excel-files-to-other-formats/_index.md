@@ -155,6 +155,9 @@ Naučte se uložit sešit jako CSV a exportovat data do TXT s vlastním formáto
 ### [Export Excel do PowerPointu s editovatelnými grafy v C#](./export-excel-to-powerpoint-with-editable-charts-in-c/)
 Naučte se exportovat Excel do PowerPointu a zachovat editovatelné grafy pomocí Aspose.Cells v C#.
 
+### [Export Excel do PPTX s Aspose.Cells – krok za krokem průvodce](./export-excel-to-pptx-with-aspose-cells-step-by-step-guide/)
+Naučte se, jak pomocí Aspose.Cells v .NET exportovat soubory Excel do formátu PPTX v podrobném krok‑za‑krokem průvodci.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

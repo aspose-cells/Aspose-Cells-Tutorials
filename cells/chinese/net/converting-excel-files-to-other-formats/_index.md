@@ -39,6 +39,9 @@
 
 - [在 .NET 中以 C# 完整指南将 Excel 导出为 PowerPoint](./export-excel-to-powerpoint-complete-c-guide/)：本教程提供完整的 C# 示例，演示如何使用 Aspose.Cells 将 Excel 工作表导出为 PowerPoint 演示文稿。
 
+### [Export Excel to PPTX with Aspose.Cells – step‑by‑step guide](./export-excel-to-pptx-with-aspose-cells-step-by-step-guide/)
+
+
 ### [在 .NET 中以编程方式将 CSV 转换为 JSON](./converting-csv-to-json/)
 学习如何在 .NET 中使用 Aspose.Cells 将 CSV 转换为 JSON。本指南包含数据转换的分步指南，并附有易于理解的代码示例。
 ### [在 .NET 中以编程方式将 Excel 文件转换为 DOCX](./converting-excel-file-to-docx/)

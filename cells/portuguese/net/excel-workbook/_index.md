@@ -121,8 +121,8 @@ Então, por que não aproveitar esta oportunidade para aprimorar suas habilidade
 | [Criar arquivo Excel programaticamente com C# – Guia passo a passo](./create-excel-file-programmatically-with-c-step-by-step-guide/) | Aprenda a criar arquivos Excel programaticamente usando C# e Aspose.Cells para .NET com este guia passo a passo. |
 | [Criar nova pasta de trabalho – Converter Markdown para Excel em C#](./create-new-workbook-convert-markdown-to-excel-in-c/) | Aprenda a criar uma nova pasta de trabalho e converter Markdown para Excel usando C# e Aspose.Cells para .NET. |
 | [Criar pasta de trabalho Excel e gravar dados em C# – Guia completo passo a passo](./create-excel-workbook-and-write-data-in-c-full-step-by-step/) | Aprenda a criar uma pasta de trabalho Excel e gravar dados usando C# com o Aspose.Cells para .NET neste tutorial passo a passo. |
-
 | [Criar pasta de trabalho Excel e salvá‑la em arquivo em C#](./create-excel-workbook-and-save-it-to-file-in-c/) | Aprenda a criar uma pasta de trabalho Excel e salvá‑la em um arquivo usando Aspose.Cells para .NET em C# passo a passo. |
+| [Criar pasta de trabalho Excel e definir nome da planilha em C#](./create-excel-workbook-and-set-worksheet-name-in-c/) | Aprenda a criar uma pasta de trabalho Excel e definir o nome da planilha usando Aspose.Cells para .NET em C#. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

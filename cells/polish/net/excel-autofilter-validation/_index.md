@@ -36,6 +36,8 @@ Dowiedz się, jak bez wysiłku automatycznie filtrować wiersze programu Excel z
 Dowiedz się, jak wdrożyć walidację danych dziesiętnych w programie Excel przy użyciu Aspose.Cells dla .NET dzięki naszemu łatwemu w użyciu przewodnikowi. Zwiększ integralność danych bez wysiłku.
 ### [Usunięcie AutoFiltra z Excela – Kompletny przewodnik C#](./remove-autofilter-from-excel-complete-c-guide/)
 Dowiedz się, jak w pełni usunąć AutoFilter z arkusza Excel przy użyciu Aspose.Cells w C#.
+### [Jak usunąć autofilter z Excela przy użyciu Aspose.Cells](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+Dowiedz się, jak usunąć AutoFilter z arkusza Excel przy pomocy Aspose.Cells w .NET, krok po kroku.
 ### [Jak usunąć autofilter z tabel Excel w C#](./how-to-remove-autofilter-from-excel-tables-using-c/)
 Dowiedz się, jak w pełni usunąć autofilter z tabel w Excelu przy użyciu Aspose.Cells w C#.
 ### [Pobierz pierwszą tabelę z skoroszytu Excel w C# – kompletny przewodnik](./get-first-table-from-excel-workbook-in-c-complete-guide/)

@@ -42,6 +42,9 @@ Bagi mereka yang membutuhkan keluaran khusus, Aspose.Cells mendukung konversi TI
 Aspose.Cells untuk .NET menyederhanakan transformasi dokumen, memungkinkan pengembang untuk mengotomatiskan proses dan menghemat waktu pada konversi di berbagai format.
 
 ## Tutorial Mengonversi File Excel ke Format Lain
+### [Export Excel to PPTX with Aspose.Cells – step‑by‑step guide](./export-excel-to-pptx-with-aspose-cells-step-by-step-guide/)
+
+
 ### [Mengonversi CSV ke JSON secara Terprogram di .NET](./converting-csv-to-json/)
 Pelajari cara mengonversi CSV ke JSON di .NET menggunakan Aspose.Cells. Panduan langkah demi langkah untuk transformasi data dengan contoh kode yang mudah diikuti.
 ### [Mengonversi File Excel ke DOCX Secara Terprogram di .NET](./converting-excel-file-to-docx/)

@@ -63,6 +63,8 @@ Leer hoe u Excel-bestanden naar PDF/A-1a kunt converteren voor archivering met A
 Leer hoe je JSON programmatisch naar CSV converteert in .NET met Aspose.Cells. Volg onze stapsgewijze handleiding voor een naadloze datatransformatie.
 ### [Excel-bestand programmatisch naar PPTX converteren in .NET](./converting-excel-file-to-pptx/)
 Leer hoe u met Aspose.Cells voor .NET programmatisch een Excel-bestand naar een PowerPoint-presentatie (PPTX) kunt converteren met behulp van deze stapsgewijze handleiding.
+### [Excel exporteren naar PPTX met Aspose.Cells – stapsgewijze gids](./export-excel-to-pptx-with-aspose-cells-step-by-step-guide/)
+Leer stap voor stap hoe u Excel-werkbladen naar PPTX-bestanden exporteert met Aspose.Cells in .NET.
 ### [Cellen omwikkelen en Excel naar PowerPoint converteren in C#](./how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
 Leer hoe u cellen kunt omwikkelen en een Excel-werkblad naar PowerPoint converteert met C# en Aspose.Cells.
 ### [Excel exporteren naar PowerPoint – Complete C#-gids](./export-excel-to-powerpoint-complete-c-guide/)

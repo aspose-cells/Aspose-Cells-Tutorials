@@ -68,6 +68,8 @@ Aprenda a converter JSON para CSV programaticamente em .NET usando Aspose.Cells.
 Aprenda a converter arquivos XLSX para CSV usando C# e Aspose.Cells, com um guia passo a passo detalhado.
 ### [Convertendo arquivo Excel para PPTX programaticamente no .NET](./converting-excel-file-to-pptx/)
 Aprenda como converter um arquivo do Excel em uma apresentação do PowerPoint (PPTX) programaticamente usando o Aspose.Cells para .NET com este guia passo a passo.
+### [Exportar Excel para PPTX com Aspose.Cells – guia passo a passo](./export-excel-to-pptx-with-aspose-cells-step-by-step-guide/)
+Aprenda a exportar planilhas do Excel para arquivos PPTX usando Aspose.Cells, com exemplos de código detalhados em C#.
 ### [Criar PowerPoint a partir do Excel – Guia passo a passo em C#](./create-powerpoint-from-excel-step-by-step-c-guide/)
 Aprenda a criar apresentações PowerPoint a partir de arquivos Excel usando Aspose.Cells para .NET com este guia passo a passo em C#.
 ### [Convertendo Excel para PowerPoint – Guia Completo em C#](./convert-excel-to-powerpoint-with-c-complete-guide/)

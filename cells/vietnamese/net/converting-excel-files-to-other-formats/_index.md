@@ -49,6 +49,7 @@ Tìm hiểu cách chuyển đổi CSV sang JSON trong .NET bằng Aspose.Cells. 
 Tìm hiểu cách chuyển đổi tệp Excel sang DOCX theo chương trình bằng Aspose.Cells cho .NET trong hướng dẫn từng bước này. Hoàn hảo để tạo báo cáo và chia sẻ dữ liệu.
 ### [Chuyển đổi tệp Excel sang Word theo chương trình trong .NET](./convert-excel-to-word-complete-guide-with-c/)
 Tìm hiểu cách chuyển đổi tệp Excel sang Word bằng C# với Aspose.Cells cho .NET trong hướng dẫn chi tiết từng bước.
+
 ### [Chuyển đổi tệp Excel sang HTML bằng Tooltip trong .NET](./converting-excel-file-to-html-with-tooltip/)
 Chuyển đổi Excel sang HTML với chú giải công cụ bằng Aspose.Cells cho .NET trong vài bước đơn giản. Nâng cao ứng dụng web của bạn với dữ liệu Excel tương tác một cách dễ dàng.
 
@@ -62,26 +63,39 @@ Tìm hiểu cách chuyển đổi tệp Excel sang PDF/A-1a cho mục đích lư
 Tìm hiểu cách chuyển đổi JSON sang CSV theo chương trình trong .NET bằng Aspose.Cells. Làm theo hướng dẫn từng bước của chúng tôi để đảm bảo chuyển đổi dữ liệu liền mạch.
 
 ### [Chuyển đổi tệp Excel sang PPTX theo chương trình trong .NET](./converting-excel-file-to-pptx/)
+### [Xuất Excel sang PPTX với Aspose.Cells – hướng dẫn từng bước](./export-excel-to-pptx-with-aspose-cells-step-by-step-guide/)
+Hướng dẫn chi tiết cách xuất tệp Excel thành PPTX bằng Aspose.Cells trong C# qua các bước thực tế.
+
 ### [Tạo PowerPoint từ Excel – Hướng dẫn từng bước C#](./create-powerpoint-from-excel-step-by-step-c-guide/)
 Hướng dẫn chi tiết cách chuyển đổi dữ liệu Excel thành bản trình chiếu PowerPoint bằng C# và Aspose.Cells.
+
 ### [Chuyển đổi Excel sang PowerPoint – Hướng dẫn đầy đủ C#](./convert-excel-to-powerpoint-with-c-complete-guide/)
 Hướng dẫn chi tiết cách chuyển đổi tệp Excel sang PowerPoint bằng C# và Aspose.Cells, bao gồm các ví dụ mã đầy đủ.
+
 ### [Chuyển đổi XLSX sang CSV trong C# – Hướng dẫn chi tiết từng bước](./convert-xlsx-to-csv-in-c-complete-step-by-step-guide/)
 Hướng dẫn từng bước để chuyển đổi tệp XLSX sang CSV bằng C# sử dụng Aspose.Cells cho .NET.
+
 ### [Cách xuất Excel sang PowerPoint – Hướng dẫn đầy đủ C#](./how-to-export-excel-to-powerpoint-complete-c-guide/)
 Hướng dẫn chi tiết cách xuất dữ liệu Excel sang bản trình chiếu PowerPoint bằng C# và Aspose.Cells.
+
 ### [Xuất Excel sang PowerPoint với Aspose.Cells – hướng dẫn lập trình đầy đủ](./export-excel-to-powerpoint-with-aspose-cells-complete-progra/)
 Hướng dẫn chi tiết cách xuất dữ liệu Excel sang bản trình chiếu PowerPoint bằng Aspose.Cells cho .NET.
+
 ### [Cách xuất Excel sang PowerPoint – Hướng dẫn đầy đủ](./how-to-export-excel-to-powerpoint-complete-guide/)
 Hướng dẫn chi tiết cách chuyển đổi tệp Excel sang bản trình chiếu PowerPoint bằng Aspose.Cells cho .NET.
+
 ### [Cách lưu Excel thành PowerPoint – Hướng dẫn đầy đủ](./how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 Hướng dẫn chi tiết cách lưu sổ làm việc Excel thành bản trình chiếu PowerPoint bằng C# và Aspose.Cells.
+
 ### [Cách lưu Excel thành PowerPoint – Hướng dẫn đầy đủ C#](./how-to-save-excel-as-powerpoint-complete-c-guide/)
 Hướng dẫn chi tiết cách lưu sổ làm việc Excel thành bản trình chiếu PowerPoint bằng C# và Aspose.Cells.
+
 ### [Cách lưu Excel thành PowerPoint – Hướng dẫn đầy đủ](./how-to-save-excel-as-powerpoint-complete-guide/)
 Hướng dẫn chi tiết cách chuyển đổi tệp Excel sang bản trình chiếu PowerPoint bằng Aspose.Cells cho .NET.
+
 ### [Cách lưu Excel thành PowerPoint – Hướng dẫn đầy đủ C#](./how-to-save-excel-as-powerpoint-complete-c-guide/)
 Hướng dẫn chi tiết cách lưu sổ làm việc Excel thành bản trình chiếu PowerPoint bằng C# và Aspose.Cells.
+
 ### [Chỉ định HTML CrossType trong chương trình HTML đầu ra trong .NET](./specifying-html-crosstype-in-output-html/)
 Tìm hiểu cách chỉ định HTML CrossType trong Aspose.Cells cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để chuyển đổi tệp Excel sang HTML một cách chính xác.
 

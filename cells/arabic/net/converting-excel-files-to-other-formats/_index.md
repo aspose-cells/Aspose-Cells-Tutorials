@@ -38,6 +38,9 @@
 - [تحويل Excel إلى PowerPoint وتحديد منطقة الطباعة](./convert-excel-to-powerpoint-and-set-print-area/)تعرف على كيفية تحويل ملفات Excel إلى PowerPoint وتحديد منطقة الطباعة باستخدام Aspose.Cells لـ .NET.
 
 - [تتبع تقدم تحويل المستندات لـ TIFF برمجيًا في .NET](./tracking-document-conversion-progress-for-tiff/):تتبع وإدارة تحويلات ملفات TIFF، وهي أداة قيمة لإنشاء أرشيفات تعتمد على الصور.
+### [Export Excel to PPTX with Aspose.Cells – step‑by‑step guide](./export-excel-to-pptx-with-aspose-cells-step-by-step-guide/)
+
+
 ### [تحديد منطقة الطباعة في Excel وتصديرها إلى PowerPoint – دليل خطوة بخطوة](./set-print-area-in-excel-and-export-to-powerpoint-step-ste/)
 تعلم كيفية تحديد منطقة الطباعة في ملف Excel وتصديره إلى عرض PowerPoint باستخدام Aspose.Cells for .NET خطوة بخطوة.
 

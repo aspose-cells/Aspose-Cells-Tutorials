@@ -65,6 +65,9 @@ Leer hoe u de autofilter in Excel verwijdert met C# en Aspose.Cells in deze voll
 ### [Hoe u autofilter in Excel uitschakelt met C# – volledige gids](./how-to-disable-autofilter-in-excel-with-c-complete-guide/)
 Leer hoe u met Aspose.Cells in .NET een autofilter in een Excel‑werkblad uitschakelt, stap voor stap uitgelegd.
 
+### [Hoe autofilter uit Excel te verwijderen met Aspose.Cells](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+Leer hoe u met Aspose.Cells in .NET een autofilter uit een Excel‑werkblad verwijdert, stap voor stap uitgelegd.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

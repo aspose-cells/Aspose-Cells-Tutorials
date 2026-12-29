@@ -92,14 +92,6 @@ Jadi, mengapa tidak memanfaatkan kesempatan ini untuk meningkatkan keterampilan 
 | [Buat Buku Kerja Excel C# – Panduan Lengkap dengan Fungsi Expand](./create-excel-workbook-c-full-guide-with-expand-function/) | Pelajari cara membuat buku kerja Excel dengan C# secara lengkap, termasuk penggunaan fungsi Expand untuk memperluas data secara dinamis. |
 | [Buat workbook Excel dan tambahkan tanggal ke lembar kerja di C#](./create-excel-workbook-and-add-date-to-worksheet-in-c/) | Pelajari cara membuat workbook Excel dan menambahkan tanggal ke lembar kerja menggunakan C# dengan Aspose.Cells. |
 | [Buat workbook Excel dan simpan ke file di C#](./create-excel-workbook-and-save-it-to-file-in-c/) | Pelajari cara membuat workbook Excel dan menyimpannya ke file menggunakan C# dengan Aspose.Cells dalam panduan langkah demi langkah. |
-
-
-
-
-
-
-
-
 | [Buat Workbook Excel dengan Tabel Bergaya – Panduan Langkah‑demi‑Langkah](./create-excel-workbook-with-styled-table-step-by-step-guide/) | Pelajari cara membuat workbook Excel dengan tabel bergaya menggunakan Aspose.Cells untuk .NET dalam panduan langkah demi langkah. |
 | [Buat Buku Kerja Baru di C# – Tambahkan Rumus dan Simpan File Excel](./create-new-workbook-in-c-add-formula-and-save-excel-file/) | Pelajari cara membuat buku kerja baru di C#, menambahkan rumus, dan menyimpan file Excel menggunakan Aspose.Cells. |
 | [Buat Buku Kerja Excel C# – Hasilkan XLSX dari JSON](./create-excel-workbook-c-generate-xlsx-from-json/) | Pelajari cara membuat buku kerja Excel dengan C# dan mengonversi data JSON menjadi file XLSX menggunakan Aspose.Cells. |
@@ -113,7 +105,8 @@ Jadi, mengapa tidak memanfaatkan kesempatan ini untuk meningkatkan keterampilan 
 | [Buat Buku Kerja Baru – Konversi Markdown ke Excel dengan C#](./create-new-workbook-convert-markdown-to-excel-in-c/) | Pelajari cara membuat buku kerja baru dan mengonversi file Markdown menjadi Excel menggunakan C# dengan Aspose.Cells. |
 | [Cara Membuat Workbook di C# – Menulis Nilai & Memformat Angka](./how-to-create-workbook-in-c-write-value-format-number/) | Pelajari cara membuat workbook di C#, menulis nilai, dan memformat angka menggunakan Aspose.Cells untuk .NET. |
 | [Buat Buku Kerja Excel dengan Aspose.Cells – Panduan Lengkap](./create-excel-workbook-with-aspose-cells-full-guide/) | Pelajari cara membuat buku kerja Excel dari awal menggunakan Aspose.Cells dengan panduan lengkap langkah demi langkah. |
-| [Buat Buku Kerja Excel dan Tulis Data di C# – Panduan Lengkap Langkah demi Langkah](./create-excel-workbook-and-write-data-in-c-full-step-by-step/) | Pelajari cara membuat buku kerja Excel dan menulis data menggunakan C# dengan panduan langkah demi langkah lengkap. |  
+| [Buat Buku Kerja Excel dan Tulis Data di C# – Panduan Lengkap Langkah demi Langkah](./create-excel-workbook-and-write-data-in-c-full-step-by-step/) | Pelajari cara membuat buku kerja Excel dan menulis data menggunakan C# dengan panduan langkah demi langkah lengkap. |
+| [Buat workbook Excel dan atur nama lembar kerja di C#](./create-excel-workbook-and-set-worksheet-name-in-c/) | Pelajari cara membuat workbook Excel dan mengatur nama lembar kerja menggunakan C# dengan Aspose.Cells. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

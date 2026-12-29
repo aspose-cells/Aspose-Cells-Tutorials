@@ -45,6 +45,9 @@
 Aspose.Cells สำหรับ .NET ทำให้การแปลงเอกสารเป็นเรื่องง่าย ช่วยให้นักพัฒนาสามารถดำเนินกระบวนการอัตโนมัติ และประหยัดเวลาในการแปลงเอกสารในรูปแบบต่างๆ
 
 ## บทช่วยสอนการแปลงไฟล์ Excelเป็นรูปแบบอื่น
+### [Export Excel to PPTX with Aspose.Cells – step‑by‑step guide](./export-excel-to-pptx-with-aspose-cells-step-by-step-guide/)
+
+
 ### [การแปลง CSV เป็น JSON ด้วยโปรแกรมใน .NET](./converting-csv-to-json/)
 เรียนรู้วิธีการแปลง CSV เป็น JSON ใน .NET โดยใช้ Aspose.Cells คำแนะนำทีละขั้นตอนสำหรับการแปลงข้อมูลพร้อมตัวอย่างโค้ดที่ทำตามได้ง่าย
 ### [การแปลงไฟล์ Excel เป็น DOCX ด้วยโปรแกรมใน .NET](./converting-excel-file-to-docx/)

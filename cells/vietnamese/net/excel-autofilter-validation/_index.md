@@ -64,6 +64,8 @@ Khám phá cách ẩn các mũi tên lọc trong Excel bằng C# với Aspose.Ce
 Hướng dẫn cách thêm bảng vào Excel, xóa bộ lọc tự động và lưu tệp bằng Aspose.Cells cho .NET.
 ### [Xóa bộ lọc tự động khỏi Excel trong C# – hướng dẫn đầy đủ](./remove-autofilter-from-excel-in-c-complete-guide/)
 Hướng dẫn chi tiết cách loại bỏ nút AutoFilter trong Excel bằng C# với Aspose.Cells cho .NET.
+### [Cách xóa AutoFilter khỏi Excel bằng Aspose.Cells](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+Hướng dẫn chi tiết cách loại bỏ AutoFilter trong Excel bằng Aspose.Cells cho .NET.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

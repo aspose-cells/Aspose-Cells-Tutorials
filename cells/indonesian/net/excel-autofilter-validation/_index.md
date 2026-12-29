@@ -64,6 +64,8 @@ Pelajari cara menyembunyikan panah filter di Excel menggunakan C# dengan Aspose.
 Pelajari cara menambahkan tabel ke Excel, menghapus autofilter, dan menyimpan file menggunakan Aspose.Cells for .NET.
 ### [Hapus autofilter dari Excel di C# – panduan lengkap](./remove-autofilter-from-excel-in-c-complete-guide/)
 Pelajari cara menghapus autofilter di Excel menggunakan Aspose.Cells dengan C# dalam panduan lengkap ini.
+### [Cara menghapus autofilter dari Excel dengan Aspose.Cells](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+Panduan lengkap menghapus autofilter dari Excel menggunakan Aspose.Cells dengan contoh kode C#.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

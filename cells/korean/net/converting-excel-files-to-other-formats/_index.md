@@ -40,6 +40,9 @@
 Aspose.Cells for .NET은 문서 변환을 간소화하여 개발자가 프로세스를 자동화하고 다양한 형식에 대한 변환 시간을 절약할 수 있도록 해줍니다.
 
 ## Excel 파일을 다른 형식으로 변환하는 방법 튜토리얼
+### [Export Excel to PPTX with Aspose.Cells – step‑by‑step guide](./export-excel-to-pptx-with-aspose-cells-step-by-step-guide/)
+
+
 ### [Create PowerPoint from Excel with Aspose.Cells – step‑by‑step guide](./create-powerpoint-from-excel-with-aspose-cells-step-by-step/)
 
 

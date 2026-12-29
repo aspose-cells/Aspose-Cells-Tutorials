@@ -66,6 +66,8 @@ Naučte se, jak přidat tabulku, vymazat automatický filtr a uložit soubor v E
 Naučte se, jak pomocí Aspose.Cells v .NET kompletně odstranit automatický filtr v Excelu a upravit uživatelské rozhraní.
 ### [Odstranění AutoFiltru v Excelu pomocí C# – krok‑za‑krokem průvodce](./remove-autofilter-in-excel-with-c-step-by-step-guide/)
 Naučte se, jak pomocí Aspose.Cells v .NET odstranit AutoFilter v Excelu pomocí podrobného krok‑za‑krokem průvodce.
+### [Jak odstranit automatický filtr z Excelu pomocí Aspose.Cells](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+Naučte se, jak pomocí Aspose.Cells v .NET odstranit automatický filtr z Excelu v podrobném průvodci.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

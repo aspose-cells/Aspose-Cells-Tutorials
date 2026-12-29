@@ -64,6 +64,8 @@ Scopri come nascondere le frecce di filtro in Excel con C# usando Aspose.Cells p
 Scopri come aggiungere una tabella a Excel con C#, rimuovere l'autofiltro e salvare il file usando Aspose.Cells per .NET.
 ### [Rimuovi il filtro automatico da Excel in C# – guida completa](./remove-autofilter-from-excel-in-c-complete-guide/)
 Scopri come rimuovere il filtro automatico da un foglio Excel usando Aspose.Cells per .NET con C# in questa guida completa.
+### [Come rimuovere l'AutoFilter da Excel con Aspose.Cells](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+Scopri come rimuovere l'AutoFilter da un foglio Excel usando Aspose.Cells per .NET con questa guida dettagliata passo passo.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

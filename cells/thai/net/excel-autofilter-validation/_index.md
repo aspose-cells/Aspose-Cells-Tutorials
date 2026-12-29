@@ -60,6 +60,8 @@
 
 ### [วิธีปิด AutoFilter ใน Excel ด้วย C# – คู่มือฉบับสมบูรณ์](./how-to-disable-autofilter-in-excel-with-c-complete-guide/)
 เรียนรู้วิธีปิดการทำงานของ AutoFilter ในไฟล์ Excel ด้วย Aspose.Cells และ C# อย่างละเอียดและง่ายดาย
+### [วิธีลบ Autofilter จาก Excel ด้วย Aspose.Cells](./how-to-remove-autofilter-from-excel-with-aspose-cells/)
+เรียนรู้วิธีลบ Autofilter จากไฟล์ Excel ด้วย Aspose.Cells ใน .NET อย่างละเอียดและง่ายดาย
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
