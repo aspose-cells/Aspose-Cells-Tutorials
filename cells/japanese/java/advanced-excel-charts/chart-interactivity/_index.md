@@ -1,21 +1,25 @@
 ---
-date: 2026-08-21
-description: Aspose.Cells for Java を使用して、Excel charts にtooltips、data labels を追加し、chart
-  type を変更する方法を学びます – インタラクティブな例を交えたステップバイステップガイド
+date: 2026-12-28
+description: Aspose.Cells for Java を使用して、Excelチャートに tooltips、data labels を追加し、chart
+  type を変更する方法を学びます – インタラクティブな例を用いたステップバイステップガイド
+images:
+- /java/advanced-excel-charts/chart-interactivity/og-image.png
 keywords:
 - how to add tooltips
-- how to change chart type
-- how to add data labels
-lastmod: 2026-08-21
+- how to change chart
+- add data labels excel
+- how to add labels
+- export chart to html
+lastmod: 2026-12-28
 linktitle: Excel Chart Type を変更
-og_description: Aspose.Cells for Java を使用して、Excel charts にtooltips、data labels を追加し、chart
-  type を変更する方法を学びます – インタラクティブな例を交えたステップバイステップガイド
+og_description: Aspose.Cells for Java を使用して、Excelチャートに tooltips、data labels を追加し、chart
+  type を変更する方法を学びます – インタラクティブで export‑ready なチャートを Web dashboards 用に作成する方法を示す、詳細なステップバイステップガイド
 og_image_alt: 'Developer guide: Adding tooltips and data labels to Excel charts with
   Aspose.Cells for Java'
-og_title: JavaでExcel chartsにtooltipsとdata labelsを追加する方法
+og_title: JavaでExcelチャートに tooltips と data labels を追加する方法
 schemas:
 - author: Aspose
-  dateModified: '2026-08-21'
+  dateModified: '2026-12-28'
   description: Learn how to add tooltips, data labels, and change chart type in Excel
     charts using Aspose.Cells for Java – step‑by‑step guide with interactive examples.
   headline: How to add tooltips and data labels to Excel charts in Java
@@ -42,44 +46,46 @@ tags:
 - Excel interactivity
 - tooltips
 - data labels
-title: JavaでExcel chartsにtooltipsとdata labelsを追加する方法
+title: JavaでExcelチャートに tooltips と data labels を追加する方法
 url: /ja/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-# Excelチャートにデータ ラベルを追加し、チャート タイプを変更する – Aspose.Cells Java
+# Excelチャートにデータラベルを追加し、チャートタイプを変更する – Aspose.Cells Java
 
-インタラクティブなチャートは Excel レポートに新たな洞察レベルをもたらし、**ツールチップの追加方法** により情報が瞬時に読み取れます。このチュートリアルでは **Excelチャートにデータ ラベルを追加** し、**チャート タイプを変更** し、Aspose.Cells を使用したインタラクティブな Java ソリューションの作成方法を学びます。また、ツールチップの追加とシンプルなドリルダウン ハイパーリンクの設定方法も紹介します。
+インタラクティブなチャートは、Excelレポートに新たな洞察レベルを提供し、**ツールチップの追加方法**により情報が瞬時に読み取れます。このチュートリアルでは、**Excelチャートにデータラベルを追加する**方法、**チャートタイプを変更する**方法、そして Aspose.Cells を使用したインタラクティブな Java ソリューションの作成方法を学びます。また、ツールチップの追加方法と、シンプルなドリルダウンハイパーリンクの設定方法も示し、視聴者がデータを深く探索できるようにします。
 
 ## クイック回答
-- **使用されているライブラリは何ですか？** Aspose.Cells for Java  
-- **チャート タイプを変更できますか？** はい – チャート作成時に `ChartType` 列挙型を変更するだけです。  
-- **チャートにツールチップを追加する方法は？** データ ラベル API (`setHasDataLabels(true)`) を使用し、値の表示を有効にします。  
-- **ドリルダウンはサポートされていますか？** データ ポイントにハイパーリンクを付与することで基本的なドリルダウン 動作を実装できます。  
-- **前提条件は？** Java IDE、Aspose.Cells JAR、サンプル データを含む Excel ファイル。
+- **使用されているライブラリは？** Aspose.Cells for Java  
+- **チャートタイプを変更できますか？** はい – チャート作成時に `ChartType` 列挙体を変更するだけです。  
+- **チャートにツールチップを追加するには？** データラベル API（`setHasDataLabels(true)`）を使用し、値の表示を有効にします。  
+- **ドリルダウンはサポートされていますか？** データポイントにハイパーリンクを付与することで、基本的なドリルダウン動作を実現できます。  
+- **前提条件は？** Java IDE、Aspose.Cells JAR、サンプルデータを含む Excel ファイルです。
 
 ## ツールチップの追加方法とは？
-**ツールチップの追加方法** とは、Excel チャート上でデータ ポイントにマウスオーバーした際に、その値やカスタム情報を表示するテキストを有効にするプロセスです。Aspose.Cells ではチャートのデータ ラベル設定を通じて実現します。ツールチップはユーザーがデータをすばやく理解できるようにし、チャートを乱雑にせずに情報を提供でき、フォントや色、書式もカスタマイズ可能です。
 
-## Aspose.Cellsでインタラクティブチャートを使用する理由
-Aspose.Cells は **50 以上の入力および出力形式**（XLSX、CSV、PDF、HTML など）をサポートし、**1 000 シート以上** のブックをメモリ全体にロードせずに処理できるため、エンタープライズ向けレポートの高速サーバーサイド チャート生成が可能です。インタラクティブチャートはハイパーリンク埋め込み、動的データ更新、Web フレンドリー形式へのエクスポートを可能にし、ダッシュボードやレポート ポータルに最適です。
+**ツールチップの追加方法**は、Excelチャート上でデータポイントの値やカスタム情報をホバー時に表示するテキストを有効にするプロセスです。Aspose.Cells では、チャートのデータラベル設定を通じて実現します。ツールチップは、チャートを乱雑にせずにユーザーがデータを迅速に理解できるよう支援し、フォント、色、フォーマットなどをカスタマイズ可能です。
+
+## Aspose.Cells でインタラクティブチャートを使用する理由
+
+Aspose.Cells は **50 以上の入力および出力フォーマット**（XLSX、CSV、PDF、HTML など）をサポートし、**1 000 シート以上** のブックをメモリに全体をロードせずに処理でき、エンタープライズレポーティング向けに高速なサーバーサイドのチャート生成を実現します。インタラクティブチャートはハイパーリンクの埋め込み、動的データ更新、Web フレンドリーな形式へのエクスポートを可能にし、ダッシュボードやレポートポータルに最適です。
 
 ## 前提条件
 
-開始する前に以下を用意してください。
+開始する前に、以下が揃っていることを確認してください：
 
 - Java 開発環境（JDK 8 以上推奨）  
-- Aspose.Cells for Java ライブラリ（[Aspose.Cells for Java ダウンロードページ](https://releases.aspose.com/cells/java/) から取得）  
-- 可視化したいデータを含むサンプル ワークブック（`data.xlsx`）
+- Aspose.Cells for Java ライブラリ（[Aspose.Cells for Java ダウンロードページ](https://releases.aspose.com/cells/java/) からダウンロード）  
+- 可視化したいデータを含むサンプルブック (`data.xlsx`)
 
 ## 手順 1: Java プロジェクトの設定
 
-1. お好みの IDE（IntelliJ IDEA、Eclipse など）で新規 Java プロジェクトを作成します。  
+1. お好みの IDE（IntelliJ IDEA、Eclipse など）で新しい Java プロジェクトを作成します。  
 2. Aspose.Cells JAR をプロジェクトのビルドパスまたは Maven/Gradle の依存関係に追加します。
 
 ## 手順 2: データのロード
 
-チャートを操作するには、まずワークブックをメモリにロードする必要があります。
+チャートを操作するには、まずブックをメモリにロードする必要があります。
 
 `Workbook` クラスは Excel ファイルを表し、`Worksheet` はそのファイル内の単一シートを表します。
 
@@ -89,15 +95,15 @@ Workbook workbook = new Workbook("data.xlsx");
 Worksheet worksheet = workbook.getWorksheets().get(0);
 ```
 
-## Aspose.Cellsでチャート タイプを変更する方法
+## Aspose.Cells でチャートタイプを変更する方法
 
-目的の `ChartType` 列挙型で新しいチャートを作成します。Aspose.Cells は既存チャートのタイプをインプレースで変更しないため、正しいタイプの新しいチャートを追加し、必要に応じて古いチャートを削除する必要があります。この方法により、すべての系列と軸が新しいビジュアル表現に合わせて正しく再構築されます。
+目的の `ChartType` 列挙体で新しいチャートを作成します。Aspose.Cells は既存のチャートタイプをインプレースで変更しないため、正しいタイプの新しいチャートを追加し、必要に応じて古いチャートを削除する必要があります。この方法により、すべての系列と軸が新しいビジュアル表現に合わせて正しく再構築されます。
 
 ## 手順 3: チャートの作成（およびタイプの変更）
 
-分析に適した任意のチャート タイプを選択できます。以下では **縦棒チャート** を作成しますが、`ChartType` 列挙型を変更すれば簡単に折れ線、円、棒などに切り替えられます。
+分析に適した任意のチャートタイプを選択できます。以下では **縦棒チャート** を作成しますが、`ChartType` 列挙体を変更するだけで、ライン、円、棒チャートなどに簡単に切り替えられます。
 
-`Chart` オブジェクトはワークシート内のデータの視覚表現を構成するメソッドを提供します。
+`Chart` オブジェクトは、ワークシート内のデータの視覚表現を構成するメソッドを提供します。
 
 ```java
 // Create a column chart
@@ -105,13 +111,13 @@ int chartIndex = worksheet.getCharts().add(ChartType.COLUMN, 5, 0, 15, 5);
 Chart chart = worksheet.getCharts().get(chartIndex);
 ```
 
-> **プロのコツ:** Excel のチャート タイプを変更するには、`ChartType.COLUMN` を `ChartType.LINE`、`ChartType.PIE` などに置き換えてください。
+> **プロのコツ:** **Excel のチャートタイプを変更**するには、`ChartType.COLUMN` を `ChartType.LINE`、`ChartType.PIE` などに置き換えます。
 
-## Excelチャートにツールチップを追加する方法
+## Excel チャートにツールチップを追加する方法
 
-チャートをロードし、データ ラベルを有効にして `showValue` フラグを設定します。これにより、ユーザーがデータ ポイント上にマウスを置くと、基になるセルの値がツールチップとして表示されます。フォント、色、背景もレポートのスタイルに合わせてカスタマイズ可能です。
+チャートをロードし、データラベルを有効にして `showValue` フラグを設定します。これにより、レンダリングされた Excel ファイルまたは HTML ビューでユーザーがデータポイントにホバーすると、基になるセルの値がツールチップとして表示されます。また、ツールチップのフォント、色、背景をレポートのスタイルに合わせてカスタマイズすることも可能です。
 
-`DataLabel` クラスはデータ ラベル（ツールチップとしても機能）の外観と内容を制御します。
+`DataLabel` クラスはデータラベルの外観と内容を制御し、ツールチップとしても機能します。
 
 ```java
 // Enable tooltips for data points
@@ -123,7 +129,7 @@ chart.getNSeries().get(0).getPoints().getDataLabels().setShowValue(true);
 
 ### 4.1. ツールチップの追加（チャートにツールチップを追加）
 
-ユーザーがデータ ポイントにマウスオーバーしたときにツールチップが表示されます。以下のコードはデータ ラベルを有効にし、値をツールチップとして表示します。
+ユーザーがデータポイントにホバーするとツールチップが表示されます。以下のコードはデータラベルを有効にし、値をツールチップとして表示します。
 
 ```java
 // Enable data labels for data points
@@ -131,19 +137,19 @@ chart.getNSeries().get(0).getPoints().setHasDataLabels(true);
 chart.getNSeries().get(0).getPoints().getDataLabels().setShowLabelAsDataCallout(true);
 ```
 
-### 4.2. データ ラベルの追加 – **Excelチャートにデータ ラベルを追加**
+### 4.2. データラベルの追加 – **Excel チャートにデータラベルを追加**
 
-データ ラベルはチャート上に永続的な視覚的手がかりを提供します。可読性向上のために呼び出し線として表示することも可能です。
+データラベルはチャート上に永続的な視覚的ヒントを提供します。可読性向上のために吹き出しとして表示することもできます。
 
-`DataLabel` クラスは各系列のラベル外観を制御します。`setHasDataLabels(true)` を呼び出し、`setShowValue(true)` などのプロパティを設定することで、数値を直接チャートに埋め込み、インタラクションなしで即座に表示できます。さらに、系列名、パーセンテージ、カスタムテキストなどを表示するオプションもあります。
+`DataLabel` クラスは各系列のラベルの外観を制御します。`setHasDataLabels(true)` を呼び出し、`setShowValue(true)` などのプロパティを設定することで、数値をチャート上に直接埋め込み、インタラクションなしで即座に表示できます。さらに、系列名、パーセンテージ、カスタムテキストを表示するオプションもあり、よりリッチなコンテキストを提供します。
 
-> **なぜデータ ラベルを追加するのか？** データ ラベルをチャートに直接表示することで、ユーザーがホバーしたり値を推測したりする必要がなくなり、レポートの明瞭さが向上します。
+> **なぜデータラベルを追加するのか？** チャートに直接データラベルを含めることで、ユーザーがホバーしたり値を推測したりする必要がなくなり、レポートの明瞭さが向上します。
 
 ### 4.3. ドリルダウンの実装（データポイントへのハイパーリンク）
 
 ドリルダウン機能を追加する簡単な方法は、特定のポイントにハイパーリンクを付与することです。ポイントをクリックすると、詳細情報を含むウェブページが開きます。
 
-`Hyperlink` クラスはチャート要素にクリック可能なリンクを付与し、ドリルダウン ナビゲーションを実現します。
+`Hyperlink` クラスはチャート要素にクリック可能なリンクを付与し、ドリルダウンナビゲーションを実現します。
 
 ```java
 // Add a hyperlink to a data point
@@ -151,13 +157,13 @@ String url = "https://example.com/data-details";
 chart.getNSeries().get(0).getPoints().get(0).getHyperlinks().add(url);
 ```
 
-## Excelチャートにデータ ラベルを追加する方法
+## Excel チャートにデータラベルを追加する方法
 
-`DataLabel` クラスは各系列のラベル外観を制御します。`setHasDataLabels(true)` を呼び出し、`setShowValue(true)` などのプロパティを設定することで、数値を直接チャートに埋め込み、インタラクションなしで即座に表示できます。さらに、系列名、パーセンテージ、カスタムテキストなどを表示するオプションもあります。
+`DataLabel` クラスは各系列のラベルの外観を制御します。`setHasDataLabels(true)` を呼び出し、`setShowValue(true)` などのプロパティを設定することで、数値をチャート上に直接埋め込み、インタラクションなしで即座に表示できます。さらに、系列名、パーセンテージ、カスタムテキストを表示するオプションもあり、よりリッチなコンテキストを提供します。
 
 ## 手順 5: ワークブックの保存
 
-チャートの設定が完了したら、インタラクティブ機能が保存された状態でワークブックを永続化します。
+チャートの設定が完了したら、ワークブックを永続化してインタラクティブ機能を出力ファイルに保存します。
 
 `workbook.save` を呼び出すと、変更されたワークブックが選択した形式のファイルに書き込まれます。
 
@@ -169,37 +175,37 @@ workbook.save("interactive_chart_output.xlsx");
 ## よくある問題と解決策
 
 | 問題 | 解決策 |
-|------|--------|
-| **ツールチップが表示されない** | `setHasDataLabels(true)` を `setShowValue(true)` の前に呼び出していることを確認してください。 |
+|-------|----------|
+| **ツールチップが表示されない** | `setHasDataLabels(true)` が `setShowValue(true)` の設定より前に呼び出されていることを確認してください。 |
 | **ハイパーリンクがクリックできない** | 出力形式がハイパーリンクをサポートしているか確認してください（例: XLSX はサポート、CSV は非サポート）。 |
-| **チャート タイプが変更されない** | チャート追加時に正しい `ChartType` 列挙型を使用したか再確認してください。 |
+| **チャートタイプが変更されない** | チャート追加時に正しい `ChartType` 列挙体を変更したか再確認してください。 |
 
 ## よくある質問
 
-**Q: 作成後にチャート タイプを変更できますか？**  
-A: 必要な `ChartType` で新しいチャートを作成する必要があります。Aspose.Cells はインプレースでのタイプ変換を提供しないため、古いチャートを削除して新しいものを追加してください。
+**Q: 作成後にチャートタイプを変更するには？**  
+A: 目的の `ChartType` で新しいチャートを作成する必要があります。Aspose.Cells はインプレースでのタイプ変換を提供しないため、古いチャートを削除し新しいチャートを追加してください。
 
 **Q: ツールチップの外観をカスタマイズできますか？**  
-A: はい。`DataLabel` の `setFontSize`、`setFontColor`、`setBackgroundColor` などのプロパティを使用してツールチップテキストのスタイルを設定できます。
+A: はい。`DataLabel` のプロパティ（`setFontSize`、`setFontColor`、`setBackgroundColor` など）を使用してツールチップテキストのスタイルを設定できます。
 
-**Q: Web アプリケーションでユーザー操作を処理するには？**  
+**Q: Web アプリケーションでユーザーインタラクションを処理するには？**  
 A: ワークブックを HTML または XLSX ファイルにエクスポートし、クライアント側で JavaScript を使用してチャート要素のクリックイベントを捕捉します。
 
-**Q: さらに多くのサンプルやドキュメントはどこで見つかりますか？**  
-A: 完全なチャート関連クラスとメソッドの一覧は [Aspose.Cells Java API Reference](https://reference.aspose.com/cells/java/) をご覧ください。
+**Q: さらに例やドキュメントはどこで見つけられますか？**  
+A: チャート関連クラスとメソッドの完全な一覧は、[Aspose.Cells Java API リファレンス](https://reference.aspose.com/cells/java/) をご覧ください。
 
 ## 結論
 
-これで **Excelチャートにデータ ラベルを追加**、**Excelチャートのタイプを変更**、**インタラクティブな Java チャートソリューション** を作成し、Aspose.Cells for Java を使用してツールチップ、データ ラベル、ドリルダウン ハイパーリンクで強化する方法がわかりました。これらの拡張により、Excel レポートはエンドユーザーにとってはるかに魅力的で洞察に満ちたものになります。
+これで、**Excel チャートにデータラベルを追加**し、**Excel チャートタイプを変更**し、**インタラクティブなチャート Java ソリューションを作成**し、Aspose.Cells for Java を使用してツールチップ、データラベル、ドリルダウンハイパーリンクで強化する方法がわかりました。これらの機能強化により、Excel レポートはエンドユーザーにとってより魅力的で洞察に富んだものになります。
 
 ---
 
-**最終更新日:** 2026-08-21  
+**最終更新日:** 2026-12-28  
 **テスト環境:** Aspose.Cells for Java 24.12  
-**著者:** Aspose
+**作者:** Aspose
 
 ## 関連チュートリアル
 
-- [How to Modify Excel Charts and Data Labels Using Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
-- [Extract Excel Chart Axis Labels Using Aspose.Cells Java: A Comprehensive Guide](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
-- [Create Bubble Charts in Excel Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
+- [Aspose.Cells for Java を使用した Excel チャートとデータラベルの変更方法](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
+- [Aspose.Cells Java を使用した Excel チャート軸ラベルの抽出：包括的ガイド](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
+- [Aspose.Cells for Java を使用した Excel バブルチャートの作成：ステップバイステップガイド](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)

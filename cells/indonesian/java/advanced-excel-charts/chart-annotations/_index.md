@@ -1,27 +1,29 @@
 ---
-date: 2026-09-02
-description: Pelajari cara membuat diagram Excel Java menggunakan Aspose.Cells, menghasilkan
-  workbook Excel Java, menambahkan data ke lembar kerja, dan menyesuaikan warna anotasi.
+date: 2026-12-28
+description: Pelajari cara menambahkan annotation ke chart Excel di Java menggunakan
+  Aspose.Cells, generate workbooks, add data, dan customize annotation colors.
+images:
+- /java/advanced-excel-charts/chart-annotations/og-image.png
 keywords:
-- create excel chart java
+- how to add annotation
 - generate excel workbook java
-- add data to worksheet
 - add chart annotations
 - customize annotation color
-lastmod: 2026-09-02
-linktitle: Anotasi Diagram
-og_description: Pelajari cara membuat diagram Excel Java, menghasilkan workbook Excel
-  Java, menambahkan data ke lembar kerja, dan menyesuaikan warna anotasi dengan Aspose.Cells
-  untuk Java.
-og_image_alt: 'Aspose.Cells tutorial: creating an Excel chart with annotated callouts
-  in Java'
-og_title: Buat diagram Excel Java dengan anotasi menggunakan Aspose.Cells
+- excel chart with annotations
+lastmod: 2026-12-28
+linktitle: Annotation chart
+og_description: Pelajari cara menambahkan annotation ke chart Excel di Java menggunakan
+  Aspose.Cells. Generate workbooks, add data, dan customize annotation colors dalam
+  hitungan menit.
+og_image_alt: 'Aspose.Cells tutorial: adding annotated callouts to Excel charts in
+  Java'
+og_title: Cara menambahkan annotation ke charts di Java menggunakan Aspose.Cells
 schemas:
 - author: Aspose
-  dateModified: '2026-09-02'
-  description: Learn how to create excel chart java using Aspose.Cells, generate excel
-    workbook java, add data to worksheet, and customize annotation color.
-  headline: Create excel chart java with annotations using Aspose.Cells
+  dateModified: '2026-12-28'
+  description: Learn how to add annotation to Excel charts in Java using Aspose.Cells,
+    generate workbooks, add data, and customize annotation colors.
+  headline: How to add annotation to charts in Java using Aspose.Cells
   type: TechArticle
 - questions:
   - answer: Aspose.Cells for Java
@@ -41,19 +43,19 @@ tags:
 - Aspose.Cells
 - Java charting
 - Excel automation
-title: Buat diagram Excel Java dengan anotasi menggunakan Aspose.Cells
+title: Cara menambahkan annotation ke charts di Java menggunakan Aspose.Cells
 url: /id/java/advanced-excel-charts/chart-annotations/
 weight: 16
 ---
 
-# Anotasi Grafik
+# Anotasi grafik
 
-## Pendahuluan tentang anotasi grafik menggunakan Aspose.Cells untuk Java
+## Pengantar anotasi grafik menggunakan Aspose.Cells for Java
 
-Saat Anda bekerja dengan **aspose cells java**, Anda mendapatkan API yang kuat dan siap lisensi yang memungkinkan Anda membuat file Excel sepenuhnya dari kode. Dalam tutorial ini kami akan menjelaskan cara menambahkan catatan informatif—juga dikenal sebagai anotasi—ke grafik Anda, mengubah grafik biasa menjadi visualisasi siap bercerita.
+Saat Anda bekerja dengan **Aspose.Cells for Java**, Anda mendapatkan API yang kuat dan siap lisensi yang memungkinkan Anda membuat file Excel sepenuhnya dari kode. Dalam tutorial ini Anda akan belajar **cara menambahkan anotasi** ke grafik Excel, mengubah grafik biasa menjadi visualisasi siap bercerita yang dapat dipahami pemangku kepentingan sekilas.
 
 ## Jawaban Cepat
-- **Apa perpustakaan yang memungkinkan saya membuat grafik excel java?** Aspose.Cells for Java  
+- **Perpustakaan apa yang memungkinkan saya membuat grafik excel java?** Aspose.Cells for Java  
 - **Apakah saya memerlukan lisensi untuk produksi?** Yes, a commercial license is required  
 - **Versi Java mana yang didukung?** Java 8 or higher  
 - **Bisakah saya menyesuaikan warna anotasi?** Absolutely – use the `FontSetting` API  
@@ -61,39 +63,94 @@ Saat Anda bekerja dengan **aspose cells java**, Anda mendapatkan API yang kuat d
 
 ## Apa itu “create excel chart java”?
 
-Membuat grafik Excel di Java berarti menghasilkan workbook Excel secara programatik, menyisipkan data, dan mendefinisikan objek grafik—semua melalui kode. **Anda membuat grafik Excel di Java dengan menginstansiasi workbook, menambahkan worksheet, mengisi sel, dan kemudian melampirkan objek grafik ke worksheet tersebut.** Aspose.Cells mengabstraksi detail format file tingkat rendah, memungkinkan Anda fokus pada output visual.
+Membuat grafik Excel di Java berarti secara program menghasilkan sebuah workbook Excel, menyisipkan data, dan mendefinisikan objek grafik—semua melalui kode. **Anda membuat grafik Excel di Java dengan menginstansiasi sebuah workbook, menambahkan worksheet, mengisi sel, dan kemudian melampirkan objek grafik ke worksheet tersebut.** Aspose.Cells mengabstraksi detail format file tingkat rendah, memungkinkan Anda fokus pada output visual.
 
 ## Mengapa menambahkan anotasi ke grafik Anda?
 
-Anotasi berfungsi seperti penjelasan pada slide presentasi, menyoroti tren, nilai outlier, atau catatan kontekstual yang tidak dapat disampaikan oleh angka mentah. **Menambahkan anotasi meningkatkan keterbacaan grafik bagi pemangku kepentingan yang mungkin tidak familiar dengan data dasar, mengurangi waktu yang dihabiskan untuk menjelaskan wawasan kunci hingga 40 %.** Catatan yang berwarna dan diposisikan dengan tepat juga memandu mata penonton, membuat laporan Anda lebih persuasif.
+Anotasi berfungsi seperti penjelasan pada slide presentasi, menyoroti tren, nilai outlier, atau catatan kontekstual yang tidak dapat disampaikan oleh angka mentah. Menambahkan anotasi meningkatkan keterbacaan grafik bagi pemangku kepentingan yang mungkin tidak familiar dengan data dasar, mengurangi waktu yang dihabiskan menjelaskan wawasan utama hingga **40 %**. Catatan yang berwarna dan diposisikan dengan tepat juga memandu mata penonton, membuat laporan Anda lebih persuasif.
 
 ## Prasyarat
 
+Sebelum kita menyelami implementasi, pastikan Anda memiliki prasyarat berikut:
+
 - Lingkungan Pengembangan Java (JDK 8+)
-- Aspose.Cells for Java Library
-- Pemahaman dasar tentang pemrograman Java
+- Perpustakaan Aspose.Cells for Java
+- Pemahaman dasar pemrograman Java
 
-## Menyiapkan Aspose.Cells untuk Java
+## Menyiapkan Aspose.Cells for Java
 
-Untuk memulai, Anda perlu menyiapkan Aspose.Cells untuk Java dalam proyek Anda. Anda dapat mengunduh perpustakaan dari situs Aspose [Aspose.Cells for Java download page](https://releases.aspose.com/cells/java/). Setelah diunduh, tambahkan perpustakaan ke proyek Java Anda.
+Untuk memulai, Anda perlu menyiapkan Aspose.Cells for Java dalam proyek Anda. Anda dapat mengunduh perpustakaan dari situs Aspose [halaman unduhan Aspose.Cells for Java](https://releases.aspose.com/cells/java/). Setelah diunduh, tambahkan perpustakaan ke proyek Java Anda.
 
-## Membuat workbook excel java
+## Buat Workbook Excel Java
 
-Mari kita mulai dengan kode **generate excel workbook java** yang akan menjadi kanvas untuk grafik kami.
+Kelas `Workbook` adalah objek tingkat atas Aspose.Cells yang mewakili satu file Excel dalam memori. Membuat workbook memberi Anda kanvas bersih untuk grafik dan anotasi.
 
-Kelas `Workbook` mewakili file Excel dalam memori.
+Muat sebuah instance workbook baru, maka Anda akan memiliki file segar yang siap untuk data dan pembuatan grafik.
+
+## Tambahkan data ke worksheet
+
+Kelas `Worksheet` mewakili lembar individu dalam sebuah workbook. Mengisi worksheet menyediakan rangkaian data yang akan dipetakan oleh grafik.
+
+Sisipkan tabel data penjualan sederhana ke worksheet pertama sehingga grafik memiliki sesuatu yang bermakna untuk ditampilkan.
+
+## Buat Grafik Excel Java
+
+Objek grafik adalah representasi visual dari rangkaian data dalam sebuah worksheet. Dengan data yang sudah ada, Anda kini dapat menambahkan grafik kolom ke worksheet. Objek grafik terikat pada rentang data yang Anda definisikan dan menjadi representasi visual dari angka-angka tersebut.
+
+## Cara menambahkan anotasi
+
+Muat grafik Anda, lalu buat objek `TextFrame`. Kelas `TextFrame` adalah kotak teks mengambang yang dapat diposisikan di mana saja pada permukaan grafik. Ia menyimpan teks anotasi yang ingin Anda tampilkan. Ini memungkinkan Anda menempatkan catatan penjelas langsung pada grafik tanpa mengubah data dasar.
+
+## Atur font anotasi
+
+Objek `FontSetting` memungkinkan Anda menentukan nama font, ukuran, warna, dan gaya untuk teks anotasi. Dengan menyesuaikan properti ini Anda memastikan anotasi menonjol di atas latar belakang grafik.
+
+Sesuaikan warna, ukuran, dan gaya font agar sesuai dengan merek perusahaan Anda atau untuk meningkatkan keterbacaan.
+
+## Jebakan umum & tips
+
+- **Penempatan penting** – sesuaikan nilai `setLeft` dan `setTop` untuk menghindari tumpang tindih elemen grafik.  
+- **Kontras warna** – pastikan warna anotasi kontras dengan latar belakang grafik untuk keterbacaan.  
+- **Menyimpan workbook** – selalu panggil `workbook.save("AnnotatedChart.xlsx");` setelah menambahkan anotasi.
+
+## Kesimpulan
+
+Dalam tutorial ini Anda telah belajar **cara menambahkan anotasi** ke grafik Excel di Java dengan Aspose.Cells, cara **membuat workbook excel java**, **menambahkan data ke worksheet**, dan **menyesuaikan warna anotasi** untuk visualisasi yang jelas dan beranotasi. Jangan ragu untuk bereksperimen dengan berbagai jenis grafik, anotasi ganda, dan sumber data dinamis untuk lebih memperkaya laporan Anda.
+
+## Pertanyaan yang sering diajukan
+
+**Q: Bagaimana cara saya mengunduh Aspose.Cells for Java?**  
+A: Anda dapat mengunduh Aspose.Cells for Java dari situs Aspose [halaman unduhan Aspose.Cells for Java](https://releases.aspose.com/cells/java/).
+
+**Q: Bisakah saya menyesuaikan tampilan anotasi?**  
+A: Ya, Anda dapat menyesuaikan font, warna, ukuran, dan properti lain dari anotasi agar sesuai dengan gaya yang diinginkan.
+
+**Q: Apakah ada jenis grafik lain yang didukung oleh Aspose.Cells for Java?**  
+A: Ya, Aspose.Cells for Java mendukung berbagai jenis grafik, termasuk grafik batang, grafik garis, dan grafik pai.
+
+**Q: Apakah Aspose.Cells for Java cocok untuk visualisasi data profesional?**  
+A: Tentu saja! Aspose.Cells for Java menyediakan seperangkat alat dan fitur yang kuat untuk membuat visualisasi data berbasis Excel tingkat profesional.
+
+**Q: Di mana saya dapat menemukan lebih banyak tutorial tentang Aspose.Cells for Java?**  
+A: Anda dapat menemukan lebih banyak tutorial dan dokumentasi tentang Aspose.Cells for Java di [dokumentasi referensi Aspose.Cells Java](https://reference.aspose.com/cells/java/).
+
+---
+
+**Terakhir Diperbarui:** 2026-12-28  
+**Diuji Dengan:** Aspose.Cells for Java 24.12 (latest)  
+**Penulis:** Aspose
+
+## Tutorial Terkait
+
+- [Buat Workbook & Tambahkan Grafik dengan Aspose.Cells for Java: Panduan Komprehensif](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
+- [Tambahkan TextBox ke Grafik Excel Menggunakan Aspose.Cells Java](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
+- [Sesuaikan Label Data Grafik Excel Menggunakan Aspose.Cells for Java: Panduan Langkah demi Langkah](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 
 ```java
 // Java code to create a new Excel workbook
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
 ```
-
-## Menambahkan data ke worksheet
-
-Selanjutnya, kita perlu **add data to worksheet** agar grafik memiliki data untuk dipetakan. Untuk contoh ini, kami akan membuat dataset penjualan sederhana.
-
-Kelas `Worksheet` mewakili satu lembar dalam workbook.
 
 ```java
 // Adding data to the worksheet
@@ -109,10 +166,6 @@ worksheet.getCells().get("B3").putValue(1500);
 // Add more data as needed
 ```
 
-## Membuat excel chart java
-
-Sekarang data sudah siap, kita dapat **create excel chart java** dengan menambahkan diagram kolom ke worksheet.
-
 ```java
 // Adding a chart to the worksheet
 int chartIndex = worksheet.getCharts().add(ChartType.COLUMN, 5, 0, 15, 5);
@@ -122,10 +175,6 @@ Chart chart = worksheet.getCharts().get(chartIndex);
 chart.getNSeries().add("B2:B13", true);
 chart.getNSeries().setCategoryData("A2:A13");
 ```
-
-## Cara menambahkan anotasi
-
-Untuk **add text annotation to chart**, kita menggunakan kelas `TextFrame`. **Kelas `TextFrame` mewakili kotak teks mengambang yang dapat ditempatkan di mana saja pada permukaan grafik.** Ini membuat kotak teks mengambang yang dapat diposisikan di mana saja pada grafik.
 
 ```java
 // Adding annotations to the chart
@@ -137,10 +186,6 @@ textFrame.setLeft(250);
 textFrame.setTop(50);
 ```
 
-## Mengatur font anotasi
-
-Anda dapat **set annotation font** dan properti visual lainnya dengan mengakses pengaturan font dari text frame. **Objek `FontSetting` memungkinkan Anda menentukan nama font, ukuran, warna, dan gaya untuk teks anotasi.** Sesuaikan properti ini untuk memastikan anotasi menonjol di latar belakang grafik.
-
 ```java
 // Customizing annotation properties
 FontSetting font = textFrame.getText().getCharacters().getFont();
@@ -148,47 +193,3 @@ font.setSize(12);
 font.setBold(true);
 textFrame.getText().getCharacters().setColor(Color.getRed());
 ```
-
-## Kesalahan umum & tips
-
-- **Penempatan penting** – sesuaikan nilai `setLeft` dan `setTop` untuk menghindari tumpang tindih elemen grafik.  
-- **Kontras warna** – pastikan warna anotasi kontras dengan latar belakang grafik untuk keterbacaan.  
-- **Menyimpan workbook** – selalu panggil `workbook.save("AnnotatedChart.xlsx");` setelah menambahkan anotasi.
-
-## Kesimpulan
-
-Dalam tutorial ini, kami telah mempelajari cara **create excel chart java** dengan Aspose.Cells, **generate excel workbook java**, **add data to worksheet**, dan **customize annotation color** untuk menghasilkan visualisasi yang jelas dan beranotasi. Jangan ragu untuk bereksperimen dengan berbagai jenis grafik, anotasi ganda, dan sumber data dinamis untuk lebih memperkaya laporan Anda.
-
-## Pertanyaan yang sering diajukan
-
-### Bagaimana cara mengunduh Aspose.Cells untuk Java?
-
-Anda dapat mengunduh Aspose.Cells untuk Java dari situs Aspose [Aspose.Cells for Java download page](https://releases.aspose.com/cells/java/).
-
-### Bisakah saya menyesuaikan tampilan anotasi?
-
-Ya, Anda dapat menyesuaikan font, warna, ukuran, dan properti lain dari anotasi agar sesuai dengan gaya yang diinginkan.
-
-### Apakah ada jenis grafik lain yang didukung oleh Aspose.Cells untuk Java?
-
-Ya, Aspose.Cells untuk Java mendukung berbagai jenis grafik, termasuk grafik batang, grafik garis, dan grafik pai.
-
-### Apakah Aspose.Cells untuk Java cocok untuk visualisasi data profesional?
-
-Tentu saja! Aspose.Cells untuk Java menyediakan rangkaian alat dan fitur yang kuat untuk membuat visualisasi data berbasis Excel tingkat profesional.
-
-### Di mana saya dapat menemukan lebih banyak tutorial tentang Aspose.Cells untuk Java?
-
-Anda dapat menemukan lebih banyak tutorial dan dokumentasi tentang Aspose.Cells untuk Java di [Aspose.Cells Java reference documentation](https://reference.aspose.com/cells/java/).
-
----
-
-**Terakhir Diperbarui:** 2026-09-02  
-**Diuji Dengan:** Aspose.Cells for Java 24.12 (latest)  
-**Penulis:** Aspose
-
-## Tutorial Terkait
-
-- [Buat Workbook & Tambahkan Grafik dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
-- [Tambahkan TextBox ke Grafik Excel Menggunakan Aspose.Cells Java](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
-- [Sesuaikan Label Data Grafik Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)

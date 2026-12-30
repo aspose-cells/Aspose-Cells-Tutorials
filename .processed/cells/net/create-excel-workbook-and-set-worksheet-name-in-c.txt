@@ -1,0 +1,7 @@
+Title: Create excel workbook and set worksheet name in C#
+Slug: create-excel-workbook-and-set-worksheet-name-in-c
+Category: excel-workbook
+ProcessedDate: 2026-12-28T22:48:26.220588
+SourceRepo: AI Search API
+Keywords: create excel workbook, set worksheet name, name excel worksheet, create worksheet with name, write custom metadata
+PRNumber: 228

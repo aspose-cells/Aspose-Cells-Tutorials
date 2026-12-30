@@ -1,0 +1,7 @@
+Title: Export Excel to PPTX with Aspose.Cells – step‑by‑step guide
+Slug: export-excel-to-pptx-with-aspose-cells-step-by-step-guide
+Category: converting-excel-files-to-other-formats
+ProcessedDate: 2026-12-28T22:48:19.581449
+SourceRepo: AI Search API
+Keywords: export excel to pptx, convert excel worksheet to powerpoint, how to export excel as powerpoint, generate pptx from excel
+PRNumber: 228

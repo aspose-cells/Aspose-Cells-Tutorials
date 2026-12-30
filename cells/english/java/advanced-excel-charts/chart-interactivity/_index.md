@@ -1,23 +1,26 @@
 ---
-date: 2026-08-21
+date: 2026-12-28
 description: Learn how to add tooltips, data labels, and change chart type in Excel
   charts using Aspose.Cells for Java – step‑by‑step guide with interactive examples.
 images:
 - /java/advanced-excel-charts/chart-interactivity/og-image.png
 keywords:
 - how to add tooltips
-- how to change chart type
-- how to add data labels
-lastmod: 2026-08-21
+- how to change chart
+- add data labels excel
+- how to add labels
+- export chart to html
+lastmod: 2026-12-28
 linktitle: Change Excel Chart Type
 og_description: Learn how to add tooltips, data labels, and change chart type in Excel
-  charts using Aspose.Cells for Java – step‑by‑step guide with interactive examples.
+  charts using Aspose.Cells for Java – a detailed, step‑by‑step guide that shows you
+  how to create interactive, export‑ready charts for web dashboards.
 og_image_alt: 'Developer guide: Adding tooltips and data labels to Excel charts with
   Aspose.Cells for Java'
 og_title: How to add tooltips and data labels to Excel charts in Java
 schemas:
 - author: Aspose
-  dateModified: '2026-08-21'
+  dateModified: '2026-12-28'
   description: Learn how to add tooltips, data labels, and change chart type in Excel
     charts using Aspose.Cells for Java – step‑by‑step guide with interactive examples.
   headline: How to add tooltips and data labels to Excel charts in Java
@@ -61,9 +64,11 @@ Interactive charts give your Excel reports a new level of insight, and **how to 
 - **Prerequisites?** Java IDE, Aspose.Cells JAR, and an Excel file with sample data.
 
 ## What is how to add tooltips?
-**How to add tooltips** refers to the process of enabling hover‑over text that displays a data point’s value or custom information on an Excel chart. In Aspose.Cells this is achieved through the chart’s data‑label settings. Tooltips help users quickly understand data without cluttering the chart, and they can be customized for font, color, and format.
+
+**How to add tooltips** is the process of enabling hover‑over text that displays a data point’s value or custom information on an Excel chart. In Aspose.Cells this is achieved through the chart’s data‑label settings. Tooltips help users quickly understand data without cluttering the chart, and they can be customized for font, color, and format.
 
 ## Why use interactive charts with Aspose.Cells?
+
 Aspose.Cells supports **50+ input and output formats**—including XLSX, CSV, PDF, and HTML—and can process workbooks with **over 1 000 sheets** without loading the entire file into memory, delivering fast, server‑side chart generation for enterprise reporting. Interactive charts also allow embedding of hyperlinks, dynamic data updates, and export to web‑friendly formats, making them ideal for dashboards and reporting portals.
 
 ## Prerequisites
@@ -196,11 +201,11 @@ You now know how to **add data labels to Excel chart**, **change Excel chart typ
 
 ---
 
-**Last Updated:** 2026-08-21  
+**Last Updated:** 2026-12-28  
 **Tested With:** Aspose.Cells for Java 24.12  
 **Author:** Aspose
 
-## Related Tutorials
+## Related tutorials
 
 - [How to Modify Excel Charts and Data Labels Using Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Extract Excel Chart Axis Labels Using Aspose.Cells Java: A Comprehensive Guide](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
