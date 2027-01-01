@@ -152,6 +152,6 @@ Bereit, mehr zu entdecken? Versuchen Sie, Kopf‑/Fußzeilen hinzuzufügen, Bild
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDF aus Excel exportiert – Komplettanleitung zum Speichern der Arbeitsmappe als PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-- [Wie man PDF‑Optionen in C# festlegt – Excel nach PDF mit voller Kontrolle exportieren](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
-- [Arbeitsmappe als PDF in C# speichern – Excel nach PDF/A‑3b exportieren](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [Wie man PDF aus Excel exportiert – Komplettanleitung zum Speichern der Arbeitsmappe als PDF](/cells/de/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Wie man PDF‑Optionen in C# festlegt – Excel nach PDF mit voller Kontrolle exportieren](/cells/de/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
+- [Arbeitsmappe als PDF in C# speichern – Excel nach PDF/A‑3b exportieren](/cells/de/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

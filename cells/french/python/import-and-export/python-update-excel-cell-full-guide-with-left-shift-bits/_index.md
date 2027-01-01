@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Mise à jour rapide d’une cellule Excel avec Python et openpyxl – apprenez
   à décaler les bits à gauche dans les formules Excel et à lire le résultat en quelques
   lignes seulement.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel
@@ -226,6 +226,6 @@ Essayez, modifiez le nombre de bits à décaler, ou remplacez `BITLSHIFT` par `B
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Excel Cell Reference Conversion Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/fr/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Excel Cell Reference Conversion Using Aspose.Cells .NET: A Comprehensive Guide](/cells/fr/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/fr/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)

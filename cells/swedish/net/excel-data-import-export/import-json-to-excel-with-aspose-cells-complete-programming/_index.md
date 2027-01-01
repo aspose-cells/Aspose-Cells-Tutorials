@@ -291,6 +291,6 @@ Har du frågor om kantfall, som nästlade JSON‑objekt eller stora dataset? Lä
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Effektiv import av JSON till Excel med Aspose.Cells för Java: En omfattande guide](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Importera JSON‑data till Excel med Aspose.Cells Java: En omfattande guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Importera JSON till Excel utan ansträngning med Aspose.Cells för .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
+- [Effektiv import av JSON till Excel med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Importera JSON‑data till Excel med Aspose.Cells Java: En omfattande guide](/cells/sv/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Importera JSON till Excel utan ansträngning med Aspose.Cells för .NET](/cells/sv/net/import-export/import-json-excel-aspose-cells-net/)

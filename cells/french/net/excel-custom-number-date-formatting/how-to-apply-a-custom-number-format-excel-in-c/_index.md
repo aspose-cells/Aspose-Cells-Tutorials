@@ -201,6 +201,6 @@ Vous avez appris à **formater des nombres personnalisés Excel** en configurant
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Custom Number Format Excel in C# – Complete Guide](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
-- [Create Excel Workbook C# – Limit Significant Digits Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
-- [How to apply number format excel with Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
+- [Custom Number Format Excel in C# – Complete Guide](/cells/fr/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
+- [Create Excel Workbook C# – Limit Significant Digits Excel](/cells/fr/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
+- [How to apply number format excel with Aspose.Cells](/cells/fr/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)

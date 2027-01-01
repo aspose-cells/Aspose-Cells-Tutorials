@@ -269,6 +269,6 @@ Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten oder prüf
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man Excel mit Gitternetzlinien nach HTML exportiert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Excel nach HTML exportieren und Rahmenstile beibehalten mit Aspose.Cells für Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [HTML nach Excel konvertieren mit Aspose.Cells .NET: Ein umfassender Leitfaden](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Wie man Excel mit Gitternetzlinien nach HTML exportiert mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Excel nach HTML exportieren und Rahmenstile beibehalten mit Aspose.Cells für Java](/cells/de/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [HTML nach Excel konvertieren mit Aspose.Cells .NET: Ein umfassender Leitfaden](/cells/de/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

@@ -302,6 +302,6 @@ public class ExcelExporter
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하여 추가 API 기능을 마스터하고, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있습니다.
 
-- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Export Excel Data to DataTable Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
-- [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/ko/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Export Excel Data to DataTable Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/ko/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
+- [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/ko/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)

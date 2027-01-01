@@ -204,6 +204,6 @@ Probieren Sie sie aus, und Sie verwandeln einen einfachen Zellen‑Export in ein
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man sichtbare Excel‑Zeilen mit Aspose.Cells für .NET exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Wie man Excel‑Dateien in .NET mit Aspose.Cells exportiert: Ein umfassender Leitfaden](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Wie man mit Aspose.Cells für .NET per Namen auf eine Excel‑Zelle zugreift: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Wie man sichtbare Excel‑Zeilen mit Aspose.Cells für .NET exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Wie man Excel‑Dateien in .NET mit Aspose.Cells exportiert: Ein umfassender Leitfaden](/cells/de/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Wie man mit Aspose.Cells für .NET per Namen auf eine Excel‑Zelle zugreift: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/cell-operations/access-cell-by-name-aspose-cells-net/)

@@ -248,6 +248,6 @@ Có câu hỏi hoặc muốn chia sẻ các tùy chỉnh của bạn? Để lạ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, có giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách triển khai Named Range với phạm vi Workbook trong Aspose.Cells Java để quản lý dữ liệu Excel nâng cao](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Cách sao chép nhiều cột trong Excel bằng Aspose.Cells Java: Hướng dẫn đầy đủ](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Cách triển khai Named Range với phạm vi Workbook trong Aspose.Cells Java để quản lý dữ liệu Excel nâng cao](/cells/vi/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Cách sao chép nhiều cột trong Excel bằng Aspose.Cells Java: Hướng dẫn đầy đủ](/cells/vi/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET sao chép dữ liệu phạm vi](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

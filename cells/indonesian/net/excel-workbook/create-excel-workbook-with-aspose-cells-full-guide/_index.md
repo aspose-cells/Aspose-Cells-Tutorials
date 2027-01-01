@@ -230,6 +230,6 @@ Anda kini tahu cara **membuat excel workbook** dengan Aspose.Cells, **menerapkan
 
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/id/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/id/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/id/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

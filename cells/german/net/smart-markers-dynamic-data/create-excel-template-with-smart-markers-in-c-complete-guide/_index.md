@@ -235,6 +235,6 @@ Viel Spaß beim Programmieren! 🚀
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel‑Automatisierung: Arbeitsmappe erstellen und ListBox mit Aspose.Cells für .NET hinzufügen](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Excel‑Arbeitsmappe erstellen und als PDF in ASP.NET mit Aspose.Cells speichern](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Excel mit Daten füllen mittels Aspose.Cells und Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Excel‑Automatisierung: Arbeitsmappe erstellen und ListBox mit Aspose.Cells für .NET hinzufügen](/cells/de/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel‑Arbeitsmappe erstellen und als PDF in ASP.NET mit Aspose.Cells speichern](/cells/de/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Excel mit Daten füllen mittels Aspose.Cells und Smart Markers](/cells/de/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: เปิดใช้งานการตรวจสอบการสะกดใน GridJs และเรียนรู้วิธีเปิดใช้งานการตรวจสอบไวยากรณ์
   ตั้งค่าภาษาในการสะกด และดึงการกำหนดค่าฝั่งไคลเอนต์ในขั้นตอนเดียว.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check
@@ -281,6 +281,6 @@ python gridjs_helpers.py
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ.
 
-- [วิธีตั้งค่าภาษาในไฟล์ Excel ด้วย Aspose.Cells .NET สำหรับการสนับสนุนหลายภาษา](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [วิธีตรวจสอบการป้องกันรหัสผ่านของ Worksheet ใน Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-- [วิธีตรวจสอบการล็อกโครงการ VBA ในไฟล์ Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
+- [วิธีตั้งค่าภาษาในไฟล์ Excel ด้วย Aspose.Cells .NET สำหรับการสนับสนุนหลายภาษา](/cells/th/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [วิธีตรวจสอบการป้องกันรหัสผ่านของ Worksheet ใน Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [วิธีตรวจสอบการล็อกโครงการ VBA ในไฟล์ Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)

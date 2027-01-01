@@ -192,6 +192,6 @@ Neváhejte experimentovat s různými zdrojovými rozsahy nebo kombinovat tuto t
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak změnit zdrojová data kontingenční tabulky pomocí Aspose.Cells pro .NET | Průvodce analýzou dat](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Mistrovství ve formátování kontingenčních tabulek v .NET pomocí Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-- [Přístup k externím datovým zdrojům kontingenční tabulky v .NET pomocí Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
+- [Jak změnit zdrojová data kontingenční tabulky pomocí Aspose.Cells pro .NET | Průvodce analýzou dat](/cells/cs/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Mistrovství ve formátování kontingenčních tabulek v .NET pomocí Aspose.Cells](/cells/cs/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Přístup k externím datovým zdrojům kontingenční tabulky v .NET pomocí Aspose.Cells](/cells/cs/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)

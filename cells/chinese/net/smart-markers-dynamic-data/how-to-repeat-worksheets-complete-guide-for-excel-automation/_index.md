@@ -239,6 +239,6 @@ namespace ExcelWorksheetRepeater
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式。
 
-- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/zh/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/zh/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/zh/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)

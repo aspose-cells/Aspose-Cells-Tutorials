@@ -229,6 +229,6 @@ The dynamic sum of B2:B10 is 54
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Generate Excel File Java – Excel SUM Formula Guide](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
-- [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
-- [Create Excel Workbook with EXPAND Formula – Complete Guide](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
+- [Generate Excel File Java – Excel SUM Formula Guide](/cells/el/java/basic-excel-functions/excel-sum-formula-guide/)
+- [How to create Excel workbook C# with a dynamic array formula](/cells/el/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
+- [Create Excel Workbook with EXPAND Formula – Complete Guide](/cells/el/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)

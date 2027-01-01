@@ -239,6 +239,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες λειτουργίες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/el/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/el/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/el/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)

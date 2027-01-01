@@ -255,6 +255,6 @@ for (int i = 0; i < customerGroups.size(); i++) {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Привязка данных к шаблону в Excel: Заполнение шаблонов с C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
-- [Экспорт данных в Excel: Заполнение шаблона из массива в C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [повтор данных в excel – Заполнение шаблона с помощью SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
+- [Привязка данных к шаблону в Excel: Заполнение шаблонов с C#](/cells/ru/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
+- [Экспорт данных в Excel: Заполнение шаблона из массива в C#](/cells/ru/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [повтор данных в excel – Заполнение шаблона с помощью SmartMarker](/cells/ru/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)

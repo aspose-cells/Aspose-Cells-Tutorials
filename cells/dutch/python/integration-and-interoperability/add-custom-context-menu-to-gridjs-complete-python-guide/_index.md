@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Voeg een aangepast contextmenu toe in GridJs en leer hoe je een Excel-werkmap
   laadt, een celwaarde bijwerkt, spellingcontrole inschakelt en een aangepast commando
   registreert.
-draft: false
 keywords:
 - add custom context menu
 - update cell value
@@ -289,6 +289,6 @@ def command(name):
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Aangepaste contenttype‑eigenschappen toevoegen aan Excel‑werkboeken met Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Aangepaste XML‑onderdelen met ID toevoegen aan werkmap](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
+- [Aangepaste contenttype‑eigenschappen toevoegen aan Excel‑werkboeken met Aspose.Cells Java](/cells/nl/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Aangepaste XML‑onderdelen met ID toevoegen aan werkmap](/cells/nl/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java aangepaste laadfilters Excel‑export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

@@ -230,6 +230,6 @@ class Program
 
 以下教程涵盖了与本指南紧密相关的主题，帮助您在项目中进一步使用 API 功能并探索替代实现方式，每篇资源均提供完整的可运行代码示例和逐步解释。
 
-- [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Create Excel Workbook – Wrap Columns and Save as XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
+- [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/zh/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/zh/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Create Excel Workbook – Wrap Columns and Save as XLSX](/cells/zh/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)

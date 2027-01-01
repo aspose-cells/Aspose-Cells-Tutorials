@@ -189,6 +189,6 @@ public class Main {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java で Aspose.Cells を使用して Excel チャートを SVG に変換する方法](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [.NET 用 Aspose.Cells を使用して Excel を PowerPoint に変換する完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [.NET 用 Aspose.Cells で Excel チャートを SVG に変換するステップバイステップガイド](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Java で Aspose.Cells を使用して Excel チャートを SVG に変換する方法](/cells/ja/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [.NET 用 Aspose.Cells を使用して Excel を PowerPoint に変換する完全ガイド](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [.NET 用 Aspose.Cells で Excel チャートを SVG に変換するステップバイステップガイド](/cells/ja/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)

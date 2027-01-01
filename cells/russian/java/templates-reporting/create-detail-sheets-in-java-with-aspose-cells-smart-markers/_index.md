@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Создавайте листы деталей в Java с использованием умных маркеров Aspose.Cells.
   Узнайте, как в Java создавать листы, задавать имя листа из поля и эффективно обрабатывать
   источник данных.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -255,6 +255,6 @@ public class DuplicateDetailSheets {
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Создать динамические диаграммы с умными маркерами в Aspose.Cells для Java | Пошаговое руководство](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Создать и получить доступ к листам Excel, добавить PDF‑закладки с помощью Aspose.Cells для Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Как создать и объединить книги Excel с помощью Aspose.Cells для Java | Полное руководство](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Создать динамические диаграммы с умными маркерами в Aspose.Cells для Java | Пошаговое руководство](/cells/ru/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
+- [Создать и получить доступ к листам Excel, добавить PDF‑закладки с помощью Aspose.Cells для Java](/cells/ru/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Как создать и объединить книги Excel с помощью Aspose.Cells для Java | Полное руководство](/cells/ru/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

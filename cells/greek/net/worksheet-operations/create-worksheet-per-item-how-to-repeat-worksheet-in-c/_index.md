@@ -239,6 +239,6 @@ foreach (var sheetInfo in data.Sheets)
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-- [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/el/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/el/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/el/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

@@ -288,6 +288,6 @@ Bạn cứ thoải mái để lại bình luận nếu gặp bất kỳ khó kh�
 
 Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Xuất Excel sang HTML bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Xuất Excel sang HTML mà không có Frame Scripts bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-- [Cách xuất Worksheet Excel sang PNG bằng Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Xuất Excel sang HTML bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ](/cells/vi/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Xuất Excel sang HTML mà không có Frame Scripts bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [Cách xuất Worksheet Excel sang PNG bằng Aspose.Cells Java](/cells/vi/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

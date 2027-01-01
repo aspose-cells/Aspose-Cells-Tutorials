@@ -251,6 +251,6 @@ Silakan bereksperimen: ubah rentang, tambahkan slicer, atau gabungkan beberapa l
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengubah Sumber Data Pivot Table Menggunakan Aspose.Cells untuk .NET | Panduan Analisis Data](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Cara Mengelola Kompatibilitas Pivot Table Excel dengan Aspose.Cells untuk .NET | Panduan Analisis Data](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Membuat Pivot Table di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Cara Mengubah Sumber Data Pivot Table Menggunakan Aspose.Cells untuk .NET | Panduan Analisis Data](/cells/id/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Cara Mengelola Kompatibilitas Pivot Table Excel dengan Aspose.Cells untuk .NET | Panduan Analisis Data](/cells/id/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Membuat Pivot Table di Excel Menggunakan Aspose.Cells untuk .NET](/cells/id/net/pivot-tables/create-pivot-table/)

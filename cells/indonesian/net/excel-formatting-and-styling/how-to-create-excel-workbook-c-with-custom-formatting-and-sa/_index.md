@@ -274,6 +274,6 @@ Setiap topik ini dibangun di atas konsep inti yang dibahas di sini—mengimpor d
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Excel Workbook di C# – Terapkan Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Buat Excel Workbook dengan Custom Format – Panduan C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Buat Excel Workbook C# – Panduan Langkah‑per‑Langkah Menulis Tanggal & Menyimpan sebagai XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Buat Excel Workbook di C# – Terapkan Custom Number Format](/cells/id/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Buat Excel Workbook dengan Custom Format – Panduan C#](/cells/id/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Buat Excel Workbook C# – Panduan Langkah‑per‑Langkah Menulis Tanggal & Menyimpan sebagai XLSX](/cells/id/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)

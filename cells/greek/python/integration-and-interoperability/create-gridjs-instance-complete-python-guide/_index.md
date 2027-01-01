@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Δημιουργήστε μια παρουσία GridJs στην Python με προσαρμοσμένες ρυθμίσεις
   modal. Μάθετε πώς να συνδέσετε ένα φύλλο εργασίας, να διαμορφώσετε το modal και
   να εξάγετε το JSON του πελάτη.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal
@@ -244,6 +244,6 @@ if __name__ == "__main__":
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε και να Διαμορφώσετε Excel Workbooks με Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Δημιουργία Προσαρμοσμένου PDF Διαγράμματος Μεγέθους με Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
-- [Πώς να Δημιουργήσετε μια Προσαρμοσμένη Στατική Συνάρτηση Τιμής σε Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Πώς να Δημιουργήσετε και να Διαμορφώσετε Excel Workbooks με Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Δημιουργία Προσαρμοσμένου PDF Διαγράμματος Μεγέθους με Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
+- [Πώς να Δημιουργήσετε μια Προσαρμοσμένη Στατική Συνάρτηση Τιμής σε Aspose.Cells Java](/cells/el/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

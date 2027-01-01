@@ -260,6 +260,6 @@ A continuación, prueba a experimentar con las otras palabras clave secundarias 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Exportar Excel a HTML usando Aspose.Cells para .NET: Guía completa](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Cómo exportar Excel a HTML con líneas de cuadrícula usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Cómo exportar estilos de borde similares de Excel a HTML usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Exportar Excel a HTML usando Aspose.Cells para .NET: Guía completa](/cells/es/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Cómo exportar Excel a HTML con líneas de cuadrícula usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Cómo exportar estilos de borde similares de Excel a HTML usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)

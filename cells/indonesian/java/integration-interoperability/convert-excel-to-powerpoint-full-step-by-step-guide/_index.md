@@ -248,6 +248,6 @@ Jika Anda merasa panduan ini membantu, beri bintang di GitHub, bagikan kepada ko
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Export Excel Charts to PDF Using Aspose.Cells for Java&#58; Custom Page Sizes Guide](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/id/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/id/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Export Excel Charts to PDF Using Aspose.Cells for Java&#58; Custom Page Sizes Guide](/cells/id/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)

@@ -255,6 +255,6 @@ foreach (var file in docxFiles)
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式，每篇均提供完整可运行的代码示例和逐步说明。
 
-- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/zh/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/zh/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/zh/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)

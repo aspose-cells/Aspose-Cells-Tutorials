@@ -204,6 +204,6 @@ Sinta‑se à vontade para experimentar diferentes formatos de imagem, resoluç�
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [como exportar pivô para png em C# – Guia passo a passo](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
-- [Exportar Tabela Dinâmica como Imagem com C# – Guia Completo](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
-- [Atualizar Tabela Dinâmica do Excel em C# – Exportar como Imagem PNG](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
+- [como exportar pivô para png em C# – Guia passo a passo](/cells/pt/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
+- [Exportar Tabela Dinâmica como Imagem com C# – Guia Completo](/cells/pt/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
+- [Atualizar Tabela Dinâmica do Excel em C# – Exportar como Imagem PNG](/cells/pt/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)

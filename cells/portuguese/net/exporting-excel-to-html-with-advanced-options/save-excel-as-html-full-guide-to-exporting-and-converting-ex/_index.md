@@ -237,6 +237,6 @@ Sinta‑se à vontade para deixar um comentário se encontrar algum obstáculo, 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/pt/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/pt/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/pt/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)

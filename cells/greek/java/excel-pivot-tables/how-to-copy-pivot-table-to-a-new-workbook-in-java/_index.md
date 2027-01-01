@@ -182,6 +182,6 @@ srcSheet.getCells().copyRange("A1:G15", destSheet.getCells(), "A1", copyOptions)
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Create New Workbook in Java – Full Guide to Copy Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Create New Workbook in Java – Full Guide to Copy Pivot Table](/cells/el/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/el/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [How to copy range and preserve a pivot table in Java](/cells/el/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

@@ -213,6 +213,6 @@ Farklı işlevlerle deney yapın, aralıkları dinamik olarak genişletin ve olu
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Excel Çalışma Kitabı Oluştur ve Kaydet Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Excel Çalışma Kitabı Oluştur ve Kaydet Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Excel Çalışma Kitabı Oluştur ve Kaydet Aspose Cells Java](/cells/spanish/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Excel Çalışma Kitabı Oluştur ve Kaydet Aspose Cells Java](/cells/tr/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Excel Çalışma Kitabı Oluştur ve Kaydet Aspose Cells Java](/cells/tr/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Excel Çalışma Kitabı Oluştur ve Kaydet Aspose Cells Java](/cells/tr/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

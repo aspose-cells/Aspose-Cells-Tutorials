@@ -249,6 +249,6 @@ To podejście eliminuje ręczną logikę parsowania, respektuje oficjalne granic
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Parse Japanese Era Dates in Excel – Full Guide for C# Developers](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [How to Parse Japanese Dates in C# – Complete Guide](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
-- [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Parse Japanese Era Dates in Excel – Full Guide for C# Developers](/cells/pl/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [How to Parse Japanese Dates in C# – Complete Guide](/cells/pl/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
+- [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/pl/net/data-validation/implement-date-validation-net-aspose-cells/)

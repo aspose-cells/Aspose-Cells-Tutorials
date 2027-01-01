@@ -224,6 +224,6 @@ Neváhejte experimentovat s různými počátečními buňkami, proměnnými vel
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Mistrovství Aspose.Cells Java: Jak přerušit výpočet vzorců v Excelu](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Převod tabulek Excel na rozsahy pomocí Aspose.Cells Java: Průvodce krok za krokem](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
-- [Jak nastavit verzi Excel dokumentu pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Mistrovství Aspose.Cells Java: Jak přerušit výpočet vzorců v Excelu](/cells/cs/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Převod tabulek Excel na rozsahy pomocí Aspose.Cells Java: Průvodce krok za krokem](/cells/cs/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
+- [Jak nastavit verzi Excel dokumentu pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/set-excel-version-aspose-cells-java/)

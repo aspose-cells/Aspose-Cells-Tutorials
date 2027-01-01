@@ -234,6 +234,6 @@ Nyugodtan kísérletezz különböző tulajdonságnevekkel, több munkalappal é
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzet létrehozása és címkék hozzáadása Aspose.Cells for Java-val](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [Hogyan hozzunk létre és exportáljunk Excel‑t HTML‑be Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hogyan adjunk hozzá munkalapokat Excelben Aspose.Cells for Java‑val&#58; Teljes útmutató](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Excel munkafüzet létrehozása és címkék hozzáadása Aspose.Cells for Java-val](/cells/hu/java/advanced-excel-charts/data-labeling/)
+- [Hogyan hozzunk létre és exportáljunk Excel‑t HTML‑be Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hogyan adjunk hozzá munkalapokat Excelben Aspose.Cells for Java‑val&#58; Teljes útmutató](/cells/hu/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)

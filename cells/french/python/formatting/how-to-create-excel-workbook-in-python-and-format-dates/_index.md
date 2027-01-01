@@ -223,6 +223,6 @@ Expérimentez avec différentes plages de dates, couleurs et règles conditionne
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel Python avec Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
-- [Créer un classeur Excel Python – Guide étape par étape avec Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
-- [Créer un classeur Excel Python – Guide complet avec Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
+- [Créer un classeur Excel Python avec Aspose.Cells](/cells/fr/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
+- [Créer un classeur Excel Python – Guide étape par étape avec Aspose.Cells](/cells/fr/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
+- [Créer un classeur Excel Python – Guide complet avec Aspose.Cells](/cells/fr/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)

@@ -240,6 +240,6 @@ Masz pytania lub chcesz podzielić się własnymi historiami przyspieszeń? Doda
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Excel Formulas and Calculation Options](/cells/english/net/excel-formulas-and-calculation-options/)
-- [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
-- [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
+- [Excel Formulas and Calculation Options](/cells/pl/net/excel-formulas-and-calculation-options/)
+- [Excel Formulas And Calculation Options](/cells/pl/net/excel-formulas-and-calculation-options/)
+- [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/pl/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)

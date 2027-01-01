@@ -202,6 +202,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีคำนวณ Cotangent ใน Excel ด้วย C# – สร้าง Workbook, ใช้ EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [วิธีใช้ WRAPCOLS ใน C# – สร้าง Excel Workbook ด้วยฟังก์ชัน Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [วิธีคำนวณ Cotangent ใน Excel ด้วย C# – สร้าง Workbook, ใช้ EXPAND,](/cells/th/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [วิธีใช้ WRAPCOLS ใน C# – สร้าง Excel Workbook ด้วยฟังก์ชัน Wrap](/cells/th/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells for .NET](/cells/th/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

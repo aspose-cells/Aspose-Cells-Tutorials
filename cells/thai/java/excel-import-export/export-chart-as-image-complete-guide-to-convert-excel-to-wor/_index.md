@@ -234,6 +234,6 @@ Interop ดั้งเดิมมักต้องใช้เครื่อ
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
-- [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/th/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
+- [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/th/java/advanced-excel-charts/trendline-analysis/)
+- [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/th/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)

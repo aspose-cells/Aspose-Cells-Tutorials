@@ -219,6 +219,6 @@ Happy coding, and may your spreadsheets always be as informative as they are bea
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全な動作コードとステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/ja/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Add Image Excel Comment Aspose Cells Java](/cells/ja/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Add Image Excel Comment Aspose Cells Java](/cells/ja/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

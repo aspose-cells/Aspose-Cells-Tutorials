@@ -208,6 +208,6 @@ Jste připraveni na další průzkum? Zkuste exportovat duplikovaný sešit do P
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [How to duplicate worksheet and preserve pivot tables in Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
-- [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- How to duplicate worksheet and preserve pivot tables in Java
+- [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/cs/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [How to copy range and preserve a pivot table in Java](/cells/cs/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

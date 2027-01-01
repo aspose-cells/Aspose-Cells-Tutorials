@@ -291,6 +291,6 @@ Pokud se vám tento průvodce hodil, dejte mu hvězdičku, sdílejte ho s kolegy
 
 ## Související tutoriály
 
-- [Jak implementovat AutoFilter v Excelu pomocí Aspose.Cells pro .NET (průvodce analýzou dat)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Jak implementovat Excel Autofilter 'EndsWith' pomocí Aspose.Cells pro .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-- [Jak použít Autofilter Not Contains v Aspose.Cells .NET pro analýzu dat v Excelu](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
+- [Jak implementovat AutoFilter v Excelu pomocí Aspose.Cells pro .NET (průvodce analýzou dat)](/cells/cs/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Jak implementovat Excel Autofilter 'EndsWith' pomocí Aspose.Cells pro .NET](/cells/cs/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [Jak použít Autofilter Not Contains v Aspose.Cells .NET pro analýzu dat v Excelu](/cells/cs/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)

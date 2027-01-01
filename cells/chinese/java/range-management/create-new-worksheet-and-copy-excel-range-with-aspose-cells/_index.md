@@ -212,6 +212,6 @@ public class ExcelRangeCopy {
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您在项目中进一步运用 API 功能并探索替代实现方案。每篇资源均提供完整的可运行代码示例和逐步说明。
 
-- [复制形状于 Excel 工作表之间（适用于 Aspose.Cells for .NET：完整指南）](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
-- [在 Excel 工作表之间复制图像（适用于 Aspose.Cells for Java：全面指南）](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [复制形状于 Excel 工作表之间（适用于 Aspose.Cells for .NET：完整指南）](/cells/zh/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
+- [在 Excel 工作表之间复制图像（适用于 Aspose.Cells for Java：全面指南）](/cells/zh/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET 复制范围数据](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

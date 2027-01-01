@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 디렉터리 생성을 자동화하고 다양한 선 스타일을 적용하는 방법을 알아보세요. Java 통합을 통해 Excel 파일의 품질을 향상시켜 보세요."
 "title": "Aspose.Cells for .NET을 사용하여 Excel에서 디렉터리 생성 및 모양 스타일 지정 마스터하기"

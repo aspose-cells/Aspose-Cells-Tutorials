@@ -220,6 +220,6 @@ Feel free to experiment with different colors, periods, and ranges to fit your p
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Master Conditional Formatting in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [How to Extract Conditional Formatting Colors Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
-- [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [Master Conditional Formatting in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [How to Extract Conditional Formatting Colors Using Aspose.Cells for .NET](/cells/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
+- [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

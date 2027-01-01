@@ -223,6 +223,6 @@ Bon codage, et que vos classeurs portent toujours les bonnes métadonnées !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Ajouter une feuille Excel à un classeur existant – Tutoriel C#](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
-- [Créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Ajouter une feuille Excel à un classeur existant – Tutoriel C#](/cells/fr/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
+- [Créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/fr/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

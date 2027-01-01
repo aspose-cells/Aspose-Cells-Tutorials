@@ -270,6 +270,6 @@ class Program
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan mentse el egy Excel fájl konkrét oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Excel munkafüzet mentése PDF‑ként egyedi betűtípusokkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Hogyan exportáljon PDF‑et Excel‑ből – Teljes útmutató a munkafüzet PDF‑ként mentéséhez](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Hogyan mentse el egy Excel fájl konkrét oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Excel munkafüzet mentése PDF‑ként egyedi betűtípusokkal az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Hogyan exportáljon PDF‑et Excel‑ből – Teljes útmutató a munkafüzet PDF‑ként mentéséhez](/cells/hu/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

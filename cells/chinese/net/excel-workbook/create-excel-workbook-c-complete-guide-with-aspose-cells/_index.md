@@ -237,6 +237,6 @@ namespace ExcelAutomationDemo
 
 ## 接下来你应该学习什么？
 
-- [在 Excel 中显示公式（使用 Aspose.Cells .NET）：高效工作簿管理的综合指南](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
-- [如何在 Excel 中使用 Aspose.Cells .NET 创建工作簿范围的命名区域](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [使用 Aspose.Cells .NET 进行 Excel 自动化：创建工作簿并设置外部链接](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [在 Excel 中显示公式（使用 Aspose.Cells .NET）：高效工作簿管理的综合指南](/cells/zh/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
+- [如何在 Excel 中使用 Aspose.Cells .NET 创建工作簿范围的命名区域](/cells/zh/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [使用 Aspose.Cells .NET 进行 Excel 自动化：创建工作簿并设置外部链接](/cells/zh/net/automation-batch-processing/excel-automation-aspose-cells-net/)

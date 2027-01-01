@@ -190,6 +190,6 @@ Opanowując **copy pivot table**, **export excel to pptx** i **generate editable
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak skopiować tabelę przestawną w C# – konwertuj Excel do PPTX, kopiuj zakres i twórz pola tekstowe](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Utwórz nowy skoroszyt Excel – kopiuj i duplikuj tabelę przestawną](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Utwórz tabelę przestawną w Excelu przy użyciu Aspose.Cells dla .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Jak skopiować tabelę przestawną w C# – konwertuj Excel do PPTX, kopiuj zakres i twórz pola tekstowe](/cells/pl/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Utwórz nowy skoroszyt Excel – kopiuj i duplikuj tabelę przestawną](/cells/pl/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Utwórz tabelę przestawną w Excelu przy użyciu Aspose.Cells dla .NET](/cells/pl/net/pivot-tables/create-pivot-table/)

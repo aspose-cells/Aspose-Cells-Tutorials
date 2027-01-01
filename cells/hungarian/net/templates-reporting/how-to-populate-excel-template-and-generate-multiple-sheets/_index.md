@@ -277,6 +277,6 @@ Nyugodtan kísérletezzen különböző sablonelrendezésekkel, egyedi munkalap�
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Master‑detail jelentés létrehozása C#‑ban – Excel sablon kitöltése SmartMarkerrel](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
-- [Hogyan generáljunk Excel-t sablonból C#‑val és Aspose.Cells‑szel](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
-- [Aspose Cells Smart Markerek – Excel sablon kitöltése](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
+- [Master‑detail jelentés létrehozása C#‑ban – Excel sablon kitöltése SmartMarkerrel](/cells/hu/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
+- [Hogyan generáljunk Excel-t sablonból C#‑val és Aspose.Cells‑szel](/cells/hu/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
+- [Aspose Cells Smart Markerek – Excel sablon kitöltése](/cells/hu/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)

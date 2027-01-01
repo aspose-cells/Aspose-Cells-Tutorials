@@ -257,6 +257,6 @@ Buon coding, e che il tuo HTML sia sempre lucido come i tuoi documenti Word!
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/it/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/it/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/it/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)

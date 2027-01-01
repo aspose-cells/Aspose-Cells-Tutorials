@@ -280,6 +280,6 @@ Sırada ne var? Şunları deneyin:
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın konuları ele alır. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [How to Hide Rows and Columns in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
-- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/tr/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [How to Hide Rows and Columns in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/tr/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
+- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/tr/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

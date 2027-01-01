@@ -252,6 +252,6 @@ Happy coding! 🚀
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose Cells .NET ile Excel Dosyası Oluştur ve Kaydet](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET Kullanarak Excel Dosyasının Belirli Sayfalarını PDF Olarak Kaydetme](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose Cells .NET ile Excel Dosyası Oluştur ve Kaydet](/cells/tr/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET Kullanarak Excel Dosyasının Belirli Sayfalarını PDF Olarak Kaydetme](/cells/tr/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

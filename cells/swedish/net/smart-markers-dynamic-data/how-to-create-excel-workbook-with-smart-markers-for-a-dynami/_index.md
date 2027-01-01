@@ -204,6 +204,6 @@ Lycka till med kodningen, och njut av att bygga flexibel Excel‑automatisering 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Skapa Excel-arbetsbok programatiskt med Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Skapa Excel-arbetsbok C# – Fullständig guide för att infoga arrayer i celler](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
-- [Skapa Excel-arbetsbok och skriv data i C# – Fullständig steg‑för‑steg‑guide](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
+- [Skapa Excel-arbetsbok programatiskt med Smart Markers](/cells/sv/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Skapa Excel-arbetsbok C# – Fullständig guide för att infoga arrayer i celler](/cells/sv/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
+- [Skapa Excel-arbetsbok och skriv data i C# – Fullständig steg‑för‑steg‑guide](/cells/sv/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)

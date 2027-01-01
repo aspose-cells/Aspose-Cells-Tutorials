@@ -240,6 +240,6 @@ Got a twist you’d like to share? Drop a comment, and happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Создание динамических Excel‑отчётов с помощью Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Мастер динамической Excel‑отчётности: Smart Markers и диаграммы с Aspose.Cells для .NET](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
-- [Освоение Aspose.Cells .NET Smart Markers для интеграции данных в Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Создание динамических Excel‑отчётов с помощью Aspose.Cells .NET Smart Markers](/cells/ru/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Мастер динамической Excel‑отчётности: Smart Markers и диаграммы с Aspose.Cells для .NET](/cells/ru/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
+- [Освоение Aspose.Cells .NET Smart Markers для интеграции данных в Excel](/cells/ru/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

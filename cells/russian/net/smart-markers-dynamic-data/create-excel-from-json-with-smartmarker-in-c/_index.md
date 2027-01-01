@@ -249,6 +249,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать Excel из JSON с помощью Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-- [Создать рабочую книгу Excel из JSON – Полное руководство Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Сохранить рабочую книгу Excel из JSON – Полное руководство](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [Создать Excel из JSON с помощью Aspose.Cells Smart Marker](/cells/ru/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [Создать рабочую книгу Excel из JSON – Полное руководство Aspose.Cells](/cells/ru/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Сохранить рабочую книгу Excel из JSON – Полное руководство](/cells/ru/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

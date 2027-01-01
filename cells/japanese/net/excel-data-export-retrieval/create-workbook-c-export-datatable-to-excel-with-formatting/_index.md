@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: C#でブックを作成し、DataTableを行の書式設定付きでExcelにエクスポート、行の背景色を設定し、数分でExcelのタスクを自動化します。
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

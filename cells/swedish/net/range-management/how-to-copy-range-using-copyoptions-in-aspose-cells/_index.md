@@ -259,6 +259,6 @@ Känn dig fri att experimentera med olika käll‑/målkoordinater och dela dina
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells Dotnet Copy Range Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet Copy Range Data](/cells/sv/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet Copy Range Data](/cells/sv/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet Copy Range Data](/cells/sv/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

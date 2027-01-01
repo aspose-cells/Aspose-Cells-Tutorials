@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Μάθετε πώς να λαμβάνετε τη διεύθυνση του επιλεγμένου κελιού, να ενημερώνετε
   την τιμή του κελιού του πλέγματος και να διαβάζετε την τιμή εισόδου με JavaScript
   χρησιμοποιώντας το GridJs. Κώδικας βήμα‑βήμα και συμβουλές.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value
@@ -291,6 +291,6 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας projects.
 
-- [Λήψη Διεύθυνσης, Αριθμού Κελιών και Μετατόπισης για Ολόκληρο το Εύρος Excel](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Λήψη Διεύθυνσης, Αριθμού Κελιών και Μετατόπισης για Ολόκληρο το Εύρος Excel](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Λήψη Διεύθυνσης, Αριθμού Κελιών και Μετατόπισης για Ολόκληρο το Εύρος Excel](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Λήψη Διεύθυνσης, Αριθμού Κελιών και Μετατόπισης για Ολόκληρο το Εύρος Excel](/cells/el/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Λήψη Διεύθυνσης, Αριθμού Κελιών και Μετατόπισης για Ολόκληρο το Εύρος Excel](/cells/el/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Λήψη Διεύθυνσης, Αριθμού Κελιών και Μετατόπισης για Ολόκληρο το Εύρος Excel](/cells/el/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

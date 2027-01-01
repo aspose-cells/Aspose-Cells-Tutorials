@@ -285,6 +285,6 @@ Aspose.Cells for Java を使用して **リストからワークシートを作�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Aspose.Cells for Java を使用して Excel ワークブックを作成する&#58; ステップバイステップガイド](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells Java を使用して Excel ワークブックを作成・カスタマイズする&#58; ステップバイステップガイド](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-- [Aspose.Cells Java を使用して Excel ワークシートを非表示にする&#58; ステップバイステップガイド](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
+- [Aspose.Cells for Java を使用して Excel ワークブックを作成する&#58; ステップバイステップガイド](/cells/ja/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells Java を使用して Excel ワークブックを作成・カスタマイズする&#58; ステップバイステップガイド](/cells/ja/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [Aspose.Cells Java を使用して Excel ワークシートを非表示にする&#58; ステップバイステップガイド](/cells/ja/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)

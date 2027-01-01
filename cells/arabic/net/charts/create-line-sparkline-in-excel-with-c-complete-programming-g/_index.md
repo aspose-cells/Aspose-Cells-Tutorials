@@ -233,6 +233,6 @@ namespace SparklineDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبنى على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [أتمتة Excel: إنشاء دفتر عمل وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [أتمتة Excel: إنشاء دفتر عمل وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [أتمتة Excel: إنشاء دفتر عمل وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [أتمتة Excel: إنشاء دفتر عمل وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/ar/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [أتمتة Excel: إنشاء دفتر عمل وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/ar/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [أتمتة Excel: إنشاء دفتر عمل وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/ar/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

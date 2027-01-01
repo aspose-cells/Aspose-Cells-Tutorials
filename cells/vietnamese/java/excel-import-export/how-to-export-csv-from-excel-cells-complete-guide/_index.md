@@ -189,6 +189,6 @@ Chúc lập trình vui vẻ, và mong các file CSV của bạn luôn được �
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/vi/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/vi/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/vi/java/import-export/aspose-cells-java-export-excel-html5/)

@@ -218,6 +218,6 @@ Chúc lập trình vui vẻ, và hy vọng các bảng tính của bạn luôn v
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm Hình Ảnh vào Bình Luận Excel với Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Thêm Hình Ảnh Bình Luận Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Thêm Hình Ảnh Bình Luận Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Thêm Hình Ảnh vào Bình Luận Excel với Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/vi/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Thêm Hình Ảnh Bình Luận Excel Aspose Cells Java](/cells/vi/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Thêm Hình Ảnh Bình Luận Excel Aspose Cells Java](/cells/vi/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

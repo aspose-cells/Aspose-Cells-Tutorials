@@ -265,6 +265,6 @@ A: Open‑source libraries like EPPlus can read Excel, but they don’t provide 
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [วิธีส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [วิธีส่งออก Excel เป็น HTML พร้อมเส้นกริดด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/th/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [วิธีส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/th/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [วิธีส่งออก Excel เป็น HTML พร้อมเส้นกริดด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

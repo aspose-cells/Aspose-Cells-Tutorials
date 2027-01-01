@@ -247,6 +247,6 @@ Klaar voor de volgende uitdaging? Probeer voorwaardelijke opmaak toe te voegen, 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Een Excel-werkmap maken met Aspose.Cells in Java: Een stapsgewijze handleiding](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Hoe Excel‑cellen maken & opmaken met Aspose.Cells voor Java: Een stapsgewijze handleiding](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Hoe Excel‑cellen stijlen en hyperlinks toevoegen met Aspose.Cells voor Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Een Excel-werkmap maken met Aspose.Cells in Java: Een stapsgewijze handleiding](/cells/nl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Hoe Excel‑cellen maken & opmaken met Aspose.Cells voor Java: Een stapsgewijze handleiding](/cells/nl/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Hoe Excel‑cellen stijlen en hyperlinks toevoegen met Aspose.Cells voor Java](/cells/nl/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)

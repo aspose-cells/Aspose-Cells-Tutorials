@@ -196,6 +196,6 @@ Masz pytania lub ciekawy wariant, który wypróbowałeś? Podziel się w komenta
 
 Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/pl/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/pl/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/pl/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

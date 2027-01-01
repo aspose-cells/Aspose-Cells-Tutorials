@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Apprenez à modifier facilement les légendes des graphiques Excel avec Aspose.Cells pour .NET. Ce guide explique comment charger des classeurs, modifier les propriétés des légendes et enregistrer efficacement les modifications."
 "title": "Modifier les légendes des graphiques Excel avec Aspose.Cells pour .NET – Guide complet"

@@ -229,6 +229,6 @@ Siéntete libre de experimentar—cambia la cadena de era, prueba casos límite 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo implementar validación de fechas en .NET usando Aspose.Cells: Guía completa](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Cambiar el sistema de fechas de Excel a 1904 usando Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Cómo implementar y formatear comentarios en Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
+- [Cómo implementar validación de fechas en .NET usando Aspose.Cells: Guía completa](/cells/es/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Cambiar el sistema de fechas de Excel a 1904 usando Aspose.Cells .NET](/cells/es/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Cómo implementar y formatear comentarios en Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/es/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)

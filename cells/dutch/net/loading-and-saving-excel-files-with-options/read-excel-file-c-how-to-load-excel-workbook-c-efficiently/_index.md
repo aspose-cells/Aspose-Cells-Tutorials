@@ -275,6 +275,6 @@ Heb je vragen of wil je delen hoe je de workflow hebt aangepast? Laat een reacti
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel‑werkmap te laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Efficiënte Excel‑bestandverwerking: bestanden laden zonder grafieken met Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
-- [Hoe een Excel‑werkmap te laden & afdrukformaten in te stellen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Hoe een Excel‑werkmap te laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Efficiënte Excel‑bestandverwerking: bestanden laden zonder grafieken met Aspose.Cells .NET](/cells/nl/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
+- [Hoe een Excel‑werkmap te laden & afdrukformaten in te stellen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

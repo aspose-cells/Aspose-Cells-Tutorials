@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Создайте интерактивную таблицу данных с помощью Grid.js и научитесь отображать
   таблицу JSON с сортировкой, пагинацией и поиском. Идеально подходит для веб‑дашбордов.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table
@@ -207,6 +207,6 @@ fetch('grid_data.json')
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [Как создать список проверки данных Excel с Aspose.Cells для Java: пошаговое руководство](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Как создать флажки в Excel с помощью Aspose.Cells для .NET | Руководство по проверке данных](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Создание и импорт XML‑данных в Excel с помощью Aspose.Cells для Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [Как создать список проверки данных Excel с Aspose.Cells для Java: пошаговое руководство](/cells/ru/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Как создать флажки в Excel с помощью Aspose.Cells для .NET | Руководство по проверке данных](/cells/ru/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Создание и импорт XML‑данных в Excel с помощью Aspose.Cells для Java](/cells/ru/java/import-export/create-import-xml-data-excel-aspose-cells-java/)

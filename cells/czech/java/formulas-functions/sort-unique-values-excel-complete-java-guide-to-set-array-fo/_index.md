@@ -316,6 +316,6 @@ Jste připraveni posunout svou automatizaci Excelu na vyšší úroveň? Vyzkou�
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Sort Excel Files by Cell Color Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-file-sorting-aspose-cells-java/)
-- [Mastering Aspose.Cells Java&#58; How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [How to Sort Excel Files by Cell Color Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/cs/java/data-analysis/excel-file-sorting-aspose-cells-java/)
+- [Mastering Aspose.Cells Java&#58; How to Interrupt Formula Calculation in Excel Workbooks](/cells/cs/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/cs/java/data-validation/excel-data-validation-aspose-cells-java/)

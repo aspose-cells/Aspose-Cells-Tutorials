@@ -185,6 +185,6 @@ worksheet.Cells["C1"].PutValue("Result");
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Генерация динамических Excel‑отчётов с использованием Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Автоматизация Excel‑рабочих книг с Aspose.Cells .NET: использование Smart Markers для эффективной обработки данных](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Создание и сохранение Excel‑рабочей книги как PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Генерация динамических Excel‑отчётов с использованием Aspose.Cells .NET Smart Markers](/cells/ru/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Автоматизация Excel‑рабочих книг с Aspose.Cells .NET: использование Smart Markers для эффективной обработки данных](/cells/ru/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Создание и сохранение Excel‑рабочей книги как PDF в ASP.NET с использованием Aspose.Cells](/cells/ru/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

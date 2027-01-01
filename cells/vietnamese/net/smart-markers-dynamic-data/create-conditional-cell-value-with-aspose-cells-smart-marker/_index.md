@@ -247,6 +247,6 @@ Chạy
 
 ## Các Tutorial Liên Quan
 
-- [Tạo Báo Cáo Excel Động Sử Dụng Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Điền Dữ Liệu Vào Excel Sử Dụng Aspose.Cells và Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Cách Truy Cập Ô Excel Bằng Tên Sử Dụng Aspose.Cells cho .NET&#58; Hướng Dẫn Từng Bước](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Tạo Báo Cáo Excel Động Sử Dụng Aspose.Cells .NET Smart Markers](/cells/vi/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Điền Dữ Liệu Vào Excel Sử Dụng Aspose.Cells và Smart Markers](/cells/vi/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Cách Truy Cập Ô Excel Bằng Tên Sử Dụng Aspose.Cells cho .NET&#58; Hướng Dẫn Từng Bước](/cells/vi/net/cell-operations/access-cell-by-name-aspose-cells-net/)

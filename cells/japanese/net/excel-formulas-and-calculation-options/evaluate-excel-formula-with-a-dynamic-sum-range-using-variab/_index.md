@@ -225,6 +225,6 @@ The dynamic sum of B2:B10 is 54
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java で Excel ファイルを生成 – Excel SUM 数式ガイド](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
-- [C# で動的配列数式を使用した Excel ワークブックの作成方法](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
-- [EXPAND 数式を使用した Excel ワークブックの作成 – 完全ガイド](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
+- [Java で Excel ファイルを生成 – Excel SUM 数式ガイド](/cells/ja/java/basic-excel-functions/excel-sum-formula-guide/)
+- [C# で動的配列数式を使用した Excel ワークブックの作成方法](/cells/ja/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
+- [EXPAND 数式を使用した Excel ワークブックの作成 – 完全ガイド](/cells/ja/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)

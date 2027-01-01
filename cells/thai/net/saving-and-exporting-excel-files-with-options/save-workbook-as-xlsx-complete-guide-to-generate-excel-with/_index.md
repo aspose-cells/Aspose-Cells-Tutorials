@@ -185,6 +185,6 @@ worksheet.Cells["C1"].PutValue("Result");
 
 ## สิ่งที่คุณควรเรียนต่อไป?
 
-- [สร้างรายงาน Excel แบบไดนามิกโดยใช้ Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [อัตโนมัติ Excel Workbooks ด้วย Aspose.Cells .NET&#58; ใช้ Smart Markers เพื่อการประมวลผลข้อมูลที่มีประสิทธิภาพ](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [สร้างรายงาน Excel แบบไดนามิกโดยใช้ Aspose.Cells .NET Smart Markers](/cells/th/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [อัตโนมัติ Excel Workbooks ด้วย Aspose.Cells .NET&#58; ใช้ Smart Markers เพื่อการประมวลผลข้อมูลที่มีประสิทธิภาพ](/cells/th/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/th/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

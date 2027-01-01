@@ -165,6 +165,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、プロジェクトでの代替実装アプローチを探求するのに役立ちます。
 
-- [Java で Excel からオートフィルタを削除する完全ガイド](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
-- [Java を使用して Excel のオートフィルタをクリアする方法 – 完全ガイド](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
-- [Java で Excel のオートフィルタをオフにする方法 – 完全ガイド](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
+- [Java で Excel からオートフィルタを削除する完全ガイド](/cells/ja/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
+- [Java を使用して Excel のオートフィルタをクリアする方法 – 完全ガイド](/cells/ja/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
+- [Java で Excel のオートフィルタをオフにする方法 – 完全ガイド](/cells/ja/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)

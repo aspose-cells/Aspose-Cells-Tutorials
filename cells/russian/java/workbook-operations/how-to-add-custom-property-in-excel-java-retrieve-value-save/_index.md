@@ -219,6 +219,6 @@ Workbook saved as XLSB at YOUR_DIRECTORY/customOut.xlsb
 
 Следующие руководства охватывают смежные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/ru/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/ru/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/ru/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)

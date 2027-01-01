@@ -189,6 +189,6 @@ Now the **load excel workbook java** step also doubles as a way to guarantee **e
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells Java を使用して Excel ファイルからフォントをロードおよび抽出する方法: 完全ガイド](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Aspose.Cells Java を使用した Excel から HTML への変換: ステップバイステップガイド](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java を使用した Excel データの HTML5 へのエクスポート方法](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Aspose.Cells Java を使用して Excel ファイルからフォントをロードおよび抽出する方法: 完全ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Aspose.Cells Java を使用した Excel から HTML への変換: ステップバイステップガイド](/cells/ja/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java を使用した Excel データの HTML5 へのエクスポート方法](/cells/ja/java/import-export/aspose-cells-java-export-excel-html5/)

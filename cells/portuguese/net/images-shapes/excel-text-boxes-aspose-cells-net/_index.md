@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Aprenda a criar e personalizar caixas de texto no Excel usando o Aspose.Cells para .NET, melhorando a interatividade e a funcionalidade."
 "title": "Domine caixas de texto no Excel com Aspose.Cells .NET - Um guia completo"

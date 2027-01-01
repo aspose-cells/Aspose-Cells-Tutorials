@@ -231,6 +231,6 @@ Ezután fedezze fel a kapcsolódó témákat, például **C# Excel automatizál�
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy mesterségbeli API‑funkciókat saját projektjeiben is alkalmazhassa.
 
-- [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [How to Create Workbook with Smart Markers – Aspose.Cells Guide](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
+- [Create Excel workbook programmatically using Smart Markers](/cells/hu/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/hu/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [How to Create Workbook with Smart Markers – Aspose.Cells Guide](/cells/hu/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)

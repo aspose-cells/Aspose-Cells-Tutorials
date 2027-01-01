@@ -228,6 +228,6 @@ Kodu deneyimlemekten, veri kaynağını bir veritabanı sorgusuyla değiştirmek
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Excel Otomasyonu .NET'te: Aspose.Cells ile FileStream Oluşturma ve Çalışma Sayfası Koruması](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
-- [Excel'de Çalışma Sayfası Bölmeleri Nasıl Bölünür Aspose.Cells .NET ile Gelişmiş Veri Analizi için](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET ile Excel Çalışma Sayfası Küçük Resimleri Oluşturma | Adım Adım Kılavuz](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [Excel Otomasyonu .NET'te: Aspose.Cells ile FileStream Oluşturma ve Çalışma Sayfası Koruması](/cells/tr/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
+- [Excel'de Çalışma Sayfası Bölmeleri Nasıl Bölünür Aspose.Cells .NET ile Gelişmiş Veri Analizi için](/cells/tr/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET ile Excel Çalışma Sayfası Küçük Resimleri Oluşturma | Adım Adım Kılavuz](/cells/tr/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

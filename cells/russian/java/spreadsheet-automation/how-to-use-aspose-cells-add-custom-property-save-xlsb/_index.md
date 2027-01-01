@@ -205,6 +205,6 @@ ProjectId read from file: 12345
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать и сохранить Excel Workbook в формате SVG с помощью Aspose.Cells для Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Как создать и экспортировать Excel в HTML с использованием Aspose.Cells Java \| Руководство по операциям с Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Как сохранить Excel Workbook в Java с использованием Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Как создать и сохранить Excel Workbook в формате SVG с помощью Aspose.Cells для Java](/cells/ru/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Как создать и экспортировать Excel в HTML с использованием Aspose.Cells Java \| Руководство по операциям с Workbook](/cells/ru/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Как сохранить Excel Workbook в Java с использованием Aspose.Cells](/cells/ru/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

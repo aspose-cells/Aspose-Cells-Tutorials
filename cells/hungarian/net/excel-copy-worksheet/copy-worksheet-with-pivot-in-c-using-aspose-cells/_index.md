@@ -239,6 +239,6 @@ Ezek a kiegészítések lehetővé teszik robusztus Excel automatizálási folya
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Új Excel munkafüzet létrehozása – Pivot tábla másolása és duplikálása](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Munkalap másolása egy munkafüzetről a másikra az Aspose.Cells használatával](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Hogyan másoljuk a pivot táblát C#-ban – Excel konvertálása PPTX-be, tartomány másolása és szövegdoboz létrehozása](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Új Excel munkafüzet létrehozása – Pivot tábla másolása és duplikálása](/cells/hu/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Munkalap másolása egy munkafüzetről a másikra az Aspose.Cells használatával](/cells/hu/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Hogyan másoljuk a pivot táblát C#-ban – Excel konvertálása PPTX-be, tartomány másolása és szövegdoboz létrehozása](/cells/hu/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

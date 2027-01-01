@@ -162,6 +162,6 @@ Durch das Beherrschen von **Druckbereich in Excel festlegen**, **Excel nach PPTX
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man einen Druckbereich in Excel mit Aspose.Cells für .NET festlegt](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Druckbereich in Excel mit Aspose Cells .NET festlegen](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Druckbereich in Excel mit Aspose Cells .NET festlegen](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Wie man einen Druckbereich in Excel mit Aspose.Cells für .NET festlegt](/cells/de/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Druckbereich in Excel mit Aspose Cells .NET festlegen](/cells/de/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Druckbereich in Excel mit Aspose Cells .NET festlegen](/cells/de/net/headers-footers/set-print-area-excel-aspose-cells-net/)

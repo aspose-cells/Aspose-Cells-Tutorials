@@ -279,6 +279,6 @@ Thử nghiệm với các bố cục bảng khác nhau, công thức và quy t�
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài này. Mỗi tài nguyên bao gồm các ví dụ mã làm việc đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [How to Delete a Column in Excel Using Aspose.Cells .NET in C# - A Comprehensive Guide](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
+- [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/vi/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/vi/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [How to Delete a Column in Excel Using Aspose.Cells .NET in C# - A Comprehensive Guide](/cells/vi/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)

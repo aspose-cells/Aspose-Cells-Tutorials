@@ -228,6 +228,6 @@ Boldog kódolást!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra építenek. Minden erőforrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-- [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/english/java/import-export/)
+- [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/hu/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/hu/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/hu/java/import-export/)

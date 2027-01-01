@@ -260,6 +260,6 @@ Metti alla prova il codice, modifica l'intervallo e lascia che le tue avventure 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come aggiornare la fonte della tabella pivot Excel con Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Automatizzare lo stile e il salvataggio della tabella pivot Excel con Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-- [Manipolazione della tabella pivot Excel con Aspose.Cells Java: Guida completa](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Come aggiornare la fonte della tabella pivot Excel con Aspose.Cells per Java: Guida completa](/cells/it/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Automatizzare lo stile e il salvataggio della tabella pivot Excel con Aspose.Cells per Java: Guida completa](/cells/it/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Manipolazione della tabella pivot Excel con Aspose.Cells Java: Guida completa](/cells/it/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

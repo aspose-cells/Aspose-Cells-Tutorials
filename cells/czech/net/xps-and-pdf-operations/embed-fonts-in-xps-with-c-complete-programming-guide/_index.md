@@ -211,6 +211,6 @@ Máte otázky ohledně licencování, podmnožování nebo výkonu? Zanechte kom
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Export Excel do XPS pomocí Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-- [Jak extrahovat fonty ze souborů Excel pomocí Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Render Excel do PNG, TIFF, PDF s vlastními fonty v .NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
+- [Export Excel do XPS pomocí Aspose.Cells .NET](/cells/cs/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [Jak extrahovat fonty ze souborů Excel pomocí Aspose.Cells for .NET](/cells/cs/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Render Excel do PNG, TIFF, PDF s vlastními fonty v .NET pomocí Aspose.Cells](/cells/cs/net/workbook-operations/render-excel-custom-fonts-aspose-net/)

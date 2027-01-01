@@ -270,6 +270,6 @@ Experimente — troque a propriedade `Dept` pelos seus próprios dados, ajuste o
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Criar objetos de lista Excel usando Aspose.Cells .NET&#58; Um guia passo a passo](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Como mesclar planilhas no Excel usando Aspose.Cells para .NET&#58; Um guia abrangente](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-- [Como desbloquear e proteger planilhas Excel usando Aspose.Cells para .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
+- [Criar objetos de lista Excel usando Aspose.Cells .NET&#58; Um guia passo a passo](/cells/pt/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Como mesclar planilhas no Excel usando Aspose.Cells para .NET&#58; Um guia abrangente](/cells/pt/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [Como desbloquear e proteger planilhas Excel usando Aspose.Cells para .NET](/cells/pt/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)

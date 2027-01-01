@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Vytvořte instanci GridJs v Pythonu s vlastními nastaveními modálního
   okna. Naučte se, jak připojit list, nakonfigurovat modální okno a vygenerovat JSON
   pro klienta.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal
@@ -244,6 +244,6 @@ Vyzkoušejte to, upravte rozměry modálu, vyměňte worksheet za skutečný dot
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak vytvořit a konfigurovat Excel sešity pomocí Aspose.Cells .NET: Průvodce krok za krokem](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Vytvoření PDF s vlastním grafem velikosti pomocí Aspose.Cells .NET: Průvodce krok za krokem](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
-- [Jak vytvořit vlastní statickou hodnotovou funkci v Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Jak vytvořit a konfigurovat Excel sešity pomocí Aspose.Cells .NET: Průvodce krok za krokem](/cells/cs/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Vytvoření PDF s vlastním grafem velikosti pomocí Aspose.Cells .NET: Průvodce krok za krokem](/cells/cs/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
+- [Jak vytvořit vlastní statickou hodnotovou funkci v Aspose.Cells Java](/cells/cs/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

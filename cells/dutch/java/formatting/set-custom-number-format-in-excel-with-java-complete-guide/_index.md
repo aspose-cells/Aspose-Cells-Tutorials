@@ -242,6 +242,6 @@ Als je de voorkeur geeft aan één enkel bestand zonder extra commentaren, hier 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak een Excel‑werkboek met Aspose.Cells in Java: Een stapsgewijze gids](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Meesterschap in gegevenspresentatie in Excel: getal‑ en aangepaste datumopmaak met Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Hoe Excel‑cellen te maken & op te maken met Aspose.Cells for Java: Een stapsgewijze gids](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Maak een Excel‑werkboek met Aspose.Cells in Java: Een stapsgewijze gids](/cells/nl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Meesterschap in gegevenspresentatie in Excel: getal‑ en aangepaste datumopmaak met Aspose.Cells for Java](/cells/nl/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Hoe Excel‑cellen te maken & op te maken met Aspose.Cells for Java: Een stapsgewijze gids](/cells/nl/java/formatting/aspose-cells-java-excel-automation-guide/)

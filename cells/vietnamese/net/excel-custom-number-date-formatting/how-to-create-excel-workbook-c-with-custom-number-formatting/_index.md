@@ -277,6 +277,6 @@ Hãy thoải mái thử nghiệm các chuỗi định dạng, số chữ số th
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [Create Excel Workbook C# – Step‑by‑Step Guide with Conditional Formatting](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
-- [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/vi/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Create Excel Workbook C# – Step‑by‑Step Guide with Conditional Formatting](/cells/vi/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
+- [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/vi/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)

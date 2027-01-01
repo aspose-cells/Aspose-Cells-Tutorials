@@ -250,6 +250,6 @@ Har du frågor om hantering av datum, formler eller massiva datamängder? Lämna
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man skapar och sparar en Excel-arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Skapa och spara Excel-arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Hur man skapar och sparar en Excel-arbetsbok som ODS med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Skapa och spara Excel-arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/sv/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Skapa spara Excel-arbetsbok Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

@@ -227,6 +227,6 @@ A continuación, explora temas relacionados como **convertir xlsx a pdf**, **exp
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos de implementación en tus propios proyectos.
 
-- [Cómo exportar Excel a HTML – Preservar paneles congelados en C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Cómo exportar Excel a HTML con líneas de cuadrícula usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Exportar Excel a HTML usando Aspose.Cells para .NET: Guía completa](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [Cómo exportar Excel a HTML – Preservar paneles congelados en C#](/cells/es/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Cómo exportar Excel a HTML con líneas de cuadrícula usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Exportar Excel a HTML usando Aspose.Cells para .NET: Guía completa](/cells/es/net/workbook-operations/export-excel-to-html-aspose-cells-net/)

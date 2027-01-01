@@ -203,6 +203,6 @@ Ada trik yang ingin Anda bagikan? Tinggalkan komentar di bawah, dan selamat codi
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Isi Excel dengan Data Menggunakan Aspose.Cells dan Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Otomatisasi Workbook Excel dengan Aspose.Cells .NET: Manfaatkan Smart Markers untuk Pemrosesan Data Efisien](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Kuasi Aspose.Cells .NET Smart Markers untuk Integrasi Data di Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Isi Excel dengan Data Menggunakan Aspose.Cells dan Smart Markers](/cells/id/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Otomatisasi Workbook Excel dengan Aspose.Cells .NET: Manfaatkan Smart Markers untuk Pemrosesan Data Efisien](/cells/id/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Kuasi Aspose.Cells .NET Smart Markers untuk Integrasi Data di Excel](/cells/id/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

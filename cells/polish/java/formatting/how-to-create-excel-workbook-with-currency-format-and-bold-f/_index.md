@@ -246,6 +246,6 @@ Gotowy na kolejne wyzwanie? Spróbuj dodać formatowanie warunkowe, osadzenie wy
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/pl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/pl/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/pl/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)

@@ -232,6 +232,6 @@ public class PivotTableToPng {
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索项目中的替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
+- [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/zh/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/zh/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/zh/java/advanced-excel-charts/trendline-analysis/)

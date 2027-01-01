@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Tambahkan menu konteks khusus ke grid Excel Python dan tulis nilai ke
   sel Excel saat menyimpan file yang diperbarui. Pelajari cara membuat menu klik kanan
   dan memperbarui nilai sel dengan gaya Python.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell
@@ -266,6 +266,6 @@ if __name__ == "__main__":
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Pertahankan Awalan Kutip Tunggal Nilai Sel atau Rentang di Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Pertahankan Awalan Kutip Tunggal Nilai Sel atau Rentang di Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Pertahankan Awalan Kutip Tunggal Nilai Sel atau Rentang di Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Pertahankan Awalan Kutip Tunggal Nilai Sel atau Rentang di Excel](/cells/id/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Pertahankan Awalan Kutip Tunggal Nilai Sel atau Rentang di Excel](/cells/id/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Pertahankan Awalan Kutip Tunggal Nilai Sel atau Rentang di Excel](/cells/id/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)

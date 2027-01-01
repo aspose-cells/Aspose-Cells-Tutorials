@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Создайте динамический массив с помощью Python и функции SEQUENCE в Excel.
   Узнайте, как считывать результат формулы, пересчитывать формулы Excel и посмотреть
   пример использования SEQUENCE в Excel.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel
@@ -208,6 +208,6 @@ Matrix values:
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-- [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
+- [Processing Data Using Array Function in Excel](/cells/ru/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/ru/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/ru/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)

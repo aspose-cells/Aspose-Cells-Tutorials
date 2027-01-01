@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: 在 Python 中建立 Excel 工作簿，並加入條件格式以突顯昨天的儲存格。了解完整程式碼以及每一步的重要性。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

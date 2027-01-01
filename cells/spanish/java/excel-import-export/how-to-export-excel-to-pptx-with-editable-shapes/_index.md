@@ -230,6 +230,6 @@ Ahora sabes **how to export Excel** libros a PPTX con formas y gráficos totalme
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo establecer el área de impresión en Excel y exportar a PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
-- [Convertir Excel a PowerPoint y establecer el área de impresión](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
-- [Establecer el área de impresión en Excel y exportar a PowerPoint – Guía paso a paso](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Cómo establecer el área de impresión en Excel y exportar a PowerPoint](/cells/es/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
+- [Convertir Excel a PowerPoint y establecer el área de impresión](/cells/es/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
+- [Establecer el área de impresión en Excel y exportar a PowerPoint – Guía paso a paso](/cells/es/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)

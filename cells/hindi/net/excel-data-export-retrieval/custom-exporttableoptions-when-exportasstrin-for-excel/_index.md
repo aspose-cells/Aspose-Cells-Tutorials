@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: जब ExportAsStrin के साथ कस्टम ExportTableOptions का उपयोग किया जाता है,
   तो आप C# में Excel डेटा को स्ट्रिंग्स के रूप में निर्यात कर सकते हैं। निर्यात को
   कॉन्फ़िगर करने और चलाने के लिए चरण‑दर‑चरण गाइड का पालन करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

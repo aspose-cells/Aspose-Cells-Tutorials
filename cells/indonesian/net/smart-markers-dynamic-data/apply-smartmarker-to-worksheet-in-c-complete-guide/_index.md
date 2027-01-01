@@ -234,6 +234,6 @@ Silakan bereksperimen dengan kode, ganti sumber data dengan query basis data, at
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Automasi Excel di .NET: Menggunakan Aspose.Cells untuk Pembuatan FileStream dan Perlindungan Worksheet](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
-- [Cara Membagi Pane Worksheet di Excel Menggunakan Aspose.Cells .NET untuk Analisis Data yang Lebih Baik](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Menghasilkan Thumbnail Worksheet Excel Menggunakan Aspose.Cells untuk .NET | Panduan Langkah‑demi‑Langkah](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [Automasi Excel di .NET: Menggunakan Aspose.Cells untuk Pembuatan FileStream dan Perlindungan Worksheet](/cells/id/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
+- [Cara Membagi Pane Worksheet di Excel Menggunakan Aspose.Cells .NET untuk Analisis Data yang Lebih Baik](/cells/id/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Menghasilkan Thumbnail Worksheet Excel Menggunakan Aspose.Cells untuk .NET | Panduan Langkah‑demi‑Langkah](/cells/id/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

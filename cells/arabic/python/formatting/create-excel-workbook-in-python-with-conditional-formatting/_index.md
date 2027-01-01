@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: إنشاء مصنف إكسل في بايثون وإضافة تنسيق شرطي لتظليل خلايا الأمس. تعلّم
   الكود الكامل ولماذا كل خطوة مهمة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -225,6 +225,6 @@ print(f"Workbook saved to {output_path}")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [إنشاء مصنف Excel وإضافة تسميات باستخدام Aspose.Cells للـ Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/ar/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [إنشاء مصنف Excel وإضافة تسميات باستخدام Aspose.Cells للـ Java](/cells/ar/java/advanced-excel-charts/data-labeling/)
+- [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose Cells](/cells/ar/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

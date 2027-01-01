@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Hướng dẫn gridjs cho người mới bắt đầu cho thấy cách bật giải thích công
   thức, thiết lập độ trễ tooltip và xuất cấu hình client bằng Python. Hướng dẫn khởi
   đầu nhanh cho các ứng dụng dữ liệu.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration
@@ -241,5 +241,5 @@ Có câu hỏi hoặc muốn chia sẻ một trường hợp sử dụng thú v�
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Display Formula Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
-- [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/vi/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/vi/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

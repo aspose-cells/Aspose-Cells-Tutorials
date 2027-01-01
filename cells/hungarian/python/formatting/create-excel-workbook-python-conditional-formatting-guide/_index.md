@@ -259,6 +259,6 @@ Boldog kódolást, és nyugodtan oszd meg saját változataidat a megjegyzésekb
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/hu/net/formatting/excel-formatting-aspose-cells-net/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/hu/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/hu/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

@@ -223,6 +223,6 @@ Készen állsz a következő lépésre? Próbáld meg exportálni egy diagramoka
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Táblázat elemeinek stílusainak előtagolása HTML mentési beállításokkal](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
-- [Alapértelmezett betűtípus beállítása Excel‑HTML konverzióban Aspose.Cells for .NET | Munkafüzet műveletek útmutató](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Excel munkafüzet és munkalap tulajdonságainak exportálása HTML‑be Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Táblázat elemeinek stílusainak előtagolása HTML mentési beállításokkal](/cells/hu/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
+- [Alapértelmezett betűtípus beállítása Excel‑HTML konverzióban Aspose.Cells for .NET | Munkafüzet műveletek útmutató](/cells/hu/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Excel munkafüzet és munkalap tulajdonságainak exportálása HTML‑be Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

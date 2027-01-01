@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Mastering Directory Creation and Shape Styling in Excel with Aspose.Cells for .NET"
 description: "Learn to automate directory creation and apply various line styles using Aspose.Cells for .NET. Enhance your Excel files with Java integration."
 date: "2025-04-05"

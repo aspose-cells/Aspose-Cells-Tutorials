@@ -293,6 +293,6 @@ namespace ExcelRenameDemo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Assign name to Excel table and avoid naming conflicts](/cells/english/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
-- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Create Excel Workbook in C# – Add Named Range & Set Table Name](/cells/english/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)
+- [Assign name to Excel table and avoid naming conflicts](/cells/cs/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
+- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/cs/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Create Excel Workbook in C# – Add Named Range & Set Table Name](/cells/cs/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)

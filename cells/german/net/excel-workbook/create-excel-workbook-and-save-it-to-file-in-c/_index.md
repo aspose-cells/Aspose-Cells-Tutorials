@@ -215,6 +215,6 @@ Passen Sie den Code gern an Ihre eigenen Daten‑Export‑Szenarien an, und viel
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man eine Excel‑Arbeitsmappe als ODS erstellt und speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Excel‑Arbeitsmappe als PDF in ASP.NET mit Aspose.Cells erstellen und speichern](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Wie man eine Excel‑Arbeitsmappe als SVG erstellt und speichert mit Aspose.Cells für Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Wie man eine Excel‑Arbeitsmappe als ODS erstellt und speichert mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel‑Arbeitsmappe als PDF in ASP.NET mit Aspose.Cells erstellen und speichern](/cells/de/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Wie man eine Excel‑Arbeitsmappe als SVG erstellt und speichert mit Aspose.Cells für Java](/cells/de/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

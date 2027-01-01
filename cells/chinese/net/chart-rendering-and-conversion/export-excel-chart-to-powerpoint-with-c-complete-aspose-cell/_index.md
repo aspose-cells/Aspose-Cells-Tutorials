@@ -270,6 +270,6 @@ license.SetLicense("Aspose.Cells.lic");
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint：完整指南](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [如何使用 Aspose.Cells for .NET 将 Excel 图表导出为 PDF：分步指南](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [使用 Aspose.Cells .NET 将 Excel 单元格导出为图像：分步指南](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint：完整指南](/cells/zh/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 图表导出为 PDF：分步指南](/cells/zh/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [使用 Aspose.Cells .NET 将 Excel 单元格导出为图像：分步指南](/cells/zh/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

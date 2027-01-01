@@ -274,6 +274,6 @@ namespace DynamicSheetNamingDemo
 
 ## 관련 튜토리얼
 
-- [동적 Excel 보고서를 위한 Aspose.Cells 스마트 마커 C# 구현 방법](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Aspose.Cells .NET 스마트 마커를 사용한 동적 Excel 보고서 생성](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Aspose.Cells .NET 마스터하기: 동적 Excel 보고서를 위한 스마트 마커 및 커스텀 레이블 구현](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
+- [동적 Excel 보고서를 위한 Aspose.Cells 스마트 마커 C# 구현 방법](/cells/ko/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Aspose.Cells .NET 스마트 마커를 사용한 동적 Excel 보고서 생성](/cells/ko/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Aspose.Cells .NET 마스터하기: 동적 Excel 보고서를 위한 스마트 마커 및 커스텀 레이블 구현](/cells/ko/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)

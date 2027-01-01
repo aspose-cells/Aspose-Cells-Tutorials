@@ -276,6 +276,6 @@ Kodlamaktan keyif alın, ve Excel otomasyonlarınız düzenli ve güçlü olsun!
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.  
 
-- [Aspose.Cells .NET ile Excel Workbook'larını Otomatikleştirin: Verimli Veri İşleme için Akıllı İşaretleyicileri Kullanın](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)  
-- [Aspose.Cells ile Akıllı İşaretleyiciler Kullanarak İç içe Nesneleri İşleyin](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)  
-- [Aspose.Cells .NET Akıllı İşaretleyicileri ve DataTable Entegrasyonunu Kullanarak Excel'de Verimli Veri Yönetimini Öğrenin](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)  
+- [Aspose.Cells .NET ile Excel Workbook'larını Otomatikleştirin: Verimli Veri İşleme için Akıllı İşaretleyicileri Kullanın](/cells/tr/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)  
+- [Aspose.Cells ile Akıllı İşaretleyiciler Kullanarak İç içe Nesneleri İşleyin](/cells/tr/net/smart-markers-dynamic-data/nested-objects-smart-markers/)  
+- [Aspose.Cells .NET Akıllı İşaretleyicileri ve DataTable Entegrasyonunu Kullanarak Excel'de Verimli Veri Yönetimini Öğrenin](/cells/tr/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)  

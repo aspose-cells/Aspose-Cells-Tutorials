@@ -151,6 +151,6 @@ import com.aspose.cells.PdfSaveOptions;
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方案。
 
-- [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-- [How to Set PDF Options in C# – Export Excel to PDF with Full Control](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
-- [Save Workbook as PDF in C# – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/zh/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [How to Set PDF Options in C# – Export Excel to PDF with Full Control](/cells/zh/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
+- [Save Workbook as PDF in C# – Export Excel to PDF/A‑3b](/cells/zh/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

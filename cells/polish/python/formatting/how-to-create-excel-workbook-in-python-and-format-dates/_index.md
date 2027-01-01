@@ -222,6 +222,6 @@ Eksperymentuj z różnymi zakresami dat, kolorami i regułami warunkowymi, aby d
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt Excel w Pythonie z Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
-- [Utwórz skoroszyt Excel w Pythonie – Przewodnik krok po kroku z Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
-- [Utwórz skoroszyt Excel w Pythonie – Pełny przewodnik z Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
+- [Utwórz skoroszyt Excel w Pythonie z Aspose.Cells](/cells/pl/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
+- [Utwórz skoroszyt Excel w Pythonie – Przewodnik krok po kroku z Aspose.Cells](/cells/pl/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
+- [Utwórz skoroszyt Excel w Pythonie – Pełny przewodnik z Aspose.Cells](/cells/pl/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)

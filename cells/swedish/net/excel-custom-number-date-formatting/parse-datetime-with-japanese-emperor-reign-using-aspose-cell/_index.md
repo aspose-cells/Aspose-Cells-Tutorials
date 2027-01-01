@@ -247,6 +247,6 @@ Känn dig fri att experimentera med olika era‑strängar, hantera ogiltig indat
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Parse Japanese Era Dates in Excel – Full Guide for C# Developers](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [How to Parse Japanese Dates in C# – Complete Guide](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
-- [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Parse Japanese Era Dates in Excel – Full Guide for C# Developers](/cells/sv/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [How to Parse Japanese Dates in C# – Complete Guide](/cells/sv/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
+- [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/sv/net/data-validation/implement-date-validation-net-aspose-cells/)

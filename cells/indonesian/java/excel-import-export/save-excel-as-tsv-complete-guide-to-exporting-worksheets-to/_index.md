@@ -260,6 +260,6 @@ Ada pertanyaan atau menemukan kasus tepi yang aneh? Tinggalkan komentar di bawah
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengekspor Data Excel ke HTML5 Menggunakan Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Ekspor Data Excel Tanpa Usaha menggunakan Aspose.Cells untuk Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
-- [Cara Mengekspor Worksheet Excel ke PNG Menggunakan Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Cara Mengekspor Data Excel ke HTML5 Menggunakan Aspose.Cells Java](/cells/id/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Ekspor Data Excel Tanpa Usaha menggunakan Aspose.Cells untuk Java](/cells/id/java/import-export/aspose-cells-java-excel-data-export/)
+- [Cara Mengekspor Worksheet Excel ke PNG Menggunakan Aspose.Cells Java](/cells/id/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

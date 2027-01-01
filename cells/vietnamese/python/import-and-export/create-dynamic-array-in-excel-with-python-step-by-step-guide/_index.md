@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Tạo mảng động bằng Python và hàm SEQUENCE trong Excel. Học cách đọc kết
   quả công thức, tính lại các công thức Excel và xem ví dụ về hàm SEQUENCE trong Excel.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel
@@ -206,6 +206,6 @@ Có câu hỏi hay muốn chia sẻ cách bạn mở rộng mẫu này? Hãy đ�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Xử lý dữ liệu bằng hàm mảng trong Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-- [Tạo Biểu Đồ Đường Động trong Excel bằng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [Tạo Biểu Đồ Excel Động với Aspose.Cells Java: Hướng Dẫn Toàn Diện cho Nhà Phát Triển](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
+- [Xử lý dữ liệu bằng hàm mảng trong Excel](/cells/vi/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Tạo Biểu Đồ Đường Động trong Excel bằng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/vi/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [Tạo Biểu Đồ Excel Động với Aspose.Cells Java: Hướng Dẫn Toàn Diện cho Nhà Phát Triển](/cells/vi/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)

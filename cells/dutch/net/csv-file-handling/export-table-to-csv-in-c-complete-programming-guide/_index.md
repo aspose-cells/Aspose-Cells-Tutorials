@@ -287,6 +287,6 @@ Heb je vragen over randgevallen zoals meertalige data of speciale tekens? Laat e
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [CSV laden & exporteren naar JSON met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [CSV laden & exporteren naar JSON met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/nl/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Excel CSV lege rijen exporteren Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Excel CSV lege rijen exporteren Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Excel CSV lege rijen exporteren Aspose Cells Net](/cells/nl/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

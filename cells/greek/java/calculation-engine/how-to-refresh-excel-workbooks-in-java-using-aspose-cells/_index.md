@@ -216,6 +216,6 @@ System.out.println("Recalculated value: " + cell.getStringValue());
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to Open an Excel File Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [How to Open an Excel File Using Aspose.Cells for Java&#58; A Complete Guide](/cells/el/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/el/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/el/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

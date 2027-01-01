@@ -230,6 +230,6 @@ Aspose.Words учитывает флаги лицензирования внут
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Эффективное преобразование Excel в HTML с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-- [Преобразование Excel в HTML с улучшенной визуализацией с помощью Aspose.Cells в .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
-- [Преобразование Excel в HTML с использованием Aspose.Cells Java: Пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Эффективное преобразование Excel в HTML с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Преобразование Excel в HTML с улучшенной визуализацией с помощью Aspose.Cells в .NET](/cells/ru/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
+- [Преобразование Excel в HTML с использованием Aspose.Cells Java: Пошаговое руководство](/cells/ru/java/workbook-operations/convert-excel-html-aspose-cells-java/)

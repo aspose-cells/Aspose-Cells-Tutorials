@@ -186,6 +186,6 @@ Deneyin, aralığı ayarlayın ve CSV oluşturmayı Java araç kutunuzun sorunsu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Export Excel Csv Blank Rows Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/tr/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Export Excel Csv Blank Rows Aspose Cells Net](/cells/tr/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Export Excel Csv Blank Rows Aspose Cells Net](/cells/tr/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

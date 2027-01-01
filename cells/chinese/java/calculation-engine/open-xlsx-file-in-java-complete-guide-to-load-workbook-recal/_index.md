@@ -229,6 +229,6 @@ public class ExcelFormulaRecalc {
 
 以下教程与本指南的技术紧密相关，帮助你进一步掌握 API 功能并探索其他实现思路：
 
-- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Master Excel File Operations in Java Using Aspose.Cells](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
-- [Master Excel XLSB File Management in Java with Aspose.Cells: Load and Modify DB Connections](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
+- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/zh/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Master Excel File Operations in Java Using Aspose.Cells](/cells/zh/java/workbook-operations/excel-file-operations-aspose-cells-java/)
+- [Master Excel XLSB File Management in Java with Aspose.Cells: Load and Modify DB Connections](/cells/zh/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)

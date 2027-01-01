@@ -242,6 +242,6 @@ namespace ExcelSmartMarkerDemo
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/th/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/th/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/th/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

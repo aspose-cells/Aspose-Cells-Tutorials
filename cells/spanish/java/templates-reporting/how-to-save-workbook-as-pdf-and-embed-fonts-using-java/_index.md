@@ -239,6 +239,6 @@ Siéntete libre de adaptar el código a tus propios proyectos, reemplazar los da
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo incrustar fuentes en PDF – Guardar libro de trabajo como PDF en C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-- [cómo incrustar fuentes al convertir Excel a PDF con Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
-- [Cómo exportar PDF desde Excel – Guía completa para guardar libro de trabajo como PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Cómo incrustar fuentes en PDF – Guardar libro de trabajo como PDF en C#](/cells/es/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [cómo incrustar fuentes al convertir Excel a PDF con Java](/cells/es/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
+- [Cómo exportar PDF desde Excel – Guía completa para guardar libro de trabajo como PDF](/cells/es/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

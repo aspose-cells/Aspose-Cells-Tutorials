@@ -219,6 +219,6 @@ Nyugodtan kísérletezz különböző betűtípusokkal, munkafüzet méretekkel 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan exportáljunk Excel-t HTML-be – Teljes programozási útmutató](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
-- [Hogyan exportáljunk Excel-t HTML-be – Lépésről‑lépésre útmutató](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Hogyan ágyazzunk be betűtípusokat Excel PDF‑re konvertálásakor – Teljes útmutató](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Hogyan exportáljunk Excel-t HTML-be – Teljes programozási útmutató](/cells/hu/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
+- [Hogyan exportáljunk Excel-t HTML-be – Lépésről‑lépésre útmutató](/cells/hu/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Hogyan ágyazzunk be betűtípusokat Excel PDF‑re konvertálásakor – Teljes útmutató](/cells/hu/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)

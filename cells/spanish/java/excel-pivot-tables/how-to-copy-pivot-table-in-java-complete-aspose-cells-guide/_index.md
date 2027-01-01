@@ -283,6 +283,6 @@ Ahora tienes una respuesta clara, de principio a fin, a **cómo copiar tabla din
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo actualizar la fuente de la tabla dinámica de Excel con Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Cómo crear tablas dinámicas en Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Cómo implementar segmentadores en tablas dinámicas usando Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Cómo actualizar la fuente de la tabla dinámica de Excel con Aspose.Cells para Java: Guía completa](/cells/es/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Cómo crear tablas dinámicas en Excel usando Aspose.Cells para Java: Guía completa](/cells/es/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Cómo implementar segmentadores en tablas dinámicas usando Aspose.Cells para Java: Guía completa](/cells/es/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

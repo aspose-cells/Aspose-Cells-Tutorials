@@ -176,6 +176,6 @@ java -cp ".:path/to/aspose-cells-23.10.jar" JapaneseEraExample
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως SVG χρησιμοποιώντας το Aspose.Cells για Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Δημιουργία και αποθήκευση βιβλίου εργασίας Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Δημιουργία και αποθήκευση βιβλίου εργασίας Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως SVG χρησιμοποιώντας το Aspose.Cells για Java](/cells/el/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Δημιουργία και αποθήκευση βιβλίου εργασίας Excel Aspose Cells Java](/cells/el/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Δημιουργία και αποθήκευση βιβλίου εργασίας Excel Aspose Cells Java](/cells/el/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

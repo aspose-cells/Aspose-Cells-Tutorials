@@ -234,6 +234,6 @@ Workbook saved to CotangentAndExpandDemo.xlsx
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [C#와 Excel에서 코탄젠트 계산하기 – 단계별 가이드](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
-- [C#에서 수식 평가하기 – Aspose.Cells 완전 가이드](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
-- [C#와 Aspose.Cells로 배열 확장하기 – 단계별 가이드](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [C#와 Excel에서 코탄젠트 계산하기 – 단계별 가이드](/cells/ko/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
+- [C#에서 수식 평가하기 – Aspose.Cells 완전 가이드](/cells/ko/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
+- [C#와 Aspose.Cells로 배열 확장하기 – 단계별 가이드](/cells/ko/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

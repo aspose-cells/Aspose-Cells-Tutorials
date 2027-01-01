@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: C# kullanarak Excel'de yinelenen detay sayfaları oluşturun. Tek bir çalıştırmada
   birden fazla çalışma sayfası oluşturmayı ve tablolardan rapor oluşturmayı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -300,6 +300,6 @@ namespace ExcelDetailSheetsDemo
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Sayfaları Otomatik Olarak İsimlendirme – C#'ta Birden Fazla Sayfa Oluşturma](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
-- [Çalışma Sayfaları Oluşturma – Dinamik Excel Oluşturma için Adım Adım Kılavuz](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
-- [C#'ta Excel Raporu Oluşturma – SmartMarker Kullanarak Tam Kılavuz](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [Sayfaları Otomatik Olarak İsimlendirme – C#'ta Birden Fazla Sayfa Oluşturma](/cells/tr/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
+- [Çalışma Sayfaları Oluşturma – Dinamik Excel Oluşturma için Adım Adım Kılavuz](/cells/tr/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
+- [C#'ta Excel Raporu Oluşturma – SmartMarker Kullanarak Tam Kılavuz](/cells/tr/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)

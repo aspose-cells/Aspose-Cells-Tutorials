@@ -299,6 +299,6 @@ Känn dig fri att anpassa kodsnutten till ditt eget arbetsflöde—oavsett om du
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Export Excel Cells to Image Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-- [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Export Excel Cells to Image Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/sv/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/sv/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/sv/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

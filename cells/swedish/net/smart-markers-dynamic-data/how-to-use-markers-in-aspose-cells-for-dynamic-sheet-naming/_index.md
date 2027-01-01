@@ -273,6 +273,6 @@ Härifrån kan du utforska mer avancerade scenarier—lägga till tabeller, form
 
 ## Relaterade handledningar
 
-- [Hur man implementerar Aspose.Cells Smart Markers i C# för dynamisk Excel‑rapportering](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Generera dynamiska Excel‑rapporter med Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Behärska Aspose.Cells .NET: Implementera Smart Markers och anpassade etiketter för dynamiska Excel‑rapporter](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
+- [Hur man implementerar Aspose.Cells Smart Markers i C# för dynamisk Excel‑rapportering](/cells/sv/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Generera dynamiska Excel‑rapporter med Aspose.Cells .NET Smart Markers](/cells/sv/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Behärska Aspose.Cells .NET: Implementera Smart Markers och anpassade etiketter för dynamiska Excel‑rapporter](/cells/sv/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)

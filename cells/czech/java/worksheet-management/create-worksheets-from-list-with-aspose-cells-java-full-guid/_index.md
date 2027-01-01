@@ -269,6 +269,6 @@ Co dál? Zkuste přidat obrázky, aplikovat styly buněk nebo generovat souhrnn�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Create and Customize Excel Workbooks Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-- [Hide Excel Worksheets Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
+- [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/cs/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Create and Customize Excel Workbooks Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/cs/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [Hide Excel Worksheets Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/cs/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)

@@ -216,6 +216,6 @@ Di seguito trovi il programma completo, autonomo, che puoi copiare‑incollare i
 
 ## Cosa dovresti imparare dopo?
 
-- [Popola Excel con dati usando Aspose.Cells e Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Come popolare le celle Excel con Aspose.Cells per .NET: Guida passo passo](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Automatizza l'esportazione dei dati Excel usando Aspose.Cells per .NET: Guida passo passo](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Popola Excel con dati usando Aspose.Cells e Smart Markers](/cells/it/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Come popolare le celle Excel con Aspose.Cells per .NET: Guida passo passo](/cells/it/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
+- [Automatizza l'esportazione dei dati Excel usando Aspose.Cells per .NET: Guida passo passo](/cells/it/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)

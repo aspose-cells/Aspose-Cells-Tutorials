@@ -219,6 +219,6 @@ Happy coding, and may your spreadsheets always carry the right metadata!
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っており、ステップバイステップのコード例と解説が含まれています。API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Add Excel Worksheet To Existing Workbook C# Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Add Excel Worksheet To Existing Workbook C# Tutorial](/cells/ja/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/ja/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/ja/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

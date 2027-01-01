@@ -204,6 +204,6 @@ Essayez, ajustez l'adresse de la plage, et voyez à quelle vitesse vous pouvez a
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment implémenter une plage nommée avec portée du classeur dans Aspose.Cells Java pour une meilleure gestion des données Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Enregistrer un classeur Excel avec Aspose.Cells pour Java – Guide complet](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Enregistrer un fichier Excel Java avec Aspose.Cells – Maîtriser l'automatisation des classeurs](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Comment implémenter une plage nommée avec portée du classeur dans Aspose.Cells Java pour une meilleure gestion des données Excel](/cells/fr/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Enregistrer un classeur Excel avec Aspose.Cells pour Java – Guide complet](/cells/fr/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Enregistrer un fichier Excel Java avec Aspose.Cells – Maîtriser l'automatisation des classeurs](/cells/fr/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

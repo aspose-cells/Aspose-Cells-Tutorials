@@ -234,6 +234,6 @@ A: ใช้เมธอด `SmartMarkerProcessor.setCustomFieldNames` เพื
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้ทางเลือกในโครงการของคุณ
 
-- [วิธีบันทึกไฟล์ XLSX ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนโดยขั้นตอน](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
-- [วิธีบันทึก Excel Workbook ใน Java ด้วย Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells สำหรับ Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [วิธีบันทึกไฟล์ XLSX ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนโดยขั้นตอน](/cells/th/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
+- [วิธีบันทึก Excel Workbook ใน Java ด้วย Aspose.Cells](/cells/th/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells สำหรับ Java](/cells/th/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

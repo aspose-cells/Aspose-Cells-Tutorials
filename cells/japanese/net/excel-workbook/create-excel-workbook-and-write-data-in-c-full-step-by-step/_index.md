@@ -252,6 +252,6 @@ using (MemoryStream ms = new MemoryStream())
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するテーマを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/ja/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspnet Aspose Cells で Excel ワークブックを PDF に保存する](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose Cells Dotnet で Excel ワークブックを作成・保存する](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

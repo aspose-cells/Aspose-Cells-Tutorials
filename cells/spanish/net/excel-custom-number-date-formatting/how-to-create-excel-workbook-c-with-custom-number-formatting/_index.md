@@ -278,6 +278,6 @@ A partir de aquí puedes:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [Create Excel Workbook C# – Step‑by‑Step Guide with Conditional Formatting](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
-- [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/es/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Create Excel Workbook C# – Step‑by‑Step Guide with Conditional Formatting](/cells/es/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
+- [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/es/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)

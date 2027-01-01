@@ -203,6 +203,6 @@ Bon codage, et n’hésitez pas à expérimenter avec différentes couleurs, pla
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel Python mise en forme conditionnelle de date](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
-- [Comment appliquer une mise en forme conditionnelle de période temporelle dans Excel avec Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Créer un classeur Excel Python – Guide complet du style et de la mise en forme conditionnelle](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- [Créer un classeur Excel Python mise en forme conditionnelle de date](/cells/fr/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
+- [Comment appliquer une mise en forme conditionnelle de période temporelle dans Excel avec Python](/cells/fr/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
+- Créer un classeur Excel Python – Guide complet du style et de la mise en forme conditionnelle

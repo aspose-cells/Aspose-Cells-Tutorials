@@ -274,6 +274,6 @@ Farklı şablon düzenleri, özel sayfa‑adlandırma desenleri veya ek detay ko
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C#'ta master detail raporu oluşturma – SmartMarker ile Excel şablonunu doldurma](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
-- [C# ve Aspose.Cells ile şablondan Excel oluşturma](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
-- [Aspose Cells Smart Markers – Excel Şablonunu Doldurma](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
+- [C#'ta master detail raporu oluşturma – SmartMarker ile Excel şablonunu doldurma](/cells/tr/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
+- [C# ve Aspose.Cells ile şablondan Excel oluşturma](/cells/tr/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
+- [Aspose Cells Smart Markers – Excel Şablonunu Doldurma](/cells/tr/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)

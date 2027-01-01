@@ -218,6 +218,6 @@ Vyzkoušejte to, upravte počet sloupců, připojte svá vlastní data a nechte 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-- [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
+- [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/cs/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
+- [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/cs/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/cs/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Javaでピボットテーブルをコピーし、ピボットを保持したままExcelをPPTXにエクスポートし、Excelのオートフィルタを無効にし、JSON配列にSmart
   Markerを使用する – 完全ステップバイステップガイド
-draft: false
 keywords:
 - copy pivot table
 - preserve pivot table

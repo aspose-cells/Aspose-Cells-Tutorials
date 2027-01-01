@@ -225,4 +225,4 @@ N’hésitez pas à expérimenter différents types de graphiques, à ajouter de
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment convertir Excel en PowerPoint avec Aspose.Cells pour .NET : guide complet](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Comment convertir Excel en PowerPoint avec Aspose.Cells pour .NET : guide complet](/cells/fr/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

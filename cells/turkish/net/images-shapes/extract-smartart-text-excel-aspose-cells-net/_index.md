@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Microsoft Excel'de Aspose.Cells for .NET kullanarak SmartArt şekillerinden programlı olarak metin çıkarmayı öğrenin. Bu kılavuz, dosyaları yüklemeyi, çalışma sayfalarına erişmeyi ve performansı optimize etmeyi kapsar."
 "title": "Aspose.Cells for .NET Kullanarak Excel'deki SmartArt'tan Metin Nasıl Çıkarılır"

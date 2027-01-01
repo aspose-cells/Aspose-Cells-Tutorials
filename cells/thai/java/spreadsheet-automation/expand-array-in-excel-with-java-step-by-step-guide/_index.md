@@ -267,6 +267,6 @@ public class ExpandArrayDemo {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
-- [วิธีแทรกแถวลงใน Excel Workbooks ด้วย Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [วิธีแทรกคอลัมน์ใน Excel ด้วย Aspose.Cells for Java - คู่มือฉบับครอบคลุม](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-- [วิธีเลือกช่วงเซลล์ใน Excel ด้วย Aspose.Cells for Java (คู่มือ 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [วิธีแทรกแถวลงใน Excel Workbooks ด้วย Aspose.Cells for Java](/cells/th/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [วิธีแทรกคอลัมน์ใน Excel ด้วย Aspose.Cells for Java - คู่มือฉบับครอบคลุม](/cells/th/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [วิธีเลือกช่วงเซลล์ใน Excel ด้วย Aspose.Cells for Java (คู่มือ 2023)](/cells/th/java/range-management/aspose-cells-java-select-cell-ranges-excel/)

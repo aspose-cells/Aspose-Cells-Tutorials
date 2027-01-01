@@ -186,6 +186,6 @@ public class ExcelToCsvExporter {
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Export Excel Csv Blank Rows Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/ru/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Export Excel Csv Blank Rows Aspose Cells Net](/cells/ru/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Export Excel Csv Blank Rows Aspose Cells Net](/cells/ru/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

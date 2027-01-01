@@ -221,6 +221,6 @@ Bon codage, et profitez de l’automatisation de vos flux de travail Excel !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [comment utiliser wrapcols en C# – Guide complet avec Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
-- [Comment utiliser WRAPCOLS en C# – Transformer un tableau en matrice dans Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-- [Comment utiliser WRAPCOLS – Guide complet pour l’automatisation Excel en C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
+- [comment utiliser wrapcols en C# – Guide complet avec Excel WRAPROWS & Recalculate Formulas](/cells/fr/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
+- [Comment utiliser WRAPCOLS en C# – Transformer un tableau en matrice dans Excel](/cells/fr/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
+- [Comment utiliser WRAPCOLS – Guide complet pour l’automatisation Excel en C#](/cells/fr/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)

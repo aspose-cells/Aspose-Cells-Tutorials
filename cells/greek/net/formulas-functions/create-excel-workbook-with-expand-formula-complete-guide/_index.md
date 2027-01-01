@@ -205,6 +205,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε Named Ranges Εντός Βιβλίου Εργασίας στο Excel Χρησιμοποιώντας Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Αυτοματοποίηση Excel με Aspose.Cells .NET&#58; Δημιουργία Workbook & Ορισμός Εξωτερικών Συνδέσμων](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Πώς να Φορτώσετε ένα Excel Workbook & Ορίσετε Μεγέθη Εκτυπωτή Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Πώς να Δημιουργήσετε Named Ranges Εντός Βιβλίου Εργασίας στο Excel Χρησιμοποιώντας Aspose.Cells .NET](/cells/el/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Αυτοματοποίηση Excel με Aspose.Cells .NET&#58; Δημιουργία Workbook & Ορισμός Εξωτερικών Συνδέσμων](/cells/el/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Πώς να Φορτώσετε ένα Excel Workbook & Ορίσετε Μεγέθη Εκτυπωτή Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

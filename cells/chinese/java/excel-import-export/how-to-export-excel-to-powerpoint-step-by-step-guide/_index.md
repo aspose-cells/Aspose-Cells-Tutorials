@@ -196,6 +196,6 @@ pres.save("YOUR_DIRECTORY/FinalPresentation.pptx", SaveFormat.Pptx);
 
 以下教程涵盖与本指南密切相关的主题，帮助您进一步掌握 API 功能并探索项目中的其他实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/zh/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/zh/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/zh/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

@@ -194,6 +194,6 @@ workbook.save("column_sums.xlsx")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مصنف Excel مع المخططات باستخدام Aspose.Cells .NET | دليل خطوة بخطوة](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [إنشاء مصنف Excel مع مخطط دائري باستخدام Aspose.Cells .NET - دليل شامل](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [كيفية إنشاء ودمج مصنفات Excel باستخدام Aspose.Cells للـ Java | دليل كامل](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [إنشاء مصنف Excel مع المخططات باستخدام Aspose.Cells .NET | دليل خطوة بخطوة](/cells/ar/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [إنشاء مصنف Excel مع مخطط دائري باستخدام Aspose.Cells .NET - دليل شامل](/cells/ar/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [كيفية إنشاء ودمج مصنفات Excel باستخدام Aspose.Cells للـ Java | دليل كامل](/cells/ar/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

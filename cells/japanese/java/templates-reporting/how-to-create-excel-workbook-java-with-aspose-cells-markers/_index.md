@@ -224,6 +224,6 @@ workbook.save("JsonSingleValue.xlsx");
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose.Cells Java を使用して Excel を HTML にエクスポートする方法 | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells for Java で Excel ワークブックを画像としてエクスポートするステップバイステップ ガイド](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成・保存する方法](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells Java を使用して Excel を HTML にエクスポートする方法 | Workbook Operations Guide](/cells/ja/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells for Java で Excel ワークブックを画像としてエクスポートするステップバイステップ ガイド](/cells/ja/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成・保存する方法](/cells/ja/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

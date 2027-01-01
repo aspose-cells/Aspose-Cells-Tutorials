@@ -217,6 +217,6 @@ namespace DynamicExcelDemo
 
 ## 関連チュートリアル
 
-- [Aspose.Cells for .NET を使用した Excel でのピボットテーブルの作成](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Aspose.Cells for .NET を使用した Excel の動的折れ線グラフの作成 – ステップバイステップガイド](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET を使用した Excel でのチェックボックス作成方法 | データ検証チュートリアル](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Aspose.Cells for .NET を使用した Excel でのピボットテーブルの作成](/cells/ja/net/pivot-tables/create-pivot-table/)
+- [Aspose.Cells for .NET を使用した Excel の動的折れ線グラフの作成 – ステップバイステップガイド](/cells/ja/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用した Excel でのチェックボックス作成方法 | データ検証チュートリアル](/cells/ja/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

@@ -253,6 +253,6 @@ Voel je vrij de code aan te passen aan je eigen datastromen, en laat de flexibil
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Save Workbook To Text Csv Format](/cells/nl/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Save Workbook To Text Csv Format](/cells/nl/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Save Workbook To Text Csv Format](/cells/nl/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)

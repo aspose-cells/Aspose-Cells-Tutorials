@@ -185,6 +185,6 @@ Conversion successful. PowerPoint saved to: src/main/resources/Worksheet.pptx
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Excel を PowerPoint にエクスポートする方法 – ステップバイステップガイド](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [Aspose.Cells を使用した Java での Excel を PDF に変換する方法: ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Aspose.Cells Java を使用して Excel ワークシートを PNG にエクスポートする方法](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Excel を PowerPoint にエクスポートする方法 – ステップバイステップガイド](/cells/ja/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [Aspose.Cells を使用した Java での Excel を PDF に変換する方法: ステップバイステップガイド](/cells/ja/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Aspose.Cells Java を使用して Excel ワークシートを PNG にエクスポートする方法](/cells/ja/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

@@ -215,6 +215,6 @@ Comment in A1: Reviewed on 9/27/2026
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [เพิ่มคอมเมนต์ใน Excel – วิธีเติมข้อมูลในเทมเพลต Excel ด้วย Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [เพิ่มรูปภาพในคอมเมนต์ Excel ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [เพิ่มคอมเมนต์ใน Excel – วิธีเติมข้อมูลในเทมเพลต Excel ด้วย Smart Markers](/cells/th/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [เพิ่มรูปภาพในคอมเมนต์ Excel ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/th/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/th/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

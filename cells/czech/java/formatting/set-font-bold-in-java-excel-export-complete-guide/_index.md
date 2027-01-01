@@ -314,6 +314,6 @@ public class ExcelExportDemo {
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením krok za krokem, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Automatizace podmíněného formátování v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [Jak implementovat vlastní nastavení písma v Aspose.Cells Java pro formátování Excelu](/cells/english/java/formatting/aspose-cells-java-custom-fonts/)
-- [Nastavení velikosti písma v Excelu pomocí Aspose.Cells Java – komplexní průvodce](/cells/english/java/formatting/aspose-cells-java-set-font-size-excel/)
+- [Automatizace podmíněného formátování v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [Jak implementovat vlastní nastavení písma v Aspose.Cells Java pro formátování Excelu](/cells/cs/java/formatting/aspose-cells-java-custom-fonts/)
+- [Nastavení velikosti písma v Excelu pomocí Aspose.Cells Java – komplexní průvodce](/cells/cs/java/formatting/aspose-cells-java-set-font-size-excel/)

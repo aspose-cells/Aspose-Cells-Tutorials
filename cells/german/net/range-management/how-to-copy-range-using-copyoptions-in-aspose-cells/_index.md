@@ -260,6 +260,6 @@ Probieren Sie verschiedene Quell‑/Zielkoordinaten aus und teilen Sie Ihre Erge
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [Excel Aspose Cells .NET Bereichsdaten kopieren](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells .NET Bereichsdaten kopieren](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells .NET Bereichsdaten kopieren](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells .NET Bereichsdaten kopieren](/cells/de/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells .NET Bereichsdaten kopieren](/cells/de/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells .NET Bereichsdaten kopieren](/cells/de/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

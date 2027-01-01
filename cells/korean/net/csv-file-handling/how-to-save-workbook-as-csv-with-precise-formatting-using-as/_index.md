@@ -211,6 +211,6 @@ namespace CsvExportDemo
 
 다음 튜토리얼에서는 이 가이드에서 다룬 기술을 기반으로 더 깊이 있는 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Save Workbook to Text CSV Format](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Save Workbook to Text CSV Format](/cells/ko/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/ko/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/ko/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

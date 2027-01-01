@@ -260,6 +260,6 @@ Next, you might explore:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells Java を使用したさまざまな形式での Excel ファイルの保存方法](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Aspose.Cells を使用した Java での Excel ワークブックの保存方法](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [カスタムプロパティ付き XLSB の保存 – ステップバイステップ C# ガイド](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
+- [Aspose.Cells Java を使用したさまざまな形式での Excel ファイルの保存方法](/cells/ja/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Aspose.Cells を使用した Java での Excel ワークブックの保存方法](/cells/ja/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [カスタムプロパティ付き XLSB の保存 – ステップバイステップ C# ガイド](/cells/ja/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)

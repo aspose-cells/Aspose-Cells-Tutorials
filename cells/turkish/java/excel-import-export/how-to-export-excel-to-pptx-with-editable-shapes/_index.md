@@ -230,6 +230,6 @@ Farklı aralıklar, birden fazla çalışma sayfası veya özel slayt düzenleri
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Excel'de Yazdırma Alanı Ayarlama ve PowerPoint'e Dışa Aktarma](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
-- [Excel'i PowerPoint'e Dönüştürme ve Yazdırma Alanı Ayarlama](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
-- [Excel'de Yazdırma Alanı Ayarlama ve PowerPoint'e Dışa Aktarma – Adım Adım Kılavuz](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Excel'de Yazdırma Alanı Ayarlama ve PowerPoint'e Dışa Aktarma](/cells/tr/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
+- [Excel'i PowerPoint'e Dönüştürme ve Yazdırma Alanı Ayarlama](/cells/tr/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
+- [Excel'de Yazdırma Alanı Ayarlama ve PowerPoint'e Dışa Aktarma – Adım Adım Kılavuz](/cells/tr/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)

@@ -226,6 +226,6 @@ System.out.println("HTML file with embedded fonts created at: " + outputPath);
 
 以下教程与本指南的技术紧密相连，帮助你进一步掌握 API 的其他功能，并在项目中探索替代实现方案。每篇资源都包含完整的可运行代码示例和逐步解释。
 
-- [使用 Aspose.Cells 将 Excel 转换为 HTML（Java）：分步指南](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [使用 Aspose.Cells for Java 导出 Excel 为 HTML：完整指南](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
-- [使用 IStreamProvider 与 Aspose.Cells for Java 导出 Excel 为 HTML：综合指南](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
+- [使用 Aspose.Cells 将 Excel 转换为 HTML（Java）：分步指南](/cells/zh/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 导出 Excel 为 HTML：完整指南](/cells/zh/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
+- [使用 IStreamProvider 与 Aspose.Cells for Java 导出 Excel 为 HTML：综合指南](/cells/zh/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)

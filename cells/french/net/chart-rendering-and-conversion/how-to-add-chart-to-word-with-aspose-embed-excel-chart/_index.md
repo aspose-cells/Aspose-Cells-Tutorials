@@ -264,6 +264,6 @@ Les étapes suivantes que vous pourriez explorer :
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment enregistrer un DOCX depuis Excel – Guide complet pour exporter des graphiques vers Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
-- [Créer un classeur Excel avec un graphique circulaire en utilisant Aspose.Cells .NET – Guide complet](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [Créer un graphique en bulles dans Excel en utilisant Aspose.Cells .NET : Guide étape par étape](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
+- [Comment enregistrer un DOCX depuis Excel – Guide complet pour exporter des graphiques vers Word](/cells/fr/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
+- [Créer un classeur Excel avec un graphique circulaire en utilisant Aspose.Cells .NET – Guide complet](/cells/fr/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Créer un graphique en bulles dans Excel en utilisant Aspose.Cells .NET : Guide étape par étape](/cells/fr/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)

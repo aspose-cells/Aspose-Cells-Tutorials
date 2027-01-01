@@ -218,6 +218,6 @@ processor.Process(ws, data, new SmartMarkerOptions {
 
 ## Τι Θα Μάθετε Στη Σειρά Επόμενη;
 
-- [Συμπλήρωση Excel με Δεδομένα Χρησιμοποιώντας Aspose.Cells και Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Πώς να Συμπληρώσετε Κελιά Excel με Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Αυτοματοποίηση Εξαγωγής Δεδομένων Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Συμπλήρωση Excel με Δεδομένα Χρησιμοποιώντας Aspose.Cells και Smart Markers](/cells/el/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Πώς να Συμπληρώσετε Κελιά Excel με Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
+- [Αυτοματοποίηση Εξαγωγής Δεδομένων Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)

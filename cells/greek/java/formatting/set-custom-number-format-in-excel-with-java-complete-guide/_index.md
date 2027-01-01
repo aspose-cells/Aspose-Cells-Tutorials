@@ -244,6 +244,6 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [Δημιουργία Excel Workbook χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός βήμα‑βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Κατάκτηση Παρουσίασης Δεδομένων στο Excel: Αριθμοί και Προσαρμοστική Μορφοποίηση Ημερομηνιών με Aspose.Cells για Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Πώς να Δημιουργήσετε & Μορφοποιήσετε Κελιά Excel Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Δημιουργία Excel Workbook χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός βήμα‑βήμα](/cells/el/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Κατάκτηση Παρουσίασης Δεδομένων στο Excel: Αριθμοί και Προσαρμοστική Μορφοποίηση Ημερομηνιών με Aspose.Cells για Java](/cells/el/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Πώς να Δημιουργήσετε & Μορφοποιήσετε Κελιά Excel Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/el/java/formatting/aspose-cells-java-excel-automation-guide/)

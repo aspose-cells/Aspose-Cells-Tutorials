@@ -224,6 +224,6 @@ ID,NAME,DATE,AMOUNT
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案。每个资源都提供完整的代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells for Java 加载和保存 Excel 为 CSV：综合指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [在 Java 中使用 Aspose.Cells 修剪并保存 Excel 文件为 CSV](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-- [如何在 Java 中使用 Aspose.Cells 保存 Excel 工作簿](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [如何使用 Aspose.Cells for Java 加载和保存 Excel 为 CSV：综合指南](/cells/zh/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [在 Java 中使用 Aspose.Cells 修剪并保存 Excel 文件为 CSV](/cells/zh/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [如何在 Java 中使用 Aspose.Cells 保存 Excel 工作簿](/cells/zh/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

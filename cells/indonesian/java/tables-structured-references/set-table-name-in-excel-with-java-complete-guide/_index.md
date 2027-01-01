@@ -206,6 +206,6 @@ Setiap topik ini dibangun di atas fondasi yang kini Anda miliki—*set table nam
 
 Tutorial berikut mencakup topik yang sangat terkait dan memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengimplementasikan Named Range dengan Lingkup Workbook di Aspose.Cells Java untuk Manajemen Data Excel yang Lebih Baik](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Cara Menetapkan Komentar pada List Objects Excel Menggunakan Aspose.Cells for Java | Panduan Langkah‑demi‑Langkah](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
-- [Cara Memperbarui Sumber Pivot Table Excel dengan Aspose.Cells for Java: Panduan Komprehensif](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Cara Mengimplementasikan Named Range dengan Lingkup Workbook di Aspose.Cells Java untuk Manajemen Data Excel yang Lebih Baik](/cells/id/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Cara Menetapkan Komentar pada List Objects Excel Menggunakan Aspose.Cells for Java | Panduan Langkah‑demi‑Langkah](/cells/id/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
+- [Cara Memperbarui Sumber Pivot Table Excel dengan Aspose.Cells for Java: Panduan Komprehensif](/cells/id/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

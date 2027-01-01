@@ -203,6 +203,6 @@ Workbook saved for web at: YOUR_DIRECTORY/GridJsReady.xlsx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [كيفية حفظ ملفات Excel بصيغ مختلفة باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/ar/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [كيفية حفظ ملفات Excel بصيغ مختلفة باستخدام Aspose.Cells Java](/cells/ar/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells for Java: دليل شامل](/cells/ar/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

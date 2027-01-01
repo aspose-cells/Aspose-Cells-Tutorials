@@ -287,6 +287,6 @@ Feliz codificação, e que seus arquivos Excel estejam sempre organizados!
 
 ## O que Você Deve Aprender a Seguir?
 
-- [Como Mesclar e Renomear Planilhas Excel Usando Aspose.Cells para .NET&#58; Um Guia Passo a Passo](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Como Alterar IDs de Planilhas Excel no .NET Usando Aspose.Cells&#58; Um Guia Abrangente](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
-- [Como Usar Aspose.Cells para .NET para Agrupar Linhas e Colunas no Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Como Mesclar e Renomear Planilhas Excel Usando Aspose.Cells para .NET&#58; Um Guia Passo a Passo](/cells/pt/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Como Alterar IDs de Planilhas Excel no .NET Usando Aspose.Cells&#58; Um Guia Abrangente](/cells/pt/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
+- [Como Usar Aspose.Cells para .NET para Agrupar Linhas e Colunas no Excel](/cells/pt/net/data-analysis/excel-grouping-aspose-cells-net/)

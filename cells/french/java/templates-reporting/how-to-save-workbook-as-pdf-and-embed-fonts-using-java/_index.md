@@ -240,6 +240,6 @@ N'hésitez pas à adapter le code à vos propres projets, à remplacer les donn�
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment incorporer des polices dans un PDF – Enregistrer le classeur au format PDF en C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-- [comment incorporer des polices lors de la conversion d'Excel en PDF avec Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
-- [Comment exporter un PDF depuis Excel – Guide complet pour enregistrer le classeur au format PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Comment incorporer des polices dans un PDF – Enregistrer le classeur au format PDF en C#](/cells/fr/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [comment incorporer des polices lors de la conversion d'Excel en PDF avec Java](/cells/fr/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
+- [Comment exporter un PDF depuis Excel – Guide complet pour enregistrer le classeur au format PDF](/cells/fr/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Lägg till en anpassad snabbmeny i ett Python‑Excel‑rutnät och skriv ett
   värde till en Excel‑cell samtidigt som du sparar den uppdaterade filen. Lär dig
   att skapa en högerklicksmeny och uppdatera cellvärdet i Python‑stil.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell
@@ -266,6 +266,6 @@ if __name__ == "__main__":
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Bevara enkelfnutt‑prefix för cellvärde eller område i Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Bevara enkelfnutt‑prefix för cellvärde eller område i Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Bevara enkelfnutt‑prefix för cellvärde eller område i Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Bevara enkelfnutt‑prefix för cellvärde eller område i Excel](/cells/sv/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Bevara enkelfnutt‑prefix för cellvärde eller område i Excel](/cells/sv/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Bevara enkelfnutt‑prefix för cellvärde eller område i Excel](/cells/sv/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)

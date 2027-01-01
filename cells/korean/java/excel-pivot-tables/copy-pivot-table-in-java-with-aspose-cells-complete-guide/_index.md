@@ -275,6 +275,6 @@ A: 기본적으로 소스 워크북은 읽기‑쓰기 모드로 열립니다. �
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작업 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells for Java를 사용한 Excel 피벗 테이블 소스 업데이트 방법: 종합 가이드](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Aspose.Cells를 사용한 Java에서 피벗 테이블 로딩 최적화: 종합 가이드](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Aspose.Cells Java를 활용한 Excel 피벗 테이블 조작: 종합 가이드](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용한 Excel 피벗 테이블 소스 업데이트 방법: 종합 가이드](/cells/ko/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Aspose.Cells를 사용한 Java에서 피벗 테이블 로딩 최적화: 종합 가이드](/cells/ko/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Aspose.Cells Java를 활용한 Excel 피벗 테이블 조작: 종합 가이드](/cells/ko/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

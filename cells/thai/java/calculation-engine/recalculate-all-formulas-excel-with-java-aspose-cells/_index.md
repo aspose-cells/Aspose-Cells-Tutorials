@@ -251,6 +251,6 @@ Happy coding!
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างที่ทำงานได้ครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Excel Automation in Java: Load Workbooks & Apply Shared Formulas with Aspose.Cells](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
-- [Detect and Find Formulas in Excel Using Aspose.Cells for Java](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
+- [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/th/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Excel Automation in Java: Load Workbooks & Apply Shared Formulas with Aspose.Cells](/cells/th/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
+- [Detect and Find Formulas in Excel Using Aspose.Cells for Java](/cells/th/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)

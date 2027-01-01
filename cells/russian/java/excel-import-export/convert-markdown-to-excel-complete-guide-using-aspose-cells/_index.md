@@ -219,6 +219,6 @@ Here’s the company logo:
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [How to Load and Save Excel as Markdown Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-- [Convert Excel to Markdown with Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Aspose Cells Java Excel To Markdown](/cells/german/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [How to Load and Save Excel as Markdown Using Aspose.Cells for Java](/cells/ru/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [Convert Excel to Markdown with Aspose.Cells .NET: A Comprehensive Guide](/cells/ru/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Aspose Cells Java Excel To Markdown](/cells/ru/java/workbook-operations/aspose-cells-java-excel-to-markdown/)

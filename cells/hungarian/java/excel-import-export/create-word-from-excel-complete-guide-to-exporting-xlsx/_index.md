@@ -209,6 +209,6 @@ Van kérdésed vagy különleges esetbe ütköztél? Hagyj kommentet alább, vag
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/hu/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/hu/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)

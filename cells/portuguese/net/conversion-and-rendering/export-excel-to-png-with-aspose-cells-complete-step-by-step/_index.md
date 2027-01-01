@@ -253,6 +253,6 @@ Tem dúvidas ou um caso de uso interessante que gostaria de compartilhar? Deixe 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Convert Excel to PNG Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-- [Export Excel To Png Aspose Cells Java](/cells/german/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/pt/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Convert Excel to PNG Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/pt/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Export Excel To Png Aspose Cells Java](/cells/pt/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

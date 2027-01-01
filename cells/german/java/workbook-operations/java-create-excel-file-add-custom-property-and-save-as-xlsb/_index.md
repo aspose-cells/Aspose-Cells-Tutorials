@@ -215,6 +215,6 @@ Probieren Sie gern verschiedene Eigenschaftsnamen und -werte aus, um zu sehen, w
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel‑Arbeitsmappe erstellen und speichern Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Excel‑Arbeitsmappe als SVG erstellen und speichern mit Aspose.Cells für Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Excel‑Datei in Java erstellen und mit Aspose.Cells formatieren](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [Excel‑Arbeitsmappe erstellen und speichern Aspose Cells Java](/cells/de/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Excel‑Arbeitsmappe als SVG erstellen und speichern mit Aspose.Cells für Java](/cells/de/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Excel‑Datei in Java erstellen und mit Aspose.Cells formatieren](/cells/de/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

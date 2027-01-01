@@ -269,6 +269,6 @@ Om den här guiden hjälpte dig att bemästra **how to save pptx**‑processen, 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar Excel till PowerPoint med Aspose.Cells för .NET: En komplett guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Hur man sparar Excel‑filer i olika format med Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Hur man konverterar Excel till PDF i Java med Aspose.Cells: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Hur man konverterar Excel till PowerPoint med Aspose.Cells för .NET: En komplett guide](/cells/sv/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hur man sparar Excel‑filer i olika format med Aspose.Cells Java](/cells/sv/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Hur man konverterar Excel till PDF i Java med Aspose.Cells: En steg‑för‑steg‑guide](/cells/sv/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

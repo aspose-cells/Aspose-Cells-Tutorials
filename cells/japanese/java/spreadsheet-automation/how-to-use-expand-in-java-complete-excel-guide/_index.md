@@ -258,6 +258,6 @@ public class ExpandDemoFull {
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/ja/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/ja/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/ja/java/workbook-operations/save-excel-files-aspose-cells-java/)

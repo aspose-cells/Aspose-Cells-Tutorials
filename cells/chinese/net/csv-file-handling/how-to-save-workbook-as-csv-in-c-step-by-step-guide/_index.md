@@ -223,6 +223,6 @@ public IActionResult ConvertToCsv()
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [将工作簿保存为 CSV – 完整的 C# 中 Export Excel to CSV 指南](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
-- [如何使用 Aspose.Cells 在 C# 中将 Excel 工作簿导出为 CSV](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-- [如何使用 Aspose.Cells 以精确格式将工作簿保存为 CSV](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [将工作簿保存为 CSV – 完整的 C# 中 Export Excel to CSV 指南](/cells/zh/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
+- [如何使用 Aspose.Cells 在 C# 中将 Excel 工作簿导出为 CSV](/cells/zh/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [如何使用 Aspose.Cells 以精确格式将工作簿保存为 CSV](/cells/zh/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)

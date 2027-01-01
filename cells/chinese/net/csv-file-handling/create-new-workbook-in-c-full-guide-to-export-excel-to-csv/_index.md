@@ -179,6 +179,6 @@ class Program
 
 以下教程与本指南紧密相关，帮助你在已有技术之上进一步拓展。每篇资源都提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并探索项目中的替代实现方式。
 
-- [使用 Aspose.Cells .NET 创建带图表的 Excel 工作簿 | 步骤指南](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 将 Excel 工作簿保存为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [使用 Aspose.Cells .NET 创建带图表的 Excel 工作簿 | 步骤指南](/cells/zh/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 工作簿保存为 ODS](/cells/zh/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [创建并保存 Excel 工作簿 Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

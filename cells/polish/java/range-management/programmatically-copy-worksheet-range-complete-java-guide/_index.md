@@ -283,6 +283,6 @@ Co dalej? Spróbuj rozszerzyć ten wzorzec o:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak skopiować wiele kolumn w Excelu przy użyciu Aspose.Cells Java: kompletny przewodnik](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Efektywne kopiowanie kolumn Excel przy użyciu Aspose.Cells for Java: kompleksowy przewodnik](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
-- [Kopiowanie obrazów między arkuszami w Excelu przy użyciu Aspose.Cells for Java: kompleksowy przewodnik](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Jak skopiować wiele kolumn w Excelu przy użyciu Aspose.Cells Java: kompletny przewodnik](/cells/pl/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Efektywne kopiowanie kolumn Excel przy użyciu Aspose.Cells for Java: kompleksowy przewodnik](/cells/pl/java/range-management/copy-excel-columns-aspose-cells-java/)
+- [Kopiowanie obrazów między arkuszami w Excelu przy użyciu Aspose.Cells for Java: kompleksowy przewodnik](/cells/pl/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

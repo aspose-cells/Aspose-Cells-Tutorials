@@ -241,6 +241,6 @@ Có ý tưởng nào muốn chia sẻ? Để lại bình luận, và chúc bạn
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ, kèm giải thích từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Master Dynamic Excel Reporting: Smart Markers & Charts with Aspose.Cells for .NET](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
-- [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/vi/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Master Dynamic Excel Reporting: Smart Markers & Charts with Aspose.Cells for .NET](/cells/vi/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
+- [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/vi/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

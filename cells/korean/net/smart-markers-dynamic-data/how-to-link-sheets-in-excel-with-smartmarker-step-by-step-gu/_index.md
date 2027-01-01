@@ -198,6 +198,6 @@ Putting everything together, here’s a complete, copy‑paste‑ready program y
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells for Java를 사용한 Excel 외부 링크 수식 마스터](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
-- [Aspose.Cells와 함께하는 Java 동적 Excel 시트 마스터: 종합 가이드](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Aspose.Cells Java를 사용한 동적 Excel 보고서 마스터: 명명된 범위 및 복합 수식](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용한 Excel 외부 링크 수식 마스터](/cells/ko/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
+- [Aspose.Cells와 함께하는 Java 동적 Excel 시트 마스터: 종합 가이드](/cells/ko/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Aspose.Cells Java를 사용한 동적 Excel 보고서 마스터: 명명된 범위 및 복합 수식](/cells/ko/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)

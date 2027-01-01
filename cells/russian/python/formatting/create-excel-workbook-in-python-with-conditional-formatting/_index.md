@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Создайте Excel‑книгу в Python и добавьте условное форматирование, чтобы
   выделить ячейки за вчерашний день. Узнайте полный код и почему каждый шаг важен.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -226,6 +226,6 @@ print(f"Workbook saved to {output_path}")
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Excel Automation&#58; Создание рабочей книги и добавление ListBox с помощью Aspose.Cells для .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Создание рабочей книги Excel и добавление меток с Aspose.Cells для Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [Excel Automation: Создание рабочей книги, добавление ListBox, Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Automation&#58; Создание рабочей книги и добавление ListBox с помощью Aspose.Cells для .NET](/cells/ru/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Создание рабочей книги Excel и добавление меток с Aspose.Cells для Java](/cells/ru/java/advanced-excel-charts/data-labeling/)
+- [Excel Automation: Создание рабочей книги, добавление ListBox, Aspose Cells](/cells/ru/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

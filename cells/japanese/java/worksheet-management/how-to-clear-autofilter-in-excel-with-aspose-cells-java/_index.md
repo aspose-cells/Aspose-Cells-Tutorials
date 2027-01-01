@@ -222,6 +222,6 @@ java -cp ".:path/to/aspose-cells-25.11.jar" RemoveAutoFilter
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [JavaでAspose.Cellsを使用したExcelフィルタリングの自動化：AutoFilter実装の包括的ガイド](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
-- [Aspose.Cells JavaでExcelのAutoFilter「始まりが…」を実装する](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-- [Aspose.Cells for JavaでExcelのAutoFilter「終わりが…」を実装する：包括的ガイド](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [JavaでAspose.Cellsを使用したExcelフィルタリングの自動化：AutoFilter実装の包括的ガイド](/cells/ja/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
+- [Aspose.Cells JavaでExcelのAutoFilter「始まりが…」を実装する](/cells/ja/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [Aspose.Cells for JavaでExcelのAutoFilter「終わりが…」を実装する：包括的ガイド](/cells/ja/java/data-analysis/aspose-cells-java-autofilter-ends-with/)

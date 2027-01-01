@@ -241,6 +241,6 @@ Neváhejte experimentovat s různými písmy, velkými sešity nebo exporty víc
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vložit písma do HTML z Excelu – Kompletní průvodce](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
-- [Jak vložit písma do HTML z Excelu – Plný průvodce](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
-- [Převod Excelu na HTML pomocí Aspose.Cells Java: Krok za krokem průvodce](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Jak vložit písma do HTML z Excelu – Kompletní průvodce](/cells/cs/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
+- [Jak vložit písma do HTML z Excelu – Plný průvodce](/cells/cs/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
+- [Převod Excelu na HTML pomocí Aspose.Cells Java: Krok za krokem průvodce](/cells/cs/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)

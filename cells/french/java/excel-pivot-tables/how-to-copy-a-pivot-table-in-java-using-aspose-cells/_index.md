@@ -181,6 +181,6 @@ N’hésitez pas à expérimenter avec des plages plus grandes, plusieurs tablea
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Copier un tableau croisé dynamique en Java – Le préserver, l’exporter en PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
-- [Comment mettre à jour la source d’un tableau croisé dynamique Excel avec Aspose.Cells for Java : Guide complet](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Manipulation de tableaux croisés dynamiques Excel avec Aspose.Cells Java : Guide complet](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- Copier un tableau croisé dynamique en Java – Le préserver, l’exporter en PPTX
+- [Comment mettre à jour la source d’un tableau croisé dynamique Excel avec Aspose.Cells for Java : Guide complet](/cells/fr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Manipulation de tableaux croisés dynamiques Excel avec Aspose.Cells Java : Guide complet](/cells/fr/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

@@ -228,6 +228,6 @@ smartMarkerOptions.PostProcess = (processor, sheet) =>
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用できる関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Excel Automation in .NET: Using Aspose.Cells for FileStream Creation and Worksheet Protection](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
-- [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [Excel Automation in .NET: Using Aspose.Cells for FileStream Creation and Worksheet Protection](/cells/ja/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
+- [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/ja/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/ja/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

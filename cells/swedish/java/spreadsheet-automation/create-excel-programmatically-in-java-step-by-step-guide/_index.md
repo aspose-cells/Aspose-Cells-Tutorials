@@ -213,6 +213,6 @@ Var och en av dessa ämnen bygger på grunden vi lagt här, så känn dig fri at
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar och sparar en Excel‑arbetsbok som SVG med Aspose.Cells för Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hur man skapar Excel‑fil i Java och formaterar den med Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [Hur man skapar och sparar en Excel‑arbetsbok som SVG med Aspose.Cells för Java](/cells/sv/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Workbook Operations Guide](/cells/sv/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hur man skapar Excel‑fil i Java och formaterar den med Aspose.Cells](/cells/sv/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

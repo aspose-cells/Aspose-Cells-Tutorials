@@ -242,6 +242,6 @@ python excel_textjoin.py
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ.
 
-- [Excel Automation: สร้าง Workbook และเพิ่ม ListBox ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการดำเนินการ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Excel Automation สร้าง Workbook เพิ่ม Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Automation: สร้าง Workbook และเพิ่ม ListBox ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการดำเนินการ Workbook](/cells/th/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Excel Automation สร้าง Workbook เพิ่ม Listbox Aspose Cells](/cells/th/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

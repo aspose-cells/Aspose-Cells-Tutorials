@@ -273,6 +273,6 @@ namespace ExcelDemo
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [สร้าง Excel Workbook C# – ใช้รูปแบบสกุลเงินและนำเข้า DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [สร้าง Excel Workbook C# – คู่มือขั้นตอนโดยละเอียดพร้อมการจัดรูปแบบตามเงื่อนไข](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
-- [สร้าง Excel Workbook C# – เพิ่มคอมเมนต์และบันทึกเป็น XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [สร้าง Excel Workbook C# – ใช้รูปแบบสกุลเงินและนำเข้า DataTable](/cells/th/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [สร้าง Excel Workbook C# – คู่มือขั้นตอนโดยละเอียดพร้อมการจัดรูปแบบตามเงื่อนไข](/cells/th/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
+- [สร้าง Excel Workbook C# – เพิ่มคอมเมนต์และบันทึกเป็น XLSX](/cells/th/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)

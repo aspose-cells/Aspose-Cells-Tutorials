@@ -168,6 +168,6 @@ Cotangent of PI/4 = 1
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حساب الظل المقلوب في Excel باستخدام C# – إنشاء مصنف، استخدام EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [كيفية استخدام WRAPCOLS في C# – إنشاء مصنف Excel مع وظائف التغليف](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [كيفية إنشاء نطاقات مسماة محلية للمصنف في Excel باستخدام Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [كيفية حساب الظل المقلوب في Excel باستخدام C# – إنشاء مصنف، استخدام EXPAND](/cells/ar/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [كيفية استخدام WRAPCOLS في C# – إنشاء مصنف Excel مع وظائف التغليف](/cells/ar/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [كيفية إنشاء نطاقات مسماة محلية للمصنف في Excel باستخدام Aspose.Cells .NET](/cells/ar/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

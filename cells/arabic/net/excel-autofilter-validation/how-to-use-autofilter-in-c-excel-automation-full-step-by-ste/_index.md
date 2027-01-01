@@ -285,6 +285,6 @@ class Program
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
-- [كيفية تنفيذ AutoFilter في Excel باستخدام Aspose.Cells لـ .NET (دليل تحليل البيانات)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [كيفية استخدام Autofilter Not Contains في Aspose.Cells .NET لتحليل بيانات Excel](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-- [كيفية تنفيذ Excel Autofilter 'EndsWith' باستخدام Aspose.Cells لـ .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [كيفية تنفيذ AutoFilter في Excel باستخدام Aspose.Cells لـ .NET (دليل تحليل البيانات)](/cells/ar/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [كيفية استخدام Autofilter Not Contains في Aspose.Cells .NET لتحليل بيانات Excel](/cells/ar/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
+- [كيفية تنفيذ Excel Autofilter 'EndsWith' باستخدام Aspose.Cells لـ .NET](/cells/ar/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

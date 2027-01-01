@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: A kezdőknek szóló gridjs oktató bemutatja, hogyan lehet engedélyezni
   a képletmagyarázatot, beállítani a tooltip késleltetését, és Python segítségével
   exportálni az ügyfélkonfigurációt. Gyors kezdő útmutató adatalkalmazásokhoz.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration
@@ -240,5 +240,5 @@ Van kérdésed vagy egy izgalmas felhasználási esetet szeretnél megosztani? �
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek további API funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
 - [Formula megjelenítése Aspose Cells Java útmutató](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
-- [Hogyan töröljünk sorokat Excelben az Aspose.Cells for Java segítségével | Útmutató](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Hogyan hozzunk létre jelölőnégyzeteket Excelben az Aspose.Cells for .NET segítségével | Adatvalidációs útmutató](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Hogyan töröljünk sorokat Excelben az Aspose.Cells for Java segítségével | Útmutató](/cells/hu/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Hogyan hozzunk létre jelölőnégyzeteket Excelben az Aspose.Cells for .NET segítségével | Adatvalidációs útmutató](/cells/hu/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

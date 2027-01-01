@@ -228,6 +228,6 @@ Nauczyłeś się, jak **evaluate Excel formula** poprzez **creating a dynamic su
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Generowanie pliku Excel w Java – Przewodnik po formule SUM w Excel](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
-- [Jak stworzyć skoroszyt Excel w C# z dynamiczną formułą tablicową](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
-- [Utwórz skoroszyt Excel z formułą EXPAND – Kompletny przewodnik](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
+- [Generowanie pliku Excel w Java – Przewodnik po formule SUM w Excel](/cells/pl/java/basic-excel-functions/excel-sum-formula-guide/)
+- [Jak stworzyć skoroszyt Excel w C# z dynamiczną formułą tablicową](/cells/pl/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
+- [Utwórz skoroszyt Excel z formułą EXPAND – Kompletny przewodnik](/cells/pl/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)

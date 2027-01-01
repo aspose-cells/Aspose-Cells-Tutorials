@@ -253,6 +253,6 @@ Punya format tanggal aneh yang tidak dapat Anda pecahkan? Tinggalkan komentar, d
 
 ## Tutorial Terkait
 
-- [Pemformatan Angka dan Tanggal Kustom di Excel](/cells/english/net/excel-custom-number-date-formatting/)
-- [Menguasai Penyajian Data di Excel: Pemformatan Angka dan Tanggal Kustom dengan Aspose.Cells untuk Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Pemformatan Angka dan Tanggal Kustom di Excel](/cells/german/net/excel-custom-number-date-formatting/)
+- [Pemformatan Angka dan Tanggal Kustom di Excel](/cells/id/net/excel-custom-number-date-formatting/)
+- [Menguasai Penyajian Data di Excel: Pemformatan Angka dan Tanggal Kustom dengan Aspose.Cells untuk Java](/cells/id/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Pemformatan Angka dan Tanggal Kustom di Excel](/cells/id/net/excel-custom-number-date-formatting/)

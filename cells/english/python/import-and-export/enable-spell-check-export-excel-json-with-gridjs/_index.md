@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Enable spell check while you export Excel JSON using GridJs. Learn to
   convert xlsx to JSON, configure lazy loading, and load Excel workbook efficiently.
-draft: false
 keywords:
 - enable spell check
 - export excel json
@@ -261,6 +261,6 @@ Got more questions or a tricky workbook you’re wrestling with? Drop a comment 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Export Excel to JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
-- [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Export Excel to JSON](/cells/java/excel-import-export/export-excel-to-json/)
+- [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

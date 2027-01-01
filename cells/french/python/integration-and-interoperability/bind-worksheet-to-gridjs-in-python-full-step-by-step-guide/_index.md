@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Liez une feuille de calcul à GridJS en Python et apprenez comment charger
   un classeur Excel à la façon Python pour des tableaux web interactifs.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python
@@ -200,6 +200,6 @@ Si ce guide vous a plu, consultez nos tutoriels associés sur **gridjs paginatio
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment charger un classeur Excel sans noms définis avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Comment charger un classeur Excel et définir les tailles d’imprimante avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Exporter les propriétés du classeur et de la feuille Excel vers HTML avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Comment charger un classeur Excel sans noms définis avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Comment charger un classeur Excel et définir les tailles d’imprimante avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Exporter les propriétés du classeur et de la feuille Excel vers HTML avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

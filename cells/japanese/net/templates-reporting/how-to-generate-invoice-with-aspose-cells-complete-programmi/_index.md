@@ -279,6 +279,6 @@ namespace InvoiceGenerator
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用した Excel ファイルの作成と保存方法 – 完全ガイド](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET を使用した名前定義なしの Excel ワークブックのロード方法](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel ワークブックのロードと印刷サイズ設定方法](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用した Excel ファイルの作成と保存方法 – 完全ガイド](/cells/ja/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用した名前定義なしの Excel ワークブックのロード方法](/cells/ja/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel ワークブックのロードと印刷サイズ設定方法](/cells/ja/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

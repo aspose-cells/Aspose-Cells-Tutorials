@@ -296,6 +296,6 @@ Provalo, modifica i marker e osserva il tuo flusso di reporting ridursi drastica
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑per‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Export XML Data from Excel using Aspose.Cells in Java: Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/it/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Export XML Data from Excel using Aspose.Cells in Java: Step‑By‑Step Guide](/cells/it/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/it/java/formatting/aspose-cells-java-excel-automation-guide/)

@@ -197,6 +197,6 @@ Naučili jste se, jak **custom number format excel** pomocí konfigurace `Number
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vlastní číselný formát Excel v C# – Kompletní průvodce](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
-- [Vytvoření Excel sešitu C# – Omezení významných číslic v Excelu](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
-- [Jak použít číselný formát excel s Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
+- [Vlastní číselný formát Excel v C# – Kompletní průvodce](/cells/cs/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
+- [Vytvoření Excel sešitu C# – Omezení významných číslic v Excelu](/cells/cs/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
+- [Jak použít číselný formát excel s Aspose.Cells](/cells/cs/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)

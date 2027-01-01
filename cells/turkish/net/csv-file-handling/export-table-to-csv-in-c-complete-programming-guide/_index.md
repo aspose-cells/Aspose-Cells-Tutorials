@@ -288,6 +288,6 @@ Sırada ne var? `$` işaretini başka ön eklerle değiştirin, tarihleri ISO fo
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [CSV'yi Yükle & Aspose.Cells for .NET Kullanarak JSON'a Dışa Aktar: Kapsamlı Rehber](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [CSV'yi Yükle & Aspose.Cells for .NET Kullanarak JSON'a Dışa Aktar: Kapsamlı Rehber](/cells/tr/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Excel CSV Boş Satırları Dışa Aktar Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Excel CSV Boş Satırları Dışa Aktar Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Excel CSV Boş Satırları Dışa Aktar Aspose Cells Net](/cells/tr/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

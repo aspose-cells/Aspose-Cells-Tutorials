@@ -276,6 +276,6 @@ sourceSheet.CopyRows(0, 40, pivotRange, true, destSheet, destStartRow);
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Копировать сводную таблицу на другой лист — Полное руководство C#](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
-- [Как скопировать сводную таблицу в Excel с помощью C# и Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Создать сводную таблицу в Excel с использованием Aspose.Cells для .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Копировать сводную таблицу на другой лист — Полное руководство C#](/cells/ru/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
+- [Как скопировать сводную таблицу в Excel с помощью C# и Aspose.Cells](/cells/ru/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Создать сводную таблицу в Excel с использованием Aspose.Cells для .NET](/cells/ru/net/pivot-tables/create-pivot-table/)

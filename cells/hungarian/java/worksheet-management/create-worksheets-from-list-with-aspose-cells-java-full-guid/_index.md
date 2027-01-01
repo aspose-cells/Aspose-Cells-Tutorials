@@ -269,6 +269,6 @@ Mi a következő? Próbálj meg képeket hozzáadni, cellastílusokat alkalmazni
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzet létrehozása Aspose.Cells Java‑val: lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Excel munkafüzetek létrehozása és testreszabása Aspose.Cells Java‑val: lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-- [Excel munkalapok elrejtése Aspose.Cells Java‑val: lépésről‑lépésre útmutató](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
+- [Excel munkafüzet létrehozása Aspose.Cells Java‑val: lépésről‑lépésre útmutató](/cells/hu/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Excel munkafüzetek létrehozása és testreszabása Aspose.Cells Java‑val: lépésről‑lépésre útmutató](/cells/hu/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [Excel munkalapok elrejtése Aspose.Cells Java‑val: lépésről‑lépésre útmutató](/cells/hu/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-08-16
 description: Naučte se, jak vytvořit soubor Excel v jazyce Java a použít funkci COUNTIF
   s Aspose.Cells for Java k počítání buněk podle kritéria a efektivně generovat report

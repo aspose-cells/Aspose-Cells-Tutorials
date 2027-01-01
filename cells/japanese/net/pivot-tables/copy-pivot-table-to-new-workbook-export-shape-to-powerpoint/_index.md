@@ -224,6 +224,6 @@ Microsoft PowerPoint で `Presentation.pptx` を開きます。テキストボ�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [新しいブックの作成 – ピボットテーブル付きワークシートのコピー方法](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [ピボットテーブルをコピーして Excel を PPTX にエクスポートする (Aspose.Cells)](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
-- [C# で新しいブックを作成 – ピボットテーブルのコピー](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [新しいブックの作成 – ピボットテーブル付きワークシートのコピー方法](/cells/ja/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [ピボットテーブルをコピーして Excel を PPTX にエクスポートする (Aspose.Cells)](/cells/ja/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
+- [C# で新しいブックを作成 – ピボットテーブルのコピー](/cells/ja/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)

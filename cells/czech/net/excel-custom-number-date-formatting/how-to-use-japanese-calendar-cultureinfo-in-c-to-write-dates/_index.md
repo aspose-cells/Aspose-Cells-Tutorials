@@ -269,6 +269,6 @@ Neváhejte experimentovat s různými řetězci éry, většími datovými sadam
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Vytvořit Excel sešit s daty japonského kalendáře – Kompletní průvodce](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
-- [Parsování japonských dat podle éry v Excelu – Kompletní průvodce pro vývojáře C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [Jak vytvořit Excel sešit a parsovat japonská data v C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
+- [Vytvořit Excel sešit s daty japonského kalendáře – Kompletní průvodce](/cells/cs/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
+- [Parsování japonských dat podle éry v Excelu – Kompletní průvodce pro vývojáře C#](/cells/cs/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [Jak vytvořit Excel sešit a parsovat japonská data v C#](/cells/cs/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)

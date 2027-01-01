@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Leer hoe je het adres van de geselecteerde cel krijgt, de waarde van
   een rastercel bijwerkt en de invoerwaarde leest met JavaScript en GridJs. Stapsgewijze
   code en tips.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value
@@ -291,6 +291,6 @@ Below is the full code you can copy‑paste into a single HTML file. Open it in 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Adres, Celcount en Offset voor het volledige Excel‑bereik ophalen](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Adres, Celcount en Offset voor het volledige Excel‑bereik ophalen (Duits)](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Adres, Celcount en Offset voor het volledige Excel‑bereik ophalen (Frans)](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Adres, Celcount en Offset voor het volledige Excel‑bereik ophalen](/cells/nl/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Adres, Celcount en Offset voor het volledige Excel‑bereik ophalen (Duits)](/cells/nl/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Adres, Celcount en Offset voor het volledige Excel‑bereik ophalen (Frans)](/cells/nl/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

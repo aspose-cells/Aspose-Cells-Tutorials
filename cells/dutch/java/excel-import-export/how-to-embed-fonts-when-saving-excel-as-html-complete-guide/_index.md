@@ -217,6 +217,6 @@ Klaar voor de volgende stap? Verken gerelateerde onderwerpen zoals **Excel opsla
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe lettertypen inbedden bij het opslaan van Excel naar HTML met Aspose.Cells voor C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [Hoe wrapcols te gebruiken en lettertypen inbedden bij het opslaan van Excel naar HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [Hoe lettertypen in HTML inbedden bij het opslaan van een werkmap](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [Hoe lettertypen inbedden bij het opslaan van Excel naar HTML met Aspose.Cells voor C#](/cells/nl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [Hoe wrapcols te gebruiken en lettertypen inbedden bij het opslaan van Excel naar HTML](/cells/nl/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [Hoe lettertypen in HTML inbedden bij het opslaan van een werkmap](/cells/nl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

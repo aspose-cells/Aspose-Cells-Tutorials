@@ -206,6 +206,6 @@ Wir haben **how to use WRAPCOLS** in Java behandelt, Ihnen gezeigt, wie man **ap
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Aspose.Cells für Java: Wie man Excel‑Arbeitsmappen effizient erstellt und formatiert](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [Wie man eine Excel‑Datenvalidierungsliste mit Aspose.Cells für Java erstellt: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Wie man Stile auf Excel‑Zellen mit Aspose.Cells für Java anwendet – Vollständiger Leitfaden](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Aspose.Cells für Java: Wie man Excel‑Arbeitsmappen effizient erstellt und formatiert](/cells/de/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Wie man eine Excel‑Datenvalidierungsliste mit Aspose.Cells für Java erstellt: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Wie man Stile auf Excel‑Zellen mit Aspose.Cells für Java anwendet – Vollständiger Leitfaden](/cells/de/java/formatting/apply-styles-excel-aspose-cells-java/)

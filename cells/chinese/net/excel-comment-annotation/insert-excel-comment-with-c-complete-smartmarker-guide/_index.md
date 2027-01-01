@@ -254,6 +254,6 @@ c.Author = "AutomationBot";
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索项目中的替代实现方式，每篇资源均提供完整的可运行代码示例和逐步解释。
 
-- [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/zh/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Add Image Excel Comment Aspose Cells Java](/cells/zh/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Add Image Excel Comment Aspose Cells Java](/cells/zh/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

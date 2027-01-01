@@ -229,6 +229,6 @@ try (FileOutputStream out = new FileOutputStream("output.xlsx")) {
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步探索 API 功能并实现替代实现方案，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [How to Save XLSX Files Using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
-- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [How to Save XLSX Files Using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/zh/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
+- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/zh/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/zh/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

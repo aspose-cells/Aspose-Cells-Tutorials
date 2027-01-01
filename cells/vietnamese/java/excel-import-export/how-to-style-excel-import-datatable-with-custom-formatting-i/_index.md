@@ -212,6 +212,6 @@ Hãy thử nghiệm: điều chỉnh mảng kiểu dáng, thêm nhiều cột h�
 
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo & Định Dạng Ô Excel Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Chi Tiết](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Cách Định Dạng Ô Excel và Thêm Liên Kết Siêu Văn Bản Sử Dụng Aspose.Cells cho Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-- [Aspose.Cells cho Java: Cách Tạo và Định Dạng Workbook Excel Một Cách Hiệu Quả](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Cách Tạo & Định Dạng Ô Excel Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Chi Tiết](/cells/vi/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Cách Định Dạng Ô Excel và Thêm Liên Kết Siêu Văn Bản Sử Dụng Aspose.Cells cho Java](/cells/vi/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Aspose.Cells cho Java: Cách Tạo và Định Dạng Workbook Excel Một Cách Hiệu Quả](/cells/vi/java/getting-started/aspose-cells-java-workbook-creation-guide/)

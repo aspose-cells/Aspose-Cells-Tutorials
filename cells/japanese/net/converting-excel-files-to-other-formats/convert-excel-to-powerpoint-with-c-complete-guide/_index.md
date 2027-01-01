@@ -287,6 +287,6 @@ Added custom title slide and saved final_output.pptx
 
 ## 関連チュートリアル
 
-- [Aspose.Cells for .NET を使用した Excel から PowerPoint への変換方法：完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Excel を PowerPoint に変換する Aspose Cells .NET](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Excel を PowerPoint に変換する Aspose Cells .NET](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用した Excel から PowerPoint への変換方法：完全ガイド](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Excel を PowerPoint に変換する Aspose Cells .NET](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Excel を PowerPoint に変換する Aspose Cells .NET](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

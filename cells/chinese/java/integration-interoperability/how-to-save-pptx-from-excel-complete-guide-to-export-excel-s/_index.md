@@ -267,6 +267,6 @@ public class ExcelToPptxDemo {
 
 以下教程涵盖与本指南密切相关的主题，帮助你在已有技术基础上进一步深入。每篇资源都提供完整的可运行代码示例，并配有逐步解释，帮助你掌握更多 API 功能并探索项目中的替代实现方式。
 
-- [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/zh/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/zh/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/zh/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

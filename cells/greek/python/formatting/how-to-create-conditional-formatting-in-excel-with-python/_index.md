@@ -202,6 +202,6 @@ print(f"Workbook saved to {output_path}")
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Create Excel workbook Python date conditional formatting](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
-- [How to apply time period conditional formatting in Excel using Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- [Create Excel workbook Python date conditional formatting](/cells/el/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
+- [How to apply time period conditional formatting in Excel using Python](/cells/el/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
+- Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting

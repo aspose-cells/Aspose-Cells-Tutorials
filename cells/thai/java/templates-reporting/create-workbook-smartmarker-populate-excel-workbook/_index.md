@@ -165,6 +165,6 @@ SmartMarker ทำงานกับ *เทมเพลต*—สตริง�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/th/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/th/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/th/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

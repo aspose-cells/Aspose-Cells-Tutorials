@@ -270,6 +270,6 @@ class Program
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/pt/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/pt/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/pt/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

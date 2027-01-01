@@ -200,6 +200,6 @@ Ezután fedezze fel a kapcsolódó témákat, például a **diagram exportálás
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan mentsünk PPTX‑t Excelből – Teljes útmutató az Excel munkalap PowerPointba exportálásához](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Hogyan konvertáljunk Excel‑t PowerPointba az Aspose.Cells for Java segítségével](/cells/english/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
-- [Hogyan exportáljunk Excel munkalapot PowerPointba Aspose.Cells használatával Java-ban](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Hogyan mentsünk PPTX‑t Excelből – Teljes útmutató az Excel munkalap PowerPointba exportálásához](/cells/hu/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Hogyan konvertáljunk Excel‑t PowerPointba az Aspose.Cells for Java segítségével](/cells/hu/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
+- [Hogyan exportáljunk Excel munkalapot PowerPointba Aspose.Cells használatával Java-ban](/cells/hu/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)

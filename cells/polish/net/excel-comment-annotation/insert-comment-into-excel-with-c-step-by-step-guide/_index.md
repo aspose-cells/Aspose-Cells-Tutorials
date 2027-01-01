@@ -292,6 +292,6 @@ Teraz wiesz, jak **wstawić komentarz do Excela** poprzez **wypełnianie szablon
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Dodaj komentarz w Excel – Jak wypełnić szablon Excela przy użyciu smart markerów](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Jak wstawiać obrazy do Excela przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Jak wstawić powiązany obraz w Excelu przy użyciu Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [Dodaj komentarz w Excel – Jak wypełnić szablon Excela przy użyciu smart markerów](/cells/pl/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Jak wstawiać obrazy do Excela przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/pl/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Jak wstawić powiązany obraz w Excelu przy użyciu Aspose.Cells .NET](/cells/pl/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

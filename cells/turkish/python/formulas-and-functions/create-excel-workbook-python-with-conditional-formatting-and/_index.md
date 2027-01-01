@@ -284,6 +284,6 @@ Oluşturulan dosyayı açtığınızda “Yesterday” kuralına uyan hücrede p
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak eksiksiz çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Excel Çalışma Kitabı Python Oluşturma – Lambda ile Tam Kılavuz](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-- [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- Excel Çalışma Kitabı Python Oluşturma – Lambda ile Tam Kılavuz
+- [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

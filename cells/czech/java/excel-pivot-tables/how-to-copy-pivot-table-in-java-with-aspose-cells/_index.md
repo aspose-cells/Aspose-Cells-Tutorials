@@ -181,6 +181,6 @@ Nyní víte, jak **zkopírovat kontingenční tabulku** z jednoho sešitu Excel 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak kopírovat rozsah a zachovat kontingenční tabulku v Javě](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Jak kopírovat kontingenční tabulku mezi listy v Javě](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
-- [Jak kopírovat kontingenční tabulku do nového sešitu v Javě](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
+- [Jak kopírovat rozsah a zachovat kontingenční tabulku v Javě](/cells/cs/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Jak kopírovat kontingenční tabulku mezi listy v Javě](/cells/cs/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Jak kopírovat kontingenční tabulku do nového sešitu v Javě](/cells/cs/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)

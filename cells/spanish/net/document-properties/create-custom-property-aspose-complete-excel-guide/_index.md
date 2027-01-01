@@ -190,6 +190,6 @@ Pruébalo en tu próximo proyecto de informes—tu yo futuro te agradecerá los 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos de implementación en tus propios proyectos.
 
-- [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/es/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/es/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel Workbook Property Management Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)

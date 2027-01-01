@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: ग्रिडजेस ट्यूटोरियल शुरुआती लोगों के लिए दिखाता है कि फ़ॉर्मूला व्याख्या
   कैसे सक्षम करें, टूलटिप देरी सेट करें, और पायथन का उपयोग करके क्लाइंट कॉन्फ़िग निर्यात
   करें। डेटा ऐप्स के लिए त्वरित प्रारंभ गाइड।
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration

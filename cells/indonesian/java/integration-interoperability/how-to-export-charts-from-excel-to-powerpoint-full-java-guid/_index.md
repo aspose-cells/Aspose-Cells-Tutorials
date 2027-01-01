@@ -252,6 +252,6 @@ Ada pertanyaan tentang kasus tepi,
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat dan Mengekspor Grafik di Java Menggunakan Aspose.Cells: Panduan Lengkap](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
-- [Cara Mengekspor Grafik Excel sebagai SVG Menggunakan Aspose.Cells Java untuk Grafik Vektor Skalabel](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Mengekspor Grafik Excel ke PDF Menggunakan Aspose.Cells untuk Java: Panduan Ukuran Halaman Kustom](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [Cara Membuat dan Mengekspor Grafik di Java Menggunakan Aspose.Cells: Panduan Lengkap](/cells/id/java/charts-graphs/aspose-cells-java-create-export-charts/)
+- [Cara Mengekspor Grafik Excel sebagai SVG Menggunakan Aspose.Cells Java untuk Grafik Vektor Skalabel](/cells/id/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Mengekspor Grafik Excel ke PDF Menggunakan Aspose.Cells untuk Java: Panduan Ukuran Halaman Kustom](/cells/id/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)

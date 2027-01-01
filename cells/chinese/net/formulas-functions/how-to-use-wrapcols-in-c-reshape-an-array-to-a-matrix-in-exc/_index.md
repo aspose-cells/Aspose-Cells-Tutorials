@@ -272,6 +272,6 @@ catch (Exception ex)
 
 以下教程与本指南紧密相关，帮助你在项目中进一步发挥 API 的强大功能，并提供完整的代码示例和逐步解释。
 
-- [如何在 .NET 中使用 Aspose.Cells 高效加载 Excel 文件](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [如何在 .NET 中使用 Aspose.Cells 加载并修改 Excel 文件：全面指南](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-- [如何使用 Aspose.Cells .NET 为 Excel 文件设置语言以实现多语言支持](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [如何在 .NET 中使用 Aspose.Cells 高效加载 Excel 文件](/cells/zh/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [如何在 .NET 中使用 Aspose.Cells 加载并修改 Excel 文件：全面指南](/cells/zh/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [如何使用 Aspose.Cells .NET 为 Excel 文件设置语言以实现多语言支持](/cells/zh/net/formulas-functions/specify-language-excel-aspose-cells-net/)

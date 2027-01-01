@@ -185,6 +185,6 @@ Nyugodtan kísérletezzen, és ha elakad, hagyjon megjegyzést alább. Boldog k�
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan alkalmazzunk stílusokat az Excel cellákra az Aspose.Cells for Java használatával – Teljes útmutató](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-- [Cellák egyesítése és stílusok alkalmazása Excelben az Aspose.Cells for Java használatával – Teljes útmutató](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
-- [Aspose.Cells for Java&#58; Hogyan hozzunk létre és formázzunk Excel munkafüzeteket hatékonyan](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Hogyan alkalmazzunk stílusokat az Excel cellákra az Aspose.Cells for Java használatával – Teljes útmutató](/cells/hu/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Cellák egyesítése és stílusok alkalmazása Excelben az Aspose.Cells for Java használatával – Teljes útmutató](/cells/hu/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
+- [Aspose.Cells for Java&#58; Hogyan hozzunk létre és formázzunk Excel munkafüzeteket hatékonyan](/cells/hu/java/getting-started/aspose-cells-java-workbook-creation-guide/)

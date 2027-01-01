@@ -213,6 +213,6 @@ Pronto para o próximo desafio? Experimente encadear múltiplas chamadas MAP par
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/pt/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/pt/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/pt/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

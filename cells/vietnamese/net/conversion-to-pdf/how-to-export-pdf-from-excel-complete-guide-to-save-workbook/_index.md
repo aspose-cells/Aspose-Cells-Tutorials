@@ -228,6 +228,6 @@ Hãy nhớ, ý tưởng cốt lõi của **lưu excel dưới dạng pdf** và *
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [How to Optimize Excel to PDF File Size Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
+- [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/vi/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/vi/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [How to Optimize Excel to PDF File Size Using Aspose.Cells for .NET](/cells/vi/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)

@@ -231,6 +231,6 @@ public IActionResult ConvertToCsv()
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικότα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση Βιβλίου Εργασίας ως CSV – Πλήρης Οδηγός για Εξαγωγή Excel σε CSV σε C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
-- [Πώς να εξάγετε βιβλίο εργασίας Excel σε CSV με Aspose.Cells σε C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-- [Πώς να αποθηκεύσετε βιβλίο εργασίας ως CSV με ακριβή μορφοποίηση χρησιμοποιώντας Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [Αποθήκευση Βιβλίου Εργασίας ως CSV – Πλήρης Οδηγός για Εξαγωγή Excel σε CSV σε C#](/cells/el/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
+- [Πώς να εξάγετε βιβλίο εργασίας Excel σε CSV με Aspose.Cells σε C#](/cells/el/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [Πώς να αποθηκεύσετε βιβλίο εργασίας ως CSV με ακριβή μορφοποίηση χρησιμοποιώντας Aspose.Cells](/cells/el/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)

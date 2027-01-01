@@ -136,6 +136,6 @@ class HtmlExportDemo
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Как использовать WRAPCOLS в C# – Создание Excel Workbook с функциями Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Как внедрять шрифты в HTML – Конвертация Excel в HTML с C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
-- [Как конвертировать файлы Excel в HTML с помощью Aspose.Cells для .NET: Скрытие наложенного контента](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Как использовать WRAPCOLS в C# – Создание Excel Workbook с функциями Wrap](/cells/ru/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Как внедрять шрифты в HTML – Конвертация Excel в HTML с C#](/cells/ru/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
+- [Как конвертировать файлы Excel в HTML с помощью Aspose.Cells для .NET: Скрытие наложенного контента](/cells/ru/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

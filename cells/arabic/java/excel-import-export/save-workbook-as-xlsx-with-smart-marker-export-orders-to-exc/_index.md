@@ -315,6 +315,6 @@ public class ExportOrders {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [حفظ مصنف Excel باستخدام Aspose.Cells for Java – دليل شامل](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/ar/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [حفظ مصنف Excel باستخدام Aspose.Cells for Java – دليل شامل](/cells/ar/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells for Java: دليل شامل](/cells/ar/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

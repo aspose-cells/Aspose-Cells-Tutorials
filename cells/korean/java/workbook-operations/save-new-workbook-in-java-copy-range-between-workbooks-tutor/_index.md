@@ -203,6 +203,6 @@ Destination workbook saved successfully.
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells Java에서 워크북 범위로 명명된 범위 구현하기 – Excel 데이터 관리 향상](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Aspose.Cells for Java로 Excel 워크북 저장 – 완전 가이드](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Aspose.Cells와 Java로 Excel 파일 저장 – 워크북 자동화 마스터](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Aspose.Cells Java에서 워크북 범위로 명명된 범위 구현하기 – Excel 데이터 관리 향상](/cells/ko/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Aspose.Cells for Java로 Excel 워크북 저장 – 완전 가이드](/cells/ko/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Aspose.Cells와 Java로 Excel 파일 저장 – 워크북 자동화 마스터](/cells/ko/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

@@ -255,6 +255,6 @@ Cobalah dengan file Excel Anda sendiri, eksperimen dengan penyematan font selekt
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/id/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/id/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/id/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

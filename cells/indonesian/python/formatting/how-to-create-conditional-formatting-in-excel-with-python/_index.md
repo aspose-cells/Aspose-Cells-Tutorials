@@ -203,6 +203,6 @@ Selamat coding, dan silakan bereksperimen dengan warna, rentang, serta logika ta
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Create Excel workbook Python date conditional formatting](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
-- [How to apply time period conditional formatting in Excel using Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- [Create Excel workbook Python date conditional formatting](/cells/id/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
+- [How to apply time period conditional formatting in Excel using Python](/cells/id/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
+- Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting

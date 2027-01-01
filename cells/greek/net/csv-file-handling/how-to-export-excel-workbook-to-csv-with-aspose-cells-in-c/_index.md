@@ -312,6 +312,6 @@ Sample Numbers
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Excel σε CSV με Κενές Γραμμές Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Μετατροπή Excel σε CSV χρησιμοποιώντας Aspose.Cells .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Αποθήκευση βιβλίου εργασίας ως CSV σε C# – Εξαγωγή Excel σε CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Εξαγωγή Excel σε CSV με Κενές Γραμμές Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Μετατροπή Excel σε CSV χρησιμοποιώντας Aspose.Cells .NET: Πλήρης Οδηγός](/cells/el/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Αποθήκευση βιβλίου εργασίας ως CSV σε C# – Εξαγωγή Excel σε CSV](/cells/el/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)

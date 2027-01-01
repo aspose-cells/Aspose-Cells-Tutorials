@@ -261,6 +261,6 @@ Haben Sie Fragen oder stoßen auf einen Sonderfall? Hinterlassen Sie einen Komme
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel‑Arbeitsmappe als PDF in ASP.NET erstellen und speichern mit Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Excel‑Arbeitsmappe als PDF in ASP.NET erstellen und speichern mit Aspose.Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Excel‑Arbeitsmappe als PDF in ASP.NET erstellen und speichern mit Aspose.Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Excel‑Arbeitsmappe als PDF in ASP.NET erstellen und speichern mit Aspose.Cells](/cells/de/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Excel‑Arbeitsmappe als PDF in ASP.NET erstellen und speichern mit Aspose.Cells](/cells/de/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Excel‑Arbeitsmappe als PDF in ASP.NET erstellen und speichern mit Aspose.Cells](/cells/de/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

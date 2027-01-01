@@ -210,5 +210,5 @@ class Program
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Excel Aspose Cells .NET Копировать диапазон данных](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells .NET Копировать диапазон данных](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells .NET Копировать диапазон данных](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells .NET Копировать диапазон данных](/cells/ru/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells .NET Копировать диапазон данных](/cells/ru/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

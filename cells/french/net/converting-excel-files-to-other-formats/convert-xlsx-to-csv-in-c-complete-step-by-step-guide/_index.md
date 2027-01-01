@@ -204,5 +204,5 @@ Des questions sur des cas limites ou des alternatives de bibliothèque ? Laiss
 ## Que devriez‑vous apprendre ensuite ?
 
 - [Charger et enregistrer Excel CSV Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Charger et enregistrer Excel CSV Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Charger et enregistrer Excel CSV Aspose Cells .NET](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Charger et enregistrer Excel CSV Aspose Cells .NET](/cells/fr/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Charger et enregistrer Excel CSV Aspose Cells .NET](/cells/fr/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

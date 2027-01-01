@@ -202,6 +202,6 @@ namespace ExcelToPowerPointDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποθηκεύσετε το Excel ως PowerPoint χρησιμοποιώντας C# και Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
-- [Πώς να αποθηκεύσετε PPTX από Excel – Πλήρης Οδηγός για Εξαγωγή Φύλλου Excel σε PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Μετατροπή Excel σε PowerPoint – Πλήρης Οδηγός Βήμα‑βήμα](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
+- [Πώς να αποθηκεύσετε το Excel ως PowerPoint χρησιμοποιώντας C# και Aspose.Cells](/cells/el/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
+- [Πώς να αποθηκεύσετε PPTX από Excel – Πλήρης Οδηγός για Εξαγωγή Φύλλου Excel σε PowerPoint](/cells/el/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Μετατροπή Excel σε PowerPoint – Πλήρης Οδηγός Βήμα‑βήμα](/cells/el/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)

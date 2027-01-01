@@ -235,6 +235,6 @@ namespace FlatOpcDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการดำเนินการอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีโหลดเวิร์กบุ๊ก Excel โดยไม่มีชื่อที่กำหนดไว้โดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [วิธีสร้างและบันทึกเวิร์กบุ๊ก Excel เป็น ODS โดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [โหลดไฟล์ Excel โดยไม่มีแมโคร VBA โดยใช้ Aspose.Cells สำหรับ .NET | คู่มือการทำงานกับเวิร์กบุ๊ก](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
+- [วิธีโหลดเวิร์กบุ๊ก Excel โดยไม่มีชื่อที่กำหนดไว้โดยใช้ Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [วิธีสร้างและบันทึกเวิร์กบุ๊ก Excel เป็น ODS โดยใช้ Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [โหลดไฟล์ Excel โดยไม่มีแมโคร VBA โดยใช้ Aspose.Cells สำหรับ .NET | คู่มือการทำงานกับเวิร์กบุ๊ก](/cells/th/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)

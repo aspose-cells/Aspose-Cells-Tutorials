@@ -251,6 +251,6 @@ Aspose.Cells を使った **how to save Excel template file** の手順、**crea
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose.Cells for .NET で Excel ファイルを作成・保存する完全ガイド](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Aspose.Cells .NET を使って Excel ファイルを複数フォーマットで保存する方法（2023 年ガイド）](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Aspose.Cells を使用した Java での Excel ワークブック保存方法](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Aspose.Cells for .NET で Excel ファイルを作成・保存する完全ガイド](/cells/ja/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Aspose.Cells .NET を使って Excel ファイルを複数フォーマットで保存する方法（2023 年ガイド）](/cells/ja/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Aspose.Cells を使用した Java での Excel ワークブック保存方法](/cells/ja/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

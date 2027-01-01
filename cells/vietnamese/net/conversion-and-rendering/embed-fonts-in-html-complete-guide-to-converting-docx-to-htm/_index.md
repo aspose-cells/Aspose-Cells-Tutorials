@@ -299,6 +299,6 @@ Chúc lập trình vui vẻ, và hy vọng HTML của bạn luôn hiển thị v
 
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Configure HTML Cross-Type Settings in Aspose.Cells .NET for Excel-to-HTML Conversion](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
-- [How to Control Comments in .NET HTML Export Using Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
-- [How to Implement a Custom Stream Provider for HTML Export in Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
+- [How to Configure HTML Cross-Type Settings in Aspose.Cells .NET for Excel-to-HTML Conversion](/cells/vi/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
+- [How to Control Comments in .NET HTML Export Using Aspose.Cells](/cells/vi/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
+- [How to Implement a Custom Stream Provider for HTML Export in Aspose.Cells .NET](/cells/vi/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)

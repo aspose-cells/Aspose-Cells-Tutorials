@@ -226,6 +226,6 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [Create Excel Workbook Python – Full Guide](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [Create Excel Workbook Python – Full Guide](/cells/ar/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/ar/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- Create Excel Workbook Python – Complete Guide with Lambda

@@ -187,6 +187,6 @@ Bunu bir sonraki raporlama projenizde deneyin—gelecekteki kendiniz, elektronik
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells .NET Kullanarak Excel Çalışma Kitabı Özel Özellik Yönetimi](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Aspose.Cells Kullanarak Özel Ayırıcıyla Excel'i Metin Dosyası Olarak Kaydet](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Aspose.Cells .NET Kullanarak Excel Çalışma Kitabı Özel Özellik Yönetimi](/cells/tr/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Aspose.Cells Kullanarak Özel Ayırıcıyla Excel'i Metin Dosyası Olarak Kaydet](/cells/tr/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel Çalışma Kitabı Özellik Yönetimi Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)

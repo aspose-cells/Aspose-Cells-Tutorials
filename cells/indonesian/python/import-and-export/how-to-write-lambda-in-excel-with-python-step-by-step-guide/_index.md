@@ -208,6 +208,6 @@ Ada pertanyaan atau ingin berbagi trik lambda Anda? Tinggalkan komentar di bawah
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Cara Memuat Workbook Excel Tanpa Nama yang Didefinisikan Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Cara Membuat Named Ranges yang Berskala Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Cara Memuat Workbook Excel Tanpa Nama yang Didefinisikan Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Cara Membuat Named Ranges yang Berskala Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/id/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

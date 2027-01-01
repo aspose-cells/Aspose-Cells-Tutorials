@@ -195,6 +195,6 @@ Teraz wiesz, jak **ustawić obszar wydruku** i wyeksportować Excel
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wyeksportować Excel do PNG – pełny przewodnik krok po kroku](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
-- [Jak wyeksportować zakres Excela jako obraz przy użyciu C# i Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
-- [Arkusz Excel do PNG – eksport tabeli przestawnej jako PNG w C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
+- [Jak wyeksportować Excel do PNG – pełny przewodnik krok po kroku](/cells/pl/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
+- [Jak wyeksportować zakres Excela jako obraz przy użyciu C# i Aspose.Cells](/cells/pl/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
+- [Arkusz Excel do PNG – eksport tabeli przestawnej jako PNG w C#](/cells/pl/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)

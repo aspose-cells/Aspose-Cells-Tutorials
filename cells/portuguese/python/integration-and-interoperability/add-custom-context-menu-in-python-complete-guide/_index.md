@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Adicione um menu de contexto personalizado a uma grade Excel em Python
   e escreva um valor na célula do Excel ao salvar o arquivo atualizado. Aprenda a
   criar um menu de clique‑direito e atualizar o valor da célula ao estilo Python.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell
@@ -256,6 +256,6 @@ if __name__ == "__main__":
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Preservar Prefixo de Aspas Simples do Valor da Célula ou Intervalo no Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Preservar Prefixo de Aspas Simples do Valor da Célula ou Intervalo no Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Preservar Prefixo de Aspas Simples do Valor da Célula ou Intervalo no Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Preservar Prefixo de Aspas Simples do Valor da Célula ou Intervalo no Excel](/cells/pt/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Preservar Prefixo de Aspas Simples do Valor da Célula ou Intervalo no Excel](/cells/pt/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Preservar Prefixo de Aspas Simples do Valor da Célula ou Intervalo no Excel](/cells/pt/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)

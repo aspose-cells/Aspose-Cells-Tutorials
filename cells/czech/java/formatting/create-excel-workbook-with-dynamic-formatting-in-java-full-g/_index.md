@@ -236,6 +236,6 @@ Pokud narazíte na problémy nebo máte nápady na další vylepšení, neváhej
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Create Save Excel Workbook Aspose Cells Java](/cells/cs/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Create Save Excel Workbook Aspose Cells Java](/cells/cs/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

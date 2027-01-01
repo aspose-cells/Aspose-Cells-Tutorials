@@ -1,11 +1,11 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Créer un classeur Excel en Python avec du code pour définir la couleur
   d’arrière‑plan d’une cellule, définir le style d’une cellule de façon programmatique,
   et ajouter une mise en forme conditionnelle en Python pour mettre en évidence la
   date du jour.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -346,6 +346,6 @@ class ConditionalFormatting:
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Automatisation Excel avec Aspose.Cells .NET : créer un classeur et définir des liens externes](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Maîtriser le formatage des cellules Excel et la gestion des classeurs avec Aspose.Cells pour .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Automatisation Excel : créer un classeur et ajouter une ListBox avec Aspose.Cells pour .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Automatisation Excel avec Aspose.Cells .NET : créer un classeur et définir des liens externes](/cells/fr/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Maîtriser le formatage des cellules Excel et la gestion des classeurs avec Aspose.Cells pour .NET](/cells/fr/net/formatting/excel-formatting-aspose-cells-net/)
+- [Automatisation Excel : créer un classeur et ajouter une ListBox avec Aspose.Cells pour .NET](/cells/fr/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

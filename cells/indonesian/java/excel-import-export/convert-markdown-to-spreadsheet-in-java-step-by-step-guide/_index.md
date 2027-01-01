@@ -259,6 +259,6 @@ Dengan menguasai alur kerja ini Anda dapat menyederhanakan pipeline pelaporan ap
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Memuat Markdown ke Excel – Impor File Markdown dengan Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
-- [Cara Memuat dan Menyimpan Excel sebagai Markdown Menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-- [Membuat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah demi Langkah](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Cara Memuat Markdown ke Excel – Impor File Markdown dengan Aspose.Cells](/cells/id/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Cara Memuat dan Menyimpan Excel sebagai Markdown Menggunakan Aspose.Cells untuk Java](/cells/id/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [Membuat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah demi Langkah](/cells/id/java/getting-started/create-excel-workbook-aspose-cells-java/)

@@ -236,6 +236,6 @@ Compile and run the program; the `Exported.txt` file appears in the same directo
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Export Excel Files in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [How to Export Excel Files in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)

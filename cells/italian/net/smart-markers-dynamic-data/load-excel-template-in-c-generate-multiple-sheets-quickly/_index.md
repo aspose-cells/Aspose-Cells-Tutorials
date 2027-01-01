@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Carica un modello Excel in C# per inserire dati e generare più fogli
   con Smart Markers. Guida passo‑passo per popolare il modello Excel per sviluppatori
   C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -224,6 +224,6 @@ namespace ExcelSmartMarkerDemo
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come unire e rinominare i fogli Excel usando Aspose.Cells per .NET : Guida passo‑passo](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Come convertire i fogli Excel in immagini usando Aspose.Cells .NET (Guida passo‑passo)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [Come importare dati XML in Excel con Aspose.Cells per .NET : Guida passo‑passo](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Come unire e rinominare i fogli Excel usando Aspose.Cells per .NET : Guida passo‑passo](/cells/it/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Come convertire i fogli Excel in immagini usando Aspose.Cells .NET (Guida passo‑passo)](/cells/it/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Come importare dati XML in Excel con Aspose.Cells per .NET : Guida passo‑passo](/cells/it/net/import-export/import-xml-data-net-aspose-cells-guide/)

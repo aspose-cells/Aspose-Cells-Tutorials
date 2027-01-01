@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: Tanulja meg, hogyan hozhat létre GridJsOptions példányt, és konfigurálhatja
   a rács beállításait JavaScriptben dinamikus táblázatokhoz. Lépésről‑lépésre útmutató
   teljes kóddal.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript
@@ -301,6 +301,6 @@ Van egy használati eset, amiben bizonytalan vagy? Hagyj egy megjegyzést, és e
 
 ## Mit érdemes még megtanulni?
 
-- [Hogyan hozzunk létre és konfiguráljunk Excel munkafüzeteket az Aspose.Cells .NET segítségével: Lépésről‑lépésre útmutató](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Hogyan hozzunk létre és formázzunk Excel táblákat az Aspose.Cells for .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Hogyan hozzunk létre és formázzunk Excel cellákat az Aspose.Cells for Java segítségével: Lépésről‑lépésre útmutató](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Hogyan hozzunk létre és konfiguráljunk Excel munkafüzeteket az Aspose.Cells .NET segítségével: Lépésről‑lépésre útmutató](/cells/hu/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Hogyan hozzunk létre és formázzunk Excel táblákat az Aspose.Cells for .NET használatával | Lépésről‑lépésre útmutató](/cells/hu/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Hogyan hozzunk létre és formázzunk Excel cellákat az Aspose.Cells for Java segítségével: Lépésről‑lépésre útmutató](/cells/hu/java/formatting/aspose-cells-java-excel-automation-guide/)

@@ -287,6 +287,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用してグリッドライン付きで Excel を HTML にエクスポートする方法](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Aspose.Cells for Java を使用して罫線スタイルを保持しながら Excel を HTML にエクスポートする](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [Aspose.Cells .NET を使用して HTML を Excel に変換する包括的ガイド](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用してグリッドライン付きで Excel を HTML にエクスポートする方法](/cells/ja/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Aspose.Cells for Java を使用して罫線スタイルを保持しながら Excel を HTML にエクスポートする](/cells/ja/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Aspose.Cells .NET を使用して HTML を Excel に変換する包括的ガイド](/cells/ja/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

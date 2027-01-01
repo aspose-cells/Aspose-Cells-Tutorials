@@ -241,6 +241,6 @@ Sinta‑se à vontade para experimentar diferentes intervalos, resoluções e se
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Exportar uma Planilha Excel para PNG Usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Converter Excel para PNG, TIFF e PDF em Java usando Aspose.Cells](/cells/english/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
-- [Dominar Aspose.Cells Java: Converter Excel para PNG com um Provedor de Stream Personalizado](/cells/english/java/advanced-features/aspose-cells-java-custom-stream-provider/)
+- [Como Exportar uma Planilha Excel para PNG Usando Aspose.Cells Java](/cells/pt/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Converter Excel para PNG, TIFF e PDF em Java usando Aspose.Cells](/cells/pt/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
+- [Dominar Aspose.Cells Java: Converter Excel para PNG com um Provedor de Stream Personalizado](/cells/pt/java/advanced-features/aspose-cells-java-custom-stream-provider/)

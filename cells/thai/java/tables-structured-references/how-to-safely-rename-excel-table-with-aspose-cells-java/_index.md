@@ -227,6 +227,6 @@ Rename prevented: Name 'SalesData' already exists in the workbook.
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ ทุกแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Master Excel Query Table Management Using Aspose.Cells in Java: A Comprehensive Guide](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-- [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Master Excel Query Table Management Using Aspose.Cells in Java: A Comprehensive Guide](/cells/th/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
+- [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/th/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Query Table Management Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)

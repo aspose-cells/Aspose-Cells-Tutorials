@@ -234,6 +234,6 @@ Modified workbook saved to YOUR_DIRECTORY\output.xlsx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [قراءة ملف Excel C# – كيفية تحميل مصنف Excel C# بكفاءة](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
-- [كيفية حذف الصفوف من جدول Excel وتغيير اسمه في C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
-- [كيفية إعادة تسمية جدول في Excel باستخدام C# – دليل خطوة بخطوة](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [قراءة ملف Excel C# – كيفية تحميل مصنف Excel C# بكفاءة](/cells/ar/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
+- [كيفية حذف الصفوف من جدول Excel وتغيير اسمه في C#](/cells/ar/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
+- [كيفية إعادة تسمية جدول في Excel باستخدام C# – دليل خطوة بخطوة](/cells/ar/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)

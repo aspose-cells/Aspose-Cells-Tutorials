@@ -238,6 +238,6 @@ Próbáltál már valami saját megoldást, ami működött (vagy nem)? Oszd meg
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel fájl mentése Aspose Cells .NET használatával](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Excel fájl mentése Aspose Cells .NET használatával](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Excel fájl mentése Aspose Cells .NET használatával](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Excel fájl mentése Aspose Cells .NET használatával](/cells/hu/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Excel fájl mentése Aspose Cells .NET használatával](/cells/hu/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Excel fájl mentése Aspose Cells .NET használatával](/cells/hu/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

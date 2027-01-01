@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: เรียนรู้วิธีการรับที่อยู่ของเซลล์ที่เลือก, อัปเดตค่าของเซลล์ในกริดและอ่านค่าจากอินพุตด้วย
   JavaScript โดยใช้ GridJs. โค้ดและเคล็ดลับแบบทีละขั้นตอน.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value
@@ -289,6 +289,6 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [รับที่อยู่, จำนวนเซลล์, และออฟเซ็ตสำหรับช่วง Excel ทั้งหมด](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [รับที่อยู่ จำนวนเซลล์ และออฟเซ็ตสำหรับช่วง Excel ทั้งหมด (German)](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [รับที่อยู่ จำนวนเซลล์ และออฟเซ็ตสำหรับช่วง Excel ทั้งหมด (French)](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [รับที่อยู่, จำนวนเซลล์, และออฟเซ็ตสำหรับช่วง Excel ทั้งหมด](/cells/th/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [รับที่อยู่ จำนวนเซลล์ และออฟเซ็ตสำหรับช่วง Excel ทั้งหมด (German)](/cells/th/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [รับที่อยู่ จำนวนเซลล์ และออฟเซ็ตสำหรับช่วง Excel ทั้งหมด (French)](/cells/th/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

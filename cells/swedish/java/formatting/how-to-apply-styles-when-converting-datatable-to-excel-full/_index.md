@@ -252,6 +252,6 @@ Har du frågor
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man tillämpar stilar på Excel‑celler med Aspose.Cells för Java – Komplett guide](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-- [Sammanfoga celler & tillämpa stilar i Excel med Aspose.Cells för Java – En komplett guide](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
-- [Hur man importerar DataTable till Excel med Aspose.Cells för .NET (Steg‑för‑steg‑guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Hur man tillämpar stilar på Excel‑celler med Aspose.Cells för Java – Komplett guide](/cells/sv/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Sammanfoga celler & tillämpa stilar i Excel med Aspose.Cells för Java – En komplett guide](/cells/sv/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
+- [Hur man importerar DataTable till Excel med Aspose.Cells för .NET (Steg‑för‑steg‑guide)](/cells/sv/net/import-export/import-datatable-excel-aspose-cells-net/)

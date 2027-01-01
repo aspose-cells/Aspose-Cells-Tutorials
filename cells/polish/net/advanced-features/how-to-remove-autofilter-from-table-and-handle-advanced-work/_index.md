@@ -237,6 +237,6 @@ Teraz wiesz, jak **usunąć autofilter z tabeli**, **skopiować zakres do skoros
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak usunąć autofilter z tabeli w Excelu przy użyciu Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
-- [Jak skopiować zakres z Excela i wyeksportować go do PowerPoint przy użyciu Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
-- [Jak zapisać PPTX z Excela – Kompletny przewodnik po eksporcie arkusza Excel do PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Jak usunąć autofilter z tabeli w Excelu przy użyciu Java](/cells/pl/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
+- [Jak skopiować zakres z Excela i wyeksportować go do PowerPoint przy użyciu Java](/cells/pl/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
+- [Jak zapisać PPTX z Excela – Kompletny przewodnik po eksporcie arkusza Excel do PowerPoint](/cells/pl/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)

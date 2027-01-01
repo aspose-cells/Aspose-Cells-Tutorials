@@ -232,6 +232,6 @@ Från här kan du
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Excel-arbetsbok C# – Lägg till kommentar och spara som XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Skapa ny arbetsbok i C# – Lägg till formel och spara Excel-fil](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Skapa Excel-arbetsbok – Radbryt kolumner och spara som XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
+- [Skapa Excel-arbetsbok C# – Lägg till kommentar och spara som XLSX](/cells/sv/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Skapa ny arbetsbok i C# – Lägg till formel och spara Excel-fil](/cells/sv/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Skapa Excel-arbetsbok – Radbryt kolumner och spara som XLSX](/cells/sv/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)

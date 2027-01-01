@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Imposta il numero di thread in Python per abilitare il calcolo multithread
   e aumentare la velocità di calcolo di Excel. Impara a caricare rapidamente un workbook
   Excel con Python.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation
@@ -237,6 +237,6 @@ Abbiamo appena **impostato il numero di thread** per un flusso di lavoro Excel g
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Ottimizza i calcoli Excel usando Aspose.Cells Java: padroneggiare le catene di calcolo per un'elaborazione efficiente delle cartelle di lavoro](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Come caricare una cartella di lavoro Excel e impostare le dimensioni della stampante usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Imposta il numero della prima pagina di Excel](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [Ottimizza i calcoli Excel usando Aspose.Cells Java: padroneggiare le catene di calcolo per un'elaborazione efficiente delle cartelle di lavoro](/cells/it/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Come caricare una cartella di lavoro Excel e impostare le dimensioni della stampante usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Imposta il numero della prima pagina di Excel](/cells/it/net/excel-page-setup/set-excel-first-page-number/)

@@ -276,6 +276,6 @@ Ab hier können Sie weiterführende Szenarien erkunden – Tabellen hinzufügen,
 
 ## Verwandte Tutorials
 
-- [Wie man Aspose.Cells Smart Markers in C# für dynamisches Excel‑Reporting implementiert](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Dynamische Excel‑Berichte mit Aspose.Cells .NET Smart Markers generieren](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Aspose.Cells .NET meistern: Smart Markers und benutzerdefinierte Labels für dynamische Excel‑Reports implementieren](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
+- [Wie man Aspose.Cells Smart Markers in C# für dynamisches Excel‑Reporting implementiert](/cells/de/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Dynamische Excel‑Berichte mit Aspose.Cells .NET Smart Markers generieren](/cells/de/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Aspose.Cells .NET meistern: Smart Markers und benutzerdefinierte Labels für dynamische Excel‑Reports implementieren](/cells/de/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)

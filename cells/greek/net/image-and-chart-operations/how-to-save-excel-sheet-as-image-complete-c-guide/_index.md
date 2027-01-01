@@ -282,6 +282,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε γράφημα Excel με γραμμή τάσης και να το εξάγετε ως εικόνα χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose Cells για Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Πώς να δημιουργήσετε γράφημα Excel με γραμμή τάσης και να το εξάγετε ως εικόνα χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/advanced-excel-charts/trendline-analysis/)
+- [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/el/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose Cells για Java](/cells/el/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

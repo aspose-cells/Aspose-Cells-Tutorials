@@ -321,6 +321,6 @@ Ya. Gunakan Smart Marker **grouping** seperti `&=Orders[Customer].OrderId`. Proc
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode kerja lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Membuat Kotak Centang di Excel menggunakan Aspose.Cells untuk .NET | Tutorial Validasi Data](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Cara Membuat Kotak Centang di Excel menggunakan Aspose.Cells untuk .NET | Tutorial Validasi Data](/cells/id/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells Dotnet Populate Excel Data](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java | Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java | Panduan Operasi Workbook](/cells/id/java/workbook-operations/aspose-cells-java-excel-html-export/)

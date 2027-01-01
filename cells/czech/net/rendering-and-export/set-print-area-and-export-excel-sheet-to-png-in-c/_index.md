@@ -194,6 +194,6 @@ Nyní už víte, jak **nastavit oblast tisku** a exportovat Excel
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak exportovat Excel do PNG – kompletní krok za krokem průvodce](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
-- [Jak exportovat oblast Excelu jako obrázek pomocí C# a Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
-- [list Excel do PNG – Export kontingenční tabulky jako PNG v C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
+- [Jak exportovat Excel do PNG – kompletní krok za krokem průvodce](/cells/cs/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
+- [Jak exportovat oblast Excelu jako obrázek pomocí C# a Aspose.Cells](/cells/cs/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
+- [list Excel do PNG – Export kontingenční tabulky jako PNG v C#](/cells/cs/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)

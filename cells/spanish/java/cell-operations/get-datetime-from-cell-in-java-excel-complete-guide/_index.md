@@ -261,6 +261,6 @@ Ahora sabes cómo **obtener fecha y hora de una celda** cuando la fuente usa not
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [How to Implement Recursive Cell Calculation in Aspose.Cells Java for Enhanced Excel Automation](/cells/english/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-- [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/es/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [How to Implement Recursive Cell Calculation in Aspose.Cells Java for Enhanced Excel Automation](/cells/es/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
+- [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/es/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)

@@ -242,6 +242,6 @@ Jika Anda merasa panduan ini membantu, beri bintang, bagikan kepada rekan tim, a
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/id/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/id/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/id/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)

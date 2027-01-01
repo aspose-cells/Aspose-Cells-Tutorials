@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: gridjs‑handledning för nybörjare visar hur man aktiverar formelförklaring,
   ställer in verktygstipsfördröjning och exporterar klientkonfiguration med Python.
   Snabbstartsguide för dataappar.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration
@@ -239,5 +239,5 @@ Har du frågor eller ett coolt användningsfall du vill dela? Lägg en kommentar
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Visa formel Aspose Cells Java‑handledning](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
-- [Hur man tar bort rader i Excel med Aspose.Cells för Java \| Guide & Handledning](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Hur man skapar kryssrutor i Excel med Aspose.Cells för .NET \| Datavaliderings‑handledning](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Hur man tar bort rader i Excel med Aspose.Cells för Java \| Guide & Handledning](/cells/sv/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Hur man skapar kryssrutor i Excel med Aspose.Cells för .NET \| Datavaliderings‑handledning](/cells/sv/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

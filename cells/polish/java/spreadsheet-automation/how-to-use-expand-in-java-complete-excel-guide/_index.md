@@ -261,6 +261,6 @@ Jeśli zmienisz `rowsDesired` na `3`, kolumna zakończy się po trzecim wierszu.
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/pl/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/pl/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/pl/java/workbook-operations/save-excel-files-aspose-cells-java/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: C# を使用して Excel に重複した詳細シートを作成します。複数のワークシートを生成し、1 回の実行でテーブルからレポートを作成する方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -247,6 +247,6 @@ static void GenerateReport()
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [シート名を自動的に付ける方法 – C# で複数シートを生成](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
-- [ワークシートの作成方法 – 動的 Excel 生成のステップバイステップガイド](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
-- [C# で Excel レポートを生成する方法 – SmartMarker を使用した完全ガイド](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [シート名を自動的に付ける方法 – C# で複数シートを生成](/cells/ja/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
+- [ワークシートの作成方法 – 動的 Excel 生成のステップバイステップガイド](/cells/ja/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
+- [C# で Excel レポートを生成する方法 – SmartMarker を使用した完全ガイド](/cells/ja/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)

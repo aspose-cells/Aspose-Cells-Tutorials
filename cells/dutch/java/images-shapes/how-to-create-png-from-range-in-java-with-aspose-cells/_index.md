@@ -269,6 +269,6 @@ Voel u vrij dit patroon aan te passen voor grafieken, tabellen of zelfs volledig
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om u te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in uw eigen projecten te verkennen.
 
-- [Hoe een Excel-werkblad exporteren naar PNG met Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Excel naar PNG converteren met Aspose.Cells voor Java: Een stapsgewijze gids](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-- [Een Union‑bereik maken in Excel met Aspose.Cells Java: Een uitgebreide gids](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
+- [Hoe een Excel-werkblad exporteren naar PNG met Aspose.Cells Java](/cells/nl/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Excel naar PNG converteren met Aspose.Cells voor Java: Een stapsgewijze gids](/cells/nl/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Een Union‑bereik maken in Excel met Aspose.Cells Java: Een uitgebreide gids](/cells/nl/java/range-management/create-union-range-excel-aspose-cells-java/)

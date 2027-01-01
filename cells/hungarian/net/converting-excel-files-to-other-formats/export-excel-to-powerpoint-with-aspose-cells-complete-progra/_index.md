@@ -221,6 +221,6 @@ Nyugodtan kísérletezzen különböző tartományokkal, fedezze fel a többi Of
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Excel adat exportálás automatizálása Aspose.Cells for .NET‑vel: Lépésről‑lépésre útmutató](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-- [Excel diagramok exportálása PDF-be Aspose.Cells for .NET‑vel: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Excel cellák exportálása képként Aspose.Cells .NET‑vel: Lépésről‑lépésre útmutató](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Excel adat exportálás automatizálása Aspose.Cells for .NET‑vel: Lépésről‑lépésre útmutató](/cells/hu/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Excel diagramok exportálása PDF-be Aspose.Cells for .NET‑vel: Lépésről‑lépésre útmutató](/cells/hu/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Excel cellák exportálása képként Aspose.Cells .NET‑vel: Lépésről‑lépésre útmutató](/cells/hu/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

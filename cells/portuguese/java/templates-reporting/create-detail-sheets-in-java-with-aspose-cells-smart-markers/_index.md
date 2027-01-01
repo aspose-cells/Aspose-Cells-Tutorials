@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Crie planilhas detalhadas em Java usando marcadores inteligentes do Aspose.Cells.
   Aprenda como criar planilhas em Java, definir o nome da planilha a partir de um
   campo e processar a fonte de dados de forma eficiente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -236,6 +236,6 @@ Para milhares de linhas, considere aumentar o heap da JVM (`-Xmx2g`) e chamar `w
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Gráficos Dinâmicos com Marcadores Inteligentes no Aspose.Cells para Java | Guia Passo a Passo](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Criar e Acessar Planilhas Excel, Adicionar Marcadores PDF Usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Como Criar e Mesclar Pastas de Trabalho Excel Usando Aspose.Cells para Java | Guia Completo](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Criar Gráficos Dinâmicos com Marcadores Inteligentes no Aspose.Cells para Java | Guia Passo a Passo](/cells/pt/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
+- [Criar e Acessar Planilhas Excel, Adicionar Marcadores PDF Usando Aspose.Cells para Java](/cells/pt/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Como Criar e Mesclar Pastas de Trabalho Excel Usando Aspose.Cells para Java | Guia Completo](/cells/pt/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

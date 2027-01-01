@@ -224,6 +224,6 @@ Ahora sabes cómo **crear excel workbook**, **establecer la fórmula de la celda
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear rangos con nombre de ámbito de libro en Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Automatización de Excel con Aspose.Cells .NET&#58; Crear libro y establecer enlaces externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Cómo cargar un libro de Excel y establecer tamaños de impresora usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Cómo crear rangos con nombre de ámbito de libro en Excel usando Aspose.Cells .NET](/cells/es/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Automatización de Excel con Aspose.Cells .NET&#58; Crear libro y establecer enlaces externos](/cells/es/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Cómo cargar un libro de Excel y establecer tamaños de impresora usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

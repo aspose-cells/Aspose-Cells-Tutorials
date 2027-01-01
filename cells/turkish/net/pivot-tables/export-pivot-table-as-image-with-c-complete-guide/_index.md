@@ -252,6 +252,6 @@ Daha fazla sorunuz veya zor bir senaryonuz mu var? Aşağıya yorum bırakın, i
 
 ## İlgili Öğreticiler
 
-- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [How to Change Pivot Table Source Data Using Aspose.Cells for .NET \| Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/tr/net/pivot-tables/create-pivot-table/)
+- [How to Change Pivot Table Source Data Using Aspose.Cells for .NET \| Data Analysis Guide](/cells/tr/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/tr/net/formatting/format-pivot-tables-dotnet-aspose-cells/)

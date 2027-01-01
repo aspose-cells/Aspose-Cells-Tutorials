@@ -267,6 +267,6 @@ Haben Sie weitere Fragen zur Excel‑Automatisierung in C#? Hinterlassen Sie ein
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Meistern von Arbeitsmappen‑Operationen in Aspose.Cells .NET&#58; Excel‑Dateien laden und Zell‑Vorgänger effektiv nachverfolgen](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-- [Meistern der Excel‑Zellformatierung und Arbeitsmappenverwaltung mit Aspose.Cells für .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Meistern von Aspose.Cells für .NET&#58; Fortgeschrittene Arbeitsmappen‑ und Zellverwaltung](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
+- [Meistern von Arbeitsmappen‑Operationen in Aspose.Cells .NET&#58; Excel‑Dateien laden und Zell‑Vorgänger effektiv nachverfolgen](/cells/de/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Meistern der Excel‑Zellformatierung und Arbeitsmappenverwaltung mit Aspose.Cells für .NET](/cells/de/net/formatting/excel-formatting-aspose-cells-net/)
+- [Meistern von Aspose.Cells für .NET&#58; Fortgeschrittene Arbeitsmappen‑ und Zellverwaltung](/cells/de/net/advanced-features/excel-aspose-cells-net-create-manage/)

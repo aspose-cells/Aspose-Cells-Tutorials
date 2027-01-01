@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Создавайте дублированные листы деталей в Excel с помощью C#. Узнайте,
   как генерировать несколько листов и формировать отчёт из таблиц за один запуск.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -250,6 +250,6 @@ static void GenerateReport()
 
 Следующие руководства охватывают тесно связанные темы, которые расширяют техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to Name Sheets Automatically – Generate Multiple Sheets in C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
-- [How to Create Worksheets – Step‑by‑Step Guide for Dynamic Excel Generation](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
-- [How to Generate Excel Report in C# – Full Guide Using SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [How to Name Sheets Automatically – Generate Multiple Sheets in C#](/cells/ru/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
+- [How to Create Worksheets – Step‑by‑Step Guide for Dynamic Excel Generation](/cells/ru/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
+- [How to Generate Excel Report in C# – Full Guide Using SmartMarker](/cells/ru/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)

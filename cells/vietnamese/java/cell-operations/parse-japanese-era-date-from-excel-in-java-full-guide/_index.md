@@ -257,9 +257,9 @@ A: Có, giấy phép Aspose.Cells hợp lệ sẽ loại bỏ các hạn chế �
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Làm chủ Hệ thống ngày 1904 trong Excel bằng Aspose.Cells Java để Thao tác Ô hiệu quả](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Chuyển đổi Excel sang PDF hiệu quả với Định dạng ngày tùy chỉnh bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Cách chọn phạm vi ô trong Excel bằng Aspose.Cells cho Java (Hướng dẫn 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Làm chủ Hệ thống ngày 1904 trong Excel bằng Aspose.Cells Java để Thao tác Ô hiệu quả](/cells/vi/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Chuyển đổi Excel sang PDF hiệu quả với Định dạng ngày tùy chỉnh bằng Aspose.Cells cho Java](/cells/vi/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Cách chọn phạm vi ô trong Excel bằng Aspose.Cells cho Java (Hướng dẫn 2023)](/cells/vi/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 
 ---
 

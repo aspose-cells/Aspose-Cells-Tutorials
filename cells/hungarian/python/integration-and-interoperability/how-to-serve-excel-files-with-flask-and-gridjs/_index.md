@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Tanulja meg, hogyan szolgálhat ki Excel-t egy webalkalmazásban Flask
   használatával. Ez az útmutató bemutatja, hogyan töltsön be Excel-munkafüzetet, és
   hogyan jelenítse meg az Excelt a weben a GridJs-szel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -265,5 +265,5 @@ Boldog kódolást, és élvezd a statikus Excel fájlok interaktív webes tábl�
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Load and Modify Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Load and Modify Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/hu/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)

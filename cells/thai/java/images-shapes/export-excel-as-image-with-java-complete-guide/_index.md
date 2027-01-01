@@ -184,6 +184,6 @@ public class ExcelToImage {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/th/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/th/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/th/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

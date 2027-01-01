@@ -254,6 +254,6 @@ Van kérdésed vagy egy izgalmas felhasználási esetet szeretnél megosztani? H
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Convert Excel to PNG Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-- [Export Excel To Png Aspose Cells Java](/cells/german/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/hu/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Convert Excel to PNG Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/hu/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Export Excel To Png Aspose Cells Java](/cells/hu/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

@@ -252,6 +252,6 @@ C# 과 Aspose.Cells 를 사용해 **피벗 테이블을 이미지로 내보내�
 
 ## 관련 튜토리얼
 
-- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/ko/net/pivot-tables/create-pivot-table/)
+- [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/ko/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/ko/net/formatting/format-pivot-tables-dotnet-aspose-cells/)

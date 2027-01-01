@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Lernen Sie, wie Sie ein Docker-Image erstellen und einen Docker-Container
   mit korrekter Portzuordnung ausführen. Enthält Docker‑Run-Portzuordnung und das
   Exponieren von Ports in Docker.
-draft: false
 keywords:
 - build docker image
 - run docker container
@@ -281,6 +281,6 @@ Viel Spaß beim Containerisieren
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Meistern Sie die Bilddarstellung in Excel mit Aspose.Cells für .NET: Ein umfassender Leitfaden](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
-- [Wie man einem Diagramm ein Bild hinzufügt mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [Wie man Bild‑Hyperlinks in .NET‑Arbeitsmappen mit Aspose.Cells für erweiterte Interaktivität hinzufügt](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
+- [Meistern Sie die Bilddarstellung in Excel mit Aspose.Cells für .NET: Ein umfassender Leitfaden](/cells/de/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
+- [Wie man einem Diagramm ein Bild hinzufügt mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [Wie man Bild‑Hyperlinks in .NET‑Arbeitsmappen mit Aspose.Cells für erweiterte Interaktivität hinzufügt](/cells/de/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)

@@ -240,6 +240,6 @@ Boldog kódolást, és nyugodtan hagyj megjegyzést, ha valami nem teljesen vil�
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel automatizálás: Munkafüzet létrehozása és ListBox hozzáadása Aspose.Cells használatával .NET‑hez](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Hogyan hozzunk létre és exportáljunk Excel-t HTML‑re Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Excel automatizálás: Munkafüzet létrehozása és ListBox hozzáadása Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel automatizálás: Munkafüzet létrehozása és ListBox hozzáadása Aspose.Cells használatával .NET‑hez](/cells/hu/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Hogyan hozzunk létre és exportáljunk Excel-t HTML‑re Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Excel automatizálás: Munkafüzet létrehozása és ListBox hozzáadása Aspose Cells](/cells/hu/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

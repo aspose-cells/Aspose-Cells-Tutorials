@@ -208,6 +208,6 @@ Experimentieren Sie mit unterschiedlichen Spaltenzahlen, dynamischen Bereichen o
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man wrapcols verwendet, um eine Liste in mehrere Spalten in Java zu konvertieren](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
-- [Wie man WRAPCOLS in Java verwendet – Vollständiger Leitfaden zu Excel‑Array‑Formeln](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [Wie man WRAPCOLS in Java verwendet – Vollständiges Excel‑WRAPCOLS‑Beispiel](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [Wie man wrapcols verwendet, um eine Liste in mehrere Spalten in Java zu konvertieren](/cells/de/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
+- [Wie man WRAPCOLS in Java verwendet – Vollständiger Leitfaden zu Excel‑Array‑Formeln](/cells/de/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Wie man WRAPCOLS in Java verwendet – Vollständiges Excel‑WRAPCOLS‑Beispiel](/cells/de/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)

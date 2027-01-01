@@ -270,6 +270,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تضمين الخطوط عند تصدير Excel إلى HTML باستخدام C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
-- [كيفية تضمين الخطوط عند تصدير Excel إلى HTML – دليل C# كامل](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
-- [كيفية استخدام wrapcols وتضمين الخطوط عند حفظ Excel إلى HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [كيفية تضمين الخطوط عند تصدير Excel إلى HTML باستخدام C#](/cells/ar/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
+- [كيفية تضمين الخطوط عند تصدير Excel إلى HTML – دليل C# كامل](/cells/ar/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
+- [كيفية استخدام wrapcols وتضمين الخطوط عند حفظ Excel إلى HTML](/cells/ar/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)

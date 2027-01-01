@@ -304,6 +304,6 @@ Now that you’ve mastered **how to use FlatOpcSaveOptions**, consider exploring
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyimpan Workbook .NET sebagai Strict Open XML Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
-- [Cara Menyimpan File Excel dalam Berbagai Format Menggunakan Aspose.Cells .NET (Panduan 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Cara Mengimpor Data XML ke Excel dengan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Cara Menyimpan Workbook .NET sebagai Strict Open XML Menggunakan Aspose.Cells](/cells/id/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
+- [Cara Menyimpan File Excel dalam Berbagai Format Menggunakan Aspose.Cells .NET (Panduan 2023)](/cells/id/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Cara Mengimpor Data XML ke Excel dengan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/id/net/import-export/import-xml-data-net-aspose-cells-guide/)

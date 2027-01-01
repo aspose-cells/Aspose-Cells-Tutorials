@@ -255,6 +255,6 @@ print(f"Workbook saved to: {output_path}")
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。
 
-- [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/zh/net/formatting/excel-formatting-aspose-cells-net/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/zh/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

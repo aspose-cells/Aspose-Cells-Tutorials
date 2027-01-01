@@ -230,6 +230,6 @@ Unten finden Sie eine minimale Konsolenanwendung, die alle vier Szenarien in ein
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Schriftarten in SVG einbettet, wenn Excel‑Dateien in SVG und PowerPoint konvertiert werden](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
-- [Excel‑Arbeitsmappe als PDF mit benutzerdefinierten Schriftarten speichern mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Schriftarten in HTML einbetten – Excel‑Arbeitsmappe nach HTML exportieren mit Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
+- [Wie man Schriftarten in SVG einbettet, wenn Excel‑Dateien in SVG und PowerPoint konvertiert werden](/cells/de/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
+- [Excel‑Arbeitsmappe als PDF mit benutzerdefinierten Schriftarten speichern mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Schriftarten in HTML einbetten – Excel‑Arbeitsmappe nach HTML exportieren mit Aspose.Cells](/cells/de/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)

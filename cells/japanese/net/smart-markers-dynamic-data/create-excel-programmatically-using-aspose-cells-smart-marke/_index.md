@@ -212,6 +212,6 @@ namespace ExcelSmartMarkerDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/ja/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/ja/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/ja/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)

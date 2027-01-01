@@ -212,6 +212,6 @@ Aspose.Cells for Java を使用して **Excel HTML を保存** する際の **�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose.Cells for C# を使用して Excel を HTML に保存する際のフォント埋め込み方法](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [wrapcols を使用し、フォントを埋め込んで Excel を HTML に保存する方法](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [ワークブックを保存する際に HTML にフォントを埋め込む方法](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [Aspose.Cells for C# を使用して Excel を HTML に保存する際のフォント埋め込み方法](/cells/ja/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [wrapcols を使用し、フォントを埋め込んで Excel を HTML に保存する方法](/cells/ja/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [ワークブックを保存する際に HTML にフォントを埋め込む方法](/cells/ja/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

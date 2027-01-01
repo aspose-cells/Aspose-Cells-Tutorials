@@ -253,6 +253,6 @@ Farklı özellik kapsamları ve veri tipleriyle deney yaparak bunların Excel ar
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Excel Çalışma Kitabı Oluştur – Özel Özellikler Ekle ve XLSB Olarak Kaydet](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Aspose.Cells for .NET Kullanarak Excel'de Özel Belge Özelliklerine Nasıl Erişilir](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Aspose.Cells .NET ile Excel Özel Özelliklerini Kullanarak Gelişmiş Veri Yönetimi](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
+- [Excel Çalışma Kitabı Oluştur – Özel Özellikler Ekle ve XLSB Olarak Kaydet](/cells/tr/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Aspose.Cells for .NET Kullanarak Excel'de Özel Belge Özelliklerine Nasıl Erişilir](/cells/tr/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Aspose.Cells .NET ile Excel Özel Özelliklerini Kullanarak Gelişmiş Veri Yönetimi](/cells/tr/net/data-manipulation/excel-custom-properties-aspose-cells-net/)

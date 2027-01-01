@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: أضف قائمة سياق مخصصة إلى شبكة إكسل في بايثون واكتب قيمةً في خلية إكسل
   أثناء حفظ الملف المحدث. تعلّم كيفية إنشاء قائمة النقر بزر الفأرة الأيمن وتحديث قيمة
   الخلية بأسلوب بايثون.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell
@@ -252,6 +252,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [الحفاظ على بادئة الاقتباس المفرد لقيمة الخلية أو النطاق في Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [الحفاظ على بادئة الاقتباس المفرد لقيمة الخلية أو النطاق في Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [الحفاظ على بادئة الاقتباس المفرد لقيمة الخلية أو النطاق في Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [الحفاظ على بادئة الاقتباس المفرد لقيمة الخلية أو النطاق في Excel](/cells/ar/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [الحفاظ على بادئة الاقتباس المفرد لقيمة الخلية أو النطاق في Excel](/cells/ar/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [الحفاظ على بادئة الاقتباس المفرد لقيمة الخلية أو النطاق في Excel](/cells/ar/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)

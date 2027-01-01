@@ -259,6 +259,6 @@ print(f"Workbook saved to: {output_path}")
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Κατακτήστε τη Μορφοποίηση Κελιών Excel και τη Διαχείριση Workbook με Aspose.Cells για .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Excel Workbook ως ODS Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Πώς να Δημιουργήσετε Named Ranges με Πεδίο Εφαρμογής Workbook στο Excel Χρησιμοποιώντας Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Κατακτήστε τη Μορφοποίηση Κελιών Excel και τη Διαχείριση Workbook με Aspose.Cells για .NET](/cells/el/net/formatting/excel-formatting-aspose-cells-net/)
+- [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Excel Workbook ως ODS Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Πώς να Δημιουργήσετε Named Ranges με Πεδίο Εφαρμογής Workbook στο Excel Χρησιμοποιώντας Aspose.Cells .NET](/cells/el/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

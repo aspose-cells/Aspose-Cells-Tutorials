@@ -225,6 +225,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak skopiować zakres w Javie – Kopiowanie tabeli przestawnej przy użyciu Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-- [Jak skopiować tabelę przestawną w Javie – Kompletny przewodnik Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Kopiowanie tabeli przestawnej w Excel – Przewodnik krok po kroku przy użyciu Javy](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
+- [Jak skopiować zakres w Javie – Kopiowanie tabeli przestawnej przy użyciu Aspose.Cells](/cells/pl/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Jak skopiować tabelę przestawną w Javie – Kompletny przewodnik Aspose.Cells](/cells/pl/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Kopiowanie tabeli przestawnej w Excel – Przewodnik krok po kroku przy użyciu Javy](/cells/pl/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)

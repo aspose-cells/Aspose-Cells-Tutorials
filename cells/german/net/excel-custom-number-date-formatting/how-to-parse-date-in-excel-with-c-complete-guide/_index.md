@@ -253,6 +253,6 @@ Haben Sie ein eigenartiges Datumsformat, das Sie nicht knacken können? Hinterla
 
 ## Verwandte Tutorials
 
-- [Excel Custom Number and Date Formatting](/cells/english/net/excel-custom-number-date-formatting/)
-- [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Excel Custom Number Date Formatting](/cells/german/net/excel-custom-number-date-formatting/)
+- [Excel Custom Number and Date Formatting](/cells/de/net/excel-custom-number-date-formatting/)
+- [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/de/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Excel Custom Number Date Formatting](/cells/de/net/excel-custom-number-date-formatting/)

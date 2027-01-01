@@ -274,6 +274,6 @@ Känn dig fri att experimentera med olika mall‑layouter, anpassade blad‑namn
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa master‑detail‑rapport i C# – Populate Excel template med SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
-- [Hur man genererar Excel från mall med C# och Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
-- [Aspose Cells Smart Markers – Populate Excel Template](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
+- [Skapa master‑detail‑rapport i C# – Populate Excel template med SmartMarker](/cells/sv/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
+- [Hur man genererar Excel från mall med C# och Aspose.Cells](/cells/sv/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
+- [Aspose Cells Smart Markers – Populate Excel Template](/cells/sv/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)

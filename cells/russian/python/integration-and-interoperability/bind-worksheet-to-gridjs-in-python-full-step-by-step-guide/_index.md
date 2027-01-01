@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Привяжите лист к GridJS в Python и узнайте, как загрузить книгу Excel
   в стиле Python для интерактивных веб‑таблиц.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python
@@ -200,6 +200,6 @@ print(config_json)   # In a real app, you’d send this to your template or API
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Как загрузить рабочую книгу Excel без определённых имён, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Как загрузить рабочую книгу Excel и установить размеры печати, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Экспорт свойств рабочей книги и листа Excel в HTML, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Как загрузить рабочую книгу Excel без определённых имён, используя Aspose.Cells для .NET](/cells/ru/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Как загрузить рабочую книгу Excel и установить размеры печати, используя Aspose.Cells для .NET](/cells/ru/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Экспорт свойств рабочей книги и листа Excel в HTML, используя Aspose.Cells для .NET](/cells/ru/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

@@ -210,6 +210,6 @@ namespace JsonToExcelDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณเอง  
 
-- [นำเข้า JSON ไปยัง Excel อย่างง่ายดายด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)  
-- [นำเข้า JSON Data ไปยัง Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)  
-- [นำเข้า JSON ไปยัง Excel อย่างมีประสิทธิภาพด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [นำเข้า JSON ไปยัง Excel อย่างง่ายดายด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/import-export/import-json-excel-aspose-cells-net/)  
+- [นำเข้า JSON Data ไปยัง Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/th/java/import-export/import-json-data-excel-aspose-cells-java/)  
+- [นำเข้า JSON ไปยัง Excel อย่างมีประสิทธิภาพด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/th/java/import-export/import-json-to-excel-aspose-cells-java/)

@@ -203,5 +203,5 @@ Heb je vragen over randgevallen of alternatieve bibliotheken? Laat een reactie a
 ## Wat moet je hierna leren?
 
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Load Save Excel Csv Aspose Cells Dotnet](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Load Save Excel Csv Aspose Cells Dotnet](/cells/nl/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Load Save Excel Csv Aspose Cells Dotnet](/cells/nl/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

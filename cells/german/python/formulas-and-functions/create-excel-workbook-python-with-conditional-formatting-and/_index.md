@@ -281,6 +281,6 @@ Das Öffnen der erzeugten Datei zeigt den pinken Hintergrund in der Zelle, die d
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel‑Arbeitsmappe mit Python erstellen – Komplett‑Leitfaden mit Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-- [Excel‑Arbeitsmappe erstellen und als PDF in ASP.NET mit Aspose.Cells speichern](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Excel‑Arbeitsmappe als ODS mit Aspose.Cells für .NET erstellen und speichern](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- Excel‑Arbeitsmappe mit Python erstellen – Komplett‑Leitfaden mit Lambda
+- [Excel‑Arbeitsmappe erstellen und als PDF in ASP.NET mit Aspose.Cells speichern](/cells/de/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Excel‑Arbeitsmappe als ODS mit Aspose.Cells für .NET erstellen und speichern](/cells/de/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

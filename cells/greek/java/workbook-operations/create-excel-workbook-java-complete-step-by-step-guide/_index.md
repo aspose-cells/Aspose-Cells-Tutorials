@@ -263,6 +263,6 @@ Workbook saved to: YOUR_DIRECTORY/wrapcols.xlsx
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/el/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Create Save Excel Workbook Aspose Cells Java](/cells/el/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Create Save Excel Workbook Aspose Cells Java](/cells/el/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

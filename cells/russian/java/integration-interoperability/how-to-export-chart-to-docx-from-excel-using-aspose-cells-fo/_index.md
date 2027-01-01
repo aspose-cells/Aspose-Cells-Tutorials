@@ -199,6 +199,6 @@ public class ExportEditableChartToDocx {
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать диаграмму Excel с линией тренда и экспортировать в изображение с помощью Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Автоматизация доступа к диаграммам Excel с помощью Aspose.Cells Java: пошаговое руководство](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
-- [Настройка подписей данных диаграмм Excel с помощью Aspose.Cells for Java: пошаговое руководство](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
+- [Как создать диаграмму Excel с линией тренда и экспортировать в изображение с помощью Aspose.Cells for Java](/cells/ru/java/advanced-excel-charts/trendline-analysis/)
+- [Автоматизация доступа к диаграммам Excel с помощью Aspose.Cells Java: пошаговое руководство](/cells/ru/java/charts-graphs/excel-charts-access-aspose-cells-java/)
+- [Настройка подписей данных диаграмм Excel с помощью Aspose.Cells for Java: пошаговое руководство](/cells/ru/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)

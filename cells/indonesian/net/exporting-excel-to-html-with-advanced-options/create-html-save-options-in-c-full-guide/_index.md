@@ -223,6 +223,6 @@ Siap untuk langkah berikutnya? Cobalah mengekspor workbook yang berisi diagram, 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Menambahkan Prefiks pada Gaya Elemen Tabel dengan Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
-- [Setel Font Default dalam Konversi Excel-ke-HTML dengan Aspose.Cells untuk .NET \| Panduan Operasi Workbook](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Ekspor Properti Workbook dan Worksheet Excel ke HTML Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Menambahkan Prefiks pada Gaya Elemen Tabel dengan Html Save Options](/cells/id/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
+- [Setel Font Default dalam Konversi Excel-ke-HTML dengan Aspose.Cells untuk .NET \| Panduan Operasi Workbook](/cells/id/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Ekspor Properti Workbook dan Worksheet Excel ke HTML Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

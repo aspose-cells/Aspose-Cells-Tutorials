@@ -247,6 +247,6 @@ Boldog kódolást, és élvezd a nehéz adatokkal teli pivotok könnyű PNG‑kk
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási módokat felfedezhess.
 
-- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Create Slicer for Pivot Table in Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
-- [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/hu/net/pivot-tables/create-pivot-table/)
+- [Create Slicer for Pivot Table in Aspose.Cells .NET](/cells/hu/net/excel-slicers-management/create-slicer-pivot-table/)
+- [Create a New Pivot Table Programmatically in .NET](/cells/hu/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)

@@ -200,6 +200,6 @@ Smart markers ต้องการแหล่งข้อมูลที่โ
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจคของคุณ
 
-- [สร้าง Excel workbook อย่างโปรแกรมเมติกโดยใช้ Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [สร้าง Excel Workbook C# – คู่มือเต็มสำหรับการแทรกอาเรย์ลงในเซลล์](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
-- [สร้าง Excel Workbook และเขียนข้อมูลใน C# – คู่มือเต็มขั้นตอนต่อขั้นตอน](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
+- [สร้าง Excel workbook อย่างโปรแกรมเมติกโดยใช้ Smart Markers](/cells/th/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [สร้าง Excel Workbook C# – คู่มือเต็มสำหรับการแทรกอาเรย์ลงในเซลล์](/cells/th/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
+- [สร้าง Excel Workbook และเขียนข้อมูลใน C# – คู่มือเต็มขั้นตอนต่อขั้นตอน](/cells/th/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)

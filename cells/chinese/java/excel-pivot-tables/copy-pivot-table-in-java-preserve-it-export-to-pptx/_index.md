@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: 在 Java 中复制透视表并保留透视功能，然后将 Excel 导出为 PPTX，禁用 Excel 自动筛选，并使用 Smart Marker
   处理 JSON 数组——完整的逐步指南。
-draft: false
 keywords:
 - copy pivot table
 - preserve pivot table

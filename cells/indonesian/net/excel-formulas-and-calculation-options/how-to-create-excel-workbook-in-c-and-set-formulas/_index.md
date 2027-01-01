@@ -168,6 +168,6 @@ Silakan bereksperimen dengan berbagai sudut, fungsi, dan tata letak worksheet. M
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND](/cells/id/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/id/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/id/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

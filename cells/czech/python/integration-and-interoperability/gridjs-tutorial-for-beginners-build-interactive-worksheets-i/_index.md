@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Tutoriál gridjs pro začátečníky ukazuje, jak povolit vysvětlení vzorce,
   nastavit zpoždění tooltipu a exportovat konfiguraci klienta pomocí Pythonu. Rychlý
   průvodce pro datové aplikace.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration
@@ -239,5 +239,5 @@ Máte otázky nebo zajímavý případ použití, který byste chtěli sdílet? 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Zobrazit vzorec Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
-- [Jak smazat řádky v Excelu pomocí Aspose.Cells pro Java | Průvodce](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Jak vytvořit zaškrtávací políčka v Excelu pomocí Aspose.Cells pro .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Jak smazat řádky v Excelu pomocí Aspose.Cells pro Java | Průvodce](/cells/cs/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Jak vytvořit zaškrtávací políčka v Excelu pomocí Aspose.Cells pro .NET | Data Validation Tutorial](/cells/cs/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

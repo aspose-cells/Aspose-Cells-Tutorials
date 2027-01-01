@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET を使用して Excel でテキスト ボックスを作成およびカスタマイズし、インタラクティブ性と機能性を強化する方法を学習します。"
 "title": "Aspose.Cells .NET を使用した Excel のテキスト ボックスのマスター ガイド"

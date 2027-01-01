@@ -270,6 +270,6 @@ Got questions about **create powerpoint from excel
 
 ## 관련 튜토리얼
 
-- [Aspose.Cells for .NET를 사용하여 Excel을 PowerPoint로 변환하는 방법: 완전 가이드](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Excel을 PowerPoint로 변환 Aspose Cells .NET](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Excel을 PowerPoint로 변환 Aspose Cells .NET](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET를 사용하여 Excel을 PowerPoint로 변환하는 방법: 완전 가이드](/cells/ko/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Excel을 PowerPoint로 변환 Aspose Cells .NET](/cells/ko/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Excel을 PowerPoint로 변환 Aspose Cells .NET](/cells/ko/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

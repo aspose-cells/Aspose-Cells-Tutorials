@@ -269,6 +269,6 @@ Từ đây bạn có thể khám phá các kịch bản nâng cao hơn: kết h�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Workbook Mới trong C# – Thêm Công Thức và Lưu File Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Tự Động Hóa Excel với Aspose.Cells .NET: Thành Thạo Tính Toán Workbook & Công Thức](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Tạo Workbook Excel C# – Hướng Dẫn Đầy Đủ với Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
+- [Tạo Workbook Mới trong C# – Thêm Công Thức và Lưu File Excel](/cells/vi/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Tự Động Hóa Excel với Aspose.Cells .NET: Thành Thạo Tính Toán Workbook & Công Thức](/cells/vi/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Tạo Workbook Excel C# – Hướng Dẫn Đầy Đủ với Aspose.Cells](/cells/vi/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)

@@ -208,6 +208,6 @@ public class WrapColsExample {
 
 Следующие учебники охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как использовать wrapcols для преобразования списка в несколько столбцов в Java](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
-- [Как использовать WRAPCOLS в Java – Полное руководство по формульным массивам Excel](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [Как использовать WRAPCOLS в Java – Полный пример Excel WRAPCOLS](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [Как использовать wrapcols для преобразования списка в несколько столбцов в Java](/cells/ru/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
+- [Как использовать WRAPCOLS в Java – Полное руководство по формульным массивам Excel](/cells/ru/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Как использовать WRAPCOLS в Java – Полный пример Excel WRAPCOLS](/cells/ru/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)

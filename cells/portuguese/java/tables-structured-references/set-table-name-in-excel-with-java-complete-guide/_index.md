@@ -206,6 +206,6 @@ Cada um desses tópicos se baseia na fundação que você agora tem — *definir
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [How to Set Comments on Excel List Objects Using Aspose.Cells for Java | Step-by-Step Guide](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
-- [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/pt/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [How to Set Comments on Excel List Objects Using Aspose.Cells for Java | Step-by-Step Guide](/cells/pt/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
+- [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/pt/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

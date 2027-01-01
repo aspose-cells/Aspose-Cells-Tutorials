@@ -257,6 +257,6 @@ Jste připraveni nasadit do produkce? Vyzkoušejte vložení písem ve své dal�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak načíst a extrahovat písma z Excel souborů pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi se sešitem](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Jak extrahovat písma z Excel souborů pomocí Aspose.Cells pro .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Jak načíst a extrahovat písma z Excel souborů pomocí Aspose.Cells Java: Kompletní průvodce](/cells/cs/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi se sešitem](/cells/cs/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Jak extrahovat písma z Excel souborů pomocí Aspose.Cells pro .NET](/cells/cs/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)

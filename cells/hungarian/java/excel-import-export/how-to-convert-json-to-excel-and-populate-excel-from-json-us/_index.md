@@ -190,6 +190,6 @@ Jó kódolást, és élvezze az Excel munkafolyamatok automatizálását Java‑
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hatékony JSON importálás Excel‑be az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [JSON adatok importálása Excel‑be Aspose.Cells Java-val: Átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [JSON importálása Excel‑be Aspose Cells Java](/cells/spanish/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Hatékony JSON importálás Excel‑be az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/hu/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [JSON adatok importálása Excel‑be Aspose.Cells Java-val: Átfogó útmutató](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [JSON importálása Excel‑be Aspose Cells Java](/cells/hu/java/import-export/import-json-to-excel-aspose-cells-java/)

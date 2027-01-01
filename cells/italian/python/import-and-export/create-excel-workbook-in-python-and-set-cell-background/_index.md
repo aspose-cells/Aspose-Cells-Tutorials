@@ -228,6 +228,6 @@ Apri il file generato in Excel – le celle `I19:K20` mostreranno uno sfondo ros
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea cartella di lavoro Excel Python – Guida completa](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [Crea cartella di lavoro Excel Python – Guida completa passo‑passo](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Crea cartella di lavoro Excel Python – Guida completa con Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [Crea cartella di lavoro Excel Python – Guida completa](/cells/it/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [Crea cartella di lavoro Excel Python – Guida completa passo‑passo](/cells/it/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- Crea cartella di lavoro Excel Python – Guida completa con Lambda

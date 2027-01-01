@@ -200,6 +200,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Automate Excel Chart Access Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
-- [Customize Excel Chart Data Labels Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
+- [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/nl/java/advanced-excel-charts/trendline-analysis/)
+- [Automate Excel Chart Access Using Aspose.Cells Java: A Step-by-Step Guide](/cells/nl/java/charts-graphs/excel-charts-access-aspose-cells-java/)
+- [Customize Excel Chart Data Labels Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/nl/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)

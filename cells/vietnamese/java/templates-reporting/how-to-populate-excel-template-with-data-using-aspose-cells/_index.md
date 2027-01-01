@@ -259,6 +259,6 @@ Hãy thoải mái thử nghiệm các biểu thức marker khác nhau, bộ dữ
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Ràng buộc dữ liệu mẫu trong Excel: Điền mẫu bằng C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
-- [Xuất dữ liệu ra Excel: Điền mẫu từ một mảng trong C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [lặp lại dữ liệu trong excel – Điền mẫu với SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
+- [Ràng buộc dữ liệu mẫu trong Excel: Điền mẫu bằng C#](/cells/vi/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
+- [Xuất dữ liệu ra Excel: Điền mẫu từ một mảng trong C#](/cells/vi/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [lặp lại dữ liệu trong excel – Điền mẫu với SmartMarker](/cells/vi/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)

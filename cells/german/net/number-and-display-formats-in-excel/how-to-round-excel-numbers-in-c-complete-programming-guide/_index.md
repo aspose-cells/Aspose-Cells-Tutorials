@@ -251,6 +251,6 @@ Experimentieren Sie mit verschiedenen `SignificantDigits`‑Werten, integrieren 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man HTML in Excel mit Aspose.Cells für .NET lädt: Ein Präzisionsleitfaden](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
-- [Wie man eine Excel‑Arbeitsmappe lädt & Druckgrößen mit Aspose.Cells für .NET festlegt](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Wie man eine Excel‑Arbeitsmappe ohne definierte Namen mit Aspose.Cells für .NET lädt](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Wie man HTML in Excel mit Aspose.Cells für .NET lädt: Ein Präzisionsleitfaden](/cells/de/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
+- [Wie man eine Excel‑Arbeitsmappe lädt & Druckgrößen mit Aspose.Cells für .NET festlegt](/cells/de/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Wie man eine Excel‑Arbeitsmappe ohne definierte Namen mit Aspose.Cells für .NET lädt](/cells/de/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)

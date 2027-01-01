@@ -206,6 +206,6 @@ Durch das Beherrschen von **Datensatz in Excel konvertieren**, **Excel‑Vorlage
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel‑Kommentar hinzufügen – So füllen Sie eine Excel‑Vorlage mit Smart Markern](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Excel‑Kommentar hinzufügen – So füllen Sie eine Excel‑Vorlage mit Smart Markern](/cells/de/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [So laden Sie eine Vorlage und erstellen einen Excel‑Bericht mit SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-- [Excel‑Vorlagen‑ und Reporting‑Tutorials für Aspose.Cells Java](/cells/english/java/templates-reporting/)
+- [Excel‑Vorlagen‑ und Reporting‑Tutorials für Aspose.Cells Java](/cells/de/java/templates-reporting/)

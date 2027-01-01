@@ -261,6 +261,6 @@ Workbook saved to JsonExport.xlsx
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [How to Insert Multiple Rows into Excel Using Aspose.Cells for Java](/cells/english/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple-rows/)
-- [How to Insert Images into Excel Using Java and Aspose.Cells](/cells/english/java/images-shapes/insert-image-into-excel-java-aspose-cells/)
+- [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/ja/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [How to Insert Multiple Rows into Excel Using Aspose.Cells for Java](/cells/ja/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple-rows/)
+- [How to Insert Images into Excel Using Java and Aspose.Cells](/cells/ja/java/images-shapes/insert-image-into-excel-java-aspose-cells/)

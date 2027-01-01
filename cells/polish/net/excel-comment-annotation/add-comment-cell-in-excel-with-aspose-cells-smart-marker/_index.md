@@ -225,6 +225,6 @@ Miłego kodowania, niech Twoje arkusze kalkulacyjne będą zawsze tak informacyj
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Dodaj obraz do komentarza w Excelu przy użyciu Aspose.Cells dla Java: kompletny przewodnik](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Dodaj obraz do komentarza w Excelu Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Dodaj obraz do komentarza w Excelu Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Dodaj obraz do komentarza w Excelu przy użyciu Aspose.Cells dla Java: kompletny przewodnik](/cells/pl/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Dodaj obraz do komentarza w Excelu Aspose Cells Java](/cells/pl/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Dodaj obraz do komentarza w Excelu Aspose Cells Java](/cells/pl/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

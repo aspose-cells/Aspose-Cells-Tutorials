@@ -230,6 +230,6 @@ If you prefer a single file without extra comments, here’s the minimal version
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: lépésről lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Adatok bemutatásának mesteri kezelése Excelben: szám- és egyéni dátumformázás Aspose.Cells for Java-val](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Excel cellák létrehozása és formázása Aspose.Cells for Java használatával: lépésről lépésre útmutató](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: lépésről lépésre útmutató](/cells/hu/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Adatok bemutatásának mesteri kezelése Excelben: szám- és egyéni dátumformázás Aspose.Cells for Java-val](/cells/hu/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Excel cellák létrehozása és formázása Aspose.Cells for Java használatával: lépésről lépésre útmutató](/cells/hu/java/formatting/aspose-cells-java-excel-automation-guide/)

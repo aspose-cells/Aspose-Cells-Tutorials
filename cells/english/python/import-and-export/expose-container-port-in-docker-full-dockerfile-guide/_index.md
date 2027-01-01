@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Expose container port in Docker while setting the working directory and
   copying your app source. Learn how to dockerize a Python API step‑by‑step.
-draft: false
 keywords:
 - expose container port
 - set working directory docker
@@ -287,6 +287,6 @@ We started with a simple Flask app, chose a robust base image, **dockerfile copy
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/net/import-export/import-datatable-excel-aspose-cells-net/)

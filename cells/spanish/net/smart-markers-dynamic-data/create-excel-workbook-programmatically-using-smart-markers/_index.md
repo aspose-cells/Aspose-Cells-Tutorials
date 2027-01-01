@@ -243,6 +243,6 @@ Siéntete libre de experimentar con diferentes esquemas de nombres, estilos o ho
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear libro de Excel C# – Añadir comentario y guardar como XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Crear nuevo libro de Excel en C# – Añadir fórmula y guardar archivo Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Crear libro de Excel C# – Insertar JSON y guardar como XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Crear libro de Excel C# – Añadir comentario y guardar como XLSX](/cells/es/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Crear nuevo libro de Excel en C# – Añadir fórmula y guardar archivo Excel](/cells/es/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Crear libro de Excel C# – Insertar JSON y guardar como XLSX](/cells/es/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

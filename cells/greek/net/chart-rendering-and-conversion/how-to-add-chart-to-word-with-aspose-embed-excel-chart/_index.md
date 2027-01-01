@@ -261,6 +261,6 @@ class AddChartToWord
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποθηκεύσετε DOCX από Excel – Πλήρης οδηγός εξαγωγής γραφημάτων σε Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
-- [Δημιουργία βιβλίου εργασίας Excel με γράφημα πίτας χρησιμοποιώντας Aspose.Cells .NET - Αναλυτικός οδηγός](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [Δημιουργία γραφήματος φυσαλίδας σε Excel χρησιμοποιώντας Aspose.Cells .NET&#58; Οδηγός βήμα‑βήμα](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
+- [Πώς να αποθηκεύσετε DOCX από Excel – Πλήρης οδηγός εξαγωγής γραφημάτων σε Word](/cells/el/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
+- [Δημιουργία βιβλίου εργασίας Excel με γράφημα πίτας χρησιμοποιώντας Aspose.Cells .NET - Αναλυτικός οδηγός](/cells/el/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Δημιουργία γραφήματος φυσαλίδας σε Excel χρησιμοποιώντας Aspose.Cells .NET&#58; Οδηγός βήμα‑βήμα](/cells/el/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)

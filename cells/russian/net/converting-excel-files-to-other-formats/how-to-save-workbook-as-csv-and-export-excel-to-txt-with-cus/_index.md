@@ -253,6 +253,6 @@ Japanese era date formatted: 4/1/2021
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Сохранить книгу в текстовый CSV‑формат](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Сохранить книгу в текстовый CSV‑формат](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Сохранить книгу в текстовый CSV‑формат](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Сохранить книгу в текстовый CSV‑формат](/cells/ru/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Сохранить книгу в текстовый CSV‑формат](/cells/ru/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Сохранить книгу в текстовый CSV‑формат](/cells/ru/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)

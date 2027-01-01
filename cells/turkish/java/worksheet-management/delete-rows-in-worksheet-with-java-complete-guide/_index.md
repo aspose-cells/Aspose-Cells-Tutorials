@@ -265,6 +265,6 @@ Sonraki adımlar? Bu teknikleri koşullu mantıkla birleştirmeyi deneyin—beli
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for Java ile Excel'de Verimli Satır Yönetimi: Satır Ekleme ve Silme](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Aspose.Cells for Java kullanarak Excel Dosyalarından Boş Satırları Nasıl Kaldırılır](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel'de Satırları Nasıl Silinir | Kılavuz ve Öğretici](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel'de Verimli Satır Yönetimi: Satır Ekleme ve Silme](/cells/tr/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Aspose.Cells for Java kullanarak Excel Dosyalarından Boş Satırları Nasıl Kaldırılır](/cells/tr/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel'de Satırları Nasıl Silinir | Kılavuz ve Öğretici](/cells/tr/java/worksheet-management/delete-row-excel-aspose-cells-java/)

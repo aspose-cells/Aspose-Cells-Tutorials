@@ -233,6 +233,6 @@ public class ExcelFormulaRecalc {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Master Excel File Operations in Java Using Aspose.Cells](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
-- [Master Excel XLSB File Management in Java with Aspose.Cells: Load and Modify DB Connections](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
+- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/el/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Master Excel File Operations in Java Using Aspose.Cells](/cells/el/java/workbook-operations/excel-file-operations-aspose-cells-java/)
+- [Master Excel XLSB File Management in Java with Aspose.Cells: Load and Modify DB Connections](/cells/el/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)

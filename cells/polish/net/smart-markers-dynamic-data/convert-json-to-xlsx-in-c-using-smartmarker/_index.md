@@ -196,6 +196,6 @@ Teraz wiesz, jak **konwertować JSON do XLSX w C#** przy użyciu Aspose.Cells Sm
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertowanie JSON do Excela w C# – Przewodnik krok po kroku](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [Jak wstawić JSON do szablonu Excel – Krok po kroku](/cells/english/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
-- [Utwórz skoroszyt Excel w C# – Wstaw JSON i zapisz jako XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Konwertowanie JSON do Excela w C# – Przewodnik krok po kroku](/cells/pl/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [Jak wstawić JSON do szablonu Excel – Krok po kroku](/cells/pl/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
+- [Utwórz skoroszyt Excel w C# – Wstaw JSON i zapisz jako XLSX](/cells/pl/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

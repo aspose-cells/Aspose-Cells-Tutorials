@@ -221,6 +221,6 @@ Neváhejte experimentovat s různými oddělovači, locale nastaveními a výbě
 
 Následující tutoriály se věnují úzce souvisejícím tématům, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Convert CSV to Excel with Aspose.Cells for Java – Workbook & Cell Operations Guide](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
+- [Save workbook as CSV in C# – Export Excel to CSV](/cells/cs/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/cs/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Convert CSV to Excel with Aspose.Cells for Java – Workbook & Cell Operations Guide](/cells/cs/java/cell-operations/aspose-cells-java-workbook-cell-operations/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: 在 Python 中创建 Excel 工作簿并添加条件格式以突出显示昨天的单元格。了解完整代码以及每一步的重要性。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -223,6 +223,6 @@ print(f"Workbook saved to {output_path}")
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [Excel 自动化：使用 Aspose.Cells for .NET 创建工作簿并添加 ListBox](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [使用 Aspose.Cells for Java 创建 Excel 工作簿并添加标签](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [Excel 自动化 创建工作簿 添加 ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel 自动化：使用 Aspose.Cells for .NET 创建工作簿并添加 ListBox](/cells/zh/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [使用 Aspose.Cells for Java 创建 Excel 工作簿并添加标签](/cells/zh/java/advanced-excel-charts/data-labeling/)
+- [Excel 自动化 创建工作簿 添加 ListBox Aspose Cells](/cells/zh/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

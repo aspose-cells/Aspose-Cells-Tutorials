@@ -195,6 +195,6 @@ Sie wissen jetzt, wie Sie **den Druckbereich festlegen** und ein Excel
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in dieser Anleitung gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Excel nach PNG exportiert – vollständige Schritt‑für‑Schritt‑Anleitung](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
-- [Wie man einen Excel‑Bereich als Bild mit C# und Aspose.Cells exportiert](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
-- [Excel‑Blatt nach PNG – Pivot‑Tabelle als PNG in C# exportieren](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
+- [Wie man Excel nach PNG exportiert – vollständige Schritt‑für‑Schritt‑Anleitung](/cells/de/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
+- [Wie man einen Excel‑Bereich als Bild mit C# und Aspose.Cells exportiert](/cells/de/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
+- [Excel‑Blatt nach PNG – Pivot‑Tabelle als PNG in C# exportieren](/cells/de/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)

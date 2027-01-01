@@ -245,6 +245,6 @@ Hãy thoải mái thử nghiệm các màu sắc, phạm vi và loại thời gi
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Làm chủ định dạng ô Excel và quản lý workbook với Aspose.Cells cho .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Tự động hoá Excel với Aspose.Cells .NET: Tạo Workbook & Đặt liên kết bên ngoài](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Cách tạo Named Ranges có phạm vi Workbook trong Excel bằng Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Làm chủ định dạng ô Excel và quản lý workbook với Aspose.Cells cho .NET](/cells/vi/net/formatting/excel-formatting-aspose-cells-net/)
+- [Tự động hoá Excel với Aspose.Cells .NET: Tạo Workbook & Đặt liên kết bên ngoài](/cells/vi/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Cách tạo Named Ranges có phạm vi Workbook trong Excel bằng Aspose.Cells .NET](/cells/vi/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

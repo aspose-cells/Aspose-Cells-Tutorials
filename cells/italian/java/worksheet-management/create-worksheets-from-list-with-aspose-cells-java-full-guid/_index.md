@@ -287,6 +287,6 @@ Cosa fare dopo? Prova ad aggiungere immagini, applicare stili alle celle o gener
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea un Workbook Excel usando Aspose.Cells in Java: Guida passo-passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Crea e Personalizza Workbook Excel usando Aspose.Cells Java: Guida passo-passo](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-- [Nascondi Fogli di Lavoro Excel usando Aspose.Cells Java: Guida passo-passo](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
+- [Crea un Workbook Excel usando Aspose.Cells in Java: Guida passo-passo](/cells/it/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Crea e Personalizza Workbook Excel usando Aspose.Cells Java: Guida passo-passo](/cells/it/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [Nascondi Fogli di Lavoro Excel usando Aspose.Cells Java: Guida passo-passo](/cells/it/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)

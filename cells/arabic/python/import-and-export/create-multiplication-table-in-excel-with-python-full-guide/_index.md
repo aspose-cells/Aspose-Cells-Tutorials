@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: إنشاء جدول الضرب في إكسل باستخدام بايثون. تعلم كيفية استخدام اللامبدا،
   وكيفية استخدام makearray، وعرض مصفوفة إكسل وقراءة قيم إكسل بايثون في دليل خطوة بخطوة.
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda
@@ -197,6 +197,6 @@ Row5     5    10    15    20    25
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose.Cells .NET Tutorial: How to Create and Modify Excel Workbooks Easily](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
-- [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/ar/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose.Cells .NET Tutorial: How to Create and Modify Excel Workbooks Easily](/cells/ar/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
+- [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/ar/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: إنشاء دفتر عمل C# وتصدير DataTable إلى Excel مع تنسيق الصفوف، ضبط خلفية
   الصف، وأتمتة مهام Excel في دقائق.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

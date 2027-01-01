@@ -219,6 +219,6 @@ Nächste Schritte? Versuchen Sie, Diagramme hinzuzufügen, die auf die dynamisch
 
 ## Verwandte Tutorials
 
-- [Pivot-Tabelle in Excel mit Aspose.Cells für .NET erstellen](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Dynamische Liniendiagramme in Excel mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [Wie man Kontrollkästchen in Excel mit Aspose.Cells für .NET erstellt | Datenvalidierung‑Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Pivot-Tabelle in Excel mit Aspose.Cells für .NET erstellen](/cells/de/net/pivot-tables/create-pivot-table/)
+- [Dynamische Liniendiagramme in Excel mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [Wie man Kontrollkästchen in Excel mit Aspose.Cells für .NET erstellt | Datenvalidierung‑Tutorial](/cells/de/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

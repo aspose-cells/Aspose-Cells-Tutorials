@@ -237,6 +237,6 @@ Sentiti libero di adattare il codice alle tue fonti di dati—che si tratti di u
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Come creare ed esportare Excel in HTML usando Aspose.Cells Java | Guida alle operazioni di cartella di lavoro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/it/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Come creare ed esportare Excel in HTML usando Aspose.Cells Java | Guida alle operazioni di cartella di lavoro](/cells/it/java/workbook-operations/aspose-cells-java-excel-html-export/)

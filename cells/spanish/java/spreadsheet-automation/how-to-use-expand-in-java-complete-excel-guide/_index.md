@@ -260,6 +260,6 @@ Si cambiaste `rowsDesired` a `3`, la columna se detendría después de la tercer
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo insertar filas en libros de Excel usando Aspose.Cells para Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [Cómo eliminar filas en Excel usando Aspose.Cells para Java | Guía y tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Cómo guardar archivos de Excel en varios formatos usando Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Cómo insertar filas en libros de Excel usando Aspose.Cells para Java](/cells/es/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Cómo eliminar filas en Excel usando Aspose.Cells para Java | Guía y tutorial](/cells/es/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Cómo guardar archivos de Excel en varios formatos usando Aspose.Cells Java](/cells/es/java/workbook-operations/save-excel-files-aspose-cells-java/)

@@ -236,6 +236,6 @@ Cobalah ide‑ide tersebut, dan Anda akan segera menjadi orang yang diandalkan u
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-- [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/id/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/id/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/id/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

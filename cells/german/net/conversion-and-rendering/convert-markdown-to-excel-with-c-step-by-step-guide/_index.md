@@ -247,6 +247,6 @@ Haben Sie ein kniffliges Markdown‑Layout, bei dem Sie nicht sicher sind, wie S
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Excel zu Markdown mit Aspose.Cells .NET konvertieren: Ein umfassender Leitfaden](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Wie man DataTable mit Aspose.Cells für .NET in Excel importiert (Schritt‑für‑Schritt‑Leitfaden)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Wie man Arrays mit Aspose.Cells für .NET in Excel importiert: Ein Schritt‑für‑Schritt‑Leitfaden](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Excel zu Markdown mit Aspose.Cells .NET konvertieren: Ein umfassender Leitfaden](/cells/de/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Wie man DataTable mit Aspose.Cells für .NET in Excel importiert (Schritt‑für‑Schritt‑Leitfaden)](/cells/de/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Wie man Arrays mit Aspose.Cells für .NET in Excel importiert: Ein Schritt‑für‑Schritt‑Leitfaden](/cells/de/net/import-export/import-arrays-excel-aspose-cells-net/)

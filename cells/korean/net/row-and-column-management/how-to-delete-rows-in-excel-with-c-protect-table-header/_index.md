@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: C#를 사용하여 Excel에서 테이블 헤더를 보호하면서 행을 삭제하고, 파일을 읽을 때 헤더 행을 건너뛰는 방법을 배웁니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -175,6 +175,6 @@ class ExcelRowDeletion
 
 ## 다음에 배워야 할 내용은?
 
-- [Aspose.Cells for .NET를 사용한 Excel 행 삽입 및 삭제: 종합 가이드](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Aspose.Cells for .NET를 사용한 Excel 행 보호: 완전 가이드](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
-- [Aspose.Cells .NET를 사용한 Excel 빈 행 삭제: 데이터 정리](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose.Cells for .NET를 사용한 Excel 행 삽입 및 삭제: 종합 가이드](/cells/ko/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Aspose.Cells for .NET를 사용한 Excel 행 보호: 완전 가이드](/cells/ko/net/security-protection/protect-rows-excel-aspose-cells-net/)
+- [Aspose.Cells .NET를 사용한 Excel 빈 행 삭제: 데이터 정리](/cells/ko/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

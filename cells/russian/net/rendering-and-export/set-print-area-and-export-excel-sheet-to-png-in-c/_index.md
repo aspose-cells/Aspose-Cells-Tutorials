@@ -196,6 +196,6 @@ if (worksheet.Pictures.Count == 0)
 
 Следующие руководства охватывают близко связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как экспортировать Excel в PNG – полное пошаговое руководство](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
-- [Как экспортировать диапазон Excel как изображение с C# и Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
-- [Лист Excel в PNG – экспортировать сводную таблицу как PNG на C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
+- [Как экспортировать Excel в PNG – полное пошаговое руководство](/cells/ru/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
+- [Как экспортировать диапазон Excel как изображение с C# и Aspose.Cells](/cells/ru/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
+- [Лист Excel в PNG – экспортировать сводную таблицу как PNG на C#](/cells/ru/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)

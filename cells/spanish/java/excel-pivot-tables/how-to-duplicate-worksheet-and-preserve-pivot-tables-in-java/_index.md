@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Cómo duplicar una hoja de cálculo en Java usando Aspose.Cells, preservando
   la tabla dinámica, copiando la tabla dinámica a un nuevo libro de trabajo y creando
   un libro de trabajo a partir de una hoja.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -182,6 +182,6 @@ A continuación se muestra el programa completo que incorpora todos los pasos di
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear tablas dinámicas en Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Cómo actualizar el origen de una tabla dinámica de Excel con Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Cómo implementar segmentaciones en tablas dinámicas usando Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Cómo crear tablas dinámicas en Excel usando Aspose.Cells para Java: Guía completa](/cells/es/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Cómo actualizar el origen de una tabla dinámica de Excel con Aspose.Cells para Java: Guía completa](/cells/es/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Cómo implementar segmentaciones en tablas dinámicas usando Aspose.Cells para Java: Guía completa](/cells/es/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

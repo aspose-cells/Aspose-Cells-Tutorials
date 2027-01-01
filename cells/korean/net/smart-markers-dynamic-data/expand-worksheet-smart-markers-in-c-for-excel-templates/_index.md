@@ -239,6 +239,6 @@ public class SheetInfo
 
 다음 튜토리얼에서는 이 가이드에서 배운 기술을 기반으로 더 깊이 있는 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Aspose.Cells .NET으로 Excel 워크북 자동화: 효율적인 데이터 처리를 위한 스마트 마커 활용](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [C#에서 스마트 마커로 Excel 템플릿 만들기 – 완전 가이드](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
-- [스마트 마커 데이터 생성 및 Excel 템플릿 데이터 채우기](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
+- [Aspose.Cells .NET으로 Excel 워크북 자동화: 효율적인 데이터 처리를 위한 스마트 마커 활용](/cells/ko/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [C#에서 스마트 마커로 Excel 템플릿 만들기 – 완전 가이드](/cells/ko/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
+- [스마트 마커 데이터 생성 및 Excel 템플릿 데이터 채우기](/cells/ko/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)

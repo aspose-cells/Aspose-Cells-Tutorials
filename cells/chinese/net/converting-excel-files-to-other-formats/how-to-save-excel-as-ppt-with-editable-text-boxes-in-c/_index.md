@@ -202,6 +202,6 @@ catch (Exception ex)
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
-- [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint：完整指南](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [如何使用 Aspose.Cells .NET 在 Excel 中添加和访问文本框 | 步骤指南](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [如何使用 Aspose.Cells .NET 将 Excel 工作表转换为图像（步骤指南）](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint：完整指南](/cells/zh/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells .NET 在 Excel 中添加和访问文本框 | 步骤指南](/cells/zh/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [如何使用 Aspose.Cells .NET 将 Excel 工作表转换为图像（步骤指南）](/cells/zh/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

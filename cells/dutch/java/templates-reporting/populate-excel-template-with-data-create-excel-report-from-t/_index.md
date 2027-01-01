@@ -297,6 +297,6 @@ Probeer het, pas de markers aan, en zie hoe je rapportage‑workflow drastisch k
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel vullen met geneste data met Aspose.Cells for Java: Een uitgebreide gids](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [XML‑data exporteren vanuit Excel met Aspose.Cells in Java: Stap‑voor‑stap‑gids](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [Hoe Excel‑cellen maken & opmaken met Aspose.Cells for Java: Een stap‑voor‑stap‑gids](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Excel vullen met geneste data met Aspose.Cells for Java: Een uitgebreide gids](/cells/nl/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [XML‑data exporteren vanuit Excel met Aspose.Cells in Java: Stap‑voor‑stap‑gids](/cells/nl/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [Hoe Excel‑cellen maken & opmaken met Aspose.Cells for Java: Een stap‑voor‑stap‑gids](/cells/nl/java/formatting/aspose-cells-java-excel-automation-guide/)

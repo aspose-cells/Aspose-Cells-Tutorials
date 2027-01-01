@@ -279,6 +279,6 @@ Kendi dosyalarınızla deneyin, aralığı ayarlayın ve pivotun sorunsuzca taş
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Cells for Java ile Excel Pivot Tablo Kaynağını Güncelleme: Kapsamlı Bir Rehber](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Aspose.Cells Kullanarak Java’da Pivot Tablo Yüklemeyi Optimize Etme: Kapsamlı Bir Rehber](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Aspose.Cells Java ile Excel Pivot Tablo Manipülasyonu: Kapsamlı Bir Rehber](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Pivot Tablo Kaynağını Güncelleme: Kapsamlı Bir Rehber](/cells/tr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Aspose.Cells Kullanarak Java’da Pivot Tablo Yüklemeyi Optimize Etme: Kapsamlı Bir Rehber](/cells/tr/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Aspose.Cells Java ile Excel Pivot Tablo Manipülasyonu: Kapsamlı Bir Rehber](/cells/tr/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

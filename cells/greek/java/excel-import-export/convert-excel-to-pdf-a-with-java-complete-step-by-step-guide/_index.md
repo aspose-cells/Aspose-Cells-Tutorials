@@ -204,6 +204,6 @@ Conversion successful! PDF/A file created at YOUR_DIRECTORY/output.pdf
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε Excel σε PDF σε Java Χρησιμοποιώντας Aspose.Cells: Οδηγός Βήμα‑βήμα](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Μετατροπή Excel σε Συμβατό PDF χρησιμοποιώντας Aspose.Cells σε Java: Αναλυτικός Οδηγός](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Aspose.Cells Java: Αναλυτικός Οδηγός για τη Μετατροπή Βιβλίων Εργασίας Excel σε PDF](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
+- [Πώς να Μετατρέψετε Excel σε PDF σε Java Χρησιμοποιώντας Aspose.Cells: Οδηγός Βήμα‑βήμα](/cells/el/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Μετατροπή Excel σε Συμβατό PDF χρησιμοποιώντας Aspose.Cells σε Java: Αναλυτικός Οδηγός](/cells/el/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Aspose.Cells Java: Αναλυτικός Οδηγός για τη Μετατροπή Βιβλίων Εργασίας Excel σε PDF](/cells/el/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)

@@ -212,6 +212,6 @@ Hãy chạy thử ví dụ, điều chỉnh các tham số, và để Excel th�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ code hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lưu Sổ Excel với Aspose.Cells cho Java – Hướng Dẫn Toàn Diện](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Cách Tải và Lưu Excel dưới dạng CSV Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Aspose.Cells Java: Cách Thêm Bản Đồ XML và Lưu dưới dạng XLSX (Hướng Dẫn 2023)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
+- [Lưu Sổ Excel với Aspose.Cells cho Java – Hướng Dẫn Toàn Diện](/cells/vi/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Cách Tải và Lưu Excel dưới dạng CSV Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/vi/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells Java: Cách Thêm Bản Đồ XML và Lưu dưới dạng XLSX (Hướng Dẫn 2023)](/cells/vi/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)

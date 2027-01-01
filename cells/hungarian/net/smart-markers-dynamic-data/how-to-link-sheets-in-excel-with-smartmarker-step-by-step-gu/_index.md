@@ -198,6 +198,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Mester külső hivatkozás képletek Excelben Aspose.Cells for Java használatával](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
-- [Dinamikus Excel munkalapok Java-ban az Aspose.Cells‑vel: Átfogó útmutató](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dinamikus Excel jelentések Aspose.Cells Java‑val: Névtér és összetett képletek](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
+- [Mester külső hivatkozás képletek Excelben Aspose.Cells for Java használatával](/cells/hu/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
+- [Dinamikus Excel munkalapok Java-ban az Aspose.Cells‑vel: Átfogó útmutató](/cells/hu/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dinamikus Excel jelentések Aspose.Cells Java‑val: Névtér és összetett képletek](/cells/hu/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)

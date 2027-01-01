@@ -163,6 +163,6 @@ SmartMarker は *templates*（`${Name}` のようなプレースホルダーを�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。 各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells を使用した Java での Excel ワークブック作成: ステップバイステップガイド](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells Java を使用した Excel の作成と HTML へのエクスポート方法 | ワークブック操作ガイド](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells for Java を使用したボタン付き Excel ワークブック作成: 包括的ガイド](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Aspose.Cells を使用した Java での Excel ワークブック作成: ステップバイステップガイド](/cells/ja/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells Java を使用した Excel の作成と HTML へのエクスポート方法 | ワークブック操作ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells for Java を使用したボタン付き Excel ワークブック作成: 包括的ガイド](/cells/ja/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

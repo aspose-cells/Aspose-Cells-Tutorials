@@ -197,6 +197,6 @@ Dále prozkoumejte **jak exportovat Excel do PPTX** pro více listů, nebo se na
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak zkopírovat kontingenční tabulku v C# – převod Excelu do PPTX, kopírování rozsahu a vytvoření textového pole](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Vytvořit nový sešit – Jak zkopírovat list s kontingenční tabulkou](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Jak vytvářet a ukládat Excel soubory pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Jak zkopírovat kontingenční tabulku v C# – převod Excelu do PPTX, kopírování rozsahu a vytvoření textového pole](/cells/cs/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Vytvořit nový sešit – Jak zkopírovat list s kontingenční tabulkou](/cells/cs/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Jak vytvářet a ukládat Excel soubory pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

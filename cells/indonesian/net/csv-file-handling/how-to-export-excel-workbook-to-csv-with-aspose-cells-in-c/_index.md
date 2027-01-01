@@ -312,6 +312,6 @@ Sample Numbers
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Ekspor Excel ke CSV dengan Baris Kosong Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Konversi Excel ke CSV menggunakan Aspose.Cells .NET: Panduan Lengkap](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Simpan buku kerja sebagai CSV di C# – Ekspor Excel ke CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Ekspor Excel ke CSV dengan Baris Kosong Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Konversi Excel ke CSV menggunakan Aspose.Cells .NET: Panduan Lengkap](/cells/id/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Simpan buku kerja sebagai CSV di C# – Ekspor Excel ke CSV](/cells/id/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)

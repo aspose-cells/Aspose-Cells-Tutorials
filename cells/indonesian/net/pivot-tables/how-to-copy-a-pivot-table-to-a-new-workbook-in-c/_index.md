@@ -279,6 +279,6 @@ Silakan bereksperimen dengan rentang yang berbeda, tambahkan gaya khusus, atau s
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Workbook Baru dalam C# – Salin Tabel Pivot](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-- [Cara menyalin tabel pivot di Excel dengan C# dan Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Salin tabel pivot ke workbook baru, ekspor shape ke PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
+- [Buat Workbook Baru dalam C# – Salin Tabel Pivot](/cells/id/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [Cara menyalin tabel pivot di Excel dengan C# dan Aspose.Cells](/cells/id/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Salin tabel pivot ke workbook baru, ekspor shape ke PowerPoint](/cells/id/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)

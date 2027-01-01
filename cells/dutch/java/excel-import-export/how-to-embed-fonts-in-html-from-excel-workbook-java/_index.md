@@ -191,6 +191,6 @@ Nu fungeert de **load excel workbook java** stap ook als een manier om te garand
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe lettertypen te laden en te extraheren uit Excel‑bestanden met Aspose.Cells Java&#58; Een volledige gids](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Excel naar HTML converteren met Aspose.Cells Java&#58; Een stap‑voor‑stap gids](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Hoe Excel‑gegevens te exporteren naar HTML5 met Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Hoe lettertypen te laden en te extraheren uit Excel‑bestanden met Aspose.Cells Java&#58; Een volledige gids](/cells/nl/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Excel naar HTML converteren met Aspose.Cells Java&#58; Een stap‑voor‑stap gids](/cells/nl/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Hoe Excel‑gegevens te exporteren naar HTML5 met Aspose.Cells Java](/cells/nl/java/import-export/aspose-cells-java-export-excel-html5/)

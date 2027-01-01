@@ -275,6 +275,6 @@ Masz teraz kompletną, gotową do produkcji metodę, aby **przenieść tabelę p
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Kopiuj tabelę przestawną do innego arkusza – Kompletny przewodnik C#](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
-- [Jak skopiować tabelę przestawną w Excelu przy użyciu C# i Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Utwórz tabelę przestawną w Excelu przy użyciu Aspose.Cells dla .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Kopiuj tabelę przestawną do innego arkusza – Kompletny przewodnik C#](/cells/pl/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
+- [Jak skopiować tabelę przestawną w Excelu przy użyciu C# i Aspose.Cells](/cells/pl/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Utwórz tabelę przestawną w Excelu przy użyciu Aspose.Cells dla .NET](/cells/pl/net/pivot-tables/create-pivot-table/)

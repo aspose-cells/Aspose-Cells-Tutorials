@@ -241,6 +241,6 @@ Następnie poznaj powiązane tematy, takie jak **aktualizacja wartości komórek
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zmienić nazwę tabeli w Excelu przy użyciu C# – przewodnik krok po kroku](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Utwórz tabelę Excel w C# – przewodnik krok po kroku](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
-- [Pobierz pierwszą tabelę z skoroszytu Excel w C# – kompletny przewodnik](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
+- [Jak zmienić nazwę tabeli w Excelu przy użyciu C# – przewodnik krok po kroku](/cells/pl/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Utwórz tabelę Excel w C# – przewodnik krok po kroku](/cells/pl/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
+- [Pobierz pierwszą tabelę z skoroszytu Excel w C# – kompletny przewodnik](/cells/pl/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)

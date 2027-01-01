@@ -215,6 +215,6 @@ Boldog kódolást, és élvezze a pontos numerikus adatok exportálásának egys
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Save Workbook to Text CSV Format](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Save Workbook to Text CSV Format](/cells/hu/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/hu/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/hu/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

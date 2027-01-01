@@ -280,6 +280,6 @@ public class CopyWorksheetRange {
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
-- [Aspose.Cells Java로 Excel에서 여러 열 복사하기: 완전 가이드](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Aspose.Cells for Java로 Excel 열 효율적으로 복사하기: 종합 가이드](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
-- [Aspose.Cells for Java로 Excel 시트 간 이미지 복사하기: 종합 가이드](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Aspose.Cells Java로 Excel에서 여러 열 복사하기: 완전 가이드](/cells/ko/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Aspose.Cells for Java로 Excel 열 효율적으로 복사하기: 종합 가이드](/cells/ko/java/range-management/copy-excel-columns-aspose-cells-java/)
+- [Aspose.Cells for Java로 Excel 시트 간 이미지 복사하기: 종합 가이드](/cells/ko/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

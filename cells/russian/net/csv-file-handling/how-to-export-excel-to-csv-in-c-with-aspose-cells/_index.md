@@ -242,6 +242,6 @@ ValueA1,ValueA2,ValueA3,ValueA4,ValueA5
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Экспорт Excel в CSV с пустыми строками с использованием Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Сохранить Excel как CSV в C# – Полное руководство по экспорту Xlsx в CSV](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
-- [Конвертировать Excel в CSV с помощью Aspose.Cells .NET: Полное руководство](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Экспорт Excel в CSV с пустыми строками с использованием Aspose.Cells для .NET](/cells/ru/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Сохранить Excel как CSV в C# – Полное руководство по экспорту Xlsx в CSV](/cells/ru/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
+- [Конвертировать Excel в CSV с помощью Aspose.Cells .NET: Полное руководство](/cells/ru/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

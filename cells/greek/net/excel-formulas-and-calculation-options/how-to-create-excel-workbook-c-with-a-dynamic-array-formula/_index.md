@@ -270,6 +270,6 @@ workbook.Calculate(); // call once when ready
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία νέου βιβλίου εργασίας σε C# – Προσθήκη τύπου και αποθήκευση αρχείου Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Αυτοματοποίηση Excel με Aspose.Cells .NET: Κατακτώντας το βιβλίο εργασίας & τους υπολογισμούς τύπων](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Δημιουργία βιβλίου εργασίας Excel C# – Πλήρης οδηγός με Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
+- [Δημιουργία νέου βιβλίου εργασίας σε C# – Προσθήκη τύπου και αποθήκευση αρχείου Excel](/cells/el/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Αυτοματοποίηση Excel με Aspose.Cells .NET: Κατακτώντας το βιβλίο εργασίας & τους υπολογισμούς τύπων](/cells/el/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Δημιουργία βιβλίου εργασίας Excel C# – Πλήρης οδηγός με Aspose.Cells](/cells/el/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)

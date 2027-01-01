@@ -267,6 +267,6 @@ A: はい。Aspose.Cells はクロスプラットフォーム対応です。純�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells .NET を使用した Excel リストオブジェクトの作成 – ステップバイステップガイド](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel のワークシート結合 – 包括的ガイド](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel ワークシートのロック解除と保護](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
+- [Aspose.Cells .NET を使用した Excel リストオブジェクトの作成 – ステップバイステップガイド](/cells/ja/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel のワークシート結合 – 包括的ガイド](/cells/ja/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel ワークシートのロック解除と保護](/cells/ja/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)

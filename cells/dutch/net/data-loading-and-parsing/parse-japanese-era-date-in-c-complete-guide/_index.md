@@ -230,6 +230,6 @@ Voel je vrij om te experimenteren—vervang de era‑string, test randgevallen, 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe datumvalidatie te implementeren in .NET met Aspose.Cells: Een uitgebreide gids](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Excel-datasysteem wijzigen naar 1904 met Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Hoe Excel‑commentaren te implementeren en op te maken met Aspose.Cells voor .NET: Een stap‑voor‑stap gids](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
+- [Hoe datumvalidatie te implementeren in .NET met Aspose.Cells: Een uitgebreide gids](/cells/nl/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Excel-datasysteem wijzigen naar 1904 met Aspose.Cells .NET](/cells/nl/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Hoe Excel‑commentaren te implementeren en op te maken met Aspose.Cells voor .NET: Een stap‑voor‑stap gids](/cells/nl/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)

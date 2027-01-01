@@ -252,6 +252,6 @@ public class FullExample {
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 的其他功能，并探索在项目中实现的替代方案。每篇资源均提供完整代码示例和逐步解释。
 
-- [How to Create and Export Charts in Java Using Aspose.Cells&#58; A Complete Guide](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
-- [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Export Excel Charts to PDF Using Aspose.Cells for Java&#58; Custom Page Sizes Guide](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [How to Create and Export Charts in Java Using Aspose.Cells&#58; A Complete Guide](/cells/zh/java/charts-graphs/aspose-cells-java-create-export-charts/)
+- [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/zh/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Export Excel Charts to PDF Using Aspose.Cells for Java&#58; Custom Page Sizes Guide](/cells/zh/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)

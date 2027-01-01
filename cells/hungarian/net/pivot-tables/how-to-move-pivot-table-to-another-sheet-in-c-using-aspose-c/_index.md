@@ -280,6 +280,6 @@ Nyugodtan kísérletezzen különböző forrásfájlokkal, több pivot tábláva
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsék az API további funkcióinak elsajátítását és alternatív megvalósítási megközelítések felfedezését a saját projektjeiben.
 
-- [Pivot tábla másolása egy másik munkalapra – Teljes C# útmutató](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
-- [Hogyan másoljunk pivot táblát Excelben C# és Aspose.Cells használatával](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Pivot tábla létrehozása Excelben az Aspose.Cells for .NET használatával](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Pivot tábla másolása egy másik munkalapra – Teljes C# útmutató](/cells/hu/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
+- [Hogyan másoljunk pivot táblát Excelben C# és Aspose.Cells használatával](/cells/hu/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Pivot tábla létrehozása Excelben az Aspose.Cells for .NET használatával](/cells/hu/net/pivot-tables/create-pivot-table/)

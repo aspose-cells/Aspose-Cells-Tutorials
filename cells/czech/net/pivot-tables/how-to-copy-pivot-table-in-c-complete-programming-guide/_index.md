@@ -253,6 +253,6 @@ Klidně experimentujte: změňte rozsah, přidejte slicery nebo spojte více lis
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak změnit zdrojová data kontingenční tabulky pomocí Aspose.Cells pro .NET | Průvodce analýzou dat](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Jak spravovat kompatibilitu kontingenčních tabulek v Excelu pomocí Aspose.Cells pro .NET | Průvodce analýzou dat](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Vytvořit kontingenční tabulku v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Jak změnit zdrojová data kontingenční tabulky pomocí Aspose.Cells pro .NET | Průvodce analýzou dat](/cells/cs/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Jak spravovat kompatibilitu kontingenčních tabulek v Excelu pomocí Aspose.Cells pro .NET | Průvodce analýzou dat](/cells/cs/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Vytvořit kontingenční tabulku v Excelu pomocí Aspose.Cells pro .NET](/cells/cs/net/pivot-tables/create-pivot-table/)

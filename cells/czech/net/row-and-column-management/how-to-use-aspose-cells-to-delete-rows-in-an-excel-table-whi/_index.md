@@ -265,6 +265,6 @@ Nyní máte kompletní, připravené řešení pro **aspose cells delete rows** 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Aspose Cells Delete Rows – Ochrana řádku hlavičky v Excelu](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Jak vkládat a mazat řádky v Excelu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Jak smazat prázdné řádky v Excelu pomocí Aspose.Cells .NET pro čištění dat](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose Cells Delete Rows – Ochrana řádku hlavičky v Excelu](/cells/cs/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Jak vkládat a mazat řádky v Excelu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Jak smazat prázdné řádky v Excelu pomocí Aspose.Cells .NET pro čištění dat](/cells/cs/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

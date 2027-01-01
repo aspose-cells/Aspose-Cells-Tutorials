@@ -242,6 +242,6 @@ namespace InsertExcelCommentDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση στα δικά σας έργα.
 
-- [Προσθήκη σχολίου κελιού σε Excel με Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
-- [Προσθήκη σχολίου σε κελί Excel χρησιμοποιώντας Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
-- [Πώς να εισαγάγετε σχόλιο σε Excel χρησιμοποιώντας Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
+- [Προσθήκη σχολίου κελιού σε Excel με Aspose.Cells Smart Marker](/cells/el/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
+- [Προσθήκη σχολίου σε κελί Excel χρησιμοποιώντας Aspose.Cells C#](/cells/el/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
+- [Πώς να εισαγάγετε σχόλιο σε Excel χρησιμοποιώντας Aspose.Cells](/cells/el/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)

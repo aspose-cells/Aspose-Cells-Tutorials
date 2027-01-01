@@ -168,6 +168,6 @@ public class RemoveTableAutoFilter {
 
 以下教程涵盖了与本指南技术紧密相关的主题，提供完整的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Implement AutoFilter 'Begins With' in Excel using Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-- [Implement 'Ends With' Autofilter in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Implement AutoFilter 'Begins With' in Excel using Aspose.Cells Java](/cells/zh/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [Implement 'Ends With' Autofilter in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/zh/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/zh/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

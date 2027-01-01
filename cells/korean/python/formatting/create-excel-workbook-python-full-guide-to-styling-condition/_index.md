@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: 셀 배경색을 설정하고, 셀 스타일을 프로그래밍 방식으로 지정하며, 오늘 날짜를 강조 표시하기 위한 조건부 서식을 추가하는 파이썬
   코드로 Excel 워크북 만들기.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -340,6 +340,6 @@ class ConditionalFormatting:
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하여 추가적인 API 기능을 마스터하고, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다. 각각 완전한 코드 예제와 단계별 설명을 포함하고 있습니다.
 
-- [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/ko/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/ko/net/formatting/excel-formatting-aspose-cells-net/)
+- [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/ko/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

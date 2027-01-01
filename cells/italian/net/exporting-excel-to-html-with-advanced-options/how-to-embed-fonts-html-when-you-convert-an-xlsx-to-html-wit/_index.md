@@ -244,6 +244,6 @@ Sentiti libero di sperimentare con font diversi, workbook di grandi dimensioni o
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to Embed Fonts in HTML from Excel – Complete Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
-- [How to Embed Fonts in HTML from Excel – Full Guide](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
-- [Convert Excel to HTML Using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [How to Embed Fonts in HTML from Excel – Complete Guide](/cells/it/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
+- [How to Embed Fonts in HTML from Excel – Full Guide](/cells/it/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
+- [Convert Excel to HTML Using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/it/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)

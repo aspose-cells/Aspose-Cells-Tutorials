@@ -1,11 +1,11 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Fügen Sie ein benutzerdefiniertes Kontextmenü zu einem Python‑Excel‑Raster
   hinzu und schreiben Sie einen Wert in eine Excel‑Zelle, während Sie die aktualisierte
   Datei speichern. Lernen Sie, ein Rechtsklick‑Menü zu erstellen und den Zellenwert
   im Python‑Stil zu aktualisieren.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell
@@ -262,6 +262,6 @@ if __name__ == "__main__":
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Einzelnes Anführungszeichen‑Präfix des Zellwerts oder Bereichs in Excel erhalten](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Einzelnes Anführungszeichen‑Präfix des Zellwerts oder Bereichs in Excel erhalten](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Einzelnes Anführungszeichen‑Präfix des Zellwerts oder Bereichs in Excel erhalten](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Einzelnes Anführungszeichen‑Präfix des Zellwerts oder Bereichs in Excel erhalten](/cells/de/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Einzelnes Anführungszeichen‑Präfix des Zellwerts oder Bereichs in Excel erhalten](/cells/de/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Einzelnes Anführungszeichen‑Präfix des Zellwerts oder Bereichs in Excel erhalten](/cells/de/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)

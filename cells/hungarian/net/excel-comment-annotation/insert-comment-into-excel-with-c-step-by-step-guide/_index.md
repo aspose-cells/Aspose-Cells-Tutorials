@@ -294,6 +294,6 @@ Nyugodtan kísérletezz különböző megjegyzés szövegekkel, több helyőrző
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Megjegyzés hozzáadása Excelhez – Hogyan töltsünk fel egy Excel sablont Smart Markerekkel](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Hogyan szúrjunk be képeket Excelbe az Aspose.Cells for .NET segítségével: Lépésről‑lépésre útmutató](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Hogyan szúrjunk be egy összekapcsolt képet Excelbe az Aspose.Cells .NET használatával](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [Megjegyzés hozzáadása Excelhez – Hogyan töltsünk fel egy Excel sablont Smart Markerekkel](/cells/hu/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Hogyan szúrjunk be képeket Excelbe az Aspose.Cells for .NET segítségével: Lépésről‑lépésre útmutató](/cells/hu/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Hogyan szúrjunk be egy összekapcsolt képet Excelbe az Aspose.Cells .NET használatával](/cells/hu/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

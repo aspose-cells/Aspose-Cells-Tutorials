@@ -245,6 +245,6 @@ Happy coding, and enjoy turning those data‑heavy pivots into lightweight PNGs!
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจคของคุณ
 
-- [สร้าง Pivot Table ใน Excel ด้วย Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [สร้าง Slicer สำหรับ Pivot Table ใน Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
-- [สร้าง Pivot Table ใหม่โดยโปรแกรมใน .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [สร้าง Pivot Table ใน Excel ด้วย Aspose.Cells for .NET](/cells/th/net/pivot-tables/create-pivot-table/)
+- [สร้าง Slicer สำหรับ Pivot Table ใน Aspose.Cells .NET](/cells/th/net/excel-slicers-management/create-slicer-pivot-table/)
+- [สร้าง Pivot Table ใหม่โดยโปรแกรมใน .NET](/cells/th/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)

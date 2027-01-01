@@ -239,6 +239,6 @@ Ha bármilyen nehézségbe ütközik, nyugodtan hagyjon megjegyzést, vagy ossza
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak a jelen cikkben bemutatott technikákhoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási megközelítéseket kínálnak a saját projektjeiben.
 
-- [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/hu/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/hu/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/hu/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)

@@ -227,6 +227,6 @@ Experimenta con estas variaciones para adaptar el patrón a tu canal de informes
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo copiar rango y preservar una tabla dinámica en Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Crear nuevo libro de trabajo en Java – Guía completa para copiar tabla dinámica](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [Copiar tabla dinámica entre libros de trabajo – Guía paso a paso en Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Cómo copiar rango y preservar una tabla dinámica en Java](/cells/es/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Crear nuevo libro de trabajo en Java – Guía completa para copiar tabla dinámica](/cells/es/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [Copiar tabla dinámica entre libros de trabajo – Guía paso a paso en Java](/cells/es/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)

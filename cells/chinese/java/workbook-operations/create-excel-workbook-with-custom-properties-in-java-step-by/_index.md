@@ -229,6 +229,6 @@ Loaded Author: Alice
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/zh/java/advanced-excel-charts/data-labeling/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/zh/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/zh/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)

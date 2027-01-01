@@ -277,6 +277,6 @@ Bir sonraki seviyeye hazır mısınız? Gerçek bir veri koleksiyonunu dizi lite
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose Cells Nasıl Kullanılır – Java için Excel Engine Öğreticileri](/cells/english/java/calculation-engine/)
-- [Java'da Aspose.Cells Kullanarak Excel Workbook Nasıl Kaydedilir](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Aspose.Cells for Java ile Excel'i CSV Olarak Yükleme ve Kaydetme: Kapsamlı Rehber](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose Cells Nasıl Kullanılır – Java için Excel Engine Öğreticileri](/cells/tr/java/calculation-engine/)
+- [Java'da Aspose.Cells Kullanarak Excel Workbook Nasıl Kaydedilir](/cells/tr/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Aspose.Cells for Java ile Excel'i CSV Olarak Yükleme ve Kaydetme: Kapsamlı Rehber](/cells/tr/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

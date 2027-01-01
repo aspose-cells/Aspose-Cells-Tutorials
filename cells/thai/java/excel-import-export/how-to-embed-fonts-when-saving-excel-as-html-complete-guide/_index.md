@@ -208,6 +208,6 @@ Aspose.Cells สามารถฝังฟอนต์ได้เฉพาะ�
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโครงการของคุณเอง
 
-- [วิธีฝังฟอนต์เมื่อบันทึก Excel เป็น HTML ด้วย Aspose.Cells for C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [วิธีใช้ wrapcols และฝังฟอนต์เมื่อบันทึก Excel เป็น HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [วิธีฝังฟอนต์ใน HTML เมื่อบันทึกเวิร์กบุ๊ก](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [วิธีฝังฟอนต์เมื่อบันทึก Excel เป็น HTML ด้วย Aspose.Cells for C#](/cells/th/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [วิธีใช้ wrapcols และฝังฟอนต์เมื่อบันทึก Excel เป็น HTML](/cells/th/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [วิธีฝังฟอนต์ใน HTML เมื่อบันทึกเวิร์กบุ๊ก](/cells/th/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

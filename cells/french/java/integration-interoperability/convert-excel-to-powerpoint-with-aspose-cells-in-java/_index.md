@@ -212,6 +212,6 @@ Ces extensions vous permettent de créer des pipelines de reporting entièrement
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Comment créer un graphique Excel avec ligne de tendance et l'exporter en image avec Aspose.Cells pour Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Comment convertir des graphiques Excel en SVG avec Aspose.Cells en Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Comment convertir Excel en PDF en Java avec Aspose.Cells&#58; guide étape par étape](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Comment créer un graphique Excel avec ligne de tendance et l'exporter en image avec Aspose.Cells pour Java](/cells/fr/java/advanced-excel-charts/trendline-analysis/)
+- [Comment convertir des graphiques Excel en SVG avec Aspose.Cells en Java](/cells/fr/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Comment convertir Excel en PDF en Java avec Aspose.Cells&#58; guide étape par étape](/cells/fr/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

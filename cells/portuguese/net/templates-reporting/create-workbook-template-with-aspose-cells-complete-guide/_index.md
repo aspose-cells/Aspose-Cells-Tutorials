@@ -236,6 +236,6 @@ Sinta‑se à vontade para experimentar e, se encontrar algum obstáculo, deixe 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Carregar uma Pasta de Trabalho Excel Sem Nomes Definidos Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Como Carregar uma Pasta de Trabalho Excel & Definir Tamanhos de Impressora Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Criar uma Pasta de Trabalho Excel usando Aspose.Cells em Java: Um Guia Passo a Passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Como Carregar uma Pasta de Trabalho Excel Sem Nomes Definidos Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Como Carregar uma Pasta de Trabalho Excel & Definir Tamanhos de Impressora Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Criar uma Pasta de Trabalho Excel usando Aspose.Cells em Java: Um Guia Passo a Passo](/cells/pt/java/getting-started/create-excel-workbook-aspose-cells-java/)

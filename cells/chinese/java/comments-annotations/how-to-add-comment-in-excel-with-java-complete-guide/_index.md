@@ -245,6 +245,6 @@ try (Connection conn = DriverManager.getConnection(url, user, pass);
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并探索项目中的其他实现方式，每篇都包含完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose.Cells for Java 为 Excel 批注添加图片：完整指南](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [使用 Java 和 Aspose.Cells 在 Excel 中为图片添加签名行](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
-- [使用 Aspose.Cells for Java 在 Excel 中添加 HTML 富文本：完整指南](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 为 Excel 批注添加图片：完整指南](/cells/zh/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [使用 Java 和 Aspose.Cells 在 Excel 中为图片添加签名行](/cells/zh/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
+- [使用 Aspose.Cells for Java 在 Excel 中添加 HTML 富文本：完整指南](/cells/zh/java/formatting/add-html-rich-text-excel-aspose-cells-java/)

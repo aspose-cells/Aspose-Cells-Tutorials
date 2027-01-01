@@ -236,6 +236,6 @@ Workbook saved to CotangentAndExpandDemo.xlsx
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Υπολογίσετε τη Συνεφαπτομένη στο Excel με C# – Οδηγός Βήμα‑Βήμα](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
-- [Πώς να Αξιολογήσετε Τύπους σε C# – Πλήρης Οδηγός Aspose.Cells](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
-- [Πώς να Επεκτείνετε Πίνακα σε C# με Aspose.Cells – Οδηγός Βήμα‑Βήμα](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [Πώς να Υπολογίσετε τη Συνεφαπτομένη στο Excel με C# – Οδηγός Βήμα‑Βήμα](/cells/el/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
+- [Πώς να Αξιολογήσετε Τύπους σε C# – Πλήρης Οδηγός Aspose.Cells](/cells/el/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
+- [Πώς να Επεκτείνετε Πίνακα σε C# με Aspose.Cells – Οδηγός Βήμα‑Βήμα](/cells/el/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

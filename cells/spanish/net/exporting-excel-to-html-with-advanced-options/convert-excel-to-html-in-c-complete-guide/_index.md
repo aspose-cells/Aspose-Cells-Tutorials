@@ -242,6 +242,6 @@ Pruébalo — cambia el archivo de entrada, ajusta `HtmlSaveOptions` y observa c
 
 ## Tutoriales relacionados
 
-- [Cómo convertir archivos Excel a HTML usando Aspose.Cells para .NET: Ocultar contenido superpuesto](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-- [Convertir Excel a HTML con tooltips usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Convertir HTML a Excel usando Aspose.Cells .NET: Guía completa](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Cómo convertir archivos Excel a HTML usando Aspose.Cells para .NET: Ocultar contenido superpuesto](/cells/es/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Convertir Excel a HTML con tooltips usando Aspose.Cells para .NET: Guía paso a paso](/cells/es/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Convertir HTML a Excel usando Aspose.Cells .NET: Guía completa](/cells/es/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

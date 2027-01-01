@@ -230,6 +230,6 @@ Got questions, or ran into a quirky font‑embedding bug? Drop a comment below, 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Efficiently Convert Excel to HTML Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-- [Convert Excel to HTML with Enhanced Presentation Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
-- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Efficiently Convert Excel to HTML Using Aspose.Cells for Java: A Comprehensive Guide](/cells/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Convert Excel to HTML with Enhanced Presentation Using Aspose.Cells in .NET](/cells/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
+- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/java/workbook-operations/convert-excel-html-aspose-cells-java/)

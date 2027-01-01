@@ -242,6 +242,6 @@ Sonra, **Excel tablosundaki hücre değerlerini güncelleme**, **programlı olar
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C# ile Excel'de Tabloyu Yeniden Adlandırma – Adım Adım Kılavuz](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [C# ile Excel Tablosu Oluşturma – Adım Adım Kılavuz](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
-- [C# ile Excel Çalışma Kitabından İlk Tabloyu Almak – Tam Kılavuz](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
+- [C# ile Excel'de Tabloyu Yeniden Adlandırma – Adım Adım Kılavuz](/cells/tr/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [C# ile Excel Tablosu Oluşturma – Adım Adım Kılavuz](/cells/tr/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
+- [C# ile Excel Çalışma Kitabından İlk Tabloyu Almak – Tam Kılavuz](/cells/tr/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)

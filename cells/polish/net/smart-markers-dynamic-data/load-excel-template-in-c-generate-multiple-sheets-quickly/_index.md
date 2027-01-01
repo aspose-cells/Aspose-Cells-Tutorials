@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Wczytaj szablon Excela w C#, aby wypełnić dane i wygenerować wiele arkuszy
   przy użyciu Smart Markers. Przewodnik krok po kroku dla programistów C# dotyczący
   wypełniania szablonu Excela.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -229,6 +229,6 @@ Jeśli którykolwiek arkusz jest pusty, sprawdź ponownie, czy znaczniki Smart M
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak scalić i zmienić nazwę arkuszy Excela przy użyciu Aspose.Cells dla .NET : Przewodnik krok po kroku](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Jak konwertować arkusze Excela na obrazy przy użyciu Aspose.Cells .NET (Przewodnik krok po kroku)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [Jak importować dane XML do Excela przy użyciu Aspose.Cells dla .NET : Przewodnik krok po kroku](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Jak scalić i zmienić nazwę arkuszy Excela przy użyciu Aspose.Cells dla .NET : Przewodnik krok po kroku](/cells/pl/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Jak konwertować arkusze Excela na obrazy przy użyciu Aspose.Cells .NET (Przewodnik krok po kroku)](/cells/pl/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Jak importować dane XML do Excela przy użyciu Aspose.Cells dla .NET : Przewodnik krok po kroku](/cells/pl/net/import-export/import-xml-data-net-aspose-cells-guide/)

@@ -201,6 +201,6 @@ ws.Cells["E1"].SetStyle(negStyle);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση.
 
-- [Προσαρμοσμένη μορφή αριθμού Excel σε C# – Πλήρης Οδηγός](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
-- [Δημιουργία βιβλίου εργασίας Excel C# – Περιορισμός σημαντικών ψηφίων Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
-- [Πώς να εφαρμόσετε μορφή αριθμού excel με Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
+- [Προσαρμοσμένη μορφή αριθμού Excel σε C# – Πλήρης Οδηγός](/cells/el/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
+- [Δημιουργία βιβλίου εργασίας Excel C# – Περιορισμός σημαντικών ψηφίων Excel](/cells/el/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
+- [Πώς να εφαρμόσετε μορφή αριθμού excel με Aspose.Cells](/cells/el/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)

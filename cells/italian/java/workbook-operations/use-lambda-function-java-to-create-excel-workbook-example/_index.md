@@ -178,6 +178,6 @@ Sebbene non siano strettamente basate su array, le funzioni COT e COTH possono e
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
-- [Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
-- [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/it/java/calculation-engine/)
+- [Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations](/cells/it/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
+- [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/it/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)

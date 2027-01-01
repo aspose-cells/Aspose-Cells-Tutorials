@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: إنشاء أوراق تفاصيل مكررة في Excel باستخدام C#. تعلّم كيفية إنشاء عدة
   أوراق عمل وبناء تقرير من الجداول في تشغيل واحد.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -248,6 +248,6 @@ static void GenerateReport()
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية تسمية الأوراق تلقائيًا – إنشاء أوراق متعددة في C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
-- [كيفية إنشاء أوراق العمل – دليل خطوة بخطوة لإنشاء Excel ديناميكي](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
-- [كيفية إنشاء تقرير Excel في C# – دليل كامل باستخدام SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [كيفية تسمية الأوراق تلقائيًا – إنشاء أوراق متعددة في C#](/cells/ar/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
+- [كيفية إنشاء أوراق العمل – دليل خطوة بخطوة لإنشاء Excel ديناميكي](/cells/ar/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
+- [كيفية إنشاء تقرير Excel في C# – دليل كامل باستخدام SmartMarker](/cells/ar/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)

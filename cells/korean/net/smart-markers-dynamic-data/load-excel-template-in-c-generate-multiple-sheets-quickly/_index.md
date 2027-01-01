@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: C#에서 Excel 템플릿을 로드하여 데이터를 채우고 Smart Markers로 여러 시트를 생성합니다. Excel 템플릿을
   채우는 단계별 가이드 (C# 개발자용).
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -208,6 +208,6 @@ Sheet1 (3)   → Carol Lee    | HR      | 63000
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 전체 작업 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [Aspose.Cells for .NET을 사용하여 Excel 시트를 병합하고 이름 바꾸는 방법: 단계별 가이드](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Aspose.Cells .NET을 사용하여 Excel 시트를 이미지로 변환하는 방법 (단계별 가이드)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET으로 XML 데이터를 Excel에 가져오는 방법: 단계별 가이드](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Aspose.Cells for .NET을 사용하여 Excel 시트를 병합하고 이름 바꾸는 방법: 단계별 가이드](/cells/ko/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Aspose.Cells .NET을 사용하여 Excel 시트를 이미지로 변환하는 방법 (단계별 가이드)](/cells/ko/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET으로 XML 데이터를 Excel에 가져오는 방법: 단계별 가이드](/cells/ko/net/import-export/import-xml-data-net-aspose-cells-guide/)

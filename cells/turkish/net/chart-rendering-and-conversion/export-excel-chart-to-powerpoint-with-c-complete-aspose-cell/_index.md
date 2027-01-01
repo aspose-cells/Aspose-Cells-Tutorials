@@ -269,6 +269,6 @@ Raporlama iş akışınızı otomatikleştirmeye hazır mısınız? Kaynak dosya
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for .NET Kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Bir Rehber](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET Kullanarak Excel Grafiklerini PDF'e Dışa Aktarma: Adım Adım Rehber](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells .NET Kullanarak Excel Hücrelerini Görsele Dışa Aktarma: Adım Adım Rehber](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Aspose.Cells for .NET Kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Bir Rehber](/cells/tr/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET Kullanarak Excel Grafiklerini PDF'e Dışa Aktarma: Adım Adım Rehber](/cells/tr/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells .NET Kullanarak Excel Hücrelerini Görsele Dışa Aktarma: Adım Adım Rehber](/cells/tr/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

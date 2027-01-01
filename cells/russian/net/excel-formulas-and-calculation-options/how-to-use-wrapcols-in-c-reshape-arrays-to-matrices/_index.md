@@ -201,6 +201,6 @@ Now you’ve **converted 1d to 2d** for any length, and you still get the same c
 
 ## Похожие руководства
 
-- [How to Use Aspose.Cells for .NET to Show Cell Ranges as Data Labels in Charts](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How to Use Aspose.Cells for .NET to Show Cell Ranges as Data Labels in Charts](/cells/ru/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/ru/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [How to Use Excel IF Function](/cells/ru/java/basic-excel-functions/how-to-use-excel-if-function/)

@@ -216,6 +216,6 @@ Aspose.Cells 会分块处理文件，从而降低内存消耗。
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells for Java 加载并保存 Excel 为 CSV：全面指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [使用 Java 导出 CSV – 设置有效数字并导出范围到 CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
-- [在 Java 中使用 Aspose.Cells 修剪并保存 Excel 为 CSV](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [如何使用 Aspose.Cells for Java 加载并保存 Excel 为 CSV：全面指南](/cells/zh/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [使用 Java 导出 CSV – 设置有效数字并导出范围到 CSV](/cells/zh/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
+- [在 Java 中使用 Aspose.Cells 修剪并保存 Excel 为 CSV](/cells/zh/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

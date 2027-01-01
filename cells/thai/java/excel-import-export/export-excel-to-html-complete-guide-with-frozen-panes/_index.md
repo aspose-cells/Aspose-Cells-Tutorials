@@ -230,6 +230,6 @@ The following tutorials cover closely related topics that build on the technique
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานอื่น ๆ ในโปรเจคของคุณ
 
-- [ส่งออกคุณสมบัติของ Excel Workbook และ Worksheet เป็น HTML ด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-- [วิธีส่งออก Excel เป็น HTML พร้อมเส้นกริดด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [ส่งออก Excel เป็น HTML พร้อมคงสไตล์เส้นขอบด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [ส่งออกคุณสมบัติของ Excel Workbook และ Worksheet เป็น HTML ด้วย Aspose.Cells for .NET](/cells/th/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [วิธีส่งออก Excel เป็น HTML พร้อมเส้นกริดด้วย Aspose.Cells for .NET](/cells/th/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [ส่งออก Excel เป็น HTML พร้อมคงสไตล์เส้นขอบด้วย Aspose.Cells for Java](/cells/th/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)

@@ -246,6 +246,6 @@ Silakan bereksperimen dengan rentang yang lebih besar, pemisah yang berbeda, ata
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekspor Excel ke CSV dengan Baris Kosong Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Simpan Excel sebagai CSV di C# – Panduan Lengkap untuk Mengekspor Xlsx ke CSV](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
-- [Konversi Excel ke CSV menggunakan Aspose.Cells .NET: Panduan Lengkap](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Ekspor Excel ke CSV dengan Baris Kosong Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Simpan Excel sebagai CSV di C# – Panduan Lengkap untuk Mengekspor Xlsx ke CSV](/cells/id/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
+- [Konversi Excel ke CSV menggunakan Aspose.Cells .NET: Panduan Lengkap](/cells/id/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

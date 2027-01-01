@@ -224,6 +224,6 @@ Sentiti libero di sperimentare con diversi indirizzi di intervallo, strutture di
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come copiare intervallo in Java – Copia Tabella Pivot con Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-- [Come Copiare Tabella Pivot in Java – Guida Completa Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Copia Tabella Pivot Excel – Guida Passo‑Passo Usando Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
+- [Come copiare intervallo in Java – Copia Tabella Pivot con Aspose.Cells](/cells/it/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Come Copiare Tabella Pivot in Java – Guida Completa Aspose.Cells](/cells/it/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Copia Tabella Pivot Excel – Guida Passo‑Passo Usando Java](/cells/it/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)

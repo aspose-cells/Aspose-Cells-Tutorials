@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Lambda'yı Excel'de nasıl kullanacağınızı, BYROW ile satırları toplamayı
   ve birkaç adımda hesaplamaları otomatikleştirmeyi gösteren bir Excel çalışma kitabı
   Python örneği oluşturun.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda
@@ -226,6 +226,6 @@ for r_idx, row in enumerate(matrix, start=1):
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve onları genişleten konuları kapsar. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Cells Java ile Excel Çalışma Kitabı Oluşturma - Tam Kılavuz](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Aspose.Cells ile Excel Çalışma Kitabı Oluşturma & Raporları Otomatikleştirme](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
-- [Aspose.Cells for .NET ile Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells Java ile Excel Çalışma Kitabı Oluşturma - Tam Kılavuz](/cells/tr/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Aspose.Cells ile Excel Çalışma Kitabı Oluşturma & Raporları Otomatikleştirme](/cells/tr/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
+- [Aspose.Cells for .NET ile Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

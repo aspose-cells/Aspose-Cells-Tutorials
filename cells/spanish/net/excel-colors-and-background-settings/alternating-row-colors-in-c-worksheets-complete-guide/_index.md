@@ -219,6 +219,6 @@ A partir de aquí podrías:
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Establecer altura de fila en la hoja de cálculo con Aspose.Cells para .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [Convertir nombres de celdas de Excel a índices de fila y columna usando Aspose.Cells para .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [Establecer colores de pestaña de hoja de cálculo en Excel usando Aspose.Cells .NET - Guía completa](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Establecer altura de fila en la hoja de cálculo con Aspose.Cells para .NET](/cells/es/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [Convertir nombres de celdas de Excel a índices de fila y columna usando Aspose.Cells para .NET](/cells/es/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [Establecer colores de pestaña de hoja de cálculo en Excel usando Aspose.Cells .NET - Guía completa](/cells/es/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

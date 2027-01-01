@@ -239,6 +239,6 @@ Pokud se vám tento průvodce líbil, dejte mu hvězdičku, sdílejte ho s koleg
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Generovat dynamické Excelové reporty pomocí Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Jak sloučit a přejmenovat listy Excelu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Jak sloučit listy v Excelu pomocí Aspose.Cells pro .NET: komplexní průvodce](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [Generovat dynamické Excelové reporty pomocí Aspose.Cells .NET Smart Markers](/cells/cs/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Jak sloučit a přejmenovat listy Excelu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/cs/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Jak sloučit listy v Excelu pomocí Aspose.Cells pro .NET: komplexní průvodce](/cells/cs/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)

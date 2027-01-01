@@ -1,11 +1,11 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Aggiungi un menu contestuale personalizzato a una griglia Excel in Python
   e scrivi un valore nella cella Excel durante il salvataggio del file aggiornato.
   Impara a creare un menu con clic destro e aggiornare il valore della cella in stile
   Python.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell
@@ -257,6 +257,6 @@ if __name__ == "__main__":
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Preserve Single Quote Prefix of Cell Value or Range in Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Preserve Single Quote Prefix of Cell Value or Range in Excel](/cells/it/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/it/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/it/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)

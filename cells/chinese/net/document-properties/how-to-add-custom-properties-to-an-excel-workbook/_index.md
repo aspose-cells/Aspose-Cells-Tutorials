@@ -266,6 +266,6 @@ namespace ExcelCustomPropertiesDemo
 
 以下教程与本指南所示技术密切相关，帮助您进一步掌握 API 功能并探索替代实现方案：
 
-- [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Master Excel Custom Properties Using Aspose.Cells .NET for Enhanced Data Management](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
+- [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/zh/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Master Excel Custom Properties Using Aspose.Cells .NET for Enhanced Data Management](/cells/zh/net/data-manipulation/excel-custom-properties-aspose-cells-net/)

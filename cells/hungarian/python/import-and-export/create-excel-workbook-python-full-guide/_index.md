@@ -208,6 +208,6 @@ Van más konverzió a fejedben? Írj egy megjegyzést, és fedezzük fel együtt
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra építenek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket próbálhass ki saját projektjeidben.
 
-- [Hogyan hozzunk létre és mentsünk Excel munkafüzetet SVG‑ként az Aspose.Cells for Java segítségével](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Hogyan hozzunk létre és exportáljunk Excel-t HTML‑be az Aspose.Cells Java használatával | Munkafüzet műveletek útmutatója](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hogyan hozzunk létre és mentünk Excel munkafüzetet ODS‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Hogyan hozzunk létre és mentsünk Excel munkafüzetet SVG‑ként az Aspose.Cells for Java segítségével](/cells/hu/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Hogyan hozzunk létre és exportáljunk Excel-t HTML‑be az Aspose.Cells Java használatával | Munkafüzet műveletek útmutatója](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hogyan hozzunk létre és mentünk Excel munkafüzetet ODS‑ként az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

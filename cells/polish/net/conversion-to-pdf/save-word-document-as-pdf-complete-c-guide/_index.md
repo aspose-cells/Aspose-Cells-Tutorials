@@ -315,6 +315,6 @@ Spróbuj, dostosuj opcje i pozwól bibliotece wykonać ciężką pracę. Szczę�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać określone strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Zapisz skoroszyt Excel jako PDF z własnymi czcionkami przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Jak zapisać określone strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Zapisz skoroszyt Excel jako PDF z własnymi czcionkami przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/pl/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

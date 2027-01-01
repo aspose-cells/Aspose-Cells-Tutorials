@@ -243,6 +243,6 @@ Hãy thoải mái thử nghiệm với các cài đặt DPI, bố cục slide t�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách xuất sheet Excel sang PowerPoint với Aspose.Cells trong Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Cách chuyển đổi Excel sang PDF trong Java bằng Aspose.Cells: Hướng dẫn từng bước](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Cách xuất biểu đồ sang docx từ Excel bằng Aspose.Cells cho Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [Cách xuất sheet Excel sang PowerPoint với Aspose.Cells trong Java](/cells/vi/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Cách chuyển đổi Excel sang PDF trong Java bằng Aspose.Cells: Hướng dẫn từng bước](/cells/vi/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Cách xuất biểu đồ sang docx từ Excel bằng Aspose.Cells cho Java](/cells/vi/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

@@ -253,6 +253,6 @@ Máte podivný formát data, který se vám nedaří rozluštit? Zanechte koment
 
 ## Související tutoriály
 
-- [Excel vlastní číselné a datumové formátování](/cells/english/net/excel-custom-number-date-formatting/)
-- [Mistrovství prezentace dat v Excelu: číselné a vlastní datumové formátování s Aspose.Cells pro Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Excel vlastní číselné datumové formátování](/cells/german/net/excel-custom-number-date-formatting/)
+- [Excel vlastní číselné a datumové formátování](/cells/cs/net/excel-custom-number-date-formatting/)
+- [Mistrovství prezentace dat v Excelu: číselné a vlastní datumové formátování s Aspose.Cells pro Java](/cells/cs/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Excel vlastní číselné datumové formátování](/cells/cs/net/excel-custom-number-date-formatting/)

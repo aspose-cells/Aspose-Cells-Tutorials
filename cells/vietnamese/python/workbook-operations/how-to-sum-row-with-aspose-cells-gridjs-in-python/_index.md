@@ -276,6 +276,6 @@ Bạn có ý tưởng nào muốn thử không? Có thể tính tổng chỉ cá
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ với các ví dụ hoạt động và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Xóa Một Hàng Excel Sử Dụng Aspose.Cells .NET: Hướng Dẫn Toàn Diện](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Cách Ẩn Tiêu Đề Hàng và Cột trong Excel Sử Dụng Aspose.Cells cho .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
-- [Cách Bỏ Nhóm Hàng & Cột trong Excel bằng Aspose.Cells Java: Hướng Dẫn Từng Bước](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
+- [Cách Xóa Một Hàng Excel Sử Dụng Aspose.Cells .NET: Hướng Dẫn Toàn Diện](/cells/vi/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Cách Ẩn Tiêu Đề Hàng và Cột trong Excel Sử Dụng Aspose.Cells cho .NET](/cells/vi/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
+- [Cách Bỏ Nhóm Hàng & Cột trong Excel bằng Aspose.Cells Java: Hướng Dẫn Từng Bước](/cells/vi/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)

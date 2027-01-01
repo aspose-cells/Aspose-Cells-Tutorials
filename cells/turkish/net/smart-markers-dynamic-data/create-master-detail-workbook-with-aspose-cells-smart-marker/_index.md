@@ -265,6 +265,6 @@ namespace MasterDetailDemo
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak yakın ilişkili konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Cells ile Java’da Excel Çalışma Kitabı Oluşturma: Adım Adım Kılavuz](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel Dosyası Manipülasyonu | Çalışma Kitabı İşlemleri Rehberi](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Aspose.Cells Java ile Excel Otomasyonu: Ana Çalışma Kitabı Oluşturma ve Sütun/Satır Görünürlüğü](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
+- [Aspose.Cells ile Java’da Excel Çalışma Kitabı Oluşturma: Adım Adım Kılavuz](/cells/tr/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Dosyası Manipülasyonu | Çalışma Kitabı İşlemleri Rehberi](/cells/tr/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Aspose.Cells Java ile Excel Otomasyonu: Ana Çalışma Kitabı Oluşturma ve Sütun/Satır Görünürlüğü](/cells/tr/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)

@@ -213,6 +213,6 @@ Neváhejte experimentovat s možnostmi a nechte flexibilitu Aspose.Cells proměn
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak exportovat grafy Excelu jako SVG pomocí Aspose.Cells Java pro škálovatelnou vektorovou grafiku](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Jak vytvořit a uložit sešit Excel jako SVG pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Jak exportovat Excel do SVG – krok‑za‑krokem Java průvodce](/cells/english/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/)
+- [Jak exportovat grafy Excelu jako SVG pomocí Aspose.Cells Java pro škálovatelnou vektorovou grafiku](/cells/cs/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Jak vytvořit a uložit sešit Excel jako SVG pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Jak exportovat Excel do SVG – krok‑za‑krokem Java průvodce](/cells/cs/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/)

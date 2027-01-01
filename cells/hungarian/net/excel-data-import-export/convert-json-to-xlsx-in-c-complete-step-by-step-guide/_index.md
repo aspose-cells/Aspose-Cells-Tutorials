@@ -218,6 +218,6 @@ Kísérletezzen különböző JSON struktúrákkal, állítsa be a Smart Marker 
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan hozzunk létre munkafüzetet és illesszünk be JSON‑t Excelbe](/cells/english/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
-- [JSON adatok importálása Excelbe Aspose.Cells Java használatával: átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [JSON adatok importálása Excelbe Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Hogyan hozzunk létre munkafüzetet és illesszünk be JSON‑t Excelbe](/cells/hu/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
+- [JSON adatok importálása Excelbe Aspose.Cells Java használatával: átfogó útmutató](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [JSON adatok importálása Excelbe Aspose Cells Java](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)

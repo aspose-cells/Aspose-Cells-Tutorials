@@ -219,6 +219,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء نطاقات مسماة محلية لدفتر العمل في Excel باستخدام Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [أتمتة Excel باستخدام Aspose.Cells .NET: إنشاء دفتر عمل وتعيين روابط خارجية](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [كيفية تحميل دفتر عمل Excel وتعيين أحجام الطباعة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [كيفية إنشاء نطاقات مسماة محلية لدفتر العمل في Excel باستخدام Aspose.Cells .NET](/cells/ar/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [أتمتة Excel باستخدام Aspose.Cells .NET: إنشاء دفتر عمل وتعيين روابط خارجية](/cells/ar/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [كيفية تحميل دفتر عمل Excel وتعيين أحجام الطباعة باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

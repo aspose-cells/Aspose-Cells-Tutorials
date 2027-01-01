@@ -265,6 +265,6 @@ using (Workbook wb = new Workbook())
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [นำเข้าข้อมูล JSON ไปยัง Excel ด้วย Aspose.Cells Java: คู่มือเชิงลึก](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [วิธีนำเข้า XML ไปยัง Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอน](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-- [วิธีสร้างรายการตรวจสอบข้อมูลใน Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือขั้นตอน](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [นำเข้าข้อมูล JSON ไปยัง Excel ด้วย Aspose.Cells Java: คู่มือเชิงลึก](/cells/th/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [วิธีนำเข้า XML ไปยัง Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอน](/cells/th/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [วิธีสร้างรายการตรวจสอบข้อมูลใน Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือขั้นตอน](/cells/th/java/data-validation/excel-data-validation-aspose-cells-java/)

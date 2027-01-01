@@ -187,6 +187,6 @@ Buon coding e divertiti ad automatizzare i tuoi flussi di lavoro Excel con Java!
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Importare JSON in Excel in modo efficiente usando Aspose.Cells per Java: Guida completa](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Importare dati JSON in Excel usando Aspose.Cells Java: Guida completa](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Importare Json in Excel Aspose Cells Java](/cells/spanish/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Importare JSON in Excel in modo efficiente usando Aspose.Cells per Java: Guida completa](/cells/it/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Importare dati JSON in Excel usando Aspose.Cells Java: Guida completa](/cells/it/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Importare Json in Excel Aspose Cells Java](/cells/it/java/import-export/import-json-to-excel-aspose-cells-java/)

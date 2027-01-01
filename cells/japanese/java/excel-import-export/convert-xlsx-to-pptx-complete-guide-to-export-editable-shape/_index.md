@@ -243,6 +243,6 @@ PPTX を開いてシェイプを編集しようとすると、PowerPoint で新�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.Cells を使用した Java での Excel から PDF への変換方法：ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Aspose.Cells を使用した Java での SmartArt をグループシェイプに変換する方法：包括的ガイド](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
-- [Aspose.Cells Java を使用した Excel でのシェイプの追加とスタイリング方法](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
+- [Aspose.Cells を使用した Java での Excel から PDF への変換方法：ステップバイステップガイド](/cells/ja/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Aspose.Cells を使用した Java での SmartArt をグループシェイプに変換する方法：包括的ガイド](/cells/ja/java/images-shapes/convert-smartart-group-shapes-java/)
+- [Aspose.Cells Java を使用した Excel でのシェイプの追加とスタイリング方法](/cells/ja/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)

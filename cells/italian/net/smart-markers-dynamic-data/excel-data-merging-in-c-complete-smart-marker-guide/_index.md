@@ -264,6 +264,6 @@ Hai domande o una struttura dati complessa con cui stai lottando? Lascia un comm
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completo con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Popola Excel con Dati Nidificati usando Aspose.Cells per Java: Guida Completa](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Aspose.Cells Java: Padroneggiare le Connessioni del Workbook Excel per l'Integrazione e l'Analisi dei Dati](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
-- [Come Implementare un Intervallo Nominato con Ambito Workbook in Aspose.Cells Java per una Gestione Avanzata dei Dati Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Popola Excel con Dati Nidificati usando Aspose.Cells per Java: Guida Completa](/cells/it/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Aspose.Cells Java: Padroneggiare le Connessioni del Workbook Excel per l'Integrazione e l'Analisi dei Dati](/cells/it/java/import-export/aspose-cells-java-excel-connections/)
+- [Come Implementare un Intervallo Nominato con Ambito Workbook in Aspose.Cells Java per una Gestione Avanzata dei Dati Excel](/cells/it/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

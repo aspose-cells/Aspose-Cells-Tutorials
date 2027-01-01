@@ -219,6 +219,6 @@ Lycka till med kodandet!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man exporterar Excel till HTML med rutnätslinjer med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Hur man exporterar liknande kantstilar från Excel till HTML med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Hur man konverterar Excel‑filer till HTML med Aspose.Cells för .NET: Dölja överlagrat innehåll](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Hur man exporterar Excel till HTML med rutnätslinjer med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Hur man exporterar liknande kantstilar från Excel till HTML med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Hur man konverterar Excel‑filer till HTML med Aspose.Cells för .NET: Dölja överlagrat innehåll](/cells/sv/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

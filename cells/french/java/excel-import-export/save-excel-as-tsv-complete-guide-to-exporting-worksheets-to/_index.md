@@ -261,6 +261,6 @@ Des questions ou un cas particulier qui vous pose problème ? Laissez un comme
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Effortless Data Export from Excel using Aspose.Cells for Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
-- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/fr/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Effortless Data Export from Excel using Aspose.Cells for Java](/cells/fr/java/import-export/aspose-cells-java-excel-data-export/)
+- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/fr/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

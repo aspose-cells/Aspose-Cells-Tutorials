@@ -236,6 +236,6 @@ Känn dig fri att experimentera med olika sifferräkningar, avgränsare och omr�
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [How to export Excel to TXT with limited significant digits using Java](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
-- [Set Custom Cell Separator – Export Excel Table to TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
+- [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/sv/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [How to export Excel to TXT with limited significant digits using Java](/cells/sv/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
+- [Set Custom Cell Separator – Export Excel Table to TXT](/cells/sv/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)

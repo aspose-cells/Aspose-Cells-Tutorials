@@ -224,6 +224,6 @@ Silakan bereksperimen dengan sel awal yang berbeda, ukuran variabel, atau named 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Mastering Aspose.Cells Java: How to interrupt formula calculation in Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Convert Excel Tables to Ranges Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
-- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Mastering Aspose.Cells Java: How to interrupt formula calculation in Excel](/cells/id/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Convert Excel Tables to Ranges Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/id/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
+- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/id/java/workbook-operations/set-excel-version-aspose-cells-java/)

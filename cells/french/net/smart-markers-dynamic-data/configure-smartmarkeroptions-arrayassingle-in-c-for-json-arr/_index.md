@@ -224,6 +224,6 @@ N’hésitez pas à expérimenter avec différentes structures de données et à
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel à partir de JSON – Guide complet Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Créer un classeur Excel à partir de JSON – Guide complet Aspose.Cells](/cells/fr/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Créer et configurer un classeur Excel Aspose Cells Net](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Créer et configurer un classeur Excel Aspose Cells Net](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Créer et configurer un classeur Excel Aspose Cells Net](/cells/fr/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

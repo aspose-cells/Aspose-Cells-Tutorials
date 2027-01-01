@@ -151,6 +151,6 @@ print(worksheet.cells["B1"].value)  # → 5040
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 한 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐구하는 데 도움이 됩니다.
 
-- [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How to Use Excel IF Function](/cells/ko/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How To Use Excel If Function](/cells/ko/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How To Use Excel If Function](/cells/ko/java/basic-excel-functions/how-to-use-excel-if-function/)

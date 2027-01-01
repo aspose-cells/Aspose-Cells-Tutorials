@@ -247,6 +247,6 @@ Teraz wiesz, jak **create Excel workbook Python** tworzyć obiekty, definiować 
 
 Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Utwórz skoroszyt Excel z wykresami przy użyciu Aspose.Cells .NET | przewodnik krok po kroku](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Automatyzacja Excel: Utwórz skoroszyt i dodaj ListBox przy użyciu Aspose.Cells dla .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/pl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Utwórz skoroszyt Excel z wykresami przy użyciu Aspose.Cells .NET | przewodnik krok po kroku](/cells/pl/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Automatyzacja Excel: Utwórz skoroszyt i dodaj ListBox przy użyciu Aspose.Cells dla .NET](/cells/pl/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

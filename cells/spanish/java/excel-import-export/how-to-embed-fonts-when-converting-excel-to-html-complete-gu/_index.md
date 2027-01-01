@@ -199,6 +199,6 @@ Hemos recorrido **cómo incrustar fuentes** al **convertir Excel a HTML** usando
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funcionalidades adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/es/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/es/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files](/cells/es/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)

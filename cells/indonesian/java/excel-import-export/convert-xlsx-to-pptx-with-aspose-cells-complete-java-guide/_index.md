@@ -199,6 +199,6 @@ Selanjutnya, jelajahi topik terkait seperti **export chart to PowerPoint** denga
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menyimpan PPTX dari Excel – Panduan Lengkap untuk Mengekspor Lembar Excel ke PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Cara mengonversi Excel ke PowerPoint dengan Aspose.Cells untuk Java](/cells/english/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
-- [Cara mengekspor lembar Excel ke PowerPoint dengan Aspose.Cells di Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Cara Menyimpan PPTX dari Excel – Panduan Lengkap untuk Mengekspor Lembar Excel ke PowerPoint](/cells/id/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Cara mengonversi Excel ke PowerPoint dengan Aspose.Cells untuk Java](/cells/id/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
+- [Cara mengekspor lembar Excel ke PowerPoint dengan Aspose.Cells di Java](/cells/id/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)

@@ -246,6 +246,6 @@ Nyní víte, jak **create Excel workbook Python** objekty, definovat **date‑ba
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich vlastních projektech.
 
-- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: průvodce krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Vytvoření Excel sešitu s grafy pomocí Aspose.Cells .NET | průvodce krok za krokem](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Automatizace Excelu: Vytvoření sešitu a přidání ListBoxu pomocí Aspose.Cells pro .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: průvodce krok za krokem](/cells/cs/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Vytvoření Excel sešitu s grafy pomocí Aspose.Cells .NET | průvodce krok za krokem](/cells/cs/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Automatizace Excelu: Vytvoření sešitu a přidání ListBoxu pomocí Aspose.Cells pro .NET](/cells/cs/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

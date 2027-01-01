@@ -257,6 +257,6 @@ Excel の自動化に関するさらなる質問や、数十ファイルを一�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose.Cells for Java を使用して Excel ワークブックをロードしながらデータを効率的にフィルタリングする方法](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Aspose.Cells for Java でチャートなしで Excel ファイルをロードする方法：包括的ガイド](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Aspose.Cells for Java を使用して Excel を CSV としてロードおよび保存する方法：包括的ガイド](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells for Java を使用して Excel ワークブックをロードしながらデータを効率的にフィルタリングする方法](/cells/ja/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Aspose.Cells for Java でチャートなしで Excel ファイルをロードする方法：包括的ガイド](/cells/ja/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Aspose.Cells for Java を使用して Excel を CSV としてロードおよび保存する方法：包括的ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

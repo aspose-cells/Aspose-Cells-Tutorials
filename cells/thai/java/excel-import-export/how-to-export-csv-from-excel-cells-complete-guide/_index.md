@@ -189,6 +189,6 @@ Bob,88.34,2023-01-16
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [วิธีโหลดและบันทึก Excel เป็น CSV ด้วย Aspose.Cells for Java: คู่มือเชิงลึก](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [วิธีสร้างและส่งออก Excel ไปเป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [วิธีส่งออกข้อมูล Excel ไปยัง HTML5 ด้วย Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [วิธีโหลดและบันทึก Excel เป็น CSV ด้วย Aspose.Cells for Java: คู่มือเชิงลึก](/cells/th/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [วิธีสร้างและส่งออก Excel ไปเป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/th/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [วิธีส่งออกข้อมูล Excel ไปยัง HTML5 ด้วย Aspose.Cells Java](/cells/th/java/import-export/aspose-cells-java-export-excel-html5/)

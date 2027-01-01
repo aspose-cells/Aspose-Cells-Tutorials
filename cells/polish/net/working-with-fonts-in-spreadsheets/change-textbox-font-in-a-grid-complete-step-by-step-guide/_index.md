@@ -285,6 +285,6 @@ Masz kolejne wyzwanie stylizacyjne? Dodaj komentarz, a razem je rozwiążemy. Sz
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zmienić kolor czcionki w Excelu przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-- [Zmiana koloru czcionki Aspose Cells Java – Samouczek](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-- [Zmiana koloru czcionki Aspose Cells Java – Samouczek](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Jak zmienić kolor czcionki w Excelu przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/pl/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Zmiana koloru czcionki Aspose Cells Java – Samouczek](/cells/pl/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Zmiana koloru czcionki Aspose Cells Java – Samouczek](/cells/pl/java/formatting/change-font-color-aspose-cells-java-tutorial/)

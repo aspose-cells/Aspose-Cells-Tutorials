@@ -189,6 +189,6 @@ Farklı sütun sayıları, kaynak aralıklar veya aynı PPTX içinde grafik ve t
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET ile Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET ile Excel'de Metni Sarma | Biçimlendirme Eğitimi](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Çalışma Kitabı ve Çalışma Sayfası Özelliklerini HTML'e Dışa Aktarma](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/tr/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET ile Excel'de Metni Sarma | Biçimlendirme Eğitimi](/cells/tr/net/formatting/wrap-text-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Çalışma Kitabı ve Çalışma Sayfası Özelliklerini HTML'e Dışa Aktarma](/cells/tr/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

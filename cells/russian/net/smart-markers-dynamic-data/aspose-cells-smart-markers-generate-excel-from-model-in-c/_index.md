@@ -287,6 +287,6 @@ Happy coding, and may your spreadsheets always be perfectly populated!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Автоматизация книг Excel с помощью Aspose.Cells .NET: использование Smart Markers для эффективной обработки данных](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Освоение Aspose.Cells .NET Smart Markers и интеграции DataTable для эффективного управления данными в Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [Освоение Aspose.Cells .NET Smart Markers для интеграции данных в Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Автоматизация книг Excel с помощью Aspose.Cells .NET: использование Smart Markers для эффективной обработки данных](/cells/ru/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Освоение Aspose.Cells .NET Smart Markers и интеграции DataTable для эффективного управления данными в Excel](/cells/ru/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Освоение Aspose.Cells .NET Smart Markers для интеграции данных в Excel](/cells/ru/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

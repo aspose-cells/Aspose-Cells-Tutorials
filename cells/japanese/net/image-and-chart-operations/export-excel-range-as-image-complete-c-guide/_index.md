@@ -297,6 +297,6 @@ Worksheet exported to: YOUR_DIRECTORY/FullSheet.png
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.Cells .NET を使用した Excel セルの画像エクスポート：ステップバイステップガイド](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-- [Aspose.Cells for Java を使用した Excel ワークブックの画像エクスポート：ステップバイステップガイド](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Aspose Cells for Java を使用した Excel ワークブックの画像エクスポート](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Aspose.Cells .NET を使用した Excel セルの画像エクスポート：ステップバイステップガイド](/cells/ja/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Aspose.Cells for Java を使用した Excel ワークブックの画像エクスポート：ステップバイステップガイド](/cells/ja/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Aspose Cells for Java を使用した Excel ワークブックの画像エクスポート](/cells/ja/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

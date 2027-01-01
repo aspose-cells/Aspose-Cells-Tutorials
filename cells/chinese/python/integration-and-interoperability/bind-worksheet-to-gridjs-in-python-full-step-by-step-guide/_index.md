@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: 在 Python 中将工作表绑定到 GridJS，并学习如何以 Python 方式加载 Excel 工作簿，以实现交互式网页表格。
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python
@@ -198,6 +198,6 @@ print(config_json)   # In a real app, you’d send this to your template or API
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 .NET 中使用 Aspose.Cells 加载没有已定义名称的 Excel 工作簿](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [如何在 .NET 中使用 Aspose.Cells 加载 Excel 工作簿并设置打印尺寸](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [使用 Aspose.Cells 将 Excel 工作簿和工作表属性导出为 HTML（.NET）](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [如何在 .NET 中使用 Aspose.Cells 加载没有已定义名称的 Excel 工作簿](/cells/zh/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [如何在 .NET 中使用 Aspose.Cells 加载 Excel 工作簿并设置打印尺寸](/cells/zh/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [使用 Aspose.Cells 将 Excel 工作簿和工作表属性导出为 HTML（.NET）](/cells/zh/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

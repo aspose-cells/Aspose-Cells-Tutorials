@@ -223,6 +223,6 @@ A continuación, podría explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Crear libro de Excel desde JSON – Guía completa de Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Crear libro de Excel desde JSON – Guía completa de Aspose.Cells](/cells/es/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Crear y configurar libro de Excel Aspose Cells .NET](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Crear y configurar libro de Excel Aspose Cells .NET](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Crear y configurar libro de Excel Aspose Cells .NET](/cells/es/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

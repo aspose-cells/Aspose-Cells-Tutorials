@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: خيارات ExportTableOptions المخصصة عند ExportAsStrin تتيح لك تصدير بيانات
   Excel كسلاسل نصية في C#. اتبع الدليل خطوة بخطوة لتكوين وتشغيل التصدير.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -135,6 +135,6 @@ foreach (DataRow row in dataTable.Rows)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة قابلة للتنفيذ مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [تصدير سلاسل HTML من Excel إلى DataTable باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [تصدير سلاسل HTML من Excel إلى DataTable باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/ar/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [تصدير الخصائص المخصصة Excel PDF Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java فلاتر التحميل المخصصة تصدير Excel](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

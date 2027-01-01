@@ -214,5 +214,5 @@ Kodlamanın tadını çıkarın!
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Stil Adlandırılmış Aralık Oluşturma Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Stil Adlandırılmış Aralık Oluşturma Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Stil Adlandırılmış Aralık Oluşturma Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Stil Adlandırılmış Aralık Oluşturma Excel Aspose Cells Java](/cells/tr/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Stil Adlandırılmış Aralık Oluşturma Excel Aspose Cells Java](/cells/tr/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)

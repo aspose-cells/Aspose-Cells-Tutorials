@@ -215,6 +215,6 @@ for (int row = 0; row < dataTable.Rows.Count + 1; row++) // +1 for header
 
 ## 接下来你应该学习什么？
 
-- [在 Aspose.Cells for .NET 中设置工作表行高](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [使用 Aspose.Cells for .NET 将 Excel 单元格名称转换为行列索引](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [使用 Aspose.Cells .NET 为 Excel 工作表标签设置颜色 – 综合指南](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [在 Aspose.Cells for .NET 中设置工作表行高](/cells/zh/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [使用 Aspose.Cells for .NET 将 Excel 单元格名称转换为行列索引](/cells/zh/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [使用 Aspose.Cells .NET 为 Excel 工作表标签设置颜色 – 综合指南](/cells/zh/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

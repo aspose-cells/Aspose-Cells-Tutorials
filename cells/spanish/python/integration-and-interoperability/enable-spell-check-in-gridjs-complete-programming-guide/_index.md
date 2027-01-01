@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Habilita la corrección ortográfica en GridJs y aprende cómo activar la
   verificación de sintaxis, establecer el idioma de corrección y recuperar la configuración
   del cliente en una única guía.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check
@@ -283,6 +283,6 @@ Si encontraste algún obstáculo o tienes ideas para ampliar la funcionalidad, d
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-- [How to Check VBA Project Locks in Excel Files Using Aspose.Cells for .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
+- [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/es/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/es/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [How to Check VBA Project Locks in Excel Files Using Aspose.Cells for .NET](/cells/es/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)

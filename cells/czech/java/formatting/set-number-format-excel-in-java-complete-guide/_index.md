@@ -265,6 +265,6 @@ Vyzkoušejte je a stanete se hlavní osobou pro automatizaci Excelu ve svém tý
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak nastavit aktivní buňku v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Aspose Cells Java Nastavit aktivní buňku v Excelu](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Aspose Cells Java Nastavit aktivní buňku v Excelu](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Jak nastavit aktivní buňku v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Aspose Cells Java Nastavit aktivní buňku v Excelu](/cells/cs/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Aspose Cells Java Nastavit aktivní buňku v Excelu](/cells/cs/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

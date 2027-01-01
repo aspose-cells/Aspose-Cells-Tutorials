@@ -202,6 +202,6 @@ Buon coding, e che i tuoi fogli di calcolo siano sempre privi di errori!
 
 ## Cosa dovresti imparare dopo?
 
-- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Export XML Data from Excel using Aspose.Cells in Java: Step-by-Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [How to Retrieve Data from Excel Cells Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
+- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/it/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Export XML Data from Excel using Aspose.Cells in Java: Step-by-Step Guide](/cells/it/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [How to Retrieve Data from Excel Cells Using Aspose.Cells Java: A Comprehensive Guide](/cells/it/java/cell-operations/aspose-cells-java-data-retrieval-excel/)

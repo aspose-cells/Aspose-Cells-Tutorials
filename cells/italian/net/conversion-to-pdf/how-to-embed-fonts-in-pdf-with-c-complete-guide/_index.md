@@ -273,6 +273,6 @@ Se incontri difficoltà, lascia un commento qui sotto o consulta la documentazio
 
 ## Tutorial correlati
 
-- [Salva cartella di lavoro Excel come PDF con font personalizzati usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Come esportare grafici Excel in PDF usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Salva cartella di lavoro Excel PDF Font personalizzati Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Salva cartella di lavoro Excel come PDF con font personalizzati usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Come esportare grafici Excel in PDF usando Aspose.Cells per .NET: Guida passo‑passo](/cells/it/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Salva cartella di lavoro Excel PDF Font personalizzati Aspose Cells Net](/cells/it/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

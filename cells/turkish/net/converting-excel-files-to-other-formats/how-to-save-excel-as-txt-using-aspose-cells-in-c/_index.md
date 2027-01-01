@@ -210,6 +210,6 @@ Kodlamanın tadını çıkarın!
 
 İşte bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan öğreticiler. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [Excel'i Metin Olarak Kaydet – C# ile Excel'i TXT'ye Dışa Aktarma Tam Kılavuzu](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
-- [Yeni Çalışma Kitabı Oluştur ve Hassasiyetle Excel'i TXT'ye Dışa Aktar](/cells/english/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
-- [Yeni çalışma kitabı oluştur – Tam Hassasiyetle Excel'i TXT'ye Dışa Aktar](/cells/english/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)
+- [Excel'i Metin Olarak Kaydet – C# ile Excel'i TXT'ye Dışa Aktarma Tam Kılavuzu](/cells/tr/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
+- [Yeni Çalışma Kitabı Oluştur ve Hassasiyetle Excel'i TXT'ye Dışa Aktar](/cells/tr/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
+- [Yeni çalışma kitabı oluştur – Tam Hassasiyetle Excel'i TXT'ye Dışa Aktar](/cells/tr/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)

@@ -223,6 +223,6 @@ Nyugodtan kísérletezz – cseréld ki az elnevezési mintát, játssz különb
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás teljes, működő kódpéldákat és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-- [How to Use Aspose to Manage Excel Hyperlinks in Java](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
-- [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/hu/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [How to Use Aspose to Manage Excel Hyperlinks in Java](/cells/hu/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
+- [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/hu/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

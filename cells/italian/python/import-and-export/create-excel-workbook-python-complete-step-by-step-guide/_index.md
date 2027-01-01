@@ -239,6 +239,6 @@ Buon coding, e sentiti libero di lasciare un commento se qualcosa non è chiaro!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Automazione Excel: Crea una Cartella di Lavoro e Aggiungi una ListBox Usando Aspose.Cells per .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java \| Guida Operazioni Cartella di Lavoro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Automazione Excel Crea Cartella di Lavoro Aggiungi Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Automazione Excel: Crea una Cartella di Lavoro e Aggiungi una ListBox Usando Aspose.Cells per .NET](/cells/it/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java \| Guida Operazioni Cartella di Lavoro](/cells/it/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Automazione Excel Crea Cartella di Lavoro Aggiungi Listbox Aspose Cells](/cells/it/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

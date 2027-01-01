@@ -209,6 +209,6 @@ class EmbedFontsInXpsDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [ส่งออก Excel ไปเป็น XPS ด้วย Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-- [วิธีดึงฟอนต์จากไฟล์ Excel ด้วย Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [เรนเดอร์ Excel เป็น PNG, TIFF, PDF ด้วยฟอนต์กำหนดเองใน .NET โดยใช้ Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
+- [ส่งออก Excel ไปเป็น XPS ด้วย Aspose.Cells .NET](/cells/th/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [วิธีดึงฟอนต์จากไฟล์ Excel ด้วย Aspose.Cells for .NET](/cells/th/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [เรนเดอร์ Excel เป็น PNG, TIFF, PDF ด้วยฟอนต์กำหนดเองใน .NET โดยใช้ Aspose.Cells](/cells/th/net/workbook-operations/render-excel-custom-fonts-aspose-net/)

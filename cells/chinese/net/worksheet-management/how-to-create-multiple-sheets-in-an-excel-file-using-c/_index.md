@@ -236,6 +236,6 @@ namespace ExcelMultipleSheetsDemo
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索替代实现方案：
 
-- [创建 Excel 工作簿 C# – 步骤指南：写入日期并保存为 XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-- [在 C# 中创建新工作簿 – 添加公式并保存 Excel 文件](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [在 C# 中创建 Excel 工作簿并保存到文件](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
+- [创建 Excel 工作簿 C# – 步骤指南：写入日期并保存为 XLSX](/cells/zh/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [在 C# 中创建新工作簿 – 添加公式并保存 Excel 文件](/cells/zh/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [在 C# 中创建 Excel 工作簿并保存到文件](/cells/zh/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)

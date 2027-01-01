@@ -216,6 +216,6 @@ workbook.Save("dynamicComment.xlsx");
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在 Java 中使用 Aspose.Cells 添加图片到 Excel 注释：完整指南](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [在 Java 中添加图片 Excel 注释 Aspose Cells](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [在 Java 中添加图片 Excel 注释 Aspose Cells](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [在 Java 中使用 Aspose.Cells 添加图片到 Excel 注释：完整指南](/cells/zh/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [在 Java 中添加图片 Excel 注释 Aspose Cells](/cells/zh/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [在 Java 中添加图片 Excel 注释 Aspose Cells](/cells/zh/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

@@ -223,6 +223,6 @@ Experimentieren Sie gern mit verschiedenen Datenstrukturen und teilen Sie Ihre E
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
-- [Excel-Arbeitsmappe aus JSON erstellen – Vollständiger Aspose.Cells Leitfaden](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Excel-Arbeitsmappe aus JSON erstellen – Vollständiger Aspose.Cells Leitfaden](/cells/de/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Excel-Arbeitsmappe mit Aspose Cells .NET konfigurieren](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Excel-Arbeitsmappe mit Aspose Cells .NET konfigurieren](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Excel-Arbeitsmappe mit Aspose Cells .NET konfigurieren](/cells/de/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

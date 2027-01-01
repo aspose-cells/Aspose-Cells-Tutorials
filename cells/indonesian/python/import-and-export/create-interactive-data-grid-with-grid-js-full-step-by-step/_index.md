@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Buat grid data interaktif menggunakan Grid.js dan pelajari cara menampilkan
   tabel data JSON dengan penyortiran, paginasi, dan pencarian. Sempurna untuk dasbor
   web.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table
@@ -272,6 +272,6 @@ Berikut adalah file HTML lengkap yang dapat Anda simpan sebagai `index.html`. Bu
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Membuat Daftar Validasi Data Excel dengan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Cara Membuat Kotak Centang di Excel menggunakan Aspose.Cells untuk .NET | Tutorial Validasi Data](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Buat & Impor Data XML ke Excel Menggunakan Aspose.Cells untuk Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [Cara Membuat Daftar Validasi Data Excel dengan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/id/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Cara Membuat Kotak Centang di Excel menggunakan Aspose.Cells untuk .NET | Tutorial Validasi Data](/cells/id/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Buat & Impor Data XML ke Excel Menggunakan Aspose.Cells untuk Java](/cells/id/java/import-export/create-import-xml-data-excel-aspose-cells-java/)

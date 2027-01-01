@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Voeg een aangepast contextmenu toe aan GridJs en exporteer het raster
   naar CSV met een download‑CSV‑bestand‑blob. Volg deze stap‑voor‑stap‑tutorial voor
   een volledig werkend voorbeeld.
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

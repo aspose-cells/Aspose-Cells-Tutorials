@@ -312,6 +312,6 @@ Vyzkoušejte kód, upravte šablonu tak, aby odpovídala vaší značce, a necht
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat Excel report sloučením Excel šablony se Smart Markers](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
-- [Jak generovat Excel report v C# – kompletní průvodce s použitím SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-- [Aspose Cells Smart Markers: Generování Excelu z modelu v C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
+- [Jak generovat Excel report sloučením Excel šablony se Smart Markers](/cells/cs/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
+- [Jak generovat Excel report v C# – kompletní průvodce s použitím SmartMarker](/cells/cs/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [Aspose Cells Smart Markers: Generování Excelu z modelu v C#](/cells/cs/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)

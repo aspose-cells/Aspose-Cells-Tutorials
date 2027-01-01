@@ -265,9 +265,9 @@ Exported display: 1.23E+04
 
 Αφού κυριαρχήσετε τη μετατροπή στήλης, μπορείτε να εξερευνήσετε σχετικές περιπτώσεις εξαγωγής όπως η απόδοση κελιών ως εικόνες, η δημιουργία HTML αναφορών, ή η μετατροπή φύλλων εργασίας σε γραφικά PNG, όλα βασισμένα στις ίδιες βασικές έννοιες του API.
 
-- [How to Export Excel Cells as Images Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [How to Export Excel Cells as Images Using Aspose.Cells for Java](/cells/el/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/el/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/el/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

@@ -221,6 +221,6 @@ Nếu bạn gặp bất kỳ vấn đề nào—có thể là lỗi “invalid s
 
 ## Related Tutorials
 
-- [Cách Tách Các Ô Trên Worksheet Trong Excel Sử Dụng Aspose.Cells .NET để Phân Tích Dữ Liệu Nâng Cao](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Đặt Màu Tab Worksheet Trong Excel Sử Dụng Aspose.Cells .NET - Hướng Dẫn Toàn Diện](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [Cách Kiểm Tra Bảo Vệ Mật Khẩu Worksheet Trong Excel bằng Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Cách Tách Các Ô Trên Worksheet Trong Excel Sử Dụng Aspose.Cells .NET để Phân Tích Dữ Liệu Nâng Cao](/cells/vi/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Đặt Màu Tab Worksheet Trong Excel Sử Dụng Aspose.Cells .NET - Hướng Dẫn Toàn Diện](/cells/vi/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Cách Kiểm Tra Bảo Vệ Mật Khẩu Worksheet Trong Excel bằng Aspose.Cells for .NET](/cells/vi/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

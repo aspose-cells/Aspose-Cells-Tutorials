@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Aspose.Cells kullanarak Excel'i docx olarak kaydet – birkaç C# kod satırıyla
   bir Excel çalışma kitabını veya grafiği düzenlenebilir bir Word belgesine (DOCX)
   hızlıca dönüştürün.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -242,6 +242,6 @@ class Program
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET ile C#'ta Excel Dosyalarını DOCX'e Dönüştürme](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells for .NET ile Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells for .NET ile C#'ta Excel Dosyalarını DOCX'e Dönüştürme](/cells/tr/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells for .NET ile Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

@@ -220,6 +220,6 @@ Sentiti libero di sperimentare e, se incontri difficoltà, lascia un commento qu
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come copiare righe in Excel usando Aspose.Cells per .NET: Guida C#](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
-- [Copia foglio di lavoro da un workbook a un altro usando Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Come esportare le righe visibili di Excel usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Come copiare righe in Excel usando Aspose.Cells per .NET: Guida C#](/cells/it/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
+- [Copia foglio di lavoro da un workbook a un altro usando Aspose.Cells](/cells/it/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Come esportare le righe visibili di Excel usando Aspose.Cells per .NET: Guida passo‑passo](/cells/it/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

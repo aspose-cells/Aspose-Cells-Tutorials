@@ -152,6 +152,6 @@ Pronto a esplorare di più? Prova ad aggiungere intestazioni/piedi pagina, incor
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come esportare PDF da Excel – Guida completa per salvare la cartella di lavoro come PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-- [Come impostare le opzioni PDF in C# – Export Excel to PDF con pieno controllo](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
-- [Salva cartella di lavoro come PDF in C# – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [Come esportare PDF da Excel – Guida completa per salvare la cartella di lavoro come PDF](/cells/it/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Come impostare le opzioni PDF in C# – Export Excel to PDF con pieno controllo](/cells/it/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
+- [Salva cartella di lavoro come PDF in C# – Export Excel to PDF/A‑3b](/cells/it/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

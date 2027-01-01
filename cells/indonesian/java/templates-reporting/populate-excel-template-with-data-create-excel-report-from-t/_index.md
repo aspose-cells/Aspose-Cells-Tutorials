@@ -294,6 +294,6 @@ Cobalah, sesuaikan marker, dan saksikan alur kerja pelaporan Anda menyusut secar
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Isi Excel dengan Data Bersarang Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Ekspor Data XML dari Excel menggunakan Aspose.Cells di Java: Panduan Langkah‑per‑Langkah](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Isi Excel dengan Data Bersarang Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Ekspor Data XML dari Excel menggunakan Aspose.Cells di Java: Panduan Langkah‑per‑Langkah](/cells/id/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/id/java/formatting/aspose-cells-java-excel-automation-guide/)

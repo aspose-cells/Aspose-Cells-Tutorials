@@ -218,6 +218,6 @@ Neváhejte experimentovat:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Generovat Excel soubor v Java – Průvodce Excel SUM vzorcem](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
-- [Jak vytvořit Excel sešit v C# s dynamickým polem vzorce](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
-- [Vytvořit Excel sešit s EXPAND vzorcem – Kompletní průvodce](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
+- [Generovat Excel soubor v Java – Průvodce Excel SUM vzorcem](/cells/cs/java/basic-excel-functions/excel-sum-formula-guide/)
+- [Jak vytvořit Excel sešit v C# s dynamickým polem vzorce](/cells/cs/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
+- [Vytvořit Excel sešit s EXPAND vzorcem – Kompletní průvodce](/cells/cs/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)

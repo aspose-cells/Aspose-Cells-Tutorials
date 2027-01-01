@@ -239,6 +239,6 @@ Chúc lập trình vui vẻ!
 
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Lọc Các Ô Trống trong Excel Sử Dụng Aspose.Cells for Java&#58; Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-- [Cách Lọc Dữ Liệu Hiệu Quả Khi Tải Workbook Excel Bằng Aspose.Cells trong Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Lấy Chỉ Số Hàng Ẩn Sau Khi Làm Mới Bộ Lọc Tự Động trong Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
+- [Cách Lọc Các Ô Trống trong Excel Sử Dụng Aspose.Cells for Java&#58; Hướng Dẫn Toàn Diện](/cells/vi/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [Cách Lọc Dữ Liệu Hiệu Quả Khi Tải Workbook Excel Bằng Aspose.Cells trong Java](/cells/vi/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Lấy Chỉ Số Hàng Ẩn Sau Khi Làm Mới Bộ Lọc Tự Động trong Excel](/cells/vi/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)

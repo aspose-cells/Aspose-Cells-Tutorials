@@ -198,6 +198,6 @@ pres.save("YOUR_DIRECTORY/FinalPresentation.pptx", SaveFormat.Pptx);
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Ορίσετε Περιοχή Εκτύπωσης στο Excel Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Πώς να Μετατρέψετε το Excel σε PowerPoint Χρησιμοποιώντας το Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Πώς να Αντιγράψετε Πίνακα Pivot σε C# – Μετατροπή Excel σε PPTX, Αντιγραφή Περιοχής & Δημιουργία Πλαισίου Κειμένου](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Πώς να Ορίσετε Περιοχή Εκτύπωσης στο Excel Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/el/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Πώς να Μετατρέψετε το Excel σε PowerPoint Χρησιμοποιώντας το Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/el/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Πώς να Αντιγράψετε Πίνακα Pivot σε C# – Μετατροπή Excel σε PPTX, Αντιγραφή Περιοχής & Δημιουργία Πλαισίου Κειμένου](/cells/el/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

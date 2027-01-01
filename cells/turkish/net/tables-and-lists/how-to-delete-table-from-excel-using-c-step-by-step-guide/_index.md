@@ -235,6 +235,6 @@ Birden fazla tablo, farklı çalışma sayfaları veya EPPlus gibi açık kaynak
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Read Excel File C# – How to Load Excel Workbook C# Efficiently](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
-- [How to delete rows from an Excel table and change its name in C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
-- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Read Excel File C# – How to Load Excel Workbook C# Efficiently](/cells/tr/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
+- [How to delete rows from an Excel table and change its name in C#](/cells/tr/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
+- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/tr/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)

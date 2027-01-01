@@ -266,6 +266,6 @@ Menjelajahi topik-topik ini akan memperdalam pemahaman Anda tentang penanganan J
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Impor Data JSON ke Excel Menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Cara Mengimpor Data XML ke Excel dengan Aspose.Cells untuk .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-- [Cara Membuat Daftar Validasi Data Excel dengan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Impor Data JSON ke Excel Menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/id/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Cara Mengimpor Data XML ke Excel dengan Aspose.Cells untuk .NET: Panduan Langkah‑per‑Langkah](/cells/id/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Cara Membuat Daftar Validasi Data Excel dengan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/id/java/data-validation/excel-data-validation-aspose-cells-java/)

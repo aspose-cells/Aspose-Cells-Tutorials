@@ -234,6 +234,6 @@ Her nesneyi ayrı bir satırda görmek isterseniz, işaretçiyi `&=JSONData` (`.
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [JSON'dan Excel Çalışma Kitabı Oluşturma – Tam Aspose.Cells Kılavuzu](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Excel Çalışma Kitabı C# – JSON Ekle ve XLSX Olarak Kaydet](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-- [JSON'dan Excel Çalışma Kitabı Kaydet – Tam Kılavuz](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [JSON'dan Excel Çalışma Kitabı Oluşturma – Tam Aspose.Cells Kılavuzu](/cells/tr/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Excel Çalışma Kitabı C# – JSON Ekle ve XLSX Olarak Kaydet](/cells/tr/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [JSON'dan Excel Çalışma Kitabı Kaydet – Tam Kılavuz](/cells/tr/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

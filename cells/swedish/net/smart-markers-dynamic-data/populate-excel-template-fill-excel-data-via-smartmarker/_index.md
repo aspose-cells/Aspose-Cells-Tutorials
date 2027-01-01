@@ -216,6 +216,6 @@ Nedan är det kompletta, självständiga programmet som du kan kopiera och klist
 
 ## Vad bör du lära dig härnäst?
 
-- [Fyll Excel med data med Aspose.Cells och Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Hur du fyller Excel‑celler med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Automatisera Excel‑dataexport med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Fyll Excel med data med Aspose.Cells och Smart Markers](/cells/sv/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Hur du fyller Excel‑celler med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
+- [Automatisera Excel‑dataexport med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)

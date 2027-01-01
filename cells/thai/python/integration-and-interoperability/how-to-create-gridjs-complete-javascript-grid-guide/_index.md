@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: วิธีสร้าง gridjs อย่างง่ายด้วยตัวอย่าง JavaScript เต็มรูปแบบ ครอบคลุมการกำหนดค่า
   gridjs การตั้งค่าคอนเทนเนอร์ และกระบวนการเรนเดอร์
-draft: false
 keywords:
 - how to create gridjs
 - gridjs configuration
@@ -269,6 +269,6 @@ Gridjs จะแสดงสปินเนอร์จนกว่า Promise �
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [Aspose.Cells for Java: วิธีสร้างและจัดรูปแบบ Excel Workbook อย่างมีประสิทธิภาพ](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [วิธีสร้างและรวม Excel Workbook ด้วย Aspose.Cells for Java | คู่มือฉบับสมบูรณ์](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Aspose.Cells for Java: วิธีสร้างและจัดรูปแบบ Excel Workbook อย่างมีประสิทธิภาพ](/cells/th/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/th/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [วิธีสร้างและรวม Excel Workbook ด้วย Aspose.Cells for Java | คู่มือฉบับสมบูรณ์](/cells/th/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

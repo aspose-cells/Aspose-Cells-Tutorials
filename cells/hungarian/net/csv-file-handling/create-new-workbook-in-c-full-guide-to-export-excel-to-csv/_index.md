@@ -180,6 +180,6 @@ Van kérdésed, vagy szeretnél mélyebben belemerülni a stílusokba vagy a tel
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Excel munkafüzet létrehozása diagramokkal az Aspose.Cells .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel munkafüzet létrehozása diagramokkal az Aspose.Cells .NET használatával | Lépésről‑lépésre útmutató](/cells/hu/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS‑ként az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells .NET‑ben](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

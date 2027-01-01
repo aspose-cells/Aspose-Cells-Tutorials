@@ -202,6 +202,6 @@ Veel plezier met coderen, en voel je vrij om te experimenteren met verschillende
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel-werkmap maken Python datum voorwaardelijke opmaak](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
-- [Hoe tijdsperiode voorwaardelijke opmaak toe te passen in Excel met Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Excel-werkmap maken Python – Volledige gids voor styling & voorwaardelijke opmaak](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- [Excel-werkmap maken Python datum voorwaardelijke opmaak](/cells/nl/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
+- [Hoe tijdsperiode voorwaardelijke opmaak toe te passen in Excel met Python](/cells/nl/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
+- Excel-werkmap maken Python – Volledige gids voor styling & voorwaardelijke opmaak

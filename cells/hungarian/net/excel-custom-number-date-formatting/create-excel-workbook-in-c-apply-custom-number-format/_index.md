@@ -223,6 +223,6 @@ Mindkét cella félkövér, világosszürke kitöltéssel rendelkezik, és a sz�
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Excel munkafüzet létrehozása és mentése PDF‑ként Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

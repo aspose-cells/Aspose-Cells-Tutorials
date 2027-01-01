@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Comment créer un classeur, convertir Excel en HTML et afficher les données
   Excel sur le web. Apprenez à remplir la feuille de calcul avec des données et à
   activer le chargement différé.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html
@@ -253,6 +253,6 @@ Essayez, cassez, puis améliorez. C’est la meilleure façon de maîtriser les 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/fr/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/fr/java/import-export/aspose-cells-java-export-excel-html5/)
+- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/fr/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

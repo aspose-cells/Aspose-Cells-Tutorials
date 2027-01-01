@@ -255,6 +255,6 @@ Pivot table successfully copied! File saved at: YOUR_DIRECTORY/CopyWithPivot.xls
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/th/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/th/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/th/net/pivot-tables/create-pivot-table/)

@@ -197,6 +197,6 @@ Nyugodtan kísérletezz: változtasd meg a tulajdonság nevét, adj hozzá diagr
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre és exportáljunk Excel-t HTML-be Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet SVG-ként Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Hogyan hozzunk létre és exportáljunk Excel-t HTML-be Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet SVG-ként Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

@@ -295,6 +295,6 @@ using (var stream = new FileStream(outputPath, FileMode.Create, FileAccess.Write
 
 Τα παρακάτω μαθήματα καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [How to Insert Images into Excel using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [How to Insert a Linked Picture in Excel Using Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/el/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [How to Insert Images into Excel using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/el/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [How to Insert a Linked Picture in Excel Using Aspose.Cells .NET](/cells/el/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

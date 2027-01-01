@@ -247,6 +247,6 @@ Miłego kodowania i ciesz się wizualną przejrzystością, jaką formatowanie w
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Mistrzowskie formatowanie warunkowe w Excelu przy użyciu Aspose.Cells .NET : Kompletny przewodnik](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [Mistrz Aspose.Cells .NET : Zastosuj formatowanie warunkowe do alternatywnych wierszy w Excelu](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
-- [Mistrz formatowania warunkowego z własnymi czcionkami w Excelu przy użyciu Aspose.Cells dla .NET i C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [Mistrzowskie formatowanie warunkowe w Excelu przy użyciu Aspose.Cells .NET : Kompletny przewodnik](/cells/pl/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [Mistrz Aspose.Cells .NET : Zastosuj formatowanie warunkowe do alternatywnych wierszy w Excelu](/cells/pl/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
+- [Mistrz formatowania warunkowego z własnymi czcionkami w Excelu przy użyciu Aspose.Cells dla .NET i C#](/cells/pl/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

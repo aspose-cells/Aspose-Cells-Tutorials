@@ -207,6 +207,6 @@ Eksperymentuj z różną liczbą kolumn, dynamicznymi zakresami lub opcjonalną 
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać wrapcols do konwersji listy na wiele kolumn w Javie](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
-- [Jak używać WRAPCOLS w Javie – Kompletny przewodnik po formułach tablicowych Excel](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [Jak używać WRAPCOLS w Javie – Pełny przykład Excel WRAPCOLS](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [Jak używać wrapcols do konwersji listy na wiele kolumn w Javie](/cells/pl/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
+- [Jak używać WRAPCOLS w Javie – Kompletny przewodnik po formułach tablicowych Excel](/cells/pl/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Jak używać WRAPCOLS w Javie – Pełny przykład Excel WRAPCOLS](/cells/pl/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)

@@ -218,6 +218,6 @@ Heb je meer vragen over versiebeheer of andere Aspose.Cells‑mogelijkheden? Laa
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Aspose.Cells‑versie op te halen in Java: Een stapsgewijze gids](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
-- [Hoe een versie‑checker te implementeren voor Aspose.Cells in C# – Performance‑optimalisatiegids](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
-- [Hoe Excel‑documentversie in te stellen met Aspose.Cells voor Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Hoe Aspose.Cells‑versie op te halen in Java: Een stapsgewijze gids](/cells/nl/java/getting-started/retrieve-aspose-cells-version-java-guide/)
+- [Hoe een versie‑checker te implementeren voor Aspose.Cells in C# – Performance‑optimalisatiegids](/cells/nl/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
+- [Hoe Excel‑documentversie in te stellen met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/set-excel-version-aspose-cells-java/)

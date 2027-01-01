@@ -204,6 +204,6 @@ Cada una de estas extensiones se basa en el mismo flujo de trabajo Smart Marker 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Crear y acceder a hojas de Excel, agregar marcadores PDF usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Crear acceso a hojas de Excel, agregar marcadores PDF Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Crear acceso a hojas de Excel, agregar marcadores PDF Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Crear y acceder a hojas de Excel, agregar marcadores PDF usando Aspose.Cells para Java](/cells/es/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Crear acceso a hojas de Excel, agregar marcadores PDF Aspose Cells Java](/cells/es/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Crear acceso a hojas de Excel, agregar marcadores PDF Aspose Cells Java](/cells/es/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)

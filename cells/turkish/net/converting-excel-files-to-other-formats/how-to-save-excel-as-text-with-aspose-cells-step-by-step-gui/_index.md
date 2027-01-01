@@ -264,6 +264,6 @@ Seçeneklerle (ayırıcı, hassasiyet, sayfa seçimi vb.) deney yapmaktan çekin
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/tr/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/tr/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/tr/net/workbook-operations/aspose-cells-net-save-excel-formats/)

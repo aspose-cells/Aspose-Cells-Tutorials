@@ -202,6 +202,6 @@ Ahora sabes cómo **crear un libro de Excel** en C#, **poblar una columna con n�
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo calcular la cotangente en Excel con C# – Crear libro, usar EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [Cómo usar WRAPCOLS en C# – Crear libro de Excel con funciones de ajuste](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Cómo calcular la cotangente en Excel con C# – Crear libro, usar EXPAND](/cells/es/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [Cómo usar WRAPCOLS en C# – Crear libro de Excel con funciones de ajuste](/cells/es/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells for .NET](/cells/es/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

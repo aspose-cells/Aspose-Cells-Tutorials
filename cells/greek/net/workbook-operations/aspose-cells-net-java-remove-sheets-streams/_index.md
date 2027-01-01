@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ένα σεμινάριο κώδικα για το Aspose.Cells Net"
 "title": "Κατανόηση του Aspose.Cells .NET', Αφαίρεση φύλλων και διαχείριση ροών"

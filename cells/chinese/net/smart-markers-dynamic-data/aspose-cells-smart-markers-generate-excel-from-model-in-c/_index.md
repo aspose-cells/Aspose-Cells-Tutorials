@@ -285,6 +285,6 @@ Aspose.Cells 以流式方式处理 smart markers，即使是数万行也能高�
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式。
 
-- [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/zh/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/zh/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/zh/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

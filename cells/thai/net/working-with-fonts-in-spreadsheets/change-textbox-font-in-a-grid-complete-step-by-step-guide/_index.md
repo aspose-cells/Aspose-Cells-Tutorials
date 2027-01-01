@@ -283,6 +283,6 @@ textbox.font = original; // revert
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [วิธีเปลี่ยนสีฟอนต์ใน Excel ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-- [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-- [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [วิธีเปลี่ยนสีฟอนต์ใน Excel ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/th/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Change Font Color Aspose Cells Java Tutorial](/cells/th/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Change Font Color Aspose Cells Java Tutorial](/cells/th/java/formatting/change-font-color-aspose-cells-java-tutorial/)

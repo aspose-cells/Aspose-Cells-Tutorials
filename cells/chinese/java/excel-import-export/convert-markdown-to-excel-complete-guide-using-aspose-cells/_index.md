@@ -217,6 +217,6 @@ Here’s the company logo:
 
 以下教程涵盖了与本指南紧密相关的主题，基于本指南展示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for Java 将 Excel 加载并保存为 Markdown](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-- [使用 Aspose.Cells .NET 将 Excel 转换为 Markdown：全面指南](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Aspose Cells Java Excel 转 Markdown](/cells/german/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [如何使用 Aspose.Cells for Java 将 Excel 加载并保存为 Markdown](/cells/zh/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [使用 Aspose.Cells .NET 将 Excel 转换为 Markdown：全面指南](/cells/zh/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Aspose Cells Java Excel 转 Markdown](/cells/zh/java/workbook-operations/aspose-cells-java-excel-to-markdown/)

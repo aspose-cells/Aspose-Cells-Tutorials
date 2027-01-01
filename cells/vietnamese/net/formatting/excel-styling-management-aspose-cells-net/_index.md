@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Học cách tạo và áp dụng các kiểu trong Excel bằng Aspose.Cells cho .NET. Quản lý thư mục tệp hiệu quả với hướng dẫn chi tiết này, được thiết kế cho cả người mới bắt đầu và người dùng nâng cao."
 "title": "Làm chủ phong cách và quản lý Excel với Aspose.Cells cho .NET: Hướng dẫn toàn diện"

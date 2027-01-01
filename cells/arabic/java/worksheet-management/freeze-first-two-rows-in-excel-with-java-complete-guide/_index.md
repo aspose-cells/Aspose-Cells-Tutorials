@@ -212,6 +212,6 @@ public class HtmlFreezeTopRows {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تجميد الألواح في Excel باستخدام Java – Aspose.Cells](/cells/english/java/advanced-features/)
-- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [تحويل Excel إلى HTML باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [كيفية تجميد الألواح في Excel باستخدام Java – Aspose.Cells](/cells/ar/java/advanced-features/)
+- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/ar/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [تحويل Excel إلى HTML باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/ar/java/workbook-operations/excel-to-html-aspose-cells-java/)

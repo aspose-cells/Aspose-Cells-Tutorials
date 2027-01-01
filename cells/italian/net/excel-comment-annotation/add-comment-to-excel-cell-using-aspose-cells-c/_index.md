@@ -212,6 +212,6 @@ Hai altri scenari di cui sei curioso—come aggiungere immagini ai commenti o pe
 
 ## Tutorial Correlati
 
-- [Aggiungere immagine a un commento Excel con Aspose.Cells per Java: Guida completa](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Aggiungere immagine a un commento Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Aggiungere immagine a un commento Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Aggiungere immagine a un commento Excel con Aspose.Cells per Java: Guida completa](/cells/it/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Aggiungere immagine a un commento Excel Aspose Cells Java](/cells/it/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Aggiungere immagine a un commento Excel Aspose Cells Java](/cells/it/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

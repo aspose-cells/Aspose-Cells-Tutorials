@@ -241,6 +241,6 @@ Sau đó truyền danh sách các đối tượng `SheetInfo`. Strong typing cun
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Create Excel Template with Smart Markers in C# – Complete Guide](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
-- [How to create smart marker data and fill Excel template data](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
+- [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/vi/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Create Excel Template with Smart Markers in C# – Complete Guide](/cells/vi/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
+- [How to create smart marker data and fill Excel template data](/cells/vi/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)

@@ -187,6 +187,6 @@ After reload – ReportId: 12345
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/ko/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/ko/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel Workbook Property Management Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)

@@ -183,6 +183,6 @@ Szczęśliwego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt i ustaw niestandardowy rozmiar papieru przy użyciu Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
-- [Dodaj niestandardowe właściwości typu zawartości do skoroszytów Excel przy użyciu Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach na skoroszycie](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Utwórz skoroszyt i ustaw niestandardowy rozmiar papieru przy użyciu Aspose.Cells for Java](/cells/pl/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
+- [Dodaj niestandardowe właściwości typu zawartości do skoroszytów Excel przy użyciu Aspose.Cells Java](/cells/pl/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach na skoroszycie](/cells/pl/java/workbook-operations/aspose-cells-java-excel-html-export/)

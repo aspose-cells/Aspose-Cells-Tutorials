@@ -184,6 +184,6 @@ public class DefineNameConflictDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تنفيذ نطاق مسمى بنطاق دفتر العمل في Aspose.Cells Java لإدارة بيانات Excel محسنة](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [إنشاء نطاق مسمى بنمط Excel باستخدام Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [كيفية إنشاء وحفظ دفتر عمل Excel كملف SVG باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [كيفية تنفيذ نطاق مسمى بنطاق دفتر العمل في Aspose.Cells Java لإدارة بيانات Excel محسنة](/cells/ar/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [إنشاء نطاق مسمى بنمط Excel باستخدام Aspose Cells Java](/cells/ar/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [كيفية إنشاء وحفظ دفتر عمل Excel كملف SVG باستخدام Aspose.Cells for Java](/cells/ar/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

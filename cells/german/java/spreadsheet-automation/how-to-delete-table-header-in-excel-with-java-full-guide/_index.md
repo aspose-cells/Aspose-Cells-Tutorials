@@ -235,6 +235,6 @@ Wenn die Bibliothek das Löschen des Headers verweigert, sehen Sie stattdessen d
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Zeilen in Excel mit Aspose.Cells für Java löscht | Anleitung & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Effizientes Zeilenmanagement in Excel mit Aspose.Cells für Java: Zeilen einfügen und löschen](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Wie man leere Zeilen aus Excel‑Dateien mit Aspose.Cells für Java entfernt](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Wie man Zeilen in Excel mit Aspose.Cells für Java löscht | Anleitung & Tutorial](/cells/de/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Effizientes Zeilenmanagement in Excel mit Aspose.Cells für Java: Zeilen einfügen und löschen](/cells/de/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Wie man leere Zeilen aus Excel‑Dateien mit Aspose.Cells für Java entfernt](/cells/de/java/data-manipulation/delete-blank-rows-aspose-cells-java/)

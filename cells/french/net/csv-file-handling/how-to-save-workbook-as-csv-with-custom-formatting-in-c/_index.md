@@ -188,6 +188,6 @@ Bonne programmation!
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Enregistrer le classeur au format CSV – Guide complet pour exporter Excel vers CSV avec contrôle](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
-- [Enregistrer le classeur au format CSV en C# – Exporter Excel vers CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET avec Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Enregistrer le classeur au format CSV – Guide complet pour exporter Excel vers CSV avec contrôle](/cells/fr/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
+- [Enregistrer le classeur au format CSV en C# – Exporter Excel vers CSV](/cells/fr/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET avec Aspose.Cells](/cells/fr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

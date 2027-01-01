@@ -207,6 +207,6 @@ Próbáld ki, állítsd be a tartományokat a saját adataidhoz, és hagyd, hogy
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre pivot táblákat Excelben az Aspose.Cells for Java&#58; Átfogó útmutató](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Excel pivot tábla manipuláció Aspose.Cells Java&#58; Átfogó útmutató](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Hogyan frissítsük az Excel pivot tábla forrását az Aspose.Cells for Java&#58; Átfogó útmutató](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Hogyan hozzunk létre pivot táblákat Excelben az Aspose.Cells for Java&#58; Átfogó útmutató](/cells/hu/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Excel pivot tábla manipuláció Aspose.Cells Java&#58; Átfogó útmutató](/cells/hu/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Hogyan frissítsük az Excel pivot tábla forrását az Aspose.Cells for Java&#58; Átfogó útmutató](/cells/hu/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

@@ -263,6 +263,6 @@ Nyní víte **jak zkopírovat oblast** v Javě pomocí Aspose.Cells, včetně to
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Optimalizace načítání kontingenční tabulky v Javě pomocí Aspose.Cells – komplexní průvodce](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Jak zkopírovat kontingenční tabulku v C# – převod Excelu na PPTX, kopírování oblasti a vytvoření textového pole](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/cs/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Optimalizace načítání kontingenční tabulky v Javě pomocí Aspose.Cells – komplexní průvodce](/cells/cs/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Jak zkopírovat kontingenční tabulku v C# – převod Excelu na PPTX, kopírování oblasti a vytvoření textového pole](/cells/cs/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

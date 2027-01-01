@@ -258,6 +258,6 @@ Hai un file Excel ostico con cui stai avendo problemi? Lascia un commento qui so
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti Excel in HTML usando Aspose.Cells Java: Guida passo‑passo](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Converti Excel in HTML con tooltip usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Esportare i commenti durante il salvataggio del file Excel in HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
+- [Converti Excel in HTML usando Aspose.Cells Java: Guida passo‑passo](/cells/it/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Converti Excel in HTML con tooltip usando Aspose.Cells per .NET: Guida passo‑passo](/cells/it/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Esportare i commenti durante il salvataggio del file Excel in HTML](/cells/it/net/saving-and-exporting-excel-files-with-options/exporting-comments/)

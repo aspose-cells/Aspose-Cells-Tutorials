@@ -195,5 +195,5 @@ Nyugodtan kísérletezz különböző forrás tartományokkal, oszlopszámokkal 
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk a WRAPCOLS-ot C#-ban Excel tömbökhöz és munkafüzet mentéshez](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
-- [Hogyan hozzunk létre Excel munkafüzetet és válasszuk szét az adatokat WRAPCOLS-szal C#-ban](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
+- [Hogyan használjuk a WRAPCOLS-ot C#-ban Excel tömbökhöz és munkafüzet mentéshez](/cells/hu/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
+- [Hogyan hozzunk létre Excel munkafüzetet és válasszuk szét az adatokat WRAPCOLS-szal C#-ban](/cells/hu/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)

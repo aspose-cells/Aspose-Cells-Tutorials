@@ -243,6 +243,6 @@ Hãy thử—thay đổi tệp đầu vào, điều chỉnh `HtmlSaveOptions`, v
 
 ## Các hướng dẫn liên quan
 
-- [Cách chuyển đổi tệp Excel sang HTML bằng Aspose.Cells cho .NET&#58; Ẩn nội dung chồng lên](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-- [Chuyển đổi Excel sang HTML với Tooltip bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Chuyển đổi HTML sang Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Cách chuyển đổi tệp Excel sang HTML bằng Aspose.Cells cho .NET&#58; Ẩn nội dung chồng lên](/cells/vi/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Chuyển đổi Excel sang HTML với Tooltip bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước](/cells/vi/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Chuyển đổi HTML sang Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện](/cells/vi/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

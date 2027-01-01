@@ -214,5 +214,5 @@ Ahora sabes cómo **crear un rango con nombre**, **añadir rango con nombre**, *
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Create Style Named Range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Create Style Named Range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Create Style Named Range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Create Style Named Range Excel Aspose Cells Java](/cells/es/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Create Style Named Range Excel Aspose Cells Java](/cells/es/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)

@@ -300,6 +300,6 @@ Máte případ, který byste chtěli sdílet? Zanechte komentář, nebo forknět
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak uložit Excel soubory v různých formátech pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java : Kompletní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi se sešitem](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Jak uložit Excel soubory v různých formátech pomocí Aspose.Cells Java](/cells/cs/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java : Kompletní průvodce](/cells/cs/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi se sešitem](/cells/cs/java/workbook-operations/aspose-cells-java-excel-html-export/)

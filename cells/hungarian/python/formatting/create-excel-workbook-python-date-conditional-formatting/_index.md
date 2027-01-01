@@ -245,6 +245,6 @@ Most már tudod, hogyan kell **create Excel workbook Python** objektumokat létr
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Excel munkafüzet létrehozása diagramokkal Aspose.Cells .NET használatával | lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Excel automatizálás: munkafüzet létrehozása és ListBox hozzáadása Aspose.Cells for .NET használatával](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: lépésről‑lépésre útmutató](/cells/hu/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Excel munkafüzet létrehozása diagramokkal Aspose.Cells .NET használatával | lépésről‑lépésre útmutató](/cells/hu/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Excel automatizálás: munkafüzet létrehozása és ListBox hozzáadása Aspose.Cells for .NET használatával](/cells/hu/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

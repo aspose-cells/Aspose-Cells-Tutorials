@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Erstelle ein Excel‑Arbeitsbuch in Python mit Code, um die Hintergrundfarbe
   einer Zelle festzulegen, den Zellenstil programmgesteuert zu setzen und eine bedingte
   Formatierung in Python hinzuzufügen, die das heutige Datum hervorhebt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -344,6 +344,6 @@ class ConditionalFormatting:
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Automatisierung mit Aspose.Cells .NET: Arbeitsmappe erstellen & externe Links setzen](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Excel-Zellformatierung und Arbeitsmappenverwaltung mit Aspose.Cells für .NET meistern](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Excel-Automatisierung: Arbeitsmappe erstellen und ListBox hinzufügen mit Aspose.Cells für .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel-Automatisierung mit Aspose.Cells .NET: Arbeitsmappe erstellen & externe Links setzen](/cells/de/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Excel-Zellformatierung und Arbeitsmappenverwaltung mit Aspose.Cells für .NET meistern](/cells/de/net/formatting/excel-formatting-aspose-cells-net/)
+- [Excel-Automatisierung: Arbeitsmappe erstellen und ListBox hinzufügen mit Aspose.Cells für .NET](/cells/de/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

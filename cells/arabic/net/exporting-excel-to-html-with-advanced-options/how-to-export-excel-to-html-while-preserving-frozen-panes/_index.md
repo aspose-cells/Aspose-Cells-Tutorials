@@ -178,6 +178,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [Save Excel as HTML with Frozen Panes – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
-- [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Export Excel to HTML – Preserve Frozen Rows in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
+- [Save Excel as HTML with Frozen Panes – Complete C# Guide](/cells/ar/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
+- [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/ar/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Export Excel to HTML – Preserve Frozen Rows in C#](/cells/ar/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)

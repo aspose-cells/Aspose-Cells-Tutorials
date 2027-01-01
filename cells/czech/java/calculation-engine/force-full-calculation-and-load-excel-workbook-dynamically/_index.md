@@ -187,6 +187,6 @@ Neváhejte experimentovat s různými možnostmi výpočtu a sdílet své poznat
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vynutit výpočet vzorců v Javě s Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
-- [Jak načíst sešit Excel bez definovaných názvů pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Jak vynutit výpočet vzorců a použít lambda v Excelu s C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
+- [Jak vynutit výpočet vzorců v Javě s Aspose.Cells](/cells/cs/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
+- [Jak načíst sešit Excel bez definovaných názvů pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Jak vynutit výpočet vzorců a použít lambda v Excelu s C#](/cells/cs/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)

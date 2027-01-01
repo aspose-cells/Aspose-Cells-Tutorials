@@ -316,6 +316,6 @@ A: 실질적으로 Excel은 최대 32,767자까지 지원합니다. Aspose.Cells
 
 ## What Should You Learn Next?
 
-- [Add a Comment with Image in Excel](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
-- [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Add Comment With Image Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
+- [Add a Comment with Image in Excel](/cells/ko/net/excel-comment-annotation/add-comment-with-image-excel/)
+- [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/ko/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Add Comment With Image Excel](/cells/ko/net/excel-comment-annotation/add-comment-with-image-excel/)

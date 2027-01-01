@@ -291,6 +291,6 @@ Ahora que tienes los conceptos básicos, intenta ampliar el script: renombrar ta
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo combinar y renombrar hojas de Excel usando Aspose.Cells para .NET&#58; Guía paso a paso](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Cómo eliminar hojas de Excel por nombre usando Aspose.Cells en .NET para una gestión eficiente de archivos](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [Cómo personalizar el nombre de la pestaña de una hoja única en HTML usando Aspose.Cells para .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [Cómo combinar y renombrar hojas de Excel usando Aspose.Cells para .NET&#58; Guía paso a paso](/cells/es/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Cómo eliminar hojas de Excel por nombre usando Aspose.Cells en .NET para una gestión eficiente de archivos](/cells/es/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [Cómo personalizar el nombre de la pestaña de una hoja única en HTML usando Aspose.Cells para .NET](/cells/es/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

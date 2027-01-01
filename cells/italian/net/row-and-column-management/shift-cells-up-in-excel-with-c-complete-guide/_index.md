@@ -235,6 +235,6 @@ Hai domande o un caso d'uso interessante da condividere? Lascia un commento qui 
 
 I tutorial seguenti trattano argomenti strettamente correlati che ampliano le tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Elimina più righe in Excel con Aspose.Cells .NET: Guida completa per la manipolazione dei dati](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [Come inserire ed eliminare righe in Excel con Aspose.Cells per .NET: Guida completa](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Come eliminare righe vuote in Excel usando Aspose.Cells .NET per la pulizia dei dati](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Elimina più righe in Excel con Aspose.Cells .NET: Guida completa per la manipolazione dei dati](/cells/it/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [Come inserire ed eliminare righe in Excel con Aspose.Cells per .NET: Guida completa](/cells/it/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Come eliminare righe vuote in Excel usando Aspose.Cells .NET per la pulizia dei dati](/cells/it/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

@@ -213,6 +213,6 @@ Paylaşmak istediğiniz bir farklılık var mı? Bir yorum bırakın ya da kodla
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak eksiksiz çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Java'da Aspose.Cells Kullanarak Excel Grafiklerini SVG'ye Dönüştürme](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Aspose.Cells Java ile Excel'de Metin Kutuları Oluşturma ve Yapılandırma – Gelişmiş Veri Sunumu](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Java'da Aspose.Cells Kullanarak Excel Grafiklerini SVG'ye Dönüştürme](/cells/tr/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Aspose.Cells Java ile Excel'de Metin Kutuları Oluşturma ve Yapılandırma – Gelişmiş Veri Sunumu](/cells/tr/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/tr/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

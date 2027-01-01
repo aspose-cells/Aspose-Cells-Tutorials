@@ -245,6 +245,6 @@ Voel je vrij om de kleuren, bestandsformaat of gegevensbron aan te passen aan de
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Kolomachtergrond instellen in Excel met C# – Complete gids](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
-- [Achtergrondkleur toevoegen in Excel – Wisselende rijstijlen in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
-- [Werkmap maken C# – DataTable importeren naar Excel met stijlen](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
+- [Kolomachtergrond instellen in Excel met C# – Complete gids](/cells/nl/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
+- [Achtergrondkleur toevoegen in Excel – Wisselende rijstijlen in C#](/cells/nl/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
+- [Werkmap maken C# – DataTable importeren naar Excel met stijlen](/cells/nl/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)

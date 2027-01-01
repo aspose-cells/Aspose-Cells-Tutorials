@@ -236,6 +236,6 @@ Känn dig fri att experimentera med olika källintervall och kolumnantal – jus
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [hur man använder wrapcols i C# – Fullständig guide med Excel WRAPROWS & omberäkning av formler](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
-- [Hur man använder WRAPCOLS – Komplett guide för C# Excel‑automatisering](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-- [Hur man använder WRAPCOLS i C# – Omforma en array till en matris i Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
+- [hur man använder wrapcols i C# – Fullständig guide med Excel WRAPROWS & omberäkning av formler](/cells/sv/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
+- [Hur man använder WRAPCOLS – Komplett guide för C# Excel‑automatisering](/cells/sv/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
+- [Hur man använder WRAPCOLS i C# – Omforma en array till en matris i Excel](/cells/sv/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)

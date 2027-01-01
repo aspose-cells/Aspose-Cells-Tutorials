@@ -240,6 +240,6 @@ Masz pytania lub trudny scenariusz? Zostaw komentarz poniżej i powodzenia w kod
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Obsługa zagnieżdżonych obiektów przy użyciu Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [Wypełnianie Excela danymi zagnieżdżonymi przy użyciu Aspose.Cells dla Javy: kompleksowy przewodnik](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Wypełnianie Excela danymi zagnieżdżonymi Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Obsługa zagnieżdżonych obiektów przy użyciu Smart Markers Aspose.Cells](/cells/pl/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [Wypełnianie Excela danymi zagnieżdżonymi przy użyciu Aspose.Cells dla Javy: kompleksowy przewodnik](/cells/pl/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Wypełnianie Excela danymi zagnieżdżonymi Aspose Cells Java](/cells/pl/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

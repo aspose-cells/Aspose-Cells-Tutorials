@@ -209,6 +209,6 @@ Připraveni rozšířit toto řešení? Zkuste přidat grafy do každého vygene
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Mistrovské dynamické listy Excelu v Javě s Aspose.Cells: Kompletní průvodce](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dynamické listy Excelu Aspose Cells Java průvodce](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dynamické listy Excelu Aspose Cells Java průvodce](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Mistrovské dynamické listy Excelu v Javě s Aspose.Cells: Kompletní průvodce](/cells/cs/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dynamické listy Excelu Aspose Cells Java průvodce](/cells/cs/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dynamické listy Excelu Aspose Cells Java průvodce](/cells/cs/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)

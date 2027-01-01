@@ -269,6 +269,6 @@ Jeśli napotkasz problemy, zostaw komentarz poniżej lub sprawdź dokumentację 
 
 ## Powiązane samouczki
 
-- [Zapisz skoroszyt Excel jako PDF z niestandardowymi czcionkami przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Jak wyeksportować wykresy Excel do PDF przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Zapisz skoroszyt Excel PDF z niestandardowymi czcionkami Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Zapisz skoroszyt Excel jako PDF z niestandardowymi czcionkami przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Jak wyeksportować wykresy Excel do PDF przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/pl/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Zapisz skoroszyt Excel PDF z niestandardowymi czcionkami Aspose Cells Net](/cells/pl/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

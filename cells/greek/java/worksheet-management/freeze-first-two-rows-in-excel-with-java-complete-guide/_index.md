@@ -194,6 +194,6 @@ public class HtmlFreezeTopRows {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to Freeze Panes in Excel using Java – Aspose.Cells](/cells/english/java/advanced-features/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Convert Excel to HTML Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [How to Freeze Panes in Excel using Java – Aspose.Cells](/cells/el/java/advanced-features/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/el/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Convert Excel to HTML Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/el/java/workbook-operations/excel-to-html-aspose-cells-java/)

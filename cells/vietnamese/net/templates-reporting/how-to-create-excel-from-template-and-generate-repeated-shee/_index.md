@@ -223,6 +223,6 @@ Hãy chạy thử mã, tùy chỉnh mẫu, và để tự động hoá xử lý 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
-- [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/vi/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/vi/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
+- [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/vi/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)

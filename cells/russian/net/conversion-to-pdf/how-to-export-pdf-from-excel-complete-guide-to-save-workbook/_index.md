@@ -231,6 +231,6 @@ PDF successfully created at output/compatible.pdf
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью готовый код с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [How to Optimize Excel to PDF File Size Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
+- [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/ru/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/ru/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [How to Optimize Excel to PDF File Size Using Aspose.Cells for .NET](/cells/ru/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)

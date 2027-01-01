@@ -238,6 +238,6 @@ Essas extensões permitem construir pipelines de automação Excel robustos que 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Nova Pasta de Trabalho Excel – Copiar & Duplicar Tabela Dinâmica](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Copiar Planilha de uma Pasta de Trabalho para Outra usando Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Como Copiar Tabela Dinâmica em C# – Converter Excel para PPTX, Copiar Intervalo & Criar Caixa de Texto](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Criar Nova Pasta de Trabalho Excel – Copiar & Duplicar Tabela Dinâmica](/cells/pt/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Copiar Planilha de uma Pasta de Trabalho para Outra usando Aspose.Cells](/cells/pt/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Como Copiar Tabela Dinâmica em C# – Converter Excel para PPTX, Copiar Intervalo & Criar Caixa de Texto](/cells/pt/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

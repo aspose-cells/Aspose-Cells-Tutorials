@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Liên kết worksheet với GridJS trong Python và học cách tải workbook Excel
   theo phong cách Python cho các bảng web tương tác.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python
@@ -216,6 +216,6 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy xem các tutorial liên 
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tải Workbook Excel mà không có Defined Names bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Cách tải Workbook Excel & thiết lập kích thước máy in bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Xuất thuộc tính Workbook và Worksheet sang HTML bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Cách tải Workbook Excel mà không có Defined Names bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Cách tải Workbook Excel & thiết lập kích thước máy in bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Xuất thuộc tính Workbook và Worksheet sang HTML bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

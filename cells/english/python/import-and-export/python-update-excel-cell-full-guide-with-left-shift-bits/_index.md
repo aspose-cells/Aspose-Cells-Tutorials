@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Python update excel cell quickly using openpyxl â€“ learn how to left shift
   bits in Excel formulas and read the result in just a few lines.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel
@@ -222,6 +222,6 @@ Give it a try, tweak the shift amount, or replace `BITLSHIFT` with `BITRSHIFT`â€
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Excel Cell Reference Conversion Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Excel Cell Reference Conversion Using Aspose.Cells .NET: A Comprehensive Guide](/cells/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)

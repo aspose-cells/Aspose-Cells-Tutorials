@@ -212,6 +212,6 @@ public class ExcelRangeCopy {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [نسخ الأشكال بين أوراق Excel باستخدام Aspose.Cells لـ .NET&#58; دليل كامل](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
-- [نسخ الصور بين الأوراق في Excel باستخدام Aspose.Cells لـ Java&#58; دليل شامل](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [نسخ الأشكال بين أوراق Excel باستخدام Aspose.Cells لـ .NET&#58; دليل كامل](/cells/ar/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
+- [نسخ الصور بين الأوراق في Excel باستخدام Aspose.Cells لـ Java&#58; دليل شامل](/cells/ar/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

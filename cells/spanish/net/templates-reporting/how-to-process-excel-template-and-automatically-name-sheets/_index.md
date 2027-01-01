@@ -293,6 +293,6 @@ Ahora sabe cómo **process Excel template** archivos en C# mientras permite que 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Crear Excel a partir de una plantilla – Guía paso a paso para desarrolladores .NET](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
-- [Cómo combinar y renombrar hojas de Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Cómo enlazar hojas en Excel con SmartMarker – Guía paso a paso](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
+- [Crear Excel a partir de una plantilla – Guía paso a paso para desarrolladores .NET](/cells/es/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
+- [Cómo combinar y renombrar hojas de Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/es/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Cómo enlazar hojas en Excel con SmartMarker – Guía paso a paso](/cells/es/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)

@@ -228,6 +228,6 @@ PDF/A‑1b 仕様ではすべてのフォント埋め込みが求められます
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、関連トピックを詳しく解説しています。各リソースには完全なコード例とステップバイステップの説明が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/ja/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/ja/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/ja/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

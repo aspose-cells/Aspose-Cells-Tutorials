@@ -239,6 +239,6 @@ Silakan bereksperimen dengan rentang, resolusi, dan pilihan lembar kerja yang be
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode kerja lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengekspor Lembar Kerja Excel ke PNG Menggunakan Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Mengonversi Excel ke PNG, TIFF, dan PDF di Java menggunakan Aspose.Cells](/cells/english/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
-- [Menguasai Aspose.Cells Java: Mengonversi Excel ke PNG dengan Penyedia Stream Kustom](/cells/english/java/advanced-features/aspose-cells-java-custom-stream-provider/)
+- [Cara Mengekspor Lembar Kerja Excel ke PNG Menggunakan Aspose.Cells Java](/cells/id/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Mengonversi Excel ke PNG, TIFF, dan PDF di Java menggunakan Aspose.Cells](/cells/id/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
+- [Menguasai Aspose.Cells Java: Mengonversi Excel ke PNG dengan Penyedia Stream Kustom](/cells/id/java/advanced-features/aspose-cells-java-custom-stream-provider/)

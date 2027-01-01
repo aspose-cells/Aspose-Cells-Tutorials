@@ -275,6 +275,6 @@ print(grid_config_json)   # export GridJs JSON
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在已有技术之上进一步深入。每篇资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并探索在项目中的不同实现方式。
 
-- [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
-- [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
+- [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/zh/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/zh/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
+- [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/zh/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)

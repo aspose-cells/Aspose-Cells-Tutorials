@@ -183,6 +183,6 @@ Feliz codificação, e sinta‑se à vontade para experimentar variações que s
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como copiar intervalo e preservar uma tabela dinâmica em Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Como copiar uma tabela dinâmica entre planilhas em Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
-- [Como copiar tabela dinâmica para uma nova pasta de trabalho em Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
+- [Como copiar intervalo e preservar uma tabela dinâmica em Java](/cells/pt/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Como copiar uma tabela dinâmica entre planilhas em Java](/cells/pt/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Como copiar tabela dinâmica para uma nova pasta de trabalho em Java](/cells/pt/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)

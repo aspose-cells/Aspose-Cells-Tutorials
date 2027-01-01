@@ -241,6 +241,6 @@ Bir varyasyon paylaşmak ister misiniz? Yorum bırakın, iyi kodlamalar!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Master Dynamic Excel Reporting: Smart Markers & Charts with Aspose.Cells for .NET](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
-- [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/tr/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Master Dynamic Excel Reporting: Smart Markers & Charts with Aspose.Cells for .NET](/cells/tr/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
+- [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/tr/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

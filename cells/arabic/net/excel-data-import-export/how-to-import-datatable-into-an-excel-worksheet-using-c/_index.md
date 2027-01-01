@@ -234,6 +234,6 @@ namespace DataTableImportDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استيراد المصفوفات إلى Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-- [كيفية استيراد بيانات XML إلى Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-- [كيفية استيراد DataTables بتنسيق HTML إلى Excel باستخدام Aspose.Cells for .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
+- [كيفية استيراد المصفوفات إلى Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/ar/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [كيفية استيراد بيانات XML إلى Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/ar/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [كيفية استيراد DataTables بتنسيق HTML إلى Excel باستخدام Aspose.Cells for .NET](/cells/ar/net/import-export/aspose-cells-net-data-table-import-html-formatting/)

@@ -235,6 +235,6 @@ Ensuite, explorez des sujets connexes tels que **using other array functions** (
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-- [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide](/cells/fr/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/fr/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/fr/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)

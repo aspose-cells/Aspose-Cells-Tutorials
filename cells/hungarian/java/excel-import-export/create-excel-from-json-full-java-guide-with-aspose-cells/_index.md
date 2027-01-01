@@ -205,6 +205,6 @@ Ha hasznosnak találtad ezt az útmutatót, bátran kísérletezz más SmartMark
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [JSON adat importálása Excel-be Aspose.Cells Java‑val: átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Hatékony JSON importálás Excel-be Aspose.Cells for Java‑val: átfogó útmutató](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Könnyedén JSON importálása Excel-be Aspose.Cells for .NET használatával](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
+- [JSON adat importálása Excel-be Aspose.Cells Java‑val: átfogó útmutató](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Hatékony JSON importálás Excel-be Aspose.Cells for Java‑val: átfogó útmutató](/cells/hu/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Könnyedén JSON importálása Excel-be Aspose.Cells for .NET használatával](/cells/hu/net/import-export/import-json-excel-aspose-cells-net/)

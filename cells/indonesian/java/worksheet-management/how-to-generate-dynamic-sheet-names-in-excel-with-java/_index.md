@@ -209,6 +209,6 @@ Siap memperluas solusi ini? Coba tambahkan chart ke setiap lembar yang dihasilka
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menguasai Lembar Excel Dinamis di Java dengan Aspose.Cells: Panduan Komprehensif](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Panduan Lembar Excel Dinamis Aspose Cells Java](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Panduan Lembar Excel Dinamis Aspose Cells Java](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Menguasai Lembar Excel Dinamis di Java dengan Aspose.Cells: Panduan Komprehensif](/cells/id/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Panduan Lembar Excel Dinamis Aspose Cells Java](/cells/id/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Panduan Lembar Excel Dinamis Aspose Cells Java](/cells/id/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)

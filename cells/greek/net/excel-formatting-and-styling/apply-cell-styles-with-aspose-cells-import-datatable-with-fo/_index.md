@@ -269,6 +269,6 @@ for (int i = 1; i <= dataTable.Rows.Count; i++) // start at 1 to skip header
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εισάγετε DataTable στο Excel Χρησιμοποιώντας Aspose.Cells για .NET (Βήμα‑Βήμα Οδηγός)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Πώς να Ορίσετε Στυλ Γραμματοσειράς στο Excel Χρησιμοποιώντας Aspose.Cells για .NET (Βήμα‑Βήμα Οδηγός)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Πώς να Εφαρμόσετε Σκιά Κειμένου στο Excel Χρησιμοποιώντας Aspose.Cells .NET: Βήμα‑Βήμα Οδηγός](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
+- [Πώς να Εισάγετε DataTable στο Excel Χρησιμοποιώντας Aspose.Cells για .NET (Βήμα‑Βήμα Οδηγός)](/cells/el/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Πώς να Ορίσετε Στυλ Γραμματοσειράς στο Excel Χρησιμοποιώντας Aspose.Cells για .NET (Βήμα‑Βήμα Οδηγός)](/cells/el/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Πώς να Εφαρμόσετε Σκιά Κειμένου στο Excel Χρησιμοποιώντας Aspose.Cells .NET: Βήμα‑Βήμα Οδηγός](/cells/el/net/formatting/apply-text-shadow-aspose-cells-net/)

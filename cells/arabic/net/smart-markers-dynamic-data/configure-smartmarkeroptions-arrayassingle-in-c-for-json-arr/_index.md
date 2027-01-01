@@ -223,6 +223,6 @@ namespace SmartMarkerDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مصنف Excel من JSON – دليل Aspose.Cells الكامل](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [إنشاء مصنف Excel من JSON – دليل Aspose.Cells الكامل](/cells/ar/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [إنشاء وتكوين مصنف Excel Aspose Cells Net](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [إنشاء وتكوين مصنف Excel Aspose Cells Net](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [إنشاء وتكوين مصنف Excel Aspose Cells Net](/cells/ar/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

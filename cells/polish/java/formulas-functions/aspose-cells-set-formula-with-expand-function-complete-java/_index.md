@@ -224,6 +224,6 @@ Od tego momentu możesz eksplorować:
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Opanowanie Aspose.Cells Java: Jak przerwać obliczanie formuł w Excelu](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Konwertowanie tabel Excel na zakresy przy użyciu Aspose.Cells Java: Przewodnik krok po kroku](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
-- [Jak ustawić wersję dokumentu Excel przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Opanowanie Aspose.Cells Java: Jak przerwać obliczanie formuł w Excelu](/cells/pl/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Konwertowanie tabel Excel na zakresy przy użyciu Aspose.Cells Java: Przewodnik krok po kroku](/cells/pl/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
+- [Jak ustawić wersję dokumentu Excel przy użyciu Aspose.Cells dla Java](/cells/pl/java/workbook-operations/set-excel-version-aspose-cells-java/)

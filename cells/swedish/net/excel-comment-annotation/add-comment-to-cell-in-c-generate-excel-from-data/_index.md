@@ -174,6 +174,6 @@ Lycka till med kodningen, och må dina Excel‑exporter alltid vara lika prydlig
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till Excel‑kalkylblad i befintlig arbetsbok Csharp‑handledning](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
-- [Skapa Excel‑arbetsbok med diagram med Aspose.Cells .NET \| Steg‑för‑steg‑guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Lägg till Excel‑kalkylblad i befintlig arbetsbok Csharp‑handledning](/cells/sv/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
+- [Skapa Excel‑arbetsbok med diagram med Aspose.Cells .NET \| Steg‑för‑steg‑guide](/cells/sv/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/sv/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

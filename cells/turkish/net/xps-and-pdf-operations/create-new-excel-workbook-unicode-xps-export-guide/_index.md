@@ -237,6 +237,6 @@ Bir sorunuz veya ilginç bir kullanım senaryonuz mu var? Aşağıya yorum bıra
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-- [Aspose.Cells Java Kullanarak Excel'i HTML Olarak Oluşturma ve Dışa Aktarma \| Çalışma Kitabı İşlemleri Kılavuzu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells for Java Kullanarak Excel Çalışma Kitabını Görüntü Olarak Dışa Aktarma: Adım Adım Kılavuz](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Aspose.Cells Java Kullanarak Excel'i HTML Olarak Oluşturma ve Dışa Aktarma \| Çalışma Kitabı İşlemleri Kılavuzu](/cells/tr/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells for Java Kullanarak Excel Çalışma Kitabını Görüntü Olarak Dışa Aktarma: Adım Adım Kılavuz](/cells/tr/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

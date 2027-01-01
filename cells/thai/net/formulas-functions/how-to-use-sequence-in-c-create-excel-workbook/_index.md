@@ -247,6 +247,6 @@ for (int i = 0; i < 5; i++)
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีสร้างและกำหนดค่า Excel Workbook ด้วย Aspose.Cells .NET: คู่มือขั้นตอน](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [วิธีสร้างและบันทึกไฟล์ Excel ด้วย Aspose.Cells for .NET: คู่มือครบวงจร](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [วิธีสร้างและจัดรูปแบบ Excel Workbook ด้วย Aspose.Cells for .NET (คู่มือ 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [วิธีสร้างและกำหนดค่า Excel Workbook ด้วย Aspose.Cells .NET: คู่มือขั้นตอน](/cells/th/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [วิธีสร้างและบันทึกไฟล์ Excel ด้วย Aspose.Cells for .NET: คู่มือครบวงจร](/cells/th/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [วิธีสร้างและจัดรูปแบบ Excel Workbook ด้วย Aspose.Cells for .NET (คู่มือ 2023)](/cells/th/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)

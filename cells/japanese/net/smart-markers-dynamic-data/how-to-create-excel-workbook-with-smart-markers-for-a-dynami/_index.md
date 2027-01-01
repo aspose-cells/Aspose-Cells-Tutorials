@@ -204,6 +204,6 @@ Finally, write the workbook to a physical file. You can open the result in any E
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [スマートマーカーを使用したプログラムによる Excel ブック作成](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [C# で Excel ブックを作成 – 配列をセルに挿入する完全ガイド](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
-- [C# で Excel ブックを作成しデータを書き込む – 完全ステップバイステップガイド](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
+- [スマートマーカーを使用したプログラムによる Excel ブック作成](/cells/ja/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [C# で Excel ブックを作成 – 配列をセルに挿入する完全ガイド](/cells/ja/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
+- [C# で Excel ブックを作成しデータを書き込む – 完全ステップバイステップガイド](/cells/ja/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)

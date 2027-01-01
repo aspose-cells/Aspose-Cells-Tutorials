@@ -226,6 +226,6 @@ Chúc lập trình vui vẻ, và hy vọng các bảng Word của bạn luôn g�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách xóa hàng trong Excel bằng Aspose.Cells for Java | Hướng dẫn & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Cách xóa các hàng trống trong Excel bằng Aspose.Cells .NET để làm sạch dữ liệu](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [Cách chèn và xóa hàng trong Excel với Aspose.Cells for .NET: Hướng dẫn toàn diện](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Cách xóa hàng trong Excel bằng Aspose.Cells for Java | Hướng dẫn & Tutorial](/cells/vi/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Cách xóa các hàng trống trong Excel bằng Aspose.Cells .NET để làm sạch dữ liệu](/cells/vi/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Cách chèn và xóa hàng trong Excel với Aspose.Cells for .NET: Hướng dẫn toàn diện](/cells/vi/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)

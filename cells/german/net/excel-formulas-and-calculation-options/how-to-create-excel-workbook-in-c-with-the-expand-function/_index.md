@@ -204,6 +204,6 @@ Experimentieren Sie gern mit anderen Bereichen, Blattnamen und Ausgabeformaten. 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man den Kotangens in Excel mit C# berechnet – Arbeitsmappe erstellen, EXPAND verwenden](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [Wie man WRAPCOLS in C# verwendet – Excel‑Arbeitsmappe mit Wrap‑Funktionen erstellen](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Wie man eine Excel‑Arbeitsmappe als ODS speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Wie man den Kotangens in Excel mit C# berechnet – Arbeitsmappe erstellen, EXPAND verwenden](/cells/de/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [Wie man WRAPCOLS in C# verwendet – Excel‑Arbeitsmappe mit Wrap‑Funktionen erstellen](/cells/de/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Wie man eine Excel‑Arbeitsmappe als ODS speichert mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

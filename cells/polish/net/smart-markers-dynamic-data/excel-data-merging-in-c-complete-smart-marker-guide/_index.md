@@ -267,6 +267,6 @@ Masz pytania lub trudny kształt danych, z którym walczysz? zostaw komentarz po
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Aspose.Cells Java: Mastering Excel Workbook Connections for Data Integration and Analysis](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
-- [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/pl/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Aspose.Cells Java: Mastering Excel Workbook Connections for Data Integration and Analysis](/cells/pl/java/import-export/aspose-cells-java-excel-connections/)
+- [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/pl/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

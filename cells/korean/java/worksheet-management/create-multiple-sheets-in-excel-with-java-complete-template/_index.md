@@ -271,6 +271,6 @@ public class MultiSheetExporter {
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells for Java를 사용하여 Excel 시트 만들기 및 액세스, PDF 북마크 추가](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용하여 Excel 시트를 이미지로 내보내기 - 종합 가이드](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
-- [Aspose.Cells Java를 사용하여 Excel을 HTML로 만들고 내보내는 방법 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells for Java를 사용하여 Excel 시트 만들기 및 액세스, PDF 북마크 추가](/cells/ko/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용하여 Excel 시트를 이미지로 내보내기 - 종합 가이드](/cells/ko/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
+- [Aspose.Cells Java를 사용하여 Excel을 HTML로 만들고 내보내는 방법 | 워크북 작업 가이드](/cells/ko/java/workbook-operations/aspose-cells-java-excel-html-export/)

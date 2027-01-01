@@ -230,6 +230,6 @@ Teraz wiesz, jak **how to export Excel** skoroszyty do PPTX z w pełni edytowaln
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ustawić obszar wydruku w Excelu i wyeksportować do PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
-- [Konwertuj Excel do PowerPoint i ustaw obszar wydruku](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
-- [Ustaw obszar wydruku w Excelu i wyeksportuj do PowerPoint – przewodnik krok po kroku](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Jak ustawić obszar wydruku w Excelu i wyeksportować do PowerPoint](/cells/pl/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
+- [Konwertuj Excel do PowerPoint i ustaw obszar wydruku](/cells/pl/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
+- [Ustaw obszar wydruku w Excelu i wyeksportuj do PowerPoint – przewodnik krok po kroku](/cells/pl/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)

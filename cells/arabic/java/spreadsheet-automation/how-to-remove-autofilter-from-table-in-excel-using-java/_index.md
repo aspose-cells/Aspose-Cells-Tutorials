@@ -145,6 +145,6 @@ public class RemoveAutoFilter {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Remove Autofilter from Excel with Java – Complete Guide](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
-- [How to Clear AutoFilter in Excel Using Java – Complete Guide](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
-- [How to Turn Off AutoFilter in Excel with Java – Complete Guide](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
+- [Remove Autofilter from Excel with Java – Complete Guide](/cells/ar/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
+- [How to Clear AutoFilter in Excel Using Java – Complete Guide](/cells/ar/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
+- [How to Turn Off AutoFilter in Excel with Java – Complete Guide](/cells/ar/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)

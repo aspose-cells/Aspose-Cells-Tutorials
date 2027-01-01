@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: Crie uma planilha em C# e exporte um DataTable para o Excel com formatação
   de linhas, defina o fundo da linha e automatize tarefas do Excel em minutos.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

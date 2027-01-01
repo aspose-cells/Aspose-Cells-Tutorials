@@ -253,6 +253,6 @@ Ekran görüntüsü (alt metin ana anahtar kelimeyi içerir) A1‑A6 hücrelerin
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir, böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Cells for .NET ile Excel Hücresine Adı ile Nasıl Erişilir: Adım Adım Kılavuz](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Hücrelerine Kenarlık Ekleme: Adım Adım Kılavuz](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET ile Excel'de Sayfa Sonu Eklemek – Kapsamlı Kılavuz](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
+- [Aspose.Cells for .NET ile Excel Hücresine Adı ile Nasıl Erişilir: Adım Adım Kılavuz](/cells/tr/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Hücrelerine Kenarlık Ekleme: Adım Adım Kılavuz](/cells/tr/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET ile Excel'de Sayfa Sonu Eklemek – Kapsamlı Kılavuz](/cells/tr/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)

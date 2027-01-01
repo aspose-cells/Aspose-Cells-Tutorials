@@ -256,6 +256,6 @@ Nyugodtan kísérletezz: változtasd meg a tartományt, adj hozzá szeletelőket
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan változtassuk meg a Pivot tábla forrásadatait Aspose.Cells for .NET használatával | Adat elemzési útmutató](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Hogyan kezeljük az Excel Pivot tábla kompatibilitását Aspose.Cells for .NET használatával | Adat elemzési útmutató](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Pivot tábla létrehozása Excelben Aspose.Cells for .NET használatával](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Hogyan változtassuk meg a Pivot tábla forrásadatait Aspose.Cells for .NET használatával | Adat elemzési útmutató](/cells/hu/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Hogyan kezeljük az Excel Pivot tábla kompatibilitását Aspose.Cells for .NET használatával | Adat elemzési útmutató](/cells/hu/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Pivot tábla létrehozása Excelben Aspose.Cells for .NET használatával](/cells/hu/net/pivot-tables/create-pivot-table/)

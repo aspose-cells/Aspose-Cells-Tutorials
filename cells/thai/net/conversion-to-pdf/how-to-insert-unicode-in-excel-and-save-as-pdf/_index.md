@@ -206,6 +206,6 @@ namespace UnicodeExcelToPdf
 
 ## สิ่งที่คุณควรเรียนต่อ
 
-- [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [บันทึก Excel Workbook เป็น PDF พร้อมฟอนต์กำหนดเองโดยใช้ Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [วิธี Export แผนภูมิ Excel ไปเป็น PDF ด้วย Aspose.Cells for .NET: คู่มือขั้นตอน](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/th/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [บันทึก Excel Workbook เป็น PDF พร้อมฟอนต์กำหนดเองโดยใช้ Aspose.Cells for .NET](/cells/th/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [วิธี Export แผนภูมิ Excel ไปเป็น PDF ด้วย Aspose.Cells for .NET: คู่มือขั้นตอน](/cells/th/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)

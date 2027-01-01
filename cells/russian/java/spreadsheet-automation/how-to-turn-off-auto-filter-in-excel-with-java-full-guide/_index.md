@@ -237,6 +237,6 @@ table.setShowAutoFilter(true);
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как отфильтровать пустые ячейки в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-- [Как эффективно фильтровать данные при загрузке книг Excel с помощью Aspose.Cells в Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Получить индексы скрытых строк после обновления автофильтра в Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
+- [Как отфильтровать пустые ячейки в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/ru/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [Как эффективно фильтровать данные при загрузке книг Excel с помощью Aspose.Cells в Java](/cells/ru/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Получить индексы скрытых строк после обновления автофильтра в Excel](/cells/ru/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)

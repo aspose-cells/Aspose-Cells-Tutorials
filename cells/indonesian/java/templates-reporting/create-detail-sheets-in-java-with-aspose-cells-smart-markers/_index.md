@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Buat lembar detail di Java menggunakan smart markers Aspose.Cells. Pelajari
   cara membuat worksheet di Java, mengatur nama lembar dari field, dan memproses sumber
   data secara efisien.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -236,6 +236,6 @@ Untuk ribuan baris, pertimbangkan meningkatkan heap JVM (`-Xmx2g`) dan memanggil
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat Diagram Dinamis dengan Smart Markers di Aspose.Cells untuk Java | Panduan Langkah‑per‑Langkah](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Buat & Akses Lembar Excel, Tambahkan Penanda PDF Menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Cara Membuat dan Menggabungkan Workbook Excel Menggunakan Aspose.Cells untuk Java | Panduan Lengkap](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Buat Diagram Dinamis dengan Smart Markers di Aspose.Cells untuk Java | Panduan Langkah‑per‑Langkah](/cells/id/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
+- [Buat & Akses Lembar Excel, Tambahkan Penanda PDF Menggunakan Aspose.Cells untuk Java](/cells/id/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Cara Membuat dan Menggabungkan Workbook Excel Menggunakan Aspose.Cells untuk Java | Panduan Lengkap](/cells/id/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

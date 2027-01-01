@@ -193,6 +193,6 @@ Boldog kódolást, és legyenek a CSV fájljaid mindig tökéletesen formázotta
 
 A következő oktatóanyagok szorosan kapcsolódnak a jelenben bemutatott technikákhoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási megközelítéseket kínálnak a saját projektjeidben.
 
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/hu/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/hu/java/import-export/aspose-cells-java-export-excel-html5/)

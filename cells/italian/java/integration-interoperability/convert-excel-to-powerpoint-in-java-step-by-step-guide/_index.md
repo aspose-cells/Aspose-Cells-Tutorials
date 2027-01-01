@@ -221,6 +221,6 @@ Sentiti libero di sperimentare con le impostazioni e condividere i tuoi risultat
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti Excel in PowerPoint con Aspose.Cells in Java](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/)
-- [Come convertire Excel in PowerPoint usando Aspose.Cells per .NET: Guida completa](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Converti Excel in PowerPoint Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Converti Excel in PowerPoint con Aspose.Cells in Java](/cells/it/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/)
+- [Come convertire Excel in PowerPoint usando Aspose.Cells per .NET: Guida completa](/cells/it/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Converti Excel in PowerPoint Aspose Cells Dotnet](/cells/it/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

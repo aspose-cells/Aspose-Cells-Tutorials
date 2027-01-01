@@ -220,6 +220,6 @@ Nyugodtan kísérletezz, törj el dolgokat, majd hozd vissza őket együtt— í
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk Excel-t PowerPointba Aspose.Cells for .NET használatával: Teljes útmutató](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Hogyan adjunk hozzá és érjünk el szövegdobozokat Excelben Aspose.Cells .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Hogyan konvertáljunk Excel munkalapokat képekké Aspose.Cells .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Hogyan konvertáljunk Excel-t PowerPointba Aspose.Cells for .NET használatával: Teljes útmutató](/cells/hu/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hogyan adjunk hozzá és érjünk el szövegdobozokat Excelben Aspose.Cells .NET használatával | Lépésről‑lépésre útmutató](/cells/hu/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Hogyan konvertáljunk Excel munkalapokat képekké Aspose.Cells .NET használatával (Lépésről‑lépésre útmutató)](/cells/hu/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

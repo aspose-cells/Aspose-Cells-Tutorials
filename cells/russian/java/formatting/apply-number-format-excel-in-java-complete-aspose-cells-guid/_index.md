@@ -185,6 +185,6 @@ A: Да. Просто измените расширение в `workbook.save("M
 
 Следующие руководства охватывают смежные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как применять стили к ячейкам Excel с помощью Aspose.Cells для Java – Полное руководство](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-- [Объединение ячеек и применение стилей в Excel с помощью Aspose.Cells для Java – Полное руководство](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
-- [Aspose.Cells для Java: Как эффективно создавать и форматировать рабочие книги Excel](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Как применять стили к ячейкам Excel с помощью Aspose.Cells для Java – Полное руководство](/cells/ru/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Объединение ячеек и применение стилей в Excel с помощью Aspose.Cells для Java – Полное руководство](/cells/ru/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
+- [Aspose.Cells для Java: Как эффективно создавать и форматировать рабочие книги Excel](/cells/ru/java/getting-started/aspose-cells-java-workbook-creation-guide/)

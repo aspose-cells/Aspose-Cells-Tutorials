@@ -296,6 +296,6 @@ Ezek a témák mind a jelen cikkben lefektetett alapelvekre épülnek – adatim
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra építenek. Minden forrás teljesen működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyen alkalmazhass.
 
-- [Excel munkafüzet létrehozása C#‑ban – egyedi számformátum alkalmazása](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Excel munkafüzet egyedi formátummal – C# útmutató](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Excel munkafüzet C# – Lépésről‑lépésre útmutató dátumok írásához és XLSX‑ként mentéshez](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Excel munkafüzet létrehozása C#‑ban – egyedi számformátum alkalmazása](/cells/hu/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Excel munkafüzet egyedi formátummal – C# útmutató](/cells/hu/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Excel munkafüzet C# – Lépésről‑lépésre útmutató dátumok írásához és XLSX‑ként mentéshez](/cells/hu/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)

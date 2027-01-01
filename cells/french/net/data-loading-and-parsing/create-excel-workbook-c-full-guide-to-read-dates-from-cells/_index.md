@@ -269,6 +269,6 @@ Essayez, modifiez la culture, et observez comment le même code s'adapte. Si vou
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
+- [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/fr/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel Operations Aspose Cells Java Workbook Cell Iteration](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel Operations Aspose Cells Java Workbook Loading Cell Counting](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)

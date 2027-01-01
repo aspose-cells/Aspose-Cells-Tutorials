@@ -292,6 +292,6 @@ Workbook saved successfully to: C:\Users\<YourUser>\Desktop\StyleArrayImport.xls
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 확장하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
-- [C#에서 Excel 워크북 만들기 – 사용자 지정 숫자 형식 적용](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Custom Format으로 Excel 워크북 만들기 – C# 가이드](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [C#에서 Excel 워크북 만들기 – 날짜 쓰기 및 XLSX로 저장하는 단계별 가이드](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [C#에서 Excel 워크북 만들기 – 사용자 지정 숫자 형식 적용](/cells/ko/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Custom Format으로 Excel 워크북 만들기 – C# 가이드](/cells/ko/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [C#에서 Excel 워크북 만들기 – 날짜 쓰기 및 XLSX로 저장하는 단계별 가이드](/cells/ko/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)

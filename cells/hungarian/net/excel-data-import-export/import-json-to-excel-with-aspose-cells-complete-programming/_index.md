@@ -290,6 +290,6 @@ Van kérdésed a széljegyekkel kapcsolatban, például beágyazott JSON objektu
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hatékony JSON importálás Excelbe Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [JSON adatok importálása Excelbe Aspose.Cells Java használatával: Átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Könnyed JSON importálás Excelbe Aspose.Cells for .NET használatával](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
+- [Hatékony JSON importálás Excelbe Aspose.Cells for Java használatával: Átfogó útmutató](/cells/hu/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [JSON adatok importálása Excelbe Aspose.Cells Java használatával: Átfogó útmutató](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Könnyed JSON importálás Excelbe Aspose.Cells for .NET használatával](/cells/hu/net/import-export/import-json-excel-aspose-cells-net/)

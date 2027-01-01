@@ -203,6 +203,6 @@ Boa codificação!
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como Converter Excel para PDF em Java Usando Aspose.Cells: Um Guia Passo a Passo](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Converter Excel para PDF Compatível usando Aspose.Cells em Java: Um Guia Abrangente](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Aspose.Cells Java: Guia Abrangente para Converter Pastas de Trabalho Excel em PDF](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
+- [Como Converter Excel para PDF em Java Usando Aspose.Cells: Um Guia Passo a Passo](/cells/pt/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Converter Excel para PDF Compatível usando Aspose.Cells em Java: Um Guia Abrangente](/cells/pt/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Aspose.Cells Java: Guia Abrangente para Converter Pastas de Trabalho Excel em PDF](/cells/pt/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)

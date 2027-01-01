@@ -249,6 +249,6 @@ Eksperymentuj z różnymi źródłami tablic, liczbami kolumn i dodatkowymi form
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Create Excel Workbook – Convert Array to Matrix with WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
-- [Create Excel Workbook C# – Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
+- [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/pl/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Create Excel Workbook – Convert Array to Matrix with WRAPCOLS](/cells/pl/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
+- [Create Excel Workbook C# – Step‑by‑Step Guide](/cells/pl/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)

@@ -226,6 +226,6 @@ Następnie rozważ eksplorację:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz skoroszyt jako CSV – Kompletny przewodnik po eksporcie Excel do CSV w C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
-- [Jak wyeksportować skoroszyt Excel do CSV przy użyciu Aspose.Cells w C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-- [Jak zapisać skoroszyt jako CSV z precyzyjnym formatowaniem przy użyciu Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [Zapisz skoroszyt jako CSV – Kompletny przewodnik po eksporcie Excel do CSV w C#](/cells/pl/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
+- [Jak wyeksportować skoroszyt Excel do CSV przy użyciu Aspose.Cells w C#](/cells/pl/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [Jak zapisać skoroszyt jako CSV z precyzyjnym formatowaniem przy użyciu Aspose.Cells](/cells/pl/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: ตั้งค่ารูปแบบสกุลเงินใน Excel ด้วย C# – เรียนรู้วิธีตั้งค่ารูปแบบตัวเลขและสไตล์คอลัมน์ใน
   Excel ระหว่างการนำเข้าแผ่นงาน Excel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -212,6 +212,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ
 
-- [สร้างไฟล์ Excel ด้วย C# – จัดรูปแบบเซลล์และตั้งค่ารูปแบบสกุลเงิน](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
-- [วิธีจัดรูปแบบคอลัมน์ Excel ใน C# – คู่มือฉบับสมบูรณ์](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
-- [สร้าง Excel Workbook ด้วย C# – ใช้รูปแบบสกุลเงินและนำเข้า DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [สร้างไฟล์ Excel ด้วย C# – จัดรูปแบบเซลล์และตั้งค่ารูปแบบสกุลเงิน](/cells/th/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
+- [วิธีจัดรูปแบบคอลัมน์ Excel ใน C# – คู่มือฉบับสมบูรณ์](/cells/th/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
+- [สร้าง Excel Workbook ด้วย C# – ใช้รูปแบบสกุลเงินและนำเข้า DataTable](/cells/th/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)

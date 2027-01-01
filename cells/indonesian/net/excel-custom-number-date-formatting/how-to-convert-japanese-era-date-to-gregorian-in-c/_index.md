@@ -221,6 +221,6 @@ Selamat coding, dan silakan sesuaikan contoh ini dengan alur kerja pemrosesan da
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Mengurai Tanggal Era Jepang dalam C# dengan Aspose.Cells – Panduan Lengkap](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
-- [Mengaktifkan Parsing Era Jepang dalam C# dengan Aspose.Cells](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
-- [Cara membuat workbook dan mengonversi string ke tanggal dalam C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
+- [Mengurai Tanggal Era Jepang dalam C# dengan Aspose.Cells – Panduan Lengkap](/cells/id/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
+- [Mengaktifkan Parsing Era Jepang dalam C# dengan Aspose.Cells](/cells/id/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
+- [Cara membuat workbook dan mengonversi string ke tanggal dalam C#](/cells/id/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)

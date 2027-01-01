@@ -243,6 +243,6 @@ Happy coding, and enjoy turning those data‑heavy pivots into lightweight PNGs!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用して Excel にピボットテーブルを作成する](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Aspose.Cells .NET でピボットテーブル用スライサーを作成する](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
-- [.NET でプログラムから新しいピボットテーブルを作成する](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [Aspose.Cells for .NET を使用して Excel にピボットテーブルを作成する](/cells/ja/net/pivot-tables/create-pivot-table/)
+- [Aspose.Cells .NET でピボットテーブル用スライサーを作成する](/cells/ja/net/excel-slicers-management/create-slicer-pivot-table/)
+- [.NET でプログラムから新しいピボットテーブルを作成する](/cells/ja/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)

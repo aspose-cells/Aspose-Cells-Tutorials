@@ -221,6 +221,6 @@ Nyugodtan módosítsa a kódot kötegelt feldolgozáshoz, vagy integrálja egy n
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan exportáljunk alakzatot ShapeExportOptions segítségével Java-ban](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
-- [Hogyan exportáljunk Excel munkalapot PowerPointba az Aspose.Cells használatával Java-ban](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Hogyan exportáljunk diagramokat Excelből PowerPointba – Teljes Java útmutató](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
+- [Hogyan exportáljunk alakzatot ShapeExportOptions segítségével Java-ban](/cells/hu/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
+- [Hogyan exportáljunk Excel munkalapot PowerPointba az Aspose.Cells használatával Java-ban](/cells/hu/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Hogyan exportáljunk diagramokat Excelből PowerPointba – Teljes Java útmutató](/cells/hu/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)

@@ -179,6 +179,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: Przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose Cells Java Wyświetl wersję – Utwórz współdzielony skoroszyt](/cells/english/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
-- [Utwórz skoroszyt Excel z przyciskiem przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: Przewodnik krok po kroku](/cells/pl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose Cells Java Wyświetl wersję – Utwórz współdzielony skoroszyt](/cells/pl/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
+- [Utwórz skoroszyt Excel z przyciskiem przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/pl/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

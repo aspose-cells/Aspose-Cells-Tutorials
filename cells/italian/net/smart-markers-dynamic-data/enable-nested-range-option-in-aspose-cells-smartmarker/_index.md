@@ -239,6 +239,6 @@ Hai domande o uno scenario complesso? Lascia un commento qui sotto, e buona prog
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi di implementazione nei tuoi progetti.
 
-- [Gestire oggetti annidati con Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [Popolare Excel con dati annidati usando Aspose.Cells per Java: Guida completa](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Popolare Excel con dati annidati Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Gestire oggetti annidati con Smart Markers Aspose.Cells](/cells/it/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [Popolare Excel con dati annidati usando Aspose.Cells per Java: Guida completa](/cells/it/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Popolare Excel con dati annidati Aspose Cells Java](/cells/it/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

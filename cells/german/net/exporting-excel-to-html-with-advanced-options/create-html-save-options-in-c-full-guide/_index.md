@@ -223,6 +223,6 @@ Bereit für den nächsten Schritt? Versuchen Sie, eine Arbeitsmappe zu exportier
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Tabellenelemente‑Stile mit HTML‑Speicheroptionen voranstellen](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
-- [Standard‑Schriftart in Excel‑zu‑HTML‑Konvertierung mit Aspose.Cells für .NET festlegen | Workbook‑Operations‑Leitfaden](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Excel‑Arbeitsmappe‑ und Arbeitsblatt‑Eigenschaften nach HTML exportieren mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Tabellenelemente‑Stile mit HTML‑Speicheroptionen voranstellen](/cells/de/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
+- [Standard‑Schriftart in Excel‑zu‑HTML‑Konvertierung mit Aspose.Cells für .NET festlegen | Workbook‑Operations‑Leitfaden](/cells/de/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Excel‑Arbeitsmappe‑ und Arbeitsblatt‑Eigenschaften nach HTML exportieren mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

@@ -219,6 +219,6 @@ Ahora sabes cómo **create HTML from table** en C# usando Aspose.Cells, cubriend
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo exportar Excel a HTML con líneas de cuadrícula usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Cómo exportar estilos de borde similares de Excel a HTML usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Cómo convertir archivos de Excel a HTML usando Aspose.Cells para .NET: Ocultar contenido superpuesto](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Cómo exportar Excel a HTML con líneas de cuadrícula usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Cómo exportar estilos de borde similares de Excel a HTML usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Cómo convertir archivos de Excel a HTML usando Aspose.Cells para .NET: Ocultar contenido superpuesto](/cells/es/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

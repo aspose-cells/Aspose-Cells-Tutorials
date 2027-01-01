@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Activez la vérification orthographique dans GridJs et apprenez comment
   activer la vérification de syntaxe, définir la langue d’orthographe et récupérer
   la configuration du client en un seul guide.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check
@@ -283,6 +283,6 @@ Si vous avez rencontré des problèmes ou avez des idées pour étendre les fonc
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment définir la langue dans les fichiers Excel en utilisant Aspose.Cells .NET pour le support multilingue](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Comment vérifier la protection par mot de passe d’une feuille de calcul Excel avec Aspose.Cells pour .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-- [Comment vérifier les verrous de projet VBA dans les fichiers Excel en utilisant Aspose.Cells pour .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
+- [Comment définir la langue dans les fichiers Excel en utilisant Aspose.Cells .NET pour le support multilingue](/cells/fr/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Comment vérifier la protection par mot de passe d’une feuille de calcul Excel avec Aspose.Cells pour .NET](/cells/fr/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Comment vérifier les verrous de projet VBA dans les fichiers Excel en utilisant Aspose.Cells pour .NET](/cells/fr/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)

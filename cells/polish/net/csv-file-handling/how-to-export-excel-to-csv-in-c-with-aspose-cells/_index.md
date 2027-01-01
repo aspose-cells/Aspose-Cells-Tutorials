@@ -244,6 +244,6 @@ Masz teraz kompletną, gotową do produkcji metodę **export Excel to CSV** w C#
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Eksportuj Excel do CSV z pustymi wierszami przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Zapisz Excel jako CSV w C# – Kompletny przewodnik eksportu Xlsx do CSV](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
-- [Konwertuj Excel do CSV przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Eksportuj Excel do CSV z pustymi wierszami przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Zapisz Excel jako CSV w C# – Kompletny przewodnik eksportu Xlsx do CSV](/cells/pl/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
+- [Konwertuj Excel do CSV przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/pl/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

@@ -216,6 +216,6 @@ processor.Process(ws, data, new SmartMarkerOptions {
 
 ## 다음에 배울 내용은?
 
-- [Aspose.Cells와 Smart Markers를 사용하여 Excel에 데이터 채우기](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [.NET용 Aspose.Cells로 Excel 셀 채우기: 단계별 가이드](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [.NET용 Aspose.Cells로 Excel 데이터 내보내기 자동화: 단계별 가이드](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Aspose.Cells와 Smart Markers를 사용하여 Excel에 데이터 채우기](/cells/ko/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [.NET용 Aspose.Cells로 Excel 셀 채우기: 단계별 가이드](/cells/ko/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
+- [.NET용 Aspose.Cells로 Excel 데이터 내보내기 자동화: 단계별 가이드](/cells/ko/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)

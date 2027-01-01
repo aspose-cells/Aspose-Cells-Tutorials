@@ -193,6 +193,6 @@ Jeśli ten przewodnik okazał się pomocny, wystaw gwiazdkę, podziel się nim z
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać pliki Excel w wielu formatach przy użyciu Aspose.Cells .NET (przewodnik 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Jak załadować skoroszyt Excel bez zdefiniowanych nazw przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Jak zapisać wybrane strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Jak zapisać pliki Excel w wielu formatach przy użyciu Aspose.Cells .NET (przewodnik 2023)](/cells/pl/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Jak załadować skoroszyt Excel bez zdefiniowanych nazw przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Jak zapisać wybrane strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

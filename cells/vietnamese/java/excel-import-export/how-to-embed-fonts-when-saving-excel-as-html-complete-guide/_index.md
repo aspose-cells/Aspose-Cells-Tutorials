@@ -215,6 +215,6 @@ Sẵn sàng cho bước tiếp theo? Khám phá các chủ đề liên quan như
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách nhúng phông chữ khi lưu Excel sang HTML với Aspose.Cells cho C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [Cách sử dụng wrapcols và nhúng phông chữ khi lưu Excel sang HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [Cách nhúng phông chữ trong HTML khi lưu một workbook](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [Cách nhúng phông chữ khi lưu Excel sang HTML với Aspose.Cells cho C#](/cells/vi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [Cách sử dụng wrapcols và nhúng phông chữ khi lưu Excel sang HTML](/cells/vi/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [Cách nhúng phông chữ trong HTML khi lưu một workbook](/cells/vi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

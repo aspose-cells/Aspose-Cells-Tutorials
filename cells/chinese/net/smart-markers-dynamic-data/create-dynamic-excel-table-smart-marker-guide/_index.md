@@ -217,8 +217,8 @@ namespace DynamicExcelDemo
 
 ## 相关教程
 
-- [使用 Aspose.Cells for .NET 在 Excel 中创建数据透视表](/cells/english/net/pivot-tables/create-pivot-table/)
+- [使用 Aspose.Cells for .NET 在 Excel 中创建数据透视表](/cells/zh/net/pivot-tables/create-pivot-table/)
 - [使用 Aspose.Cells for .NET 创建动态折线图：分步指南](/cells/english/net/charts-graphs/create-line-c
 
 arts-excel-aspose-cells-dotnet/)
-- [如何使用 Aspose.Cells for .NET 在 Excel 中创建复选框 | 数据验证教程](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中创建复选框 | 数据验证教程](/cells/zh/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

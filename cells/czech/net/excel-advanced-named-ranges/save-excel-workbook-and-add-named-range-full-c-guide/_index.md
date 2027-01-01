@@ -199,6 +199,6 @@ Vyzkoušejte to, upravte referenci nebo použijte název v kontingenční tabulc
 
 ## Co byste se měli naučit dál?
 
-- [Vytvořit a uložit Excel sešit Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-- [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Vytvořit a uložit Excel sešit PDF Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Vytvořit a uložit Excel sešit Aspose Cells .NET](/cells/cs/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
+- [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Vytvořit a uložit Excel sešit PDF Aspnet Aspose Cells](/cells/cs/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

@@ -214,6 +214,6 @@ System.out.println("Header bold? " + isBold);
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε & Μορφοποιήσετε Κελιά Excel Χρησιμοποιώντας Aspose.Cells for Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Πώς να Στυλιζάτε Κελιά Excel και να Προσθέσετε Υπερσυνδέσμους Χρησιμοποιώντας Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-- [Aspose.Cells for Java: Πώς να Δημιουργήσετε και να Μορφοποιήσετε Βιβλία Εργασίας Excel Αποτελεσματικά](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Πώς να Δημιουργήσετε & Μορφοποιήσετε Κελιά Excel Χρησιμοποιώντας Aspose.Cells for Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Πώς να Στυλιζάτε Κελιά Excel και να Προσθέσετε Υπερσυνδέσμους Χρησιμοποιώντας Aspose.Cells for Java](/cells/el/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Aspose.Cells for Java: Πώς να Δημιουργήσετε και να Μορφοποιήσετε Βιβλία Εργασίας Excel Αποτελεσματικά](/cells/el/java/getting-started/aspose-cells-java-workbook-creation-guide/)

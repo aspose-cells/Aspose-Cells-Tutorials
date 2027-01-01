@@ -290,6 +290,6 @@ Chúc lập trình vui vẻ, và hy vọng các tự động hóa Excel của b�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.  
 
-- [Tự động hóa Workbook Excel với Aspose.Cells .NET: Sử dụng Smart Markers để Xử lý Dữ liệu Hiệu quả](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Xử lý Đối tượng Lồng nhau với Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [Thành thạo Aspose.Cells .NET Smart Markers & Tích hợp DataTable để Quản lý Dữ liệu Hiệu quả trong Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Tự động hóa Workbook Excel với Aspose.Cells .NET: Sử dụng Smart Markers để Xử lý Dữ liệu Hiệu quả](/cells/vi/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Xử lý Đối tượng Lồng nhau với Smart Markers Aspose.Cells](/cells/vi/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [Thành thạo Aspose.Cells .NET Smart Markers & Tích hợp DataTable để Quản lý Dữ liệu Hiệu quả trong Excel](/cells/vi/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Microsoft Excel의 SmartArt 도형에서 텍스트를 프로그래밍 방식으로 추출하는 방법을 알아보세요. 이 가이드에서는 파일 로드, 워크시트 액세스, 성능 최적화에 대해 다룹니다."
 "title": "Aspose.Cells for .NET을 사용하여 Excel에서 SmartArt에서 텍스트를 추출하는 방법"

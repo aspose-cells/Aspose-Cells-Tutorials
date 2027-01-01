@@ -238,6 +238,6 @@ Ortamınıza uygun olacak şekilde yolları, çalışma sayfası indekslerini ve
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [How to remove autofilter from table in Excel using Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
-- [How to copy range from Excel and export it to PowerPoint using Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
-- [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [How to remove autofilter from table in Excel using Java](/cells/tr/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
+- [How to copy range from Excel and export it to PowerPoint using Java](/cells/tr/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
+- [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/tr/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)

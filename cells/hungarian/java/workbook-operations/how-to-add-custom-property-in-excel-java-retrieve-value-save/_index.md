@@ -213,6 +213,6 @@ Nyisd meg a `customOut.xlsb` fájlt Excelben, majd menj a **File → Info → Pr
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási módokat is felfedezhess saját projektjeidben.
 
-- [Excel munkafüzet egyéni tulajdonságkezelése Aspose.Cells .NET használatával](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Hogyan exportáljunk egyéni Excel tulajdonságokat PDF‑be Aspose.Cells for Java segítségével](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Hogyan érjünk el egyéni dokumentumtulajdonságokat Excelben Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Excel munkafüzet egyéni tulajdonságkezelése Aspose.Cells .NET használatával](/cells/hu/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Hogyan exportáljunk egyéni Excel tulajdonságokat PDF‑be Aspose.Cells for Java segítségével](/cells/hu/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Hogyan érjünk el egyéni dokumentumtulajdonságokat Excelben Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)

@@ -197,6 +197,6 @@ class CopyPivotTableDemo
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [สร้าง Excel Workbook ใหม่ – คัดลอก & ทำสำเนา Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [สร้าง Pivot Table ใน Excel ด้วย Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [เปลี่ยนรูปแบบ Pivot Table ของ Excel อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells for .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
+- [สร้าง Excel Workbook ใหม่ – คัดลอก & ทำสำเนา Pivot Table](/cells/th/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [สร้าง Pivot Table ใน Excel ด้วย Aspose.Cells for .NET](/cells/th/net/pivot-tables/create-pivot-table/)
+- [เปลี่ยนรูปแบบ Pivot Table ของ Excel อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells for .NET](/cells/th/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)

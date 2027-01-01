@@ -257,6 +257,6 @@ Silakan sesuaikan pola ini dengan pipeline pelaporan Anda—setelah Anda menguas
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Sort Excel Data by Column Color Using Aspose.Cells Java: A Complete Guide](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
-- [Master Excel Column Protection Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
-- [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [How to Sort Excel Data by Column Color Using Aspose.Cells Java: A Complete Guide](/cells/id/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
+- [Master Excel Column Protection Using Aspose.Cells for Java: A Comprehensive Guide](/cells/id/java/security-protection/excel-column-protection-aspose-cells-java/)
+- [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/id/java/worksheet-management/aspose-cells-java-insert-column-excel/)

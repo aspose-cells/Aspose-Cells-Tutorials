@@ -248,6 +248,6 @@ Ahora sabes cómo **crear un libro de Excel** en Java, **establecer el formato d
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Cómo crear y formatear celdas de Excel usando Aspose.Cells para Java: Guía paso a paso](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Cómo dar estilo a celdas de Excel y añadir hipervínculos usando Aspose.Cells para Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/es/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Cómo crear y formatear celdas de Excel usando Aspose.Cells para Java: Guía paso a paso](/cells/es/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Cómo dar estilo a celdas de Excel y añadir hipervínculos usando Aspose.Cells para Java](/cells/es/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)

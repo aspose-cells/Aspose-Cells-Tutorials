@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Crear un libro de Excel en Python y añadir formato condicional para resaltar
   las celdas de ayer. Aprende el código completo y por qué cada paso es importante.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -227,6 +227,6 @@ Si deseas confirmar el formato sin abrir Excel, puedes inspeccionar el estilo de
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Automatización de Excel&#58; Crear un libro de trabajo y agregar un ListBox usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Crear libro de Excel y agregar etiquetas con Aspose.Cells para Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [Automatización de Excel: crear libro de trabajo y agregar ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Automatización de Excel&#58; Crear un libro de trabajo y agregar un ListBox usando Aspose.Cells para .NET](/cells/es/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Crear libro de Excel y agregar etiquetas con Aspose.Cells para Java](/cells/es/java/advanced-excel-charts/data-labeling/)
+- [Automatización de Excel: crear libro de trabajo y agregar ListBox Aspose Cells](/cells/es/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

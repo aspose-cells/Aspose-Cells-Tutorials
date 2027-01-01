@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Apprenez à dupliquer des tableaux croisés dynamiques dans Excel en utilisant
   Java et Aspose.Cells. Copiez un tableau croisé dynamique en copiant sa plage entre
   les classeurs rapidement.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -273,6 +273,6 @@ public class DuplicatePivot {
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment copier un tableau croisé dynamique en Java – Guide complet Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Comment créer des tableaux croisés dynamiques dans Excel avec Aspose.Cells pour Java : guide complet](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Comment mettre à jour la source d'un tableau croisé dynamique Excel avec Aspose.Cells pour Java : guide complet](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Comment copier un tableau croisé dynamique en Java – Guide complet Aspose.Cells](/cells/fr/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Comment créer des tableaux croisés dynamiques dans Excel avec Aspose.Cells pour Java : guide complet](/cells/fr/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Comment mettre à jour la source d'un tableau croisé dynamique Excel avec Aspose.Cells pour Java : guide complet](/cells/fr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

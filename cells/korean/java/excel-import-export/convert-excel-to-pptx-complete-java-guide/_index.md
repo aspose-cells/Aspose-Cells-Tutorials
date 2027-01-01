@@ -223,6 +223,6 @@ Aspose.Cells for Java 를 사용해 **Excel을 PPTX** 로 변환하고 `PptxSave
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하거나 대체 구현 방식을 탐색하는 데 도움이 됩니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있습니다.
 
-- [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Convert Excel Worksheet to JPEG in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
+- [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/ko/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/ko/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Convert Excel Worksheet to JPEG in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/ko/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)

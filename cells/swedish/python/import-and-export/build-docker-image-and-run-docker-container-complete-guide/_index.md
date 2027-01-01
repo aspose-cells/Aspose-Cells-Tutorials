@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Lär dig hur du bygger en Docker‑avbild och kör en Docker‑container med
   korrekt portmappning. Inkluderar Docker run‑portmappning och exponering av port
   i Docker.
-draft: false
 keywords:
 - build docker image
 - run docker container
@@ -280,6 +280,6 @@ Lycka till med containrar
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
-- [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
+- [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/sv/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
+- [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/sv/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/sv/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)

@@ -250,6 +250,6 @@ Ese es todo el flujo, de extremo a extremo, sin necesidad de una instalación ex
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/es/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/es/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Create Save Excel Workbook Aspose Cells Java](/cells/es/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

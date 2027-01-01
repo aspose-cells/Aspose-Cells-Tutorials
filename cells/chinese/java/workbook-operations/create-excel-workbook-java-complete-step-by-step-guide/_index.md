@@ -260,6 +260,6 @@ Workbook saved to: YOUR_DIRECTORY/wrapcols.xlsx
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/zh/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Create Save Excel Workbook Aspose Cells Java](/cells/zh/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Create Save Excel Workbook Aspose Cells Java](/cells/zh/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

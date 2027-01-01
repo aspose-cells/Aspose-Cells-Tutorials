@@ -155,6 +155,6 @@ Daha fazlasını keşfetmeye hazır mısınız? Başlık/altbilgi eklemeyi, gör
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Excel'den PDF Dışa Aktarma – Workbook'u PDF Olarak Kaydetme Tam Kılavuzu](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-- [C#'ta PDF Seçeneklerini Ayarlama – Excel'i PDF Olarak Tam Kontrol ile Dışa Aktarma](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
-- [C#'ta Workbook'u PDF Olarak Kaydetme – Excel'i PDF/A‑3b Olarak Dışa Aktarma](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [Excel'den PDF Dışa Aktarma – Workbook'u PDF Olarak Kaydetme Tam Kılavuzu](/cells/tr/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [C#'ta PDF Seçeneklerini Ayarlama – Excel'i PDF Olarak Tam Kontrol ile Dışa Aktarma](/cells/tr/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
+- [C#'ta Workbook'u PDF Olarak Kaydetme – Excel'i PDF/A‑3b Olarak Dışa Aktarma](/cells/tr/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

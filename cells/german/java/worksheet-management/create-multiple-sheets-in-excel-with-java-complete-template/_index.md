@@ -274,6 +274,6 @@ Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten oder stöb
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Export Excel Sheets to Images Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/de/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Export Excel Sheets to Images Using Aspose.Cells for Java - A Comprehensive Guide](/cells/de/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/de/java/workbook-operations/aspose-cells-java-excel-html-export/)

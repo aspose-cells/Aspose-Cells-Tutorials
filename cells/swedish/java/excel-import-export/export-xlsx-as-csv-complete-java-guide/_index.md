@@ -224,6 +224,6 @@ Du bör se bekräftelsemeddelandet och hitta `data.csv` bredvid din källfil.
 
 ## Nästa steg & relaterade ämnen
 
-* [Hur man laddar och sparar Excel som CSV med Aspose.Cells för Java: En omfattande guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-* [Trimma & spara Excel‑filer som CSV med Aspose.Cells i Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-* [Konvertera Excel till CSV med Aspose.Cells .NET: En komplett guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+* [Hur man laddar och sparar Excel som CSV med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+* [Trimma & spara Excel‑filer som CSV med Aspose.Cells i Java](/cells/sv/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+* [Konvertera Excel till CSV med Aspose.Cells .NET: En komplett guide](/cells/sv/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

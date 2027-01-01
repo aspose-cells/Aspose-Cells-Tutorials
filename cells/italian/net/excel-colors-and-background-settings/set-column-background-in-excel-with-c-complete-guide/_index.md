@@ -265,6 +265,6 @@ Sentiti libero di modificare i colori, espandere l'array di stili o collegare la
 
 ## Tutorial correlati
 
-- [Come impostare la larghezza della colonna Excel in pixel usando Aspose.Cells .NET | Guida per sviluppatori](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
-- [Come impostare la larghezza della colonna in Excel usando Aspose.Cells per .NET - Guida completa](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
-- [Imposta le larghezze delle colonne Excel in pixel usando Aspose.Cells per .NET | Guida passo passo](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Come impostare la larghezza della colonna Excel in pixel usando Aspose.Cells .NET | Guida per sviluppatori](/cells/it/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
+- [Come impostare la larghezza della colonna in Excel usando Aspose.Cells per .NET - Guida completa](/cells/it/net/formatting/set-column-width-excel-aspose-cells-net/)
+- [Imposta le larghezze delle colonne Excel in pixel usando Aspose.Cells per .NET | Guida passo passo](/cells/it/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

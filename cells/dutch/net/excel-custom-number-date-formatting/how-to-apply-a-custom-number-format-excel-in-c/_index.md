@@ -199,6 +199,6 @@ Je hebt geleerd hoe je **custom number format excel** kunt toepassen door `Numbe
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Aangepast getalformaat Excel in C# – Complete Guide](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
-- [Excel-werkmap maken C# – Limiet significante cijfers Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
-- [Hoe getalformaat Excel toe te passen met Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
+- [Aangepast getalformaat Excel in C# – Complete Guide](/cells/nl/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
+- [Excel-werkmap maken C# – Limiet significante cijfers Excel](/cells/nl/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
+- [Hoe getalformaat Excel toe te passen met Aspose.Cells](/cells/nl/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)

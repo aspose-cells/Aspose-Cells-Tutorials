@@ -264,6 +264,6 @@ Boom—**parse japanese era date**가 완료되었으며, 마주칠 수 있는 �
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제들을 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells를 사용한 .NET 날짜 검증 구현 방법: 종합 가이드](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Aspose.Cells .NET을 사용해 Excel 날짜 시스템을 1904로 변경하기](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Aspose.Cells for Java를 사용해 사용자 정의 날짜 형식으로 Excel을 PDF로 효율적으로 변환하기](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Aspose.Cells를 사용한 .NET 날짜 검증 구현 방법: 종합 가이드](/cells/ko/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Aspose.Cells .NET을 사용해 Excel 날짜 시스템을 1904로 변경하기](/cells/ko/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Aspose.Cells for Java를 사용해 사용자 정의 날짜 형식으로 Excel을 PDF로 효율적으로 변환하기](/cells/ko/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

@@ -198,6 +198,6 @@ Nästa steg, utforska relaterade ämnen såsom **konvertera Excel till PowerPoin
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar Excel till PowerPoint med Aspose.Cells för .NET: En komplett guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Hur man kopierar pivottabell i C# – Konvertera Excel till PPTX, kopiera område & gör textruta](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Hur man sparar Excel‑filer i flera format med Aspose.Cells .NET (2023‑guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Hur man konverterar Excel till PowerPoint med Aspose.Cells för .NET: En komplett guide](/cells/sv/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hur man kopierar pivottabell i C# – Konvertera Excel till PPTX, kopiera område & gör textruta](/cells/sv/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Hur man sparar Excel‑filer i flera format med Aspose.Cells .NET (2023‑guide)](/cells/sv/net/workbook-operations/aspose-cells-net-save-excel-formats/)

@@ -242,6 +242,6 @@ Farklı veri kaynakları (JSON, XML veya bir veritabanı) ile denemeler yapın v
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve konuyla yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Create excel workbook and save it to file in C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
+- [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/tr/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/tr/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Create excel workbook and save it to file in C#](/cells/tr/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)

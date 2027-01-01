@@ -257,6 +257,6 @@ Después de ejecutar el programa, abre `GeneratedReport.xlsx`. Deberías ver:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Aspose Cells Smart Markers: Load Excel Template & Generate Excel from Template](/cells/english/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/)
-- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Aspose Cells Smart Markers: Generate Excel from Model in C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
+- [Aspose Cells Smart Markers: Load Excel Template & Generate Excel from Template](/cells/es/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/)
+- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/es/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Aspose Cells Smart Markers: Generate Excel from Model in C#](/cells/es/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)

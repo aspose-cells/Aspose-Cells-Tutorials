@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Készíts duplikált részletes munkalapokat Excelben C#-val. Tanuld meg,
   hogyan generálj több munkalapot, és építs jelentést táblázatokból egyetlen futtatás
   során.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -306,6 +306,6 @@ namespace ExcelDetailSheetsDemo
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan nevezze el automatikusan a lapokat – Több lap generálása C#‑ban](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
-- [Hogyan hozzunk létre munkalapokat – Lépésről‑lépésre útmutató dinamikus Excel generáláshoz](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
-- [Hogyan generáljunk Excel jelentést C#‑ban – Teljes útmutató a SmartMarker használatával](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [Hogyan nevezze el automatikusan a lapokat – Több lap generálása C#‑ban](/cells/hu/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
+- [Hogyan hozzunk létre munkalapokat – Lépésről‑lépésre útmutató dinamikus Excel generáláshoz](/cells/hu/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
+- [Hogyan generáljunk Excel jelentést C#‑ban – Teljes útmutató a SmartMarker használatával](/cells/hu/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)

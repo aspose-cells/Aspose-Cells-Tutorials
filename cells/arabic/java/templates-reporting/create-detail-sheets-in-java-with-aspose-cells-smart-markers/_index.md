@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: إنشاء أوراق تفصيلية في Java باستخدام علامات Aspose.Cells الذكية. تعلّم
   كيفية إنشاء أوراق العمل في Java، وتعيين اسم الورقة من حقل، ومعالجة مصدر البيانات
   بكفاءة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -236,6 +236,6 @@ String safeName = ("Order_" + orderId).replaceAll("[\\\\/:*?\\[\\]]", "_");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [إنشاء مخططات ديناميكية باستخدام العلامات الذكية في Aspose.Cells لـ Java | دليل خطوة بخطوة](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [إنشاء والوصول إلى أوراق Excel، إضافة إشارات PDF باستخدام Aspose.Cells لـ Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [كيفية إنشاء ودمج ملفات Excel باستخدام Aspose.Cells لـ Java | دليل كامل](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [إنشاء مخططات ديناميكية باستخدام العلامات الذكية في Aspose.Cells لـ Java | دليل خطوة بخطوة](/cells/ar/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
+- [إنشاء والوصول إلى أوراق Excel، إضافة إشارات PDF باستخدام Aspose.Cells لـ Java](/cells/ar/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [كيفية إنشاء ودمج ملفات Excel باستخدام Aspose.Cells لـ Java | دليل كامل](/cells/ar/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

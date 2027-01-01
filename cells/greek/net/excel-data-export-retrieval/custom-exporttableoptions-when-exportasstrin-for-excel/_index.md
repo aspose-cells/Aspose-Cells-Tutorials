@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Προσαρμοσμένες επιλογές ExportTableOptions όταν το ExportAsStrin σας
   επιτρέπει να εξάγετε δεδομένα Excel ως συμβολοσειρές σε C#. Ακολουθήστε τον οδηγό
   βήμα‑βήμα για να διαμορφώσετε και να εκτελέσετε την εξαγωγή.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -140,6 +140,6 @@ foreach (DataRow row in dataTable.Rows)
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/el/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Export Custom Properties Excel Pdf Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

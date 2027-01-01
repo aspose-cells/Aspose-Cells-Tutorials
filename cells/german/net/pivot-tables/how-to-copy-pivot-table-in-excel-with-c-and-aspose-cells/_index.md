@@ -248,6 +248,6 @@ Bereit für den nächsten Schritt? Versuchen Sie, den kopierten Pivot programmge
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
-- [Pivot‑Tabelle in C# kopieren – Vollständige Schritt‑für‑Schritt‑Anleitung](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Neue Excel‑Arbeitsmappe erstellen – Pivot‑Tabelle kopieren & duplizieren](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Zeilen in Excel kopieren – Pivot‑Tabelle beim Duplizieren von Zeilen erhalten](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
+- [Pivot‑Tabelle in C# kopieren – Vollständige Schritt‑für‑Schritt‑Anleitung](/cells/de/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Neue Excel‑Arbeitsmappe erstellen – Pivot‑Tabelle kopieren & duplizieren](/cells/de/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Zeilen in Excel kopieren – Pivot‑Tabelle beim Duplizieren von Zeilen erhalten](/cells/de/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)

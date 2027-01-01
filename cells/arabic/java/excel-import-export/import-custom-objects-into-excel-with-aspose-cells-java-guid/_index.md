@@ -185,6 +185,6 @@ System.out.println("Workbook saved to: " + outputPath);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Import Custom Objects into Merged Excel Cells Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
-- [Import ArrayList Data into Excel with Aspose.Cells for Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
-- [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/english/java/import-export/)
+- [Import Custom Objects into Merged Excel Cells Using Aspose.Cells for Java: A Comprehensive Guide](/cells/ar/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
+- [Import ArrayList Data into Excel with Aspose.Cells for Java](/cells/ar/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
+- [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/ar/java/import-export/)

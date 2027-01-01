@@ -186,6 +186,6 @@ Happy coding!
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Save Workbook as CSV – Complete Guide to Export Excel to CSV with Controlled](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
-- [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Save Workbook as CSV – Complete Guide to Export Excel to CSV with Controlled](/cells/ar/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
+- [Save workbook as CSV in C# – Export Excel to CSV](/cells/ar/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/ar/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

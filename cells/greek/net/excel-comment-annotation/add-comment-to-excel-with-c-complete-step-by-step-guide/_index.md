@@ -301,6 +301,6 @@ A: Στην πράξη, το Excel υποστηρίζει σχόλια έως 32
 
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
-- [Προσθήκη σχολίου με εικόνα στο Excel](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
-- [Προσθήκη εικόνας σε σχόλιο Excel με Aspose.Cells για Java: Ολοκληρωμένος οδηγός](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Προσθήκη σχολίου με εικόνα Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
+- [Προσθήκη σχολίου με εικόνα στο Excel](/cells/el/net/excel-comment-annotation/add-comment-with-image-excel/)
+- [Προσθήκη εικόνας σε σχόλιο Excel με Aspose.Cells για Java: Ολοκληρωμένος οδηγός](/cells/el/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Προσθήκη σχολίου με εικόνα Excel](/cells/el/net/excel-comment-annotation/add-comment-with-image-excel/)

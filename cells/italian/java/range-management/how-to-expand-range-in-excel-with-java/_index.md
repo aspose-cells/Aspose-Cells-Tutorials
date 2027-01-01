@@ -173,5 +173,5 @@ Sentiti libero di sperimentare con diversi intervalli di origine, conteggi di co
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to use expand function in Java Excel processing](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
-- [How to Use Expand in Java – Complete Excel Guide](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
+- [How to use expand function in Java Excel processing](/cells/it/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
+- [How to Use Expand in Java – Complete Excel Guide](/cells/it/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)

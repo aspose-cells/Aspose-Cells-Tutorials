@@ -202,6 +202,6 @@ Chúc lập trình vui vẻ, và hy vọng các bảng tính của bạn luôn k
 
 ## Bạn nên học gì tiếp theo?
 
-- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Export XML Data from Excel using Aspose.Cells in Java: Step-by-Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [How to Retrieve Data from Excel Cells Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
+- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/vi/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Export XML Data from Excel using Aspose.Cells in Java: Step-by-Step Guide](/cells/vi/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [How to Retrieve Data from Excel Cells Using Aspose.Cells Java: A Comprehensive Guide](/cells/vi/java/cell-operations/aspose-cells-java-data-retrieval-excel/)

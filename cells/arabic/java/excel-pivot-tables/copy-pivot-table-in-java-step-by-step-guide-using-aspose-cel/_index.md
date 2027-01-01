@@ -192,6 +192,6 @@ workbook.save("YOUR_DIRECTORY/FullCopy.xlsx");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحديث مصدر جدول محوري في Excel باستخدام Aspose.Cells لـ Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [كيفية تحديث مصدر جدول محوري في Excel باستخدام Aspose.Cells لـ Java: دليل شامل](/cells/ar/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [معالجة جدول محوري في Excel باستخدام Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [إنشاء مصنف Excel جديد – نسخ وتكرار جدول محوري](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [إنشاء مصنف Excel جديد – نسخ وتكرار جدول محوري](/cells/ar/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)

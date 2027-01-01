@@ -210,6 +210,6 @@ Voel je vrij om een reactie achter te laten als je ergens tegenaan loopt, of dee
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel naar PowerPoint converteren met Aspose.Cells voor .NET: Een complete gids](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Hoe tekstvakken toe te voegen en te benaderen in Excel met Aspose.Cells .NET | Stapsgewijze gids](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Hoe Excel‑bestanden te exporteren in .NET met Aspose.Cells: Een uitgebreide gids](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Hoe Excel naar PowerPoint converteren met Aspose.Cells voor .NET: Een complete gids](/cells/nl/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hoe tekstvakken toe te voegen en te benaderen in Excel met Aspose.Cells .NET | Stapsgewijze gids](/cells/nl/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Hoe Excel‑bestanden te exporteren in .NET met Aspose.Cells: Een uitgebreide gids](/cells/nl/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)

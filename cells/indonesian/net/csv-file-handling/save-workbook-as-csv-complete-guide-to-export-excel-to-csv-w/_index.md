@@ -201,4 +201,4 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Muat Simpan Excel CSV Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Muat Simpan Excel CSV Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Muat Simpan Excel CSV Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Muat Simpan Excel CSV Aspose Cells .NET](/cells/id/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

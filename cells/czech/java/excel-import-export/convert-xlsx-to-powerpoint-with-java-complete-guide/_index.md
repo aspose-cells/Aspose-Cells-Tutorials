@@ -259,6 +259,6 @@ Neváhejte experimentovat s kódem, upravovat možnosti uložení a sdílet své
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy v vašich projektech.
 
-- [Jak převést Excel do PDF v Javě pomocí Aspose.Cells: krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Převod Excel do formátu XPS pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [Převod Excel do HTML pomocí Aspose.Cells Java: krok za krokem](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Jak převést Excel do PDF v Javě pomocí Aspose.Cells: krok za krokem](/cells/cs/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Převod Excel do formátu XPS pomocí Aspose.Cells pro Java: krok za krokem](/cells/cs/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [Převod Excel do HTML pomocí Aspose.Cells Java: krok za krokem](/cells/cs/java/workbook-operations/excel-to-html-aspose-cells-java/)

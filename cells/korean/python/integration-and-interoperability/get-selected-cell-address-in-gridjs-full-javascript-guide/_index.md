@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: GridJs를 사용하여 JavaScript로 선택한 셀 주소를 가져오고, 그리드 셀 값을 업데이트하며, 입력 값을 읽는 방법을
   배워보세요. 단계별 코드와 팁.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value
@@ -289,6 +289,6 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 작동 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [전체 Excel 범위에 대한 주소, 셀 수, 오프셋 가져오기](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [전체 Excel 범위에 대한 주소 셀 수 및 오프셋 가져오기](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [전체 Excel 범위에 대한 주소 셀 수 및 오프셋 가져오기](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [전체 Excel 범위에 대한 주소, 셀 수, 오프셋 가져오기](/cells/ko/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [전체 Excel 범위에 대한 주소 셀 수 및 오프셋 가져오기](/cells/ko/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [전체 Excel 범위에 대한 주소 셀 수 및 오프셋 가져오기](/cells/ko/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

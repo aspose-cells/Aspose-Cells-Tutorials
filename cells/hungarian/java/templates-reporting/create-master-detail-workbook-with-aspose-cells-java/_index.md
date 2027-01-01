@@ -198,6 +198,6 @@ A **master‑detail** koncepció...
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tovább építik a jelen útmutatóban bemutatott technikákra. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy mesteri szintre emeld az API használatát, és alternatív megvalósítási módokat is felfedezhess saját projektjeidben.
 
-- [Excel munkafüzet létrehozása Aspose.Cells Java‑val: Lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Mesteri Excel fájlkezelés Aspose.Cells for Java segítségével | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Excel exportálása HTML‑be Aspose.Cells Java‑val | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Excel munkafüzet létrehozása Aspose.Cells Java‑val: Lépésről‑lépésre útmutató](/cells/hu/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Mesteri Excel fájlkezelés Aspose.Cells for Java segítségével | Munkafüzet műveletek útmutató](/cells/hu/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Excel exportálása HTML‑be Aspose.Cells Java‑val | Munkafüzet műveletek útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)

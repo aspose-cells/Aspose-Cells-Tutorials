@@ -226,6 +226,6 @@ cells.get("C1").setFormula("=COT(RADIANS(30))"); // cot(30°) ≈ 1.732
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-- [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [How to Use Excel IF Function](/cells/ru/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/ru/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/ru/net/formulas-functions/specify-language-excel-aspose-cells-net/)

@@ -289,6 +289,6 @@ Masih ada pertanyaan? Tinggalkan komentar, atau jelajahi tutorial berikutnya ten
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menggabungkan dan Mengubah Nama Lembar Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Cara Menghapus Lembar Kerja Excel berdasarkan Nama Menggunakan Aspose.Cells di .NET untuk Manajemen File Efisien](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [Cara Menyesuaikan Nama Tab Lembar Tunggal di HTML Menggunakan Aspose.Cells untuk .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [Cara Menggabungkan dan Mengubah Nama Lembar Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah](/cells/id/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Cara Menghapus Lembar Kerja Excel berdasarkan Nama Menggunakan Aspose.Cells di .NET untuk Manajemen File Efisien](/cells/id/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [Cara Menyesuaikan Nama Tab Lembar Tunggal di HTML Menggunakan Aspose.Cells untuk .NET](/cells/id/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

@@ -207,6 +207,6 @@ public class ExportPivotTableExample {
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells for Java를 사용하여 Excel에서 피벗 테이블 만드는 방법: 종합 가이드](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Aspose.Cells Java를 활용한 Excel 피벗 테이블 조작: 종합 가이드](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Aspose.Cells for Java로 Excel 피벗 테이블 소스 업데이트하는 방법: 종합 가이드](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용하여 Excel에서 피벗 테이블 만드는 방법: 종합 가이드](/cells/ko/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Aspose.Cells Java를 활용한 Excel 피벗 테이블 조작: 종합 가이드](/cells/ko/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Aspose.Cells for Java로 Excel 피벗 테이블 소스 업데이트하는 방법: 종합 가이드](/cells/ko/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

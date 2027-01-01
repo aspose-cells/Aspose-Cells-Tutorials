@@ -288,6 +288,6 @@ Masz pytania dotyczące przypadków brzegowych, takich jak dane wielojęzyczne l
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Załaduj CSV i wyeksportuj do JSON przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Załaduj CSV i wyeksportuj do JSON przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/pl/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Eksportuj Excel CSV puste wiersze Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Eksportuj Excel CSV puste wiersze Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Eksportuj Excel CSV puste wiersze Aspose Cells Net](/cells/pl/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

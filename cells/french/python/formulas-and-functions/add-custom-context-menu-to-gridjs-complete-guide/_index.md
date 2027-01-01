@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Ajoutez un menu contextuel personnalisé à GridJs et exportez la grille
   au format CSV avec un blob de fichier CSV téléchargeable. Suivez ce tutoriel étape
   par étape pour un exemple complet fonctionnel.
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

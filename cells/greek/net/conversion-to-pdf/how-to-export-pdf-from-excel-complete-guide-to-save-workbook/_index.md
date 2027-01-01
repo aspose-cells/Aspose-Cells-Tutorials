@@ -227,6 +227,6 @@ PDF successfully created at output/compatible.pdf
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε το Excel σε PDF/A Χρησιμοποιώντας το Aspose.Cells για .NET (Πλήρης Οδηγός)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Πώς να Αποθηκεύσετε Συγκεκριμένες Σελίδες ενός Αρχείου Excel ως PDF Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Πώς να Βελτιστοποιήσετε το Μέγεθος Αρχείου Excel σε PDF Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
+- [Πώς να Μετατρέψετε το Excel σε PDF/A Χρησιμοποιώντας το Aspose.Cells για .NET (Πλήρης Οδηγός)](/cells/el/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Πώς να Αποθηκεύσετε Συγκεκριμένες Σελίδες ενός Αρχείου Excel ως PDF Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/el/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Πώς να Βελτιστοποιήσετε το Μέγεθος Αρχείου Excel σε PDF Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/el/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)

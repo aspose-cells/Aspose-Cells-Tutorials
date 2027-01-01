@@ -191,6 +191,6 @@ Des questions ou envie de partager un cas d’utilisation intéressant ? Laiss
 
 ## Tutoriels associés
 
-- [Excel Automation&#58; Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel Automation&#58; Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/fr/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/fr/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/fr/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

@@ -181,6 +181,6 @@ Buona programmazione, e sentiti libero di sperimentare variazioni per adattarle 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come copiare un intervallo e preservare una tabella pivot in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Come copiare una tabella pivot tra fogli di lavoro in Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
-- [Come copiare una tabella pivot in una nuova cartella di lavoro in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
+- [Come copiare un intervallo e preservare una tabella pivot in Java](/cells/it/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Come copiare una tabella pivot tra fogli di lavoro in Java](/cells/it/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Come copiare una tabella pivot in una nuova cartella di lavoro in Java](/cells/it/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)

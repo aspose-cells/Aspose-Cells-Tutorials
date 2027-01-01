@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: 在 ExportAsStrin 时，自定义 ExportTableOptions 可让您在 C# 中将 Excel 数据导出为字符串。请按照分步指南配置并运行导出。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -133,6 +133,6 @@ foreach (DataRow row in dataTable.Rows)
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/zh/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Export Custom Properties Excel Pdf Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

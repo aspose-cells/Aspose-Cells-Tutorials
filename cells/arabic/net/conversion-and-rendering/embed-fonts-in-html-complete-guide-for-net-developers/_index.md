@@ -230,6 +230,6 @@ foreach (var docPath in docs)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Efficiently Convert Excel to HTML Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-- [Convert Excel to HTML with Enhanced Presentation Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
-- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Efficiently Convert Excel to HTML Using Aspose.Cells for Java: A Comprehensive Guide](/cells/ar/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Convert Excel to HTML with Enhanced Presentation Using Aspose.Cells in .NET](/cells/ar/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
+- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/ar/java/workbook-operations/convert-excel-html-aspose-cells-java/)

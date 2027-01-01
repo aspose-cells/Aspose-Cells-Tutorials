@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: 피벗을 유지하면서 Java에서 피벗 테이블을 복사하고, Excel을 PPTX로 내보내며, Excel 자동 필터를 비활성화하고,
   JSON 배열에 스마트 마커를 사용하는 전체 단계별 가이드.
-draft: false
 keywords:
 - copy pivot table
 - preserve pivot table

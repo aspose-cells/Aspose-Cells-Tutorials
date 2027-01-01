@@ -252,6 +252,6 @@ C# で **how to copy pivot table** を実現する方法を解説しました。
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用したピボットテーブルのデータソース変更方法 | データ分析ガイド](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel ピボットテーブルの互換性管理方法 | データ分析ガイド](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Aspose.Cells for .NET で Excel にピボットテーブルを作成する](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Aspose.Cells for .NET を使用したピボットテーブルのデータソース変更方法 | データ分析ガイド](/cells/ja/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel ピボットテーブルの互換性管理方法 | データ分析ガイド](/cells/ja/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Aspose.Cells for .NET で Excel にピボットテーブルを作成する](/cells/ja/net/pivot-tables/create-pivot-table/)

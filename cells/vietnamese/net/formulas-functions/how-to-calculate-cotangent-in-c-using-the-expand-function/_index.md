@@ -234,6 +234,6 @@ Hãy tự do thử nghiệm các hàm toán học khác (`SIN`, `COS`, `TAN`, `C
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tính Cotangent trong Excel với C# – Hướng dẫn từng bước](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
-- [Cách đánh giá công thức trong C# – Hướng dẫn đầy đủ Aspose.Cells](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
-- [Cách mở rộng mảng trong C# với Aspose.Cells – Hướng dẫn từng bước](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [Cách tính Cotangent trong Excel với C# – Hướng dẫn từng bước](/cells/vi/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
+- [Cách đánh giá công thức trong C# – Hướng dẫn đầy đủ Aspose.Cells](/cells/vi/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
+- [Cách mở rộng mảng trong C# với Aspose.Cells – Hướng dẫn từng bước](/cells/vi/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

@@ -202,6 +202,6 @@ Lycka till med kodningen, och må dina kalkylblad alltid vara felfria!
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur man exporterar Excel‑data till HTML5 med Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Exportera XML‑data från Excel med Aspose.Cells i Java: Steg‑för‑steg‑guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [Hur man hämtar data från Excel‑celler med Aspose.Cells Java: En omfattande guide](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
+- [Hur man exporterar Excel‑data till HTML5 med Aspose.Cells Java](/cells/sv/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Exportera XML‑data från Excel med Aspose.Cells i Java: Steg‑för‑steg‑guide](/cells/sv/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [Hur man hämtar data från Excel‑celler med Aspose.Cells Java: En omfattande guide](/cells/sv/java/cell-operations/aspose-cells-java-data-retrieval-excel/)

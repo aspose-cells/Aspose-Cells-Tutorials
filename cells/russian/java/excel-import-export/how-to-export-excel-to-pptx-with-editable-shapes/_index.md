@@ -230,6 +230,6 @@ workbook.save("Converted.pdf", SaveFormat.PDF);
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как установить область печати в Excel и экспортировать в PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
-- [Конвертировать Excel в PowerPoint и установить область печати](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
-- [Установить область печати в Excel и экспортировать в PowerPoint – пошаговое руководство](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Как установить область печати в Excel и экспортировать в PowerPoint](/cells/ru/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
+- [Конвертировать Excel в PowerPoint и установить область печати](/cells/ru/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
+- [Установить область печати в Excel и экспортировать в PowerPoint – пошаговое руководство](/cells/ru/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)

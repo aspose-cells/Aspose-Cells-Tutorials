@@ -218,6 +218,6 @@ Microsoft.Office.Interop.Excel の COM インタープロを使用すること�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C#でExcelの行を削除する方法 – テーブルヘッダーを保護](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
-- [Aspose.Cells を使用して Excel テーブルの行を削除しながら保持する方法](/cells/english/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
-- [C#で Excel ファイルをロード – 行を削除し特定の行を除去する方法](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- C#でExcelの行を削除する方法 – テーブルヘッダーを保護
+- [Aspose.Cells を使用して Excel テーブルの行を削除しながら保持する方法](/cells/ja/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
+- [C#で Excel ファイルをロード – 行を削除し特定の行を除去する方法](/cells/ja/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)

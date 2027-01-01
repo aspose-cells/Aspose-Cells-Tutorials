@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Maak een dynamische array met Python en de SEQUENCE-functie in Excel.
   Leer de formule‑resultaten lezen, Excel‑formules opnieuw berekenen en bekijk een
   voorbeeld van de Excel SEQUENCE‑functie.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel
@@ -208,6 +208,6 @@ Heb je vragen of wil je delen hoe je dit patroon hebt uitgebreid? Laat een react
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Gegevens verwerken met Array‑functie in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-- [Dynamische lijndiagrammen maken in Excel met Aspose.Cells voor .NET: Een stap‑voor‑stap gids](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [Dynamische Excel‑grafieken maken met Aspose.Cells Java: Een uitgebreide gids voor ontwikkelaars](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
+- [Gegevens verwerken met Array‑functie in Excel](/cells/nl/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Dynamische lijndiagrammen maken in Excel met Aspose.Cells voor .NET: Een stap‑voor‑stap gids](/cells/nl/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [Dynamische Excel‑grafieken maken met Aspose.Cells Java: Een uitgebreide gids voor ontwikkelaars](/cells/nl/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)

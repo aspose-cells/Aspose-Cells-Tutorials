@@ -205,6 +205,6 @@ Tiếp theo, hãy khám phá các chủ đề liên quan như **xuất biểu đ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có mã mẫu hoàn chỉnh và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Chuyển Đổi Excel sang PowerPoint Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Toàn Diện](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Cách Thêm và Truy Cập Hộp Văn Bản trong Excel bằng Aspose.Cells .NET | Hướng Dẫn Từng Bước](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Cách Chuyển Đổi Các Sheet Excel thành Hình Ảnh Sử Dụng Aspose.Cells .NET (Hướng Dẫn Từng Bước)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Cách Chuyển Đổi Excel sang PowerPoint Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Toàn Diện](/cells/vi/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Cách Thêm và Truy Cập Hộp Văn Bản trong Excel bằng Aspose.Cells .NET | Hướng Dẫn Từng Bước](/cells/vi/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Cách Chuyển Đổi Các Sheet Excel thành Hình Ảnh Sử Dụng Aspose.Cells .NET (Hướng Dẫn Từng Bước)](/cells/vi/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

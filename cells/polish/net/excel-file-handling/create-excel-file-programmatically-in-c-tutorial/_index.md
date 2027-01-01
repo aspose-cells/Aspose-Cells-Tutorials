@@ -197,6 +197,6 @@ Te cztery kroki tworzą wielokrotnego użytku wzorzec dla każdego scenariusza, 
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, pomagając opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Jak zapisać wybrane strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Jak zapisać wybrane strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells dla Java](/cells/pl/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

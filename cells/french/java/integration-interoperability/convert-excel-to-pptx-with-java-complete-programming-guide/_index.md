@@ -215,6 +215,6 @@ Vous avez une variante à partager ? Laissez un commentaire, ou expérimentez 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment convertir les graphiques Excel en SVG avec Aspose.Cells en Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Comment créer et configurer des zones de texte dans Excel avec Aspose.Cells Java pour une présentation de données améliorée](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Comment créer et enregistrer un classeur Excel en SVG avec Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Comment convertir les graphiques Excel en SVG avec Aspose.Cells en Java](/cells/fr/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Comment créer et configurer des zones de texte dans Excel avec Aspose.Cells Java pour une présentation de données améliorée](/cells/fr/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Comment créer et enregistrer un classeur Excel en SVG avec Aspose.Cells for Java](/cells/fr/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

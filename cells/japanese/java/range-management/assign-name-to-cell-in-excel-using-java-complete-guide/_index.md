@@ -208,6 +208,6 @@ In this guide we
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.Cells for Java を使用した Excel セル名をインデックスに変換する方法：ステップバイステップガイド](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Aspose.Cells for Java でワークブックセル操作をマスターする：Excel 自動化の完全ガイド](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-- [Aspose.Cells Java を使用した Excel ワークブックとセルのイテレーション：開発者向けガイド](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
+- [Aspose.Cells for Java を使用した Excel セル名をインデックスに変換する方法：ステップバイステップガイド](/cells/ja/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Aspose.Cells for Java でワークブックセル操作をマスターする：Excel 自動化の完全ガイド](/cells/ja/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Aspose.Cells Java を使用した Excel ワークブックとセルのイテレーション：開発者向けガイド](/cells/ja/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)

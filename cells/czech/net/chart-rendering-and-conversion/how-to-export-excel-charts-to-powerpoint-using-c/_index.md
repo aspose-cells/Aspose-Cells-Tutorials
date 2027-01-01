@@ -219,6 +219,6 @@ Neváhejte experimentovat s volitelnými nastaveními uvedenými výše a začle
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Export grafu z Excelu do PowerPointu s C# – kompletní průvodce Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
-- [Jak exportovat Excel do PowerPointu s C# – kompletní průvodce](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-- [Jak exportovat tvary z Excelu do PowerPointu – kompletní průvodce](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
+- [Export grafu z Excelu do PowerPointu s C# – kompletní průvodce Aspose.Cells](/cells/cs/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
+- [Jak exportovat Excel do PowerPointu s C# – kompletní průvodce](/cells/cs/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
+- [Jak exportovat tvary z Excelu do PowerPointu – kompletní průvodce](/cells/cs/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)

@@ -200,6 +200,6 @@ Ezután fedezze fel a kapcsolódó témákat, például **Excel konvertálása P
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthassa a további API‑funkciókat, és alternatív megvalósítási megközelítéseket fedezzen fel saját projektjeiben.
 
-- [Hogyan konvertáljuk az Excelt PowerPointre Aspose.Cells for .NET használatával: Teljes útmutató](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Hogyan másoljuk a Pivot táblát C#‑ban – Excel konvertálása PPTX‑re, tartomány másolása és szövegdoboz létrehozása](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Hogyan mentsünk Excel fájlokat több formátumban Aspose.Cells .NET használatával (2023-as útmutató)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Hogyan konvertáljuk az Excelt PowerPointre Aspose.Cells for .NET használatával: Teljes útmutató](/cells/hu/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hogyan másoljuk a Pivot táblát C#‑ban – Excel konvertálása PPTX‑re, tartomány másolása és szövegdoboz létrehozása](/cells/hu/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Hogyan mentsünk Excel fájlokat több formátumban Aspose.Cells .NET használatával (2023-as útmutató)](/cells/hu/net/workbook-operations/aspose-cells-net-save-excel-formats/)

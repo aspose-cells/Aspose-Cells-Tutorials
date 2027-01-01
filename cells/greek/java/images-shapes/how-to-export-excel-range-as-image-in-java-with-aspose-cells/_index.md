@@ -248,6 +248,6 @@ System.out.println("Image height: " + img.getHeight() + " px");
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Πώς να δημιουργήσετε γράφημα Excel με γραμμή τάσης και να το εξάγετε ως εικόνα χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Εξαγωγή κελιών Excel ως εικόνα χρησιμοποιώντας Aspose.Cells .NET: Οδηγός βήμα‑βήμα](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/el/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Πώς να δημιουργήσετε γράφημα Excel με γραμμή τάσης και να το εξάγετε ως εικόνα χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/advanced-excel-charts/trendline-analysis/)
+- [Εξαγωγή κελιών Excel ως εικόνα χρησιμοποιώντας Aspose.Cells .NET: Οδηγός βήμα‑βήμα](/cells/el/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

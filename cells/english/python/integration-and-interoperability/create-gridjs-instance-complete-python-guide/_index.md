@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Create GridJs instance in Python with custom modal settings. Learn how
   to bind a worksheet, configure the modal, and output client JSON.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal
@@ -243,6 +243,6 @@ Give it a spin, tweak the modal dimensions, swap the worksheet for a real databa
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Create a Custom Size Chart PDF with Aspose.Cells .NET: Step‑by‑Step Guide](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
-- [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Create a Custom Size Chart PDF with Aspose.Cells .NET: Step‑by‑Step Guide](/cells/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
+- [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

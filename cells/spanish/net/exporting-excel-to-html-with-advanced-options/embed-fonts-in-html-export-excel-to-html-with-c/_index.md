@@ -236,6 +236,6 @@ Ahora dispones de una solución completa, lista para copiar y pegar, para **inse
 
 ## Tutoriales relacionados
 
-- [Convertir Excel a HTML en Java usando Aspose.Cells: Guía paso a paso](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Exportar Excel a HTML usando Aspose.Cells Java: Guía paso a paso](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Convertir Excel a HTML con tooltips usando Aspose.Cells Java: Guía completa](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Convertir Excel a HTML en Java usando Aspose.Cells: Guía paso a paso](/cells/es/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Exportar Excel a HTML usando Aspose.Cells Java: Guía paso a paso](/cells/es/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Convertir Excel a HTML con tooltips usando Aspose.Cells Java: Guía completa](/cells/es/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

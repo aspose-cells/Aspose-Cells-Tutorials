@@ -188,6 +188,6 @@ Agora você sabe **como expandir array** no Excel usando Aspose.Cells, aproveita
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar workbook Excel C# com uma fórmula de array dinâmico](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
-- [Como expandir array no Excel e preencher um modelo](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-- [Como Expandir Array em C# com Aspose.Cells – Guia passo a passo](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [Como criar workbook Excel C# com uma fórmula de array dinâmico](/cells/pt/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
+- [Como expandir array no Excel e preencher um modelo](/cells/pt/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [Como Expandir Array em C# com Aspose.Cells – Guia passo a passo](/cells/pt/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

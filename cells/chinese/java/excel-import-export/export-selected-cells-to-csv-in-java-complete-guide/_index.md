@@ -189,6 +189,6 @@ public class CsvExportExample {
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [使用 Aspose.Cells for .NET 将 Excel 导出为带空行的 CSV](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [使用 Aspose Cells Net 导出 Excel CSV 空白行](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [如何使用 Aspose.Cells for Java 将自定义 Excel 属性导出为 PDF](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [使用 Aspose.Cells for .NET 将 Excel 导出为带空行的 CSV](/cells/zh/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [使用 Aspose Cells Net 导出 Excel CSV 空白行](/cells/zh/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [如何使用 Aspose.Cells for Java 将自定义 Excel 属性导出为 PDF](/cells/zh/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

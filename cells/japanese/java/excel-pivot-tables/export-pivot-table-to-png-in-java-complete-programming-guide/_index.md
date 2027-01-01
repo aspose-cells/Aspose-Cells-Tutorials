@@ -246,6 +246,6 @@ public class PivotTableExporter {
 
 以下のチュートリアルは、本ガイドで示した手法に基づく、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加のAPI機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for JavaでExcelピボットテーブルのソースを更新する方法：包括的ガイド](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Aspose.Cells for JavaでExcelピボットテーブルのスタイリングと保存を自動化する方法：包括的ガイド](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-- [Aspose.Cells JavaでExcelピボットテーブルを操作する方法：包括的ガイド](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Aspose.Cells for JavaでExcelピボットテーブルのソースを更新する方法：包括的ガイド](/cells/ja/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Aspose.Cells for JavaでExcelピボットテーブルのスタイリングと保存を自動化する方法：包括的ガイド](/cells/ja/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Aspose.Cells JavaでExcelピボットテーブルを操作する方法：包括的ガイド](/cells/ja/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

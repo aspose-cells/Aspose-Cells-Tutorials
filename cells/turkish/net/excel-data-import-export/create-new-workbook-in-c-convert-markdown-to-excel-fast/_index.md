@@ -282,6 +282,6 @@ class MarkdownToExcel
 
 ## İlgili Öğreticiler
 
-- [Aspose.Cells .NET ile Excel Çalışma Kitapları Oluşturma ve Yapılandırma: Adım Adım Kılavuz](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose.Cells .NET ile Excel'i Markdown'a Dönüştürme: Kapsamlı Rehber](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel'e Dizi Aktarma: Adım Adım Kılavuz](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Aspose.Cells .NET ile Excel Çalışma Kitapları Oluşturma ve Yapılandırma: Adım Adım Kılavuz](/cells/tr/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose.Cells .NET ile Excel'i Markdown'a Dönüştürme: Kapsamlı Rehber](/cells/tr/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel'e Dizi Aktarma: Adım Adım Kılavuz](/cells/tr/net/import-export/import-arrays-excel-aspose-cells-net/)

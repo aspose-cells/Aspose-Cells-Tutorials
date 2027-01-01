@@ -181,6 +181,6 @@ Vous savez maintenant **comment intégrer des polices** lorsque vous **exportez 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment intégrer des polices lors de la conversion d'Excel en PDF – Guide complet](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-- [Comment intégrer des polices lors de la conversion d'Excel en PDF – Guide étape par étape](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-- [Comment exporter un PDF depuis Excel – Guide complet pour enregistrer le classeur en PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Comment intégrer des polices lors de la conversion d'Excel en PDF – Guide complet](/cells/fr/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Comment intégrer des polices lors de la conversion d'Excel en PDF – Guide étape par étape](/cells/fr/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [Comment exporter un PDF depuis Excel – Guide complet pour enregistrer le classeur en PDF](/cells/fr/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

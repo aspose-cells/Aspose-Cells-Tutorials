@@ -223,6 +223,6 @@ Máte otázky ohledně okrajových případů nebo nasazení? Zanechte komentá�
 
 Následující tutoriály se zabývají úzce souvisejícími tématy, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak uložit konkrétní stránky Excel souboru jako PDF pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Uložit Excel sešit jako PDF s vlastními fonty pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Převést Excel na PDF s přizpůsobením sloupců v Javě pomocí Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
+- [Jak uložit konkrétní stránky Excel souboru jako PDF pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Uložit Excel sešit jako PDF s vlastními fonty pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Převést Excel na PDF s přizpůsobením sloupců v Javě pomocí Aspose.Cells](/cells/cs/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)

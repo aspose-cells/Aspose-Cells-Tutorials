@@ -224,6 +224,6 @@ Nyugodtan kísérletezz különböző adatstruktúrákkal, és oszd meg az eredm
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira építenek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [Excel munkafüzet létrehozása JSON-ból – Teljes Aspose.Cells útmutató](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Excel munkafüzet létrehozása JSON-ból – Teljes Aspose.Cells útmutató](/cells/hu/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Excel munkafüzet létrehozása és konfigurálása Aspose Cells .NET](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Excel munkafüzet létrehozása és konfigurálása Aspose Cells .NET](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Excel munkafüzet létrehozása és konfigurálása Aspose Cells .NET](/cells/hu/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

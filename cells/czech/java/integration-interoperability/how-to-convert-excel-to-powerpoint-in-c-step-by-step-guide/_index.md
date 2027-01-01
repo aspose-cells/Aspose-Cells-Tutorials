@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Rychle převádějte Excel do PowerPointu v C#. Naučte se, jak načíst soubor
   Excel v C# a exportovat jej jako PPT pomocí Aspose.Cells.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -206,6 +206,6 @@ Pokud se vám tento tutoriál líbil, zvažte přidání hvězdičky do repozit�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést Excel do PowerPoint pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Jak zabalit buňky a převést Excel do PowerPoint v C#](/cells/english/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
-- [Jak převést soubory Excel do MHTML pomocí Aspose.Cells pro .NET: Krok za krokem průvodce](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
+- [Jak převést Excel do PowerPoint pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Jak zabalit buňky a převést Excel do PowerPoint v C#](/cells/cs/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
+- [Jak převést soubory Excel do MHTML pomocí Aspose.Cells pro .NET: Krok za krokem průvodce](/cells/cs/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)

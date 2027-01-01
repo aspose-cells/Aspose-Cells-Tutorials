@@ -204,6 +204,6 @@ Aspose.Cells는 한 단계 깊이의 중첩을 별도 열로 평탄화합니다.
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Cells Java를 사용하여 Excel에 JSON 데이터 가져오기&#58; 종합 가이드](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용하여 JSON을 효율적으로 Excel에 가져오기&#58; 종합 가이드](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용하여 Excel 워크북에 행 삽입하기](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Aspose.Cells Java를 사용하여 Excel에 JSON 데이터 가져오기&#58; 종합 가이드](/cells/ko/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용하여 JSON을 효율적으로 Excel에 가져오기&#58; 종합 가이드](/cells/ko/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용하여 Excel 워크북에 행 삽입하기](/cells/ko/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)

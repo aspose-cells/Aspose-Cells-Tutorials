@@ -255,6 +255,6 @@ Sentiti libero di sperimentare: modifica l'intervallo, aggiungi slicer, o combin
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Modificare i Dati di Origine di una Tabella Pivot Usando Aspose.Cells per .NET | Guida all'Analisi dei Dati](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Come Gestire la Compatibilità delle Tabelle Pivot di Excel con Aspose.Cells per .NET | Guida all'Analisi dei Dati](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Creare una Tabella Pivot in Excel Usando Aspose.Cells per .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Come Modificare i Dati di Origine di una Tabella Pivot Usando Aspose.Cells per .NET | Guida all'Analisi dei Dati](/cells/it/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Come Gestire la Compatibilità delle Tabelle Pivot di Excel con Aspose.Cells per .NET | Guida all'Analisi dei Dati](/cells/it/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Creare una Tabella Pivot in Excel Usando Aspose.Cells per .NET](/cells/it/net/pivot-tables/create-pivot-table/)

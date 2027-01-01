@@ -256,6 +256,6 @@ Voel je vrij om te experimenteren met verschillende bron‑/doelcoördinaten, en
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel Aspose Cells .NET Kopieer Bereik Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells .NET Kopieer Bereik Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells .NET Kopieer Bereik Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells .NET Kopieer Bereik Data](/cells/nl/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells .NET Kopieer Bereik Data](/cells/nl/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells .NET Kopieer Bereik Data](/cells/nl/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

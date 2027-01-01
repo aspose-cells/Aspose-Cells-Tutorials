@@ -218,6 +218,6 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 
 В следующих учебниках рассматриваются тесно связанные темы, которые расширяют техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Set Print Area Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/ru/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Set Print Area Excel Aspose Cells Net](/cells/ru/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Set Print Area Excel Aspose Cells Net](/cells/ru/net/headers-footers/set-print-area-excel-aspose-cells-net/)

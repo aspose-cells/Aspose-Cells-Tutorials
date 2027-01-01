@@ -312,6 +312,6 @@ Running the program with a valid `.docx` yields a PDF file that:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [วิธีบันทึกหน้าที่ระบุของไฟล์ Excel เป็น PDF ด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [บันทึก Excel Workbook เป็น PDF พร้อมฟอนต์กำหนดเองโดยใช้ Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [วิธีบันทึกหน้าที่ระบุของไฟล์ Excel เป็น PDF ด้วย Aspose.Cells for .NET](/cells/th/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [บันทึก Excel Workbook เป็น PDF พร้อมฟอนต์กำหนดเองโดยใช้ Aspose.Cells for .NET](/cells/th/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/th/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

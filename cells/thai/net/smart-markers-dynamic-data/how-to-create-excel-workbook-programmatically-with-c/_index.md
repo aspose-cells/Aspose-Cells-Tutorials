@@ -225,6 +225,6 @@ namespace ExcelSmartMarkerDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ.
 
-- [สร้าง Excel workbook อย่างอัตโนมัติโดยใช้ Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [สร้าง Excel Workbook จาก JSON – คู่มือ Aspose.Cells ฉบับสมบูรณ์](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [วิธีสร้าง Workbook ด้วย Smart Markers – คู่มือ Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
+- [สร้าง Excel workbook อย่างอัตโนมัติโดยใช้ Smart Markers](/cells/th/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [สร้าง Excel Workbook จาก JSON – คู่มือ Aspose.Cells ฉบับสมบูรณ์](/cells/th/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [วิธีสร้าง Workbook ด้วย Smart Markers – คู่มือ Aspose.Cells](/cells/th/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)

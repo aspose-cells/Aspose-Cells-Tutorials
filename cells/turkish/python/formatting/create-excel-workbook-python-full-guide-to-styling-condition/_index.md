@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Python ile hücre arka plan rengini ayarlayan, hücre stilini programlı
   olarak belirleyen ve bugünün tarihini vurgulamak için koşullu biçimlendirme ekleyen
   bir Excel çalışma kitabı oluşturun.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -304,6 +304,6 @@ Aşağıda, `create_excel.py` adlı bir dosyaya koyup hemen çalıştırabilece�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı Oluşturma ve Dış Bağlantılar Ayarlama](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Hücre Biçimlendirme ve Çalışma Kitabı Yönetimini Öğrenin](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Excel Otomasyonu: Aspose.Cells for .NET Kullanarak Çalışma Kitabı Oluşturma ve ListBox Ekleme](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı Oluşturma ve Dış Bağlantılar Ayarlama](/cells/tr/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Hücre Biçimlendirme ve Çalışma Kitabı Yönetimini Öğrenin](/cells/tr/net/formatting/excel-formatting-aspose-cells-net/)
+- [Excel Otomasyonu: Aspose.Cells for .NET Kullanarak Çalışma Kitabı Oluşturma ve ListBox Ekleme](/cells/tr/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

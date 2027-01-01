@@ -220,6 +220,6 @@ Denemekten çekinmeyin, bir sorunla karşılaşırsanız aşağıya yorum bırak
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Copy Rows in Excel Using Aspose.Cells for .NET&#58; A C# Guide](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
-- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step‑by‑Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [How to Copy Rows in Excel Using Aspose.Cells for .NET&#58; A C# Guide](/cells/tr/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
+- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/tr/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step‑by‑Step Guide](/cells/tr/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

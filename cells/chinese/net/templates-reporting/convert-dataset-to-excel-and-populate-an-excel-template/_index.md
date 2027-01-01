@@ -202,6 +202,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [添加 Excel 批注 – 如何使用智能标记填充 Excel 模板](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [添加 Excel 批注 – 如何使用智能标记填充 Excel 模板](/cells/zh/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [如何加载模板并使用 SmartMarker 创建 Excel 报表](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-- [Aspose.Cells Java 的 Excel 模板与报表教程](/cells/english/java/templates-reporting/)
+- [Aspose.Cells Java 的 Excel 模板与报表教程](/cells/zh/java/templates-reporting/)

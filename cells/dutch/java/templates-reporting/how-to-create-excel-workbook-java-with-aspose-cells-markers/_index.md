@@ -226,6 +226,6 @@ Als de cel de ruwe marker‑tekst toont (`{{jsonArray:ArrayAsSingle}}`), control
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak en exporteer je Excel naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Excel-werkmap exporteren als afbeelding met Aspose.Cells for Java: Een stapsgewijze handleiding](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Hoe maak en sla je een Excel-werkmap op als SVG met Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Hoe maak en exporteer je Excel naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Excel-werkmap exporteren als afbeelding met Aspose.Cells for Java: Een stapsgewijze handleiding](/cells/nl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Hoe maak en sla je een Excel-werkmap op als SVG met Aspose.Cells for Java](/cells/nl/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

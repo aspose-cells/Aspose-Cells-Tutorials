@@ -237,6 +237,6 @@ Aynı
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java ile Excel'de Dinamik Sayfa Adları Nasıl Oluşturulur](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
-- [Şablondan Excel Oluşturma ve Tekrarlanan Sayfalar Üretme](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
-- [Excel Smart Markers ile Rapor Oluşturma – Tam Java Kılavuzu](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
+- [Java ile Excel'de Dinamik Sayfa Adları Nasıl Oluşturulur](/cells/tr/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
+- [Şablondan Excel Oluşturma ve Tekrarlanan Sayfalar Üretme](/cells/tr/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
+- [Excel Smart Markers ile Rapor Oluşturma – Tam Java Kılavuzu](/cells/tr/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)

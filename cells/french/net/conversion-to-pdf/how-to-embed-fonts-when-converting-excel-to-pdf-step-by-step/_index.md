@@ -249,6 +249,6 @@ Si ce tutoriel vous a été utile, partagez‑le, laissez un commentaire, ou exp
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Enregistrer le classeur Excel en PDF avec des polices personnalisées en utilisant Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Enregistrer le classeur Excel Pdf Polices personnalisées Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Enregistrer le classeur Excel Pdf Polices personnalisées Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Enregistrer le classeur Excel en PDF avec des polices personnalisées en utilisant Aspose.Cells for .NET](/cells/fr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Enregistrer le classeur Excel Pdf Polices personnalisées Aspose Cells Net](/cells/fr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Enregistrer le classeur Excel Pdf Polices personnalisées Aspose Cells Net](/cells/fr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

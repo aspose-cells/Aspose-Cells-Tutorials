@@ -218,6 +218,6 @@ Farklı JSON biçimleriyle deney yapın, Smart Marker seçeneklerini ayarlayın 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Çalışma Kitabı Oluşturma ve JSON'ı Excel'e Ekleme](/cells/english/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
-- [Aspose.Cells Java Kullanarak JSON Verisini Excel'e Aktarma: Kapsamlı Kılavuz](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Json Verisini Excel'e Aktarma Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Çalışma Kitabı Oluşturma ve JSON'ı Excel'e Ekleme](/cells/tr/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
+- [Aspose.Cells Java Kullanarak JSON Verisini Excel'e Aktarma: Kapsamlı Kılavuz](/cells/tr/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Json Verisini Excel'e Aktarma Aspose Cells Java](/cells/tr/java/import-export/import-json-data-excel-aspose-cells-java/)

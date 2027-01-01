@@ -189,6 +189,6 @@ Conversion successful. PowerPoint saved to: src/main/resources/Worksheet.pptx
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εξάγετε Excel σε PowerPoint – Οδηγός βήμα‑βήμα](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [Πώς να μετατρέψετε Excel σε PDF σε Java χρησιμοποιώντας Aspose.Cells: Οδηγός βήμα‑βήμα](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Πώς να εξάγετε ένα φύλλο εργασίας Excel σε PNG χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Πώς να εξάγετε Excel σε PowerPoint – Οδηγός βήμα‑βήμα](/cells/el/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [Πώς να μετατρέψετε Excel σε PDF σε Java χρησιμοποιώντας Aspose.Cells: Οδηγός βήμα‑βήμα](/cells/el/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Πώς να εξάγετε ένα φύλλο εργασίας Excel σε PNG χρησιμοποιώντας Aspose.Cells Java](/cells/el/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: C#'ta Excel şablonunu yükleyerek veri doldurun ve Smart Markers ile birden
   fazla sayfa oluşturun. Excel şablonunu doldurmak için adım adım rehber, C# geliştiricileri.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -212,6 +212,6 @@ Eğer herhangi bir sayfa boş görünürse, şablondaki Smart Marker etiketlerin
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for .NET Kullanarak Excel Sayfalarını Birleştirme ve Yeniden Adlandırma: Adım Adım Kılavuz](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Aspose.Cells .NET Kullanarak Excel Sayfalarını Görsellere Dönüştürme (Adım Adım Kılavuz)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET ile XML Verisini Excel'e Aktarma: Adım Adım Kılavuz](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Aspose.Cells for .NET Kullanarak Excel Sayfalarını Birleştirme ve Yeniden Adlandırma: Adım Adım Kılavuz](/cells/tr/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Aspose.Cells .NET Kullanarak Excel Sayfalarını Görsellere Dönüştürme (Adım Adım Kılavuz)](/cells/tr/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET ile XML Verisini Excel'e Aktarma: Adım Adım Kılavuz](/cells/tr/net/import-export/import-xml-data-net-aspose-cells-guide/)

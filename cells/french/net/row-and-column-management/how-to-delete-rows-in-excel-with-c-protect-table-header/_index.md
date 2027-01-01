@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Apprenez à supprimer des lignes dans Excel en utilisant C# tout en protégeant
   l’en‑tête du tableau et en sautant les lignes d’en‑tête lors de la lecture du fichier.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -186,6 +186,6 @@ Après la suppression, vous pouvez vouloir exporter les données restantes vers 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment insérer et supprimer des lignes dans Excel avec Aspose.Cells pour .NET : guide complet](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Comment protéger des lignes dans Excel en utilisant Aspose.Cells pour .NET : guide complet](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
-- [Comment supprimer les lignes vides dans Excel en utilisant Aspose.Cells .NET pour le nettoyage de données](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Comment insérer et supprimer des lignes dans Excel avec Aspose.Cells pour .NET : guide complet](/cells/fr/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Comment protéger des lignes dans Excel en utilisant Aspose.Cells pour .NET : guide complet](/cells/fr/net/security-protection/protect-rows-excel-aspose-cells-net/)
+- [Comment supprimer les lignes vides dans Excel en utilisant Aspose.Cells .NET pour le nettoyage de données](/cells/fr/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

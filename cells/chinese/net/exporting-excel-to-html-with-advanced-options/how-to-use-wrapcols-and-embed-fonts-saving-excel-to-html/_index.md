@@ -135,6 +135,6 @@ When `EmbedFonts` is `true`, Aspose.Cells converts each used TrueType/OpenType f
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [如何在 C# 中使用 WRAPCOLS – 使用 Wrap 函数创建 Excel 工作簿](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [如何在 HTML 中嵌入字体 – 使用 C# 将 Excel 转换为 HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
-- [如何使用 Aspose.Cells for .NET 将 Excel 文件转换为 HTML：隐藏叠加内容](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [如何在 C# 中使用 WRAPCOLS – 使用 Wrap 函数创建 Excel 工作簿](/cells/zh/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [如何在 HTML 中嵌入字体 – 使用 C# 将 Excel 转换为 HTML](/cells/zh/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 文件转换为 HTML：隐藏叠加内容](/cells/zh/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

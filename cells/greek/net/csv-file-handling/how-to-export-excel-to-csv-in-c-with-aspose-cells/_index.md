@@ -246,6 +246,6 @@ ValueA1,ValueA2,ValueA3,ValueA4,ValueA5
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Excel σε CSV με κενές γραμμές χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Αποθήκευση Excel ως CSV σε C# – Πλήρης Οδηγός για Εξαγωγή Xlsx σε CSV](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
-- [Μετατροπή Excel σε CSV χρησιμοποιώντας Aspose.Cells .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Εξαγωγή Excel σε CSV με κενές γραμμές χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Αποθήκευση Excel ως CSV σε C# – Πλήρης Οδηγός για Εξαγωγή Xlsx σε CSV](/cells/el/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
+- [Μετατροπή Excel σε CSV χρησιμοποιώντας Aspose.Cells .NET: Πλήρης Οδηγός](/cells/el/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

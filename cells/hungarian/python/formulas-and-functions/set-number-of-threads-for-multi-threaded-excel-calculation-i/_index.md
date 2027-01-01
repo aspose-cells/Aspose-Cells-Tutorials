@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Állítsa be a szálak számát Pythonban a többmagos számítás engedélyezéséhez
   és az Excel számítási sebességének növeléséhez. Tanulja meg, hogyan töltsön be Excel
   munkafüzetet Pythonban gyorsan.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation
@@ -237,6 +237,6 @@ Most **beállította a szálak számát** egy Python‑alapú Excel munkafolyama
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeiben is könnyedén alkalmazhasson.
 
-- [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Set Excel First Page Number](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/hu/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/hu/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Set Excel First Page Number](/cells/hu/net/excel-page-setup/set-excel-first-page-number/)

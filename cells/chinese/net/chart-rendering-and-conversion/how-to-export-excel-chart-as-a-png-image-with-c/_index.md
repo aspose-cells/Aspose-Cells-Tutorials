@@ -202,6 +202,6 @@ using (var ms = new MemoryStream())
 
 以下教程涵盖与本指南紧密相关的主题，构建在本教程展示的技术之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方式。
 
-- [使用 Aspose.Cells .NET 将 Excel 饼图转换为图像：一步步指南](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-- [将图表导出为 PNG – 使用 Aspose.Cells 将 Excel 转换为 HTML 的完整指南](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
-- [使用 Aspose.Cells .NET 将 Excel 单元格导出为图像：一步步指南](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [使用 Aspose.Cells .NET 将 Excel 饼图转换为图像：一步步指南](/cells/zh/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [将图表导出为 PNG – 使用 Aspose.Cells 将 Excel 转换为 HTML 的完整指南](/cells/zh/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
+- [使用 Aspose.Cells .NET 将 Excel 单元格导出为图像：一步步指南](/cells/zh/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

@@ -218,6 +218,6 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for .NET Kullanarak Excel'de Yazdırma Alanı Nasıl Ayarlanır](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Excel'de Yazdırma Alanı Ayarlama – Aspose Cells .NET](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Excel'de Yazdırma Alanı Ayarlama – Aspose Cells .NET](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET Kullanarak Excel'de Yazdırma Alanı Nasıl Ayarlanır](/cells/tr/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Excel'de Yazdırma Alanı Ayarlama – Aspose Cells .NET](/cells/tr/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Excel'de Yazdırma Alanı Ayarlama – Aspose Cells .NET](/cells/tr/net/headers-footers/set-print-area-excel-aspose-cells-net/)

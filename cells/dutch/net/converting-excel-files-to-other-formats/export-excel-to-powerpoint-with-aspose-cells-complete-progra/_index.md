@@ -218,6 +218,6 @@ Voel je vrij om te experimenteren met verschillende bereiken, andere Office‑36
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Automatiseer Excel-gegevensexport met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-- [Hoe Excel‑diagrammen exporteren naar PDF met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Excel‑cellen exporteren naar afbeelding met Aspose.Cells .NET: Een stapsgewijze gids](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Automatiseer Excel-gegevensexport met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/nl/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Hoe Excel‑diagrammen exporteren naar PDF met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/nl/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Excel‑cellen exporteren naar afbeelding met Aspose.Cells .NET: Een stapsgewijze gids](/cells/nl/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

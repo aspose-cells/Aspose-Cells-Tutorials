@@ -251,6 +251,6 @@ class Program
 
 ## 관련 튜토리얼
 
-- [Excel 사용자 지정 숫자 및 날짜 서식](/cells/english/net/excel-custom-number-date-formatting/)
-- [Excel에서 데이터 프레젠테이션 마스터하기: Aspose.Cells for Java를 사용한 숫자 및 사용자 지정 날짜 서식](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Excel 사용자 지정 숫자 날짜 서식](/cells/german/net/excel-custom-number-date-formatting/)
+- [Excel 사용자 지정 숫자 및 날짜 서식](/cells/ko/net/excel-custom-number-date-formatting/)
+- [Excel에서 데이터 프레젠테이션 마스터하기: Aspose.Cells for Java를 사용한 숫자 및 사용자 지정 날짜 서식](/cells/ko/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Excel 사용자 지정 숫자 날짜 서식](/cells/ko/net/excel-custom-number-date-formatting/)

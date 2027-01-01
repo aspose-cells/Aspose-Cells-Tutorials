@@ -314,6 +314,6 @@ public class ExcelExportDemo {
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Automatisera villkorlig formatering i Excel med Aspose.Cells för Java: En komplett guide](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [Hur man implementerar anpassade teckensnittsinställningar i Aspose.Cells Java för Excel‑formatering](/cells/english/java/formatting/aspose-cells-java-custom-fonts/)
-- [Ställ in teckenstorlek i Excel med Aspose.Cells Java – Omfattande guide](/cells/english/java/formatting/aspose-cells-java-set-font-size-excel/)
+- [Automatisera villkorlig formatering i Excel med Aspose.Cells för Java: En komplett guide](/cells/sv/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [Hur man implementerar anpassade teckensnittsinställningar i Aspose.Cells Java för Excel‑formatering](/cells/sv/java/formatting/aspose-cells-java-custom-fonts/)
+- [Ställ in teckenstorlek i Excel med Aspose.Cells Java – Omfattande guide](/cells/sv/java/formatting/aspose-cells-java-set-font-size-excel/)

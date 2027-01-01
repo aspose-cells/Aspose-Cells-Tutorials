@@ -211,6 +211,6 @@ namespace ExcelFilterRemoval
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [C#로 Excel 필터 화살표 숨기기 – 전체 가이드](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
-- [C#로 Excel에서 필터 UI 지우기 – AutoFilter 버튼 제거](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [C# Excel 자동화에서 AutoFilter 사용 방법 – 전체 단계별 가이드](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
+- [C#로 Excel 필터 화살표 숨기기 – 전체 가이드](/cells/ko/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
+- [C#로 Excel에서 필터 UI 지우기 – AutoFilter 버튼 제거](/cells/ko/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [C# Excel 자동화에서 AutoFilter 사용 방법 – 전체 단계별 가이드](/cells/ko/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)

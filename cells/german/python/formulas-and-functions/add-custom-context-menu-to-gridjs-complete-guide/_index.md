@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Fügen Sie ein benutzerdefiniertes Kontextmenü zu GridJs hinzu und exportieren
   Sie das Raster als CSV mit einem herunterladbaren CSV‑Datei‑Blob. Folgen Sie diesem
   Schritt‑für‑Schritt‑Tutorial für ein vollständig funktionierendes Beispiel.
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

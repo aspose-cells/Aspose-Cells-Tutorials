@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan pembuatan direktori dan menerapkan berbagai gaya garis menggunakan Aspose.Cells untuk .NET. Sempurnakan file Excel Anda dengan integrasi Java."
 "title": "Menguasai Pembuatan Direktori dan Penataan Bentuk di Excel dengan Aspose.Cells untuk .NET"

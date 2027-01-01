@@ -261,6 +261,6 @@ Probieren Sie verschiedene Marker‑Ausdrücke, größere Datensätze oder alter
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Vorlagen‑Datenbindung in Excel: Vorlagen mit C# füllen](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
-- [Daten nach Excel exportieren: Vorlage aus einem Array in C# füllen](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Daten in Excel wiederholen – Vorlage mit SmartMarker füllen](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
+- [Vorlagen‑Datenbindung in Excel: Vorlagen mit C# füllen](/cells/de/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
+- [Daten nach Excel exportieren: Vorlage aus einem Array in C# füllen](/cells/de/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Daten in Excel wiederholen – Vorlage mit SmartMarker füllen](/cells/de/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)

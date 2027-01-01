@@ -227,6 +227,6 @@ Boldog kódolást, és nyugodtan kísérletezz különböző tartományokkal és
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [Új munkafüzet létrehozása C#‑ban – képlet hozzáadása és Excel fájl mentése](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Sor‑ és oszlop‑stílusok mesteri kezelése Excelben az Aspose.Cells .NET‑vel: Átfogó útmutató fejlesztőknek](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
-- [Excel munkafüzet létrehozása kördiagrammal az Aspose.Cells .NET‑el – Átfogó útmutató](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Új munkafüzet létrehozása C#‑ban – képlet hozzáadása és Excel fájl mentése](/cells/hu/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Sor‑ és oszlop‑stílusok mesteri kezelése Excelben az Aspose.Cells .NET‑vel: Átfogó útmutató fejlesztőknek](/cells/hu/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
+- [Excel munkafüzet létrehozása kördiagrammal az Aspose.Cells .NET‑el – Átfogó útmutató](/cells/hu/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)

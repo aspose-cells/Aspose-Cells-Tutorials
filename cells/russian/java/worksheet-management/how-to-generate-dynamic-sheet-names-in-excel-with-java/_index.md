@@ -209,6 +209,6 @@ public class DynamicSheetNamesExample {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Master Dynamic Excel Sheets in Java with Aspose.Cells: A Comprehensive Guide](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Master Dynamic Excel Sheets in Java with Aspose.Cells: A Comprehensive Guide](/cells/ru/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/ru/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/ru/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)

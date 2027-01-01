@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: ExportTableOptions khusus saat ExportAsStrin memungkinkan Anda mengekspor
   data Excel sebagai string di C#. Ikuti panduan langkah demi langkah untuk mengonfigurasi
   dan menjalankan ekspor.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -140,6 +140,6 @@ Jika tujuan akhir Anda adalah file teks biasa, Anda dapat dengan mudah menyerial
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Ekspor String HTML dari Excel ke DataTable menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Ekspor String HTML dari Excel ke DataTable menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑per‑Langkah](/cells/id/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Ekspor Properti Kustom Excel PDF Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java Filter Muat Kustom Ekspor Excel](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

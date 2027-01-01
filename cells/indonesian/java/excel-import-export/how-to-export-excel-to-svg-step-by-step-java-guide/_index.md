@@ -207,6 +207,6 @@ Ingatlah untuk menyematkan font, menangani skenario font yang hilang, dan pertim
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengekspor Grafik Excel sebagai SVG Menggunakan Aspose.Cells Java untuk Grafik Vektor Skalabel](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Ekspor Grafik Excel Svg Aspose Cells Java](/cells/german/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Ekspor Grafik Excel Svg Aspose Cells Java](/cells/french/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Cara Mengekspor Grafik Excel sebagai SVG Menggunakan Aspose.Cells Java untuk Grafik Vektor Skalabel](/cells/id/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Ekspor Grafik Excel Svg Aspose Cells Java](/cells/id/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Ekspor Grafik Excel Svg Aspose Cells Java](/cells/id/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)

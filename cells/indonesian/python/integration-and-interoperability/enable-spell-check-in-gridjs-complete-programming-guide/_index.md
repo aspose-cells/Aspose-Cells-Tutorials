@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Aktifkan pemeriksaan ejaan di GridJs dan pelajari cara mengaktifkan pemeriksaan
   sintaks, mengatur bahasa ejaan, serta mengambil konfigurasi klien dalam satu panduan.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check
@@ -263,6 +263,6 @@ Jika Anda mengalami kendala atau memiliki ide untuk memperluas fungsionalitas, t
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengatur Bahasa dalam File Excel Menggunakan Aspose.Cells .NET untuk Dukungan Multibahasa](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Cara Memeriksa Perlindungan Kata Sandi Worksheet di Excel menggunakan Aspose.Cells untuk .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-- [Cara Memeriksa Kunci Proyek VBA dalam File Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
+- [Cara Mengatur Bahasa dalam File Excel Menggunakan Aspose.Cells .NET untuk Dukungan Multibahasa](/cells/id/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Cara Memeriksa Perlindungan Kata Sandi Worksheet di Excel menggunakan Aspose.Cells untuk .NET](/cells/id/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Cara Memeriksa Kunci Proyek VBA dalam File Excel Menggunakan Aspose.Cells untuk .NET](/cells/id/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)

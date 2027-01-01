@@ -214,6 +214,6 @@ Sperimenta con diverse funzioni, espandi gli intervalli in modo dinamico e integ
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea e salva cartella di lavoro Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Crea e salva cartella di lavoro Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Crea e salva cartella di lavoro Excel Aspose Cells Java](/cells/spanish/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Crea e salva cartella di lavoro Excel Aspose Cells Java](/cells/it/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Crea e salva cartella di lavoro Excel Aspose Cells Java](/cells/it/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Crea e salva cartella di lavoro Excel Aspose Cells Java](/cells/it/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

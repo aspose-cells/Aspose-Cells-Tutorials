@@ -249,6 +249,6 @@ Heb je meer ideeën? Laat een reactie achter, of fork de snippet op GitHub en de
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel‑werkmap opslaan in Java met Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Hoe een Excel‑werkmap maken en opslaan als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Hoe Excel‑werkmap opslaan in Java met Aspose.Cells](/cells/nl/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Hoe een Excel‑werkmap maken en opslaan als SVG met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Create Save Excel Workbook Aspose Cells Java](/cells/nl/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

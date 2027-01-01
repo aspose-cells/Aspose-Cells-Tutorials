@@ -234,6 +234,6 @@ Se preferisci ogni oggetto su una riga separata, sostituisci il marker con `&=JS
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea cartella di lavoro Excel da JSON – Guida completa Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Crea cartella di lavoro Excel C# – Inserisci JSON e salva come XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-- [Salva cartella di lavoro Excel da JSON – Guida completa](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [Crea cartella di lavoro Excel da JSON – Guida completa Aspose.Cells](/cells/it/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Crea cartella di lavoro Excel C# – Inserisci JSON e salva come XLSX](/cells/it/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Salva cartella di lavoro Excel da JSON – Guida completa](/cells/it/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

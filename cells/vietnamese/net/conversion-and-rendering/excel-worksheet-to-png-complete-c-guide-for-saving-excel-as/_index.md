@@ -224,6 +224,6 @@ Có câu hỏi hoặc gặp trường hợp đặc biệt? Để lại bình lu�
 
 ## Bạn nên học gì tiếp theo?
 
-- [Cách xuất một Worksheet Excel sang PNG bằng Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Render Hình ảnh Worksheet Excel Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-- [Render Hình ảnh Worksheet Excel Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
+- [Cách xuất một Worksheet Excel sang PNG bằng Aspose.Cells Java](/cells/vi/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Render Hình ảnh Worksheet Excel Aspose Cells Net](/cells/vi/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
+- [Render Hình ảnh Worksheet Excel Aspose Cells Net](/cells/vi/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)

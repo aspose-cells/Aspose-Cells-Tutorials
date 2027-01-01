@@ -216,6 +216,6 @@ Bu konuların her biri burada oluşturduğumuz temele dayanır, bu yüzden kodu 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java için Aspose.Cells kullanarak Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Aspose.Cells Java Kullanarak Excel'i HTML'ye Oluşturma ve Dışa Aktarma | Çalışma Kitabı İşlemleri Kılavuzu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Java ile Excel Dosyası Oluşturma ve Aspose.Cells ile Stil Verme](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [Java için Aspose.Cells kullanarak Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/tr/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells Java Kullanarak Excel'i HTML'ye Oluşturma ve Dışa Aktarma | Çalışma Kitabı İşlemleri Kılavuzu](/cells/tr/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Java ile Excel Dosyası Oluşturma ve Aspose.Cells ile Stil Verme](/cells/tr/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: GridJs'e özel bağlam menüsü ekleyin ve ızgarayı indirme CSV dosyası blob'u
   ile CSV'ye dışa aktarın. Tamamen çalışan bir örnek için bu adım adım öğreticiyi
   izleyin.
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

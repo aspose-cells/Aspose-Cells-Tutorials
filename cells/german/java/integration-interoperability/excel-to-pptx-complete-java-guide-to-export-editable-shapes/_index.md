@@ -217,6 +217,6 @@ Fühlen Sie sich frei zu experimentieren, Dinge zu brechen und dann wieder zusam
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Excel nach PowerPoint mit Aspose.Cells für .NET konvertiert: Ein vollständiger Leitfaden](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Wie man Textfelder in Excel mit Aspose.Cells .NET hinzufügt und darauf zugreift | Schritt‑für‑Schritt‑Leitfaden](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Wie man Excel‑Blätter in Bilder mit Aspose.Cells .NET konvertiert (Schritt‑für‑Schritt‑Leitfaden)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Wie man Excel nach PowerPoint mit Aspose.Cells für .NET konvertiert: Ein vollständiger Leitfaden](/cells/de/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Wie man Textfelder in Excel mit Aspose.Cells .NET hinzufügt und darauf zugreift | Schritt‑für‑Schritt‑Leitfaden](/cells/de/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Wie man Excel‑Blätter in Bilder mit Aspose.Cells .NET konvertiert (Schritt‑für‑Schritt‑Leitfaden)](/cells/de/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

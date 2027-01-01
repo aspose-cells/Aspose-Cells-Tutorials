@@ -261,6 +261,6 @@ Silakan bereksperimen dengan kode, sesuaikan opsi penyimpanan, dan bagikan hasil
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi Excel ke PDF di Java Menggunakan Aspose.Cells: Panduan Langkah‑demi‑Langkah](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Mengonversi Excel ke Format XPS Menggunakan Aspose.Cells for Java: Panduan Langkah‑demi‑Langkah](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [Mengonversi Excel ke HTML Menggunakan Aspose.Cells Java: Panduan Langkah‑demi‑Langkah](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Cara Mengonversi Excel ke PDF di Java Menggunakan Aspose.Cells: Panduan Langkah‑demi‑Langkah](/cells/id/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Mengonversi Excel ke Format XPS Menggunakan Aspose.Cells for Java: Panduan Langkah‑demi‑Langkah](/cells/id/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [Mengonversi Excel ke HTML Menggunakan Aspose.Cells Java: Panduan Langkah‑demi‑Langkah](/cells/id/java/workbook-operations/excel-to-html-aspose-cells-java/)

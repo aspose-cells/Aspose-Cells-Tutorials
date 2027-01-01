@@ -285,6 +285,6 @@ Passen Sie das Beispiel gerne an, fügen Sie Formatierungen hinzu oder integrier
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Aspose.Cells für .NET verwendet, um Zeilen und Spalten in Excel zu gruppieren](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Wie man Zeilen und Spalten in Excel mit Aspose.Cells .NET ausblendet: Ein umfassender Leitfaden](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
-- [Wie man Excel‑Arbeitsmappen mit Aspose.Cells .NET erstellt und konfiguriert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Wie man Aspose.Cells für .NET verwendet, um Zeilen und Spalten in Excel zu gruppieren](/cells/de/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Wie man Zeilen und Spalten in Excel mit Aspose.Cells .NET ausblendet: Ein umfassender Leitfaden](/cells/de/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
+- [Wie man Excel‑Arbeitsmappen mit Aspose.Cells .NET erstellt und konfiguriert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

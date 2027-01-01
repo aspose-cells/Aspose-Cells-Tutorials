@@ -251,6 +251,6 @@ Filter successfully removed.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Remove AutoFilter from Excel – Complete C# Guide](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
-- [Add Table to Excel with C# – Clear Autofilter and Save File](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
+- [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/ja/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Remove AutoFilter from Excel – Complete C# Guide](/cells/ja/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
+- [Add Table to Excel with C# – Clear Autofilter and Save File](/cells/ja/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)

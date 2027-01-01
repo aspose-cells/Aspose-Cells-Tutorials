@@ -238,6 +238,6 @@ Hãy tự do thử nghiệm với các nguồn dữ liệu khác nhau (JSON, XML
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Excel Workbook C# – Hướng dẫn từng bước để ghi ngày & lưu dưới dạng XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-- [Tạo Workbook mới trong C# – Thêm công thức và lưu tệp Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Tạo excel workbook và lưu nó vào tệp trong C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
+- [Tạo Excel Workbook C# – Hướng dẫn từng bước để ghi ngày & lưu dưới dạng XLSX](/cells/vi/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Tạo Workbook mới trong C# – Thêm công thức và lưu tệp Excel](/cells/vi/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Tạo excel workbook và lưu nó vào tệp trong C#](/cells/vi/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)

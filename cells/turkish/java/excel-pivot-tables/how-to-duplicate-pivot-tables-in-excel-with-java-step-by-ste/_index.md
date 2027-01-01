@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Java ve Aspose.Cells kullanarak Excel'de pivot tabloları nasıl çoğaltacağınızı
   öğrenin. Pivot tabloyu, aralığını çalışma kitapları arasında hızlıca kopyalayarak
   kopyalayın.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -228,6 +228,6 @@ destSheet.getCells().copyRange(srcRange, "A1", options);
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Java'da Pivot Tablosunu Kopyalama – Tam Aspose.Cells Rehberi](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Aspose.Cells for Java Kullanarak Excel'de Pivot Tabloları Oluşturma: Kapsamlı Rehber](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel Pivot Tablosu Kaynağını Güncelleme: Kapsamlı Rehber](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Java'da Pivot Tablosunu Kopyalama – Tam Aspose.Cells Rehberi](/cells/tr/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Aspose.Cells for Java Kullanarak Excel'de Pivot Tabloları Oluşturma: Kapsamlı Rehber](/cells/tr/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Pivot Tablosu Kaynağını Güncelleme: Kapsamlı Rehber](/cells/tr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

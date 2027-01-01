@@ -230,6 +230,6 @@ Klidně experimentujte – měňte řetězec epochy, testujte okrajové případ
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak implementovat validaci dat v .NET pomocí Aspose.Cells: Komplexní průvodce](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Změna systému dat v Excelu na 1904 pomocí Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Jak implementovat a formátovat komentáře v Excelu pomocí Aspose.Cells pro .NET: Krok za krokem](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
+- [Jak implementovat validaci dat v .NET pomocí Aspose.Cells: Komplexní průvodce](/cells/cs/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Změna systému dat v Excelu na 1904 pomocí Aspose.Cells .NET](/cells/cs/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Jak implementovat a formátovat komentáře v Excelu pomocí Aspose.Cells pro .NET: Krok za krokem](/cells/cs/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)

@@ -282,6 +282,6 @@ Eksperymentuj z różnymi układami markerów, a szybko opanujesz automatyzację
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Tworzenie obiektów list Excel przy użyciu Aspose.Cells .NET: przewodnik krok po kroku](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Jak tworzyć i stylizować tabele Excel przy użyciu Aspose.Cells dla .NET | przewodnik krok po kroku](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Jak wyeksportować widoczne wiersze Excel przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Tworzenie obiektów list Excel przy użyciu Aspose.Cells .NET: przewodnik krok po kroku](/cells/pl/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Jak tworzyć i stylizować tabele Excel przy użyciu Aspose.Cells dla .NET | przewodnik krok po kroku](/cells/pl/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Jak wyeksportować widoczne wiersze Excel przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/pl/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

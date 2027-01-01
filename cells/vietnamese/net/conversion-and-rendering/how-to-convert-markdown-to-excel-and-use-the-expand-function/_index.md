@@ -232,6 +232,6 @@ Chạy chương trình, sau đó kiểm tra các tệp được tạo trong `YOU
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to use Aspose.Cells ImportFromMarkdown to create Excel from Markdown in C# – step‑by‑step guide](/cells/english/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
-- [Convert Markdown to Excel – Complete Guide Using Aspose.Cells](/cells/english/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/)
-- [How to Load Markdown and Convert It to Excel – Step‑by‑Step Guide](/cells/english/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/)
+- [How to use Aspose.Cells ImportFromMarkdown to create Excel from Markdown in C# – step‑by‑step guide](/cells/vi/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
+- [Convert Markdown to Excel – Complete Guide Using Aspose.Cells](/cells/vi/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/)
+- [How to Load Markdown and Convert It to Excel – Step‑by‑Step Guide](/cells/vi/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/)

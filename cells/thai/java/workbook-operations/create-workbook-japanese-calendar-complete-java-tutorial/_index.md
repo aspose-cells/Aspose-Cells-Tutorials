@@ -177,6 +177,6 @@ public class JapaneseEraDateExample {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose Cells Java Display Version – Create Shared Workbook](/cells/english/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
-- [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/th/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose Cells Java Display Version – Create Shared Workbook](/cells/th/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
+- [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/th/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

@@ -216,6 +216,6 @@ Jangan ragu meninggalkan komentar jika Anda memiliki pertanyaan, atau bagikan ba
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi Excel ke PDF di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Cara Memuat dan Mengekstrak Font dari File Excel Menggunakan Aspose.Cells Java: Panduan Lengkap](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Mengonversi Excel ke PDF Teroptimasi menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
+- [Cara Mengonversi Excel ke PDF di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah](/cells/id/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Cara Memuat dan Mengekstrak Font dari File Excel Menggunakan Aspose.Cells Java: Panduan Lengkap](/cells/id/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Mengonversi Excel ke PDF Teroptimasi menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah](/cells/id/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)

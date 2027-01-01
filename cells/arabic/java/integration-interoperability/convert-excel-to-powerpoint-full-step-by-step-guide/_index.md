@@ -245,6 +245,6 @@ public class ExcelToPowerPointDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells في Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells for Java&#58; دليل أحجام الصفحات المخصصة](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/ar/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells في Java](/cells/ar/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells for Java&#58; دليل أحجام الصفحات المخصصة](/cells/ar/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)

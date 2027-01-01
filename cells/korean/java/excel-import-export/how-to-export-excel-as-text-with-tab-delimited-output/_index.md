@@ -197,6 +197,6 @@ try (PrintWriter pw = new PrintWriter(new FileWriter("output/manual.txt"))) {
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 제공해 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [how to export excel – Tab‑Delimited Text Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
-- [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [How to save Excel as text with Aspose.Cells – step‑by‑step guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
+- [how to export excel – Tab‑Delimited Text Guide](/cells/ko/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
+- [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/ko/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [How to save Excel as text with Aspose.Cells – step‑by‑step guide](/cells/ko/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)

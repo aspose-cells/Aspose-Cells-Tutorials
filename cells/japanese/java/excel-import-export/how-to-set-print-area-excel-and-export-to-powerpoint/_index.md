@@ -159,6 +159,6 @@ public class ExportEditableShapesToPptx {
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っており、ステップバイステップのコード例と解説が含まれています。これらを活用して、さらに高度な API 機能や代替実装方法を習得してください。
 
-- [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Set Print Area Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/ja/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Set Print Area Excel Aspose Cells Net](/cells/ja/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Set Print Area Excel Aspose Cells Net](/cells/ja/net/headers-footers/set-print-area-excel-aspose-cells-net/)

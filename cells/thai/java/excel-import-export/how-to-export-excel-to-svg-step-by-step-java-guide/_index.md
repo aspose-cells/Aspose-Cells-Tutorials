@@ -219,6 +219,6 @@ java -cp ".:aspose-cells-23.12.jar" ExcelToSvgExporter
 
 ### สิ่งต่อไปที่ควรทำ?
 
-* [สำรวจลึกลงไปใน **aspose cells svg export** ด้วยการปรับสีพาเลตหรือเอาเส้นกริดออก](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-* [Export Excel Charts Svg Aspose Cells Java](/cells/german/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-* [Export Excel Charts Svg Aspose Cells Java](/cells/french/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+* [สำรวจลึกลงไปใน **aspose cells svg export** ด้วยการปรับสีพาเลตหรือเอาเส้นกริดออก](/cells/th/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+* [Export Excel Charts Svg Aspose Cells Java](/cells/th/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+* [Export Excel Charts Svg Aspose Cells Java](/cells/th/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)

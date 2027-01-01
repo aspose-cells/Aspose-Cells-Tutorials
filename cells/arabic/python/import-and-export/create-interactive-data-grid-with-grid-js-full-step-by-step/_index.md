@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: أنشئ شبكة بيانات تفاعلية باستخدام Grid.js وتعلم كيفية عرض جدول بيانات
   JSON مع الترتيب والصفحات والبحث. مثالي للوحة التحكم على الويب.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table
@@ -271,6 +271,6 @@ fetch('grid_data.json')
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية إنشاء قائمة تحقق من صحة البيانات في Excel باستخدام Aspose.Cells للغة Java: دليل خطوة بخطوة](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [كيفية إنشاء مربعات اختيار في Excel باستخدام Aspose.Cells لـ .NET | دليل التحقق من صحة البيانات](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [إنشاء واستيراد بيانات XML إلى Excel باستخدام Aspose.Cells للغة Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [كيفية إنشاء قائمة تحقق من صحة البيانات في Excel باستخدام Aspose.Cells للغة Java: دليل خطوة بخطوة](/cells/ar/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [كيفية إنشاء مربعات اختيار في Excel باستخدام Aspose.Cells لـ .NET | دليل التحقق من صحة البيانات](/cells/ar/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [إنشاء واستيراد بيانات XML إلى Excel باستخدام Aspose.Cells للغة Java](/cells/ar/java/import-export/create-import-xml-data-excel-aspose-cells-java/)

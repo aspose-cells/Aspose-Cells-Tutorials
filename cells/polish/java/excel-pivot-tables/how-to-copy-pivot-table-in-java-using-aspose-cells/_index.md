@@ -199,6 +199,6 @@ Wypróbuj, dopasuj zakresy do swoich rzeczywistych danych i pozwól bibliotece w
 
 Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak tworzyć tabele przestawne w Excelu przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Manipulacja tabelami przestawnymi Excel przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Jak zaktualizować źródło tabeli przestawnej Excel przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Jak tworzyć tabele przestawne w Excelu przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/pl/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Manipulacja tabelami przestawnymi Excel przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/pl/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Jak zaktualizować źródło tabeli przestawnej Excel przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/pl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

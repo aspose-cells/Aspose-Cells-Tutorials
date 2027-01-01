@@ -218,6 +218,6 @@ Experimentieren Sie mit verschiedenen JSON‑Strukturen, passen Sie die Smart‑
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Arbeitsbuch erstellt und JSON in Excel einfügt](/cells/english/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
-- [JSON‑Daten in Excel mit Aspose.Cells Java importieren: Ein umfassender Leitfaden](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [JSON‑Daten in Excel mit Aspose Cells Java importieren](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Wie man ein Arbeitsbuch erstellt und JSON in Excel einfügt](/cells/de/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
+- [JSON‑Daten in Excel mit Aspose.Cells Java importieren: Ein umfassender Leitfaden](/cells/de/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [JSON‑Daten in Excel mit Aspose Cells Java importieren](/cells/de/java/import-export/import-json-data-excel-aspose-cells-java/)

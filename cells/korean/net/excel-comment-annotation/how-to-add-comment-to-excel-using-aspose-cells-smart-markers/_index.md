@@ -214,6 +214,6 @@ Comment in A1: Reviewed on 9/27/2026
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 제공하므로, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Excel에 주석 추가 – 스마트 마커로 Excel 템플릿 채우기](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Aspose.Cells for Java를 사용한 Excel 주석에 이미지 추가: 완전 가이드](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Aspose.Cells for Java로 Excel 스마트 마커 자동화](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Excel에 주석 추가 – 스마트 마커로 Excel 템플릿 채우기](/cells/ko/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Aspose.Cells for Java를 사용한 Excel 주석에 이미지 추가: 완전 가이드](/cells/ko/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Aspose.Cells for Java로 Excel 스마트 마커 자동화](/cells/ko/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

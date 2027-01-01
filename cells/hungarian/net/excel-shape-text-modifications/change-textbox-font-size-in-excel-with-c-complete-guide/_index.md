@@ -243,6 +243,6 @@ Ha egy gyors vizuális támpontot kedvelsz, képzeld el a következő diagramot:
 
 ## Mit tanulj meg legközelebb?
 
-- [Betűméret módosítása Excelben](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
-- [Hogyan testre szabjuk a betűméretet Excel cellákban Aspose.Cells .NET használatával | Teljes útmutató](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
-- [Hogyan állítsuk be a betűstílusokat Excelben Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Betűméret módosítása Excelben](/cells/hu/net/working-with-fonts-in-excel/changing-font-size/)
+- [Hogyan testre szabjuk a betűméretet Excel cellákban Aspose.Cells .NET használatával | Teljes útmutató](/cells/hu/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
+- [Hogyan állítsuk be a betűstílusokat Excelben Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/hu/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

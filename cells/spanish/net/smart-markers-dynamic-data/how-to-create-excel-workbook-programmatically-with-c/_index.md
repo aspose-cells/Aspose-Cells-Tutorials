@@ -227,6 +227,6 @@ A continuación, explore temas relacionados como **automatización de Excel con 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Crear libro de Excel programáticamente usando Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Crear libro de Excel desde JSON – Guía completa de Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Cómo crear un libro de trabajo con Smart Markers – Guía de Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
+- [Crear libro de Excel programáticamente usando Smart Markers](/cells/es/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Crear libro de Excel desde JSON – Guía completa de Aspose.Cells](/cells/es/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Cómo crear un libro de trabajo con Smart Markers – Guía de Aspose.Cells](/cells/es/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)

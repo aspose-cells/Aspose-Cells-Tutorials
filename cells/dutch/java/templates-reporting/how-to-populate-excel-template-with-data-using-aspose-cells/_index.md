@@ -259,6 +259,6 @@ Voel je vrij om te experimenteren met verschillende marker‑expressies, grotere
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Sjabloongegevensbinding in Excel: Sjablonen vullen met C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
-- [Gegevens exporteren naar Excel: Een sjabloon vullen vanuit een array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Data herhalen in Excel – Sjabloon vullen met SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
+- [Sjabloongegevensbinding in Excel: Sjablonen vullen met C#](/cells/nl/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
+- [Gegevens exporteren naar Excel: Een sjabloon vullen vanuit een array in C#](/cells/nl/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Data herhalen in Excel – Sjabloon vullen met SmartMarker](/cells/nl/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)

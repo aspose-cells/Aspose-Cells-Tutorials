@@ -197,6 +197,6 @@ Jste připraveni to vyzkoušet? Pořiďte si stylovaný Excel soubor, upravte ce
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak načíst a extrahovat písma ze souborů Excel pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Konverze Excelu do HTML pomocí Aspose.Cells Java: Krok za krokem](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java: Jak nastavit preference obrázků pro HTML konverzi Excel souborů](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Jak načíst a extrahovat písma ze souborů Excel pomocí Aspose.Cells Java: Kompletní průvodce](/cells/cs/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Konverze Excelu do HTML pomocí Aspose.Cells Java: Krok za krokem](/cells/cs/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java: Jak nastavit preference obrázků pro HTML konverzi Excel souborů](/cells/cs/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)

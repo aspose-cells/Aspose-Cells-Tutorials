@@ -182,6 +182,6 @@ Artık **Java’da XLSB çalışma kitabı oluşturmayı** ve **çalışma kitab
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [How to save xlsb files with custom properties using Aspose.Cells for Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
-- [Create new workbook Aspose – add custom property Excel and save as XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
-- [Create Excel workbook Java using Aspose.Cells – Complete Guide](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
+- [How to save xlsb files with custom properties using Aspose.Cells for Java](/cells/tr/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+- [Create new workbook Aspose – add custom property Excel and save as XLSB](/cells/tr/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
+- [Create Excel workbook Java using Aspose.Cells – Complete Guide](/cells/tr/java/automation-batch-processing/automate-excel-aspose-cells-java/)

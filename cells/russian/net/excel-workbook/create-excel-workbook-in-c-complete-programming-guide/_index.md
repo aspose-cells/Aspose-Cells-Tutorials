@@ -266,6 +266,6 @@ Formatted cell value: 12345.68
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Мастер операций с Workbook в Aspose.Cells .NET: загрузка Excel‑файлов и отслеживание предшествующих ячеек](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-- [Мастер форматирования ячеек Excel и управления Workbook с Aspose.Cells для .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Мастер Aspose.Cells для .NET: продвинутое управление Excel Workbook и ячейками](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
+- [Мастер операций с Workbook в Aspose.Cells .NET: загрузка Excel‑файлов и отслеживание предшествующих ячеек](/cells/ru/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Мастер форматирования ячеек Excel и управления Workbook с Aspose.Cells для .NET](/cells/ru/net/formatting/excel-formatting-aspose-cells-net/)
+- [Мастер Aspose.Cells для .NET: продвинутое управление Excel Workbook и ячейками](/cells/ru/net/advanced-features/excel-aspose-cells-net-create-manage/)

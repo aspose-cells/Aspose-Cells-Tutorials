@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: فعّل تدقيق الإملاء أثناء تصدير JSON من Excel باستخدام GridJs. تعلّم تحويل
   ملفات xlsx إلى JSON، وضبط التحميل الكسول، وتحميل دفتر عمل Excel بكفاءة.
-draft: false
 keywords:
 - enable spell check
 - export excel json
@@ -262,6 +262,6 @@ python export_gridjs.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [تصدير Excel إلى JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
-- [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [كيفية تصفية البيانات بفعالية أثناء تحميل مصنفات Excel باستخدام Aspose.Cells في Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [تصدير Excel إلى JSON](/cells/ar/java/excel-import-export/export-excel-to-json/)
+- [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/ar/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [كيفية تصفية البيانات بفعالية أثناء تحميل مصنفات Excel باستخدام Aspose.Cells في Java](/cells/ar/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

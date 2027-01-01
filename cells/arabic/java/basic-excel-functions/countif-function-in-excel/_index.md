@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-08-16
 description: تعلم كيفية إنشاء ملف Excel باستخدام Java واستخدام دالة COUNTIF مع Aspose.Cells
   for Java لحساب الخلايا وفقًا للمعايير وتوليد تقرير Excel باستخدام Java بكفاءة.

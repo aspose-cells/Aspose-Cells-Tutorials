@@ -207,6 +207,6 @@ Todas estas se basan en la misma base **Aspose.Cells** que acabas de configurar,
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Cómo crear rangos con nombre con alcance de libro en Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Automatización de Excel: crear un libro y añadir un ListBox usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Cómo crear rangos con nombre con alcance de libro en Excel usando Aspose.Cells .NET](/cells/es/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Automatización de Excel: crear un libro y añadir un ListBox usando Aspose.Cells para .NET](/cells/es/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

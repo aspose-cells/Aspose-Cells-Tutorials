@@ -249,6 +249,6 @@ def apply_yesterday_highlight(worksheet, address):
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Κατακτήστε τη μορφοποίηση υπό όρους στο Excel χρησιμοποιώντας Aspose.Cells .NET : Ένας ολοκληρωμένος οδηγός](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [Κατακτήστε το Aspose.Cells .NET : Εφαρμογή μορφοποίησης υπό όρους σε εναλλασσόμενες γραμμές στο Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
-- [Κατακτήστε τη μορφοποίηση υπό όρους με προσαρμοσμένες γραμματοσειρές στο Excel χρησιμοποιώντας Aspose.Cells για .NET και C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [Κατακτήστε τη μορφοποίηση υπό όρους στο Excel χρησιμοποιώντας Aspose.Cells .NET : Ένας ολοκληρωμένος οδηγός](/cells/el/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [Κατακτήστε το Aspose.Cells .NET : Εφαρμογή μορφοποίησης υπό όρους σε εναλλασσόμενες γραμμές στο Excel](/cells/el/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
+- [Κατακτήστε τη μορφοποίηση υπό όρους με προσαρμοσμένες γραμματοσειρές στο Excel χρησιμοποιώντας Aspose.Cells για .NET και C#](/cells/el/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

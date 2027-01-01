@@ -228,6 +228,6 @@ Ouvrez le fichier généré dans Excel – les cellules `I19:K20` afficheront 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Create Excel Workbook Python – Full Guide](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [Create Excel Workbook Python – Full Guide](/cells/fr/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/fr/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- Create Excel Workbook Python – Complete Guide with Lambda

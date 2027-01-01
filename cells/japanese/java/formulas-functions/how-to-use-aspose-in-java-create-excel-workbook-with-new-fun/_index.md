@@ -217,6 +217,6 @@ public class NewFunctionsDemo {
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose Cells の使用方法 – Java 用 Excel エンジンチュートリアル](/cells/english/java/calculation-engine/)
-- [Aspose.Cells Java でカスタム静的値関数を作成する方法](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-- [Aspose.Cells for Java&#58; Excel ワークブックを効率的に作成・フォーマットする方法](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Aspose Cells の使用方法 – Java 用 Excel エンジンチュートリアル](/cells/ja/java/calculation-engine/)
+- [Aspose.Cells Java でカスタム静的値関数を作成する方法](/cells/ja/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Aspose.Cells for Java&#58; Excel ワークブックを効率的に作成・フォーマットする方法](/cells/ja/java/getting-started/aspose-cells-java-workbook-creation-guide/)

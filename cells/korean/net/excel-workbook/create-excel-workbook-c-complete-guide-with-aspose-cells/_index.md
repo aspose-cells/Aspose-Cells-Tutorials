@@ -239,6 +239,6 @@ namespace ExcelAutomationDemo
 
 ## 다음에 배울 내용은?
 
-- [Aspose.Cells .NET을 사용한 Excel 수식 표시: 효율적인 워크북 관리를 위한 포괄적인 가이드](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
-- [Aspose.Cells .NET을 사용해 Excel에서 워크북 범위 명명된 영역 만들기](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Aspose.Cells .NET을 활용한 Excel 자동화: 워크북 생성 및 외부 링크 설정](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Aspose.Cells .NET을 사용한 Excel 수식 표시: 효율적인 워크북 관리를 위한 포괄적인 가이드](/cells/ko/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
+- [Aspose.Cells .NET을 사용해 Excel에서 워크북 범위 명명된 영역 만들기](/cells/ko/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET을 활용한 Excel 자동화: 워크북 생성 및 외부 링크 설정](/cells/ko/net/automation-batch-processing/excel-automation-aspose-cells-net/)

@@ -239,6 +239,6 @@ Happy coding!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe lege cellen filteren in Excel met Aspose.Cells voor Java: een volledige gids](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-- [Hoe efficiënt data filteren tijdens het laden van Excel‑werkboeken met Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Alle verborgen rij‑indices ophalen na het vernieuwen van auto filter in Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
+- [Hoe lege cellen filteren in Excel met Aspose.Cells voor Java: een volledige gids](/cells/nl/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [Hoe efficiënt data filteren tijdens het laden van Excel‑werkboeken met Aspose.Cells in Java](/cells/nl/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Alle verborgen rij‑indices ophalen na het vernieuwen van auto filter in Excel](/cells/nl/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)

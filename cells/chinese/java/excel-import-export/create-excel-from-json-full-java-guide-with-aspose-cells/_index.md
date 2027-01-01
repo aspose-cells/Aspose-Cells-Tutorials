@@ -202,6 +202,6 @@ table.getDefaultStyle().setHorizontalAlignment(TextAlignmentType.LEFT);
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在实际项目中进一步掌握 API 功能并探索替代实现方式。每篇资源都提供完整可运行的代码示例和一步步的解释。
 
-- [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Efficiently Import JSON to Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Effortlessly Import JSON into Excel using Aspose.Cells for .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
+- [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/zh/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Efficiently Import JSON to Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/zh/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Effortlessly Import JSON into Excel using Aspose.Cells for .NET](/cells/zh/net/import-export/import-json-excel-aspose-cells-net/)

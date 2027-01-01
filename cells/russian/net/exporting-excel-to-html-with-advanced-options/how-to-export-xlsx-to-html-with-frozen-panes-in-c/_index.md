@@ -227,6 +227,6 @@ Happy coding!
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/ru/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/ru/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/ru/net/workbook-operations/export-excel-to-html-aspose-cells-net/)

@@ -264,6 +264,6 @@ for (int i = 1; i <= dataTable.Rows.Count; i++) // start at 1 to skip header
 
 以下のチュートリアルは、本ガイドで学んだテクニックを拡張する内容です。各リソースには、ステップバイステップの説明と完全な動作コード例が含まれています。
 
-- [Aspose.Cells for .NET で DataTable を Excel にインポートする方法（ステップバイステップガイド）](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET で Excel のフォントスタイルを設定する方法（ステップバイステップガイド）](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Aspose.Cells .NET で Excel にテキストシャドウを適用する方法（ステップバイステップガイド）](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
+- [Aspose.Cells for .NET で DataTable を Excel にインポートする方法（ステップバイステップガイド）](/cells/ja/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET で Excel のフォントスタイルを設定する方法（ステップバイステップガイド）](/cells/ja/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Aspose.Cells .NET で Excel にテキストシャドウを適用する方法（ステップバイステップガイド）](/cells/ja/net/formatting/apply-text-shadow-aspose-cells-net/)

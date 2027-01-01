@@ -227,6 +227,6 @@ Si la celda muestra el texto del marcador sin procesar (`{{jsonArray:ArrayAsSing
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java \| Guía de operaciones de libro de trabajo](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Exportar libro de Excel como imagen usando Aspose.Cells para Java: Guía paso a paso](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java \| Guía de operaciones de libro de trabajo](/cells/es/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Exportar libro de Excel como imagen usando Aspose.Cells para Java: Guía paso a paso](/cells/es/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells para Java](/cells/es/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

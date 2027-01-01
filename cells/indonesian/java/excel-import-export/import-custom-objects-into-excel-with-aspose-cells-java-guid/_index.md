@@ -186,6 +186,6 @@ Selamat coding, dan nikmati kemudahan memindahkan objek Java langsung ke workboo
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Impor Objek Kustom ke Sel Excel yang Digabung Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
-- [Impor Data ArrayList ke Excel dengan Aspose.Cells untuk Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
-- [Tutorial Impor dan Ekspor Data Excel untuk Aspose.Cells Java](/cells/english/java/import-export/)
+- [Impor Objek Kustom ke Sel Excel yang Digabung Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
+- [Impor Data ArrayList ke Excel dengan Aspose.Cells untuk Java](/cells/id/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
+- [Tutorial Impor dan Ekspor Data Excel untuk Aspose.Cells Java](/cells/id/java/import-export/)

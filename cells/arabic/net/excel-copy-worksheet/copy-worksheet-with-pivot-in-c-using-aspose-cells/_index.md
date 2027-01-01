@@ -237,6 +237,6 @@ Copy completed. Open the file to verify the pivot table.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مصنف Excel جديد – نسخ وتكرار جدول Pivot](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [نسخ ورقة عمل من مصنف إلى آخر باستخدام Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [كيفية نسخ جدول Pivot في C# – تحويل Excel إلى PPTX، نسخ نطاق وإنشاء صندوق نص](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [إنشاء مصنف Excel جديد – نسخ وتكرار جدول Pivot](/cells/ar/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [نسخ ورقة عمل من مصنف إلى آخر باستخدام Aspose.Cells](/cells/ar/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [كيفية نسخ جدول Pivot في C# – تحويل Excel إلى PPTX، نسخ نطاق وإنشاء صندوق نص](/cells/ar/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

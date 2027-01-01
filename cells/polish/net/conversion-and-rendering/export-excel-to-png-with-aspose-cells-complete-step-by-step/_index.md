@@ -253,6 +253,6 @@ Masz pytania lub ciekawy przypadek użycia, którym chciałbyś się podzielić?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wyeksportować arkusz Excel do PNG przy użyciu Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Konwersja Excel do PNG przy użyciu Aspose.Cells dla Java: przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-- [Eksport Excel do PNG Aspose Cells Java](/cells/german/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Jak wyeksportować arkusz Excel do PNG przy użyciu Aspose.Cells Java](/cells/pl/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Konwersja Excel do PNG przy użyciu Aspose.Cells dla Java: przewodnik krok po kroku](/cells/pl/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Eksport Excel do PNG Aspose Cells Java](/cells/pl/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

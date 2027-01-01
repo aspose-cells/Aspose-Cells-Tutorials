@@ -242,6 +242,6 @@ Provalo — sostituisci il file di input, modifica le `HtmlSaveOptions` e osserv
 
 ## Tutorial Correlati
 
-- [Come Convertire File Excel in HTML Usando Aspose.Cells per .NET&#58; Nascondere Contenuti Sovrapposti](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-- [Convertire Excel in HTML con Tooltip Usando Aspose.Cells per .NET&#58; Guida Passo‑Passo](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Convertire HTML in Excel Usando Aspose.Cells .NET&#58; Guida Completa](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Come Convertire File Excel in HTML Usando Aspose.Cells per .NET&#58; Nascondere Contenuti Sovrapposti](/cells/it/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Convertire Excel in HTML con Tooltip Usando Aspose.Cells per .NET&#58; Guida Passo‑Passo](/cells/it/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Convertire HTML in Excel Usando Aspose.Cells .NET&#58; Guida Completa](/cells/it/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

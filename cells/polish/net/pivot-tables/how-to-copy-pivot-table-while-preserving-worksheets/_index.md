@@ -320,6 +320,6 @@ Następnie rozważ eksplorację:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz nowy skoroszyt – Jak skopiować arkusz z tabelą przestawną](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Jak skopiować tabelę przestawną w C# – Konwertuj Excel do PPTX, kopiuj zakres i twórz pole tekstowe](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Kopiowanie arkuszy w obrębie skoroszytu przy użyciu Aspose.Cells for .NET – Przewodnik krok po kroku](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Utwórz nowy skoroszyt – Jak skopiować arkusz z tabelą przestawną](/cells/pl/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Jak skopiować tabelę przestawną w C# – Konwertuj Excel do PPTX, kopiuj zakres i twórz pole tekstowe](/cells/pl/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Kopiowanie arkuszy w obrębie skoroszytu przy użyciu Aspose.Cells for .NET – Przewodnik krok po kroku](/cells/pl/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)

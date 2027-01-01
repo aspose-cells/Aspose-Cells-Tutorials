@@ -198,6 +198,6 @@ Workbook saved successfully at: YOUR_DIRECTORY\calc-done.xlsx
 
 以下教程与本指南紧密相关，进一步扩展所示技术。每篇资源都提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并探索项目中的替代实现方式。
 
-- [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/zh/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

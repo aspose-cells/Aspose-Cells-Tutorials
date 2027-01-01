@@ -258,6 +258,6 @@ A: `doc.GetPageInfo(pageNumber)`로 원하는 페이지 정보를 얻은 뒤 `sv
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하여 관련 주제를 심도 있게 다룹니다. 각각의 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/ko/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/ko/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/ko/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)

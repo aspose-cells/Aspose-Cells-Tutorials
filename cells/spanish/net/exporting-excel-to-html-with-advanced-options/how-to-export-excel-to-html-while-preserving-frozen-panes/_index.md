@@ -180,6 +180,6 @@ Los siguientes pasos podrían incluir:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Guardar Excel como HTML con paneles congelados – Guía completa en C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
-- [Cómo exportar Excel a HTML – Conservar paneles congelados en C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Exportar Excel a HTML – Conservar filas congeladas en C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
+- [Guardar Excel como HTML con paneles congelados – Guía completa en C#](/cells/es/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
+- [Cómo exportar Excel a HTML – Conservar paneles congelados en C#](/cells/es/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Exportar Excel a HTML – Conservar filas congeladas en C#](/cells/es/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)

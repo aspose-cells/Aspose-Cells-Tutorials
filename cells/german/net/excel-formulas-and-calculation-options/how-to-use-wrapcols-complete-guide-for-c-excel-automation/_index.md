@@ -317,6 +317,6 @@ Wenn Sie mehr wollen:
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Aspose.Cells .NET&#58; How to Create & Style Excel Workbooks Programmatically](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET&#58; How to Create & Style Excel Workbooks Programmatically](/cells/de/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/de/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/de/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

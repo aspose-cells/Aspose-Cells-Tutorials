@@ -259,6 +259,6 @@ Masz problematyczny plik Excel, z którym nie możesz sobie poradzić? zostaw ko
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertowanie Excel do HTML przy użyciu Aspose.Cells Java: Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Konwertowanie Excel do HTML z podpowiedziami przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Eksportowanie komentarzy podczas zapisywania pliku Excel jako HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
+- [Konwertowanie Excel do HTML przy użyciu Aspose.Cells Java: Przewodnik krok po kroku](/cells/pl/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Konwertowanie Excel do HTML z podpowiedziami przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/pl/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Eksportowanie komentarzy podczas zapisywania pliku Excel jako HTML](/cells/pl/net/saving-and-exporting-excel-files-with-options/exporting-comments/)

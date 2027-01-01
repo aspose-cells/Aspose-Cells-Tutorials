@@ -265,6 +265,6 @@ Strict parse: 2021-05-12
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как реализовать проверку дат в .NET с помощью Aspose.Cells: Полное руководство](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Изменить систему дат Excel на 1904 с помощью Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Эффективно конвертировать Excel в PDF с пользовательскими форматами дат, используя Aspose.Cells для Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Как реализовать проверку дат в .NET с помощью Aspose.Cells: Полное руководство](/cells/ru/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Изменить систему дат Excel на 1904 с помощью Aspose.Cells .NET](/cells/ru/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Эффективно конвертировать Excel в PDF с пользовательскими форматами дат, используя Aspose.Cells для Java](/cells/ru/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

@@ -224,6 +224,6 @@ Artık **çalışma kitabını CSV olarak kaydetmenin** Aspose.Cells for Java il
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Cells for Java Kullanarak Excel'i CSV Olarak Yükleme ve Kaydetme: Kapsamlı Rehber](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Aspose.Cells ile Java'da Excel Dosyalarını Kes ve CSV Olarak Kaydet](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-- [Aspose.Cells Kullanarak Java'da Excel Çalışma Kitabını Kaydetme](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Aspose.Cells for Java Kullanarak Excel'i CSV Olarak Yükleme ve Kaydetme: Kapsamlı Rehber](/cells/tr/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells ile Java'da Excel Dosyalarını Kes ve CSV Olarak Kaydet](/cells/tr/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Aspose.Cells Kullanarak Java'da Excel Çalışma Kitabını Kaydetme](/cells/tr/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

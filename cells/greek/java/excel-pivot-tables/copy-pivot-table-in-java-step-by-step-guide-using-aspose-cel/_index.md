@@ -195,6 +195,6 @@ workbook.save("YOUR_DIRECTORY/FullCopy.xlsx");
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Ενημερώσετε την Πηγή του Πίνακα Pivot του Excel με Aspose.Cells για Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Πώς να Ενημερώσετε την Πηγή του Πίνακα Pivot του Excel με Aspose.Cells για Java: Ένας Πλήρης Οδηγός](/cells/el/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Διαχείριση Πίνακα Pivot Excel Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Δημιουργία Νέου Βιβλίου Εργασίας Excel – Αντιγραφή & Διπλασιασμός Πίνακα Pivot](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Δημιουργία Νέου Βιβλίου Εργασίας Excel – Αντιγραφή & Διπλασιασμός Πίνακα Pivot](/cells/el/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)

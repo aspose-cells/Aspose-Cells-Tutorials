@@ -229,6 +229,6 @@ Sentiti libero di sperimentare, rompere le cose, e poi tornare con le tue modifi
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Automazione Excel con Aspose.Cells .NET: Dominare Cartelle di Lavoro e Calcoli di Formule](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Automazione Excel con Aspose.Cells .NET: Creare Cartella di Lavoro e Impostare Collegamenti Esterni](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Come Creare e Salvare una Cartella di Lavoro Excel come ODS Usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Automazione Excel con Aspose.Cells .NET: Dominare Cartelle di Lavoro e Calcoli di Formule](/cells/it/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Automazione Excel con Aspose.Cells .NET: Creare Cartella di Lavoro e Impostare Collegamenti Esterni](/cells/it/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Come Creare e Salvare una Cartella di Lavoro Excel come ODS Usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

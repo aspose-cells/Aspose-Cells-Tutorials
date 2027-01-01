@@ -236,6 +236,6 @@ Running the program produces a PowerPoint file (`output.pptx`) that contains:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تعيين منطقة طباعة في Excel باستخدام Aspose.Cells لـ .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [تعيين منطقة طباعة في Excel وتصدير إلى PowerPoint – دليل خطوة بخطوة](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [تعيين منطقة طباعة Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [كيفية تعيين منطقة طباعة في Excel باستخدام Aspose.Cells لـ .NET](/cells/ar/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [تعيين منطقة طباعة في Excel وتصدير إلى PowerPoint – دليل خطوة بخطوة](/cells/ar/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [تعيين منطقة طباعة Excel Aspose Cells Net](/cells/ar/net/headers-footers/set-print-area-excel-aspose-cells-net/)

@@ -195,6 +195,6 @@ Sinta‑se à vontade para adaptar o código à estrutura do seu próprio projet
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como atualizar a fonte da tabela dinâmica do Excel com Aspose.Cells para Java: um guia abrangente](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Como atualizar a fonte da tabela dinâmica do Excel com Aspose.Cells para Java: um guia abrangente](/cells/pt/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Manipulação de Tabela Dinâmica do Excel Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Criar nova pasta de trabalho Excel – Copiar & Duplicar Tabela Dinâmica](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Criar nova pasta de trabalho Excel – Copiar & Duplicar Tabela Dinâmica](/cells/pt/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)

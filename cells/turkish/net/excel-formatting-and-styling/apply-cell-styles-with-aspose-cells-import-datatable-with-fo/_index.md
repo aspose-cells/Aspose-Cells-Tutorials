@@ -268,6 +268,6 @@ Herhangi bir sorunla karşılaşırsanız yorum bırakın ya da `ImportDataTable
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere yakın konuları kapsar ve kendi projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olur. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir.
 
-- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step‑By‑Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [How to Apply Text Shadow in Excel Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
+- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/tr/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step‑By‑Step Guide)](/cells/tr/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [How to Apply Text Shadow in Excel Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/tr/net/formatting/apply-text-shadow-aspose-cells-net/)

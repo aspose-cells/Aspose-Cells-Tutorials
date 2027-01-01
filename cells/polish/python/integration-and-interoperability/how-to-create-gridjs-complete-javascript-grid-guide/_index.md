@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Jak łatwo stworzyć gridjs z pełnym przykładem JavaScript, obejmującym
   konfigurację gridjs, ustawienie kontenera i proces renderowania.
-draft: false
 keywords:
 - how to create gridjs
 - gridjs configuration
@@ -269,6 +269,6 @@ Poniżej znajduje się kompletny plik HTML, który możesz zapisać jako `gridjs
 
 Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Aspose.Cells for Java: Jak tworzyć i formatować skoroszyty Excel efektywnie](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [Jak tworzyć i eksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach na skoroszytach](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Jak tworzyć i scalać skoroszyty Excel przy użyciu Aspose.Cells for Java | Kompletny przewodnik](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Aspose.Cells for Java: Jak tworzyć i formatować skoroszyty Excel efektywnie](/cells/pl/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Jak tworzyć i eksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach na skoroszytach](/cells/pl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Jak tworzyć i scalać skoroszyty Excel przy użyciu Aspose.Cells for Java | Kompletny przewodnik](/cells/pl/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

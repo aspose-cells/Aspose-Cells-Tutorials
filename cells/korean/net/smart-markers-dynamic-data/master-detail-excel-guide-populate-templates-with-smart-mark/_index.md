@@ -239,6 +239,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells .NET 스마트 마커를 사용한 동적 Excel 보고서 생성](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Aspose.Cells for .NET을 활용한 스마트 마커 및 차트 기반 동적 Excel 보고서 마스터링](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
-- [Excel에서 데이터 통합을 위한 Aspose.Cells .NET 스마트 마커 마스터링](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Aspose.Cells .NET 스마트 마커를 사용한 동적 Excel 보고서 생성](/cells/ko/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Aspose.Cells for .NET을 활용한 스마트 마커 및 차트 기반 동적 Excel 보고서 마스터링](/cells/ko/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
+- [Excel에서 데이터 통합을 위한 Aspose.Cells .NET 스마트 마커 마스터링](/cells/ko/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

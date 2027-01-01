@@ -282,6 +282,6 @@ Happy coding, en moge je Excel‑bestanden altijd georganiseerd blijven!
 
 ## Wat moet je hierna leren?
 
-- [Hoe Excel‑bladen samenvoegen en hernoemen met Aspose.Cells voor .NET: Een stapsgewijze handleiding](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Hoe Excel‑blad‑ID's wijzigen in .NET met Aspose.Cells: Een uitgebreide gids](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
-- [Hoe Aspose.Cells voor .NET te gebruiken om rijen en kolommen in Excel te groeperen](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Hoe Excel‑bladen samenvoegen en hernoemen met Aspose.Cells voor .NET: Een stapsgewijze handleiding](/cells/nl/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Hoe Excel‑blad‑ID's wijzigen in .NET met Aspose.Cells: Een uitgebreide gids](/cells/nl/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
+- [Hoe Aspose.Cells voor .NET te gebruiken om rijen en kolommen in Excel te groeperen](/cells/nl/net/data-analysis/excel-grouping-aspose-cells-net/)

@@ -202,6 +202,6 @@ Aspose.Cells перезапишет целевые ячейки. Чтобы из
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как создать сводные таблицы в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Как обновить источник данных сводной таблицы Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Как реализовать срезы в сводных таблицах с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Как создать сводные таблицы в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Как обновить источник данных сводной таблицы Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Как реализовать срезы в сводных таблицах с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

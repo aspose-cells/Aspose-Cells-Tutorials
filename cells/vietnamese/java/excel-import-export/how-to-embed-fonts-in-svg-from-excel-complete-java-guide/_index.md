@@ -195,6 +195,6 @@ Dưới đây là chương trình Java đầy đủ, sẵn sàng chạy, bao g�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi Excel sang SVG bằng Aspose.Cells cho .NET: Hướng dẫn chi tiết](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
-- [Chuyển đổi các Sheet Excel sang SVG bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
-- [Cách chuyển đổi biểu đồ Excel sang SVG bằng Aspose.Cells cho .NET (Hướng dẫn chi tiết)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Chuyển đổi Excel sang SVG bằng Aspose.Cells cho .NET: Hướng dẫn chi tiết](/cells/vi/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
+- [Chuyển đổi các Sheet Excel sang SVG bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/vi/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
+- [Cách chuyển đổi biểu đồ Excel sang SVG bằng Aspose.Cells cho .NET (Hướng dẫn chi tiết)](/cells/vi/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)

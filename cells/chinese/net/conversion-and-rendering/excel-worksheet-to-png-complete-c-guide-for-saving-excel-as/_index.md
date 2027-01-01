@@ -223,6 +223,6 @@ for (int i = 0; i < pageCount; i++)
 
 ## 接下来该学习什么？
 
-- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Render Excel Worksheet Image Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-- [Render Excel Worksheet Image Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
+- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/zh/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Render Excel Worksheet Image Aspose Cells Net](/cells/zh/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
+- [Render Excel Worksheet Image Aspose Cells Net](/cells/zh/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)

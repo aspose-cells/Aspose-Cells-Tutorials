@@ -247,6 +247,6 @@ output/
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Создать сводную таблицу в Excel с помощью Aspose.Cells для .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Создать срез для сводной таблицы в Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
-- [Программно создать новую сводную таблицу в .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [Создать сводную таблицу в Excel с помощью Aspose.Cells для .NET](/cells/ru/net/pivot-tables/create-pivot-table/)
+- [Создать срез для сводной таблицы в Aspose.Cells .NET](/cells/ru/net/excel-slicers-management/create-slicer-pivot-table/)
+- [Программно создать новую сводную таблицу в .NET](/cells/ru/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)

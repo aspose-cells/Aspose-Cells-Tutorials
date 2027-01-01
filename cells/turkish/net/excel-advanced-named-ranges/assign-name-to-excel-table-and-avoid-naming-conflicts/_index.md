@@ -221,6 +221,6 @@ Farklı adlandırma şemaları, birden çok çalışma sayfası veya dinamik ara
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [C# ile Excel'de Tabloyu Yeniden Adlandırma – Adım Adım Kılavuz](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Excel'de Tabloyu Aralığa Dönüştürme](/cells/english/net/tables-and-lists/converting-table-to-range/)
-- [C# ile Pivot Tablo Kopyalama – Excel'i PPTX'e Dönüştürme, Aralık Kopyalama ve Metin Kutusu Oluşturma](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [C# ile Excel'de Tabloyu Yeniden Adlandırma – Adım Adım Kılavuz](/cells/tr/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Excel'de Tabloyu Aralığa Dönüştürme](/cells/tr/net/tables-and-lists/converting-table-to-range/)
+- [C# ile Pivot Tablo Kopyalama – Excel'i PPTX'e Dönüştürme, Aralık Kopyalama ve Metin Kutusu Oluşturma](/cells/tr/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

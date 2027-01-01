@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Scopri come migliorare i report di Excel con i riempimenti sfumati e semplificare la presentazione dei dati unendo le celle con Aspose.Cells per .NET. Una guida passo passo."
 "title": "Personalizzazione di Excel: come applicare riempimenti sfumati e unire celle utilizzando Aspose.Cells per .NET"

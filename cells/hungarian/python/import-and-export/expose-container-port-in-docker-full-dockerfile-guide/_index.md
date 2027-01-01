@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Állítsd be a konténer portját Dockerben, miközben beállítod a munkakönyvtárat
   és átmásolod az alkalmazás forráskódját. Tanulj meg lépésről lépésre Dockerizálni
   egy Python API-t.
-draft: false
 keywords:
 - expose container port
 - set working directory docker
@@ -287,6 +287,6 @@ Egy egyszerű Flask alkalmazással indultunk, egy robusztus alapképfájlt vála
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Munkafüzeten belüli lapok másolása Aspose.Cells for .NET használatával – Lépésről‑lépésre útmutató](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Adatok másolása Excelben Aspose.Cells for .NET – Lépésről‑lépésre útmutató](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Hogyan importáljunk DataTable‑t Excelbe Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Munkafüzeten belüli lapok másolása Aspose.Cells for .NET használatával – Lépésről‑lépésre útmutató](/cells/hu/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Adatok másolása Excelben Aspose.Cells for .NET – Lépésről‑lépésre útmutató](/cells/hu/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Hogyan importáljunk DataTable‑t Excelbe Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/hu/net/import-export/import-datatable-excel-aspose-cells-net/)

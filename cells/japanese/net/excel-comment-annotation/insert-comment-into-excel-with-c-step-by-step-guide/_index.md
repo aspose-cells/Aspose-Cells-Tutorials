@@ -283,6 +283,6 @@ using (var stream = new FileStream(outputPath, FileMode.Create, FileAccess.Write
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Excelにコメントを追加 – スマートマーカーでExcelテンプレートにデータを入力する方法](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Aspose.Cells for .NET を使用して Excel に画像を挿入する方法：ステップバイステップガイド](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Aspose.Cells .NET を使用して Excel にリンク画像を挿入する方法](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [Excelにコメントを追加 – スマートマーカーでExcelテンプレートにデータを入力する方法](/cells/ja/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Aspose.Cells for .NET を使用して Excel に画像を挿入する方法：ステップバイステップガイド](/cells/ja/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Aspose.Cells .NET を使用して Excel にリンク画像を挿入する方法](/cells/ja/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

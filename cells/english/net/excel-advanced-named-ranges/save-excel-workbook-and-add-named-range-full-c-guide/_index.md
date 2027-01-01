@@ -201,6 +201,6 @@ Give it a spin, tweak the reference, or feed the name into a pivot table—your 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Save Excel Workbook Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Create Save Excel Workbook Aspose Cells Dotnet](/cells/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

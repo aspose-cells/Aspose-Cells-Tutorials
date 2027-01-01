@@ -185,6 +185,6 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp **set workbook 
 
 ## Bạn nên học gì tiếp theo?
 
-- [Load Excel Workbooks with Culture-Specific Dates using Aspose.Cells for .NET](/cells/english/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
-- [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Load Workbook Culture Specific Dates Aspose Cells Net](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
+- [Load Excel Workbooks with Culture-Specific Dates using Aspose.Cells for .NET](/cells/vi/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
+- [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/vi/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Load Workbook Culture Specific Dates Aspose Cells Net](/cells/vi/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)

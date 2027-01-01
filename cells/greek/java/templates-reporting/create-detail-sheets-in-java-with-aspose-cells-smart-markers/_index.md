@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Δημιουργήστε φύλλα λεπτομερειών σε Java χρησιμοποιώντας τα smart markers
   του Aspose.Cells. Μάθετε πώς να δημιουργείτε φύλλα εργασίας σε Java, να ορίζετε
   το όνομα του φύλλου από πεδίο και να επεξεργάζεστε την πηγή δεδομένων αποδοτικά.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -237,6 +237,6 @@ String safeName = ("Order_" + orderId).replaceAll("[\\\\/:*?\\[\\]]", "_");
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Δυναμικών Διαγραμμάτων με Smart Markers στο Aspose.Cells για Java | Βήμα‑βήμα Οδηγός](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Δημιουργία & Πρόσβαση σε Φύλλα Excel, Προσθήκη Σελιδοδεικτών PDF χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Πώς να Δημιουργήσετε και να Συγχωνεύσετε Βιβλία Εργασίας Excel χρησιμοποιώντας Aspose.Cells για Java | Πλήρης Οδηγός](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Δημιουργία Δυναμικών Διαγραμμάτων με Smart Markers στο Aspose.Cells για Java | Βήμα‑βήμα Οδηγός](/cells/el/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
+- [Δημιουργία & Πρόσβαση σε Φύλλα Excel, Προσθήκη Σελιδοδεικτών PDF χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Πώς να Δημιουργήσετε και να Συγχωνεύσετε Βιβλία Εργασίας Excel χρησιμοποιώντας Aspose.Cells για Java | Πλήρης Οδηγός](/cells/el/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

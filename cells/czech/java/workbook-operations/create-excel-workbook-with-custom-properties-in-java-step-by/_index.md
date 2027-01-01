@@ -234,6 +234,6 @@ Klidně experimentujte s různými názvy vlastností, více listy a dalšími f
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření sešitu Excel a přidání popisků s Aspose.Cells pro Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Jak přidat listy v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Vytvoření sešitu Excel a přidání popisků s Aspose.Cells pro Java](/cells/cs/java/advanced-excel-charts/data-labeling/)
+- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/cs/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Jak přidat listy v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)

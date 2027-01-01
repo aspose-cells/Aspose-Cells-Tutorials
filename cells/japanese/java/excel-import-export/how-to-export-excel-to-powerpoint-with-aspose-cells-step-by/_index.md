@@ -280,6 +280,6 @@ public class ExcelToPowerPoint {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells を使用した .NET 用 Excel から PowerPoint への変換方法 – 完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Excel を PowerPoint にエクスポートする方法 – ステップバイステップガイド](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [C# を使用した Excel の PowerPoint へのエクスポート – 完全ガイド](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
+- [Aspose.Cells を使用した .NET 用 Excel から PowerPoint への変換方法 – 完全ガイド](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Excel を PowerPoint にエクスポートする方法 – ステップバイステップガイド](/cells/ja/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [C# を使用した Excel の PowerPoint へのエクスポート – 完全ガイド](/cells/ja/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)

@@ -189,6 +189,6 @@ Des questions sur des scénarios plus avancés — par ex., l’incorporatio
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Comment définir les styles de police dans Excel avec Aspose.Cells pour .NET (Guide pas à pas)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Comment extraire les polices des fichiers Excel avec Aspose.Cells pour .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Comment convertir des feuilles Excel en images avec Aspose.Cells .NET (Guide pas à pas)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Comment définir les styles de police dans Excel avec Aspose.Cells pour .NET (Guide pas à pas)](/cells/fr/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Comment extraire les polices des fichiers Excel avec Aspose.Cells pour .NET](/cells/fr/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Comment convertir des feuilles Excel en images avec Aspose.Cells .NET (Guide pas à pas)](/cells/fr/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

@@ -229,6 +229,6 @@ C# を使用して Excel ワークブックに **create line sparkline** を作�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装方法を検討するのに役立ちます。
 
-- [Excel 自動化: Aspose.Cells for .NET を使用してワークブックを作成し ListBox を追加](./cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Excel 自動化: ワークブック作成と ListBox 追加 (Aspose Cells)](./cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Excel 自動化: ワークブック作成と ListBox 追加 (Aspose Cells)](./cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel 自動化: Aspose.Cells for .NET を使用してワークブックを作成し ListBox を追加](/cells/ja/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel 自動化: ワークブック作成と ListBox 追加 (Aspose Cells)](/cells/ja/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel 自動化: ワークブック作成と ListBox 追加 (Aspose Cells)](/cells/ja/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

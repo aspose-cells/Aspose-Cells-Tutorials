@@ -221,6 +221,6 @@ Probeer de code, pas het sjabloon aan, en laat de automatisering het zware werk 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
-- [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/nl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/nl/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
+- [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/nl/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)

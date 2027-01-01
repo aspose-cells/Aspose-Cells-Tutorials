@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: تعلم كيفية إنشاء كائن GridJsOptions وتكوين خيارات الشبكة باستخدام JavaScript
   للجداول الديناميكية. دليل خطوة بخطوة مع الشيفرة الكاملة.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript
@@ -251,6 +251,6 @@ grid.render(document.getElementById("grid-wrapper"));
 
 ## ما الذي يجب أن تتعلمه لاحقًا؟
 
-- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/ar/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/ar/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/ar/java/formatting/aspose-cells-java-excel-automation-guide/)

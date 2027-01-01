@@ -245,6 +245,6 @@ print(f"Workbook saved to: {output_path}")
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать Excel Workbook с использованием Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Создать Excel Workbook с диаграммами, используя Aspose.Cells .NET | пошаговое руководство](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Автоматизация Excel: создать Workbook и добавить ListBox с помощью Aspose.Cells для .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Создать Excel Workbook с использованием Aspose.Cells в Java: пошаговое руководство](/cells/ru/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Создать Excel Workbook с диаграммами, используя Aspose.Cells .NET | пошаговое руководство](/cells/ru/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Автоматизация Excel: создать Workbook и добавить ListBox с помощью Aspose.Cells для .NET](/cells/ru/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

@@ -252,6 +252,6 @@ Jeśli napotkasz jakiekolwiek problemy lub masz pomysły na dalsze ulepszenia, �
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Eksportowanie Excela do HTML przy użyciu Aspose.Cells dla .NET&#58; Kompletny przewodnik](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Jak eksportować Excel do HTML z liniami siatki przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Eksportowanie właściwości skoroszytu i arkusza Excela do HTML przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Eksportowanie Excela do HTML przy użyciu Aspose.Cells dla .NET&#58; Kompletny przewodnik](/cells/pl/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Jak eksportować Excel do HTML z liniami siatki przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Eksportowanie właściwości skoroszytu i arkusza Excela do HTML przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

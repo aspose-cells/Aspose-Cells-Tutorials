@@ -177,6 +177,6 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するトピックを深く掘り下げたものです。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Java で Aspose.Cells を使用して Excel ワークブックを作成する：ステップバイステップガイド](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose Cells Java Display Version – Create Shared Workbook](/cells/english/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
-- [Java 用 Aspose.Cells でボタン付き Excel ワークブックを作成する：包括的ガイド](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Java で Aspose.Cells を使用して Excel ワークブックを作成する：ステップバイステップガイド](/cells/ja/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose Cells Java Display Version – Create Shared Workbook](/cells/ja/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
+- [Java 用 Aspose.Cells でボタン付き Excel ワークブックを作成する：包括的ガイド](/cells/ja/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

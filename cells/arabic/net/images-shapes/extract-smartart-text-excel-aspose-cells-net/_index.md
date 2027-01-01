@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "تعرّف على كيفية استخراج النص برمجيًا من أشكال SmartArt في Microsoft Excel باستخدام Aspose.Cells لـ .NET. يتناول هذا الدليل تحميل الملفات، والوصول إلى أوراق العمل، وتحسين الأداء."
 "title": "كيفية استخراج النص من SmartArt في Excel باستخدام Aspose.Cells لـ .NET"

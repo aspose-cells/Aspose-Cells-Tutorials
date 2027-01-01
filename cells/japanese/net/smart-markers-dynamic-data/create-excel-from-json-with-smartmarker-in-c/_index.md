@@ -247,6 +247,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells Smart Marker を使用して JSON から Excel を作成](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-- [JSON から Excel ワークブックを作成 – 完全な Aspose.Cells ガイド](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [JSON から Excel ワークブックを保存 – 完全ガイド](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [Aspose.Cells Smart Marker を使用して JSON から Excel を作成](/cells/ja/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [JSON から Excel ワークブックを作成 – 完全な Aspose.Cells ガイド](/cells/ja/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [JSON から Excel ワークブックを保存 – 完全ガイド](/cells/ja/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

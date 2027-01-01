@@ -199,6 +199,6 @@ namespace DynamicExcelDemo
 
 ## 관련 튜토리얼
 
-- [Aspose.Cells for .NET을 사용하여 Excel에서 피벗 테이블 만들기](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Aspose.Cells for .NET을 사용하여 Excel에서 동적 라인 차트 만들기: 단계별 가이드](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET을 사용하여 Excel에서 체크박스 만들기 | 데이터 검증 튜토리얼](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Aspose.Cells for .NET을 사용하여 Excel에서 피벗 테이블 만들기](/cells/ko/net/pivot-tables/create-pivot-table/)
+- [Aspose.Cells for .NET을 사용하여 Excel에서 동적 라인 차트 만들기: 단계별 가이드](/cells/ko/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET을 사용하여 Excel에서 체크박스 만들기 | 데이터 검증 튜토리얼](/cells/ko/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

@@ -262,9 +262,9 @@ A: Igen, egy érvényes Aspose.Cells licenc eltávolítja a kiértékelési korl
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Mesteri 1904-es dátumrendszer az Excelben Aspose.Cells Java használatával a hatékony cellaműveletekhez](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Hatékony Excel‑PDF konvertálás egyéni dátumformátumokkal az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Hogyan válasszunk cellatartományokat Excelben az Aspose.Cells for Java használatával (2023-as útmutató)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Mesteri 1904-es dátumrendszer az Excelben Aspose.Cells Java használatával a hatékony cellaműveletekhez](/cells/hu/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Hatékony Excel‑PDF konvertálás egyéni dátumformátumokkal az Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Hogyan válasszunk cellatartományokat Excelben az Aspose.Cells for Java használatával (2023-as útmutató)](/cells/hu/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 
 ---
 

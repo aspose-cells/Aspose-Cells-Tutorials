@@ -233,6 +233,6 @@ Lycka till med kodningen!
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur du skapar pivottabeller i Excel med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Hur du uppdaterar Excel‑pivottabellens källa med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Gruppera pivotfält i Excel‑arbetsböcker med Aspose.Cells för Java – Omfattande guide](/cells/english/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)
+- [Hur du skapar pivottabeller i Excel med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Hur du uppdaterar Excel‑pivottabellens källa med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Gruppera pivotfält i Excel‑arbetsböcker med Aspose.Cells för Java – Omfattande guide](/cells/sv/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)

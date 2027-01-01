@@ -206,6 +206,6 @@ Mindez a témakörök a most megszerzett alapra épülnek – a *táblanév beá
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan valósítsunk meg egy nevesített tartományt munkafüzet szinttel az Aspose.Cells Java-ban a fejlett Excel adatkezeléshez](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Hogyan állítsunk be megjegyzéseket az Excel listaobjektumokon az Aspose.Cells for Java segítségével | Lépésről lépésre útmutató](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
-- [Hogyan frissítsük az Excel pivot tábla forrását az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Hogyan valósítsunk meg egy nevesített tartományt munkafüzet szinttel az Aspose.Cells Java-ban a fejlett Excel adatkezeléshez](/cells/hu/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Hogyan állítsunk be megjegyzéseket az Excel listaobjektumokon az Aspose.Cells for Java segítségével | Lépésről lépésre útmutató](/cells/hu/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
+- [Hogyan frissítsük az Excel pivot tábla forrását az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/hu/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

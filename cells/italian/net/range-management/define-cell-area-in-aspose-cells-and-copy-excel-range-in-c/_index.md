@@ -211,5 +211,5 @@ Buona programmazione!
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Excel Aspose Cells .NET Copia Dati Intervallo](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells .NET Copia Dati Intervallo](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells .NET Copia Dati Intervallo](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells .NET Copia Dati Intervallo](/cells/it/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells .NET Copia Dati Intervallo](/cells/it/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

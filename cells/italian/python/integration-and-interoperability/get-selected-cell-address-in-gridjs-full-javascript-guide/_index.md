@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Scopri come ottenere l'indirizzo della cella selezionata, aggiornare
   il valore della cella della griglia e leggere il valore di input con JavaScript
   usando GridJs. Codice passo‑passo e consigli.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value
@@ -292,6 +292,6 @@ Di seguito trovi il codice completo da copiare‑incollare in un unico file HTML
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Ottieni indirizzo, conteggio celle e offset per l'intero intervallo Excel](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Ottieni indirizzo, conteggio celle e offset per l'intero intervallo Excel](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Ottieni indirizzo, conteggio celle e offset per l'intero intervallo Excel](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Ottieni indirizzo, conteggio celle e offset per l'intero intervallo Excel](/cells/it/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Ottieni indirizzo, conteggio celle e offset per l'intero intervallo Excel](/cells/it/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Ottieni indirizzo, conteggio celle e offset per l'intero intervallo Excel](/cells/it/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-08-16
 description: Aspose.Cells for Java を使用して、条件に合致するセルをカウントし、excel レポートを Java で効率的に生成するための、excel
   ファイルの作成方法と COUNTIF 関数の使い方を学びます。

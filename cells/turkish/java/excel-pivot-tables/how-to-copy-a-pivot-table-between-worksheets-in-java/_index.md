@@ -223,6 +223,6 @@ Farklı aralık adresleri, çalışma kitabı yapıları veya hatta çapraz‑ç
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java'da aralık kopyalama – Aspose.Cells ile Pivot Tablo Kopyalama](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-- [Java'da Pivot Tabloyu Kopyalama – Tam Aspose.Cells Rehberi](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Excel'de Pivot Tablo Kopyalama – Java Kullanarak Adım Adım Rehber](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
+- [Java'da aralık kopyalama – Aspose.Cells ile Pivot Tablo Kopyalama](/cells/tr/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Java'da Pivot Tabloyu Kopyalama – Tam Aspose.Cells Rehberi](/cells/tr/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Excel'de Pivot Tablo Kopyalama – Java Kullanarak Adım Adım Rehber](/cells/tr/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)

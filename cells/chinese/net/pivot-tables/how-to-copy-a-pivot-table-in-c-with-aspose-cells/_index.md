@@ -243,6 +243,6 @@ namespace PivotTableCopyDemo
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步深入 API 功能并探索在项目中的替代实现方式。每篇资源都提供了完整的可运行代码示例和逐步解释。
 
-- [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/zh/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/zh/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [How to copy range with pivot tables in C# – Complete Guide](/cells/zh/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

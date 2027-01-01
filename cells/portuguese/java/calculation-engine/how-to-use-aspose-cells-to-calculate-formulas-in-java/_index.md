@@ -214,6 +214,6 @@ Experimente diferentes funções, expanda intervalos dinamicamente e integre os 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Criar e Salvar Pasta de Trabalho Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Créer et Enregistrer le classeur Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Crear y Guardar Libro de Excel Aspose Cells Java](/cells/spanish/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Criar e Salvar Pasta de Trabalho Excel Aspose Cells Java](/cells/pt/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Créer et Enregistrer le classeur Excel Aspose Cells Java](/cells/pt/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Crear y Guardar Libro de Excel Aspose Cells Java](/cells/pt/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

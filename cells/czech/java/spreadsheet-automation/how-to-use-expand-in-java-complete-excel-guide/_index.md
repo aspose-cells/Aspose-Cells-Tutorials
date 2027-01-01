@@ -260,6 +260,6 @@ Pokud změníte `rowsDesired` na `3`, sloupec skončí po třetím řádku. Zás
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/cs/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/cs/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/cs/java/workbook-operations/save-excel-files-aspose-cells-java/)

@@ -187,6 +187,6 @@ Bằng cách nắm vững **copy pivot table**, **export excel to pptx**, và **
 
 Các hướng dẫn sau đây đề cập đến các chủ đề có liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sao chép Pivot Table trong C# – Chuyển Excel sang PPTX, Sao chép Range & Tạo Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Tạo Workbook Excel mới – Sao chép & Nhân bản Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Tạo Pivot Table trong Excel bằng Aspose.Cells cho .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Cách sao chép Pivot Table trong C# – Chuyển Excel sang PPTX, Sao chép Range & Tạo Textbox](/cells/vi/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Tạo Workbook Excel mới – Sao chép & Nhân bản Pivot Table](/cells/vi/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Tạo Pivot Table trong Excel bằng Aspose.Cells cho .NET](/cells/vi/net/pivot-tables/create-pivot-table/)

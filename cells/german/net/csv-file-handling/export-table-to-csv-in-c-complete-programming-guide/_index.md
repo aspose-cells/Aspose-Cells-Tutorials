@@ -288,6 +288,6 @@ Haben Sie Fragen zu Sonderfällen wie mehrsprachigen Daten oder Sonderzeichen? H
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [CSV laden & in JSON exportieren mit Aspose.Cells für .NET: Ein umfassender Leitfaden](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [CSV laden & in JSON exportieren mit Aspose.Cells für .NET: Ein umfassender Leitfaden](/cells/de/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Excel‑CSV‑Leere‑Zeilen exportieren Aspose Cells .NET](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Excel‑CSV‑Leere‑Zeilen exportieren Aspose Cells .NET](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Excel‑CSV‑Leere‑Zeilen exportieren Aspose Cells .NET](/cells/de/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

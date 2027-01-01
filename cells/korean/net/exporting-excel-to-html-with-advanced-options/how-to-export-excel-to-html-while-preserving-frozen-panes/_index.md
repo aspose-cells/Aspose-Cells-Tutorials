@@ -178,6 +178,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방법을 탐색하는 데 도움이 됩니다.
 
-- [고정 창이 있는 Excel을 HTML로 저장 – 완전한 C# 가이드](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
-- [Excel을 HTML로 내보내는 방법 – C#에서 고정 창 유지](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Excel을 HTML로 내보내기 – C#에서 고정 행 유지](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
+- [고정 창이 있는 Excel을 HTML로 저장 – 완전한 C# 가이드](/cells/ko/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
+- [Excel을 HTML로 내보내는 방법 – C#에서 고정 창 유지](/cells/ko/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Excel을 HTML로 내보내기 – C#에서 고정 행 유지](/cells/ko/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)

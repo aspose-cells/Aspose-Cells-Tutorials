@@ -246,6 +246,6 @@ Juntando tudo, aqui está um único arquivo que você pode copiar‑colar em um 
 
 ## O que Você Deve Aprender a Seguir?
 
-- [Alterando o Tamanho da Fonte no Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
-- [Como Personalizar o Tamanho da Fonte em Células do Excel Usando Aspose.Cells .NET | Guia Completo](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
-- [Como Definir Estilos de Fonte no Excel Usando Aspose.Cells para .NET (Guia Passo a Passo)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Alterando o Tamanho da Fonte no Excel](/cells/pt/net/working-with-fonts-in-excel/changing-font-size/)
+- [Como Personalizar o Tamanho da Fonte em Células do Excel Usando Aspose.Cells .NET | Guia Completo](/cells/pt/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
+- [Como Definir Estilos de Fonte no Excel Usando Aspose.Cells para .NET (Guia Passo a Passo)](/cells/pt/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

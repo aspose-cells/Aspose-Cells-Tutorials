@@ -228,6 +228,6 @@ A: Ναι—το `workbook.Save(stream, SaveFormat.Xlsx);` είναι χρήσι
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικό θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
 
-- [Πώς να Δημιουργήσετε Named Ranges Εντός Workbook στο Excel Χρησιμοποιώντας Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Πώς να Δημιουργήσετε και να Χρησιμοποιήσετε Union Ranges στο Excel με Aspose.Cells .NET (Οδηγός C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [Δημιουργία Excel Workbook με Διαγράμματα Χρησιμοποιώντας Aspose.Cells .NET | Οδηγός Βήμα-Βήμα](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Πώς να Δημιουργήσετε Named Ranges Εντός Workbook στο Excel Χρησιμοποιώντας Aspose.Cells .NET](/cells/el/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Πώς να Δημιουργήσετε και να Χρησιμοποιήσετε Union Ranges στο Excel με Aspose.Cells .NET (Οδηγός C#)](/cells/el/net/range-management/excel-union-range-aspose-cells-net/)
+- [Δημιουργία Excel Workbook με Διαγράμματα Χρησιμοποιώντας Aspose.Cells .NET | Οδηγός Βήμα-Βήμα](/cells/el/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

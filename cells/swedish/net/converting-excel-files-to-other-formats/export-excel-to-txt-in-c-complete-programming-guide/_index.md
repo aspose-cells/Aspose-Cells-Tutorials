@@ -234,6 +234,6 @@ Kompilera och kör programmet; filen `Exported.txt` visas i samma katalog som k�
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man exporterar Excel‑filer i .NET med Aspose.Cells: En omfattande guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Hur man exporterar synliga Excel‑rader med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Hur man exporterar Excel‑diagram till PDF med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Hur man exporterar Excel‑filer i .NET med Aspose.Cells: En omfattande guide](/cells/sv/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Hur man exporterar synliga Excel‑rader med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Hur man exporterar Excel‑diagram till PDF med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)

@@ -270,6 +270,6 @@ Próbáld ki, módosítsd a kultúrát, és figyeld, hogyan alkalmazkodik ugyana
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Mesteri Excel manipuláció Aspose.Cells használatával Java-hoz: Munkafüzet műveletek és cellastílusok útmutatója](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
+- [Mesteri Excel manipuláció Aspose.Cells használatával Java-hoz: Munkafüzet műveletek és cellastílusok útmutatója](/cells/hu/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel műveletek Aspose Cells Java munkafüzet cella iteráció](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel műveletek Aspose Cells Java munkafüzet betöltés cellaszámlálás](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)

@@ -217,6 +217,6 @@ Hãy thử áp dụng trong quy trình xuất dữ liệu tiếp theo—người
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Set Row Height in Worksheet with Aspose.Cells for .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [Convert Excel Cell Names to Row and Column Indices Using Aspose.Cells for .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Set Row Height in Worksheet with Aspose.Cells for .NET](/cells/vi/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [Convert Excel Cell Names to Row and Column Indices Using Aspose.Cells for .NET](/cells/vi/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/vi/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

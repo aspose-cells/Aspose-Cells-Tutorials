@@ -190,6 +190,6 @@ Workbook saved successfully at: YOUR_DIRECTORY\calc-done.xlsx
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Αποθηκεύσετε Αρχεία Excel σε Πολλαπλές Μορφές Χρησιμοποιώντας το Aspose.Cells .NET (Οδηγός 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Πώς να Φορτώσετε ένα Workbook Excel Χωρίς Ορισμένα Ονόματα Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Πώς να Αποθηκεύσετε Συγκεκριμένες Σελίδες ενός Αρχείου Excel ως PDF Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Πώς να Αποθηκεύσετε Αρχεία Excel σε Πολλαπλές Μορφές Χρησιμοποιώντας το Aspose.Cells .NET (Οδηγός 2023)](/cells/el/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Πώς να Φορτώσετε ένα Workbook Excel Χωρίς Ορισμένα Ονόματα Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/el/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Πώς να Αποθηκεύσετε Συγκεκριμένες Σελίδες ενός Αρχείου Excel ως PDF Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/el/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

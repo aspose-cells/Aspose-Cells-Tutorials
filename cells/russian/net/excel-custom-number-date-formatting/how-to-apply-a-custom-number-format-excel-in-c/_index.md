@@ -201,6 +201,6 @@ ws.Cells["E1"].SetStyle(negStyle);
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Пользовательский числовой формат Excel в C# – Полное руководство](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
-- [Создание рабочей книги Excel C# – Ограничение значимых цифр в Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
-- [Как применить number format excel с Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
+- [Пользовательский числовой формат Excel в C# – Полное руководство](/cells/ru/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
+- [Создание рабочей книги Excel C# – Ограничение значимых цифр в Excel](/cells/ru/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
+- [Как применить number format excel с Aspose.Cells](/cells/ru/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)

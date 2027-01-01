@@ -188,6 +188,6 @@ Sinta-se à vontade para experimentar diferentes arrays de origem, nomes de marc
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Exportar Dados para Excel: Preencher um Modelo a partir de um Array em C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Como criar array no Excel com C# – Guia passo a passo](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
-- [Processamento de Dados Usando Função Array no Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Exportar Dados para Excel: Preencher um Modelo a partir de um Array em C#](/cells/pt/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Como criar array no Excel com C# – Guia passo a passo](/cells/pt/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
+- [Processamento de Dados Usando Função Array no Excel](/cells/pt/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)

@@ -255,6 +255,6 @@ PDF を生成した後、PDF/A‑1b に準拠していることを証明する�
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Aspose.Cells を使用した ASP.NET で Excel ワークブックを作成し PDF として保存](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells を使用した ASP.NET（ドイツ語）で Excel ワークブックを PDF として保存](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells を使用した ASP.NET（フランス語）で Excel ワークブックを PDF として保存](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells を使用した ASP.NET で Excel ワークブックを作成し PDF として保存](/cells/ja/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells を使用した ASP.NET（ドイツ語）で Excel ワークブックを PDF として保存](/cells/ja/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells を使用した ASP.NET（フランス語）で Excel ワークブックを PDF として保存](/cells/ja/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

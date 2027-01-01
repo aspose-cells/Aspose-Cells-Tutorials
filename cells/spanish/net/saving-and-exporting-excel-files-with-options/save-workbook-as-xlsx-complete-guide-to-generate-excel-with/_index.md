@@ -189,6 +189,6 @@ Ahora puedes adaptar este patrón para exportar facturas, informes financieros o
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Generar informes dinámicos de Excel usando Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Automatizar libros de Excel con Aspose.Cells .NET&#58; Utilizar marcadores inteligentes para un procesamiento de datos eficiente](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Generar informes dinámicos de Excel usando Aspose.Cells .NET Smart Markers](/cells/es/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Automatizar libros de Excel con Aspose.Cells .NET&#58; Utilizar marcadores inteligentes para un procesamiento de datos eficiente](/cells/es/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/es/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

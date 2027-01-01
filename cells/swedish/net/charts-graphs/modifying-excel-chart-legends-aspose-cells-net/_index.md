@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Lär dig hur du enkelt ändrar Excel-diagramförklaringar med Aspose.Cells för .NET. Den här guiden beskriver hur du laddar arbetsböcker, redigerar förklaringsegenskaper och sparar ändringar effektivt."
 "title": "Ändra Excel-diagramförklaringar med Aspose.Cells för .NET - En omfattande guide"

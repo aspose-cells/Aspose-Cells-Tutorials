@@ -288,6 +288,6 @@ Mettez le code en pratique, modifiez le modèle pour qu'il corresponde à votre 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment générer un rapport Excel en fusionnant un modèle Excel avec Smart Markers](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
-- [Comment générer un rapport Excel en C# – Guide complet utilisant SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-- [Aspose Cells Smart Markers : Générer Excel à partir d'un modèle en C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
+- [Comment générer un rapport Excel en fusionnant un modèle Excel avec Smart Markers](/cells/fr/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
+- [Comment générer un rapport Excel en C# – Guide complet utilisant SmartMarker](/cells/fr/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [Aspose Cells Smart Markers : Générer Excel à partir d'un modèle en C#](/cells/fr/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)

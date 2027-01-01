@@ -291,6 +291,6 @@ Van még kérdésed? Hagyj egy megjegyzést, vagy nézd meg a következő tutori
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek tovább építik a jelen útmutatóban bemutatott technikákra. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan egyesíts és nevezzen át Excel munkalapokat az Aspose.Cells for .NET‑el: Lépésről‑lépésre útmutató](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Hogyan távolítsunk el Excel munkalapokat név alapján az Aspose.Cells használatával .NET‑ben a hatékony fájlkezelésért](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [Hogyan testreszabjuk egyetlen munkalap fül nevét HTML‑ben az Aspose.Cells for .NET használatával](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [Hogyan egyesíts és nevezzen át Excel munkalapokat az Aspose.Cells for .NET‑el: Lépésről‑lépésre útmutató](/cells/hu/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Hogyan távolítsunk el Excel munkalapokat név alapján az Aspose.Cells használatával .NET‑ben a hatékony fájlkezelésért](/cells/hu/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [Hogyan testreszabjuk egyetlen munkalap fül nevét HTML‑ben az Aspose.Cells for .NET használatával](/cells/hu/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

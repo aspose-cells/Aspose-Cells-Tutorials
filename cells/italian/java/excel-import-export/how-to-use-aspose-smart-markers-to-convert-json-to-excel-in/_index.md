@@ -244,6 +244,6 @@ Ora sai come utilizzare **aspose smart markers** per **convertire JSON in Excel*
 
 Successivamente, potresti esplorare:
 
-- [Crea una cartella di lavoro Excel usando Aspose.Cells in Java: Guida passo‑passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Creare report Excel dinamici usando Aspose.Cells Java e Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-- [Padroneggiare Aspose.Cells Java: Implementare Smart Markers e Formule per l'automazione di Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Crea una cartella di lavoro Excel usando Aspose.Cells in Java: Guida passo‑passo](/cells/it/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Creare report Excel dinamici usando Aspose.Cells Java e Smart Markers](/cells/it/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Padroneggiare Aspose.Cells Java: Implementare Smart Markers e Formule per l'automazione di Excel](/cells/it/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)

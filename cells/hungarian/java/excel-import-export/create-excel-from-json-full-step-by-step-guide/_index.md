@@ -269,6 +269,6 @@ Ezek a témák mind ugyanazon alapfogalmakra épülnek, így már jól fel vagy 
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [JSON adatok importálása Excel-be Aspose.Cells Java segítségével: Átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Import Json Data Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Import Json Data Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [JSON adatok importálása Excel-be Aspose.Cells Java segítségével: Átfogó útmutató](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Import Json Data Excel Aspose Cells Java](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Import Json Data Excel Aspose Cells Java](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)

@@ -180,6 +180,6 @@ A partir de aquí puedes expandir—añadir más celdas, construir fórmulas com
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose Cells Java Mostrar versión – Crear libro de trabajo compartido](/cells/english/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
-- [Crear un libro de Excel con un botón usando Aspose.Cells para Java: Guía completa](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/es/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose Cells Java Mostrar versión – Crear libro de trabajo compartido](/cells/es/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
+- [Crear un libro de Excel con un botón usando Aspose.Cells para Java: Guía completa](/cells/es/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

@@ -291,6 +291,6 @@ class MarkdownToExcel
 
 ## Související tutoriály
 
-- [Jak vytvořit a konfigurovat Excel sešity s Aspose.Cells .NET: Průvodce krok za krokem](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Převést Excel do Markdownu s Aspose.Cells .NET: Komplexní průvodce](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Jak importovat pole do Excelu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Jak vytvořit a konfigurovat Excel sešity s Aspose.Cells .NET: Průvodce krok za krokem](/cells/cs/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Převést Excel do Markdownu s Aspose.Cells .NET: Komplexní průvodce](/cells/cs/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Jak importovat pole do Excelu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/cs/net/import-export/import-arrays-excel-aspose-cells-net/)

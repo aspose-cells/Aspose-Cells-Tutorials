@@ -279,6 +279,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Как использовать Aspose.Cells для .NET для группировки строк и столбцов в Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Как скрыть строки и столбцы в Excel с помощью Aspose.Cells .NET: Полное руководство](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
-- [Как создавать и настраивать Excel‑книги с Aspose.Cells .NET: Пошаговое руководство](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Как использовать Aspose.Cells для .NET для группировки строк и столбцов в Excel](/cells/ru/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Как скрыть строки и столбцы в Excel с помощью Aspose.Cells .NET: Полное руководство](/cells/ru/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
+- [Как создавать и настраивать Excel‑книги с Aspose.Cells .NET: Пошаговое руководство](/cells/ru/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

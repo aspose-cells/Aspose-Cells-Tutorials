@@ -281,6 +281,6 @@ class Program
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 HTML 中嵌入字体 – 完整 C# 指南](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
-- [如何将 Excel 导出为 HTML – 步骤指南](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [如何在 PDF 中嵌入字体 – 将工作簿保存为 PDF（C#）](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [如何在 HTML 中嵌入字体 – 完整 C# 指南](/cells/zh/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
+- [如何将 Excel 导出为 HTML – 步骤指南](/cells/zh/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [如何在 PDF 中嵌入字体 – 将工作簿保存为 PDF（C#）](/cells/zh/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)

@@ -172,6 +172,6 @@ saveOptions.CssClassPrefix = "myExcel_";
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [تعيين الخط الافتراضي في تحويل Excel إلى HTML باستخدام Aspose.Cells for .NET | دليل عمليات المصنف](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/ar/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [تعيين الخط الافتراضي في تحويل Excel إلى HTML باستخدام Aspose.Cells for .NET | دليل عمليات المصنف](/cells/ar/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells for .NET](/cells/ar/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

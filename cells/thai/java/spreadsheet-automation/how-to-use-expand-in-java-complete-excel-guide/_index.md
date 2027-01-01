@@ -260,6 +260,6 @@ public class ExpandDemoFull {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีแทรกแถวลงใน Workbook Excel ด้วย Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [วิธีลบแถวใน Excel ด้วย Aspose.Cells for Java | คู่มือ & บทเรียน](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [วิธีบันทึกไฟล์ Excel ในรูปแบบต่าง ๆ ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [วิธีแทรกแถวลงใน Workbook Excel ด้วย Aspose.Cells for Java](/cells/th/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [วิธีลบแถวใน Excel ด้วย Aspose.Cells for Java | คู่มือ & บทเรียน](/cells/th/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [วิธีบันทึกไฟล์ Excel ในรูปแบบต่าง ๆ ด้วย Aspose.Cells Java](/cells/th/java/workbook-operations/save-excel-files-aspose-cells-java/)

@@ -238,6 +238,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณเอง.
 
-- [จัดการอ็อบเจ็กต์ซ้อนกันด้วย Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [เติมข้อมูล Excel ด้วยข้อมูลซ้อนกันโดยใช้ Aspose.Cells for Java: คู่มือครบวงจร](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [เติมข้อมูล Excel ซ้อนกัน Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [จัดการอ็อบเจ็กต์ซ้อนกันด้วย Smart Markers Aspose.Cells](/cells/th/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [เติมข้อมูล Excel ด้วยข้อมูลซ้อนกันโดยใช้ Aspose.Cells for Java: คู่มือครบวงจร](/cells/th/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [เติมข้อมูล Excel ซ้อนกัน Aspose Cells Java](/cells/th/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

@@ -296,6 +296,6 @@ Próbáld ki, finomítsd a markereket, és nézd, ahogy a jelentéskészítési 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel kitöltése beágyazott adatokkal az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [XML adatok exportálása Excelből az Aspose.Cells Java segítségével: Lépésről‑lépésre útmutató](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [Hogyan hozzunk létre és formázzunk Excel cellákat az Aspose.Cells for Java segítségével: Lépésről‑lépésre útmutató](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Excel kitöltése beágyazott adatokkal az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/hu/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [XML adatok exportálása Excelből az Aspose.Cells Java segítségével: Lépésről‑lépésre útmutató](/cells/hu/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [Hogyan hozzunk létre és formázzunk Excel cellákat az Aspose.Cells for Java segítségével: Lépésről‑lépésre útmutató](/cells/hu/java/formatting/aspose-cells-java-excel-automation-guide/)

@@ -224,6 +224,6 @@ Rename prevented: Name 'SalesData' already exists in the workbook.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إتقان إدارة جداول استعلام Excel باستخدام Aspose.Cells في Java: دليل شامل](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-- [كيفية تحديث مصدر جدول Pivot في Excel باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [إتقان إدارة جداول استعلام Excel باستخدام Aspose.Cells في Java: دليل شامل](/cells/ar/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
+- [كيفية تحديث مصدر جدول Pivot في Excel باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/ar/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [إدارة جداول استعلام Excel Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)

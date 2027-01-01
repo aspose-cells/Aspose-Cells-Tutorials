@@ -216,6 +216,6 @@ Aspose.Cells version: 23.8.0
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как получить версию Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
-- [Как реализовать проверку версии Aspose.Cells в C# — руководство по оптимизации производительности](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
-- [Как установить версию Excel‑документа с помощью Aspose.Cells для Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Как получить версию Aspose.Cells в Java: пошаговое руководство](/cells/ru/java/getting-started/retrieve-aspose-cells-version-java-guide/)
+- [Как реализовать проверку версии Aspose.Cells в C# — руководство по оптимизации производительности](/cells/ru/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
+- [Как установить версию Excel‑документа с помощью Aspose.Cells для Java](/cells/ru/java/workbook-operations/set-excel-version-aspose-cells-java/)

@@ -186,6 +186,6 @@ Viel Spaß beim Coden und genießen Sie die Einfachheit, Java‑Objekte direkt i
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Benutzerdefinierte Objekte in zusammengeführte Excel‑Zellen importieren mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
-- [ArrayList‑Daten in Excel importieren mit Aspose.Cells für Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
-- [Excel‑Datenimport‑ und -export‑Tutorials für Aspose.Cells Java](/cells/english/java/import-export/)
+- [Benutzerdefinierte Objekte in zusammengeführte Excel‑Zellen importieren mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/de/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
+- [ArrayList‑Daten in Excel importieren mit Aspose.Cells für Java](/cells/de/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
+- [Excel‑Datenimport‑ und -export‑Tutorials für Aspose.Cells Java](/cells/de/java/import-export/)

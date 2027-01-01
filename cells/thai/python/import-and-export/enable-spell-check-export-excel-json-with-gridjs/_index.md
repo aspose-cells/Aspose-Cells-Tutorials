@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: เปิดการตรวจสอบการสะกดขณะส่งออก Excel JSON ด้วย GridJs. เรียนรู้การแปลง
   xlsx เป็น JSON, การกำหนดค่า lazy loading, และการโหลดเวิร์กบุ๊ก Excel อย่างมีประสิทธิภาพ.
-draft: false
 keywords:
 - enable spell check
 - export excel json
@@ -261,6 +261,6 @@ GridJs จะวนลูปทุกชีตโดยอัตโนมัต�
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [Export Excel to JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
-- [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Export Excel to JSON](/cells/th/java/excel-import-export/export-excel-to-json/)
+- [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/th/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/th/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

@@ -253,6 +253,6 @@ Java を使用した **excel to html conversion** で **embed fonts HTML** を�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.Cells Java を使用した Excel の HTML 変換：ステップバイステップガイド](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java：Excel ファイルの HTML 変換時の画像設定方法](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [Aspose.Cells Java を使用したツールチップ付き Excel の HTML 変換：包括的ガイド](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Aspose.Cells Java を使用した Excel の HTML 変換：ステップバイステップガイド](/cells/ja/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java：Excel ファイルの HTML 変換時の画像設定方法](/cells/ja/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Aspose.Cells Java を使用したツールチップ付き Excel の HTML 変換：包括的ガイド](/cells/ja/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

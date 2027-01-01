@@ -193,6 +193,6 @@ public class EditableChartToPptx {
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在项目中进一步扩展 API 功能并探索其他实现方案。每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [How to convert Excel to PowerPoint with Aspose.Cells for Java](/cells/english/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
-- [How to export Excel sheet to PowerPoint with Aspose.Cells in Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/zh/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [How to convert Excel to PowerPoint with Aspose.Cells for Java](/cells/zh/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
+- [How to export Excel sheet to PowerPoint with Aspose.Cells in Java](/cells/zh/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)

@@ -249,6 +249,6 @@ Siéntete libre de experimentar con diferentes formatos de imagen (`ImageFormat.
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Exportar libro de Excel como imagen usando Aspose.Cells para Java: Guía paso a paso](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Cómo crear un gráfico de Excel con línea de tendencia y exportarlo como imagen usando Aspose.Cells para Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Exportar celdas de Excel a imagen usando Aspose.Cells .NET: Guía paso a paso](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Exportar libro de Excel como imagen usando Aspose.Cells para Java: Guía paso a paso](/cells/es/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Cómo crear un gráfico de Excel con línea de tendencia y exportarlo como imagen usando Aspose.Cells para Java](/cells/es/java/advanced-excel-charts/trendline-analysis/)
+- [Exportar celdas de Excel a imagen usando Aspose.Cells .NET: Guía paso a paso](/cells/es/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

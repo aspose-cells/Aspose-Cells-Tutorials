@@ -179,6 +179,6 @@ Bonne programmation, et que vos feuilles de calcul calculent toujours exactement
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Maîtriser Aspose.Cells Java : comment interrompre le calcul des formules dans les classeurs Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Comment exporter les lignes Excel visibles avec Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Comment créer et utiliser des plages d’union dans Excel avec Aspose.Cells .NET (Guide C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Maîtriser Aspose.Cells Java : comment interrompre le calcul des formules dans les classeurs Excel](/cells/fr/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Comment exporter les lignes Excel visibles avec Aspose.Cells pour .NET : guide étape par étape](/cells/fr/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Comment créer et utiliser des plages d’union dans Excel avec Aspose.Cells .NET (Guide C#)](/cells/fr/net/range-management/excel-union-range-aspose-cells-net/)

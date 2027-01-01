@@ -241,6 +241,6 @@ if __name__ == "__main__":
 
 В следующих руководствах рассматриваются тесно связанные темы, которые развивают техники, продемонстрированные в этом материале. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Excel Formulas and Calculation Options](/cells/english/net/excel-formulas-and-calculation-options/)
-- [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
-- [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
+- [Excel Formulas and Calculation Options](/cells/ru/net/excel-formulas-and-calculation-options/)
+- [Excel Formulas And Calculation Options](/cells/ru/net/excel-formulas-and-calculation-options/)
+- [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/ru/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)

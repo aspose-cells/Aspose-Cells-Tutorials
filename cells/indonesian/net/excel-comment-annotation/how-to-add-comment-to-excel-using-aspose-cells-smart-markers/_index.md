@@ -214,6 +214,6 @@ Dari sini Anda dapat memperluas teknik ini untuk memproses batch banyak baris, m
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/id/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/id/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/id/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

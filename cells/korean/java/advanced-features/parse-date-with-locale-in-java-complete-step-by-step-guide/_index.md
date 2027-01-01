@@ -242,6 +242,6 @@ DateTimeFormatter thaiFormatter = new DateTimeFormatterBuilder()
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 프로젝트에 적용할 수 있는 다양한 API 기능과 구현 방법을 단계별 예제로 제공합니다.
 
-- [Aspose.Cells for Java를 활용한 Excel 데이터 프레젠테이션 마스터: 숫자 및 사용자 정의 날짜 형식](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Aspose.Cells for Java로 사용자 정의 날짜 형식을 적용해 Excel을 PDF로 효율적으로 변환](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Aspose.Cells Java로 Excel 1904 날짜 시스템 마스터하기: 셀 작업 효율화](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Aspose.Cells for Java를 활용한 Excel 데이터 프레젠테이션 마스터: 숫자 및 사용자 정의 날짜 형식](/cells/ko/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Aspose.Cells for Java로 사용자 정의 날짜 형식을 적용해 Excel을 PDF로 효율적으로 변환](/cells/ko/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Aspose.Cells Java로 Excel 1904 날짜 시스템 마스터하기: 셀 작업 효율화](/cells/ko/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)

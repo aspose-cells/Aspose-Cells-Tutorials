@@ -220,6 +220,6 @@ Directory.CreateDirectory(Path.GetDirectoryName(outputPath));
 
 以下教程与本指南紧密相关，进一步扩展了本章节展示的技术。每篇资源均提供完整可运行的代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Html Save Options 为表格元素样式添加前缀](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
-- [使用 Aspose.Cells for .NET 设置 Excel 转 HTML 的默认字体 | 工作簿操作指南](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 将 Excel 工作簿和工作表属性导出为 HTML](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [使用 Html Save Options 为表格元素样式添加前缀](/cells/zh/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
+- [使用 Aspose.Cells for .NET 设置 Excel 转 HTML 的默认字体 | 工作簿操作指南](/cells/zh/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 工作簿和工作表属性导出为 HTML](/cells/zh/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

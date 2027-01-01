@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: สร้างแผ่นรายละเอียดที่ซ้ำกันใน Excel ด้วย C# เรียนรู้วิธีสร้างหลายแผ่นงานและสร้างรายงานจากตารางในครั้งเดียว.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -302,6 +302,6 @@ namespace ExcelDetailSheetsDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณเอง
 
-- [How to Name Sheets Automatically – Generate Multiple Sheets in C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
-- [How to Create Worksheets – Step‑by‑Step Guide for Dynamic Excel Generation](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
-- [How to Generate Excel Report in C# – Full Guide Using SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [How to Name Sheets Automatically – Generate Multiple Sheets in C#](/cells/th/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
+- [How to Create Worksheets – Step‑by‑Step Guide for Dynamic Excel Generation](/cells/th/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
+- [How to Generate Excel Report in C# – Full Guide Using SmartMarker](/cells/th/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)

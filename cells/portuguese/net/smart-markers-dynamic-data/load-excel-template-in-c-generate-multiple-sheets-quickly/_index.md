@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Carregue o modelo Excel em C# para preencher dados e gerar várias planilhas
   com Smart Markers. Guia passo a passo para popular o modelo Excel para desenvolvedores
   C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -226,6 +226,6 @@ namespace ExcelSmartMarkerDemo
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Mesclar e Renomear Planilhas Excel Usando Aspose.Cells para .NET : Um Guia Passo a Passo](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Como Converter Planilhas Excel em Imagens Usando Aspose.Cells .NET (Guia Passo a Passo)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [Como Importar Dados XML para Excel com Aspose.Cells para .NET : Um Guia Passo a Passo](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Como Mesclar e Renomear Planilhas Excel Usando Aspose.Cells para .NET : Um Guia Passo a Passo](/cells/pt/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Como Converter Planilhas Excel em Imagens Usando Aspose.Cells .NET (Guia Passo a Passo)](/cells/pt/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Como Importar Dados XML para Excel com Aspose.Cells para .NET : Um Guia Passo a Passo](/cells/pt/net/import-export/import-xml-data-net-aspose-cells-guide/)

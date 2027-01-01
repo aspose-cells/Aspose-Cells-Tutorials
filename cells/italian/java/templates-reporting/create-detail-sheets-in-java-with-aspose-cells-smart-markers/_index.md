@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Crea fogli di dettaglio in Java usando i smart marker di Aspose.Cells.
   Scopri come creare fogli di lavoro in Java, impostare il nome del foglio da un campo
   e gestire la fonte dati in modo efficiente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -255,6 +255,6 @@ public class DuplicateDetailSheets {
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea grafici dinamici con marker intelligenti in Aspose.Cells per Java | Guida passo‑passo](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Crea e accedi a fogli Excel, aggiungi segnalibri PDF usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Come creare e unire cartelle di lavoro Excel usando Aspose.Cells per Java | Guida completa](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Crea grafici dinamici con marker intelligenti in Aspose.Cells per Java | Guida passo‑passo](/cells/it/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
+- [Crea e accedi a fogli Excel, aggiungi segnalibri PDF usando Aspose.Cells per Java](/cells/it/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Come creare e unire cartelle di lavoro Excel usando Aspose.Cells per Java | Guida completa](/cells/it/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

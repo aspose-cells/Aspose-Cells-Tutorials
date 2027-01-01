@@ -239,6 +239,6 @@ public class SheetInfo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [أتمتة دفاتر Excel باستخدام Aspose.Cells .NET: الاستفادة من العلامات الذكية لمعالجة البيانات بكفاءة](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [إنشاء قالب Excel مع العلامات الذكية في C# – دليل كامل](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
-- [كيفية إنشاء بيانات علامة ذكية وتعبئة بيانات قالب Excel](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
+- [أتمتة دفاتر Excel باستخدام Aspose.Cells .NET: الاستفادة من العلامات الذكية لمعالجة البيانات بكفاءة](/cells/ar/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [إنشاء قالب Excel مع العلامات الذكية في C# – دليل كامل](/cells/ar/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
+- [كيفية إنشاء بيانات علامة ذكية وتعبئة بيانات قالب Excel](/cells/ar/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)

@@ -257,6 +257,6 @@ Silakan bereksperimen, dan bila Anda menemui kendala, tinggalkan komentar. Selam
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode kerja lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyalin Beberapa Kolom di Excel Menggunakan Aspose.Cells Java: Panduan Lengkap](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Menyalin Kolom Excel Secara Efisien Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
-- [Menyalin Gambar Antara Sheet di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Cara Menyalin Beberapa Kolom di Excel Menggunakan Aspose.Cells Java: Panduan Lengkap](/cells/id/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Menyalin Kolom Excel Secara Efisien Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/range-management/copy-excel-columns-aspose-cells-java/)
+- [Menyalin Gambar Antara Sheet di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

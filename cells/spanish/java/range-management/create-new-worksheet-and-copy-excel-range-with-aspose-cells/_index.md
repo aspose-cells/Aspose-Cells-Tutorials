@@ -215,6 +215,6 @@ A continuación, explore temas relacionados como **copy range aspose.cells** par
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Copiar formas entre hojas de Excel usando Aspose.Cells para .NET: Guía completa](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
-- [Copiar imágenes entre hojas en Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Copiar formas entre hojas de Excel usando Aspose.Cells para .NET: Guía completa](/cells/es/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
+- [Copiar imágenes entre hojas en Excel usando Aspose.Cells para Java: Guía completa](/cells/es/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET Copiar datos de rango](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

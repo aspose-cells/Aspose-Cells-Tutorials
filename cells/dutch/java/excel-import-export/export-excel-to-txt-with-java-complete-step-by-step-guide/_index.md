@@ -300,6 +300,6 @@ Heb je een use‑case die je wilt delen? Laat een reactie achter, of fork de rep
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel‑bestanden op te slaan in verschillende formaten met Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Hoe Excel te laden en op te slaan als CSV met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Hoe Excel te maken en exporteren naar HTML met Aspose.Cells Java | Workbook Operations gids](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hoe Excel‑bestanden op te slaan in verschillende formaten met Aspose.Cells Java](/cells/nl/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Hoe Excel te laden en op te slaan als CSV met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Hoe Excel te maken en exporteren naar HTML met Aspose.Cells Java | Workbook Operations gids](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)

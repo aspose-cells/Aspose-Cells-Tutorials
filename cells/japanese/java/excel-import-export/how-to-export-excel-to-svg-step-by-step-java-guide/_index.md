@@ -209,6 +209,6 @@ java -cp ".:aspose-cells-23.12.jar" ExcelToSvgExporter
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.Cells Java を使用して Excel チャートを SVG にエクスポートする方法（スケーラブルベクターグラフィックス）](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Excel チャートを SVG にエクスポート（Aspose Cells Java）](/cells/german/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Excel チャートを SVG にエクスポート（Aspose Cells Java）](/cells/french/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Aspose.Cells Java を使用して Excel チャートを SVG にエクスポートする方法（スケーラブルベクターグラフィックス）](/cells/ja/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Excel チャートを SVG にエクスポート（Aspose Cells Java）](/cells/ja/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Excel チャートを SVG にエクスポート（Aspose Cells Java）](/cells/ja/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)

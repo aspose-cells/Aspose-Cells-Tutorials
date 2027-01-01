@@ -263,6 +263,6 @@ Teraz wiesz **jak skopiować zakres** w Javie przy użyciu Aspose.Cells, w tym j
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z instrukcjami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zaktualizować źródło tabeli przestawnej Excel przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Optymalizacja ładowania tabeli przestawnej w Javie przy użyciu Aspose.Cells – Kompletny przewodnik](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Jak skopiować tabelę przestawną w C# – Konwertuj Excel do PPTX, kopiuj zakres i twórz pole tekstowe](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Jak zaktualizować źródło tabeli przestawnej Excel przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/pl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Optymalizacja ładowania tabeli przestawnej w Javie przy użyciu Aspose.Cells – Kompletny przewodnik](/cells/pl/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Jak skopiować tabelę przestawną w C# – Konwertuj Excel do PPTX, kopiuj zakres i twórz pole tekstowe](/cells/pl/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

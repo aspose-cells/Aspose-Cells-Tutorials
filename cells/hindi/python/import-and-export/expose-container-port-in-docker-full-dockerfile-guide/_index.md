@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Docker में कंटेनर पोर्ट को एक्सपोज़ करें, साथ ही वर्किंग डायरेक्टरी सेट
   करें और अपने ऐप स्रोत को कॉपी करें। चरण‑दर‑चरण सीखें कि Python API को कैसे Dockerize
   किया जाए।
-draft: false
 keywords:
 - expose container port
 - set working directory docker

@@ -261,6 +261,6 @@ Připraven na další výzvu? Zkuste přidat více SmartMarker tabulek na různ�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Efektivní import JSON do Excelu pomocí Aspose.Cells pro Java&#58; Komplexní průvodce](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Import dat JSON do Excelu pomocí Aspose.Cells Java&#58; Komplexní průvodce](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Bez námahy importujte JSON do Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
+- [Efektivní import JSON do Excelu pomocí Aspose.Cells pro Java&#58; Komplexní průvodce](/cells/cs/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Import dat JSON do Excelu pomocí Aspose.Cells Java&#58; Komplexní průvodce](/cells/cs/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Bez námahy importujte JSON do Excelu pomocí Aspose.Cells pro .NET](/cells/cs/net/import-export/import-json-excel-aspose-cells-net/)

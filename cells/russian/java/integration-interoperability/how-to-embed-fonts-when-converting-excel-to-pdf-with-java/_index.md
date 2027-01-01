@@ -220,6 +220,6 @@ PDF created successfully with embedded fonts at: C:/Documents/varPdf.pdf
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как конвертировать Excel в PDF в Java с использованием Aspose.Cells: пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Как загрузить и извлечь шрифты из файлов Excel с помощью Aspose.Cells Java: полное руководство](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Конвертация Excel в оптимизированный PDF с помощью Aspose.Cells Java: пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
+- [Как конвертировать Excel в PDF в Java с использованием Aspose.Cells: пошаговое руководство](/cells/ru/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Как загрузить и извлечь шрифты из файлов Excel с помощью Aspose.Cells Java: полное руководство](/cells/ru/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Конвертация Excel в оптимизированный PDF с помощью Aspose.Cells Java: пошаговое руководство](/cells/ru/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)

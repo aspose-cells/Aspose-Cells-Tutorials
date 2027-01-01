@@ -215,6 +215,6 @@ public class SplitColumnsExample {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να εξοικειωθείτε με πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [aspose cells java – Διαχωρισμός Ονομάτων σε Στήλες](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
-- [Αυτόματη Προσαρμογή Στηλών Excel σε Java Χρησιμοποιώντας Aspose.Cells](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
-- [Πώς να Διαγράψετε Κενές Στήλες στο Excel Χρησιμοποιώντας Aspose.Cells Java&#58; Ένας Πλήρης Οδηγός](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
+- [aspose cells java – Διαχωρισμός Ονομάτων σε Στήλες](/cells/el/java/cell-operations/aspose-cells-java-split-names-columns/)
+- [Αυτόματη Προσαρμογή Στηλών Excel σε Java Χρησιμοποιώντας Aspose.Cells](/cells/el/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
+- [Πώς να Διαγράψετε Κενές Στήλες στο Excel Χρησιμοποιώντας Aspose.Cells Java&#58; Ένας Πλήρης Οδηγός](/cells/el/java/worksheet-management/delete-blank-columns-aspose-cells-java/)

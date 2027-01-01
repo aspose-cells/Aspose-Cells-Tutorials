@@ -249,6 +249,6 @@ Experimentujte s různými rozsahy vlastností a datovými typy, abyste viděli,
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Excel sešit – Přidat vlastní vlastnosti a uložit jako XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Jak přistupovat k vlastním vlastnostem dokumentu v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Mistrovství v Excel vlastních vlastnostech pomocí Aspose.Cells .NET pro pokročilou správu dat](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
+- [Vytvořit Excel sešit – Přidat vlastní vlastnosti a uložit jako XLSB](/cells/cs/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Jak přistupovat k vlastním vlastnostem dokumentu v Excelu pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Mistrovství v Excel vlastních vlastnostech pomocí Aspose.Cells .NET pro pokročilou správu dat](/cells/cs/net/data-manipulation/excel-custom-properties-aspose-cells-net/)

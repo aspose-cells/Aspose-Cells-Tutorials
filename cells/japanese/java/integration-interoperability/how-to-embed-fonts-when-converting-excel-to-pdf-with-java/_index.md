@@ -218,6 +218,6 @@ PDF を開き、**File → Properties → Fonts** を確認してください。
 
 以下のチュートリアルは、本ガイドで扱ったテクニックを応用した関連トピックを取り上げています。すべて実装可能なコード例とステップバイステップの解説が含まれているので、API のさらなる機能習得や代替実装の検討に役立ちます。
 
-- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Convert Excel to Optimized PDF using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
+- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/ja/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/ja/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Convert Excel to Optimized PDF using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/ja/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)

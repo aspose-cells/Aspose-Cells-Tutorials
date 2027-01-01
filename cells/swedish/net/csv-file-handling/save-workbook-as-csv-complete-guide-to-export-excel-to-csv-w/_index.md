@@ -198,4 +198,4 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Ladda spara Excel Csv Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Ladda spara Excel Csv Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Ladda spara Excel Csv Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Ladda spara Excel Csv Aspose Cells .NET](/cells/sv/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

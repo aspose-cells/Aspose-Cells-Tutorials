@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Leer hoe u tekstvakken in Excel kunt maken en aanpassen met Aspose.Cells voor .NET, waarmee u de interactiviteit en functionaliteit kunt verbeteren."
 "title": "Tekstvakken in Excel met Aspose.Cells .NET: een uitgebreide handleiding"

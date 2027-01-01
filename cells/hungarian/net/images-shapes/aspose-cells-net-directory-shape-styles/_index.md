@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanuld meg automatizálni a könyvtárak létrehozását és alkalmazni a különböző vonalstílusokat az Aspose.Cells for .NET használatával. Bővítsd Excel-fájljaidat Java integrációval."
 "title": "Könyvtárkészítés és alakzatstílus-kezelés elsajátítása Excelben az Aspose.Cells for .NET segítségével"

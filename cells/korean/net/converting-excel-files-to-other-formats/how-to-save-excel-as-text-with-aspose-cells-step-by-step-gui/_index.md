@@ -262,6 +262,6 @@ if (lines.Length > 0)
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/ko/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/ko/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/ko/net/workbook-operations/aspose-cells-net-save-excel-formats/)

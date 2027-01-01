@@ -289,6 +289,6 @@ Aspose.Cells を使用して C# で **how to evaluate formulas** を実行する
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells を使用した Excel 自動化における .NET の名前付き範囲数式の実装方法](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Aspose.Cells .NET で Excel ワークブックを作成・構成する方法：ステップバイステップガイド](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose.Cells .NET を使用して Excel の名前付き範囲を作成・スタイル設定する方法 | ステップバイステップガイド](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Aspose.Cells を使用した Excel 自動化における .NET の名前付き範囲数式の実装方法](/cells/ja/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Aspose.Cells .NET で Excel ワークブックを作成・構成する方法：ステップバイステップガイド](/cells/ja/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose.Cells .NET を使用して Excel の名前付き範囲を作成・スタイル設定する方法 | ステップバイステップガイド](/cells/ja/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

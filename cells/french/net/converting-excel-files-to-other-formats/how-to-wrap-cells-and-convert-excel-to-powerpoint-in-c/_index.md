@@ -190,6 +190,6 @@ N’hésitez pas à expérimenter avec différents nombres de colonnes, plages s
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment convertir Excel en PowerPoint avec Aspose.Cells pour .NET : Guide complet](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Comment envelopper du texte dans Excel avec Aspose.Cells pour .NET | Tutoriel de mise en forme](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
-- [Exporter les propriétés du classeur et de la feuille Excel vers HTML avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Comment convertir Excel en PowerPoint avec Aspose.Cells pour .NET : Guide complet](/cells/fr/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Comment envelopper du texte dans Excel avec Aspose.Cells pour .NET | Tutoriel de mise en forme](/cells/fr/net/formatting/wrap-text-excel-aspose-cells-net/)
+- [Exporter les propriétés du classeur et de la feuille Excel vers HTML avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

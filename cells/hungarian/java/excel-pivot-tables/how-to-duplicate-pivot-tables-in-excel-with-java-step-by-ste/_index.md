@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Ismerje meg, hogyan duplikálhatja a pivot táblákat az Excelben Java és
   az Aspose.Cells használatával. Gyorsan másoljon egy pivot táblát a tartományának
   munkafüzetek közötti másolásával.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -228,6 +228,6 @@ destSheet.getCells().copyRange(srcRange, "A1", options);
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Hogyan másoljunk pivot táblát Java‑ban – Teljes Aspose.Cells útmutató](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Hogyan hozzunk létre pivot táblákat Excelben az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Hogyan frissítsük az Excel pivot tábla forrását az Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Hogyan másoljunk pivot táblát Java‑ban – Teljes Aspose.Cells útmutató](/cells/hu/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Hogyan hozzunk létre pivot táblákat Excelben az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/hu/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Hogyan frissítsük az Excel pivot tábla forrását az Aspose.Cells for Java‑val: Átfogó útmutató](/cells/hu/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

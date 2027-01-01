@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Leer hoe u automatisch mappen kunt aanmaken en verschillende lijnstijlen kunt toepassen met Aspose.Cells voor .NET. Verbeter uw Excel-bestanden met Java-integratie."
 "title": "Het onder de knie krijgen van het maken van mappen en het opmaken van vormen in Excel met Aspose.Cells voor .NET"

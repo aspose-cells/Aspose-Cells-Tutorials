@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Aprenda a modificar legendas de gráficos do Excel com facilidade usando o Aspose.Cells para .NET. Este guia aborda o carregamento de pastas de trabalho, a edição de propriedades de legendas e o salvamento eficiente de alterações."
 "title": "Modificar legendas de gráficos do Excel usando Aspose.Cells para .NET - Um guia completo"

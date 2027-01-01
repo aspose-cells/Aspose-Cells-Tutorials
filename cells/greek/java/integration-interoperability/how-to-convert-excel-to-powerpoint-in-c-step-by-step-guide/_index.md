@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Μετατρέψτε το Excel σε PowerPoint σε C# γρήγορα. Μάθετε πώς να φορτώνετε
   ένα αρχείο Excel σε C# και να το εξάγετε ως PPT με το Aspose.Cells.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -207,6 +207,6 @@ public static void ConvertExcelToPowerPoint(string excelPath, string pptxPath)
 
 Οι παρακάτω εκπαιδευτικές οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να μετατρέψετε το Excel σε PowerPoint χρησιμοποιώντας το Aspose.Cells για .NET: Ένας πλήρης οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Πώς να τυλίξετε κελιά και να μετατρέψετε το Excel σε PowerPoint με C#](/cells/english/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
-- [Πώς να μετατρέψετε αρχεία Excel σε MHTML χρησιμοποιώντας το Aspose.Cells για .NET: Οδηγός βήμα‑βήμα](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
+- [Πώς να μετατρέψετε το Excel σε PowerPoint χρησιμοποιώντας το Aspose.Cells για .NET: Ένας πλήρης οδηγός](/cells/el/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Πώς να τυλίξετε κελιά και να μετατρέψετε το Excel σε PowerPoint με C#](/cells/el/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
+- [Πώς να μετατρέψετε αρχεία Excel σε MHTML χρησιμοποιώντας το Aspose.Cells για .NET: Οδηγός βήμα‑βήμα](/cells/el/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)

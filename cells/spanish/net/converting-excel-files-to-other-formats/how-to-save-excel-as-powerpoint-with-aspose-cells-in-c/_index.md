@@ -204,6 +204,6 @@ Experimente con diferentes áreas de impresión, opciones de escalado y temas de
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo guardar Excel como PowerPoint usando C# y Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
-- [Cómo guardar PPTX desde Excel – Guía completa para exportar hoja de Excel a PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Convertir Excel a PowerPoint – Guía completa paso a paso](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
+- [Cómo guardar Excel como PowerPoint usando C# y Aspose.Cells](/cells/es/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
+- [Cómo guardar PPTX desde Excel – Guía completa para exportar hoja de Excel a PowerPoint](/cells/es/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Convertir Excel a PowerPoint – Guía completa paso a paso](/cells/es/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)

@@ -227,6 +227,6 @@ Vous savez maintenant comment **obtenir une propriété personnalisée Java** av
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code fonctionnels complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment exporter les propriétés Excel personnalisées vers PDF avec Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Gestion des propriétés personnalisées d’un classeur Excel avec Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Comment créer une fonction de valeur statique personnalisée dans Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Comment exporter les propriétés Excel personnalisées vers PDF avec Aspose.Cells for Java](/cells/fr/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Gestion des propriétés personnalisées d’un classeur Excel avec Aspose.Cells .NET](/cells/fr/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Comment créer une fonction de valeur statique personnalisée dans Aspose.Cells Java](/cells/fr/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

@@ -208,6 +208,6 @@ Provalo, modifica la dimensione del font, aggiungi un'immagine, e guarda il tuo 
 
 ## Cosa dovresti imparare dopo?
 
-- [Crea e salva una cartella di lavoro Excel come PDF in ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Salva una cartella di lavoro Excel come PDF con font personalizzati usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Come esportare i grafici Excel in PDF usando Aspose.Cells per .NET: una guida passo‑passo](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Crea e salva una cartella di lavoro Excel come PDF in ASP.NET usando Aspose.Cells](/cells/it/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Salva una cartella di lavoro Excel come PDF con font personalizzati usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Come esportare i grafici Excel in PDF usando Aspose.Cells per .NET: una guida passo‑passo](/cells/it/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)

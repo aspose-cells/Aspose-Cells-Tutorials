@@ -202,6 +202,6 @@ Voici une version peaufinée qui montre **convertir JSON en Excel**, ajoute un e
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.  
 
-- [Importer des données JSON dans Excel avec Aspose.Cells Java : Guide complet](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)  
-- [Importer des données Json Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)  
-- [Importer des données Json Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)  
+- [Importer des données JSON dans Excel avec Aspose.Cells Java : Guide complet](/cells/fr/java/import-export/import-json-data-excel-aspose-cells-java/)  
+- [Importer des données Json Excel Aspose Cells Java](/cells/fr/java/import-export/import-json-data-excel-aspose-cells-java/)  
+- [Importer des données Json Excel Aspose Cells Java](/cells/fr/java/import-export/import-json-data-excel-aspose-cells-java/)  

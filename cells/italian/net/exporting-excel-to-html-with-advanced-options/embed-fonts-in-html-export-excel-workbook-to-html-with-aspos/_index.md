@@ -175,6 +175,6 @@ Buon coding, e che il tuo HTML assomigli sempre esattamente al foglio Excel orig
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java \| Guida alle Operazioni sul Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Imposta il Font Predefinito nella Conversione da Excel a HTML con Aspose.Cells per .NET \| Guida alle Operazioni sul Workbook](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Come Esportare Excel in HTML con Griglie Usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java \| Guida alle Operazioni sul Workbook](/cells/it/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Imposta il Font Predefinito nella Conversione da Excel a HTML con Aspose.Cells per .NET \| Guida alle Operazioni sul Workbook](/cells/it/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Come Esportare Excel in HTML con Griglie Usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

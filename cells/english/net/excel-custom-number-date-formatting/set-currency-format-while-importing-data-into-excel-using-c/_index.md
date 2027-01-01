@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: Set currency format in Excel with C# – learn how to set number format
   and style excel columns during an excel worksheet import.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -255,6 +255,6 @@ class ExcelExport
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create excel file c# – style cells and set currency format](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
-- [How to Format Excel Columns in C# – Complete Guide](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
-- [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Create excel file c# – style cells and set currency format](/cells/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
+- [How to Format Excel Columns in C# – Complete Guide](/cells/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
+- [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)

@@ -271,6 +271,6 @@ foreach (DataRow row in dataTable.Rows)
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 완전한 코드 예제와 단계별 설명을 제공합니다.
 
-- [Aspose.Cells for .NET을 사용한 Excel 셀의 글꼴 색상 설정](/cells/english/net/formatting/setting-font-color/)
-- [Aspose.Cells를 이용한 .NET Excel에서 글꼴 색상 설정](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
-- [Aspose.Cells for .NET을 사용해 픽셀 단위로 Excel 열 너비 설정 | 단계별 가이드](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용한 Excel 셀의 글꼴 색상 설정](/cells/ko/net/formatting/setting-font-color/)
+- [Aspose.Cells를 이용한 .NET Excel에서 글꼴 색상 설정](/cells/ko/net/formatting/set-font-color-net-excel-aspose-cells/)
+- [Aspose.Cells for .NET을 사용해 픽셀 단위로 Excel 열 너비 설정 | 단계별 가이드](/cells/ko/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

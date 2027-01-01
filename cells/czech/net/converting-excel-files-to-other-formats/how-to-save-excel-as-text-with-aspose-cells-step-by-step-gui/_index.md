@@ -262,6 +262,6 @@ Neváhejte experimentovat s možnostmi — měnit oddělovač, přesnost neb
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Uložit Excel jako textový soubor s vlastním oddělovačem pomocí Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Uložit Excel jako txt – Kompletní C# průvodce exportem čísel s významnými číslicemi](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [Jak uložit Excel soubory v několika formátech pomocí Aspose.Cells .NET (průvodce 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Uložit Excel jako textový soubor s vlastním oddělovačem pomocí Aspose.Cells](/cells/cs/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Uložit Excel jako txt – Kompletní C# průvodce exportem čísel s významnými číslicemi](/cells/cs/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [Jak uložit Excel soubory v několika formátech pomocí Aspose.Cells .NET (průvodce 2023)](/cells/cs/net/workbook-operations/aspose-cells-net-save-excel-formats/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanulja meg, hogyan hozhat létre és alkalmazhat stílusokat Excelben az Aspose.Cells for .NET használatával. Kezelje hatékonyan a fájlkönyvtárakat ezzel a részletes útmutatóval, amely kezdőknek és haladó felhasználóknak egyaránt készült."
 "title": "Az Excel stílusának és kezelésének elsajátítása az Aspose.Cells for .NET segítségével – Átfogó útmutató"

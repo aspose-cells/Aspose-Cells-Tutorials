@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Tạo các bảng chi tiết trong Java bằng cách sử dụng smart markers của
   Aspose.Cells. Tìm hiểu cách tạo worksheet trong Java, đặt tên sheet từ trường và
   xử lý nguồn dữ liệu một cách hiệu quả.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -255,6 +255,6 @@ public class DuplicateDetailSheets {
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create Dynamic Charts with Smart Markers in Aspose.Cells for Java | Step-by-Step Guide](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Create Dynamic Charts with Smart Markers in Aspose.Cells for Java | Step-by-Step Guide](/cells/vi/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
+- [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/vi/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/vi/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

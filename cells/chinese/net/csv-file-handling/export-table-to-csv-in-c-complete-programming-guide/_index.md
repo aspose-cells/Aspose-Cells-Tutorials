@@ -297,6 +297,6 @@ class Program
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索替代实现方式。
 
-- [Load CSV & Export to JSON Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Load CSV & Export to JSON Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/zh/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Export Excel Csv Blank Rows Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Export Excel Csv Blank Rows Aspose Cells Net](/cells/zh/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

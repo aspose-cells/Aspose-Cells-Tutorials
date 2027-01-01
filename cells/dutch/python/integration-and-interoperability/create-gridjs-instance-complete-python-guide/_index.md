@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Maak een GridJs‑instantie in Python met aangepaste modale instellingen.
   Leer hoe je een werkblad bindt, de modal configureert en client‑JSON uitvoert.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal
@@ -243,6 +243,6 @@ Probeer het, pas de modal‑afmetingen aan, vervang het werkblad door een echte 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Create a Custom Size Chart PDF with Aspose.Cells .NET: Step‑by‑Step Guide](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
-- [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/nl/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Create a Custom Size Chart PDF with Aspose.Cells .NET: Step‑by‑Step Guide](/cells/nl/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
+- [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/nl/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

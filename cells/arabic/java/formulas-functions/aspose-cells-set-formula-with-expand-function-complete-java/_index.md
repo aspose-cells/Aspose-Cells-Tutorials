@@ -224,6 +224,6 @@ public class ExpandFunctionDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إتقان Aspose.Cells Java: كيفية إيقاف حساب الصيغ في Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [تحويل جداول Excel إلى نطاقات باستخدام Aspose.Cells Java&#58; دليل خطوة بخطوة](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
-- [كيفية تعيين إصدار مستند Excel باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [إتقان Aspose.Cells Java: كيفية إيقاف حساب الصيغ في Excel](/cells/ar/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [تحويل جداول Excel إلى نطاقات باستخدام Aspose.Cells Java&#58; دليل خطوة بخطوة](/cells/ar/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
+- [كيفية تعيين إصدار مستند Excel باستخدام Aspose.Cells for Java](/cells/ar/java/workbook-operations/set-excel-version-aspose-cells-java/)

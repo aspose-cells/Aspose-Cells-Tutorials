@@ -265,6 +265,6 @@ Ezek a témák mélyítik a JSON kezelés és az Excel automatizálás megérté
 
 ## Mit Tanulj Meg Következőként?
 
-- [JSON adatok importálása Excelbe Aspose.Cells Java‑val: Átfogó Útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [XML adatok importálása Excelbe Aspose.Cells .NET‑tel: Lépésről‑Lépésre Útmutató](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-- [Excel adatérvényesítési lista létrehozása Aspose.Cells Java‑val: Lépésről‑Lépésre Útmutató](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [JSON adatok importálása Excelbe Aspose.Cells Java‑val: Átfogó Útmutató](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [XML adatok importálása Excelbe Aspose.Cells .NET‑tel: Lépésről‑Lépésre Útmutató](/cells/hu/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Excel adatérvényesítési lista létrehozása Aspose.Cells Java‑val: Lépésről‑Lépésre Útmutató](/cells/hu/java/data-validation/excel-data-validation-aspose-cells-java/)

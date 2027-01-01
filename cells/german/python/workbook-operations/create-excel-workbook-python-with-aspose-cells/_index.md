@@ -196,6 +196,6 @@ Haben Sie Fragen oder einen coolen Twist ausprobiert? Teilen Sie es in den Komme
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Arbeitsmappe mit Diagrammen erstellen mit Aspose.Cells .NET \| Schritt‑für‑Schritt‑Anleitung](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Excel-Arbeitsmappe mit Kreisdiagramm erstellen mit Aspose.Cells .NET – Umfassende Anleitung](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [Wie man Excel‑Arbeitsmappen mit Aspose.Cells für Java erstellt und zusammenführt \| Vollständige Anleitung](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Excel-Arbeitsmappe mit Diagrammen erstellen mit Aspose.Cells .NET \| Schritt‑für‑Schritt‑Anleitung](/cells/de/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Excel-Arbeitsmappe mit Kreisdiagramm erstellen mit Aspose.Cells .NET – Umfassende Anleitung](/cells/de/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Wie man Excel‑Arbeitsmappen mit Aspose.Cells für Java erstellt und zusammenführt \| Vollständige Anleitung](/cells/de/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

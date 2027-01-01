@@ -245,6 +245,6 @@ Büyük çalışma kitaplarıyla çalışmak veya Spring Boot ile entegrasyon ha
 
 Bu rehberde gösterilen tekniklere dayanan, yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for Java ile Excel Pivot Tablo Kaynağını Güncelleme: Kapsamlı Rehber](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel Pivot Tablo Stilini Otomatikleştirme ve Kaydetme: Kapsamlı Rehber](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-- [Aspose.Cells Java ile Excel Pivot Tablo Manipülasyonu: Kapsamlı Rehber](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Pivot Tablo Kaynağını Güncelleme: Kapsamlı Rehber](/cells/tr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Pivot Tablo Stilini Otomatikleştirme ve Kaydetme: Kapsamlı Rehber](/cells/tr/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Aspose.Cells Java ile Excel Pivot Tablo Manipülasyonu: Kapsamlı Rehber](/cells/tr/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

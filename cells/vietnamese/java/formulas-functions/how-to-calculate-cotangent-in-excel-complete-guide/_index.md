@@ -226,6 +226,6 @@ Dưới đây là **toàn bộ file nguồn** bạn có thể sao chép‑dán v
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Sử Dụng Hàm IF trong Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [Cách Đặt Phiên Bản Tài Liệu Excel Sử Dụng Aspose.Cells cho Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-- [Cách Đặt Ngôn Ngữ trong Tệp Excel Sử Dụng Aspose.Cells .NET cho Hỗ Trợ Đa Ngôn Ngữ](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Cách Sử Dụng Hàm IF trong Excel](/cells/vi/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Cách Đặt Phiên Bản Tài Liệu Excel Sử Dụng Aspose.Cells cho Java](/cells/vi/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Cách Đặt Ngôn Ngữ trong Tệp Excel Sử Dụng Aspose.Cells .NET cho Hỗ Trợ Đa Ngôn Ngữ](/cells/vi/net/formulas-functions/specify-language-excel-aspose-cells-net/)

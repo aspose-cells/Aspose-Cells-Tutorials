@@ -239,6 +239,6 @@ Har du frågor eller ett knepigt scenario? lämna en kommentar nedan, och lycka 
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hantera nästlade objekt med Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [Fyll i Excel med nästlad data med Aspose.Cells för Java&#58; En omfattande guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Fyll i Excel med nästlad data Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Hantera nästlade objekt med Smart Markers Aspose.Cells](/cells/sv/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [Fyll i Excel med nästlad data med Aspose.Cells för Java&#58; En omfattande guide](/cells/sv/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Fyll i Excel med nästlad data Aspose Cells Java](/cells/sv/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

@@ -189,6 +189,6 @@ Daha gelişmiş senaryolar hakkında sorularınız mı var—ör. hedef makinede
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım kod örnekleri içerir.
 
-- [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/tr/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/tr/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/tr/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

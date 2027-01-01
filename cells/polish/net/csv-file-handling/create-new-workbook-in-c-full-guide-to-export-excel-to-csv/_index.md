@@ -181,6 +181,6 @@ Masz pytania lub chcesz zobaczyć głębsze omówienie stylizacji lub trików wy
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt Excel z wykresami przy użyciu Aspose.Cells .NET \| Przewodnik krok po kroku](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Utwórz skoroszyt Excel z wykresami przy użyciu Aspose.Cells .NET \| Przewodnik krok po kroku](/cells/pl/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Utwórz i zapisz skoroszyt Excel Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

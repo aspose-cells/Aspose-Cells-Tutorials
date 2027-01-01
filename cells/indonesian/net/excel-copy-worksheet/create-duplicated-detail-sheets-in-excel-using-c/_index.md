@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Buat lembar detail duplikat di Excel menggunakan C#. Pelajari cara menghasilkan
   beberapa lembar kerja dan membangun laporan dari tabel dalam satu kali proses.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -248,6 +248,6 @@ Membuka `DuplicatedDetailSheets.xlsx` harus menampilkan struktur persis seperti 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menamai Lembar Secara Otomatis – Generate Multiple Sheets in C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
-- [Cara Membuat Worksheet – Panduan Langkah‑per‑Langkah untuk Generasi Excel Dinamis](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
-- [Cara Menghasilkan Laporan Excel di C# – Panduan Lengkap Menggunakan SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [Cara Menamai Lembar Secara Otomatis – Generate Multiple Sheets in C#](/cells/id/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
+- [Cara Membuat Worksheet – Panduan Langkah‑per‑Langkah untuk Generasi Excel Dinamis](/cells/id/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
+- [Cara Menghasilkan Laporan Excel di C# – Panduan Lengkap Menggunakan SmartMarker](/cells/id/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)

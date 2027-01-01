@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: Skapa en arbetsbok i C# och exportera en DataTable till Excel med radformatering,
   sätt radbakgrund och automatisera Excel‑uppgifter på några minuter.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

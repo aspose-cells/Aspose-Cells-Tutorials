@@ -237,6 +237,6 @@ Ekstensi ini memungkinkan Anda membangun pipeline otomatisasi Excel yang kuat ya
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Workbook Excel Baru – Salin & Gandakan Tabel Pivot](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Salin Lembar Kerja dari Satu Workbook ke Workbook Lain menggunakan Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Cara Menyalin Tabel Pivot di C# – Konversi Excel ke PPTX, Salin Rentang & Buat Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Buat Workbook Excel Baru – Salin & Gandakan Tabel Pivot](/cells/id/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Salin Lembar Kerja dari Satu Workbook ke Workbook Lain menggunakan Aspose.Cells](/cells/id/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Cara Menyalin Tabel Pivot di C# – Konversi Excel ke PPTX, Salin Rentang & Buat Textbox](/cells/id/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

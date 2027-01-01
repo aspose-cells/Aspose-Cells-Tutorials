@@ -234,6 +234,6 @@ Embedded fonts:
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能をマスターし、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用してカスタムフォントで Excel ワークブックを PDF として保存する](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Excel ワークブック PDF カスタムフォント保存（Aspose Cells .NET）](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Excel ワークブック PDF カスタムフォント保存（Aspose Cells .NET）](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用してカスタムフォントで Excel ワークブックを PDF として保存する](/cells/ja/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Excel ワークブック PDF カスタムフォント保存（Aspose Cells .NET）](/cells/ja/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Excel ワークブック PDF カスタムフォント保存（Aspose Cells .NET）](/cells/ja/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

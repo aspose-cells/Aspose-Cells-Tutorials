@@ -242,6 +242,6 @@ class JapaneseDateExcelDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αυτοματοποίηση Excel με Aspose.Cells .NET&#58; Δημιουργία βιβλίου εργασίας & Ορισμός εξωτερικών συνδέσμων](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως ODS χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Πώς να φορτώσετε ένα βιβλίο εργασίας Excel & ορίσετε μεγέθη εκτυπωτή χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Αυτοματοποίηση Excel με Aspose.Cells .NET&#58; Δημιουργία βιβλίου εργασίας & Ορισμός εξωτερικών συνδέσμων](/cells/el/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως ODS χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Πώς να φορτώσετε ένα βιβλίο εργασίας Excel & ορίσετε μεγέθη εκτυπωτή χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

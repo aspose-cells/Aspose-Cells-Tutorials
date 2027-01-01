@@ -260,6 +260,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
-- [How to Repeat Worksheets – Complete Guide for Excel Automation](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
-- [Create Worksheet Per Item – How to Repeat Worksheet in C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
-- [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [How to Repeat Worksheets – Complete Guide for Excel Automation](/cells/ko/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+- [Create Worksheet Per Item – How to Repeat Worksheet in C#](/cells/ko/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
+- [How to expand array in Excel and populate a template](/cells/ko/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)

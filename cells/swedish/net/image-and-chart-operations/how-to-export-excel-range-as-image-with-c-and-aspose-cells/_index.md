@@ -262,6 +262,6 @@ Känn dig fri att experimentera med olika upplösningar, orienteringar och utmat
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [Exportera Excel‑celler till bild med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-- [Exportera Excel‑arbetsbok som bild med Aspose.Cells för Java](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Hur man exporterar ett Excel‑arbetsblad till PNG med Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Exportera Excel‑celler till bild med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/sv/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Exportera Excel‑arbetsbok som bild med Aspose.Cells för Java](/cells/sv/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Hur man exporterar ett Excel‑arbetsblad till PNG med Aspose.Cells Java](/cells/sv/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

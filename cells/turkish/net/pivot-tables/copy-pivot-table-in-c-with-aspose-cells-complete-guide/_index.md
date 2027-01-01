@@ -197,6 +197,6 @@ Kodlamaktan keyif alın ve kodu kendi özel Excel otomasyon ihtiyaçlarınıza u
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Yeni Excel Çalışma Kitabı Oluştur – Pivot Tablosunu Kopyala ve Çoğalt](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Aspose.Cells for .NET Kullanarak Excel’de Pivot Tablo Oluştur](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Aspose.Cells for .NET ile Excel Pivot Tablo Düzenlerini Verimli Bir Şekilde Değiştir](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
+- [Yeni Excel Çalışma Kitabı Oluştur – Pivot Tablosunu Kopyala ve Çoğalt](/cells/tr/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Aspose.Cells for .NET Kullanarak Excel’de Pivot Tablo Oluştur](/cells/tr/net/pivot-tables/create-pivot-table/)
+- [Aspose.Cells for .NET ile Excel Pivot Tablo Düzenlerini Verimli Bir Şekilde Değiştir](/cells/tr/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)

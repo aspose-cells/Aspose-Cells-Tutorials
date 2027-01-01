@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Αποθήκευση Excel ως DOCX με χρήση Aspose.Cells – γρήγορη μετατροπή ενός
   βιβλίου εργασίας ή διαγράμματος Excel σε επεξεργάσιμο έγγραφο Word (DOCX) με λίγες
   γραμμές κώδικα C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -242,6 +242,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε Αρχεία Excel σε DOCX Χρησιμοποιώντας το Aspose.Cells για .NET σε C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Δημιουργία και Αποθήκευση Βιβλίου Εργασίας Excel ως PDF σε ASP.NET Χρησιμοποιώντας το Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως ODS Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Πώς να Μετατρέψετε Αρχεία Excel σε DOCX Χρησιμοποιώντας το Aspose.Cells για .NET σε C#](/cells/el/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Δημιουργία και Αποθήκευση Βιβλίου Εργασίας Excel ως PDF σε ASP.NET Χρησιμοποιώντας το Aspose.Cells](/cells/el/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως ODS Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/el/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

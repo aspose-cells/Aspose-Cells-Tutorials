@@ -192,6 +192,6 @@ Hemos recorrido un **flat opc tutorial aspose** que demuestra cómo **load excel
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java: Guía completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/es/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java: Guía completa](/cells/es/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro](/cells/es/java/workbook-operations/aspose-cells-java-excel-html-export/)

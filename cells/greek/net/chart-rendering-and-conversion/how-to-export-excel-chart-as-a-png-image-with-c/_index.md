@@ -202,6 +202,6 @@ using (var ms = new MemoryStream())
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή διαγράμματος πίτας Excel σε εικόνα χρησιμοποιώντας Aspose.Cells .NET&#58; Οδηγός βήμα‑βήμα](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-- [Εξαγωγή διαγράμματος ως PNG – Πλήρης οδηγός για μετατροπή Excel σε HTML με Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
-- [Εξαγωγή κελιών Excel σε εικόνα χρησιμοποιώντας Aspose.Cells .NET&#58; Οδηγός βήμα‑βήμα](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Μετατροπή διαγράμματος πίτας Excel σε εικόνα χρησιμοποιώντας Aspose.Cells .NET&#58; Οδηγός βήμα‑βήμα](/cells/el/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Εξαγωγή διαγράμματος ως PNG – Πλήρης οδηγός για μετατροπή Excel σε HTML με Aspose.Cells](/cells/el/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
+- [Εξαγωγή κελιών Excel σε εικόνα χρησιμοποιώντας Aspose.Cells .NET&#58; Οδηγός βήμα‑βήμα](/cells/el/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

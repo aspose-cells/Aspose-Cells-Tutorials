@@ -213,6 +213,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Excel を HTML にエクスポートする方法 – 完全プログラミングガイド](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
-- [Excel を HTML にエクスポートする方法 – ステップバイステップガイド](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Excel を PDF に変換する際のフォント埋め込み方法 – 完全ガイド](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Excel を HTML にエクスポートする方法 – 完全プログラミングガイド](/cells/ja/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
+- [Excel を HTML にエクスポートする方法 – ステップバイステップガイド](/cells/ja/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Excel を PDF に変換する際のフォント埋め込み方法 – 完全ガイド](/cells/ja/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)

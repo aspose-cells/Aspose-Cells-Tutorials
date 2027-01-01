@@ -240,6 +240,6 @@ Känn dig fri att experimentera med olika författare, kommentartexter och cellp
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till kommentarcells i Excel med Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
-- [Lägg till kommentar till Excel‑cell med Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
-- [Hur man infogar kommentar i Excel med Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
+- [Lägg till kommentarcells i Excel med Aspose.Cells Smart Marker](/cells/sv/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
+- [Lägg till kommentar till Excel‑cell med Aspose.Cells C#](/cells/sv/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
+- [Hur man infogar kommentar i Excel med Aspose.Cells](/cells/sv/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)

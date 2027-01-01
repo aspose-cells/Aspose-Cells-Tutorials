@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: 使用 C# 在 Excel 中建立重複的明細工作表。學習如何一次生成多個工作表，並從表格中製作報表。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -253,6 +253,6 @@ Excel otomasyonu hakkında daha fazla sorunuz mu var, yoksa onlarca dosyayı top
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan örnekler sunar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java'da Aspose.Cells ile Excel Çalışma Kitaplarını Yüklerken Verileri Etkili Şekilde Filtreleme](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Aspose.Cells for Java ile Grafik Olmadan Excel Dosyalarını Yükleme: Kapsamlı Bir Kılavuz](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel'i CSV Olarak Yükleme ve Kaydetme: Kapsamlı Bir Kılavuz](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Java'da Aspose.Cells ile Excel Çalışma Kitaplarını Yüklerken Verileri Etkili Şekilde Filtreleme](/cells/tr/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Aspose.Cells for Java ile Grafik Olmadan Excel Dosyalarını Yükleme: Kapsamlı Bir Kılavuz](/cells/tr/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel'i CSV Olarak Yükleme ve Kaydetme: Kapsamlı Bir Kılavuz](/cells/tr/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

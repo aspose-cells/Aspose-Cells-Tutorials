@@ -266,6 +266,6 @@ Tiếp theo, hãy thử:
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Đặt Định dạng Số Excel trong Java – Hướng dẫn đầy đủ](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
-- [Áp dụng Định dạng Số Excel trong Java – Hướng dẫn đầy đủ Aspose.Cells](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
-- [Cách tạo workbook Excel với định dạng tiền tệ và phông chữ đậm trong Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
+- [Đặt Định dạng Số Excel trong Java – Hướng dẫn đầy đủ](/cells/vi/java/formatting/set-number-format-excel-in-java-complete-guide/)
+- [Áp dụng Định dạng Số Excel trong Java – Hướng dẫn đầy đủ Aspose.Cells](/cells/vi/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
+- [Cách tạo workbook Excel với định dạng tiền tệ và phông chữ đậm trong Java](/cells/vi/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)

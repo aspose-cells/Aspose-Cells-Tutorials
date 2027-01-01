@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Создайте экземпляр GridJs в Python с пользовательскими настройками модального
   окна. Узнайте, как привязать лист, настроить модальное окно и вывести JSON для клиента.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal
@@ -243,6 +243,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создавать и настраивать Excel‑книги с Aspose.Cells .NET: пошаговое руководство](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Создание PDF‑диаграммы пользовательского размера с Aspose.Cells .NET: пошаговое руководство](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
-- [Как создать пользовательскую статическую функцию значения в Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Как создавать и настраивать Excel‑книги с Aspose.Cells .NET: пошаговое руководство](/cells/ru/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Создание PDF‑диаграммы пользовательского размера с Aspose.Cells .NET: пошаговое руководство](/cells/ru/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
+- [Как создать пользовательскую статическую функцию значения в Aspose.Cells Java](/cells/ru/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

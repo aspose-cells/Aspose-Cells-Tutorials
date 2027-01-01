@@ -184,6 +184,6 @@ Od tego momentu możesz zgłębiać powiązane tematy, takie jak **Aspose.Cells 
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak tworzyć i konfigurować pola tekstowe w Excelu przy użyciu Aspose.Cells Java dla lepszej prezentacji danych](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Jak wyeksportować wykresy Excel jako SVG przy użyciu Aspose.Cells Java dla skalowalnej grafiki wektorowej](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Jak wyeksportować arkusz Excel do PNG przy użyciu Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Jak tworzyć i konfigurować pola tekstowe w Excelu przy użyciu Aspose.Cells Java dla lepszej prezentacji danych](/cells/pl/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Jak wyeksportować wykresy Excel jako SVG przy użyciu Aspose.Cells Java dla skalowalnej grafiki wektorowej](/cells/pl/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Jak wyeksportować arkusz Excel do PNG przy użyciu Aspose.Cells Java](/cells/pl/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

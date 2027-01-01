@@ -275,6 +275,6 @@ public class SignificantDigitsDemo {
 
 Следующие уроки охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to Convert Text to Numbers in Excel Using Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [How to Convert Text to Numbers in Excel Using Aspose.Cells for Java](/cells/ru/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/ru/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/ru/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

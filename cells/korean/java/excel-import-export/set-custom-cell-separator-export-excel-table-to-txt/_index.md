@@ -165,6 +165,6 @@ Banana|5|0.30|1.50
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Save Excel Text Custom Separator Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Save Excel Text Custom Separator Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/ko/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Save Excel Text Custom Separator Aspose Cells Net](/cells/ko/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Save Excel Text Custom Separator Aspose Cells Net](/cells/ko/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)

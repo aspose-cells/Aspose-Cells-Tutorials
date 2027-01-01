@@ -273,6 +273,6 @@ Tem perguntas ou quer compartilhar um caso de uso interessante? Deixe um
 
 ## O que Você Deve Aprender a Seguir?
 
-- [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-- [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/pt/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/pt/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/pt/java/range-management/aspose-cells-java-select-cell-ranges-excel/)

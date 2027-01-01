@@ -174,6 +174,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Добавить лист Excel в существующую книгу Csharp Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
-- [Создать книгу Excel с диаграммами, используя Aspose.Cells .NET | Пошаговое руководство](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Создать и сохранить книгу Excel в PDF в ASP.NET с помощью Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Добавить лист Excel в существующую книгу Csharp Tutorial](/cells/ru/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
+- [Создать книгу Excel с диаграммами, используя Aspose.Cells .NET | Пошаговое руководство](/cells/ru/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Создать и сохранить книгу Excel в PDF в ASP.NET с помощью Aspose.Cells](/cells/ru/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

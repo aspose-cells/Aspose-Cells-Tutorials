@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: セルの背景色を設定し、プログラムでセルスタイルを指定し、今日の日付をハイライトする条件付き書式を追加するPythonコードでExcelブックを作成する。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -338,6 +338,6 @@ class ConditionalFormatting:
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全に動作するコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose.Cells .NET を使用した Excel 自動化：ワークブック作成と外部リンク設定](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Aspose.Cells for .NET でマスターする Excel セル書式設定とワークブック管理](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Excel 自動化：Aspose.Cells for .NET を使用してワークブック作成と ListBox 追加](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Aspose.Cells .NET を使用した Excel 自動化：ワークブック作成と外部リンク設定](/cells/ja/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Aspose.Cells for .NET でマスターする Excel セル書式設定とワークブック管理](/cells/ja/net/formatting/excel-formatting-aspose-cells-net/)
+- [Excel 自動化：Aspose.Cells for .NET を使用してワークブック作成と ListBox 追加](/cells/ja/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

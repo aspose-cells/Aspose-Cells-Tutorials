@@ -217,6 +217,6 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.Cells for .NET 自动化 Excel 数据导出：分步指南](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 将 Excel 图表导出为 PDF：分步指南](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [使用 Aspose.Cells .NET 将 Excel 单元格导出为图像：分步指南](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [使用 Aspose.Cells for .NET 自动化 Excel 数据导出：分步指南](/cells/zh/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 图表导出为 PDF：分步指南](/cells/zh/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [使用 Aspose.Cells .NET 将 Excel 单元格导出为图像：分步指南](/cells/zh/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

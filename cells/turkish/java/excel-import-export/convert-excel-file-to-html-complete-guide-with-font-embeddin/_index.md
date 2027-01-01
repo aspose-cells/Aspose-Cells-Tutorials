@@ -260,6 +260,6 @@ Zor bir Excel dosyanız mı var? Aşağıya yorum bırakın, birlikte sorunu ç�
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells Java Kullanarak Excel'i HTML'ye Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Aspose.Cells for .NET Kullanarak Araç İpuçlarıyla Excel'i HTML'ye Dönüştürme: Adım Adım Kılavuz](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Excel Dosyasını HTML'ye Kaydederken Yorumları Dışa Aktarma](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
+- [Aspose.Cells Java Kullanarak Excel'i HTML'ye Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Aspose.Cells for .NET Kullanarak Araç İpuçlarıyla Excel'i HTML'ye Dönüştürme: Adım Adım Kılavuz](/cells/tr/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Excel Dosyasını HTML'ye Kaydederken Yorumları Dışa Aktarma](/cells/tr/net/saving-and-exporting-excel-files-with-options/exporting-comments/)

@@ -215,6 +215,6 @@ Har du frågor om en specifik Excel‑funktion eller ett annat deploymentscenari
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur du exporterar Excel till HTML med rutnätslinjer med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Hur du exporterar liknande kantlinjestilar från Excel till HTML med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Konvertera Excel till HTML med verktygstips med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Hur du exporterar Excel till HTML med rutnätslinjer med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Hur du exporterar liknande kantlinjestilar från Excel till HTML med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Konvertera Excel till HTML med verktygstips med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)

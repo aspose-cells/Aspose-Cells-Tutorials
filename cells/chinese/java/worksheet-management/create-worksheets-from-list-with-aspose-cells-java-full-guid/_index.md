@@ -265,6 +265,6 @@ public class DuplicateDetailSheetDemo {
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：一步步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [使用 Aspose.Cells Java 创建和自定义 Excel 工作簿：一步步指南](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-- [使用 Aspose.Cells Java 隐藏 Excel 工作表：一步步指南](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
+- [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：一步步指南](/cells/zh/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [使用 Aspose.Cells Java 创建和自定义 Excel 工作簿：一步步指南](/cells/zh/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [使用 Aspose.Cells Java 隐藏 Excel 工作表：一步步指南](/cells/zh/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)

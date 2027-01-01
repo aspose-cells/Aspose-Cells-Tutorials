@@ -234,6 +234,6 @@ wb.CalculateFormula();
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [ตั้งค่ารูปแบบวันที่ Excel ใน C# – คู่มือขั้นตอนเต็ม](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
-- [วิธีใช้รูปแบบตัวเลขใน Excel ด้วย Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-- [วิธีใช้รูปแบบตัวเลขกำหนดเองใน Excel ด้วย C#](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
+- [ตั้งค่ารูปแบบวันที่ Excel ใน C# – คู่มือขั้นตอนเต็ม](/cells/th/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
+- [วิธีใช้รูปแบบตัวเลขใน Excel ด้วย Aspose.Cells](/cells/th/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
+- [วิธีใช้รูปแบบตัวเลขกำหนดเองใน Excel ด้วย C#](/cells/th/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)

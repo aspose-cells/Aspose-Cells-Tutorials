@@ -271,6 +271,6 @@ Aspose.Cells를 사용해 **PDF에 글꼴을 삽입하는 방법**을 마스터�
 
 ## 관련 튜토리얼
 
-- [Aspose.Cells for .NET을 사용해 사용자 정의 글꼴로 Excel 워크북을 PDF로 저장하기](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용해 Excel 차트를 PDF로 내보내는 단계별 가이드](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Excel 워크북 PDF 사용자 정의 글꼴 저장 (Aspose Cells .NET)](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 사용자 정의 글꼴로 Excel 워크북을 PDF로 저장하기](/cells/ko/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 Excel 차트를 PDF로 내보내는 단계별 가이드](/cells/ko/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Excel 워크북 PDF 사용자 정의 글꼴 저장 (Aspose Cells .NET)](/cells/ko/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

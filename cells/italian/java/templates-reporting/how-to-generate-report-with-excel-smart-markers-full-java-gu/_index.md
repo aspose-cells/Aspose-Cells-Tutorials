@@ -290,6 +290,6 @@ Abbiamo appena dimostrato **come generare un report** **popolando un modello Exc
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/it/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/it/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/it/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

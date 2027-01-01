@@ -278,6 +278,6 @@ public class SafeTableDeletion {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells للـ .NET: دليل شامل](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [كيفية حذف الصفوف الفارغة في Excel باستخدام Aspose.Cells .NET لتنظيف البيانات](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [كيفية حذف عمود في Excel باستخدام Aspose.Cells .NET بلغة C# - دليل شامل](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
+- [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells للـ .NET: دليل شامل](/cells/ar/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [كيفية حذف الصفوف الفارغة في Excel باستخدام Aspose.Cells .NET لتنظيف البيانات](/cells/ar/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [كيفية حذف عمود في Excel باستخدام Aspose.Cells .NET بلغة C# - دليل شامل](/cells/ar/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)

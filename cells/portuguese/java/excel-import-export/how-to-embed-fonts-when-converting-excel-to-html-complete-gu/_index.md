@@ -197,6 +197,6 @@ Feliz codificação, e que suas planilhas geradas para a web estejam sempre tão
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como carregar e extrair fontes de arquivos Excel usando Aspose.Cells Java: Um Guia Completo](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Converter Excel para HTML usando Aspose.Cells Java: Um Guia Passo a Passo](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java: Como definir preferências de imagem para conversão HTML de arquivos Excel](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Como carregar e extrair fontes de arquivos Excel usando Aspose.Cells Java: Um Guia Completo](/cells/pt/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Converter Excel para HTML usando Aspose.Cells Java: Um Guia Passo a Passo](/cells/pt/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java: Como definir preferências de imagem para conversão HTML de arquivos Excel](/cells/pt/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)

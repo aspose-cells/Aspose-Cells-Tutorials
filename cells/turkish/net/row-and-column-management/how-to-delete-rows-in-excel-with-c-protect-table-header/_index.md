@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: C# kullanarak Excel'de satırları nasıl sileceğinizi, tablo başlığını
   korurken ve dosyayı okurken başlık satırlarını atlayarak öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -234,6 +234,6 @@ class ExcelRowDeletion
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Excel'de Satır Ekleme ve Silme Aspose.Cells for .NET ile: Kapsamlı Rehber](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Aspose.Cells for .NET Kullanarak Excel'de Satırları Korumak: Tam Rehber](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
-- [Aspose.Cells .NET ile Excel'de Boş Satırları Silmek: Veri Temizliği](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Excel'de Satır Ekleme ve Silme Aspose.Cells for .NET ile: Kapsamlı Rehber](/cells/tr/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Aspose.Cells for .NET Kullanarak Excel'de Satırları Korumak: Tam Rehber](/cells/tr/net/security-protection/protect-rows-excel-aspose-cells-net/)
+- [Aspose.Cells .NET ile Excel'de Boş Satırları Silmek: Veri Temizliği](/cells/tr/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

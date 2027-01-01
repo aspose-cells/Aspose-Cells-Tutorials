@@ -241,6 +241,6 @@ Viel Spaß beim Coden, und möge Ihre Tabellenkalkulation stets die richtige Är
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Excel‑Automatisierung mit Aspose.Cells .NET: Arbeitsmappe erstellen & externe Links setzen](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Wie man eine Excel‑Arbeitsmappe als ODS speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Wie man eine Excel‑Arbeitsmappe lädt & Druckgrößen festlegt mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Excel‑Automatisierung mit Aspose.Cells .NET: Arbeitsmappe erstellen & externe Links setzen](/cells/de/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Wie man eine Excel‑Arbeitsmappe als ODS speichert mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Wie man eine Excel‑Arbeitsmappe lädt & Druckgrößen festlegt mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

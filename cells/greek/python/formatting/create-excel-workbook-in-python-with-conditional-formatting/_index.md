@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Δημιουργήστε βιβλίο εργασίας Excel σε Python και προσθέστε μορφοποίηση
   υπό όρους για να επισημάνετε τα κελιά της χθεσινής ημέρας. Μάθετε τον πλήρη κώδικα
   και γιατί κάθε βήμα είναι σημαντικό.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -230,6 +230,6 @@ print(f"Workbook saved to {output_path}")
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/el/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/el/java/advanced-excel-charts/data-labeling/)
+- [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/el/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

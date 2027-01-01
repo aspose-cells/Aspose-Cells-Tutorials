@@ -265,6 +265,6 @@ Give it a try, tweak the template, and watch your Excel automation become a bree
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Hoe een Excel‑werkboek als ODS te maken en op te slaan met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Excel‑werkboek maken en opslaan als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Excel‑werkboek opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Hoe een Excel‑werkboek als ODS te maken en op te slaan met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel‑werkboek maken en opslaan als PDF in ASP.NET met Aspose.Cells](/cells/nl/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Excel‑werkboek opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

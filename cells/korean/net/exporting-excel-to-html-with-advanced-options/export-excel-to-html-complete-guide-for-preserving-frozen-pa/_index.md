@@ -312,6 +312,6 @@ A: 브라우저 인쇄 스타일은 종종 `<thead>`의 스티키 동작을 무�
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
-- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/ko/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
+- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/ko/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/ko/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)

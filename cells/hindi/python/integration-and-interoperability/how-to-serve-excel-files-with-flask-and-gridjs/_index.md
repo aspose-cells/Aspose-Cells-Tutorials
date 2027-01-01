@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Flask का उपयोग करके वेब ऐप में Excel को सर्व करने का तरीका सीखें। यह
   गाइड दिखाता है कि Excel वर्कबुक को कैसे लोड करें और GridJs के साथ वेब पर Excel को
   कैसे प्रदर्शित करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

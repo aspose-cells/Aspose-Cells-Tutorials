@@ -200,6 +200,6 @@ A: 가능합니다. `Save` 대신 `workbook.Save(stream, SaveFormat.Xlsx)`를 �
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Cells와 스마트 마커를 사용하여 데이터로 Excel 채우기](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Aspose.Cells .NET으로 Excel 워크북 자동화: 효율적인 데이터 처리를 위한 스마트 마커 활용](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Excel에서 데이터 통합을 위한 Aspose.Cells .NET 스마트 마커 마스터](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Aspose.Cells와 스마트 마커를 사용하여 데이터로 Excel 채우기](/cells/ko/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Aspose.Cells .NET으로 Excel 워크북 자동화: 효율적인 데이터 처리를 위한 스마트 마커 활용](/cells/ko/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Excel에서 데이터 통합을 위한 Aspose.Cells .NET 스마트 마커 마스터](/cells/ko/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: 在 Docker 中暴露容器端口，同时设置工作目录并复制应用源码。一步步学习如何将 Python API Docker 化。
-draft: false
 keywords:
 - expose container port
 - set working directory docker
@@ -285,6 +285,6 @@ docker run -d -p 5000:5000 -e SECRET_KEY=supersecret my-python-api
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索其他实现方式，每篇都提供完整可运行的代码示例与逐步解释。
 
-- [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/zh/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/zh/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/zh/net/import-export/import-datatable-excel-aspose-cells-net/)

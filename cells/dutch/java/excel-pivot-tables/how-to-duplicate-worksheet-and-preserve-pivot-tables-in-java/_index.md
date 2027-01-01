@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Hoe een werkblad te dupliceren in Java met Aspose.Cells, waarbij de draaitabel
   behouden blijft, de draaitabel naar een nieuw werkboek kopiëren en een werkboek
   maken van een blad.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -179,6 +179,6 @@ Hieronder staat het volledige programma dat alle besproken stappen bevat. Sla he
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe draaitabellen te maken in Excel met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Hoe de bron van een Excel‑draaitabel bij te werken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Hoe slicers te implementeren in draaitabellen met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Hoe draaitabellen te maken in Excel met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Hoe de bron van een Excel‑draaitabel bij te werken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Hoe slicers te implementeren in draaitabellen met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

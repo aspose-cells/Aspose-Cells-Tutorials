@@ -214,6 +214,6 @@ Experimentujte s různými funkcemi, dynamicky rozšiřujte oblasti a integrujte
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytvořit a uložit Excel sešit Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Vytvořit a uložit Excel sešit Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Vytvořit a uložit Excel sešit Aspose Cells Java](/cells/spanish/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Vytvořit a uložit Excel sešit Aspose Cells Java](/cells/cs/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Vytvořit a uložit Excel sešit Aspose Cells Java](/cells/cs/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Vytvořit a uložit Excel sešit Aspose Cells Java](/cells/cs/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

@@ -274,6 +274,6 @@ catch (Exception ex)
 
 Следующие руководства охватывают тесно связанные темы, развивая техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как эффективно загружать файлы Excel с помощью Aspose.Cells в .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [Как загружать и изменять файлы Excel с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-- [Как задать язык в файлах Excel с помощью Aspose.Cells .NET для поддержки нескольких языков](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Как эффективно загружать файлы Excel с помощью Aspose.Cells в .NET](/cells/ru/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [Как загружать и изменять файлы Excel с помощью Aspose.Cells для .NET: Полное руководство](/cells/ru/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Как задать язык в файлах Excel с помощью Aspose.Cells .NET для поддержки нескольких языков](/cells/ru/net/formulas-functions/specify-language-excel-aspose-cells-net/)

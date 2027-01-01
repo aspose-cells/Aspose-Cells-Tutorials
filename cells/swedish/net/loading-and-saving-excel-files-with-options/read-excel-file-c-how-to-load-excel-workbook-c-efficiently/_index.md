@@ -275,6 +275,6 @@ Har du frågor eller vill dela hur du har anpassat arbetsflödet? Lämna en komm
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man laddar en Excel‑arbetsbok utan definierade namn med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Effektiv hantering av Excel‑filer: Ladda filer utan diagram med Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
-- [Hur man laddar en Excel‑arbetsbok & ställer in utskriftsstorlekar med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Hur man laddar en Excel‑arbetsbok utan definierade namn med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Effektiv hantering av Excel‑filer: Ladda filer utan diagram med Aspose.Cells .NET](/cells/sv/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
+- [Hur man laddar en Excel‑arbetsbok & ställer in utskriftsstorlekar med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

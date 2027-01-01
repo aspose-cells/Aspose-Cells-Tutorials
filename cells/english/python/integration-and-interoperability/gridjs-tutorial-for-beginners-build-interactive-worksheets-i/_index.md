@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: gridjs tutorial for beginners shows how to enable formula explanation,
   set tooltip delay, and export client config using Python. Quick start guide for
   data apps.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration
@@ -239,5 +239,5 @@ Got questions or a cool use‑case you’d like to share? Drop a comment below, 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Display Formula Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
-- [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

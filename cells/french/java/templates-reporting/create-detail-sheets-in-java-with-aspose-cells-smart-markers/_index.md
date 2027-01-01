@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Créez des feuilles de détail en Java en utilisant les smart markers d’Aspose.Cells.
   Apprenez comment créer des feuilles de calcul en Java, définir le nom de la feuille
   à partir d’un champ et traiter la source de données efficacement.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -236,6 +236,6 @@ Pour des milliers de lignes, envisagez d'augmenter le tas JVM (`-Xmx2g`) et d'ap
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer des graphiques dynamiques avec les smart markers dans Aspose.Cells pour Java | Guide étape par étape](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Créer et accéder aux feuilles Excel, ajouter des signets PDF avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Comment créer et fusionner des classeurs Excel avec Aspose.Cells pour Java | Guide complet](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Créer des graphiques dynamiques avec les smart markers dans Aspose.Cells pour Java | Guide étape par étape](/cells/fr/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
+- [Créer et accéder aux feuilles Excel, ajouter des signets PDF avec Aspose.Cells pour Java](/cells/fr/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Comment créer et fusionner des classeurs Excel avec Aspose.Cells pour Java | Guide complet](/cells/fr/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

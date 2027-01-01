@@ -230,6 +230,6 @@ Silakan bereksperimen dengan rentang yang berbeda, banyak worksheet, atau tata l
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menetapkan print area excel dan mengekspor ke PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
-- [Konversi Excel ke PowerPoint dan set print area](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
-- [Set Print Area di Excel dan Ekspor ke PowerPoint – Panduan Langkah‑per‑Langkah](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Cara menetapkan print area excel dan mengekspor ke PowerPoint](/cells/id/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
+- [Konversi Excel ke PowerPoint dan set print area](/cells/id/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
+- [Set Print Area di Excel dan Ekspor ke PowerPoint – Panduan Langkah‑per‑Langkah](/cells/id/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)

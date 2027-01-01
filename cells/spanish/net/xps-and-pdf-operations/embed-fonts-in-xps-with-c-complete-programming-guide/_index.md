@@ -210,6 +210,6 @@ Desde la configuración del proyecto hasta la verificación de los recursos incr
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Exportar Excel a XPS con Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-- [Cómo extraer fuentes de archivos Excel usando Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Renderizar Excel a PNG, TIFF, PDF con fuentes personalizadas en .NET usando Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
+- [Exportar Excel a XPS con Aspose.Cells .NET](/cells/es/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [Cómo extraer fuentes de archivos Excel usando Aspose.Cells for .NET](/cells/es/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Renderizar Excel a PNG, TIFF, PDF con fuentes personalizadas en .NET usando Aspose.Cells](/cells/es/net/workbook-operations/render-excel-custom-fonts-aspose-net/)

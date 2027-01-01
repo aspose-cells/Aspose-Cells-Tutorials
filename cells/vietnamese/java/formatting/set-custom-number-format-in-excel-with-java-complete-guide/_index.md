@@ -228,6 +228,6 @@ Nếu bạn muốn một file duy nhất không có bình luận thừa, đây l
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo một Excel Workbook bằng Aspose.Cells trong Java: Hướng Dẫn Từng Bước](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Thành Thạo Trình Bày Dữ Liệu trong Excel: Định Dạng Số và Ngày Tùy Chỉnh với Aspose.Cells cho Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Cách Tạo & Định Dạng Các Ô Excel bằng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Tạo một Excel Workbook bằng Aspose.Cells trong Java: Hướng Dẫn Từng Bước](/cells/vi/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Thành Thạo Trình Bày Dữ Liệu trong Excel: Định Dạng Số và Ngày Tùy Chỉnh với Aspose.Cells cho Java](/cells/vi/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Cách Tạo & Định Dạng Các Ô Excel bằng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/vi/java/formatting/aspose-cells-java-excel-automation-guide/)

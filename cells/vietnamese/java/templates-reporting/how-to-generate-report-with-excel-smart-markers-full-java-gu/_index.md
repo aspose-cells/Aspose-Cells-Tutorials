@@ -272,6 +272,6 @@ Chúng tôi vừa trình diễn **cách tạo báo cáo** bằng cách **điền
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã đầy đủ, kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/vi/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/vi/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/vi/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

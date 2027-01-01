@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Aprenda a aprimorar relatórios do Excel com preenchimentos de gradiente e otimizar a apresentação de dados mesclando células usando o Aspose.Cells para .NET. Um guia passo a passo."
 "title": "Personalização do Excel - Como aplicar preenchimentos de gradiente e mesclar células usando Aspose.Cells para .NET"

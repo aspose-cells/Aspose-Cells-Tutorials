@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Aprende cómo obtener la dirección de la celda seleccionada, actualizar
   el valor de una celda de la cuadrícula y leer el valor de entrada con JavaScript
   usando GridJs. Código paso a paso y consejos.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value
@@ -293,6 +293,6 @@ A continuación tienes el código completo que puedes copiar‑pegar en un solo 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funcionalidades adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Obtener dirección, recuento de celdas y desplazamiento para todo el rango de Excel](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Obtener dirección, recuento de celdas y desplazamiento para todo el rango de Excel](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Obtener dirección, recuento de celdas y desplazamiento para todo el rango de Excel](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Obtener dirección, recuento de celdas y desplazamiento para todo el rango de Excel](/cells/es/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Obtener dirección, recuento de celdas y desplazamiento para todo el rango de Excel](/cells/es/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Obtener dirección, recuento de celdas y desplazamiento para todo el rango de Excel](/cells/es/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

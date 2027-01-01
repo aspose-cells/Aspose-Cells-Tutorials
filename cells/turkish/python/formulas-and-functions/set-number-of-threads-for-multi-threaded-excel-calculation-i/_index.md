@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Python'da çoklu iş parçacıklı hesaplamayı etkinleştirmek ve Excel hesaplama
   hızını artırmak için iş parçacığı sayısını ayarlayın. Excel çalışma kitabını Python'da
   hızlı bir şekilde yüklemeyi öğrenin.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation
@@ -236,6 +236,6 @@ Python‑tabanlı bir Excel iş akışı için **iş parçacığı sayısını a
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells Java Kullanarak Excel Hesaplamalarını Optimize Etme: Verimli Çalışma Kitabı İşleme İçin Hesaplama Zincirlerini Ustalıkla Yönetme](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabı Yükleme ve Yazıcı Boyutlarını Ayarlama](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Excel İlk Sayfa Numarasını Ayarlama](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [Aspose.Cells Java Kullanarak Excel Hesaplamalarını Optimize Etme: Verimli Çalışma Kitabı İşleme İçin Hesaplama Zincirlerini Ustalıkla Yönetme](/cells/tr/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabı Yükleme ve Yazıcı Boyutlarını Ayarlama](/cells/tr/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Excel İlk Sayfa Numarasını Ayarlama](/cells/tr/net/excel-page-setup/set-excel-first-page-number/)

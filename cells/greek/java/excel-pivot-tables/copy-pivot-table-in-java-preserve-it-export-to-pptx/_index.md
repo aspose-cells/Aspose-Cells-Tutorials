@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Αντιγράψτε τον συγκεντρωτικό πίνακα σε Java διατηρώντας τον συγκεντρωτικό,
   στη συνέχεια εξάγετε το Excel σε PPTX, απενεργοποιήστε το AutoFilter του Excel και
   χρησιμοποιήστε το Smart Marker για πίνακες JSON – πλήρης οδηγός βήμα‑προς‑βήμα.
-draft: false
 keywords:
 - copy pivot table
 - preserve pivot table

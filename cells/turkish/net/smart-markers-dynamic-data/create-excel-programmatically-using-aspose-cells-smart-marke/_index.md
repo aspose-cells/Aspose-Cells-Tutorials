@@ -214,6 +214,6 @@ Deneyin, verileri ayarlayın, daha fazla işaret ekleyin ve manuel hücre düzen
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose.Cells ve Smart Markers Kullanarak Excel'i Veriyle Doldurma](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Dinamik Excel Raporlaması için C#'ta Aspose.Cells Smart Markers Nasıl Uygulanır](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Aspose.Cells .NET Smart Markers Kullanarak Dinamik Excel Raporları Oluşturma](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Aspose.Cells ve Smart Markers Kullanarak Excel'i Veriyle Doldurma](/cells/tr/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Dinamik Excel Raporlaması için C#'ta Aspose.Cells Smart Markers Nasıl Uygulanır](/cells/tr/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Aspose.Cells .NET Smart Markers Kullanarak Dinamik Excel Raporları Oluşturma](/cells/tr/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)

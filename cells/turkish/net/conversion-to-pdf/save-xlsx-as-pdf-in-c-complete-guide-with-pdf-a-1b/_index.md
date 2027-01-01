@@ -261,6 +261,6 @@ Sorularınız mı var ya da uç bir durumla mı karşılaştınız? Aşağıya b
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir, böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluştur ve Kaydet](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose Cells ile ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluştur ve Kaydet](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose Cells ile ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluştur ve Kaydet](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluştur ve Kaydet](/cells/tr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose Cells ile ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluştur ve Kaydet](/cells/tr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose Cells ile ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluştur ve Kaydet](/cells/tr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

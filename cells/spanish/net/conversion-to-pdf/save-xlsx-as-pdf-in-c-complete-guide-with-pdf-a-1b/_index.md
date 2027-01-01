@@ -259,6 +259,6 @@ Pruébalo, experimenta con las opciones avanzadas y deja que la biblioteca se en
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells (alemán)](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells (francés)](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/es/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells (alemán)](/cells/es/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells (francés)](/cells/es/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

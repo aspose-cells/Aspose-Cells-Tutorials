@@ -199,6 +199,6 @@ Successivamente, esplora argomenti correlati come **convertire Excel in PowerPoi
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come convertire Excel in PowerPoint usando Aspose.Cells per .NET: Guida completa](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Come copiare una tabella pivot in C# – Convertire Excel in PPTX, copiare intervallo e rendere modificabile la casella di testo](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Come salvare file Excel in più formati usando Aspose.Cells .NET (Guida 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Come convertire Excel in PowerPoint usando Aspose.Cells per .NET: Guida completa](/cells/it/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Come copiare una tabella pivot in C# – Convertire Excel in PPTX, copiare intervallo e rendere modificabile la casella di testo](/cells/it/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Come salvare file Excel in più formati usando Aspose.Cells .NET (Guida 2023)](/cells/it/net/workbook-operations/aspose-cells-net-save-excel-formats/)

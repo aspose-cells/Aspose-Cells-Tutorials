@@ -275,6 +275,6 @@ public class ExpandArrayDemo {
 
 В следующих руководствах рассматриваются тесно связанные темы, которые расширяют техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [Как вставлять строки в книги Excel с помощью Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [Как вставлять столбец в Excel с помощью Aspose.Cells for Java — Полное руководство](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-- [Как выбирать диапазоны ячеек в Excel с помощью Aspose.Cells for Java (руководство 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Как вставлять строки в книги Excel с помощью Aspose.Cells for Java](/cells/ru/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Как вставлять столбец в Excel с помощью Aspose.Cells for Java — Полное руководство](/cells/ru/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [Как выбирать диапазоны ячеек в Excel с помощью Aspose.Cells for Java (руководство 2023)](/cells/ru/java/range-management/aspose-cells-java-select-cell-ranges-excel/)

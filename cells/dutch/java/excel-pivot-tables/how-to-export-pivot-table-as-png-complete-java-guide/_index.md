@@ -195,6 +195,6 @@ Als je een probleem tegenkomt, controleer dan de bestandspaden, zorg dat je de n
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel-werkblad exporteren naar PNG met Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Excel-werkmap exporteren als afbeelding met Aspose.Cells for Java: Een stap‑voor‑stap gids](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Hoe draaitabellen te maken in Excel met Aspose.Cells for Java: Een uitgebreide gids](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Hoe een Excel-werkblad exporteren naar PNG met Aspose.Cells Java](/cells/nl/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Excel-werkmap exporteren als afbeelding met Aspose.Cells for Java: Een stap‑voor‑stap gids](/cells/nl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Hoe draaitabellen te maken in Excel met Aspose.Cells for Java: Een uitgebreide gids](/cells/nl/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

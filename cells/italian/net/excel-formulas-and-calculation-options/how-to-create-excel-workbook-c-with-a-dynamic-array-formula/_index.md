@@ -272,6 +272,6 @@ Da qui puoi esplorare scenari più avanzati: concatenare più funzioni di array 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea nuova cartella di lavoro in C# – Aggiungi formula e salva file Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Automazione Excel con Aspose.Cells .NET: Padroneggiare calcoli di cartella di lavoro e formule](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Crea cartella di lavoro Excel C# – Guida completa con Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
+- [Crea nuova cartella di lavoro in C# – Aggiungi formula e salva file Excel](/cells/it/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Automazione Excel con Aspose.Cells .NET: Padroneggiare calcoli di cartella di lavoro e formule](/cells/it/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Crea cartella di lavoro Excel C# – Guida completa con Aspose.Cells](/cells/it/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)

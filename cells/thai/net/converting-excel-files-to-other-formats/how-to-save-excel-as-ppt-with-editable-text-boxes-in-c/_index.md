@@ -203,6 +203,6 @@ catch (Exception ex)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
-- [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells for .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [วิธีเพิ่มและเข้าถึงกล่องข้อความใน Excel ด้วย Aspose.Cells .NET | คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [วิธีแปลงแผ่นงาน Excel เป็นภาพด้วย Aspose.Cells .NET (คู่มือขั้นตอนต่อขั้นตอน)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells for .NET: คู่มือฉบับสมบูรณ์](/cells/th/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [วิธีเพิ่มและเข้าถึงกล่องข้อความใน Excel ด้วย Aspose.Cells .NET | คู่มือขั้นตอนต่อขั้นตอน](/cells/th/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [วิธีแปลงแผ่นงาน Excel เป็นภาพด้วย Aspose.Cells .NET (คู่มือขั้นตอนต่อขั้นตอน)](/cells/th/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

@@ -262,5 +262,5 @@ Sinta‑se à vontade para experimentar essas técnicas em seus próprios projet
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como salvar a pasta de trabalho como CSV com formatação precisa usando Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-- [Como exportar pasta de trabalho Excel para CSV com Aspose.Cells em C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [Como salvar a pasta de trabalho como CSV com formatação precisa usando Aspose.Cells](/cells/pt/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [Como exportar pasta de trabalho Excel para CSV com Aspose.Cells em C#](/cells/pt/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)

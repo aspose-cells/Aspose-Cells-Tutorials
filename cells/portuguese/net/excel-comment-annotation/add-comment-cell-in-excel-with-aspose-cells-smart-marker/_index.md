@@ -221,6 +221,6 @@ Feliz codificação, e que suas planilhas sejam sempre tão informativas quanto 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Adicionar Imagem ao Comentário do Excel com Aspose.Cells para Java: Um Guia Completo](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Adicionar Imagem Comentário Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Adicionar Imagem Comentário Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Adicionar Imagem ao Comentário do Excel com Aspose.Cells para Java: Um Guia Completo](/cells/pt/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Adicionar Imagem Comentário Excel Aspose Cells Java](/cells/pt/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Adicionar Imagem Comentário Excel Aspose Cells Java](/cells/pt/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

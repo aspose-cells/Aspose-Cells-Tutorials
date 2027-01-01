@@ -221,6 +221,6 @@ class Program
 
 ## Что стоит изучить дальше?
 
-- [Как создать именованные диапазоны, ограниченные рабочей книгой, в Excel с помощью Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Как создать и оформить именованные диапазоны в Excel с помощью Aspose.Cells .NET | Пошаговое руководство](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-- [Как создать и использовать объединённые диапазоны в Excel с Aspose.Cells .NET (руководство C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Как создать именованные диапазоны, ограниченные рабочей книгой, в Excel с помощью Aspose.Cells .NET](/cells/ru/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Как создать и оформить именованные диапазоны в Excel с помощью Aspose.Cells .NET | Пошаговое руководство](/cells/ru/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Как создать и использовать объединённые диапазоны в Excel с Aspose.Cells .NET (руководство C#)](/cells/ru/net/range-management/excel-union-range-aspose-cells-net/)

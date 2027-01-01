@@ -235,6 +235,6 @@ Có bất kỳ thay đổi nào trong quy trình làm việc hoặc gặp khó k
 
 Các tutorial sau đây liên quan chặt chẽ đến các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Xuất Workbook Excel dưới dạng Hình ảnh bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Cách Cập nhật Nguồn Dữ liệu Pivot Table Excel với Aspose.Cells cho Java: Hướng dẫn Toàn diện](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Cách Tạo Biểu đồ Excel với Đường xu hướng và Xuất ra Hình ảnh bằng Aspose.Cells cho Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
+- [Xuất Workbook Excel dưới dạng Hình ảnh bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/vi/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Cách Cập nhật Nguồn Dữ liệu Pivot Table Excel với Aspose.Cells cho Java: Hướng dẫn Toàn diện](/cells/vi/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Cách Tạo Biểu đồ Excel với Đường xu hướng và Xuất ra Hình ảnh bằng Aspose.Cells cho Java](/cells/vi/java/advanced-excel-charts/trendline-analysis/)

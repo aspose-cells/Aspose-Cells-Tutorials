@@ -218,6 +218,6 @@ Voel je vrij om te experimenteren, en als je tegen een probleem aanloopt, laat d
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe rijen te kopiëren in Excel met Aspose.Cells voor .NET: Een C#‑gids](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
-- [Werkblad kopiëren van het ene werkboek naar het andere met Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Hoe zichtbare Excel‑rijen te exporteren met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Hoe rijen te kopiëren in Excel met Aspose.Cells voor .NET: Een C#‑gids](/cells/nl/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
+- [Werkblad kopiëren van het ene werkboek naar het andere met Aspose.Cells](/cells/nl/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Hoe zichtbare Excel‑rijen te exporteren met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/nl/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

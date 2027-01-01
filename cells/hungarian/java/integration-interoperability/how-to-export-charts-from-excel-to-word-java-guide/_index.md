@@ -211,6 +211,6 @@ Van kérdésed vagy egy bonyolult diagram helyzet? Hagyj megjegyzést alább, é
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási módszereket a saját projektjeidben.
 
-- [Hogyan exportáljunk Excel diagramokat SVG‑ként Aspose.Cells Java használatával a méretezhető vektorgrafikához](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Excel diagramok exportálása PDF‑be Aspose.Cells for Java használatával: Egyedi oldalméretek útmutatója](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-- [Hogyan exportáljunk egy Excel munkalapot PNG‑be Aspose.Cells Java használatával](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Hogyan exportáljunk Excel diagramokat SVG‑ként Aspose.Cells Java használatával a méretezhető vektorgrafikához](/cells/hu/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Excel diagramok exportálása PDF‑be Aspose.Cells for Java használatával: Egyedi oldalméretek útmutatója](/cells/hu/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [Hogyan exportáljunk egy Excel munkalapot PNG‑be Aspose.Cells Java használatával](/cells/hu/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

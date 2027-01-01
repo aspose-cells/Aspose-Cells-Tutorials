@@ -202,6 +202,6 @@ Conversion successful! PDF/A file created at YOUR_DIRECTORY/output.pdf
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cellsを使用してJavaでExcelをPDFに変換する方法：ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Aspose.Cellsを使用してJavaでExcelを準拠PDFに変換する：包括的ガイド](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Aspose.Cells Java：ExcelブックをPDFに変換する包括的ガイド](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
+- [Aspose.Cellsを使用してJavaでExcelをPDFに変換する方法：ステップバイステップガイド](/cells/ja/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Aspose.Cellsを使用してJavaでExcelを準拠PDFに変換する：包括的ガイド](/cells/ja/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Aspose.Cells Java：ExcelブックをPDFに変換する包括的ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)

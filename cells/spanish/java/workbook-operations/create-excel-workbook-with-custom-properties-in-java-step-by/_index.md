@@ -233,6 +233,6 @@ Siéntete libre de experimentar con diferentes nombres de propiedades, múltiple
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear libro de Excel y agregar etiquetas con Aspose.Cells para Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Cómo agregar hojas de cálculo en Excel usando Aspose.Cells para Java&#58; Una guía completa](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Crear libro de Excel y agregar etiquetas con Aspose.Cells para Java](/cells/es/java/advanced-excel-charts/data-labeling/)
+- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro](/cells/es/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cómo agregar hojas de cálculo en Excel usando Aspose.Cells para Java&#58; Una guía completa](/cells/es/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)

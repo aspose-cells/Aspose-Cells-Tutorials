@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Excel sablon betöltése C#‑ban adatok kitöltéséhez és több lap generálásához
   Smart Markerekkel. Lépésről‑lépésre útmutató az Excel sablon feltöltéséhez C# fejlesztőknek.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -239,6 +239,6 @@ namespace ExcelSmartMarkerDemo
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET : A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [How to Import XML Data into Excel with Aspose.Cells for .NET : A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET : A Step-by-Step Guide](/cells/hu/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/hu/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [How to Import XML Data into Excel with Aspose.Cells for .NET : A Step-by-Step Guide](/cells/hu/net/import-export/import-xml-data-net-aspose-cells-guide/)

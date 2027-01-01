@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET を使用して、ディレクトリ作成を自動化し、さまざまな線スタイルを適用する方法を学びます。Java 統合により、Excel ファイルを強化します。"
 "title": "Aspose.Cells for .NET で Excel のディレクトリ作成と図形のスタイル設定をマスターする"

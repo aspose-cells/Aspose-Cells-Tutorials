@@ -263,6 +263,6 @@ public class CopyRangeDemo {
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Cells for Java를 사용하여 Excel 피벗 테이블 소스 업데이트 방법: 종합 가이드](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Aspose.Cells를 이용한 Java 피벗 테이블 로딩 최적화 – 종합 가이드](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [C#에서 피벗 테이블 복사 방법 – Excel을 PPTX로 변환, 범위 복사 및 텍스트 상자 만들기](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Aspose.Cells for Java를 사용하여 Excel 피벗 테이블 소스 업데이트 방법: 종합 가이드](/cells/ko/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Aspose.Cells를 이용한 Java 피벗 테이블 로딩 최적화 – 종합 가이드](/cells/ko/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [C#에서 피벗 테이블 복사 방법 – Excel을 PPTX로 변환, 범위 복사 및 텍스트 상자 만들기](/cells/ko/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

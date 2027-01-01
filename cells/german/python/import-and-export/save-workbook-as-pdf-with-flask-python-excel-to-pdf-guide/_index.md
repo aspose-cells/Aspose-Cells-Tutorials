@@ -223,6 +223,6 @@ Fragen zu Randfällen oder Deployment? Hinterlassen Sie einen Kommentar unten, u
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man bestimmte Seiten einer Excel‑Datei als PDF speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Excel‑Arbeitsmappe als PDF mit benutzerdefinierten Schriften speichern mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Excel zu PDF mit Spaltenanpassung in Java konvertieren mit Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
+- [Wie man bestimmte Seiten einer Excel‑Datei als PDF speichert mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Excel‑Arbeitsmappe als PDF mit benutzerdefinierten Schriften speichern mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Excel zu PDF mit Spaltenanpassung in Java konvertieren mit Aspose.Cells](/cells/de/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)

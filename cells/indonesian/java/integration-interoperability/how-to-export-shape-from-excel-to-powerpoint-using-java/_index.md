@@ -220,6 +220,6 @@ Silakan sesuaikan kode untuk pemrosesan batch atau mengintegrasikannya ke dalam 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara mengekspor shape dengan ShapeExportOptions di Java](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
-- [Cara mengekspor lembar Excel ke PowerPoint dengan Aspose.Cells di Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Cara Mengekspor Chart dari Excel ke PowerPoint – Panduan Java Lengkap](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
+- [Cara mengekspor shape dengan ShapeExportOptions di Java](/cells/id/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
+- [Cara mengekspor lembar Excel ke PowerPoint dengan Aspose.Cells di Java](/cells/id/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Cara Mengekspor Chart dari Excel ke PowerPoint – Panduan Java Lengkap](/cells/id/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)

@@ -241,6 +241,6 @@ Ezután adj át egy `SheetInfo` objektumok listáját. Az erős típusosság for
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzetek automatizálása Aspose.Cells .NET‑el: Smart Markerek használata hatékony adatfeldolgozáshoz](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Excel sablon létrehozása Smart Markerekkel C#‑ban – Teljes útmutató](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
-- [Hogyan hozzunk létre smart marker adatokat és töltsük ki az Excel sablon adatokat](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
+- [Excel munkafüzetek automatizálása Aspose.Cells .NET‑el: Smart Markerek használata hatékony adatfeldolgozáshoz](/cells/hu/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Excel sablon létrehozása Smart Markerekkel C#‑ban – Teljes útmutató](/cells/hu/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
+- [Hogyan hozzunk létre smart marker adatokat és töltsük ki az Excel sablon adatokat](/cells/hu/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)

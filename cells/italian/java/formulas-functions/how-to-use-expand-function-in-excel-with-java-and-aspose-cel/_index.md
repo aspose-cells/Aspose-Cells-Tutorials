@@ -194,6 +194,6 @@ Successivamente, esplora argomenti correlati come le tecniche di **array dinamic
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Array espanso in Excel con Java – Guida passo‑passo](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
-- [Formule di array dinamici in Java: creare una cartella di lavoro Excel e calcolare tutte le formule](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Come utilizzare SEQUENCE in una cartella di lavoro Excel Java – Guida passo‑passo](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [Array espanso in Excel con Java – Guida passo‑passo](/cells/it/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
+- [Formule di array dinamici in Java: creare una cartella di lavoro Excel e calcolare tutte le formule](/cells/it/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Come utilizzare SEQUENCE in una cartella di lavoro Excel Java – Guida passo‑passo](/cells/it/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)

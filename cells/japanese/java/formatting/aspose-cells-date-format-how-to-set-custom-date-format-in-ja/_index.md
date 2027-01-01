@@ -310,6 +310,6 @@ Happy coding、そして他のロケールでも実験してみてください�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API のさらなる機能を習得し、プロジェクトで代替実装を試す際に役立ちます。
 
-- [Aspose.Cells for Java を使用してカスタム日付形式で Excel を PDF に効率的に変換する](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Aspose.Cells for Java で Excel のデータ提示をマスターする: 数値とカスタム日付フォーマット](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Aspose.Cells for Java を使って Excel セルを作成・書式設定するステップバイステップガイド](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Aspose.Cells for Java を使用してカスタム日付形式で Excel を PDF に効率的に変換する](/cells/ja/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Aspose.Cells for Java で Excel のデータ提示をマスターする: 数値とカスタム日付フォーマット](/cells/ja/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Aspose.Cells for Java を使って Excel セルを作成・書式設定するステップバイステップガイド](/cells/ja/java/formatting/aspose-cells-java-excel-automation-guide/)

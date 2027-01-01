@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Skapa en Excel-arbetsbok i Python och lägg till villkorsstyrd formatering
   för att markera gårdagens celler. Lär dig hela koden och varför varje steg är viktigt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -226,6 +226,6 @@ Om du vill bekräfta formateringen utan att öppna Excel kan du inspektera en ce
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Excel Automation&#58; Skapa en arbetsbok och lägg till en ListBox med Aspose.Cells för .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Skapa Excel-arbetsbok och lägg till etiketter med Aspose.Cells för Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [Excel Automation Skapa arbetsbok Lägg till Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Automation&#58; Skapa en arbetsbok och lägg till en ListBox med Aspose.Cells för .NET](/cells/sv/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Skapa Excel-arbetsbok och lägg till etiketter med Aspose.Cells för Java](/cells/sv/java/advanced-excel-charts/data-labeling/)
+- [Excel Automation Skapa arbetsbok Lägg till Listbox Aspose Cells](/cells/sv/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

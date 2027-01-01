@@ -249,6 +249,6 @@ If you hit a snag, drop a comment below or check the official Aspose.Cells docum
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [How to Combine Excel Sheets into a Single Text File Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [Convert Excel Sheets to PDFs Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [How to Combine Excel Sheets into a Single Text File Using Aspose.Cells for .NET](/cells/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Convert Excel Sheets to PDFs Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

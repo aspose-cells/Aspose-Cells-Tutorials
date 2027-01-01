@@ -233,6 +233,6 @@ Szczęśliwego kodowania! 🚀
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Automatyzacja Excela: Utwórz skoroszyt i dodaj ListBox przy użyciu Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Wypełnij Excel danymi przy użyciu Aspose.Cells i Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Automatyzacja Excela: Utwórz skoroszyt i dodaj ListBox przy użyciu Aspose.Cells for .NET](/cells/pl/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/pl/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Wypełnij Excel danymi przy użyciu Aspose.Cells i Smart Markers](/cells/pl/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

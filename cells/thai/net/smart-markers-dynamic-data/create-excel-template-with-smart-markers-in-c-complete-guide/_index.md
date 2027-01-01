@@ -230,6 +230,6 @@ Open the file and you’ll see "High" in cell A1.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ.
 
-- [Excel Automation&#58; สร้าง Workbook และเพิ่ม ListBox ด้วย Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [เติมข้อมูลลงใน Excel ด้วย Aspose.Cells และ Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Excel Automation&#58; สร้าง Workbook และเพิ่ม ListBox ด้วย Aspose.Cells for .NET](/cells/th/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/th/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [เติมข้อมูลลงใน Excel ด้วย Aspose.Cells และ Smart Markers](/cells/th/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

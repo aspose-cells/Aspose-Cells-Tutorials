@@ -185,6 +185,6 @@ Gotowy na kolejny wyzwanie? Spróbuj połączyć **ustawienie kultury skoroszytu
 
 ## Co warto się nauczyć dalej?
 
-- [Ładuj skoroszyty Excel z datami specyficznymi dla kultury przy użyciu Aspose.Cells dla .NET](/cells/english/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
-- [Jak ustawić język w plikach Excel przy użyciu Aspose.Cells .NET dla wsparcia wielojęzycznego](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Ładuj daty specyficzne dla kultury w skoroszycie Aspose Cells Net](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
+- [Ładuj skoroszyty Excel z datami specyficznymi dla kultury przy użyciu Aspose.Cells dla .NET](/cells/pl/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
+- [Jak ustawić język w plikach Excel przy użyciu Aspose.Cells .NET dla wsparcia wielojęzycznego](/cells/pl/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Ładuj daty specyficzne dla kultury w skoroszycie Aspose Cells Net](/cells/pl/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)

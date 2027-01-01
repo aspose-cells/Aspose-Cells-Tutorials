@@ -221,6 +221,6 @@ Aspose.Cells kullanarak **convert markdown to excel** için bilmeniz gereken her
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for Java Kullanarak Excel'i Markdown Olarak Yükleme ve Kaydetme](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-- [Aspose.Cells .NET ile Excel'i Markdown'a Dönüştürme: Kapsamlı Kılavuz](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Aspose Cells Java Excel'den Markdown'a](/cells/german/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [Aspose.Cells for Java Kullanarak Excel'i Markdown Olarak Yükleme ve Kaydetme](/cells/tr/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [Aspose.Cells .NET ile Excel'i Markdown'a Dönüştürme: Kapsamlı Kılavuz](/cells/tr/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Aspose Cells Java Excel'den Markdown'a](/cells/tr/java/workbook-operations/aspose-cells-java-excel-to-markdown/)

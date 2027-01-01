@@ -201,6 +201,6 @@ Testez, modifiez la référence, ou injectez le nom dans un tableau croisé dyna
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer et enregistrer un classeur Excel avec Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-- [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Créer et enregistrer un classeur Excel en PDF avec Asp.NET Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Créer et enregistrer un classeur Excel avec Aspose Cells .NET](/cells/fr/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
+- [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Créer et enregistrer un classeur Excel en PDF avec Asp.NET Aspose Cells](/cells/fr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

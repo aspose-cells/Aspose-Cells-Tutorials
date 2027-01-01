@@ -271,6 +271,6 @@ destWb.save("dest.pdf");
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Сохранить новую рабочую книгу в Java – руководство по копированию диапазона между рабочими книгами](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
-- [Как копировать сводные таблицы между рабочими книгами Excel в Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
-- [Как копировать диапазон в Java – копировать сводную таблицу с Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Сохранить новую рабочую книгу в Java – руководство по копированию диапазона между рабочими книгами](/cells/ru/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
+- [Как копировать сводные таблицы между рабочими книгами Excel в Java](/cells/ru/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
+- [Как копировать диапазон в Java – копировать сводную таблицу с Aspose.Cells](/cells/ru/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)

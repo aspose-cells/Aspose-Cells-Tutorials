@@ -208,6 +208,6 @@ Fühlen Sie sich frei, mit verschiedenen Arbeitsmappen‑Strukturen zu experimen
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Filter‑UI in Excel mit C# löschen – AutoFilter‑Button entfernen](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [„Ends With“‑Autofilter in Excel mit Aspose.Cells für Java implementieren: Ein umfassender Leitfaden](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-- [„Begins With“‑Autofilter in Excel mit Aspose.Cells Java implementieren](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [Filter‑UI in Excel mit C# löschen – AutoFilter‑Button entfernen](/cells/de/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [„Ends With“‑Autofilter in Excel mit Aspose.Cells für Java implementieren: Ein umfassender Leitfaden](/cells/de/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [„Begins With“‑Autofilter in Excel mit Aspose.Cells Java implementieren](/cells/de/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)

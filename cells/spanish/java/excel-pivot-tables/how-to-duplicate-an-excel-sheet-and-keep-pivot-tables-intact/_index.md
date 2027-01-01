@@ -209,6 +209,6 @@ Ahora sabes cómo **duplicar una hoja de Excel** en Java manteniendo cada tabla 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to duplicate worksheet and preserve pivot tables in Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
-- [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- How to duplicate worksheet and preserve pivot tables in Java
+- [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/es/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [How to copy range and preserve a pivot table in Java](/cells/es/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

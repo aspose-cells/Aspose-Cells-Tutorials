@@ -189,6 +189,6 @@ N’hésitez pas à expérimenter avec différentes matrices sources, noms de ma
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Exporter des données vers Excel : remplir un modèle à partir d’un tableau en C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Comment créer un tableau dans Excel avec C# – Guide étape par étape](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
-- [Traitement des données à l’aide de la fonction tableau dans Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Exporter des données vers Excel : remplir un modèle à partir d’un tableau en C#](/cells/fr/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Comment créer un tableau dans Excel avec C# – Guide étape par étape](/cells/fr/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
+- [Traitement des données à l’aide de la fonction tableau dans Excel](/cells/fr/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)

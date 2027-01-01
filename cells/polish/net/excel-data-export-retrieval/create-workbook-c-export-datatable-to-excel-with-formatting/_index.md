@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: Utwórz skoroszyt w C# i wyeksportuj DataTable do Excela z formatowaniem
   wierszy, ustaw tło wiersza oraz automatyzuj zadania w Excelu w ciągu kilku minut.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

@@ -171,5 +171,5 @@ public class ExpandRangeDemo {
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索项目中的替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [如何在 Java Excel 处理中使用 expand 函数](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
-- [Java 中使用 Expand – 完整 Excel 指南](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
+- [如何在 Java Excel 处理中使用 expand 函数](/cells/zh/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
+- [Java 中使用 Expand – 完整 Excel 指南](/cells/zh/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)

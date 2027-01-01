@@ -220,6 +220,6 @@ Co dalej? Spróbuj dodać własny folder czcionek do ścieżki `java.awt.Font` J
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak konwertować Excel do PDF w Javie przy użyciu Aspose.Cells&#58; Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Jak wczytać i wyodrębnić czcionki z plików Excel przy użyciu Aspose.Cells Java&#58; Kompletny przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Konwertowanie Excela do zoptymalizowanego PDF przy użyciu Aspose.Cells Java&#58; Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
+- [Jak konwertować Excel do PDF w Javie przy użyciu Aspose.Cells&#58; Przewodnik krok po kroku](/cells/pl/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Jak wczytać i wyodrębnić czcionki z plików Excel przy użyciu Aspose.Cells Java&#58; Kompletny przewodnik](/cells/pl/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Konwertowanie Excela do zoptymalizowanego PDF przy użyciu Aspose.Cells Java&#58; Przewodnik krok po kroku](/cells/pl/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)

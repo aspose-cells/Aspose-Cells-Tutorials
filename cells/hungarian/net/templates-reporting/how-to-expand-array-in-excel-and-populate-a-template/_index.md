@@ -188,6 +188,6 @@ Nyugodtan kísérletezz különböző forrástömbökkel, marker nevekkel és mu
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Adatok exportálása Excelbe: Sablon kitöltése tömbből C#‑ban](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Hogyan hozzunk létre tömböt Excelben C#‑val – Lépésről‑lépésre útmutató](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
-- [Adatok feldolgozása tömbfüggvény használatával Excelben](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Adatok exportálása Excelbe: Sablon kitöltése tömbből C#‑ban](/cells/hu/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Hogyan hozzunk létre tömböt Excelben C#‑val – Lépésről‑lépésre útmutató](/cells/hu/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
+- [Adatok feldolgozása tömbfüggvény használatával Excelben](/cells/hu/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)

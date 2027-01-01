@@ -194,6 +194,6 @@ SmartMarker 标记是被 `&` 包围的纯文本占位符。将它们放在希望
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方法。
 
-- [使用 C# 将 JSON 转换为 Excel – 步骤指南](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [如何将 JSON 插入 Excel 模板 – 步骤指南](/cells/english/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
-- [在 C# 中创建 Excel 工作簿 – 插入 JSON 并保存为 XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [使用 C# 将 JSON 转换为 Excel – 步骤指南](/cells/zh/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [如何将 JSON 插入 Excel 模板 – 步骤指南](/cells/zh/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
+- [在 C# 中创建 Excel 工作簿 – 插入 JSON 并保存为 XLSX](/cells/zh/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

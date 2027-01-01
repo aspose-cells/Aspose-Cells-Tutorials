@@ -221,6 +221,6 @@ print("PDF saved as downloaded.pdf")
 
 以下教程与本指南紧密相关，帮助你进一步深化所学技术。每篇资源都提供完整可运行的代码示例和逐步解释，助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Convert Excel to PDF with Fit Columns in Java using Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
+- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Convert Excel to PDF with Fit Columns in Java using Aspose.Cells](/cells/zh/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)

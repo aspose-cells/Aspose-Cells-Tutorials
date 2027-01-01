@@ -238,6 +238,6 @@ Heb je een variant geprobeerd die werkte (of niet)? Deel het in de reacties—sa
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak en sla Excel‑bestand op met Aspose Cells .NET](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Maak en sla Excel‑bestand op met Aspose Cells .NET](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Maak en sla Excel‑bestand op met Aspose Cells .NET](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Maak en sla Excel‑bestand op met Aspose Cells .NET](/cells/nl/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Maak en sla Excel‑bestand op met Aspose Cells .NET](/cells/nl/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Maak en sla Excel‑bestand op met Aspose Cells .NET](/cells/nl/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

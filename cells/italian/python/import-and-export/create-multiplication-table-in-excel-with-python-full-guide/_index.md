@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Crea una tabella di moltiplicazione in Excel usando Python. Impara come
   usare lambda, come usare makearray, visualizzare l'array di Excel e leggere i valori
   di Excel con Python in un tutorial passo‑passo.
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda
@@ -199,6 +199,6 @@ Se questa guida ti è stata utile, metti una stella su GitHub, condividila con i
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose.Cells .NET Tutorial: How to Create and Modify Excel Workbooks Easily](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
-- [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/it/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose.Cells .NET Tutorial: How to Create and Modify Excel Workbooks Easily](/cells/it/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
+- [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/it/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

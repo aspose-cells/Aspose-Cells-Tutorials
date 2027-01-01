@@ -205,6 +205,6 @@ Känn dig fri att experimentera med olika bildformat, upplösningar och automati
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [hur man exporterar pivottabell till png i C# – Steg‑för‑steg‑guide](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
-- [Exportera pivottabell som bild med C# – Komplett guide](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
-- [Uppdatera Excel-pivottabell i C# – Exportera som PNG‑bild](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
+- [hur man exporterar pivottabell till png i C# – Steg‑för‑steg‑guide](/cells/sv/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
+- [Exportera pivottabell som bild med C# – Komplett guide](/cells/sv/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
+- [Uppdatera Excel-pivottabell i C# – Exportera som PNG‑bild](/cells/sv/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)

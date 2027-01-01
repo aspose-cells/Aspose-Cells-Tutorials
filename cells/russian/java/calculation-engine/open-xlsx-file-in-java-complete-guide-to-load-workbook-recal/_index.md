@@ -233,6 +233,6 @@ Next, you might want to explore:
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Master Excel File Operations in Java Using Aspose.Cells](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
-- [Master Excel XLSB File Management in Java with Aspose.Cells: Load and Modify DB Connections](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
+- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/ru/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Master Excel File Operations in Java Using Aspose.Cells](/cells/ru/java/workbook-operations/excel-file-operations-aspose-cells-java/)
+- [Master Excel XLSB File Management in Java with Aspose.Cells: Load and Modify DB Connections](/cells/ru/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)

@@ -181,6 +181,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Kopiowanie tabeli przestawnej w Javie – zachowanie, eksport do PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
-- [Jak zaktualizować źródło tabeli przestawnej Excel przy użyciu Aspose.Cells dla Javy&#58; kompleksowy przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Manipulacja tabelą przestawną Excel przy użyciu Aspose.Cells Java&#58; kompleksowy przewodnik](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- Kopiowanie tabeli przestawnej w Javie – zachowanie, eksport do PPTX
+- [Jak zaktualizować źródło tabeli przestawnej Excel przy użyciu Aspose.Cells dla Javy&#58; kompleksowy przewodnik](/cells/pl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Manipulacja tabelą przestawną Excel przy użyciu Aspose.Cells Java&#58; kompleksowy przewodnik](/cells/pl/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

@@ -179,6 +179,6 @@ Viel Spaß beim Coden, und möge Ihr Worksheet immer genau dann berechnen, wenn 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Aspose.Cells Java meistern: Wie man die Formelberechnung in Excel‑Workbooks unterbricht](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Wie man sichtbare Excel‑Zeilen mit Aspose.Cells für .NET exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Wie man Union‑Bereiche in Excel mit Aspose.Cells .NET erstellt und verwendet (C#‑Leitfaden)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Aspose.Cells Java meistern: Wie man die Formelberechnung in Excel‑Workbooks unterbricht](/cells/de/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Wie man sichtbare Excel‑Zeilen mit Aspose.Cells für .NET exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Wie man Union‑Bereiche in Excel mit Aspose.Cells .NET erstellt und verwendet (C#‑Leitfaden)](/cells/de/net/range-management/excel-union-range-aspose-cells-net/)

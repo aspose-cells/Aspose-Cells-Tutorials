@@ -209,6 +209,6 @@ java -cp ".:aspose-cells-23.9.jar" ExcelToWordDemo
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с рабочей книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Как конвертировать Excel в PDF на Java с помощью Aspose.Cells: пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Как конвертировать листы Excel в формат XPS с помощью Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с рабочей книгой](/cells/ru/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Как конвертировать Excel в PDF на Java с помощью Aspose.Cells: пошаговое руководство](/cells/ru/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Как конвертировать листы Excel в формат XPS с помощью Aspose.Cells Java](/cells/ru/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)

@@ -245,6 +245,6 @@ Boldog kódolást, és legyenek a PDF‑eid mindig úgy formázott számok, ahog
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk Excel‑t PDF/A‑vá az Aspose.Cells for .NET használatával (Átfogó útmutató)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Hogyan exportáljunk Excel diagramokat PDF‑be az Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Hogyan mentsünk egy Excel fájl konkrét oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Hogyan konvertáljunk Excel‑t PDF/A‑vá az Aspose.Cells for .NET használatával (Átfogó útmutató)](/cells/hu/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Hogyan exportáljunk Excel diagramokat PDF‑be az Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/hu/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Hogyan mentsünk egy Excel fájl konkrét oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

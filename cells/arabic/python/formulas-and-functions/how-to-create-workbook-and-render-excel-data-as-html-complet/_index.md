@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: كيفية إنشاء دفتر عمل، تحويل Excel إلى HTML، وعرض بيانات Excel على الويب.
   تعلم تعبئة ورقة العمل بالبيانات وتمكين التحميل الكسول.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html
@@ -252,6 +252,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [كيفية تصدير بيانات Excel إلى HTML5 باستخدام Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [كيفية تصفية البيانات بفعالية أثناء تحميل دفاتر Excel باستخدام Aspose.Cells في Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/ar/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [كيفية تصدير بيانات Excel إلى HTML5 باستخدام Aspose.Cells Java](/cells/ar/java/import-export/aspose-cells-java-export-excel-html5/)
+- [كيفية تصفية البيانات بفعالية أثناء تحميل دفاتر Excel باستخدام Aspose.Cells في Java](/cells/ar/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

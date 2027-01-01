@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Excel munkafüzet létrehozása Pythonban kóddal a cella háttérszín beállításához,
   a cella stílus programozott beállításához, valamint feltételes formázás hozzáadásával
   Pythonban a mai dátum kiemeléséhez.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -344,6 +344,6 @@ class ConditionalFormatting:
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [Excel automatizálás Aspose.Cells .NET‑tel: munkafüzet létrehozása és külső hivatkozások beállítása](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Excel cella formázás és munkafüzet kezelés mesterfokon Aspose.Cells for .NET‑tel](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Excel automatizálás: munkafüzet létrehozása és ListBox hozzáadása Aspose.Cells for .NET‑tel](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel automatizálás Aspose.Cells .NET‑tel: munkafüzet létrehozása és külső hivatkozások beállítása](/cells/hu/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Excel cella formázás és munkafüzet kezelés mesterfokon Aspose.Cells for .NET‑tel](/cells/hu/net/formatting/excel-formatting-aspose-cells-net/)
+- [Excel automatizálás: munkafüzet létrehozása és ListBox hozzáadása Aspose.Cells for .NET‑tel](/cells/hu/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

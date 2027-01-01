@@ -188,6 +188,6 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [使用 Aspose.Cells 将工作表从一个工作簿复制到另一个工作簿](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [使用 Aspose.Cells for .NET 在工作簿内复制工作表 – 步骤指南](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [使用 Aspose.Cells 在工作簿内复制数据](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
+- [使用 Aspose.Cells 将工作表从一个工作簿复制到另一个工作簿](/cells/zh/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [使用 Aspose.Cells for .NET 在工作簿内复制工作表 – 步骤指南](/cells/zh/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [使用 Aspose.Cells 在工作簿内复制数据](/cells/zh/net/worksheet-value-operations/copy-data-within-workbook/)

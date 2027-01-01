@@ -238,6 +238,6 @@ Vous avez une variante que vous avez testée et qui a fonctionné (ou pas) ? P
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer et enregistrer un fichier Excel Aspose Cells .NET](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Créer et enregistrer un fichier Excel Aspose Cells .NET](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Créer et enregistrer un fichier Excel Aspose Cells .NET](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Créer et enregistrer un fichier Excel Aspose Cells .NET](/cells/fr/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Créer et enregistrer un fichier Excel Aspose Cells .NET](/cells/fr/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Créer et enregistrer un fichier Excel Aspose Cells .NET](/cells/fr/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

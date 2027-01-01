@@ -230,6 +230,6 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel‑Arbeitsmappe in Python erstellen – Vollständige Anleitung](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [Excel‑Arbeitsmappe in Python erstellen – Komplett‑Schritt‑für‑Schritt‑Anleitung](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Excel‑Arbeitsmappe in Python erstellen – Komplett‑Anleitung mit Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [Excel‑Arbeitsmappe in Python erstellen – Vollständige Anleitung](/cells/de/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [Excel‑Arbeitsmappe in Python erstellen – Komplett‑Schritt‑für‑Schritt‑Anleitung](/cells/de/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- Excel‑Arbeitsmappe in Python erstellen – Komplett‑Anleitung mit Lambda

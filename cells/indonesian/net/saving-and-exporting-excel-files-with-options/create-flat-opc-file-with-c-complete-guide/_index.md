@@ -238,6 +238,6 @@ Mencoba sesuatu yang berbeda dan berhasil (atau tidak)? Bagikan di komentar—be
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Simpan File Excel Aspose Cells Dotnet](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Buat Simpan File Excel Aspose Cells Dotnet](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Buat Simpan File Excel Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Buat Simpan File Excel Aspose Cells Dotnet](/cells/id/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Buat Simpan File Excel Aspose Cells Dotnet](/cells/id/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Buat Simpan File Excel Aspose Cells Dotnet](/cells/id/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

@@ -249,6 +249,6 @@ namespace ExcelCustomPropertiesDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ.
 
-- [สร้าง Excel Workbook – เพิ่ม Custom Properties และบันทึกเป็น XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [วิธีเข้าถึง Custom Document Properties ใน Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [เชี่ยวชาญ Excel Custom Properties ด้วย Aspose.Cells .NET เพื่อการจัดการข้อมูลที่ดีขึ้น](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
+- [สร้าง Excel Workbook – เพิ่ม Custom Properties และบันทึกเป็น XLSB](/cells/th/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [วิธีเข้าถึง Custom Document Properties ใน Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [เชี่ยวชาญ Excel Custom Properties ด้วย Aspose.Cells .NET เพื่อการจัดการข้อมูลที่ดีขึ้น](/cells/th/net/data-manipulation/excel-custom-properties-aspose-cells-net/)

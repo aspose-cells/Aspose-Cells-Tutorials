@@ -180,6 +180,6 @@ Des questions ou envie d’une plongée plus approfondie dans le style ou les as
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel avec des graphiques en utilisant Aspose.Cells .NET | Guide étape par étape](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Comment créer et enregistrer un classeur Excel au format ODS en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Créer un classeur Excel avec des graphiques en utilisant Aspose.Cells .NET | Guide étape par étape](/cells/fr/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Comment créer et enregistrer un classeur Excel au format ODS en utilisant Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Créer et enregistrer un classeur Excel avec Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

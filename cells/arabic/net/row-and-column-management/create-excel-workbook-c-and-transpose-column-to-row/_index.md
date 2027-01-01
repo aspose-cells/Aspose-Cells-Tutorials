@@ -224,6 +224,6 @@ namespace ExcelTransposeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء دفتر عمل جديد في C# – إضافة صيغة وحفظ ملف Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [إتقان تنسيق الصف والعمود في Excel باستخدام Aspose.Cells .NET: دليل شامل للمطورين](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
-- [إنشاء دفتر عمل Excel مع مخطط دائري باستخدام Aspose.Cells .NET - دليل شامل](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [إنشاء دفتر عمل جديد في C# – إضافة صيغة وحفظ ملف Excel](/cells/ar/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [إتقان تنسيق الصف والعمود في Excel باستخدام Aspose.Cells .NET: دليل شامل للمطورين](/cells/ar/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
+- [إنشاء دفتر عمل Excel مع مخطط دائري باستخدام Aspose.Cells .NET - دليل شامل](/cells/ar/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)

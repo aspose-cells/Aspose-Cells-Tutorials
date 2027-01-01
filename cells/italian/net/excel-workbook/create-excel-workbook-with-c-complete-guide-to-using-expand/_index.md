@@ -188,6 +188,6 @@ Hai domande o vuoi condividere un caso d'uso interessante? Lascia un commento qu
 
 ## Tutorial correlati
 
-- [Automazione Excel: Crea una cartella di lavoro e aggiungi una ListBox usando Aspose.Cells per .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Come creare caselle di controllo in Excel usando Aspose.Cells per .NET | Tutorial sulla convalida dei dati](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Come creare intervalli denominati a livello di cartella di lavoro in Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Automazione Excel: Crea una cartella di lavoro e aggiungi una ListBox usando Aspose.Cells per .NET](/cells/it/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Come creare caselle di controllo in Excel usando Aspose.Cells per .NET | Tutorial sulla convalida dei dati](/cells/it/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Come creare intervalli denominati a livello di cartella di lavoro in Excel usando Aspose.Cells .NET](/cells/it/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

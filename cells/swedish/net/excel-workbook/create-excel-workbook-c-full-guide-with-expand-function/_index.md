@@ -226,6 +226,6 @@ Du har nu en solid grund för alla automatiseringsuppgifter som innebär att gen
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar arbetsboks‑specifika namngivna områden i Excel med Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Hur man skapar och använder union‑områden i Excel med Aspose.Cells .NET (C#‑guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [Skapa Excel‑arbetsbok med diagram med Aspose.Cells .NET | Steg‑för‑steg‑guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Hur man skapar arbetsboks‑specifika namngivna områden i Excel med Aspose.Cells .NET](/cells/sv/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Hur man skapar och använder union‑områden i Excel med Aspose.Cells .NET (C#‑guide)](/cells/sv/net/range-management/excel-union-range-aspose-cells-net/)
+- [Skapa Excel‑arbetsbok med diagram med Aspose.Cells .NET | Steg‑för‑steg‑guide](/cells/sv/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

@@ -183,6 +183,6 @@ C# で **Excel を PDF にエクスポート** する際の **フォント埋め
 
 以下のチュートリアルは、本ガイドで示した手法を踏まえてさらに深く学べる内容です。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能や代替実装アプローチを自分のプロジェクトで試すのに役立ちます。
 
-- [How to Embed Fonts When Converting Excel to PDF – Complete Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-- [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-- [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [How to Embed Fonts When Converting Excel to PDF – Complete Guide](/cells/ja/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide](/cells/ja/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/ja/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

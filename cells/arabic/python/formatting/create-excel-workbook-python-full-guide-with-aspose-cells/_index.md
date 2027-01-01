@@ -195,6 +195,6 @@ print(f"Workbook saved to {output_file}")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تعديل تلقائي للصفوف والأعمدة في Excel باستخدام Aspose.Cells Java لإدارة دفتر عمل سلس](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
-- [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [أتمتة عرض أعمدة Excel: تعديل تلقائي للأعمدة باستخدام Aspose.Cells for .NET](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
+- [تعديل تلقائي للصفوف والأعمدة في Excel باستخدام Aspose.Cells Java لإدارة دفتر عمل سلس](/cells/ar/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
+- [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/ar/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [أتمتة عرض أعمدة Excel: تعديل تلقائي للأعمدة باستخدام Aspose.Cells for .NET](/cells/ar/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)

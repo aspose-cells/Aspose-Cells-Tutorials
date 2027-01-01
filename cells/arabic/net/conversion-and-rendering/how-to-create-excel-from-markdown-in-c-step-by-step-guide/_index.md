@@ -295,6 +295,6 @@ Success! Excel file created at 'C:\Path\To\Project\output.xlsx'.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شرح خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل markdown إلى Excel – دليل C# كامل](/cells/english/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
-- [كيفية تحميل markdown إلى Excel – دليل C# كامل](/cells/english/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
-- [كيفية تحميل markdown إلى Excel – استيراد ملف markdown باستخدام Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [تحويل markdown إلى Excel – دليل C# كامل](/cells/ar/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
+- [كيفية تحميل markdown إلى Excel – دليل C# كامل](/cells/ar/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
+- [كيفية تحميل markdown إلى Excel – استيراد ملف markdown باستخدام Aspose.Cells](/cells/ar/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)

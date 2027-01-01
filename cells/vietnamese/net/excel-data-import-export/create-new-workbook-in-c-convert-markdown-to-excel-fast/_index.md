@@ -292,6 +292,6 @@ class MarkdownToExcel
 
 ## Các Hướng Dẫn Liên Quan
 
-- [Cách Tạo và Cấu Hình Workbook Excel với Aspose.Cells .NET: Hướng Dẫn Từng Bước](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Chuyển đổi Excel sang Markdown với Aspose.Cells .NET: Hướng Dẫn Toàn Diện](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Cách Nhập Mảng vào Excel bằng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Cách Tạo và Cấu Hình Workbook Excel với Aspose.Cells .NET: Hướng Dẫn Từng Bước](/cells/vi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Chuyển đổi Excel sang Markdown với Aspose.Cells .NET: Hướng Dẫn Toàn Diện](/cells/vi/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Cách Nhập Mảng vào Excel bằng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/vi/net/import-export/import-arrays-excel-aspose-cells-net/)

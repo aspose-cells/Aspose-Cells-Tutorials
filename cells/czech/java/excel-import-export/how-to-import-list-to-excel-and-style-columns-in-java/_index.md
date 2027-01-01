@@ -226,6 +226,6 @@ Odtud můžete zkoumat pokročilejší stylování (okraje, číselné formáty)
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak vytvořit seznam datové validace v Excelu s Aspose.Cells pro Java: krok za krokem](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Vytvořit a importovat XML data do Excelu pomocí Aspose.Cells pro Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-- [Tutoriály pro import a export dat v Excelu pro Aspose.Cells Java](/cells/english/java/import-export/)
+- [Jak vytvořit seznam datové validace v Excelu s Aspose.Cells pro Java: krok za krokem](/cells/cs/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Vytvořit a importovat XML data do Excelu pomocí Aspose.Cells pro Java](/cells/cs/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [Tutoriály pro import a export dat v Excelu pro Aspose.Cells Java](/cells/cs/java/import-export/)

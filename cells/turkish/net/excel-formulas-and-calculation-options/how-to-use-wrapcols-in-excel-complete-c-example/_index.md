@@ -178,6 +178,6 @@ Kodlamaktan keyif alın, ve çalışma sayfalarınız her zaman ihtiyacınız ol
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells Java'yı Ustalaştırma: Excel Çalışma Kitaplarında Formül Hesaplamasını Kesmek](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Aspose.Cells for .NET ile Görünür Excel Satırlarını Dışa Aktarma: Adım‑Adım Kılavuz](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Aspose.Cells .NET ile Excel'de Birleşik Aralıklar Oluşturma ve Kullanma (C# Kılavuzu)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Aspose.Cells Java'yı Ustalaştırma: Excel Çalışma Kitaplarında Formül Hesaplamasını Kesmek](/cells/tr/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Aspose.Cells for .NET ile Görünür Excel Satırlarını Dışa Aktarma: Adım‑Adım Kılavuz](/cells/tr/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Aspose.Cells .NET ile Excel'de Birleşik Aralıklar Oluşturma ve Kullanma (C# Kılavuzu)](/cells/tr/net/range-management/excel-union-range-aspose-cells-net/)

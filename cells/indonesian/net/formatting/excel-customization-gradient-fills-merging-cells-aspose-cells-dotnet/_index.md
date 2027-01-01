@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara menyempurnakan laporan Excel dengan isian gradien dan menyederhanakan penyajian data dengan menggabungkan sel menggunakan Aspose.Cells untuk .NET. Panduan langkah demi langkah."
 "title": "Kustomisasi Excel: Cara Menerapkan Gradient Fills dan Menggabungkan Sel Menggunakan Aspose.Cells untuk .NET"

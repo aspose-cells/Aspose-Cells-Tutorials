@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: ワークブックの作成方法、Excel を HTML に変換する方法、そしてウェブ上で Excel データを表示する方法。ワークシートにデータを入力し、遅延ロードを有効にする方法を学びましょう。
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html
@@ -250,6 +250,6 @@ A: レンダラーは数式そのものではなく、*計算済み* の値を�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能をマスターし、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.Cells Java を使用して Excel を HTML に作成・エクスポートする方法 | ワークブック操作ガイド](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells Java を使用して Excel データを HTML5 にエクスポートする方法](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Aspose.Cells for Java を使用して Excel ワークブックをロード中にデータを効率的にフィルタリングする方法](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Aspose.Cells Java を使用して Excel を HTML に作成・エクスポートする方法 | ワークブック操作ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells Java を使用して Excel データを HTML5 にエクスポートする方法](/cells/ja/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Aspose.Cells for Java を使用して Excel ワークブックをロード中にデータを効率的にフィルタリングする方法](/cells/ja/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

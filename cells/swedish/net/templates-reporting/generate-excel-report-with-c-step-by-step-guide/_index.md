@@ -321,6 +321,6 @@ Ja. Använd en **grouping** Smart Marker som `&=Orders[Customer].OrderId`. Proce
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar kryssrutor i Excel med Aspose.Cells för .NET | Data Validation‑handledning](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Hur man skapar kryssrutor i Excel med Aspose.Cells för .NET | Data Validation‑handledning](/cells/sv/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells .NET Populate Excel Data](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Workbook Operations‑guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Workbook Operations‑guide](/cells/sv/java/workbook-operations/aspose-cells-java-excel-html-export/)

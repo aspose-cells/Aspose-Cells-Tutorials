@@ -174,6 +174,6 @@ Selamat coding, dan semoga HTML Anda selalu terlihat persis seperti lembar Excel
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java \| Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Atur Font Default dalam Konversi Excel-ke-HTML dengan Aspose.Cells untuk .NET \| Panduan Operasi Workbook](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Cara Mengekspor Excel ke HTML dengan Garis Kisi Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java \| Panduan Operasi Workbook](/cells/id/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Atur Font Default dalam Konversi Excel-ke-HTML dengan Aspose.Cells untuk .NET \| Panduan Operasi Workbook](/cells/id/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Cara Mengekspor Excel ke HTML dengan Garis Kisi Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

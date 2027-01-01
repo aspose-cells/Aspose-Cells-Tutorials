@@ -230,6 +230,6 @@ Sentiti libero di sperimentare con diversi intervalli, più fogli di lavoro o la
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come impostare l'area di stampa excel ed esportare in PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
-- [Converti Excel in PowerPoint e imposta l'area di stampa](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
-- [Imposta l'area di stampa in Excel ed esporta in PowerPoint – Guida passo‑passo](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Come impostare l'area di stampa excel ed esportare in PowerPoint](/cells/it/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
+- [Converti Excel in PowerPoint e imposta l'area di stampa](/cells/it/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
+- [Imposta l'area di stampa in Excel ed esporta in PowerPoint – Guida passo‑passo](/cells/it/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)

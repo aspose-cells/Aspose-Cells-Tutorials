@@ -219,6 +219,6 @@ Další kroky? Zkuste přidat grafy, které odkazují na dynamické tabulky, neb
 
 ## Související tutoriály
 
-- [Vytvořte kontingenční tabulku v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Vytvořte dynamické čárové grafy v Excelu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [Jak vytvořit zaškrtávací políčka v Excelu pomocí Aspose.Cells pro .NET \| Tutoriál o validaci dat](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Vytvořte kontingenční tabulku v Excelu pomocí Aspose.Cells pro .NET](/cells/cs/net/pivot-tables/create-pivot-table/)
+- [Vytvořte dynamické čárové grafy v Excelu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/cs/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [Jak vytvořit zaškrtávací políčka v Excelu pomocí Aspose.Cells pro .NET \| Tutoriál o validaci dat](/cells/cs/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

@@ -205,6 +205,6 @@ Chúc lập trình vui vẻ, và tận hưởng việc biến JSON thành các w
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Aspose Cells GridJs tutorial – Export Excel data to JSON with lazy loading](/cells/english/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
-- [Crear Excel a partir de JSON con Smart Marker de Aspose.Cells](/cells/spanish/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/vi/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Aspose Cells GridJs tutorial – Export Excel data to JSON with lazy loading](/cells/vi/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
+- [Crear Excel a partir de JSON con Smart Marker de Aspose.Cells](/cells/vi/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

@@ -204,6 +204,6 @@ Haben Sie eine andere Umrechnung im Sinn? Hinterlassen Sie einen Kommentar, und 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man eine Excel‑Arbeitsmappe als SVG mit Aspose.Cells für Java erstellt und speichert](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Wie man Excel nach HTML mit Aspose.Cells Java exportiert | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Wie man eine Excel‑Arbeitsmappe als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Wie man eine Excel‑Arbeitsmappe als SVG mit Aspose.Cells für Java erstellt und speichert](/cells/de/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Wie man Excel nach HTML mit Aspose.Cells Java exportiert | Workbook Operations Guide](/cells/de/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Wie man eine Excel‑Arbeitsmappe als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/de/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

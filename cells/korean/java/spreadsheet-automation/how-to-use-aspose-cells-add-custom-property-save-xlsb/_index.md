@@ -219,6 +219,6 @@ ProjectId read from file: 12345
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 코드 예제와 자세한 설명을 제공해 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 도와줍니다.
 
-- [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 만들고 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Aspose.Cells Java를 사용하여 Excel을 HTML로 만들고 내보내는 방법 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells를 사용하여 Java에서 Excel 워크북 저장하는 방법](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 만들고 저장하는 방법](/cells/ko/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells Java를 사용하여 Excel을 HTML로 만들고 내보내는 방법 | 워크북 작업 가이드](/cells/ko/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells를 사용하여 Java에서 Excel 워크북 저장하는 방법](/cells/ko/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

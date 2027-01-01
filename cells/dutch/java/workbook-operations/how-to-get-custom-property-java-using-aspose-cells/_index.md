@@ -226,6 +226,6 @@ Je weet nu hoe je **get custom property java** kunt gebruiken met Aspose.Cells e
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe aangepaste Excel‑properties te exporteren naar PDF met Aspose.Cells voor Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Excel‑werkmap custom property beheer met Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Hoe een custom statische waardefunctie te maken in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Hoe aangepaste Excel‑properties te exporteren naar PDF met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Excel‑werkmap custom property beheer met Aspose.Cells .NET](/cells/nl/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Hoe een custom statische waardefunctie te maken in Aspose.Cells Java](/cells/nl/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

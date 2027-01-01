@@ -189,6 +189,6 @@ Sentiti libero di sperimentare con diversi conteggi di colonne, intervalli di or
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come convertire Excel in PowerPoint usando Aspose.Cells per .NET: Guida completa](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Come avvolgere il testo in Excel usando Aspose.Cells per .NET | Tutorial di formattazione](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
-- [Esportare le proprietà del workbook e del worksheet Excel in HTML usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Come convertire Excel in PowerPoint usando Aspose.Cells per .NET: Guida completa](/cells/it/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Come avvolgere il testo in Excel usando Aspose.Cells per .NET | Tutorial di formattazione](/cells/it/net/formatting/wrap-text-excel-aspose-cells-net/)
+- [Esportare le proprietà del workbook e del worksheet Excel in HTML usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

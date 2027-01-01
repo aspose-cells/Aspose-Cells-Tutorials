@@ -194,6 +194,6 @@ Lascia un commento qui sotto o contattami su GitHub. Buona programmazione, e div
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Convertire i Grafici Excel in SVG Usando Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Come Convertire Excel in PowerPoint Usando Aspose.Cells per .NET: Guida Completa](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Come Convertire i Grafici Excel in SVG Usando Aspose.Cells per .NET (Guida Passo‑Passo)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Come Convertire i Grafici Excel in SVG Usando Aspose.Cells in Java](/cells/it/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Come Convertire Excel in PowerPoint Usando Aspose.Cells per .NET: Guida Completa](/cells/it/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Come Convertire i Grafici Excel in SVG Usando Aspose.Cells per .NET (Guida Passo‑Passo)](/cells/it/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)

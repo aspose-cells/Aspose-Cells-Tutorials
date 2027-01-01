@@ -273,6 +273,6 @@ Aşağıda eksiksiz, kopyala‑yapıştır hazır program bulunmaktadır. Bir ko
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET kullanarak Excel Hücrelerinde Yazı Rengini Ayarlama](/cells/english/net/formatting/setting-font-color/)
-- [Aspose.Cells ile .NET Excel'de Yazı Rengini Ayarlama](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
-- [Aspose.Cells for .NET kullanarak Piksel Cinsinden Excel Sütun Genişliklerini Ayarlama | Adım Adım Kılavuz](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Aspose.Cells for .NET kullanarak Excel Hücrelerinde Yazı Rengini Ayarlama](/cells/tr/net/formatting/setting-font-color/)
+- [Aspose.Cells ile .NET Excel'de Yazı Rengini Ayarlama](/cells/tr/net/formatting/set-font-color-net-excel-aspose-cells/)
+- [Aspose.Cells for .NET kullanarak Piksel Cinsinden Excel Sütun Genişliklerini Ayarlama | Adım Adım Kılavuz](/cells/tr/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

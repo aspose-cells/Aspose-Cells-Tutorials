@@ -222,6 +222,6 @@ Experimenta con diferentes esquemas de nombres, múltiples hojas de cálculo o r
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo renombrar una tabla en Excel con C# – Guía paso a paso](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Convertir tabla a rango en Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
-- [Cómo copiar tabla dinámica en C# – Convertir Excel a PPTX, copiar rango y crear cuadro de texto](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Cómo renombrar una tabla en Excel con C# – Guía paso a paso](/cells/es/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Convertir tabla a rango en Excel](/cells/es/net/tables-and-lists/converting-table-to-range/)
+- [Cómo copiar tabla dinámica en C# – Convertir Excel a PPTX, copiar rango y crear cuadro de texto](/cells/es/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

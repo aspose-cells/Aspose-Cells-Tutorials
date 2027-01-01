@@ -260,6 +260,6 @@ foreach (int rowIdx in rowsToRemove)
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [加载 Excel 文件 C# – 如何删除行并移除特定行](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-- [使用 Aspose.Cells for .NET 在 Excel 中插入和删除行：全面指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [使用 Aspose.Cells .NET 删除 Excel 空白行进行数据清理](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [加载 Excel 文件 C# – 如何删除行并移除特定行](/cells/zh/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [使用 Aspose.Cells for .NET 在 Excel 中插入和删除行：全面指南](/cells/zh/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [使用 Aspose.Cells .NET 删除 Excel 空白行进行数据清理](/cells/zh/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

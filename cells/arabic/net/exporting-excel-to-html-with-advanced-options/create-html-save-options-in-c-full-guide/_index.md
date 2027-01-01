@@ -221,6 +221,6 @@ Directory.CreateDirectory(Path.GetDirectoryName(outputPath));
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إضافة بادئة لأنماط عناصر الجدول باستخدام خيارات حفظ HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
-- [تعيين الخط الافتراضي في تحويل Excel إلى HTML باستخدام Aspose.Cells لـ .NET | دليل عمليات المصنف](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [تصدير خصائص مصنف Excel وورقة العمل إلى HTML باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [إضافة بادئة لأنماط عناصر الجدول باستخدام خيارات حفظ HTML](/cells/ar/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
+- [تعيين الخط الافتراضي في تحويل Excel إلى HTML باستخدام Aspose.Cells لـ .NET | دليل عمليات المصنف](/cells/ar/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [تصدير خصائص مصنف Excel وورقة العمل إلى HTML باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

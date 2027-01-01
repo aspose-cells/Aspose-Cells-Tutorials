@@ -262,6 +262,6 @@ Bon codage, et que vos feuilles de calcul restent toujours triées !
 
 ## Tutoriels associés
 
-- [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET avec Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Comment créer et styliser des tableaux Excel avec Aspose.Cells for .NET | Guide étape par étape](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells for .NET](/cells/fr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET avec Aspose.Cells](/cells/fr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Comment créer et styliser des tableaux Excel avec Aspose.Cells for .NET | Guide étape par étape](/cells/fr/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

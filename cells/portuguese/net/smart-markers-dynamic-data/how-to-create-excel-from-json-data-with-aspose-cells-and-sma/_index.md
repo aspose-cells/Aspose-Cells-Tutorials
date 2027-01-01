@@ -206,6 +206,6 @@ Boa codificação, e aproveite transformar JSON em planilhas Excel bem elaborada
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Importar Dados JSON para Excel usando Aspose.Cells Java: Um Guia Abrangente](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Tutorial Aspose Cells GridJs – Exportar dados Excel para JSON com carregamento preguiçoso](/cells/english/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
-- [Criar Excel a partir de JSON com Smart Marker do Aspose.Cells](/cells/spanish/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [Importar Dados JSON para Excel usando Aspose.Cells Java: Um Guia Abrangente](/cells/pt/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Tutorial Aspose Cells GridJs – Exportar dados Excel para JSON com carregamento preguiçoso](/cells/pt/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
+- [Criar Excel a partir de JSON com Smart Marker do Aspose.Cells](/cells/pt/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

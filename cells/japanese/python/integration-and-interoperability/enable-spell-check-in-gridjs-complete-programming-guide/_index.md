@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: GridJsでスペルチェックを有効にし、構文チェックの有効化、スペル言語の設定、クライアント設定の取得をひとつの手順で学びましょう。
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check
@@ -279,6 +279,6 @@ python gridjs_helpers.py
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells .NET を使用して Excel ファイルの言語を設定し、多言語サポートを実現する方法](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET で Excel のワークシートパスワード保護をチェックする方法](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-- [Aspose.Cells for .NET で Excel ファイルの VBA プロジェクトロックをチェックする方法](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
+- [Aspose.Cells .NET を使用して Excel ファイルの言語を設定し、多言語サポートを実現する方法](/cells/ja/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET で Excel のワークシートパスワード保護をチェックする方法](/cells/ja/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Aspose.Cells for .NET で Excel ファイルの VBA プロジェクトロックをチェックする方法](/cells/ja/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)

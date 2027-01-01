@@ -265,6 +265,6 @@ Nästa steg, du kan utforska:
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man sparar Excel‑filer i olika format med Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Hur man sparar Excel‑arbetsbok i Java med Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Hur man sparar XLSB med en anpassad egenskap – Steg‑för‑steg C#‑guide](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
+- [Hur man sparar Excel‑filer i olika format med Aspose.Cells Java](/cells/sv/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Hur man sparar Excel‑arbetsbok i Java med Aspose.Cells](/cells/sv/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Hur man sparar XLSB med en anpassad egenskap – Steg‑för‑steg C#‑guide](/cells/sv/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)

@@ -223,6 +223,6 @@ Silakan bereksperimen dengan struktur data yang berbeda dan bagikan temuan Anda.
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Workbook Excel dari JSON – Panduan Lengkap Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Buat Workbook Excel dari JSON – Panduan Lengkap Aspose.Cells](/cells/id/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Buat dan Konfigurasi Workbook Excel Aspose Cells .NET](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Buat dan Konfigurasi Workbook Excel Aspose Cells .NET](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Buat dan Konfigurasi Workbook Excel Aspose Cells .NET](/cells/id/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

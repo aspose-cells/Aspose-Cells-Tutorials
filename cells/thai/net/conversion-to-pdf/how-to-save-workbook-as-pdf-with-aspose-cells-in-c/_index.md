@@ -226,6 +226,6 @@ namespace ExcelToPdfDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
-- [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [บันทึก Excel Workbook เป็น PDF พร้อมฟอนต์แบบกำหนดเองโดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [บันทึก Workbook เป็น PDF ใน C# – ส่งออก Excel เป็น PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/th/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [บันทึก Excel Workbook เป็น PDF พร้อมฟอนต์แบบกำหนดเองโดยใช้ Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [บันทึก Workbook เป็น PDF ใน C# – ส่งออก Excel เป็น PDF/A‑3b](/cells/th/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

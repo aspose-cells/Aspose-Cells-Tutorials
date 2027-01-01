@@ -219,6 +219,6 @@ Ahora tienes un patrón sólido de extremo a extremo para **crear tabla dinámic
 
 ## Tutoriales relacionados
 
-- [Crear una tabla dinámica en Excel usando Aspose.Cells para .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Crear gráficos de líneas dinámicos en Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [Cómo crear casillas de verificación en Excel usando Aspose.Cells para .NET | Tutorial de validación de datos](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Crear una tabla dinámica en Excel usando Aspose.Cells para .NET](/cells/es/net/pivot-tables/create-pivot-table/)
+- [Crear gráficos de líneas dinámicos en Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/es/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [Cómo crear casillas de verificación en Excel usando Aspose.Cells para .NET | Tutorial de validación de datos](/cells/es/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

@@ -244,6 +244,6 @@ Känn dig fri att experimentera, och om du stöter på problem, lämna en kommen
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till bild i Excel‑kommentar med Aspose.Cells för Java: En komplett guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Lägg till bild i Excel‑kommentar Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Lägg till bild i Excel‑kommentar Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Lägg till bild i Excel‑kommentar med Aspose.Cells för Java: En komplett guide](/cells/sv/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Lägg till bild i Excel‑kommentar Aspose Cells Java](/cells/sv/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Lägg till bild i Excel‑kommentar Aspose Cells Java](/cells/sv/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

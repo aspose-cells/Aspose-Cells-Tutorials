@@ -234,6 +234,6 @@ Buon coding, e che i tuoi fogli di calcolo siano sempre puliti come il tuo JSON!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come salvare file XLSX usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
-- [Come salvare una cartella di lavoro Excel in Java usando Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Come salvare file XLSX usando Aspose.Cells per .NET: Guida passo‑passo](/cells/it/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
+- [Come salvare una cartella di lavoro Excel in Java usando Aspose.Cells](/cells/it/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/it/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

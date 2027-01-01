@@ -295,6 +295,6 @@ Następnie możesz zgłębić:
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertowanie arkuszy Excel do SVG przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
-- [Konwertowanie Excela do SVG przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
-- [Jak konwertować wykresy Excel do SVG przy użyciu Aspose.Cells w Javie](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Konwertowanie arkuszy Excel do SVG przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/pl/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
+- [Konwertowanie Excela do SVG przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/pl/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
+- [Jak konwertować wykresy Excel do SVG przy użyciu Aspose.Cells w Javie](/cells/pl/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)

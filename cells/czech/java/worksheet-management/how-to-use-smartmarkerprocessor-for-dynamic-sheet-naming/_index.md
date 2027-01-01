@@ -221,6 +221,6 @@ Nebojte se experimentovat — měňte pojmenovací vzor, hrajte si s různý
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak použít Aspose.Cells pro automatizaci Excel Slicer v Javě](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-- [Jak použít Aspose pro správu Excel hypertextových odkazů v Javě](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
-- [Jak převést Excel do PDF v Javě pomocí Aspose.Cells: krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Jak použít Aspose.Cells pro automatizaci Excel Slicer v Javě](/cells/cs/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [Jak použít Aspose pro správu Excel hypertextových odkazů v Javě](/cells/cs/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
+- [Jak převést Excel do PDF v Javě pomocí Aspose.Cells: krok za krokem](/cells/cs/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

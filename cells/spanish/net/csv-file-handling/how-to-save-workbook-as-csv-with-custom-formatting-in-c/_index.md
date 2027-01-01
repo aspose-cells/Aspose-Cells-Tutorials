@@ -188,6 +188,6 @@ Ahora sabes cómo **guardar el libro de trabajo como CSV** con manejo preciso de
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Guardar libro de trabajo como CSV – Guía completa para exportar Excel a CSV con control](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
-- [Guardar libro de trabajo como CSV en C# – Exportar Excel a CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Guardar libro de trabajo como CSV – Guía completa para exportar Excel a CSV con control](/cells/es/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
+- [Guardar libro de trabajo como CSV en C# – Exportar Excel a CSV](/cells/es/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/es/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

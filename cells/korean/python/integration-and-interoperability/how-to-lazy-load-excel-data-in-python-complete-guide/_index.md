@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: GridJs를 사용하여 Python에서 Excel 데이터를 지연 로드하는 방법. 워크시트를 바인딩하고, 열을 제한하며, 효율적인
   데이터 처리를 위한 설정을 얻는 방법을 배웁니다.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns
@@ -249,6 +249,6 @@ What’s next? Try swapping the REST endpoint for a GraphQL wrapper, experiment 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [How to Load and Modify Excel Files Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/ko/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/ko/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [How to Load and Modify Excel Files Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/ko/net/workbook-operations/load-modify-excel-aspose-cells-net/)

@@ -210,6 +210,6 @@ Dengan pengetahuan ini Anda dapat dengan percaya diri mengimplementasikan fungsi
 
 Tutorial berikut mencakup topik yang terkait erat yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menghapus Baris Excel Menggunakan Aspose.Cells .NET: Panduan Komprehensif](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Aspose Cells Delete Rows – Lindungi Baris Header di Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Manajemen Baris Efisien di Excel menggunakan Aspose.Cells untuk Java: Menyisipkan dan Menghapus Baris](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Cara Menghapus Baris Excel Menggunakan Aspose.Cells .NET: Panduan Komprehensif](/cells/id/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Aspose Cells Delete Rows – Lindungi Baris Header di Excel](/cells/id/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Manajemen Baris Efisien di Excel menggunakan Aspose.Cells untuk Java: Menyisipkan dan Menghapus Baris](/cells/id/java/worksheet-management/aspose-cells-java-row-operations-excel/)

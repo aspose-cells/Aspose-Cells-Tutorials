@@ -266,6 +266,6 @@ A continuación, podrías explorar **Excel date conversion** para fechas numéri
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo implementar validación de fechas en .NET usando Aspose.Cells: Guía completa](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Cambiar el sistema de fechas de Excel a 1904 usando Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Convertir eficientemente Excel a PDF con formatos de fecha personalizados usando Aspose.Cells para Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Cómo implementar validación de fechas en .NET usando Aspose.Cells: Guía completa](/cells/es/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Cambiar el sistema de fechas de Excel a 1904 usando Aspose.Cells .NET](/cells/es/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Convertir eficientemente Excel a PDF con formatos de fecha personalizados usando Aspose.Cells para Java](/cells/es/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

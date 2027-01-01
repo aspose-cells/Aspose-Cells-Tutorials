@@ -254,6 +254,6 @@ Ora sai come **add chart to Word** usando Aspose.Cells e Aspose.Words, come **em
 
 Prossimi passi che potresti esplorare:
 
-- [Come salvare DOCX da Excel – Guida completa per esportare grafici in Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
-- [Creare cartella di lavoro Excel con grafico a torta usando Aspose.Cells .NET - Guida completa](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [Creare un grafico a bolle in Excel usando Aspose.Cells .NET&#58; Guida passo‑passo](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
+- [Come salvare DOCX da Excel – Guida completa per esportare grafici in Word](/cells/it/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
+- [Creare cartella di lavoro Excel con grafico a torta usando Aspose.Cells .NET - Guida completa](/cells/it/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Creare un grafico a bolle in Excel usando Aspose.Cells .NET&#58; Guida passo‑passo](/cells/it/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)

@@ -220,6 +220,6 @@ Teraz wiesz, **how to copy range** z skoroszytu Excel, **export excel to PowerPo
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z instrukcjami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wyeksportować Excel do PowerPoint – przewodnik krok po kroku](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [Jak skopiować wiele kolumn w Excelu przy użyciu Aspose.Cells Java&#58; kompletny przewodnik](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Jak przekonwertować Excel do PowerPoint przy użyciu Aspose.Cells dla .NET&#58; kompletny przewodnik](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Jak wyeksportować Excel do PowerPoint – przewodnik krok po kroku](/cells/pl/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [Jak skopiować wiele kolumn w Excelu przy użyciu Aspose.Cells Java&#58; kompletny przewodnik](/cells/pl/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Jak przekonwertować Excel do PowerPoint przy użyciu Aspose.Cells dla .NET&#58; kompletny przewodnik](/cells/pl/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

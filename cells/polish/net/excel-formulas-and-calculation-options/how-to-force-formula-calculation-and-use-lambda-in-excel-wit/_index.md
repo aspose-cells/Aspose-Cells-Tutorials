@@ -210,6 +210,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wymuszanie obliczania formuł w C# – Kompletny przewodnik po automatyzacji Excel](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Implementacja własnego silnika obliczeniowego przy użyciu Aspose.Cells dla .NET | Ulepszenie formuł Excel](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-- [Optymalizacja skoroszytów Excel poprzez ustawienie ręcznego obliczania formuł w Aspose.Cells dla .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
+- [Wymuszanie obliczania formuł w C# – Kompletny przewodnik po automatyzacji Excel](/cells/pl/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Implementacja własnego silnika obliczeniowego przy użyciu Aspose.Cells dla .NET | Ulepszenie formuł Excel](/cells/pl/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Optymalizacja skoroszytów Excel poprzez ustawienie ręcznego obliczania formuł w Aspose.Cells dla .NET](/cells/pl/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)

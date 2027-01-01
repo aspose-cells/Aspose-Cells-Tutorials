@@ -228,6 +228,6 @@ namespace ExcelTableExport
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εξάγετε Αρχεία Excel σε .NET Χρησιμοποιώντας το Aspose.Cells: Ένας Πλήρης Οδηγός](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Πώς να Εξάγετε Ορατές Γραμμές Excel Χρησιμοποιώντας το Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Πώς να Συνδυάσετε Φύλλα Excel σε Ένα Αρχείο Κειμένου Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Πώς να Εξάγετε Αρχεία Excel σε .NET Χρησιμοποιώντας το Aspose.Cells: Ένας Πλήρης Οδηγός](/cells/el/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Πώς να Εξάγετε Ορατές Γραμμές Excel Χρησιμοποιώντας το Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Πώς να Συνδυάσετε Φύλλα Excel σε Ένα Αρχείο Κειμένου Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/el/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)

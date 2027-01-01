@@ -241,6 +241,6 @@ Anschließend übergeben Sie eine Liste von `SheetInfo`‑Objekten. Starke Typis
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Arbeitsmappen mit Aspose.Cells .NET automatisieren: Smart‑Marker für effiziente Datenverarbeitung](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Excel‑Vorlage mit Smart‑Markern in C# erstellen – Komplett‑Leitfaden](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
-- [Wie man Smart‑Marker‑Daten erstellt und Excel‑Vorlagendaten füllt](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
+- [Excel-Arbeitsmappen mit Aspose.Cells .NET automatisieren: Smart‑Marker für effiziente Datenverarbeitung](/cells/de/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Excel‑Vorlage mit Smart‑Markern in C# erstellen – Komplett‑Leitfaden](/cells/de/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
+- [Wie man Smart‑Marker‑Daten erstellt und Excel‑Vorlagendaten füllt](/cells/de/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)

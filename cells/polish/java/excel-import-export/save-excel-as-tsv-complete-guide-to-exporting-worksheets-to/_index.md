@@ -260,6 +260,6 @@ Masz pytania lub napotkałeś nietypowy przypadek? zostaw komentarz poniżej i p
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok po kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak wyeksportować dane Excel do HTML5 przy użyciu Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Bezproblemowy eksport danych z Excel przy użyciu Aspose.Cells dla Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
-- [Jak wyeksportować arkusz Excel do PNG przy użyciu Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Jak wyeksportować dane Excel do HTML5 przy użyciu Aspose.Cells Java](/cells/pl/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Bezproblemowy eksport danych z Excel przy użyciu Aspose.Cells dla Java](/cells/pl/java/import-export/aspose-cells-java-excel-data-export/)
+- [Jak wyeksportować arkusz Excel do PNG przy użyciu Aspose.Cells Java](/cells/pl/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

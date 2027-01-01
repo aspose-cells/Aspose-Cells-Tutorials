@@ -289,6 +289,6 @@ Kami telah membahas **how to evaluate formulas** di C# menggunakan Aspose.Cells,
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengimplementasikan Rumus Named Range di .NET menggunakan Aspose.Cells untuk Otomatisasi Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Cara Membuat dan Mengkonfigurasi Workbook Excel dengan Aspose.Cells .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Cara Membuat dan Menata Named Ranges di Excel Menggunakan Aspose.Cells .NET | Panduan Langkah‑per‑Langkah](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Cara Mengimplementasikan Rumus Named Range di .NET menggunakan Aspose.Cells untuk Otomatisasi Excel](/cells/id/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Cara Membuat dan Mengkonfigurasi Workbook Excel dengan Aspose.Cells .NET: Panduan Langkah‑per‑Langkah](/cells/id/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Cara Membuat dan Menata Named Ranges di Excel Menggunakan Aspose.Cells .NET | Panduan Langkah‑per‑Langkah](/cells/id/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

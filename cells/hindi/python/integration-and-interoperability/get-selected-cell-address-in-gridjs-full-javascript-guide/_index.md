@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: जानेँ कैसे JavaScript के साथ GridJs का उपयोग करके चयनित सेल का पता प्राप्त
   करें, ग्रिड सेल का मान अपडेट करें और इनपुट मान पढ़ें। चरण‑दर‑चरण कोड और टिप्स।
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

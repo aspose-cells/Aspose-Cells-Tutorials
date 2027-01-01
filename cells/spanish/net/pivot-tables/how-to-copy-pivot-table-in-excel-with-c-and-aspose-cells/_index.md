@@ -247,6 +247,6 @@ Ahora sabes **cómo copiar una tabla dinámica** de un libro de Excel a otro usa
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
+- [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/es/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/es/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/es/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)

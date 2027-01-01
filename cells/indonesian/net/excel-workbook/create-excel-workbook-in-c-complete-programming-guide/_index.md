@@ -268,6 +268,6 @@ Ada pertanyaan lebih lanjut tentang otomatisasi Excel di C#? Tinggalkan komentar
 
 Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menguasai Operasi Workbook di Aspose.Cells .NET: Memuat File Excel dan Melacak Precedent Sel Secara Efektif](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-- [Menguasai Pemformatan Sel Excel dan Manajemen Workbook dengan Aspose.Cells untuk .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Menguasai Aspose.Cells untuk .NET: Manajemen Workbook dan Sel Excel Tingkat Lanjut](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
+- [Menguasai Operasi Workbook di Aspose.Cells .NET: Memuat File Excel dan Melacak Precedent Sel Secara Efektif](/cells/id/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Menguasai Pemformatan Sel Excel dan Manajemen Workbook dengan Aspose.Cells untuk .NET](/cells/id/net/formatting/excel-formatting-aspose-cells-net/)
+- [Menguasai Aspose.Cells untuk .NET: Manajemen Workbook dan Sel Excel Tingkat Lanjut](/cells/id/net/advanced-features/excel-aspose-cells-net-create-manage/)

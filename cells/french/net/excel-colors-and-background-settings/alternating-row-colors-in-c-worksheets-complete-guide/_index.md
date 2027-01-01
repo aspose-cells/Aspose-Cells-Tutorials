@@ -219,6 +219,6 @@ Give it a try in your next export routine—your users will thank you for the cl
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Définir la hauteur des lignes dans une feuille de calcul avec Aspose.Cells pour .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [Convertir les noms de cellules Excel en indices de ligne et de colonne avec Aspose.Cells pour .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [Définir les couleurs des onglets de feuille de calcul dans Excel avec Aspose.Cells .NET – Guide complet](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Définir la hauteur des lignes dans une feuille de calcul avec Aspose.Cells pour .NET](/cells/fr/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [Convertir les noms de cellules Excel en indices de ligne et de colonne avec Aspose.Cells pour .NET](/cells/fr/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [Définir les couleurs des onglets de feuille de calcul dans Excel avec Aspose.Cells .NET – Guide complet](/cells/fr/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

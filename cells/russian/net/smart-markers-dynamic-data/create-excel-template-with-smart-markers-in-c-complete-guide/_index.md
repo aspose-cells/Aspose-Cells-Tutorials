@@ -233,6 +233,6 @@ Open the file and you’ll see "High" in cell A1.
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Автоматизация Excel&#58; создание рабочей книги и добавление ListBox с помощью Aspose.Cells для .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Создание и сохранение рабочей книги Excel в PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Заполнение Excel данными с использованием Aspose.Cells и Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Автоматизация Excel&#58; создание рабочей книги и добавление ListBox с помощью Aspose.Cells для .NET](/cells/ru/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Создание и сохранение рабочей книги Excel в PDF в ASP.NET с использованием Aspose.Cells](/cells/ru/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Заполнение Excel данными с использованием Aspose.Cells и Smart Markers](/cells/ru/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

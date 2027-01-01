@@ -204,6 +204,6 @@ Chúc lập trình vui vẻ!
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chuyển đổi Excel sang PDF trong Java bằng Aspose.Cells: Hướng dẫn từng bước](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Chuyển đổi Excel sang PDF tuân thủ bằng Aspose.Cells trong Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Aspose.Cells Java: Hướng dẫn toàn diện chuyển đổi Workbook Excel sang PDF](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
+- [Cách chuyển đổi Excel sang PDF trong Java bằng Aspose.Cells: Hướng dẫn từng bước](/cells/vi/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Chuyển đổi Excel sang PDF tuân thủ bằng Aspose.Cells trong Java: Hướng dẫn toàn diện](/cells/vi/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Aspose.Cells Java: Hướng dẫn toàn diện chuyển đổi Workbook Excel sang PDF](/cells/vi/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)

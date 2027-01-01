@@ -226,6 +226,6 @@ Unutmayın, **excel'i pdf olarak kaydet** ve **excel'i pdf'e dönüştür** aras
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET kullanarak Excel'i PDF/A'ya Dönüştürme (Kapsamlı Kılavuz)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET kullanarak Excel Dosyasının Belirli Sayfalarını PDF Olarak Kaydetme](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET kullanarak Excel'den PDF Dosya Boyutunu Optimize Etme](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET kullanarak Excel'i PDF/A'ya Dönüştürme (Kapsamlı Kılavuz)](/cells/tr/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET kullanarak Excel Dosyasının Belirli Sayfalarını PDF Olarak Kaydetme](/cells/tr/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET kullanarak Excel'den PDF Dosya Boyutunu Optimize Etme](/cells/tr/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)

@@ -216,6 +216,6 @@ Nyugodtan adaptáld a kódot a saját adat‑export szituációidhoz, és jó pr
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre és mentsünk Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Excel munkafüzet létrehozása és PDF-be mentése ASP.NET-ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Hogyan hozzunk létre és mentsünk Excel munkafüzetet SVG formátumban az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Hogyan hozzunk létre és mentsünk Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel munkafüzet létrehozása és PDF-be mentése ASP.NET-ben az Aspose.Cells használatával](/cells/hu/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Hogyan hozzunk létre és mentsünk Excel munkafüzetet SVG formátumban az Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

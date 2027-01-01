@@ -239,6 +239,6 @@ Om du tyckte att den här guiden var hjälpsam, överväg att ge ett stjärnmär
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man exporterar anpassade Excel‑egenskaper till PDF med Aspose.Cells för Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Lägg till anpassade innehållstyp‑egenskaper till Excel‑arbetsböcker med Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Effektiv konvertering av Excel till PDF med anpassade datumformat med Aspose.Cells för Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Hur man exporterar anpassade Excel‑egenskaper till PDF med Aspose.Cells för Java](/cells/sv/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Lägg till anpassade innehållstyp‑egenskaper till Excel‑arbetsböcker med Aspose.Cells Java](/cells/sv/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Effektiv konvertering av Excel till PDF med anpassade datumformat med Aspose.Cells för Java](/cells/sv/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

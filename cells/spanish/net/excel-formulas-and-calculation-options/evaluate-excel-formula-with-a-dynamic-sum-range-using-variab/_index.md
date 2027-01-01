@@ -227,6 +227,6 @@ Siéntete libre de experimentar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Generar archivo Excel Java – Guía de fórmula SUM de Excel](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
-- [Cómo crear un libro de trabajo Excel C# con una fórmula de matriz dinámica](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
-- [Crear libro de trabajo Excel con fórmula EXPAND – Guía completa](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
+- [Generar archivo Excel Java – Guía de fórmula SUM de Excel](/cells/es/java/basic-excel-functions/excel-sum-formula-guide/)
+- [Cómo crear un libro de trabajo Excel C# con una fórmula de matriz dinámica](/cells/es/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
+- [Crear libro de trabajo Excel con fórmula EXPAND – Guía completa](/cells/es/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)

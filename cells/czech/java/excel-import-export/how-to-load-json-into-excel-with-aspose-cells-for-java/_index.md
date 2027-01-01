@@ -234,6 +234,6 @@ Pokud dáváte přednost každému objektu v samostatném řádku, nahraďte mar
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Excel sešit z JSON – Kompletní průvodce Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Vytvořit Excel sešit C# – Vložit JSON a uložit jako XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-- [Uložit Excel sešit z JSON – Kompletní průvodce](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [Vytvořit Excel sešit z JSON – Kompletní průvodce Aspose.Cells](/cells/cs/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Vytvořit Excel sešit C# – Vložit JSON a uložit jako XLSX](/cells/cs/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Uložit Excel sešit z JSON – Kompletní průvodce](/cells/cs/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

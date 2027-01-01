@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Hoe Excel-gegevens in Python lazy te laden met GridJs. Leer hoe je een
   werkblad bindt, kolommen beperkt en configuratie verkrijgt voor efficiënte gegevensverwerking.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns
@@ -250,6 +250,6 @@ Wat nu? Probeer het REST‑endpoint te vervangen door een GraphQL‑wrapper, exp
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel‑bestanden efficiënt laden met Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [Hoe Excel‑bestanden zonder grafieken laden met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Hoe Excel‑bestanden laden en wijzigen met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Hoe Excel‑bestanden efficiënt laden met Aspose.Cells in .NET](/cells/nl/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [Hoe Excel‑bestanden zonder grafieken laden met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Hoe Excel‑bestanden laden en wijzigen met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/nl/net/workbook-operations/load-modify-excel-aspose-cells-net/)

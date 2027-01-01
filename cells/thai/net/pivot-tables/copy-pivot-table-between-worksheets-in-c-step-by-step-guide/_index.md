@@ -161,6 +161,6 @@ Sheet1 (original)          Sheet2 (copy)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [สร้าง Workbook ใหม่ – วิธีคัดลอก Worksheet ที่มี Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [สร้าง Excel Workbook ใหม่ – คัดลอกและทำสำเนา Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [วิธีคัดลอกช่วงพร้อม pivot tables ใน C# – คู่มือเต็ม](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [สร้าง Workbook ใหม่ – วิธีคัดลอก Worksheet ที่มี Pivot Table](/cells/th/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [สร้าง Excel Workbook ใหม่ – คัดลอกและทำสำเนา Pivot Table](/cells/th/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [วิธีคัดลอกช่วงพร้อม pivot tables ใน C# – คู่มือเต็ม](/cells/th/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

@@ -234,6 +234,6 @@ Om biblioteket vägrar att ta bort rubriken kommer du att se fallback‑meddelan
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Efficient Row Management in Excel using Aspose.Cells for Java: Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [How to Remove Blank Rows from Excel Files using Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/sv/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Efficient Row Management in Excel using Aspose.Cells for Java: Insert and Delete Rows](/cells/sv/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [How to Remove Blank Rows from Excel Files using Aspose.Cells for Java](/cells/sv/java/data-manipulation/delete-blank-rows-aspose-cells-java/)

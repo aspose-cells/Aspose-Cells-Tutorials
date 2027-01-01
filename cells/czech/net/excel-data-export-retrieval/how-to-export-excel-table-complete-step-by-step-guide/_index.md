@@ -228,6 +228,6 @@ Máte otázky nebo narazíte na problém? Zanechte komentář a šťastné kódo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak exportovat Excel soubory v .NET pomocí Aspose.Cells: Kompletní průvodce](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Jak exportovat viditelné řádky Excelu pomocí Aspose.Cells pro .NET: Krok‑za‑krokem průvodce](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Jak sloučit listy Excelu do jediného textového souboru pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Jak exportovat Excel soubory v .NET pomocí Aspose.Cells: Kompletní průvodce](/cells/cs/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Jak exportovat viditelné řádky Excelu pomocí Aspose.Cells pro .NET: Krok‑za‑krokem průvodce](/cells/cs/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Jak sloučit listy Excelu do jediného textového souboru pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)

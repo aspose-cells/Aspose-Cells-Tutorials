@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: GridJs'te özel bağlam menüsü ekleyin ve Excel çalışma kitabını nasıl
   yükleyeceğinizi, hücre değerini nasıl güncelleyeceğinizi, yazım denetimini nasıl
   etkinleştireceğinizi ve özel komutu nasıl kaydedeceğinizi öğrenin.
-draft: false
 keywords:
 - add custom context menu
 - update cell value
@@ -289,6 +289,6 @@ def command(name):
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells Java Kullanarak Excel Çalışma Kitaplarına Özel İçerik Türü Özellikleri Ekleme](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Workbook'a ID ile Özel XML Bölümleri Ekleme](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
+- [Aspose.Cells Java Kullanarak Excel Çalışma Kitaplarına Özel İçerik Türü Özellikleri Ekleme](/cells/tr/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Workbook'a ID ile Özel XML Bölümleri Ekleme](/cells/tr/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Özel Yükleme Filtreleri Excel Dışa Aktarma](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

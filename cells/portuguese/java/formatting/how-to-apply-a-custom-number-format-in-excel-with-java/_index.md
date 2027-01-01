@@ -267,6 +267,6 @@ Next, try:
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Definir Formato Numérico Excel em Java – Guia Completo](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
-- [Aplicar Formato Numérico Excel em Java – Guia Completo Aspose.Cells](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
-- [Como criar uma pasta de trabalho Excel com formato de moeda e fonte em negrito em Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
+- [Definir Formato Numérico Excel em Java – Guia Completo](/cells/pt/java/formatting/set-number-format-excel-in-java-complete-guide/)
+- [Aplicar Formato Numérico Excel em Java – Guia Completo Aspose.Cells](/cells/pt/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
+- [Como criar uma pasta de trabalho Excel com formato de moeda e fonte em negrito em Java](/cells/pt/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)

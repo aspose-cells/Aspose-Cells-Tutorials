@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Adj hozzá egy egyéni helyi menüt egy Python Excel rácshoz, és írj értéket
   az Excel cellába, miközben mented a frissített fájlt. Tanulj meg jobb‑kattintásos
   menüt létrehozni és a cella értékét Python‑stílusban frissíteni.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell
@@ -266,6 +266,6 @@ if __name__ == "__main__":
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Egysoros idézőjel előtag megőrzése a cellaérték vagy tartomány Excelben](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Egysoros idézőjel előtag megőrzése a cellaérték vagy tartomány Excelben (német)](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Egysoros idézőjel előtag megőrzése a cellaérték vagy tartomány Excelben (francia)](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Egysoros idézőjel előtag megőrzése a cellaérték vagy tartomány Excelben](/cells/hu/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Egysoros idézőjel előtag megőrzése a cellaérték vagy tartomány Excelben (német)](/cells/hu/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Egysoros idézőjel előtag megőrzése a cellaérték vagy tartomány Excelben (francia)](/cells/hu/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)

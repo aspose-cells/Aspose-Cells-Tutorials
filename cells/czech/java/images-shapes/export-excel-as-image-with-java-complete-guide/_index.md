@@ -183,6 +183,6 @@ Naučili jste se, jak **exportovat Excel jako obrázek** pomocí Javy, jak **př
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Exportovat sešit Excel jako obrázek pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Exportovat sešit Excel jako obrázek pomocí Aspose Cells pro Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/cs/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Exportovat sešit Excel jako obrázek pomocí Aspose.Cells pro Java: krok za krokem](/cells/cs/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Exportovat sešit Excel jako obrázek pomocí Aspose Cells pro Java](/cells/cs/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

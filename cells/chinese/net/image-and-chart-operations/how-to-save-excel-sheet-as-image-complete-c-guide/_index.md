@@ -284,6 +284,6 @@ class Program
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索其他实现思路：
 
-- [如何使用 Aspose.Cells for Java 创建带趋势线的 Excel 图表并导出为图像](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图像：一步一步指南](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [使用 Aspose Cells for Java 将 Excel 工作簿导出为图像](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [如何使用 Aspose.Cells for Java 创建带趋势线的 Excel 图表并导出为图像](/cells/zh/java/advanced-excel-charts/trendline-analysis/)
+- [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图像：一步一步指南](/cells/zh/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [使用 Aspose Cells for Java 将 Excel 工作簿导出为图像](/cells/zh/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

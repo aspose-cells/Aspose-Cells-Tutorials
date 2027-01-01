@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: 如何在 Java 中使用 Aspose.Cells 复制工作表，保留数据透视表，将数据透视表复制到新工作簿，以及从工作表创建工作簿。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -177,6 +177,6 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 
 以下教程涵盖与本指南紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中实现的替代方案。每篇资源均提供完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells for Java 在 Excel 中创建数据透视表：完整指南](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表数据源：完整指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 在数据透视表中实现切片器：完整指南](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 在 Excel 中创建数据透视表：完整指南](/cells/zh/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表数据源：完整指南](/cells/zh/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 在数据透视表中实现切片器：完整指南](/cells/zh/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

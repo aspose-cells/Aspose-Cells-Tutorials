@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Dodaj własne menu kontekstowe w GridJs i dowiedz się, jak wczytać skoroszyt
   Excel, zaktualizować wartość komórki, włączyć sprawdzanie pisowni oraz zarejestrować
   własne polecenie.
-draft: false
 keywords:
 - add custom context menu
 - update cell value
@@ -287,6 +287,6 @@ def command(name):
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletny działający kod wraz z wyczerpującymi wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Add Custom XML Parts with ID to Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
+- [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/pl/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Add Custom XML Parts with ID to Workbook](/cells/pl/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

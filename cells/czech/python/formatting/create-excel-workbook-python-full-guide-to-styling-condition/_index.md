@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Vytvořte Excel sešit v Pythonu s kódem pro nastavení barvy pozadí buňky,
   programové nastavení stylu buňky a přidání podmíněného formátování v Pythonu pro
   zvýraznění dnešního data.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -343,6 +343,6 @@ class ConditionalFormatting:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich vlastních projektech.
 
-- [Automatizace Excelu s Aspose.Cells .NET: Vytvoření sešitu a nastavení externích odkazů](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Mistrovství ve formátování buněk Excelu a správě sešitu s Aspose.Cells pro .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Automatizace Excelu: Vytvoření sešitu a přidání ListBoxu pomocí Aspose.Cells pro .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Automatizace Excelu s Aspose.Cells .NET: Vytvoření sešitu a nastavení externích odkazů](/cells/cs/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Mistrovství ve formátování buněk Excelu a správě sešitu s Aspose.Cells pro .NET](/cells/cs/net/formatting/excel-formatting-aspose-cells-net/)
+- [Automatizace Excelu: Vytvoření sešitu a přidání ListBoxu pomocí Aspose.Cells pro .NET](/cells/cs/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

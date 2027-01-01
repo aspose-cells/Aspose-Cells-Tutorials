@@ -200,6 +200,6 @@ Har du ett eget knep du vill dela? Lämna en kommentar, experimentera, och låt 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man får åtkomst till anpassade dokumentegenskaper i Excel med Aspose.Cells för .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Hur man exporterar anpassade Excel‑egenskaper till PDF med Aspose.Cells för Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Lägg till anpassade innehållstyp‑egenskaper i Excel‑arbetsböcker med Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Hur man får åtkomst till anpassade dokumentegenskaper i Excel med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Hur man exporterar anpassade Excel‑egenskaper till PDF med Aspose.Cells för Java](/cells/sv/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Lägg till anpassade innehållstyp‑egenskaper i Excel‑arbetsböcker med Aspose.Cells Java](/cells/sv/java/tables-structured-references/aspose-cells-java-custom-content-types/)

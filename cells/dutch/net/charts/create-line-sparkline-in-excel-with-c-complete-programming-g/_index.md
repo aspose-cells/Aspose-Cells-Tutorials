@@ -233,6 +233,6 @@ Heb je een eigen twist die je wilt delen? Laat een reactie achter, en happy codi
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel‑automatisering: een werkmap maken en een ListBox toevoegen met Aspose.Cells voor .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Excel‑automatisering: werkmap maken en ListBox toevoegen – Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Excel‑automatisering: werkmap maken en ListBox toevoegen – Aspose Cells](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel‑automatisering: een werkmap maken en een ListBox toevoegen met Aspose.Cells voor .NET](/cells/nl/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel‑automatisering: werkmap maken en ListBox toevoegen – Aspose Cells](/cells/nl/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel‑automatisering: werkmap maken en ListBox toevoegen – Aspose Cells](/cells/nl/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

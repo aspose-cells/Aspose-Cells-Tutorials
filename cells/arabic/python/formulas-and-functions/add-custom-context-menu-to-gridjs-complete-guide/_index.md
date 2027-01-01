@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: أضف قائمة سياق مخصصة إلى GridJs وقم بتصدير الشبكة إلى CSV باستخدام ملف
   Blob للتحميل. اتبع هذا الدليل خطوة بخطوة للحصول على مثال يعمل بالكامل.
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

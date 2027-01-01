@@ -207,6 +207,6 @@ Probeer het, pas de lettergrootte aan, voeg een afbeelding toe, en zie je PDF to
 
 ## Wat moet je hierna leren?
 
-- [Maak en Sla Excel-werkmap op als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Excel-werkmap opslaan als PDF met aangepaste fonts met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Hoe Excel-grafieken exporteren naar PDF met Aspose.Cells voor .NET&#58; Een stapsgewijze gids](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Maak en Sla Excel-werkmap op als PDF in ASP.NET met Aspose.Cells](/cells/nl/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Excel-werkmap opslaan als PDF met aangepaste fonts met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Hoe Excel-grafieken exporteren naar PDF met Aspose.Cells voor .NET&#58; Een stapsgewijze gids](/cells/nl/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)

@@ -249,6 +249,6 @@ Van kérdésed vagy egy menő felhasználási eseted, amit megosztanál? Hagyj e
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek további API funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Kép hozzáadása Excel megjegyzéshez Aspose.Cells for Java: Teljes útmutató](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Aláírásvonal hozzáadása képre Excelben Java és Aspose.Cells használatával](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
-- [HTML‑gazdag szöveg hozzáadása Excelhez Aspose.Cells for Java használatával: Teljes útmutató](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
+- [Kép hozzáadása Excel megjegyzéshez Aspose.Cells for Java: Teljes útmutató](/cells/hu/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Aláírásvonal hozzáadása képre Excelben Java és Aspose.Cells használatával](/cells/hu/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
+- [HTML‑gazdag szöveg hozzáadása Excelhez Aspose.Cells for Java használatával: Teljes útmutató](/cells/hu/java/formatting/add-html-rich-text-excel-aspose-cells-java/)

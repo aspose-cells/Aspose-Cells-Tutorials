@@ -196,6 +196,6 @@ dotnet run
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用した Excel から PowerPoint への変換方法&#58; 完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET を使用した Excel のテキストラップ方法 | フォーマットチュートリアル](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel ワークブックとワークシートのプロパティを HTML にエクスポート](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel から PowerPoint への変換方法&#58; 完全ガイド](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用した Excel のテキストラップ方法 | フォーマットチュートリアル](/cells/ja/net/formatting/wrap-text-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel ワークブックとワークシートのプロパティを HTML にエクスポート](/cells/ja/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

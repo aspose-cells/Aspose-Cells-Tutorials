@@ -201,6 +201,6 @@ workbook.Save("filled-report.xlsx", SaveFormat.Xlsx);
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณเอง
 
-- [เติมข้อมูล Excel ด้วย Aspose.Cells และ Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [อัตโนมัติการทำงานของ Excel Workbook ด้วย Aspose.Cells .NET: ใช้ Smart Markers เพื่อประมวลผลข้อมูลอย่างมีประสิทธิภาพ](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [เชี่ยวชาญ Smart Markers ของ Aspose.Cells .NET สำหรับการบูรณาการข้อมูลใน Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [เติมข้อมูล Excel ด้วย Aspose.Cells และ Smart Markers](/cells/th/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [อัตโนมัติการทำงานของ Excel Workbook ด้วย Aspose.Cells .NET: ใช้ Smart Markers เพื่อประมวลผลข้อมูลอย่างมีประสิทธิภาพ](/cells/th/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [เชี่ยวชาญ Smart Markers ของ Aspose.Cells .NET สำหรับการบูรณาการข้อมูลใน Excel](/cells/th/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

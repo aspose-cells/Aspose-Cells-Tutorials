@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Aspose.Cells 스마트 마커를 사용하여 Java에서 상세 시트를 생성합니다. Java로 워크시트를 만들고, 필드에서
   시트 이름을 설정하며, 데이터 소스를 효율적으로 처리하는 방법을 배웁니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -234,6 +234,6 @@ String safeName = ("Order_" + orderId).replaceAll("[\\\\/:*?\\[\\]]", "_");
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells for Java에서 스마트 마커를 사용한 동적 차트 만들기 | 단계별 가이드](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Aspose.Cells for Java로 Excel 시트 만들기·액세스 및 PDF 북마크 추가](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Aspose.Cells for Java로 Excel 워크북 만들기·병합하기 | 완전 가이드](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Aspose.Cells for Java에서 스마트 마커를 사용한 동적 차트 만들기 | 단계별 가이드](/cells/ko/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
+- [Aspose.Cells for Java로 Excel 시트 만들기·액세스 및 PDF 북마크 추가](/cells/ko/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Aspose.Cells for Java로 Excel 워크북 만들기·병합하기 | 완전 가이드](/cells/ko/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

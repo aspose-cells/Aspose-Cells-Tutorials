@@ -171,6 +171,6 @@ N’hésitez pas à expérimenter, et faites‑nous savoir dans les commentaires
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Implémenter AutoFilter 'Commence par' dans Excel avec Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-- [Implémenter le filtre automatique 'Se termine par' dans Excel avec Aspose.Cells for Java : Guide complet](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-- [Comment filtrer efficacement les données lors du chargement de classeurs Excel avec Aspose.Cells en Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Implémenter AutoFilter 'Commence par' dans Excel avec Aspose.Cells Java](/cells/fr/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [Implémenter le filtre automatique 'Se termine par' dans Excel avec Aspose.Cells for Java : Guide complet](/cells/fr/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [Comment filtrer efficacement les données lors du chargement de classeurs Excel avec Aspose.Cells en Java](/cells/fr/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

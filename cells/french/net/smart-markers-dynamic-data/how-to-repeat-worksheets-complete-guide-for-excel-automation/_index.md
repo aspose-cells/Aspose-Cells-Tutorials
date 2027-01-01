@@ -241,6 +241,6 @@ Si vous avez trouvé ce guide utile, donnez‑lui une étoile, partagez‑le ave
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Générer des rapports Excel dynamiques en utilisant Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Comment fusionner et renommer des feuilles Excel en utilisant Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Comment fusionner des feuilles de calcul Excel en utilisant Aspose.Cells pour .NET : guide complet](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [Générer des rapports Excel dynamiques en utilisant Aspose.Cells .NET Smart Markers](/cells/fr/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Comment fusionner et renommer des feuilles Excel en utilisant Aspose.Cells pour .NET : guide étape par étape](/cells/fr/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Comment fusionner des feuilles de calcul Excel en utilisant Aspose.Cells pour .NET : guide complet](/cells/fr/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)

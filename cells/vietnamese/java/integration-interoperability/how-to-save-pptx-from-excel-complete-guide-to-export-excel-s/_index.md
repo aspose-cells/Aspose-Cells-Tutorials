@@ -269,6 +269,6 @@ Nếu hướng dẫn này đã giúp bạn nắm vững quy trình **cách lưu 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Chuyển Đổi Excel sang PowerPoint Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Đầy Đủ](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Cách Lưu Tệp Excel ở Nhiều Định Dạng Sử Dụng Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Cách Chuyển Đổi Excel sang PDF trong Java Sử Dụng Aspose.Cells: Hướng Dẫn Từng Bước](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Cách Chuyển Đổi Excel sang PowerPoint Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Đầy Đủ](/cells/vi/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Cách Lưu Tệp Excel ở Nhiều Định Dạng Sử Dụng Aspose.Cells Java](/cells/vi/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Cách Chuyển Đổi Excel sang PDF trong Java Sử Dụng Aspose.Cells: Hướng Dẫn Từng Bước](/cells/vi/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

@@ -141,6 +141,6 @@ public class RemoveAutoFilter {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบทางเลือกในโปรเจกต์ของคุณ
 
-- [ลบ Autofilter จาก Excel ด้วย Java – คู่มือฉบับสมบูรณ์](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
-- [วิธีล้าง AutoFilter ใน Excel ด้วย Java – คู่มือฉบับสมบูรณ์](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
-- [วิธีปิด AutoFilter ใน Excel ด้วย Java – คู่มือฉบับสมบูรณ์](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
+- [ลบ Autofilter จาก Excel ด้วย Java – คู่มือฉบับสมบูรณ์](/cells/th/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
+- [วิธีล้าง AutoFilter ใน Excel ด้วย Java – คู่มือฉบับสมบูรณ์](/cells/th/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
+- [วิธีปิด AutoFilter ใน Excel ด้วย Java – คู่มือฉบับสมบูรณ์](/cells/th/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)

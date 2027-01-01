@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Vytvořte duplicitní detailní listy v Excelu pomocí C#. Naučte se, jak
   v jednom běhu generovat více listů a vytvořit zprávu z tabulek.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -301,6 +301,6 @@ namespace ExcelDetailSheetsDemo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich vlastních projektech.
 
-- [Jak automaticky pojmenovat listy – Generovat více listů v C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
-- [Jak vytvořit listy – Krok‑za‑krokem průvodce pro dynamické generování Excelu](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
-- [Jak generovat Excel zprávu v C# – Kompletní průvodce s použitím SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [Jak automaticky pojmenovat listy – Generovat více listů v C#](/cells/cs/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
+- [Jak vytvořit listy – Krok‑za‑krokem průvodce pro dynamické generování Excelu](/cells/cs/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
+- [Jak generovat Excel zprávu v C# – Kompletní průvodce s použitím SmartMarker](/cells/cs/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)

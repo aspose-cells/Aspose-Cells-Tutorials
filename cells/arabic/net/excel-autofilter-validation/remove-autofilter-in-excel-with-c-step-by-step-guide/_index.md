@@ -253,6 +253,6 @@ Filter successfully removed.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [مسح واجهة الفلتر في Excel باستخدام C# – زر إزالة AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [إزالة AutoFilter من Excel – دليل C# كامل](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
-- [إضافة جدول إلى Excel باستخدام C# – مسح Autofilter وحفظ الملف](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
+- [مسح واجهة الفلتر في Excel باستخدام C# – زر إزالة AutoFilter](/cells/ar/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [إزالة AutoFilter من Excel – دليل C# كامل](/cells/ar/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
+- [إضافة جدول إلى Excel باستخدام C# – مسح Autofilter وحفظ الملف](/cells/ar/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)

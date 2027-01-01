@@ -181,6 +181,6 @@ Workbook saved successfully at /path/to/your/directory/CustomProps.xlsb
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ ملفات xlsb مع خصائص مخصصة باستخدام Aspose.Cells لـ Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
-- [إنشاء مصنف جديد Aspose – إضافة خاصية مخصصة إلى Excel وحفظه كـ XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
-- [إنشاء مصنف Excel باستخدام Java و Aspose.Cells – دليل كامل](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
+- [كيفية حفظ ملفات xlsb مع خصائص مخصصة باستخدام Aspose.Cells لـ Java](/cells/ar/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+- [إنشاء مصنف جديد Aspose – إضافة خاصية مخصصة إلى Excel وحفظه كـ XLSB](/cells/ar/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
+- [إنشاء مصنف Excel باستخدام Java و Aspose.Cells – دليل كامل](/cells/ar/java/automation-batch-processing/automate-excel-aspose-cells-java/)

@@ -243,6 +243,6 @@ Každé z těchto témat staví na stejném základu, který jsme zde vytvořili
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: Průvodce krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Jak nastavit výšku řádků v Excelu pomocí Aspose.Cells pro Java — kompletní průvodce](/cells/english/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
-- [Jak vytvořit Excel soubor v Javě a stylovat jej pomocí Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: Průvodce krok za krokem](/cells/cs/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Jak nastavit výšku řádků v Excelu pomocí Aspose.Cells pro Java — kompletní průvodce](/cells/cs/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
+- [Jak vytvořit Excel soubor v Javě a stylovat jej pomocí Aspose.Cells](/cells/cs/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

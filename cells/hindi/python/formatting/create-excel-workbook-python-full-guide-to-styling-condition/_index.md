@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Python के साथ Excel वर्कबुक बनाएं, जिसमें कोड हो जो सेल की पृष्ठभूमि
   का रंग सेट करे, प्रोग्रामेटिक रूप से सेल स्टाइल सेट करे, और आज की तिथि को हाइलाइट
   करने के लिए कंडीशनल फ़ॉर्मेटिंग जोड़ता हो।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

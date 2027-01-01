@@ -203,5 +203,5 @@ Masz pytania dotyczące przypadków brzegowych lub alternatyw bibliotek? zostaw 
 ## Co warto się nauczyć dalej?
 
 - [Ładowanie i zapisywanie Excel CSV Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Ładowanie i zapisywanie Excel CSV Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Ładowanie i zapisywanie Excel CSV Aspose Cells .NET](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Ładowanie i zapisywanie Excel CSV Aspose Cells .NET](/cells/pl/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Ładowanie i zapisywanie Excel CSV Aspose Cells .NET](/cells/pl/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

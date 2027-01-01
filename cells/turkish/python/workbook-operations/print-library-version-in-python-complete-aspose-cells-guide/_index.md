@@ -205,6 +205,6 @@ Sürüm yönetimi veya diğer Aspose.Cells yetenekleri hakkında daha fazla soru
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [How to Retrieve Aspose.Cells Version in Java: A Step-by-Step Guide](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
-- [How to Implement a Version Checker for Aspose.Cells in C# - Performance Optimization Guide](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
-- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [How to Retrieve Aspose.Cells Version in Java: A Step-by-Step Guide](/cells/tr/java/getting-started/retrieve-aspose-cells-version-java-guide/)
+- [How to Implement a Version Checker for Aspose.Cells in C# - Performance Optimization Guide](/cells/tr/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
+- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/tr/java/workbook-operations/set-excel-version-aspose-cells-java/)

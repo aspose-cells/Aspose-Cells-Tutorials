@@ -209,6 +209,6 @@ System.out.println("Pivot cache ID: " + pt.getCacheIndex());
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αντιγράψετε φύλλο εργασίας και να διατηρήσετε τα pivot tables σε Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
-- [Πώς να αντιγράψετε Pivot Table σε Java – Πλήρης Οδηγός Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Πώς να αντιγράψετε περιοχή και να διατηρήσετε ένα pivot table σε Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- Πώς να αντιγράψετε φύλλο εργασίας και να διατηρήσετε τα pivot tables σε Java
+- [Πώς να αντιγράψετε Pivot Table σε Java – Πλήρης Οδηγός Aspose.Cells](/cells/el/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Πώς να αντιγράψετε περιοχή και να διατηρήσετε ένα pivot table σε Java](/cells/el/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

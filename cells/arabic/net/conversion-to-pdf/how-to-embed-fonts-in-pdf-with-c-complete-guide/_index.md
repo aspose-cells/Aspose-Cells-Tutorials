@@ -269,6 +269,6 @@ class Program
 
 ## دروس ذات صلة
 
-- [حفظ دفتر عمل Excel كملف PDF مع خطوط مخصصة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [كيفية تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [حفظ دفتر عمل Excel PDF خطوط مخصصة Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [حفظ دفتر عمل Excel كملف PDF مع خطوط مخصصة باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [كيفية تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/ar/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [حفظ دفتر عمل Excel PDF خطوط مخصصة Aspose Cells Net](/cells/ar/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

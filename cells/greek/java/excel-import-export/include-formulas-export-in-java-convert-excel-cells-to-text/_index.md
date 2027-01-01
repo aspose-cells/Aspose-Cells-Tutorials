@@ -269,6 +269,6 @@ eto.setSeparator(',');
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Πώς να Μετατρέψετε Excel σε PDF σε Java Χρησιμοποιώντας Aspose.Cells&#58; Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Εξαγωγή Workbook Excel ως Εικόνα Χρησιμοποιώντας Aspose.Cells for Java&#58; Οδηγός Βήμα‑Βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Workbook](/cells/el/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Πώς να Μετατρέψετε Excel σε PDF σε Java Χρησιμοποιώντας Aspose.Cells&#58; Οδηγός Βήμα‑Βήμα](/cells/el/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Εξαγωγή Workbook Excel ως Εικόνα Χρησιμοποιώντας Aspose.Cells for Java&#58; Οδηγός Βήμα‑Βήμα](/cells/el/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

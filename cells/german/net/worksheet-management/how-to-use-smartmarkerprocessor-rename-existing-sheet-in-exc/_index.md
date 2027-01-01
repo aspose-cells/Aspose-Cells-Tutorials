@@ -280,6 +280,6 @@ Viel Spaß beim Coden, und möge Ihre Excel‑Dateien stets gut organisiert blei
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Wie man Excel‑Blätter mit Aspose.Cells für .NET zusammenführt und umbenennt: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Wie man Excel‑Blatt‑IDs in .NET mit Aspose.Cells ändert: Ein umfassender Leitfaden](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
-- [Wie man Aspose.Cells für .NET verwendet, um Zeilen und Spalten in Excel zu gruppieren](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Wie man Excel‑Blätter mit Aspose.Cells für .NET zusammenführt und umbenennt: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Wie man Excel‑Blatt‑IDs in .NET mit Aspose.Cells ändert: Ein umfassender Leitfaden](/cells/de/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
+- [Wie man Aspose.Cells für .NET verwendet, um Zeilen und Spalten in Excel zu gruppieren](/cells/de/net/data-analysis/excel-grouping-aspose-cells-net/)

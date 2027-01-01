@@ -206,6 +206,6 @@ Haben Sie Fragen zu Randfällen, Lizenzierung oder Performance‑Optimierung? Hi
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel‑Arbeitsmappe als Bild exportieren mit Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Pivot‑Tabelle Globalisierung & PDF‑Export in Java mit Aspose.Cells anpassen](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
-- [Wie man die Kompatibilität von Excel‑Pivot‑Tabellen mit Aspose.Cells für .NET verwaltet | Datenanalyse‑Leitfaden](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Excel‑Arbeitsmappe als Bild exportieren mit Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Pivot‑Tabelle Globalisierung & PDF‑Export in Java mit Aspose.Cells anpassen](/cells/de/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
+- [Wie man die Kompatibilität von Excel‑Pivot‑Tabellen mit Aspose.Cells für .NET verwaltet | Datenanalyse‑Leitfaden](/cells/de/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

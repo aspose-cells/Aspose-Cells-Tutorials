@@ -214,6 +214,6 @@ Bereit für die nächste Herausforderung? Versuchen Sie, mehrere MAP‑Aufrufe z
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Excel‑Arbeitsbuch als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Wie man ein Excel‑Arbeitsbuch ohne definierte Namen mit Aspose.Cells für .NET lädt](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Wie man ein Excel‑Arbeitsbuch lädt und Druckgrößen mit Aspose.Cells für .NET festlegt](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Wie man ein Excel‑Arbeitsbuch als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/de/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Wie man ein Excel‑Arbeitsbuch ohne definierte Namen mit Aspose.Cells für .NET lädt](/cells/de/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Wie man ein Excel‑Arbeitsbuch lädt und Druckgrößen mit Aspose.Cells für .NET festlegt](/cells/de/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Hur man skapar en arbetsbok, konverterar Excel till HTML och visar Excel-data
   på webben. Lär dig att fylla i kalkylbladet med data och aktivera lazy loading.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html
@@ -252,6 +252,6 @@ Prova, bryt och förbättra. Det är det bästa sättet att bemästra Excel‑ti
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/sv/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/sv/java/import-export/aspose-cells-java-export-excel-html5/)
+- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/sv/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

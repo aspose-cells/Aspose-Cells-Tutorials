@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: كيفية إنشاء GridJS بسهولة مع مثال كامل بلغة JavaScript، يغطي تكوين GridJS،
   إعداد الحاوية، وعملية العرض.
-draft: false
 keywords:
 - how to create gridjs
 - gridjs configuration
@@ -269,6 +269,6 @@ const config = {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Aspose.Cells for Java&#58; كيفية إنشاء وتنسيق دفاتر Excel بكفاءة](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [كيفية إنشاء ودمج دفاتر Excel باستخدام Aspose.Cells for Java | دليل كامل](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Aspose.Cells for Java&#58; كيفية إنشاء وتنسيق دفاتر Excel بكفاءة](/cells/ar/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/ar/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [كيفية إنشاء ودمج دفاتر Excel باستخدام Aspose.Cells for Java | دليل كامل](/cells/ar/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

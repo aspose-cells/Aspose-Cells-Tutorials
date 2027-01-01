@@ -309,6 +309,6 @@ Sample Numbers
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步说明。
 
-- [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/zh/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Save workbook as CSV in C# – Export Excel to CSV](/cells/zh/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)

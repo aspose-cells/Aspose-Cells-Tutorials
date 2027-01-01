@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Добавьте пользовательское контекстное меню в GridJs и экспортируйте таблицу
   в CSV с загрузкой CSV‑файла в виде Blob. Следуйте этому пошаговому руководству для
   полностью работающего примера.
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

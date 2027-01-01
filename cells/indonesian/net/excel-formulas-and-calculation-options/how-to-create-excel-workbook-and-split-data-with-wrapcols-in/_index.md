@@ -248,6 +248,6 @@ Bereksperimenlah dengan sumber array yang berbeda, jumlah kolom, dan rumus tamba
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menggunakan WRAPCOLS di C# – Membuat Workbook Excel dengan Fungsi Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Membuat Workbook Excel – Mengonversi Array ke Matriks dengan WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
-- [Membuat Workbook Excel C# – Panduan Langkah‑per‑Langkah](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
+- [Cara Menggunakan WRAPCOLS di C# – Membuat Workbook Excel dengan Fungsi Wrap](/cells/id/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Membuat Workbook Excel – Mengonversi Array ke Matriks dengan WRAPCOLS](/cells/id/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
+- [Membuat Workbook Excel C# – Panduan Langkah‑per‑Langkah](/cells/id/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)

@@ -229,6 +229,6 @@ Máte otázky nebo jste narazili na podivnou chybu při vkládání fontů? Zane
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Efektivní převod Excelu do HTML pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-- [Převod Excelu do HTML s vylepšenou prezentací pomocí Aspose.Cells v .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
-- [Převod Excelu do HTML pomocí Aspose.Cells Java: krok za krokem průvodce](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Efektivní převod Excelu do HTML pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/cs/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Převod Excelu do HTML s vylepšenou prezentací pomocí Aspose.Cells v .NET](/cells/cs/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
+- [Převod Excelu do HTML pomocí Aspose.Cells Java: krok za krokem průvodce](/cells/cs/java/workbook-operations/convert-excel-html-aspose-cells-java/)

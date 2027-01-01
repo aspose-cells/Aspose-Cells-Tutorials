@@ -216,6 +216,6 @@ Ab hier können Sie weiterführende Szenarien erkunden – z. B. die Stapelver
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to Open an Excel File Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [How to Open an Excel File Using Aspose.Cells for Java&#58; A Complete Guide](/cells/de/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/de/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/de/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

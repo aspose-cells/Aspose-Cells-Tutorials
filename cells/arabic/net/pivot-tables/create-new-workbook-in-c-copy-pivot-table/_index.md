@@ -251,6 +251,6 @@ namespace PivotCopyUtility
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء جدول محوري جديد برمجيًا في .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-- [كيفية تغيير مصدر بيانات الجدول المحوري باستخدام Aspose.Cells for .NET | دليل تحليل البيانات](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [كيفية إدارة توافق جداول محورية Excel مع Aspose.Cells for .NET | دليل تحليل البيانات](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [إنشاء جدول محوري جديد برمجيًا في .NET](/cells/ar/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [كيفية تغيير مصدر بيانات الجدول المحوري باستخدام Aspose.Cells for .NET | دليل تحليل البيانات](/cells/ar/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [كيفية إدارة توافق جداول محورية Excel مع Aspose.Cells for .NET | دليل تحليل البيانات](/cells/ar/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

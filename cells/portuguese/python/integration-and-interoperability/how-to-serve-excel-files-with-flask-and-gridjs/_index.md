@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Aprenda a servir Excel em um aplicativo web usando Flask. Este guia mostra
   como carregar uma planilha Excel e exibir o Excel na web com GridJs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -267,5 +267,5 @@ Feliz codificação, e aproveite transformar arquivos Excel estáticos em tabela
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como carregar e modificar arquivos Excel usando Aspose.Cells para .NET: Um guia abrangente](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-- [Como criar e exportar Excel para HTML usando Aspose.Cells Java | Guia de Operações de Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Como carregar e modificar arquivos Excel usando Aspose.Cells para .NET: Um guia abrangente](/cells/pt/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Como criar e exportar Excel para HTML usando Aspose.Cells Java | Guia de Operações de Workbook](/cells/pt/java/workbook-operations/aspose-cells-java-excel-html-export/)

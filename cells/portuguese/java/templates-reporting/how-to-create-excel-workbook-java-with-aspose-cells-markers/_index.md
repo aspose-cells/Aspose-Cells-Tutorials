@@ -226,6 +226,6 @@ Se a célula mostrar o texto bruto do marcador (`{{jsonArray:ArrayAsSingle}}`), 
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar e exportar Excel para HTML usando Aspose.Cells Java | Guia de Operações de Pasta de Trabalho](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Exportar Pasta de Trabalho Excel como Imagem usando Aspose.Cells para Java: Um Guia Passo a Passo](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Como criar e salvar uma Pasta de Trabalho Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Como criar e exportar Excel para HTML usando Aspose.Cells Java | Guia de Operações de Pasta de Trabalho](/cells/pt/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Exportar Pasta de Trabalho Excel como Imagem usando Aspose.Cells para Java: Um Guia Passo a Passo](/cells/pt/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Como criar e salvar uma Pasta de Trabalho Excel como SVG usando Aspose.Cells para Java](/cells/pt/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

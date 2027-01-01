@@ -201,6 +201,6 @@ Nu heb je **converted 1d to 2d** voor elke lengte, en je krijgt nog steeds dezel
 
 ## Gerelateerde tutorials
 
-- [Hoe Aspose.Cells voor .NET te gebruiken om celbereiken als gegevenslabels in grafieken weer te geven](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [Hoe Aspose.Cells voor .NET te gebruiken om rijen en kolommen in Excel te groeperen](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Hoe de Excel IF-functie te gebruiken](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Hoe Aspose.Cells voor .NET te gebruiken om celbereiken als gegevenslabels in grafieken weer te geven](/cells/nl/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [Hoe Aspose.Cells voor .NET te gebruiken om rijen en kolommen in Excel te groeperen](/cells/nl/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Hoe de Excel IF-functie te gebruiken](/cells/nl/java/basic-excel-functions/how-to-use-excel-if-function/)

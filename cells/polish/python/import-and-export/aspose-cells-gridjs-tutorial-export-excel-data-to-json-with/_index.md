@@ -257,6 +257,6 @@ Gotowy na kolejny krok? Spróbuj dodać sortowanie kolumn, własne renderery kom
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Importowanie danych JSON do Excela przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Ładowanie CSV i eksport do JSON przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-- [Eksport danych Excel przy użyciu Aspose.Cells .NET: Pełny przewodnik dla bezproblemowego eksportu danych](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
+- [Importowanie danych JSON do Excela przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/pl/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Ładowanie CSV i eksport do JSON przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/pl/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Eksport danych Excel przy użyciu Aspose.Cells .NET: Pełny przewodnik dla bezproblemowego eksportu danych](/cells/pl/net/import-export/export-excel-data-aspose-cells-net-guide/)

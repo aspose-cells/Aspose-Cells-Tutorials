@@ -279,6 +279,6 @@ Kísérletezz a beállításokkal, igazítsd a kódrészleteket a projektedhez, 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási módok felfedezésében saját projektjeidben.
 
-- [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Convert Excel Chart To Svg Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Convert Excel Chart To Svg Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/hu/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Convert Excel Chart To Svg Aspose Cells Net](/cells/hu/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Convert Excel Chart To Svg Aspose Cells Net](/cells/hu/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)

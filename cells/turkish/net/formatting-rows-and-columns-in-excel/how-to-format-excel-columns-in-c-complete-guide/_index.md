@@ -214,6 +214,6 @@ Sorularınız mı var ya da kendi stil ipuçlarınızı paylaşmak mı istiyorsu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells ile .NET'te DataTable'ı Excel'e Aktarma (Adım Adım Kılavuz)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Aspose.Cells .NET ile Excel Çalışma Kitapları Oluşturma ve Yapılandırma (Adım Adım Kılavuz)](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose.Cells ile .NET'te Excel Tabloları Oluşturma ve Stil Verme (Adım Adım Kılavuz)](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Aspose.Cells ile .NET'te DataTable'ı Excel'e Aktarma (Adım Adım Kılavuz)](/cells/tr/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Aspose.Cells .NET ile Excel Çalışma Kitapları Oluşturma ve Yapılandırma (Adım Adım Kılavuz)](/cells/tr/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose.Cells ile .NET'te Excel Tabloları Oluşturma ve Stil Verme (Adım Adım Kılavuz)](/cells/tr/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

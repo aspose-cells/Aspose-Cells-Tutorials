@@ -185,6 +185,6 @@ Workbook saved successfully.
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都包含完整的可运行代码示例和逐步解释。
 
-- [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [How to create array in Excel with C# – Step-by-Step Guide](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
-- [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Export Data to Excel: Populate a Template from an Array in C#](/cells/zh/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [How to create array in Excel with C# – Step-by-Step Guide](/cells/zh/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
+- [Processing Data Using Array Function in Excel](/cells/zh/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)

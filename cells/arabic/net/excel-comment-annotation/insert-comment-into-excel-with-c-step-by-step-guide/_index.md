@@ -293,6 +293,6 @@ using (var stream = new FileStream(outputPath, FileMode.Create, FileAccess.Write
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إضافة تعليق إلى Excel – كيفية تعبئة قالب Excel باستخدام العلامات الذكية في](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [كيفية إدراج صور في Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [كيفية إدراج صورة مرتبطة في Excel باستخدام Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [إضافة تعليق إلى Excel – كيفية تعبئة قالب Excel باستخدام العلامات الذكية في](/cells/ar/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [كيفية إدراج صور في Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/ar/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [كيفية إدراج صورة مرتبطة في Excel باستخدام Aspose.Cells .NET](/cells/ar/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

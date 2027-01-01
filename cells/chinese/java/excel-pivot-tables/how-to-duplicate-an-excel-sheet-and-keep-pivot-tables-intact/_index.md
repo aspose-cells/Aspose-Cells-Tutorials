@@ -194,6 +194,6 @@ System.out.println("Pivot cache ID: " + pt.getCacheIndex());
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 的其他功能，并在项目中探索替代实现方案。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何在 Java 中复制工作表并保留数据透视表](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
-- [如何在 Java 中复制数据透视表 – 完整 Aspose.Cells 指南](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [如何在 Java 中复制范围并保留数据透视表](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- 如何在 Java 中复制工作表并保留数据透视表
+- [如何在 Java 中复制数据透视表 – 完整 Aspose.Cells 指南](/cells/zh/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [如何在 Java 中复制范围并保留数据透视表](/cells/zh/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Aspose.Cells を使用して Java でワークシートを複製し、ピボットテーブルを保持し、ピボットを新しいブックにコピーし、シートからブックを作成する方法。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -175,6 +175,6 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for Java を使用した Excel のピボットテーブル作成方法：包括的ガイド](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Aspose.Cells for Java を使用した Excel ピボットテーブルソースの更新方法：包括的ガイド](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Aspose.Cells for Java を使用したピボットテーブルのスライサー実装方法：包括的ガイド](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Aspose.Cells for Java を使用した Excel のピボットテーブル作成方法：包括的ガイド](/cells/ja/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Aspose.Cells for Java を使用した Excel ピボットテーブルソースの更新方法：包括的ガイド](/cells/ja/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Aspose.Cells for Java を使用したピボットテーブルのスライサー実装方法：包括的ガイド](/cells/ja/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

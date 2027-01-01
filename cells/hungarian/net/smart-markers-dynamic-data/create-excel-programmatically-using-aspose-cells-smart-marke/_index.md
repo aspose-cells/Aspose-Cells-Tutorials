@@ -214,6 +214,6 @@ Próbáld ki, módosítsd az adatokat, adj hozzá több jelölőt, és nézd meg
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel feltöltése adatokkal Aspose.Cells és Smart Markers használatával](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Hogyan valósítsuk meg az Aspose.Cells Smart Markers-t C#-ban dinamikus Excel jelentéskészítéshez](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Dinamikus Excel jelentések generálása Aspose.Cells .NET Smart Markers használatával](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Excel feltöltése adatokkal Aspose.Cells és Smart Markers használatával](/cells/hu/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Hogyan valósítsuk meg az Aspose.Cells Smart Markers-t C#-ban dinamikus Excel jelentéskészítéshez](/cells/hu/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Dinamikus Excel jelentések generálása Aspose.Cells .NET Smart Markers használatával](/cells/hu/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)

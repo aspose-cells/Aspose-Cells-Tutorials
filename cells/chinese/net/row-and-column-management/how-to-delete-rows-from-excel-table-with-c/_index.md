@@ -218,6 +218,6 @@ class SheetRowDeletion
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并探索项目中的替代实现方式，每篇资源均提供完整的可运行代码示例和逐步说明。
 
-- [如何在 C# 中删除 Excel 行 – 保护表格标题](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
-- [使用 Aspose.Cells 删除 Excel 表格中的行并保留…](/cells/english/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
-- [加载 Excel 文件 C# – 如何删除行并移除特定行](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- 如何在 C# 中删除 Excel 行 – 保护表格标题
+- [使用 Aspose.Cells 删除 Excel 表格中的行并保留…](/cells/zh/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
+- [加载 Excel 文件 C# – 如何删除行并移除特定行](/cells/zh/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)

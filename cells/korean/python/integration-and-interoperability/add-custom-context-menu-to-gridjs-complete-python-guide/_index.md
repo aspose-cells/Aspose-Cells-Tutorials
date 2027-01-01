@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: GridJs에 사용자 정의 컨텍스트 메뉴를 추가하고 Excel 워크북을 로드하고 셀 값을 업데이트하며 맞춤법 검사를 활성화하고
   사용자 정의 명령을 등록하는 방법을 배웁니다.
-draft: false
 keywords:
 - add custom context menu
 - update cell value
@@ -285,6 +285,6 @@ def command(name):
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하므로 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Add Custom XML Parts with ID to Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
+- [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/ko/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Add Custom XML Parts with ID to Workbook](/cells/ko/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

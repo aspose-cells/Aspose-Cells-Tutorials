@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: GridJs में स्पेल चेक सक्षम करें और एक ही walkthrough में सिंटैक्स चेक
   कैसे सक्षम करें, स्पेल भाषा सेट करें, और क्लाइंट कॉन्फ़िगरेशन प्राप्त करें, यह सीखें।
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check

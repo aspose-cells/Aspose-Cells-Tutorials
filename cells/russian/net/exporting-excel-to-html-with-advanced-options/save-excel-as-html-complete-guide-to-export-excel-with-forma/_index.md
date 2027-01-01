@@ -270,6 +270,6 @@ for (int i = 0; i < wb.Worksheets.Count; i++)
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как экспортировать Excel в HTML с сеткой линий, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Экспорт Excel в HTML с сохранением стилей границ, используя Aspose.Cells для Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [Конвертация HTML в Excel с помощью Aspose.Cells .NET: Полное руководство](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Как экспортировать Excel в HTML с сеткой линий, используя Aspose.Cells для .NET](/cells/ru/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Экспорт Excel в HTML с сохранением стилей границ, используя Aspose.Cells для Java](/cells/ru/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Конвертация HTML в Excel с помощью Aspose.Cells .NET: Полное руководство](/cells/ru/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

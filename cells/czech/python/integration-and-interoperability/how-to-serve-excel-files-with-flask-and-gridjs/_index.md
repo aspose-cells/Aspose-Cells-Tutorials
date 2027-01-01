@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Naučte se, jak naservírovat Excel ve webové aplikaci pomocí Flasku. Tento
   průvodce ukazuje, jak načíst sešit Excel a zobrazit Excel na webu pomocí GridJs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -269,5 +269,5 @@ Dále prozkoumejte související témata, jako je **display excel web** v React 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s krok‑za‑krokem vysvětleními, aby vám pomohly zvládnout další API funkce a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [How to Load and Modify Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Load and Modify Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/cs/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/cs/java/workbook-operations/aspose-cells-java-excel-html-export/)

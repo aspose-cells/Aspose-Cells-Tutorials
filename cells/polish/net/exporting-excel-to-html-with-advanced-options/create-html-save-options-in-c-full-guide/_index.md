@@ -223,6 +223,6 @@ Gotowy na kolejny krok? Spróbuj wyeksportować skoroszyt zawierający wykresy l
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Prefiksowanie stylów elementów tabeli przy użyciu Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
-- [Ustaw domyślną czcionkę w konwersji Excel‑to‑HTML przy użyciu Aspose.Cells dla .NET \| Przewodnik po operacjach skoroszytu](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Eksportuj właściwości skoroszytu i arkusza Excel do HTML przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Prefiksowanie stylów elementów tabeli przy użyciu Html Save Options](/cells/pl/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
+- [Ustaw domyślną czcionkę w konwersji Excel‑to‑HTML przy użyciu Aspose.Cells dla .NET \| Przewodnik po operacjach skoroszytu](/cells/pl/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Eksportuj właściwości skoroszytu i arkusza Excel do HTML przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

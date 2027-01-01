@@ -265,6 +265,6 @@ Masz nietypowy problem? Dodaj komentarz, a wspólnie go rozwiążemy. Szczęśli
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wdrożyć walidację dat w .NET przy użyciu Aspose.Cells: Kompletny przewodnik](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Zmień system dat Excel na 1904 używając Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Efektywne konwertowanie Excel do PDF z niestandardowymi formatami dat przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Jak wdrożyć walidację dat w .NET przy użyciu Aspose.Cells: Kompletny przewodnik](/cells/pl/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Zmień system dat Excel na 1904 używając Aspose.Cells .NET](/cells/pl/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Efektywne konwertowanie Excel do PDF z niestandardowymi formatami dat przy użyciu Aspose.Cells dla Java](/cells/pl/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

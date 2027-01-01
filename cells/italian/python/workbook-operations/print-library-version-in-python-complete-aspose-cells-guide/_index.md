@@ -219,6 +219,6 @@ Hai altre domande sulla gestione delle versioni o su altre funzionalità di Aspo
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come recuperare la versione di Aspose.Cells in Java: Guida passo‑passo](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
-- [Come implementare un controllore di versione per Aspose.Cells in C# - Guida all'ottimizzazione delle prestazioni](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
-- [Come impostare la versione del documento Excel usando Aspose.Cells per Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Come recuperare la versione di Aspose.Cells in Java: Guida passo‑passo](/cells/it/java/getting-started/retrieve-aspose-cells-version-java-guide/)
+- [Come implementare un controllore di versione per Aspose.Cells in C# - Guida all'ottimizzazione delle prestazioni](/cells/it/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
+- [Come impostare la versione del documento Excel usando Aspose.Cells per Java](/cells/it/java/workbook-operations/set-excel-version-aspose-cells-java/)

@@ -278,6 +278,6 @@ Des questions ou envie de partager comment vous avez personnalisé le flux ? L
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment charger un classeur Excel sans noms définis avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Gestion efficace des fichiers Excel : charger des fichiers sans graphiques avec Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
-- [Comment charger un classeur Excel et définir les tailles d’imprimante avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Comment charger un classeur Excel sans noms définis avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Gestion efficace des fichiers Excel : charger des fichiers sans graphiques avec Aspose.Cells .NET](/cells/fr/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
+- [Comment charger un classeur Excel et définir les tailles d’imprimante avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

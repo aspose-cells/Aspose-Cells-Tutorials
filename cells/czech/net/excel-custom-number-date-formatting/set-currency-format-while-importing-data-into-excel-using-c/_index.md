@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: Nastavte formát měny v Excelu pomocí C# – naučte se, jak nastavit číselný
   formát a styl sloupců v Excelu během importu listu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -212,6 +212,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Excel soubor C# – stylovat buňky a nastavit formát měny](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
-- [Jak formátovat sloupce v Excelu v C# – kompletní průvodce](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
-- [Vytvořit Excel sešit C# – aplikovat formát měny a importovat DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Vytvořit Excel soubor C# – stylovat buňky a nastavit formát měny](/cells/cs/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
+- [Jak formátovat sloupce v Excelu v C# – kompletní průvodce](/cells/cs/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
+- [Vytvořit Excel sešit C# – aplikovat formát měny a importovat DataTable](/cells/cs/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)

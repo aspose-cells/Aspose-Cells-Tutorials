@@ -192,6 +192,6 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 다양한 구현 방법을 탐색할 수 있도록 도와줍니다.
 
-- [Aspose.Cells를 사용하여 한 워크북에서 다른 워크북으로 워크시트 복사](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Aspose.Cells for .NET을 이용한 워크북 내 시트 복사 – 단계별 가이드](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Aspose.Cells를 사용한 워크북 내 데이터 복사](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
+- [Aspose.Cells를 사용하여 한 워크북에서 다른 워크북으로 워크시트 복사](/cells/ko/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Aspose.Cells for .NET을 이용한 워크북 내 시트 복사 – 단계별 가이드](/cells/ko/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Aspose.Cells를 사용한 워크북 내 데이터 복사](/cells/ko/net/worksheet-value-operations/copy-data-within-workbook/)

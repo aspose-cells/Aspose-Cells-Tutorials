@@ -229,6 +229,6 @@ Next, you might explore:
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Új munkafüzet létrehozása – Hogyan másolj egy munkalapot pivot táblával](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Pivot tábla másolása és Excel exportálása PPTX-be az Aspose.Cells segítségével](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
-- [Új munkafüzet létrehozása C#‑ban – Pivot tábla másolása](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [Új munkafüzet létrehozása – Hogyan másolj egy munkalapot pivot táblával](/cells/hu/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Pivot tábla másolása és Excel exportálása PPTX-be az Aspose.Cells segítségével](/cells/hu/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
+- [Új munkafüzet létrehozása C#‑ban – Pivot tábla másolása](/cells/hu/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)

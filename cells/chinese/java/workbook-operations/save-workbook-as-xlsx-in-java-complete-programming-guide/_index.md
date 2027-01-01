@@ -248,6 +248,6 @@ public class ExcelSmartMarkerDemo {
 
 以下教程涵盖与本指南技术密切相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源都包含完整的可运行代码示例和逐步解释。
 
-- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/zh/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/zh/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Create Save Excel Workbook Aspose Cells Java](/cells/zh/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

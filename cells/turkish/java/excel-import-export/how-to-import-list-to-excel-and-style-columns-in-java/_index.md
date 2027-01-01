@@ -228,6 +228,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for Java ile Excel Veri Doğrulama Listesi Nasıl Oluşturulur: Adım Adım Kılavuz](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Aspose.Cells for Java Kullanarak Excel'e XML Veri Oluşturma ve İçe Aktarma](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-- [Aspose.Cells Java için Excel Veri İçe/Dışa Aktarım Öğreticileri](/cells/english/java/import-export/)
+- [Aspose.Cells for Java ile Excel Veri Doğrulama Listesi Nasıl Oluşturulur: Adım Adım Kılavuz](/cells/tr/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel'e XML Veri Oluşturma ve İçe Aktarma](/cells/tr/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [Aspose.Cells Java için Excel Veri İçe/Dışa Aktarım Öğreticileri](/cells/tr/java/import-export/)

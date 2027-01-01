@@ -223,6 +223,6 @@ Právě jsme **create excel workbook** od začátku, **apply custom number forma
 
 ## Související tutoriály
 
-- [Jak vytvořit a uložit Excel Workbook jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Jak vytvořit a uložit Excel Workbook jako ODS pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Vytvořit a uložit Excel Workbook Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Vytvořit a uložit Excel Workbook PDF Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

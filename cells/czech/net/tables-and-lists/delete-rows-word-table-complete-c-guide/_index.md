@@ -227,6 +227,6 @@ Jste připraveni na další výzvu? Zkuste přidat nový řádek s vypočtenými
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak odstranit řádky v Excelu pomocí Aspose.Cells pro Java | Průvodce a tutoriál](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Jak odstranit prázdné řádky v Excelu pomocí Aspose.Cells .NET pro čištění dat](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [Jak vložit a odstranit řádky v Excelu s Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Jak odstranit řádky v Excelu pomocí Aspose.Cells pro Java | Průvodce a tutoriál](/cells/cs/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Jak odstranit prázdné řádky v Excelu pomocí Aspose.Cells .NET pro čištění dat](/cells/cs/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Jak vložit a odstranit řádky v Excelu s Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)

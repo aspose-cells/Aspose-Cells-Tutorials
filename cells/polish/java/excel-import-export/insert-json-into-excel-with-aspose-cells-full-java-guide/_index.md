@@ -208,6 +208,6 @@ Now that you know how to **insert json into excel**, you might want to explore:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Import danych JSON do Excela przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Efektywne importowanie JSON do Excela przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Jak wstawiać wiersze do skoroszytów Excel przy użyciu Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Import danych JSON do Excela przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/pl/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Efektywne importowanie JSON do Excela przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/pl/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Jak wstawiać wiersze do skoroszytów Excel przy użyciu Aspose.Cells for Java](/cells/pl/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Utwórz przykład skoroszytu Excel w Pythonie, który pokazuje, jak używać
   funkcji lambda w Excelu, sumować wiersze za pomocą BYROW i automatyzować obliczenia
   w kilku krokach.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda
@@ -212,6 +212,6 @@ for r_idx, row in enumerate(matrix, start=1):
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Create Excel Workbook & Automate Reports with Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/pl/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Create Excel Workbook & Automate Reports with Aspose.Cells](/cells/pl/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/pl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

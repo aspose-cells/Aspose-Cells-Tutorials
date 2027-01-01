@@ -240,6 +240,6 @@ Tem perguntas ou quer compartilhar suas próprias histórias de aceleração? De
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Excel Formulas and Calculation Options](/cells/english/net/excel-formulas-and-calculation-options/)
-- [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
-- [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
+- [Excel Formulas and Calculation Options](/cells/pt/net/excel-formulas-and-calculation-options/)
+- [Excel Formulas And Calculation Options](/cells/pt/net/excel-formulas-and-calculation-options/)
+- [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/pt/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)

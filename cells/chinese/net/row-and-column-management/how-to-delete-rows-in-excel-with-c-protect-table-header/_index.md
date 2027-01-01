@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: 学习如何使用 C# 删除 Excel 中的行，同时保护表头，并在读取文件时跳过表头行。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -176,6 +176,6 @@ class ExcelRowDeletion
 
 以下教程涵盖了与本指南演示的技术密切相关的主题。每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for .NET 在 Excel 中插入和删除行：完整指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [如何使用 Aspose.Cells for .NET 保护 Excel 中的行：完整指南](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
-- [如何使用 Aspose.Cells .NET 删除 Excel 中的空行进行数据清理](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中插入和删除行：完整指南](/cells/zh/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [如何使用 Aspose.Cells for .NET 保护 Excel 中的行：完整指南](/cells/zh/net/security-protection/protect-rows-excel-aspose-cells-net/)
+- [如何使用 Aspose.Cells .NET 删除 Excel 中的空行进行数据清理](/cells/zh/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

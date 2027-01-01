@@ -283,6 +283,6 @@ Nyugodtan kísérletezzen egyéni munkalapokkal, feltételes formázással, vagy
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Markdown konvertálása Excel-be – Teljes C# útmutató](/cells/english/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
-- [Hogyan töltsünk be markdownot Excel-be – Teljes C# útmutató](/cells/english/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
-- [Hogyan töltsünk be markdownot Excel-be – Markdown fájl importálása Aspose.Cells-szel](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Markdown konvertálása Excel-be – Teljes C# útmutató](/cells/hu/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
+- [Hogyan töltsünk be markdownot Excel-be – Teljes C# útmutató](/cells/hu/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
+- [Hogyan töltsünk be markdownot Excel-be – Markdown fájl importálása Aspose.Cells-szel](/cells/hu/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)

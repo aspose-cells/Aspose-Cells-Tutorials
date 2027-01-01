@@ -230,6 +230,6 @@ Con este conocimiento, ahora puedes automatizar la generación de informes, anot
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Agregar imagen a un comentario de Excel con Aspose.Cells para Java: Guía completa](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Cómo agregar una línea de firma a una imagen en Excel usando Java y Aspose.Cells](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
-- [Cómo agregar texto HTML enriquecido en Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
+- [Agregar imagen a un comentario de Excel con Aspose.Cells para Java: Guía completa](/cells/es/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Cómo agregar una línea de firma a una imagen en Excel usando Java y Aspose.Cells](/cells/es/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
+- [Cómo agregar texto HTML enriquecido en Excel usando Aspose.Cells para Java: Guía completa](/cells/es/java/formatting/add-html-rich-text-excel-aspose-cells-java/)

@@ -195,5 +195,5 @@ Fühlen Sie sich frei, mit verschiedenen Quellbereichen, Spaltenzahlen und Ausga
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man WRAPCOLS in C# für Excel‑Arrays und das Speichern von Arbeitsmappen verwendet](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
-- [Wie man eine Excel‑Arbeitsmappe erstellt und Daten mit WRAPCOLS in C# aufteilt](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
+- [Wie man WRAPCOLS in C# für Excel‑Arrays und das Speichern von Arbeitsmappen verwendet](/cells/de/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
+- [Wie man eine Excel‑Arbeitsmappe erstellt und Daten mit WRAPCOLS in C# aufteilt](/cells/de/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)

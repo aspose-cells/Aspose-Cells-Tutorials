@@ -269,6 +269,6 @@ Prêt à automatiser votre flux de reporting ? Essayez de remplacer le fichier
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment convertir Excel en PowerPoint avec Aspose.Cells pour .NET : guide complet](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Comment exporter des graphiques Excel en PDF avec Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Exporter des cellules Excel en image avec Aspose.Cells .NET : guide étape par étape](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Comment convertir Excel en PowerPoint avec Aspose.Cells pour .NET : guide complet](/cells/fr/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Comment exporter des graphiques Excel en PDF avec Aspose.Cells pour .NET : guide étape par étape](/cells/fr/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Exporter des cellules Excel en image avec Aspose.Cells .NET : guide étape par étape](/cells/fr/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

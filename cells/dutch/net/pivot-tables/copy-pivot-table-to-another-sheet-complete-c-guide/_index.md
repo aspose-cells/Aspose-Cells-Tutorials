@@ -190,6 +190,6 @@ Voel je vrij om te experimenteren met verschillende bronbereiken, of combineer d
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-- [Access Pivot Table External Data Sources in .NET using Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
+- [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/nl/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/nl/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Access Pivot Table External Data Sources in .NET using Aspose.Cells](/cells/nl/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)

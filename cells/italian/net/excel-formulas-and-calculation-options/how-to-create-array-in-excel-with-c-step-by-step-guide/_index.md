@@ -223,6 +223,6 @@ Sentiti libero di sperimentare, modificare la formula o integrare questo snippet
 
 ## Cosa dovresti imparare dopo?
 
-- [Come creare intervalli denominati a livello di cartella di lavoro in Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Come creare e stilizzare intervalli denominati in Excel usando Aspose.Cells .NET | Guida passo‑passo](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-- [Come creare e usare intervalli di unione in Excel con Aspose.Cells .NET (Guida C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Come creare intervalli denominati a livello di cartella di lavoro in Excel usando Aspose.Cells .NET](/cells/it/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Come creare e stilizzare intervalli denominati in Excel usando Aspose.Cells .NET | Guida passo‑passo](/cells/it/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Come creare e usare intervalli di unione in Excel con Aspose.Cells .NET (Guida C#)](/cells/it/net/range-management/excel-union-range-aspose-cells-net/)

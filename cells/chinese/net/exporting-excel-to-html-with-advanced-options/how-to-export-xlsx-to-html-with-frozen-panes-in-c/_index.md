@@ -225,6 +225,6 @@ Export finished. HTML saved to: C:\Exports\frozen.html
 
 以下教程涵盖与本指南紧密相关的主题，基于本指南展示的技术。每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 C# 中导出 Excel 为 HTML – 保持冻结窗格](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [使用 Aspose.Cells for .NET 导出带网格线的 Excel 为 HTML](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 导出 Excel 为 HTML：完整指南](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [如何在 C# 中导出 Excel 为 HTML – 保持冻结窗格](/cells/zh/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [使用 Aspose.Cells for .NET 导出带网格线的 Excel 为 HTML](/cells/zh/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 导出 Excel 为 HTML：完整指南](/cells/zh/net/workbook-operations/export-excel-to-html-aspose-cells-net/)

@@ -232,6 +232,6 @@ Sinta‑se à vontade para experimentar diferentes endereços de intervalo, estr
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como copiar intervalo em Java – Copiar Tabela Dinâmica com Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-- [Como Copiar Tabela Dinâmica em Java – Guia Completo do Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Copiar Tabela Dinâmica Excel – Guia Passo a Passo Usando Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
+- [Como copiar intervalo em Java – Copiar Tabela Dinâmica com Aspose.Cells](/cells/pt/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Como Copiar Tabela Dinâmica em Java – Guia Completo do Aspose.Cells](/cells/pt/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Copiar Tabela Dinâmica Excel – Guia Passo a Passo Usando Java](/cells/pt/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)

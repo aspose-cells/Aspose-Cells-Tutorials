@@ -238,6 +238,6 @@ Anda sekarang tahu cara **convert Excel to PowerPoint** sambil secara tepat **se
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengatur Area Cetak di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Atur Area Cetak di Excel dan Ekspor ke PowerPoint – Panduan Langkah‑per‑Langkah](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Atur Area Cetak Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Cara Mengatur Area Cetak di Excel Menggunakan Aspose.Cells untuk .NET](/cells/id/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Atur Area Cetak di Excel dan Ekspor ke PowerPoint – Panduan Langkah‑per‑Langkah](/cells/id/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Atur Area Cetak Excel Aspose Cells Net](/cells/id/net/headers-footers/set-print-area-excel-aspose-cells-net/)

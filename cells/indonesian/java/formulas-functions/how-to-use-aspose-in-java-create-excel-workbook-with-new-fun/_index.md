@@ -223,6 +223,6 @@ Silakan ubah formula, tambahkan lebih banyak worksheet, atau gabungkan teknik in
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menggunakan Aspose Cells – Tutorial Mesin Excel untuk Java](/cells/english/java/calculation-engine/)
-- [Cara Membuat Fungsi Nilai Statis Kustom di Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-- [Aspose.Cells untuk Java&#58; Cara Membuat dan Memformat Workbook Excel secara Efisien](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Cara Menggunakan Aspose Cells – Tutorial Mesin Excel untuk Java](/cells/id/java/calculation-engine/)
+- [Cara Membuat Fungsi Nilai Statis Kustom di Aspose.Cells Java](/cells/id/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Aspose.Cells untuk Java&#58; Cara Membuat dan Memformat Workbook Excel secara Efisien](/cells/id/java/getting-started/aspose-cells-java-workbook-creation-guide/)

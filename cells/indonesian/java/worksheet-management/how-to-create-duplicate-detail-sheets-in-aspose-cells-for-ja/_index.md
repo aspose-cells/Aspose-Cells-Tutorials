@@ -203,6 +203,6 @@ Setiap ekstensi ini dibangun di atas alur kerja Smart Marker yang sama seperti y
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat & Akses Lembar Excel, Tambahkan Bookmark PDF Menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Buat & Akses Lembar Excel Tambah Bookmark PDF Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Buat & Akses Lembar Excel Tambah Bookmark PDF Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Buat & Akses Lembar Excel, Tambahkan Bookmark PDF Menggunakan Aspose.Cells untuk Java](/cells/id/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Buat & Akses Lembar Excel Tambah Bookmark PDF Aspose Cells Java](/cells/id/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Buat & Akses Lembar Excel Tambah Bookmark PDF Aspose Cells Java](/cells/id/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)

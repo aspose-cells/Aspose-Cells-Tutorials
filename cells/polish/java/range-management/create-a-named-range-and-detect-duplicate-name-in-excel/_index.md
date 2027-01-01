@@ -213,5 +213,5 @@ Miłego kodowania!
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Utwórz stylowany zakres nazwany Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Utwórz stylowany zakres nazwany Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Utwórz stylowany zakres nazwany Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Utwórz stylowany zakres nazwany Excel Aspose Cells Java](/cells/pl/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Utwórz stylowany zakres nazwany Excel Aspose Cells Java](/cells/pl/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)

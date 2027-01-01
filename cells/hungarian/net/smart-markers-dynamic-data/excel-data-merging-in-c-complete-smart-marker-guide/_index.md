@@ -268,6 +268,6 @@ Van kérdésed vagy egy bonyolult adatstruktúrával küzdesz? Hagyj megjegyzés
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel kitöltése beágyazott adatokkal Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Aspose.Cells Java: Excel munkafüzet kapcsolatok elsajátítása adatintegrációhoz és elemzéshez](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
-- [Hogyan valósíts meg egy névvel ellátott tartományt munkafüzet szinttel az Aspose.Cells Java-ban a fejlett Excel adatkezeléshez](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Excel kitöltése beágyazott adatokkal Aspose.Cells for Java használatával: Átfogó útmutató](/cells/hu/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Aspose.Cells Java: Excel munkafüzet kapcsolatok elsajátítása adatintegrációhoz és elemzéshez](/cells/hu/java/import-export/aspose-cells-java-excel-connections/)
+- [Hogyan valósíts meg egy névvel ellátott tartományt munkafüzet szinttel az Aspose.Cells Java-ban a fejlett Excel adatkezeléshez](/cells/hu/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

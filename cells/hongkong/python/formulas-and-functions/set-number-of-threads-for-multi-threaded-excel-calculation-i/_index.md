@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: 設定 Python 的執行緒數量以啟用多執行緒計算，提升 Excel 計算速度。學習快速載入 Excel 工作簿於 Python。
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

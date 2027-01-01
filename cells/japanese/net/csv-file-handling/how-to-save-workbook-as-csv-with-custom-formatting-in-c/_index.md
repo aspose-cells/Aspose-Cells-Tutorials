@@ -187,6 +187,6 @@ You now know how to **save workbook as CSV** with precise decimal handling, quot
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [ワークブックを CSV として保存 – Excel を CSV にエクスポートする完全ガイド（制御付き）](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
-- [C# でワークブックを CSV として保存 – Excel を CSV にエクスポート](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Aspose.Cells を使用して ASP.NET で Excel ワークブックを PDF として作成・保存](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [ワークブックを CSV として保存 – Excel を CSV にエクスポートする完全ガイド（制御付き）](/cells/ja/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
+- [C# でワークブックを CSV として保存 – Excel を CSV にエクスポート](/cells/ja/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Aspose.Cells を使用して ASP.NET で Excel ワークブックを PDF として作成・保存](/cells/ja/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

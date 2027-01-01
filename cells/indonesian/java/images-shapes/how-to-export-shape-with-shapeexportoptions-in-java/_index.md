@@ -247,6 +247,6 @@ Silakan bereksperimen dengan berbagai shape, format output, dan pengaturan resol
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menyesuaikan Margin Shape di Excel Menggunakan Aspose.Cells untuk Java](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
-- [Cara Menerapkan Pemformatan Shape 3D di Excel Menggunakan Aspose.Cells untuk Java](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
+- [Cara Menyesuaikan Margin Shape di Excel Menggunakan Aspose.Cells untuk Java](/cells/id/java/images-shapes/excel-aspose-cells-java-shape-margins/)
+- [Cara Menerapkan Pemformatan Shape 3D di Excel Menggunakan Aspose.Cells untuk Java](/cells/id/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Panduan Penyalinan Shape Workbook Aspose Cells Java](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)

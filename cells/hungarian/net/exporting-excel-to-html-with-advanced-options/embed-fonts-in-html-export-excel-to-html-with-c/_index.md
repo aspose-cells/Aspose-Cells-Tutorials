@@ -222,6 +222,6 @@ Boldog kódolást, és legyenek a táblázataid mindig pontosan úgy, ahogy elk�
 
 ## Kapcsolódó útmutatók
 
-- [Excel konvertálása HTML-re Java-val az Aspose.Cells használatával: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Excel exportálása HTML-re Aspose.Cells Java-val: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Excel konvertálása HTML-re eszköztippekkel az Aspose.Cells Java használatával: Átfogó útmutató](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Excel konvertálása HTML-re Java-val az Aspose.Cells használatával: Lépésről‑lépésre útmutató](/cells/hu/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Excel exportálása HTML-re Aspose.Cells Java-val: Lépésről‑lépésre útmutató](/cells/hu/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Excel konvertálása HTML-re eszköztippekkel az Aspose.Cells Java használatával: Átfogó útmutató](/cells/hu/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

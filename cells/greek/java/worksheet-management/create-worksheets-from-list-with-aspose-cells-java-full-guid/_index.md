@@ -287,6 +287,6 @@ public class DuplicateDetailSheetDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Βιβλίου Εργασίας Excel χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Δημιουργία και Προσαρμογή Βιβλίων Εργασίας Excel με Aspose.Cells Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-- [Απόκρυψη Φύλλων Εργασίας Excel με Aspose.Cells Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
+- [Δημιουργία Βιβλίου Εργασίας Excel χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Δημιουργία και Προσαρμογή Βιβλίων Εργασίας Excel με Aspose.Cells Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [Απόκρυψη Φύλλων Εργασίας Excel με Aspose.Cells Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)

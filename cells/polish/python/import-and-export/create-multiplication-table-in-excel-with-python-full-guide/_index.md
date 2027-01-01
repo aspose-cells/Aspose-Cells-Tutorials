@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Utwórz tabelę mnożenia w Excelu przy użyciu Pythona. Dowiedz się, jak
   używać lambda, jak używać makearray, wyświetlać tablicę Excela i odczytywać wartości
   z Excela w Pythonie w samouczku krok po kroku.
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda
@@ -197,6 +197,6 @@ Jeśli uznałeś ten przewodnik za przydatny, wystaw mu gwiazdkę na GitHubie, p
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak tworzyć i konfigurować skoroszyty Excel przy użyciu Aspose.Cells .NET: przewodnik krok po kroku](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Samouczek Aspose.Cells .NET: Jak łatwo tworzyć i modyfikować skoroszyty Excel](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
-- [Jak tworzyć i stylizować nazwane zakresy w Excelu przy użyciu Aspose.Cells .NET | przewodnik krok po kroku](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Jak tworzyć i konfigurować skoroszyty Excel przy użyciu Aspose.Cells .NET: przewodnik krok po kroku](/cells/pl/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Samouczek Aspose.Cells .NET: Jak łatwo tworzyć i modyfikować skoroszyty Excel](/cells/pl/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
+- [Jak tworzyć i stylizować nazwane zakresy w Excelu przy użyciu Aspose.Cells .NET | przewodnik krok po kroku](/cells/pl/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

@@ -259,6 +259,6 @@ En maîtrisant ce flux de travail, vous pouvez rationaliser n'importe quel pipel
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment charger le Markdown dans Excel – Importer un fichier Markdown avec Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
-- [Comment charger et enregistrer Excel en Markdown avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-- [Créer un classeur Excel avec Aspose.Cells en Java : guide étape par étape](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Comment charger le Markdown dans Excel – Importer un fichier Markdown avec Aspose.Cells](/cells/fr/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Comment charger et enregistrer Excel en Markdown avec Aspose.Cells pour Java](/cells/fr/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [Créer un classeur Excel avec Aspose.Cells en Java : guide étape par étape](/cells/fr/java/getting-started/create-excel-workbook-aspose-cells-java/)

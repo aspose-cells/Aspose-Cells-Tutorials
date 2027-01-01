@@ -310,6 +310,6 @@ Sample Numbers
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/ja/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/ja/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Save workbook as CSV in C# – Export Excel to CSV](/cells/ja/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)

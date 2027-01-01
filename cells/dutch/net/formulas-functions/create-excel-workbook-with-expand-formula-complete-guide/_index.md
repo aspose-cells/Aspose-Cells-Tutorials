@@ -226,6 +226,6 @@ Heb je vragen over randgevallen of bibliotheek‑specifieke eigenaardigheden? La
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een werkmap‑gebonden benoemd bereik te maken in Excel met Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Excel‑automatisering met Aspose.Cells .NET: Werkmap maken & externe koppelingen instellen](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Hoe een Excel‑werkmap te laden & printerformaten in te stellen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Hoe een werkmap‑gebonden benoemd bereik te maken in Excel met Aspose.Cells .NET](/cells/nl/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel‑automatisering met Aspose.Cells .NET: Werkmap maken & externe koppelingen instellen](/cells/nl/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Hoe een Excel‑werkmap te laden & printerformaten in te stellen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

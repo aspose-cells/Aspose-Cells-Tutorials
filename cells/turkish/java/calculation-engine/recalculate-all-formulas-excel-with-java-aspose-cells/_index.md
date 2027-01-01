@@ -244,6 +244,6 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Java ile Excel Formüllerini Hesapla: Aspose.Cells ile Optimize Et](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Java'da Excel Otomasyonu: Çalışma Kitaplarını Yükle ve Paylaşılan Formülleri Aspose.Cells ile Uygula](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
-- [Aspose.Cells for Java Kullanarak Excel'de Formülleri Algıla ve Bul](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
+- [Java ile Excel Formüllerini Hesapla: Aspose.Cells ile Optimize Et](/cells/tr/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Java'da Excel Otomasyonu: Çalışma Kitaplarını Yükle ve Paylaşılan Formülleri Aspose.Cells ile Uygula](/cells/tr/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
+- [Aspose.Cells for Java Kullanarak Excel'de Formülleri Algıla ve Bul](/cells/tr/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)

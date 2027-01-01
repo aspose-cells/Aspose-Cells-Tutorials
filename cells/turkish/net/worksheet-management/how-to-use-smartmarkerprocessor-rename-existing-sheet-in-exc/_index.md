@@ -280,6 +280,6 @@ Kodlamaktan keyif alın ve Excel dosyalarınız her zaman düzenli kalsın!
 
 Denemekten çekinmeyin—belki her çalıştırmada otomatik olarak bir sürüm numarası ekleyen bir “Report_2024_Q1” sayfası oluşturursunuz. Olasılıklar sonsuzdur ve artık **mevcut sayfayı yeniden adlandırma** otomasyonu için sağlam bir temele sahipsiniz.
 
-- [Aspose.Cells for .NET ile Excel Sayfalarını Birleştirme ve Yeniden Adlandırma: Adım Adım Kılavuz](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Aspose.Cells ile .NET'te Excel Sayfa ID'lerini Değiştirme: Kapsamlı Rehber](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
-- [Aspose.Cells for .NET ile Excel'de Satır ve Sütunları Gruplama](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Sayfalarını Birleştirme ve Yeniden Adlandırma: Adım Adım Kılavuz](/cells/tr/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Aspose.Cells ile .NET'te Excel Sayfa ID'lerini Değiştirme: Kapsamlı Rehber](/cells/tr/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
+- [Aspose.Cells for .NET ile Excel'de Satır ve Sütunları Gruplama](/cells/tr/net/data-analysis/excel-grouping-aspose-cells-net/)

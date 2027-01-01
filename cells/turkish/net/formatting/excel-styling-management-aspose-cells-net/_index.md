@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel'de stiller oluşturmayı ve uygulamayı öğrenin. Hem yeni başlayanlar hem de ileri düzey kullanıcılar için tasarlanmış bu ayrıntılı kılavuzla dosya dizinlerini verimli bir şekilde yönetin."
 "title": "Aspose.Cells for .NET ile Excel Stili ve Yönetiminde Ustalaşma Kapsamlı Bir Kılavuz"

@@ -275,6 +275,6 @@ namespace ExcelReaderDemo
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하거나 대체 구현 방식을 탐구할 수 있도록 구성되었습니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 적용하기에 좋습니다.
 
-- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Efficient Excel File Handling: Load Files Without Charts Using Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
-- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/ko/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Efficient Excel File Handling: Load Files Without Charts Using Aspose.Cells .NET](/cells/ko/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
+- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/ko/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

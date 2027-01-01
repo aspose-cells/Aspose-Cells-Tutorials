@@ -205,6 +205,6 @@ catch (Exception ex)
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να μετατρέψετε το Excel σε PowerPoint χρησιμοποιώντας το Aspose.Cells for .NET: Ένας πλήρης οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Πώς να προσθέσετε και να προσπελάσετε πλαίσια κειμένου στο Excel χρησιμοποιώντας το Aspose.Cells .NET | Οδηγός βήμα προς βήμα](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Πώς να μετατρέψετε φύλλα Excel σε εικόνες χρησιμοποιώντας το Aspose.Cells .NET (Οδηγός βήμα προς βήμα)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Πώς να μετατρέψετε το Excel σε PowerPoint χρησιμοποιώντας το Aspose.Cells for .NET: Ένας πλήρης οδηγός](/cells/el/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Πώς να προσθέσετε και να προσπελάσετε πλαίσια κειμένου στο Excel χρησιμοποιώντας το Aspose.Cells .NET | Οδηγός βήμα προς βήμα](/cells/el/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Πώς να μετατρέψετε φύλλα Excel σε εικόνες χρησιμοποιώντας το Aspose.Cells .NET (Οδηγός βήμα προς βήμα)](/cells/el/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

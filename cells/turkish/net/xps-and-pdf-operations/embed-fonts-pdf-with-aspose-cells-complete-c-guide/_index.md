@@ -227,6 +227,6 @@ Her şeyi bir araya getirerek, hemen bir console uygulamasına ekleyip çalışt
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET ile Özel Yazı Tipleri Kullanarak Excel Çalışma Kitabını PDF Olarak Kaydet](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Grafiklerini PDF'e Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Dilimleyicilerini PDF'e Dışa Aktarma](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Özel Yazı Tipleri Kullanarak Excel Çalışma Kitabını PDF Olarak Kaydet](/cells/tr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Grafiklerini PDF'e Dışa Aktarma: Adım Adım Kılavuz](/cells/tr/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Dilimleyicilerini PDF'e Dışa Aktarma](/cells/tr/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

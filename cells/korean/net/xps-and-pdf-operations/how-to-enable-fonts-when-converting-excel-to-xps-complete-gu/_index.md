@@ -184,6 +184,6 @@ CI 파이프라인의 일부로 이 검증을 실행하면 **글꼴을 활성화
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색할 수 있습니다.
 
-- [Aspose.Cells for .NET을 사용하여 Excel에서 글꼴 스타일 설정하기 (단계별 가이드)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Aspose.Cells for .NET을 사용하여 Excel 파일에서 글꼴 추출하기](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Aspose.Cells .NET을 사용하여 Excel 시트를 이미지로 변환하기 (단계별 가이드)]( /cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET을 사용하여 Excel에서 글꼴 스타일 설정하기 (단계별 가이드)](/cells/ko/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Aspose.Cells for .NET을 사용하여 Excel 파일에서 글꼴 추출하기](/cells/ko/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Aspose.Cells .NET을 사용하여 Excel 시트를 이미지로 변환하기 (단계별 가이드)](/cells/ko/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

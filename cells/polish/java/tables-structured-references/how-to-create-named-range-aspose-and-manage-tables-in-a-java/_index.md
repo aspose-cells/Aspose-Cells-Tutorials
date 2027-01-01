@@ -186,6 +186,6 @@ Następnie, zapoznaj się z powiązanymi tematami, takimi jak:
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i badać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zaimplementować Named Range z zakresem skoroszytu w Aspose.Cells Java dla lepszego zarządzania danymi Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Utwórz stylowany Named Range Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Jak zaimplementować Named Range z zakresem skoroszytu w Aspose.Cells Java dla lepszego zarządzania danymi Excel](/cells/pl/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Utwórz stylowany Named Range Excel Aspose Cells Java](/cells/pl/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells dla Java](/cells/pl/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

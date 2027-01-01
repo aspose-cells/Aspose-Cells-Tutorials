@@ -138,6 +138,6 @@ Lorsque `EmbedFonts` est `true`, Aspose.Cells convertit chaque police TrueType/O
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment utiliser WRAPCOLS en C# – Créer un classeur Excel avec des fonctions de wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Comment incorporer des polices dans le HTML – Convertir Excel en HTML avec C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
-- [Comment convertir des fichiers Excel en HTML avec Aspose.Cells pour .NET : Masquer le contenu superposé](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Comment utiliser WRAPCOLS en C# – Créer un classeur Excel avec des fonctions de wrap](/cells/fr/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Comment incorporer des polices dans le HTML – Convertir Excel en HTML avec C#](/cells/fr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
+- [Comment convertir des fichiers Excel en HTML avec Aspose.Cells pour .NET : Masquer le contenu superposé](/cells/fr/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

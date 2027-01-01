@@ -304,6 +304,6 @@ Vad kan du utforska härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man importerar DataTable till Excel med Aspose.Cells för .NET (Steg‑för‑steg‑guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Exportera Excel‑data till DataTable med Aspose.Cells för .NET&#58; En komplett guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
-- [Exportera HTML‑strängar från Excel till DataTable med Aspose.Cells för .NET&#58; En steg‑för‑steg‑guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Hur man importerar DataTable till Excel med Aspose.Cells för .NET (Steg‑för‑steg‑guide)](/cells/sv/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Exportera Excel‑data till DataTable med Aspose.Cells för .NET&#58; En komplett guide](/cells/sv/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
+- [Exportera HTML‑strängar från Excel till DataTable med Aspose.Cells för .NET&#58; En steg‑för‑steg‑guide](/cells/sv/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: สร้างเวิร์กบุ๊ก Excel ด้วย Python พร้อมโค้ดสำหรับตั้งค่าสีพื้นหลังของเซลล์,
   ตั้งสไตล์ของเซลล์โดยโปรแกรม, และเพิ่มการจัดรูปแบบตามเงื่อนไขใน Python เพื่อไฮไลต์วันที่วันนี้
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -340,6 +340,6 @@ class ConditionalFormatting:
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [การทำอัตโนมัติ Excel ด้วย Aspose.Cells .NET: สร้าง Workbook & ตั้งค่า External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [เชี่ยวชาญการจัดรูปแบบเซลล์ Excel และการจัดการ Workbook ด้วย Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [การทำอัตโนมัติ Excel: สร้าง Workbook และเพิ่ม ListBox ด้วย Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [การทำอัตโนมัติ Excel ด้วย Aspose.Cells .NET: สร้าง Workbook & ตั้งค่า External Links](/cells/th/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [เชี่ยวชาญการจัดรูปแบบเซลล์ Excel และการจัดการ Workbook ด้วย Aspose.Cells for .NET](/cells/th/net/formatting/excel-formatting-aspose-cells-net/)
+- [การทำอัตโนมัติ Excel: สร้าง Workbook และเพิ่ม ListBox ด้วย Aspose.Cells for .NET](/cells/th/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Naučte se, jak získat adresu vybrané buňky, aktualizovat hodnotu buňky
   v gridu a načíst hodnotu vstupu pomocí JavaScriptu s GridJs. Krok za krokem kód
   a tipy.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value
@@ -291,6 +291,6 @@ Níže je celý kód, který můžete zkopírovat do jediného HTML souboru. Ote
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Získat adresu, počet buněk a offset pro celý Excel rozsah](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Získat adresu, počet buněk a offset pro celý Excel rozsah](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Získat adresu, počet buněk a offset pro celý Excel rozsah](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Získat adresu, počet buněk a offset pro celý Excel rozsah](/cells/cs/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Získat adresu, počet buněk a offset pro celý Excel rozsah](/cells/cs/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Získat adresu, počet buněk a offset pro celý Excel rozsah](/cells/cs/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

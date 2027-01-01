@@ -216,6 +216,6 @@ Heb je vragen of wil je je eigen styling‑trucs delen? Laat een reactie achter 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe DataTable importeren in Excel met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Hoe Excel‑werkboeken maken en configureren met Aspose.Cells .NET: Een stap‑voor‑stap gids](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Hoe Excel‑tabellen maken en stijlen met Aspose.Cells voor .NET | Stap‑voor‑stap gids](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Hoe DataTable importeren in Excel met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/nl/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Hoe Excel‑werkboeken maken en configureren met Aspose.Cells .NET: Een stap‑voor‑stap gids](/cells/nl/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Hoe Excel‑tabellen maken en stijlen met Aspose.Cells voor .NET | Stap‑voor‑stap gids](/cells/nl/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

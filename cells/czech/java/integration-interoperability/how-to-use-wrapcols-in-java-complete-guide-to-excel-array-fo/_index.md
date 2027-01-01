@@ -216,6 +216,6 @@ Probrali jsme **how to use WRAPCOLS** v Javě, ukázali vám, jak **apply array 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Aspose.Cells for Java: Jak efektivně vytvářet a formátovat Excel sešity](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [Jak vytvořit seznam pro ověření dat v Excelu s Aspose.Cells for Java: Průvodce krok za krokem](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Jak použít styly na buňky v Excelu pomocí Aspose.Cells for Java – Kompletní průvodce](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Aspose.Cells for Java: Jak efektivně vytvářet a formátovat Excel sešity](/cells/cs/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Jak vytvořit seznam pro ověření dat v Excelu s Aspose.Cells for Java: Průvodce krok za krokem](/cells/cs/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Jak použít styly na buňky v Excelu pomocí Aspose.Cells for Java – Kompletní průvodce](/cells/cs/java/formatting/apply-styles-excel-aspose-cells-java/)

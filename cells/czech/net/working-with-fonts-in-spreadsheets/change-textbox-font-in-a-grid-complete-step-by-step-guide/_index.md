@@ -285,6 +285,6 @@ Máte další výzvu ve stylování? Zanechte komentář a pojďme ji společně
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak změnit barvu písma v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-- [Změna barvy písma Aspose Cells Java tutoriál](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-- [Změna barvy písma Aspose Cells Java tutoriál](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Jak změnit barvu písma v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Změna barvy písma Aspose Cells Java tutoriál](/cells/cs/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Změna barvy písma Aspose Cells Java tutoriál](/cells/cs/java/formatting/change-font-color-aspose-cells-java-tutorial/)

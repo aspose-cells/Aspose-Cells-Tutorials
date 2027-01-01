@@ -260,6 +260,6 @@ Chúc lập trình vui vẻ, và hy vọng các tệp Excel của bạn luôn đ
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Cách Gộp và Đổi Tên Các Sheet Excel Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Cách Thay Đổi ID Sheet Excel trong .NET Sử Dụng Aspose.Cells: Hướng Dẫn Toàn Diện](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
-- [Cách Sử Dụng Aspose.Cells cho .NET để Nhóm Các Hàng và Cột trong Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Cách Gộp và Đổi Tên Các Sheet Excel Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/vi/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Cách Thay Đổi ID Sheet Excel trong .NET Sử Dụng Aspose.Cells: Hướng Dẫn Toàn Diện](/cells/vi/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
+- [Cách Sử Dụng Aspose.Cells cho .NET để Nhóm Các Hàng và Cột trong Excel](/cells/vi/net/data-analysis/excel-grouping-aspose-cells-net/)

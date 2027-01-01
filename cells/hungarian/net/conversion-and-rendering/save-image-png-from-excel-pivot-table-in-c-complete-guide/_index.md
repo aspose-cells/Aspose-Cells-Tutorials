@@ -238,6 +238,6 @@ Mindezek az ötletek ugyanazokat az alaplépéseket tartalmazzák – **read xls
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Hogyan kezeljük az Excel pivot tábla kompatibilitását az Aspose.Cells for .NET‑el | Adat elemzési útmutató](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Hogyan mentsünk le egy Excel fájl konkrét oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Excel konvertálása PNG‑re az Aspose.Cells for Java segítségével: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Hogyan kezeljük az Excel pivot tábla kompatibilitását az Aspose.Cells for .NET‑el | Adat elemzési útmutató](/cells/hu/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Hogyan mentsünk le egy Excel fájl konkrét oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Excel konvertálása PNG‑re az Aspose.Cells for Java segítségével: Lépésről‑lépésre útmutató](/cells/hu/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)

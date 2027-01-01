@@ -152,6 +152,6 @@ Gotowy, aby odkrywać dalej? Spróbuj dodać nagłówki/stopki, osadzić obrazy 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wyeksportować PDF z Excela – Kompletny przewodnik po zapisywaniu skoroszytu jako PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-- [Jak ustawić opcje PDF w C# – Eksport Excel do PDF z pełną kontrolą](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
-- [Zapisz skoroszyt jako PDF w C# – Eksport Excel do PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [Jak wyeksportować PDF z Excela – Kompletny przewodnik po zapisywaniu skoroszytu jako PDF](/cells/pl/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Jak ustawić opcje PDF w C# – Eksport Excel do PDF z pełną kontrolą](/cells/pl/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
+- [Zapisz skoroszyt jako PDF w C# – Eksport Excel do PDF/A‑3b](/cells/pl/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

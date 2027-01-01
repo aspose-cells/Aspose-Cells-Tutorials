@@ -216,6 +216,6 @@ processor.Process(ws, data, new SmartMarkerOptions {
 
 ## 次に学ぶべきこと
 
-- [Aspose.Cells と SmartMarkers を使用した Excel へのデータ埋め込み](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Aspose.Cells for .NET で Excel セルにデータを埋め込むステップバイステップガイド](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Aspose.Cells for .NET を使った Excel データエクスポート自動化ガイド](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Aspose.Cells と SmartMarkers を使用した Excel へのデータ埋め込み](/cells/ja/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Aspose.Cells for .NET で Excel セルにデータを埋め込むステップバイステップガイド](/cells/ja/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
+- [Aspose.Cells for .NET を使った Excel データエクスポート自動化ガイド](/cells/ja/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)

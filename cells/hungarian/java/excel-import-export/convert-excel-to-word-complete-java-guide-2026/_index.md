@@ -314,6 +314,6 @@ Próbáld ki, kísérletezz a opcionális beállításokkal, és tedd a konverzi
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak ehhez a témához, és a bemutatott technikákra építenek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is felfedezhess.
 
-- [Hogyan konvertáljunk Excelt PDF‑be Java‑ban az Aspose.Cells használatával: Lépés‑ről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Excel munkalap konvertálása JPEG‑re Java‑ban az Aspose.Cells segítségével: Lépés‑ről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
-- [Excel konvertálása HTML‑re az Aspose.Cells Java‑val: Lépés‑ről‑lépésre útmutató](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Hogyan konvertáljunk Excelt PDF‑be Java‑ban az Aspose.Cells használatával: Lépés‑ről‑lépésre útmutató](/cells/hu/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Excel munkalap konvertálása JPEG‑re Java‑ban az Aspose.Cells segítségével: Lépés‑ről‑lépésre útmutató](/cells/hu/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
+- [Excel konvertálása HTML‑re az Aspose.Cells Java‑val: Lépés‑ről‑lépésre útmutató](/cells/hu/java/workbook-operations/excel-to-html-aspose-cells-java/)

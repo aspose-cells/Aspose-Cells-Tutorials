@@ -227,6 +227,6 @@ Känn dig fri att experimentera med olika områden, flera arbetsblad eller anpas
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man ställer in utskriftsområdet i Excel och exporterar till PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
-- [Konvertera Excel till PowerPoint och ställ in utskriftsområde](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
-- [Ställ in utskriftsområde i Excel och exportera till PowerPoint – steg‑för‑steg‑guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Hur man ställer in utskriftsområdet i Excel och exporterar till PowerPoint](/cells/sv/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
+- [Konvertera Excel till PowerPoint och ställ in utskriftsområde](/cells/sv/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
+- [Ställ in utskriftsområde i Excel och exportera till PowerPoint – steg‑för‑steg‑guide](/cells/sv/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)

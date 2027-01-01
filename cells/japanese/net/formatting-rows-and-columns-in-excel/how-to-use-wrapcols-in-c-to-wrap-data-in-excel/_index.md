@@ -192,5 +192,5 @@ for (int row = 0; row < 3; row++)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C#でWRAPCOLSを使用してExcel配列とワークブック保存を行う方法](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
-- [C#でWRAPCOLSを使用してExcelワークブックを作成し、データを分割する方法](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
+- [C#でWRAPCOLSを使用してExcel配列とワークブック保存を行う方法](/cells/ja/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
+- [C#でWRAPCOLSを使用してExcelワークブックを作成し、データを分割する方法](/cells/ja/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)

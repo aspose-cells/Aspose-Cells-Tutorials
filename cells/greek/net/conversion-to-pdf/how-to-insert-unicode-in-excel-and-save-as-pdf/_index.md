@@ -208,6 +208,6 @@ A: Χρησιμοποιήστε ξανά το `PdfSaveOptions` και ορίστ
 
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
-- [Δημιουργία και Αποθήκευση Βιβλίου Εργασίας Excel ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Αποθήκευση Βιβλίου Εργασίας Excel ως PDF με Προσαρμοσμένες Γραμματοσειρές χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Πώς να Εξάγετε Διαγράμματα Excel σε PDF Χρησιμοποιώντας Aspose.Cells για .NET&#58; Οδηγός Βήμα‑Βήμα](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Δημιουργία και Αποθήκευση Βιβλίου Εργασίας Excel ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/el/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Αποθήκευση Βιβλίου Εργασίας Excel ως PDF με Προσαρμοσμένες Γραμματοσειρές χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Πώς να Εξάγετε Διαγράμματα Excel σε PDF Χρησιμοποιώντας Aspose.Cells για .NET&#58; Οδηγός Βήμα‑Βήμα](/cells/el/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)

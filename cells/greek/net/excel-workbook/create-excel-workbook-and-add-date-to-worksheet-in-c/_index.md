@@ -220,6 +220,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Βιβλίου Εργασίας Excel C# – Προσθήκη Σχολίου & Αποθήκευση ως XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Δημιουργία Νέου Βιβλίου Εργασίας σε C# – Προσθήκη Τύπου και Αποθήκευση Αρχείου Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Δημιουργία Βιβλίου Εργασίας Excel – Αναδίπλωση Στηλών και Αποθήκευση ως XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
+- [Δημιουργία Βιβλίου Εργασίας Excel C# – Προσθήκη Σχολίου & Αποθήκευση ως XLSX](/cells/el/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Δημιουργία Νέου Βιβλίου Εργασίας σε C# – Προσθήκη Τύπου και Αποθήκευση Αρχείου Excel](/cells/el/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Δημιουργία Βιβλίου Εργασίας Excel – Αναδίπλωση Στηλών και Αποθήκευση ως XLSX](/cells/el/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)

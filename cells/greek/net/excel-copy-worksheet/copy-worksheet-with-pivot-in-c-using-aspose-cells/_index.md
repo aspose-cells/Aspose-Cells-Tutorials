@@ -240,6 +240,6 @@ Copy completed. Open the file to verify the pivot table.
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Νέου Βιβλίου Εργασίας Excel – Αντιγραφή & Διπλασιασμός Πίνακα Pivot](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Αντιγραφή Φύλλου Εργασίας από Ένα Βιβλίο σε Άλλο χρησιμοποιώντας Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Πώς να Αντιγράψετε Πίνακα Pivot σε C# – Μετατροπή Excel σε PPTX, Αντιγραφή Περιοχής & Δημιουργία Πλαισίου Κειμένου](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Δημιουργία Νέου Βιβλίου Εργασίας Excel – Αντιγραφή & Διπλασιασμός Πίνακα Pivot](/cells/el/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Αντιγραφή Φύλλου Εργασίας από Ένα Βιβλίο σε Άλλο χρησιμοποιώντας Aspose.Cells](/cells/el/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Πώς να Αντιγράψετε Πίνακα Pivot σε C# – Μετατροπή Excel σε PPTX, Αντιγραφή Περιοχής & Δημιουργία Πλαισίου Κειμένου](/cells/el/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

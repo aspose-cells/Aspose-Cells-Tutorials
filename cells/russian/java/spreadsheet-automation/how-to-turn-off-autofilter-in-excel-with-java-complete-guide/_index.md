@@ -237,6 +237,6 @@ Workbook largeWb = new Workbook(inputPath, opts);
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как эффективно фильтровать данные при загрузке Excel книг с помощью Aspose.Cells в Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Как загружать Excel файлы без диаграмм с помощью Aspose.Cells для Java&#58; Полное руководство](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Как загрузить и сохранить Excel как CSV с помощью Aspose.Cells для Java&#58; Полное руководство](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Как эффективно фильтровать данные при загрузке Excel книг с помощью Aspose.Cells в Java](/cells/ru/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Как загружать Excel файлы без диаграмм с помощью Aspose.Cells для Java&#58; Полное руководство](/cells/ru/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Как загрузить и сохранить Excel как CSV с помощью Aspose.Cells для Java&#58; Полное руководство](/cells/ru/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

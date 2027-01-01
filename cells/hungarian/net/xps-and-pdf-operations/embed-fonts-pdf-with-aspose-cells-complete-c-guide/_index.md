@@ -227,6 +227,6 @@ Mindent összevonva, itt a teljes program, amelyet beilleszthetsz egy konzolos a
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzet mentése PDF-be egyedi betűtípusokkal az Aspose.Cells for .NET segítségével](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Excel diagramok exportálása PDF-be az Aspose.Cells for .NET segítségével: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Excel szeletelők exportálása PDF-be az Aspose.Cells for .NET segítségével](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [Excel munkafüzet mentése PDF-be egyedi betűtípusokkal az Aspose.Cells for .NET segítségével](/cells/hu/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Excel diagramok exportálása PDF-be az Aspose.Cells for .NET segítségével: Lépésről‑lépésre útmutató](/cells/hu/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Excel szeletelők exportálása PDF-be az Aspose.Cells for .NET segítségével](/cells/hu/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

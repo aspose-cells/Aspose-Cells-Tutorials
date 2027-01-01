@@ -214,6 +214,6 @@ Bir sonraki zorluğa hazır mısınız? Birden fazla MAP çağrısını zincirle
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları ele alır. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir, böylece ek API özelliklerini kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme Aspose.Cells for .NET Kullanarak](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Tanımlı İsimler Olmadan Excel Çalışma Kitabı Yükleme Aspose.Cells for .NET Kullanarak](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Excel Çalışma Kitabı Yükleme ve Yazıcı Boyutlarını Ayarlama Aspose.Cells for .NET Kullanarak](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme Aspose.Cells for .NET Kullanarak](/cells/tr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Tanımlı İsimler Olmadan Excel Çalışma Kitabı Yükleme Aspose.Cells for .NET Kullanarak](/cells/tr/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Excel Çalışma Kitabı Yükleme ve Yazıcı Boyutlarını Ayarlama Aspose.Cells for .NET Kullanarak](/cells/tr/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

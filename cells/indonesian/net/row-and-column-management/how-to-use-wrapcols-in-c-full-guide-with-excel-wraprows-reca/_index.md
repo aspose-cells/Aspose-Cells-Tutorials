@@ -276,6 +276,6 @@ Silakan ubah contoh, tambahkan gaya, atau integrasikan ke dalam pipeline otomati
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menggunakan Aspose.Cells untuk .NET untuk Mengelompokkan Baris dan Kolom di Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Cara Menyembunyikan Baris dan Kolom di Excel Menggunakan Aspose.Cells .NET: Panduan Komprehensif](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
-- [Cara Membuat dan Mengonfigurasi Workbook Excel dengan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Cara Menggunakan Aspose.Cells untuk .NET untuk Mengelompokkan Baris dan Kolom di Excel](/cells/id/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Cara Menyembunyikan Baris dan Kolom di Excel Menggunakan Aspose.Cells .NET: Panduan Komprehensif](/cells/id/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
+- [Cara Membuat dan Mengonfigurasi Workbook Excel dengan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/id/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

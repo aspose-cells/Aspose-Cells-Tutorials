@@ -231,6 +231,6 @@ System.out.println("Rounded value: " + testCell.getDoubleValue());
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как открыть файл Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [Как добавить листы в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-- [Как загрузить и сохранить Excel как CSV с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Как открыть файл Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [Как добавить листы в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Как загрузить и сохранить Excel как CSV с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

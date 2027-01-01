@@ -187,6 +187,6 @@ System.out.println("Workbook saved to: " + outputPath);
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Εισαγωγή προσαρμοσμένων αντικειμένων σε συγχωνευμένα κελιά Excel χρησιμοποιώντας Aspose.Cells for Java: Αναλυτικός Οδηγός](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
-- [Εισαγωγή δεδομένων ArrayList σε Excel με Aspose.Cells for Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
-- [Tutorials για εισαγωγή και εξαγωγή δεδομένων Excel με Aspose.Cells Java](/cells/english/java/import-export/)
+- [Εισαγωγή προσαρμοσμένων αντικειμένων σε συγχωνευμένα κελιά Excel χρησιμοποιώντας Aspose.Cells for Java: Αναλυτικός Οδηγός](/cells/el/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
+- [Εισαγωγή δεδομένων ArrayList σε Excel με Aspose.Cells for Java](/cells/el/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
+- [Tutorials για εισαγωγή και εξαγωγή δεδομένων Excel με Aspose.Cells Java](/cells/el/java/import-export/)

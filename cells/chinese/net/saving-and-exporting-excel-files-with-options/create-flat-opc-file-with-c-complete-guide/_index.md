@@ -236,6 +236,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
 
-- [创建并保存 Excel 文件 Aspose Cells .NET](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [创建并保存 Excel 文件 Aspose Cells .NET](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [创建并保存 Excel 文件 Aspose Cells .NET](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [创建并保存 Excel 文件 Aspose Cells .NET](/cells/zh/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [创建并保存 Excel 文件 Aspose Cells .NET](/cells/zh/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [创建并保存 Excel 文件 Aspose Cells .NET](/cells/zh/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

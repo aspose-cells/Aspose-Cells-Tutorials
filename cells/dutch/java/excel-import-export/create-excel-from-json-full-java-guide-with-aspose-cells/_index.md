@@ -203,6 +203,6 @@ Als je deze gids nuttig vond, experimenteer dan gerust met andere SmartMarker‑
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Import JSON-gegevens in Excel met Aspose.Cells Java&#58; Een uitgebreide gids](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Efficiënt JSON importeren naar Excel met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Moeiteloos JSON importeren in Excel met Aspose.Cells voor .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
+- [Import JSON-gegevens in Excel met Aspose.Cells Java&#58; Een uitgebreide gids](/cells/nl/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Efficiënt JSON importeren naar Excel met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/nl/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Moeiteloos JSON importeren in Excel met Aspose.Cells voor .NET](/cells/nl/net/import-export/import-json-excel-aspose-cells-net/)

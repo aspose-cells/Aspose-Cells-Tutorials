@@ -230,6 +230,6 @@ try (FileOutputStream out = new FileOutputStream("output.xlsx")) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ ملفات XLSX باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
-- [كيفية حفظ مصنف Excel في Java باستخدام Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [كيفية إنشاء وحفظ مصنف Excel كملف SVG باستخدام Aspose.Cells لـ Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [كيفية حفظ ملفات XLSX باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/ar/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
+- [كيفية حفظ مصنف Excel في Java باستخدام Aspose.Cells](/cells/ar/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [كيفية إنشاء وحفظ مصنف Excel كملف SVG باستخدام Aspose.Cells لـ Java](/cells/ar/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

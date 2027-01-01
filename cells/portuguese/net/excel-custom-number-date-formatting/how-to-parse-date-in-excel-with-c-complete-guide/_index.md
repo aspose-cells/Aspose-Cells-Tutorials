@@ -253,6 +253,6 @@ Tem um formato de data estranho que você não consegue decifrar? Deixe um comen
 
 ## Tutoriais relacionados
 
-- [Formatação personalizada de número e data no Excel](/cells/english/net/excel-custom-number-date-formatting/)
-- [Dominando a apresentação de dados no Excel: formatação de número e data personalizada com Aspose.Cells para Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Formatação personalizada de número e data no Excel](/cells/german/net/excel-custom-number-date-formatting/)
+- [Formatação personalizada de número e data no Excel](/cells/pt/net/excel-custom-number-date-formatting/)
+- [Dominando a apresentação de dados no Excel: formatação de número e data personalizada com Aspose.Cells para Java](/cells/pt/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Formatação personalizada de número e data no Excel](/cells/pt/net/excel-custom-number-date-formatting/)

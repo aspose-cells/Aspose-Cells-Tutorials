@@ -276,6 +276,6 @@ Punya pertanyaan atau ingin berbagi bagaimana Anda menyesuaikan alur kerja? Ting
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Memuat Workbook Excel Tanpa Nama Terdefinisi Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Penanganan File Excel Efisien: Memuat File Tanpa Grafik Menggunakan Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
-- [Cara Memuat Workbook Excel & Menetapkan Ukuran Printer Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Cara Memuat Workbook Excel Tanpa Nama Terdefinisi Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Penanganan File Excel Efisien: Memuat File Tanpa Grafik Menggunakan Aspose.Cells .NET](/cells/id/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
+- [Cara Memuat Workbook Excel & Menetapkan Ukuran Printer Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

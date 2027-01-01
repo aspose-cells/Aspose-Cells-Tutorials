@@ -229,6 +229,6 @@ Ha az Excel 2019 vagy korábbi verzióra célozol, a motor `#NAME?` hibát ad 
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Az Aspose.Cells Java mesterfogásai: Hogyan szakítsuk meg a képlet számítást Excel munkafüzetekben](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Hogyan konvertáljunk Excel cellaneveket indexekre az Aspose.Cells for Java segítségével: Lépésről‑lépésre útmutató](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Hogyan hozzunk létre és formázzunk Excel cellákat az Aspose.Cells for Java segítségével: Lépésről‑lépésre útmutató](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Az Aspose.Cells Java mesterfogásai: Hogyan szakítsuk meg a képlet számítást Excel munkafüzetekben](/cells/hu/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Hogyan konvertáljunk Excel cellaneveket indexekre az Aspose.Cells for Java segítségével: Lépésről‑lépésre útmutató](/cells/hu/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Hogyan hozzunk létre és formázzunk Excel cellákat az Aspose.Cells for Java segítségével: Lépésről‑lépésre útmutató](/cells/hu/java/formatting/aspose-cells-java-excel-automation-guide/)

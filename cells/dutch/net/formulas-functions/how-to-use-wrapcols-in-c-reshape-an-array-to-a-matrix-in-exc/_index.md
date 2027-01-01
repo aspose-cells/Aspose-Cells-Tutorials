@@ -275,6 +275,6 @@ Vervolgens kun je verkennen:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel‑bestanden efficiënt te laden met Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [Hoe Excel‑bestanden te laden en te wijzigen met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-- [Hoe taal in Excel‑bestanden in te stellen met Aspose.Cells .NET voor meertalige ondersteuning](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Hoe Excel‑bestanden efficiënt te laden met Aspose.Cells in .NET](/cells/nl/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [Hoe Excel‑bestanden te laden en te wijzigen met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/nl/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Hoe taal in Excel‑bestanden in te stellen met Aspose.Cells .NET voor meertalige ondersteuning](/cells/nl/net/formulas-functions/specify-language-excel-aspose-cells-net/)

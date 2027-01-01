@@ -231,6 +231,6 @@ Em seguida, explore tópicos relacionados como **automação Excel em C# com fó
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Criar pasta de trabalho Excel programaticamente usando Marcadores Inteligentes](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Criar Pasta de Trabalho Excel a partir de JSON – Guia Completo do Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Como Criar Pasta de Trabalho com Marcadores Inteligentes – Guia Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
+- [Criar pasta de trabalho Excel programaticamente usando Marcadores Inteligentes](/cells/pt/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Criar Pasta de Trabalho Excel a partir de JSON – Guia Completo do Aspose.Cells](/cells/pt/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Como Criar Pasta de Trabalho com Marcadores Inteligentes – Guia Aspose.Cells](/cells/pt/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)

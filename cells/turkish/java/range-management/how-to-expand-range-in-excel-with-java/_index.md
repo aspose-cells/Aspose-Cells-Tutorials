@@ -174,5 +174,5 @@ Farklı kaynak aralıkları, sütun sayıları veya çoklu‑sayfa çalışma ki
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [How to use expand function in Java Excel processing](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
-- [How to Use Expand in Java – Complete Excel Guide](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
+- [How to use expand function in Java Excel processing](/cells/tr/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
+- [How to Use Expand in Java – Complete Excel Guide](/cells/tr/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)

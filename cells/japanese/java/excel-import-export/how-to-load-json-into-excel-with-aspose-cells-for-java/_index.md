@@ -232,6 +232,6 @@ public class JsonToExcelDemo {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [JSON から Excel ワークブックを作成 – 完全な Aspose.Cells ガイド](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Excel ワークブック C# 作成 – JSON を挿入して XLSX として保存](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-- [JSON から Excel ワークブックを保存 – 完全ガイド](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [JSON から Excel ワークブックを作成 – 完全な Aspose.Cells ガイド](/cells/ja/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Excel ワークブック C# 作成 – JSON を挿入して XLSX として保存](/cells/ja/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [JSON から Excel ワークブックを保存 – 完全ガイド](/cells/ja/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

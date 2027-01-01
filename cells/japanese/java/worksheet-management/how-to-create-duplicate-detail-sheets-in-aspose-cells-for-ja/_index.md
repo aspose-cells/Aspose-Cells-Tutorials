@@ -200,6 +200,6 @@ processor.getOptions().setDetailSheetNewName("DetailSheet_{0}");
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells for Java を使用した Excel シートの作成とアクセス、PDF ブックマークの追加](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Aspose.Cells for Java を使用した Excel シートの作成とアクセス、PDF ブックマークの追加（ドイツ語）](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Aspose.Cells for Java を使用した Excel シートの作成とアクセス、PDF ブックマークの追加（フランス語）](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Aspose.Cells for Java を使用した Excel シートの作成とアクセス、PDF ブックマークの追加](/cells/ja/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Aspose.Cells for Java を使用した Excel シートの作成とアクセス、PDF ブックマークの追加（ドイツ語）](/cells/ja/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Aspose.Cells for Java を使用した Excel シートの作成とアクセス、PDF ブックマークの追加（フランス語）](/cells/ja/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)

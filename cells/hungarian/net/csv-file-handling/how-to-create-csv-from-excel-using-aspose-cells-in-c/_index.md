@@ -222,6 +222,6 @@ Nyugodtan kísérletezzen különböző elválasztókkal, helyi beállításokka
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Munkafüzet mentése CSV‑ként C#‑ban – Excel exportálása CSV‑be](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Excel konvertálása CSV‑be Aspose.Cells .NET használatával: Teljes útmutató](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [CSV konvertálása Excelbe Aspose.Cells for Java‑val – Munkafüzet és cella műveletek útmutatója](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
+- [Munkafüzet mentése CSV‑ként C#‑ban – Excel exportálása CSV‑be](/cells/hu/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Excel konvertálása CSV‑be Aspose.Cells .NET használatával: Teljes útmutató](/cells/hu/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [CSV konvertálása Excelbe Aspose.Cells for Java‑val – Munkafüzet és cella műveletek útmutatója](/cells/hu/java/cell-operations/aspose-cells-java-workbook-cell-operations/)

@@ -280,6 +280,6 @@ Destination: YOUR_DIRECTORY/copied-with-pivot.xlsx
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索其他实现思路：
 
-- [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表源：完整指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 创建 Excel 数据透视表：完整指南](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 在数据透视表中实现切片器：完整指南](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表源：完整指南](/cells/zh/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 创建 Excel 数据透视表：完整指南](/cells/zh/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 在数据透视表中实现切片器：完整指南](/cells/zh/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

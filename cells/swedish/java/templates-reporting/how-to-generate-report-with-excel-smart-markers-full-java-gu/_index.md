@@ -283,6 +283,6 @@ Vi har just demonstrerat **hur man genererar rapport** genom att **fylla i en Ex
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man automatiserar Excel Smart Markers med Aspose.Cells för Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Fyll i Excel med data med Aspose.Cells och Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Hur man skapar pivottabeller i Excel med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Hur man automatiserar Excel Smart Markers med Aspose.Cells för Java](/cells/sv/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Fyll i Excel med data med Aspose.Cells och Smart Markers](/cells/sv/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Hur man skapar pivottabeller i Excel med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

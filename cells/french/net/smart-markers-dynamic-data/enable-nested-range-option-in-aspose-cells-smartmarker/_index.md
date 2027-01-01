@@ -240,6 +240,6 @@ Des questions ou un scénario difficile ? Laissez un commentaire ci‑dessous,
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [Populate Excel with Nested Data Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Populate Excel Nested Data Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/fr/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [Populate Excel with Nested Data Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/fr/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Populate Excel Nested Data Aspose Cells Java](/cells/fr/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

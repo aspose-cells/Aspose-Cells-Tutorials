@@ -280,6 +280,6 @@ Teraz możesz zautomatyzować cotygodniowe aktualizacje decków, generować goto
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
 
-- [Jak przekonwertować Excel do PDF w Javie przy użyciu Aspose.Cells: Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Jak przekonwertować arkusze Excel do formatu XPS przy użyciu Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Jak przekonwertować Excel do PowerPoint przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Jak przekonwertować Excel do PDF w Javie przy użyciu Aspose.Cells: Przewodnik krok po kroku](/cells/pl/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Jak przekonwertować arkusze Excel do formatu XPS przy użyciu Aspose.Cells Java](/cells/pl/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Jak przekonwertować Excel do PowerPoint przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/pl/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

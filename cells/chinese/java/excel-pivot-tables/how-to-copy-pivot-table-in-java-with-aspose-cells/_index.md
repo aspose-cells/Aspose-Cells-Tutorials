@@ -179,6 +179,6 @@ System.out.println("Destination fields: " + destPt.getFields().size());
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [How to copy a pivot table between worksheets in Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
-- [How to copy pivot table to a new workbook in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
+- [How to copy range and preserve a pivot table in Java](/cells/zh/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [How to copy a pivot table between worksheets in Java](/cells/zh/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [How to copy pivot table to a new workbook in Java](/cells/zh/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)

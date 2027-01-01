@@ -303,6 +303,6 @@ Ben je klaar voor de volgende stap? Probeer een werkmap met grafieken te convert
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel naar HTML exporteren in .NET met Aspose.Cells: Een stap‑voor‑stap gids](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
-- [Hoe Excel naar HTML exporteren met rasterlijnen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Hoe vergelijkbare randstijlen van Excel naar HTML exporteren met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Excel naar HTML exporteren in .NET met Aspose.Cells: Een stap‑voor‑stap gids](/cells/nl/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
+- [Hoe Excel naar HTML exporteren met rasterlijnen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Hoe vergelijkbare randstijlen van Excel naar HTML exporteren met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)

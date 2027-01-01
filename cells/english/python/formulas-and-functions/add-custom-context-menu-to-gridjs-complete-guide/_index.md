@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Add custom context menu to GridJs and export grid to CSV with a download
   CSV file blob. Follow this step‑by‑step tutorial for a fully working example.
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

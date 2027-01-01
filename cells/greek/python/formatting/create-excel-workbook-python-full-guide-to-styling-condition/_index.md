@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Δημιουργήστε βιβλίο εργασίας Excel με Python, με κώδικα για ορισμό χρώματος
   φόντου κελιού, προγραμματιστικό ορισμό στυλ κελιού και προσθήκη υπό‑συνθήκη μορφοποίησης
   σε Python για επισήμανση της σημερινής ημερομηνίας.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -331,6 +331,6 @@ class ConditionalFormatting:
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αυτοματοποίηση Excel με Aspose.Cells .NET: Δημιουργία Workbook & Ορισμός Εξωτερικών Συνδέσμων](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Κατακτήστε τη Μορφοποίηση Κελιών Excel και τη Διαχείριση Workbook με Aspose.Cells για .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Αυτοματοποίηση Excel: Δημιουργία Workbook και Προσθήκη ListBox Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Αυτοματοποίηση Excel με Aspose.Cells .NET: Δημιουργία Workbook & Ορισμός Εξωτερικών Συνδέσμων](/cells/el/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Κατακτήστε τη Μορφοποίηση Κελιών Excel και τη Διαχείριση Workbook με Aspose.Cells για .NET](/cells/el/net/formatting/excel-formatting-aspose-cells-net/)
+- [Αυτοματοποίηση Excel: Δημιουργία Workbook και Προσθήκη ListBox Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

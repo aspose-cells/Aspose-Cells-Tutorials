@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Φορτώστε πρότυπο Excel σε C# για να συμπληρώσετε δεδομένα και να δημιουργήσετε
   πολλαπλά φύλλα με Smart Markers. Οδηγός βήμα‑βήμα για τη συμπλήρωση προτύπου Excel
   για προγραμματιστές C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -226,6 +226,6 @@ Sheet1 (3)   → Carol Lee    | HR      | 63000
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Συγχωνεύσετε και Μετονομάσετε Φύλλα Excel Χρησιμοποιώντας Aspose.Cells για .NET : Οδηγός Βήμα‑Βήμα](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Πώς να Μετατρέψετε Φύλλα Excel σε Εικόνες Χρησιμοποιώντας Aspose.Cells .NET (Οδηγός Βήμα‑Βήμα)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [Πώς να Εισάγετε Δεδομένα XML στο Excel με Aspose.Cells για .NET : Οδηγός Βήμα‑Βήμα](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Πώς να Συγχωνεύσετε και Μετονομάσετε Φύλλα Excel Χρησιμοποιώντας Aspose.Cells για .NET : Οδηγός Βήμα‑Βήμα](/cells/el/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Πώς να Μετατρέψετε Φύλλα Excel σε Εικόνες Χρησιμοποιώντας Aspose.Cells .NET (Οδηγός Βήμα‑Βήμα)](/cells/el/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Πώς να Εισάγετε Δεδομένα XML στο Excel με Aspose.Cells για .NET : Οδηγός Βήμα‑Βήμα](/cells/el/net/import-export/import-xml-data-net-aspose-cells-guide/)

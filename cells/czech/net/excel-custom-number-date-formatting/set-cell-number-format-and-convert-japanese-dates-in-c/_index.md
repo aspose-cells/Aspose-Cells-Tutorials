@@ -236,6 +236,6 @@ Nyní víte, jak **nastavit formát čísla buňky** v C# pomocí Aspose.Cells, 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [nastavit formát data v Excelu v C# – Kompletní krok‑za‑krokem průvodce](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
-- [Jak použít číselný formát v Excelu s Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-- [Jak použít vlastní číselný formát v Excelu v C#](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
+- [nastavit formát data v Excelu v C# – Kompletní krok‑za‑krokem průvodce](/cells/cs/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
+- [Jak použít číselný formát v Excelu s Aspose.Cells](/cells/cs/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
+- [Jak použít vlastní číselný formát v Excelu v C#](/cells/cs/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)

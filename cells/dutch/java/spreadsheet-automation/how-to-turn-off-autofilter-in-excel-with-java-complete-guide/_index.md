@@ -253,6 +253,6 @@ Heb je meer vragen over Excel‑automatisering, of wil je zien hoe je tientallen
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe je efficiënt data filtert tijdens het laden van Excel‑werkboeken met Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Hoe je Excel‑bestanden laadt zonder grafieken met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Hoe je Excel laadt en opslaat als CSV met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Hoe je efficiënt data filtert tijdens het laden van Excel‑werkboeken met Aspose.Cells in Java](/cells/nl/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Hoe je Excel‑bestanden laadt zonder grafieken met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/nl/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Hoe je Excel laadt en opslaat als CSV met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/nl/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

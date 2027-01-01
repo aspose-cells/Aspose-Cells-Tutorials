@@ -264,6 +264,6 @@ columnStyles[2].Pattern = BackgroundType.Solid;
 
 ## 相关教程
 
-- [如何使用 Aspose.Cells .NET 将 Excel 列宽设置为像素 | 开发者指南](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
-- [如何使用 Aspose.Cells for .NET 设置 Excel 列宽 - 完整指南](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 将 Excel 列宽设置为像素 | 步骤指南](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [如何使用 Aspose.Cells .NET 将 Excel 列宽设置为像素 | 开发者指南](/cells/zh/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells for .NET 设置 Excel 列宽 - 完整指南](/cells/zh/net/formatting/set-column-width-excel-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 列宽设置为像素 | 步骤指南](/cells/zh/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

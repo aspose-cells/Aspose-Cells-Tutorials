@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: C#를 사용하여 Excel에서 통화 형식 설정 – Excel 워크시트 가져오기 중에 숫자 형식과 열 스타일을 설정하는 방법을
   배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -214,6 +214,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Create excel file c# – style cells and set currency format](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
-- [How to Format Excel Columns in C# – Complete Guide](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
-- [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Create excel file c# – style cells and set currency format](/cells/ko/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
+- [How to Format Excel Columns in C# – Complete Guide](/cells/ko/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
+- [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/ko/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)

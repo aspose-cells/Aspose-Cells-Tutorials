@@ -202,6 +202,6 @@ public class ExcelHtmlFontEmbedding {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تضمين الخطوط عند حفظ Excel إلى HTML باستخدام Aspose.Cells لـ C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [كيفية استخدام wrapcols وتضمين الخطوط عند حفظ Excel إلى HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [كيفية تضمين الخطوط في HTML عند حفظ مصنف](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [كيفية تضمين الخطوط عند حفظ Excel إلى HTML باستخدام Aspose.Cells لـ C#](/cells/ar/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [كيفية استخدام wrapcols وتضمين الخطوط عند حفظ Excel إلى HTML](/cells/ar/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [كيفية تضمين الخطوط في HTML عند حفظ مصنف](/cells/ar/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

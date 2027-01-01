@@ -219,6 +219,6 @@ public class ExpandFunctionDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام SEQUENCE في مصنف Excel باستخدام Java – دليل خطوة بخطوة](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-- [كيفية استخدام WRAPCOLS في Java – مثال كامل على Excel WRAPCOLS](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-- [كيفية استخدام Reduce في Excel مع Java – دليل صيغ Lambda](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
+- [كيفية استخدام SEQUENCE في مصنف Excel باستخدام Java – دليل خطوة بخطوة](/cells/ar/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [كيفية استخدام WRAPCOLS في Java – مثال كامل على Excel WRAPCOLS](/cells/ar/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [كيفية استخدام Reduce في Excel مع Java – دليل صيغ Lambda](/cells/ar/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)

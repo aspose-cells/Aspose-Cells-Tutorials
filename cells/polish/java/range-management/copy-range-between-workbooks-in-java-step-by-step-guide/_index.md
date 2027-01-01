@@ -217,6 +217,6 @@ Kolejne kroki, które możesz rozważyć:
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Copy Page Setup Settings Between Worksheets in Excel Using Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [Excel Copy Worksheets Between Workbooks](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/pl/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Copy Page Setup Settings Between Worksheets in Excel Using Aspose.Cells Java](/cells/pl/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [Excel Copy Worksheets Between Workbooks](/cells/pl/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

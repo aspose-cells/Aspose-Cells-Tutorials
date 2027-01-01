@@ -282,6 +282,6 @@ class Item
 
 Следующие учебники охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать объекты списка Excel с помощью Aspose.Cells .NET: пошаговое руководство](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Как создать и стилизовать таблицы Excel с помощью Aspose.Cells для .NET \| пошаговое руководство](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Как экспортировать видимые строки Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Создать объекты списка Excel с помощью Aspose.Cells .NET: пошаговое руководство](/cells/ru/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Как создать и стилизовать таблицы Excel с помощью Aspose.Cells для .NET \| пошаговое руководство](/cells/ru/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Как экспортировать видимые строки Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/ru/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

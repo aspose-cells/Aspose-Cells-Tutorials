@@ -275,6 +275,6 @@ Experiment with the options, adapt the snippets to your project, and enjoy relia
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Convert Excel Chart To Svg Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Convert Excel Chart To Svg Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Convert Excel Chart To Svg Aspose Cells Net](/cells/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Convert Excel Chart To Svg Aspose Cells Net](/cells/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)

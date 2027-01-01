@@ -237,6 +237,6 @@ Bu fikirlerle deney yapın, ve ekibinizde Excel otomasyonu konusunda başvuru no
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Excel'de Çalışma Sayfası Bölmelerini Nasıl Bölümlersiniz Aspose.Cells .NET ile Gelişmiş Veri Analizi](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitapları Nasıl Oluşturulur ve Stil Verilir (2023 Rehberi)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET ile Excel Çalışma Sayfası Küçük Resimleri Oluşturma | Adım Adım Kılavuz](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [Excel'de Çalışma Sayfası Bölmelerini Nasıl Bölümlersiniz Aspose.Cells .NET ile Gelişmiş Veri Analizi](/cells/tr/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitapları Nasıl Oluşturulur ve Stil Verilir (2023 Rehberi)](/cells/tr/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET ile Excel Çalışma Sayfası Küçük Resimleri Oluşturma | Adım Adım Kılavuz](/cells/tr/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

@@ -210,6 +210,6 @@ Neváhejte zanechat komentář, pokud narazíte na potíže, nebo se podělit, j
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést Excel na PowerPoint pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Jak přidat a přistupovat k textovým polím v Excelu pomocí Aspose.Cells .NET | Průvodce krok za krokem](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Jak exportovat Excel soubory v .NET pomocí Aspose.Cells: Kompletní průvodce](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Jak převést Excel na PowerPoint pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Jak přidat a přistupovat k textovým polím v Excelu pomocí Aspose.Cells .NET | Průvodce krok za krokem](/cells/cs/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Jak exportovat Excel soubory v .NET pomocí Aspose.Cells: Kompletní průvodce](/cells/cs/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)

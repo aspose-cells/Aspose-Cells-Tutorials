@@ -207,6 +207,6 @@ namespace ExcelMetadataDemo
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方法。
 
-- [将 Excel 工作表添加到现有工作簿的 C# 教程](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
-- [使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS 的方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [使用 Aspose.Cells for Java 创建并保存 Excel 工作簿为 SVG 的方法](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [将 Excel 工作表添加到现有工作簿的 C# 教程](/cells/zh/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
+- [使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS 的方法](/cells/zh/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [使用 Aspose.Cells for Java 创建并保存 Excel 工作簿为 SVG 的方法](/cells/zh/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

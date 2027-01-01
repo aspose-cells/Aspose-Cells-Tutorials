@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Abilita il controllo ortografico in GridJs e scopri come attivare il
   controllo della sintassi, impostare la lingua di correzione e recuperare la configurazione
   del client in un unico tutorial.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check
@@ -283,6 +283,6 @@ Se hai incontrato difficoltà o hai idee per estendere la funzionalità, lascia 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Come Impostare la Lingua nei File Excel Usando Aspose.Cells .NET per il Supporto Multilingue](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Come Verificare la Protezione con Password del Foglio di Lavoro in Excel usando Aspose.Cells per .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-- [Come Verificare i Blocchi del Progetto VBA nei File Excel Usando Aspose.Cells per .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
+- [Come Impostare la Lingua nei File Excel Usando Aspose.Cells .NET per il Supporto Multilingue](/cells/it/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Come Verificare la Protezione con Password del Foglio di Lavoro in Excel usando Aspose.Cells per .NET](/cells/it/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Come Verificare i Blocchi del Progetto VBA nei File Excel Usando Aspose.Cells per .NET](/cells/it/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)

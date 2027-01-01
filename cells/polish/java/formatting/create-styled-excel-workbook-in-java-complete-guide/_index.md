@@ -247,6 +247,6 @@ Aspose.Cells radzi sobie efektywnie z milionami wierszy, ale możesz chcieć zwi
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Jak utworzyć skoroszyt Excel przy użyciu Aspose.Cells dla Java – Dodawanie etykiety (Label Shape)](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
-- [Utwórz skoroszyt Excel z przyciskiem przy użyciu Aspose.Cells dla Java: kompleksowy przewodnik](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/pl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Jak utworzyć skoroszyt Excel przy użyciu Aspose.Cells dla Java – Dodawanie etykiety (Label Shape)](/cells/pl/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
+- [Utwórz skoroszyt Excel z przyciskiem przy użyciu Aspose.Cells dla Java: kompleksowy przewodnik](/cells/pl/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

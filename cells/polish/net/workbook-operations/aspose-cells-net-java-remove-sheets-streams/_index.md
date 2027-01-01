@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Samouczek dotyczący kodu dla Aspose.Cells Net"
 "title": "Opanowanie Aspose.Cells .NET: Usuwanie arkuszy i obsługa strumieni"

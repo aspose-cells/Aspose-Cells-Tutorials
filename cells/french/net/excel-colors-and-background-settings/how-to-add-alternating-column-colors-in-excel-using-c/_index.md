@@ -246,6 +246,6 @@ N’hésitez pas à adapter les couleurs, le format de fichier ou la source de d
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Définir l’arrière‑plan des colonnes dans Excel avec C# – Guide complet](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
-- [Ajouter une couleur d’arrière‑plan excel – Styles de lignes alternés en C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
-- [Créer un classeur C# – Importer DataTable vers Excel avec styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
+- [Définir l’arrière‑plan des colonnes dans Excel avec C# – Guide complet](/cells/fr/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
+- [Ajouter une couleur d’arrière‑plan excel – Styles de lignes alternés en C#](/cells/fr/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
+- [Créer un classeur C# – Importer DataTable vers Excel avec styles](/cells/fr/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)

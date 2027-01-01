@@ -266,6 +266,6 @@ Próbáld ki őket, és te leszel a csapatod Excel‑automatizálásának szaké
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állíts be aktív cellát Excelben Aspose.Cells for Java használatával: Teljes útmutató](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Aspose Cells Java Aktív cella beállítása Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Aspose Cells Java Aktív cella beállítása Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Hogyan állíts be aktív cellát Excelben Aspose.Cells for Java használatával: Teljes útmutató](/cells/hu/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Aspose Cells Java Aktív cella beállítása Excel](/cells/hu/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Aspose Cells Java Aktív cella beállítása Excel](/cells/hu/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

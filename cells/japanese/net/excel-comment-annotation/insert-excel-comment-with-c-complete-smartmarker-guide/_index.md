@@ -253,6 +253,6 @@ c.Author = "AutomationBot";
 
 以下のチュートリアルは、本ガイドで示したテクニックに密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells for Java で Excel コメントに画像を追加する完全ガイド](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Aspose.Cells Java で Excel コメントに画像を追加](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Aspose.Cells Java で Excel コメントに画像を追加](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Aspose.Cells for Java で Excel コメントに画像を追加する完全ガイド](/cells/ja/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Aspose.Cells Java で Excel コメントに画像を追加](/cells/ja/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Aspose.Cells Java で Excel コメントに画像を追加](/cells/ja/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

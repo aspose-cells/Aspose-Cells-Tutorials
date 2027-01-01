@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Dowiedz się, jak ulepszyć raporty programu Excel za pomocą wypełnień gradientowych i usprawnić prezentację danych, łącząc komórki za pomocą Aspose.Cells dla .NET. Przewodnik krok po kroku."
 "title": "Dostosowywanie programu Excel — jak stosować wypełnienia gradientowe i scalać komórki za pomocą Aspose.Cells dla platformy .NET"

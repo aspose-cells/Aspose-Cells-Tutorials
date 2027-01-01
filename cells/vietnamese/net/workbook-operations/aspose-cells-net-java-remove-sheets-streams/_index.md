@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Hướng dẫn mã cho Aspose.Cells Net"
 "title": "Làm chủ Aspose.Cells .NET: Xóa Sheets & Xử lý Streams"

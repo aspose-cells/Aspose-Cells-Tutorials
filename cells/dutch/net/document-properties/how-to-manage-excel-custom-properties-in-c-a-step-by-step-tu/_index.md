@@ -249,6 +249,6 @@ Experimenteer met verschillende eigenschap‑scopes en gegevenstypen om te zien 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak Excel‑werkmap – Voeg aangepaste eigenschappen toe en sla op als XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Hoe aangepaste documenteigenschappen in Excel te benaderen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Beheers Excel‑aangepaste eigenschappen met Aspose.Cells .NET voor verbeterd datamanagement](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
+- [Maak Excel‑werkmap – Voeg aangepaste eigenschappen toe en sla op als XLSB](/cells/nl/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Hoe aangepaste documenteigenschappen in Excel te benaderen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Beheers Excel‑aangepaste eigenschappen met Aspose.Cells .NET voor verbeterd datamanagement](/cells/nl/net/data-manipulation/excel-custom-properties-aspose-cells-net/)

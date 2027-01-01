@@ -189,6 +189,6 @@ class DataFactory {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إتقان Aspose.Cells Java: تنفيذ العلامات الذكية والصيغ لأتمتة Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-- [كيفية أتمتة علامات Excel الذكية باستخدام Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [إنشاء تقارير Excel ديناميكية باستخدام Aspose.Cells Java والعلامات الذكية](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [إتقان Aspose.Cells Java: تنفيذ العلامات الذكية والصيغ لأتمتة Excel](/cells/ar/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [كيفية أتمتة علامات Excel الذكية باستخدام Aspose.Cells for Java](/cells/ar/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [إنشاء تقارير Excel ديناميكية باستخدام Aspose.Cells Java والعلامات الذكية](/cells/ar/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)

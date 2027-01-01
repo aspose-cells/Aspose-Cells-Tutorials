@@ -321,6 +321,6 @@ Có. Sử dụng Smart Marker **grouping** như `&=Orders[Customer].OrderId`. Pr
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo Checkbox trong Excel bằng Aspose.Cells for .NET | Hướng Dẫn Data Validation](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Cách Tạo Checkbox trong Excel bằng Aspose.Cells for .NET | Hướng Dẫn Data Validation](/cells/vi/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells Dotnet Populate Excel Data](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Cách Tạo và Xuất Excel ra HTML Sử dụng Aspose.Cells Java | Hướng Dẫn Workbook Operations](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cách Tạo và Xuất Excel ra HTML Sử dụng Aspose.Cells Java | Hướng Dẫn Workbook Operations](/cells/vi/java/workbook-operations/aspose-cells-java-excel-html-export/)

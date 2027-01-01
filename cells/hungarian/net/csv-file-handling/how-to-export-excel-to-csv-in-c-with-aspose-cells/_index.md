@@ -247,6 +247,6 @@ Nyugodtan kísérletezz nagyobb tartományokkal, különböző elválasztókkal,
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Exportálás Excel CSV-be üres sorokkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Excel mentése CSV-ként C#‑ban – Teljes útmutató az Xlsx CSV-be exportálásához](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
-- [Excel konvertálása CSV-be az Aspose.Cells .NET használatával: Teljes útmutató](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Exportálás Excel CSV-be üres sorokkal az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Excel mentése CSV-ként C#‑ban – Teljes útmutató az Xlsx CSV-be exportálásához](/cells/hu/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
+- [Excel konvertálása CSV-be az Aspose.Cells .NET használatával: Teljes útmutató](/cells/hu/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

@@ -226,6 +226,6 @@ namespace ExcelFormulaDemo
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步学习。每篇资源都提供完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [使用 Aspose.Cells .NET 进行 Excel 自动化：精通工作簿与公式计算](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [使用 Aspose.Cells .NET 进行 Excel 自动化：创建工作簿并设置外部链接](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 创建并保存为 ODS 格式的 Excel 工作簿](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [使用 Aspose.Cells .NET 进行 Excel 自动化：精通工作簿与公式计算](/cells/zh/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [使用 Aspose.Cells .NET 进行 Excel 自动化：创建工作簿并设置外部链接](/cells/zh/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 创建并保存为 ODS 格式的 Excel 工作簿](/cells/zh/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

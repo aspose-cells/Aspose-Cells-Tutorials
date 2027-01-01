@@ -244,6 +244,6 @@ Voel je vrij om te experimenteren met grotere bereiken, andere scheidingstekens,
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Export Excel naar CSV met lege rijen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Excel opslaan als CSV in C# – Complete gids om Xlsx naar CSV te exporteren](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
-- [Excel converteren naar CSV met Aspose.Cells .NET: Een complete gids](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Export Excel naar CSV met lege rijen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Excel opslaan als CSV in C# – Complete gids om Xlsx naar CSV te exporteren](/cells/nl/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
+- [Excel converteren naar CSV met Aspose.Cells .NET: Een complete gids](/cells/nl/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

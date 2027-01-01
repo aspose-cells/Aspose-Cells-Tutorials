@@ -241,6 +241,6 @@ Kodu deneyin, eşik değerlerini ayarlayın ve iş senaryolarınız için hızl�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere yakın konuları kapsar ve aynı temeller üzerine inşa edilir. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece API özelliklerini daha da pekiştirebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Automate Excel Conditional Formatting Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Automate Excel Conditional Formatting Using Aspose.Cells for Java: A Complete Guide](/cells/tr/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/tr/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/tr/java/getting-started/create-excel-workbook-aspose-cells-java/)

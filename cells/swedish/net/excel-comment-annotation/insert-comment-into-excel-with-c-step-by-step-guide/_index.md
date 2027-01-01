@@ -285,6 +285,6 @@ Känn dig fri att experimentera med olika kommentartexter, flera platshållare e
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till kommentar i Excel – Hur man fyller i en Excel‑mall med smarta markörer i](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Hur man infogar bilder i Excel med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Hur man infogar en länkad bild i Excel med Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [Lägg till kommentar i Excel – Hur man fyller i en Excel‑mall med smarta markörer i](/cells/sv/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Hur man infogar bilder i Excel med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Hur man infogar en länkad bild i Excel med Aspose.Cells .NET](/cells/sv/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

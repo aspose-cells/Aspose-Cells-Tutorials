@@ -190,6 +190,6 @@ Got questions or want to share a cool use‑case? Drop a comment below, and happ
 
 ## İlgili Öğreticiler
 
-- [Excel Otomasyonu: Aspose.Cells for .NET Kullanarak Çalışma Kitabı Oluşturma ve ListBox Ekleme](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Excel'de Aspose.Cells for .NET Kullanarak Onay Kutuları Oluşturma | Veri Doğrulama Öğreticisi](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Excel'de Aspose.Cells .NET Kullanarak Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Oluşturma](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel Otomasyonu: Aspose.Cells for .NET Kullanarak Çalışma Kitabı Oluşturma ve ListBox Ekleme](/cells/tr/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel'de Aspose.Cells for .NET Kullanarak Onay Kutuları Oluşturma | Veri Doğrulama Öğreticisi](/cells/tr/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Excel'de Aspose.Cells .NET Kullanarak Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Oluşturma](/cells/tr/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

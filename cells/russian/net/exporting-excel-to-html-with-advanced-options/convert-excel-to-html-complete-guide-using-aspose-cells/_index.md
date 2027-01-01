@@ -265,6 +265,6 @@ A: Используйте `ExportCssSeparately = true` и `ExportImagesAsBase64 
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как экспортировать Excel в HTML с линиями сетки с использованием Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Преобразовать Excel в HTML с подсказками с использованием Aspose.Cells for .NET&#58; Пошаговое руководство](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Преобразовать HTML в Excel с помощью Aspose.Cells .NET&#58; Полное руководство](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Как экспортировать Excel в HTML с линиями сетки с использованием Aspose.Cells for .NET](/cells/ru/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Преобразовать Excel в HTML с подсказками с использованием Aspose.Cells for .NET&#58; Пошаговое руководство](/cells/ru/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Преобразовать HTML в Excel с помощью Aspose.Cells .NET&#58; Полное руководство](/cells/ru/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

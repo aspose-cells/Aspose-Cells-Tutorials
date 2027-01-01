@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Otevřete port kontejneru v Dockeru při nastavení pracovního adresáře
   a kopírování zdrojového kódu aplikace. Naučte se krok po kroku, jak dockerizovat
   Python API.
-draft: false
 keywords:
 - expose container port
 - set working directory docker
@@ -289,6 +289,6 @@ Začali jsme s jednoduchou Flask aplikací, vybrali robustní base image, **dock
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Kopírování listů v sešitu pomocí Aspose.Cells pro .NET – krok za krokem](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Kopírování dat v Excelu pomocí Aspose.Cells pro .NET – krok za krokem](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Import DataTable do Excelu pomocí Aspose.Cells pro .NET (krok za krokem)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Kopírování listů v sešitu pomocí Aspose.Cells pro .NET – krok za krokem](/cells/cs/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Kopírování dat v Excelu pomocí Aspose.Cells pro .NET – krok za krokem](/cells/cs/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Import DataTable do Excelu pomocí Aspose.Cells pro .NET (krok za krokem)](/cells/cs/net/import-export/import-datatable-excel-aspose-cells-net/)

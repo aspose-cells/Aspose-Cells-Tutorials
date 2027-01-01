@@ -270,6 +270,6 @@ Om du stöter på problem, lämna en kommentar nedan eller kolla Aspose.Cells‑
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur du exporterar Excel till HTML med rutlinjer med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Exportera Excel till HTML och bevara kantlinjestilar med Aspose.Cells för Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [Konvertera HTML till Excel med Aspose.Cells .NET: En omfattande guide](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Hur du exporterar Excel till HTML med rutlinjer med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Exportera Excel till HTML och bevara kantlinjestilar med Aspose.Cells för Java](/cells/sv/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Konvertera HTML till Excel med Aspose.Cells .NET: En omfattande guide](/cells/sv/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

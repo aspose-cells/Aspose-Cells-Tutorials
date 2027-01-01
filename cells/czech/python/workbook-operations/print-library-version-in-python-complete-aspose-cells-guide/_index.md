@@ -217,6 +217,6 @@ Máte další otázky ohledně správy verzí nebo jiných možností Aspose.Cel
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak získat verzi Aspose.Cells v Javě: krok za krokem průvodce](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
-- [Jak implementovat kontrolu verze pro Aspose.Cells v C# – průvodce optimalizací výkonu](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
-- [Jak nastavit verzi Excel dokumentu pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Jak získat verzi Aspose.Cells v Javě: krok za krokem průvodce](/cells/cs/java/getting-started/retrieve-aspose-cells-version-java-guide/)
+- [Jak implementovat kontrolu verze pro Aspose.Cells v C# – průvodce optimalizací výkonu](/cells/cs/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
+- [Jak nastavit verzi Excel dokumentu pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/set-excel-version-aspose-cells-java/)

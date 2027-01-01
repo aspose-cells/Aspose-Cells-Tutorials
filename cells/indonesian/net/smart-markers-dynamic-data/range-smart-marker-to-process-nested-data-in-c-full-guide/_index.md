@@ -290,6 +290,6 @@ Selamat coding, semoga otomatisasi Excel Anda tetap rapi dan kuat!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode kerja lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Otomatisasi Workbook Excel dengan Aspose.Cells .NET: Manfaatkan Smart Markers untuk Pemrosesan Data Efisien](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Menangani Objek Bersarang dengan Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [Menguasai Aspose.Cells .NET Smart Markers & Integrasi DataTable untuk Manajemen Data Efisien di Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Otomatisasi Workbook Excel dengan Aspose.Cells .NET: Manfaatkan Smart Markers untuk Pemrosesan Data Efisien](/cells/id/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Menangani Objek Bersarang dengan Smart Markers Aspose.Cells](/cells/id/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [Menguasai Aspose.Cells .NET Smart Markers & Integrasi DataTable untuk Manajemen Data Efisien di Excel](/cells/id/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)

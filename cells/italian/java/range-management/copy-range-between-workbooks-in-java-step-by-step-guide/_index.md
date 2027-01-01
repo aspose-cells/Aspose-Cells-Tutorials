@@ -217,6 +217,6 @@ Sentiti libero di sperimentare con diversi indirizzi di intervallo, più tabelle
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Copia immagini tra fogli in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Copia impostazioni di configurazione pagina tra fogli di lavoro in Excel usando Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [Copia fogli di lavoro Excel tra cartelle di lavoro](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [Copia immagini tra fogli in Excel usando Aspose.Cells per Java: Guida completa](/cells/it/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Copia impostazioni di configurazione pagina tra fogli di lavoro in Excel usando Aspose.Cells Java](/cells/it/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [Copia fogli di lavoro Excel tra cartelle di lavoro](/cells/it/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

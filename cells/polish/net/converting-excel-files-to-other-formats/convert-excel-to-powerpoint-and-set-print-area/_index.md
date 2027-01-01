@@ -240,6 +240,6 @@ Teraz wiesz, jak **convert Excel to PowerPoint** jednocześnie precyzyjnie **set
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ustawić obszar wydruku w Excelu przy użyciu Aspose.Cells dla .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Ustaw obszar wydruku w Excelu i eksportuj do PowerPoint – przewodnik krok po kroku](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Ustaw obszar wydruku Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Jak ustawić obszar wydruku w Excelu przy użyciu Aspose.Cells dla .NET](/cells/pl/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Ustaw obszar wydruku w Excelu i eksportuj do PowerPoint – przewodnik krok po kroku](/cells/pl/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Ustaw obszar wydruku Excel Aspose Cells Net](/cells/pl/net/headers-footers/set-print-area-excel-aspose-cells-net/)

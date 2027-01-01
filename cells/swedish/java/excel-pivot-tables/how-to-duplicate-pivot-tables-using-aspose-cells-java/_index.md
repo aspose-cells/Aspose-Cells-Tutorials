@@ -232,6 +232,6 @@ Du vet nu hur man **how to duplicate pivot** tabeller i en Excel‑arbetsbok gen
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man kopierar pivottabell i Java med Aspose.Cells – steg‑för‑steg‑guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
-- [Hur man kopierar pivottabeller mellan Excel‑arbetsböcker i Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
-- [Hur man skapar pivottabeller i Excel med Aspose.Cells för Java&#58; En omfattande guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Hur man kopierar pivottabell i Java med Aspose.Cells – steg‑för‑steg‑guide](/cells/sv/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
+- [Hur man kopierar pivottabeller mellan Excel‑arbetsböcker i Java](/cells/sv/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
+- [Hur man skapar pivottabeller i Excel med Aspose.Cells för Java&#58; En omfattande guide](/cells/sv/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

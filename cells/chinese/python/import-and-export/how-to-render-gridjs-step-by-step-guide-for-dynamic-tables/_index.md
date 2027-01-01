@@ -291,6 +291,6 @@ Gridjs 会自动添加 ARIA 属性，但你可以通过确保占位 `<div>` 可�
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每篇资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells .NET 将 Excel 工作表渲染为图像，实现无缝数据可视化](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
-- [如何使用 Aspose.Cells for Java（工作簿操作）将 Excel 工作表渲染为图像](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-- [如何在使用 Aspose.Cells for Java 加载 Excel 工作簿时高效过滤数据](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [如何使用 Aspose.Cells .NET 将 Excel 工作表渲染为图像，实现无缝数据可视化](/cells/zh/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells for Java（工作簿操作）将 Excel 工作表渲染为图像](/cells/zh/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [如何在使用 Aspose.Cells for Java 加载 Excel 工作簿时高效过滤数据](/cells/zh/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

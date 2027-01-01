@@ -277,6 +277,6 @@ Stąd możesz eksplorować bardziej zaawansowane scenariusze — dodawanie tabel
 
 ## Powiązane samouczki
 
-- [Jak zaimplementować inteligentne markery Aspose.Cells w C# dla dynamicznego raportowania w Excelu](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Generowanie dynamicznych raportów Excel przy użyciu inteligentnych markerów Aspose.Cells .NET](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Mistrzostwo w Aspose.Cells .NET: Implementacja inteligentnych markerów i niestandardowych etykiet dla dynamicznych raportów Excel](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
+- [Jak zaimplementować inteligentne markery Aspose.Cells w C# dla dynamicznego raportowania w Excelu](/cells/pl/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Generowanie dynamicznych raportów Excel przy użyciu inteligentnych markerów Aspose.Cells .NET](/cells/pl/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Mistrzostwo w Aspose.Cells .NET: Implementacja inteligentnych markerów i niestandardowych etykiet dla dynamicznych raportów Excel](/cells/pl/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)

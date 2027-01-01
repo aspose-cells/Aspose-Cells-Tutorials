@@ -203,6 +203,6 @@ class ExportCellRangeDemo
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как экспортировать видимые строки Excel с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Как экспортировать файлы Excel в .NET с помощью Aspose.Cells: всестороннее руководство](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Как получить доступ к ячейке Excel по имени с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Как экспортировать видимые строки Excel с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/ru/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Как экспортировать файлы Excel в .NET с помощью Aspose.Cells: всестороннее руководство](/cells/ru/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Как получить доступ к ячейке Excel по имени с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/ru/net/cell-operations/access-cell-by-name-aspose-cells-net/)

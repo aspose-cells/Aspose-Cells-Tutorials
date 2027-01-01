@@ -286,6 +286,6 @@ Klar för nästa utmaning? Prova:
 
 ## Vad du bör lära dig härnäst?
 
-- [Hur man implementerar AutoFilter i Excel med Aspose.Cells för .NET (Dataanalysguide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Hur man använder Autofilter Not Contains i Aspose.Cells .NET för Excel‑dataanalys](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-- [Hur man implementerar Excel‑Autofilter 'EndsWith' med Aspose.Cells för .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [Hur man implementerar AutoFilter i Excel med Aspose.Cells för .NET (Dataanalysguide)](/cells/sv/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Hur man använder Autofilter Not Contains i Aspose.Cells .NET för Excel‑dataanalys](/cells/sv/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
+- [Hur man implementerar Excel‑Autofilter 'EndsWith' med Aspose.Cells för .NET](/cells/sv/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

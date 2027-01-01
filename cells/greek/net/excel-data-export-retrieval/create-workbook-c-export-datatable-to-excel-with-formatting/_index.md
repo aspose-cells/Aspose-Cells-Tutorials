@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: Δημιουργήστε βιβλίο εργασίας C# και εξάγετε ένα DataTable στο Excel με
   μορφοποίηση γραμμών, ορίστε το φόντο της γραμμής και αυτοματοποιήστε εργασίες Excel
   σε λίγα λεπτά.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

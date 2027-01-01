@@ -190,6 +190,6 @@ Có câu hỏi hoặc muốn chia sẻ một trường hợp sử dụng thú v�
 
 ## Các Hướng Dẫn Liên Quan
 
-- [Excel Automation: Tạo Workbook và Thêm ListBox Sử Dụng Aspose.Cells cho .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Cách Tạo Checkboxes trong Excel bằng Aspose.Cells cho .NET | Hướng Dẫn Data Validation](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Cách Tạo Named Ranges Có Phạm Vi Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel Automation: Tạo Workbook và Thêm ListBox Sử Dụng Aspose.Cells cho .NET](/cells/vi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Cách Tạo Checkboxes trong Excel bằng Aspose.Cells cho .NET | Hướng Dẫn Data Validation](/cells/vi/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Cách Tạo Named Ranges Có Phạm Vi Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/vi/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

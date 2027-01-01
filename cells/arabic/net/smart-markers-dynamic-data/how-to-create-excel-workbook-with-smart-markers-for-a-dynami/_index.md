@@ -200,6 +200,6 @@ namespace ExcelSmartMarkerDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء دفتر عمل Excel برمجيًا باستخدام العلامات الذكية](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [إنشاء دفتر عمل Excel C# – دليل كامل لإدراج المصفوفات في الخلايا](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
-- [إنشاء دفتر عمل Excel وكتابة البيانات في C# – دليل كامل خطوة بخطوة](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
+- [إنشاء دفتر عمل Excel برمجيًا باستخدام العلامات الذكية](/cells/ar/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [إنشاء دفتر عمل Excel C# – دليل كامل لإدراج المصفوفات في الخلايا](/cells/ar/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
+- [إنشاء دفتر عمل Excel وكتابة البيانات في C# – دليل كامل خطوة بخطوة](/cells/ar/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)

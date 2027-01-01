@@ -241,6 +241,6 @@ Feliz codificação, e sinta-se à vontade para deixar um comentário se algo n�
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Excel Automation: Criar um Workbook e Adicionar um ListBox Usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java \| Guia de Operações de Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Excel Automation Criar Workbook Adicionar Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Automation: Criar um Workbook e Adicionar um ListBox Usando Aspose.Cells para .NET](/cells/pt/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java \| Guia de Operações de Workbook](/cells/pt/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Excel Automation Criar Workbook Adicionar Listbox Aspose Cells](/cells/pt/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

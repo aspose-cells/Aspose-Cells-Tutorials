@@ -243,6 +243,6 @@ Probieren Sie es aus – tauschen Sie die Eingabedatei aus, passen Sie die `Html
 
 ## Verwandte Tutorials
 
-- [Wie man Excel‑Dateien mit Aspose.Cells für .NET in HTML konvertiert : Ausgeblendete Inhalte verbergen](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-- [Excel in HTML mit Tooltips konvertieren mit Aspose.Cells für .NET : Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [HTML in Excel konvertieren mit Aspose.Cells .NET : Ein umfassender Leitfaden](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Wie man Excel‑Dateien mit Aspose.Cells für .NET in HTML konvertiert : Ausgeblendete Inhalte verbergen](/cells/de/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Excel in HTML mit Tooltips konvertieren mit Aspose.Cells für .NET : Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [HTML in Excel konvertieren mit Aspose.Cells .NET : Ein umfassender Leitfaden](/cells/de/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

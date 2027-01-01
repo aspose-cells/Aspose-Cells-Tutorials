@@ -216,6 +216,6 @@ Aspose.Cells может пометить изображение для эксп�
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Копирование изображений между листами в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Копирование настроек разметки страницы между листами в Excel с помощью Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [Копирование листов Excel между книгами](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [Копирование изображений между листами в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Копирование настроек разметки страницы между листами в Excel с помощью Aspose.Cells Java](/cells/ru/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [Копирование листов Excel между книгами](/cells/ru/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

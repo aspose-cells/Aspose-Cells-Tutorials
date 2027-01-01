@@ -209,6 +209,6 @@ Bu çözümü genişletmeye hazır mısınız? Her oluşturulan sayfaya grafik e
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java ile Aspose.Cells ile Dinamik Excel Sayfalarını Ustalaştırın: Kapsamlı Rehber](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dinamik Excel Sayfaları Aspose Cells Java Rehberi](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dinamik Excel Sayfaları Aspose Cells Java Rehberi](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Java ile Aspose.Cells ile Dinamik Excel Sayfalarını Ustalaştırın: Kapsamlı Rehber](/cells/tr/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dinamik Excel Sayfaları Aspose Cells Java Rehberi](/cells/tr/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dinamik Excel Sayfaları Aspose Cells Java Rehberi](/cells/tr/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)

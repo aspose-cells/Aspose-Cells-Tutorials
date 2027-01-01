@@ -182,6 +182,6 @@ public class XlsbCreator {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [إنشاء مصنف وتعيين حجم ورق مخصص باستخدام Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
-- [إضافة خصائص نوع محتوى مخصصة إلى مصنفات Excel باستخدام Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [إنشاء مصنف وتعيين حجم ورق مخصص باستخدام Aspose.Cells for Java](/cells/ar/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
+- [إضافة خصائص نوع محتوى مخصصة إلى مصنفات Excel باستخدام Aspose.Cells Java](/cells/ar/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/ar/java/workbook-operations/aspose-cells-java-excel-html-export/)

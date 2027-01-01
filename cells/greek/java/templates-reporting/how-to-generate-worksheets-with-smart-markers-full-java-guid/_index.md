@@ -220,6 +220,6 @@ for (Worksheet ws : workbook.getWorksheets()) {
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να αυτοματοποιήσετε τα Excel Smart Markers με Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Πώς να προσθέσετε φύλλα εργασίας σε Excel χρησιμοποιώντας Aspose.Cells for Java: Ένας πλήρης οδηγός](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-- [Πώς να μετατρέψετε το Excel σε PDF σε Java χρησιμοποιώντας Aspose.Cells: Οδηγός βήμα‑βήμα](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Πώς να αυτοματοποιήσετε τα Excel Smart Markers με Aspose.Cells for Java](/cells/el/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Πώς να προσθέσετε φύλλα εργασίας σε Excel χρησιμοποιώντας Aspose.Cells for Java: Ένας πλήρης οδηγός](/cells/el/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Πώς να μετατρέψετε το Excel σε PDF σε Java χρησιμοποιώντας Aspose.Cells: Οδηγός βήμα‑βήμα](/cells/el/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

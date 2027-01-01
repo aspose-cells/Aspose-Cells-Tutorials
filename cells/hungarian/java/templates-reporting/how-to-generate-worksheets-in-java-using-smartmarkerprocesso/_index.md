@@ -238,6 +238,6 @@ Ugyanaz
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan generáljunk dinamikus munkalap neveket Excelben Java-val](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
-- [Hogyan hozzunk létre Excel-t sablonból és generáljunk ismétlődő munkalapokat](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
-- [Hogyan generáljunk jelentést Excel Smart Markerekkel – Teljes Java útmutató](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
+- [Hogyan generáljunk dinamikus munkalap neveket Excelben Java-val](/cells/hu/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
+- [Hogyan hozzunk létre Excel-t sablonból és generáljunk ismétlődő munkalapokat](/cells/hu/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
+- [Hogyan generáljunk jelentést Excel Smart Markerekkel – Teljes Java útmutató](/cells/hu/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)

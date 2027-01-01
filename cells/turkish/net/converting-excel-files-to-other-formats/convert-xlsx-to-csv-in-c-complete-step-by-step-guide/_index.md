@@ -205,5 +205,5 @@ Köşe durumları ya da alternatif kütüphaneler hakkında sorularınız mı va
 ## Sonra Ne Öğrenmelisiniz?
 
 - [Excel CSV'yi Yükle ve Kaydet Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Excel CSV'yi Yükle ve Kaydet Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Excel CSV'yi Yükle ve Kaydet Aspose Cells .NET](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Excel CSV'yi Yükle ve Kaydet Aspose Cells .NET](/cells/tr/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Excel CSV'yi Yükle ve Kaydet Aspose Cells .NET](/cells/tr/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

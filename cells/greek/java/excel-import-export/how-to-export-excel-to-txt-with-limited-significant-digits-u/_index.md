@@ -275,6 +275,6 @@ public class SignificantDigitsDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να μετατρέψετε κείμενο σε αριθμούς στο Excel χρησιμοποιώντας το Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
-- [Πώς να δημιουργήσετε και να εξάγετε Excel σε HTML χρησιμοποιώντας το Aspose.Cells Java | Οδηγός λειτουργιών βιβλίου εργασίας](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Πώς να εξάγετε προσαρμοσμένες ιδιότητες Excel σε PDF χρησιμοποιώντας το Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Πώς να μετατρέψετε κείμενο σε αριθμούς στο Excel χρησιμοποιώντας το Aspose.Cells for Java](/cells/el/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
+- [Πώς να δημιουργήσετε και να εξάγετε Excel σε HTML χρησιμοποιώντας το Aspose.Cells Java | Οδηγός λειτουργιών βιβλίου εργασίας](/cells/el/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Πώς να εξάγετε προσαρμοσμένες ιδιότητες Excel σε PDF χρησιμοποιώντας το Aspose.Cells for Java](/cells/el/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

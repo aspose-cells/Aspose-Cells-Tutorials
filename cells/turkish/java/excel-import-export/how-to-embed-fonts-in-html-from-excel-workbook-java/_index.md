@@ -197,6 +197,6 @@ Below is a complete, self‑contained Java class you can compile and run. It dem
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells Java ile Excel Dosyalarından Yazı Tiplerini Yükleme ve Çıkarma: Tam Kılavuz](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Aspose.Cells Java ile Excel'i HTML'ye Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java ile Excel Verilerini HTML5'e Dışa Aktarma](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Aspose.Cells Java ile Excel Dosyalarından Yazı Tiplerini Yükleme ve Çıkarma: Tam Kılavuz](/cells/tr/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Aspose.Cells Java ile Excel'i HTML'ye Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java ile Excel Verilerini HTML5'e Dışa Aktarma](/cells/tr/java/import-export/aspose-cells-java-export-excel-html5/)

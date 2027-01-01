@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Impara ad automatizzare la creazione di directory e ad applicare diversi stili di linea utilizzando Aspose.Cells per .NET. Migliora i tuoi file Excel con l'integrazione con Java."
 "title": "Padroneggiare la creazione di directory e lo stile delle forme in Excel con Aspose.Cells per .NET"

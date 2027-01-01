@@ -252,9 +252,9 @@ A: 是的，生产部署需要有效的 Aspose.Cells 许可证；提供免费试
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
-- [掌握 Excel 中的 1904 日期系统，使用 Aspose.Cells Java 实现高效单元格操作](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [如何在 Aspose.Cells Java 中实现递归单元格计算，以增强 Excel 自动化](/cells/english/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-- [如何使用 Aspose.Cells for Java 将 Excel 单元格名称转换为索引：一步步指南](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [掌握 Excel 中的 1904 日期系统，使用 Aspose.Cells Java 实现高效单元格操作](/cells/zh/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [如何在 Aspose.Cells Java 中实现递归单元格计算，以增强 Excel 自动化](/cells/zh/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
+- [如何使用 Aspose.Cells for Java 将 Excel 单元格名称转换为索引：一步步指南](/cells/zh/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 
 ---
 

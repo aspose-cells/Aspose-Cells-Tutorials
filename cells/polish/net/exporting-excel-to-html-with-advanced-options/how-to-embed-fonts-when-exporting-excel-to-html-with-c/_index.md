@@ -219,6 +219,6 @@ Teraz wiesz, **jak osadzić czcionki** podczas wykonywania operacji **export exc
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak eksportować Excel do HTML – Kompletny przewodnik programistyczny](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
-- [Jak eksportować Excel do HTML – Przewodnik krok po kroku](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Jak osadzić czcionki przy konwertowaniu Excela do PDF – Kompletny przewodnik](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Jak eksportować Excel do HTML – Kompletny przewodnik programistyczny](/cells/pl/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
+- [Jak eksportować Excel do HTML – Przewodnik krok po kroku](/cells/pl/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Jak osadzić czcionki przy konwertowaniu Excela do PDF – Kompletny przewodnik](/cells/pl/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)

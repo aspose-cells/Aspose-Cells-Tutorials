@@ -210,6 +210,6 @@ Har du fler frågor om att bädda in typsnitt eller exportera Excel‑filer? Lä
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [How to Disable Frame Scripts and Document Properties in HTML Export Using Aspose.Cells for Java](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
+- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/sv/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/sv/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [How to Disable Frame Scripts and Document Properties in HTML Export Using Aspose.Cells for Java](/cells/sv/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)

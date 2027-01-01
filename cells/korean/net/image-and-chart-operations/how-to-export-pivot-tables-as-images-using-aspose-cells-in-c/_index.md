@@ -204,6 +204,6 @@ class PivotExportDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#에서 피벗을 PNG로 내보내는 방법 – 단계별 가이드](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
-- [C#로 피벗 테이블을 이미지로 내보내기 – 완전 가이드](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
-- [C#에서 Excel 피벗 테이블 새로 고치기 – PNG 이미지로 내보내기](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
+- [C#에서 피벗을 PNG로 내보내는 방법 – 단계별 가이드](/cells/ko/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
+- [C#로 피벗 테이블을 이미지로 내보내기 – 완전 가이드](/cells/ko/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
+- [C#에서 Excel 피벗 테이블 새로 고치기 – PNG 이미지로 내보내기](/cells/ko/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)

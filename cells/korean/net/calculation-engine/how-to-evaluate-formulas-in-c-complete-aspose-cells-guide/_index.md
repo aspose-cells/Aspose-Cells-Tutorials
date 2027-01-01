@@ -290,6 +290,6 @@ Row 5: 2
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 완전한 작업 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells를 사용한 .NET에서 명명된 범위 수식 구현 방법](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Aspose.Cells .NET으로 Excel 워크북 만들기 및 구성하기: 단계별 가이드](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose.Cells .NET을 사용하여 Excel에서 명명된 범위 만들기 및 스타일 지정하기 | 단계별 가이드](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Aspose.Cells를 사용한 .NET에서 명명된 범위 수식 구현 방법](/cells/ko/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Aspose.Cells .NET으로 Excel 워크북 만들기 및 구성하기: 단계별 가이드](/cells/ko/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose.Cells .NET을 사용하여 Excel에서 명명된 범위 만들기 및 스타일 지정하기 | 단계별 가이드](/cells/ko/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

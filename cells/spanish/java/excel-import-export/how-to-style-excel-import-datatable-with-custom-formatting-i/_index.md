@@ -212,6 +212,6 @@ Pruébalo: ajusta la matriz de estilos, agrega más columnas o conecta una consu
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear y formatear celdas de Excel usando Aspose.Cells para Java: una guía paso a paso](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Cómo dar estilo a celdas de Excel y agregar hipervínculos usando Aspose.Cells para Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-- [Aspose.Cells para Java: cómo crear y formatear libros de trabajo de Excel de manera eficiente](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Cómo crear y formatear celdas de Excel usando Aspose.Cells para Java: una guía paso a paso](/cells/es/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Cómo dar estilo a celdas de Excel y agregar hipervínculos usando Aspose.Cells para Java](/cells/es/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Aspose.Cells para Java: cómo crear y formatear libros de trabajo de Excel de manera eficiente](/cells/es/java/getting-started/aspose-cells-java-workbook-creation-guide/)

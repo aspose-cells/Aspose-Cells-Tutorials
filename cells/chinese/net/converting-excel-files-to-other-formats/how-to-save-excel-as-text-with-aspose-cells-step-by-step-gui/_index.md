@@ -262,6 +262,6 @@ if (lines.Length > 0)
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [使用 Aspose.Cells 保存 Excel 为自定义分隔符的文本文件](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Save Excel as txt – 完整 C# 指南：导出带有效数字的数字](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [如何使用 Aspose.Cells .NET 将 Excel 文件保存为多种格式（2023 指南）](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [使用 Aspose.Cells 保存 Excel 为自定义分隔符的文本文件](/cells/zh/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Save Excel as txt – 完整 C# 指南：导出带有效数字的数字](/cells/zh/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [如何使用 Aspose.Cells .NET 将 Excel 文件保存为多种格式（2023 指南）](/cells/zh/net/workbook-operations/aspose-cells-net-save-excel-formats/)

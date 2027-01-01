@@ -245,6 +245,6 @@ Pronto para o próximo passo? Tente adicionar código para atualizar programatic
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Copiar Tabela Dinâmica em C# – Guia Completo Passo a Passo](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Criar Nova Pasta de Trabalho Excel – Copiar & Duplicar Tabela Dinâmica](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [copiar linhas excel – Preservar Tabela Dinâmica ao Duplicar Linhas](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
+- [Copiar Tabela Dinâmica em C# – Guia Completo Passo a Passo](/cells/pt/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Criar Nova Pasta de Trabalho Excel – Copiar & Duplicar Tabela Dinâmica](/cells/pt/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [copiar linhas excel – Preservar Tabela Dinâmica ao Duplicar Linhas](/cells/pt/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)

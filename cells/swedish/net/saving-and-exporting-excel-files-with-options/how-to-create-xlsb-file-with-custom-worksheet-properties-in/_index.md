@@ -176,6 +176,6 @@ Dessa utökningar låter dig bygga robusta Excel‑automatiseringspipeline som u
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Excel‑arbetsbok C# – Lägg till anpassad egenskap & spara XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [Hur man sparar XLSB och lägger till anpassade dokumentegenskaper i C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
-- [Hur man sparar XLSB med anpassade egenskaper i C# – Steg‑för‑steg‑guide](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
+- [Skapa Excel‑arbetsbok C# – Lägg till anpassad egenskap & spara XLSB](/cells/sv/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Hur man sparar XLSB och lägger till anpassade dokumentegenskaper i C#](/cells/sv/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
+- [Hur man sparar XLSB med anpassade egenskaper i C# – Steg‑för‑steg‑guide](/cells/sv/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)

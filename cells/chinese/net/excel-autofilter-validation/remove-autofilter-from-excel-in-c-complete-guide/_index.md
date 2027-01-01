@@ -238,6 +238,6 @@ namespace RemoveExcelAutoFilter
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [使用 C# 清除 Excel 中的筛选 UI – 移除 AutoFilter 按钮](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [如何使用 Aspose.Cells for .NET 在 Excel 中实现 AutoFilter（数据分析指南）](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [如何使用 Aspose.Cells for .NET 在 Excel 中实现 Autofilter “EndsWith”](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [使用 C# 清除 Excel 中的筛选 UI – 移除 AutoFilter 按钮](/cells/zh/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中实现 AutoFilter（数据分析指南）](/cells/zh/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中实现 Autofilter “EndsWith”](/cells/zh/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

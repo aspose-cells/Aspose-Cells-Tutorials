@@ -206,6 +206,6 @@ Ao dominar **converter conjunto de dados para Excel**, **preencher modelo Excel*
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Adicionar Comentário Excel – Como Preencher um Modelo Excel com Marcadores Inteligentes](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Adicionar Comentário Excel – Como Preencher um Modelo Excel com Marcadores Inteligentes](/cells/pt/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Como Carregar Modelo e Criar Relatório Excel com SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-- [Tutoriais de Modelo Excel e Relatórios para Aspose.Cells Java](/cells/english/java/templates-reporting/)
+- [Tutoriais de Modelo Excel e Relatórios para Aspose.Cells Java](/cells/pt/java/templates-reporting/)

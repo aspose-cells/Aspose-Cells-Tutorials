@@ -219,6 +219,6 @@ Bạn có thể thoải mái thử nghiệm, điều chỉnh công thức, hoặ
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Cách Tạo Dải Tên Có Phạm Vi Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Cách Tạo và Định Dạng Dải Tên trong Excel Sử Dụng Aspose.Cells .NET | Hướng Dẫn Từng Bước](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-- [Cách Tạo và Sử Dụng Dải Union trong Excel với Aspose.Cells .NET (Hướng Dẫn C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Cách Tạo Dải Tên Có Phạm Vi Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/vi/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Cách Tạo và Định Dạng Dải Tên trong Excel Sử Dụng Aspose.Cells .NET | Hướng Dẫn Từng Bước](/cells/vi/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Cách Tạo và Sử Dụng Dải Union trong Excel với Aspose.Cells .NET (Hướng Dẫn C#)](/cells/vi/net/range-management/excel-union-range-aspose-cells-net/)

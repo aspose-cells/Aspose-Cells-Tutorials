@@ -209,6 +209,6 @@ Có câu hỏi về bản quyền, giảm mẫu phông hoặc hiệu năng? Hãy
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Xuất Excel sang XPS với Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-- [Cách Trích xuất Phông chữ từ Tệp Excel bằng Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Render Excel thành PNG, TIFF, PDF với Phông chữ Tùy chỉnh trong .NET bằng Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
+- [Xuất Excel sang XPS với Aspose.Cells .NET](/cells/vi/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [Cách Trích xuất Phông chữ từ Tệp Excel bằng Aspose.Cells for .NET](/cells/vi/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Render Excel thành PNG, TIFF, PDF với Phông chữ Tùy chỉnh trong .NET bằng Aspose.Cells](/cells/vi/net/workbook-operations/render-excel-custom-fonts-aspose-net/)

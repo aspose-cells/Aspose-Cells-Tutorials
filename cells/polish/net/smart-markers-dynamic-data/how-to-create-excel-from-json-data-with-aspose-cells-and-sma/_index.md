@@ -206,6 +206,6 @@ Miłego kodowania i ciesz się przekształcaniem JSON w dopracowane skoroszyty E
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Importowanie danych JSON do Excela przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Samouczek Aspose Cells GridJs – Eksport danych Excel do JSON z leniwym ładowaniem](/cells/english/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
-- [Tworzenie Excela z JSON przy użyciu Smart Marker w Aspose.Cells](/cells/spanish/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [Importowanie danych JSON do Excela przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/pl/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Samouczek Aspose Cells GridJs – Eksport danych Excel do JSON z leniwym ładowaniem](/cells/pl/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
+- [Tworzenie Excela z JSON przy użyciu Smart Marker w Aspose.Cells](/cells/pl/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

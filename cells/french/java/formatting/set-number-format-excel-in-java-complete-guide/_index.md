@@ -264,6 +264,6 @@ Essayez ces suggestions, et vous deviendrez la référence en automatisation Exc
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Aspose Cells Java Set Active Cell Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Aspose Cells Java Set Active Cell Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/fr/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Aspose Cells Java Set Active Cell Excel](/cells/fr/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Aspose Cells Java Set Active Cell Excel](/cells/fr/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

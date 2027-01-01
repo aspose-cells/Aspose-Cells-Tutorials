@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: เรียนรู้วิธีลบแถวใน Excel ด้วย C# พร้อมปกป้องส่วนหัวของตารางและข้ามแถวหัวข้อเมื่ออ่านไฟล์
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -177,6 +177,6 @@ class ExcelRowDeletion
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่น ๆ ในโครงการของคุณ
 
-- [วิธีแทรกและลบแถวใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือครบถ้วน](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [วิธีปกป้องแถวใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
-- [วิธีลบแถวว่างใน Excel ด้วย Aspose.Cells .NET สำหรับทำความสะอาดข้อมูล](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [วิธีแทรกและลบแถวใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือครบถ้วน](/cells/th/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [วิธีปกป้องแถวใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/th/net/security-protection/protect-rows-excel-aspose-cells-net/)
+- [วิธีลบแถวว่างใน Excel ด้วย Aspose.Cells .NET สำหรับทำความสะอาดข้อมูล](/cells/th/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

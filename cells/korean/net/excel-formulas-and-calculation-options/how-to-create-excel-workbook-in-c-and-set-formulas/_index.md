@@ -170,6 +170,6 @@ Cotangent of PI/4 = 1
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [C#로 Excel에서 코탄젠트 계산하기 – 워크북 만들기, EXPAND 사용](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [C#에서 WRAPCOLS 사용하기 – 랩 함수와 함께 Excel 워크북 만들기](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Aspose.Cells .NET을 사용하여 Excel에서 워크북 범위 지정된 이름 범위 만들기](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [C#로 Excel에서 코탄젠트 계산하기 – 워크북 만들기, EXPAND 사용](/cells/ko/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [C#에서 WRAPCOLS 사용하기 – 랩 함수와 함께 Excel 워크북 만들기](/cells/ko/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Aspose.Cells .NET을 사용하여 Excel에서 워크북 범위 지정된 이름 범위 만들기](/cells/ko/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

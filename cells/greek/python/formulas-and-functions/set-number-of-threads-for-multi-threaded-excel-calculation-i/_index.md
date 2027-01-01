@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Ορίστε τον αριθμό των νημάτων στην Python για να ενεργοποιήσετε τον πολυνηματικό
   υπολογισμό και να αυξήσετε την ταχύτητα υπολογισμού του Excel. Μάθετε πώς να φορτώνετε
   γρήγορα ένα βιβλίο εργασίας Excel με την Python.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation
@@ -238,6 +238,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Βελτιστοποίηση Υπολογισμών Excel Χρησιμοποιώντας Aspose.Cells Java: Μάθηση Αλυσίδων Υπολογισμού για Αποτελεσματική Επεξεργασία Βιβλίων Εργασίας](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Πώς να Φορτώσετε ένα Βιβλίο Εργασίας Excel & Να Ορίσετε Μεγέθη Εκτυπωτή Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Ορισμός Αριθμού Πρώτης Σελίδας Excel](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [Βελτιστοποίηση Υπολογισμών Excel Χρησιμοποιώντας Aspose.Cells Java: Μάθηση Αλυσίδων Υπολογισμού για Αποτελεσματική Επεξεργασία Βιβλίων Εργασίας](/cells/el/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Πώς να Φορτώσετε ένα Βιβλίο Εργασίας Excel & Να Ορίσετε Μεγέθη Εκτυπωτή Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Ορισμός Αριθμού Πρώτης Σελίδας Excel](/cells/el/net/excel-page-setup/set-excel-first-page-number/)

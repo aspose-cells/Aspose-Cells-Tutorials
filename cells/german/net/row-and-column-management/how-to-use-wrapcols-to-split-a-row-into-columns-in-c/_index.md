@@ -235,6 +235,6 @@ Fühlen Sie sich frei, mit verschiedenen Quellbereichen und Spaltenzahlen zu exp
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man wrapcols in C# verwendet – Vollständiger Leitfaden mit Excel WRAPROWS & Formeln neu berechnen](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
-- [Wie man WRAPCOLS verwendet – Vollständiger Leitfaden für C# Excel‑Automatisierung](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-- [Wie man WRAPCOLS in C# verwendet – Ein Array in eine Matrix in Excel umwandeln](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
+- [Wie man wrapcols in C# verwendet – Vollständiger Leitfaden mit Excel WRAPROWS & Formeln neu berechnen](/cells/de/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
+- [Wie man WRAPCOLS verwendet – Vollständiger Leitfaden für C# Excel‑Automatisierung](/cells/de/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
+- [Wie man WRAPCOLS in C# verwendet – Ein Array in eine Matrix in Excel umwandeln](/cells/de/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)

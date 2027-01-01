@@ -239,6 +239,6 @@ void CreateConditionalFormattingWorkbook()
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [أتمتة تنسيق شرطي في Excel باستخدام Aspose.Cells للـ Java: دليل كامل](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [كيفية إنشاء وتنسيق خلايا Excel باستخدام Aspose.Cells للـ Java: دليل خطوة بخطوة](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [أتمتة تنسيق شرطي في Excel باستخدام Aspose.Cells للـ Java: دليل كامل](/cells/ar/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [كيفية إنشاء وتنسيق خلايا Excel باستخدام Aspose.Cells للـ Java: دليل خطوة بخطوة](/cells/ar/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/ar/java/getting-started/create-excel-workbook-aspose-cells-java/)

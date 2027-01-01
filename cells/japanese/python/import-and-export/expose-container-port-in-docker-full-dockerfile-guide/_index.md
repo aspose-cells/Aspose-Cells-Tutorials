@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Dockerで作業ディレクトリを設定し、アプリのソースをコピーしながらコンテナのポートを公開します。Python APIをステップバイステップでDocker化する方法を学びましょう。
-draft: false
 keywords:
 - expose container port
 - set working directory docker
@@ -284,6 +284,6 @@ Python 側では `os.getenv("SECRET_KEY")` で取得できます。
 
 以下のチュートリアルは本ガイドで示した手法を応用した、密接に関連するトピックを扱っています。各リソースは完全な動作コード例とステップバイステップの解説を含み、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/ja/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/ja/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/ja/net/import-export/import-datatable-excel-aspose-cells-net/)

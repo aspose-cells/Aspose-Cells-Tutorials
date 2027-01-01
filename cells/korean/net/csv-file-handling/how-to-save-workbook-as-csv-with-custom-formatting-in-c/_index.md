@@ -186,6 +186,6 @@ using (MemoryStream ms = new MemoryStream())
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [워크북을 CSV로 저장 – 제어된 Excel을 CSV로 내보내는 완전 가이드](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
-- [C#에서 워크북을 CSV로 저장 – Excel을 CSV로 내보내기](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Aspose.Cells를 사용해 ASP.NET에서 Excel 워크북을 PDF로 만들고 저장하기](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [워크북을 CSV로 저장 – 제어된 Excel을 CSV로 내보내는 완전 가이드](/cells/ko/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
+- [C#에서 워크북을 CSV로 저장 – Excel을 CSV로 내보내기](/cells/ko/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Aspose.Cells를 사용해 ASP.NET에서 Excel 워크북을 PDF로 만들고 저장하기](/cells/ko/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

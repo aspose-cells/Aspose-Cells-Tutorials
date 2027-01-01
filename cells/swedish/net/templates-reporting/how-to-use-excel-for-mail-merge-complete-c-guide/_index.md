@@ -253,6 +253,6 @@ Där har du det – ett komplett, körbart exempel som demonstrerar **hur man an
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man får åtkomst till en Excel‑cell efter namn med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Hur man lägger till kantlinjer i Excel‑celler med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-- [Hur man lägger till sidbrytningar i Excel med Aspose.Cells för .NET – En omfattande guide](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
+- [Hur man får åtkomst till en Excel‑cell efter namn med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Hur man lägger till kantlinjer i Excel‑celler med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [Hur man lägger till sidbrytningar i Excel med Aspose.Cells för .NET – En omfattande guide](/cells/sv/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)

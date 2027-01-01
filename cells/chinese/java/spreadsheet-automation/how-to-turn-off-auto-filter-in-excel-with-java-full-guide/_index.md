@@ -235,6 +235,6 @@ A: 可以。Aspose.Cells 是纯 Java 库，无需安装 Excel。
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式，每篇都提供完整可运行的代码示例和逐步说明。
 
-- [How to Filter Blank Cells in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Get Hidden Row Indices After Refreshing Auto Filter in Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
+- [How to Filter Blank Cells in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/zh/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/zh/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Get Hidden Row Indices After Refreshing Auto Filter in Excel](/cells/zh/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)

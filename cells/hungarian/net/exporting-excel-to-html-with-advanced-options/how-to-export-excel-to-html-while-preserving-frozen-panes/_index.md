@@ -180,6 +180,6 @@ Nyugodtan kísérletezzen a bemutatott beállításokkal, és ossza meg eredmén
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Mentsd az Excelt HTML-ként rögzített panelekkel – Teljes C# útmutató](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
-- [Hogyan exportálj Excelt HTML-be – Rögzített panelek megőrzése C#-ban](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Excel exportálása HTML-be – Rögzített sorok megőrzése C#-ban](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
+- [Mentsd az Excelt HTML-ként rögzített panelekkel – Teljes C# útmutató](/cells/hu/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
+- [Hogyan exportálj Excelt HTML-be – Rögzített panelek megőrzése C#-ban](/cells/hu/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Excel exportálása HTML-be – Rögzített sorok megőrzése C#-ban](/cells/hu/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)

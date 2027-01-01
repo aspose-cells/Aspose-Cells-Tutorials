@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: สร้างอินสแตนซ์ GridJs ใน Python ด้วยการตั้งค่าโมดัลแบบกำหนดเอง เรียนรู้วิธีผูก
   worksheet, กำหนดค่าโมดัล, และส่งออก JSON ของไคลเอนต์
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal
@@ -242,6 +242,6 @@ if __name__ == "__main__":
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีสร้างและกำหนดค่า Excel Workbook ด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [สร้าง PDF แผนภูมิขนาดกำหนดเองด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
-- [วิธีสร้างฟังก์ชันค่าคงที่แบบกำหนดเองใน Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [วิธีสร้างและกำหนดค่า Excel Workbook ด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [สร้าง PDF แผนภูมิขนาดกำหนดเองด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
+- [วิธีสร้างฟังก์ชันค่าคงที่แบบกำหนดเองใน Aspose.Cells Java](/cells/th/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

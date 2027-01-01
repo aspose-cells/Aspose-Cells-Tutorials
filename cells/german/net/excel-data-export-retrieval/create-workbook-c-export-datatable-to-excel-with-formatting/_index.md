@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: Erstelle ein Arbeitsbuch in C# und exportiere eine DataTable nach Excel
   mit Zeilenformatierung, setze den Zeilenhintergrund und automatisiere Excel‑Aufgaben
   in Minuten.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

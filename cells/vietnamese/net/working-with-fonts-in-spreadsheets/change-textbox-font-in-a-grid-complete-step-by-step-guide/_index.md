@@ -283,6 +283,6 @@ Có thách thức tạo kiểu khác? Hãy để lại bình luận, chúng ta c
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Thay Đổi Màu Phông Chữ trong Excel bằng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-- [Hướng Dẫn Thay Đổi Màu Phông Chữ Aspose Cells Java](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-- [Hướng Dẫn Thay Đổi Màu Phông Chữ Aspose Cells Java](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Cách Thay Đổi Màu Phông Chữ trong Excel bằng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/vi/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Hướng Dẫn Thay Đổi Màu Phông Chữ Aspose Cells Java](/cells/vi/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Hướng Dẫn Thay Đổi Màu Phông Chữ Aspose Cells Java](/cells/vi/java/formatting/change-font-color-aspose-cells-java-tutorial/)

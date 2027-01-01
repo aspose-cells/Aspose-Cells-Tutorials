@@ -250,6 +250,6 @@ Buona programmazione e goditi la chiarezza visiva che la formattazione condizion
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Guida completa alla formattazione condizionale in Excel con Aspose.Cells .NET : A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [Master Aspose.Cells .NET : Applicare la formattazione condizionale a righe alternate in Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
-- [Master Conditional Formatting con caratteri personalizzati in Excel usando Aspose.Cells per .NET e C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [Guida completa alla formattazione condizionale in Excel con Aspose.Cells .NET : A Comprehensive Guide](/cells/it/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [Master Aspose.Cells .NET : Applicare la formattazione condizionale a righe alternate in Excel](/cells/it/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
+- [Master Conditional Formatting con caratteri personalizzati in Excel usando Aspose.Cells per .NET e C#](/cells/it/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

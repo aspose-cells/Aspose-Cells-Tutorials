@@ -267,6 +267,6 @@ destWb.save("dest.pdf");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [حفظ دفتر جديد في Java – دليل نسخ النطاق بين دفاتر العمل](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
-- [كيفية نسخ الجداول المحورية بين دفاتر Excel في Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
-- [كيفية نسخ النطاق في Java – نسخ جدول محوري باستخدام Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [حفظ دفتر جديد في Java – دليل نسخ النطاق بين دفاتر العمل](/cells/ar/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
+- [كيفية نسخ الجداول المحورية بين دفاتر Excel في Java](/cells/ar/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
+- [كيفية نسخ النطاق في Java – نسخ جدول محوري باستخدام Aspose.Cells](/cells/ar/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)

@@ -254,6 +254,6 @@ Nyní víte, jak **add chart to Word** pomocí Aspose.Cells a Aspose.Words, jak 
 
 Další kroky, které můžete prozkoumat:
 
-- [Jak uložit DOCX z Excelu – Kompletní průvodce exportem grafů do Wordu](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
-- [Vytvořit Excel sešit s koláčovým grafem pomocí Aspose.Cells .NET – komplexní průvodce](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [Vytvořit bublinový graf v Excelu pomocí Aspose.Cells .NET&#58; krok za krokem průvodce](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
+- [Jak uložit DOCX z Excelu – Kompletní průvodce exportem grafů do Wordu](/cells/cs/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
+- [Vytvořit Excel sešit s koláčovým grafem pomocí Aspose.Cells .NET – komplexní průvodce](/cells/cs/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Vytvořit bublinový graf v Excelu pomocí Aspose.Cells .NET&#58; krok za krokem průvodce](/cells/cs/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)

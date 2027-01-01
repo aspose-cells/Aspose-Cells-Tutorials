@@ -210,6 +210,6 @@ Van még olyan szituáció, amely érdekel – például képek hozzáadása a m
 
 ## Kapcsolódó oktatóanyagok
 
-- [Kép hozzáadása Excel megjegyzéshez Aspose.Cells for Java-val: Teljes útmutató](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Kép hozzáadása Excel megjegyzéshez Aspose.Cells for Java-val: Teljes útmutató](/cells/hu/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/hu/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/hu/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

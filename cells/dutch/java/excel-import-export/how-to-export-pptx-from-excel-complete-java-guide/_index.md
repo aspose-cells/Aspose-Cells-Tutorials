@@ -244,6 +244,6 @@ Dit alles is haalbaar met een paar regels Java, zonder handmatig kopiëren‑en�
 
 Als je meer wilt leren, verken dan deze aangrenzende onderwerpen (elk bevat een van onze secundaire zoekwoorden):
 
-- [Export Excel Print Area naar HTML met Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [Hoe Excel te maken en exporteren naar HTML met Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hoe een Excel‑grafiek met trendlijn te maken en exporteren naar afbeelding met Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
+- [Export Excel Print Area naar HTML met Aspose.Cells Java](/cells/nl/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [Hoe Excel te maken en exporteren naar HTML met Aspose.Cells Java \| Workbook Operations Guide](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hoe een Excel‑grafiek met trendlijn te maken en exporteren naar afbeelding met Aspose.Cells for Java](/cells/nl/java/advanced-excel-charts/trendline-analysis/)

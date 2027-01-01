@@ -249,6 +249,6 @@ Jika Anda mengalami kendala, tinggalkan komentar atau periksa dokumentasi resmi 
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengimpor DataTable ke Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah-demi-Langkah)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Cara Menetapkan Gaya Font di Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah-demi-Langkah)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Cara Menerapkan Bayangan Teks di Excel Menggunakan Aspose.Cells .NET: Panduan Langkah-demi-Langkah](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
+- [Cara Mengimpor DataTable ke Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah-demi-Langkah)](/cells/id/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Cara Menetapkan Gaya Font di Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah-demi-Langkah)](/cells/id/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Cara Menerapkan Bayangan Teks di Excel Menggunakan Aspose.Cells .NET: Panduan Langkah-demi-Langkah](/cells/id/net/formatting/apply-text-shadow-aspose-cells-net/)

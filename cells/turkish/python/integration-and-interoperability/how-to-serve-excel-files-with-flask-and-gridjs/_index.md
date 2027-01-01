@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Flask kullanarak bir web uygulamasında Excel'i nasıl sunacağınızı öğrenin.
   Bu kılavuz, Excel çalışma kitabını nasıl yükleyeceğinizi ve GridJs ile web üzerinde
   Excel'i nasıl görüntüleyeceğinizi gösterir.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -271,5 +271,5 @@ Kodlamaktan keyif alın ve statik Excel dosyalarını etkileşimli web tablolar�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET ile Excel Dosyalarını Yükleme ve Değiştirme: Kapsamlı Rehber](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-- [Aspose.Cells Java Kullanarak Excel'i HTML'e Oluşturma ve Dışa Aktarma | Workbook Operations Rehberi](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells for .NET ile Excel Dosyalarını Yükleme ve Değiştirme: Kapsamlı Rehber](/cells/tr/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Aspose.Cells Java Kullanarak Excel'i HTML'e Oluşturma ve Dışa Aktarma | Workbook Operations Rehberi](/cells/tr/java/workbook-operations/aspose-cells-java-excel-html-export/)

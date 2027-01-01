@@ -244,6 +244,6 @@ N'hésitez pas à expérimenter différents schémas de nommage, styles ou feuil
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel C# – Ajouter un commentaire et enregistrer en XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Créer un nouveau classeur en C# – Ajouter une formule et enregistrer le fichier Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Créer un classeur Excel C# – Insérer du JSON et enregistrer en XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Créer un classeur Excel C# – Ajouter un commentaire et enregistrer en XLSX](/cells/fr/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Créer un nouveau classeur en C# – Ajouter une formule et enregistrer le fichier Excel](/cells/fr/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Créer un classeur Excel C# – Insérer du JSON et enregistrer en XLSX](/cells/fr/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

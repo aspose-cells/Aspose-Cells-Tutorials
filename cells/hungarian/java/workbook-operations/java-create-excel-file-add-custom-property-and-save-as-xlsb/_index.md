@@ -216,6 +216,6 @@ Nyugodtan kísérletezz különböző tulajdonságnevekkel és értékekkel, hog
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Excel munkafüzet létrehozása és mentése SVG formátumban az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Excel fájl létrehozása Java-val és formázása az Aspose.Cells segítségével](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/hu/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Excel munkafüzet létrehozása és mentése SVG formátumban az Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Excel fájl létrehozása Java-val és formázása az Aspose.Cells segítségével](/cells/hu/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

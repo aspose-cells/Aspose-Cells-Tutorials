@@ -249,6 +249,6 @@ class Program
 
 Οι παρακάτω εκπαιδευτικές ενότητες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [Εξαγωγή Excel σε XPS με Aspose.Cells για Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
-- [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-- [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [Εξαγωγή Excel σε XPS με Aspose.Cells για Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/workbook-operations/aspose-cells-java-export-excel-xps/)
+- [Export Excel Xps Aspose Cells Net](/cells/el/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [Export Excel Xps Aspose Cells Net](/cells/el/net/workbook-operations/export-excel-xps-aspose-cells-net/)

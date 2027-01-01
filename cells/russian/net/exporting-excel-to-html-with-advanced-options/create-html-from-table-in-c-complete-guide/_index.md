@@ -219,6 +219,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как экспортировать Excel в HTML с линиями сетки, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Как экспортировать похожие стили границ из Excel в HTML, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Как конвертировать файлы Excel в HTML с помощью Aspose.Cells для .NET: скрытие наложенного контента](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Как экспортировать Excel в HTML с линиями сетки, используя Aspose.Cells для .NET](/cells/ru/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Как экспортировать похожие стили границ из Excel в HTML, используя Aspose.Cells для .NET](/cells/ru/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Как конвертировать файлы Excel в HTML с помощью Aspose.Cells для .NET: скрытие наложенного контента](/cells/ru/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

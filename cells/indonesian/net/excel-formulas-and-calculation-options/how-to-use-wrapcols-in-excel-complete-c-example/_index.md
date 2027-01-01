@@ -179,6 +179,6 @@ Selamat coding, semoga worksheet Anda selalu menghitung tepat pada waktunya!
 
 Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Menguasai Aspose.Cells Java: Cara Menginterupsi Perhitungan Rumus di Workbook Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Cara Mengekspor Baris Excel yang Terlihat Menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Cara Membuat dan Menggunakan Union Ranges di Excel dengan Aspose.Cells .NET (Panduan C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Menguasai Aspose.Cells Java: Cara Menginterupsi Perhitungan Rumus di Workbook Excel](/cells/id/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Cara Mengekspor Baris Excel yang Terlihat Menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑per‑Langkah](/cells/id/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Cara Membuat dan Menggunakan Union Ranges di Excel dengan Aspose.Cells .NET (Panduan C#)](/cells/id/net/range-management/excel-union-range-aspose-cells-net/)

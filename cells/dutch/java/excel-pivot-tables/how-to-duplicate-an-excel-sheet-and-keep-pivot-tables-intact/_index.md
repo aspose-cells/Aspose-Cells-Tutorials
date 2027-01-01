@@ -206,6 +206,6 @@ Klaar om meer te ontdekken? Probeer de gedupliceerde werkmap naar PDF te exporte
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een werkblad te dupliceren en draaitabellen te behouden in Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
-- [Hoe een draaitabel te kopiëren in Java – Complete Aspose.Cells‑gids](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Hoe een bereik te kopiëren en een draaitabel te behouden in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- Hoe een werkblad te dupliceren en draaitabellen te behouden in Java
+- [Hoe een draaitabel te kopiëren in Java – Complete Aspose.Cells‑gids](/cells/nl/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Hoe een bereik te kopiëren en een draaitabel te behouden in Java](/cells/nl/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

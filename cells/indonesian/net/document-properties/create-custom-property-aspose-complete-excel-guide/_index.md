@@ -187,6 +187,6 @@ Cobalah dalam proyek pelaporan Anda berikutnya—diri Anda di masa depan akan be
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Manajemen Properti Kustom Workbook Excel Menggunakan Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Simpan Excel sebagai File Teks dengan Pemisah Kustom menggunakan Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Manajemen Properti Kustom Workbook Excel Menggunakan Aspose.Cells .NET](/cells/id/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Simpan Excel sebagai File Teks dengan Pemisah Kustom menggunakan Aspose.Cells](/cells/id/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Manajemen Properti Workbook Excel Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)

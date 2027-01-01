@@ -235,6 +235,6 @@ Copy completed. Open the file to verify the pivot table.
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并探索替代实现方式：
 
-- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/zh/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/zh/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/zh/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

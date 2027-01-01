@@ -233,6 +233,6 @@ public class WrapColsDemo {
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都包含完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells for Java 打开 Excel 文件：完整指南](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [如何使用 Aspose.Cells for Java 创建和合并 Excel 工作簿 | 完整指南](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 将 Excel 工作表渲染为图像（工作簿操作）](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 打开 Excel 文件：完整指南](/cells/zh/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [如何使用 Aspose.Cells for Java 创建和合并 Excel 工作簿 | 完整指南](/cells/zh/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 将 Excel 工作表渲染为图像（工作簿操作）](/cells/zh/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)

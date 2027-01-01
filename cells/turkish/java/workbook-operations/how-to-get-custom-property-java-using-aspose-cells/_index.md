@@ -224,6 +224,6 @@ Artık Aspose.Cells kullanarak **get custom property java**'yı nasıl yapacağ�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for Java kullanarak Özel Excel Özelliklerini PDF'ye Nasıl Dışa Aktarılır](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Aspose.Cells .NET ile Excel Çalışma Kitabı Özel Özellik Yönetimi](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Aspose.Cells Java'da Özel Statik Değer Fonksiyonu Nasıl Oluşturulur](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Aspose.Cells for Java kullanarak Özel Excel Özelliklerini PDF'ye Nasıl Dışa Aktarılır](/cells/tr/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Aspose.Cells .NET ile Excel Çalışma Kitabı Özel Özellik Yönetimi](/cells/tr/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Aspose.Cells Java'da Özel Statik Değer Fonksiyonu Nasıl Oluşturulur](/cells/tr/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

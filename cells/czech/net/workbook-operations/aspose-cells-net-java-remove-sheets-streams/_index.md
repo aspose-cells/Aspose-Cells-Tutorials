@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Výukový program pro Aspose.Cells.Net"
 "title": "Zvládnutí Aspose.Cells .NET: Odstranění listů a zpracování streamů"

@@ -224,6 +224,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells スマートマーカーを使用した Excel コメントの挿入方法](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
-- [Aspose.Cells for .NET を使用した Excel への画像挿入方法：ステップバイステップガイド](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Aspose.Cells スマートマーカーで JSON から Excel を作成する](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [Aspose.Cells スマートマーカーを使用した Excel コメントの挿入方法](/cells/ja/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
+- [Aspose.Cells for .NET を使用した Excel への画像挿入方法：ステップバイステップガイド](/cells/ja/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Aspose.Cells スマートマーカーで JSON から Excel を作成する](/cells/ja/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

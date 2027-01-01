@@ -220,6 +220,6 @@ public class CustomPropertiesXlsb {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء وحفظ مصنف Excel باستخدام Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [كيفية إنشاء وحفظ مصنف Excel كملف SVG باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [إنشاء مصنف Excel وإضافة تسميات باستخدام Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
+- [إنشاء وحفظ مصنف Excel باستخدام Aspose Cells Java](/cells/ar/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [كيفية إنشاء وحفظ مصنف Excel كملف SVG باستخدام Aspose.Cells for Java](/cells/ar/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [إنشاء مصنف Excel وإضافة تسميات باستخدام Aspose.Cells for Java](/cells/ar/java/advanced-excel-charts/data-labeling/)

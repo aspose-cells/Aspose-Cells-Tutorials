@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: 学习如何构建 Docker 镜像并使用适当的端口映射运行 Docker 容器。包括 docker run 端口映射和在 Docker 中暴露端口。
-draft: false
 keywords:
 - build docker image
 - run docker container
@@ -277,6 +277,6 @@ docker rmi myflaskapp
 
 以下教程涵盖了与本指南紧密相关的主题，帮助你在已有技术基础上进一步提升。每篇资源都提供完整可运行的代码示例和逐步解释，助你掌握更多 API 功能并探索替代实现方式。
 
-- [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
-- [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
+- [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/zh/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
+- [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/zh/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/zh/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)

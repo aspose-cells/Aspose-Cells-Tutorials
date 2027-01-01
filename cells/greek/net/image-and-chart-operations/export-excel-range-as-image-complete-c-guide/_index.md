@@ -300,6 +300,6 @@ Worksheet exported to: YOUR_DIRECTORY/FullSheet.png
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή κελιών Excel ως εικόνα χρησιμοποιώντας Aspose.Cells .NET: Οδηγός βήμα‑βήμα](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-- [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose Cells για Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Εξαγωγή κελιών Excel ως εικόνα χρησιμοποιώντας Aspose.Cells .NET: Οδηγός βήμα‑βήμα](/cells/el/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/el/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose Cells για Java](/cells/el/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

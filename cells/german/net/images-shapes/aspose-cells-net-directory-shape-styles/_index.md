@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie die Verzeichniserstellung automatisieren und verschiedene Linienstile mit Aspose.Cells für .NET anwenden. Optimieren Sie Ihre Excel-Dateien mit Java-Integration."
 "title": "Beherrschen Sie die Verzeichniserstellung und Formgestaltung in Excel mit Aspose.Cells für .NET"

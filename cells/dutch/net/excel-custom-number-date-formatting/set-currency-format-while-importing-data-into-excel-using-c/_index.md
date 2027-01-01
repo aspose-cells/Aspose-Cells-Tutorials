@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: Valuta-indeling instellen in Excel met C# – leer hoe je het getalformaat
   en de stijl van Excel‑kolommen instelt tijdens een import van een Excel‑werkblad.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -214,6 +214,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel‑bestand maken c# – cellen opmaken en valuta‑indeling instellen](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
-- [Hoe Excel‑kolommen opmaken in C# – Complete gids](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
-- [Excel‑werkboek maken C# – Valuta‑indeling toepassen en DataTable importeren](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Excel‑bestand maken c# – cellen opmaken en valuta‑indeling instellen](/cells/nl/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
+- [Hoe Excel‑kolommen opmaken in C# – Complete gids](/cells/nl/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
+- [Excel‑werkboek maken C# – Valuta‑indeling toepassen en DataTable importeren](/cells/nl/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)

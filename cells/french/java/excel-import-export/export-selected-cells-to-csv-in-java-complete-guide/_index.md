@@ -194,6 +194,6 @@ Bon codage, et n’hésitez pas à adapter l’exemple pour l’intégrer à vos
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Exporter Excel vers CSV avec lignes vides en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Exporter Excel CSV avec lignes vides Aspose Cells .NET](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Comment exporter des propriétés Excel personnalisées vers PDF avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Exporter Excel vers CSV avec lignes vides en utilisant Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Exporter Excel CSV avec lignes vides Aspose Cells .NET](/cells/fr/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Comment exporter des propriétés Excel personnalisées vers PDF avec Aspose.Cells pour Java](/cells/fr/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

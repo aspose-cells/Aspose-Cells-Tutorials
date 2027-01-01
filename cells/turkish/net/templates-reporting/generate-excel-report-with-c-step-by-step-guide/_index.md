@@ -321,6 +321,6 @@ Evet. `&=Orders[Customer].OrderId` gibi bir **gruplama** Smart Marker kullanın.
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.Cells for .NET kullanarak Excel'de Onay Kutuları Nasıl Oluşturulur | Veri Doğrulama Öğreticisi](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Aspose.Cells for .NET kullanarak Excel'de Onay Kutuları Nasıl Oluşturulur | Veri Doğrulama Öğreticisi](/cells/tr/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells .NET Excel Verilerini Doldurma](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Aspose.Cells Java Kullanarak Excel'i HTML'ye Nasıl Oluşturur ve Dışa Aktarılır | Çalışma Kitabı İşlemleri Rehberi](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells Java Kullanarak Excel'i HTML'ye Nasıl Oluşturur ve Dışa Aktarılır | Çalışma Kitabı İşlemleri Rehberi](/cells/tr/java/workbook-operations/aspose-cells-java-excel-html-export/)

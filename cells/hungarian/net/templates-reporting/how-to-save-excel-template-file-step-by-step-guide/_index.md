@@ -253,6 +253,6 @@ Van egy bonyolult szituáció, amivel küzdesz? Írj egy megjegyzést alább, é
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre és mentsünk Excel fájlokat az Aspose.Cells for .NET használatával: Teljes útmutató](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Hogyan mentsünk Excel fájlokat több formátumban az Aspose.Cells .NET használatával (2023-as útmutató)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Hogyan mentsünk Excel munkafüzetet Java-ban az Aspose.Cells használatával](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Hogyan hozzunk létre és mentsünk Excel fájlokat az Aspose.Cells for .NET használatával: Teljes útmutató](/cells/hu/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Hogyan mentsünk Excel fájlokat több formátumban az Aspose.Cells .NET használatával (2023-as útmutató)](/cells/hu/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Hogyan mentsünk Excel munkafüzetet Java-ban az Aspose.Cells használatával](/cells/hu/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

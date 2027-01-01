@@ -302,6 +302,6 @@ public class ExcelExporter
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何使用 Aspose.Cells for .NET 将 DataTable 导入 Excel（分步指南）](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 将 Excel 数据导出到 DataTable：完整指南](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 将 Excel 中的 HTML 字符串导出到 DataTable：分步指南](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 将 DataTable 导入 Excel（分步指南）](/cells/zh/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 数据导出到 DataTable：完整指南](/cells/zh/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 中的 HTML 字符串导出到 DataTable：分步指南](/cells/zh/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)

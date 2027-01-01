@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Lägg till en anpassad snabbmeny i GridJs och exportera rutnätet till
   CSV med en nedladdningsbar CSV‑fil som blob. Följ den här steg‑för‑steg‑handledningen
   för ett fullt fungerande exempel.
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

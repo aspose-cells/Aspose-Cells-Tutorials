@@ -267,6 +267,6 @@ Heb je vragen of een lastig datastructuur waar je mee worstelt? Laat een reactie
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel vullen met geneste gegevens met Aspose.Cells voor Java: een uitgebreide gids](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Aspose.Cells Java: Excel‑werkmapverbindingen beheersen voor gegevensintegratie en analyse](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
-- [Hoe een benoemd bereik met werkmap‑scope te implementeren in Aspose.Cells Java voor verbeterd Excel‑gegevensbeheer](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Excel vullen met geneste gegevens met Aspose.Cells voor Java: een uitgebreide gids](/cells/nl/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Aspose.Cells Java: Excel‑werkmapverbindingen beheersen voor gegevensintegratie en analyse](/cells/nl/java/import-export/aspose-cells-java-excel-connections/)
+- [Hoe een benoemd bereik met werkmap‑scope te implementeren in Aspose.Cells Java voor verbeterd Excel‑gegevensbeheer](/cells/nl/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

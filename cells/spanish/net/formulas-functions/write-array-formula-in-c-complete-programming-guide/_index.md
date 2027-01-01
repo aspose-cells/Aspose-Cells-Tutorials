@@ -217,6 +217,6 @@ Pruébalo, ajusta el número de columnas, incorpora tus propios datos, y observa
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Domina las fórmulas de matriz de Excel con Aspose.Cells Java: simplifica cálculos y formato](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-- [Crear objetos de lista de Excel usando Aspose.Cells .NET: guía paso a paso](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Importar matriz multidimensional a Excel con Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
+- [Domina las fórmulas de matriz de Excel con Aspose.Cells Java: simplifica cálculos y formato](/cells/es/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
+- [Crear objetos de lista de Excel usando Aspose.Cells .NET: guía paso a paso](/cells/es/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Importar matriz multidimensional a Excel con Aspose Cells Java](/cells/es/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

@@ -257,6 +257,6 @@ Próximos pasos que podrías explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Vinculación de datos de plantilla en Excel: Rellenar plantillas con C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
-- [Exportar datos a Excel: Rellenar una plantilla desde un array en C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [repetir datos en excel – Rellenar plantilla con SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
+- [Vinculación de datos de plantilla en Excel: Rellenar plantillas con C#](/cells/es/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
+- [Exportar datos a Excel: Rellenar una plantilla desde un array en C#](/cells/es/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [repetir datos en excel – Rellenar plantilla con SmartMarker](/cells/es/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)

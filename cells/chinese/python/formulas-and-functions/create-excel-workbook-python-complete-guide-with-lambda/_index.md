@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: 创建一个 Excel 工作簿的 Python 示例，展示如何在 Excel 中使用 lambda，使用 BYROW 求行和，并在几步内实现自动计算。
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda
@@ -223,6 +223,6 @@ for r_idx, row in enumerate(matrix, start=1):
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.Cells Java 创建 Excel 工作簿 - 完整指南](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [使用 Aspose.Cells 创建 Excel 工作簿并自动化报告](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
-- [如何使用 Aspose.Cells for .NET 将 Excel 工作簿创建并保存为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [使用 Aspose.Cells Java 创建 Excel 工作簿 - 完整指南](/cells/zh/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [使用 Aspose.Cells 创建 Excel 工作簿并自动化报告](/cells/zh/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 工作簿创建并保存为 ODS](/cells/zh/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

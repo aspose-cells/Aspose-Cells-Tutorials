@@ -183,6 +183,6 @@ public class XlsbCreator {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать рабочую книгу и задать пользовательский размер бумаги с помощью Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
-- [Добавить свойства пользовательского типа контента к Excel‑рабочим книгам с помощью Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с рабочей книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Создать рабочую книгу и задать пользовательский размер бумаги с помощью Aspose.Cells for Java](/cells/ru/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
+- [Добавить свойства пользовательского типа контента к Excel‑рабочим книгам с помощью Aspose.Cells Java](/cells/ru/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с рабочей книгой](/cells/ru/java/workbook-operations/aspose-cells-java-excel-html-export/)

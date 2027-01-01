@@ -271,6 +271,6 @@ N'hésitez pas à adapter ce modèle aux graphiques, tableaux ou même à des fe
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment exporter une feuille de calcul Excel en PNG avec Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Convertir Excel en PNG avec Aspose.Cells pour Java : guide étape par étape](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-- [Créer une plage d'union dans Excel avec Aspose.Cells Java : guide complet](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
+- [Comment exporter une feuille de calcul Excel en PNG avec Aspose.Cells Java](/cells/fr/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Convertir Excel en PNG avec Aspose.Cells pour Java : guide étape par étape](/cells/fr/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Créer une plage d'union dans Excel avec Aspose.Cells Java : guide complet](/cells/fr/java/range-management/create-union-range-excel-aspose-cells-java/)

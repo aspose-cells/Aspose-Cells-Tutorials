@@ -218,6 +218,6 @@ namespace WorksheetDemo
 
 ## 相关教程
 
-- [如何使用 Aspose.Cells .NET 在 Excel 中拆分工作表窗格以增强数据分析](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [使用 Aspose.Cells .NET 设置 Excel 工作表标签颜色 - 综合指南](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 检查 Excel 工作表密码保护](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [如何使用 Aspose.Cells .NET 在 Excel 中拆分工作表窗格以增强数据分析](/cells/zh/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [使用 Aspose.Cells .NET 设置 Excel 工作表标签颜色 - 综合指南](/cells/zh/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 检查 Excel 工作表密码保护](/cells/zh/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

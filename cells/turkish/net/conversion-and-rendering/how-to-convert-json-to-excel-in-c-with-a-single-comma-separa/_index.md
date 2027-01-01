@@ -242,6 +242,6 @@ Farklı ayırıcılarla, daha büyük veri setleriyle veya birden fazla Smart Ma
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [json verisini excel'e – JSON Dizisini Excel'e Dönüştürme Tam Kılavuzu](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
-- [C# ile JSON'u Excel'e Dönüştürme – Adım Adım Kılavuz](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [Excel Çalışma Kitabı Oluşturma C# – JSON Ekle ve XLSX Olarak Kaydet](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [json verisini excel'e – JSON Dizisini Excel'e Dönüştürme Tam Kılavuzu](/cells/tr/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
+- [C# ile JSON'u Excel'e Dönüştürme – Adım Adım Kılavuz](/cells/tr/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [Excel Çalışma Kitabı Oluşturma C# – JSON Ekle ve XLSX Olarak Kaydet](/cells/tr/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

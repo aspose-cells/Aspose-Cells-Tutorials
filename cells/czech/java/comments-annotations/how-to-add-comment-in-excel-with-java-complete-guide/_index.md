@@ -234,6 +234,6 @@ Máte otázky nebo zajímavý případ užití, který byste chtěli sdílet? Za
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Přidat obrázek do Excel komentáře s Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Jak přidat řádek podpisu k obrázku v Excelu pomocí Javy a Aspose.Cells](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
-- [Jak přidat HTML‑rich text v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
+- [Přidat obrázek do Excel komentáře s Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Jak přidat řádek podpisu k obrázku v Excelu pomocí Javy a Aspose.Cells](/cells/cs/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
+- [Jak přidat HTML‑rich text v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/formatting/add-html-rich-text-excel-aspose-cells-java/)

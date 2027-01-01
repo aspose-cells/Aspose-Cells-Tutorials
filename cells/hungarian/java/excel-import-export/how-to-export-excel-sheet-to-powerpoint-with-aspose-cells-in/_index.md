@@ -180,6 +180,6 @@ Most már tudja, **hogyan exportáljunk Excel munkalapot PowerPointba** az Aspos
 
 ### Következő lépések
 
-* [Fedezze fel az **Aspose.Slides for Java**-t, hogy animációkat, diagramokat vagy egyedi dia mastereket adjon hozzá a konverzió után.](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)  
-* [Próbálja meg konvertálni a diagramokat tartalmazó munkafüzeteket; az Aspose.Cells a diagramokat natív PowerPoint diagramobjektumokként jeleníti meg.](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)  
-* [Vizsgálja meg a kötegelt feldolgozást úgy, hogy egy könyvtár Excel fájljait olvassa be, és minden fájlhoz egy PowerPointot generál.](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+* [Fedezze fel az **Aspose.Slides for Java**-t, hogy animációkat, diagramokat vagy egyedi dia mastereket adjon hozzá a konverzió után.](/cells/hu/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)  
+* [Próbálja meg konvertálni a diagramokat tartalmazó munkafüzeteket; az Aspose.Cells a diagramokat natív PowerPoint diagramobjektumokként jeleníti meg.](/cells/hu/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)  
+* [Vizsgálja meg a kötegelt feldolgozást úgy, hogy egy könyvtár Excel fájljait olvassa be, és minden fájlhoz egy PowerPointot generál.](/cells/hu/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

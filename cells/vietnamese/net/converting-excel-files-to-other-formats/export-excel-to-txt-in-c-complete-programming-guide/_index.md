@@ -237,6 +237,6 @@ Biên dịch và chạy chương trình; tệp `Exported.txt` sẽ xuất hiện
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Xuất Tệp Excel trong .NET Sử Dụng Aspose.Cells: Hướng Dẫn Toàn Diện](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Cách Xuất Các Hàng Excel Có Thể Nhìn Thấy Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Cách Xuất Biểu Đồ Excel Sang PDF Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Cách Xuất Tệp Excel trong .NET Sử Dụng Aspose.Cells: Hướng Dẫn Toàn Diện](/cells/vi/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Cách Xuất Các Hàng Excel Có Thể Nhìn Thấy Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/vi/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Cách Xuất Biểu Đồ Excel Sang PDF Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/vi/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)

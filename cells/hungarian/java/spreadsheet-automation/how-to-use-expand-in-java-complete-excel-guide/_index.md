@@ -260,6 +260,6 @@ Ha a `rowsDesired` értékét `3`‑ra változtatod, az oszlop a harmadik sor ut
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan szúrjunk be sorokat Excel munkafüzetekbe az Aspose.Cells for Java használatával](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [Hogyan töröljünk sorokat Excelben az Aspose.Cells for Java segítségével | Útmutató & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Hogyan mentsünk Excel fájlokat különböző formátumokban az Aspose.Cells Java használatával](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Hogyan szúrjunk be sorokat Excel munkafüzetekbe az Aspose.Cells for Java használatával](/cells/hu/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Hogyan töröljünk sorokat Excelben az Aspose.Cells for Java segítségével | Útmutató & Tutorial](/cells/hu/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Hogyan mentsünk Excel fájlokat különböző formátumokban az Aspose.Cells Java használatával](/cells/hu/java/workbook-operations/save-excel-files-aspose-cells-java/)

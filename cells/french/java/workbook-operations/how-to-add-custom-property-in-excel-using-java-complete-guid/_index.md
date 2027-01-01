@@ -243,6 +243,6 @@ Si ce guide vous a été utile, pensez à mettre une étoile sur le dépôt où 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment exporter les propriétés personnalisées d’Excel vers PDF avec Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Ajouter des propriétés de type de contenu personnalisé aux classeurs Excel avec Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Convertir efficacement Excel en PDF avec des formats de date personnalisés grâce à Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Comment exporter les propriétés personnalisées d’Excel vers PDF avec Aspose.Cells for Java](/cells/fr/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Ajouter des propriétés de type de contenu personnalisé aux classeurs Excel avec Aspose.Cells Java](/cells/fr/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Convertir efficacement Excel en PDF avec des formats de date personnalisés grâce à Aspose.Cells for Java](/cells/fr/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

@@ -184,6 +184,6 @@ using (MemoryStream ms = new MemoryStream())
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [将工作簿保存为 CSV – 完整指南：受控导出 Excel 为 CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
-- [在 C# 中将工作簿保存为 CSV – 导出 Excel 为 CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [将工作簿保存为 CSV – 完整指南：受控导出 Excel 为 CSV](/cells/zh/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
+- [在 C# 中将工作簿保存为 CSV – 导出 Excel 为 CSV](/cells/zh/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/zh/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

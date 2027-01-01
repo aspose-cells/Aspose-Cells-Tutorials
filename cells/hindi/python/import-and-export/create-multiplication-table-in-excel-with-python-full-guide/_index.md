@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Python का उपयोग करके Excel में गुणा तालिका बनाएं। लैंब्डा का उपयोग कैसे
   करें, makearray का उपयोग कैसे करें, Excel एरे को प्रदर्शित करना और Python में Excel
   मान पढ़ना सीखें, एक चरण‑दर‑चरण ट्यूटोरियल में।
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda

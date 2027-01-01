@@ -247,6 +247,6 @@ class Program
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索项目中的替代实现方式，每篇都提供完整可运行的代码示例和逐步说明。
 
-- [Export Excel to XPS with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
-- [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-- [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [Export Excel to XPS with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/zh/java/workbook-operations/aspose-cells-java-export-excel-xps/)
+- [Export Excel Xps Aspose Cells Net](/cells/zh/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [Export Excel Xps Aspose Cells Net](/cells/zh/net/workbook-operations/export-excel-xps-aspose-cells-net/)

@@ -288,6 +288,6 @@ namespace ExcelTemplateDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Smart Markers を使用して Excel テンプレートをマージし、Excel レポートを生成する方法](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
-- [C# で Excel レポートを生成する方法 – SmartMarker を使用した完全ガイド](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-- [Aspose Cells Smart Markers: C# でモデルから Excel を生成](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
+- [Smart Markers を使用して Excel テンプレートをマージし、Excel レポートを生成する方法](/cells/ja/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
+- [C# で Excel レポートを生成する方法 – SmartMarker を使用した完全ガイド](/cells/ja/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [Aspose Cells Smart Markers: C# でモデルから Excel を生成](/cells/ja/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)

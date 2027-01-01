@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Tạo ví dụ Python cho sổ làm việc Excel, minh họa cách sử dụng lambda
   trong Excel, tính tổng các hàng bằng BYROW và tự động hoá các phép tính chỉ trong
   vài bước.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda
@@ -226,6 +226,6 @@ for r_idx, row in enumerate(matrix, start=1):
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Tạo Sổ Excel với Aspose.Cells Java - Hướng Dẫn Toàn Diện](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Tạo Sổ Excel & Tự Động Hóa Báo Cáo với Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
-- [Cách Tạo và Lưu Sổ Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Tạo Sổ Excel với Aspose.Cells Java - Hướng Dẫn Toàn Diện](/cells/vi/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Tạo Sổ Excel & Tự Động Hóa Báo Cáo với Aspose.Cells](/cells/vi/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
+- [Cách Tạo và Lưu Sổ Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

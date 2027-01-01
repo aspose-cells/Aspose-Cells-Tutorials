@@ -271,6 +271,6 @@ Si une formule pointe vers un autre classeur, Aspose.Cells conservera le texte d
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Comment convertir Excel en PDF en Java avec Aspose.Cells&#58; Guide étape par étape](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Exporter un classeur Excel en image avec Aspose.Cells for Java&#58; Guide étape par étape](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/fr/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Comment convertir Excel en PDF en Java avec Aspose.Cells&#58; Guide étape par étape](/cells/fr/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Exporter un classeur Excel en image avec Aspose.Cells for Java&#58; Guide étape par étape](/cells/fr/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

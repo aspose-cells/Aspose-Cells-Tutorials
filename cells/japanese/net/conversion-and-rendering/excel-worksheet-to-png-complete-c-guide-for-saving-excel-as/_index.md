@@ -214,6 +214,6 @@ for (int i = 0; i < pageCount; i++)
 
 ## 次に学ぶべきことは？
 
-- [Aspose.Cells Java を使用して Excel ワークシートを PNG にエクスポートする方法](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Aspose Cells Net で Excel ワークシート画像をレンダリング](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-- [Aspose Cells Net で Excel ワークシート画像をレンダリング](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
+- [Aspose.Cells Java を使用して Excel ワークシートを PNG にエクスポートする方法](/cells/ja/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Aspose Cells Net で Excel ワークシート画像をレンダリング](/cells/ja/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
+- [Aspose Cells Net で Excel ワークシート画像をレンダリング](/cells/ja/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)

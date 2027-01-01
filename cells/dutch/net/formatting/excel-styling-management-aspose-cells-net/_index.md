@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Leer stijlen maken en toepassen in Excel met Aspose.Cells voor .NET. Beheer bestandsmappen efficiënt met deze gedetailleerde handleiding, ontworpen voor zowel beginners als gevorderde gebruikers."
 "title": "Excel-stijl en -beheer onder de knie krijgen met Aspose.Cells voor .NET: een uitgebreide handleiding"

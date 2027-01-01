@@ -214,6 +214,6 @@ Hai domande o incontri casi particolari? Lascia un commento qui sotto, e buona p
 
 ## Cosa dovresti imparare dopo?
 
-- [Come esportare un foglio di lavoro Excel in PNG usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Renderizza immagine del foglio di lavoro Excel Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-- [Renderizza immagine del foglio di lavoro Excel Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
+- [Come esportare un foglio di lavoro Excel in PNG usando Aspose.Cells Java](/cells/it/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Renderizza immagine del foglio di lavoro Excel Aspose Cells Net](/cells/it/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
+- [Renderizza immagine del foglio di lavoro Excel Aspose Cells Net](/cells/it/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)

@@ -181,6 +181,6 @@ Boldog kódolást!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: Lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose Cells Java Display Version – Közös munkafüzet létrehozása](/cells/english/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
-- [Excel munkafüzet létrehozása gombbal az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: Lépésről‑lépésre útmutató](/cells/hu/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose Cells Java Display Version – Közös munkafüzet létrehozása](/cells/hu/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
+- [Excel munkafüzet létrehozása gombbal az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/hu/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

@@ -174,6 +174,6 @@ Ahora sabes cómo **crear libro de Excel en Java**, introducir una fecha de era 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Crear y guardar libro de Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Crear y guardar libro de Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells para Java](/cells/es/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Crear y guardar libro de Excel Aspose Cells Java](/cells/es/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Crear y guardar libro de Excel Aspose Cells Java](/cells/es/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

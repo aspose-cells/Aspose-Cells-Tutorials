@@ -162,6 +162,6 @@ Genom att behärska **set print area excel**, **export excel to pptx**, **conver
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man ställer in ett utskriftsområde i Excel med Aspose.Cells för .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Ställ in utskriftsområde Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Ställ in utskriftsområde Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Hur man ställer in ett utskriftsområde i Excel med Aspose.Cells för .NET](/cells/sv/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Ställ in utskriftsområde Excel Aspose Cells Net](/cells/sv/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Ställ in utskriftsområde Excel Aspose Cells Net](/cells/sv/net/headers-footers/set-print-area-excel-aspose-cells-net/)

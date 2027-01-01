@@ -224,6 +224,6 @@ Most már tudod, hogyan **save workbook as CSV** az Aspose.Cells for Java‑val,
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [Hogyan töltsd be és mentsd el az Excelt CSV‑ként az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Hogyan töltsd be és mentsd el az Excelt CSV‑ként az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/hu/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/hu/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

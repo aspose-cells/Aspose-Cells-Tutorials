@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: sla Excel op als docx met Aspose.Cells – converteer snel een Excel-werkmap
   of -grafiek naar een bewerkbaar Word‑document (DOCX) met een paar regels C#‑code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -241,6 +241,6 @@ class Program
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel‑bestanden te converteren naar DOCX met Aspose.Cells voor .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Maak en sla een Excel‑werkmap op als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Hoe een Excel‑werkmap op te slaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Hoe Excel‑bestanden te converteren naar DOCX met Aspose.Cells voor .NET in C#](/cells/nl/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Maak en sla een Excel‑werkmap op als PDF in ASP.NET met Aspose.Cells](/cells/nl/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Hoe een Excel‑werkmap op te slaan als ODS met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

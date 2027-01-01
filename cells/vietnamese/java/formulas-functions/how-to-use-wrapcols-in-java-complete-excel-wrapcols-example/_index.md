@@ -238,6 +238,6 @@ Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dư�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Chọn Vùng Ô trong Excel Sử Dụng Aspose.Cells cho Java (Hướng Dẫn 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [Cách Đặt Ô Hoạt Động trong Excel Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Cách Chèn Hàng vào Sổ Làm Việc Excel Sử Dụng Aspose.Cells cho Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Cách Chọn Vùng Ô trong Excel Sử Dụng Aspose.Cells cho Java (Hướng Dẫn 2023)](/cells/vi/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Cách Đặt Ô Hoạt Động trong Excel Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/vi/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Cách Chèn Hàng vào Sổ Làm Việc Excel Sử Dụng Aspose.Cells cho Java](/cells/vi/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)

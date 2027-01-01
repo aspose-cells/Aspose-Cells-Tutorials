@@ -238,6 +238,6 @@ Szczęśliwego kodowania i niech Twoje arkusze kalkulacyjne zawsze wyglądają d
 
 ## Powiązane samouczki
 
-- [Konwertowanie Excela do HTML w Javie przy użyciu Aspose.Cells: Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Eksportowanie Excela do HTML przy użyciu Aspose.Cells Java: Przewodnik krok po kroku](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Konwertowanie Excela do HTML z podpowiedziami przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Konwertowanie Excela do HTML w Javie przy użyciu Aspose.Cells: Przewodnik krok po kroku](/cells/pl/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Eksportowanie Excela do HTML przy użyciu Aspose.Cells Java: Przewodnik krok po kroku](/cells/pl/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Konwertowanie Excela do HTML z podpowiedziami przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/pl/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

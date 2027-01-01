@@ -251,6 +251,6 @@ Sperimenta con diversi ambiti di proprietà e tipi di dati per vedere come si co
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea cartella di lavoro Excel – Aggiungi proprietà personalizzate e salva come XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Come accedere alle proprietà personalizzate del documento in Excel usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Padroneggia le proprietà personalizzate di Excel usando Aspose.Cells .NET per una gestione dati avanzata](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
+- [Crea cartella di lavoro Excel – Aggiungi proprietà personalizzate e salva come XLSB](/cells/it/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Come accedere alle proprietà personalizzate del documento in Excel usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Padroneggia le proprietà personalizzate di Excel usando Aspose.Cells .NET per una gestione dati avanzata](/cells/it/net/data-manipulation/excel-custom-properties-aspose-cells-net/)

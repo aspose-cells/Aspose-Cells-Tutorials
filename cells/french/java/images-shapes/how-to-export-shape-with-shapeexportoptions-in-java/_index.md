@@ -247,6 +247,6 @@ N'hésitez pas à expérimenter avec différentes formes, formats de sortie et r
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment ajuster les marges d'une forme dans Excel avec Aspose.Cells pour Java](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
-- [Comment appliquer le formatage 3D d'une forme dans Excel avec Aspose.Cells pour Java](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
+- [Comment ajuster les marges d'une forme dans Excel avec Aspose.Cells pour Java](/cells/fr/java/images-shapes/excel-aspose-cells-java-shape-margins/)
+- [Comment appliquer le formatage 3D d'une forme dans Excel avec Aspose.Cells pour Java](/cells/fr/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Guide de copie de formes de classeur Aspose Cells Java](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)

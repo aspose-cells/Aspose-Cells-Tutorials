@@ -191,6 +191,6 @@ if (worksheet.Pictures.Count == 0)
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整的可运行代码示例和逐步说明。
 
-- [如何导出 Excel 为 PNG – 完整分步指南](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
-- [如何使用 C# 和 Aspose.Cells 将 Excel 区域导出为图像](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
-- [excel sheet to png – 在 C# 中将数据透视表导出为 PNG](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
+- [如何导出 Excel 为 PNG – 完整分步指南](/cells/zh/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
+- [如何使用 C# 和 Aspose.Cells 将 Excel 区域导出为图像](/cells/zh/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
+- [excel sheet to png – 在 C# 中将数据透视表导出为 PNG](/cells/zh/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)

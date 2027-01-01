@@ -261,6 +261,6 @@ Workbook saved successfully to output/WorkbookWithCustomProp.xlsb
 
 以下教程与本指南紧密相关，帮助您在项目中进一步使用 API 功能并探索替代实现方式，每篇都提供完整可运行的代码示例和逐步说明。
 
-- [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [How to Save XLSB with a Custom Property – Step‑by‑Step C# Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
+- [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/zh/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/zh/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [How to Save XLSB with a Custom Property – Step‑by‑Step C# Guide](/cells/zh/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Přidejte vlastní kontextové menu do GridJs a exportujte mřížku do CSV
   s blobem souboru ke stažení. Postupujte podle tohoto krok‑za‑krokem tutoriálu pro
   plně funkční příklad.
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Läs in Excel‑mall i C# för att fylla i data och generera flera blad med
   Smart Markers. Steg‑för‑steg‑guide för att fylla i Excel‑mall för C#‑utvecklare.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -223,6 +223,6 @@ Om något blad visas tomt, dubbelkolla att Smart Marker-taggarna i mallen exakt 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man slår ihop och byter namn på Excel-blad med Aspose.Cells för .NET : En steg‑för‑steg‑guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Hur man konverterar Excel-blad till bilder med Aspose.Cells .NET (Steg‑för‑steg‑guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [Hur man importerar XML‑data till Excel med Aspose.Cells för .NET : En steg‑för‑steg‑guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Hur man slår ihop och byter namn på Excel-blad med Aspose.Cells för .NET : En steg‑för‑steg‑guide](/cells/sv/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Hur man konverterar Excel-blad till bilder med Aspose.Cells .NET (Steg‑för‑steg‑guide)](/cells/sv/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Hur man importerar XML‑data till Excel med Aspose.Cells för .NET : En steg‑för‑steg‑guide](/cells/sv/net/import-export/import-xml-data-net-aspose-cells-guide/)

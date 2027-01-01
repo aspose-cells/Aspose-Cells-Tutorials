@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Naučte se, jak mazat řádky v Excelu pomocí C#, přičemž chráníte záhlaví
   tabulky a při čtení souboru přeskočíte řádky záhlaví.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -178,6 +178,6 @@ Po smazání můžete chtít exportovat zbývající data do `DataTable`. Použi
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vložit a smazat řádky v Excelu pomocí Aspose.Cells pro .NET: Komplexní průvodce](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Jak chránit řádky v Excelu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
-- [Jak smazat prázdné řádky v Excelu pomocí Aspose.Cells .NET pro čištění dat](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Jak vložit a smazat řádky v Excelu pomocí Aspose.Cells pro .NET: Komplexní průvodce](/cells/cs/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Jak chránit řádky v Excelu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/security-protection/protect-rows-excel-aspose-cells-net/)
+- [Jak smazat prázdné řádky v Excelu pomocí Aspose.Cells .NET pro čištění dat](/cells/cs/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

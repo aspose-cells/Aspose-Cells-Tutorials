@@ -230,6 +230,6 @@ Lycka till med kodningen!
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man exporterar Excel till HTML – Steg‑för‑steg‑guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Hur man bäddar in typsnitt i HTML – Komplett C#‑guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
-- [Hur man bäddar in typsnitt när man konverterar Excel till PDF – Steg‑för‑steg‑guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [Hur man exporterar Excel till HTML – Steg‑för‑steg‑guide](/cells/sv/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Hur man bäddar in typsnitt i HTML – Komplett C#‑guide](/cells/sv/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
+- [Hur man bäddar in typsnitt när man konverterar Excel till PDF – Steg‑för‑steg‑guide](/cells/sv/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)

@@ -289,6 +289,6 @@ Acabamos de cubrir cómo **format date column excel** al realizar una **excel ex
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo importar DataTable a Excel usando Aspose.Cells para .NET (Guía paso a paso)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Exportar datos de Excel a DataTable usando Aspose.Cells para .NET: Guía completa](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
-- [Exportar cadenas HTML de Excel a DataTable usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Cómo importar DataTable a Excel usando Aspose.Cells para .NET (Guía paso a paso)](/cells/es/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Exportar datos de Excel a DataTable usando Aspose.Cells para .NET: Guía completa](/cells/es/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
+- [Exportar cadenas HTML de Excel a DataTable usando Aspose.Cells para .NET: Guía paso a paso](/cells/es/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)

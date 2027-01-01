@@ -299,6 +299,6 @@ using (MemoryStream htmlStream = new MemoryStream())
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [Как настроить параметры HTML Cross‑Type в Aspose.Cells .NET для конвертации Excel в HTML](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
-- [Как управлять комментариями при экспорте HTML в .NET с помощью Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
-- [Как реализовать пользовательский провайдер потоков для экспорта HTML в Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
+- [Как настроить параметры HTML Cross‑Type в Aspose.Cells .NET для конвертации Excel в HTML](/cells/ru/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
+- [Как управлять комментариями при экспорте HTML в .NET с помощью Aspose.Cells](/cells/ru/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
+- [Как реализовать пользовательский провайдер потоков для экспорта HTML в Aspose.Cells .NET](/cells/ru/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)

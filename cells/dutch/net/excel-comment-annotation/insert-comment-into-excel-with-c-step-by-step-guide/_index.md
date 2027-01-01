@@ -294,6 +294,6 @@ Voel je vrij om te experimenteren met verschillende commentaarteksten, meerdere 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Commentaar toevoegen Excel – Hoe een Excel‑sjabloon te vullen met Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Hoe afbeeldingen in Excel in te voegen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Hoe een gekoppelde afbeelding in Excel in te voegen met Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [Commentaar toevoegen Excel – Hoe een Excel‑sjabloon te vullen met Smart Markers](/cells/nl/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Hoe afbeeldingen in Excel in te voegen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/nl/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Hoe een gekoppelde afbeelding in Excel in te voegen met Aspose.Cells .NET](/cells/nl/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

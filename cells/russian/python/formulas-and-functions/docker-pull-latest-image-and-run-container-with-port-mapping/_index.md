@@ -183,6 +183,6 @@ fi
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как добавить изображение в диаграмму с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [Преобразование Excel в изображение в Java: пошаговое руководство с использованием Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
-- [Экспорт Excel‑книги как изображения с помощью Aspose.Cells для Java: пошаговое руководство](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Как добавить изображение в диаграмму с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/ru/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [Преобразование Excel в изображение в Java: пошаговое руководство с использованием Aspose.Cells](/cells/ru/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
+- [Экспорт Excel‑книги как изображения с помощью Aspose.Cells для Java: пошаговое руководство](/cells/ru/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

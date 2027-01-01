@@ -273,6 +273,6 @@ Neváhejte experimentovat s různými formátovacími řetězci, počty desetinn
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytvořit Excel sešit C# – Použít formát měny a importovat DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [Vytvořit Excel sešit C# – Průvodce krok za krokem s podmíněným formátováním](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
-- [Vytvořit Excel sešit C# – Přidat komentář a uložit jako XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Vytvořit Excel sešit C# – Použít formát měny a importovat DataTable](/cells/cs/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Vytvořit Excel sešit C# – Průvodce krok za krokem s podmíněným formátováním](/cells/cs/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
+- [Vytvořit Excel sešit C# – Přidat komentář a uložit jako XLSX](/cells/cs/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)

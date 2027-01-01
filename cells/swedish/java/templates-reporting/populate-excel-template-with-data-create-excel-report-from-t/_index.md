@@ -296,6 +296,6 @@ Ge det ett försök, justera markörerna, och se ditt rapporteringsflöde krympa
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Fyll i Excel med nästlad data med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Exportera XML‑data från Excel med Aspose.Cells i Java: Steg‑för‑steg‑guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [Hur man skapar och formaterar Excel‑celler med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Fyll i Excel med nästlad data med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Exportera XML‑data från Excel med Aspose.Cells i Java: Steg‑för‑steg‑guide](/cells/sv/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [Hur man skapar och formaterar Excel‑celler med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/sv/java/formatting/aspose-cells-java-excel-automation-guide/)

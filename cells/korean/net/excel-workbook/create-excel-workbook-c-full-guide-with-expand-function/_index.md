@@ -230,6 +230,6 @@ A: 네. 웹 API에서 파일을 다운로드 형태로 반환할 때 `workbook.S
 
 다음 튜토리얼들은 이번 가이드에서 사용한 기술을 확장하고, 추가 API 기능을 마스터하며, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다. 각각 완전한 코드 예제와 단계별 설명을 포함하고 있습니다.
 
-- [Aspose.Cells .NET를 사용하여 Excel에서 워크북 범위 지정된 명명된 범위 만들기](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Aspose.Cells .NET (C# 가이드)로 Excel에서 유니온 범위 만들고 사용하기](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [Aspose.Cells .NET를 사용해 차트가 포함된 Excel 워크북 만들기 | 단계별 가이드](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Aspose.Cells .NET를 사용하여 Excel에서 워크북 범위 지정된 명명된 범위 만들기](/cells/ko/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET (C# 가이드)로 Excel에서 유니온 범위 만들고 사용하기](/cells/ko/net/range-management/excel-union-range-aspose-cells-net/)
+- [Aspose.Cells .NET를 사용해 차트가 포함된 Excel 워크북 만들기 | 단계별 가이드](/cells/ko/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

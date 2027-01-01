@@ -247,6 +247,6 @@ Passen Sie die Farben, das Dateiformat oder die Datenquelle gern an die Bedürfn
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Spaltenhintergrund in Excel mit C# festlegen – Vollständige Anleitung](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
-- [Hintergrundfarbe in Excel hinzufügen – Wechselnde Zeilenstile in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
-- [Workbook erstellen C# – DataTable nach Excel mit Stilen importieren](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
+- [Spaltenhintergrund in Excel mit C# festlegen – Vollständige Anleitung](/cells/de/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
+- [Hintergrundfarbe in Excel hinzufügen – Wechselnde Zeilenstile in C#](/cells/de/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
+- [Workbook erstellen C# – DataTable nach Excel mit Stilen importieren](/cells/de/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)

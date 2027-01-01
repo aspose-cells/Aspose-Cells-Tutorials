@@ -236,6 +236,6 @@ Acabamos de **crear un archivo flat OPC** desde cero usando C# y Aspose.Cells. E
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear y guardar archivo Excel Aspose Cells .NET](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Crear y guardar archivo Excel Aspose Cells .NET](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Crear y guardar archivo Excel Aspose Cells .NET](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Crear y guardar archivo Excel Aspose Cells .NET](/cells/es/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Crear y guardar archivo Excel Aspose Cells .NET](/cells/es/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Crear y guardar archivo Excel Aspose Cells .NET](/cells/es/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

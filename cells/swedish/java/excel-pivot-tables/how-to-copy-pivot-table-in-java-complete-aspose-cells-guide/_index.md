@@ -263,6 +263,6 @@ Du har nu ett tydligt, helhets svar på **hur man kopierar pivottabell** i Java 
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man uppdaterar Excel-pivottabellens källa med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Hur man skapar pivottabeller i Excel med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Hur man implementerar slicers i pivottabeller med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Hur man uppdaterar Excel-pivottabellens källa med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Hur man skapar pivottabeller i Excel med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Hur man implementerar slicers i pivottabeller med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

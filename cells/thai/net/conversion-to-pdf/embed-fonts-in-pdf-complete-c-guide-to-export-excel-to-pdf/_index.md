@@ -232,6 +232,6 @@ Embedded fonts:
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [บันทึก Excel Workbook เป็น PDF พร้อมฟอนต์กำหนดเองโดยใช้ Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [บันทึก Excel Workbook Pdf ฟอนต์กำหนดเอง Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [บันทึก Excel Workbook Pdf ฟอนต์กำหนดเอง Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [บันทึก Excel Workbook เป็น PDF พร้อมฟอนต์กำหนดเองโดยใช้ Aspose.Cells for .NET](/cells/th/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [บันทึก Excel Workbook Pdf ฟอนต์กำหนดเอง Aspose Cells Net](/cells/th/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [บันทึก Excel Workbook Pdf ฟอนต์กำหนดเอง Aspose Cells Net](/cells/th/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

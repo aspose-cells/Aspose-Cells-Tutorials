@@ -238,6 +238,6 @@ namespace ExcelToPowerPointDemo
 
 以下教程涉及与本指南密切相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。
 
-- [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/zh/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/zh/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Set Print Area Excel Aspose Cells Net](/cells/zh/net/headers-footers/set-print-area-excel-aspose-cells-net/)

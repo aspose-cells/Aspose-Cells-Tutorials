@@ -187,6 +187,6 @@ PNG exported successfully to YOUR_DIRECTORY\selected_range.png
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방법을 탐색하는 데 도움이 됩니다.
 
-- [Excel에서 인쇄 영역을 설정하고 PowerPoint로 내보내기 – 단계별 가이드](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Aspose.Cells Java로 Excel 인쇄 영역을 HTML로 내보내기](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [Aspose.Cells for .NET을 사용해 Excel에서 인쇄 영역 설정하기](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Excel에서 인쇄 영역을 설정하고 PowerPoint로 내보내기 – 단계별 가이드](/cells/ko/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Aspose.Cells Java로 Excel 인쇄 영역을 HTML로 내보내기](/cells/ko/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [Aspose.Cells for .NET을 사용해 Excel에서 인쇄 영역 설정하기](/cells/ko/net/headers-footers/set-print-area-excel-aspose-cells-net/)

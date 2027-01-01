@@ -292,6 +292,6 @@ Bon codage, et que vos automatisations Excel restent propres et puissantes !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Automatiser les classeurs Excel avec Aspose.Cells .NET : Utiliser les Smart Markers pour un traitement efficace des données](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Gérer les objets imbriqués avec les Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [Maîtriser les Smart Markers Aspose.Cells .NET & l’intégration DataTable pour une gestion efficace des données dans Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Automatiser les classeurs Excel avec Aspose.Cells .NET : Utiliser les Smart Markers pour un traitement efficace des données](/cells/fr/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Gérer les objets imbriqués avec les Smart Markers Aspose.Cells](/cells/fr/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [Maîtriser les Smart Markers Aspose.Cells .NET & l’intégration DataTable pour une gestion efficace des données dans Excel](/cells/fr/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)

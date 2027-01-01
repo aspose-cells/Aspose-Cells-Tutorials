@@ -262,6 +262,6 @@ Deneyler yapmaktan, şablon düzenini ayarlamaktan veya bu mantığı talep üze
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Cells ve Smart Markers Kullanarak Excel’i Veriyle Doldurma](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Aspose.Cells for Java ile Excel Smart Markers Otomasyonu](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Dinamik Excel Raporlaması için C#’ta Aspose.Cells Smart Markers Uygulama](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Aspose.Cells ve Smart Markers Kullanarak Excel’i Veriyle Doldurma](/cells/tr/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Aspose.Cells for Java ile Excel Smart Markers Otomasyonu](/cells/tr/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Dinamik Excel Raporlaması için C#’ta Aspose.Cells Smart Markers Uygulama](/cells/tr/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)

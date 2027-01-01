@@ -167,6 +167,6 @@ imageOptions.setFontConfigs(fontConfigs);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικό θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή Excel σε SVG Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
-- [Πώς να Εξάγετε Γραμματοσειρές από Αρχεία Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Πώς να Ορίσετε Στυλ Γραμματοσειρών σε Excel Χρησιμοποιώντας Aspose.Cells για .NET (Οδηγός Βήμα‑Βήμα)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Μετατροπή Excel σε SVG Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
+- [Πώς να Εξάγετε Γραμματοσειρές από Αρχεία Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Πώς να Ορίσετε Στυλ Γραμματοσειρών σε Excel Χρησιμοποιώντας Aspose.Cells για .NET (Οδηγός Βήμα‑Βήμα)](/cells/el/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

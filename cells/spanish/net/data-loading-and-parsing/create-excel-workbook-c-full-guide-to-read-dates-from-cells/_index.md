@@ -269,6 +269,6 @@ Give it a try, tweak the culture, and watch how the same code adapts. If you hit
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Domina la manipulación de Excel con Aspose.Cells para Java: Operaciones de Workbook y estilo de celdas](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
+- [Domina la manipulación de Excel con Aspose.Cells para Java: Operaciones de Workbook y estilo de celdas](/cells/es/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Operaciones de Excel Aspose Cells Java: Iteración de celdas del Workbook](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Operaciones de Excel Aspose Cells Java: Carga de Workbook y conteo de celdas](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)

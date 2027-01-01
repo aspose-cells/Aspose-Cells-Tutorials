@@ -284,6 +284,6 @@ Ez az útmutató bemutatta, **hogyan exportáljunk Excel-t** PowerPoint‑ba az 
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen cikkben bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsék az API‑funkciók további elsajátítását és alternatív megvalósítási módok felfedezését saját projektjeiben.
 
-- [Hogyan konvertáljunk Excel-t PowerPoint-ba Aspose.Cells segítségével .NET‑hez: Teljes útmutató](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Hogyan exportáljunk Excel-t PowerPoint-ba – Lépésről‑lépésre útmutató](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [Hogyan exportáljunk Excel-t PowerPoint-ba C#‑val – Teljes útmutató](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
+- [Hogyan konvertáljunk Excel-t PowerPoint-ba Aspose.Cells segítségével .NET‑hez: Teljes útmutató](/cells/hu/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hogyan exportáljunk Excel-t PowerPoint-ba – Lépésről‑lépésre útmutató](/cells/hu/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [Hogyan exportáljunk Excel-t PowerPoint-ba C#‑val – Teljes útmutató](/cells/hu/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)

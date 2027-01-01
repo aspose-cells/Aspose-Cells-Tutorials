@@ -209,6 +209,6 @@ workbook.Save("YOUR_DIRECTORY/cleaned.xlsx");
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose.Cells .NET を使用した Excel 行の削除方法：包括的ガイド](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Aspose Cells Delete Rows – Excel でヘッダー行を保護](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Aspose.Cells for Java を使用した Excel の効率的な行管理：行の挿入と削除](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Aspose.Cells .NET を使用した Excel 行の削除方法：包括的ガイド](/cells/ja/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Aspose Cells Delete Rows – Excel でヘッダー行を保護](/cells/ja/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Aspose.Cells for Java を使用した Excel の効率的な行管理：行の挿入と削除](/cells/ja/java/worksheet-management/aspose-cells-java-row-operations-excel/)

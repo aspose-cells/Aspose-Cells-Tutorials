@@ -263,6 +263,6 @@ Dengan blok‑blok bangunan ini Anda dapat mengotomatisasi pipeline pelaporan ap
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Create Excel from JSON – Full Java Guide with Aspose.Cells](/cells/english/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
-- [How to use aspose smart markers to convert JSON to Excel in Java](/cells/english/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
-- [Load JSON File Java – Full Guide to Convert JSON to Excel](/cells/english/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)
+- [Create Excel from JSON – Full Java Guide with Aspose.Cells](/cells/id/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
+- [How to use aspose smart markers to convert JSON to Excel in Java](/cells/id/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
+- [Load JSON File Java – Full Guide to Convert JSON to Excel](/cells/id/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)

@@ -244,6 +244,6 @@ Jeśli celujesz w Excel 2019 lub starszy, silnik zwróci `#NAME?`. W takich pr
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Opanowanie Aspose.Cells Java: Jak przerwać obliczanie formuł w skoroszytach Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Jak przekonwertować nazwy komórek Excel na indeksy przy użyciu Aspose.Cells for Java: Przewodnik krok po kroku](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Jak tworzyć i formatować komórki Excel przy użyciu Aspose.Cells for Java: Przewodnik krok po kroku](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Opanowanie Aspose.Cells Java: Jak przerwać obliczanie formuł w skoroszytach Excel](/cells/pl/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Jak przekonwertować nazwy komórek Excel na indeksy przy użyciu Aspose.Cells for Java: Przewodnik krok po kroku](/cells/pl/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Jak tworzyć i formatować komórki Excel przy użyciu Aspose.Cells for Java: Przewodnik krok po kroku](/cells/pl/java/formatting/aspose-cells-java-excel-automation-guide/)

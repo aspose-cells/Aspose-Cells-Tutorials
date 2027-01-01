@@ -235,6 +235,6 @@ Kompilasi dan jalankan program; file `Exported.txt` muncul di direktori yang sam
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengekspor File Excel di .NET Menggunakan Aspose.Cells: Panduan Komprehensif](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Cara Mengekspor Baris Excel yang Terlihat Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Cara Mengekspor Diagram Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Cara Mengekspor File Excel di .NET Menggunakan Aspose.Cells: Panduan Komprehensif](/cells/id/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Cara Mengekspor Baris Excel yang Terlihat Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/id/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Cara Mengekspor Diagram Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/id/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)

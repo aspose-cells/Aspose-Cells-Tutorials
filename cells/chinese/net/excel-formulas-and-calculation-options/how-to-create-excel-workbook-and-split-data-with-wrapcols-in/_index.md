@@ -246,6 +246,6 @@ class ExcelWrapColsDemo
 
 以下教程与本指南紧密相关，进一步深化所示技术。每篇资源均提供完整可运行的代码示例和逐步解释，帮助您掌握更多 API 功能并探索在项目中的替代实现方式。
 
-- [如何在 C# 中使用 WRAPCOLS – 使用包装函数创建 Excel 工作簿](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [创建 Excel 工作簿 – 使用 WRAPCOLS 将数组转换为矩阵](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
-- [C# 创建 Excel 工作簿 – 步骤指南](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
+- [如何在 C# 中使用 WRAPCOLS – 使用包装函数创建 Excel 工作簿](/cells/zh/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [创建 Excel 工作簿 – 使用 WRAPCOLS 将数组转换为矩阵](/cells/zh/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
+- [C# 创建 Excel 工作簿 – 步骤指南](/cells/zh/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)

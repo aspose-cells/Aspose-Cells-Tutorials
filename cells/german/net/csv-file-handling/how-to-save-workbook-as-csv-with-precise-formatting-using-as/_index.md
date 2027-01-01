@@ -214,6 +214,6 @@ Viel Spaß beim Coden und genießen Sie die Einfachheit, exakte numerische Daten
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Arbeitsmappe im Text‑CSV‑Format speichern](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Wie man Excel mit Aspose.Cells für Java als CSV lädt und speichert: Ein umfassender Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Excel‑Dateien mit Aspose.Cells in Java trimmen und als CSV speichern](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Arbeitsmappe im Text‑CSV‑Format speichern](/cells/de/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Wie man Excel mit Aspose.Cells für Java als CSV lädt und speichert: Ein umfassender Leitfaden](/cells/de/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Excel‑Dateien mit Aspose.Cells in Java trimmen und als CSV speichern](/cells/de/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

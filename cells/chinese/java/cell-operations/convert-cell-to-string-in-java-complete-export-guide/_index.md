@@ -263,9 +263,9 @@ A: 完全可以。先在工作簿中应用条件格式，导出时格式会被�
 
 在掌握列转换后，你可以进一步探索以下导出场景，如将单元格渲染为图像、生成 HTML 报告，或将工作表转换为 PNG 图形，这些都基于相同的核心 API 概念。
 
-- [如何使用 Aspose.Cells for Java 导出 Excel 单元格为图像](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML \| 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [如何使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 导出 Excel 单元格为图像](/cells/zh/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML \| 工作簿操作指南](/cells/zh/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [如何使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/zh/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

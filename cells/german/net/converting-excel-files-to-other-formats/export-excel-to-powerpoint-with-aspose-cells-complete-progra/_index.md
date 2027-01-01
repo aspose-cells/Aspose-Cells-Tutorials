@@ -219,6 +219,6 @@ Probieren Sie gern verschiedene Bereiche aus, erkunden Sie weitere Office‑365�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Datenexport automatisieren mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-- [Wie man Excel‑Diagramme mit Aspose.Cells für .NET nach PDF exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Excel‑Zellen mit Aspose.Cells .NET in ein Bild exportieren: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Excel-Datenexport automatisieren mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Wie man Excel‑Diagramme mit Aspose.Cells für .NET nach PDF exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Excel‑Zellen mit Aspose.Cells .NET in ein Bild exportieren: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

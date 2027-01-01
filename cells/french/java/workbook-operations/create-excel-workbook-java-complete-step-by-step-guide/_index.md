@@ -244,6 +244,6 @@ Si vous rencontrez un problème, rappelez‑vous du tableau des pièges courants
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Créer et enregistrer un classeur Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Créer et enregistrer un classeur Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/fr/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Créer et enregistrer un classeur Excel Aspose Cells Java](/cells/fr/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Créer et enregistrer un classeur Excel Aspose Cells Java](/cells/fr/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

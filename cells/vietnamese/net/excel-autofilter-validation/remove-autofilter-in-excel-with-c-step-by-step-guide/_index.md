@@ -256,6 +256,6 @@ Hãy tự do thử nghiệm các biến thể—như xóa bộ lọc trên nhi�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Remove AutoFilter from Excel – Complete C# Guide](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
-- [Add Table to Excel with C# – Clear Autofilter and Save File](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
+- [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/vi/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Remove AutoFilter from Excel – Complete C# Guide](/cells/vi/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
+- [Add Table to Excel with C# – Clear Autofilter and Save File](/cells/vi/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)

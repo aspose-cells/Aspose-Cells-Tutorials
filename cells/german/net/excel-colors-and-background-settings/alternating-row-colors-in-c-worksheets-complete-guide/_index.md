@@ -219,6 +219,6 @@ Probieren Sie es in Ihrer nächsten Export‑Routine aus – Ihre Nutzer werden 
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Zeilenhöhe im Arbeitsblatt mit Aspose.Cells für .NET festlegen](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [Excel‑Zellnamen in Zeilen‑ und Spaltenindizes umwandeln mit Aspose.Cells für .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [Arbeitsblatt‑Tab‑Farben in Excel mit Aspose.Cells .NET setzen – Ein umfassender Leitfaden](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Zeilenhöhe im Arbeitsblatt mit Aspose.Cells für .NET festlegen](/cells/de/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [Excel‑Zellnamen in Zeilen‑ und Spaltenindizes umwandeln mit Aspose.Cells für .NET](/cells/de/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [Arbeitsblatt‑Tab‑Farben in Excel mit Aspose.Cells .NET setzen – Ein umfassender Leitfaden](/cells/de/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

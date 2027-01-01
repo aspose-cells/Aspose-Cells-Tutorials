@@ -179,6 +179,6 @@ Hemos cubierto **cómo usar WRAPCOLS** de principio a fin: crear un libro de tra
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Dominar Aspose.Cells Java: Cómo interrumpir el cálculo de fórmulas en libros de Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Cómo exportar filas visibles de Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Cómo crear y usar rangos de unión en Excel con Aspose.Cells .NET (Guía C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Dominar Aspose.Cells Java: Cómo interrumpir el cálculo de fórmulas en libros de Excel](/cells/es/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Cómo exportar filas visibles de Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/es/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Cómo crear y usar rangos de unión en Excel con Aspose.Cells .NET (Guía C#)](/cells/es/net/range-management/excel-union-range-aspose-cells-net/)

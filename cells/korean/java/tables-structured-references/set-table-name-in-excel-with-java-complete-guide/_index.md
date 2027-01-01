@@ -205,6 +205,6 @@ implementation 'com.aspose:aspose-cells:23.12:jdk17'
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 비슷한 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고, 프로젝트에 적용할 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells Java에서 워크북 범위로 이름이 지정된 범위 구현하기 – Excel 데이터 관리 향상](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용해 Excel 리스트 객체에 주석 달기 – 단계별 가이드](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
-- [Aspose.Cells for Java로 Excel 피벗 테이블 소스 업데이트하기 – 종합 가이드](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Aspose.Cells Java에서 워크북 범위로 이름이 지정된 범위 구현하기 – Excel 데이터 관리 향상](/cells/ko/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용해 Excel 리스트 객체에 주석 달기 – 단계별 가이드](/cells/ko/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
+- [Aspose.Cells for Java로 Excel 피벗 테이블 소스 업데이트하기 – 종합 가이드](/cells/ko/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

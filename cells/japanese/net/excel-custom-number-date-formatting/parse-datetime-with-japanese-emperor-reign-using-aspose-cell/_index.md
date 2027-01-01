@@ -244,6 +244,6 @@ Parsed Gregorian date: 2021-05-10
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Excel で日本の元号日付を解析 – C# 開発者向け完全ガイド](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [C# で日本の日付を解析する方法 – 完全ガイド](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
-- [Aspose.Cells を使用した .NET の日付検証実装方法 – 包括的ガイド](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Excel で日本の元号日付を解析 – C# 開発者向け完全ガイド](/cells/ja/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [C# で日本の日付を解析する方法 – 完全ガイド](/cells/ja/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
+- [Aspose.Cells を使用した .NET の日付検証実装方法 – 包括的ガイド](/cells/ja/net/data-validation/implement-date-validation-net-aspose-cells/)

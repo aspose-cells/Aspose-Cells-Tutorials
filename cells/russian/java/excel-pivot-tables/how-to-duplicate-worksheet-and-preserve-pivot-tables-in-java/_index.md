@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Как дублировать рабочий лист в Java с помощью Aspose.Cells, сохраняя
   сводную таблицу, копировать сводную таблицу в новую книгу и создавать книгу из листа.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -180,6 +180,6 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как создавать сводные таблицы в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Как обновлять источник данных сводной таблицы Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Как реализовать срезы в сводных таблицах с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Как создавать сводные таблицы в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/ru/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Как обновлять источник данных сводной таблицы Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/ru/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Как реализовать срезы в сводных таблицах с помощью Aspose.Cells for Java: Полное руководство](/cells/ru/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

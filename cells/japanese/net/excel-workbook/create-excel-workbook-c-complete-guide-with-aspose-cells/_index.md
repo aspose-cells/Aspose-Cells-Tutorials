@@ -235,6 +235,6 @@ namespace ExcelAutomationDemo
 
 ## 次に学ぶべきことは？
 
-- [Aspose.Cells .NET を使用した Excel での数式表示: 効率的なワークブック管理のための包括的ガイド](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
-- [Aspose.Cells .NET を使用して Excel でワークブック スコープの名前付き範囲を作成する方法](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Aspose.Cells .NET による Excel 自動化: ワークブックの作成と外部リンクの設定](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Aspose.Cells .NET を使用した Excel での数式表示: 効率的なワークブック管理のための包括的ガイド](/cells/ja/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
+- [Aspose.Cells .NET を使用して Excel でワークブック スコープの名前付き範囲を作成する方法](/cells/ja/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET による Excel 自動化: ワークブックの作成と外部リンクの設定](/cells/ja/net/automation-batch-processing/excel-automation-aspose-cells-net/)

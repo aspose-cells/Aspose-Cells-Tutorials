@@ -202,6 +202,6 @@ public class CopyPivotTableRange {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε πίνακες Pivot στο Excel χρησιμοποιώντας Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Πώς να ενημερώσετε την πηγή πίνακα Pivot του Excel με Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Πώς να εφαρμόσετε Slicers σε πίνακες Pivot χρησιμοποιώντας Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Πώς να δημιουργήσετε πίνακες Pivot στο Excel χρησιμοποιώντας Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Πώς να ενημερώσετε την πηγή πίνακα Pivot του Excel με Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Πώς να εφαρμόσετε Slicers σε πίνακες Pivot χρησιμοποιώντας Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

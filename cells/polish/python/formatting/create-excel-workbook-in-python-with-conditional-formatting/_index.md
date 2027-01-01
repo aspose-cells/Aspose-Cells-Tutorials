@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Utwórz skoroszyt Excel w Pythonie i dodaj formatowanie warunkowe, aby
   podświetlić komórki z wczorajszą datą. Poznaj pełny kod i dowiedz się, dlaczego
   każdy krok ma znaczenie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -227,6 +227,6 @@ Jeśli chcesz potwierdzić formatowanie bez otwierania Excela, możesz sprawdzi�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Automatyzacja Excel: Utwórz skoroszyt i dodaj ListBox przy użyciu Aspose.Cells dla .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Utwórz skoroszyt Excel i dodaj etykiety przy użyciu Aspose.Cells dla Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [Automatyzacja Excel: Utwórz skoroszyt, dodaj ListBox przy użyciu Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Automatyzacja Excel: Utwórz skoroszyt i dodaj ListBox przy użyciu Aspose.Cells dla .NET](/cells/pl/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Utwórz skoroszyt Excel i dodaj etykiety przy użyciu Aspose.Cells dla Java](/cells/pl/java/advanced-excel-charts/data-labeling/)
+- [Automatyzacja Excel: Utwórz skoroszyt, dodaj ListBox przy użyciu Aspose Cells](/cells/pl/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

@@ -215,6 +215,6 @@ Aspose.Cells 可以标记图片，以便导出为可编辑的 PowerPoint 对象�
 
 以下教程涵盖与本指南紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整的可运行代码示例和逐步说明。
 
-- [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Copy Page Setup Settings Between Worksheets in Excel Using Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [Excel Copy Worksheets Between Workbooks](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/zh/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Copy Page Setup Settings Between Worksheets in Excel Using Aspose.Cells Java](/cells/zh/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [Excel Copy Worksheets Between Workbooks](/cells/zh/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

@@ -228,6 +228,6 @@ Aspose.Words はフォントファイル内のライセンスフラグを尊重�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java 用 Aspose.Cells で Excel を HTML に効率的に変換する包括的ガイド](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-- [.NET 用 Aspose.Cells で Excel を HTML に変換し、プレゼンテーションを向上させる](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
-- [Java 用 Aspose.Cells で Excel を HTML に変換するステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Java 用 Aspose.Cells で Excel を HTML に効率的に変換する包括的ガイド](/cells/ja/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [.NET 用 Aspose.Cells で Excel を HTML に変換し、プレゼンテーションを向上させる](/cells/ja/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
+- [Java 用 Aspose.Cells で Excel を HTML に変換するステップバイステップガイド](/cells/ja/java/workbook-operations/convert-excel-html-aspose-cells-java/)

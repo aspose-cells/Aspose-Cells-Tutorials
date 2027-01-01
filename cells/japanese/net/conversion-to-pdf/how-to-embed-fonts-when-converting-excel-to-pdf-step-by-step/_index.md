@@ -226,6 +226,6 @@ A: はい。`pdfOptions.FontEmbeddingMode = FontEmbeddingMode.Custom` を使用�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトでの代替実装方法を検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用してカスタムフォントで Excel ワークブックを PDF に保存する](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Aspose Cells Net でカスタムフォントを使用して Excel ワークブックを PDF に保存](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Aspose Cells Net でカスタムフォントを使用して Excel ワークブックを PDF に保存](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用してカスタムフォントで Excel ワークブックを PDF に保存する](/cells/ja/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Aspose Cells Net でカスタムフォントを使用して Excel ワークブックを PDF に保存](/cells/ja/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Aspose Cells Net でカスタムフォントを使用して Excel ワークブックを PDF に保存](/cells/ja/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

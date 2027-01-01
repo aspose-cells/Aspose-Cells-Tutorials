@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: تحميل قالب Excel في C# لملء البيانات وإنشاء أوراق متعددة باستخدام Smart
   Markers. دليل خطوة بخطوة لتعبئة قالب Excel لمطوري C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -208,6 +208,6 @@ Sheet1 (3)   → Carol Lee    | HR      | 63000
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية دمج وإعادة تسمية أوراق Excel باستخدام Aspose.Cells لـ .NET : دليل خطوة بخطوة](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [كيفية تحويل أوراق Excel إلى صور باستخدام Aspose.Cells .NET (دليل خطوة بخطوة)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [كيفية استيراد بيانات XML إلى Excel باستخدام Aspose.Cells لـ .NET : دليل خطوة بخطوة](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [كيفية دمج وإعادة تسمية أوراق Excel باستخدام Aspose.Cells لـ .NET : دليل خطوة بخطوة](/cells/ar/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [كيفية تحويل أوراق Excel إلى صور باستخدام Aspose.Cells .NET (دليل خطوة بخطوة)](/cells/ar/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [كيفية استيراد بيانات XML إلى Excel باستخدام Aspose.Cells لـ .NET : دليل خطوة بخطوة](/cells/ar/net/import-export/import-xml-data-net-aspose-cells-guide/)

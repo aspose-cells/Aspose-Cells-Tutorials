@@ -244,6 +244,6 @@ ValueA1,ValueA2,ValueA3,ValueA4,ValueA5
 
 以下教程与本指南的技术紧密相关，帮助您进一步掌握 API 功能并探索替代实现方式：
 
-- [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Save Excel as CSV in C# – Complete Guide to Export Xlsx to CSV](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
-- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Save Excel as CSV in C# – Complete Guide to Export Xlsx to CSV](/cells/zh/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
+- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/zh/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

@@ -198,6 +198,6 @@ Masz teraz niezawodny, programowy sposób na **ochronę nagłówka tabeli** i za
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Aspose Cells Usuń wiersze – Ochrona wiersza nagłówka w Excelu](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [jak usunąć wiersze w Excelu przy użyciu C# – ochrona nagłówka tabeli](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
-- [Jak zablokować komórki i chronić arkusze w Excelu przy użyciu Aspose.Cells dla .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
+- [Aspose Cells Usuń wiersze – Ochrona wiersza nagłówka w Excelu](/cells/pl/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- jak usunąć wiersze w Excelu przy użyciu C# – ochrona nagłówka tabeli
+- [Jak zablokować komórki i chronić arkusze w Excelu przy użyciu Aspose.Cells dla .NET](/cells/pl/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)

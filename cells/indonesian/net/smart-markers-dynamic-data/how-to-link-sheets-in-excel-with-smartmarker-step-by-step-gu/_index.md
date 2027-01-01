@@ -196,6 +196,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Menguasai Rumus Tautan Eksternal di Excel Menggunakan Aspose.Cells untuk Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
-- [Menguasai Sheet Excel Dinamis di Java dengan Aspose.Cells: Panduan Komprehensif](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Menguasai Laporan Excel Dinamis Menggunakan Aspose.Cells Java: Named Ranges & Rumus Kompleks](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
+- [Menguasai Rumus Tautan Eksternal di Excel Menggunakan Aspose.Cells untuk Java](/cells/id/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
+- [Menguasai Sheet Excel Dinamis di Java dengan Aspose.Cells: Panduan Komprehensif](/cells/id/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Menguasai Laporan Excel Dinamis Menggunakan Aspose.Cells Java: Named Ranges & Rumus Kompleks](/cells/id/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)

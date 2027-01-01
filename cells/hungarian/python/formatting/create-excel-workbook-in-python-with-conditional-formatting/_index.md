@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Készítsen Excel munkafüzetet Pythonban, és adjon hozzá feltételes formázást
   a tegnapi cellák kiemeléséhez. Ismerje meg a teljes kódot és azt, hogy miért fontos
   minden lépés.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -229,6 +229,6 @@ Ha szeretnéd a formázást Excel megnyitása nélkül ellenőrizni, a mentés u
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/hu/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/hu/java/advanced-excel-charts/data-labeling/)
+- [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/hu/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

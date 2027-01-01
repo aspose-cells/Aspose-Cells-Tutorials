@@ -228,6 +228,6 @@ Se la cella mostra il testo grezzo del marker (`{{jsonArray:ArrayAsSingle}}`), r
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare ed esportare Excel in HTML usando Aspose.Cells Java \| Guida alle operazioni del workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Esporta la cartella di lavoro Excel come immagine usando Aspose.Cells per Java: Guida passo‑passo](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Come creare ed esportare Excel in HTML usando Aspose.Cells Java \| Guida alle operazioni del workbook](/cells/it/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Esporta la cartella di lavoro Excel come immagine usando Aspose.Cells per Java: Guida passo‑passo](/cells/it/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/it/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

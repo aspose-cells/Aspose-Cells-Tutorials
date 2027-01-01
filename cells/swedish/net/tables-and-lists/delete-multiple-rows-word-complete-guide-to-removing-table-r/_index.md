@@ -198,6 +198,6 @@ Om du stöter på problem, lämna en kommentar nedan—lycka till med kodandet!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man infogar och tar bort rader i Excel med Aspose.Cells för .NET: En omfattande guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Ta bort flera rader i Excel med Aspose.Cells .NET: En omfattande guide för datamanipulering](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [Ta bort flera rader i Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
+- [Hur man infogar och tar bort rader i Excel med Aspose.Cells för .NET: En omfattande guide](/cells/sv/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Ta bort flera rader i Excel med Aspose.Cells .NET: En omfattande guide för datamanipulering](/cells/sv/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [Ta bort flera rader i Aspose.Cells .NET](/cells/sv/net/row-and-column-management/delete-multiple-rows-aspose-cells/)

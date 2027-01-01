@@ -229,6 +229,6 @@ Känn dig fri att experimentera – byt ut era‑strängen, testa kantfall, elle
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra fler API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [Hur man implementerar datumvalidering i .NET med Aspose.Cells: En omfattande guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Ändra Exceldatumssystem till 1904 med Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Hur man implementerar och formaterar Excel‑kommentarer med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
+- [Hur man implementerar datumvalidering i .NET med Aspose.Cells: En omfattande guide](/cells/sv/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Ändra Exceldatumssystem till 1904 med Aspose.Cells .NET](/cells/sv/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Hur man implementerar och formaterar Excel‑kommentarer med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)

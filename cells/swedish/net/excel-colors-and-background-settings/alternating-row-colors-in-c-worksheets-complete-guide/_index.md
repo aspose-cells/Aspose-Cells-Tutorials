@@ -218,6 +218,6 @@ Prova det i ditt nästa exportflöde—dina användare kommer att tacka dig för
 
 ## Vad bör du lära dig härnäst?
 
-- [Ställ in radhöjd i arbetsblad med Aspose.Cells för .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [Konvertera Excel‑cellnamn till rad‑ och kolumnindex med Aspose.Cells för .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [Ställ in flikfärger i arbetsblad i Excel med Aspose.Cells .NET – En omfattande guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Ställ in radhöjd i arbetsblad med Aspose.Cells för .NET](/cells/sv/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [Konvertera Excel‑cellnamn till rad‑ och kolumnindex med Aspose.Cells för .NET](/cells/sv/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [Ställ in flikfärger i arbetsblad i Excel med Aspose.Cells .NET – En omfattande guide](/cells/sv/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

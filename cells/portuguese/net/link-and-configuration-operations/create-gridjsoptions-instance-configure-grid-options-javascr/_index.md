@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: Aprenda como criar uma instância de GridJsOptions e configurar as opções
   de grade em JavaScript para tabelas dinâmicas. Guia passo a passo com código completo.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript
@@ -237,6 +237,6 @@ Tem um caso de uso sobre o qual você tem dúvidas? Deixe um comentário, e expl
 
 ## O que Você Deve Aprender a Seguir?
 
-- [Como Criar e Configurar Pastas de Trabalho Excel com Aspose.Cells .NET: Um Guia Passo a Passo](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Como Criar e Estilizar Tabelas Excel Usando Aspose.Cells para .NET | Guia Passo a Passo](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Como Criar e FormatAR Células Excel Usando Aspose.Cells para Java: Um Guia Passo a Passo](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Como Criar e Configurar Pastas de Trabalho Excel com Aspose.Cells .NET: Um Guia Passo a Passo](/cells/pt/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Como Criar e Estilizar Tabelas Excel Usando Aspose.Cells para .NET | Guia Passo a Passo](/cells/pt/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Como Criar e FormatAR Células Excel Usando Aspose.Cells para Java: Um Guia Passo a Passo](/cells/pt/java/formatting/aspose-cells-java-excel-automation-guide/)

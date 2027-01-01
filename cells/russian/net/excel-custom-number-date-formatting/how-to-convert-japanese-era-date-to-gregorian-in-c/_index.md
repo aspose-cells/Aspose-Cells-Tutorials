@@ -220,6 +220,6 @@ InvalidEra 1/01/01 → conversion failed
 
 Следующие учебники охватывают тесно связанные темы, опираясь на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Разбор даты японской эры в C# с Aspose.Cells – Полное руководство](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
-- [Включение разбора японской эры в C# с Aspose.Cells](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
-- [Как создать рабочую книгу и конвертировать строку в дату в C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
+- [Разбор даты японской эры в C# с Aspose.Cells – Полное руководство](/cells/ru/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
+- [Включение разбора японской эры в C# с Aspose.Cells](/cells/ru/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
+- [Как создать рабочую книгу и конвертировать строку в дату в C#](/cells/ru/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)

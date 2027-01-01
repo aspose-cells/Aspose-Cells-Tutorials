@@ -247,6 +247,6 @@ Je weet nu **hoe je een draaitabel kunt kopiëren** in C# met behulp van
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Nieuw Werkboek Maken – Hoe een Werkblad met een Draaitabel Kopiëren](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Draaitabel Kopiëren in C# – Complete Stapsgewijze Gids](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Hoe een bereik met draaitabellen in C# te kopiëren – Complete Gids](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Nieuw Werkboek Maken – Hoe een Werkblad met een Draaitabel Kopiëren](/cells/nl/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Draaitabel Kopiëren in C# – Complete Stapsgewijze Gids](/cells/nl/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Hoe een bereik met draaitabellen in C# te kopiëren – Complete Gids](/cells/nl/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

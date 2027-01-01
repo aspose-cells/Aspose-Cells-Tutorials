@@ -239,6 +239,6 @@ To je vše! Nyní víte **jak vypnout automatický filtr** v Excelu, jak **odstr
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak filtrovat prázdné buňky v Excelu pomocí Aspose.Cells pro Java – Kompletní průvodce](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-- [Jak efektivně filtrovat data při načítání sešitů Excel pomocí Aspose.Cells v Javě](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Získání indexů skrytých řádků po obnovení automatického filtru v Excelu](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
+- [Jak filtrovat prázdné buňky v Excelu pomocí Aspose.Cells pro Java – Kompletní průvodce](/cells/cs/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [Jak efektivně filtrovat data při načítání sešitů Excel pomocí Aspose.Cells v Javě](/cells/cs/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Získání indexů skrytých řádků po obnovení automatického filtru v Excelu](/cells/cs/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)

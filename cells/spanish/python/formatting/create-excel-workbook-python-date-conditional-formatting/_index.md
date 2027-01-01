@@ -246,6 +246,6 @@ Ahora sabes cómo **create Excel workbook Python** objetos, definir un **date‑
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Crear libro de Excel con gráficos usando Aspose.Cells .NET \| Guía paso a paso](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Automatización de Excel: crear un libro y añadir un ListBox usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/es/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Crear libro de Excel con gráficos usando Aspose.Cells .NET \| Guía paso a paso](/cells/es/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Automatización de Excel: crear un libro y añadir un ListBox usando Aspose.Cells para .NET](/cells/es/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

@@ -229,6 +229,6 @@ Boldog kódolást!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Mesteri Excel fájlkezelés Aspose.Cells for Java segítségével | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Hogyan valósítsunk meg egy névvel ellátott tartományt munkafüzet szinten az Aspose.Cells Java-ban a fejlett Excel adatkezeléshez](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Munkalap másolása egy munkafüzetből a másikba az Aspose.Cells használatával](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Mesteri Excel fájlkezelés Aspose.Cells for Java segítségével | Munkafüzet műveletek útmutató](/cells/hu/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Hogyan valósítsunk meg egy névvel ellátott tartományt munkafüzet szinten az Aspose.Cells Java-ban a fejlett Excel adatkezeléshez](/cells/hu/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Munkalap másolása egy munkafüzetből a másikba az Aspose.Cells használatával](/cells/hu/net/worksheet-value-operations/copy-worksheet-between-workbooks/)

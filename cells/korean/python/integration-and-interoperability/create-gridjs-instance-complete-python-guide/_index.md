@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Python에서 사용자 정의 모달 설정으로 GridJs 인스턴스를 생성합니다. 워크시트를 바인딩하고, 모달을 구성하며, 클라이언트
   JSON을 출력하는 방법을 배워보세요.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal
@@ -243,6 +243,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells .NET으로 Excel 워크북 만들기 및 구성하기: 단계별 가이드](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose.Cells .NET으로 맞춤형 사이즈 차트 PDF 만들기: 단계별 가이드](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
-- [Aspose.Cells Java에서 커스텀 정적 값 함수 만들기](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Aspose.Cells .NET으로 Excel 워크북 만들기 및 구성하기: 단계별 가이드](/cells/ko/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose.Cells .NET으로 맞춤형 사이즈 차트 PDF 만들기: 단계별 가이드](/cells/ko/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
+- [Aspose.Cells Java에서 커스텀 정적 값 함수 만들기](/cells/ko/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

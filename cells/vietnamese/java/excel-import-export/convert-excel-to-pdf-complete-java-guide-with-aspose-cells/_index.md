@@ -282,6 +282,6 @@ Tất cả các mở rộng này dựa trên nền tảng **Aspose Cells PDF con
 
 Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi Excel sang PDF tối ưu bằng Aspose.Cells Java: Hướng dẫn từng bước](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-- [Chuyển đổi Excel sang PDF tuân thủ chuẩn bằng Aspose.Cells trong Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Chuyển đổi Excel sang PDF với cột vừa khít trong Java sử dụng Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
+- [Chuyển đổi Excel sang PDF tối ưu bằng Aspose.Cells Java: Hướng dẫn từng bước](/cells/vi/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
+- [Chuyển đổi Excel sang PDF tuân thủ chuẩn bằng Aspose.Cells trong Java: Hướng dẫn toàn diện](/cells/vi/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Chuyển đổi Excel sang PDF với cột vừa khít trong Java sử dụng Aspose.Cells](/cells/vi/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)

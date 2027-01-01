@@ -190,6 +190,6 @@ Vyzkoušejte to, upravte oblast a uvidíte, jak tato technika zjednodušuje vaš
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Kopírování listu z jednoho sešitu do druhého pomocí Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Kopírování listů v rámci sešitu pomocí Aspose.Cells pro .NET – krok za krokem](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Kopírování dat v rámci sešitu pomocí Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
+- [Kopírování listu z jednoho sešitu do druhého pomocí Aspose.Cells](/cells/cs/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Kopírování listů v rámci sešitu pomocí Aspose.Cells pro .NET – krok za krokem](/cells/cs/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Kopírování dat v rámci sešitu pomocí Aspose.Cells](/cells/cs/net/worksheet-value-operations/copy-data-within-workbook/)

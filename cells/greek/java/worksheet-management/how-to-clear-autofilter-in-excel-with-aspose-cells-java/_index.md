@@ -226,6 +226,6 @@ java -cp ".:path/to/aspose-cells-25.11.jar" RemoveAutoFilter
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες λειτουργίες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αυτοματοποίηση Φίλτρου Excel με Aspose.Cells σε Java: Ένας Πλήρης Οδηγός για την Υλοποίηση AutoFilter Implementation](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
-- [Υλοποίηση AutoFilter 'Ξεκινά με' στο Excel χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-- [Υλοποίηση 'Τελειώνει με' Autofilter στο Excel χρησιμοποιώντας Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [Αυτοματοποίηση Φίλτρου Excel με Aspose.Cells σε Java: Ένας Πλήρης Οδηγός για την Υλοποίηση AutoFilter Implementation](/cells/el/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
+- [Υλοποίηση AutoFilter 'Ξεκινά με' στο Excel χρησιμοποιώντας Aspose.Cells Java](/cells/el/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [Υλοποίηση 'Τελειώνει με' Autofilter στο Excel χρησιμοποιώντας Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/el/java/data-analysis/aspose-cells-java-autofilter-ends-with/)

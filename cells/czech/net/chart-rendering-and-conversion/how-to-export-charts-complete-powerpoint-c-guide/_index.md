@@ -221,6 +221,6 @@ Klidně experimentujte a dejte nám vědět, jaké okrajové případy jste nara
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak exportovat Excel grafy do PDF pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Jak převést Excel grafy do SVG pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Jak použít motivy na Excel grafy pomocí Aspose.Cells .NET: průvodce krok za krokem](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
+- [Jak exportovat Excel grafy do PDF pomocí Aspose.Cells pro .NET: krok za krokem](/cells/cs/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Jak převést Excel grafy do SVG pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/cs/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Jak použít motivy na Excel grafy pomocí Aspose.Cells .NET: průvodce krok za krokem](/cells/cs/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)

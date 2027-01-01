@@ -262,6 +262,6 @@ Sinta‑se à vontade para experimentar, ajustar o layout do modelo ou integrar 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Preencher Excel com Dados Usando Aspose.Cells e Marcadores Inteligentes](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Como Automatizar Marcadores Inteligentes do Excel com Aspose.Cells para Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Como Implementar Marcadores Inteligentes do Aspose.Cells em C# para Relatórios Dinâmicos de Excel](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Preencher Excel com Dados Usando Aspose.Cells e Marcadores Inteligentes](/cells/pt/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Como Automatizar Marcadores Inteligentes do Excel com Aspose.Cells para Java](/cells/pt/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Como Implementar Marcadores Inteligentes do Aspose.Cells em C# para Relatórios Dinâmicos de Excel](/cells/pt/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)

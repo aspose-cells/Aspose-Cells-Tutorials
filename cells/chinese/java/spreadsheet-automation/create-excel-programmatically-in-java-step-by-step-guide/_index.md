@@ -213,6 +213,6 @@ Excel file created: significant-digits.xlsx
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 的其他功能，并在自己的项目中探索替代实现方案。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells for Java 将 Excel 工作簿创建并保存为 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [如何使用 Aspose.Cells Java 将 Excel 创建并导出为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [如何在 Java 中创建 Excel 文件并使用 Aspose.Cells 进行样式设置](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [如何使用 Aspose.Cells for Java 将 Excel 工作簿创建并保存为 SVG](/cells/zh/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [如何使用 Aspose.Cells Java 将 Excel 创建并导出为 HTML | 工作簿操作指南](/cells/zh/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [如何在 Java 中创建 Excel 文件并使用 Aspose.Cells 进行样式设置](/cells/zh/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

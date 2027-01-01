@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Tùy chỉnh ExportTableOptions khi ExportAsStrin cho phép bạn xuất dữ liệu
   Excel dưới dạng chuỗi trong C#. Hãy làm theo hướng dẫn từng bước để cấu hình và
   chạy quá trình xuất.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -138,6 +138,6 @@ Nếu mục tiêu cuối cùng của bạn là một tệp văn bản thuần, b
 
 Những tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, có thể chạy được cùng với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Xuất chuỗi HTML từ Excel sang DataTable bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Xuất chuỗi HTML từ Excel sang DataTable bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/vi/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Xuất thuộc tính tùy chỉnh Excel PDF bằng Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java: Tùy chỉnh bộ lọc tải Excel xuất khẩu](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

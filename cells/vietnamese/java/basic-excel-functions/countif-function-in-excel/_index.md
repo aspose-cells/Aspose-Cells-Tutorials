@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-08-16
 description: Tìm hiểu cách tạo tệp Excel java và sử dụng hàm COUNTIF với Aspose.Cells
   for Java để đếm các ô theo tiêu chí và tạo báo cáo Excel java một cách hiệu quả.

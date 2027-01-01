@@ -176,6 +176,6 @@ C2 = 6
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายแบบขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [เชี่ยวชาญ Aspose.Cells Java: วิธีขัดจังหวะการคำนวณสูตรใน Excel Workbook](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [วิธีส่งออกแถว Excel ที่มองเห็นได้โดยใช้ Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [วิธีสร้างและใช้ Union Ranges ใน Excel ด้วย Aspose.Cells .NET (คู่มือ C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [เชี่ยวชาญ Aspose.Cells Java: วิธีขัดจังหวะการคำนวณสูตรใน Excel Workbook](/cells/th/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [วิธีส่งออกแถว Excel ที่มองเห็นได้โดยใช้ Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [วิธีสร้างและใช้ Union Ranges ใน Excel ด้วย Aspose.Cells .NET (คู่มือ C#)](/cells/th/net/range-management/excel-union-range-aspose-cells-net/)

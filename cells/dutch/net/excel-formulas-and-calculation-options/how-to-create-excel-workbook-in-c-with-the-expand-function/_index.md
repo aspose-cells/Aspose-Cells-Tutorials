@@ -202,6 +202,6 @@ Voel je vrij om te experimenteren met verschillende bereiken, bladnamen en uitvo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe cotangens te berekenen in Excel met C# – Werkmap maken, EXPAND gebruiken](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [Hoe WRAPCOLS te gebruiken in C# – Excel‑werkmap maken met wrap‑functies](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Hoe een Excel‑werkmap maken en opslaan als ODS met Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Hoe cotangens te berekenen in Excel met C# – Werkmap maken, EXPAND gebruiken](/cells/nl/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [Hoe WRAPCOLS te gebruiken in C# – Excel‑werkmap maken met wrap‑functies](/cells/nl/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Hoe een Excel‑werkmap maken en opslaan als ODS met Aspose.Cells for .NET](/cells/nl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

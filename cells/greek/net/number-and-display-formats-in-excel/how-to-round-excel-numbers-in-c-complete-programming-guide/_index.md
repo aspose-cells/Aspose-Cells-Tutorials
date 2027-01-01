@@ -251,6 +251,6 @@ namespace ExcelRoundingDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να φορτώσετε HTML σε Excel με Aspose.Cells for .NET: Ένας Οδηγός Ακρίβειας](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
-- [Πώς να φορτώσετε ένα Excel Workbook & Ορίσετε Μεγέθη Εκτυπωτή Χρησιμοποιώντας Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Πώς να φορτώσετε ένα Excel Workbook Χωρίς Ορισμένα Ονόματα Χρησιμοποιώντας Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Πώς να φορτώσετε HTML σε Excel με Aspose.Cells for .NET: Ένας Οδηγός Ακρίβειας](/cells/el/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
+- [Πώς να φορτώσετε ένα Excel Workbook & Ορίσετε Μεγέθη Εκτυπωτή Χρησιμοποιώντας Aspose.Cells for .NET](/cells/el/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Πώς να φορτώσετε ένα Excel Workbook Χωρίς Ορισμένα Ονόματα Χρησιμοποιώντας Aspose.Cells for .NET](/cells/el/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)

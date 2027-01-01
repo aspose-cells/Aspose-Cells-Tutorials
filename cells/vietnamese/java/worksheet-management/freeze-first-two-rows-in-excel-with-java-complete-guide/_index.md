@@ -198,6 +198,6 @@ Hãy thử nghiệm, điều chỉnh số lượng hàng, hoặc thử nghiệm 
 
 Những hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Đóng băng Panes trong Excel bằng Java – Aspose.Cells](/cells/english/java/advanced-features/)
-- [Cách Tạo và Xuất Excel sang HTML bằng Aspose.Cells Java | Hướng dẫn Thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Chuyển đổi Excel sang HTML bằng Aspose.Cells Java: Hướng dẫn Từng bước](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Cách Đóng băng Panes trong Excel bằng Java – Aspose.Cells](/cells/vi/java/advanced-features/)
+- [Cách Tạo và Xuất Excel sang HTML bằng Aspose.Cells Java | Hướng dẫn Thao tác Workbook](/cells/vi/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Chuyển đổi Excel sang HTML bằng Aspose.Cells Java: Hướng dẫn Từng bước](/cells/vi/java/workbook-operations/excel-to-html-aspose-cells-java/)

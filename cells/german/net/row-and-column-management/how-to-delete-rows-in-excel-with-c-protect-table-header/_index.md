@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Erfahren Sie, wie Sie Zeilen in Excel mit C# löschen, dabei die Tabellenüberschrift
   schützen und beim Einlesen der Datei die Kopfzeilen überspringen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -179,6 +179,6 @@ Nach dem Löschen möchten Sie möglicherweise die verbleibenden Daten in eine `
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Zeilen in Excel mit Aspose.Cells für .NET einfügt und löscht: Ein umfassender Leitfaden](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Wie man Zeilen in Excel mit Aspose.Cells für .NET schützt: Ein vollständiger Leitfaden](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
-- [Wie man leere Zeilen in Excel mit Aspose.Cells .NET für Datenbereinigung löscht](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Wie man Zeilen in Excel mit Aspose.Cells für .NET einfügt und löscht: Ein umfassender Leitfaden](/cells/de/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Wie man Zeilen in Excel mit Aspose.Cells für .NET schützt: Ein vollständiger Leitfaden](/cells/de/net/security-protection/protect-rows-excel-aspose-cells-net/)
+- [Wie man leere Zeilen in Excel mit Aspose.Cells .NET für Datenbereinigung löscht](/cells/de/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

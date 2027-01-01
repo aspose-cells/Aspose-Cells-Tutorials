@@ -265,6 +265,6 @@ public class CopyRangeDemo {
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Оптимизация загрузки сводных таблиц в Java с использованием Aspose.Cells – Полное руководство](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Как скопировать сводную таблицу в C# – Конвертировать Excel в PPTX, копировать диапазон и создавать текстовое поле](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Оптимизация загрузки сводных таблиц в Java с использованием Aspose.Cells – Полное руководство](/cells/ru/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Как скопировать сводную таблицу в C# – Конвертировать Excel в PPTX, копировать диапазон и создавать текстовое поле](/cells/ru/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

@@ -253,6 +253,6 @@ Có định dạng ngày lạ mà bạn không thể phá vỡ? Hãy để lại
 
 ## Các hướng dẫn liên quan
 
-- [Excel Custom Number and Date Formatting](/cells/english/net/excel-custom-number-date-formatting/)
-- [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Excel Custom Number Date Formatting](/cells/german/net/excel-custom-number-date-formatting/)
+- [Excel Custom Number and Date Formatting](/cells/vi/net/excel-custom-number-date-formatting/)
+- [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/vi/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Excel Custom Number Date Formatting](/cells/vi/net/excel-custom-number-date-formatting/)

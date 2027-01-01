@@ -210,6 +210,6 @@ Heb je vragen over licenties, subsetten of prestaties? Laat een reactie achter, 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Exporteer Excel naar XPS met Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-- [Hoe lettertypen uit Excel‑bestanden te extraheren met Aspose.Cells voor .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Render Excel naar PNG, TIFF, PDF met aangepaste lettertypen in .NET met Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
+- [Exporteer Excel naar XPS met Aspose.Cells .NET](/cells/nl/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [Hoe lettertypen uit Excel‑bestanden te extraheren met Aspose.Cells voor .NET](/cells/nl/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Render Excel naar PNG, TIFF, PDF met aangepaste lettertypen in .NET met Aspose.Cells](/cells/nl/net/workbook-operations/render-excel-custom-fonts-aspose-net/)

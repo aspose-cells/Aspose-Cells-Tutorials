@@ -239,6 +239,6 @@ Bir sorunla karşılaşırsanız ya da daha ileri senaryoları keşfetmek isters
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Java için Aspose.Cells ile Excel Yorumuna Resim Ekleme: Tam Rehber](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Java Aspose Cells ile Excel Yorumuna Resim Ekleme](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Java Aspose Cells ile Excel Yorumuna Resim Ekleme](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Java için Aspose.Cells ile Excel Yorumuna Resim Ekleme: Tam Rehber](/cells/tr/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Java Aspose Cells ile Excel Yorumuna Resim Ekleme](/cells/tr/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Java Aspose Cells ile Excel Yorumuna Resim Ekleme](/cells/tr/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

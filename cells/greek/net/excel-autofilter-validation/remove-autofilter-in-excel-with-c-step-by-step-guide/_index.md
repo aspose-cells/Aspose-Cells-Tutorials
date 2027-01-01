@@ -255,6 +255,6 @@ Filter successfully removed.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Καθαρισμός UI φίλτρου στο Excel με C# – Κουμπί Remove AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Αφαίρεση AutoFilter από το Excel – Πλήρης Οδηγός C#](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
-- [Προσθήκη Πίνακα στο Excel με C# – Καθαρισμός Autofilter και Αποθήκευση Αρχείου](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
+- [Καθαρισμός UI φίλτρου στο Excel με C# – Κουμπί Remove AutoFilter](/cells/el/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Αφαίρεση AutoFilter από το Excel – Πλήρης Οδηγός C#](/cells/el/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
+- [Προσθήκη Πίνακα στο Excel με C# – Καθαρισμός Autofilter και Αποθήκευση Αρχείου](/cells/el/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)

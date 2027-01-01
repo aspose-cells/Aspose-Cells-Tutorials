@@ -240,6 +240,6 @@ Có câu hỏi hoặc trường hợp khó khăn? Để lại bình luận bên 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Xử lý Đối tượng Lồng nhau với Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [Điền dữ liệu lồng nhau vào Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Điền dữ liệu lồng nhau vào Excel Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Xử lý Đối tượng Lồng nhau với Smart Markers Aspose.Cells](/cells/vi/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [Điền dữ liệu lồng nhau vào Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/vi/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Điền dữ liệu lồng nhau vào Excel Aspose Cells Java](/cells/vi/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

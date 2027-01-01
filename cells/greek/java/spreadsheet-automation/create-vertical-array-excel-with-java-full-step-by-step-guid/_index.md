@@ -228,6 +228,6 @@ public class VerticalArrayDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Excel Workbook χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός βήμα‑βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Πώς να δημιουργήσετε και να εξάγετε Excel σε HTML χρησιμοποιώντας Aspose.Cells Java | Οδηγός λειτουργιών Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα Excel Workbook ως SVG χρησιμοποιώντας Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Δημιουργία Excel Workbook χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός βήμα‑βήμα](/cells/el/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Πώς να δημιουργήσετε και να εξάγετε Excel σε HTML χρησιμοποιώντας Aspose.Cells Java | Οδηγός λειτουργιών Workbook](/cells/el/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα Excel Workbook ως SVG χρησιμοποιώντας Aspose.Cells for Java](/cells/el/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

@@ -244,6 +244,6 @@ Sinta-se à vontade para experimentar diferentes esquemas de nomenclatura, estil
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Pasta de Trabalho Excel C# – Adicionar Comentário e Salvar como XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Criar Nova Pasta de Trabalho em C# – Adicionar Fórmula e Salvar Arquivo Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Criar Pasta de Trabalho Excel C# – Inserir JSON e Salvar como XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Criar Pasta de Trabalho Excel C# – Adicionar Comentário e Salvar como XLSX](/cells/pt/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Criar Nova Pasta de Trabalho em C# – Adicionar Fórmula e Salvar Arquivo Excel](/cells/pt/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Criar Pasta de Trabalho Excel C# – Inserir JSON e Salvar como XLSX](/cells/pt/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

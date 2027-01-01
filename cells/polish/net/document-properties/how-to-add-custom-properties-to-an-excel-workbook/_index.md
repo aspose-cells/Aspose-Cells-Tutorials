@@ -268,6 +268,6 @@ Eksperymentuj z różnymi typami danych, łącz własne właściwości z komenta
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt Excel – Dodaj własne właściwości i zapisz jako XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Jak uzyskać dostęp do własnych właściwości dokumentu w Excelu przy użyciu Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Opanuj własne właściwości Excel przy użyciu Aspose.Cells .NET dla zaawansowanego zarządzania danymi](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
+- [Utwórz skoroszyt Excel – Dodaj własne właściwości i zapisz jako XLSB](/cells/pl/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Jak uzyskać dostęp do własnych właściwości dokumentu w Excelu przy użyciu Aspose.Cells for .NET](/cells/pl/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Opanuj własne właściwości Excel przy użyciu Aspose.Cells .NET dla zaawansowanego zarządzania danymi](/cells/pl/net/data-manipulation/excel-custom-properties-aspose-cells-net/)

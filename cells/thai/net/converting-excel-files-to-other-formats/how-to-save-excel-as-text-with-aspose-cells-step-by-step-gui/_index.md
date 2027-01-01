@@ -260,6 +260,6 @@ if (lines.Length > 0)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [บันทึก Excel เป็นไฟล์ข้อความด้วยตัวคั่นกำหนดเองโดยใช้ Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [บันทึก Excel เป็น txt – คู่มือ C# ครบถ้วนสำหรับส่งออกตัวเลขด้วยหลักสำคัญ](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [วิธีบันทึกไฟล์ Excel ในหลายรูปแบบโดยใช้ Aspose.Cells .NET (คู่มือ 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [บันทึก Excel เป็นไฟล์ข้อความด้วยตัวคั่นกำหนดเองโดยใช้ Aspose.Cells](/cells/th/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [บันทึก Excel เป็น txt – คู่มือ C# ครบถ้วนสำหรับส่งออกตัวเลขด้วยหลักสำคัญ](/cells/th/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [วิธีบันทึกไฟล์ Excel ในหลายรูปแบบโดยใช้ Aspose.Cells .NET (คู่มือ 2023)](/cells/th/net/workbook-operations/aspose-cells-net-save-excel-formats/)

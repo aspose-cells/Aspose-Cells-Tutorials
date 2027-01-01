@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Adj hozzá egyedi helyi menüt a GridJs-hez, és exportáld a rácsot CSV-be
   egy letölthető CSV-fájl blobbal. Kövesd ezt a lépésről‑lépésre útmutatót egy teljesen
   működő példához.
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

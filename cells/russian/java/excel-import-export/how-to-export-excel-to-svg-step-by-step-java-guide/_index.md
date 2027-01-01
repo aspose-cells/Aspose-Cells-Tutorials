@@ -230,6 +230,6 @@ java -cp ".:aspose-cells-23.12.jar" ExcelToSvgExporter
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как экспортировать диаграммы Excel в SVG с помощью Aspose.Cells Java для масштабируемой векторной графики](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Export Excel Charts Svg Aspose Cells Java](/cells/german/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Export Excel Charts Svg Aspose Cells Java](/cells/french/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Как экспортировать диаграммы Excel в SVG с помощью Aspose.Cells Java для масштабируемой векторной графики](/cells/ru/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Export Excel Charts Svg Aspose Cells Java](/cells/ru/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Export Excel Charts Svg Aspose Cells Java](/cells/ru/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)

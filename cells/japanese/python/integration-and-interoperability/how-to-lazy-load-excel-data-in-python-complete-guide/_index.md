@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: GridJs を使用して Python で Excel データを遅延ロードする方法。ワークシートのバインド、列の制限、効率的なデータ処理のための設定取得を学びましょう。
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns
@@ -227,6 +227,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells を使用した .NET での Excel ファイルの効率的なロード方法](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [Aspose.Cells for Java を使用したチャートなしの Excel ファイルのロード方法：包括的ガイド](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Aspose.Cells for .NET を使用した Excel ファイルのロードと変更方法：包括的ガイド](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Aspose.Cells を使用した .NET での Excel ファイルの効率的なロード方法](/cells/ja/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [Aspose.Cells for Java を使用したチャートなしの Excel ファイルのロード方法：包括的ガイド](/cells/ja/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Aspose.Cells for .NET を使用した Excel ファイルのロードと変更方法：包括的ガイド](/cells/ja/net/workbook-operations/load-modify-excel-aspose-cells-net/)

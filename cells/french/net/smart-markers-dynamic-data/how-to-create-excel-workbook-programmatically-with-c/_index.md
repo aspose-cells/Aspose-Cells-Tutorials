@@ -226,6 +226,6 @@ Ensuite, explorez des sujets connexes tels que **l'automatisation Excel en C# av
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel programmatique en utilisant les Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Créer un classeur Excel à partir de JSON – Guide complet Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Comment créer un classeur avec Smart Markers – Guide Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
+- [Créer un classeur Excel programmatique en utilisant les Smart Markers](/cells/fr/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Créer un classeur Excel à partir de JSON – Guide complet Aspose.Cells](/cells/fr/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Comment créer un classeur avec Smart Markers – Guide Aspose.Cells](/cells/fr/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)

@@ -225,6 +225,6 @@ sourceRange.copy(destinationSheet.getCells().createRange("A1"), opt);
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함합니다.
 
-- [Java에서 범위를 복사하고 피벗 테이블을 보존하는 방법](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Java에서 새 워크북 만들기 – 피벗 테이블 복사 전체 가이드](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [워크북 간 피벗 테이블 복사 – 단계별 Java 가이드](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Java에서 범위를 복사하고 피벗 테이블을 보존하는 방법](/cells/ko/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Java에서 새 워크북 만들기 – 피벗 테이블 복사 전체 가이드](/cells/ko/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [워크북 간 피벗 테이블 복사 – 단계별 Java 가이드](/cells/ko/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)

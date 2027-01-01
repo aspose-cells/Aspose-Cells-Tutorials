@@ -280,6 +280,6 @@ Bạn cứ tự do chỉnh sửa mẫu, thêm kiểu dáng, hoặc tích hợp v
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sử dụng Aspose.Cells cho .NET để nhóm hàng và cột trong Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Cách ẩn hàng và cột trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
-- [Cách tạo và cấu hình Excel Workbooks với Aspose.Cells .NET: Hướng dẫn từng bước](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Cách sử dụng Aspose.Cells cho .NET để nhóm hàng và cột trong Excel](/cells/vi/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Cách ẩn hàng và cột trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện](/cells/vi/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
+- [Cách tạo và cấu hình Excel Workbooks với Aspose.Cells .NET: Hướng dẫn từng bước](/cells/vi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

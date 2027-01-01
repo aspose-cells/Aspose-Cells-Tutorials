@@ -228,6 +228,6 @@ Feel free to experiment with the options shown, and adapt the code to fit your p
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [ブックを CSV として保存 – C# で Excel を CSV にエクスポートする完全ガイド](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
-- [Aspose.Cells を使用して C# で Excel ブックを CSV にエクスポートする方法](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-- [Aspose.Cells を使用して正確な書式でブックを CSV として保存する方法](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [ブックを CSV として保存 – C# で Excel を CSV にエクスポートする完全ガイド](/cells/ja/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
+- [Aspose.Cells を使用して C# で Excel ブックを CSV にエクスポートする方法](/cells/ja/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [Aspose.Cells を使用して正確な書式でブックを CSV として保存する方法](/cells/ja/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)

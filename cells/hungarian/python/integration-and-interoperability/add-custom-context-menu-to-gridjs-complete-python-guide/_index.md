@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Adj hozzá egy egyéni helyi menüt a GridJs-ben, és tanuld meg, hogyan
   tölts be Excel munkafüzetet, frissítsd a cella értékét, engedélyezd a helyesírás-ellenőrzést,
   és regisztrálj egy egyéni parancsot.
-draft: false
 keywords:
 - add custom context menu
 - update cell value
@@ -289,6 +289,6 @@ def command(name):
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Egyéni tartalomtípus tulajdonságok hozzáadása Excel munkafüzetekhez az Aspose.Cells Java használatával](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Egyéni XML részek hozzáadása azonosítóval a munkafüzethez](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
+- [Egyéni tartalomtípus tulajdonságok hozzáadása Excel munkafüzetekhez az Aspose.Cells Java használatával](/cells/hu/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Egyéni XML részek hozzáadása azonosítóval a munkafüzethez](/cells/hu/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java egyéni betöltési szűrők Excel export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

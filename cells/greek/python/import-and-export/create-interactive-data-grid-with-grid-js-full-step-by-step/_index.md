@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Δημιουργήστε διαδραστικό πλέγμα δεδομένων χρησιμοποιώντας το Grid.js
   και μάθετε πώς να εμφανίζετε πίνακα δεδομένων JSON με ταξινόμηση, σελιδοποίηση και
   αναζήτηση. Ιδανικό για πίνακες ελέγχου ιστού.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table
@@ -274,6 +274,6 @@ fetch('grid_data.json')
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/el/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/el/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/el/java/import-export/create-import-xml-data-excel-aspose-cells-java/)

@@ -216,6 +216,6 @@ Experimentujte s různými tvary JSON, upravujte možnosti Smart Marker a rychle
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit sešit a vložit JSON do Excelu](/cells/english/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
-- [Import JSON dat do Excelu pomocí Aspose.Cells Java: Komplexní průvodce](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Import Json dat do Excelu Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Jak vytvořit sešit a vložit JSON do Excelu](/cells/cs/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
+- [Import JSON dat do Excelu pomocí Aspose.Cells Java: Komplexní průvodce](/cells/cs/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Import Json dat do Excelu Aspose Cells Java](/cells/cs/java/import-export/import-json-data-excel-aspose-cells-java/)

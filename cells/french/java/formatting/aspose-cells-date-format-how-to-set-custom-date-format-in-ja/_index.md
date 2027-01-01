@@ -314,6 +314,6 @@ Bon codage, et n’hésitez pas à expérimenter avec d’autres locales—vos u
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches alternatives dans vos propres projets.
 
-- [Convertir efficacement Excel en PDF avec des formats de date personnalisés en utilisant Aspose.Cells pour Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Maîtriser la présentation des données dans Excel : formatage numérique et de date personnalisé avec Aspose.Cells pour Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Comment créer et formater des cellules Excel avec Aspose.Cells pour Java : guide étape par étape](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Convertir efficacement Excel en PDF avec des formats de date personnalisés en utilisant Aspose.Cells pour Java](/cells/fr/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Maîtriser la présentation des données dans Excel : formatage numérique et de date personnalisé avec Aspose.Cells pour Java](/cells/fr/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Comment créer et formater des cellules Excel avec Aspose.Cells pour Java : guide étape par étape](/cells/fr/java/formatting/aspose-cells-java-excel-automation-guide/)

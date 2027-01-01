@@ -187,6 +187,6 @@ Sinta‑se à vontade para adaptar o exemplo aos seus próprios modelos de dados
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como implementar um Named Range com escopo de Workbook no Aspose.Cells Java para gerenciamento avançado de dados Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Criar Named Range de estilo Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Como criar e salvar um workbook Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Como implementar um Named Range com escopo de Workbook no Aspose.Cells Java para gerenciamento avançado de dados Excel](/cells/pt/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Criar Named Range de estilo Excel Aspose Cells Java](/cells/pt/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Como criar e salvar um workbook Excel como SVG usando Aspose.Cells para Java](/cells/pt/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

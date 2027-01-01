@@ -182,6 +182,6 @@ Custom properties เป็นวิธีที่มีประสิทธ�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [สร้าง Workbook และตั้งค่าขนาดกระดาษแบบกำหนดเองโดยใช้ Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
-- [เพิ่ม Custom Content Type Properties ให้กับ Excel Workbooks ด้วย Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [สร้าง Workbook และตั้งค่าขนาดกระดาษแบบกำหนดเองโดยใช้ Aspose.Cells for Java](/cells/th/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
+- [เพิ่ม Custom Content Type Properties ให้กับ Excel Workbooks ด้วย Aspose.Cells Java](/cells/th/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/th/java/workbook-operations/aspose-cells-java-excel-html-export/)

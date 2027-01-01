@@ -218,6 +218,6 @@ for (Worksheet ws : workbook.getWorksheets()) {
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells for Java를 사용한 Excel 스마트 마커 자동화 방법](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Aspose.Cells for Java를 사용한 Excel 워크시트 추가 방법: 완전 가이드](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-- [Aspose.Cells를 사용한 Java에서 Excel을 PDF로 변환하는 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용한 Excel 스마트 마커 자동화 방법](/cells/ko/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Aspose.Cells for Java를 사용한 Excel 워크시트 추가 방법: 완전 가이드](/cells/ko/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Aspose.Cells를 사용한 Java에서 Excel을 PDF로 변환하는 단계별 가이드](/cells/ko/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

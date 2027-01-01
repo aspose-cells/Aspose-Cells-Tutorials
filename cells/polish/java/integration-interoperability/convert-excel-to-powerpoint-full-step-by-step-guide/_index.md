@@ -246,6 +246,6 @@ Jeśli ten przewodnik okazał się pomocny, wystaw mu gwiazdkę na GitHub, podzi
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Jak przekonwertować wykresy Excel do SVG przy użyciu Aspose.Cells w Javie](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Eksport wykresów Excel do PDF przy użyciu Aspose.Cells for Java&#58; Przewodnik po niestandardowych rozmiarach stron](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach skoroszytu](/cells/pl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Jak przekonwertować wykresy Excel do SVG przy użyciu Aspose.Cells w Javie](/cells/pl/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Eksport wykresów Excel do PDF przy użyciu Aspose.Cells for Java&#58; Przewodnik po niestandardowych rozmiarach stron](/cells/pl/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)

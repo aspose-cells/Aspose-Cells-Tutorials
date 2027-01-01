@@ -196,6 +196,6 @@ Varje av dessa ämnen bygger på samma grundläggande koncept som vi använde h�
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Auto-Fit rader & kolumner i Excel med Aspose.Cells Java för sömlös arbetsbokshantering](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
-- [Skapa en Excel-arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Automatisera Excel‑kolumnbredder: Auto‑Fit kolumner med Aspose.Cells för .NET](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
+- [Auto-Fit rader & kolumner i Excel med Aspose.Cells Java för sömlös arbetsbokshantering](/cells/sv/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
+- [Skapa en Excel-arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/sv/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Automatisera Excel‑kolumnbredder: Auto‑Fit kolumner med Aspose.Cells för .NET](/cells/sv/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)

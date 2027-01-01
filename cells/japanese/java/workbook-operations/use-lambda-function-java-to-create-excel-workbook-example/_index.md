@@ -173,6 +173,6 @@ Excel でブックを開くと、`A1:A5` は次のように表示されます：
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose Cells の使用方法 – Java 用 Excel エンジン チュートリアル](/cells/english/java/calculation-engine/)
-- [Aspose.Cells Java を使用したカスタム SUM 関数 : 計算を強化](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
-- [Java で Aspose.Cells を使用した Excel スライサー自動化](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [Aspose Cells の使用方法 – Java 用 Excel エンジン チュートリアル](/cells/ja/java/calculation-engine/)
+- [Aspose.Cells Java を使用したカスタム SUM 関数 : 計算を強化](/cells/ja/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
+- [Java で Aspose.Cells を使用した Excel スライサー自動化](/cells/ja/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)

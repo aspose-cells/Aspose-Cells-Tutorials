@@ -167,6 +167,6 @@ Als je onverwachte tekens tegenkomt, controleer dan het door jou gekozen scheidi
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel opslaan als tekstbestand met aangepast scheidingsteken met Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Excel‑tekst aangepast scheidingsteken Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Excel‑tekst aangepast scheidingsteken Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Excel opslaan als tekstbestand met aangepast scheidingsteken met Aspose.Cells](/cells/nl/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Excel‑tekst aangepast scheidingsteken Aspose Cells Net](/cells/nl/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Excel‑tekst aangepast scheidingsteken Aspose Cells Net](/cells/nl/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Πώς να φορτώνετε αργά δεδομένα Excel σε Python χρησιμοποιώντας GridJs.
   Μάθετε πώς να συνδέετε φύλλο εργασίας, να περιορίζετε στήλες και να λαμβάνετε τη
   διαμόρφωση για αποδοτική διαχείριση δεδομένων.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns
@@ -231,6 +231,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Φορτώνετε Αποτελεσματικά Αρχεία Excel Χρησιμοποιώντας Aspose.Cells σε .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [Πώς να Φορτώνετε Αρχεία Excel Χωρίς Διαγράμματα Χρησιμοποιώντας Aspose.Cells για Java&#58; Ένας Πλήρης Οδηγός](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Πώς να Φορτώνετε και Να Τροποποιείτε Αρχεία Excel Χρησιμοποιώντας Aspose.Cells για .NET&#58; Ένας Πλήρης Οδηγός](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Πώς να Φορτώνετε Αποτελεσματικά Αρχεία Excel Χρησιμοποιώντας Aspose.Cells σε .NET](/cells/el/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [Πώς να Φορτώνετε Αρχεία Excel Χωρίς Διαγράμματα Χρησιμοποιώντας Aspose.Cells για Java&#58; Ένας Πλήρης Οδηγός](/cells/el/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Πώς να Φορτώνετε και Να Τροποποιείτε Αρχεία Excel Χρησιμοποιώντας Aspose.Cells για .NET&#58; Ένας Πλήρης Οδηγός](/cells/el/net/workbook-operations/load-modify-excel-aspose-cells-net/)

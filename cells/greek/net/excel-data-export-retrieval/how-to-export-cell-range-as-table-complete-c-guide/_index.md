@@ -204,6 +204,6 @@ class ExportCellRangeDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εξάγετε Ορατές Γραμμές Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Πώς να Εξάγετε Αρχεία Excel σε .NET Χρησιμοποιώντας Aspose.Cells: Αναλυτικός Οδηγός](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Πώς να Πρόσβαση σε Κελί Excel με Όνομα Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Πώς να Εξάγετε Ορατές Γραμμές Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Πώς να Εξάγετε Αρχεία Excel σε .NET Χρησιμοποιώντας Aspose.Cells: Αναλυτικός Οδηγός](/cells/el/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Πώς να Πρόσβαση σε Κελί Excel με Όνομα Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/cell-operations/access-cell-by-name-aspose-cells-net/)

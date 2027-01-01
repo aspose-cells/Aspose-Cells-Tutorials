@@ -275,6 +275,6 @@ Wir haben gerade **Excel aus JSON erstellt** mit Aspose.Cells, gezeigt, wie man 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [JSON‑Daten in Excel mit Aspose.Cells Java importieren: Ein umfassender Leitfaden](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [JSON effizient in Excel mit Aspose.Cells für Java importieren: Ein umfassender Leitfaden](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Excel mit Aspose.Cells Java in HTML erstellen und exportieren | Arbeitsmappen‑Operations‑Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [JSON‑Daten in Excel mit Aspose.Cells Java importieren: Ein umfassender Leitfaden](/cells/de/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [JSON effizient in Excel mit Aspose.Cells für Java importieren: Ein umfassender Leitfaden](/cells/de/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Excel mit Aspose.Cells Java in HTML erstellen und exportieren | Arbeitsmappen‑Operations‑Leitfaden](/cells/de/java/workbook-operations/aspose-cells-java-excel-html-export/)

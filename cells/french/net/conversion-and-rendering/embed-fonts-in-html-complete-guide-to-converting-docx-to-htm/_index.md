@@ -299,6 +299,6 @@ Bon codage, et que votre HTML rende toujours avec la typographie parfaite !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment configurer les paramètres HTML Cross‑Type dans Aspose.Cells .NET pour la conversion Excel‑vers‑HTML](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
-- [Comment contrôler les commentaires dans l’export HTML .NET en utilisant Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
-- [Comment implémenter un fournisseur de flux personnalisé pour l’export HTML dans Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
+- [Comment configurer les paramètres HTML Cross‑Type dans Aspose.Cells .NET pour la conversion Excel‑vers‑HTML](/cells/fr/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
+- [Comment contrôler les commentaires dans l’export HTML .NET en utilisant Aspose.Cells](/cells/fr/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
+- [Comment implémenter un fournisseur de flux personnalisé pour l’export HTML dans Aspose.Cells .NET](/cells/fr/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)

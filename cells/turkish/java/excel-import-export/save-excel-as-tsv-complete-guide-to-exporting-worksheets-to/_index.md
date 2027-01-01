@@ -260,6 +260,6 @@ Sorularınız mı var ya da tuhaf bir kenar durumuyla mı karşılaştınız? A�
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Effortless Data Export from Excel using Aspose.Cells for Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
-- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/tr/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Effortless Data Export from Excel using Aspose.Cells for Java](/cells/tr/java/import-export/aspose-cells-java-excel-data-export/)
+- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/tr/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

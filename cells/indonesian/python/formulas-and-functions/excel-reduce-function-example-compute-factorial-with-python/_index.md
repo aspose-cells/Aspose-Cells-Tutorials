@@ -149,6 +149,6 @@ Ada pertanyaan atau ingin berbagi variasi Anda? Tinggalkan komentar di bawah, da
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menggunakan Fungsi IF Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [Cara Menggunakan Fungsi IF Excel](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [Cara Menggunakan Fungsi IF Excel](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Cara Menggunakan Fungsi IF Excel](/cells/id/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Cara Menggunakan Fungsi IF Excel](/cells/id/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Cara Menggunakan Fungsi IF Excel](/cells/id/java/basic-excel-functions/how-to-use-excel-if-function/)

@@ -242,6 +242,6 @@ Probeer het—vervang het invoerbestand, pas de `HtmlSaveOptions` aan, en zie de
 
 ## Gerelateerde tutorials
 
-- [Hoe Excel‑bestanden naar HTML te converteren met Aspose.Cells voor .NET&#58; Verborgen overlappende inhoud](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-- [Excel naar HTML converteren met tooltips met Aspose.Cells voor .NET&#58; Een stapsgewijze gids](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [HTML naar Excel converteren met Aspose.Cells .NET&#58; Een uitgebreide gids](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Hoe Excel‑bestanden naar HTML te converteren met Aspose.Cells voor .NET&#58; Verborgen overlappende inhoud](/cells/nl/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Excel naar HTML converteren met tooltips met Aspose.Cells voor .NET&#58; Een stapsgewijze gids](/cells/nl/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [HTML naar Excel converteren met Aspose.Cells .NET&#58; Een uitgebreide gids](/cells/nl/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

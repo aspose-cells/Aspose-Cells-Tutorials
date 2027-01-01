@@ -288,6 +288,6 @@ The following tutorials cover closely related topics that build on the technique
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak podzielić panele arkusza w Excelu przy użyciu Aspose.Cells .NET dla lepszej analizy danych](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Jak tworzyć i stylować skoroszyty Excel przy użyciu Aspose.Cells dla .NET (przewodnik 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-- [Generowanie miniatur arkuszy Excel przy użyciu Aspose.Cells dla .NET | Przewodnik krok po kroku](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [Jak podzielić panele arkusza w Excelu przy użyciu Aspose.Cells .NET dla lepszej analizy danych](/cells/pl/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Jak tworzyć i stylować skoroszyty Excel przy użyciu Aspose.Cells dla .NET (przewodnik 2023)](/cells/pl/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [Generowanie miniatur arkuszy Excel przy użyciu Aspose.Cells dla .NET | Przewodnik krok po kroku](/cells/pl/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

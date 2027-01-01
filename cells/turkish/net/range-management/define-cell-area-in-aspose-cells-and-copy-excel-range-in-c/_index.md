@@ -209,5 +209,5 @@ Kodlamanın tadını çıkarın!
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
 - [Excel Aspose Cells .NET Aralık Kopyalama Verisi](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells .NET Aralık Kopyalama Verisi](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells .NET Aralık Kopyalama Verisi](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells .NET Aralık Kopyalama Verisi](/cells/tr/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells .NET Aralık Kopyalama Verisi](/cells/tr/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

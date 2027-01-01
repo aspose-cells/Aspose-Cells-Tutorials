@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Leer hoe je een Docker‑image bouwt en een Docker‑container draait met
   de juiste poortkoppeling. Inclusief Docker‑run poortkoppeling en poort blootleggen
   in Docker.
-draft: false
 keywords:
 - build docker image
 - run docker container
@@ -277,6 +277,6 @@ Veel plezier met containeren
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Beheers afbeeldingsrendering in Excel met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
-- [Hoe je een afbeelding toevoegt aan een diagram met Aspose.Cells voor .NET: Een stap‑voor‑stap‑gids](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [Hoe je afbeeldings‑hyperlinks toevoegt in .NET‑werkboeken met Aspose.Cells voor verbeterde interactiviteit](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
+- [Beheers afbeeldingsrendering in Excel met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/nl/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
+- [Hoe je een afbeelding toevoegt aan een diagram met Aspose.Cells voor .NET: Een stap‑voor‑stap‑gids](/cells/nl/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [Hoe je afbeeldings‑hyperlinks toevoegt in .NET‑werkboeken met Aspose.Cells voor verbeterde interactiviteit](/cells/nl/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)

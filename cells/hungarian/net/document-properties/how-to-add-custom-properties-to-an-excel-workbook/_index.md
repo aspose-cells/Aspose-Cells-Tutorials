@@ -269,6 +269,6 @@ Kísérletezz különböző adat típusokkal, kombináld az egyéni tulajdonság
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzet létrehozása – Egyéni tulajdonságok hozzáadása és mentés XLSB‑ként](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Hogyan érhetők el egyéni dokumentumtulajdonságok Excelben az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Excel egyéni tulajdonságok elsajátítása az Aspose.Cells .NET segítségével a fejlett adatkezeléshez](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
+- [Excel munkafüzet létrehozása – Egyéni tulajdonságok hozzáadása és mentés XLSB‑ként](/cells/hu/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Hogyan érhetők el egyéni dokumentumtulajdonságok Excelben az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Excel egyéni tulajdonságok elsajátítása az Aspose.Cells .NET segítségével a fejlett adatkezeléshez](/cells/hu/net/data-manipulation/excel-custom-properties-aspose-cells-net/)

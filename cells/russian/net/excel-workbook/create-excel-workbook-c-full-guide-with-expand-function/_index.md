@@ -228,6 +228,6 @@ ws.AutoFitColumns(0, ws.Cells.MaxColumn);
 
 Следующие руководства охватывают тесно связанные темы, которые расширяют техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в своих проектах.
 
-- [Как создать именованные диапазоны уровня книги в Excel с использованием Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Как создать и использовать объединённые диапазоны в Excel с Aspose.Cells .NET (руководство C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [Создание Excel Workbook с диаграммами с использованием Aspose.Cells .NET | Пошаговое руководство](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Как создать именованные диапазоны уровня книги в Excel с использованием Aspose.Cells .NET](/cells/ru/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Как создать и использовать объединённые диапазоны в Excel с Aspose.Cells .NET (руководство C#)](/cells/ru/net/range-management/excel-union-range-aspose-cells-net/)
+- [Создание Excel Workbook с диаграммами с использованием Aspose.Cells .NET | Пошаговое руководство](/cells/ru/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

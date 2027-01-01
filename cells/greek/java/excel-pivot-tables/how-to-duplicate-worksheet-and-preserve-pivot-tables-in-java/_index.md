@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Πώς να αντιγράψετε φύλλο εργασίας σε Java χρησιμοποιώντας το Aspose.Cells,
   διατηρώντας τον πίνακα Pivot, αντιγράφοντας τον Pivot σε νέο βιβλίο εργασίας και
   δημιουργώντας βιβλίο εργασίας από ένα φύλλο.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -183,6 +183,6 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε πίνακες Pivot στο Excel χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Πώς να ενημερώσετε την πηγή πίνακα Pivot του Excel με το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Πώς να εφαρμόσετε Slicers σε πίνακες Pivot χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Πώς να δημιουργήσετε πίνακες Pivot στο Excel χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Πώς να ενημερώσετε την πηγή πίνακα Pivot του Excel με το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Πώς να εφαρμόσετε Slicers σε πίνακες Pivot χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

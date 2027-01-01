@@ -197,6 +197,6 @@ Siéntete libre de experimentar con diferentes áreas de impresión, orientacion
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo establecer un área de impresión en Excel usando Aspose.Cells para .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Cómo convertir Excel a PowerPoint usando Aspose.Cells para .NET: Guía completa](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Cómo copiar tabla dinámica en C# – Convert Excel to PPTX, copiar rango y crear cuadro de texto](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Cómo establecer un área de impresión en Excel usando Aspose.Cells para .NET](/cells/es/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Cómo convertir Excel a PowerPoint usando Aspose.Cells para .NET: Guía completa](/cells/es/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Cómo copiar tabla dinámica en C# – Convert Excel to PPTX, copiar rango y crear cuadro de texto](/cells/es/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

@@ -241,6 +241,6 @@ Happy coding, en moge je spreadsheets altijd de juiste era tonen!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel‑automatisering met Aspose.Cells .NET&#58; Maak werkboek & stel externe koppelingen in](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Hoe een Excel‑werkboek maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Hoe een Excel‑werkboek laden & printerformaten instellen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Excel‑automatisering met Aspose.Cells .NET&#58; Maak werkboek & stel externe koppelingen in](/cells/nl/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Hoe een Excel‑werkboek maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Hoe een Excel‑werkboek laden & printerformaten instellen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

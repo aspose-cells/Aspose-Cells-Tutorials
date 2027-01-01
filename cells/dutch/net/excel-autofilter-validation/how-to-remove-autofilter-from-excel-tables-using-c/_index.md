@@ -211,6 +211,6 @@ Voel je vrij om te experimenteren met de alternatieve benaderingen die in de ran
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [filterpijlen verbergen excel met C# – Complete gids](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
-- [Filter‑UI wissen in Excel met C# – AutoFilter‑knop verwijderen](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Hoe AutoFilter te gebruiken in C# Excel‑automatisering – Volledige stapsgewijze gids](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
+- [filterpijlen verbergen excel met C# – Complete gids](/cells/nl/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
+- [Filter‑UI wissen in Excel met C# – AutoFilter‑knop verwijderen](/cells/nl/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Hoe AutoFilter te gebruiken in C# Excel‑automatisering – Volledige stapsgewijze gids](/cells/nl/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)

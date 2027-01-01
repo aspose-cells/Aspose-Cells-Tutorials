@@ -270,6 +270,6 @@ A: Ναι. Το Aspose.Cells είναι cross‑platform· απλώς βεβαι
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-- [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
+- [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/el/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/el/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/el/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)

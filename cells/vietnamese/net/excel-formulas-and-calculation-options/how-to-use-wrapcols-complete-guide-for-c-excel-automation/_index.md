@@ -337,6 +337,6 @@ Nếu bạn muốn khám phá sâu hơn:
 
 Các tutorial dưới đây liên quan chặt chẽ tới các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm ví dụ code đầy đủ và giải thích từng bước để giúp bạn nắm vững các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Aspose.Cells .NET: Cách Tạo & Định Dạng Sổ Làm Việc Excel Bằng Chương Trình](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
-- [Cách Tạo và Lưu Workbook Excel dưới Định Dạng ODS Sử Dụng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Cách Tạo Named Ranges Có Phạm Vi Toàn Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET: Cách Tạo & Định Dạng Sổ Làm Việc Excel Bằng Chương Trình](/cells/vi/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
+- [Cách Tạo và Lưu Workbook Excel dưới Định Dạng ODS Sử Dụng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Cách Tạo Named Ranges Có Phạm Vi Toàn Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/vi/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

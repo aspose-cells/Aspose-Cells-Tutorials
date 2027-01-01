@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: คัดลอก Pivot Table ใน Java พร้อมคง Pivot ไว้, จากนั้นส่งออก Excel ไปเป็น
   PPTX, ปิด AutoFilter ของ Excel, และใช้ Smart Marker สำหรับอาเรย์ JSON – คู่มือเต็มขั้นตอนโดยละเอียด.
-draft: false
 keywords:
 - copy pivot table
 - preserve pivot table

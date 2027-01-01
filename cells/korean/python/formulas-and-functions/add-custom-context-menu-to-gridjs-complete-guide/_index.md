@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: GridJs에 사용자 정의 컨텍스트 메뉴를 추가하고, 그리드를 CSV 파일 블롭으로 다운로드하여 내보냅니다. 완전히 작동하는
   예제를 위해 단계별 튜토리얼을 따라보세요.
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

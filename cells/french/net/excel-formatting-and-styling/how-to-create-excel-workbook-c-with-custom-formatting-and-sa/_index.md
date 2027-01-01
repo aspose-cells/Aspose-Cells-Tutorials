@@ -296,6 +296,6 @@ Chacun de ces sujets s’appuie sur les concepts de base présentés ici —�
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel en C# – Appliquer un format numérique personnalisé](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Créer un classeur Excel avec format personnalisé – Guide C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Créer un classeur Excel C# – Guide étape par étape pour écrire des dates et enregistrer en XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Créer un classeur Excel en C# – Appliquer un format numérique personnalisé](/cells/fr/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Créer un classeur Excel avec format personnalisé – Guide C#](/cells/fr/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Créer un classeur Excel C# – Guide étape par étape pour écrire des dates et enregistrer en XLSX](/cells/fr/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)

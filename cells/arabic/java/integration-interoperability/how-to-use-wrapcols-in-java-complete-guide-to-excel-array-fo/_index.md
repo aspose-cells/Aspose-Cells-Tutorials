@@ -216,6 +216,6 @@ public class FullWrapExample {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Aspose.Cells for Java: كيفية إنشاء وتنسيق مصنفات Excel بفعالية](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [كيفية إنشاء قائمة تحقق بيانات في Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [كيفية تطبيق الأنماط على خلايا Excel باستخدام Aspose.Cells for Java - دليل شامل](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Aspose.Cells for Java: كيفية إنشاء وتنسيق مصنفات Excel بفعالية](/cells/ar/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [كيفية إنشاء قائمة تحقق بيانات في Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/ar/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [كيفية تطبيق الأنماط على خلايا Excel باستخدام Aspose.Cells for Java - دليل شامل](/cells/ar/java/formatting/apply-styles-excel-aspose-cells-java/)

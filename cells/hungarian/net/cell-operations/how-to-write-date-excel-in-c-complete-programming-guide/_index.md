@@ -248,6 +248,6 @@ Ha elakadsz, hagyj megjegyzést alább, vagy böngészd az Aspose.Cells dokument
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [Hogyan töltsünk be egy Excel munkafüzetet és állítsuk be a nyomtató méreteket az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Mesteri munkafüzet műveletek az Aspose.Cells .NET-ben: Excel fájlok betöltése és a cella előzmények hatékony nyomon követése](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Hogyan töltsünk be egy Excel munkafüzetet és állítsuk be a nyomtató méreteket az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Mesteri munkafüzet műveletek az Aspose.Cells .NET-ben: Excel fájlok betöltése és a cella előzmények hatékony nyomon követése](/cells/hu/net/workbook-operations/aspose-cells-net-master-workbook-operations/)

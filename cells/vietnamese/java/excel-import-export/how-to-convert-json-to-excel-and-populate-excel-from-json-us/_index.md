@@ -190,6 +190,6 @@ Chúc bạn lập trình vui vẻ và tận hưởng việc tự động hoá qu
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Nhập JSON vào Excel hiệu quả bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Nhập dữ liệu JSON vào Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Nhập Json vào Excel Aspose Cells Java](/cells/spanish/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Nhập JSON vào Excel hiệu quả bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/vi/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Nhập dữ liệu JSON vào Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/vi/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Nhập Json vào Excel Aspose Cells Java](/cells/vi/java/import-export/import-json-to-excel-aspose-cells-java/)

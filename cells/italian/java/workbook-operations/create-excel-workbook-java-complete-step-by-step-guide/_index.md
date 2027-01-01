@@ -262,6 +262,6 @@ Se incontri un problema, ricorda la tabella dei problemi comuni sopra o lascia u
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Crea e salva una cartella di lavoro Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Crea e salva una cartella di lavoro Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/it/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Crea e salva una cartella di lavoro Excel Aspose Cells Java](/cells/it/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Crea e salva una cartella di lavoro Excel Aspose Cells Java](/cells/it/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

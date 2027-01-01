@@ -235,6 +235,6 @@ Has aprendido cómo **delete table from Excel** usando C#. La guía cubrió carg
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Leer archivo Excel C# – Cómo cargar libro de Excel C# eficientemente](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
-- [Cómo eliminar filas de una tabla de Excel y cambiar su nombre en C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
-- [Cómo renombrar una tabla en Excel con C# – Guía paso a paso](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Leer archivo Excel C# – Cómo cargar libro de Excel C# eficientemente](/cells/es/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
+- [Cómo eliminar filas de una tabla de Excel y cambiar su nombre en C#](/cells/es/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
+- [Cómo renombrar una tabla en Excel con C# – Guía paso a paso](/cells/es/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)

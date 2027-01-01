@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Skapa ett Excel‑arbetsbok Python‑exempel som visar hur man använder lambda
   i Excel, summerar rader med BYROW och automatiserar beräkningar i några steg.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda
@@ -217,6 +217,6 @@ for r_idx, row in enumerate(matrix, start=1):
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Excel Workbook med Aspose.Cells Java – Komplett guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Skapa Excel Workbook & automatisera rapporter med Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
-- [Hur man skapar och sparar en Excel Workbook som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Skapa Excel Workbook med Aspose.Cells Java – Komplett guide](/cells/sv/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Skapa Excel Workbook & automatisera rapporter med Aspose.Cells](/cells/sv/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
+- [Hur man skapar och sparar en Excel Workbook som ODS med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

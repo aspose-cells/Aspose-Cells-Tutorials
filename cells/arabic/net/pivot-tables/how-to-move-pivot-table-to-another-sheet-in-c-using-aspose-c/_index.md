@@ -277,6 +277,6 @@ sourceSheet.CopyRows(0, 40, pivotRange, true, destSheet, destStartRow);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [نسخ جدول محوري إلى ورقة أخرى – دليل C# كامل](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
-- [كيفية نسخ جدول محوري في Excel باستخدام C# و Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [إنشاء جدول محوري في Excel باستخدام Aspose.Cells لـ .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [نسخ جدول محوري إلى ورقة أخرى – دليل C# كامل](/cells/ar/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
+- [كيفية نسخ جدول محوري في Excel باستخدام C# و Aspose.Cells](/cells/ar/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [إنشاء جدول محوري في Excel باستخدام Aspose.Cells لـ .NET](/cells/ar/net/pivot-tables/create-pivot-table/)

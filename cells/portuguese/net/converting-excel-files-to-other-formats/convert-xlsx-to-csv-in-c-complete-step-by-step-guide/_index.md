@@ -205,5 +205,5 @@ Tem perguntas sobre casos extremos ou alternativas de bibliotecas? Deixe um come
 ## O que você deve aprender a seguir?
 
 - [Carregar e Salvar Excel CSV Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Carregar e Salvar Excel CSV Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Carregar e Salvar Excel CSV Aspose Cells .NET](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Carregar e Salvar Excel CSV Aspose Cells .NET](/cells/pt/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Carregar e Salvar Excel CSV Aspose Cells .NET](/cells/pt/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

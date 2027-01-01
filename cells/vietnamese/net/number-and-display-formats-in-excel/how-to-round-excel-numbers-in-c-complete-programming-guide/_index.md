@@ -253,6 +253,6 @@ Thử nghiệm với các giá trị `SignificantDigits` khác nhau, tích hợp
 
 Các tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ, hoạt động và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Load HTML vào Excel với Aspose.Cells for .NET: Hướng dẫn chính xác](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
-- [Cách Load một Excel Workbook & Đặt kích thước máy in bằng Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Cách Load một Excel Workbook mà không có Defined Names bằng Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Cách Load HTML vào Excel với Aspose.Cells for .NET: Hướng dẫn chính xác](/cells/vi/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
+- [Cách Load một Excel Workbook & Đặt kích thước máy in bằng Aspose.Cells for .NET](/cells/vi/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Cách Load một Excel Workbook mà không có Defined Names bằng Aspose.Cells for .NET](/cells/vi/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)

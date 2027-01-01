@@ -244,6 +244,6 @@ Boldog kódolást! 🚀
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Excel fájl létrehozása és mentése Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Hogyan menthetünk egy Excel fájl konkrét oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Hogyan hozhatunk létre és menthetünk egy Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel fájl létrehozása és mentése Aspose Cells Dotnet](/cells/hu/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Hogyan menthetünk egy Excel fájl konkrét oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Hogyan hozhatunk létre és menthetünk egy Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

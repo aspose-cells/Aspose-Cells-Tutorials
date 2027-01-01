@@ -231,6 +231,6 @@ Prova il codice, modifica le soglie e osserva quanto rapidamente puoi generare r
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Automatizzare la Formattazione Condizionale di Excel con Aspose.Cells per Java&#58; Guida Completa](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [Come Creare & Formattare Celle Excel con Aspose.Cells per Java&#58; Guida Passo‑Passo](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Creare un Workbook Excel usando Aspose.Cells in Java&#58; Guida Passo‑Passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Automatizzare la Formattazione Condizionale di Excel con Aspose.Cells per Java&#58; Guida Completa](/cells/it/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [Come Creare & Formattare Celle Excel con Aspose.Cells per Java&#58; Guida Passo‑Passo](/cells/it/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Creare un Workbook Excel usando Aspose.Cells in Java&#58; Guida Passo‑Passo](/cells/it/java/getting-started/create-excel-workbook-aspose-cells-java/)

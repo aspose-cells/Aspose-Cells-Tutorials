@@ -215,6 +215,6 @@ Känn dig fri att experimentera med olika områdesadresser, flera pivottabeller 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Kopiera bilder mellan blad i Excel med Aspose.Cells för Java: En omfattande guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Kopiera sidinställningar mellan kalkylblad i Excel med Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [Excel Kopiera kalkylblad mellan arbetsböcker](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [Kopiera bilder mellan blad i Excel med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Kopiera sidinställningar mellan kalkylblad i Excel med Aspose.Cells Java](/cells/sv/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [Excel Kopiera kalkylblad mellan arbetsböcker](/cells/sv/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

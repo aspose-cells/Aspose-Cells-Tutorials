@@ -212,6 +212,6 @@ Java tarafından oluşturulan bir Excel dosyasında **how to use sequence** hakk
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for Java ile Excel Çalışma Kitabı Kaydet – Tam Kılavuz](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Aspose.Cells for Java Kullanarak Excel'i CSV Olarak Yükleme ve Kaydetme&#58; Kapsamlı Rehber](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Aspose.Cells Java&#58; XML Haritaları Ekleme ve XLSX Olarak Kaydetme (2023 Rehberi)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
+- [Aspose.Cells for Java ile Excel Çalışma Kitabı Kaydet – Tam Kılavuz](/cells/tr/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel'i CSV Olarak Yükleme ve Kaydetme&#58; Kapsamlı Rehber](/cells/tr/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells Java&#58; XML Haritaları Ekleme ve XLSX Olarak Kaydetme (2023 Rehberi)](/cells/tr/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)

@@ -232,6 +232,6 @@ Department: Finance    Employees: 12
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [วิธีโหลด Excel Workbook โดยไม่มี Defined Names ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [วิธีโหลด Excel Workbook และตั้งขนาดเครื่องพิมพ์ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [สร้าง Excel Workbook ด้วย Aspose.Cells ใน Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [วิธีโหลด Excel Workbook โดยไม่มี Defined Names ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [วิธีโหลด Excel Workbook และตั้งขนาดเครื่องพิมพ์ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [สร้าง Excel Workbook ด้วย Aspose.Cells ใน Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/th/java/getting-started/create-excel-workbook-aspose-cells-java/)

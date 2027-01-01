@@ -227,6 +227,6 @@ Buon coding!
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come esportare Excel in HTML – Conservare i riquadri congelati in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Come esportare Excel in HTML con linee della griglia usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Esporta Excel in HTML usando Aspose.Cells per .NET: Guida completa](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [Come esportare Excel in HTML – Conservare i riquadri congelati in C#](/cells/it/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Come esportare Excel in HTML con linee della griglia usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Esporta Excel in HTML usando Aspose.Cells per .NET: Guida completa](/cells/it/net/workbook-operations/export-excel-to-html-aspose-cells-net/)

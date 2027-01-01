@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Le opzioni personalizzate ExportTableOptions quando ExportAsStrin ti
   consentono di esportare i dati di Excel come stringhe in C#. Segui la guida passo‑passo
   per configurare ed eseguire l'esportazione.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -138,6 +138,6 @@ Se il tuo obiettivo finale è un file di testo semplice, puoi facilmente seriali
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Esporta stringhe HTML da Excel a DataTable usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Esporta stringhe HTML da Excel a DataTable usando Aspose.Cells per .NET: Guida passo‑passo](/cells/it/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Esporta proprietà personalizzate Excel PDF Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java Filtri di caricamento personalizzati Esportazione Excel](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

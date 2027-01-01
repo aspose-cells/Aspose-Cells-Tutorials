@@ -282,6 +282,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مخطط Excel مع خط الاتجاه وتصديره كصورة باستخدام Aspose.Cells للغة Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [تصدير مصنف Excel كصورة باستخدام Aspose.Cells للغة Java: دليل خطوة بخطوة](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [تصدير مصنف Excel كصورة باستخدام Aspose Cells للغة Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [كيفية إنشاء مخطط Excel مع خط الاتجاه وتصديره كصورة باستخدام Aspose.Cells للغة Java](/cells/ar/java/advanced-excel-charts/trendline-analysis/)
+- [تصدير مصنف Excel كصورة باستخدام Aspose.Cells للغة Java: دليل خطوة بخطوة](/cells/ar/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [تصدير مصنف Excel كصورة باستخدام Aspose Cells للغة Java](/cells/ar/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

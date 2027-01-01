@@ -213,6 +213,6 @@ if (content.contains("<svg")) {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εξάγετε διαγράμματα Excel ως SVG χρησιμοποιώντας το Aspose.Cells Java για κλιμακώσιμα διανυσματικά γραφικά](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως SVG χρησιμοποιώντας το Aspose.Cells για Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Πώς να εξάγετε το Excel σε SVG – Οδηγός βήμα‑βήμα για Java](/cells/english/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/)
+- [Πώς να εξάγετε διαγράμματα Excel ως SVG χρησιμοποιώντας το Aspose.Cells Java για κλιμακώσιμα διανυσματικά γραφικά](/cells/el/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως SVG χρησιμοποιώντας το Aspose.Cells για Java](/cells/el/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Πώς να εξάγετε το Excel σε SVG – Οδηγός βήμα‑βήμα για Java](/cells/el/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/)

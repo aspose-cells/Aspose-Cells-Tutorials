@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Master Text Boxes in Excel with Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to create and customize text boxes in Excel using Aspose.Cells for .NET, enhancing interactivity and functionality."
 date: "2025-04-05"

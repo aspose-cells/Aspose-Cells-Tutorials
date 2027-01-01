@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: 使用 openpyxl 快速更新 Excel 单元格的 Python 示例——学习在 Excel 公式中左移位并仅用几行代码读取结果。
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel
@@ -198,6 +198,6 @@ if os.path.exists(tmp_file):
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何使用 Aspose.Cells for .NET 按名称访问 Excel 单元格：分步指南](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [使用 Aspose.Cells .NET 进行 Excel 单元格引用转换：完整指南](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [使用 Aspose.Cells 在 Java 中掌握工作簿单元格操作：Excel 自动化完整指南](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [如何使用 Aspose.Cells for .NET 按名称访问 Excel 单元格：分步指南](/cells/zh/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [使用 Aspose.Cells .NET 进行 Excel 单元格引用转换：完整指南](/cells/zh/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [使用 Aspose.Cells 在 Java 中掌握工作簿单元格操作：Excel 自动化完整指南](/cells/zh/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)

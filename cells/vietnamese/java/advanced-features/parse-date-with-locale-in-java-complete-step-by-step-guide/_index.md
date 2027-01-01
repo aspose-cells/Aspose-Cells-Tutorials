@@ -245,6 +245,6 @@ Có locale khó khăn hoặc lỗi phân tích bất ngờ? Để lại bình lu
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Làm chủ việc trình bày dữ liệu trong Excel: Định dạng số và ngày tùy chỉnh với Aspose.Cells cho Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Chuyển đổi Excel sang PDF hiệu quả với định dạng ngày tùy chỉnh bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Làm chủ hệ thống ngày 1904 trong Excel bằng Aspose.Cells Java để thực hiện các thao tác ô hiệu quả](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Làm chủ việc trình bày dữ liệu trong Excel: Định dạng số và ngày tùy chỉnh với Aspose.Cells cho Java](/cells/vi/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Chuyển đổi Excel sang PDF hiệu quả với định dạng ngày tùy chỉnh bằng Aspose.Cells cho Java](/cells/vi/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Làm chủ hệ thống ngày 1904 trong Excel bằng Aspose.Cells Java để thực hiện các thao tác ô hiệu quả](/cells/vi/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)

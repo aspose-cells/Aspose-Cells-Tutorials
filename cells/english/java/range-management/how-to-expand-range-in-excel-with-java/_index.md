@@ -173,5 +173,5 @@ Feel free to experiment with different source ranges, column counts, or even mul
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to use expand function in Java Excel processing](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
-- [How to Use Expand in Java – Complete Excel Guide](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
+- [How to use expand function in Java Excel processing](/cells/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
+- [How to Use Expand in Java – Complete Excel Guide](/cells/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)

@@ -200,6 +200,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να Εισάγετε και Διαγράψετε Γραμμές σε Excel με Aspose.Cells for .NET: Ένας Πλήρης Οδηγός](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Διαγραφή Πολλαπλών Γραμμών σε Excel με Aspose.Cells .NET: Ένας Πλήρης Οδηγός για τη Διαχείριση Δεδομένων](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [Διαγραφή Πολλαπλών Γραμμών σε Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
+- [Πώς να Εισάγετε και Διαγράψετε Γραμμές σε Excel με Aspose.Cells for .NET: Ένας Πλήρης Οδηγός](/cells/el/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Διαγραφή Πολλαπλών Γραμμών σε Excel με Aspose.Cells .NET: Ένας Πλήρης Οδηγός για τη Διαχείριση Δεδομένων](/cells/el/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [Διαγραφή Πολλαπλών Γραμμών σε Aspose.Cells .NET](/cells/el/net/row-and-column-management/delete-multiple-rows-aspose-cells/)

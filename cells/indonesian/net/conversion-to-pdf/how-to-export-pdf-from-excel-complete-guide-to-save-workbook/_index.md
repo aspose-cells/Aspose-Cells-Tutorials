@@ -225,6 +225,6 @@ Ingat, gagasan utama di balik **save excel as pdf** dan **convert excel to pdf**
 
 Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengonversi Excel ke PDF/A Menggunakan Aspose.Cells untuk .NET (Panduan Komprehensif)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Cara Menyimpan Halaman Spesifik dari File Excel sebagai PDF Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Cara Mengoptimalkan Ukuran File Excel ke PDF Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
+- [Cara Mengonversi Excel ke PDF/A Menggunakan Aspose.Cells untuk .NET (Panduan Komprehensif)](/cells/id/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Cara Menyimpan Halaman Spesifik dari File Excel sebagai PDF Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Cara Mengoptimalkan Ukuran File Excel ke PDF Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)

@@ -199,6 +199,6 @@ workbook.CalculateFormula();
 
 ## 関連チュートリアル
 
-- [Aspose.Cells for .NET を使用してセル範囲をチャートのデータ ラベルとして表示する方法](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [Aspose.Cells for .NET を使用して Excel で行と列をグループ化する方法](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Excel の IF 関数の使い方](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Aspose.Cells for .NET を使用してセル範囲をチャートのデータ ラベルとして表示する方法](/cells/ja/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [Aspose.Cells for .NET を使用して Excel で行と列をグループ化する方法](/cells/ja/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Excel の IF 関数の使い方](/cells/ja/java/basic-excel-functions/how-to-use-excel-if-function/)

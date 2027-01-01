@@ -206,6 +206,6 @@ Herhangi bir sorunla—örneğin “invalid sheet name” hatası veya çift say
 
 ## İlgili Öğreticiler
 
-- [Aspose.Cells .NET Kullanarak Excel'de Çalışma Sayfası Bölmelerini Bölme – Gelişmiş Veri Analizi için](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Aspose.Cells .NET Kullanarak Excel'de Çalışma Sayfası Sekme Renklerini Ayarlama – Kapsamlı Rehber](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [Aspose.Cells for .NET Kullanarak Excel'de Çalışma Sayfası Parola Korumasını Kontrol Etme](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Aspose.Cells .NET Kullanarak Excel'de Çalışma Sayfası Bölmelerini Bölme – Gelişmiş Veri Analizi için](/cells/tr/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Aspose.Cells .NET Kullanarak Excel'de Çalışma Sayfası Sekme Renklerini Ayarlama – Kapsamlı Rehber](/cells/tr/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Aspose.Cells for .NET Kullanarak Excel'de Çalışma Sayfası Parola Korumasını Kontrol Etme](/cells/tr/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

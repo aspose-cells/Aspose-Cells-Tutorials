@@ -253,6 +253,6 @@ public class ExcelToHtmlExporter {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 완전한 동작 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Cells for Java를 사용하여 테두리 스타일을 보존하면서 Excel을 HTML로 내보내기](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [IStreamProvider 및 Aspose.Cells for Java를 사용하여 Excel을 HTML로 내보내기: 종합 가이드](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-- [Aspose.Cells Java를 사용하여 Excel 데이터를 HTML5로 내보내는 방법](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Aspose.Cells for Java를 사용하여 테두리 스타일을 보존하면서 Excel을 HTML로 내보내기](/cells/ko/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [IStreamProvider 및 Aspose.Cells for Java를 사용하여 Excel을 HTML로 내보내기: 종합 가이드](/cells/ko/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
+- [Aspose.Cells Java를 사용하여 Excel 데이터를 HTML5로 내보내는 방법](/cells/ko/java/import-export/aspose-cells-java-export-excel-html5/)

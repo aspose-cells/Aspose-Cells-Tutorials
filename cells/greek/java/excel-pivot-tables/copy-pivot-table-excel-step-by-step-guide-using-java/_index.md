@@ -258,6 +258,6 @@ public class CopyPivotTableExcel {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Ενημερώσετε την Πηγή του Πίνακα Pivot Excel με Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Αυτοματοποιήστε το Στυλ και την Αποθήκευση του Πίνακα Pivot Excel με Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-- [Διαχείριση Πίνακα Pivot Excel με Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Πώς να Ενημερώσετε την Πηγή του Πίνακα Pivot Excel με Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/el/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Αυτοματοποιήστε το Στυλ και την Αποθήκευση του Πίνακα Pivot Excel με Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/el/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Διαχείριση Πίνακα Pivot Excel με Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/el/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

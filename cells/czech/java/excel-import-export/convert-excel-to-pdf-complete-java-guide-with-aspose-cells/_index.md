@@ -280,6 +280,6 @@ Všechny tyto rozšíření staví na stejné základně **Aspose Cells PDF conv
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod Excelu do optimalizovaného PDF pomocí Aspose.Cells Java: krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-- [Převod Excelu do kompatibilního PDF pomocí Aspose.Cells v Javě: komplexní průvodce](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Převod Excelu do PDF s přizpůsobením sloupců v Javě pomocí Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
+- [Převod Excelu do optimalizovaného PDF pomocí Aspose.Cells Java: krok za krokem](/cells/cs/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
+- [Převod Excelu do kompatibilního PDF pomocí Aspose.Cells v Javě: komplexní průvodce](/cells/cs/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Převod Excelu do PDF s přizpůsobením sloupců v Javě pomocí Aspose.Cells](/cells/cs/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)

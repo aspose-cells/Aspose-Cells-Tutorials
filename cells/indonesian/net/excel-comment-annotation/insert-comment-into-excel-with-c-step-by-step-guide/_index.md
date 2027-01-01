@@ -294,6 +294,6 @@ Silakan bereksperimen dengan teks komentar yang berbeda, banyak placeholder, ata
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode kerja lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Tambah Komentar Excel – Cara Mengisi Templat Excel dengan Smart Markers di](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Cara Menyisipkan Gambar ke Excel menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Cara Menyisipkan Gambar Tertaut di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [Tambah Komentar Excel – Cara Mengisi Templat Excel dengan Smart Markers di](/cells/id/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Cara Menyisipkan Gambar ke Excel menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah](/cells/id/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Cara Menyisipkan Gambar Tertaut di Excel Menggunakan Aspose.Cells .NET](/cells/id/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

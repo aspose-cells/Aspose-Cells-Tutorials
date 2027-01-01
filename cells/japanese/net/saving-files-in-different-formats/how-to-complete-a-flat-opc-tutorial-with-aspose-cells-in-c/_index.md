@@ -235,6 +235,6 @@ namespace FlatOpcDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用して定義名なしで Excel ワークブックを読み込む方法](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells for .NET | Workbook Operations Guide で VBA マクロなしで Excel ファイルを読み込む](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
+- [Aspose.Cells for .NET を使用して定義名なしで Excel ワークブックを読み込む方法](/cells/ja/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/ja/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells for .NET | Workbook Operations Guide で VBA マクロなしで Excel ファイルを読み込む](/cells/ja/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)

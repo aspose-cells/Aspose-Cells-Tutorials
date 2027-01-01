@@ -246,6 +246,6 @@ Happy coding!
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [json data to excel – Full Guide to Convert JSON Array Excel](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
-- [Convert JSON to Excel with C# – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [json data to excel – Full Guide to Convert JSON Array Excel](/cells/ar/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
+- [Convert JSON to Excel with C# – Step‑by‑Step Guide](/cells/ar/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/ar/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

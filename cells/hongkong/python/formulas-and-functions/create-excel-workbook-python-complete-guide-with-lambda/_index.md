@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: 建立 Excel 工作簿的 Python 範例，示範如何在 Excel 中使用 lambda、使用 BYROW 求和列，並在幾個步驟內自動化計算。
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda

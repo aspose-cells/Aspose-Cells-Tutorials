@@ -270,6 +270,6 @@ Teraz wiesz, **jak kopiować komórki** między skoroszytami Excel w Javie, **ja
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz nowy skoroszyt w Javie – Tutorial kopiowania zakresu między skoroszytami](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
-- [Jak kopiować tabele przestawne między skoroszytami Excel w Javie](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
-- [Jak kopiować zakres w Javie – kopiowanie tabeli przestawnej z Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Zapisz nowy skoroszyt w Javie – Tutorial kopiowania zakresu między skoroszytami](/cells/pl/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
+- [Jak kopiować tabele przestawne między skoroszytami Excel w Javie](/cells/pl/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
+- [Jak kopiować zakres w Javie – kopiowanie tabeli przestawnej z Aspose.Cells](/cells/pl/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)

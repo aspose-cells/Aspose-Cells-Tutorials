@@ -265,6 +265,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إدارة الصفوف بفعالية في Excel باستخدام Aspose.Cells for Java: إدراج وحذف الصفوف](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [كيفية إزالة الصفوف الفارغة من ملفات Excel باستخدام Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-- [كيفية حذف الصفوف في Excel باستخدام Aspose.Cells for Java | دليل وتعليمات](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [إدارة الصفوف بفعالية في Excel باستخدام Aspose.Cells for Java: إدراج وحذف الصفوف](/cells/ar/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [كيفية إزالة الصفوف الفارغة من ملفات Excel باستخدام Aspose.Cells for Java](/cells/ar/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [كيفية حذف الصفوف في Excel باستخدام Aspose.Cells for Java | دليل وتعليمات](/cells/ar/java/worksheet-management/delete-row-excel-aspose-cells-java/)

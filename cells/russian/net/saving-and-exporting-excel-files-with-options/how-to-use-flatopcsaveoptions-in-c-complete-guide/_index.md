@@ -305,6 +305,6 @@ namespace FlatOpcDemo
 
 В следующих руководствах рассматриваются близкие темы, которые развивают техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [Как сохранять рабочие книги .NET как Strict Open XML с помощью Aspose.Cells](/cells/english/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
-- [Как сохранять Excel‑файлы в нескольких форматах с помощью Aspose.Cells .NET (руководство 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Как импортировать XML‑данные в Excel с Aspose.Cells for .NET: пошаговое руководство](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Как сохранять рабочие книги .NET как Strict Open XML с помощью Aspose.Cells](/cells/ru/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
+- [Как сохранять Excel‑файлы в нескольких форматах с помощью Aspose.Cells .NET (руководство 2023)](/cells/ru/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Как импортировать XML‑данные в Excel с Aspose.Cells for .NET: пошаговое руководство](/cells/ru/net/import-export/import-xml-data-net-aspose-cells-guide/)

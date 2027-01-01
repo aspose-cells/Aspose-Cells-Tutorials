@@ -241,6 +241,6 @@ Jeśli ten przewodnik okazał się pomocny, rozważ oznaczenie gwiazdką repozyt
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wyeksportować własne właściwości Excela do PDF przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Dodaj własne właściwości typu zawartości do skoroszytów Excel przy użyciu Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Efektywne konwertowanie Excela do PDF z własnymi formatami dat przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Jak wyeksportować własne właściwości Excela do PDF przy użyciu Aspose.Cells for Java](/cells/pl/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Dodaj własne właściwości typu zawartości do skoroszytów Excel przy użyciu Aspose.Cells Java](/cells/pl/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Efektywne konwertowanie Excela do PDF z własnymi formatami dat przy użyciu Aspose.Cells for Java](/cells/pl/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

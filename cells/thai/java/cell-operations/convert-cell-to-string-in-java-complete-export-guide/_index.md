@@ -256,9 +256,9 @@ A: แน่นอน. ให้ใช้ conditional formatting ก่อนก
 ## สิ่งที่คุณควรเรียนต่อไปคืออะไร?
 หลังจากเชี่ยวชาญการแปลงคอลัมน์แล้ว, คุณสามารถสำรวจสถานการณ์การส่งออกที่เกี่ยวข้อง เช่น การแสดงเซลล์เป็นภาพ, การสร้างรายงาน HTML, หรือการแปลงแผ่นงานเป็นกราฟิก PNG, ทั้งหมดนี้อิงจากแนวคิด API หลักเดียวกัน
 
-- [วิธีส่งออกเซลล์ Excel เป็นภาพโดยใช้ Aspose.Cells สำหรับ Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [วิธีสร้างและส่งออก Excel เป็น HTML โดยใช้ Aspose.Cells Java | คู่มือการทำงานของ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [วิธีส่งออกแผ่นงาน Excel เป็น PNG โดยใช้ Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [วิธีส่งออกเซลล์ Excel เป็นภาพโดยใช้ Aspose.Cells สำหรับ Java](/cells/th/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [วิธีสร้างและส่งออก Excel เป็น HTML โดยใช้ Aspose.Cells Java | คู่มือการทำงานของ Workbook](/cells/th/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [วิธีส่งออกแผ่นงาน Excel เป็น PNG โดยใช้ Aspose.Cells Java](/cells/th/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

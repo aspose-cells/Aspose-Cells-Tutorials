@@ -222,6 +222,6 @@ Sentiti libero di sperimentare con diversi delimitatori, impostazioni locali e s
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Salva la cartella di lavoro come CSV in C# – Esporta Excel in CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Converti Excel in CSV usando Aspose.Cells .NET: Guida completa](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Converti CSV in Excel con Aspose.Cells per Java – Guida alle operazioni su cartella di lavoro e celle](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
+- [Salva la cartella di lavoro come CSV in C# – Esporta Excel in CSV](/cells/it/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Converti Excel in CSV usando Aspose.Cells .NET: Guida completa](/cells/it/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Converti CSV in Excel con Aspose.Cells per Java – Guida alle operazioni su cartella di lavoro e celle](/cells/it/java/cell-operations/aspose-cells-java-workbook-cell-operations/)

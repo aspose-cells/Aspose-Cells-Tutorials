@@ -1,11 +1,11 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Készíts szorzótáblát Excelben Python segítségével. Tanuld meg, hogyan
   használj lambda‑kifejezést, hogyan használd a makearray‑t, hogyan jelenítsd meg
   az Excel‑tömböt, és hogyan olvasd be az Excel‑értékeket Pythonban egy lépésről‑lépésre
   útmutatóban.
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda
@@ -201,6 +201,6 @@ Ha hasznosnak találtad ezt az útmutatót, adj neki egy csillagot a GitHubon, o
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat részletes lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose.Cells .NET Tutorial: How to Create and Modify Excel Workbooks Easily](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
-- [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/hu/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose.Cells .NET Tutorial: How to Create and Modify Excel Workbooks Easily](/cells/hu/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
+- [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/hu/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

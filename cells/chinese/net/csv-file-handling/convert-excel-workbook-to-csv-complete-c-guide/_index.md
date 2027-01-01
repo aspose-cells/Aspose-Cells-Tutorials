@@ -229,6 +229,6 @@ ID,Amount
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中实现的不同方案。
 
-- [使用 Aspose.Cells .NET 将 Excel 转换为 CSV：完整指南](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [如何使用 Aspose.Cells for .NET 将 Excel 文件转换为 MHTML：分步指南](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
-- [如何使用 Aspose.Cells .NET 将 Excel 工作表转换为图片（分步指南）](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [使用 Aspose.Cells .NET 将 Excel 转换为 CSV：完整指南](/cells/zh/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 文件转换为 MHTML：分步指南](/cells/zh/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
+- [如何使用 Aspose.Cells .NET 将 Excel 工作表转换为图片（分步指南）](/cells/zh/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

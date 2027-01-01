@@ -226,6 +226,6 @@ Masz teraz solidną bazę do każdego zadania automatyzacji, które wymaga gener
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z instrukcjami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć zakresy nazwane o zasięgu skoroszytu w Excel przy użyciu Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Jak tworzyć i używać zakresów Union w Excel z Aspose.Cells .NET (poradnik C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [Utwórz skoroszyt Excel z wykresami przy użyciu Aspose.Cells .NET | przewodnik krok po kroku](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Jak utworzyć zakresy nazwane o zasięgu skoroszytu w Excel przy użyciu Aspose.Cells .NET](/cells/pl/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Jak tworzyć i używać zakresów Union w Excel z Aspose.Cells .NET (poradnik C#)](/cells/pl/net/range-management/excel-union-range-aspose-cells-net/)
+- [Utwórz skoroszyt Excel z wykresami przy użyciu Aspose.Cells .NET | przewodnik krok po kroku](/cells/pl/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

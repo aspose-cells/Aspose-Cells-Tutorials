@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-rapporten kunt verbeteren met kleurovergangen en de gegevenspresentatie kunt stroomlijnen door cellen samen te voegen met Aspose.Cells voor .NET. Een stapsgewijze handleiding."
 "title": "Aanpassing van Excel: hoe u kleurovergangen toepast en cellen samenvoegt met Aspose.Cells voor .NET"

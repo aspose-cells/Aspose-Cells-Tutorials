@@ -250,6 +250,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [dane JSON do Excela – Pełny przewodnik konwersji tablicy JSON do Excela](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
-- [Konwertuj JSON do Excela w C# – Przewodnik krok po kroku](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [Utwórz skoroszyt Excel w C# – Wstaw JSON i zapisz jako XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [dane JSON do Excela – Pełny przewodnik konwersji tablicy JSON do Excela](/cells/pl/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
+- [Konwertuj JSON do Excela w C# – Przewodnik krok po kroku](/cells/pl/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [Utwórz skoroszyt Excel w C# – Wstaw JSON i zapisz jako XLSX](/cells/pl/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

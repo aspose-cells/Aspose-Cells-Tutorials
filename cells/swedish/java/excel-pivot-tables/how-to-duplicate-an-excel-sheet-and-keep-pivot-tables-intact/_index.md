@@ -208,6 +208,6 @@ Redo att utforska mer? Prova att exportera den duplicerade arbetsboken till PDF,
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur du duplicerar arbetsblad och bevarar pivottabeller i Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
-- [Hur du kopierar pivottabell i Java – Komplett Aspose.Cells‑guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Hur du kopierar område och bevarar en pivottabell i Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- Hur du duplicerar arbetsblad och bevarar pivottabeller i Java
+- [Hur du kopierar pivottabell i Java – Komplett Aspose.Cells‑guide](/cells/sv/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Hur du kopierar område och bevarar en pivottabell i Java](/cells/sv/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

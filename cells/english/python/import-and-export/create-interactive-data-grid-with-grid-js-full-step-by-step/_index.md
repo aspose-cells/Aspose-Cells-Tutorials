@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Create interactive data grid using Grid.js and learn how to display JSON
   data table with sorting, pagination, and search. Perfect for web dashboards.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table
@@ -271,6 +271,6 @@ Below is the complete HTML file that you can save as `index.html`. Open it in a 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/java/import-export/create-import-xml-data-excel-aspose-cells-java/)

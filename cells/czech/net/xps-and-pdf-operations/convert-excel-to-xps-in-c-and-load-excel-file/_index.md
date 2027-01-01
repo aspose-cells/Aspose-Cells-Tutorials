@@ -243,6 +243,6 @@ Nyní máte kompletní, připravené řešení pro **převod Excelu na XPS** v C
 
 Následující tutoriály se zabývají úzce souvisejícími tématy, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [převod excelu na xps pomocí C# – Kompletní průvodce](/cells/english/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
-- [Jak převést listy Excelu do formátu XPS pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Převod Excelu na XPS pomocí Aspose.Cells pro Java: krok za krokem průvodce](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [převod excelu na xps pomocí C# – Kompletní průvodce](/cells/cs/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
+- [Jak převést listy Excelu do formátu XPS pomocí Aspose.Cells Java](/cells/cs/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Převod Excelu na XPS pomocí Aspose.Cells pro Java: krok za krokem průvodce](/cells/cs/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

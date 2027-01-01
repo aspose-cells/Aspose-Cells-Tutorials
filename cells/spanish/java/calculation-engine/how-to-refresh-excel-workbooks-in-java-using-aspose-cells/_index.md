@@ -214,6 +214,6 @@ Desde aquí puede explorar escenarios más avanzados—como procesamiento por lo
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo abrir un archivo Excel usando Aspose.Cells para Java&#58; Guía completa](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [Cómo cargar archivos Excel sin gráficos usando Aspose.Cells para Java&#58; Guía completa](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Cómo guardar un libro de Excel en Java usando Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Cómo abrir un archivo Excel usando Aspose.Cells para Java&#58; Guía completa](/cells/es/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [Cómo cargar archivos Excel sin gráficos usando Aspose.Cells para Java&#58; Guía completa](/cells/es/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Cómo guardar un libro de Excel en Java usando Aspose.Cells](/cells/es/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

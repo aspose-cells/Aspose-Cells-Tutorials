@@ -242,6 +242,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Τύποι Excel και Επιλογές Υπολογισμού](/cells/english/net/excel-formulas-and-calculation-options/)
-- [Τύποι Excel και Επιλογές Υπολογισμού](/cells/german/net/excel-formulas-and-calculation-options/)
-- [Άμεσοι Τύποι Υπολογισμού στο Excel χρησιμοποιώντας Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
+- [Τύποι Excel και Επιλογές Υπολογισμού](/cells/el/net/excel-formulas-and-calculation-options/)
+- [Τύποι Excel και Επιλογές Υπολογισμού](/cells/el/net/excel-formulas-and-calculation-options/)
+- [Άμεσοι Τύποι Υπολογισμού στο Excel χρησιμοποιώντας Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/el/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)

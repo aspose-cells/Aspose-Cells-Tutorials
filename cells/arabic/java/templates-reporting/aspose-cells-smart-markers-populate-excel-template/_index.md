@@ -219,6 +219,6 @@ When you need to generate a report with tens of thousands of rows, enable stream
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية أتمتة علامات Excel الذكية باستخدام Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [إتقان Aspose.Cells Java: تنفيذ العلامات الذكية والصيغ لأتمتة Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-- [تعبئة Excel بالبيانات باستخدام Aspose.Cells والعلامات الذكية](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [كيفية أتمتة علامات Excel الذكية باستخدام Aspose.Cells for Java](/cells/ar/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [إتقان Aspose.Cells Java: تنفيذ العلامات الذكية والصيغ لأتمتة Excel](/cells/ar/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [تعبئة Excel بالبيانات باستخدام Aspose.Cells والعلامات الذكية](/cells/ar/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

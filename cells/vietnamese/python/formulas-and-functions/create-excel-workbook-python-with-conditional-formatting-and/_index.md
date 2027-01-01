@@ -281,6 +281,6 @@ Mở tệp đã tạo sẽ hiển thị nền màu hồng trên ô khớp với 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Excel Workbook Python – Hướng dẫn đầy đủ với Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-- [Tạo và Lưu Excel Workbook dưới dạng PDF trong ASP.NET sử dụng Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Cách tạo và lưu Excel Workbook dưới dạng ODS sử dụng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- Tạo Excel Workbook Python – Hướng dẫn đầy đủ với Lambda
+- [Tạo và Lưu Excel Workbook dưới dạng PDF trong ASP.NET sử dụng Aspose.Cells](/cells/vi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Cách tạo và lưu Excel Workbook dưới dạng ODS sử dụng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

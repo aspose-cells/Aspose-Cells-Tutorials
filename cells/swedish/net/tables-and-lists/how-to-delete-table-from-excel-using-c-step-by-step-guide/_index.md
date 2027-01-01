@@ -234,6 +234,6 @@ Känn dig fri att experimentera med flera tabeller, olika arbetsblad eller alter
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Läs Excel‑fil C# – Hur man laddar Excel‑arbetsbok C# effektivt](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
-- [Hur man tar bort rader från en Excel‑tabell och ändrar dess namn i C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
-- [Hur man byter namn på tabell i Excel med C# – steg‑för‑steg guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Läs Excel‑fil C# – Hur man laddar Excel‑arbetsbok C# effektivt](/cells/sv/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
+- [Hur man tar bort rader från en Excel‑tabell och ändrar dess namn i C#](/cells/sv/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
+- [Hur man byter namn på tabell i Excel med C# – steg‑för‑steg guide](/cells/sv/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)

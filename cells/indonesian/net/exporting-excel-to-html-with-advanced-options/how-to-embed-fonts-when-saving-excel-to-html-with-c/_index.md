@@ -271,6 +271,6 @@ Silakan bereksperimen dengan font yang berbeda, lembar kerja yang lebih besar, a
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menyematkan font saat mengekspor Excel ke HTML dengan C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
-- [Cara menyematkan font saat mengekspor Excel ke HTML – Panduan Lengkap C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
-- [Cara menggunakan wrapcols dan menyematkan font saat menyimpan Excel ke HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [Cara menyematkan font saat mengekspor Excel ke HTML dengan C#](/cells/id/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
+- [Cara menyematkan font saat mengekspor Excel ke HTML – Panduan Lengkap C#](/cells/id/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
+- [Cara menggunakan wrapcols dan menyematkan font saat menyimpan Excel ke HTML](/cells/id/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)

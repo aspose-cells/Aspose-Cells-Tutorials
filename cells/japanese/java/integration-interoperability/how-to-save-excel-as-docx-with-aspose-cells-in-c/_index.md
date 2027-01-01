@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Aspose.Cells を使用して Excel を docx に保存 – 数行の C# コードで Excel ワークブックやチャートを編集可能な
   Word 文書（DOCX）に迅速に変換します。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -239,6 +239,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているため、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりする際に役立ちます。
 
-- [How to Convert Excel Files to DOCX Using Aspose.Cells for .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Convert Excel Files to DOCX Using Aspose.Cells for .NET in C#](/cells/ja/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/ja/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/ja/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

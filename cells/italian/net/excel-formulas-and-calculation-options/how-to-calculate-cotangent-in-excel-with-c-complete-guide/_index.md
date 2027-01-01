@@ -179,6 +179,6 @@ Come passo successivo, potresti esplorare formule più avanzate — ad esempio `
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come accedere a una cella Excel per nome usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Come regolare la dimensione di una cella Excel in pixel usando Aspose.Cells per .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
-- [Come creare intervalli denominati a livello di cartella di lavoro Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Come accedere a una cella Excel per nome usando Aspose.Cells per .NET: Guida passo‑passo](/cells/it/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Come regolare la dimensione di una cella Excel in pixel usando Aspose.Cells per .NET](/cells/it/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
+- [Come creare intervalli denominati a livello di cartella di lavoro Excel usando Aspose.Cells .NET](/cells/it/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

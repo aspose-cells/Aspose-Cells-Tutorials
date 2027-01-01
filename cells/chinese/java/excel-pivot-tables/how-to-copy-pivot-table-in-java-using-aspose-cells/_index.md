@@ -207,6 +207,6 @@ public class ExportPivotTableExample {
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并探索项目中的替代实现方式。
 
-- [如何使用 Aspose.Cells for Java 在 Excel 中创建数据透视表：综合指南](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Aspose.Cells Java 数据透视表操作：综合指南](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表源：综合指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 在 Excel 中创建数据透视表：综合指南](/cells/zh/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Aspose.Cells Java 数据透视表操作：综合指南](/cells/zh/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表源：综合指南](/cells/zh/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

@@ -275,6 +275,6 @@ A következő lépésként érdemes lehet:
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan töltsünk be Excel fájlokat hatékonyan az Aspose.Cells segítségével .NET-ben](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [Hogyan töltsünk be és módosítsunk Excel fájlokat az Aspose.Cells for .NET segítségével: Átfogó útmutató](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-- [Hogyan állítsuk be a nyelvet Excel fájlokban az Aspose.Cells .NET többnyelvű támogatásához](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Hogyan töltsünk be Excel fájlokat hatékonyan az Aspose.Cells segítségével .NET-ben](/cells/hu/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [Hogyan töltsünk be és módosítsunk Excel fájlokat az Aspose.Cells for .NET segítségével: Átfogó útmutató](/cells/hu/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Hogyan állítsuk be a nyelvet Excel fájlokban az Aspose.Cells .NET többnyelvű támogatásához](/cells/hu/net/formulas-functions/specify-language-excel-aspose-cells-net/)

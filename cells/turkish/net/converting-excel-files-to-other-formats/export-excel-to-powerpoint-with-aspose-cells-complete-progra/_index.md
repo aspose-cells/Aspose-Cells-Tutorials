@@ -218,6 +218,6 @@ Farklı aralıklarla denemeler yapmaktan, diğer Office‑365 işlevlerini (ör.
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for .NET ile Excel Veri Dışa Aktarımını Otomatikleştirme: Adım Adım Rehber](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Grafiklerini PDF'ye Dışa Aktarma: Adım Adım Rehber](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells .NET ile Excel Hücrelerini Görüntüye Dışa Aktarma: Adım Adım Rehber](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Aspose.Cells for .NET ile Excel Veri Dışa Aktarımını Otomatikleştirme: Adım Adım Rehber](/cells/tr/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Grafiklerini PDF'ye Dışa Aktarma: Adım Adım Rehber](/cells/tr/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells .NET ile Excel Hücrelerini Görüntüye Dışa Aktarma: Adım Adım Rehber](/cells/tr/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

@@ -243,6 +243,6 @@ Selanjutnya, jelajahi topik terkait seperti **memperbarui nilai sel dalam tabel 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode kerja lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengganti Nama Tabel di Excel dengan C# – Panduan Langkah‑per‑Langkah](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Membuat Tabel Excel di C# – Panduan Langkah‑per‑Langkah](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
-- [Mendapatkan Tabel Pertama dari Workbook Excel di C# – Panduan Lengkap](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
+- [Cara Mengganti Nama Tabel di Excel dengan C# – Panduan Langkah‑per‑Langkah](/cells/id/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Membuat Tabel Excel di C# – Panduan Langkah‑per‑Langkah](/cells/id/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
+- [Mendapatkan Tabel Pertama dari Workbook Excel di C# – Panduan Lengkap](/cells/id/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)

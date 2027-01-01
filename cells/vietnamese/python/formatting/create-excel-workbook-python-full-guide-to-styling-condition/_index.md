@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Tạo workbook Excel bằng Python với mã để đặt màu nền cho ô, thiết lập
   kiểu ô bằng chương trình, và thêm định dạng có điều kiện trong Python để làm nổi
   bật ngày hiện tại.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -343,6 +343,6 @@ class ConditionalFormatting:
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh cùng các giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/vi/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/vi/net/formatting/excel-formatting-aspose-cells-net/)
+- [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/vi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

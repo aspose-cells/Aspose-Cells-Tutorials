@@ -224,6 +224,6 @@ Boa codificação, e que suas tabelas Word permaneçam organizadas!
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Excluir Linhas no Excel Usando Aspose.Cells para Java | Guia & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Como Excluir Linhas em Branco no Excel Usando Aspose.Cells .NET para Limpeza de Dados](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [Como Inserir e Excluir Linhas no Excel com Aspose.Cells para .NET&#58; Um Guia Abrangente](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Como Excluir Linhas no Excel Usando Aspose.Cells para Java | Guia & Tutorial](/cells/pt/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Como Excluir Linhas em Branco no Excel Usando Aspose.Cells .NET para Limpeza de Dados](/cells/pt/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Como Inserir e Excluir Linhas no Excel com Aspose.Cells para .NET&#58; Um Guia Abrangente](/cells/pt/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)

@@ -264,6 +264,6 @@ namespace ExcelCustomPropertiesDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Excel 워크북 만들기 – 사용자 정의 속성 추가 및 XLSB로 저장](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Aspose.Cells for .NET을 사용하여 Excel에서 사용자 정의 문서 속성에 액세스하는 방법](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [향상된 데이터 관리를 위한 Aspose.Cells .NET을 활용한 Excel 사용자 정의 속성 마스터](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
+- [Excel 워크북 만들기 – 사용자 정의 속성 추가 및 XLSB로 저장](/cells/ko/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Aspose.Cells for .NET을 사용하여 Excel에서 사용자 정의 문서 속성에 액세스하는 방법](/cells/ko/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [향상된 데이터 관리를 위한 Aspose.Cells .NET을 활용한 Excel 사용자 정의 속성 마스터](/cells/ko/net/data-manipulation/excel-custom-properties-aspose-cells-net/)

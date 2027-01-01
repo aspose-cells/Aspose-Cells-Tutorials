@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Twórz arkusze szczegółowe w Javie przy użyciu inteligentnych znaczników
   Aspose.Cells. Dowiedz się, jak w Javie tworzyć arkusze, ustawiać nazwę arkusza z
   pola oraz efektywnie przetwarzać źródło danych.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -257,6 +257,6 @@ public class DuplicateDetailSheets {
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Tworzenie dynamicznych wykresów ze smart markers w Aspose.Cells dla Java | Przewodnik krok po kroku](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Tworzenie i dostęp do arkuszy Excel, dodawanie zakładek PDF przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Jak tworzyć i łączyć skoroszyty Excel przy użyciu Aspose.Cells dla Java | Kompletny przewodnik](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Tworzenie dynamicznych wykresów ze smart markers w Aspose.Cells dla Java | Przewodnik krok po kroku](/cells/pl/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
+- [Tworzenie i dostęp do arkuszy Excel, dodawanie zakładek PDF przy użyciu Aspose.Cells dla Java](/cells/pl/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Jak tworzyć i łączyć skoroszyty Excel przy użyciu Aspose.Cells dla Java | Kompletny przewodnik](/cells/pl/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

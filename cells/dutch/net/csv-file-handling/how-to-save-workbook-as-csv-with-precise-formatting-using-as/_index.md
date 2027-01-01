@@ -212,6 +212,6 @@ Veel programmeerplezier, en geniet van de eenvoud van het exporteren van exacte 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om u te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in uw eigen projecten te verkennen.
 
-- [Werkmap opslaan als tekst‑CSV‑formaat](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Hoe Excel te laden en op te slaan als CSV met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Excel‑bestanden trimmen en opslaan als CSV met Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Werkmap opslaan als tekst‑CSV‑formaat](/cells/nl/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Hoe Excel te laden en op te slaan als CSV met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Excel‑bestanden trimmen en opslaan als CSV met Aspose.Cells in Java](/cells/nl/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

@@ -226,6 +226,6 @@ public class ExpandFunctionDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Κατακτώντας το Aspose.Cells Java: Πώς να διακόψετε τον υπολογισμό τύπων στο Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Μετατροπή Πινάκων Excel σε Περιοχές χρησιμοποιώντας Aspose.Cells Java: Οδηγός βήμα‑βήμα](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
-- [Πώς να ορίσετε την έκδοση εγγράφου Excel χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Κατακτώντας το Aspose.Cells Java: Πώς να διακόψετε τον υπολογισμό τύπων στο Excel](/cells/el/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Μετατροπή Πινάκων Excel σε Περιοχές χρησιμοποιώντας Aspose.Cells Java: Οδηγός βήμα‑βήμα](/cells/el/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
+- [Πώς να ορίσετε την έκδοση εγγράφου Excel χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/workbook-operations/set-excel-version-aspose-cells-java/)

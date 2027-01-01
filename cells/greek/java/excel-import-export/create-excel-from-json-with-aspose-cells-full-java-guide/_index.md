@@ -255,6 +255,6 @@ public class JsonSmartMarkerDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς τομείς που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εισαγωγή Δεδομένων JSON σε Excel Χρησιμοποιώντας Aspose.Cells Java&#58; Ένας Πλήρης Οδηγός](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Αποτελεσματική Εισαγωγή JSON σε Excel Χρησιμοποιώντας Aspose.Cells for Java&#58; Ένας Πλήρης Οδηγός](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Εισαγωγή Δεδομένων JSON σε Excel Χρησιμοποιώντας Aspose.Cells Java&#58; Ένας Πλήρης Οδηγός](/cells/el/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Αποτελεσματική Εισαγωγή JSON σε Excel Χρησιμοποιώντας Aspose.Cells for Java&#58; Ένας Πλήρης Οδηγός](/cells/el/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Workbook](/cells/el/java/workbook-operations/aspose-cells-java-excel-html-export/)

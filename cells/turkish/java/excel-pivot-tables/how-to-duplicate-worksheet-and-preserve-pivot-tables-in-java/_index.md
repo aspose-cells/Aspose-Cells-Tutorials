@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Aspose.Cells kullanarak Java’da çalışma sayfasını nasıl çoğaltılır, pivot
   tablo korunarak, pivot yeni bir çalışma kitabına kopyalanır ve bir sayfadan çalışma
   kitabı oluşturulur.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -182,6 +182,6 @@ Aşağıda tartışılan tüm adımları içeren tam program yer almaktadır. `C
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for Java Kullanarak Excel'de Pivot Tabloları Oluşturma: Kapsamlı Rehber](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel Pivot Tablosu Kaynağını Güncelleme: Kapsamlı Rehber](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Aspose.Cells for Java ile Pivot Tablolarında Dilimleyicileri Uygulama: Kapsamlı Rehber](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel'de Pivot Tabloları Oluşturma: Kapsamlı Rehber](/cells/tr/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Pivot Tablosu Kaynağını Güncelleme: Kapsamlı Rehber](/cells/tr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Aspose.Cells for Java ile Pivot Tablolarında Dilimleyicileri Uygulama: Kapsamlı Rehber](/cells/tr/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

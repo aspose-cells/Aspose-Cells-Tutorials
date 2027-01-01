@@ -270,6 +270,6 @@ Essayez‑le — remplacez la propriété `Dept` par vos propres données, aju
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-- [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
+- [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/fr/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/fr/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/fr/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)

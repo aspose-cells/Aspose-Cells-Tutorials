@@ -238,6 +238,6 @@ smartWb.Save("YOUR_DIRECTORY/SmartMarkerResult.xlsx");
 
 Τα παρακάτω εκπαιδευτικά υλικά καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αφαιρέσετε το autofilter από πίνακα στο Excel χρησιμοποιώντας Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
-- [Πώς να αντιγράψετε περιοχή από Excel και να την εξάγετε σε PowerPoint χρησιμοποιώντας Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
-- [Πώς να αποθηκεύσετε PPTX από Excel – Πλήρης Οδηγός για Εξαγωγή Φύλλου Excel σε PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Πώς να αφαιρέσετε το autofilter από πίνακα στο Excel χρησιμοποιώντας Java](/cells/el/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
+- [Πώς να αντιγράψετε περιοχή από Excel και να την εξάγετε σε PowerPoint χρησιμοποιώντας Java](/cells/el/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
+- [Πώς να αποθηκεύσετε PPTX από Excel – Πλήρης Οδηγός για Εξαγωγή Φύλλου Excel σε PowerPoint](/cells/el/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)

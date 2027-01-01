@@ -246,6 +246,6 @@ This guide showed you how to implement **time period conditional formatting** in
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells .NET을 사용한 Excel 조건부 서식 마스터: 종합 가이드](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [Aspose.Cells .NET 마스터: Excel에서 교대 행에 조건부 서식 적용](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
-- [Aspose.Cells for .NET 및 C#를 사용한 Excel에서 사용자 정의 글꼴로 조건부 서식 마스터](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [Aspose.Cells .NET을 사용한 Excel 조건부 서식 마스터: 종합 가이드](/cells/ko/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [Aspose.Cells .NET 마스터: Excel에서 교대 행에 조건부 서식 적용](/cells/ko/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
+- [Aspose.Cells for .NET 및 C#를 사용한 Excel에서 사용자 정의 글꼴로 조건부 서식 마스터](/cells/ko/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

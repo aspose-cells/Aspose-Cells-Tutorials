@@ -180,6 +180,6 @@ Har du frågor eller vill se en djupare genomgång av styling eller prestandatip
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Excel‑arbetsbok med diagram med Aspose.Cells .NET \| Steg‑för‑steg‑guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Hur man skapar och sparar en Excel‑arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Skapa Excel‑arbetsbok med diagram med Aspose.Cells .NET \| Steg‑för‑steg‑guide](/cells/sv/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Hur man skapar och sparar en Excel‑arbetsbok som ODS med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Skapa och spara Excel‑arbetsbok Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

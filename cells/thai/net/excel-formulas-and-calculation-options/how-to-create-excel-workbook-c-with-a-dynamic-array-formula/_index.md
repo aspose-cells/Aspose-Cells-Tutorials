@@ -270,6 +270,6 @@ workbook.Calculate(); // call once when ready
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [สร้าง Workbook ใหม่ใน C# – เพิ่มสูตรและบันทึกไฟล์ Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells .NET: เชี่ยวชาญการคำนวณ Workbook & Formula](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [สร้าง Excel Workbook C# – คู่มือฉบับสมบูรณ์กับ Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
+- [สร้าง Workbook ใหม่ใน C# – เพิ่มสูตรและบันทึกไฟล์ Excel](/cells/th/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells .NET: เชี่ยวชาญการคำนวณ Workbook & Formula](/cells/th/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [สร้าง Excel Workbook C# – คู่มือฉบับสมบูรณ์กับ Aspose.Cells](/cells/th/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)

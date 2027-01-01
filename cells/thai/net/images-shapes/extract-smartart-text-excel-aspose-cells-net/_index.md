@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการแยกข้อความจากรูปร่าง SmartArt ใน Microsoft Excel โดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการโหลดไฟล์ การเข้าถึงเวิร์กชีต และการเพิ่มประสิทธิภาพการทำงาน"
 "title": "วิธีการแยกข้อความจาก SmartArt ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET"

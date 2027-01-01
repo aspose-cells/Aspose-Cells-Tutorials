@@ -259,6 +259,6 @@ template.save("ReportFromTemplate.xlsx", SaveFormat.XLSX);
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全な動作コードとステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Create Excel from JSON – Full Java Guide with Aspose.Cells](/cells/english/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
-- [How to use aspose smart markers to convert JSON to Excel in Java](/cells/english/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
-- [Load JSON File Java – Full Guide to Convert JSON to Excel](/cells/english/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)
+- [Create Excel from JSON – Full Java Guide with Aspose.Cells](/cells/ja/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
+- [How to use aspose smart markers to convert JSON to Excel in Java](/cells/ja/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
+- [Load JSON File Java – Full Guide to Convert JSON to Excel](/cells/ja/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Tutorial gridjs untuk pemula menunjukkan cara mengaktifkan penjelasan
   formula, mengatur penundaan tooltip, dan mengekspor konfigurasi klien menggunakan
   Python. Panduan memulai cepat untuk aplikasi data.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration
@@ -240,5 +240,5 @@ Ada pertanyaan atau kasus penggunaan menarik yang ingin Anda bagikan? Tinggalkan
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Tampilkan Formula Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
-- [Cara Menghapus Baris di Excel Menggunakan Aspose.Cells untuk Java | Panduan & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Cara Membuat Kotak Centang di Excel menggunakan Aspose.Cells untuk .NET | Tutorial Validasi Data](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Cara Menghapus Baris di Excel Menggunakan Aspose.Cells untuk Java | Panduan & Tutorial](/cells/id/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Cara Membuat Kotak Centang di Excel menggunakan Aspose.Cells untuk .NET | Tutorial Validasi Data](/cells/id/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

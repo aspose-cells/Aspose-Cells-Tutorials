@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Naučte se, jak programově extrahovat text z tvarů SmartArt v aplikaci Microsoft Excel pomocí Aspose.Cells pro .NET. Tato příručka se zabývá načítáním souborů, přístupem k pracovním listům a optimalizací výkonu."
 "title": "Jak extrahovat text ze SmartArt v Excelu pomocí Aspose.Cells pro .NET"

@@ -207,6 +207,6 @@ Des questions sur les cas limites, la licence ou l’optimisation des performanc
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Exporter le classeur Excel en image avec Aspose.Cells pour Java : Guide étape par étape](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Personnaliser la mondialisation du tableau croisé dynamique et l’export PDF en Java avec Aspose.Cells](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
-- [Comment gérer la compatibilité des tableaux croisés dynamiques Excel avec Aspose.Cells pour .NET | Guide d’analyse de données](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Exporter le classeur Excel en image avec Aspose.Cells pour Java : Guide étape par étape](/cells/fr/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Personnaliser la mondialisation du tableau croisé dynamique et l’export PDF en Java avec Aspose.Cells](/cells/fr/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
+- [Comment gérer la compatibilité des tableaux croisés dynamiques Excel avec Aspose.Cells pour .NET | Guide d’analyse de données](/cells/fr/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

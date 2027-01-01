@@ -290,6 +290,6 @@ Har du fler frågor? Lämna en kommentar, eller utforska vår nästa handledning
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man slår ihop och byter namn på Excel‑ark med Aspose.Cells för .NET&#58; En steg‑för‑steg‑guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Hur man tar bort Excel‑arbetsblad efter namn med Aspose.Cells i .NET för effektiv filhantering](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [Hur man anpassar fliknamn för ett enskilt blad i HTML med Aspose.Cells för .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [Hur man slår ihop och byter namn på Excel‑ark med Aspose.Cells för .NET&#58; En steg‑för‑steg‑guide](/cells/sv/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Hur man tar bort Excel‑arbetsblad efter namn med Aspose.Cells i .NET för effektiv filhantering](/cells/sv/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [Hur man anpassar fliknamn för ett enskilt blad i HTML med Aspose.Cells för .NET](/cells/sv/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

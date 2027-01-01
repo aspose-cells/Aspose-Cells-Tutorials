@@ -214,5 +214,5 @@ Veel programmeerplezier!
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Maak stijl named range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Maak stijl named range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Maak stijl named range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Maak stijl named range Excel Aspose Cells Java](/cells/nl/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Maak stijl named range Excel Aspose Cells Java](/cells/nl/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)

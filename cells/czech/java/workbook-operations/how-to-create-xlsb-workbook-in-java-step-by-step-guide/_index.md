@@ -182,6 +182,6 @@ Nyní víte, jak **vytvořit XLSB sešit v Javě** a **uložit sešit jako XLSB*
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak uložit soubory xlsb s vlastními vlastnostmi pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
-- [Vytvořit nový sešit Aspose – přidat vlastní vlastnost Excel a uložit jako XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
-- [Vytvořit Excel sešit v Javě pomocí Aspose.Cells – Kompletní průvodce](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
+- [Jak uložit soubory xlsb s vlastními vlastnostmi pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+- [Vytvořit nový sešit Aspose – přidat vlastní vlastnost Excel a uložit jako XLSB](/cells/cs/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
+- [Vytvořit Excel sešit v Javě pomocí Aspose.Cells – Kompletní průvodce](/cells/cs/java/automation-batch-processing/automate-excel-aspose-cells-java/)

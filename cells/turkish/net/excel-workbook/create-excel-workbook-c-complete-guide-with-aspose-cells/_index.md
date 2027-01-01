@@ -239,6 +239,6 @@ Denemekten çekinmeyin ve bir sorunla karşılaşırsanız yorum bırakmaktan ç
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Excel'de Formülleri Görüntüleme Aspose.Cells .NET Kullanarak: Verimli Çalışma Kitabı Yönetimi İçin Kapsamlı Kılavuz](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
-- [Aspose.Cells .NET Kullanarak Excel'de Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Nasıl Oluşturulur](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı Oluşturma ve Dış Bağlantılar Ayarlama](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Excel'de Formülleri Görüntüleme Aspose.Cells .NET Kullanarak: Verimli Çalışma Kitabı Yönetimi İçin Kapsamlı Kılavuz](/cells/tr/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
+- [Aspose.Cells .NET Kullanarak Excel'de Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Nasıl Oluşturulur](/cells/tr/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı Oluşturma ve Dış Bağlantılar Ayarlama](/cells/tr/net/automation-batch-processing/excel-automation-aspose-cells-net/)

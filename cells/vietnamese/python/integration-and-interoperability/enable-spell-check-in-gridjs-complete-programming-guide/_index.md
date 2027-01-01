@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Kích hoạt kiểm tra chính tả trong GridJs và tìm hiểu cách bật kiểm tra
   cú pháp, đặt ngôn ngữ kiểm tra chính tả và lấy cấu hình client trong một hướng dẫn
   duy nhất.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check
@@ -283,6 +283,6 @@ Nếu bạn gặp bất kỳ khó khăn nào hoặc có ý tưởng mở rộng 
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-- [How to Check VBA Project Locks in Excel Files Using Aspose.Cells for .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
+- [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/vi/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/vi/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [How to Check VBA Project Locks in Excel Files Using Aspose.Cells for .NET](/cells/vi/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)

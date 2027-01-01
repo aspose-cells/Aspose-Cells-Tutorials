@@ -187,6 +187,6 @@ Workbook saved successfully.
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Экспорт данных в Excel: Заполнение шаблона из массива в C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Как создать массив в Excel с помощью C# — пошаговое руководство](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
-- [Обработка данных с использованием функции массива в Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Экспорт данных в Excel: Заполнение шаблона из массива в C#](/cells/ru/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Как создать массив в Excel с помощью C# — пошаговое руководство](/cells/ru/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
+- [Обработка данных с использованием функции массива в Excel](/cells/ru/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)

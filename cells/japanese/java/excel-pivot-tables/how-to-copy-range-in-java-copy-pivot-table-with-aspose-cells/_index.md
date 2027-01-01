@@ -248,6 +248,6 @@ public class CopyPivotDemo {
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Aspose.Cells Java でブックスコープの名前付き範囲を実装して Excel データ管理を強化する方法](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Aspose.Cells Java を使って Excel で複数列をコピーする完全ガイド](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Aspose.Cells Java でブックスコープの名前付き範囲を実装して Excel データ管理を強化する方法](/cells/ja/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Aspose.Cells Java を使って Excel で複数列をコピーする完全ガイド](/cells/ja/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

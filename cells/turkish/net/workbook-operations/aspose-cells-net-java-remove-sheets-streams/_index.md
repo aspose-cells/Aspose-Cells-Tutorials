@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Aspose.Cells Net için bir kod eğitimi"
 "title": "Aspose.Cells .NET:'te Ustalaşma Sayfaları Kaldırın ve Akışları Yönetin"

@@ -163,6 +163,6 @@ Buon coding!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea nuova cartella di lavoro – Come copiare un foglio di lavoro con una tabella pivot](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Crea nuova cartella di lavoro Excel – Copia & duplica tabella pivot](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Come copiare intervallo con tabelle pivot in C# – Guida completa](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Crea nuova cartella di lavoro – Come copiare un foglio di lavoro con una tabella pivot](/cells/it/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Crea nuova cartella di lavoro Excel – Copia & duplica tabella pivot](/cells/it/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Come copiare intervallo con tabelle pivot in C# – Guida completa](/cells/it/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

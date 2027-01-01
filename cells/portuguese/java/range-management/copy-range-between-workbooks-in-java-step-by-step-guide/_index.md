@@ -218,6 +218,6 @@ Sinta‑se à vontade para experimentar diferentes endereços de intervalo, múl
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Copy Page Setup Settings Between Worksheets in Excel Using Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [Excel Copy Worksheets Between Workbooks](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/pt/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Copy Page Setup Settings Between Worksheets in Excel Using Aspose.Cells Java](/cells/pt/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [Excel Copy Worksheets Between Workbooks](/cells/pt/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

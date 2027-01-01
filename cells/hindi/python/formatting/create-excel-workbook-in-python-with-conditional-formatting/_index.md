@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Python में Excel वर्कबुक बनाएं और कल की कोशिकाओं को हाइलाइट करने के लिए
   कंडीशनल फॉर्मेटिंग जोड़ें। पूरा कोड सीखें और प्रत्येक चरण क्यों महत्वपूर्ण है, यह
   समझें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

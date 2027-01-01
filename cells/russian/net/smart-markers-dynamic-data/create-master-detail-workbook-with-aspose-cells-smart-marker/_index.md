@@ -261,6 +261,6 @@ namespace MasterDetailDemo
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Создание книги Excel с помощью Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Мастер‑управление Excel‑файлами с Aspose.Cells для Java \| Руководство по операциям с книгами](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Автоматизация Excel с Aspose.Cells Java: создание мастер‑книги и управление видимостью столбцов/строк](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
+- [Создание книги Excel с помощью Aspose.Cells в Java: пошаговое руководство](/cells/ru/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Мастер‑управление Excel‑файлами с Aspose.Cells для Java \| Руководство по операциям с книгами](/cells/ru/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Автоматизация Excel с Aspose.Cells Java: создание мастер‑книги и управление видимостью столбцов/строк](/cells/ru/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)

@@ -221,6 +221,6 @@ class Program
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [วิธีสร้าง Workbook Scoped Named Ranges ใน Excel ด้วย Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [วิธีสร้างและจัดรูปแบบ Named Ranges ใน Excel ด้วย Aspose.Cells .NET | คู่มือขั้นตอน](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-- [วิธีสร้างและใช้ Union Ranges ใน Excel ด้วย Aspose.Cells .NET (คู่มือ C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [วิธีสร้าง Workbook Scoped Named Ranges ใน Excel ด้วย Aspose.Cells .NET](/cells/th/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [วิธีสร้างและจัดรูปแบบ Named Ranges ใน Excel ด้วย Aspose.Cells .NET | คู่มือขั้นตอน](/cells/th/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [วิธีสร้างและใช้ Union Ranges ใน Excel ด้วย Aspose.Cells .NET (คู่มือ C#)](/cells/th/net/range-management/excel-union-range-aspose-cells-net/)

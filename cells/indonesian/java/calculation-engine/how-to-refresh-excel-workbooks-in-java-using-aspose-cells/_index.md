@@ -215,6 +215,6 @@ Selanjutnya Anda dapat menjelajahi skenario lanjutan—seperti pemrosesan batch 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuka File Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [Cara Memuat File Excel Tanpa Grafik Menggunakan Aspose.Cells untuk Java&#58; Panduan Komprehensif](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Cara Menyimpan Workbook Excel di Java Menggunakan Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Cara Membuka File Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap](/cells/id/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [Cara Memuat File Excel Tanpa Grafik Menggunakan Aspose.Cells untuk Java&#58; Panduan Komprehensif](/cells/id/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Cara Menyimpan Workbook Excel di Java Menggunakan Aspose.Cells](/cells/id/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

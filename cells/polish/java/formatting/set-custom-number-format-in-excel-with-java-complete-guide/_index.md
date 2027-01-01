@@ -242,6 +242,6 @@ Jeśli wolisz pojedynczy plik bez dodatkowych komentarzy, oto wersja minimalna:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Java: przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Mistrzostwo prezentacji danych w Excelu: formatowanie liczb i niestandardowych dat przy użyciu Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Jak tworzyć i formatować komórki Excel przy użyciu Aspose.Cells for Java: przewodnik krok po kroku](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Java: przewodnik krok po kroku](/cells/pl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Mistrzostwo prezentacji danych w Excelu: formatowanie liczb i niestandardowych dat przy użyciu Aspose.Cells for Java](/cells/pl/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Jak tworzyć i formatować komórki Excel przy użyciu Aspose.Cells for Java: przewodnik krok po kroku](/cells/pl/java/formatting/aspose-cells-java-excel-automation-guide/)

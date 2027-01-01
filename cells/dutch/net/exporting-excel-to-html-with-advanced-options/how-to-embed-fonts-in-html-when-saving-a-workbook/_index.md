@@ -285,6 +285,6 @@ Je weet nu **how to embed fonts in HTML** wanneer je **save workbook as
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe lettertypen in HTML inbedden – Complete C#‑gids](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
-- [Hoe Excel naar HTML exporteren – Stap‑voor‑stap gids](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Hoe lettertypen in PDF inbedden – Werkmap opslaan als PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [Hoe lettertypen in HTML inbedden – Complete C#‑gids](/cells/nl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
+- [Hoe Excel naar HTML exporteren – Stap‑voor‑stap gids](/cells/nl/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Hoe lettertypen in PDF inbedden – Werkmap opslaan als PDF in C#](/cells/nl/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)

@@ -192,6 +192,6 @@ Mỗi chủ đề này dựa trên các khái niệm nền tảng mà chúng ta 
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tự Động Điều Chỉnh Hàng & Cột trong Excel bằng Aspose.Cells Java để Quản Lý Workbook Mượt Mà](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
-- [Tạo Workbook Excel bằng Aspose.Cells trong Java: Hướng Dẫn Từng Bước](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Tự Động Điều Chỉnh Độ Rộng Cột Excel: Auto-Fit Columns bằng Aspose.Cells cho .NET](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
+- [Tự Động Điều Chỉnh Hàng & Cột trong Excel bằng Aspose.Cells Java để Quản Lý Workbook Mượt Mà](/cells/vi/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
+- [Tạo Workbook Excel bằng Aspose.Cells trong Java: Hướng Dẫn Từng Bước](/cells/vi/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Tự Động Điều Chỉnh Độ Rộng Cột Excel: Auto-Fit Columns bằng Aspose.Cells cho .NET](/cells/vi/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)

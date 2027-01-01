@@ -322,6 +322,6 @@ Neváhejte experimentovat s různými oblastmi, více listy nebo většími JSON
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytvořit nový sešit – Jak zkopírovat list s kontingenční tabulkou](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Jak zkopírovat kontingenční tabulku v C# – Převést Excel na PPTX, kopírovat oblast a vytvořit textové pole](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Kopírovat listy v rámci sešitu pomocí Aspose.Cells pro .NET – Krok za krokem](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Vytvořit nový sešit – Jak zkopírovat list s kontingenční tabulkou](/cells/cs/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Jak zkopírovat kontingenční tabulku v C# – Převést Excel na PPTX, kopírovat oblast a vytvořit textové pole](/cells/cs/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Kopírovat listy v rámci sešitu pomocí Aspose.Cells pro .NET – Krok za krokem](/cells/cs/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: Maak een werkmap in C# en exporteer een DataTable naar Excel met rijopmaak,
   stel de achtergrondkleur van rijen in en automatiseer Excel‑taken in enkele minuten.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

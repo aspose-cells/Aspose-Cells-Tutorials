@@ -238,6 +238,6 @@ Vous savez maintenant comment **convertir Excel en PowerPoint** tout en définis
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment définir une zone d'impression dans Excel avec Aspose.Cells pour .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Définir la zone d'impression dans Excel et exporter vers PowerPoint – Guide étape par étape](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Définir la zone d'impression Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Comment définir une zone d'impression dans Excel avec Aspose.Cells pour .NET](/cells/fr/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Définir la zone d'impression dans Excel et exporter vers PowerPoint – Guide étape par étape](/cells/fr/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Définir la zone d'impression Excel Aspose Cells Net](/cells/fr/net/headers-footers/set-print-area-excel-aspose-cells-net/)

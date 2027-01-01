@@ -198,6 +198,6 @@ print(f"Workbook saved to {output_path}")
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Excel ワークブック Python 日付条件付き書式の作成](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
-- [Python を使用して Excel で時間期間条件付き書式を適用する方法](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Excel ワークブック Python – スタイリングと条件付き書式の完全ガイド](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- [Excel ワークブック Python 日付条件付き書式の作成](/cells/ja/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
+- [Python を使用して Excel で時間期間条件付き書式を適用する方法](/cells/ja/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
+- Excel ワークブック Python – スタイリングと条件付き書式の完全ガイド

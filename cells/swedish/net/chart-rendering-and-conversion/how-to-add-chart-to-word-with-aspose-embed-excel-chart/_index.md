@@ -262,6 +262,6 @@ Nästa steg du kan utforska:
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man sparar DOCX från Excel – Komplett guide för att exportera diagram till Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
-- [Skapa Excel‑arbetsbok med cirkeldiagram med Aspose.Cells .NET – Omfattande guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [Skapa ett bubbeldiagram i Excel med Aspose.Cells .NET&#58; En steg‑för‑steg‑guide](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
+- [Hur man sparar DOCX från Excel – Komplett guide för att exportera diagram till Word](/cells/sv/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
+- [Skapa Excel‑arbetsbok med cirkeldiagram med Aspose.Cells .NET – Omfattande guide](/cells/sv/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Skapa ett bubbeldiagram i Excel med Aspose.Cells .NET&#58; En steg‑för‑steg‑guide](/cells/sv/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)

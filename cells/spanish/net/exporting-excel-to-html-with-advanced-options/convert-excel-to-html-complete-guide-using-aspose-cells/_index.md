@@ -266,6 +266,6 @@ Ahora puedes incrustar hojas de cálculo en paneles de control, generar informes
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo exportar Excel a HTML con líneas de cuadrícula usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Convertir Excel a HTML con Tooltips usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Convertir HTML a Excel usando Aspose.Cells .NET: Guía completa](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Cómo exportar Excel a HTML con líneas de cuadrícula usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Convertir Excel a HTML con Tooltips usando Aspose.Cells para .NET: Guía paso a paso](/cells/es/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Convertir HTML a Excel usando Aspose.Cells .NET: Guía completa](/cells/es/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

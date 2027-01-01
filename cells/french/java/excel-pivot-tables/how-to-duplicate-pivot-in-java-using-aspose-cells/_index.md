@@ -233,6 +233,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer des tableaux croisés dynamiques dans Excel avec Aspose.Cells pour Java : Guide complet](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Comment mettre à jour la source d'un tableau croisé dynamique Excel avec Aspose.Cells pour Java : Guide complet](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Regrouper les champs d'un tableau croisé dynamique dans les classeurs Excel avec Aspose.Cells pour Java – Guide complet](/cells/english/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)
+- [Comment créer des tableaux croisés dynamiques dans Excel avec Aspose.Cells pour Java : Guide complet](/cells/fr/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Comment mettre à jour la source d'un tableau croisé dynamique Excel avec Aspose.Cells pour Java : Guide complet](/cells/fr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Regrouper les champs d'un tableau croisé dynamique dans les classeurs Excel avec Aspose.Cells pour Java – Guide complet](/cells/fr/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)

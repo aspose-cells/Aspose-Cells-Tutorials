@@ -247,6 +247,6 @@ Pruébalo, ajusta las fórmulas y observa lo rápido que puedes automatizar fluj
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro de trabajo](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Guardar archivo Excel Java con Aspose.Cells – Dominando la automatización de libros de trabajo](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells para Java](/cells/es/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro de trabajo](/cells/es/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Guardar archivo Excel Java con Aspose.Cells – Dominando la automatización de libros de trabajo](/cells/es/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

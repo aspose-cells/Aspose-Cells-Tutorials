@@ -202,6 +202,6 @@ Nyní jste **converted 1d to 2d** pro libovolnou délku a stále získáte stejn
 
 ## Související tutoriály
 
-- [Jak používat Aspose.Cells pro .NET k zobrazení rozsahů buněk jako popisky dat v grafech](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [Jak používat Aspose.Cells pro .NET k seskupování řádků a sloupců v Excelu](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Jak používat funkci Excel IF](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Jak používat Aspose.Cells pro .NET k zobrazení rozsahů buněk jako popisky dat v grafech](/cells/cs/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [Jak používat Aspose.Cells pro .NET k seskupování řádků a sloupců v Excelu](/cells/cs/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Jak používat funkci Excel IF](/cells/cs/java/basic-excel-functions/how-to-use-excel-if-function/)

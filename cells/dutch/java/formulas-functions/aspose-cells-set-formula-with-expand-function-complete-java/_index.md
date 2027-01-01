@@ -224,6 +224,6 @@ Voel je vrij om te experimenteren met verschillende startcellen, variabele groot
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Beheersen van Aspose.Cells Java: Hoe formuleberekening in Excel te onderbreken](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Excel‑tabellen omzetten naar bereiken met Aspose.Cells Java: Een stapsgewijze handleiding](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
-- [Hoe de Excel‑documentversie in te stellen met Aspose.Cells voor Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Beheersen van Aspose.Cells Java: Hoe formuleberekening in Excel te onderbreken](/cells/nl/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Excel‑tabellen omzetten naar bereiken met Aspose.Cells Java: Een stapsgewijze handleiding](/cells/nl/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
+- [Hoe de Excel‑documentversie in te stellen met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/set-excel-version-aspose-cells-java/)

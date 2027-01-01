@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Leer hoe u eenvoudig Excel-grafieklegen kunt aanpassen met Aspose.Cells voor .NET. Deze handleiding behandelt het laden van werkmappen, het bewerken van legenda-eigenschappen en het efficiënt opslaan van wijzigingen."
 "title": "Legenda's van Excel-grafieken wijzigen met Aspose.Cells voor .NET - Een uitgebreide handleiding"

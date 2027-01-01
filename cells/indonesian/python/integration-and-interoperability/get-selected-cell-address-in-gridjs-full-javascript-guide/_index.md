@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Pelajari cara mendapatkan alamat sel yang dipilih, memperbarui nilai
   sel grid, dan membaca nilai input dengan JavaScript menggunakan GridJs. Kode dan
   tips langkah demi langkah.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value
@@ -291,6 +291,6 @@ Berikut adalah kode lengkap yang dapat Anda salin‑tempel ke satu berkas HTML. 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Get Address, Cell Count, and Offset for Entire Excel Range](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Get Address Cell Count And Offset For Entire Excel Range](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Get Address Cell Count And Offset For Entire Excel Range](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Get Address, Cell Count, and Offset for Entire Excel Range](/cells/id/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Get Address Cell Count And Offset For Entire Excel Range](/cells/id/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Get Address Cell Count And Offset For Entire Excel Range](/cells/id/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

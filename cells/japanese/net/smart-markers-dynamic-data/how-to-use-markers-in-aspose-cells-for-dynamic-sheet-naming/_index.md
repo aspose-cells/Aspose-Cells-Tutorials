@@ -274,6 +274,6 @@ namespace DynamicSheetNamingDemo
 
 ## 関連チュートリアル
 
-- [Aspose.Cells スマートマーカーを C# で実装し、動的 Excel レポートを作成する方法](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Aspose.Cells .NET スマートマーカーで動的 Excel レポートを生成する](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Aspose.Cells .NET のマスタリング: スマートマーカーとカスタムラベルで動的 Excel レポートを実装する](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
+- [Aspose.Cells スマートマーカーを C# で実装し、動的 Excel レポートを作成する方法](/cells/ja/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Aspose.Cells .NET スマートマーカーで動的 Excel レポートを生成する](/cells/ja/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Aspose.Cells .NET のマスタリング: スマートマーカーとカスタムラベルで動的 Excel レポートを実装する](/cells/ja/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)

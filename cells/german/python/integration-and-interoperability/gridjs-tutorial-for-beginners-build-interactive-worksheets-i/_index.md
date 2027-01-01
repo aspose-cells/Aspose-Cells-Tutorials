@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: gridjs‑Tutorial für Anfänger zeigt, wie man die Formelerklärung aktiviert,
   die Tooltip‑Verzögerung einstellt und die Client‑Konfiguration mit Python exportiert.
   Schnellstart‑Anleitung für Daten‑Apps.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration
@@ -240,5 +240,5 @@ Haben Sie Fragen oder ein cooles Anwendungsbeispiel, das Sie teilen möchten? Hi
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Formel anzeigen Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
-- [Wie man Zeilen in Excel mit Aspose.Cells für Java löscht | Anleitung & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Wie man Kontrollkästchen in Excel mit Aspose.Cells für .NET erstellt | Datenvalidierungstutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Wie man Zeilen in Excel mit Aspose.Cells für Java löscht | Anleitung & Tutorial](/cells/de/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Wie man Kontrollkästchen in Excel mit Aspose.Cells für .NET erstellt | Datenvalidierungstutorial](/cells/de/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

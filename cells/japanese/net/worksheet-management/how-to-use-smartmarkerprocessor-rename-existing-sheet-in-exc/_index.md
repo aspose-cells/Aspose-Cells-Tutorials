@@ -281,6 +281,6 @@ Happy coding, and may your Excel files always stay organized!
 
 ## 次に学ぶべきこと
 
-- [Aspose.Cells for .NET を使用した Excel シートのマージとリネーム：ステップバイステップ ガイド](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Aspose.Cells を使用した .NET での Excel シート ID の変更：包括的ガイド](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
-- [Aspose.Cells for .NET を使用した Excel の行と列のグループ化](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel シートのマージとリネーム：ステップバイステップ ガイド](/cells/ja/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Aspose.Cells を使用した .NET での Excel シート ID の変更：包括的ガイド](/cells/ja/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
+- [Aspose.Cells for .NET を使用した Excel の行と列のグループ化](/cells/ja/net/data-analysis/excel-grouping-aspose-cells-net/)

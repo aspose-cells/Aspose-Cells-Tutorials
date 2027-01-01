@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Aprende cómo crear una imagen Docker y ejecutar un contenedor Docker
   con el mapeo de puertos adecuado. Incluye el mapeo de puertos con docker run y la
   exposición de puertos en Docker.
-draft: false
 keywords:
 - build docker image
 - run docker container
@@ -279,6 +279,6 @@ Feliz contenedorización
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Domina el Renderizado de Imágenes en Excel Usando Aspose.Cells para .NET: Guía Completa](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
-- [Cómo Añadir una Imagen a un Gráfico con Aspose.Cells para .NET: Guía Paso a Paso](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [Cómo Añadir Hipervínculos de Imagen en Libros de Trabajo .NET Usando Aspose.Cells para Mayor Interactividad](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
+- [Domina el Renderizado de Imágenes en Excel Usando Aspose.Cells para .NET: Guía Completa](/cells/es/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
+- [Cómo Añadir una Imagen a un Gráfico con Aspose.Cells para .NET: Guía Paso a Paso](/cells/es/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [Cómo Añadir Hipervínculos de Imagen en Libros de Trabajo .NET Usando Aspose.Cells para Mayor Interactividad](/cells/es/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)

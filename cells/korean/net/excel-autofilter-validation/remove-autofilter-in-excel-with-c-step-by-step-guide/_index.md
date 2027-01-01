@@ -255,6 +255,6 @@ Filter successfully removed.
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 작동 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 대체 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [C#를 사용한 Excel에서 필터 UI 지우기 – AutoFilter 버튼 제거](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Excel에서 AutoFilter 제거 – 완전한 C# 가이드](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
-- [C#를 사용해 Excel에 테이블 추가 – AutoFilter 지우기 및 파일 저장](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
+- [C#를 사용한 Excel에서 필터 UI 지우기 – AutoFilter 버튼 제거](/cells/ko/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Excel에서 AutoFilter 제거 – 완전한 C# 가이드](/cells/ko/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
+- [C#를 사용해 Excel에 테이블 추가 – AutoFilter 지우기 및 파일 저장](/cells/ko/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)

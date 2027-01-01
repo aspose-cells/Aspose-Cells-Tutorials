@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Python में वर्कशीट को GridJS से बाइंड करें और इंटरैक्टिव वेब टेबल्स के
   लिए Python शैली में Excel वर्कबुक लोड करना सीखें।
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

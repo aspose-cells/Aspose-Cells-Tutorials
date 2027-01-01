@@ -226,6 +226,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إدراج تعليق Excel باستخدام العلامات الذكية في Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
-- [كيفية إدراج صور في Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [إنشاء Excel من JSON باستخدام العلامة الذكية في Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [كيفية إدراج تعليق Excel باستخدام العلامات الذكية في Aspose.Cells](/cells/ar/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
+- [كيفية إدراج صور في Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/ar/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [إنشاء Excel من JSON باستخدام العلامة الذكية في Aspose.Cells](/cells/ar/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

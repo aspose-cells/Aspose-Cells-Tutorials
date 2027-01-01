@@ -262,6 +262,6 @@ Heb je een eigen twist die je wilt delen? Laat een reactie achter, en happy codi
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Beheers het 1904-datumsysteem in Excel met Aspose.Cells Java voor effectieve celbewerkingen](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Excel-celreferentieconversie met Aspose.Cells .NET: Een uitgebreide gids](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Beheers HTML‑naar‑Excel-conversie met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
+- [Beheers het 1904-datumsysteem in Excel met Aspose.Cells Java voor effectieve celbewerkingen](/cells/nl/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Excel-celreferentieconversie met Aspose.Cells .NET: Een uitgebreide gids](/cells/nl/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Beheers HTML‑naar‑Excel-conversie met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/aspose-cells-net-html-layout-conversion/)

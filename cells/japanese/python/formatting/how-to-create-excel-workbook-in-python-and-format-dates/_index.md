@@ -222,6 +222,6 @@ def apply_yesterday_highlight(worksheet, address_range):
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Create Excel Workbook Python with Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
-- [Create Excel Workbook Python – Step‑by‑Step Guide with Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
-- [Create Excel Workbook Python – Full Guide with Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
+- [Create Excel Workbook Python with Aspose.Cells](/cells/ja/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
+- [Create Excel Workbook Python – Step‑by‑Step Guide with Aspose.Cells](/cells/ja/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
+- [Create Excel Workbook Python – Full Guide with Aspose.Cells](/cells/ja/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)

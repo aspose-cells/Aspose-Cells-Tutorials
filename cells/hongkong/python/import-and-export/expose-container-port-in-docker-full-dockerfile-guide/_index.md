@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: 在 Docker 中公開容器埠位，同時設定工作目錄並複製應用程式原始碼。一步一步學習如何將 Python API 容器化。
-draft: false
 keywords:
 - expose container port
 - set working directory docker

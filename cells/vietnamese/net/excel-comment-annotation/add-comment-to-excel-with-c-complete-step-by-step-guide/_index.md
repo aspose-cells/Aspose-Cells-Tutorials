@@ -316,6 +316,6 @@ Chúng ta đã khám phá cách **thêm bình luận vào Excel** bằng C#, tr�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Thêm bình luận có hình ảnh trong Excel](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
-- [Thêm hình ảnh vào bình luận Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Thêm bình luận có hình ảnh Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
+- [Thêm bình luận có hình ảnh trong Excel](/cells/vi/net/excel-comment-annotation/add-comment-with-image-excel/)
+- [Thêm hình ảnh vào bình luận Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/vi/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Thêm bình luận có hình ảnh Excel](/cells/vi/net/excel-comment-annotation/add-comment-with-image-excel/)

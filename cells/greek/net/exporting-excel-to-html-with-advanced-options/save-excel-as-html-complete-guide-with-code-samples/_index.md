@@ -261,6 +261,6 @@ A: Aspose.Cells streams data, but you may want to increase the `MemorySetting` t
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Πώς να εξάγετε Excel σε HTML με γραμμές πλέγματος χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Πώς να εξάγετε παρόμοια στυλ περιγραμμάτων από Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Εξαγωγή Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/el/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Πώς να εξάγετε Excel σε HTML με γραμμές πλέγματος χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Πώς να εξάγετε παρόμοια στυλ περιγραμμάτων από Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)

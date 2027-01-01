@@ -214,6 +214,6 @@ Vous savez maintenant **how to refresh Excel** les classeurs en Java avec Aspose
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment ouvrir un fichier Excel avec Aspose.Cells pour Java : Guide complet](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [Comment charger des fichiers Excel sans graphiques avec Aspose.Cells pour Java : Guide complet](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Comment enregistrer un classeur Excel en Java avec Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Comment ouvrir un fichier Excel avec Aspose.Cells pour Java : Guide complet](/cells/fr/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [Comment charger des fichiers Excel sans graphiques avec Aspose.Cells pour Java : Guide complet](/cells/fr/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Comment enregistrer un classeur Excel en Java avec Aspose.Cells](/cells/fr/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

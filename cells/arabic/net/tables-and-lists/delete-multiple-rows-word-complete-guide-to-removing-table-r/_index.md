@@ -197,6 +197,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells لـ .NET: دليل شامل](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [حذف عدة صفوف في Excel باستخدام Aspose.Cells .NET: دليل شامل لمعالجة البيانات](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [حذف عدة صفوف في Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
+- [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells لـ .NET: دليل شامل](/cells/ar/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [حذف عدة صفوف في Excel باستخدام Aspose.Cells .NET: دليل شامل لمعالجة البيانات](/cells/ar/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [حذف عدة صفوف في Aspose.Cells .NET](/cells/ar/net/row-and-column-management/delete-multiple-rows-aspose-cells/)

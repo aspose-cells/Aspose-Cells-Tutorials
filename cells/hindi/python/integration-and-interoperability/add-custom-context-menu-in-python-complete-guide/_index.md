@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Python Excel ग्रिड में कस्टम कॉन्टेक्स्ट मेनू जोड़ें और अपडेटेड फ़ाइल
   को सेव करते समय Excel सेल में मान लिखें। राइट‑क्लिक मेनू बनाना और Python शैली में
   सेल वैल्यू अपडेट करना सीखें।
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

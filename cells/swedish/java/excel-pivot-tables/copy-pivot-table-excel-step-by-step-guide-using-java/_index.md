@@ -258,6 +258,6 @@ Kör koden, justera området, och låt dina Excel‑automatiseringsäventyr bör
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man uppdaterar Excel-pivottabellens källa med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Automatisera Excel-pivottabellens styling och sparande med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-- [Manipulering av Excel-pivottabeller med Aspose.Cells Java: En omfattande guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Hur man uppdaterar Excel-pivottabellens källa med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Automatisera Excel-pivottabellens styling och sparande med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Manipulering av Excel-pivottabeller med Aspose.Cells Java: En omfattande guide](/cells/sv/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

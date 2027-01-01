@@ -249,6 +249,6 @@ template.Save("YOUR_DIRECTORY/merged_result.xlsx");
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方案，每篇资源均提供完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells for .NET 按名称访问 Excel 单元格：一步步指南](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 为 Excel 单元格添加边框：一步步指南](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-- [如何使用 Aspose.Cells for .NET 在 Excel 中添加分页符：完整指南](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
+- [如何使用 Aspose.Cells for .NET 按名称访问 Excel 单元格：一步步指南](/cells/zh/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 为 Excel 单元格添加边框：一步步指南](/cells/zh/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中添加分页符：完整指南](/cells/zh/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)

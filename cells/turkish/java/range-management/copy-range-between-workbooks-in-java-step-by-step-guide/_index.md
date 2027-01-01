@@ -215,6 +215,6 @@ Farklı aralık adresleri, birden fazla pivot tablo veya özel resim formatları
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [Aspose.Cells for Java Kullanarak Excel’de Sayfalar Arası Görüntü Kopyalama: Kapsamlı Kılavuz](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Aspose.Cells Java Kullanarak Excel’de Çalışma Sayfaları Arasında Sayfa Ayarı Kopyalama](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [Excel Çalışma Kitapları Arasında Çalışma Sayfalarını Kopyalama](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [Aspose.Cells for Java Kullanarak Excel’de Sayfalar Arası Görüntü Kopyalama: Kapsamlı Kılavuz](/cells/tr/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Aspose.Cells Java Kullanarak Excel’de Çalışma Sayfaları Arasında Sayfa Ayarı Kopyalama](/cells/tr/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [Excel Çalışma Kitapları Arasında Çalışma Sayfalarını Kopyalama](/cells/tr/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

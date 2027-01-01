@@ -176,6 +176,6 @@ Miközben nem kifejezetten tömb‑alapú, a COT
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk az Aspose Cells-et – Excel Engine oktatóanyagok Java-hoz](/cells/english/java/calculation-engine/)
-- [Egyéni SUM függvény Excelben Aspose.Cells Java használatával&#58; Fejleszd a számításaidat](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
-- [Hogyan használjuk az Aspose.Cells-et Excel szeletelő automatizáláshoz Java-ban](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [Hogyan használjuk az Aspose Cells-et – Excel Engine oktatóanyagok Java-hoz](/cells/hu/java/calculation-engine/)
+- [Egyéni SUM függvény Excelben Aspose.Cells Java használatával&#58; Fejleszd a számításaidat](/cells/hu/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
+- [Hogyan használjuk az Aspose.Cells-et Excel szeletelő automatizáláshoz Java-ban](/cells/hu/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)

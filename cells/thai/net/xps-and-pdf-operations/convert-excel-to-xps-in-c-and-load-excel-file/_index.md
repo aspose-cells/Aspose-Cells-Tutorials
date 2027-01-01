@@ -243,6 +243,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ  
 
-- [แปลง excel เป็น xps ด้วย C# - คู่มือเต็ม](/cells/english/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
-- [วิธีแปลงแผ่น Excel เป็นรูปแบบ XPS ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [แปลง Excel เป็น XPS ด้วย Aspose.Cells สำหรับ Java: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [แปลง excel เป็น xps ด้วย C# - คู่มือเต็ม](/cells/th/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
+- [วิธีแปลงแผ่น Excel เป็นรูปแบบ XPS ด้วย Aspose.Cells Java](/cells/th/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [แปลง Excel เป็น XPS ด้วย Aspose.Cells สำหรับ Java: คู่มือขั้นตอนโดยละเอียด](/cells/th/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

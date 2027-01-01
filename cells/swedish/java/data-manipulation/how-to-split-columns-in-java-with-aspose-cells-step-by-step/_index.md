@@ -215,6 +215,6 @@ Genom att behärska dessa mönster kan du bygga robusta, automatiserade Excel‑
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [aspose cells java – Dela namn i kolumner](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
-- [Auto‑Fit Excel‑kolumner i Java med Aspose.Cells](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
-- [Hur man tar bort tomma kolumner i Excel med Aspose.Cells Java&#58; En omfattande guide](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
+- [aspose cells java – Dela namn i kolumner](/cells/sv/java/cell-operations/aspose-cells-java-split-names-columns/)
+- [Auto‑Fit Excel‑kolumner i Java med Aspose.Cells](/cells/sv/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
+- [Hur man tar bort tomma kolumner i Excel med Aspose.Cells Java&#58; En omfattande guide](/cells/sv/java/worksheet-management/delete-blank-columns-aspose-cells-java/)

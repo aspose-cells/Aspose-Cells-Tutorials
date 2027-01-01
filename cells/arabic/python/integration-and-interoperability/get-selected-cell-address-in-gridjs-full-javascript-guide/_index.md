@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: تعلم كيفية الحصول على عنوان الخلية المحددة، وتحديث قيمة خلية الشبكة،
   وقراءة قيمة الإدخال باستخدام JavaScript و GridJs. كود خطوة بخطوة ونصائح.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value
@@ -290,6 +290,6 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Get Address, Cell Count, and Offset for Entire Excel Range](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Get Address Cell Count And Offset For Entire Excel Range](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Get Address Cell Count And Offset For Entire Excel Range](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Get Address, Cell Count, and Offset for Entire Excel Range](/cells/ar/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Get Address Cell Count And Offset For Entire Excel Range](/cells/ar/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Get Address Cell Count And Offset For Entire Excel Range](/cells/ar/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

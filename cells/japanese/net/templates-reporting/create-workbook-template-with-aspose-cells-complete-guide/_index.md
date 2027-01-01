@@ -231,6 +231,6 @@ Department: Finance    Employees: 12
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用して定義名なしで Excel ワークブックをロードする方法](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用して Excel ワークブックをロードし、印刷サイズを設定する方法](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Aspose.Cells を使用して Java で Excel ワークブックを作成するステップバイステップガイド](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells for .NET を使用して定義名なしで Excel ワークブックをロードする方法](/cells/ja/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して Excel ワークブックをロードし、印刷サイズを設定する方法](/cells/ja/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Aspose.Cells を使用して Java で Excel ワークブックを作成するステップバイステップガイド](/cells/ja/java/getting-started/create-excel-workbook-aspose-cells-java/)

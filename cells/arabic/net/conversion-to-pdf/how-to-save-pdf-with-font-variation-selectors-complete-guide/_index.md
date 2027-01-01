@@ -221,6 +221,6 @@ foreach (var file in files)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ صفحات محددة من ملف Excel كـ PDF باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [حفظ مصنف Excel كـ PDF مع خطوط مخصصة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [إنشاء وحفظ مصنف Excel كـ PDF في ASP.NET باستخدام Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [كيفية حفظ صفحات محددة من ملف Excel كـ PDF باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [حفظ مصنف Excel كـ PDF مع خطوط مخصصة باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [إنشاء وحفظ مصنف Excel كـ PDF في ASP.NET باستخدام Aspose.Cells](/cells/ar/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

@@ -209,6 +209,6 @@ Veel plezier met coderen, en voel je vrij om te experimenteren met verschillende
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Werkmap opslaan als CSV – Complete Java‑gids voor het exporteren van Excel naar CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
-- [Werkmap opslaan als CSV met Aspose.Cells voor Java – stap‑voor‑stap gids](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
-- [Hoe Excel laden en opslaan als CSV met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Werkmap opslaan als CSV – Complete Java‑gids voor het exporteren van Excel naar CSV](/cells/nl/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
+- [Werkmap opslaan als CSV met Aspose.Cells voor Java – stap‑voor‑stap gids](/cells/nl/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
+- [Hoe Excel laden en opslaan als CSV met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

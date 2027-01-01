@@ -228,6 +228,6 @@ Dưới đây là một ứng dụng console tối thiểu minh họa bốn kị
 
 Những tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách nhúng phông chữ trong SVG khi chuyển đổi tệp Excel sang SVG và PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
-- [Lưu Excel Workbook dưới dạng PDF với Phông chữ tùy chỉnh bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Nhúng Phông chữ trong HTML – Xuất Excel Workbook sang HTML với Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
+- [Cách nhúng phông chữ trong SVG khi chuyển đổi tệp Excel sang SVG và PowerPoint](/cells/vi/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
+- [Lưu Excel Workbook dưới dạng PDF với Phông chữ tùy chỉnh bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Nhúng Phông chữ trong HTML – Xuất Excel Workbook sang HTML với Aspose.Cells](/cells/vi/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)

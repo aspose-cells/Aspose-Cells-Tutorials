@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: 學習如何建立 GridJsOptions 實例並配置動態表格的 JavaScript 網格選項。一步一步的完整程式碼指南。
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

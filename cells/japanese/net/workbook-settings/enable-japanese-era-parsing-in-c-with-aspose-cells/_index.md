@@ -181,6 +181,6 @@ class EnableJapaneseEraParsingDemo
 
 ## 次に学ぶべきことは？
 
-- [Aspose.Cells for .NET を使用したカルチャ固有の日付で Excel ワークブックを読み込む](/cells/english/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
-- [Aspose.Cells .NET を使用した Excel ファイルで言語を設定して多言語サポートを行う方法](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Aspose Cells Net でワークブックのカルチャ固有の日付を読み込む](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用したカルチャ固有の日付で Excel ワークブックを読み込む](/cells/ja/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
+- [Aspose.Cells .NET を使用した Excel ファイルで言語を設定して多言語サポートを行う方法](/cells/ja/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Aspose Cells Net でワークブックのカルチャ固有の日付を読み込む](/cells/ja/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)

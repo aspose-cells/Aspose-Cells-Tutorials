@@ -223,6 +223,6 @@ Ejecuta el código, ajusta la plantilla y deja que la automatización haga el tr
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells Java: Crear y guardar libros de Excel - Guía paso a paso](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
-- [Crear y personalizar libros de Excel usando Aspose.Cells Java: Guía paso a paso](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/es/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells Java: Crear y guardar libros de Excel - Guía paso a paso](/cells/es/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
+- [Crear y personalizar libros de Excel usando Aspose.Cells Java: Guía paso a paso](/cells/es/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)

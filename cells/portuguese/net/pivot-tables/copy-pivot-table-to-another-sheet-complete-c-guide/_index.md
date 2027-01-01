@@ -194,6 +194,6 @@ Sinta‑se à vontade para experimentar diferentes intervalos de origem ou combi
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui código completo e funcional com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Alterar a Fonte de Dados da Tabela Dinâmica Usando Aspose.Cells for .NET | Guia de Análise de Dados](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Domine a Formatação de Tabelas Dinâmicas em .NET Usando Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-- [Acesse Fontes de Dados Externas de Tabelas Dinâmicas em .NET usando Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
+- [Como Alterar a Fonte de Dados da Tabela Dinâmica Usando Aspose.Cells for .NET | Guia de Análise de Dados](/cells/pt/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Domine a Formatação de Tabelas Dinâmicas em .NET Usando Aspose.Cells](/cells/pt/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Acesse Fontes de Dados Externas de Tabelas Dinâmicas em .NET usando Aspose.Cells](/cells/pt/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)

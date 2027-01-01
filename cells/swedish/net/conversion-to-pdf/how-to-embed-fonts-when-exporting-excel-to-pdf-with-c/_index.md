@@ -182,6 +182,6 @@ Du vet nu **hur man bäddar in typsnitt** när du **exporterar Excel till PDF** 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man bäddar in typsnitt när man konverterar Excel till PDF – Komplett guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-- [Hur man bäddar in typsnitt när man konverterar Excel till PDF – Steg‑för‑steg‑guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-- [Hur man exporterar PDF från Excel – Komplett guide för att spara arbetsbok som PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Hur man bäddar in typsnitt när man konverterar Excel till PDF – Komplett guide](/cells/sv/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Hur man bäddar in typsnitt när man konverterar Excel till PDF – Steg‑för‑steg‑guide](/cells/sv/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [Hur man exporterar PDF från Excel – Komplett guide för att spara arbetsbok som PDF](/cells/sv/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

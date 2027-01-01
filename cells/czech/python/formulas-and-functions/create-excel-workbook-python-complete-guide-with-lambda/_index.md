@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Vytvořte příklad v Pythonu pro Excel sešit, který ukazuje, jak používat
   lambda v Excelu, sčítat řádky pomocí BYROW a automatizovat výpočty během několika
   kroků.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda
@@ -212,6 +212,6 @@ for r_idx, row in enumerate(matrix, start=1):
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření Excel sešitu s Aspose.Cells Java – Kompletní průvodce](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Vytvoření Excel sešitu a automatizace reportů s Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
-- [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Vytvoření Excel sešitu s Aspose.Cells Java – Kompletní průvodce](/cells/cs/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Vytvoření Excel sešitu a automatizace reportů s Aspose.Cells](/cells/cs/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
+- [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

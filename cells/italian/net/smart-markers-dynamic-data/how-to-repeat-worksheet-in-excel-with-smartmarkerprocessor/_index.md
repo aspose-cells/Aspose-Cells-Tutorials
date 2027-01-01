@@ -260,6 +260,6 @@ Sentiti libero di adattare il codice ai tuoi scenari di reporting e goditi l'aut
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come ripetere i fogli di lavoro – Guida completa per l'automazione di Excel](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
-- [Crea foglio di lavoro per elemento – Come ripetere il foglio di lavoro in C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
-- [Come espandere un array in Excel e popolare un modello](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [Come ripetere i fogli di lavoro – Guida completa per l'automazione di Excel](/cells/it/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+- [Crea foglio di lavoro per elemento – Come ripetere il foglio di lavoro in C#](/cells/it/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
+- [Come espandere un array in Excel e popolare un modello](/cells/it/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)

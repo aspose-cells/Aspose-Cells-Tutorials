@@ -281,6 +281,6 @@ Successfully exported CSV to 'C:\Data\numbers_sig.csv'.
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ
 
-- [ส่งออก Excel ไปเป็น CSV พร้อมแถวว่างโดยใช้ Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [วิธีเปิดและทำความสะอาดไฟล์ CSV โดยใช้ Aspose.Cells for .NET (บทเรียนการจัดการข้อมูล)](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
-- [โหลด CSV และส่งออกเป็น JSON โดยใช้ Aspose.Cells for .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [ส่งออก Excel ไปเป็น CSV พร้อมแถวว่างโดยใช้ Aspose.Cells for .NET](/cells/th/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [วิธีเปิดและทำความสะอาดไฟล์ CSV โดยใช้ Aspose.Cells for .NET (บทเรียนการจัดการข้อมูล)](/cells/th/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
+- [โหลด CSV และส่งออกเป็น JSON โดยใช้ Aspose.Cells for .NET: คู่มือฉบับสมบูรณ์](/cells/th/net/import-export/load-csv-export-json-aspose-cells-dotnet/)

@@ -187,6 +187,6 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [استيراد بيانات Json إلى Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [استيراد بيانات Json إلى Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/ar/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [استيراد بيانات Json إلى Excel Aspose Cells Java](/cells/ar/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [استيراد بيانات Json إلى Excel Aspose Cells Java](/cells/ar/java/import-export/import-json-data-excel-aspose-cells-java/)

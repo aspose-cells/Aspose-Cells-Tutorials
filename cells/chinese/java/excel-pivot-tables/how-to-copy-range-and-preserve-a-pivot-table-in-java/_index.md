@@ -256,6 +256,6 @@ Pivot table copied successfully. File saved as DestWithPivot.xlsx
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在 Java 中复制数据透视表 – 保留并导出为 PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
-- [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表源：综合指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [如何在 C# 中将数据透视表导出为图像 – 步骤指南](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
+- 在 Java 中复制数据透视表 – 保留并导出为 PPTX
+- [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表源：综合指南](/cells/zh/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [如何在 C# 中将数据透视表导出为图像 – 步骤指南](/cells/zh/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)

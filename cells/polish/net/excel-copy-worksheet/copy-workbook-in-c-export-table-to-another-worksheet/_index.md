@@ -193,6 +193,6 @@ Wypróbuj, zmodyfikuj zakres i zobacz, jak ta technika upraszcza Twoje pipeline�
 
 Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Copy Data Within Workbook using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
+- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/pl/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/pl/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Copy Data Within Workbook using Aspose.Cells](/cells/pl/net/worksheet-value-operations/copy-data-within-workbook/)

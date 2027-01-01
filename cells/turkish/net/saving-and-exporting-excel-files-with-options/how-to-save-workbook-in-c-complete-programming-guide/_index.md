@@ -190,6 +190,6 @@ Bu rehberi faydalı bulduysanız, bir yıldız verin, ekibinizle paylaşın ya d
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells .NET Kullanarak Excel Dosyalarını Birden Çok Formatta Kaydetme (2023 Rehberi)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Aspose.Cells for .NET Kullanarak Tanımlı İsimler Olmadan Excel Çalışma Kitabı Yükleme](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Aspose.Cells for .NET Kullanarak Excel Dosyasının Belirli Sayfalarını PDF Olarak Kaydetme](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Aspose.Cells .NET Kullanarak Excel Dosyalarını Birden Çok Formatta Kaydetme (2023 Rehberi)](/cells/tr/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Aspose.Cells for .NET Kullanarak Tanımlı İsimler Olmadan Excel Çalışma Kitabı Yükleme](/cells/tr/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Aspose.Cells for .NET Kullanarak Excel Dosyasının Belirli Sayfalarını PDF Olarak Kaydetme](/cells/tr/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

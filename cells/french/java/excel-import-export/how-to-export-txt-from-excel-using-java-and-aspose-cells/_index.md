@@ -237,6 +237,6 @@ N’hésitez pas à expérimenter avec différents comptes de chiffres, séparat
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Enregistrer Excel en txt – Guide complet C# pour exporter les nombres avec chiffres significatifs](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [Comment exporter Excel en TXT avec un nombre limité de chiffres significatifs en Java](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
-- [Définir un séparateur de cellule personnalisé – Exporter un tableau Excel en TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
+- [Enregistrer Excel en txt – Guide complet C# pour exporter les nombres avec chiffres significatifs](/cells/fr/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [Comment exporter Excel en TXT avec un nombre limité de chiffres significatifs en Java](/cells/fr/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
+- [Définir un séparateur de cellule personnalisé – Exporter un tableau Excel en TXT](/cells/fr/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)

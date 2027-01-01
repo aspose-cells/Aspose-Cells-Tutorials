@@ -241,6 +241,6 @@ Voel je vrij om te experimenteren met verschillende auteurs, opmerkingteksten en
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Opmerkingcel toevoegen in Excel met Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
-- [Opmerking toevoegen aan Excelcel met Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
-- [Hoe een opmerking in Excel in te voegen met Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
+- [Opmerkingcel toevoegen in Excel met Aspose.Cells Smart Marker](/cells/nl/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
+- [Opmerking toevoegen aan Excelcel met Aspose.Cells C#](/cells/nl/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
+- [Hoe een opmerking in Excel in te voegen met Aspose.Cells](/cells/nl/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)

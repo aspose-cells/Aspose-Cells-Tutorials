@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: Đặt định dạng tiền tệ trong Excel bằng C# – tìm hiểu cách thiết lập định
   dạng số và kiểu cho các cột Excel khi nhập một bảng tính Excel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -214,6 +214,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create excel file c# – style cells and set currency format](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
-- [How to Format Excel Columns in C# – Complete Guide](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
-- [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Create excel file c# – style cells and set currency format](/cells/vi/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
+- [How to Format Excel Columns in C# – Complete Guide](/cells/vi/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
+- [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/vi/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)

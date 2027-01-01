@@ -196,6 +196,6 @@ Des questions ou une variante sympa que vous avez essayée ? Partagez‑les da
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel avec graphiques en utilisant Aspose.Cells .NET | Guide étape par étape](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Créer un classeur Excel avec diagramme circulaire en utilisant Aspose.Cells .NET - Guide complet](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [Comment créer et fusionner des classeurs Excel en utilisant Aspose.Cells pour Java | Guide complet](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Créer un classeur Excel avec graphiques en utilisant Aspose.Cells .NET | Guide étape par étape](/cells/fr/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Créer un classeur Excel avec diagramme circulaire en utilisant Aspose.Cells .NET - Guide complet](/cells/fr/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Comment créer et fusionner des classeurs Excel en utilisant Aspose.Cells pour Java | Guide complet](/cells/fr/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

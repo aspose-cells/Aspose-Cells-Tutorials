@@ -261,5 +261,5 @@ Känn dig fri att experimentera med dessa tekniker i dina egna projekt, och dela
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man sparar arbetsbok som CSV med exakt formatering med Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-- [Hur man exporterar Excel‑arbetsbok till CSV med Aspose.Cells i C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [Hur man sparar arbetsbok som CSV med exakt formatering med Aspose.Cells](/cells/sv/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [Hur man exporterar Excel‑arbetsbok till CSV med Aspose.Cells i C#](/cells/sv/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)

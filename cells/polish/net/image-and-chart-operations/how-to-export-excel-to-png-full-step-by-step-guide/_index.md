@@ -221,6 +221,6 @@ Gotowy na kolejny krok? Zobacz, jak **przekształcić PNG do PDF** dla raportów
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wyeksportować arkusz Excel do PNG przy użyciu Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Eksportuj skoroszyt Excel jako obraz przy użyciu Aspose.Cells dla Java: Przewodnik krok po kroku](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Jak wyeksportować komórki Excel jako obrazy przy użyciu Aspose.Cells dla Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Jak wyeksportować arkusz Excel do PNG przy użyciu Aspose.Cells Java](/cells/pl/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Eksportuj skoroszyt Excel jako obraz przy użyciu Aspose.Cells dla Java: Przewodnik krok po kroku](/cells/pl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Jak wyeksportować komórki Excel jako obrazy przy użyciu Aspose.Cells dla Java](/cells/pl/java/import-export/export-excel-cells-as-image-aspose-cells-java/)

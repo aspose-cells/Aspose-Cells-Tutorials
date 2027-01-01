@@ -215,6 +215,6 @@ Máte otázky nebo chcete sdílet své vlastní tipy na stylování? Zanechte ko
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (krok za krokem)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Jak vytvořit a konfigurovat Excel Workbooks s Aspose.Cells .NET : Krok za krokem](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Jak vytvořit a stylovat Excel Tabulky pomocí Aspose.Cells pro .NET | Krok‑za‑krokem](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (krok za krokem)](/cells/cs/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Jak vytvořit a konfigurovat Excel Workbooks s Aspose.Cells .NET : Krok za krokem](/cells/cs/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Jak vytvořit a stylovat Excel Tabulky pomocí Aspose.Cells pro .NET | Krok‑za‑krokem](/cells/cs/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

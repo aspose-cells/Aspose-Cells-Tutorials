@@ -201,6 +201,6 @@ Als je deze gids nuttig vond, geef hem dan een ster, deel hem met je team, of la
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel‑bestanden op te slaan in meerdere formaten met Aspose.Cells .NET (2023‑gids)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Hoe een Excel‑werkmap te laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Hoe specifieke pagina's van een Excel‑bestand op te slaan als PDF met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Hoe Excel‑bestanden op te slaan in meerdere formaten met Aspose.Cells .NET (2023‑gids)](/cells/nl/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Hoe een Excel‑werkmap te laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Hoe specifieke pagina's van een Excel‑bestand op te slaan als PDF met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

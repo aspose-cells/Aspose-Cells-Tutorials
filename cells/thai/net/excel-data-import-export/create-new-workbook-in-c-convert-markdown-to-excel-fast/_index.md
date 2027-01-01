@@ -289,6 +289,6 @@ class MarkdownToExcel
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [วิธีสร้างและกำหนดค่า Excel Workbooks ด้วย Aspose.Cells .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [แปลง Excel เป็น Markdown ด้วย Aspose.Cells .NET: คู่มือครบถ้วน](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [วิธีนำเข้า Arrays ไปยัง Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [วิธีสร้างและกำหนดค่า Excel Workbooks ด้วย Aspose.Cells .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/th/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [แปลง Excel เป็น Markdown ด้วย Aspose.Cells .NET: คู่มือครบถ้วน](/cells/th/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [วิธีนำเข้า Arrays ไปยัง Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/th/net/import-export/import-arrays-excel-aspose-cells-net/)

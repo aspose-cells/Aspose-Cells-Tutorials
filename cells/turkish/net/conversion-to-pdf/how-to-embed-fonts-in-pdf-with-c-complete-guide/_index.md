@@ -269,6 +269,6 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın veya daha 
 
 ## İlgili Öğreticiler
 
-- [Aspose.Cells for .NET kullanarak Özel Fontlarla Excel Çalışma Kitabını PDF Olarak Kaydet](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Grafiklerini PDF'e Aktarma: Adım Adım Kılavuz](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Excel Çalışma Kitabını PDF Olarak Kaydet (Özel Fontlar) Aspose Cells .NET](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Aspose.Cells for .NET kullanarak Özel Fontlarla Excel Çalışma Kitabını PDF Olarak Kaydet](/cells/tr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Grafiklerini PDF'e Aktarma: Adım Adım Kılavuz](/cells/tr/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Excel Çalışma Kitabını PDF Olarak Kaydet (Özel Fontlar) Aspose Cells .NET](/cells/tr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

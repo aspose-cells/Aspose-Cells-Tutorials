@@ -244,6 +244,6 @@ Van kérdésed vagy furcsa széljegyet találsz? Hagyj egy megjegyzést alább, 
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan exportáljunk Excel adatokat HTML5-be Aspose.Cells Java használatával](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Könnyed adat exportálás Excelből Aspose.Cells for Java használatával](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
-- [Hogyan exportáljunk egy Excel munkalapot PNG-be Aspose.Cells Java használatával](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Hogyan exportáljunk Excel adatokat HTML5-be Aspose.Cells Java használatával](/cells/hu/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Könnyed adat exportálás Excelből Aspose.Cells for Java használatával](/cells/hu/java/import-export/aspose-cells-java-excel-data-export/)
+- [Hogyan exportáljunk egy Excel munkalapot PNG-be Aspose.Cells Java használatával](/cells/hu/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

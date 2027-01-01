@@ -195,6 +195,6 @@ Ora sai come **impostare l'area di stampa** ed esportare un Excel
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche illustrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to export Excel to PNG – full step‑by‑step guide](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
-- [How to export excel range as image with C# and Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
-- [excel sheet to png – Export a Pivot Table as PNG in C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
+- [How to export Excel to PNG – full step‑by‑step guide](/cells/it/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
+- [How to export excel range as image with C# and Aspose.Cells](/cells/it/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
+- [excel sheet to png – Export a Pivot Table as PNG in C#](/cells/it/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)

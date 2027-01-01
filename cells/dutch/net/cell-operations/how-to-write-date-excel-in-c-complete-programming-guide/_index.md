@@ -263,6 +263,6 @@ Als je een probleem tegenkomt, laat dan een reactie achter of bekijk de Aspose.C
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel Werkmap Laden & Printerformaten Instellen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Hoe een Excel Werkmap Maken en Opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Beheers Werkmap‑operaties in Aspose.Cells .NET: Excel‑bestanden Laden en Cel‑precedenten Effectief Traceren](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Hoe een Excel Werkmap Laden & Printerformaten Instellen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Hoe een Excel Werkmap Maken en Opslaan als ODS met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Beheers Werkmap‑operaties in Aspose.Cells .NET: Excel‑bestanden Laden en Cel‑precedenten Effectief Traceren](/cells/nl/net/workbook-operations/aspose-cells-net-master-workbook-operations/)

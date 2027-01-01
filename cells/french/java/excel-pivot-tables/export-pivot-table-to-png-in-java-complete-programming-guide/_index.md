@@ -251,6 +251,6 @@ Des questions sur la gestion de classeurs plus volumineux ou l'intégration avec
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment mettre à jour la source du tableau croisé dynamique Excel avec Aspose.Cells pour Java : Guide complet](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Automatiser le style et l'enregistrement du tableau croisé dynamique Excel avec Aspose.Cells pour Java : Guide complet](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-- [Manipulation du tableau croisé dynamique Excel avec Aspose.Cells Java : Guide complet](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Comment mettre à jour la source du tableau croisé dynamique Excel avec Aspose.Cells pour Java : Guide complet](/cells/fr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Automatiser le style et l'enregistrement du tableau croisé dynamique Excel avec Aspose.Cells pour Java : Guide complet](/cells/fr/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Manipulation du tableau croisé dynamique Excel avec Aspose.Cells Java : Guide complet](/cells/fr/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

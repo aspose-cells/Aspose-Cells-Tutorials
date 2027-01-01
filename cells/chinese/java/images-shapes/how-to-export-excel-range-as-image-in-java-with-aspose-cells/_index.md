@@ -246,6 +246,6 @@ System.out.println("Image height: " + img.getHeight() + " px");
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索替代实现方式：
 
-- [使用 Aspose.Cells for Java 导出 Excel 工作簿为图像：分步指南](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [使用 Aspose.Cells for Java 创建带趋势线的 Excel 图表并导出为图片](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [使用 Aspose.Cells .NET 将 Excel 单元格导出为图片：分步指南](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [使用 Aspose.Cells for Java 导出 Excel 工作簿为图像：分步指南](/cells/zh/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [使用 Aspose.Cells for Java 创建带趋势线的 Excel 图表并导出为图片](/cells/zh/java/advanced-excel-charts/trendline-analysis/)
+- [使用 Aspose.Cells .NET 将 Excel 单元格导出为图片：分步指南](/cells/zh/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

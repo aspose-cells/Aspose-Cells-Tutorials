@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Python rychle aktualizuje buňku v Excelu pomocí openpyxl – naučte se,
   jak posouvat bity doleva ve vzorcích Excelu a přečíst výsledek během několika řádků.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel
@@ -220,6 +220,6 @@ Vyzkoušejte to, upravte množství posunu, nebo nahraďte `BITLSHIFT` za `BITRS
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak přistupovat k buňce v Excelu podle názvu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Konverze odkazu na buňku v Excelu pomocí Aspose.Cells .NET: Komplexní průvodce](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Mistrovství manipulace s buňkami sešitu pomocí Aspose.Cells v Javě: Kompletní průvodce automatizací Excelu](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Jak přistupovat k buňce v Excelu podle názvu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/cs/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Konverze odkazu na buňku v Excelu pomocí Aspose.Cells .NET: Komplexní průvodce](/cells/cs/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Mistrovství manipulace s buňkami sešitu pomocí Aspose.Cells v Javě: Kompletní průvodce automatizací Excelu](/cells/cs/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)

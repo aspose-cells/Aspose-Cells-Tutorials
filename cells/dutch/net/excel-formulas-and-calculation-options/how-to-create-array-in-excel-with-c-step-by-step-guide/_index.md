@@ -222,6 +222,6 @@ Voel je vrij om te experimenteren, de formule aan te passen, of dit fragment te 
 
 ## Wat moet je hierna leren?
 
-- [Hoe een werkmap‑bereik‑specifieke benoemde bereiken te maken in Excel met Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Hoe benoemde bereiken te maken en op te maken in Excel met Aspose.Cells .NET | Stapsgewijze gids](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-- [Hoe uniereeksen te maken en te gebruiken in Excel met Aspose.Cells .NET (C#‑gids)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Hoe een werkmap‑bereik‑specifieke benoemde bereiken te maken in Excel met Aspose.Cells .NET](/cells/nl/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Hoe benoemde bereiken te maken en op te maken in Excel met Aspose.Cells .NET | Stapsgewijze gids](/cells/nl/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Hoe uniereeksen te maken en te gebruiken in Excel met Aspose.Cells .NET (C#‑gids)](/cells/nl/net/range-management/excel-union-range-aspose-cells-net/)

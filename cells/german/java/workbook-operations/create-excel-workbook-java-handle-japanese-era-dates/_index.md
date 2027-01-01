@@ -172,6 +172,6 @@ Feel free to experiment with other eras, custom formats, or combine this techniq
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Wie man eine Excel-Arbeitsmappe als SVG erstellt und speichert mit Aspose.Cells für Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Excel-Arbeitsmappe erstellen und speichern mit Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Excel-Arbeitsmappe erstellen und speichern mit Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Wie man eine Excel-Arbeitsmappe als SVG erstellt und speichert mit Aspose.Cells für Java](/cells/de/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Excel-Arbeitsmappe erstellen und speichern mit Aspose Cells Java](/cells/de/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Excel-Arbeitsmappe erstellen und speichern mit Aspose Cells Java](/cells/de/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

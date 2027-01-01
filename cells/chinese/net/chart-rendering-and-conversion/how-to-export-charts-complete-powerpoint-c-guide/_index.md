@@ -217,6 +217,6 @@ foreach (ISlide slide in presentation.Slides)
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本指南展示的技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for .NET 将 Excel 图表导出为 PDF：分步指南](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 将 Excel 图表转换为 SVG（分步指南）](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [如何使用 Aspose.Cells .NET 为 Excel 图表应用主题：分步指南](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 图表导出为 PDF：分步指南](/cells/zh/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 图表转换为 SVG（分步指南）](/cells/zh/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [如何使用 Aspose.Cells .NET 为 Excel 图表应用主题：分步指南](/cells/zh/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)

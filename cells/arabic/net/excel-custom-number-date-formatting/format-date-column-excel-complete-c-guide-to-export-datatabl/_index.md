@@ -302,6 +302,6 @@ public class ExcelExporter
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استيراد DataTable إلى Excel باستخدام Aspose.Cells for .NET (دليل خطوة بخطوة)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [تصدير بيانات Excel إلى DataTable باستخدام Aspose.Cells for .NET: دليل كامل](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
-- [تصدير سلاسل HTML من Excel إلى DataTable باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [كيفية استيراد DataTable إلى Excel باستخدام Aspose.Cells for .NET (دليل خطوة بخطوة)](/cells/ar/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [تصدير بيانات Excel إلى DataTable باستخدام Aspose.Cells for .NET: دليل كامل](/cells/ar/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
+- [تصدير سلاسل HTML من Excel إلى DataTable باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/ar/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)

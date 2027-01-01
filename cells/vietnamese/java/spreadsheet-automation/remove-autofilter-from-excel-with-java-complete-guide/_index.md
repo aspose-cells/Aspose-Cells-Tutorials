@@ -170,6 +170,6 @@ Hãy thoải mái thử nghiệm, và cho chúng tôi biết trong phần bình 
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với hướng dẫn chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Triển khai AutoFilter 'Bắt đầu bằng' trong Excel bằng Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-- [Triển khai AutoFilter 'Kết thúc bằng' trong Excel bằng Aspose.Cells for Java: Hướng dẫn toàn diện](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-- [Cách lọc dữ liệu hiệu quả khi tải Workbook Excel bằng Aspose.Cells trong Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Triển khai AutoFilter 'Bắt đầu bằng' trong Excel bằng Aspose.Cells Java](/cells/vi/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [Triển khai AutoFilter 'Kết thúc bằng' trong Excel bằng Aspose.Cells for Java: Hướng dẫn toàn diện](/cells/vi/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [Cách lọc dữ liệu hiệu quả khi tải Workbook Excel bằng Aspose.Cells trong Java](/cells/vi/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

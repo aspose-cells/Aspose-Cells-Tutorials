@@ -283,6 +283,6 @@ Sie haben nun eine klare, durchgängige Antwort darauf, **wie man Pivot‑Tabell
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man die Datenquelle einer Excel‑Pivot‑Tabelle mit Aspose.Cells für Java aktualisiert : Ein umfassender Leitfaden](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Wie man Pivot‑Tabellen in Excel mit Aspose.Cells für Java erstellt : Ein umfassender Leitfaden](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Wie man Slicer in Pivot‑Tabellen mit Aspose.Cells für Java implementiert : Ein umfassender Leitfaden](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Wie man die Datenquelle einer Excel‑Pivot‑Tabelle mit Aspose.Cells für Java aktualisiert : Ein umfassender Leitfaden](/cells/de/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Wie man Pivot‑Tabellen in Excel mit Aspose.Cells für Java erstellt : Ein umfassender Leitfaden](/cells/de/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Wie man Slicer in Pivot‑Tabellen mit Aspose.Cells für Java implementiert : Ein umfassender Leitfaden](/cells/de/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

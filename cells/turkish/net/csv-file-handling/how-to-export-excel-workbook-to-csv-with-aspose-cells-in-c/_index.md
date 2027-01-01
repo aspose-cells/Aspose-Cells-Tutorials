@@ -312,6 +312,6 @@ Sample Numbers
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri içerir.
 
-- [Boş Satırlarla Excel'i CSV'ye Dışa Aktarma Aspose.Cells for .NET Kullanarak](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Aspose.Cells .NET Kullanarak Excel'i CSV'ye Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [C#'ta Çalışma Kitabını CSV Olarak Kaydet – Excel'i CSV'ye Dışa Aktar](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Boş Satırlarla Excel'i CSV'ye Dışa Aktarma Aspose.Cells for .NET Kullanarak](/cells/tr/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Aspose.Cells .NET Kullanarak Excel'i CSV'ye Dönüştürme: Tam Kılavuz](/cells/tr/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [C#'ta Çalışma Kitabını CSV Olarak Kaydet – Excel'i CSV'ye Dışa Aktar](/cells/tr/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)

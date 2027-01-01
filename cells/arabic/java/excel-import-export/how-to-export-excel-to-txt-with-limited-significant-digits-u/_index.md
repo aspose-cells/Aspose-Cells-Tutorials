@@ -272,6 +272,6 @@ public class SignificantDigitsDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل النص إلى أرقام في Excel باستخدام Aspose.Cells للـ Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
-- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [كيفية تصدير خصائص Excel المخصصة إلى PDF باستخدام Aspose.Cells للـ Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [كيفية تحويل النص إلى أرقام في Excel باستخدام Aspose.Cells للـ Java](/cells/ar/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
+- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/ar/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [كيفية تصدير خصائص Excel المخصصة إلى PDF باستخدام Aspose.Cells للـ Java](/cells/ar/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

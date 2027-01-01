@@ -217,6 +217,6 @@ Experimentujte s těmito variantami, abyste zefektivnili své úlohy automatizac
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak použít WRAPCOLS v Javě – Kompletní průvodce Excelovými polemi](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [Jak použít WRAPCOLS v Javě – Kompletní příklad Excel WRAPCOLS](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-- [Jak použít Reduce v Excelu s Javou – Průvodce lambda vzorci](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
+- [Jak použít WRAPCOLS v Javě – Kompletní průvodce Excelovými polemi](/cells/cs/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Jak použít WRAPCOLS v Javě – Kompletní příklad Excel WRAPCOLS](/cells/cs/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [Jak použít Reduce v Excelu s Javou – Průvodce lambda vzorci](/cells/cs/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)

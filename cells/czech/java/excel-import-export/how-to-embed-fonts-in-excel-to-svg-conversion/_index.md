@@ -167,6 +167,6 @@ Neváhejte experimentovat — vyměňte zdrojový sešit, vyzkoušejte různ
 
 Další tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod Excel do SVG pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
-- [Jak extrahovat písma ze souborů Excel pomocí Aspose.Cells pro .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Jak nastavit styly písma v Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Převod Excel do SVG pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/cs/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
+- [Jak extrahovat písma ze souborů Excel pomocí Aspose.Cells pro .NET](/cells/cs/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Jak nastavit styly písma v Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/cs/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

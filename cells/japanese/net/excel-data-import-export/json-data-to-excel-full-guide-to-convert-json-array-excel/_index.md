@@ -264,6 +264,6 @@ using (Workbook wb = new Workbook())
 
 ## 次に学ぶべきことは？
 
-- [Aspose.Cells Java を使用した JSON データの Excel へのインポート: 包括的ガイド](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Aspose.Cells for .NET で XML データを Excel にインポートする方法: ステップバイステップガイド](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-- [Aspose.Cells for Java で Excel データ検証リストを作成する方法: ステップバイステップガイド](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Aspose.Cells Java を使用した JSON データの Excel へのインポート: 包括的ガイド](/cells/ja/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Aspose.Cells for .NET で XML データを Excel にインポートする方法: ステップバイステップガイド](/cells/ja/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Aspose.Cells for Java で Excel データ検証リストを作成する方法: ステップバイステップガイド](/cells/ja/java/data-validation/excel-data-validation-aspose-cells-java/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: Tìm hiểu cách tạo thể hiện GridJsOptions và cấu hình các tùy chọn lưới
   JavaScript cho bảng động. Hướng dẫn từng bước kèm mã đầy đủ.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript
@@ -251,6 +251,6 @@ Có trường hợp sử dụng nào bạn chưa chắc? Hãy để lại bình 
 
 ## Bạn nên học gì tiếp theo?
 
-- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/vi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/vi/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/vi/java/formatting/aspose-cells-java-excel-automation-guide/)

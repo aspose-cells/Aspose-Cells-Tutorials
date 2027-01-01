@@ -200,6 +200,6 @@ Feliz codificação!
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar gráfico Excel com linha de tendência e exportar para imagem usando Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Automatizar acesso a gráficos Excel usando Aspose.Cells Java: um guia passo a passo](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
-- [Personalizar rótulos de dados de gráficos Excel usando Aspose.Cells for Java: um guia passo a passo](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
+- [Como criar gráfico Excel com linha de tendência e exportar para imagem usando Aspose.Cells for Java](/cells/pt/java/advanced-excel-charts/trendline-analysis/)
+- [Automatizar acesso a gráficos Excel usando Aspose.Cells Java: um guia passo a passo](/cells/pt/java/charts-graphs/excel-charts-access-aspose-cells-java/)
+- [Personalizar rótulos de dados de gráficos Excel usando Aspose.Cells for Java: um guia passo a passo](/cells/pt/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)

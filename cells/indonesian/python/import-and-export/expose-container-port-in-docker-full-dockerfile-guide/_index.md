@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Buka port kontainer di Docker sambil mengatur direktori kerja dan menyalin
   sumber aplikasi Anda. Pelajari cara mendockerisasi API Python langkah demi langkah.
-draft: false
 keywords:
 - expose container port
 - set working directory docker
@@ -286,6 +286,6 @@ Kami memulai dengan aplikasi Flask sederhana, memilih image dasar yang kuat, **d
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Salin Sheet dalam Workbook Menggunakan Aspose.Cells untuk .NET - Panduan Langkah demi Langkah](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Salin Data di Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Cara Mengimpor DataTable ke Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah demi Langkah)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Salin Sheet dalam Workbook Menggunakan Aspose.Cells untuk .NET - Panduan Langkah demi Langkah](/cells/id/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Salin Data di Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah](/cells/id/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Cara Mengimpor DataTable ke Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah demi Langkah)](/cells/id/net/import-export/import-datatable-excel-aspose-cells-net/)

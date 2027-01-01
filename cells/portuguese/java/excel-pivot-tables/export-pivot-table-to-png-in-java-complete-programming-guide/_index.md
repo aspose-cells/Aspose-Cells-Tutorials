@@ -250,6 +250,6 @@ Tem dúvidas sobre como lidar com pastas de trabalho maiores ou integrar com Spr
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Atualizar a Fonte da Tabela Dinâmica do Excel com Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Automatizar Estilização e Salvamento de Tabela Dinâmica do Excel com Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-- [Manipulação de Tabela Dinâmica do Excel com Aspose.Cells Java: Um Guia Abrangente](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Como Atualizar a Fonte da Tabela Dinâmica do Excel com Aspose.Cells para Java: Um Guia Abrangente](/cells/pt/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Automatizar Estilização e Salvamento de Tabela Dinâmica do Excel com Aspose.Cells para Java: Um Guia Abrangente](/cells/pt/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Manipulação de Tabela Dinâmica do Excel com Aspose.Cells Java: Um Guia Abrangente](/cells/pt/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

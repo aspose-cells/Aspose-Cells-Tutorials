@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: Créer un classeur C# et exporter un DataTable vers Excel avec le formatage
   des lignes, définir le fond des lignes et automatiser les tâches Excel en quelques
   minutes.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

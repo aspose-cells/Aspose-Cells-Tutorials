@@ -226,6 +226,6 @@ Selamat coding, semoga tabel Word Anda tetap rapi!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menghapus Baris di Excel Menggunakan Aspose.Cells untuk Java | Panduan & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Cara Menghapus Baris Kosong di Excel Menggunakan Aspose.Cells .NET untuk Pembersihan Data](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [Cara Menyisipkan dan Menghapus Baris di Excel dengan Aspose.Cells untuk .NET&#58; Panduan Komprehensif](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Cara Menghapus Baris di Excel Menggunakan Aspose.Cells untuk Java | Panduan & Tutorial](/cells/id/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Cara Menghapus Baris Kosong di Excel Menggunakan Aspose.Cells .NET untuk Pembersihan Data](/cells/id/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Cara Menyisipkan dan Menghapus Baris di Excel dengan Aspose.Cells untuk .NET&#58; Panduan Komprehensif](/cells/id/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)

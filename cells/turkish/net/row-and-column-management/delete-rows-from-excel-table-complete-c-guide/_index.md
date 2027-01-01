@@ -208,6 +208,6 @@ Farklı satır sayıları, birden çok tablo veya koşullu silme senaryolarıyla
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini hâkim olmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells .NET ile Excel'de Birden Fazla Satırı Silme: Veri Manipülasyonu için Kapsamlı Rehber](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel'de Satır Ekleme ve Silme: Kapsamlı Rehber](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Aspose.Cells .NET ile Excel'de Boş Satırları Silme: Veri Temizliği için](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose.Cells .NET ile Excel'de Birden Fazla Satırı Silme: Veri Manipülasyonu için Kapsamlı Rehber](/cells/tr/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel'de Satır Ekleme ve Silme: Kapsamlı Rehber](/cells/tr/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Aspose.Cells .NET ile Excel'de Boş Satırları Silme: Veri Temizliği için](/cells/tr/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

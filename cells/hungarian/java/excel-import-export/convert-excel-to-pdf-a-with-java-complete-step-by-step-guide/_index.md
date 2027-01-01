@@ -194,6 +194,6 @@ Boldog kódolást!
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk Excel-t PDF-re Java-ban az Aspose.Cells használatával: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Excel konvertálása megfelelõ PDF-re az Aspose.Cells Java használatával: Átfogó útmutató](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Aspose.Cells Java: Átfogó útmutató Excel munkafüzetek PDF-re konvertálásához](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
+- [Hogyan konvertáljunk Excel-t PDF-re Java-ban az Aspose.Cells használatával: Lépésről‑lépésre útmutató](/cells/hu/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Excel konvertálása megfelelõ PDF-re az Aspose.Cells Java használatával: Átfogó útmutató](/cells/hu/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Aspose.Cells Java: Átfogó útmutató Excel munkafüzetek PDF-re konvertálásához](/cells/hu/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)

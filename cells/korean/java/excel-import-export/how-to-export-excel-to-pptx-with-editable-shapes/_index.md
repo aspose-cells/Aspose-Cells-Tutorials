@@ -228,6 +228,6 @@ workbook.save("Converted.pdf", SaveFormat.PDF);
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Excel에서 인쇄 영역을 설정하고 PowerPoint로 내보내는 방법](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
-- [Excel을 PowerPoint로 변환하고 인쇄 영역 설정하기](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
-- [Excel에서 인쇄 영역을 설정하고 PowerPoint로 내보내기 – 단계별 가이드](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Excel에서 인쇄 영역을 설정하고 PowerPoint로 내보내는 방법](/cells/ko/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
+- [Excel을 PowerPoint로 변환하고 인쇄 영역 설정하기](/cells/ko/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
+- [Excel에서 인쇄 영역을 설정하고 PowerPoint로 내보내기 – 단계별 가이드](/cells/ko/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)

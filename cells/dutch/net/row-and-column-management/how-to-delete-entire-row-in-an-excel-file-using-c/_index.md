@@ -212,6 +212,6 @@ Met deze kennis kun je vol vertrouwen **remove row by index** functionaliteit im
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [Hoe een Excel‑rij te verwijderen met Aspose.Cells .NET: Een uitgebreide gids](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Aspose Cells rijen verwijderen – Koprij beschermen in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Efficiënt rijen beheren in Excel met Aspose.Cells voor Java: Rijen invoegen en verwijderen](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Hoe een Excel‑rij te verwijderen met Aspose.Cells .NET: Een uitgebreide gids](/cells/nl/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Aspose Cells rijen verwijderen – Koprij beschermen in Excel](/cells/nl/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Efficiënt rijen beheren in Excel met Aspose.Cells voor Java: Rijen invoegen en verwijderen](/cells/nl/java/worksheet-management/aspose-cells-java-row-operations-excel/)

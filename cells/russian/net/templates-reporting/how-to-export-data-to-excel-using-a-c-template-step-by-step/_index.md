@@ -275,6 +275,6 @@ namespace ExcelExportDemo
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающие вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Экспорт данных в Excel: заполнить шаблон из массива в C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Экспорт данных в Excel — Полное руководство по заполнению шаблона Excel с помощью Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
-- [Как загрузить шаблон и создать отчёт Excel с помощью SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
+- [Экспорт данных в Excel: заполнить шаблон из массива в C#](/cells/ru/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Экспорт данных в Excel — Полное руководство по заполнению шаблона Excel с помощью Smart](/cells/ru/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
+- [Как загрузить шаблон и создать отчёт Excel с помощью SmartMarker](/cells/ru/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)

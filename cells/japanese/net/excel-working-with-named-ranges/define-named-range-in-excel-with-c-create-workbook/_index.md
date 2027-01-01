@@ -215,6 +215,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能をマスターしたり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Create Named Range of Cells in Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
-- [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Create Named Range of Cells in Excel](/cells/ja/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
+- [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/ja/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/ja/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

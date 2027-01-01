@@ -217,6 +217,6 @@ ProjectId read from file: 12345
 
 以下教程与本指南的技术紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [如何使用 Aspose.Cells for Java 创建并保存 Excel 工作簿为 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [如何使用 Aspose.Cells Java 将 Excel 导出为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [如何使用 Aspose.Cells 在 Java 中保存 Excel 工作簿](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [如何使用 Aspose.Cells for Java 创建并保存 Excel 工作簿为 SVG](/cells/zh/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [如何使用 Aspose.Cells Java 将 Excel 导出为 HTML | 工作簿操作指南](/cells/zh/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [如何使用 Aspose.Cells 在 Java 中保存 Excel 工作簿](/cells/zh/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

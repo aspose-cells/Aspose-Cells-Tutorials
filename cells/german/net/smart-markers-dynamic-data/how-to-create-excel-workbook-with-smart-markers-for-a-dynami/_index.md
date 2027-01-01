@@ -207,6 +207,6 @@ Viel Spaß beim Coden und beim Aufbau flexibler Excel‑Automatisierung mit Aspo
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Arbeitsmappe programmgesteuert mit Smart Markers erstellen](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Excel-Arbeitsmappe C# – Vollständiger Leitfaden zum Einfügen von Arrays in Zellen](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
-- [Excel-Arbeitsmappe erstellen und Daten in C# schreiben – Vollständiger Schritt‑für‑Schritt‑Leitfaden](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
+- [Excel-Arbeitsmappe programmgesteuert mit Smart Markers erstellen](/cells/de/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Excel-Arbeitsmappe C# – Vollständiger Leitfaden zum Einfügen von Arrays in Zellen](/cells/de/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
+- [Excel-Arbeitsmappe erstellen und Daten in C# schreiben – Vollständiger Schritt‑für‑Schritt‑Leitfaden](/cells/de/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)

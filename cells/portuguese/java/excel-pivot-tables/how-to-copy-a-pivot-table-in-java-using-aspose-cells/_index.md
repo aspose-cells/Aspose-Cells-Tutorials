@@ -180,6 +180,6 @@ Sinta-se à vontade para experimentar intervalos maiores, múltiplas tabelas din
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Copiar Tabela Dinâmica em Java – Preservar, Exportar para PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
-- [Como atualizar a fonte da Tabela Dinâmica do Excel com Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Manipulação de Tabela Dinâmica do Excel com Aspose.Cells Java: Um Guia Abrangente](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- Copiar Tabela Dinâmica em Java – Preservar, Exportar para PPTX
+- [Como atualizar a fonte da Tabela Dinâmica do Excel com Aspose.Cells para Java: Um Guia Abrangente](/cells/pt/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Manipulação de Tabela Dinâmica do Excel com Aspose.Cells Java: Um Guia Abrangente](/cells/pt/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

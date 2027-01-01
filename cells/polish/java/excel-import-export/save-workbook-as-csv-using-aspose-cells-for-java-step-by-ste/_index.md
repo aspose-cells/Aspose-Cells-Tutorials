@@ -228,6 +228,6 @@ Teraz wiesz, jak **zapisać skoroszyt jako CSV** przy użyciu Aspose.Cells dla J
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wczytać i zapisać Excel jako CSV przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Przytnij i zapisz pliki Excel jako CSV przy użyciu Aspose.Cells w Javie](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-- [Jak zapisać skoroszyt Excel w Javie przy użyciu Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Jak wczytać i zapisać Excel jako CSV przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/pl/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Przytnij i zapisz pliki Excel jako CSV przy użyciu Aspose.Cells w Javie](/cells/pl/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Jak zapisać skoroszyt Excel w Javie przy użyciu Aspose.Cells](/cells/pl/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

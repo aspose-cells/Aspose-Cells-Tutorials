@@ -201,4 +201,4 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Charger et enregistrer Excel CSV avec Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Charger et enregistrer Excel CSV avec Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Charger et enregistrer Excel CSV avec Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Charger et enregistrer Excel CSV avec Aspose Cells .NET](/cells/fr/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

@@ -196,6 +196,6 @@ Elk van deze onderwerpen bouwt voort op de basis die je nu hebt—*tabelnaam ins
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Genaamde Bereik met Werkmap‑Scope Implementeren in Aspose.Cells Java voor Verbeterd Excel‑Gegevensbeheer](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Hoe Opmerkingen Instellen op Excel‑Lijstobjecten met Aspose.Cells voor Java | Stapsgewijze Gids](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
-- [Hoe de Bron van een Excel‑Draaitabel Bijwerken met Aspose.Cells voor Java: Een Uitgebreide Gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Hoe een Genaamde Bereik met Werkmap‑Scope Implementeren in Aspose.Cells Java voor Verbeterd Excel‑Gegevensbeheer](/cells/nl/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Hoe Opmerkingen Instellen op Excel‑Lijstobjecten met Aspose.Cells voor Java | Stapsgewijze Gids](/cells/nl/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
+- [Hoe de Bron van een Excel‑Draaitabel Bijwerken met Aspose.Cells voor Java: Een Uitgebreide Gids](/cells/nl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

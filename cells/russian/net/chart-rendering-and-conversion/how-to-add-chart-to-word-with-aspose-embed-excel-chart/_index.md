@@ -263,6 +263,6 @@ class AddChartToWord
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сохранить DOCX из Excel – Полное руководство по экспорту диаграмм в Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
-- [Создание книги Excel с круговой диаграммой с помощью Aspose.Cells .NET – Подробное руководство](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [Создание пузырьковой диаграммы в Excel с помощью Aspose.Cells .NET&#58; Пошаговое руководство](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
+- [Как сохранить DOCX из Excel – Полное руководство по экспорту диаграмм в Word](/cells/ru/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
+- [Создание книги Excel с круговой диаграммой с помощью Aspose.Cells .NET – Подробное руководство](/cells/ru/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Создание пузырьковой диаграммы в Excel с помощью Aspose.Cells .NET&#58; Пошаговое руководство](/cells/ru/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)

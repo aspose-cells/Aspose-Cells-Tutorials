@@ -202,6 +202,6 @@ Har du frågor om att finjustera exporten, eller är nyfiken på att exportera d
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Exportera Excel-arbetsbok och arbetsbladsegenskaper till HTML med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-- [Hur man exporterar Excel till HTML med rutnätlinjer med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Exportera Excel till HTML med bevarade kantstilar med Aspose.Cells för Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Exportera Excel-arbetsbok och arbetsbladsegenskaper till HTML med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Hur man exporterar Excel till HTML med rutnätlinjer med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Exportera Excel till HTML med bevarade kantstilar med Aspose.Cells för Java](/cells/sv/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)

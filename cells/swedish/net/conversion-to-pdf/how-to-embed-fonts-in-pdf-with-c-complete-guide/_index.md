@@ -273,6 +273,6 @@ Om du stöter på problem, lämna en kommentar nedan eller kolla Aspose.Cells-do
 
 ## Relaterade handledningar
 
-- [Spara Excel-arbetsbok som PDF med anpassade teckensnitt med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Hur man exporterar Excel-diagram till PDF med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Spara Excel-arbetsbok PDF med anpassade teckensnitt Aspose Cells .NET](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Spara Excel-arbetsbok som PDF med anpassade teckensnitt med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Hur man exporterar Excel-diagram till PDF med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Spara Excel-arbetsbok PDF med anpassade teckensnitt Aspose Cells .NET](/cells/sv/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

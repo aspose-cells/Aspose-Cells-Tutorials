@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Maak een interactieve datagrid met Grid.js en leer hoe je een JSON‑datatabel
   kunt weergeven met sorteren, paginering en zoeken. Perfect voor webdashboards.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table
@@ -272,6 +272,6 @@ Below is the complete HTML file that you can save as `index.html`. Open it in a 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je een Excel-gegevensvalidatielijst met Aspose.Cells voor Java: Een stapsgewijze handleiding](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Hoe maak je selectievakjes in Excel met Aspose.Cells voor .NET | Gegevensvalidatie‑tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [XML‑gegevens maken & importeren in Excel met Aspose.Cells voor Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [Hoe maak je een Excel-gegevensvalidatielijst met Aspose.Cells voor Java: Een stapsgewijze handleiding](/cells/nl/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Hoe maak je selectievakjes in Excel met Aspose.Cells voor .NET | Gegevensvalidatie‑tutorial](/cells/nl/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [XML‑gegevens maken & importeren in Excel met Aspose.Cells voor Java](/cells/nl/java/import-export/create-import-xml-data-excel-aspose-cells-java/)

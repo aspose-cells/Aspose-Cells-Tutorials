@@ -259,6 +259,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ
 
-- [วิธีทำซ้ำแผ่นงาน – คู่มือฉบับสมบูรณ์สำหรับการทำอัตโนมัติใน Excel](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
-- [สร้างแผ่นงานต่อรายการ – วิธีทำซ้ำแผ่นงานใน C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
-- [วิธีขยายอาเรย์ใน Excel และเติมข้อมูลในเทมเพลต](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [วิธีทำซ้ำแผ่นงาน – คู่มือฉบับสมบูรณ์สำหรับการทำอัตโนมัติใน Excel](/cells/th/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+- [สร้างแผ่นงานต่อรายการ – วิธีทำซ้ำแผ่นงานใน C#](/cells/th/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
+- [วิธีขยายอาเรย์ใน Excel และเติมข้อมูลในเทมเพลต](/cells/th/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)

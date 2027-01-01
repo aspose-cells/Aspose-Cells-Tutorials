@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Naučte se automatizovat vytváření adresářů a aplikovat různé styly čar pomocí Aspose.Cells pro .NET. Vylepšete své soubory Excelu pomocí integrace s Javou."
 "title": "Zvládnutí tvorby adresářů a stylování tvarů v Excelu s Aspose.Cells pro .NET"

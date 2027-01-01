@@ -220,6 +220,6 @@ Happy coding, en moge je spreadsheets altijd net zo informatief als mooi zijn!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑aanpakken in je eigen projecten te verkennen.
 
-- [Afbeelding toevoegen aan Excel‑opmerking met Aspose.Cells voor Java: Een volledige gids](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Afbeelding toevoegen Excel‑opmerking Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Afbeelding toevoegen Excel‑opmerking Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Afbeelding toevoegen aan Excel‑opmerking met Aspose.Cells voor Java: Een volledige gids](/cells/nl/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Afbeelding toevoegen Excel‑opmerking Aspose Cells Java](/cells/nl/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Afbeelding toevoegen Excel‑opmerking Aspose Cells Java](/cells/nl/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

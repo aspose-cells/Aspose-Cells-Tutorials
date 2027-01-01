@@ -285,6 +285,6 @@ Van még egy styling kihívásod? Írj egy megjegyzést, és nézzük meg együt
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra építenek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-- [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-- [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/hu/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Change Font Color Aspose Cells Java Tutorial](/cells/hu/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Change Font Color Aspose Cells Java Tutorial](/cells/hu/java/formatting/change-font-color-aspose-cells-java-tutorial/)

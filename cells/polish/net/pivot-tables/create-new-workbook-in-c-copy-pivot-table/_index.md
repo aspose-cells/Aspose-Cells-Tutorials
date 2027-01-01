@@ -239,6 +239,6 @@ Właśnie przeszliśmy przez scenariusz **create new workbook**, który **copy p
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz nową tabelę przestawną programowo w .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-- [Jak zmienić źródło danych tabeli przestawnej przy użyciu Aspose.Cells dla .NET \| Przewodnik analizy danych](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Jak zarządzać kompatybilnością tabeli przestawnej Excel z Aspose.Cells dla .NET \| Przewodnik analizy danych](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Utwórz nową tabelę przestawną programowo w .NET](/cells/pl/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [Jak zmienić źródło danych tabeli przestawnej przy użyciu Aspose.Cells dla .NET \| Przewodnik analizy danych](/cells/pl/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Jak zarządzać kompatybilnością tabeli przestawnej Excel z Aspose.Cells dla .NET \| Przewodnik analizy danych](/cells/pl/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

@@ -207,6 +207,6 @@ Opanowując **konwertowanie zestawu danych do Excela**, **wypełnianie szablonu 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Dodaj komentarz Excel – Jak wypełnić szablon Excel przy użyciu Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Dodaj komentarz Excel – Jak wypełnić szablon Excel przy użyciu Smart Markers in](/cells/pl/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Jak załadować szablon i utworzyć raport Excel z SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-- [Samouczki szablonów Excel i raportowania dla Aspose.Cells Java](/cells/english/java/templates-reporting/)
+- [Samouczki szablonów Excel i raportowania dla Aspose.Cells Java](/cells/pl/java/templates-reporting/)

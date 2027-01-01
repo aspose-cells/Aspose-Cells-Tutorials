@@ -213,6 +213,6 @@ Nyní víte, jak importovat json do Excelu v C# pomocí Aspose.Cells, od načten
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Bez námahy importovat JSON do Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
-- [Importovat JSON data do Excelu pomocí Aspose.Cells Java : Komplexní průvodce](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Efektivně importovat JSON do Excelu pomocí Aspose.Cells pro Java : Komplexní průvodce](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Bez námahy importovat JSON do Excelu pomocí Aspose.Cells pro .NET](/cells/cs/net/import-export/import-json-excel-aspose-cells-net/)
+- [Importovat JSON data do Excelu pomocí Aspose.Cells Java : Komplexní průvodce](/cells/cs/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Efektivně importovat JSON do Excelu pomocí Aspose.Cells pro Java : Komplexní průvodce](/cells/cs/java/import-export/import-json-to-excel-aspose-cells-java/)

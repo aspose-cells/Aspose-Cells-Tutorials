@@ -234,6 +234,6 @@ Kísérletezz ezekkel az ötletekkel, és hamarosan te leszel a csapatod Excel a
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan oszd fel a munkalap ablaktáblákat Excelben az Aspose.Cells .NET segítségével a fejlett adat elemzéshez](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Hogyan hozz létre és formázz Excel munkafüzeteket az Aspose.Cells for .NET használatával (2023-as útmutató)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-- [Excel munkalap bélyegképek generálása az Aspose.Cells for .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [Hogyan oszd fel a munkalap ablaktáblákat Excelben az Aspose.Cells .NET segítségével a fejlett adat elemzéshez](/cells/hu/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Hogyan hozz létre és formázz Excel munkafüzeteket az Aspose.Cells for .NET használatával (2023-as útmutató)](/cells/hu/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [Excel munkalap bélyegképek generálása az Aspose.Cells for .NET használatával | Lépésről‑lépésre útmutató](/cells/hu/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

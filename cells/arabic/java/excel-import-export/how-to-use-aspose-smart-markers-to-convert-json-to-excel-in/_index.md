@@ -254,6 +254,6 @@ license.setLicense("Aspose.Total.Java.lic");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑ب‑خطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة‑بـ‑خطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [إنشاء تقارير Excel ديناميكية باستخدام Aspose.Cells Java والعلامات الذكية](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-- [إتقان Aspose.Cells Java: تنفيذ العلامات الذكية والصيغ لأتمتة Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة‑بـ‑خطوة](/cells/ar/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [إنشاء تقارير Excel ديناميكية باستخدام Aspose.Cells Java والعلامات الذكية](/cells/ar/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [إتقان Aspose.Cells Java: تنفيذ العلامات الذكية والصيغ لأتمتة Excel](/cells/ar/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)

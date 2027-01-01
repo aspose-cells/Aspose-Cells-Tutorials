@@ -188,6 +188,6 @@ Je weet nu **hoe een array uit te breiden** in Excel met Aspose.Cells, dynamisch
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel‑werkmap te maken in C# met een dynamische array‑formule](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
-- [Hoe een array uit te breiden in Excel en een sjabloon te vullen](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-- [Hoe een array uit te breiden in C# met Aspose.Cells – Stapsgewijze gids](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [Hoe een Excel‑werkmap te maken in C# met een dynamische array‑formule](/cells/nl/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
+- [Hoe een array uit te breiden in Excel en een sjabloon te vullen](/cells/nl/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [Hoe een array uit te breiden in C# met Aspose.Cells – Stapsgewijze gids](/cells/nl/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

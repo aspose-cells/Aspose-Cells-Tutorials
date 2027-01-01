@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: C# का उपयोग करके Excel में पंक्तियों को कैसे हटाएँ, तालिका हेडर की सुरक्षा
   करते हुए और फ़ाइल पढ़ते समय हेडर पंक्तियों को छोड़ते हुए, सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

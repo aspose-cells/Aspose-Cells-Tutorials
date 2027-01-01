@@ -214,6 +214,6 @@ namespace ExcelFilterRemoval
 
 Οι παρακάτω εκπαιδευτικές ενότητες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [απόκρυψη βελών φίλτρου excel με C# – Πλήρης Οδηγός](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
-- [Καθαρισμός UI φίλτρου στο Excel με C# – Αφαίρεση κουμπιού AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Πώς να χρησιμοποιήσετε AutoFilter σε αυτοματοποίηση Excel με C# – Πλήρης Οδηγός βήμα‑βήμα](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
+- [απόκρυψη βελών φίλτρου excel με C# – Πλήρης Οδηγός](/cells/el/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
+- [Καθαρισμός UI φίλτρου στο Excel με C# – Αφαίρεση κουμπιού AutoFilter](/cells/el/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Πώς να χρησιμοποιήσετε AutoFilter σε αυτοματοποίηση Excel με C# – Πλήρης Οδηγός βήμα‑βήμα](/cells/el/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)

@@ -285,6 +285,6 @@ Artık **HTML'de yazı tiplerini nasıl gömeceğinizi** **çalışma kitabını
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [HTML'de Yazı Tiplerini Gömme – Tam C# Kılavuzu](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
-- [Excel'i HTML'e Dışa Aktarma – Adım Adım Kılavuz](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [PDF'de Yazı Tiplerini Gömme – Çalışma Kitabını PDF Olarak Kaydetme C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [HTML'de Yazı Tiplerini Gömme – Tam C# Kılavuzu](/cells/tr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
+- [Excel'i HTML'e Dışa Aktarma – Adım Adım Kılavuz](/cells/tr/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [PDF'de Yazı Tiplerini Gömme – Çalışma Kitabını PDF Olarak Kaydetme C#](/cells/tr/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)

@@ -232,6 +232,6 @@ N’hésitez pas à expérimenter, à casser des choses, puis à revenir avec vo
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches alternatives dans vos propres projets.
 
-- [Automatisation Excel avec Aspose.Cells .NET&#58; Maîtriser les classeurs et le calcul des formules](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Automatisation Excel avec Aspose.Cells .NET&#58; Créer un classeur et définir des liens externes](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Automatisation Excel avec Aspose.Cells .NET&#58; Maîtriser les classeurs et le calcul des formules](/cells/fr/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Automatisation Excel avec Aspose.Cells .NET&#58; Créer un classeur et définir des liens externes](/cells/fr/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

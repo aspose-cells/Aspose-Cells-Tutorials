@@ -223,6 +223,6 @@ pdfOptions.ImageQuality = 80; // reduces size while keeping decent quality
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步深入。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PDF/A（综合指南）](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [如何使用 Aspose.Cells for .NET 将 Excel 图表导出为 PDF：分步指南](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 将 Excel 切片器导出为 PDF](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PDF/A（综合指南）](/cells/zh/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 图表导出为 PDF：分步指南](/cells/zh/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 切片器导出为 PDF](/cells/zh/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

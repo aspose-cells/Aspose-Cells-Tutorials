@@ -263,6 +263,6 @@ Ada pertanyaan
 
 Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menerapkan Gaya ke Sel Excel Menggunakan Aspose.Cells untuk Java - Panduan Lengkap](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-- [Menggabungkan Sel & Menerapkan Gaya di Excel menggunakan Aspose.Cells untuk Java - Panduan Lengkap](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
-- [Cara Mengimpor DataTable ke Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah demi Langkah)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Cara Menerapkan Gaya ke Sel Excel Menggunakan Aspose.Cells untuk Java - Panduan Lengkap](/cells/id/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Menggabungkan Sel & Menerapkan Gaya di Excel menggunakan Aspose.Cells untuk Java - Panduan Lengkap](/cells/id/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
+- [Cara Mengimpor DataTable ke Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah demi Langkah)](/cells/id/net/import-export/import-datatable-excel-aspose-cells-net/)

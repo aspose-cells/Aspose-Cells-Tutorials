@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Excel als DOCX mit Aspose.Cells speichern – konvertieren Sie schnell
   eine Excel‑Arbeitsmappe oder ein Diagramm in ein bearbeitbares Word‑Dokument (DOCX)
   mit wenigen Zeilen C#‑Code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -240,6 +240,6 @@ class Program
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Excel-Dateien mit Aspose.Cells für .NET in C# in DOCX konvertiert](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Erstellen und Speichern einer Excel-Arbeitsmappe als PDF in ASP.NET mit Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Wie man eine Excel-Arbeitsmappe als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Wie man Excel-Dateien mit Aspose.Cells für .NET in C# in DOCX konvertiert](/cells/de/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Erstellen und Speichern einer Excel-Arbeitsmappe als PDF in ASP.NET mit Aspose.Cells](/cells/de/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Wie man eine Excel-Arbeitsmappe als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/de/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Crie uma pasta de trabalho Excel em Python e adicione formatação condicional
   para destacar as células de ontem. Aprenda o código completo e por que cada passo
   importa.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -227,6 +227,6 @@ Se você quiser confirmar a formatação sem abrir o Excel, pode inspecionar o e
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Automação Excel: Criar uma Pasta de Trabalho e Adicionar um ListBox Usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Criar Pasta de Trabalho Excel e Adicionar Rótulos com Aspose.Cells para Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [Automação Excel Criar Pasta de Trabalho Adicionar ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Automação Excel: Criar uma Pasta de Trabalho e Adicionar um ListBox Usando Aspose.Cells para .NET](/cells/pt/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Criar Pasta de Trabalho Excel e Adicionar Rótulos com Aspose.Cells para Java](/cells/pt/java/advanced-excel-charts/data-labeling/)
+- [Automação Excel Criar Pasta de Trabalho Adicionar ListBox Aspose Cells](/cells/pt/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

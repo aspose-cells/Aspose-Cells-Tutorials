@@ -229,6 +229,6 @@ Workbook workbook = new Workbook("YOUR_TEMPLATE_PATH/OrderTemplate.xlsx", loadOp
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Mastering Aspose.Cells Java: Implement Smart Markers & Formulas for Excel Automation](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-- [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Mastering Aspose.Cells Java: Implement Smart Markers & Formulas for Excel Automation](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

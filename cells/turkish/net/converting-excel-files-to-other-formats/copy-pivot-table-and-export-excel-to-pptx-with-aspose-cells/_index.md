@@ -189,6 +189,6 @@ Pivot table copied and workbook exported to PPTX successfully.
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [C#'ta Pivot Tabloyu Nasıl Kopyalarsınız – Excel'i PPTX'e Dönüştür, Aralığı Kopyala ve Metin Kutusu Oluştur](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Yeni Excel Çalışma Kitabı Oluştur – Pivot Tabloyu Kopyala ve Çoğalt](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Aspose.Cells for .NET Kullanarak Excel'de Pivot Tablo Oluştur](/cells/english/net/pivot-tables/create-pivot-table/)
+- [C#'ta Pivot Tabloyu Nasıl Kopyalarsınız – Excel'i PPTX'e Dönüştür, Aralığı Kopyala ve Metin Kutusu Oluştur](/cells/tr/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Yeni Excel Çalışma Kitabı Oluştur – Pivot Tabloyu Kopyala ve Çoğalt](/cells/tr/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Aspose.Cells for .NET Kullanarak Excel'de Pivot Tablo Oluştur](/cells/tr/net/pivot-tables/create-pivot-table/)

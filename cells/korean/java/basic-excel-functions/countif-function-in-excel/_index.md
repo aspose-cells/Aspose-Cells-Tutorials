@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-08-16
 description: Aspose.Cells for Java를 사용하여 java로 excel 파일을 만들고 COUNTIF 함수를 활용해 조건에 맞는
   셀을 계산하고 효율적으로 java excel 보고서를 생성하는 방법을 배워보세요.

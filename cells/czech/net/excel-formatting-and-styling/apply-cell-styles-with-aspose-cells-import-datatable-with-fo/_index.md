@@ -266,6 +266,6 @@ Pokud narazíte na problémy, zanechte komentář nebo si prostudujte oficiáln�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Jak nastavit styly písma v Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Jak aplikovat stín textu v Excelu pomocí Aspose.Cells .NET: průvodce krok za krokem](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
+- [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/cs/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Jak nastavit styly písma v Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/cs/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Jak aplikovat stín textu v Excelu pomocí Aspose.Cells .NET: průvodce krok za krokem](/cells/cs/net/formatting/apply-text-shadow-aspose-cells-net/)

@@ -236,6 +236,6 @@ Hãy tự do thử nghiệm với các tên thuộc tính khác nhau, nhiều wo
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Excel Workbook và Thêm Nhãn với Aspose.Cells cho Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [Cách Tạo và Xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn Thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Cách Thêm Worksheet trong Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Tạo Excel Workbook và Thêm Nhãn với Aspose.Cells cho Java](/cells/vi/java/advanced-excel-charts/data-labeling/)
+- [Cách Tạo và Xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn Thao tác Workbook](/cells/vi/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cách Thêm Worksheet trong Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/vi/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)

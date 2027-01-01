@@ -235,6 +235,6 @@ Happy coding!
 
 De följande handledningarna täcker nära besläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Behärska Excel‑filhantering med Aspose.Cells för Java | Arbetsbok‑operationsguide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Hur man implementerar ett namngivet område med arbetsboks‑omfattning i Aspose.Cells Java för förbättrad Excel‑datamanagement](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Kopiera kalkylblad från en arbetsbok till en annan med Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Behärska Excel‑filhantering med Aspose.Cells för Java | Arbetsbok‑operationsguide](/cells/sv/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Hur man implementerar ett namngivet område med arbetsboks‑omfattning i Aspose.Cells Java för förbättrad Excel‑datamanagement](/cells/sv/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Kopiera kalkylblad från en arbetsbok till en annan med Aspose.Cells](/cells/sv/net/worksheet-value-operations/copy-worksheet-between-workbooks/)

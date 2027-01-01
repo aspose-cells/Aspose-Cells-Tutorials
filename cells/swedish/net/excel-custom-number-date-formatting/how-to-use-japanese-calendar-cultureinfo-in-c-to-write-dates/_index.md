@@ -256,6 +256,6 @@ Känn dig fri att experimentera med olika erasträngar, större datamängder, el
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Excel‑arbetsbok med japanska kalenderdatum – Fullständig guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
-- [Tolka japanska era‑datum i Excel – Full guide för C#‑utvecklare](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [Hur man skapar Excel‑arbetsbok och tolkar japanska datum i C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
+- [Skapa Excel‑arbetsbok med japanska kalenderdatum – Fullständig guide](/cells/sv/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
+- [Tolka japanska era‑datum i Excel – Full guide för C#‑utvecklare](/cells/sv/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [Hur man skapar Excel‑arbetsbok och tolkar japanska datum i C#](/cells/sv/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)

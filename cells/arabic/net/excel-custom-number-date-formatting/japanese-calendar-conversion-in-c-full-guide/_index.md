@@ -261,6 +261,6 @@ for (int i = 0; i < worksheet.Cells.MaxDataRow + 1; i++)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إتقان نظام التاريخ 1904 في Excel باستخدام Aspose.Cells Java للعمليات الفعّالة على الخلايا](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [تحويل مراجع خلايا Excel باستخدام Aspose.Cells .NET: دليل شامل](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [إتقان تحويل HTML إلى Excel باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
+- [إتقان نظام التاريخ 1904 في Excel باستخدام Aspose.Cells Java للعمليات الفعّالة على الخلايا](/cells/ar/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [تحويل مراجع خلايا Excel باستخدام Aspose.Cells .NET: دليل شامل](/cells/ar/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [إتقان تحويل HTML إلى Excel باستخدام Aspose.Cells for .NET](/cells/ar/net/workbook-operations/aspose-cells-net-html-layout-conversion/)

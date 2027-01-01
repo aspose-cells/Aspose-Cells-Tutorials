@@ -273,6 +273,6 @@ Experimentujte s vzorem pojmenování, přidejte více markerů a integrujte ten
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Generovat dynamické Excelové reporty pomocí Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Naplnit Excel daty pomocí Aspose.Cells a Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Jak vytvořit a sloučit Excelové sešity pomocí Aspose.Cells pro Java | Kompletní průvodce](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Generovat dynamické Excelové reporty pomocí Aspose.Cells .NET Smart Markers](/cells/cs/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Naplnit Excel daty pomocí Aspose.Cells a Smart Markers](/cells/cs/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Jak vytvořit a sloučit Excelové sešity pomocí Aspose.Cells pro Java | Kompletní průvodce](/cells/cs/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

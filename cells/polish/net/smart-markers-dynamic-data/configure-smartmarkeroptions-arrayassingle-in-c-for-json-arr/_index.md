@@ -224,6 +224,6 @@ Następnie możesz zgłębić:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt Excel z JSON – Kompletny przewodnik Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Utwórz skoroszyt Excel z JSON – Kompletny przewodnik Aspose.Cells](/cells/pl/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Utwórz i skonfiguruj skoroszyt Excel Aspose Cells .NET](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Utwórz i skonfiguruj skoroszyt Excel Aspose Cells .NET](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Utwórz i skonfiguruj skoroszyt Excel Aspose Cells .NET](/cells/pl/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

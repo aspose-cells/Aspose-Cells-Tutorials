@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: Создайте книгу Excel на C# и экспортируйте DataTable в Excel с форматированием
   строк, задайте фон строк и автоматизируйте задачи Excel за считанные минуты.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

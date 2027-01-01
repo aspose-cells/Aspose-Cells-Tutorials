@@ -262,6 +262,6 @@ namespace ExcelToHtmlDemo
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都提供完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for .NET 将 Excel 导出为带网格线的 HTML](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 将 Excel 导出为 HTML 时保留相似的边框样式](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [使用 Aspose.Cells for .NET 将 Excel 工作簿和工作表属性导出为 HTML](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 导出为带网格线的 HTML](/cells/zh/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 导出为 HTML 时保留相似的边框样式](/cells/zh/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [使用 Aspose.Cells for .NET 将 Excel 工作簿和工作表属性导出为 HTML](/cells/zh/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

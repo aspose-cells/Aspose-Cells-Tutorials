@@ -271,6 +271,6 @@ Abaixo está o programa completo, pronto para copiar e colar. Execute‑o como u
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Definir Cor da Fonte em Células do Excel usando Aspose.Cells para .NET](/cells/english/net/formatting/setting-font-color/)
-- [Definir Cor da Fonte no Excel .NET com Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
-- [Definir Larguras de Colunas do Excel em Pixels Usando Aspose.Cells para .NET | Guia Passo a Passo](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Definir Cor da Fonte em Células do Excel usando Aspose.Cells para .NET](/cells/pt/net/formatting/setting-font-color/)
+- [Definir Cor da Fonte no Excel .NET com Aspose.Cells](/cells/pt/net/formatting/set-font-color-net-excel-aspose-cells/)
+- [Definir Larguras de Colunas do Excel em Pixels Usando Aspose.Cells para .NET | Guia Passo a Passo](/cells/pt/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

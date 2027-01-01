@@ -194,5 +194,5 @@ Teraz wiesz, **how to use wrapcols** w C# aby **wrap data in Excel**, jak **calc
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać WRAPCOLS w C# dla tablic Excel i zapisywania skoroszytu](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
-- [Jak utworzyć skoroszyt Excel i podzielić dane przy użyciu WRAPCOLS w C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
+- [Jak używać WRAPCOLS w C# dla tablic Excel i zapisywania skoroszytu](/cells/pl/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
+- [Jak utworzyć skoroszyt Excel i podzielić dane przy użyciu WRAPCOLS w C#](/cells/pl/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)

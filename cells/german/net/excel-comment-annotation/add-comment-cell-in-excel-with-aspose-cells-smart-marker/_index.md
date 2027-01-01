@@ -219,6 +219,6 @@ Viel Spaß beim Coden, und mögen Ihre Tabellen stets so informativ wie schön s
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Bild zu Excel‑Kommentar mit Aspose.Cells für Java hinzufügen: Eine vollständige Anleitung](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Bild zu Excel‑Kommentar Aspose Cells Java hinzufügen](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Bild zu Excel‑Kommentar Aspose Cells Java hinzufügen](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Bild zu Excel‑Kommentar mit Aspose.Cells für Java hinzufügen: Eine vollständige Anleitung](/cells/de/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Bild zu Excel‑Kommentar Aspose Cells Java hinzufügen](/cells/de/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Bild zu Excel‑Kommentar Aspose Cells Java hinzufügen](/cells/de/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

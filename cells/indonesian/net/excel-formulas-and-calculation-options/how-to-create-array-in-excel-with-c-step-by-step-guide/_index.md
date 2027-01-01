@@ -217,6 +217,6 @@ Silakan bereksperimen, mengubah formula, atau mengintegrasikan potongan kode ini
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Cara Membuat Named Ranges yang Bersifat Workbook Scoped di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Cara Membuat dan Menata Named Ranges di Excel Menggunakan Aspose.Cells .NET | Panduan Langkah demi Langkah](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-- [Cara Membuat dan Menggunakan Union Ranges di Excel dengan Aspose.Cells .NET (Panduan C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Cara Membuat Named Ranges yang Bersifat Workbook Scoped di Excel Menggunakan Aspose.Cells .NET](/cells/id/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Cara Membuat dan Menata Named Ranges di Excel Menggunakan Aspose.Cells .NET | Panduan Langkah demi Langkah](/cells/id/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Cara Membuat dan Menggunakan Union Ranges di Excel dengan Aspose.Cells .NET (Panduan C#)](/cells/id/net/range-management/excel-union-range-aspose-cells-net/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "برنامج تعليمي لبرمجة Aspose.Cells Net"
 "title": "إتقان Aspose.Cells .NET وإزالة الأوراق ومعالجة التدفقات"

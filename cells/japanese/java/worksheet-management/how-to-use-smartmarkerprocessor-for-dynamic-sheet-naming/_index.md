@@ -220,6 +220,6 @@ processor.setDetailSheetNewName("Report_{0}_{1}");
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java で Aspose.Cells を使用した Excel スライサー自動化の方法](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-- [Java で Aspose を使用して Excel ハイパーリンクを管理する方法](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
-- [Aspose.Cells を使用した Java での Excel から PDF への変換：ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Java で Aspose.Cells を使用した Excel スライサー自動化の方法](/cells/ja/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [Java で Aspose を使用して Excel ハイパーリンクを管理する方法](/cells/ja/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
+- [Aspose.Cells を使用した Java での Excel から PDF への変換：ステップバイステップガイド](/cells/ja/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

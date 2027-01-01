@@ -215,6 +215,6 @@ columnStyles[1] = euroStyle;   // replace the built‑in currency style
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [apply number format excel – 列の書式設定ステップバイステップガイド](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
-- [Excel ワークブック作成 C# – 通貨書式を適用し DataTable をインポート](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [C# で Excel の日付書式を設定 – 完全インポート書式ガイド](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
+- [apply number format excel – 列の書式設定ステップバイステップガイド](/cells/ja/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
+- [Excel ワークブック作成 C# – 通貨書式を適用し DataTable をインポート](/cells/ja/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [C# で Excel の日付書式を設定 – 完全インポート書式ガイド](/cells/ja/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)

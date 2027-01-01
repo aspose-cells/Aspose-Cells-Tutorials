@@ -249,6 +249,6 @@ public class NewFunctionsDemo {
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать и сохранить Excel‑книгу как SVG с помощью Aspose.Cells для Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Как создать и экспортировать Excel в HTML с использованием Aspose.Cells Java | Руководство по операциям с книгами](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Сохранить Excel‑файл Java с Aspose.Cells — Мастерство автоматизации книг](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Как создать и сохранить Excel‑книгу как SVG с помощью Aspose.Cells для Java](/cells/ru/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Как создать и экспортировать Excel в HTML с использованием Aspose.Cells Java | Руководство по операциям с книгами](/cells/ru/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Сохранить Excel‑файл Java с Aspose.Cells — Мастерство автоматизации книг](/cells/ru/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

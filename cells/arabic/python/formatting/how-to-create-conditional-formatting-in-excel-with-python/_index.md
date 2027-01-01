@@ -200,6 +200,6 @@ print(f"Workbook saved to {output_path}")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [إنشاء دفتر عمل Excel Python تنسيق شرطي للتاريخ](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
-- [كيفية تطبيق تنسيق شرطي لفترة زمنية في Excel باستخدام Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [إنشاء دفتر عمل Excel Python – دليل كامل للتنسيق الشرطي والتصميم](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- [إنشاء دفتر عمل Excel Python تنسيق شرطي للتاريخ](/cells/ar/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
+- [كيفية تطبيق تنسيق شرطي لفترة زمنية في Excel باستخدام Python](/cells/ar/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
+- إنشاء دفتر عمل Excel Python – دليل كامل للتنسيق الشرطي والتصميم

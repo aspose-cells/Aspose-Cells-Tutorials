@@ -256,6 +256,6 @@ Siap melangkah ke tahap berikutnya? Coba tambahkan penyortiran kolom, renderer s
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Impor Data JSON ke Excel Menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Muat CSV & Ekspor ke JSON Menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-- [Ekspor Data Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap untuk Ekspor Data Tanpa Hambatan](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
+- [Impor Data JSON ke Excel Menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/id/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Muat CSV & Ekspor ke JSON Menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/id/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Ekspor Data Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap untuk Ekspor Data Tanpa Hambatan](/cells/id/net/import-export/export-excel-data-aspose-cells-net-guide/)

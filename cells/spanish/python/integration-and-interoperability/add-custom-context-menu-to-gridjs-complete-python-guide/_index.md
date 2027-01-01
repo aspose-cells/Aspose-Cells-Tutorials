@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Agregar menú contextual personalizado en GridJs y aprender cómo cargar
   un libro de Excel, actualizar el valor de una celda, habilitar la corrección ortográfica
   y registrar un comando personalizado.
-draft: false
 keywords:
 - add custom context menu
 - update cell value
@@ -215,6 +215,6 @@ A continuación tienes un script único que puedes colocar en una ruta Flask o e
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Agregar propiedades de tipo de contenido personalizado a libros de Excel usando Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Agregar partes XML personalizadas con ID al libro de trabajo](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
+- [Agregar propiedades de tipo de contenido personalizado a libros de Excel usando Aspose.Cells Java](/cells/es/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Agregar partes XML personalizadas con ID al libro de trabajo](/cells/es/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java filtros de carga personalizados para exportar Excel](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

@@ -220,6 +220,6 @@ class Program
 
 ## دروس ذات صلة
 
-- [تحويل Excel إلى HTML في Java باستخدام Aspose.Cells: دليل خطوة بخطوة](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [تصدير Excel إلى HTML باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [تحويل Excel إلى HTML مع تلميحات الأدوات باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [تحويل Excel إلى HTML في Java باستخدام Aspose.Cells: دليل خطوة بخطوة](/cells/ar/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [تصدير Excel إلى HTML باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/ar/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [تحويل Excel إلى HTML مع تلميحات الأدوات باستخدام Aspose.Cells Java: دليل شامل](/cells/ar/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

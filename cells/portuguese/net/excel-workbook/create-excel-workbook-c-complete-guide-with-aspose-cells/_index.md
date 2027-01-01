@@ -245,6 +245,6 @@ Sinta‑se à vontade para experimentar e não hesite em deixar um comentário s
 
 ## O que Você Deve Aprender a Seguir?
 
-- [Exibir Fórmulas no Excel Usando Aspose.Cells .NET: Um Guia Abrangente para Gerenciamento Eficiente de Pastas de Trabalho](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
-- [Como Criar Intervalos Nomeados com Escopo de Pasta de Trabalho no Excel Usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Automação de Excel com Aspose.Cells .NET: Criar Pasta de Trabalho e Definir Links Externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Exibir Fórmulas no Excel Usando Aspose.Cells .NET: Um Guia Abrangente para Gerenciamento Eficiente de Pastas de Trabalho](/cells/pt/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
+- [Como Criar Intervalos Nomeados com Escopo de Pasta de Trabalho no Excel Usando Aspose.Cells .NET](/cells/pt/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Automação de Excel com Aspose.Cells .NET: Criar Pasta de Trabalho e Definir Links Externos](/cells/pt/net/automation-batch-processing/excel-automation-aspose-cells-net/)

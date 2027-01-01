@@ -277,6 +277,6 @@ Pronto para o próximo nível? Experimente alimentar uma coleção de dados real
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Usar Aspose Cells – Tutoriais do Motor Excel para Java](/cells/english/java/calculation-engine/)
-- [Como Salvar Pasta de Trabalho Excel em Java Usando Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Como Carregar e Salvar Excel como CSV Usando Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Como Usar Aspose Cells – Tutoriais do Motor Excel para Java](/cells/pt/java/calculation-engine/)
+- [Como Salvar Pasta de Trabalho Excel em Java Usando Aspose.Cells](/cells/pt/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Como Carregar e Salvar Excel como CSV Usando Aspose.Cells para Java: Um Guia Abrangente](/cells/pt/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

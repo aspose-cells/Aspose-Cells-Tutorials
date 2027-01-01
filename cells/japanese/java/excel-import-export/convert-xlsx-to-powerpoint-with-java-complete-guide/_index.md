@@ -305,6 +305,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [JavaでAspose.Cellsを使用してExcelをPDFに変換する方法：ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [JavaでAspose.Cellsを使用してExcelをXPS形式に変換する方法：ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [JavaでAspose.Cellsを使用してExcelをHTMLに変換する方法：ステップバイステップガイド](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [JavaでAspose.Cellsを使用してExcelをPDFに変換する方法：ステップバイステップガイド](/cells/ja/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [JavaでAspose.Cellsを使用してExcelをXPS形式に変換する方法：ステップバイステップガイド](/cells/ja/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [JavaでAspose.Cellsを使用してExcelをHTMLに変換する方法：ステップバイステップガイド](/cells/ja/java/workbook-operations/excel-to-html-aspose-cells-java/)

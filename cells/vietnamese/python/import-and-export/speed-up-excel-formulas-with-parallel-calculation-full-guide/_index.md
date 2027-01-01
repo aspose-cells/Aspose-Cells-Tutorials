@@ -241,6 +241,6 @@ Có câu hỏi hoặc muốn chia sẻ câu chuyện tăng tốc của bạn? Đ
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm ví dụ mã hoàn chỉnh với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Excel Formulas and Calculation Options](/cells/english/net/excel-formulas-and-calculation-options/)
-- [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
-- [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
+- [Excel Formulas and Calculation Options](/cells/vi/net/excel-formulas-and-calculation-options/)
+- [Excel Formulas And Calculation Options](/cells/vi/net/excel-formulas-and-calculation-options/)
+- [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/vi/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)

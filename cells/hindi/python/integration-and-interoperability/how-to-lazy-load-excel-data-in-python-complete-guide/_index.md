@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Python में GridJs का उपयोग करके Excel डेटा को लेज़ी लोड कैसे करें। सीखें
   कि वर्कशीट को कैसे बाइंड करें, कॉलम को सीमित करें, और कुशल डेटा हैंडलिंग के लिए
   कॉन्फ़िग प्राप्त करें।
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

@@ -248,6 +248,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίησή σας.
 
-- [Set Column Background in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
-- [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
-- [Create Workbook C# – Import DataTable to Excel with Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
+- [Set Column Background in Excel with C# – Complete Guide](/cells/el/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
+- [Add background color excel – Alternating Row Styles in C#](/cells/el/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
+- [Create Workbook C# – Import DataTable to Excel with Styles](/cells/el/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)

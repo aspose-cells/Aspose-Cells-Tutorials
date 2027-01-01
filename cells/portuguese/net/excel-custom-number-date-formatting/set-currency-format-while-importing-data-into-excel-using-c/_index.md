@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: Defina o formato de moeda no Excel com C# – aprenda como definir o formato
   numérico e o estilo das colunas do Excel durante a importação de uma planilha.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -213,6 +213,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar arquivo Excel c# – estilizar células e definir formato de moeda](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
-- [Como formatar colunas do Excel em C# – Guia completo](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
-- [Criar Workbook Excel C# – Aplicar formato de moeda e importar DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Criar arquivo Excel c# – estilizar células e definir formato de moeda](/cells/pt/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
+- [Como formatar colunas do Excel em C# – Guia completo](/cells/pt/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
+- [Criar Workbook Excel C# – Aplicar formato de moeda e importar DataTable](/cells/pt/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)

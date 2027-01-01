@@ -220,6 +220,6 @@ class ExcelToCsvDemo
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [บันทึกเวิร์กบุ๊กเป็น CSV ใน C# – ส่งออก Excel เป็น CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [แปลง Excel เป็น CSV ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [แปลง CSV เป็น Excel ด้วย Aspose.Cells สำหรับ Java – คู่มือการทำงานกับ Workbook & Cell](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
+- [บันทึกเวิร์กบุ๊กเป็น CSV ใน C# – ส่งออก Excel เป็น CSV](/cells/th/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [แปลง Excel เป็น CSV ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์](/cells/th/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [แปลง CSV เป็น Excel ด้วย Aspose.Cells สำหรับ Java – คู่มือการทำงานกับ Workbook & Cell](/cells/th/java/cell-operations/aspose-cells-java-workbook-cell-operations/)

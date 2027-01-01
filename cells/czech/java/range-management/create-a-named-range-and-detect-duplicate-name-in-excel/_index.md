@@ -214,5 +214,5 @@ Nyní víte, jak **vytvořit pojmenovaný rozsah**, **přidat pojmenovaný rozsa
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
 - [Vytvořit stylovaný pojmenovaný rozsah Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Vytvořit stylovaný pojmenovaný rozsah Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Vytvořit stylovaný pojmenovaný rozsah Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Vytvořit stylovaný pojmenovaný rozsah Excel Aspose Cells Java](/cells/cs/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Vytvořit stylovaný pojmenovaný rozsah Excel Aspose Cells Java](/cells/cs/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)

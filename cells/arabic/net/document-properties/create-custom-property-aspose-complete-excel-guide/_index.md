@@ -187,6 +187,6 @@ After reload – ReportId: 12345
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إدارة الخصائص المخصصة لدفتر عمل Excel باستخدام Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [حفظ Excel كملف نصي بفاصل مخصص باستخدام Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [إدارة الخصائص المخصصة لدفتر عمل Excel باستخدام Aspose.Cells .NET](/cells/ar/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [حفظ Excel كملف نصي بفاصل مخصص باستخدام Aspose.Cells](/cells/ar/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [إدارة خصائص دفتر عمل Excel Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)

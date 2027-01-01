@@ -226,6 +226,6 @@ Export finished. HTML saved to: C:\Exports\frozen.html
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトでの代替実装アプローチを探求するのに役立ちます。
 
-- [C# で Excel を HTML にエクスポート – 凍結ペインを保持する方法](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Aspose.Cells for .NET を使用してグリッドライン付きで Excel を HTML にエクスポートする方法](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel の HTML へのエクスポート：完全ガイド](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [C# で Excel を HTML にエクスポート – 凍結ペインを保持する方法](/cells/ja/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Aspose.Cells for .NET を使用してグリッドライン付きで Excel を HTML にエクスポートする方法](/cells/ja/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel の HTML へのエクスポート：完全ガイド](/cells/ja/net/workbook-operations/export-excel-to-html-aspose-cells-net/)

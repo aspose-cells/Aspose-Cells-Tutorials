@@ -228,6 +228,6 @@ Abra o arquivo gerado no Excel – as células `I19:K20` mostrarão um fundo ros
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Pasta de Trabalho Excel Python – Guia Completo](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [Criar Pasta de Trabalho Excel Python – Guia Completo Passo a Passo](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Criar Pasta de Trabalho Excel Python – Guia Completo com Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [Criar Pasta de Trabalho Excel Python – Guia Completo](/cells/pt/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [Criar Pasta de Trabalho Excel Python – Guia Completo Passo a Passo](/cells/pt/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- Criar Pasta de Trabalho Excel Python – Guia Completo com Lambda

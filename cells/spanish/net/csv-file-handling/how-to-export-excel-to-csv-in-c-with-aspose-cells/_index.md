@@ -244,6 +244,6 @@ Siéntete libre de experimentar con rangos más grandes, diferentes delimitadore
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Exportar Excel a CSV con filas en blanco usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Guardar Excel como CSV en C# – Guía completa para exportar Xlsx a CSV](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
-- [Convertir Excel a CSV usando Aspose.Cells .NET: Guía completa](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Exportar Excel a CSV con filas en blanco usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Guardar Excel como CSV en C# – Guía completa para exportar Xlsx a CSV](/cells/es/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
+- [Convertir Excel a CSV usando Aspose.Cells .NET: Guía completa](/cells/es/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

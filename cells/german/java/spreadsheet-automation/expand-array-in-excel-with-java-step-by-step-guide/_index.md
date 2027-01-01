@@ -275,6 +275,6 @@ Haben Sie Fragen oder möchten Sie einen coolen Anwendungsfall teilen? Hinterlas
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Zeilen in Excel‑Arbeitsmappen mit Aspose.Cells für Java einfügt](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [Wie man eine Spalte in Excel mit Aspose.Cells für Java einfügt – Ein umfassender Leitfaden](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-- [Wie man Zellbereiche in Excel mit Aspose.Cells für Java auswählt (2023 Leitfaden)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Wie man Zeilen in Excel‑Arbeitsmappen mit Aspose.Cells für Java einfügt](/cells/de/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Wie man eine Spalte in Excel mit Aspose.Cells für Java einfügt – Ein umfassender Leitfaden](/cells/de/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [Wie man Zellbereiche in Excel mit Aspose.Cells für Java auswählt (2023 Leitfaden)](/cells/de/java/range-management/aspose-cells-java-select-cell-ranges-excel/)

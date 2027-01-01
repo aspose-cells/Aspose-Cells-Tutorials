@@ -204,6 +204,6 @@ class DataFactory {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells Java のマスタリング: スマートマーカーと数式を使用した Excel 自動化の実装](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-- [Aspose.Cells for Java を使用した Excel スマートマーカーの自動化方法](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Aspose.Cells Java とスマートマーカーを使用した動的 Excel レポートの作成](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Aspose.Cells Java のマスタリング: スマートマーカーと数式を使用した Excel 自動化の実装](/cells/ja/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Aspose.Cells for Java を使用した Excel スマートマーカーの自動化方法](/cells/ja/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Aspose.Cells Java とスマートマーカーを使用した動的 Excel レポートの作成](/cells/ja/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)

@@ -275,6 +275,6 @@ public class ExpandArrayDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [Πώς να Εισάγετε Γραμμές σε Excel Workbooks Χρησιμοποιώντας Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [Πώς να Εισάγετε Στήλη σε Excel Χρησιμοποιώντας Aspose.Cells for Java - Ένας Πλήρης Οδηγός](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-- [Πώς να Επιλέξετε Περιοχές Κελιών σε Excel Χρησιμοποιώντας Aspose.Cells for Java (Οδηγός 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Πώς να Εισάγετε Γραμμές σε Excel Workbooks Χρησιμοποιώντας Aspose.Cells for Java](/cells/el/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Πώς να Εισάγετε Στήλη σε Excel Χρησιμοποιώντας Aspose.Cells for Java - Ένας Πλήρης Οδηγός](/cells/el/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [Πώς να Επιλέξετε Περιοχές Κελιών σε Excel Χρησιμοποιώντας Aspose.Cells for Java (Οδηγός 2023)](/cells/el/java/range-management/aspose-cells-java-select-cell-ranges-excel/)

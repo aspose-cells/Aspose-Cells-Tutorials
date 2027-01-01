@@ -249,6 +249,6 @@ Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar oder prüfen Sie
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
-- [Wie man DataTable in Excel mit Aspose.Cells für .NET importiert (Schritt‑für‑Schritt‑Anleitung)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Wie man Schriftarten in Excel mit Aspose.Cells für .NET festlegt (Schritt‑für‑Schritt‑Anleitung)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Wie man Textschatten in Excel mit Aspose.Cells .NET anwendet: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
+- [Wie man DataTable in Excel mit Aspose.Cells für .NET importiert (Schritt‑für‑Schritt‑Anleitung)](/cells/de/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Wie man Schriftarten in Excel mit Aspose.Cells für .NET festlegt (Schritt‑für‑Schritt‑Anleitung)](/cells/de/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Wie man Textschatten in Excel mit Aspose.Cells .NET anwendet: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/formatting/apply-text-shadow-aspose-cells-net/)

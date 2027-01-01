@@ -289,6 +289,6 @@ Added custom title slide and saved final_output.pptx
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells for .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [แปลง Excel เป็น PowerPoint ด้วย Aspose Cells .NET](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [แปลง Excel เป็น PowerPoint ด้วย Aspose Cells .NET](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells for .NET: คู่มือฉบับสมบูรณ์](/cells/th/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [แปลง Excel เป็น PowerPoint ด้วย Aspose Cells .NET](/cells/th/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [แปลง Excel เป็น PowerPoint ด้วย Aspose Cells .NET](/cells/th/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

@@ -260,6 +260,6 @@ Punya file Excel yang rumit dan sulit diatasi? Tinggalkan komentar di bawah, dan
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Mengonversi Excel ke HTML Menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Mengonversi Excel ke HTML dengan Tooltip Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Mengekspor Komentar saat Menyimpan File Excel ke HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
+- [Mengonversi Excel ke HTML Menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah](/cells/id/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Mengonversi Excel ke HTML dengan Tooltip Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/id/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Mengekspor Komentar saat Menyimpan File Excel ke HTML](/cells/id/net/saving-and-exporting-excel-files-with-options/exporting-comments/)

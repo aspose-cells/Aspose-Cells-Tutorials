@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Tanulja meg, hogyan készítsen Docker képet és futtasson Docker konténert
   a megfelelő porttérképezéssel. Tartalmazza a docker run porttérképezést és a port
   exponálását a Dockerben.
-draft: false
 keywords:
 - build docker image
 - run docker container
@@ -277,6 +277,6 @@ Boldog konténerelést
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Mesteri képrenderelés Excelben az Aspose.Cells for .NET használatával: Átfogó útmutató](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
-- [Hogyan adjunk képet egy diagramhoz az Aspose.Cells for .NET segítségével: Lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [Hogyan adjunk képhivatkozásokat .NET munkafüzetekhez az Aspose.Cells használatával a fokozott interaktivitásért](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
+- [Mesteri képrenderelés Excelben az Aspose.Cells for .NET használatával: Átfogó útmutató](/cells/hu/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
+- [Hogyan adjunk képet egy diagramhoz az Aspose.Cells for .NET segítségével: Lépésről‑lépésre útmutató](/cells/hu/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [Hogyan adjunk képhivatkozásokat .NET munkafüzetekhez az Aspose.Cells használatával a fokozott interaktivitásért](/cells/hu/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)

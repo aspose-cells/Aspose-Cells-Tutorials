@@ -230,6 +230,6 @@ Sorularınız veya paylaşmak istediğiniz ilginç bir kullanım senaryonuz var 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java için Aspose.Cells ile Excel Yorumuna Resim Ekleme: Tam Kılavuz](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Java ve Aspose.Cells Kullanarak Excel'de Resme İmza Satırı Ekleme](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
-- [Java için Aspose.Cells ile Excel'e HTML Zengin Metin Ekleme: Tam Kılavuz](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
+- [Java için Aspose.Cells ile Excel Yorumuna Resim Ekleme: Tam Kılavuz](/cells/tr/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Java ve Aspose.Cells Kullanarak Excel'de Resme İmza Satırı Ekleme](/cells/tr/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
+- [Java için Aspose.Cells ile Excel'e HTML Zengin Metin Ekleme: Tam Kılavuz](/cells/tr/java/formatting/add-html-rich-text-excel-aspose-cells-java/)

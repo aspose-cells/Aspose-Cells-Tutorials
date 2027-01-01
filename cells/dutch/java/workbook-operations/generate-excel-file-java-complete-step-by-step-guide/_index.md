@@ -249,6 +249,6 @@ Probeer het, pas de formules aan, en zie hoe snel je Excel‑gerichte workflows 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel‑werkboek maken en opslaan als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Hoe Excel maken en exporteren naar HTML met Aspose.Cells Java \| Werkboekbewerkingen gids](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Excel‑bestand opslaan in Java met Aspose.Cells – Werkboekautomatisering beheersen](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Hoe een Excel‑werkboek maken en opslaan als SVG met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Hoe Excel maken en exporteren naar HTML met Aspose.Cells Java \| Werkboekbewerkingen gids](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Excel‑bestand opslaan in Java met Aspose.Cells – Werkboekautomatisering beheersen](/cells/nl/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

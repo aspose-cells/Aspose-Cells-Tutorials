@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Apprenez à servir Excel dans une application web avec Flask. Ce guide
   montre comment charger un classeur Excel et afficher Excel sur le web avec GridJs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -265,5 +265,5 @@ Bon codage, et profitez de la transformation de fichiers Excel statiques en tabl
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment charger et modifier des fichiers Excel avec Aspose.Cells pour .NET : guide complet](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-- [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Comment charger et modifier des fichiers Excel avec Aspose.Cells pour .NET : guide complet](/cells/fr/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/fr/java/workbook-operations/aspose-cells-java-excel-html-export/)

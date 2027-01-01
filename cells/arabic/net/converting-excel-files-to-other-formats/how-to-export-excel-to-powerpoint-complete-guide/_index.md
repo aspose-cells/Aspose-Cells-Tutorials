@@ -212,6 +212,6 @@ File saved as PowerPoint: C:\Data\output.pptx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل Excel إلى PowerPoint باستخدام Aspose.Cells for .NET: دليل شامل](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [كيفية إضافة والوصول إلى مربعات النص في Excel باستخدام Aspose.Cells .NET | دليل خطوة بخطوة](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [كيفية تصدير ملفات Excel في .NET باستخدام Aspose.Cells: دليل شامل](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [كيفية تحويل Excel إلى PowerPoint باستخدام Aspose.Cells for .NET: دليل شامل](/cells/ar/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [كيفية إضافة والوصول إلى مربعات النص في Excel باستخدام Aspose.Cells .NET | دليل خطوة بخطوة](/cells/ar/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [كيفية تصدير ملفات Excel في .NET باستخدام Aspose.Cells: دليل شامل](/cells/ar/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)

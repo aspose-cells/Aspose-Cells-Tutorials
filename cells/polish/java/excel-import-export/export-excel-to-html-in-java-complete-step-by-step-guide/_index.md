@@ -281,6 +281,6 @@ Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Eksportowanie Excela do HTML zachowując style krawędzi przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [Eksportowanie Excela do HTML przy użyciu IStreamProvider i Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-- [Jak eksportować dane Excela do HTML5 przy użyciu Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Eksportowanie Excela do HTML zachowując style krawędzi przy użyciu Aspose.Cells for Java](/cells/pl/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Eksportowanie Excela do HTML przy użyciu IStreamProvider i Aspose.Cells for Java: Kompletny przewodnik](/cells/pl/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
+- [Jak eksportować dane Excela do HTML5 przy użyciu Aspose.Cells Java](/cells/pl/java/import-export/aspose-cells-java-export-excel-html5/)

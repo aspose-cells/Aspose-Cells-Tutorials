@@ -167,6 +167,6 @@ Fühlen Sie sich frei zu experimentieren – tauschen Sie die Quell‑Arbeitsmap
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel in SVG konvertieren mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
-- [Wie man Schriftarten aus Excel‑Dateien mit Aspose.Cells für .NET extrahiert](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Wie man Schriftstil in Excel mit Aspose.Cells für .NET festlegt (Schritt‑für‑Schritt‑Anleitung)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Excel in SVG konvertieren mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
+- [Wie man Schriftarten aus Excel‑Dateien mit Aspose.Cells für .NET extrahiert](/cells/de/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Wie man Schriftstil in Excel mit Aspose.Cells für .NET festlegt (Schritt‑für‑Schritt‑Anleitung)](/cells/de/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

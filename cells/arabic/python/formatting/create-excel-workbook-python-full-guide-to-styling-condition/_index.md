@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: إنشاء مصنف إكسل باستخدام بايثون مع كود لتعيين لون خلفية الخلية، وتعيين
   نمط الخلية برمجيًا، وإضافة تنسيق شرطي بايثون لتسليط الضوء على تاريخ اليوم.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -341,6 +341,6 @@ class ConditionalFormatting:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [أتمتة Excel باستخدام Aspose.Cells .NET: إنشاء مصنف وتعيين روابط خارجية](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [إتقان تنسيق خلايا Excel وإدارة المصنفات باستخدام Aspose.Cells لـ .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [أتمتة Excel باستخدام Aspose.Cells .NET: إنشاء مصنف وتعيين روابط خارجية](/cells/ar/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [إتقان تنسيق خلايا Excel وإدارة المصنفات باستخدام Aspose.Cells لـ .NET](/cells/ar/net/formatting/excel-formatting-aspose-cells-net/)
+- [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/ar/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

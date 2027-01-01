@@ -186,6 +186,6 @@ A partir de aquí puedes explorar temas relacionados como **manipulación de gr�
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear y configurar cuadros de texto en Excel usando Aspose.Cells Java para una presentación de datos mejorada](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Cómo exportar gráficos de Excel como SVG usando Aspose.Cells Java para gráficos vectoriales escalables](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Cómo exportar una hoja de cálculo de Excel a PNG usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Cómo crear y configurar cuadros de texto en Excel usando Aspose.Cells Java para una presentación de datos mejorada](/cells/es/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Cómo exportar gráficos de Excel como SVG usando Aspose.Cells Java para gráficos vectoriales escalables](/cells/es/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Cómo exportar una hoja de cálculo de Excel a PNG usando Aspose.Cells Java](/cells/es/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

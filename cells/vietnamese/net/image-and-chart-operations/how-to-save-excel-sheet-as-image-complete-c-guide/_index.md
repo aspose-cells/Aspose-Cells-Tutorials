@@ -286,6 +286,6 @@ class Program
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo Biểu Đồ Excel với Đường Xu hướng và Xuất ra Hình ảnh bằng Aspose.Cells cho Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Xuất Workbook Excel thành Ảnh bằng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Xuất Workbook Excel thành Ảnh bằng Aspose Cells cho Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Cách Tạo Biểu Đồ Excel với Đường Xu hướng và Xuất ra Hình ảnh bằng Aspose.Cells cho Java](/cells/vi/java/advanced-excel-charts/trendline-analysis/)
+- [Xuất Workbook Excel thành Ảnh bằng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/vi/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Xuất Workbook Excel thành Ảnh bằng Aspose Cells cho Java](/cells/vi/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

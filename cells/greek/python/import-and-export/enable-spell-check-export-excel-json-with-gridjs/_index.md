@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Ενεργοποιήστε τον ορθογραφικό έλεγχο κατά την εξαγωγή JSON από το Excel
   χρησιμοποιώντας το GridJs. Μάθετε πώς να μετατρέπετε xlsx σε JSON, να ρυθμίζετε
   τη lazy loading και να φορτώνετε αποδοτικά το βιβλίο εργασίας Excel.
-draft: false
 keywords:
 - enable spell check
 - export excel json
@@ -263,6 +263,6 @@ python export_gridjs.py
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Εξαγωγή Excel σε JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
-- [Εισαγωγή Δεδομένων JSON στο Excel Χρησιμοποιώντας Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Πώς να Φιλτράρετε Αποτελεσματικά Δεδομένα Κατά τη Φόρτωση Βιβλίων Excel Χρησιμοποιώντας Aspose.Cells σε Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Εξαγωγή Excel σε JSON](/cells/el/java/excel-import-export/export-excel-to-json/)
+- [Εισαγωγή Δεδομένων JSON στο Excel Χρησιμοποιώντας Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/el/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Πώς να Φιλτράρετε Αποτελεσματικά Δεδομένα Κατά τη Φόρτωση Βιβλίων Excel Χρησιμοποιώντας Aspose.Cells σε Java](/cells/el/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

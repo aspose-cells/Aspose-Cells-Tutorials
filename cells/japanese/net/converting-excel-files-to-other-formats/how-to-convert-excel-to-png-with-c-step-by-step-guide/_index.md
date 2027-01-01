@@ -235,6 +235,6 @@ C# を使用して **convert Excel to PNG** する信頼できる方法が手に
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells Java を使用して Excel ワークシートを PNG にエクスポートする方法](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Aspose.Cells を使用して Java で Excel を PNG、TIFF、PDF に変換する](/cells/english/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
-- [Aspose.Cells Java のマスタリング：カスタム ストリーム プロバイダーで Excel を PNG に変換する](/cells/english/java/advanced-features/aspose-cells-java-custom-stream-provider/)
+- [Aspose.Cells Java を使用して Excel ワークシートを PNG にエクスポートする方法](/cells/ja/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Aspose.Cells を使用して Java で Excel を PNG、TIFF、PDF に変換する](/cells/ja/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
+- [Aspose.Cells Java のマスタリング：カスタム ストリーム プロバイダーで Excel を PNG に変換する](/cells/ja/java/advanced-features/aspose-cells-java-custom-stream-provider/)

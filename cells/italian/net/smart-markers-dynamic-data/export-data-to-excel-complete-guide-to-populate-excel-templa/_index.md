@@ -203,6 +203,6 @@ Hai un trucco da condividere? Lascia un commento qui sotto, e buona programmazio
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci alternativi nei tuoi progetti.
 
-- [Popolare Excel con dati usando Aspose.Cells e Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Automatizzare cartelle di lavoro Excel con Aspose.Cells .NET: Utilizzare Smart Markers per un'elaborazione dati efficiente](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Masterizzare gli Smart Markers di Aspose.Cells .NET per l'integrazione dati in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Popolare Excel con dati usando Aspose.Cells e Smart Markers](/cells/it/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Automatizzare cartelle di lavoro Excel con Aspose.Cells .NET: Utilizzare Smart Markers per un'elaborazione dati efficiente](/cells/it/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Masterizzare gli Smart Markers di Aspose.Cells .NET per l'integrazione dati in Excel](/cells/it/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

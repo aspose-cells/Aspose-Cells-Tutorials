@@ -239,6 +239,6 @@ Selamat coding, dan semoga spreadsheet Anda selalu terlihat persis seperti yang 
 
 ## Tutorial Terkait
 
-- [Mengonversi Excel ke HTML di Java Menggunakan Aspose.Cells: Panduan Langkah‑ demi‑Langkah](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Mengekspor Excel ke HTML menggunakan Aspose.Cells Java: Panduan Langkah‑ demi‑Langkah](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Mengonversi Excel ke HTML dengan Tooltip Menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Mengonversi Excel ke HTML di Java Menggunakan Aspose.Cells: Panduan Langkah‑ demi‑Langkah](/cells/id/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Mengekspor Excel ke HTML menggunakan Aspose.Cells Java: Panduan Langkah‑ demi‑Langkah](/cells/id/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Mengonversi Excel ke HTML dengan Tooltip Menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/id/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

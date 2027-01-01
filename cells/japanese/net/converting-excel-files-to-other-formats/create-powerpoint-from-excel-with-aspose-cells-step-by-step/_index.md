@@ -205,6 +205,6 @@ Aspose.Cells for .NET を使って **Excel から PowerPoint を作成** する�
 
 以下のチュートリアルは、本ガイドで示した手法を基に、さらに関連するトピックを深く掘り下げたものです。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれています。
 
-- [Excel を PowerPoint に変換 (Aspose Cells .NET)](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Excel を PowerPoint に変換 (Aspose Cells .NET)](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Excel を PowerPoint に変換 (Aspose Cells .NET)]( /cells/spanish/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Excel を PowerPoint に変換 (Aspose Cells .NET)](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Excel を PowerPoint に変換 (Aspose Cells .NET)](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Excel を PowerPoint に変換 (Aspose Cells .NET)](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

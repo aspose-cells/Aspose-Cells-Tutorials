@@ -275,6 +275,6 @@ Az **export data to Excel** egy újrahasználható sablonnal való elsajátítá
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Adatok exportálása Excelbe: Sablon feltöltése tömbből C#‑ban](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Adatok exportálása Excelbe – Teljes útmutató az Excel sablon feltöltéséhez Smart Markerekkel](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
-- [Hogyan töltsünk be sablont és hozzunk létre Excel jelentést SmartMarkerrel](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
+- [Adatok exportálása Excelbe: Sablon feltöltése tömbből C#‑ban](/cells/hu/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Adatok exportálása Excelbe – Teljes útmutató az Excel sablon feltöltéséhez Smart Markerekkel](/cells/hu/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
+- [Hogyan töltsünk be sablont és hozzunk létre Excel jelentést SmartMarkerrel](/cells/hu/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)

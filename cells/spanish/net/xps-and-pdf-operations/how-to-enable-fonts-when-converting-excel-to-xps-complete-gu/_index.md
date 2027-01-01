@@ -188,6 +188,6 @@ Ahora puedes **convertir Excel a XPS** con confianza, manteniendo cada matiz tip
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo establecer estilos de fuente en Excel usando Aspose.Cells para .NET (Guía paso a paso)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Cómo extraer fuentes de archivos Excel usando Aspose.Cells para .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Cómo convertir hojas de Excel a imágenes usando Aspose.Cells .NET (Guía paso a paso)]( /cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Cómo establecer estilos de fuente en Excel usando Aspose.Cells para .NET (Guía paso a paso)](/cells/es/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Cómo extraer fuentes de archivos Excel usando Aspose.Cells para .NET](/cells/es/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Cómo convertir hojas de Excel a imágenes usando Aspose.Cells .NET (Guía paso a paso)](/cells/es/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

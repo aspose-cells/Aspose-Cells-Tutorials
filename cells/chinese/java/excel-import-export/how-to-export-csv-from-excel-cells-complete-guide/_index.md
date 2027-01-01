@@ -189,6 +189,6 @@ Bob,88.34,2023-01-16
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都包含完整的可运行代码示例和逐步说明，助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何使用 Aspose.Cells for Java 加载并保存 Excel 为 CSV：全面指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [如何使用 Aspose.Cells Java 将 Excel 数据导出为 HTML5](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [如何使用 Aspose.Cells for Java 加载并保存 Excel 为 CSV：全面指南](/cells/zh/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/zh/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [如何使用 Aspose.Cells Java 将 Excel 数据导出为 HTML5](/cells/zh/java/import-export/aspose-cells-java-export-excel-html5/)

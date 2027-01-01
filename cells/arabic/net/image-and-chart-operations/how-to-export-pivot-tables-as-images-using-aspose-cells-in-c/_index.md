@@ -204,6 +204,6 @@ class PivotExportDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تصدير جدول محوري إلى PNG في C# – دليل خطوة بخطوة](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
-- [تصدير جدول محوري كصورة باستخدام C# – دليل كامل](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
-- [تحديث جدول محوري في Excel باستخدام C# – تصدير كصورة PNG](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
+- [كيفية تصدير جدول محوري إلى PNG في C# – دليل خطوة بخطوة](/cells/ar/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
+- [تصدير جدول محوري كصورة باستخدام C# – دليل كامل](/cells/ar/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
+- [تحديث جدول محوري في Excel باستخدام C# – تصدير كصورة PNG](/cells/ar/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)

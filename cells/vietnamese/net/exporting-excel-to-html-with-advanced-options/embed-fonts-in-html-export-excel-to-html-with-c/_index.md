@@ -236,6 +236,6 @@ Chúc lập trình vui vẻ, và hy vọng các bảng tính của bạn luôn h
 
 ## Hướng dẫn liên quan
 
-- [Chuyển đổi Excel sang HTML trong Java bằng Aspose.Cells: Hướng dẫn từng bước](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Xuất Excel sang HTML bằng Aspose.Cells Java: Hướng dẫn từng bước](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Chuyển đổi Excel sang HTML với Tooltip bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Chuyển đổi Excel sang HTML trong Java bằng Aspose.Cells: Hướng dẫn từng bước](/cells/vi/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Xuất Excel sang HTML bằng Aspose.Cells Java: Hướng dẫn từng bước](/cells/vi/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Chuyển đổi Excel sang HTML với Tooltip bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/vi/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

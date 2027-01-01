@@ -238,6 +238,6 @@ processor.setDetailSheetNewNameIsPattern(true); // enables pattern replacement
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε δυναμικά ονόματα φύλλων σε Excel με Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
-- [Πώς να δημιουργήσετε Excel από πρότυπο και να δημιουργήσετε επαναλαμβανόμενα φύλλα](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
-- [Πώς να δημιουργήσετε αναφορά με Excel Smart Markers – Πλήρης οδηγός Java](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
+- [Πώς να δημιουργήσετε δυναμικά ονόματα φύλλων σε Excel με Java](/cells/el/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
+- [Πώς να δημιουργήσετε Excel από πρότυπο και να δημιουργήσετε επαναλαμβανόμενα φύλλα](/cells/el/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
+- [Πώς να δημιουργήσετε αναφορά με Excel Smart Markers – Πλήρης οδηγός Java](/cells/el/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)

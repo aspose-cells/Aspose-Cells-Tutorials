@@ -262,6 +262,6 @@ Si encuentras un problema, recuerda la tabla de problemas comunes anterior o dej
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Crear y guardar libro de Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Crear y guardar libro de Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells para Java](/cells/es/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Crear y guardar libro de Excel Aspose Cells Java](/cells/es/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Crear y guardar libro de Excel Aspose Cells Java](/cells/es/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

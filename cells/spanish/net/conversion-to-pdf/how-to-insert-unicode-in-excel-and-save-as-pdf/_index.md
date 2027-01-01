@@ -208,6 +208,6 @@ Pruébalo, ajusta el tamaño de la fuente, agrega una imagen, y observa cómo tu
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Guardar libro de Excel como PDF con fuentes personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Cómo exportar gráficos de Excel a PDF usando Aspose.Cells para .NET&#58; Guía paso a paso](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/es/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Guardar libro de Excel como PDF con fuentes personalizadas usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Cómo exportar gráficos de Excel a PDF usando Aspose.Cells para .NET&#58; Guía paso a paso](/cells/es/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)

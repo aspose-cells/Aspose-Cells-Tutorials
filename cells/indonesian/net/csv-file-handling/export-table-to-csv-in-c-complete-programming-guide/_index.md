@@ -299,6 +299,6 @@ Ada pertanyaan tentang kasus tepi seperti data multibahasa atau karakter khusus?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Muat CSV & Ekspor ke JSON Menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Muat CSV & Ekspor ke JSON Menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/id/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Ekspor Excel Csv Baris Kosong Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Ekspor Excel Csv Baris Kosong Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Ekspor Excel Csv Baris Kosong Aspose Cells Net](/cells/id/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

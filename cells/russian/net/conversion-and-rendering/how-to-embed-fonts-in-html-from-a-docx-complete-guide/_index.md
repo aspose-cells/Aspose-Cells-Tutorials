@@ -255,6 +255,6 @@ foreach (var file in docxFiles)
 
 ## Что стоит изучить дальше?
 
-- [Как загрузить и извлечь шрифты из файлов Excel с помощью Aspose.Cells Java: Полное руководство](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с рабочей книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Как извлечь шрифты из файлов Excel с помощью Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Как загрузить и извлечь шрифты из файлов Excel с помощью Aspose.Cells Java: Полное руководство](/cells/ru/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с рабочей книгой](/cells/ru/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Как извлечь шрифты из файлов Excel с помощью Aspose.Cells for .NET](/cells/ru/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)

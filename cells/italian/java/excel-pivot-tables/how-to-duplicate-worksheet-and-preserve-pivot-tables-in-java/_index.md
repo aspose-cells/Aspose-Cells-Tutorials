@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Come duplicare un foglio di lavoro in Java usando Aspose.Cells, preservando
   la tabella pivot, copiando la pivot in una nuova cartella di lavoro e creando una
   cartella di lavoro da un foglio.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -182,6 +182,6 @@ Di seguito trovi il programma completo che incorpora tutti i passaggi discussi. 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare tabelle pivot in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Come aggiornare l'origine della tabella pivot di Excel con Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Come implementare i filtri (Slicers) nelle tabelle pivot usando Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Come creare tabelle pivot in Excel usando Aspose.Cells per Java: Guida completa](/cells/it/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Come aggiornare l'origine della tabella pivot di Excel con Aspose.Cells per Java: Guida completa](/cells/it/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Come implementare i filtri (Slicers) nelle tabelle pivot usando Aspose.Cells per Java: Guida completa](/cells/it/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

@@ -238,6 +238,6 @@ Denediğiniz ve işe yarayan (ya da yaramayan) bir değişiklik var mı? Yorumla
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Excel Dosyasını Kaydet Aspose Cells .NET ile Oluştur](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Excel Dosyasını Kaydet Aspose Cells .NET ile Oluştur](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Excel Dosyasını Kaydet Aspose Cells .NET ile Oluştur](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Excel Dosyasını Kaydet Aspose Cells .NET ile Oluştur](/cells/tr/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Excel Dosyasını Kaydet Aspose Cells .NET ile Oluştur](/cells/tr/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Excel Dosyasını Kaydet Aspose Cells .NET ile Oluştur](/cells/tr/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

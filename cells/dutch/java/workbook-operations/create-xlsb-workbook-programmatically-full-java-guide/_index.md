@@ -185,6 +185,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak werkmap en stel aangepaste papiergrootte in met Aspose.Cells voor Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
-- [Aangepaste content‑type‑eigenschappen toevoegen aan Excel‑werkmappen met Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Hoe Excel maken en exporteren naar HTML met Aspose.Cells Java | Werkmap‑operaties gids](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Maak werkmap en stel aangepaste papiergrootte in met Aspose.Cells voor Java](/cells/nl/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
+- [Aangepaste content‑type‑eigenschappen toevoegen aan Excel‑werkmappen met Aspose.Cells Java](/cells/nl/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Hoe Excel maken en exporteren naar HTML met Aspose.Cells Java | Werkmap‑operaties gids](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)

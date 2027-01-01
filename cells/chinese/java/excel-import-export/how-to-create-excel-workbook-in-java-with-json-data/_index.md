@@ -261,6 +261,6 @@ template.save("ReportFromTemplate.xlsx", SaveFormat.XLSX);
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
-- [使用 Aspose.Cells 的完整 Java 指南：从 JSON 创建 Excel](/cells/english/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
-- [如何在 Java 中使用 Aspose Smart Markers 将 JSON 转换为 Excel](/cells/english/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
-- [加载 JSON 文件 Java – 将 JSON 转换为 Excel 的完整指南](/cells/english/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)
+- [使用 Aspose.Cells 的完整 Java 指南：从 JSON 创建 Excel](/cells/zh/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
+- [如何在 Java 中使用 Aspose Smart Markers 将 JSON 转换为 Excel](/cells/zh/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
+- [加载 JSON 文件 Java – 将 JSON 转换为 Excel 的完整指南](/cells/zh/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)

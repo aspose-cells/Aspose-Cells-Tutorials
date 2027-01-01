@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-08-16
 description: Apprenez comment créer un fichier Excel java et utiliser la fonction
   COUNTIF avec Aspose.Cells for Java pour compter les cellules selon des critères

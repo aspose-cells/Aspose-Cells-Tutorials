@@ -269,6 +269,6 @@ Se uma fórmula aponta para outra pasta de trabalho, Aspose.Cells manterá o tex
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java \| Guia de Operações de Pasta de Trabalho](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Como Converter Excel para PDF em Java Usando Aspose.Cells: Um Guia Passo a Passo](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Exportar Pasta de Trabalho Excel como Imagem Usando Aspose.Cells for Java: Um Guia Passo a Passo](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java \| Guia de Operações de Pasta de Trabalho](/cells/pt/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Como Converter Excel para PDF em Java Usando Aspose.Cells: Um Guia Passo a Passo](/cells/pt/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Exportar Pasta de Trabalho Excel como Imagem Usando Aspose.Cells for Java: Um Guia Passo a Passo](/cells/pt/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

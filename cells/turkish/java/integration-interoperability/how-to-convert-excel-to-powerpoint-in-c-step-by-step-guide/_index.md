@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Excel'i C#'ta hızlı bir şekilde PowerPoint'e dönüştürün. C#'ta bir Excel
   dosyasını nasıl yükleyeceğinizi ve Aspose.Cells ile PPT olarak nasıl dışa aktaracağınızı
   öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -207,6 +207,6 @@ Bu öğreticiyi faydalı bulduysanız, Aspose.Cells GitHub deposunu yıldızlama
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [C# içinde hücreleri sarmalayarak Excel'i PowerPoint'e Dönüştürme](/cells/english/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
-- [Aspose.Cells for .NET kullanarak Excel Dosyalarını MHTML'e Dönüştürme: Adım Adım Kılavuz](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
+- [Aspose.Cells for .NET kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/tr/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [C# içinde hücreleri sarmalayarak Excel'i PowerPoint'e Dönüştürme](/cells/tr/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
+- [Aspose.Cells for .NET kullanarak Excel Dosyalarını MHTML'e Dönüştürme: Adım Adım Kılavuz](/cells/tr/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)

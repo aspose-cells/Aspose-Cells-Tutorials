@@ -301,6 +301,6 @@ Van egy felhasználási eset, amit meg szeretnél osztani? Írj egy megjegyzést
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan mentsünk Excel fájlokat különböző formátumokban az Aspose.Cells Java használatával](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Hogyan töltsünk be és mentsünk Excel fájlt CSV‑ként az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Hogyan hozzunk létre és exportáljunk Excel‑t HTML‑be az Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hogyan mentsünk Excel fájlokat különböző formátumokban az Aspose.Cells Java használatával](/cells/hu/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Hogyan töltsünk be és mentsünk Excel fájlt CSV‑ként az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Hogyan hozzunk létre és exportáljunk Excel‑t HTML‑be az Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)

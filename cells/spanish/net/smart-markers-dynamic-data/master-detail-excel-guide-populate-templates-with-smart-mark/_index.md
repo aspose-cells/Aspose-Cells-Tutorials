@@ -234,6 +234,6 @@ A continuación, prueba a añadir gráficos que referencien las tablas recién c
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Generar informes dinámicos de Excel usando Smart Markers de Aspose.Cells .NET](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Dominar la generación dinámica de informes Excel: Smart Markers y gráficos con Aspose.Cells para .NET](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
-- [Dominar los Smart Markers de Aspose.Cells .NET para la integración de datos en Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Generar informes dinámicos de Excel usando Smart Markers de Aspose.Cells .NET](/cells/es/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Dominar la generación dinámica de informes Excel: Smart Markers y gráficos con Aspose.Cells para .NET](/cells/es/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
+- [Dominar los Smart Markers de Aspose.Cells .NET para la integración de datos en Excel](/cells/es/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

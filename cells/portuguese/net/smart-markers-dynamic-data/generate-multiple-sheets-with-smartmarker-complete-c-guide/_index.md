@@ -249,6 +249,6 @@ Se encontrar algum problema, deixe um comentário abaixo ou consulte a documenta
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como Mesclar e Renomear Planilhas Excel usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Como Combinar Planilhas Excel em um Único Arquivo de Texto usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [Converter Planilhas Excel para PDFs usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [Como Mesclar e Renomear Planilhas Excel usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/pt/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Como Combinar Planilhas Excel em um Único Arquivo de Texto usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Converter Planilhas Excel para PDFs usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/pt/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

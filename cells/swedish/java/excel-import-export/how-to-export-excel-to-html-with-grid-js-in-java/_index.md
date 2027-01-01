@@ -253,6 +253,6 @@ Lycka till med kodningen, och njut av att förvandla kalkylblad till webbklara, 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Exportera Excel till HTML med bevarade kantstilar med Aspose.Cells för Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [Exportera Excel till HTML med IStreamProvider & Aspose.Cells för Java: En omfattande guide](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-- [Hur du exporterar Excel‑data till HTML5 med Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Exportera Excel till HTML med bevarade kantstilar med Aspose.Cells för Java](/cells/sv/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Exportera Excel till HTML med IStreamProvider & Aspose.Cells för Java: En omfattande guide](/cells/sv/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
+- [Hur du exporterar Excel‑data till HTML5 med Aspose.Cells Java](/cells/sv/java/import-export/aspose-cells-java-export-excel-html5/)

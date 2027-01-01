@@ -225,6 +225,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Beheers Excel-bestandsmanipulatie met Aspose.Cells voor Java | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Hoe een benoemd bereik met werkmap‑scope te implementeren in Aspose.Cells Java voor verbeterd Excel‑databeheer](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Werkblad kopiëren van de ene werkmap naar de andere met Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Beheers Excel-bestandsmanipulatie met Aspose.Cells voor Java | Workbook Operations Guide](/cells/nl/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Hoe een benoemd bereik met werkmap‑scope te implementeren in Aspose.Cells Java voor verbeterd Excel‑databeheer](/cells/nl/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Werkblad kopiëren van de ene werkmap naar de andere met Aspose.Cells](/cells/nl/net/worksheet-value-operations/copy-worksheet-between-workbooks/)

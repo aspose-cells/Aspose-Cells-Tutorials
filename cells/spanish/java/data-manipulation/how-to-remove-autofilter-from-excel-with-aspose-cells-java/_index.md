@@ -207,6 +207,6 @@ Los siguientes pasos que podrías explorar incluyen:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Borrar UI de filtro en Excel con C# – Eliminar botón AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Implementar Autofiltro 'Ends With' en Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-- [Implementar AutoFilter 'Begins With' en Excel usando Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [Borrar UI de filtro en Excel con C# – Eliminar botón AutoFilter](/cells/es/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Implementar Autofiltro 'Ends With' en Excel usando Aspose.Cells para Java: Guía completa](/cells/es/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [Implementar AutoFilter 'Begins With' en Excel usando Aspose.Cells Java](/cells/es/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)

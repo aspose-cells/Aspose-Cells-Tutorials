@@ -181,6 +181,6 @@ Workbook saved successfully at /path/to/your/directory/CustomProps.xlsb
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells for Java를 사용해 사용자 정의 속성이 포함된 xlsb 파일 저장 방법](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
-- [새 워크북 만들기 – 사용자 정의 속성 추가 후 XLSB로 저장](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
-- [Aspose.Cells를 이용한 Java Excel 워크북 만들기 – 완전 가이드](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용해 사용자 정의 속성이 포함된 xlsb 파일 저장 방법](/cells/ko/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+- [새 워크북 만들기 – 사용자 정의 속성 추가 후 XLSB로 저장](/cells/ko/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
+- [Aspose.Cells를 이용한 Java Excel 워크북 만들기 – 완전 가이드](/cells/ko/java/automation-batch-processing/automate-excel-aspose-cells-java/)

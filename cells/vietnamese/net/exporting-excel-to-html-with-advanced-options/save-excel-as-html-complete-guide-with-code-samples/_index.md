@@ -279,6 +279,6 @@ Chúc bạn lập trình vui vẻ, và đừng ngại chia sẻ các biến th�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ code hoàn chỉnh kèm giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Export Excel to HTML Using Aspose.Cells for .NET: Hướng dẫn đầy đủ](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Cách Export Excel to HTML với Đường viền Lưới bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Cách Export Kiểu viền Tương tự từ Excel sang HTML bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Export Excel to HTML Using Aspose.Cells for .NET: Hướng dẫn đầy đủ](/cells/vi/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Cách Export Excel to HTML với Đường viền Lưới bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Cách Export Kiểu viền Tương tự từ Excel sang HTML bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)

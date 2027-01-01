@@ -277,6 +277,6 @@ Farklı kaynak dosyalar, birden fazla pivot tablosu veya özel hedef düzenleriy
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Pivot Tablosunu Başka Bir Sayfaya Kopyala – Tam C# Kılavuzu](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
-- [C# ve Aspose.Cells ile Excel’de pivot tablo kopyalama](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Aspose.Cells for .NET ile Excel’de Pivot Tablo Oluşturma](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Pivot Tablosunu Başka Bir Sayfaya Kopyala – Tam C# Kılavuzu](/cells/tr/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
+- [C# ve Aspose.Cells ile Excel’de pivot tablo kopyalama](/cells/tr/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Aspose.Cells for .NET ile Excel’de Pivot Tablo Oluşturma](/cells/tr/net/pivot-tables/create-pivot-table/)

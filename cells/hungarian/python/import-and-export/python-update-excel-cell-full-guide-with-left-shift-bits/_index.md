@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Python gyorsan frissíti az Excel cellát az openpyxl használatával – tanulja
   meg, hogyan balra tolja a biteket az Excel képletekben, és olvassa ki az eredményt
   néhány sorban.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel
@@ -221,6 +221,6 @@ Próbáld ki, módosítsd a shift mennyiségét, vagy cseréld le a `BITLSHIFT`�
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan érjünk el egy Excel cellát név szerint az Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Excel cellahivatkozás konverzió Aspose.Cells .NET használatával: Átfogó útmutató](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Mesteri munkafüzet cella manipuláció Aspose.Cells Java‑val: Teljes útmutató az Excel automatizáláshoz](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Hogyan érjünk el egy Excel cellát név szerint az Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/hu/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Excel cellahivatkozás konverzió Aspose.Cells .NET használatával: Átfogó útmutató](/cells/hu/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Mesteri munkafüzet cella manipuláció Aspose.Cells Java‑val: Teljes útmutató az Excel automatizáláshoz](/cells/hu/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Δημιουργήστε δυναμικό πίνακα χρησιμοποιώντας την Python και τη συνάρτηση
   SEQUENCE στο Excel. Μάθετε να διαβάζετε το αποτέλεσμα του τύπου, να επαναϋπολογίζετε
   τους τύπους του Excel και να δείτε ένα παράδειγμα της συνάρτησης SEQUENCE στο Excel.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel
@@ -208,6 +208,6 @@ Matrix values:
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Επεξεργασία Δεδομένων Χρησιμοποιώντας τη Συνάρτηση Array στο Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-- [Δημιουργία Δυναμικών Γραμμικών Διαγραμμάτων στο Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [Δημιουργία Δυναμικών Διαγραμμάτων Excel με Aspose.Cells Java: Ολοκληρωμένος Οδηγός για Προγραμματιστές](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
+- [Επεξεργασία Δεδομένων Χρησιμοποιώντας τη Συνάρτηση Array στο Excel](/cells/el/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Δημιουργία Δυναμικών Γραμμικών Διαγραμμάτων στο Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [Δημιουργία Δυναμικών Διαγραμμάτων Excel με Aspose.Cells Java: Ολοκληρωμένος Οδηγός για Προγραμματιστές](/cells/el/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)

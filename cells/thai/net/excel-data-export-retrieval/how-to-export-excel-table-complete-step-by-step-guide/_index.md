@@ -226,6 +226,6 @@ namespace ExcelTableExport
 
 บทแนะนำต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีการส่งออกไฟล์ Excel ใน .NET ด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [วิธีการส่งออกแถว Excel ที่มองเห็นได้ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอน](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [วิธีการรวมแผ่น Excel เป็นไฟล์ข้อความเดียวด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [วิธีการส่งออกไฟล์ Excel ใน .NET ด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์](/cells/th/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [วิธีการส่งออกแถว Excel ที่มองเห็นได้ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอน](/cells/th/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [วิธีการรวมแผ่น Excel เป็นไฟล์ข้อความเดียวด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)

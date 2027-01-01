@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Lär dig hur du får den valda cellens adress, uppdaterar cellvärdet i
   rutnätet och läser inmatningsvärdet med JavaScript och GridJs. Steg‑för‑steg‑kod
   och tips.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value
@@ -291,6 +291,6 @@ Nedan är hela koden som du kan kopiera‑klistra in i en enda HTML‑fil. Öppn
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hämta adress, cellantal och offset för hela Excel‑intervallet](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Hämta adress, cellantal och offset för hela Excel‑intervallet](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Hämta adress, cellantal och offset för hela Excel‑intervallet](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Hämta adress, cellantal och offset för hela Excel‑intervallet](/cells/sv/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Hämta adress, cellantal och offset för hela Excel‑intervallet](/cells/sv/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Hämta adress, cellantal och offset för hela Excel‑intervallet](/cells/sv/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

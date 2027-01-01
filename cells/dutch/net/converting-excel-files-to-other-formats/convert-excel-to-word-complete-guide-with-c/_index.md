@@ -224,6 +224,6 @@ Hieronder staat een complete, kant‑klaar console‑app die **excel naar word c
 
 ## Wat kun je hierna leren?
 
-- [Hoe Excel‑bestanden naar DOCX converteren met Aspose.Cells voor .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Hoe Excel naar PDF/A converteren met Aspose.Cells voor .NET (uitgebreide gids)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Hoe Excel naar PowerPoint converteren met Aspose.Cells voor .NET: Een complete gids](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hoe Excel‑bestanden naar DOCX converteren met Aspose.Cells voor .NET in C#](/cells/nl/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Hoe Excel naar PDF/A converteren met Aspose.Cells voor .NET (uitgebreide gids)](/cells/nl/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Hoe Excel naar PowerPoint converteren met Aspose.Cells voor .NET: Een complete gids](/cells/nl/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

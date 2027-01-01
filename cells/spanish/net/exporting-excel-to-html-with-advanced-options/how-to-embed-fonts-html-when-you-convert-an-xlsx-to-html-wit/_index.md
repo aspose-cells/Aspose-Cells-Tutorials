@@ -241,6 +241,6 @@ Siéntete libre de experimentar con diferentes fuentes, libros de trabajo grande
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo incrustar fuentes en HTML desde Excel – Guía completa](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
-- [Cómo incrustar fuentes en HTML desde Excel – Guía completa](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
-- [Convertir Excel a HTML usando Aspose.Cells Java: Guía paso a paso](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Cómo incrustar fuentes en HTML desde Excel – Guía completa](/cells/es/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
+- [Cómo incrustar fuentes en HTML desde Excel – Guía completa](/cells/es/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
+- [Convertir Excel a HTML usando Aspose.Cells Java: Guía paso a paso](/cells/es/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Pivot tábla másolása Java-ban a pivot megőrzésével, majd az Excel exportálása
   PPTX-be, az Excel AutoFilter letiltása, és a Smart Marker használata JSON tömbökhöz
   – teljes lépésről lépésre útmutató.
-draft: false
 keywords:
 - copy pivot table
 - preserve pivot table

@@ -236,6 +236,6 @@ N’hésitez pas à expérimenter avec d’autres fonctions mathématiques (`SIN
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment calculer la cotangente dans Excel avec C# – Guide pas à pas](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
-- [Comment évaluer des formules en C# – Guide complet Aspose.Cells](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
-- [Comment développer un tableau en C# avec Aspose.Cells – Guide pas à pas](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [Comment calculer la cotangente dans Excel avec C# – Guide pas à pas](/cells/fr/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
+- [Comment évaluer des formules en C# – Guide complet Aspose.Cells](/cells/fr/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
+- [Comment développer un tableau en C# avec Aspose.Cells – Guide pas à pas](/cells/fr/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

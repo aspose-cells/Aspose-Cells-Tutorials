@@ -164,6 +164,6 @@ imageOptions.setFontConfigs(fontConfigs);
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 的其他功能，并在项目中探索替代实现方式。每篇资源都提供完整可运行的代码示例和逐步说明。
 
-- [使用 Aspose.Cells for .NET 将 Excel 转换为 SVG：分步指南](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 从 Excel 文件中提取字体](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [如何使用 Aspose.Cells for .NET 在 Excel 中设置字体样式（分步指南）](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [使用 Aspose.Cells for .NET 将 Excel 转换为 SVG：分步指南](/cells/zh/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 从 Excel 文件中提取字体](/cells/zh/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中设置字体样式（分步指南）](/cells/zh/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

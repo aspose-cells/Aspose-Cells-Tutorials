@@ -234,6 +234,6 @@ Kodlamaktan keyif alın ve elektronik tablolarınız her zaman JSON’unuz kadar
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for .NET ile XLSX Dosyalarını Kaydetme: Adım Adım Rehber](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
-- [Aspose.Cells Kullanarak Java’da Excel Çalışma Kitabını Kaydetme](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Aspose.Cells for Java ile Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells for .NET ile XLSX Dosyalarını Kaydetme: Adım Adım Rehber](/cells/tr/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
+- [Aspose.Cells Kullanarak Java’da Excel Çalışma Kitabını Kaydetme](/cells/tr/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Aspose.Cells for Java ile Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/tr/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

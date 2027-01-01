@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: 使用 Aspose.Cells 将 Excel 保存为 docx —— 只需几行 C# 代码，即可快速将 Excel 工作簿或图表转换为可编辑的
   Word 文档（DOCX）。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -240,6 +240,6 @@ class Program
 
 以下教程涵盖了与本指南技术紧密相关的主题，每个资源都提供了完整的可运行代码示例以及逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for .NET 在 C# 中将 Excel 文件转换为 DOCX](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [如何使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 在 C# 中将 Excel 文件转换为 DOCX](/cells/zh/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/zh/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [如何使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS](/cells/zh/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

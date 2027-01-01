@@ -202,6 +202,6 @@ Có cách tiếp cận độc đáo muốn chia sẻ? Để lại bình luận b
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Điền Dữ liệu vào Excel bằng Aspose.Cells và Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Tự Động Hóa Workbook Excel với Aspose.Cells .NET: Sử Dụng Smart Markers để Xử Lý Dữ Liệu Hiệu Quả](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Thành Thạo Aspose.Cells .NET Smart Markers cho Tích Hợp Dữ Liệu trong Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Điền Dữ liệu vào Excel bằng Aspose.Cells và Smart Markers](/cells/vi/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Tự Động Hóa Workbook Excel với Aspose.Cells .NET: Sử Dụng Smart Markers để Xử Lý Dữ Liệu Hiệu Quả](/cells/vi/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Thành Thạo Aspose.Cells .NET Smart Markers cho Tích Hợp Dữ Liệu trong Excel](/cells/vi/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

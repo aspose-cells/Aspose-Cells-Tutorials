@@ -239,6 +239,6 @@ using (Workbook wb = new Workbook(inputPath))
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C#でExcelのテーブル名を変更する方法 – ステップバイステップガイド](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [C#でExcelテーブルを作成する – ステップバイステップガイド](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
-- [C#でExcelブックから最初のテーブルを取得する – 完全ガイド](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
+- [C#でExcelのテーブル名を変更する方法 – ステップバイステップガイド](/cells/ja/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [C#でExcelテーブルを作成する – ステップバイステップガイド](/cells/ja/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
+- [C#でExcelブックから最初のテーブルを取得する – 完全ガイド](/cells/ja/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)

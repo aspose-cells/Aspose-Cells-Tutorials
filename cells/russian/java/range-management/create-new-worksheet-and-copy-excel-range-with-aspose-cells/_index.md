@@ -213,6 +213,6 @@ public class ExcelRangeCopy {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Копирование фигур между листами Excel с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
-- [Копирование изображений между листами в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Копирование фигур между листами Excel с помощью Aspose.Cells для .NET: Полное руководство](/cells/ru/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
+- [Копирование изображений между листами в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET Копирование данных диапазона](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

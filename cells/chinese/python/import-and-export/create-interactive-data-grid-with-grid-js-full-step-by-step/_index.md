@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: 使用 Grid.js 创建交互式数据网格，并学习如何显示带有排序、分页和搜索功能的 JSON 数据表。非常适合网页仪表盘。
-draft: false
 keywords:
 - create interactive data grid
 - display json data table
@@ -204,6 +204,6 @@ fetch('grid_data.json')
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells for Java 创建 Excel 数据验证列表：分步指南](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [如何使用 Aspose.Cells for .NET 在 Excel 中创建复选框 | 数据验证教程](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [使用 Aspose.Cells for Java 创建并导入 XML 数据到 Excel](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 创建 Excel 数据验证列表：分步指南](/cells/zh/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中创建复选框 | 数据验证教程](/cells/zh/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [使用 Aspose.Cells for Java 创建并导入 XML 数据到 Excel](/cells/zh/java/import-export/create-import-xml-data-excel-aspose-cells-java/)

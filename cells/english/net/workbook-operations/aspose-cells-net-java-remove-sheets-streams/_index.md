@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Mastering Aspose.Cells .NET: Remove Sheets & Handle Streams"
 description: "A code tutorial for Aspose.Cells Net"
 date: "2025-04-06"

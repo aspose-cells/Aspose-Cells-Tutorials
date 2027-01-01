@@ -255,6 +255,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Hitung Rumus Excel Java: Optimalkan dengan Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Otomatisasi Excel di Java: Muat Workbook & Terapkan Rumus Bersama dengan Aspose.Cells](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
-- [Deteksi dan Temukan Rumus di Excel Menggunakan Aspose.Cells untuk Java](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
+- [Hitung Rumus Excel Java: Optimalkan dengan Aspose.Cells](/cells/id/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Otomatisasi Excel di Java: Muat Workbook & Terapkan Rumus Bersama dengan Aspose.Cells](/cells/id/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
+- [Deteksi dan Temukan Rumus di Excel Menggunakan Aspose.Cells untuk Java](/cells/id/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)

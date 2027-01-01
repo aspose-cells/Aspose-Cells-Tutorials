@@ -209,6 +209,6 @@ Heb je een eigen variant die je wilt delen? Laat een reactie achter, of experime
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel‑grafieken naar SVG te converteren met Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Hoe tekstvakken te maken en configureren in Excel met Aspose.Cells Java voor verbeterde datapresentatie](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Hoe een Excel‑werkmap te maken en op te slaan als SVG met Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Hoe Excel‑grafieken naar SVG te converteren met Aspose.Cells in Java](/cells/nl/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Hoe tekstvakken te maken en configureren in Excel met Aspose.Cells Java voor verbeterde datapresentatie](/cells/nl/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Hoe een Excel‑werkmap te maken en op te slaan als SVG met Aspose.Cells for Java](/cells/nl/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

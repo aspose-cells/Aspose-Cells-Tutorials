@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: Állíts be pénznemformátumot Excelben C#-val – tanuld meg, hogyan állíthatod
   be a számformátumot és formázhatod az Excel oszlopokat egy munkalap importálása
   során.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -214,6 +214,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Excel fájl létrehozása C# – cellák formázása és pénznemformátum beállítása](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
-- [Hogyan formázzuk az Excel oszlopokat C#-ban – Teljes útmutató](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
-- [Excel munkafüzet létrehozása C# – Pénznemformátum alkalmazása és DataTable importálása](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Excel fájl létrehozása C# – cellák formázása és pénznemformátum beállítása](/cells/hu/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
+- [Hogyan formázzuk az Excel oszlopokat C#-ban – Teljes útmutató](/cells/hu/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
+- [Excel munkafüzet létrehozása C# – Pénznemformátum alkalmazása és DataTable importálása](/cells/hu/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)

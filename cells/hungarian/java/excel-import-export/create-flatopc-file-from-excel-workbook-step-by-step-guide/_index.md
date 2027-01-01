@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Készítsen FlatOPC fájlt egy Excel munkafüzetből gyorsan az Aspose.Cells
   segítségével. Tanulja meg, hogyan töltsön be egy Excel munkafüzetet, és mentse el
   FlatOPC formátumban a teljes kóddal.
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook
@@ -299,6 +299,6 @@ Ha bármilyen kérdésed van – például ha **excel workbook betöltésére** 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet SVG‑ként az Aspose.Cells for Java segítségével](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS‑ként az Aspose.Cells for .NET segítségével](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet SVG‑ként az Aspose.Cells for Java segítségével](/cells/hu/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS‑ként az Aspose.Cells for .NET segítségével](/cells/hu/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben az Aspose.Cells használatával](/cells/hu/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

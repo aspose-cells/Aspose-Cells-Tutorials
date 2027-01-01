@@ -246,6 +246,6 @@ Voel je vrij om te experimenteren met verschillende vormen, uitvoerformaten en r
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe vormmarges aanpassen in Excel met Aspose.Cells voor Java](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
-- [Hoe 3D‑vormopmaak toepassen in Excel met Aspose.Cells voor Java](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
+- [Hoe vormmarges aanpassen in Excel met Aspose.Cells voor Java](/cells/nl/java/images-shapes/excel-aspose-cells-java-shape-margins/)
+- [Hoe 3D‑vormopmaak toepassen in Excel met Aspose.Cells voor Java](/cells/nl/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Aspose Cells Java Werkmap Vormen Kopiëren Gids](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)

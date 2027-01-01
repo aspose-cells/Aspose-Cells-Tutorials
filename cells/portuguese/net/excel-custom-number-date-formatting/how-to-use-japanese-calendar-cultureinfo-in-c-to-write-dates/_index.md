@@ -270,6 +270,6 @@ Sinta‑se à vontade para experimentar diferentes strings de era, conjuntos de 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Criar Pasta de Trabalho Excel com Datas do Calendário Japonês – Guia Completo](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
-- [Analisar Datas de Era Japonesa no Excel – Guia Completo para Desenvolvedores C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [Como criar pasta de trabalho Excel e analisar datas japonesas em C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
+- [Criar Pasta de Trabalho Excel com Datas do Calendário Japonês – Guia Completo](/cells/pt/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
+- [Analisar Datas de Era Japonesa no Excel – Guia Completo para Desenvolvedores C#](/cells/pt/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [Como criar pasta de trabalho Excel e analisar datas japonesas em C#](/cells/pt/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)

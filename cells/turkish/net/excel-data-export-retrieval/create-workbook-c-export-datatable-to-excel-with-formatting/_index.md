@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: C# ile bir çalışma kitabı oluşturun ve bir DataTable'ı satır biçimlendirmesiyle
   Excel'e aktarın, satır arka planını ayarlayın ve dakikalar içinde Excel görevlerini
   otomatikleştirin.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

@@ -213,6 +213,6 @@ public class SplitColumnsExample {
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [aspose cells java – 이름을 열로 분할](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
-- [Java에서 Aspose.Cells를 사용해 Excel 열 자동 맞춤](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
-- [Aspose.Cells Java를 사용해 Excel에서 빈 열 삭제하기: 종합 가이드](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
+- [aspose cells java – 이름을 열로 분할](/cells/ko/java/cell-operations/aspose-cells-java-split-names-columns/)
+- [Java에서 Aspose.Cells를 사용해 Excel 열 자동 맞춤](/cells/ko/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
+- [Aspose.Cells Java를 사용해 Excel에서 빈 열 삭제하기: 종합 가이드](/cells/ko/java/worksheet-management/delete-blank-columns-aspose-cells-java/)

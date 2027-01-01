@@ -243,6 +243,6 @@ Kísérletezzen különböző szerzőkkel, megjegyzés szövegekkel és cellahel
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Megjegyzés cellához hozzáadása Excelben az Aspose.Cells okos jelölőkkel](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
-- [Megjegyzés hozzáadása Excel cellához Aspose.Cells C#‑val](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
-- [Hogyan szúrjunk be megjegyzést Excelben az Aspose.Cells segítségével](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
+- [Megjegyzés cellához hozzáadása Excelben az Aspose.Cells okos jelölőkkel](/cells/hu/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
+- [Megjegyzés hozzáadása Excel cellához Aspose.Cells C#‑val](/cells/hu/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
+- [Hogyan szúrjunk be megjegyzést Excelben az Aspose.Cells segítségével](/cells/hu/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)

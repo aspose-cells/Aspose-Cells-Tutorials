@@ -246,6 +246,6 @@ Siéntete libre de experimentar con diferentes delimitadores, conjuntos de datos
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos en tus propios proyectos.
 
-- [json data to excel – Guía completa para convertir arrays JSON a Excel](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
-- [Convertir JSON a Excel con C# – Guía paso a paso](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [Crear libro de Excel C# – Insertar JSON y guardar como XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [json data to excel – Guía completa para convertir arrays JSON a Excel](/cells/es/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
+- [Convertir JSON a Excel con C# – Guía paso a paso](/cells/es/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [Crear libro de Excel C# – Insertar JSON y guardar como XLSX](/cells/es/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

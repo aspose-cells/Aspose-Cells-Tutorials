@@ -210,6 +210,6 @@ W tym przewodniku
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak konwertować nazwy komórek Excel na indeksy przy użyciu Aspose.Cells dla Javy: przewodnik krok po kroku](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Mistrzowska manipulacja komórkami skoroszytu z Aspose.Cells w Javie: kompletny przewodnik po automatyzacji Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-- [Iteracja skoroszytu i komórek Excel przy użyciu Aspose.Cells Java: przewodnik dla deweloperów](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
+- [Jak konwertować nazwy komórek Excel na indeksy przy użyciu Aspose.Cells dla Javy: przewodnik krok po kroku](/cells/pl/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Mistrzowska manipulacja komórkami skoroszytu z Aspose.Cells w Javie: kompletny przewodnik po automatyzacji Excel](/cells/pl/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Iteracja skoroszytu i komórek Excel przy użyciu Aspose.Cells Java: przewodnik dla deweloperów](/cells/pl/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)

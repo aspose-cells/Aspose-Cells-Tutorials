@@ -199,6 +199,6 @@ public class ExportEditableChartToDocx {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مخطط Excel مع خط الاتجاه وتصديره كصورة باستخدام Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [أتمتة الوصول إلى مخططات Excel باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
-- [تخصيص تسميات بيانات مخطط Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
+- [كيفية إنشاء مخطط Excel مع خط الاتجاه وتصديره كصورة باستخدام Aspose.Cells for Java](/cells/ar/java/advanced-excel-charts/trendline-analysis/)
+- [أتمتة الوصول إلى مخططات Excel باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/ar/java/charts-graphs/excel-charts-access-aspose-cells-java/)
+- [تخصيص تسميات بيانات مخطط Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/ar/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)

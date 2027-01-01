@@ -229,6 +229,6 @@ Heb je vragen, of ben je een eigenzinnig lettertype‑insluit‑bug tegengekomen
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Efficiënt Excel naar HTML converteren met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-- [Excel naar HTML converteren met verbeterde presentatie met Aspose.Cells in .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
-- [Excel naar HTML converteren met Aspose.Cells Java: Een stap‑voor‑stap‑gids](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Efficiënt Excel naar HTML converteren met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Excel naar HTML converteren met verbeterde presentatie met Aspose.Cells in .NET](/cells/nl/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
+- [Excel naar HTML converteren met Aspose.Cells Java: Een stap‑voor‑stap‑gids](/cells/nl/java/workbook-operations/convert-excel-html-aspose-cells-java/)

@@ -218,6 +218,6 @@ Console.WriteLine(cellContent == json ? "Conversion verified" : "Mismatch detect
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε Βιβλίο Εργασίας και να Εισάγετε JSON στο Excel](/cells/english/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
-- [Εισαγωγή Δεδομένων JSON στο Excel Χρησιμοποιώντας Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Εισαγωγή Δεδομένων Json στο Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Πώς να Δημιουργήσετε Βιβλίο Εργασίας και να Εισάγετε JSON στο Excel](/cells/el/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
+- [Εισαγωγή Δεδομένων JSON στο Excel Χρησιμοποιώντας Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/el/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Εισαγωγή Δεδομένων Json στο Excel Aspose Cells Java](/cells/el/java/import-export/import-json-data-excel-aspose-cells-java/)

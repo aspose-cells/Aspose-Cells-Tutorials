@@ -267,6 +267,6 @@ Ahora dispone de una solución completa y lista para producción para **aspose c
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Aspose Cells Delete Rows – Proteger la fila de encabezado en Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Cómo insertar y eliminar filas en Excel con Aspose.Cells para .NET: Guía completa](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Cómo eliminar filas en blanco en Excel usando Aspose.Cells .NET para limpieza de datos](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose Cells Delete Rows – Proteger la fila de encabezado en Excel](/cells/es/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Cómo insertar y eliminar filas en Excel con Aspose.Cells para .NET: Guía completa](/cells/es/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Cómo eliminar filas en blanco en Excel usando Aspose.Cells .NET para limpieza de datos](/cells/es/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

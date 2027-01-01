@@ -215,6 +215,6 @@ for (int i = 0; i < pageCount; i++)
 
 ## Τι Θα Μάθετε Στη Σύντομη Μελλοντική Σειρά;
 
-- [Πώς να Εξάγετε ένα Φύλλο Excel σε PNG Χρησιμοποιώντας το Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Απόδοση Εικόνας Φύλλου Excel Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-- [Απόδοση Εικόνας Φύλλου Excel Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
+- [Πώς να Εξάγετε ένα Φύλλο Excel σε PNG Χρησιμοποιώντας το Aspose.Cells Java](/cells/el/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Απόδοση Εικόνας Φύλλου Excel Aspose Cells Net](/cells/el/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
+- [Απόδοση Εικόνας Φύλλου Excel Aspose Cells Net](/cells/el/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)

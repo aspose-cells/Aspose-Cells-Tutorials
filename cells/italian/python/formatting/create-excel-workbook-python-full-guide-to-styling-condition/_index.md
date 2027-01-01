@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Crea un workbook Excel in Python con codice per impostare il colore di
   sfondo delle celle, impostare lo stile delle celle programmaticamente e aggiungere
   la formattazione condizionale in Python per evidenziare la data odierna.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -343,6 +343,6 @@ class ConditionalFormatting:
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/it/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/it/net/formatting/excel-formatting-aspose-cells-net/)
+- [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/it/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

@@ -249,6 +249,6 @@ for (int i = 0; i < 5; i++)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικότα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε και Διαμορφώσετε Βιβλία Εργασίας Excel με Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Πώς να Δημιουργήσετε και Αποθηκεύσετε Αρχεία Excel με Aspose.Cells for .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Πώς να Δημιουργήσετε και Στυλιζάρετε Βιβλία Εργασίας Excel Χρησιμοποιώντας Aspose.Cells for .NET (Οδηγός 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [Πώς να Δημιουργήσετε και Διαμορφώσετε Βιβλία Εργασίας Excel με Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Πώς να Δημιουργήσετε και Αποθηκεύσετε Αρχεία Excel με Aspose.Cells for .NET: Πλήρης Οδηγός](/cells/el/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Πώς να Δημιουργήσετε και Στυλιζάρετε Βιβλία Εργασίας Excel Χρησιμοποιώντας Aspose.Cells for .NET (Οδηγός 2023)](/cells/el/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)

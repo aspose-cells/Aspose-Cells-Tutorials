@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: C# के साथ Excel में मुद्रा स्वरूप सेट करें – सीखें कि Excel वर्कशीट आयात
   के दौरान संख्या स्वरूप और कॉलम की शैली कैसे सेट करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

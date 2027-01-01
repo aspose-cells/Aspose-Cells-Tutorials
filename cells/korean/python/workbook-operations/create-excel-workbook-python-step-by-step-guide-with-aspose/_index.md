@@ -188,6 +188,6 @@ Aspose.Cells는 전체 Excel 함수 라이브러리를 지원하므로 `cell.for
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java에서 Aspose.Cells를 사용하여 Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Java용 Aspose.Cells로 Excel 워크북 만들기 및 병합하기 | 완전 가이드](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-- [Java용 Aspose.Cells를 사용해 Excel 시트를 이미지로 렌더링하기 (워크북 작업)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [Java에서 Aspose.Cells를 사용하여 Excel 워크북 만들기: 단계별 가이드](/cells/ko/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Java용 Aspose.Cells로 Excel 워크북 만들기 및 병합하기 | 완전 가이드](/cells/ko/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Java용 Aspose.Cells를 사용해 Excel 시트를 이미지로 렌더링하기 (워크북 작업)](/cells/ko/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)

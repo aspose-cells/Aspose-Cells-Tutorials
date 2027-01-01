@@ -266,6 +266,6 @@ for (int i = 0; i < wb.Worksheets.Count; i++)
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εξάγετε το Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Εξαγωγή Excel σε HTML Διατηρώντας τα Στυλ Περιγραμμάτων Χρησιμοποιώντας το Aspose.Cells για Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [Μετατροπή HTML σε Excel Χρησιμοποιώντας το Aspose.Cells .NET: Ένας Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Πώς να Εξάγετε το Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Εξαγωγή Excel σε HTML Διατηρώντας τα Στυλ Περιγραμμάτων Χρησιμοποιώντας το Aspose.Cells για Java](/cells/el/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Μετατροπή HTML σε Excel Χρησιμοποιώντας το Aspose.Cells .NET: Ένας Πλήρης Οδηγός](/cells/el/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

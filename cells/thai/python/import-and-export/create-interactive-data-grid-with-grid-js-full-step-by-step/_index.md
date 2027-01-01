@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: สร้างกริดข้อมูลแบบโต้ตอบด้วย Grid.js และเรียนรู้วิธีแสดงตารางข้อมูล JSON
   พร้อมการจัดเรียง การแบ่งหน้า และการค้นหา เหมาะสำหรับแดชบอร์ดเว็บ
-draft: false
 keywords:
 - create interactive data grid
 - display json data table
@@ -206,6 +206,6 @@ fetch('grid_data.json')
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีสร้างรายการตรวจสอบข้อมูลใน Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือขั้นตอน](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [วิธีสร้างกล่องทำเครื่องหมายใน Excel ด้วย Aspose.Cells สำหรับ .NET | บทเรียนการตรวจสอบข้อมูล](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [สร้างและนำเข้า XML ไปยัง Excel ด้วย Aspose.Cells สำหรับ Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [วิธีสร้างรายการตรวจสอบข้อมูลใน Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือขั้นตอน](/cells/th/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [วิธีสร้างกล่องทำเครื่องหมายใน Excel ด้วย Aspose.Cells สำหรับ .NET | บทเรียนการตรวจสอบข้อมูล](/cells/th/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [สร้างและนำเข้า XML ไปยัง Excel ด้วย Aspose.Cells สำหรับ Java](/cells/th/java/import-export/create-import-xml-data-excel-aspose-cells-java/)

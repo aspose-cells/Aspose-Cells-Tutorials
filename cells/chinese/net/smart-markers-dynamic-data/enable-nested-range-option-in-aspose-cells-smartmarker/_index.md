@@ -236,6 +236,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 的其他功能，并在项目中探索替代实现方案。每个资源均提供完整的可运行代码示例和逐步解释。
 
-- [处理嵌套对象的 Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [使用 Aspose.Cells for Java 填充嵌套数据的 Excel：全面指南](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Populate Excel Nested Data Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [处理嵌套对象的 Smart Markers Aspose.Cells](/cells/zh/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [使用 Aspose.Cells for Java 填充嵌套数据的 Excel：全面指南](/cells/zh/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Populate Excel Nested Data Aspose Cells Java](/cells/zh/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

@@ -248,6 +248,6 @@ Sinta‑se à vontade para experimentar diferentes formatos de JSON, várias pla
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Excel a partir de JSON com Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-- [Criar Workbook Excel a partir de JSON – Guia Completo Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Salvar Workbook Excel a partir de JSON – Guia Completo](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [Criar Excel a partir de JSON com Aspose.Cells Smart Marker](/cells/pt/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [Criar Workbook Excel a partir de JSON – Guia Completo Aspose.Cells](/cells/pt/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Salvar Workbook Excel a partir de JSON – Guia Completo](/cells/pt/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

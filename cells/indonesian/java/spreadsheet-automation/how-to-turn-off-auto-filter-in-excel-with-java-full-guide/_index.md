@@ -231,6 +231,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Memfilter Sel Kosong di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-- [Cara Memfilter Data Secara Efisien Saat Memuat Workbook Excel Menggunakan Aspose.Cells di Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Mendapatkan Indeks Baris Tersembunyi Setelah Menyegarkan Auto Filter di Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
+- [Cara Memfilter Sel Kosong di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/id/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [Cara Memfilter Data Secara Efisien Saat Memuat Workbook Excel Menggunakan Aspose.Cells di Java](/cells/id/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Mendapatkan Indeks Baris Tersembunyi Setelah Menyegarkan Auto Filter di Excel](/cells/id/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)

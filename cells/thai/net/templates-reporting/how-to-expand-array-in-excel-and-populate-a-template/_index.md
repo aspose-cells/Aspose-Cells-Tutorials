@@ -187,6 +187,6 @@ Workbook saved successfully.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [ส่งออกข้อมูลไปยัง Excel: เติมเทมเพลตจากอาร์เรย์ใน C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [วิธีสร้างอาร์เรย์ใน Excel ด้วย C# – คู่มือขั้นตอน](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
-- [การประมวลผลข้อมูลด้วยฟังก์ชันอาร์เรย์ใน Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [ส่งออกข้อมูลไปยัง Excel: เติมเทมเพลตจากอาร์เรย์ใน C#](/cells/th/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [วิธีสร้างอาร์เรย์ใน Excel ด้วย C# – คู่มือขั้นตอน](/cells/th/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
+- [การประมวลผลข้อมูลด้วยฟังก์ชันอาร์เรย์ใน Excel](/cells/th/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)

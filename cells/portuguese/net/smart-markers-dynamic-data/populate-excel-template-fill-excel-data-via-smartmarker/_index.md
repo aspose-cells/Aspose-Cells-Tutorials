@@ -217,6 +217,6 @@ Abaixo está o programa completo e autocontido que você pode copiar‑colar em 
 
 ## O que Você Deve Aprender a Seguir?
 
-- [Preencher Excel com Dados Usando Aspose.Cells e Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Como Preencher Células do Excel com Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Automatizar Exportação de Dados do Excel Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Preencher Excel com Dados Usando Aspose.Cells e Smart Markers](/cells/pt/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Como Preencher Células do Excel com Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/pt/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
+- [Automatizar Exportação de Dados do Excel Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/pt/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)

@@ -244,6 +244,6 @@ C#で **export Excel to CSV** するための完全な本番対応メソッド�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自プロジェクトで試したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用した空行付きの Excel を CSV にエクスポート](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [C# で Excel を CSV として保存 – Xlsx を CSV にエクスポートする完全ガイド](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
-- [Aspose.Cells .NET を使用した Excel から CSV への変換 – 完全ガイド](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用した空行付きの Excel を CSV にエクスポート](/cells/ja/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [C# で Excel を CSV として保存 – Xlsx を CSV にエクスポートする完全ガイド](/cells/ja/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
+- [Aspose.Cells .NET を使用した Excel から CSV への変換 – 完全ガイド](/cells/ja/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

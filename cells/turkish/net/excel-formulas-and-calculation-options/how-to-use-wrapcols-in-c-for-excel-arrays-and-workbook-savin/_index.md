@@ -237,6 +237,6 @@ Daha büyük veri setleri, farklı çalışma kitabı ayarları veya PDF/CSV ola
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C#'ta Yeni Çalışma Kitabı Oluşturma – Formül Ekleme ve Excel Dosyasını Kaydetme](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [C# ile Excel'de Kotanjant Hesaplama – Çalışma Kitabı Oluşturma, EXPAND Kullanma](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [Aspose.Cells for .NET Kullanarak Excel Dosyasının Belirli Sayfalarını PDF Olarak Kaydetme](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [C#'ta Yeni Çalışma Kitabı Oluşturma – Formül Ekleme ve Excel Dosyasını Kaydetme](/cells/tr/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [C# ile Excel'de Kotanjant Hesaplama – Çalışma Kitabı Oluşturma, EXPAND Kullanma](/cells/tr/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [Aspose.Cells for .NET Kullanarak Excel Dosyasının Belirli Sayfalarını PDF Olarak Kaydetme](/cells/tr/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

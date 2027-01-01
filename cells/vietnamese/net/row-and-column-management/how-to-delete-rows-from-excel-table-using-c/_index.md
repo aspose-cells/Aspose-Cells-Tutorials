@@ -263,6 +263,6 @@ Bạn có thể tự do thử nghiệm với các phạm vi hàng khác nhau, t�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tải tệp Excel C# – Cách xóa hàng và loại bỏ các hàng cụ thể](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-- [Cách chèn và xóa hàng trong Excel với Aspose.Cells cho .NET: Hướng dẫn toàn diện](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Cách xóa các hàng trống trong Excel bằng Aspose.Cells .NET để làm sạch dữ liệu](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Tải tệp Excel C# – Cách xóa hàng và loại bỏ các hàng cụ thể](/cells/vi/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [Cách chèn và xóa hàng trong Excel với Aspose.Cells cho .NET: Hướng dẫn toàn diện](/cells/vi/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Cách xóa các hàng trống trong Excel bằng Aspose.Cells .NET để làm sạch dữ liệu](/cells/vi/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

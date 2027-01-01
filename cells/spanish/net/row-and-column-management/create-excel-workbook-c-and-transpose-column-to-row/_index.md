@@ -226,6 +226,6 @@ Ahora sabes cómo **crear libro de Excel c#**, rellenarlo con datos, **transpone
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear nuevo libro de trabajo en C# – Añadir fórmula y guardar archivo Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Dominar el estilo de filas y columnas en Excel con Aspose.Cells .NET: Guía completa para desarrolladores](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
-- [Crear libro de Excel con gráfico circular usando Aspose.Cells .NET - Guía completa](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Crear nuevo libro de trabajo en C# – Añadir fórmula y guardar archivo Excel](/cells/es/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Dominar el estilo de filas y columnas en Excel con Aspose.Cells .NET: Guía completa para desarrolladores](/cells/es/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
+- [Crear libro de Excel con gráfico circular usando Aspose.Cells .NET - Guía completa](/cells/es/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)

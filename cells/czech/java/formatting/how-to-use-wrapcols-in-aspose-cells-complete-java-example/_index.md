@@ -277,6 +277,6 @@ Jste připraveni na další úroveň? Zkuste naplnit pole skutečnými daty, exp
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak používat Aspose Cells – tutoriály Excel Engine pro Javu](/cells/english/java/calculation-engine/)
-- [Jak uložit Excel sešit v Javě pomocí Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Javu: komplexní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Jak používat Aspose Cells – tutoriály Excel Engine pro Javu](/cells/cs/java/calculation-engine/)
+- [Jak uložit Excel sešit v Javě pomocí Aspose.Cells](/cells/cs/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Javu: komplexní průvodce](/cells/cs/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

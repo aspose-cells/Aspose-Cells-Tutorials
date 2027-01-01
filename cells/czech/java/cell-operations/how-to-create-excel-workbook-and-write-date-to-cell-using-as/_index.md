@@ -207,6 +207,6 @@ Tyto rozšíření prohloubí vaše znalosti **jak používat aspose** pro šir�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: průvodce krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Jak vytvořit excel sešit s japonskými daty období v Javě](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
-- [Jak vytvořit a formátovat Excel buňky pomocí Aspose.Cells pro Java: průvodce krok za krokem](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: průvodce krok za krokem](/cells/cs/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Jak vytvořit excel sešit s japonskými daty období v Javě](/cells/cs/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
+- [Jak vytvořit a formátovat Excel buňky pomocí Aspose.Cells pro Java: průvodce krok za krokem](/cells/cs/java/formatting/aspose-cells-java-excel-automation-guide/)

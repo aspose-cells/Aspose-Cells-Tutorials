@@ -205,6 +205,6 @@ Cobalah, ubah alamat rentang, dan lihat betapa cepatnya Anda dapat mengotomatisa
 
 Tutorial berikut mencakup topik terkait erat yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengimplementasikan Named Range dengan Workbook Scope di Aspose.Cells Java untuk Manajemen Data Excel yang Ditingkatkan](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Simpan Workbook Excel dengan Aspose.Cells untuk Java – Panduan Lengkap](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Simpan File Excel Java dengan Aspose.Cells – Menguasai Otomatisasi Workbook](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Cara Mengimplementasikan Named Range dengan Workbook Scope di Aspose.Cells Java untuk Manajemen Data Excel yang Ditingkatkan](/cells/id/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Simpan Workbook Excel dengan Aspose.Cells untuk Java – Panduan Lengkap](/cells/id/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Simpan File Excel Java dengan Aspose.Cells – Menguasai Otomatisasi Workbook](/cells/id/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

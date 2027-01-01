@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Engedélyezze a helyesírás-ellenőrzést, miközben a GridJs segítségével
   exportálja az Excel JSON-t. Tanulja meg, hogyan konvertálja az xlsx-et JSON-re,
   állítsa be a lusta betöltést, és töltse be hatékonyan az Excel munkafüzetet.
-draft: false
 keywords:
 - enable spell check
 - export excel json
@@ -241,6 +241,6 @@ Van még kérdésed vagy egy nehéz munkafüzeted, amivel küzdesz? Írj egy meg
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Exportálj Excel-t JSON-ba](/cells/english/java/excel-import-export/export-excel-to-json/)
-- [JSON adatok importálása Excel-be Aspose.Cells Java használatával: Átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Hogyan szűrd hatékonyan az adatokat Excel munkafüzetek betöltésekor Aspose.Cells Java használatával](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Exportálj Excel-t JSON-ba](/cells/hu/java/excel-import-export/export-excel-to-json/)
+- [JSON adatok importálása Excel-be Aspose.Cells Java használatával: Átfogó útmutató](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Hogyan szűrd hatékonyan az adatokat Excel munkafüzetek betöltésekor Aspose.Cells Java használatával](/cells/hu/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

@@ -254,6 +254,6 @@ for (int i = 0; i < srcWb.getWorksheets().getCount(); i++) {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε πίνακες Pivot στο Excel χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Πώς να αντιγράψετε πολλαπλές στήλες στο Excel χρησιμοποιώντας το Aspose.Cells Java: Ένας πλήρης οδηγός](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Αντιγραφή εικόνων μεταξύ φύλλων στο Excel χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Πώς να δημιουργήσετε πίνακες Pivot στο Excel χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Πώς να αντιγράψετε πολλαπλές στήλες στο Excel χρησιμοποιώντας το Aspose.Cells Java: Ένας πλήρης οδηγός](/cells/el/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Αντιγραφή εικόνων μεταξύ φύλλων στο Excel χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

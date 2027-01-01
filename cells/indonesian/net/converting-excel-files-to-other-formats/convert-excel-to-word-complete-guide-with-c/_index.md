@@ -224,6 +224,6 @@ Berikut adalah aplikasi konsol lengkap yang siap‑jalankan yang mendemonstrasik
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Cara Mengonversi File Excel ke DOCX Menggunakan Aspose.Cells untuk .NET dalam C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Cara Mengonversi Excel ke PDF/A Menggunakan Aspose.Cells untuk .NET (Panduan Komprehensif)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Cara Mengonversi File Excel ke DOCX Menggunakan Aspose.Cells untuk .NET dalam C#](/cells/id/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Cara Mengonversi Excel ke PDF/A Menggunakan Aspose.Cells untuk .NET (Panduan Komprehensif)](/cells/id/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/id/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

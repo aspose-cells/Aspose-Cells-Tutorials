@@ -224,6 +224,6 @@ public class ExpandFunctionDemo {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.Cells Java 마스터하기: Excel에서 수식 계산 중단 방법](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Aspose.Cells Java를 사용한 Excel 테이블을 범위로 변환하기: 단계별 가이드](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용해 Excel 문서 버전 설정하기](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Aspose.Cells Java 마스터하기: Excel에서 수식 계산 중단 방법](/cells/ko/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Aspose.Cells Java를 사용한 Excel 테이블을 범위로 변환하기: 단계별 가이드](/cells/ko/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용해 Excel 문서 버전 설정하기](/cells/ko/java/workbook-operations/set-excel-version-aspose-cells-java/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Tìm hiểu cách lấy địa chỉ ô được chọn, cập nhật giá trị ô trong lưới
   và đọc giá trị nhập vào bằng JavaScript với GridJs. Mã và mẹo từng bước.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value
@@ -282,6 +282,6 @@ Dưới đây là toàn bộ mã bạn có thể sao chép‑dán vào một t�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lấy Địa Chỉ, Đếm Ô, và Độ Dịch cho Toàn Bộ Phạm Vi Excel](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Lấy Địa Chỉ, Đếm Ô và Độ Dịch cho Toàn Bộ Phạm Vi Excel](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Lấy Địa Chỉ, Đếm Ô và Độ Dịch cho Toàn Bộ Phạm Vi Excel](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Lấy Địa Chỉ, Đếm Ô, và Độ Dịch cho Toàn Bộ Phạm Vi Excel](/cells/vi/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Lấy Địa Chỉ, Đếm Ô và Độ Dịch cho Toàn Bộ Phạm Vi Excel](/cells/vi/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Lấy Địa Chỉ, Đếm Ô và Độ Dịch cho Toàn Bộ Phạm Vi Excel](/cells/vi/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

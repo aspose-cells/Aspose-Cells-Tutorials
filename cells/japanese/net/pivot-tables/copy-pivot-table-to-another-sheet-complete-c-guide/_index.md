@@ -189,6 +189,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用したピボットテーブルのソースデータ変更方法 | データ分析ガイド](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Aspose.Cells を使用した .NET におけるピボットテーブル書式設定のマスター](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-- [Aspose.Cells を使用した .NET におけるピボットテーブル外部データソースへのアクセス](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用したピボットテーブルのソースデータ変更方法 | データ分析ガイド](/cells/ja/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Aspose.Cells を使用した .NET におけるピボットテーブル書式設定のマスター](/cells/ja/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Aspose.Cells を使用した .NET におけるピボットテーブル外部データソースへのアクセス](/cells/ja/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)

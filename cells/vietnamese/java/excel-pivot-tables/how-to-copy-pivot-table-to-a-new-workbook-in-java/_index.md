@@ -183,6 +183,6 @@ Từ đây bạn có thể khám phá các chủ đề liên quan như **how to 
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, hoạt động với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Workbook Mới trong Java – Hướng Dẫn Toàn Diện để Sao Chép Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [Sao Chép Pivot Table Giữa Các Workbook – Hướng Dẫn Java Từng Bước](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [Cách sao chép phạm vi và bảo tồn pivot table trong Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Tạo Workbook Mới trong Java – Hướng Dẫn Toàn Diện để Sao Chép Pivot Table](/cells/vi/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [Sao Chép Pivot Table Giữa Các Workbook – Hướng Dẫn Java Từng Bước](/cells/vi/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Cách sao chép phạm vi và bảo tồn pivot table trong Java](/cells/vi/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

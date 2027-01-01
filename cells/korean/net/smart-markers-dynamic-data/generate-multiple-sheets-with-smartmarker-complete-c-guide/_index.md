@@ -249,6 +249,6 @@ Generated sheets:
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로, API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Cells for .NET을 사용해 Excel 시트를 병합하고 이름 바꾸는 방법&#58; 단계별 가이드](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용해 Excel 시트를 단일 텍스트 파일로 결합하는 방법](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용해 Excel 시트를 PDF로 변환하는 방법&#58; 단계별 가이드](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 Excel 시트를 병합하고 이름 바꾸는 방법&#58; 단계별 가이드](/cells/ko/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 Excel 시트를 단일 텍스트 파일로 결합하는 방법](/cells/ko/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 Excel 시트를 PDF로 변환하는 방법&#58; 단계별 가이드](/cells/ko/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

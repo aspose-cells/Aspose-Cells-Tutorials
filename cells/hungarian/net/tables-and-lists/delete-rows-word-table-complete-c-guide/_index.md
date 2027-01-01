@@ -224,6 +224,6 @@ Boldog kódolást, és maradjanak rendezettek a Word táblázataid!
 
 ## Mit érdemes még tanulni?
 
-- [Hogyan töröljünk sorokat Excelben Aspose.Cells for Java használatával | Útmutató](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Hogyan töröljünk üres sorokat Excelben Aspose.Cells .NET használatával adat‑tisztításhoz](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [Hogyan szúrjunk be és töröljünk sorokat Excelben Aspose.Cells for .NET&#58; Átfogó útmutató](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Hogyan töröljünk sorokat Excelben Aspose.Cells for Java használatával | Útmutató](/cells/hu/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Hogyan töröljünk üres sorokat Excelben Aspose.Cells .NET használatával adat‑tisztításhoz](/cells/hu/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Hogyan szúrjunk be és töröljünk sorokat Excelben Aspose.Cells for .NET&#58; Átfogó útmutató](/cells/hu/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)

@@ -197,6 +197,6 @@ ws.Cells["E1"].SetStyle(negStyle);
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [C# でのカスタム数値形式 Excel – 完全ガイド](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
-- [C# で Excel ワークブック作成 – 有効数字の制限](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
-- [Aspose.Cells を使用した number format excel の適用方法](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
+- [C# でのカスタム数値形式 Excel – 完全ガイド](/cells/ja/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
+- [C# で Excel ワークブック作成 – 有効数字の制限](/cells/ja/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
+- [Aspose.Cells を使用した number format excel の適用方法](/cells/ja/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)

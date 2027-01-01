@@ -263,6 +263,6 @@ Agora você sabe **how to copy range** em Java usando Aspose.Cells, incluindo co
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como atualizar a fonte da tabela dinâmica do Excel com Aspose.Cells para Java: um guia abrangente](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Otimizar o carregamento de tabelas dinâmicas em Java usando Aspose.Cells – um guia abrangente](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Como copiar tabela dinâmica em C# – converter Excel para PPTX, copiar intervalo e criar caixa de texto](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Como atualizar a fonte da tabela dinâmica do Excel com Aspose.Cells para Java: um guia abrangente](/cells/pt/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Otimizar o carregamento de tabelas dinâmicas em Java usando Aspose.Cells – um guia abrangente](/cells/pt/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Como copiar tabela dinâmica em C# – converter Excel para PPTX, copiar intervalo e criar caixa de texto](/cells/pt/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

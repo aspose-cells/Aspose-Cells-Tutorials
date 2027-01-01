@@ -216,6 +216,6 @@ Tem perguntas ou quer compartilhar seus próprios truques de estilo? Deixe um co
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como importar DataTable para Excel usando Aspose.Cells para .NET (Guia passo a passo)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Como criar e configurar workbooks do Excel com Aspose.Cells .NET&#58; Guia passo a passo](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Como criar e estilizar tabelas do Excel usando Aspose.Cells para .NET | Guia passo a passo](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Como importar DataTable para Excel usando Aspose.Cells para .NET (Guia passo a passo)](/cells/pt/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Como criar e configurar workbooks do Excel com Aspose.Cells .NET&#58; Guia passo a passo](/cells/pt/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Como criar e estilizar tabelas do Excel usando Aspose.Cells para .NET | Guia passo a passo](/cells/pt/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

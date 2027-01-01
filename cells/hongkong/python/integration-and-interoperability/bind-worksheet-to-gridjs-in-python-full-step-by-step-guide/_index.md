@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: 在 Python 中將工作表綁定至 GridJS，並學習如何以 Python 方式載入 Excel 工作簿，打造互動式網頁表格。
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

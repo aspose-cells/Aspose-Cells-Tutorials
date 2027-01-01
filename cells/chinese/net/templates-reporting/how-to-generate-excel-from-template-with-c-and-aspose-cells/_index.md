@@ -300,6 +300,6 @@ namespace ExcelTemplateDemo
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和分步说明，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
-- [如何通过合并 Excel 模板与 Smart Markers 生成 Excel 报表](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
-- [如何在 C# 中生成 Excel 报表 – 使用 SmartMarker 的完整指南](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-- [Aspose Cells Smart Markers：在 C# 中从模型生成 Excel](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
+- [如何通过合并 Excel 模板与 Smart Markers 生成 Excel 报表](/cells/zh/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
+- [如何在 C# 中生成 Excel 报表 – 使用 SmartMarker 的完整指南](/cells/zh/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [Aspose Cells Smart Markers：在 C# 中从模型生成 Excel](/cells/zh/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)

@@ -184,6 +184,6 @@ PNG exported successfully to YOUR_DIRECTORY\selected_range.png
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [ตั้งพื้นที่พิมพ์ใน Excel และส่งออกเป็น PowerPoint – คู่มือแบบขั้นตอน](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [ส่งออกพื้นที่พิมพ์ของ Excel เป็น HTML ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [วิธีตั้งพื้นที่พิมพ์ใน Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [ตั้งพื้นที่พิมพ์ใน Excel และส่งออกเป็น PowerPoint – คู่มือแบบขั้นตอน](/cells/th/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [ส่งออกพื้นที่พิมพ์ของ Excel เป็น HTML ด้วย Aspose.Cells Java](/cells/th/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [วิธีตั้งพื้นที่พิมพ์ใน Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/headers-footers/set-print-area-excel-aspose-cells-net/)

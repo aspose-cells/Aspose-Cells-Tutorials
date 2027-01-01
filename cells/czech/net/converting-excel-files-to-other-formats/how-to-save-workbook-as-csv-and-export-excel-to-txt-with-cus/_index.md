@@ -243,6 +243,6 @@ Neváhejte přizpůsobit kód svým datovým pipelineům a nechte flexibilitu As
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Uložit sešit do textového CSV formátu](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Uložit sešit do textového CSV formátu](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Uložit sešit do textového CSV formátu](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Uložit sešit do textového CSV formátu](/cells/cs/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Uložit sešit do textového CSV formátu](/cells/cs/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Uložit sešit do textového CSV formátu](/cells/cs/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)

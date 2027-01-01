@@ -225,6 +225,6 @@ Nyugodtan kísérletezz különböző fájlszerkezetekkel, és oszd meg a tapasz
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel szűrés automatizálása Aspose.Cells‑szel Java‑ban: Átfogó útmutató az AutoFilter megvalósításához](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
-- [AutoFilter „Kezdődik ezzel” implementálása Excelben Aspose.Cells Java‑val](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-- [„Végződik ezzel” AutoFilter implementálása Excelben Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [Excel szűrés automatizálása Aspose.Cells‑szel Java‑ban: Átfogó útmutató az AutoFilter megvalósításához](/cells/hu/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
+- [AutoFilter „Kezdődik ezzel” implementálása Excelben Aspose.Cells Java‑val](/cells/hu/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [„Végződik ezzel” AutoFilter implementálása Excelben Aspose.Cells for Java‑val: Átfogó útmutató](/cells/hu/java/data-analysis/aspose-cells-java-autofilter-ends-with/)

@@ -252,6 +252,6 @@ Van kérdésed a szélsőséges esetekkel kapcsolatban,
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre és exportáljunk diagramokat Java‑ban az Aspose.Cells használatával: Teljes útmutató](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
-- [Hogyan exportáljunk Excel diagramokat SVG‑ként az Aspose.Cells Java‑val a skálázható vektorgrafikához](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Excel diagramok exportálása PDF‑be az Aspose.Cells for Java használatával: Egyedi oldalméretek útmutató](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [Hogyan hozzunk létre és exportáljunk diagramokat Java‑ban az Aspose.Cells használatával: Teljes útmutató](/cells/hu/java/charts-graphs/aspose-cells-java-create-export-charts/)
+- [Hogyan exportáljunk Excel diagramokat SVG‑ként az Aspose.Cells Java‑val a skálázható vektorgrafikához](/cells/hu/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Excel diagramok exportálása PDF‑be az Aspose.Cells for Java használatával: Egyedi oldalméretek útmutató](/cells/hu/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)

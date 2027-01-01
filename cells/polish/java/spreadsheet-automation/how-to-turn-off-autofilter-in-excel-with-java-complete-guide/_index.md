@@ -240,6 +240,6 @@ Masz więcej pytań dotyczących automatyzacji Excel, lub chcesz zobaczyć, jak 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak efektywnie filtrować dane podczas ładowania skoroszytów Excel przy użyciu Aspose.Cells w Javie](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Jak ładować pliki Excel bez wykresów przy użyciu Aspose.Cells dla Javy&#58; Kompletny przewodnik](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Jak ładować i zapisywać Excel jako CSV przy użyciu Aspose.Cells dla Javy&#58; Kompletny przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Jak efektywnie filtrować dane podczas ładowania skoroszytów Excel przy użyciu Aspose.Cells w Javie](/cells/pl/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Jak ładować pliki Excel bez wykresów przy użyciu Aspose.Cells dla Javy&#58; Kompletny przewodnik](/cells/pl/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Jak ładować i zapisywać Excel jako CSV przy użyciu Aspose.Cells dla Javy&#58; Kompletny przewodnik](/cells/pl/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

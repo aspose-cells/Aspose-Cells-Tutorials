@@ -216,6 +216,6 @@ Od zde můžete techniku rozšířit na dávkové zpracování více řádků, a
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Přidat komentář do Excelu – Jak naplnit šablonu Excelu pomocí smart markerů](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Přidat obrázek do komentáře v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Komentář automatizovat Smart Markery Excel s Aspose.Cells pro Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Přidat komentář do Excelu – Jak naplnit šablonu Excelu pomocí smart markerů](/cells/cs/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Přidat obrázek do komentáře v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Komentář automatizovat Smart Markery Excel s Aspose.Cells pro Java](/cells/cs/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

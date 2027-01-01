@@ -227,6 +227,6 @@ N'hésitez pas à expérimenter avec différentes cellules de départ, tailles v
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Maîtriser Aspose.Cells Java : comment interrompre le calcul des formules dans Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Convertir les tableaux Excel en plages à l'aide d'Aspose.Cells Java : guide étape par étape](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
-- [Comment définir la version d'un document Excel avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Maîtriser Aspose.Cells Java : comment interrompre le calcul des formules dans Excel](/cells/fr/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Convertir les tableaux Excel en plages à l'aide d'Aspose.Cells Java : guide étape par étape](/cells/fr/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
+- [Comment définir la version d'un document Excel avec Aspose.Cells pour Java](/cells/fr/java/workbook-operations/set-excel-version-aspose-cells-java/)

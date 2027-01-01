@@ -223,6 +223,6 @@ foreach (var tbl in worksheet.Tables)
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#를 사용하여 Excel 테이블에서 자동 필터 제거 방법](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
-- [C#로 Excel에서 필터 UI 지우기 – 자동 필터 버튼 제거](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [C# Excel 자동화에서 AutoFilter 사용 방법 – 전체 단계별 가이드](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
+- [C#를 사용하여 Excel 테이블에서 자동 필터 제거 방법](/cells/ko/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
+- [C#로 Excel에서 필터 UI 지우기 – 자동 필터 버튼 제거](/cells/ko/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [C# Excel 자동화에서 AutoFilter 사용 방법 – 전체 단계별 가이드](/cells/ko/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)

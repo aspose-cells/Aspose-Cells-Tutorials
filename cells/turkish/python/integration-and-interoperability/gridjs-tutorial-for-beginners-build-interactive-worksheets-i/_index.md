@@ -1,11 +1,11 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: gridjs başlangıç ​​kullanıcıları için öğretici, formül açıklamasını nasıl
   etkinleştireceğinizi, araç ipucu gecikmesini nasıl ayarlayacağınızı ve Python kullanarak
   istemci yapılandırmasını nasıl dışa aktaracağınızı gösterir. Veri uygulamaları için
   hızlı başlangıç rehberi.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration
@@ -243,5 +243,5 @@ Sorularınız veya paylaşmak istediğiniz harika bir kullanım senaryonuz varsa
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalarla tam çalışan kod örnekleri sunar.
 
 - [Display Formula Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
-- [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/tr/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/tr/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

@@ -221,6 +221,6 @@ import com.aspose.slides.*;
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方案。每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [使用 Aspose.Cells 在 Java 中将 Excel 转换为 PowerPoint](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/)
-- [使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint 的完整指南](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [将 Excel 转换为 PowerPoint（Aspose Cells .NET）](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [使用 Aspose.Cells 在 Java 中将 Excel 转换为 PowerPoint](/cells/zh/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/)
+- [使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint 的完整指南](/cells/zh/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [将 Excel 转换为 PowerPoint（Aspose Cells .NET）](/cells/zh/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

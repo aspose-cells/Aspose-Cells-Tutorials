@@ -207,6 +207,6 @@ Pokud narazíte na nějaké problémy—například chybu „neplatný název li
 
 ## Související tutoriály
 
-- [Jak rozdělit panely listu v Excelu pomocí Aspose.Cells .NET pro pokročilou analýzu dat](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Nastavení barev karet listu v Excelu pomocí Aspose.Cells .NET – Kompletní průvodce](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [Jak zkontrolovat ochranu heslem listu v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Jak rozdělit panely listu v Excelu pomocí Aspose.Cells .NET pro pokročilou analýzu dat](/cells/cs/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Nastavení barev karet listu v Excelu pomocí Aspose.Cells .NET – Kompletní průvodce](/cells/cs/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Jak zkontrolovat ochranu heslem listu v Excelu pomocí Aspose.Cells pro .NET](/cells/cs/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

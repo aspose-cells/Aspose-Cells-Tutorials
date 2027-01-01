@@ -184,6 +184,6 @@ A continuación, explore temas relacionados como **exportación Java a Excel** c
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Importar objetos personalizados en celdas combinadas de Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
-- [Importar datos de ArrayList a Excel con Aspose.Cells para Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
-- [Tutoriales de importación y exportación de datos de Excel para Aspose.Cells Java](/cells/english/java/import-export/)
+- [Importar objetos personalizados en celdas combinadas de Excel usando Aspose.Cells para Java: Guía completa](/cells/es/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
+- [Importar datos de ArrayList a Excel con Aspose.Cells para Java](/cells/es/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
+- [Tutoriales de importación y exportación de datos de Excel para Aspose.Cells Java](/cells/es/java/import-export/)

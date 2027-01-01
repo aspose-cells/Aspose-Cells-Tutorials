@@ -220,6 +220,6 @@ Teraz wiesz, **how to export shape** z skoroszytu Excel i osadzić go w prezenta
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wyeksportować kształt przy użyciu ShapeExportOptions w Javie](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
-- [Jak wyeksportować arkusz Excel do PowerPoint przy użyciu Aspose.Cells w Javie](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Jak wyeksportować wykresy z Excela do PowerPoint – Pełny przewodnik Java](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
+- [Jak wyeksportować kształt przy użyciu ShapeExportOptions w Javie](/cells/pl/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
+- [Jak wyeksportować arkusz Excel do PowerPoint przy użyciu Aspose.Cells w Javie](/cells/pl/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Jak wyeksportować wykresy z Excela do PowerPoint – Pełny przewodnik Java](/cells/pl/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)

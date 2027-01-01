@@ -269,6 +269,6 @@ Vyzkoušejte to, upravte kulturu a sledujte, jak se stejný kód přizpůsobí. 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Mistrovství manipulace s Excelem pomocí Aspose.Cells pro Java: Tutoriál operací se sešitem a stylování buněk](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
+- [Mistrovství manipulace s Excelem pomocí Aspose.Cells pro Java: Tutoriál operací se sešitem a stylování buněk](/cells/cs/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Operace s Excelem Aspose Cells Java: Iterace buněk sešitu](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Operace s Excelem Aspose Cells Java: Načítání sešitu a počítání buněk](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)

@@ -216,6 +216,6 @@ columnStyles[1] = euroStyle;   // replace the built‑in currency style
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تطبيق تنسيق الأرقام في Excel – دليل خطوة بخطوة لتنسيق الأعمدة](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
-- [إنشاء مصنف Excel C# – تطبيق تنسيق العملة واستيراد DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [تعيين تنسيق التاريخ في Excel باستخدام C# – دليل كامل لتنسيق الاستيراد](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
+- [تطبيق تنسيق الأرقام في Excel – دليل خطوة بخطوة لتنسيق الأعمدة](/cells/ar/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
+- [إنشاء مصنف Excel C# – تطبيق تنسيق العملة واستيراد DataTable](/cells/ar/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [تعيين تنسيق التاريخ في Excel باستخدام C# – دليل كامل لتنسيق الاستيراد](/cells/ar/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)

@@ -197,6 +197,6 @@ Nyní máte spolehlivý programový způsob, jak **chránit záhlaví tabulky** 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [how to delete rows in Excel with C# – protect table header](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
-- [How to Lock Cells and Protect Sheets in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
+- [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/cs/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- how to delete rows in Excel with C# – protect table header
+- [How to Lock Cells and Protect Sheets in Excel using Aspose.Cells for .NET](/cells/cs/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)

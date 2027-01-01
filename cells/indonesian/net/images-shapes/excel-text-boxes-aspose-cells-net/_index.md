@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara membuat dan menyesuaikan kotak teks di Excel menggunakan Aspose.Cells untuk .NET, meningkatkan interaktivitas dan fungsionalitas."
 "title": "Menguasai Kotak Teks di Excel dengan Aspose.Cells .NET: Panduan Lengkap"

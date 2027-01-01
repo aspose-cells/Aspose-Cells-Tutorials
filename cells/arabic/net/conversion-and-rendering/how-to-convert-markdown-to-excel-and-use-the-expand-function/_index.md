@@ -232,6 +232,6 @@ namespace AsposeCellsDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام Aspose.Cells ImportFromMarkdown لإنشاء Excel من Markdown في C# – دليل خطوة بخطوة](/cells/english/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
-- [تحويل Markdown إلى Excel – دليل كامل باستخدام Aspose.Cells](/cells/english/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/)
-- [كيفية تحميل Markdown وتحويله إلى Excel – دليل خطوة بخطوة](/cells/english/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/)
+- [كيفية استخدام Aspose.Cells ImportFromMarkdown لإنشاء Excel من Markdown في C# – دليل خطوة بخطوة](/cells/ar/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
+- [تحويل Markdown إلى Excel – دليل كامل باستخدام Aspose.Cells](/cells/ar/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/)
+- [كيفية تحميل Markdown وتحويله إلى Excel – دليل خطوة بخطوة](/cells/ar/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/)

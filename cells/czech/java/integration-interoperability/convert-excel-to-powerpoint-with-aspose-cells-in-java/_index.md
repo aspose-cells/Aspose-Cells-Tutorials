@@ -209,6 +209,6 @@ Tyto rozšíření vám umožní vytvořit plně automatizované reportingové p
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit Excel graf s trendovou čarou a exportovat jej jako obrázek pomocí Aspose.Cells pro Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Jak převést Excel grafy do SVG pomocí Aspose.Cells v Javě](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Jak převést Excel do PDF v Javě pomocí Aspose.Cells: krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Jak vytvořit Excel graf s trendovou čarou a exportovat jej jako obrázek pomocí Aspose.Cells pro Java](/cells/cs/java/advanced-excel-charts/trendline-analysis/)
+- [Jak převést Excel grafy do SVG pomocí Aspose.Cells v Javě](/cells/cs/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Jak převést Excel do PDF v Javě pomocí Aspose.Cells: krok za krokem](/cells/cs/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

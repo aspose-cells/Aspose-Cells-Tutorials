@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: 在 Python 中创建 GridJs 实例并自定义模态设置。了解如何绑定工作表、配置模态以及输出客户端 JSON。
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal
@@ -241,6 +241,6 @@ if __name__ == "__main__":
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式，每篇均提供完整可运行的代码示例和逐步解释。
 
-- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Create a Custom Size Chart PDF with Aspose.Cells .NET: Step‑by‑Step Guide](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
-- [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/zh/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Create a Custom Size Chart PDF with Aspose.Cells .NET: Step‑by‑Step Guide](/cells/zh/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
+- [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/zh/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

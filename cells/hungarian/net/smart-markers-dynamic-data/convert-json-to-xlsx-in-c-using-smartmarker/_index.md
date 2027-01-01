@@ -196,6 +196,6 @@ Nyugodtan kísérletezzen összetettebb JSON struktúrákkal, adjon hozzá képl
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [JSON konvertálása Excelbe C#-al – Lépésről‑lépésre útmutató](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [Hogyan illesszünk be JSON-t Excel sablonba – Lépésről‑lépésre](/cells/english/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
-- [Excel munkafüzet létrehozása C#-ban – JSON beillesztése és mentése XLSX-ként](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [JSON konvertálása Excelbe C#-al – Lépésről‑lépésre útmutató](/cells/hu/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [Hogyan illesszünk be JSON-t Excel sablonba – Lépésről‑lépésre](/cells/hu/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
+- [Excel munkafüzet létrehozása C#-ban – JSON beillesztése és mentése XLSX-ként](/cells/hu/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

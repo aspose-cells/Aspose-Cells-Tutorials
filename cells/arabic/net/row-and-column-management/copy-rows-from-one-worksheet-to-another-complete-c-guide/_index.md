@@ -217,6 +217,6 @@ Rows successfully copied! Check C:\Data\Destination.xlsx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية نسخ الصفوف في Excel باستخدام Aspose.Cells لـ .NET: دليل C#](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
-- [نسخ ورقة عمل من مصنف إلى آخر باستخدام Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [كيفية تصدير الصفوف المرئية في Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [كيفية نسخ الصفوف في Excel باستخدام Aspose.Cells لـ .NET: دليل C#](/cells/ar/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
+- [نسخ ورقة عمل من مصنف إلى آخر باستخدام Aspose.Cells](/cells/ar/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [كيفية تصدير الصفوف المرئية في Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/ar/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

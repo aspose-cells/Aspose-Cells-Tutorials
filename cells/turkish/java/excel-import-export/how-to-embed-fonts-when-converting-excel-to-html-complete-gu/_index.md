@@ -197,6 +197,6 @@ Kodlamanın tadını çıkarın, ve web‑oluşturulan elektronik tablolarınız
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.Cells Java Kullanarak Excel Dosyalarından Yazı Tiplerini Yükleme ve Çıkarma: Tam Kılavuz](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Aspose.Cells Java Kullanarak Excel'i HTML'ye Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java: Excel Dosyalarının HTML Dönüşümü İçin Görüntü Tercihlerini Ayarlama](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Aspose.Cells Java Kullanarak Excel Dosyalarından Yazı Tiplerini Yükleme ve Çıkarma: Tam Kılavuz](/cells/tr/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Aspose.Cells Java Kullanarak Excel'i HTML'ye Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java: Excel Dosyalarının HTML Dönüşümü İçin Görüntü Tercihlerini Ayarlama](/cells/tr/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)

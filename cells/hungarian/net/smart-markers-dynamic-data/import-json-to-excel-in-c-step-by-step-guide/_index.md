@@ -213,6 +213,6 @@ Most már tudja, hogyan importáljon JSON‑t Excelbe C#‑ban az Aspose.Cells h
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [JSON könnyed importálása Excelbe Aspose.Cells for .NET használatával](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
-- [JSON adat importálása Excelbe Aspose.Cells Java‑val: átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Hatékony JSON importálása Excelbe Aspose.Cells for Java‑val: átfogó útmutató](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [JSON könnyed importálása Excelbe Aspose.Cells for .NET használatával](/cells/hu/net/import-export/import-json-excel-aspose-cells-net/)
+- [JSON adat importálása Excelbe Aspose.Cells Java‑val: átfogó útmutató](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Hatékony JSON importálása Excelbe Aspose.Cells for Java‑val: átfogó útmutató](/cells/hu/java/import-export/import-json-to-excel-aspose-cells-java/)

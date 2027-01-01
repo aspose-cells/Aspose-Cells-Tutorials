@@ -236,6 +236,6 @@ Aspose.Cells는 런타임에 접근 가능한 폰트만 포함할 수 있습니�
 
 ## 관련 튜토리얼
 
-- [Aspose.Cells를 사용한 Java에서 Excel을 HTML로 변환: 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Aspose.Cells Java를 사용한 Excel을 HTML로 내보내기: 단계별 가이드](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Aspose.Cells Java를 사용한 툴팁이 포함된 Excel → HTML 변환: 종합 가이드](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Aspose.Cells를 사용한 Java에서 Excel을 HTML로 변환: 단계별 가이드](/cells/ko/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Aspose.Cells Java를 사용한 Excel을 HTML로 내보내기: 단계별 가이드](/cells/ko/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Aspose.Cells Java를 사용한 툴팁이 포함된 Excel → HTML 변환: 종합 가이드](/cells/ko/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

@@ -298,6 +298,6 @@ Probieren Sie es aus, passen Sie die Marker an und sehen Sie, wie Ihr Reporting�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel mit verschachtelten Daten füllen mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [XML‑Daten aus Excel exportieren mit Aspose.Cells in Java: Schritt‑für‑Schritt‑Leitfaden](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [Excel‑Zellen erstellen & formatieren mit Aspose.Cells für Java: Ein Schritt‑für‑Schritt‑Leitfaden](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Excel mit verschachtelten Daten füllen mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/de/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [XML‑Daten aus Excel exportieren mit Aspose.Cells in Java: Schritt‑für‑Schritt‑Leitfaden](/cells/de/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [Excel‑Zellen erstellen & formatieren mit Aspose.Cells für Java: Ein Schritt‑für‑Schritt‑Leitfaden](/cells/de/java/formatting/aspose-cells-java-excel-automation-guide/)

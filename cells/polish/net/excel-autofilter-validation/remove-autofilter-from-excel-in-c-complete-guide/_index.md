@@ -240,6 +240,6 @@ Następnie rozważ zgłębienie tematów pokrewnych, takich jak **formatowanie t
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyczyść interfejs filtru w Excelu przy użyciu C# – Usuń przycisk AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Jak zaimplementować AutoFilter w Excelu przy użyciu Aspose.Cells dla .NET (Przewodnik analizy danych)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Jak zaimplementować Excel Autofilter 'EndsWith' przy użyciu Aspose.Cells dla .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [Wyczyść interfejs filtru w Excelu przy użyciu C# – Usuń przycisk AutoFilter](/cells/pl/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Jak zaimplementować AutoFilter w Excelu przy użyciu Aspose.Cells dla .NET (Przewodnik analizy danych)](/cells/pl/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Jak zaimplementować Excel Autofilter 'EndsWith' przy użyciu Aspose.Cells dla .NET](/cells/pl/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

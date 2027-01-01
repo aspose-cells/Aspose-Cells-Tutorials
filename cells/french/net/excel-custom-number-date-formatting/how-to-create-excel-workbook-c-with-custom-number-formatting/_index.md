@@ -278,6 +278,6 @@ N’hésitez pas à expérimenter avec différentes chaînes de format, nombres 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel C# – Appliquer le format monétaire et importer DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [Créer un classeur Excel C# – Guide étape par étape avec mise en forme conditionnelle](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
-- [Créer un classeur Excel C# – Ajouter un commentaire & enregistrer au format XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Créer un classeur Excel C# – Appliquer le format monétaire et importer DataTable](/cells/fr/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Créer un classeur Excel C# – Guide étape par étape avec mise en forme conditionnelle](/cells/fr/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
+- [Créer un classeur Excel C# – Ajouter un commentaire & enregistrer au format XLSX](/cells/fr/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)

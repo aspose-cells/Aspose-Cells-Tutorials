@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Учебник по коду для Aspose.Cells Net"
 "title": "Освоение Aspose.Cells .NET: Удаление листов и обработка потоков"

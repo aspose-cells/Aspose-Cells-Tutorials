@@ -195,6 +195,6 @@ Veel programmeerplezier, en voel je vrij om met de code te experimenteren zodat 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak nieuw Excel-werkboek – Kopiëren & dupliceren draaitabel](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Maak een draaitabel in Excel met Aspose.Cells voor .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Efficiënt Excel‑draaitabel‑lay-outs wijzigen met Aspose.Cells voor .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
+- [Maak nieuw Excel-werkboek – Kopiëren & dupliceren draaitabel](/cells/nl/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Maak een draaitabel in Excel met Aspose.Cells voor .NET](/cells/nl/net/pivot-tables/create-pivot-table/)
+- [Efficiënt Excel‑draaitabel‑lay-outs wijzigen met Aspose.Cells voor .NET](/cells/nl/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)

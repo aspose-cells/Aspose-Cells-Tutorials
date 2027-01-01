@@ -188,6 +188,6 @@ Neváhejte experimentovat s různým počtem sloupců, zdrojovými rozsahy nebo 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Jak zalomit text v Excelu pomocí Aspose.Cells pro .NET \| Formátovací tutoriál](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
-- [Export vlastností sešitu a listu Excel do HTML pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Jak zalomit text v Excelu pomocí Aspose.Cells pro .NET \| Formátovací tutoriál](/cells/cs/net/formatting/wrap-text-excel-aspose-cells-net/)
+- [Export vlastností sešitu a listu Excel do HTML pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

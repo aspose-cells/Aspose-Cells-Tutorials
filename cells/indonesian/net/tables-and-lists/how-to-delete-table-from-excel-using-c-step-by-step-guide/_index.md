@@ -235,6 +235,6 @@ Silakan bereksperimen dengan banyak tabel, worksheet yang berbeda, atau pustaka 
 
 Tutorial berikut mencakup topik terkait erat yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Baca File Excel C# – Cara Memuat Workbook Excel C# Secara Efisien](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
-- [Cara menghapus baris dari tabel Excel dan mengubah namanya di C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
-- [Cara Mengganti Nama Tabel di Excel dengan C# – Panduan Langkah demi Langkah](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Baca File Excel C# – Cara Memuat Workbook Excel C# Secara Efisien](/cells/id/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
+- [Cara menghapus baris dari tabel Excel dan mengubah namanya di C#](/cells/id/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
+- [Cara Mengganti Nama Tabel di Excel dengan C# – Panduan Langkah demi Langkah](/cells/id/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)

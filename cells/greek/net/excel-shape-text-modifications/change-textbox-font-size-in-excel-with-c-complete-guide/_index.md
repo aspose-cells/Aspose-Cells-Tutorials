@@ -245,6 +245,6 @@ namedBox.TextFrame2.TextRange.Font.Size = newSize;
 
 ## Τι Θα Μάθετε Στη Σειρά;
 
-- [Changing Font Size in Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
-- [How to Customize Font Size in Excel Cells Using Aspose.Cells .NET | Complete Guide](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
-- [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Changing Font Size in Excel](/cells/el/net/working-with-fonts-in-excel/changing-font-size/)
+- [How to Customize Font Size in Excel Cells Using Aspose.Cells .NET | Complete Guide](/cells/el/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
+- [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/el/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

@@ -257,6 +257,6 @@ Osvojením si tohoto workflow můžete zefektivnit jakýkoli reportingový proce
 
 Další tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak načíst Markdown do Excelu – Import souboru Markdown pomocí Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
-- [Jak načíst a uložit Excel jako Markdown pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: Krok‑za‑krokem průvodce](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Jak načíst Markdown do Excelu – Import souboru Markdown pomocí Aspose.Cells](/cells/cs/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Jak načíst a uložit Excel jako Markdown pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: Krok‑za‑krokem průvodce](/cells/cs/java/getting-started/create-excel-workbook-aspose-cells-java/)

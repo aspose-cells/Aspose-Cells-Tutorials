@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Hogyan hozhatunk létre gridjs-t egyszerűen egy teljes JavaScript példával,
   amely lefedi a gridjs konfigurációt, a konténer beállítását és a renderelési folyamatot.
-draft: false
 keywords:
 - how to create gridjs
 - gridjs configuration
@@ -269,6 +269,6 @@ Az alábbi teljes HTML fájlt mentsd el `gridjs-demo.html` néven, és nyisd meg
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Aspose.Cells for Java: Hogyan hozzunk létre és formázzunk Excel munkafüzeteket hatékonyan](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [Hogyan exportáljunk Excel‑t HTML‑re Aspose.Cells Java‑val | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hogyan hozzunk létre és egyesítsünk Excel munkafüzeteket Aspose.Cells for Java‑val | Teljes útmutató](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Aspose.Cells for Java: Hogyan hozzunk létre és formázzunk Excel munkafüzeteket hatékonyan](/cells/hu/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Hogyan exportáljunk Excel‑t HTML‑re Aspose.Cells Java‑val | Munkafüzet műveletek útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hogyan hozzunk létre és egyesítsünk Excel munkafüzeteket Aspose.Cells for Java‑val | Teljes útmutató](/cells/hu/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

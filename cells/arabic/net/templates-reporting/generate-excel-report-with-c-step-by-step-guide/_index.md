@@ -319,6 +319,6 @@ detail.Cells["A1"].PutValue("Order Summary");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مربعات اختيار في إكسل باستخدام Aspose.Cells لـ .NET | دليل التحقق من البيانات](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [كيفية إنشاء مربعات اختيار في إكسل باستخدام Aspose.Cells لـ .NET | دليل التحقق من البيانات](/cells/ar/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells .NET ملء بيانات إكسل](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [كيفية إنشاء وتصدير إكسل إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [كيفية إنشاء وتصدير إكسل إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/ar/java/workbook-operations/aspose-cells-java-excel-html-export/)

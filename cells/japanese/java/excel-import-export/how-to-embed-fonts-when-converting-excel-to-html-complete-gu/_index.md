@@ -196,6 +196,6 @@ Aspose.Cells for Java を使って **Excel を HTML に変換する際にフォ�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全な動作コードとステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Aspose.Cells Java で Excel ファイルからフォントを読み込み・抽出する方法 – 完全ガイド](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Aspose.Cells Java を使用した Excel から HTML への変換 – ステップバイステップガイド](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java：HTML 変換時の画像設定方法](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Aspose.Cells Java で Excel ファイルからフォントを読み込み・抽出する方法 – 完全ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Aspose.Cells Java を使用した Excel から HTML への変換 – ステップバイステップガイド](/cells/ja/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java：HTML 変換時の画像設定方法](/cells/ja/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)

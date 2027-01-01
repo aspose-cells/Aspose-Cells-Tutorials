@@ -300,6 +300,6 @@ Sentiti libero di adattare lo snippet al tuo flusso di lavoro—che tu stia invi
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Esporta Celle Excel in Immagine Usando Aspose.Cells .NET: Guida Passo‑Passo](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-- [Esporta Cartella di Lavoro Excel come Immagine Usando Aspose.Cells per Java: Guida Passo‑Passo](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Esporta Cartella di Lavoro Excel Come Immagine Usando Aspose Cells Per Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Esporta Celle Excel in Immagine Usando Aspose.Cells .NET: Guida Passo‑Passo](/cells/it/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Esporta Cartella di Lavoro Excel come Immagine Usando Aspose.Cells per Java: Guida Passo‑Passo](/cells/it/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Esporta Cartella di Lavoro Excel Come Immagine Usando Aspose Cells Per Java](/cells/it/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

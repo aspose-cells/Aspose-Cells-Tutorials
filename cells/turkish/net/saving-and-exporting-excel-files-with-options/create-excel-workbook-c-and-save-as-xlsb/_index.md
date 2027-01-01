@@ -214,6 +214,6 @@ Farklı özellik adları, birden fazla çalışma sayfası veya büyük veri set
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Excel Çalışma Kitabı C# Oluştur – Özel Özellik Ekle & XLSB Olarak Kaydet](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [Excel Çalışma Kitabı – Özel Özellikler Ekle ve XLSB Olarak Kaydet](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Excel çalışma kitabını C# ile özel biçimlendirme ekleyerek oluşturma ve XLSX olarak kaydetme](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
+- [Excel Çalışma Kitabı C# Oluştur – Özel Özellik Ekle & XLSB Olarak Kaydet](/cells/tr/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Excel Çalışma Kitabı – Özel Özellikler Ekle ve XLSB Olarak Kaydet](/cells/tr/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Excel çalışma kitabını C# ile özel biçimlendirme ekleyerek oluşturma ve XLSX olarak kaydetme](/cells/tr/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)

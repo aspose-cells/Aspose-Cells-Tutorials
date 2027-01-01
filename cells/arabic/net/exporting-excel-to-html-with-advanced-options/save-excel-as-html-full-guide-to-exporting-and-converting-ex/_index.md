@@ -222,6 +222,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تصدير Excel إلى HTML باستخدام Aspose.Cells لـ .NET&#58; دليل كامل](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [تحويل Excel إلى HTML مع تلميحات الأدوات باستخدام Aspose.Cells لـ .NET&#58; دليل خطوة بخطوة](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [تصدير Excel إلى HTML باستخدام Aspose.Cells لـ .NET&#58; دليل كامل](/cells/ar/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [تحويل Excel إلى HTML مع تلميحات الأدوات باستخدام Aspose.Cells لـ .NET&#58; دليل خطوة بخطوة](/cells/ar/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)

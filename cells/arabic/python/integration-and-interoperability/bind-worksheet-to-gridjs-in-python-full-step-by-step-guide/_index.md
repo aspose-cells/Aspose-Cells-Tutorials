@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: ربط ورقة العمل بـ GridJS في بايثون وتعلم كيفية تحميل دفتر إكسل بأسلوب
   بايثون للجداول التفاعلية على الويب.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python
@@ -216,6 +216,6 @@ print(config_json)   # In a real app, you’d send this to your template or API
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحميل دفتر عمل Excel بدون أسماء معرفة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [كيفية تحميل دفتر عمل Excel وتحديد أحجام الطابعة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [تصدير خصائص دفتر عمل Excel وورقة العمل إلى HTML باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [كيفية تحميل دفتر عمل Excel بدون أسماء معرفة باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [كيفية تحميل دفتر عمل Excel وتحديد أحجام الطابعة باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [تصدير خصائص دفتر عمل Excel وورقة العمل إلى HTML باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

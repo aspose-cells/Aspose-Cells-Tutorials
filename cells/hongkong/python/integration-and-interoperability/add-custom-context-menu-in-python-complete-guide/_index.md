@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: 在 Python Excel 網格中加入自訂右鍵功能表，並在儲存更新後的檔案時寫入儲存格值。學習如何建立右鍵選單以及以 Python 方式更新儲存格的值。
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

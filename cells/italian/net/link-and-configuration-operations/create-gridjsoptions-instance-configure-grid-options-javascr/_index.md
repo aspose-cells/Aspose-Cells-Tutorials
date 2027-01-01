@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: Impara come creare un'istanza di GridJsOptions e configurare le opzioni
   della griglia in JavaScript per tabelle dinamiche. Guida passo‑passo con codice
   completo.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript
@@ -253,6 +253,6 @@ Hai un caso d'uso di cui non sei sicuro? Lascia un commento e lo esploreremo ins
 
 ## Cosa dovresti imparare dopo?
 
-- [Come creare e configurare cartelle di lavoro Excel con Aspose.Cells .NET: Guida passo‑passo](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Come creare e formattare tabelle Excel usando Aspose.Cells per .NET | Guida passo‑passo](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Come creare e formattare celle Excel usando Aspose.Cells per Java: Guida passo‑passo](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Come creare e configurare cartelle di lavoro Excel con Aspose.Cells .NET: Guida passo‑passo](/cells/it/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Come creare e formattare tabelle Excel usando Aspose.Cells per .NET | Guida passo‑passo](/cells/it/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Come creare e formattare celle Excel usando Aspose.Cells per Java: Guida passo‑passo](/cells/it/java/formatting/aspose-cells-java-excel-automation-guide/)

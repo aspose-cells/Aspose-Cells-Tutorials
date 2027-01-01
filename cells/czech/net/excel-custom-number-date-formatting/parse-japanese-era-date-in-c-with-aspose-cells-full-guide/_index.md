@@ -266,6 +266,6 @@ Máte nějaký specifický problém? Zanechte komentář a pojďme to společně
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak implementovat validaci dat v .NET pomocí Aspose.Cells: Komplexní průvodce](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Změna systému dat v Excelu na 1904 pomocí Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Efektivní konverze Excelu do PDF s vlastními formáty dat pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Jak implementovat validaci dat v .NET pomocí Aspose.Cells: Komplexní průvodce](/cells/cs/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Změna systému dat v Excelu na 1904 pomocí Aspose.Cells .NET](/cells/cs/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Efektivní konverze Excelu do PDF s vlastními formáty dat pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Προσθέστε προσαρμοσμένο μενού περιβάλλοντος στο GridJs και εξάγετε το
   πλέγμα σε CSV με ένα blob αρχείου CSV για λήψη. Ακολουθήστε αυτόν τον βήμα‑βήμα
   οδηγό για ένα πλήρως λειτουργικό παράδειγμα.
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

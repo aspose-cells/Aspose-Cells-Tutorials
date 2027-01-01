@@ -242,6 +242,6 @@ Excel에서 파일을 열면 각 직원이 별도의 시트에 표시되어, 우
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명이 포함된 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Excel 워크북 만들기 C# – 주석 추가 및 XLSX로 저장](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [C#에서 새 워크북 만들기 – 수식 추가 및 Excel 파일 저장](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Excel 워크북 만들기 C# – JSON 삽입 및 XLSX로 저장](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Excel 워크북 만들기 C# – 주석 추가 및 XLSX로 저장](/cells/ko/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [C#에서 새 워크북 만들기 – 수식 추가 및 Excel 파일 저장](/cells/ko/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Excel 워크북 만들기 C# – JSON 삽입 및 XLSX로 저장](/cells/ko/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

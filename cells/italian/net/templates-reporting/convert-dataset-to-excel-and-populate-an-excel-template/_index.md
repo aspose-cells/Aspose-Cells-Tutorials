@@ -206,6 +206,6 @@ Padroneggiando **convertire dataset in Excel**, **popolare il modello Excel** e 
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Aggiungi commento Excel – Come popolare un modello Excel con Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Aggiungi commento Excel – Come popolare un modello Excel con Smart Markers](/cells/it/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Come caricare il modello e creare un report Excel con SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-- [Tutorial su modelli Excel e reporting per Aspose.Cells Java](/cells/english/java/templates-reporting/)
+- [Tutorial su modelli Excel e reporting per Aspose.Cells Java](/cells/it/java/templates-reporting/)

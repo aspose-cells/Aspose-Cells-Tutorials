@@ -199,6 +199,6 @@ Workbook saved successfully at: YOUR_DIRECTORY\calc-done.xlsx
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом гайде. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сохранять Excel‑файлы в нескольких форматах с помощью Aspose.Cells .NET (руководство 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Как загрузить книгу Excel без определённых имён с использованием Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Как сохранять отдельные страницы Excel‑файла в PDF с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Как сохранять Excel‑файлы в нескольких форматах с помощью Aspose.Cells .NET (руководство 2023)](/cells/ru/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Как загрузить книгу Excel без определённых имён с использованием Aspose.Cells для .NET](/cells/ru/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Как сохранять отдельные страницы Excel‑файла в PDF с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

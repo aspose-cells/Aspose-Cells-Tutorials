@@ -176,6 +176,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索替代实现方案。
 
-- [保存 Excel 为 HTML 并冻结窗格 – 完整 C# 指南](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
-- [如何将 Excel 导出为 HTML – 在 C# 中保留冻结窗格](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [导出 Excel 为 HTML – 在 C# 中保留冻结行](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
+- [保存 Excel 为 HTML 并冻结窗格 – 完整 C# 指南](/cells/zh/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
+- [如何将 Excel 导出为 HTML – 在 C# 中保留冻结窗格](/cells/zh/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [导出 Excel 为 HTML – 在 C# 中保留冻结行](/cells/zh/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)

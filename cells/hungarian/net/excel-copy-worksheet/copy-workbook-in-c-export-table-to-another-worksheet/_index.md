@@ -191,6 +191,6 @@ Próbáld ki, módosítsd a tartományt, és nézd meg, hogyan egyszerűsíti ez
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Munkalap másolása egy munkafüzetből egy másikba az Aspose.Cells használatával](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Munkalapok másolása egy munkafüzeten belül az Aspose.Cells for .NET segítségével – Lépésről‑lépésre útmutató](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Adatok másolása egy munkafüzeten belül az Aspose.Cells használatával](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
+- [Munkalap másolása egy munkafüzetből egy másikba az Aspose.Cells használatával](/cells/hu/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Munkalapok másolása egy munkafüzeten belül az Aspose.Cells for .NET segítségével – Lépésről‑lépésre útmutató](/cells/hu/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Adatok másolása egy munkafüzeten belül az Aspose.Cells használatával](/cells/hu/net/worksheet-value-operations/copy-data-within-workbook/)

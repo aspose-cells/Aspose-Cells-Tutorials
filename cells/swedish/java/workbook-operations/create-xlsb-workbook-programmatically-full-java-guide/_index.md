@@ -183,6 +183,6 @@ Lycka till med kodningen!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Skapa arbetsbok och ange anpassad pappersstorlek med Aspose.Cells för Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
-- [Lägg till anpassade innehållstypsegenskaper till Excel‑arbetsböcker med Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Workbook Operations‑guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Skapa arbetsbok och ange anpassad pappersstorlek med Aspose.Cells för Java](/cells/sv/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
+- [Lägg till anpassade innehållstypsegenskaper till Excel‑arbetsböcker med Aspose.Cells Java](/cells/sv/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Workbook Operations‑guide](/cells/sv/java/workbook-operations/aspose-cells-java-excel-html-export/)

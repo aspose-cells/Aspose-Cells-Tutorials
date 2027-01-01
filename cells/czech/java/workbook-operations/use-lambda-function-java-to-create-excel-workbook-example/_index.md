@@ -164,6 +164,6 @@ Ačkoliv není striktně pole‑založený, COT
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak používat Aspose Cells – Tutoriály Excel Engine pro Java](/cells/english/java/calculation-engine/)
-- [Vlastní funkce SUM v Excelu pomocí Aspose.Cells Java: Vylepšete své výpočty](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
-- [Jak používat Aspose.Cells pro automatizaci Excel Slicer v Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [Jak používat Aspose Cells – Tutoriály Excel Engine pro Java](/cells/cs/java/calculation-engine/)
+- [Vlastní funkce SUM v Excelu pomocí Aspose.Cells Java: Vylepšete své výpočty](/cells/cs/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
+- [Jak používat Aspose.Cells pro automatizaci Excel Slicer v Java](/cells/cs/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)

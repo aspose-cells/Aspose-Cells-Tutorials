@@ -289,6 +289,6 @@ class Program
 
 ## Τι Θα Μάθετε Στη Σειρά;
 
-- [Πώς να Εφαρμόσετε το AutoFilter σε Excel χρησιμοποιώντας Aspose.Cells για .NET (Οδηγός Ανάλυσης Δεδομένων)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Πώς να Χρησιμοποιήσετε Autofilter Not Contains σε Aspose.Cells .NET για Ανάλυση Δεδομένων Excel](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-- [Πώς να Εφαρμόσετε το Excel Autofilter 'EndsWith' Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [Πώς να Εφαρμόσετε το AutoFilter σε Excel χρησιμοποιώντας Aspose.Cells για .NET (Οδηγός Ανάλυσης Δεδομένων)](/cells/el/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Πώς να Χρησιμοποιήσετε Autofilter Not Contains σε Aspose.Cells .NET για Ανάλυση Δεδομένων Excel](/cells/el/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
+- [Πώς να Εφαρμόσετε το Excel Autofilter 'EndsWith' Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

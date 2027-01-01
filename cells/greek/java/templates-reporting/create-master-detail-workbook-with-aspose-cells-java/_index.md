@@ -198,6 +198,6 @@ public class MasterDetailExample {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία βιβλίου εργασίας Excel χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός βήμα‑βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Κύρια διαχείριση αρχείων Excel με Aspose.Cells για Java | Οδηγός λειτουργιών βιβλίου εργασίας](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Πώς να δημιουργήσετε και να εξάγετε Excel σε HTML χρησιμοποιώντας Aspose.Cells Java | Οδηγός λειτουργιών βιβλίου εργασίας](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Δημιουργία βιβλίου εργασίας Excel χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός βήμα‑βήμα](/cells/el/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Κύρια διαχείριση αρχείων Excel με Aspose.Cells για Java | Οδηγός λειτουργιών βιβλίου εργασίας](/cells/el/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Πώς να δημιουργήσετε και να εξάγετε Excel σε HTML χρησιμοποιώντας Aspose.Cells Java | Οδηγός λειτουργιών βιβλίου εργασίας](/cells/el/java/workbook-operations/aspose-cells-java-excel-html-export/)

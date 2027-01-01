@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Python और Excel में SEQUENCE फ़ंक्शन का उपयोग करके डायनेमिक एरे बनाएं।
   फ़ॉर्मूला परिणाम पढ़ना सीखें, Excel फ़ॉर्मूलों को पुनः गणना करें, और एक Excel SEQUENCE
   उदाहरण देखें।
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel

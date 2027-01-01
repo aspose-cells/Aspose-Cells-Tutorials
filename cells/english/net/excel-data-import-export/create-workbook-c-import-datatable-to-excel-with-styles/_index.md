@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Create Workbook C# guide demonstrates how to import DataTable to Excel,
   add custom styles, and export with formatting in just a few clear steps.
-draft: false
 keywords:
 - create workbook c#
 - import datatable to excel

@@ -282,6 +282,6 @@ Ora che hai padroneggiato i passaggi fondamentali di **come generare fatture**, 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare e salvare file Excel con Aspose.Cells per .NET: Guida completa](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Come caricare una cartella di lavoro Excel senza nomi definiti usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Come caricare una cartella di lavoro Excel e impostare le dimensioni della stampante usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Come creare e salvare file Excel con Aspose.Cells per .NET: Guida completa](/cells/it/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Come caricare una cartella di lavoro Excel senza nomi definiti usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Come caricare una cartella di lavoro Excel e impostare le dimensioni della stampante usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

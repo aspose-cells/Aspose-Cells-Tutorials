@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: PythonでExcelブックを作成し、昨日のセルをハイライトする条件付き書式を追加します。完全なコードと各ステップが重要な理由を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -223,6 +223,6 @@ Excel を開かずに書式設定を確認したい場合は、保存後にセ�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Excel Automation&#58; Aspose.Cells for .NET を使用してワークブックを作成し、リストボックスを追加](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Aspose.Cells for Java で Excel ワークブックを作成し、ラベルを追加](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [Excel Automation：ワークブック作成とリストボックス追加（Aspose Cells）](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Automation&#58; Aspose.Cells for .NET を使用してワークブックを作成し、リストボックスを追加](/cells/ja/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Aspose.Cells for Java で Excel ワークブックを作成し、ラベルを追加](/cells/ja/java/advanced-excel-charts/data-labeling/)
+- [Excel Automation：ワークブック作成とリストボックス追加（Aspose Cells）](/cells/ja/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

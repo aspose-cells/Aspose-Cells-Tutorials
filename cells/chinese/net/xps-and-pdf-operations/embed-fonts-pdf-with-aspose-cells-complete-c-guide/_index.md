@@ -225,6 +225,6 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 
 以下教程涵盖与本指南紧密相关的主题，基于本指南演示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [使用 Aspose.Cells for .NET 将 Excel 工作簿保存为带自定义字体的 PDF](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 将 Excel 图表导出为 PDF：一步步指南](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 将 Excel 切片器导出为 PDF](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 工作簿保存为带自定义字体的 PDF](/cells/zh/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 图表导出为 PDF：一步步指南](/cells/zh/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 切片器导出为 PDF](/cells/zh/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

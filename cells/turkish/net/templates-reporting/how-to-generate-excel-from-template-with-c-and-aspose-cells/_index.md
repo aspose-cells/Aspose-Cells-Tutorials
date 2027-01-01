@@ -289,6 +289,6 @@ Kodu deneyin, şablonu markanıza uygun şekilde değiştirin ve oluşturulan Ex
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Smart Marker'larla bir Excel şablonunu birleştirerek Excel raporu nasıl oluşturulur](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
-- [C#’ta Excel Raporu Nasıl Oluşturulur – SmartMarker Kullanarak Tam Kılavuz](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-- [Aspose Cells Smart Markers: Modelden C#’ta Excel Oluşturma](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
+- [Smart Marker'larla bir Excel şablonunu birleştirerek Excel raporu nasıl oluşturulur](/cells/tr/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
+- [C#’ta Excel Raporu Nasıl Oluşturulur – SmartMarker Kullanarak Tam Kılavuz](/cells/tr/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [Aspose Cells Smart Markers: Modelden C#’ta Excel Oluşturma](/cells/tr/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)

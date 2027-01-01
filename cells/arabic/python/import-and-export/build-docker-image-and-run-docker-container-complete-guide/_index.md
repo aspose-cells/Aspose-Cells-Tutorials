@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: تعلم كيفية إنشاء صورة Docker وتشغيل حاوية Docker مع تعيين المنافذ بشكل
   صحيح. يتضمن تعيين منفذ docker run وتعريض المنفذ في Docker.
-draft: false
 keywords:
 - build docker image
 - run docker container
@@ -277,6 +277,6 @@ docker rmi myflaskapp
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشروعاتك الخاصة.
 
-- [إتقان عرض الصور في Excel باستخدام Aspose.Cells لـ .NET: دليل شامل](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
-- [كيفية إضافة صورة إلى مخطط باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [كيفية إضافة روابط تشعبية للصور في دفاتر عمل .NET باستخدام Aspose.Cells لتعزيز التفاعل](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
+- [إتقان عرض الصور في Excel باستخدام Aspose.Cells لـ .NET: دليل شامل](/cells/ar/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
+- [كيفية إضافة صورة إلى مخطط باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/ar/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [كيفية إضافة روابط تشعبية للصور في دفاتر عمل .NET باستخدام Aspose.Cells لتعزيز التفاعل](/cells/ar/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)

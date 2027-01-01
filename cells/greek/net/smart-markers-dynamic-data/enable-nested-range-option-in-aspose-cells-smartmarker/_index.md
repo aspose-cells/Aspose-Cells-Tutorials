@@ -240,6 +240,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Διαχείριση Στοιχείων με Ενσωματωμένα Αντικείμενα με Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [Γέμισμα Excel με Ενσωματωμένα Δεδομένα Χρησιμοποιώντας Aspose.Cells για Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Γέμισμα Excel Ενσωματωμένων Δεδομένων Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Διαχείριση Στοιχείων με Ενσωματωμένα Αντικείμενα με Smart Markers Aspose.Cells](/cells/el/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [Γέμισμα Excel με Ενσωματωμένα Δεδομένα Χρησιμοποιώντας Aspose.Cells για Java: Ένας Πλήρης Οδηγός](/cells/el/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Γέμισμα Excel Ενσωματωμένων Δεδομένων Aspose Cells Java](/cells/el/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

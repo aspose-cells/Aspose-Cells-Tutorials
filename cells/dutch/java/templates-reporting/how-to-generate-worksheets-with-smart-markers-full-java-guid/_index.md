@@ -219,6 +219,6 @@ Voel je vrij om te experimenteren — vervang de `Employee`‑lijst door kla
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel Smart Markers automatiseren met Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Hoe werkbladen toevoegen in Excel met Aspose.Cells for Java: Een volledige gids](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-- [Hoe Excel naar PDF converteren in Java met Aspose.Cells: Een stap‑voor‑stap‑gids](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Hoe Excel Smart Markers automatiseren met Aspose.Cells for Java](/cells/nl/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Hoe werkbladen toevoegen in Excel met Aspose.Cells for Java: Een volledige gids](/cells/nl/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Hoe Excel naar PDF converteren in Java met Aspose.Cells: Een stap‑voor‑stap‑gids](/cells/nl/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

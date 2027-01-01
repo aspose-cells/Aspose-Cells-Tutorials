@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: Ustaw format waluty w Excelu przy użyciu C# – dowiedz się, jak ustawić
   format liczbowy i styl kolumn w Excelu podczas importu arkusza kalkulacyjnego.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -216,6 +216,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Utwórz plik Excel w C# – stylizuj komórki i ustaw format waluty](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
-- [Jak formatować kolumny w Excelu w C# – kompletny przewodnik](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
-- [Utwórz skoroszyt Excel w C# – zastosuj format waluty i importuj DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Utwórz plik Excel w C# – stylizuj komórki i ustaw format waluty](/cells/pl/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
+- [Jak formatować kolumny w Excelu w C# – kompletny przewodnik](/cells/pl/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
+- [Utwórz skoroszyt Excel w C# – zastosuj format waluty i importuj DataTable](/cells/pl/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)

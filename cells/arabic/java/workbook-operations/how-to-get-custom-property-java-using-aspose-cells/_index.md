@@ -224,6 +224,6 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية تصدير خصائص Excel المخصصة إلى PDF باستخدام Aspose.Cells للـ Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [إدارة الخصائص المخصصة لدفتر عمل Excel باستخدام Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [كيفية إنشاء دالة قيمة ثابتة مخصصة في Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [كيفية تصدير خصائص Excel المخصصة إلى PDF باستخدام Aspose.Cells للـ Java](/cells/ar/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [إدارة الخصائص المخصصة لدفتر عمل Excel باستخدام Aspose.Cells .NET](/cells/ar/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [كيفية إنشاء دالة قيمة ثابتة مخصصة في Aspose.Cells Java](/cells/ar/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

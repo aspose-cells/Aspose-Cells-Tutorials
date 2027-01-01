@@ -252,6 +252,6 @@ Herhangi bir sorunla karşılaşırsanız ya da ek geliştirme fikirleriniz vars
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar ve tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for .NET ile Excel'i HTML'e Aktarma&#58; Tam Rehber](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Grid Çizgileriyle Excel'i HTML'e Aktarma](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Çalışma Kitabı ve Çalışma Sayfası Özelliklerini HTML'e Aktarma](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel'i HTML'e Aktarma&#58; Tam Rehber](/cells/tr/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Grid Çizgileriyle Excel'i HTML'e Aktarma](/cells/tr/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Çalışma Kitabı ve Çalışma Sayfası Özelliklerini HTML'e Aktarma](/cells/tr/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

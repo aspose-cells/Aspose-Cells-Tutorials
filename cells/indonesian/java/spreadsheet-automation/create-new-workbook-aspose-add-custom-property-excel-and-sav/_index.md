@@ -222,6 +222,6 @@ Silakan bereksperimen dengan tipe data berbeda, beberapa lembar kerja, atau perl
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Simpan Workbook Excel Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Cara Membuat dan Menyimpan Workbook Excel sebagai SVG menggunakan Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Buat Workbook Excel dan Tambahkan Label dengan Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
+- [Buat Simpan Workbook Excel Aspose Cells Java](/cells/id/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Cara Membuat dan Menyimpan Workbook Excel sebagai SVG menggunakan Aspose.Cells for Java](/cells/id/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Buat Workbook Excel dan Tambahkan Label dengan Aspose.Cells for Java](/cells/id/java/advanced-excel-charts/data-labeling/)

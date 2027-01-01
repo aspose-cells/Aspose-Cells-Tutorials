@@ -300,6 +300,6 @@ Pruébalo, ajusta los marcadores y observa cómo tu flujo de generación de info
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Poblar Excel con datos anidados usando Aspose.Cells para Java: Guía completa](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Exportar datos XML desde Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [Cómo crear y formatear celdas de Excel usando Aspose.Cells para Java: Guía paso a paso](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Poblar Excel con datos anidados usando Aspose.Cells para Java: Guía completa](/cells/es/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Exportar datos XML desde Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/es/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [Cómo crear y formatear celdas de Excel usando Aspose.Cells para Java: Guía paso a paso](/cells/es/java/formatting/aspose-cells-java-excel-automation-guide/)

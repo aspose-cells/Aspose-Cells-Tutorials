@@ -269,6 +269,6 @@ Se encontrar algum problema, deixe um comentário abaixo ou consulte a documenta
 
 ## Tutoriais relacionados
 
-- [Salvar pasta de trabalho Excel como PDF com fontes personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Como Exportar Gráficos do Excel para PDF usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Salvar pasta de trabalho Excel PDF com fontes personalizadas Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Salvar pasta de trabalho Excel como PDF com fontes personalizadas usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Como Exportar Gráficos do Excel para PDF usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/pt/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Salvar pasta de trabalho Excel PDF com fontes personalizadas Aspose Cells Net](/cells/pt/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

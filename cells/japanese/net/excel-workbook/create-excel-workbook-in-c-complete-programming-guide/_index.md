@@ -263,6 +263,6 @@ C# における Excel 自動化でさらに質問がありますか？ コメン
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells .NET でワークブック操作をマスターする：Excel ファイルの読み込みとセル先行関係の追跡を効果的に行う](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-- [Aspose.Cells for .NET で Excel セルの書式設定とワークブック管理をマスターする](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Aspose.Cells for .NET をマスターする：高度な Excel ワークブックとセル管理](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
+- [Aspose.Cells .NET でワークブック操作をマスターする：Excel ファイルの読み込みとセル先行関係の追跡を効果的に行う](/cells/ja/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Aspose.Cells for .NET で Excel セルの書式設定とワークブック管理をマスターする](/cells/ja/net/formatting/excel-formatting-aspose-cells-net/)
+- [Aspose.Cells for .NET をマスターする：高度な Excel ワークブックとセル管理](/cells/ja/net/advanced-features/excel-aspose-cells-net-create-manage/)

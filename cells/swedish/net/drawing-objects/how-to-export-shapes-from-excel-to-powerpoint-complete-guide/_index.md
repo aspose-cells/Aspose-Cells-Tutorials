@@ -267,6 +267,6 @@ Redo för nästa utmaning? Prova att lägga till anpassade bildmallar, infoga bi
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man exporterar ett Excel‑kalkylblad till PNG med Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Hur man exporterar Excel‑celler som bilder med Aspose.Cells för Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Hur man exporterar Excel‑diagram som SVG med Aspose.Cells Java för skalbara vektorgrafik](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Hur man exporterar ett Excel‑kalkylblad till PNG med Aspose.Cells Java](/cells/sv/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Hur man exporterar Excel‑celler som bilder med Aspose.Cells för Java](/cells/sv/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Hur man exporterar Excel‑diagram som SVG med Aspose.Cells Java för skalbara vektorgrafik](/cells/sv/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)

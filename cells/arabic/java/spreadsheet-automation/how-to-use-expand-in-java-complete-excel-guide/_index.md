@@ -258,6 +258,6 @@ public class ExpandDemoFull {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية إدراج صفوف في مصنفات Excel باستخدام Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [كيفية حذف صفوف في Excel باستخدام Aspose.Cells for Java | دليل وتعليم](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [كيفية حفظ ملفات Excel بصيغ مختلفة باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [كيفية إدراج صفوف في مصنفات Excel باستخدام Aspose.Cells for Java](/cells/ar/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [كيفية حذف صفوف في Excel باستخدام Aspose.Cells for Java | دليل وتعليم](/cells/ar/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [كيفية حفظ ملفات Excel بصيغ مختلفة باستخدام Aspose.Cells Java](/cells/ar/java/workbook-operations/save-excel-files-aspose-cells-java/)

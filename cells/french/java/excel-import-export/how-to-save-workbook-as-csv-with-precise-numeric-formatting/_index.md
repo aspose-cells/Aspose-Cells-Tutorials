@@ -213,6 +213,6 @@ Bon codage, et n’hésitez pas à expérimenter différents niveaux de précisi
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Enregistrer le classeur au format CSV – Guide complet Java pour exporter Excel en CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
-- [Enregistrer le classeur au format CSV avec Aspose.Cells pour Java – guide étape par étape](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
-- [Comment charger et enregistrer Excel en CSV avec Aspose.Cells pour Java : guide complet](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Enregistrer le classeur au format CSV – Guide complet Java pour exporter Excel en CSV](/cells/fr/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
+- [Enregistrer le classeur au format CSV avec Aspose.Cells pour Java – guide étape par étape](/cells/fr/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
+- [Comment charger et enregistrer Excel en CSV avec Aspose.Cells pour Java : guide complet](/cells/fr/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

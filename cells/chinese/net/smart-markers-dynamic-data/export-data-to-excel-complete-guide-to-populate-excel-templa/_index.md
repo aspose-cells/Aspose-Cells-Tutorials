@@ -198,6 +198,6 @@ workbook.Save("filled-report.xlsx", SaveFormat.Xlsx);
 
 接下来的教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方式。
 
-- [使用 Aspose.Cells 和 Smart Markers 将数据填充到 Excel](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [使用 Aspose.Cells .NET 自动化 Excel 工作簿：利用 Smart Markers 实现高效数据处理](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [精通 Aspose.Cells .NET Smart Markers 在 Excel 中的数据集成](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [使用 Aspose.Cells 和 Smart Markers 将数据填充到 Excel](/cells/zh/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [使用 Aspose.Cells .NET 自动化 Excel 工作簿：利用 Smart Markers 实现高效数据处理](/cells/zh/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [精通 Aspose.Cells .NET Smart Markers 在 Excel 中的数据集成](/cells/zh/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

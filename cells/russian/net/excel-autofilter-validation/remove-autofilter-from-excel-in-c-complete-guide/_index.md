@@ -240,6 +240,6 @@ namespace RemoveExcelAutoFilter
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Очистка UI фильтра в Excel с C# – Удалить кнопку AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Как реализовать AutoFilter в Excel с помощью Aspose.Cells for .NET (Руководство по анализу данных)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Как реализовать AutoFilter Excel «EndsWith» с помощью Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [Очистка UI фильтра в Excel с C# – Удалить кнопку AutoFilter](/cells/ru/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Как реализовать AutoFilter в Excel с помощью Aspose.Cells for .NET (Руководство по анализу данных)](/cells/ru/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Как реализовать AutoFilter Excel «EndsWith» с помощью Aspose.Cells for .NET](/cells/ru/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

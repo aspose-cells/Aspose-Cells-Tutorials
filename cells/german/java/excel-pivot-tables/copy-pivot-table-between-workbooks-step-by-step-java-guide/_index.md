@@ -217,6 +217,6 @@ Wenn Sie Fragen zum Umgang mit großen Arbeitsmappen oder zum Erhalt externer Da
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Pivot‑Tabellenmanipulation mit Aspose.Cells Java: Ein umfassender Leitfaden](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Wie man die Datenquelle einer Excel-Pivot‑Tabelle mit Aspose.Cells für Java aktualisiert: Ein umfassender Leitfaden](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Automatisieren von Excel-Pivot‑Tabellen-Styling und -Speicherung mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Excel-Pivot‑Tabellenmanipulation mit Aspose.Cells Java: Ein umfassender Leitfaden](/cells/de/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Wie man die Datenquelle einer Excel-Pivot‑Tabelle mit Aspose.Cells für Java aktualisiert: Ein umfassender Leitfaden](/cells/de/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Automatisieren von Excel-Pivot‑Tabellen-Styling und -Speicherung mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/de/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)

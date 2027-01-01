@@ -288,6 +288,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.  
 
-- [Aspose.Cells .NET로 Excel 워크북 자동화: 효율적인 데이터 처리를 위한 스마트 마커 활용](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)  
-- [스마트 마커로 중첩 객체 처리하기 Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)  
-- [Aspose.Cells .NET 스마트 마커와 DataTable 통합 마스터하기 – Excel에서 효율적인 데이터 관리](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)  
+- [Aspose.Cells .NET로 Excel 워크북 자동화: 효율적인 데이터 처리를 위한 스마트 마커 활용](/cells/ko/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)  
+- [스마트 마커로 중첩 객체 처리하기 Aspose.Cells](/cells/ko/net/smart-markers-dynamic-data/nested-objects-smart-markers/)  
+- [Aspose.Cells .NET 스마트 마커와 DataTable 통합 마스터하기 – Excel에서 효율적인 데이터 관리](/cells/ko/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)  

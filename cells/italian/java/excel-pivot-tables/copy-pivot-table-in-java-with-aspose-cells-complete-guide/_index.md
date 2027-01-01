@@ -279,6 +279,6 @@ Provalo con i tuoi file, modifica l'intervallo e guarda la pivot migrare senza p
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come aggiornare l'origine della tabella pivot Excel con Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Ottimizzare il caricamento della tabella pivot in Java usando Aspose.Cells: Guida completa](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Manipolazione della tabella pivot Excel con Aspose.Cells Java: Guida completa](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Come aggiornare l'origine della tabella pivot Excel con Aspose.Cells per Java: Guida completa](/cells/it/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Ottimizzare il caricamento della tabella pivot in Java usando Aspose.Cells: Guida completa](/cells/it/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Manipolazione della tabella pivot Excel con Aspose.Cells Java: Guida completa](/cells/it/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

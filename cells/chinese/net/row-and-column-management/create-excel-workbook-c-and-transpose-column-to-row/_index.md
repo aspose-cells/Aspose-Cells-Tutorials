@@ -222,6 +222,6 @@ Happy coding, and feel free to experiment with different ranges and workbook set
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式。每个资源都包含完整的可运行代码示例和逐步解释。
 
-- [在 C# 中创建新工作簿 – 添加公式并保存 Excel 文件](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [掌握 Excel 中的行列样式（Aspose.Cells .NET）: 开发者的全面指南](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
-- [使用 Aspose.Cells .NET 创建带饼图的 Excel 工作簿 - 综合指南](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [在 C# 中创建新工作簿 – 添加公式并保存 Excel 文件](/cells/zh/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [掌握 Excel 中的行列样式（Aspose.Cells .NET）: 开发者的全面指南](/cells/zh/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
+- [使用 Aspose.Cells .NET 创建带饼图的 Excel 工作簿 - 综合指南](/cells/zh/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)

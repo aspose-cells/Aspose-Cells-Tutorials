@@ -210,6 +210,6 @@ Desde aquí puedes explorar temas relacionados como **convert xlsx to html** par
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo cargar y extraer fuentes de archivos Excel usando Aspose.Cells Java: Guía completa](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Exportar Excel a HTML usando Aspose.Cells Java: Guía paso a paso](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Cómo desactivar scripts de marco y propiedades del documento en la exportación HTML usando Aspose.Cells para Java](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
+- [Cómo cargar y extraer fuentes de archivos Excel usando Aspose.Cells Java: Guía completa](/cells/es/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Exportar Excel a HTML usando Aspose.Cells Java: Guía paso a paso](/cells/es/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Cómo desactivar scripts de marco y propiedades del documento en la exportación HTML usando Aspose.Cells para Java](/cells/es/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)

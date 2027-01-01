@@ -192,6 +192,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **Excel dynamische a
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Uitgebreide array in Excel met Java – Stapsgewijze gids](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
-- [Dynamische array‑formules in Java: Excel‑werkmap maken en alle formules berekenen](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Hoe SEQUENCE te gebruiken in Java Excel‑werkmap – Stapsgewijze gids](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [Uitgebreide array in Excel met Java – Stapsgewijze gids](/cells/nl/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
+- [Dynamische array‑formules in Java: Excel‑werkmap maken en alle formules berekenen](/cells/nl/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Hoe SEQUENCE te gebruiken in Java Excel‑werkmap – Stapsgewijze gids](/cells/nl/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)

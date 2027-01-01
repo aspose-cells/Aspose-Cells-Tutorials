@@ -249,6 +249,6 @@ Ausführen
 
 ## Verwandte Tutorials
 
-- [Dynamische Excel‑Berichte mit Aspose.Cells .NET Smart Markers generieren](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Excel mit Daten füllen mithilfe von Aspose.Cells und Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Wie man mit Aspose.Cells für .NET auf eine Excel‑Zelle per Name zugreift: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Dynamische Excel‑Berichte mit Aspose.Cells .NET Smart Markers generieren](/cells/de/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Excel mit Daten füllen mithilfe von Aspose.Cells und Smart Markers](/cells/de/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Wie man mit Aspose.Cells für .NET auf eine Excel‑Zelle per Name zugreift: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/cell-operations/access-cell-by-name-aspose-cells-net/)

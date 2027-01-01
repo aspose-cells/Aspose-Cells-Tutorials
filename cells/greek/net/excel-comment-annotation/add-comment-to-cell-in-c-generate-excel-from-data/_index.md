@@ -174,6 +174,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Προσθήκη φύλλου Excel σε υπάρχον Workbook Csharp Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
-- [Δημιουργία Excel Workbook με Διαγράμματα χρησιμοποιώντας Aspose.Cells .NET | Οδηγός βήμα‑βήμα](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Δημιουργία και αποθήκευση Excel Workbook ως PDF σε ASP.NET χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Προσθήκη φύλλου Excel σε υπάρχον Workbook Csharp Tutorial](/cells/el/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
+- [Δημιουργία Excel Workbook με Διαγράμματα χρησιμοποιώντας Aspose.Cells .NET | Οδηγός βήμα‑βήμα](/cells/el/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Δημιουργία και αποθήκευση Excel Workbook ως PDF σε ASP.NET χρησιμοποιώντας Aspose.Cells](/cells/el/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

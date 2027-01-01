@@ -283,6 +283,6 @@ A: 完全可以。使用 `worksheet.AutoFilter.Range = "A1:C5";` 然后 `workshe
 
 ## 接下来该学习什么？
 
-- [如何在 .NET 中使用 Aspose.Cells 实现 Excel AutoFilter（数据分析指南）](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [如何在 Aspose.Cells .NET 中使用 Autofilter Not Contains 进行 Excel 数据分析](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 实现 Excel Autofilter ‘EndsWith’](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [如何在 .NET 中使用 Aspose.Cells 实现 Excel AutoFilter（数据分析指南）](/cells/zh/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [如何在 Aspose.Cells .NET 中使用 Autofilter Not Contains 进行 Excel 数据分析](/cells/zh/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 实现 Excel Autofilter ‘EndsWith’](/cells/zh/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

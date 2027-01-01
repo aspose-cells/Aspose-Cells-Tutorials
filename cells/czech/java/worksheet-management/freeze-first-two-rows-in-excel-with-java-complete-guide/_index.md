@@ -211,6 +211,6 @@ Vyzkoušejte to, upravte počet řádků nebo experimentujte se zmrazením sloup
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak zmrazit panely v Excelu pomocí Javy – Aspose.Cells](/cells/english/java/advanced-features/)
-- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi se sešitem](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Převod Excelu do HTML pomocí Aspose.Cells Java&#58; krok za krokem průvodce](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Jak zmrazit panely v Excelu pomocí Javy – Aspose.Cells](/cells/cs/java/advanced-features/)
+- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi se sešitem](/cells/cs/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Převod Excelu do HTML pomocí Aspose.Cells Java&#58; krok za krokem průvodce](/cells/cs/java/workbook-operations/excel-to-html-aspose-cells-java/)

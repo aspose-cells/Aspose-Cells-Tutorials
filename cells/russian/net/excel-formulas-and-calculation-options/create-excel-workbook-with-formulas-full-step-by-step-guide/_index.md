@@ -230,6 +230,6 @@ namespace ExcelFormulaDemo
 
 Следующие руководства охватывают смежные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Автоматизация Excel с Aspose.Cells .NET: освоение рабочих книг и вычислений формул](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Автоматизация Excel с Aspose.Cells .NET: создание рабочей книги и установка внешних ссылок](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Как создать и сохранить рабочую книгу Excel в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Автоматизация Excel с Aspose.Cells .NET: освоение рабочих книг и вычислений формул](/cells/ru/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Автоматизация Excel с Aspose.Cells .NET: создание рабочей книги и установка внешних ссылок](/cells/ru/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Как создать и сохранить рабочую книгу Excel в формате ODS с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Sao chép bảng pivot trong Java đồng thời giữ nguyên pivot, sau đó xuất
   Excel sang PPTX, tắt AutoFilter của Excel và sử dụng Smart Marker cho các mảng JSON
   – hướng dẫn chi tiết từng bước.
-draft: false
 keywords:
 - copy pivot table
 - preserve pivot table

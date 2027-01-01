@@ -240,6 +240,6 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 
 以下教程与本指南紧密相关，帮助你在实际项目中进一步掌握 API 功能并探索替代实现方案，每篇都包含完整可运行的代码示例和逐步说明。
 
-- [使用 Aspose.Cells for Java 创建 Excel 工作簿：一步步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [精通 Excel 数据呈现：使用 Aspose.Cells for Java 进行数字和自定义日期格式化](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [如何使用 Aspose.Cells for Java 创建与格式化 Excel 单元格：一步步指南](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [使用 Aspose.Cells for Java 创建 Excel 工作簿：一步步指南](/cells/zh/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [精通 Excel 数据呈现：使用 Aspose.Cells for Java 进行数字和自定义日期格式化](/cells/zh/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [如何使用 Aspose.Cells for Java 创建与格式化 Excel 单元格：一步步指南](/cells/zh/java/formatting/aspose-cells-java-excel-automation-guide/)

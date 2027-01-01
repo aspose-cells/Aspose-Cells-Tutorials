@@ -209,6 +209,6 @@ sheet.Cells["C1"].Formula = "FILTER(A1:A5, A1:A5>3)";
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [C# での数式計算の強制 – Excel 自動化完全ガイド](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Aspose.Cells for .NET を使用したカスタム計算エンジンの実装 | Excel 数式強化](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-- [Aspose.Cells for .NET で手動数式計算を設定して Excel ワークブックを最適化](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
+- [C# での数式計算の強制 – Excel 自動化完全ガイド](/cells/ja/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Aspose.Cells for .NET を使用したカスタム計算エンジンの実装 | Excel 数式強化](/cells/ja/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Aspose.Cells for .NET で手動数式計算を設定して Excel ワークブックを最適化](/cells/ja/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)

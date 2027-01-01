@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "En kodhandledning för Aspose.Cells Net"
 "title": "Bemästra Aspose.Cells .NET: Ta bort ark och hantera strömmar"

@@ -219,6 +219,6 @@ for (Worksheet ws : workbook.getWorksheets()) {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как автоматизировать Excel Smart Markers с помощью Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Как добавить листы в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-- [Как конвертировать Excel в PDF в Java с помощью Aspose.Cells: Пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Как автоматизировать Excel Smart Markers с помощью Aspose.Cells for Java](/cells/ru/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Как добавить листы в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/ru/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Как конвертировать Excel в PDF в Java с помощью Aspose.Cells: Пошаговое руководство](/cells/ru/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

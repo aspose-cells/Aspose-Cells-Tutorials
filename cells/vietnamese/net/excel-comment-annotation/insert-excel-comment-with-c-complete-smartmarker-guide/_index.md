@@ -255,6 +255,6 @@ Nếu gặp khó khăn hoặc muốn khám phá các kịch bản nâng cao hơn
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm hình ảnh vào bình luận Excel với Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Thêm hình ảnh bình luận Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Thêm hình ảnh bình luận Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Thêm hình ảnh vào bình luận Excel với Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/vi/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Thêm hình ảnh bình luận Excel Aspose Cells Java](/cells/vi/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Thêm hình ảnh bình luận Excel Aspose Cells Java](/cells/vi/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

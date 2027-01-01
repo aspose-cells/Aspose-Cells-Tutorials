@@ -255,6 +255,6 @@ Sinta-se à vontade para experimentar diferentes cargas JSON, intervalos de cél
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar uma pasta de trabalho Excel usando Aspose.Cells em Java: Um guia passo a passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Criando relatórios Excel dinâmicos usando Aspose.Cells Java e Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-- [Dominando Aspose.Cells Java: Implementar Smart Markers e Fórmulas para automação do Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Criar uma pasta de trabalho Excel usando Aspose.Cells em Java: Um guia passo a passo](/cells/pt/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Criando relatórios Excel dinâmicos usando Aspose.Cells Java e Smart Markers](/cells/pt/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Dominando Aspose.Cells Java: Implementar Smart Markers e Fórmulas para automação do Excel](/cells/pt/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)

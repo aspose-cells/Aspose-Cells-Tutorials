@@ -218,6 +218,6 @@ Hãy thử, thay đổi số cột, chèn dữ liệu của riêng bạn, và đ
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-- [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
+- [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/vi/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
+- [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/vi/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/vi/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

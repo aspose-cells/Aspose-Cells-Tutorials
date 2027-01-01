@@ -177,6 +177,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースは、完全な動作コード例とステップバイステップの解説を含み、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.Cells .NET を使用したチャート付き Excel ワークブックの作成 | ステップバイステップガイド](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells .NET を使用したチャート付き Excel ワークブックの作成 | ステップバイステップガイド](/cells/ja/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/ja/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel ワークブックの作成と保存（Aspose Cells .NET）](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

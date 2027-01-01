@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Il tutorial gridjs per principianti mostra come abilitare la spiegazione
   delle formule, impostare il ritardo dei tooltip e esportare la configurazione client
   usando Python. Guida rapida per le app di dati.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration
@@ -240,5 +240,5 @@ Hai domande o un caso d'uso interessante da condividere? Lascia un commento qui 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Visualizza la formula Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
-- [Come eliminare righe in Excel usando Aspose.Cells per Java | Guida & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Come creare caselle di controllo in Excel usando Aspose.Cells per .NET | Tutorial di convalida dati](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Come eliminare righe in Excel usando Aspose.Cells per Java | Guida & Tutorial](/cells/it/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Come creare caselle di controllo in Excel usando Aspose.Cells per .NET | Tutorial di convalida dati](/cells/it/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

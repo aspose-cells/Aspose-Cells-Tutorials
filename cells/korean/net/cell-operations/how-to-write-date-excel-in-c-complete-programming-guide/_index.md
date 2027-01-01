@@ -263,6 +263,6 @@ C#에서 **Excel 날짜 쓰는 방법**을 처음부터 끝까지 다루었습�
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방법을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells for .NET을 사용하여 Excel 워크북 로드 및 프린터 크기 설정 방법](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 만들고 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells .NET에서 워크북 작업 마스터: Excel 파일 로드 및 셀 선행 관계 추적 효과적으로](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Aspose.Cells for .NET을 사용하여 Excel 워크북 로드 및 프린터 크기 설정 방법](/cells/ko/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 만들고 저장하는 방법](/cells/ko/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells .NET에서 워크북 작업 마스터: Excel 파일 로드 및 셀 선행 관계 추적 효과적으로](/cells/ko/net/workbook-operations/aspose-cells-net-master-workbook-operations/)

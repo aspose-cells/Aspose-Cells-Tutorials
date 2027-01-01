@@ -212,6 +212,6 @@ Sorularınız mı var ya da uç durumlarla mı karşılaştınız? Aşağıya bi
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG Olarak Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Excel Çalışma Sayfası Görüntüsü Render Etme Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-- [Excel Çalışma Sayfası Görüntüsü Render Etme Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
+- [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG Olarak Dışa Aktarma](/cells/tr/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Excel Çalışma Sayfası Görüntüsü Render Etme Aspose Cells Net](/cells/tr/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
+- [Excel Çalışma Sayfası Görüntüsü Render Etme Aspose Cells Net](/cells/tr/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)

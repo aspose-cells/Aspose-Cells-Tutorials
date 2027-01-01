@@ -298,6 +298,6 @@ public class AsposeCsvFullDemo {
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 동작 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells for Java를 사용하여 Excel을 CSV로 로드 및 저장하는 방법: 종합 가이드](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Aspose.Cells for Java를 사용하여 CSV 파일을 로드하는 방법: 종합 가이드](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
-- [Aspose.Cells와 Java에서 사용자 지정 파서를 사용하여 CSV 파일을 로드하는 방법](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용하여 Excel을 CSV로 로드 및 저장하는 방법: 종합 가이드](/cells/ko/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells for Java를 사용하여 CSV 파일을 로드하는 방법: 종합 가이드](/cells/ko/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
+- [Aspose.Cells와 Java에서 사용자 지정 파서를 사용하여 CSV 파일을 로드하는 방법](/cells/ko/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)

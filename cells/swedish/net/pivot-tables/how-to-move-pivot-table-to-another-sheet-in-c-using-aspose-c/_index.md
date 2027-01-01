@@ -275,6 +275,6 @@ Känn dig fri att experimentera med olika källfiler, flera pivottabeller eller 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Kopiera pivottabell till ett annat blad – Komplett C#‑guide](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
-- [Hur man kopierar pivottabell i Excel med C# och Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Skapa en pivottabell i Excel med Aspose.Cells för .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Kopiera pivottabell till ett annat blad – Komplett C#‑guide](/cells/sv/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
+- [Hur man kopierar pivottabell i Excel med C# och Aspose.Cells](/cells/sv/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Skapa en pivottabell i Excel med Aspose.Cells för .NET](/cells/sv/net/pivot-tables/create-pivot-table/)

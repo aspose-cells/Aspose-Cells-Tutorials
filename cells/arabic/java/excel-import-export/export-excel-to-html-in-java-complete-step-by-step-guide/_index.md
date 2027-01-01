@@ -248,6 +248,6 @@ public class ExcelToHtmlExporter {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تصدير Excel إلى HTML مع الحفاظ على أنماط الحدود باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [تصدير Excel إلى HTML باستخدام IStreamProvider & Aspose.Cells for Java: دليل شامل](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-- [كيفية تصدير بيانات Excel إلى HTML5 باستخدام Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [تصدير Excel إلى HTML مع الحفاظ على أنماط الحدود باستخدام Aspose.Cells for Java](/cells/ar/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [تصدير Excel إلى HTML باستخدام IStreamProvider & Aspose.Cells for Java: دليل شامل](/cells/ar/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
+- [كيفية تصدير بيانات Excel إلى HTML5 باستخدام Aspose.Cells Java](/cells/ar/java/import-export/aspose-cells-java-export-excel-html5/)

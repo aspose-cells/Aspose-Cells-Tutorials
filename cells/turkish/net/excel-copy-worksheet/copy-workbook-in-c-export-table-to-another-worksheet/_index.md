@@ -194,6 +194,6 @@ Deneyin, aralığı değiştirin ve bu tekniğin Excel otomasyon hatlarınızı 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Bir Çalışma Kitabından Başka Birine Çalışma Sayfası Kopyalama (Aspose.Cells kullanarak)](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Aspose.Cells for .NET ile Çalışma Kitabı İçinde Sayfaları Kopyalama – Adım Adım Kılavuz](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Aspose.Cells ile Çalışma Kitabı İçinde Veri Kopyalama](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
+- [Bir Çalışma Kitabından Başka Birine Çalışma Sayfası Kopyalama (Aspose.Cells kullanarak)](/cells/tr/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Aspose.Cells for .NET ile Çalışma Kitabı İçinde Sayfaları Kopyalama – Adım Adım Kılavuz](/cells/tr/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Aspose.Cells ile Çalışma Kitabı İçinde Veri Kopyalama](/cells/tr/net/worksheet-value-operations/copy-data-within-workbook/)

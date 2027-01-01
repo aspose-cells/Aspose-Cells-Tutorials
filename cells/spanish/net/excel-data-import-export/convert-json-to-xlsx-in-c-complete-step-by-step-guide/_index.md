@@ -218,6 +218,6 @@ Experimenta con diferentes formas de JSON, ajusta las opciones de Smart Marker y
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear un libro de trabajo e insertar JSON en Excel](/cells/english/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
-- [Importar datos JSON a Excel usando Aspose.Cells Java: guía completa](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Importar datos Json a Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Cómo crear un libro de trabajo e insertar JSON en Excel](/cells/es/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
+- [Importar datos JSON a Excel usando Aspose.Cells Java: guía completa](/cells/es/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Importar datos Json a Excel Aspose Cells Java](/cells/es/java/import-export/import-json-data-excel-aspose-cells-java/)

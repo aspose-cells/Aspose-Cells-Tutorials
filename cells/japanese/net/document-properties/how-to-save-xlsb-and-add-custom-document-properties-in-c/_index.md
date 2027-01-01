@@ -196,6 +196,6 @@ C# を使用して **how to save XLSB** と **adding custom document properties*
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用して Excel のカスタム ドキュメント プロパティにアクセスする方法](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Aspose.Cells for Java を使用して カスタム Excel プロパティを PDF にエクスポートする方法](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Aspose.Cells Java を使用して Excel ワークブックにカスタム コンテンツ タイプ プロパティを追加する方法](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Aspose.Cells for .NET を使用して Excel のカスタム ドキュメント プロパティにアクセスする方法](/cells/ja/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Aspose.Cells for Java を使用して カスタム Excel プロパティを PDF にエクスポートする方法](/cells/ja/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Aspose.Cells Java を使用して Excel ワークブックにカスタム コンテンツ タイプ プロパティを追加する方法](/cells/ja/java/tables-structured-references/aspose-cells-java-custom-content-types/)

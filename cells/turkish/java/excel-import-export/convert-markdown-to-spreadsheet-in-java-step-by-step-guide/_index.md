@@ -259,6 +259,6 @@ Bu iş akışını ustalaşarak, düz metin belgeleriyle başlayan ve tam özell
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak eksiksiz çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Markdown’ı Excel’e Yükleme – Aspose.Cells ile Markdown Dosyasını İçe Aktarma](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
-- [Excel’i Markdown Olarak Kaydetme ve Yükleme – Aspose.Cells for Java Kullanarak](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-- [Aspose.Cells ile Java’da Excel Çalışma Kitabı Oluşturma: Adım Adım Rehber](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Markdown’ı Excel’e Yükleme – Aspose.Cells ile Markdown Dosyasını İçe Aktarma](/cells/tr/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Excel’i Markdown Olarak Kaydetme ve Yükleme – Aspose.Cells for Java Kullanarak](/cells/tr/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [Aspose.Cells ile Java’da Excel Çalışma Kitabı Oluşturma: Adım Adım Rehber](/cells/tr/java/getting-started/create-excel-workbook-aspose-cells-java/)

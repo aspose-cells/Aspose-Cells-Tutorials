@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: 针对初学者的 gridjs 教程展示了如何启用公式解释、设置工具提示延迟以及使用 Python 导出客户端配置。数据应用的快速入门指南。
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration
@@ -234,5 +234,5 @@ if __name__ == "__main__":
 以下教程涵盖与本指南紧密相关的主题，构建在本教程演示的技术之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
 - [显示公式 Aspose Cells Java 教程](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
-- [如何使用 Aspose.Cells for Java 删除 Excel 行 | 指南与教程](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [如何使用 Aspose.Cells for .NET 在 Excel 中创建复选框 | 数据验证教程](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [如何使用 Aspose.Cells for Java 删除 Excel 行 | 指南与教程](/cells/zh/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中创建复选框 | 数据验证教程](/cells/zh/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

@@ -236,6 +236,6 @@ Ha a könyvtár nem engedi a fejléc törlését, akkor a tartalék üzenetet fo
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan töröljünk sorokat Excelben Aspose.Cells for Java használatával | Útmutató és tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Hatékony sorkezelés Excelben Aspose.Cells for Java használatával: sorok beszúrása és törlése](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Hogyan távolítsunk el üres sorokat Excel fájlokból Aspose.Cells for Java használatával](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Hogyan töröljünk sorokat Excelben Aspose.Cells for Java használatával | Útmutató és tutorial](/cells/hu/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Hatékony sorkezelés Excelben Aspose.Cells for Java használatával: sorok beszúrása és törlése](/cells/hu/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Hogyan távolítsunk el üres sorokat Excel fájlokból Aspose.Cells for Java használatával](/cells/hu/java/data-manipulation/delete-blank-rows-aspose-cells-java/)

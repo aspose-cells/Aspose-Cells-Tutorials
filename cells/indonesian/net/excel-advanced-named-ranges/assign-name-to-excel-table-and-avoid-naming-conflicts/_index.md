@@ -221,6 +221,6 @@ Bereksperimenlah dengan skema penamaan yang berbeda, banyak worksheet, atau rang
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengganti Nama Tabel di Excel dengan C# – Panduan Langkah‑per‑Langkah](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Mengonversi Tabel menjadi Range di Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
-- [Cara Menyalin Pivot Table di C# – Mengonversi Excel ke PPTX, Menyalin Range & Membuat Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Cara Mengganti Nama Tabel di Excel dengan C# – Panduan Langkah‑per‑Langkah](/cells/id/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Mengonversi Tabel menjadi Range di Excel](/cells/id/net/tables-and-lists/converting-table-to-range/)
+- [Cara Menyalin Pivot Table di C# – Mengonversi Excel ke PPTX, Menyalin Range & Membuat Textbox](/cells/id/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

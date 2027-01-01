@@ -219,6 +219,6 @@ workbook.Save(saveOptions);
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [วิธีแปลงไฟล์ Excel เป็น DOCX ด้วย Aspose.Cells สำหรับ .NET ใน C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [วิธีแปลง Excel เป็น PDF/A ด้วย Aspose.Cells สำหรับ .NET (คู่มือฉบับสมบูรณ์)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells สำหรับ .NET: คู่มือครบถ้วน](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [วิธีแปลงไฟล์ Excel เป็น DOCX ด้วย Aspose.Cells สำหรับ .NET ใน C#](/cells/th/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [วิธีแปลง Excel เป็น PDF/A ด้วย Aspose.Cells สำหรับ .NET (คู่มือฉบับสมบูรณ์)](/cells/th/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells สำหรับ .NET: คู่มือครบถ้วน](/cells/th/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

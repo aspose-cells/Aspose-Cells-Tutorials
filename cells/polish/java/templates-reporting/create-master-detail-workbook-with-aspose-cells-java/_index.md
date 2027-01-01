@@ -198,6 +198,6 @@ Koncepcje **master‑
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: Przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Zaawansowana manipulacja plikami Excel przy użyciu Aspose.Cells dla Java \| Przewodnik operacji na skoroszycie](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java \| Przewodnik operacji na skoroszycie](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: Przewodnik krok po kroku](/cells/pl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Zaawansowana manipulacja plikami Excel przy użyciu Aspose.Cells dla Java \| Przewodnik operacji na skoroszycie](/cells/pl/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java \| Przewodnik operacji na skoroszycie](/cells/pl/java/workbook-operations/aspose-cells-java-excel-html-export/)

@@ -184,9 +184,9 @@ Si intentaras añadir otro named range llamado “Sales”, la consola habría i
 
 ## Próximos pasos y temas relacionados
 
-- [Cómo implementar un named range con alcance de libro en Aspose.Cells Java para una mejor gestión de datos en Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Cómo establecer comentarios en objetos de lista de Excel usando Aspose.Cells para Java | Guía paso a paso](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
-- [Cómo actualizar la fuente de una tabla dinámica de Excel con Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Cómo implementar un named range con alcance de libro en Aspose.Cells Java para una mejor gestión de datos en Excel](/cells/es/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Cómo establecer comentarios en objetos de lista de Excel usando Aspose.Cells para Java | Guía paso a paso](/cells/es/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
+- [Cómo actualizar la fuente de una tabla dinámica de Excel con Aspose.Cells para Java: Guía completa](/cells/es/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 
 ## ¿Qué deberías aprender a continuación?
 

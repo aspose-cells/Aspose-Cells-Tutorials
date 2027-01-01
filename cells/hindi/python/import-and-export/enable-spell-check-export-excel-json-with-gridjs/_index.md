@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: GridJs का उपयोग करके Excel JSON निर्यात करते समय वर्तनी जांच सक्षम करें।
   xlsx को JSON में बदलना सीखें, लेज़ी लोडिंग को कॉन्फ़िगर करें, और Excel वर्कबुक को
   कुशलतापूर्वक लोड करें।
-draft: false
 keywords:
 - enable spell check
 - export excel json

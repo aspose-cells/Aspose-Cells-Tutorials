@@ -175,6 +175,6 @@ workbook.Save("CustomPropsExplicit.xlsb", options);
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작동 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Excel 워크북 만들기 C# – 사용자 정의 속성 추가 및 XLSB 저장](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [C#에서 XLSB 저장 및 사용자 정의 문서 속성 추가 방법](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
-- [C#에서 사용자 정의 속성으로 XLSB 저장 – 단계별 가이드](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
+- [Excel 워크북 만들기 C# – 사용자 정의 속성 추가 및 XLSB 저장](/cells/ko/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [C#에서 XLSB 저장 및 사용자 정의 문서 속성 추가 방법](/cells/ko/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
+- [C#에서 사용자 정의 속성으로 XLSB 저장 – 단계별 가이드](/cells/ko/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)

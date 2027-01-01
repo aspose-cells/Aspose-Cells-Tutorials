@@ -206,6 +206,6 @@ Voel je vrij om te experimenteren met verschillende aantallen rijen, meerdere ta
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Meerdere rijen verwijderen in Excel met Aspose.Cells .NET: Een uitgebreide gids voor gegevensmanipulatie](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [Hoe rijen invoegen en verwijderen in Excel met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Hoe lege rijen verwijderen in Excel met Aspose.Cells .NET voor gegevensopschoning](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Meerdere rijen verwijderen in Excel met Aspose.Cells .NET: Een uitgebreide gids voor gegevensmanipulatie](/cells/nl/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [Hoe rijen invoegen en verwijderen in Excel met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/nl/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Hoe lege rijen verwijderen in Excel met Aspose.Cells .NET voor gegevensopschoning](/cells/nl/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

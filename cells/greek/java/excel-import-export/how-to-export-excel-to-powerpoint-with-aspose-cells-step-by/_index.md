@@ -283,6 +283,6 @@ public class ExcelToPowerPoint {
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Πώς να Μετατρέψετε το Excel σε PowerPoint Χρησιμοποιώντας το Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Πώς να Εξάγετε το Excel σε PowerPoint – Οδηγός Βήμα‑Βήμα](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [Πώς να Εξάγετε το Excel σε PowerPoint με C# – Πλήρης Οδηγός](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
+- [Πώς να Μετατρέψετε το Excel σε PowerPoint Χρησιμοποιώντας το Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/el/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Πώς να Εξάγετε το Excel σε PowerPoint – Οδηγός Βήμα‑Βήμα](/cells/el/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [Πώς να Εξάγετε το Excel σε PowerPoint με C# – Πλήρης Οδηγός](/cells/el/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)

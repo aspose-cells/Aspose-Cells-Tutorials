@@ -261,6 +261,6 @@ if (lines.Length > 0)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حفظ Excel كملف نصي بفاصل مخصص باستخدام Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [حفظ Excel كملف txt – دليل C# كامل لتصدير الأرقام بالأرقام المهمة](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [كيفية حفظ ملفات Excel بصيغ متعددة باستخدام Aspose.Cells .NET (دليل 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [حفظ Excel كملف نصي بفاصل مخصص باستخدام Aspose.Cells](/cells/ar/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [حفظ Excel كملف txt – دليل C# كامل لتصدير الأرقام بالأرقام المهمة](/cells/ar/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [كيفية حفظ ملفات Excel بصيغ متعددة باستخدام Aspose.Cells .NET (دليل 2023)](/cells/ar/net/workbook-operations/aspose-cells-net-save-excel-formats/)

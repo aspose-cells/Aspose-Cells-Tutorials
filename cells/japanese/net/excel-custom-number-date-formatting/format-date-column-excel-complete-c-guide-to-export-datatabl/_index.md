@@ -301,6 +301,6 @@ public class ExcelExporter
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、別の実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用して DataTable を Excel にインポートする方法（ステップバイステップガイド）](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel データの DataTable へのエクスポート：完全ガイド](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用して Excel から DataTable へ HTML 文字列をエクスポートする方法：ステップバイステップガイド](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して DataTable を Excel にインポートする方法（ステップバイステップガイド）](/cells/ja/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel データの DataTable へのエクスポート：完全ガイド](/cells/ja/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して Excel から DataTable へ HTML 文字列をエクスポートする方法：ステップバイステップガイド](/cells/ja/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)

@@ -262,6 +262,6 @@ template.save("ReportFromTemplate.xlsx", SaveFormat.XLSX);
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать Excel из JSON – Полное руководство Java с Aspose.Cells](/cells/english/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
-- [Как использовать aspose smart markers для преобразования JSON в Excel в Java](/cells/english/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
-- [Загрузить JSON файл Java – Полное руководство по преобразованию JSON в Excel](/cells/english/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)
+- [Создать Excel из JSON – Полное руководство Java с Aspose.Cells](/cells/ru/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
+- [Как использовать aspose smart markers для преобразования JSON в Excel в Java](/cells/ru/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
+- [Загрузить JSON файл Java – Полное руководство по преобразованию JSON в Excel](/cells/ru/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)

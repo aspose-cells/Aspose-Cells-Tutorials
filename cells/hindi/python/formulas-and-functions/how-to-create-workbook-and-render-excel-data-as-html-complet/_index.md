@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: वर्कबुक कैसे बनाएं, एक्सेल को HTML में बदलें, और वेब पर एक्सेल डेटा प्रदर्शित
   करें। डेटा के साथ वर्कशीट को भरना सीखें और लेज़ी लोडिंग सक्षम करें।
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

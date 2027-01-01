@@ -245,6 +245,6 @@ Sinta-se à vontade para experimentar diferentes cores, intervalos e tipos de pe
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Domine a formatação de células Excel e o gerenciamento de pastas de trabalho com Aspose.Cells para .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Automação de Excel com Aspose.Cells .NET&#58; Criar Pasta de Trabalho & Definir Links Externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Como criar intervalos nomeados com escopo de pasta de trabalho no Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Domine a formatação de células Excel e o gerenciamento de pastas de trabalho com Aspose.Cells para .NET](/cells/pt/net/formatting/excel-formatting-aspose-cells-net/)
+- [Automação de Excel com Aspose.Cells .NET&#58; Criar Pasta de Trabalho & Definir Links Externos](/cells/pt/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Como criar intervalos nomeados com escopo de pasta de trabalho no Excel usando Aspose.Cells .NET](/cells/pt/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

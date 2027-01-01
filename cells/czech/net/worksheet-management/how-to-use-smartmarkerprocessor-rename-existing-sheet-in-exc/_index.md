@@ -277,6 +277,6 @@ Neváhejte experimentovat – možná vytvoříte list „Report_2024_Q1“, kte
 
 ## Co byste se měli naučit dál?
 
-- [Jak sloučit a přejmenovat listy v Excelu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Jak změnit ID listu v Excelu v .NET pomocí Aspose.Cells: komplexní průvodce](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
-- [Jak použít Aspose.Cells pro .NET ke skupinování řádků a sloupců v Excelu](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Jak sloučit a přejmenovat listy v Excelu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/cs/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Jak změnit ID listu v Excelu v .NET pomocí Aspose.Cells: komplexní průvodce](/cells/cs/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
+- [Jak použít Aspose.Cells pro .NET ke skupinování řádků a sloupců v Excelu](/cells/cs/net/data-analysis/excel-grouping-aspose-cells-net/)

@@ -217,6 +217,6 @@ for (int row = 0; row < dataTable.Rows.Count + 1; row++) // +1 for header
 
 ## 다음에 배울 내용은?
 
-- [Aspose.Cells for .NET을 사용하여 워크시트 행 높이 설정](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [Aspose.Cells for .NET을 사용하여 Excel 셀 이름을 행 및 열 인덱스로 변환](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [Aspose.Cells .NET을 사용하여 Excel 워크시트 탭 색상 설정 - 종합 가이드](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용하여 워크시트 행 높이 설정](/cells/ko/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [Aspose.Cells for .NET을 사용하여 Excel 셀 이름을 행 및 열 인덱스로 변환](/cells/ko/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [Aspose.Cells .NET을 사용하여 Excel 워크시트 탭 색상 설정 - 종합 가이드](/cells/ko/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

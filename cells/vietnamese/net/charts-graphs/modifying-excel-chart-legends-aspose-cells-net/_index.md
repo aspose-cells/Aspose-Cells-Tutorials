@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tìm hiểu cách sửa đổi chú giải biểu đồ Excel dễ dàng bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm tải sổ làm việc, chỉnh sửa thuộc tính chú giải và lưu thay đổi hiệu quả."
 "title": "Sửa đổi chú giải biểu đồ Excel bằng Aspose.Cells cho .NET - Hướng dẫn toàn diện"

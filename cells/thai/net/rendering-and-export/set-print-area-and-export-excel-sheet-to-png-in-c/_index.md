@@ -193,6 +193,6 @@ if (worksheet.Pictures.Count == 0)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [วิธีส่งออก Excel เป็น PNG – คู่มือขั้นตอนเต็ม](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
-- [วิธีส่งออกช่วง Excel เป็นภาพด้วย C# และ Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
-- [แผ่นงาน Excel เป็น PNG – ส่งออก Pivot Table เป็น PNG ใน C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
+- [วิธีส่งออก Excel เป็น PNG – คู่มือขั้นตอนเต็ม](/cells/th/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
+- [วิธีส่งออกช่วง Excel เป็นภาพด้วย C# และ Aspose.Cells](/cells/th/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
+- [แผ่นงาน Excel เป็น PNG – ส่งออก Pivot Table เป็น PNG ใน C#](/cells/th/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)

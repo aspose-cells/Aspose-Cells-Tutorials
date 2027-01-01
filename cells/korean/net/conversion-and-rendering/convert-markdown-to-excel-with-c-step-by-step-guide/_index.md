@@ -245,6 +245,6 @@ class Program
 
 ## 다음에 배울 내용
 
-- [Aspose.Cells .NET으로 Excel을 Markdown으로 변환하기: 종합 가이드](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용해 DataTable을 Excel로 가져오기 (단계별 가이드)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용해 배열을 Excel로 가져오기: 단계별 가이드](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Aspose.Cells .NET으로 Excel을 Markdown으로 변환하기: 종합 가이드](/cells/ko/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 DataTable을 Excel로 가져오기 (단계별 가이드)](/cells/ko/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 배열을 Excel로 가져오기: 단계별 가이드](/cells/ko/net/import-export/import-arrays-excel-aspose-cells-net/)

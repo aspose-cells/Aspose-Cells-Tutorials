@@ -282,6 +282,6 @@ You now have a clear, end‑to‑end answer to **how to copy pivot table** in Ja
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells for Java를 사용한 Excel 피벗 테이블 소스 업데이트 방법: 포괄적인 가이드](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용한 Excel 피벗 테이블 생성 방법: 포괄적인 가이드](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용한 피벗 테이블 슬라이서 구현 방법: 포괄적인 가이드](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용한 Excel 피벗 테이블 소스 업데이트 방법: 포괄적인 가이드](/cells/ko/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용한 Excel 피벗 테이블 생성 방법: 포괄적인 가이드](/cells/ko/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용한 피벗 테이블 슬라이서 구현 방법: 포괄적인 가이드](/cells/ko/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Como fazer carregamento preguiçoso de dados do Excel em Python usando
   GridJs. Aprenda a vincular a planilha, limitar colunas e obter a configuração para
   um manuseio eficiente de dados.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns
@@ -231,6 +231,6 @@ Qual o próximo passo? Experimente trocar o endpoint REST por um wrapper GraphQL
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como Carregar Arquivos Excel de Forma Eficiente Usando Aspose.Cells em .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [Como Carregar Arquivos Excel sem Gráficos Usando Aspose.Cells para Java&#58; Um Guia Abrangente](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Como Carregar e Modificar Arquivos Excel Usando Aspose.Cells para .NET&#58; Um Guia Abrangente](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Como Carregar Arquivos Excel de Forma Eficiente Usando Aspose.Cells em .NET](/cells/pt/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [Como Carregar Arquivos Excel sem Gráficos Usando Aspose.Cells para Java&#58; Um Guia Abrangente](/cells/pt/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Como Carregar e Modificar Arquivos Excel Usando Aspose.Cells para .NET&#58; Um Guia Abrangente](/cells/pt/net/workbook-operations/load-modify-excel-aspose-cells-net/)

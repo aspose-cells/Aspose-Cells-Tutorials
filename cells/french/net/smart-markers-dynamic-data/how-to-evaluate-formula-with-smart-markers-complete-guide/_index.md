@@ -197,6 +197,6 @@ Bon codage, et que vos feuilles de calcul calculent toujours correctement !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment implémenter les smart markers Aspose.Cells en C# pour le reporting Excel dynamique](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Utiliser des formules dynamiques avec les smart markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
-- [Évaluer IsBlank avec les smart markers dans Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
+- [Comment implémenter les smart markers Aspose.Cells en C# pour le reporting Excel dynamique](/cells/fr/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Utiliser des formules dynamiques avec les smart markers Aspose.Cells](/cells/fr/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
+- [Évaluer IsBlank avec les smart markers dans Aspose.Cells](/cells/fr/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)

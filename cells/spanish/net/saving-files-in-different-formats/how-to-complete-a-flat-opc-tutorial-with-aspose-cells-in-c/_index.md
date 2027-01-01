@@ -235,6 +235,6 @@ Siéntete libre de experimentar con diferentes archivos de origen, ajustar la vi
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo cargar un libro de Excel sin nombres definidos usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Cargar archivos Excel sin macros VBA usando Aspose.Cells para .NET | Guía de operaciones de libros](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
+- [Cómo cargar un libro de Excel sin nombres definidos usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Cargar archivos Excel sin macros VBA usando Aspose.Cells para .NET | Guía de operaciones de libros](/cells/es/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)

@@ -243,6 +243,6 @@ print(f"Workbook saved to: {output_path}")
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการดำเนินการแบบอื่นในโปรเจกต์ของคุณ
 
-- [สร้าง Excel Workbook ด้วย Aspose.Cells ใน Java: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [สร้าง Excel Workbook พร้อมแผนภูมิด้วย Aspose.Cells .NET | คู่มือขั้นตอนโดยละเอียด](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Excel Automation: สร้าง Workbook และเพิ่ม ListBox ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [สร้าง Excel Workbook ด้วย Aspose.Cells ใน Java: คู่มือขั้นตอนโดยละเอียด](/cells/th/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [สร้าง Excel Workbook พร้อมแผนภูมิด้วย Aspose.Cells .NET | คู่มือขั้นตอนโดยละเอียด](/cells/th/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Excel Automation: สร้าง Workbook และเพิ่ม ListBox ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

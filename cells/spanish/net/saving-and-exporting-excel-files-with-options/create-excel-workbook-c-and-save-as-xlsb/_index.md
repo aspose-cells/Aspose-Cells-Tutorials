@@ -213,6 +213,6 @@ Siéntete libre de experimentar con diferentes nombres de propiedades, múltiple
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear libro de Excel C# – Añadir propiedad personalizada y guardar XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [Crear libro de Excel – Añadir propiedades personalizadas y guardar como XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Cómo crear libro de Excel C# con formato personalizado y guardar como XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
+- [Crear libro de Excel C# – Añadir propiedad personalizada y guardar XLSB](/cells/es/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Crear libro de Excel – Añadir propiedades personalizadas y guardar como XLSB](/cells/es/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Cómo crear libro de Excel C# con formato personalizado y guardar como XLSX](/cells/es/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)

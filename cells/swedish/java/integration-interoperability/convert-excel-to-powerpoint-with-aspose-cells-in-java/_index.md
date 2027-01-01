@@ -210,6 +210,6 @@ Dessa tillägg låter dig bygga helt automatiserade rapporteringspipelines som g
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar Excel‑diagram med trendlinje och exporterar till bild med Aspose.Cells för Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Hur man konverterar Excel‑diagram till SVG med Aspose.Cells i Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Hur man konverterar Excel till PDF i Java med Aspose.Cells&#58; En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Hur man skapar Excel‑diagram med trendlinje och exporterar till bild med Aspose.Cells för Java](/cells/sv/java/advanced-excel-charts/trendline-analysis/)
+- [Hur man konverterar Excel‑diagram till SVG med Aspose.Cells i Java](/cells/sv/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Hur man konverterar Excel till PDF i Java med Aspose.Cells&#58; En steg‑för‑steg‑guide](/cells/sv/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

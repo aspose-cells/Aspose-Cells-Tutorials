@@ -261,6 +261,6 @@ Dưới đây là chương trình đầy đủ, sẵn sàng sao chép‑dán. Ch
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Đặt màu chữ trong các ô Excel bằng Aspose.Cells cho .NET](/cells/english/net/formatting/setting-font-color/)
-- [Đặt màu chữ trong Excel .NET với Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
-- [Đặt độ rộng cột Excel tính bằng pixel bằng Aspose.Cells cho .NET | Hướng dẫn Từng bước](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Đặt màu chữ trong các ô Excel bằng Aspose.Cells cho .NET](/cells/vi/net/formatting/setting-font-color/)
+- [Đặt màu chữ trong Excel .NET với Aspose.Cells](/cells/vi/net/formatting/set-font-color-net-excel-aspose-cells/)
+- [Đặt độ rộng cột Excel tính bằng pixel bằng Aspose.Cells cho .NET | Hướng dẫn Từng bước](/cells/vi/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

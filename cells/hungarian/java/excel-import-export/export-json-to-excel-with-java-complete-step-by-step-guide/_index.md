@@ -222,6 +222,6 @@ Nyugodtan kísérletezz, és ha elakadsz, hagyj egy megjegyzést – jó kódol�
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [JSON hatékony importálása Excelbe Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [JSON adatok importálása Excelbe Aspose.Cells Java használatával: Átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Excel munkafüzet létrehozása Aspose.Cells Java‑val: Lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [JSON hatékony importálása Excelbe Aspose.Cells for Java használatával: Átfogó útmutató](/cells/hu/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [JSON adatok importálása Excelbe Aspose.Cells Java használatával: Átfogó útmutató](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Excel munkafüzet létrehozása Aspose.Cells Java‑val: Lépésről‑lépésre útmutató](/cells/hu/java/getting-started/create-excel-workbook-aspose-cells-java/)

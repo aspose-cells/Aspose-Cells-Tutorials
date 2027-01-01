@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 차트 범례를 쉽게 수정하는 방법을 알아보세요. 이 가이드에서는 통합 문서 로드, 범례 속성 편집, 변경 사항의 효율적인 저장 방법을 다룹니다."
 "title": "Aspose.Cells for .NET을 사용하여 Excel 차트 범례 수정 - 포괄적인 가이드"

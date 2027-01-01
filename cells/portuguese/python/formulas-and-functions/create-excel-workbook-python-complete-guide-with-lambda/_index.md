@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Criar exemplo de planilha Excel em Python que mostre como usar lambda
   no Excel, somar linhas com BYROW e automatizar cálculos em poucos passos.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda
@@ -225,6 +225,6 @@ for r_idx, row in enumerate(matrix, start=1):
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Criar Pasta de Trabalho Excel com Aspose.Cells Java - Guia Completo](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Criar Pasta de Trabalho Excel & Automatizar Relatórios com Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
-- [Como Criar e Salvar uma Pasta de Trabalho Excel como ODS Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Criar Pasta de Trabalho Excel com Aspose.Cells Java - Guia Completo](/cells/pt/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Criar Pasta de Trabalho Excel & Automatizar Relatórios com Aspose.Cells](/cells/pt/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
+- [Como Criar e Salvar uma Pasta de Trabalho Excel como ODS Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

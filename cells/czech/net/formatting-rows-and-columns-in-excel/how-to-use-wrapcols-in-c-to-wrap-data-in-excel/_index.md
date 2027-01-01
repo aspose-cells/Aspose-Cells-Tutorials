@@ -194,5 +194,5 @@ Neváhejte experimentovat s různými zdrojovými oblastmi, počty sloupců a v�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak použít WRAPCOLS v C# pro Excel pole a ukládání sešitu](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
-- [Jak vytvořit Excel sešit a rozdělit data pomocí WRAPCOLS v C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
+- [Jak použít WRAPCOLS v C# pro Excel pole a ukládání sešitu](/cells/cs/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
+- [Jak vytvořit Excel sešit a rozdělit data pomocí WRAPCOLS v C#](/cells/cs/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)

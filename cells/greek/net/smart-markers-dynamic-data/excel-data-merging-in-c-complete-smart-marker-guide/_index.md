@@ -268,6 +268,6 @@ namespace ExcelDataMergingDemo
 
 Οι παρακάτω εκπαιδευτικές οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Συμπλήρωση Excel με Ενσωματωμένα Δεδομένα Χρησιμοποιώντας Aspose.Cells για Java: Αναλυτικός Οδηγός](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Aspose.Cells Java: Κατακτώντας τις Συνδέσεις Βιβλίου Εργασίας Excel για Ενσωμάτωση και Ανάλυση Δεδομένων](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
-- [Πώς να Υλοποιήσετε ένα Ονομαστικό Πεδίο με Πεδίο Εφαρμογής Βιβλίου Εργασίας στο Aspose.Cells Java για Βελτιωμένη Διαχείριση Δεδομένων Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Συμπλήρωση Excel με Ενσωματωμένα Δεδομένα Χρησιμοποιώντας Aspose.Cells για Java: Αναλυτικός Οδηγός](/cells/el/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Aspose.Cells Java: Κατακτώντας τις Συνδέσεις Βιβλίου Εργασίας Excel για Ενσωμάτωση και Ανάλυση Δεδομένων](/cells/el/java/import-export/aspose-cells-java-excel-connections/)
+- [Πώς να Υλοποιήσετε ένα Ονομαστικό Πεδίο με Πεδίο Εφαρμογής Βιβλίου Εργασίας στο Aspose.Cells Java για Βελτιωμένη Διαχείριση Δεδομένων Excel](/cells/el/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

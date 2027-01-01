@@ -268,6 +268,6 @@ sourceSheet.CopyRows(0, 40, pivotRange, true, destSheet, destStartRow);
 * **Export pivot tables to PDF** ด้วยการใช้ `Workbook.Save` พร้อม `SaveFormat.Pdf`.  
 * **Create pivot tables from scratch** ด้วย API `PivotTable` สำหรับการสร้างรายงานแบบไดนามิก.  
 
-- [คัดลอก Pivot Table ไปยังแผ่นงานอื่น – คู่มือ C# ฉบับสมบูรณ์](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
-- [วิธีคัดลอก pivot table ใน Excel ด้วย C# และ Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [สร้าง Pivot Table ใน Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [คัดลอก Pivot Table ไปยังแผ่นงานอื่น – คู่มือ C# ฉบับสมบูรณ์](/cells/th/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
+- [วิธีคัดลอก pivot table ใน Excel ด้วย C# และ Aspose.Cells](/cells/th/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [สร้าง Pivot Table ใน Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/pivot-tables/create-pivot-table/)

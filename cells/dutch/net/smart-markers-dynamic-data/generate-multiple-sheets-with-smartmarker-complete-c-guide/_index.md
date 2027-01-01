@@ -250,6 +250,6 @@ Als je een probleem tegenkomt, laat dan een reactie achter of raadpleeg de offic
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel‑bladen samenvoegen en hernoemen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Hoe Excel‑bladen combineren tot één tekstbestand met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [Excel‑bladen naar PDF converteren met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [Hoe Excel‑bladen samenvoegen en hernoemen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/nl/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Hoe Excel‑bladen combineren tot één tekstbestand met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Excel‑bladen naar PDF converteren met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/nl/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

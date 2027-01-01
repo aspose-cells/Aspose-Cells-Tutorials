@@ -256,6 +256,6 @@ Feel free to experiment with different era strings, larger data sets, or integra
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Japon Takvim Tarihleriyle Excel Çalışma Kitabı Oluşturma – Tam Kılavuz](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
-- [Excel'de Japon Era Tarihlerini Ayrıştırma – C# Geliştiricileri için Tam Kılavuz](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [C#'ta Excel çalışma kitabı oluşturma ve Japon tarihlerini ayrıştırma](/cells/english/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
+- [Japon Takvim Tarihleriyle Excel Çalışma Kitabı Oluşturma – Tam Kılavuz](/cells/tr/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
+- [Excel'de Japon Era Tarihlerini Ayrıştırma – C# Geliştiricileri için Tam Kılavuz](/cells/tr/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [C#'ta Excel çalışma kitabı oluşturma ve Japon tarihlerini ayrıştırma](/cells/tr/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)

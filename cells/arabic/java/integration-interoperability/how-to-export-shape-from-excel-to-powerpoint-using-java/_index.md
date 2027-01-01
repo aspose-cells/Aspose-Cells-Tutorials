@@ -218,6 +218,6 @@ Export completed. File saved as shape.pptx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تصدير الشكل باستخدام ShapeExportOptions في Java](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
-- [كيفية تصدير ورقة Excel إلى PowerPoint باستخدام Aspose.Cells في Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [كيفية تصدير المخططات من Excel إلى PowerPoint – دليل Java كامل](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
+- [كيفية تصدير الشكل باستخدام ShapeExportOptions في Java](/cells/ar/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
+- [كيفية تصدير ورقة Excel إلى PowerPoint باستخدام Aspose.Cells في Java](/cells/ar/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [كيفية تصدير المخططات من Excel إلى PowerPoint – دليل Java كامل](/cells/ar/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)

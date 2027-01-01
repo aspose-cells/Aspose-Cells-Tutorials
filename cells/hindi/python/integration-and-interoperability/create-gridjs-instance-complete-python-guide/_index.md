@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Python में कस्टम मोडल सेटिंग्स के साथ GridJs इंस्टेंस बनाएं। सीखें कि
   वर्कशीट को कैसे बाइंड करें, मोडल को कॉन्फ़िगर करें, और क्लाइंट JSON आउटपुट करें।
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

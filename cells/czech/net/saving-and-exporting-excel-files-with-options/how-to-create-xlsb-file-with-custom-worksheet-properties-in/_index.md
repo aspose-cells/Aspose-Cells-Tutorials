@@ -176,6 +176,6 @@ Tyto rozšíření vám umožní vytvořit robustní pipeline pro automatizaci E
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Excel sešit C# – Přidat vlastní vlastnost a uložit XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [Jak uložit XLSB a přidat vlastní vlastnosti dokumentu v C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
-- [Jak uložit XLSB s vlastními vlastnostmi v C# – krok za krokem](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
+- [Vytvořit Excel sešit C# – Přidat vlastní vlastnost a uložit XLSB](/cells/cs/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Jak uložit XLSB a přidat vlastní vlastnosti dokumentu v C#](/cells/cs/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
+- [Jak uložit XLSB s vlastními vlastnostmi v C# – krok za krokem](/cells/cs/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)

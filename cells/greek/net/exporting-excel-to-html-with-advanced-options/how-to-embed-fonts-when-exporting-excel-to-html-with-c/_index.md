@@ -215,6 +215,6 @@ class Program
 
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
-- [Πώς να εξάγετε το Excel σε HTML – Πλήρης Οδηγός Προγραμματισμού](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
-- [Πώς να εξάγετε το Excel σε HTML – Οδηγός βήμα‑βήμα](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή του Excel σε PDF – Πλήρης Οδηγός](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Πώς να εξάγετε το Excel σε HTML – Πλήρης Οδηγός Προγραμματισμού](/cells/el/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
+- [Πώς να εξάγετε το Excel σε HTML – Οδηγός βήμα‑βήμα](/cells/el/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή του Excel σε PDF – Πλήρης Οδηγός](/cells/el/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)

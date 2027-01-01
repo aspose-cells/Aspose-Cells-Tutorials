@@ -285,6 +285,6 @@ Tem outro desafio de estilo? Deixe um comentário e vamos enfrentá‑lo juntos.
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como Alterar a Cor da Fonte no Excel Usando Aspose.Cells para Java: Um Guia Completo](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-- [Alterar Cor da Fonte Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-- [Alterar Cor da Fonte Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Como Alterar a Cor da Fonte no Excel Usando Aspose.Cells para Java: Um Guia Completo](/cells/pt/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Alterar Cor da Fonte Aspose Cells Java Tutorial](/cells/pt/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Alterar Cor da Fonte Aspose Cells Java Tutorial](/cells/pt/java/formatting/change-font-color-aspose-cells-java-tutorial/)

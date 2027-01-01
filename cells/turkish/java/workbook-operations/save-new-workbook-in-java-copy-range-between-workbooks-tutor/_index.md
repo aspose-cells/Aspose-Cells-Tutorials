@@ -205,6 +205,6 @@ Deneyin, aralık adresini değiştirin ve Java’da Excel raporlama görevlerini
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose.Cells Java’da Çalışma Kitabı Kapsamı ile Adlandırılmış Aralık Nasıl Uygulanır – Gelişmiş Excel Veri Yönetimi](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel Çalışma Kitabını Kaydet – Tam Kılavuz](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Aspose.Cells ile Java’da Excel Dosyasını Kaydet – Çalışma Kitabı Otomasyonunda Uzmanlaşma](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Aspose.Cells Java’da Çalışma Kitabı Kapsamı ile Adlandırılmış Aralık Nasıl Uygulanır – Gelişmiş Excel Veri Yönetimi](/cells/tr/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Çalışma Kitabını Kaydet – Tam Kılavuz](/cells/tr/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Aspose.Cells ile Java’da Excel Dosyasını Kaydet – Çalışma Kitabı Otomasyonunda Uzmanlaşma](/cells/tr/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

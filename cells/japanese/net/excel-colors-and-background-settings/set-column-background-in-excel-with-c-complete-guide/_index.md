@@ -266,6 +266,6 @@ C# で Excel の **列の背景色を設定** する方法を示しました。�
 
 ## 関連チュートリアル
 
-- [Aspose.Cells .NET を使用したピクセル単位での Excel 列幅設定方法 | 開発者向けガイド](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET で Excel の列幅を設定する完全ガイド](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用したピクセル単位での Excel 列幅設定 | ステップバイステップガイド](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Aspose.Cells .NET を使用したピクセル単位での Excel 列幅設定方法 | 開発者向けガイド](/cells/ja/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET で Excel の列幅を設定する完全ガイド](/cells/ja/net/formatting/set-column-width-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用したピクセル単位での Excel 列幅設定 | ステップバイステップガイド](/cells/ja/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

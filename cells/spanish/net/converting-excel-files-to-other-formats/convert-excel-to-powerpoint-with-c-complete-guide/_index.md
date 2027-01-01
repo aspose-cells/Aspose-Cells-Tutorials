@@ -290,6 +290,6 @@ A continuación, prueba **exportar hoja de cálculo a PowerPoint** con contenido
 
 ## Tutoriales Relacionados
 
-- [Cómo Convertir Excel a PowerPoint Usando Aspose.Cells para .NET: Guía Completa](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Convertir Excel a PowerPoint Aspose Cells .NET](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Convertir Excel a PowerPoint Aspose Cells .NET](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Cómo Convertir Excel a PowerPoint Usando Aspose.Cells para .NET: Guía Completa](/cells/es/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Convertir Excel a PowerPoint Aspose Cells .NET](/cells/es/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Convertir Excel a PowerPoint Aspose Cells .NET](/cells/es/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

@@ -260,6 +260,6 @@ Có tệp Excel khó xử lý? Để lại bình luận bên dưới, chúng tô
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển Đổi Excel sang HTML Sử Dụng Aspose.Cells Java: Hướng Dẫn Từng Bước](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Chuyển Đổi Excel sang HTML với Tooltip Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Xuất Bình Luận Khi Lưu Tệp Excel Sang HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
+- [Chuyển Đổi Excel sang HTML Sử Dụng Aspose.Cells Java: Hướng Dẫn Từng Bước](/cells/vi/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Chuyển Đổi Excel sang HTML với Tooltip Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/vi/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Xuất Bình Luận Khi Lưu Tệp Excel Sang HTML](/cells/vi/net/saving-and-exporting-excel-files-with-options/exporting-comments/)

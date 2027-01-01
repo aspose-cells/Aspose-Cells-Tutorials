@@ -248,6 +248,6 @@ Aspose.Cells 能高效处理数百万行，但您可能需要增加 JVM 堆内�
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：一步步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 创建 Excel 工作簿 - 添加标签形状](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
-- [使用 Aspose.Cells for Java 创建带按钮的 Excel 工作簿：综合指南](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：一步步指南](/cells/zh/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 创建 Excel 工作簿 - 添加标签形状](/cells/zh/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
+- [使用 Aspose.Cells for Java 创建带按钮的 Excel 工作簿：综合指南](/cells/zh/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

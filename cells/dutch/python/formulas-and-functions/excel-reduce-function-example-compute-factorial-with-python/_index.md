@@ -150,6 +150,6 @@ Heb je vragen of wil je je eigen variaties delen? Laat een reactie achter hieron
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How to Use Excel IF Function](/cells/nl/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How To Use Excel If Function](/cells/nl/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How To Use Excel If Function](/cells/nl/java/basic-excel-functions/how-to-use-excel-if-function/)

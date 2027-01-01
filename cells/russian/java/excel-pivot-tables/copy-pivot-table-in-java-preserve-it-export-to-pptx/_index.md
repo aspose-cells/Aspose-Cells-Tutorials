@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Копировать сводную таблицу в Java, сохраняя её структуру, затем экспортировать
   Excel в PPTX, отключить AutoFilter в Excel и использовать Smart Marker для массивов
   JSON — полное пошаговое руководство.
-draft: false
 keywords:
 - copy pivot table
 - preserve pivot table

@@ -183,6 +183,6 @@ Bạn cứ thoải mái để lại bình luận nếu gặp khó khăn, hoặc 
 
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Thêm Hình Ảnh Vào Biểu Đồ với Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [Chuyển Đổi Excel sang Hình Ảnh trong Java: Hướng Dẫn Từng Bước Sử Dụng Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
-- [Xuất Sổ Làm Việc Excel dưới Dạng Hình Ảnh bằng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Cách Thêm Hình Ảnh Vào Biểu Đồ với Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/vi/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [Chuyển Đổi Excel sang Hình Ảnh trong Java: Hướng Dẫn Từng Bước Sử Dụng Aspose.Cells](/cells/vi/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
+- [Xuất Sổ Làm Việc Excel dưới Dạng Hình Ảnh bằng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/vi/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

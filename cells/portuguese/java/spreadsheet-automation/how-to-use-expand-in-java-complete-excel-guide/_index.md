@@ -261,6 +261,6 @@ Se você alterou `rowsDesired` para `3`, a coluna pararia após a terceira linha
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como Inserir Linhas em Pastas de Trabalho Excel Usando Aspose.Cells para Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [Como Excluir Linhas no Excel Usando Aspose.Cells para Java | Guia & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Como Salvar Arquivos Excel em Vários Formatos Usando Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Como Inserir Linhas em Pastas de Trabalho Excel Usando Aspose.Cells para Java](/cells/pt/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Como Excluir Linhas no Excel Usando Aspose.Cells para Java | Guia & Tutorial](/cells/pt/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Como Salvar Arquivos Excel em Vários Formatos Usando Aspose.Cells Java](/cells/pt/java/workbook-operations/save-excel-files-aspose-cells-java/)

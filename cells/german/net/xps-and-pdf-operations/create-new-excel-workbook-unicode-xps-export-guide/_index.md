@@ -237,6 +237,6 @@ Haben Sie eine Frage oder ein cooles Anwendungsbeispiel? Hinterlassen Sie einen 
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Wie man Excel nach HTML exportiert mit Aspose.Cells Java | Workbook‑Operations‑Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Excel‑Arbeitsbuch als PDF speichern in ASP.NET mit Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Excel‑Arbeitsbuch als Bild exportieren mit Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Wie man Excel nach HTML exportiert mit Aspose.Cells Java | Workbook‑Operations‑Leitfaden](/cells/de/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Excel‑Arbeitsbuch als PDF speichern in ASP.NET mit Aspose.Cells](/cells/de/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Excel‑Arbeitsbuch als Bild exportieren mit Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

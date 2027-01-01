@@ -218,6 +218,6 @@ Känn dig fri att experimentera, och om du stöter på problem, lämna en kommen
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man kopierar rader i Excel med Aspose.Cells för .NET: En C#-guide](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
-- [Kopiera kalkylblad från en arbetsbok till en annan med Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Hur man exporterar synliga Excel-rader med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Hur man kopierar rader i Excel med Aspose.Cells för .NET: En C#-guide](/cells/sv/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
+- [Kopiera kalkylblad från en arbetsbok till en annan med Aspose.Cells](/cells/sv/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Hur man exporterar synliga Excel-rader med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

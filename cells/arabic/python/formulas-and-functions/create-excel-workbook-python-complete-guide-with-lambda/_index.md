@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: إنشاء مثال بيثون لملف عمل إكسل يوضح كيفية استخدام لامدا في إكسل، جمع
   الصفوف باستخدام BYROW، وأتمتة الحسابات في بضع خطوات.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda
@@ -200,6 +200,6 @@ print(results)   # -> [6, 15, 24]
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Create Excel Workbook & Automate Reports with Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/ar/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Create Excel Workbook & Automate Reports with Aspose.Cells](/cells/ar/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/ar/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

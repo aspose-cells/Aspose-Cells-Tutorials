@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Jak duplikovat list v Javě pomocí Aspose.Cells, zachovat kontingenční
   tabulku, kopírovat kontingenční tabulku do nového sešitu a vytvořit sešit z listu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -178,6 +178,6 @@ Níže je kompletní program, který zahrnuje všechny diskutované kroky. Ulož
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Jak implementovat řezače (Slicers) v kontingenčních tabulkách pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Jak implementovat řezače (Slicers) v kontingenčních tabulkách pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

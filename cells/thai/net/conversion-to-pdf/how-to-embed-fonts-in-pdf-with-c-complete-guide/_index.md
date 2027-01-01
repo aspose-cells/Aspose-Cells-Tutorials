@@ -268,6 +268,6 @@ class Program
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [บันทึกเวิร์กบุ๊ก Excel เป็น PDF พร้อมฟอนต์กำหนดเองโดยใช้ Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [วิธีส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [บันทึกเวิร์กบุ๊ก Excel PDF ฟอนต์กำหนดเอง Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [บันทึกเวิร์กบุ๊ก Excel เป็น PDF พร้อมฟอนต์กำหนดเองโดยใช้ Aspose.Cells for .NET](/cells/th/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [วิธีส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/th/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [บันทึกเวิร์กบุ๊ก Excel PDF ฟอนต์กำหนดเอง Aspose Cells Net](/cells/th/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

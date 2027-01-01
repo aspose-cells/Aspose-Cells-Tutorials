@@ -223,6 +223,6 @@ public IActionResult ConvertToCsv()
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
-- [บันทึก Workbook เป็น CSV – คู่มือเต็มสำหรับการ Export Excel เป็น CSV ใน C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
-- [วิธี Export Excel workbook เป็น CSV ด้วย Aspose.Cells ใน C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-- [วิธีบันทึก workbook เป็น CSV ด้วยการจัดรูปแบบที่แม่นยำโดยใช้ Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [บันทึก Workbook เป็น CSV – คู่มือเต็มสำหรับการ Export Excel เป็น CSV ใน C#](/cells/th/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
+- [วิธี Export Excel workbook เป็น CSV ด้วย Aspose.Cells ใน C#](/cells/th/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [วิธีบันทึก workbook เป็น CSV ด้วยการจัดรูปแบบที่แม่นยำโดยใช้ Aspose.Cells](/cells/th/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)

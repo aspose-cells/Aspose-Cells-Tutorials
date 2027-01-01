@@ -187,6 +187,6 @@ Neváhejte experimentovat s různými rozsahy, nastavením DPI nebo formáty obr
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Nastavit oblast tisku v Excelu a exportovat do PowerPointu – krok za krokem](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Exportovat oblast tisku Excelu do HTML pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [Jak nastavit oblast tisku v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Nastavit oblast tisku v Excelu a exportovat do PowerPointu – krok za krokem](/cells/cs/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Exportovat oblast tisku Excelu do HTML pomocí Aspose.Cells Java](/cells/cs/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [Jak nastavit oblast tisku v Excelu pomocí Aspose.Cells pro .NET](/cells/cs/net/headers-footers/set-print-area-excel-aspose-cells-net/)

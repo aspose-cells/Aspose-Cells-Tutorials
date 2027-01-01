@@ -204,6 +204,6 @@ Jika Anda merasa panduan ini membantu, silakan bereksperimen dengan fitur SmartM
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Impor Data JSON ke Excel Menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Impor JSON ke Excel Secara Efisien Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Impor JSON ke Excel dengan Mudah menggunakan Aspose.Cells untuk .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
+- [Impor Data JSON ke Excel Menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/id/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Impor JSON ke Excel Secara Efisien Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Impor JSON ke Excel dengan Mudah menggunakan Aspose.Cells untuk .NET](/cells/id/net/import-export/import-json-excel-aspose-cells-net/)

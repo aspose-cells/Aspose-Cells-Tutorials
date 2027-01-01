@@ -249,6 +249,6 @@ class Program
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αντιγραφή Πίνακα Pivot σε C# – Πλήρης Οδηγός Βήμα‑βήμα](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Δημιουργία Νέου Βιβλίου Excel – Αντιγραφή & Διπλασιασμός Πίνακα Pivot](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Αντιγραφή γραμμών Excel – Διατήρηση Πίνακα Pivot κατά τη Διπλασίαση Γραμμών](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
+- [Αντιγραφή Πίνακα Pivot σε C# – Πλήρης Οδηγός Βήμα‑βήμα](/cells/el/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Δημιουργία Νέου Βιβλίου Excel – Αντιγραφή & Διπλασιασμός Πίνακα Pivot](/cells/el/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Αντιγραφή γραμμών Excel – Διατήρηση Πίνακα Pivot κατά τη Διπλασίαση Γραμμών](/cells/el/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)

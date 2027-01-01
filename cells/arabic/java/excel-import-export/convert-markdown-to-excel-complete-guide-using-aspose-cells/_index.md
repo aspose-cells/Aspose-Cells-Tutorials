@@ -217,6 +217,6 @@ Here’s the company logo:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحميل وحفظ Excel كـ Markdown باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-- [تحويل Excel إلى Markdown باستخدام Aspose.Cells .NET: دليل شامل](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Aspose Cells Java Excel To Markdown](/cells/german/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [كيفية تحميل وحفظ Excel كـ Markdown باستخدام Aspose.Cells for Java](/cells/ar/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [تحويل Excel إلى Markdown باستخدام Aspose.Cells .NET: دليل شامل](/cells/ar/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Aspose Cells Java Excel To Markdown](/cells/ar/java/workbook-operations/aspose-cells-java-excel-to-markdown/)

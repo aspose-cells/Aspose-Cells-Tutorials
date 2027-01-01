@@ -187,6 +187,6 @@ class JapaneseDateExample
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#에서 Excel 워크북 만들기 – 맞춤 숫자 형식 적용](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [맞춤 형식으로 Excel 워크북 만들기 – C# 가이드](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Aspose.Cells .NET를 이용한 Excel 자동화: 워크북 생성 및 외부 링크 설정](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [C#에서 Excel 워크북 만들기 – 맞춤 숫자 형식 적용](/cells/ko/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [맞춤 형식으로 Excel 워크북 만들기 – C# 가이드](/cells/ko/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Aspose.Cells .NET를 이용한 Excel 자동화: 워크북 생성 및 외부 링크 설정](/cells/ko/net/automation-batch-processing/excel-automation-aspose-cells-net/)

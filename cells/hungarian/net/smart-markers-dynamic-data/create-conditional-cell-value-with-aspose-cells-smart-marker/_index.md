@@ -248,6 +248,6 @@ Run
 
 ## Kapcsolódó útmutatók
 
-- [Dinamikus Excel jelentések generálása Aspose.Cells .NET Smart Markers segítségével](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Excel feltöltése adatokkal Aspose.Cells és Smart Markers használatával](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Hogyan érjünk el egy Excel cellát név alapján Aspose.Cells for .NET&#58; Lépésről‑lépésre útmutató](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Dinamikus Excel jelentések generálása Aspose.Cells .NET Smart Markers segítségével](/cells/hu/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Excel feltöltése adatokkal Aspose.Cells és Smart Markers használatával](/cells/hu/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Hogyan érjünk el egy Excel cellát név alapján Aspose.Cells for .NET&#58; Lépésről‑lépésre útmutató](/cells/hu/net/cell-operations/access-cell-by-name-aspose-cells-net/)

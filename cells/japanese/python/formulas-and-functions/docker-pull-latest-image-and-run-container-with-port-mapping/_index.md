@@ -180,6 +180,6 @@ Feel free to drop a comment if you hit any snags, or share how you customized th
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells for .NET でチャートに画像を追加する方法：ステップバイステップガイド](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [Java で Excel を画像に変換する方法：Aspose.Cells を使用したステップバイステップガイド](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
-- [Aspose.Cells for Java を使用して Excel ワークブックを画像としてエクスポートする方法：ステップバイステップガイド](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Aspose.Cells for .NET でチャートに画像を追加する方法：ステップバイステップガイド](/cells/ja/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [Java で Excel を画像に変換する方法：Aspose.Cells を使用したステップバイステップガイド](/cells/ja/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
+- [Aspose.Cells for Java を使用して Excel ワークブックを画像としてエクスポートする方法：ステップバイステップガイド](/cells/ja/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

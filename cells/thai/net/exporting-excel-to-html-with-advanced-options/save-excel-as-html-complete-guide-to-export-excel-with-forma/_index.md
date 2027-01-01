@@ -266,6 +266,6 @@ for (int i = 0; i < wb.Worksheets.Count; i++)
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีส่งออก Excel เป็น HTML พร้อมเส้นกริดโดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [ส่งออก Excel เป็น HTML รักษารูปแบบเส้นขอบโดยใช้ Aspose.Cells สำหรับ Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [แปลง HTML เป็น Excel ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [วิธีส่งออก Excel เป็น HTML พร้อมเส้นกริดโดยใช้ Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [ส่งออก Excel เป็น HTML รักษารูปแบบเส้นขอบโดยใช้ Aspose.Cells สำหรับ Java](/cells/th/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [แปลง HTML เป็น Excel ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์](/cells/th/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

@@ -250,6 +250,6 @@ for (int i = 0; i < srcWb.getWorksheets().getCount(); i++) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء جداول Pivot في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [كيفية نسخ أعمدة متعددة في Excel باستخدام Aspose.Cells Java: دليل كامل](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [نسخ الصور بين الأوراق في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [كيفية إنشاء جداول Pivot في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/ar/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [كيفية نسخ أعمدة متعددة في Excel باستخدام Aspose.Cells Java: دليل كامل](/cells/ar/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [نسخ الصور بين الأوراق في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/ar/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

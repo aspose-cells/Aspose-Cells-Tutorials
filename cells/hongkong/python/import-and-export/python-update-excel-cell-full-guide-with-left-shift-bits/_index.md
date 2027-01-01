@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Python 使用 openpyxl 快速更新 Excel 儲存格 – 學習如何在 Excel 公式中左移位元，並在僅幾行程式碼中讀取結果。
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

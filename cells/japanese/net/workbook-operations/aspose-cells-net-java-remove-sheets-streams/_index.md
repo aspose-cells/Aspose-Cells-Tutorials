@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Aspose.Cells Net のコードチュートリアル"
 "title": "Aspose.Cells .NET をマスターする: シートの削除とストリームの処理"

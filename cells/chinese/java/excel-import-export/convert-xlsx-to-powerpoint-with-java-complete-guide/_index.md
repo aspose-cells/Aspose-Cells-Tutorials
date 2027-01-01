@@ -260,6 +260,6 @@ public class ExportToPptx {
 
 以下教程涵盖与本指南技术紧密相关的主题，每个资源都提供完整的可运行代码示例和一步一步的解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells 将 Excel 转换为 PDF（Java）：一步一步指南](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [使用 Aspose.Cells for Java 将 Excel 转换为 XPS 格式：一步一步指南](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [使用 Aspose.Cells Java 将 Excel 转换为 HTML：一步一步指南](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [如何使用 Aspose.Cells 将 Excel 转换为 PDF（Java）：一步一步指南](/cells/zh/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 将 Excel 转换为 XPS 格式：一步一步指南](/cells/zh/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [使用 Aspose.Cells Java 将 Excel 转换为 HTML：一步一步指南](/cells/zh/java/workbook-operations/excel-to-html-aspose-cells-java/)

@@ -253,6 +253,6 @@ Viel Spaß beim Programmieren!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Formeln in Java berechnen: Optimieren mit Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Excel-Automatisierung in Java: Arbeitsmappen laden & gemeinsame Formeln mit Aspose.Cells anwenden](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
-- [Formeln in Excel mit Aspose.Cells für Java erkennen und finden](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
+- [Excel-Formeln in Java berechnen: Optimieren mit Aspose.Cells](/cells/de/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Excel-Automatisierung in Java: Arbeitsmappen laden & gemeinsame Formeln mit Aspose.Cells anwenden](/cells/de/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
+- [Formeln in Excel mit Aspose.Cells für Java erkennen und finden](/cells/de/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)

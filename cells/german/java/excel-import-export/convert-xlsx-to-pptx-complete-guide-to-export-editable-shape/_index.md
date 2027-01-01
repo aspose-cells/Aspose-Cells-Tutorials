@@ -251,6 +251,6 @@ Falls Sie auf Probleme stoßen, schauen Sie in die aktuelle Aspose‑Dokumentati
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungs‑Ansätze in Ihren Projekten erkunden können.
 
-- [Wie man Excel in PDF in Java mit Aspose.Cells konvertiert : Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [SmartArt in Gruppierungsformen in Java mit Aspose.Cells : Ein umfassender Leitfaden](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
-- [Wie man Formen in Excel mit Aspose.Cells Java hinzufügt und stylt](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
+- [Wie man Excel in PDF in Java mit Aspose.Cells konvertiert : Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [SmartArt in Gruppierungsformen in Java mit Aspose.Cells : Ein umfassender Leitfaden](/cells/de/java/images-shapes/convert-smartart-group-shapes-java/)
+- [Wie man Formen in Excel mit Aspose.Cells Java hinzufügt und stylt](/cells/de/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)

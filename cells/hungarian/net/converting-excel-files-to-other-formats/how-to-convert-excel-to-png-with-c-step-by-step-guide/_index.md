@@ -239,6 +239,6 @@ Nyugodtan kísérletezz különböző tartományokkal, felbontásokkal és munka
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat és lépésről‑lépésre magyarázatokat tartalmaz, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan exportáljunk egy Excel munkalapot PNG-re Aspose.Cells Java használatával](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Excel konvertálása PNG‑re, TIFF‑re és PDF‑re Java-ban az Aspose.Cells használatával](/cells/english/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
-- [Aspose.Cells Java mesterfokon: Excel konvertálása PNG-re egy egyedi Stream Providerrel](/cells/english/java/advanced-features/aspose-cells-java-custom-stream-provider/)
+- [Hogyan exportáljunk egy Excel munkalapot PNG-re Aspose.Cells Java használatával](/cells/hu/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Excel konvertálása PNG‑re, TIFF‑re és PDF‑re Java-ban az Aspose.Cells használatával](/cells/hu/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
+- [Aspose.Cells Java mesterfokon: Excel konvertálása PNG-re egy egyedi Stream Providerrel](/cells/hu/java/advanced-features/aspose-cells-java-custom-stream-provider/)

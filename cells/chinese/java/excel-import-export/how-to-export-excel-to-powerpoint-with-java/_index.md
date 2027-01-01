@@ -184,6 +184,6 @@ Export completed successfully. Check output.pptx.
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步使用这些技巧。每个资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并探索替代实现方案。
 
-- [如何使用 Aspose.Cells Java 在 Excel 中创建和配置文本框以增强数据展示](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [如何使用 Aspose.Cells Java 将 Excel 图表导出为 SVG（可缩放矢量图形）](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [如何使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [如何使用 Aspose.Cells Java 在 Excel 中创建和配置文本框以增强数据展示](/cells/zh/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [如何使用 Aspose.Cells Java 将 Excel 图表导出为 SVG（可缩放矢量图形）](/cells/zh/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [如何使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/zh/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

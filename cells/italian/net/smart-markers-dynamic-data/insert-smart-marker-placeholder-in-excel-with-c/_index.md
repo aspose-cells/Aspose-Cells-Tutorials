@@ -225,6 +225,6 @@ Sentiti libero di sperimentare con diversi tipi di segnaposto, strutture dati e 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come inserire un commento Excel usando i smart marker di Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
-- [Come inserire immagini in Excel usando Aspose.Cells per .NET: Guida passo passo](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Creare Excel da JSON con Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [Come inserire un commento Excel usando i smart marker di Aspose.Cells](/cells/it/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
+- [Come inserire immagini in Excel usando Aspose.Cells per .NET: Guida passo passo](/cells/it/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Creare Excel da JSON con Aspose.Cells Smart Marker](/cells/it/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

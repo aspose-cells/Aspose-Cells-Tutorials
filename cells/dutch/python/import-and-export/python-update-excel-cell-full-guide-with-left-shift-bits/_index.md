@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Python werkt Excel-cel snel bij met openpyxl – leer hoe je bits links
   verschuift in Excel-formules en lees het resultaat in slechts een paar regels.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel
@@ -222,6 +222,6 @@ Probeer het, wijzig de verschuivingswaarde, of vervang `BITLSHIFT` door `BITRSHI
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [Hoe een Excel‑cel op naam benaderen met Aspose.Cells voor .NET: Een stapsgewijze handleiding](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Excel‑celreferentieconversie met Aspose.Cells .NET: Een uitgebreide gids](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Master Workbook Cell Manipulation met Aspose.Cells in Java: Een complete gids voor Excel‑automatisering](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Hoe een Excel‑cel op naam benaderen met Aspose.Cells voor .NET: Een stapsgewijze handleiding](/cells/nl/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Excel‑celreferentieconversie met Aspose.Cells .NET: Een uitgebreide gids](/cells/nl/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Master Workbook Cell Manipulation met Aspose.Cells in Java: Een complete gids voor Excel‑automatisering](/cells/nl/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)

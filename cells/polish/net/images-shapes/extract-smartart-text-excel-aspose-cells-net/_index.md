@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Dowiedz się, jak programowo wyodrębnić tekst z kształtów SmartArt w programie Microsoft Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje ładowanie plików, dostęp do arkuszy kalkulacyjnych i optymalizację wydajności."
 "title": "Jak wyodrębnić tekst z grafiki SmartArt w programie Excel przy użyciu Aspose.Cells dla platformy .NET"

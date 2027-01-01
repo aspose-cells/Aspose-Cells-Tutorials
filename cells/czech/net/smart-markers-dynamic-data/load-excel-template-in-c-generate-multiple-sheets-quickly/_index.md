@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Načtěte šablonu Excel v C# pro vyplnění dat a vytvoření více listů pomocí
   Smart Markerů. Krok za krokem průvodce pro vývojáře C# při naplňování šablony Excel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -225,6 +225,6 @@ Pokud se některý list zobrazí prázdný, dvakrát zkontrolujte, že značky S
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak sloučit a přejmenovat listy Excel pomocí Aspose.Cells pro .NET : Průvodce krok za krokem](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Jak převést listy Excel na obrázky pomocí Aspose.Cells .NET (průvodce krok za krokem)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [Jak importovat XML data do Excelu pomocí Aspose.Cells pro .NET : Průvodce krok za krokem](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Jak sloučit a přejmenovat listy Excel pomocí Aspose.Cells pro .NET : Průvodce krok za krokem](/cells/cs/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Jak převést listy Excel na obrázky pomocí Aspose.Cells .NET (průvodce krok za krokem)](/cells/cs/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Jak importovat XML data do Excelu pomocí Aspose.Cells pro .NET : Průvodce krok za krokem](/cells/cs/net/import-export/import-xml-data-net-aspose-cells-guide/)

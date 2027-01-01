@@ -222,6 +222,6 @@ N'hésitez pas à expérimenter avec différents délimiteurs, paramètres de lo
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Enregistrer le classeur en CSV en C# – Exporter Excel en CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Convertir Excel en CSV avec Aspose.Cells .NET : Guide complet](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Convertir CSV en Excel avec Aspose.Cells pour Java – Guide des opérations Workbook & Cell](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
+- [Enregistrer le classeur en CSV en C# – Exporter Excel en CSV](/cells/fr/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Convertir Excel en CSV avec Aspose.Cells .NET : Guide complet](/cells/fr/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Convertir CSV en Excel avec Aspose.Cells pour Java – Guide des opérations Workbook & Cell](/cells/fr/java/cell-operations/aspose-cells-java-workbook-cell-operations/)

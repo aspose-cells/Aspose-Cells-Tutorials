@@ -207,6 +207,6 @@ Provalo, adatta gli intervalli per corrispondere ai tuoi dati reali, e lascia ch
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare tabelle pivot in Excel usando Aspose.Cells per Java&#58; Guida completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Manipolazione delle tabelle pivot di Excel con Aspose.Cells Java&#58; Guida completa](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Come aggiornare l'origine della tabella pivot di Excel con Aspose.Cells per Java&#58; Guida completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Come creare tabelle pivot in Excel usando Aspose.Cells per Java&#58; Guida completa](/cells/it/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Manipolazione delle tabelle pivot di Excel con Aspose.Cells Java&#58; Guida completa](/cells/it/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Come aggiornare l'origine della tabella pivot di Excel con Aspose.Cells per Java&#58; Guida completa](/cells/it/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

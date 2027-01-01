@@ -227,6 +227,6 @@ Mở file đã tạo trong Excel – các ô `I19:K20` sẽ hiển thị nền m
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Excel Workbook Python – Hướng dẫn đầy đủ](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [Tạo Excel Workbook Python – Hướng dẫn chi tiết từng bước](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Tạo Excel Workbook Python – Hướng dẫn đầy đủ với Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [Tạo Excel Workbook Python – Hướng dẫn đầy đủ](/cells/vi/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [Tạo Excel Workbook Python – Hướng dẫn chi tiết từng bước](/cells/vi/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- Tạo Excel Workbook Python – Hướng dẫn đầy đủ với Lambda

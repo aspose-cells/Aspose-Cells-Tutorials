@@ -247,6 +247,6 @@ Artık C# kullanarak **pivot tabloyu nasıl kopyalayacağınızı** biliyorsunuz
 
 Bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Yeni Çalışma Kitabı Oluştur – Pivot Tablo İçeren Çalışma Sayfasını Kopyalama](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [C# ile Pivot Tablo Kopyalama – Tam Adım Adım Kılavuz](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [C# ile Pivot Tablolarla Aralık Kopyalama – Tam Kılavuz](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Yeni Çalışma Kitabı Oluştur – Pivot Tablo İçeren Çalışma Sayfasını Kopyalama](/cells/tr/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [C# ile Pivot Tablo Kopyalama – Tam Adım Adım Kılavuz](/cells/tr/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [C# ile Pivot Tablolarla Aralık Kopyalama – Tam Kılavuz](/cells/tr/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

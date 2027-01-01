@@ -235,6 +235,6 @@ Aspose.Cells を使って **Excel を HTML として保存** する方法を、�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全動作サンプルが含まれているので、API の追加機能習得や別実装アプローチの探索に役立ちます。
 
-- [Aspose.Cells for .NET を使用した Excel の HTML エクスポート：完全ガイド](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Aspose.Cells for .NET でグリッドライン付き HTML にエクスポートする方法](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用したツールチップ付き Excel → HTML 変換：ステップバイステップガイド](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel の HTML エクスポート：完全ガイド](/cells/ja/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Aspose.Cells for .NET でグリッドライン付き HTML にエクスポートする方法](/cells/ja/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用したツールチップ付き Excel → HTML 変換：ステップバイステップガイド](/cells/ja/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)

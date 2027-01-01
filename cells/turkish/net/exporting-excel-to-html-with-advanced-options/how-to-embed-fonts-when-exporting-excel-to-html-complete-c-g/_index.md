@@ -216,6 +216,6 @@ Belirli bir Excel özelliği ya da farklı bir dağıtım senaryosu hakkında so
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for .NET ile Izgara Çizgileriyle Excel'i HTML'e Dışa Aktarma](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Benzer Kenar Stillerini Excel'den HTML'e Dışa Aktarma](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Aspose.Cells for .NET ile Araç İpuçlarıyla Excel'i HTML'e Dönüştürme: Adım‑Adım Kılavuz](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Izgara Çizgileriyle Excel'i HTML'e Dışa Aktarma](/cells/tr/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Benzer Kenar Stillerini Excel'den HTML'e Dışa Aktarma](/cells/tr/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Aspose.Cells for .NET ile Araç İpuçlarıyla Excel'i HTML'e Dönüştürme: Adım‑Adım Kılavuz](/cells/tr/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)

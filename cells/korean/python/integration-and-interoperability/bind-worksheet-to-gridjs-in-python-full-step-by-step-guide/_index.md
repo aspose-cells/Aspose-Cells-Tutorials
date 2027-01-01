@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Python에서 워크시트를 GridJS에 바인딩하고, 인터랙티브 웹 테이블을 위한 Excel 워크북을 Python 방식으로
   로드하는 방법을 배워보세요.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python
@@ -200,6 +200,6 @@ print(config_json)   # In a real app, you’d send this to your template or API
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells for .NET를 사용하여 정의된 이름 없이 Excel 워크북 로드하는 방법](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Aspose.Cells for .NET를 사용하여 Excel 워크북 로드 및 프린터 크기 설정하는 방법](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET를 사용하여 Excel 워크북 및 워크시트 속성을 HTML로 내보내는 방법](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Aspose.Cells for .NET를 사용하여 정의된 이름 없이 Excel 워크북 로드하는 방법](/cells/ko/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Aspose.Cells for .NET를 사용하여 Excel 워크북 로드 및 프린터 크기 설정하는 방법](/cells/ko/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET를 사용하여 Excel 워크북 및 워크시트 속성을 HTML로 내보내는 방법](/cells/ko/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

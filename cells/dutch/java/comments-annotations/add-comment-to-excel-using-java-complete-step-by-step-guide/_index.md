@@ -216,6 +216,6 @@ Als je deze gids nuttig vond, geef hem een duim omhoog, deel hem met teamgenoten
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Afbeelding toevoegen aan Excel‑commentaar met Aspose.Cells voor Java: Een complete gids](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Afbeelding Excel‑commentaar Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Afbeelding Excel‑commentaar Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Afbeelding toevoegen aan Excel‑commentaar met Aspose.Cells voor Java: Een complete gids](/cells/nl/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Afbeelding Excel‑commentaar Aspose Cells Java](/cells/nl/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Afbeelding Excel‑commentaar Aspose Cells Java](/cells/nl/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

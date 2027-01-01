@@ -277,6 +277,6 @@ Sorularınız veya farklı bir kullanım senaryonuz mu var? Yorum bırakın, iyi
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.Cells for Java’da Autofilter Nasıl Uygulanır: Tam Kılavuz](/cells/english/java/data-analysis/autofilter-aspose-cells-java-guide/)
-- [Aspose.Cells in Java Kullanarak Excel Çalışma Kitaplarını Yüklerken Verileri Etkin Bir Şekilde Filtreleme](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Aspose.Cells for Java Kullanarak Excel’de Boş Hücreleri Filtreleme: Tam Kılavuz](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [Aspose.Cells for Java’da Autofilter Nasıl Uygulanır: Tam Kılavuz](/cells/tr/java/data-analysis/autofilter-aspose-cells-java-guide/)
+- [Aspose.Cells in Java Kullanarak Excel Çalışma Kitaplarını Yüklerken Verileri Etkin Bir Şekilde Filtreleme](/cells/tr/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Aspose.Cells for Java Kullanarak Excel’de Boş Hücreleri Filtreleme: Tam Kılavuz](/cells/tr/java/data-analysis/filter-blank-cells-excel-aspose-java/)

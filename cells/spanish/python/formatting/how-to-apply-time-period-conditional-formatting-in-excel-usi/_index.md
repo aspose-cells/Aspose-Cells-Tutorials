@@ -247,6 +247,6 @@ Esta guía te mostró cómo implementar **time period conditional formatting** e
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Dominar el formato condicional en Excel usando Aspose.Cells .NET: una guía completa](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [Dominar Aspose.Cells .NET: aplicar formato condicional a filas alternas en Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
-- [Dominar el formato condicional con fuentes personalizadas en Excel usando Aspose.Cells para .NET y C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [Dominar el formato condicional en Excel usando Aspose.Cells .NET: una guía completa](/cells/es/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [Dominar Aspose.Cells .NET: aplicar formato condicional a filas alternas en Excel](/cells/es/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
+- [Dominar el formato condicional con fuentes personalizadas en Excel usando Aspose.Cells para .NET y C#](/cells/es/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

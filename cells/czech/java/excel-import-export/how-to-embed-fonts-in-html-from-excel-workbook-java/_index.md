@@ -190,6 +190,6 @@ Nyní krok **load excel workbook java** také slouží jako způsob, jak zajisti
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak načíst a extrahovat písma ze souborů Excel pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Převod Excelu do HTML pomocí Aspose.Cells Java: Krok za krokem](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Jak exportovat data z Excelu do HTML5 pomocí Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Jak načíst a extrahovat písma ze souborů Excel pomocí Aspose.Cells Java: Kompletní průvodce](/cells/cs/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Převod Excelu do HTML pomocí Aspose.Cells Java: Krok za krokem](/cells/cs/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Jak exportovat data z Excelu do HTML5 pomocí Aspose.Cells Java](/cells/cs/java/import-export/aspose-cells-java-export-excel-html5/)

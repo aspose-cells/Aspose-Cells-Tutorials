@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: C#를 사용하여 Excel에서 중복된 상세 시트를 생성합니다. 한 번의 실행으로 여러 워크시트를 만들고 테이블에서 보고서를
   작성하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -301,6 +301,6 @@ namespace ExcelDetailSheetsDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 작동 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [시트 자동 이름 지정 방법 – C#에서 여러 시트 생성](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
-- [워크시트 만들기 – 동적 Excel 생성 단계별 가이드](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
-- [C#에서 Excel 보고서 생성 – SmartMarker 사용 전체 가이드](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [시트 자동 이름 지정 방법 – C#에서 여러 시트 생성](/cells/ko/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
+- [워크시트 만들기 – 동적 Excel 생성 단계별 가이드](/cells/ko/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
+- [C#에서 Excel 보고서 생성 – SmartMarker 사용 전체 가이드](/cells/ko/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)

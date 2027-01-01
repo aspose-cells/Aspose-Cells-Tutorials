@@ -223,6 +223,6 @@ namespace ExcelTransposeDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [สร้าง Workbook ใหม่ใน C# – เพิ่มสูตรและบันทึกไฟล์ Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [เชี่ยวชาญการจัดรูปแบบแถวและคอลัมน์ใน Excel ด้วย Aspose.Cells .NET&#58; คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
-- [สร้าง Excel Workbook พร้อมแผนภูมิวงกลมโดยใช้ Aspose.Cells .NET - คู่มือฉบับสมบูรณ์](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [สร้าง Workbook ใหม่ใน C# – เพิ่มสูตรและบันทึกไฟล์ Excel](/cells/th/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [เชี่ยวชาญการจัดรูปแบบแถวและคอลัมน์ใน Excel ด้วย Aspose.Cells .NET&#58; คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา](/cells/th/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
+- [สร้าง Excel Workbook พร้อมแผนภูมิวงกลมโดยใช้ Aspose.Cells .NET - คู่มือฉบับสมบูรณ์](/cells/th/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)

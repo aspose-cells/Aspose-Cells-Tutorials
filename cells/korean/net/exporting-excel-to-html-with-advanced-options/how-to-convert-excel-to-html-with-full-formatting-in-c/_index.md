@@ -192,6 +192,6 @@ Excel 파일의 스크린샷과 렌더링된 HTML 페이지를 비교하여 결�
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [C#에서 고정 창을 유지하면서 Excel을 HTML로 내보내는 방법](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Excel을 HTML로 저장 – 서식 포함 전체 가이드](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
-- [Aspose.Cells for .NET을 사용하여 Excel 워크북 및 워크시트 속성을 HTML로 내보내기](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [C#에서 고정 창을 유지하면서 Excel을 HTML로 내보내는 방법](/cells/ko/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Excel을 HTML로 저장 – 서식 포함 전체 가이드](/cells/ko/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
+- [Aspose.Cells for .NET을 사용하여 Excel 워크북 및 워크시트 속성을 HTML로 내보내기](/cells/ko/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

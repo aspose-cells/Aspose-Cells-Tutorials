@@ -218,6 +218,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать именованный диапазон ячеек в Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
-- [Как реализовать формулы с именованными диапазонами в .NET с использованием Aspose.Cells для автоматизации Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Как создать именованные диапазоны, ограниченные рабочей книгой, в Excel с использованием Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Создать именованный диапазон ячеек в Excel](/cells/ru/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
+- [Как реализовать формулы с именованными диапазонами в .NET с использованием Aspose.Cells для автоматизации Excel](/cells/ru/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Как создать именованные диапазоны, ограниченные рабочей книгой, в Excel с использованием Aspose.Cells .NET](/cells/ru/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

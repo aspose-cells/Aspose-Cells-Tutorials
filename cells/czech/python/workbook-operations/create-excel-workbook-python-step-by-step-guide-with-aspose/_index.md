@@ -191,6 +191,6 @@ Vyzkoušejte to — pohrňte se s vzorci, zaměňte vlastní data a nechte A
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Jak vytvořit a sloučit Excel sešity pomocí Aspose.Cells pro Javu | Kompletní průvodce](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-- [Jak renderovat listy Excelu jako obrázky pomocí Aspose.Cells pro Javu (operace sešitu)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: krok za krokem](/cells/cs/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Jak vytvořit a sloučit Excel sešity pomocí Aspose.Cells pro Javu | Kompletní průvodce](/cells/cs/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Jak renderovat listy Excelu jako obrázky pomocí Aspose.Cells pro Javu (operace sešitu)](/cells/cs/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)

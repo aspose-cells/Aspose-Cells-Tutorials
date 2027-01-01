@@ -308,6 +308,6 @@ public class AsposeCellsDateFormatDemo {
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方法。
 
-- [使用 Aspose.Cells for Java 高效将 Excel 转换为 PDF 并自定义日期格式](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [精通 Excel 数据呈现：使用 Aspose.Cells for Java 的数字和自定义日期格式化](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [如何使用 Aspose.Cells for Java 创建和格式化 Excel 单元格：一步步指南](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [使用 Aspose.Cells for Java 高效将 Excel 转换为 PDF 并自定义日期格式](/cells/zh/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [精通 Excel 数据呈现：使用 Aspose.Cells for Java 的数字和自定义日期格式化](/cells/zh/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [如何使用 Aspose.Cells for Java 创建和格式化 Excel 单元格：一步步指南](/cells/zh/java/formatting/aspose-cells-java-excel-automation-guide/)

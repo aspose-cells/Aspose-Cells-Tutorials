@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Aktivera stavningskontroll i GridJs och lär dig hur du aktiverar syntaxkontroll,
   ställer in stavningsspråk och hämtar klientkonfiguration i en enda genomgång.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check
@@ -281,6 +281,6 @@ Om du stött på problem eller har idéer för att utöka funktionaliteten, läm
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man anger språk i Excel-filer med Aspose.Cells .NET för flerspråkigt stöd](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Hur man kontrollerar lösenordsskydd för kalkylblad i Excel med Aspose.Cells för .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-- [Hur man kontrollerar VBA-projekts lås i Excel-filer med Aspose.Cells för .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
+- [Hur man anger språk i Excel-filer med Aspose.Cells .NET för flerspråkigt stöd](/cells/sv/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Hur man kontrollerar lösenordsskydd för kalkylblad i Excel med Aspose.Cells för .NET](/cells/sv/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Hur man kontrollerar VBA-projekts lås i Excel-filer med Aspose.Cells för .NET](/cells/sv/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)

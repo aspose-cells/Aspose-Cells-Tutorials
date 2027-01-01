@@ -234,6 +234,6 @@ namespace DataTableImportDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εισάγετε Arrays σε Excel χρησιμοποιώντας Aspose.Cells for .NET: Οδηγός βήμα‑βήμα](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-- [Πώς να εισάγετε δεδομένα XML σε Excel με Aspose.Cells for .NET: Οδηγός βήμα‑βήμα](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-- [Πώς να εισάγετε DataTables μορφοποιημένα σε HTML σε Excel χρησιμοποιώντας Aspose.Cells for .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
+- [Πώς να εισάγετε Arrays σε Excel χρησιμοποιώντας Aspose.Cells for .NET: Οδηγός βήμα‑βήμα](/cells/el/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Πώς να εισάγετε δεδομένα XML σε Excel με Aspose.Cells for .NET: Οδηγός βήμα‑βήμα](/cells/el/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Πώς να εισάγετε DataTables μορφοποιημένα σε HTML σε Excel χρησιμοποιώντας Aspose.Cells for .NET](/cells/el/net/import-export/aspose-cells-net-data-table-import-html-formatting/)

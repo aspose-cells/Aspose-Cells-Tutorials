@@ -202,6 +202,6 @@ Thử nghiệm với các khu vực in khác nhau, tùy chọn tỷ lệ và ch�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu Excel thành PowerPoint bằng C# và Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
-- [Cách lưu PPTX từ Excel – Hướng dẫn đầy đủ để xuất Sheet Excel sang PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Chuyển đổi Excel sang PowerPoint – Hướng dẫn chi tiết từng bước](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
+- [Cách lưu Excel thành PowerPoint bằng C# và Aspose.Cells](/cells/vi/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
+- [Cách lưu PPTX từ Excel – Hướng dẫn đầy đủ để xuất Sheet Excel sang PowerPoint](/cells/vi/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Chuyển đổi Excel sang PowerPoint – Hướng dẫn chi tiết từng bước](/cells/vi/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)

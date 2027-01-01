@@ -199,6 +199,6 @@ Experimente con opciones adicionales—como establecer márgenes de página o in
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo crear un gráfico de Excel con línea de tendencia y exportarlo a imagen usando Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Automatizar el acceso a gráficos de Excel usando Aspose.Cells Java: Guía paso a paso](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
-- [Personalizar etiquetas de datos de gráficos de Excel usando Aspose.Cells for Java: Guía paso a paso](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
+- [Cómo crear un gráfico de Excel con línea de tendencia y exportarlo a imagen usando Aspose.Cells for Java](/cells/es/java/advanced-excel-charts/trendline-analysis/)
+- [Automatizar el acceso a gráficos de Excel usando Aspose.Cells Java: Guía paso a paso](/cells/es/java/charts-graphs/excel-charts-access-aspose-cells-java/)
+- [Personalizar etiquetas de datos de gráficos de Excel usando Aspose.Cells for Java: Guía paso a paso](/cells/es/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)

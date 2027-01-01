@@ -206,6 +206,6 @@ Excel 계산 엔진에 의존하지 않고 **convert range to columns** 작업�
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java에서 리스트를 여러 열로 변환하기 위해 wrapcols 사용 방법](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
-- [Java에서 WRAPCOLS 사용 – Excel 배열 수식 완전 가이드](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [Java에서 WRAPCOLS 사용 – 완전한 Excel WRAPCOLS 예제](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [Java에서 리스트를 여러 열로 변환하기 위해 wrapcols 사용 방법](/cells/ko/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
+- [Java에서 WRAPCOLS 사용 – Excel 배열 수식 완전 가이드](/cells/ko/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Java에서 WRAPCOLS 사용 – 완전한 Excel WRAPCOLS 예제](/cells/ko/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)

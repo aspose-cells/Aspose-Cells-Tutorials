@@ -192,6 +192,6 @@ Masz pytania lub chcesz podzielić się ciekawym przypadkiem użycia? Dodaj kome
 
 ## Powiązane tutoriale
 
-- [Automatyzacja Excel: Utwórz skoroszyt i dodaj ListBox przy użyciu Aspose.Cells dla .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Jak tworzyć pola wyboru w Excelu przy użyciu Aspose.Cells dla .NET | Tutorial walidacji danych](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Jak tworzyć nazwane zakresy scoped do skoroszytu w Excelu przy użyciu Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Automatyzacja Excel: Utwórz skoroszyt i dodaj ListBox przy użyciu Aspose.Cells dla .NET](/cells/pl/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Jak tworzyć pola wyboru w Excelu przy użyciu Aspose.Cells dla .NET | Tutorial walidacji danych](/cells/pl/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Jak tworzyć nazwane zakresy scoped do skoroszytu w Excelu przy użyciu Aspose.Cells .NET](/cells/pl/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

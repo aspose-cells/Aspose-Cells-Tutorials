@@ -238,6 +238,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίησή σας.
 
-- [Δημιουργία και αποθήκευση αρχείου Excel Aspose Cells .NET](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Création et sauvegarde de fichier Excel Aspose Cells .NET](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Creación y guardado de archivo Excel Aspose Cells .NET](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Δημιουργία και αποθήκευση αρχείου Excel Aspose Cells .NET](/cells/el/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Création et sauvegarde de fichier Excel Aspose Cells .NET](/cells/el/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Creación y guardado de archivo Excel Aspose Cells .NET](/cells/el/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

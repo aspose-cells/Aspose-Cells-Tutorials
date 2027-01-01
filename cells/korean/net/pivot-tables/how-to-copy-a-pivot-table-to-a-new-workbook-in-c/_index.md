@@ -274,6 +274,6 @@ class PivotCopyDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#에서 새 워크북 만들기 – 피벗 테이블 복사](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-- [C#와 Aspose.Cells를 사용하여 Excel에서 피벗 테이블 복사하는 방법](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [피벗 테이블을 새 워크북으로 복사하고, 도형을 PowerPoint로 내보내기](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
+- [C#에서 새 워크북 만들기 – 피벗 테이블 복사](/cells/ko/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [C#와 Aspose.Cells를 사용하여 Excel에서 피벗 테이블 복사하는 방법](/cells/ko/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [피벗 테이블을 새 워크북으로 복사하고, 도형을 PowerPoint로 내보내기](/cells/ko/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)

@@ -282,6 +282,6 @@ Farklı tablo düzenleri, formüller ve veri doğrulama kurallarıyla deney yapa
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen teknikleri temel alan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET ile Excel'de Satır Ekleme ve Silme: Kapsamlı Bir Kılavuz](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Aspose.Cells .NET ile Excel'de Boş Satırları Silme: Veri Temizliği](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [Aspose.Cells .NET ile C#'ta Excel'de Sütun Silme: Kapsamlı Bir Kılavuz](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
+- [Aspose.Cells for .NET ile Excel'de Satır Ekleme ve Silme: Kapsamlı Bir Kılavuz](/cells/tr/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Aspose.Cells .NET ile Excel'de Boş Satırları Silme: Veri Temizliği](/cells/tr/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose.Cells .NET ile C#'ta Excel'de Sütun Silme: Kapsamlı Bir Kılavuz](/cells/tr/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)

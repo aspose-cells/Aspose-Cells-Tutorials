@@ -206,6 +206,6 @@ Každé z těchto témat staví na základu, který nyní máte – *nastavení 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich vlastních projektech.
 
-- [Jak implementovat pojmenovaný rozsah s rozsahem na úrovni sešitu v Aspose.Cells Java pro vylepšenou správu dat v Excelu](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Jak nastavit komentáře u objektů seznamu v Excelu pomocí Aspose.Cells pro Java | Krok za krokem](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
-- [Jak aktualizovat zdroj dat kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Jak implementovat pojmenovaný rozsah s rozsahem na úrovni sešitu v Aspose.Cells Java pro vylepšenou správu dat v Excelu](/cells/cs/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Jak nastavit komentáře u objektů seznamu v Excelu pomocí Aspose.Cells pro Java | Krok za krokem](/cells/cs/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
+- [Jak aktualizovat zdroj dat kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/cs/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

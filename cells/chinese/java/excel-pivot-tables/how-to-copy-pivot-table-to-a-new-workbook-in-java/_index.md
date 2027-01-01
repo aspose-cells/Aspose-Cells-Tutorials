@@ -179,6 +179,6 @@ srcSheet.getCells().copyRange("A1:G15", destSheet.getCells(), "A1", copyOptions)
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在项目中探索替代实现方法。
 
-- [在 Java 中创建新工作簿 – 完整的复制数据透视表指南](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [在工作簿之间复制数据透视表 – 步骤式 Java 指南](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [如何在 Java 中复制范围并保留数据透视表](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [在 Java 中创建新工作簿 – 完整的复制数据透视表指南](/cells/zh/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [在工作簿之间复制数据透视表 – 步骤式 Java 指南](/cells/zh/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [如何在 Java 中复制范围并保留数据透视表](/cells/zh/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Crie planilhas de detalhes duplicadas no Excel usando C#. Aprenda como
   gerar várias planilhas e construir um relatório a partir de tabelas em uma única
   execução.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -305,6 +305,6 @@ namespace ExcelDetailSheetsDemo
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como nomear planilhas automaticamente – Gerar múltiplas planilhas em C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
-- [Como criar planilhas – Guia passo a passo para geração dinâmica de Excel](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
-- [Como gerar relatório Excel em C# – Guia completo usando SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [Como nomear planilhas automaticamente – Gerar múltiplas planilhas em C#](/cells/pt/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
+- [Como criar planilhas – Guia passo a passo para geração dinâmica de Excel](/cells/pt/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
+- [Como gerar relatório Excel em C# – Guia completo usando SmartMarker](/cells/pt/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)

@@ -237,6 +237,6 @@ namespace InsertExcelCommentDemo
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在 Excel 中使用 Aspose.Cells 智能标记添加注释单元格](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
-- [使用 Aspose.Cells C# 为 Excel 单元格添加注释](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
-- [如何使用 Aspose.Cells 在 Excel 中插入注释](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
+- [在 Excel 中使用 Aspose.Cells 智能标记添加注释单元格](/cells/zh/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
+- [使用 Aspose.Cells C# 为 Excel 单元格添加注释](/cells/zh/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
+- [如何使用 Aspose.Cells 在 Excel 中插入注释](/cells/zh/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)

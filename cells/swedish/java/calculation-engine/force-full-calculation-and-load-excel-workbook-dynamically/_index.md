@@ -188,6 +188,6 @@ Känn dig fri att experimentera med olika beräkningsalternativ och dela dina re
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man tvingar formelberäkning i Java med Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
-- [Hur man laddar en Excel-arbetsbok utan definierade namn med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Hur man tvingar formelberäkning och använder lambda i Excel med C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
+- [Hur man tvingar formelberäkning i Java med Aspose.Cells](/cells/sv/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
+- [Hur man laddar en Excel-arbetsbok utan definierade namn med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Hur man tvingar formelberäkning och använder lambda i Excel med C#](/cells/sv/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)

@@ -226,6 +226,6 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 코드 예제와 자세한 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Python으로 Excel 워크북 만들기 – 전체 가이드](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [Python으로 Excel 워크북 만들기 – 완전 단계별 가이드](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Python으로 Excel 워크북 만들기 – 람다와 함께하는 완전 가이드](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [Python으로 Excel 워크북 만들기 – 전체 가이드](/cells/ko/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [Python으로 Excel 워크북 만들기 – 완전 단계별 가이드](/cells/ko/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- Python으로 Excel 워크북 만들기 – 람다와 함께하는 완전 가이드

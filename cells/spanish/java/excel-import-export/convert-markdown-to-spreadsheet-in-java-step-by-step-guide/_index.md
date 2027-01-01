@@ -258,6 +258,6 @@ Al dominar este flujo de trabajo puedes optimizar cualquier canal de informes qu
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo cargar Markdown en Excel – Importar archivo Markdown con Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
-- [Cómo cargar y guardar Excel como Markdown usando Aspose.Cells para Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Cómo cargar Markdown en Excel – Importar archivo Markdown con Aspose.Cells](/cells/es/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Cómo cargar y guardar Excel como Markdown usando Aspose.Cells para Java](/cells/es/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/es/java/getting-started/create-excel-workbook-aspose-cells-java/)

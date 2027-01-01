@@ -224,6 +224,6 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースは完全な動作コード例とステップバイステップの解説を含み、追加のAPI機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.Cells for JavaでExcelブックを作成する: ステップバイステップガイド](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Excelでのデータ表示のマスタリング: Aspose.Cells for Javaによる数値とカスタム日付のフォーマット](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Aspose.Cells for Javaを使用してExcelセルを作成・フォーマットする方法: ステップバイステップガイド](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Aspose.Cells for JavaでExcelブックを作成する: ステップバイステップガイド](/cells/ja/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Excelでのデータ表示のマスタリング: Aspose.Cells for Javaによる数値とカスタム日付のフォーマット](/cells/ja/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Aspose.Cells for Javaを使用してExcelセルを作成・フォーマットする方法: ステップバイステップガイド](/cells/ja/java/formatting/aspose-cells-java-excel-automation-guide/)

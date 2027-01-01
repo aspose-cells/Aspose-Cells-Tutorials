@@ -195,6 +195,6 @@ SmartMarker 태그는 `&` 로 둘러싼 일반 텍스트 플레이스홀더입�
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 코드 예제와 상세 설명을 제공해 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [Convert JSON to Excel with C# – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [How to Insert JSON into Excel Template – Step‑by‑Step](/cells/english/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
-- [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Convert JSON to Excel with C# – Step‑by‑Step Guide](/cells/ko/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [How to Insert JSON into Excel Template – Step‑by‑Step](/cells/ko/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
+- [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/ko/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

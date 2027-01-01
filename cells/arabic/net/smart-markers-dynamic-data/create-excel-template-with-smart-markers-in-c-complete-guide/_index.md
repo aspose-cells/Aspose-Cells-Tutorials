@@ -233,6 +233,6 @@ Open the file and you’ll see "High" in cell A1.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [أتمتة Excel: إنشاء دفتر عمل وإضافة ListBox باستخدام Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [إنشاء وحفظ دفتر عمل Excel كملف PDF في ASP.NET باستخدام Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [ملء Excel بالبيانات باستخدام Aspose.Cells والعلامات الذكية](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [أتمتة Excel: إنشاء دفتر عمل وإضافة ListBox باستخدام Aspose.Cells for .NET](/cells/ar/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [إنشاء وحفظ دفتر عمل Excel كملف PDF في ASP.NET باستخدام Aspose.Cells](/cells/ar/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [ملء Excel بالبيانات باستخدام Aspose.Cells والعلامات الذكية](/cells/ar/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

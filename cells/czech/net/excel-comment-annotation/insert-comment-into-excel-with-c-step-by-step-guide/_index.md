@@ -293,6 +293,6 @@ Neváhejte experimentovat s různými texty komentářů, více zástupnými tex
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Přidání komentáře do Excelu – Jak naplnit šablonu Excelu pomocí chytrých markerů](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Jak vložit obrázky do Excelu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Jak vložit propojený obrázek do Excelu pomocí Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [Přidání komentáře do Excelu – Jak naplnit šablonu Excelu pomocí chytrých markerů](/cells/cs/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Jak vložit obrázky do Excelu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/cs/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Jak vložit propojený obrázek do Excelu pomocí Aspose.Cells .NET](/cells/cs/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

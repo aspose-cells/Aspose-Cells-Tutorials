@@ -171,5 +171,5 @@ Teraz wiesz, **how to expand range** w Excelu przy użyciu Javy, korzystając z 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać funkcji expand w przetwarzaniu Excel w Javie](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
-- [Jak używać Expand w Javie – Kompletny przewodnik po Excelu](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
+- [Jak używać funkcji expand w przetwarzaniu Excel w Javie](/cells/pl/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
+- [Jak używać Expand w Javie – Kompletny przewodnik po Excelu](/cells/pl/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)

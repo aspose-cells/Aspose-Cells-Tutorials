@@ -296,6 +296,6 @@ Ognuno di questi argomenti si basa sui concetti fondamentali trattati qui—impo
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci alternativi nei tuoi progetti.
 
-- [Crea cartella di lavoro Excel in C# – Applica formato numerico personalizzato](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Crea cartella di lavoro Excel con formato personalizzato – Guida C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Crea cartella di lavoro Excel C# – Guida passo‑a‑passo per scrivere date e salvare come XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Crea cartella di lavoro Excel in C# – Applica formato numerico personalizzato](/cells/it/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Crea cartella di lavoro Excel con formato personalizzato – Guida C#](/cells/it/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Crea cartella di lavoro Excel C# – Guida passo‑a‑passo per scrivere date e salvare come XLSX](/cells/it/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)

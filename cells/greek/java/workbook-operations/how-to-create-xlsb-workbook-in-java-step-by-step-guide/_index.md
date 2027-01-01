@@ -183,6 +183,6 @@ Workbook saved successfully at /path/to/your/directory/CustomProps.xlsb
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποθηκεύσετε αρχεία xlsb με προσαρμοσμένες ιδιότητες χρησιμοποιώντας το Aspose.Cells για Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
-- [Δημιουργία νέου βιβλίου εργασίας Aspose – προσθήκη προσαρμοσμένης ιδιότητας Excel και αποθήκευση ως XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
-- [Δημιουργία βιβλίου εργασίας Excel σε Java χρησιμοποιώντας το Aspose.Cells – Πλήρης Οδηγός](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
+- [Πώς να αποθηκεύσετε αρχεία xlsb με προσαρμοσμένες ιδιότητες χρησιμοποιώντας το Aspose.Cells για Java](/cells/el/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+- [Δημιουργία νέου βιβλίου εργασίας Aspose – προσθήκη προσαρμοσμένης ιδιότητας Excel και αποθήκευση ως XLSB](/cells/el/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
+- [Δημιουργία βιβλίου εργασίας Excel σε Java χρησιμοποιώντας το Aspose.Cells – Πλήρης Οδηγός](/cells/el/java/automation-batch-processing/automate-excel-aspose-cells-java/)

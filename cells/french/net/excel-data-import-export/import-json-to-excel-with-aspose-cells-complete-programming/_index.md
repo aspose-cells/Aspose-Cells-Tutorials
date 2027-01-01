@@ -291,6 +291,6 @@ Des questions sur les cas particuliers, comme les objets JSON imbriqués ou les 
 
 Les tutoriels suivants abordent des sujets étroitement liés qui prolongent les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Importation efficace de JSON vers Excel avec Aspose.Cells pour Java : guide complet](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Importer des données JSON dans Excel avec Aspose.Cells Java : guide complet](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Importation sans effort de JSON dans Excel avec Aspose.Cells pour .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
+- [Importation efficace de JSON vers Excel avec Aspose.Cells pour Java : guide complet](/cells/fr/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Importer des données JSON dans Excel avec Aspose.Cells Java : guide complet](/cells/fr/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Importation sans effort de JSON dans Excel avec Aspose.Cells pour .NET](/cells/fr/net/import-export/import-json-excel-aspose-cells-net/)

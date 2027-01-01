@@ -233,6 +233,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Excel zu HTML exportiert – Schritt‑für‑Schritt‑Anleitung](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Wie man Schriftarten in HTML einbettet – Vollständiger C#‑Leitfaden](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
-- [Wie man Schriftarten beim Konvertieren von Excel zu PDF einbettet – Schritt‑für‑Schritt‑Anleitung](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [Wie man Excel zu HTML exportiert – Schritt‑für‑Schritt‑Anleitung](/cells/de/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Wie man Schriftarten in HTML einbettet – Vollständiger C#‑Leitfaden](/cells/de/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
+- [Wie man Schriftarten beim Konvertieren von Excel zu PDF einbettet – Schritt‑für‑Schritt‑Anleitung](/cells/de/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)

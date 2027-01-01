@@ -215,6 +215,6 @@ range.Calculate();
 
 以下教程涵盖了与本指南技术紧密相关的主题，每篇资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-- [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
+- [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/zh/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
+- [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/zh/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/zh/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

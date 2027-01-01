@@ -266,6 +266,6 @@ Co dalej? Spróbuj połączyć te techniki z logiką warunkową — usuwaj wiers
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i poznać alternatywne podejścia w własnych projektach.
 
-- [Efektywne zarządzanie wierszami w Excelu przy użyciu Aspose.Cells for Java: wstawianie i usuwanie wierszy](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Jak usunąć puste wiersze z plików Excel przy użyciu Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-- [Jak usuwać wiersze w Excelu przy użyciu Aspose.Cells for Java | Przewodnik i samouczek](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Efektywne zarządzanie wierszami w Excelu przy użyciu Aspose.Cells for Java: wstawianie i usuwanie wierszy](/cells/pl/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Jak usunąć puste wiersze z plików Excel przy użyciu Aspose.Cells for Java](/cells/pl/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Jak usuwać wiersze w Excelu przy użyciu Aspose.Cells for Java | Przewodnik i samouczek](/cells/pl/java/worksheet-management/delete-row-excel-aspose-cells-java/)

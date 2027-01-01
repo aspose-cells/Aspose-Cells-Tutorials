@@ -222,6 +222,6 @@ Siéntete libre de experimentar con tablas adicionales, lógica condicional o bi
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo eliminar autofilter de tablas de Excel usando C#](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
-- [Limpiar la UI de filtro en Excel con C# – Eliminar botón AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Cómo usar AutoFilter en automatización de Excel con C# – Guía completa paso a paso](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
+- [Cómo eliminar autofilter de tablas de Excel usando C#](/cells/es/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
+- [Limpiar la UI de filtro en Excel con C# – Eliminar botón AutoFilter](/cells/es/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Cómo usar AutoFilter en automatización de Excel con C# – Guía completa paso a paso](/cells/es/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)

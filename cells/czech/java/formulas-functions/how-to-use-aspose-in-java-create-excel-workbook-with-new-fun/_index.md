@@ -221,6 +221,6 @@ Neváhejte upravit vzorce, přidat více listů nebo kombinovat tyto techniky s 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak používat Aspose Cells – tutoriály Excel Engine pro Javu](/cells/english/java/calculation-engine/)
-- [Jak vytvořit vlastní statickou funkci hodnoty v Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-- [Aspose.Cells pro Java&#58; Jak efektivně vytvářet a formátovat Excel sešity](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Jak používat Aspose Cells – tutoriály Excel Engine pro Javu](/cells/cs/java/calculation-engine/)
+- [Jak vytvořit vlastní statickou funkci hodnoty v Aspose.Cells Java](/cells/cs/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Aspose.Cells pro Java&#58; Jak efektivně vytvářet a formátovat Excel sešity](/cells/cs/java/getting-started/aspose-cells-java-workbook-creation-guide/)

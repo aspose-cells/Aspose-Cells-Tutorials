@@ -200,6 +200,6 @@ CSV をテキストエディタで開くと、設定した通りの科学的表�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するトピックを深掘りするものです。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用した可視 Excel 行のエクスポート方法：ステップバイステップ ガイド](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Aspose.Cells を使用した .NET での Excel ファイルエクスポート方法：包括的ガイド](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Aspose.Cells for .NET を使用した名前で Excel セルにアクセスする方法：ステップバイステップ ガイド](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した可視 Excel 行のエクスポート方法：ステップバイステップ ガイド](/cells/ja/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Aspose.Cells を使用した .NET での Excel ファイルエクスポート方法：包括的ガイド](/cells/ja/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Aspose.Cells for .NET を使用した名前で Excel セルにアクセスする方法：ステップバイステップ ガイド](/cells/ja/net/cell-operations/access-cell-by-name-aspose-cells-net/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: 学习如何创建 GridJsOptions 实例并为动态表格配置网格选项的 JavaScript。一步一步的指南，附完整代码。
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript
@@ -250,6 +250,6 @@ grid.render(document.getElementById("grid-wrapper"));
 
 ## 接下来你应该学习什么？
 
-- [如何使用 Aspose.Cells .NET 创建和配置 Excel 工作簿：一步步指南](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 创建和样式化 Excel 表格 | 步骤指南](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [如何使用 Aspose.Cells for Java 创建和格式化 Excel 单元格：一步步指南](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [如何使用 Aspose.Cells .NET 创建和配置 Excel 工作簿：一步步指南](/cells/zh/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 创建和样式化 Excel 表格 | 步骤指南](/cells/zh/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [如何使用 Aspose.Cells for Java 创建和格式化 Excel 单元格：一步步指南](/cells/zh/java/formatting/aspose-cells-java-excel-automation-guide/)

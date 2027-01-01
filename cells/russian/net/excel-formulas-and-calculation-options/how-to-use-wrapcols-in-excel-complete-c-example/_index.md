@@ -179,6 +179,6 @@ C2 = 6
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Освоение Aspose.Cells Java: Как прервать вычисление формул в Excel‑книгах](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Как экспортировать видимые строки Excel с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Как создавать и использовать объединённые диапазоны в Excel с Aspose.Cells .NET (руководство C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Освоение Aspose.Cells Java: Как прервать вычисление формул в Excel‑книгах](/cells/ru/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Как экспортировать видимые строки Excel с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/ru/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Как создавать и использовать объединённые диапазоны в Excel с Aspose.Cells .NET (руководство C#)](/cells/ru/net/range-management/excel-union-range-aspose-cells-net/)

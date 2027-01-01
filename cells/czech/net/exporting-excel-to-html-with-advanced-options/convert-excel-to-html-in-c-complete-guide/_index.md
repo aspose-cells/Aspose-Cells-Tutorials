@@ -241,6 +241,6 @@ Vyzkoušejte to – vyměňte vstupní soubor, upravte `HtmlSaveOptions` a sledu
 
 ## Související tutoriály
 
-- [Jak převést soubory Excel do HTML pomocí Aspose.Cells pro .NET: Skrytí překrytého obsahu](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-- [Převod Excelu do HTML s tooltipy pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Převod HTML do Excelu pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Jak převést soubory Excel do HTML pomocí Aspose.Cells pro .NET: Skrytí překrytého obsahu](/cells/cs/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Převod Excelu do HTML s tooltipy pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/cs/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Převod HTML do Excelu pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

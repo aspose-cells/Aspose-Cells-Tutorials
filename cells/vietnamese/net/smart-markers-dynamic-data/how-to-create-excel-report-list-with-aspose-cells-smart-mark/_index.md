@@ -284,6 +284,6 @@ Thử nghiệm với các bố cục marker khác nhau, và bạn sẽ nhanh ch�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Đối tượng Danh sách Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Cách Tạo và Định dạng Bảng Excel bằng Aspose.Cells cho .NET \| Hướng dẫn từng bước](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Cách Xuất Các Hàng Excel Có Thể Nhìn Thấy bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Tạo Đối tượng Danh sách Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước](/cells/vi/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Cách Tạo và Định dạng Bảng Excel bằng Aspose.Cells cho .NET \| Hướng dẫn từng bước](/cells/vi/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Cách Xuất Các Hàng Excel Có Thể Nhìn Thấy bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/vi/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

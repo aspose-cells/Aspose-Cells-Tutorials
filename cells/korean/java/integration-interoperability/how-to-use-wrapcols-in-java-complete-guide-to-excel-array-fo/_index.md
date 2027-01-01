@@ -220,6 +220,6 @@ A: 현재 POI는 기본적으로 배열 수식을 평가하지 않으므로, 사
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells for Java: 효율적으로 Excel 워크북 만들고 서식 지정하기](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [Aspose.Cells for Java로 Excel 데이터 유효성 검사 목록 만들기: 단계별 가이드](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용한 Excel 셀 스타일 적용하기 - 완전 가이드](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Aspose.Cells for Java: 효율적으로 Excel 워크북 만들고 서식 지정하기](/cells/ko/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Aspose.Cells for Java로 Excel 데이터 유효성 검사 목록 만들기: 단계별 가이드](/cells/ko/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용한 Excel 셀 스타일 적용하기 - 완전 가이드](/cells/ko/java/formatting/apply-styles-excel-aspose-cells-java/)

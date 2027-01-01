@@ -209,6 +209,6 @@ Sentiti libero di sperimentare con strutture di cartelle di lavoro diverse e con
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Cancella l'interfaccia del filtro in Excel con C# – Rimuovi il pulsante AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Implementa l'Autofiltro 'Ends With' in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-- [Implementa AutoFilter 'Begins With' in Excel usando Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [Cancella l'interfaccia del filtro in Excel con C# – Rimuovi il pulsante AutoFilter](/cells/it/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Implementa l'Autofiltro 'Ends With' in Excel usando Aspose.Cells per Java: Guida completa](/cells/it/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [Implementa AutoFilter 'Begins With' in Excel usando Aspose.Cells Java](/cells/it/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)

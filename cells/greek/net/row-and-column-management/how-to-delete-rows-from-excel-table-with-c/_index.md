@@ -220,6 +220,6 @@ class SheetRowDeletion
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση.
 
-- [πώς να διαγράψετε γραμμές σε Excel με C# – προστασία κεφαλίδας πίνακα](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
-- [Πώς να χρησιμοποιήσετε το Aspose.Cells για διαγραφή γραμμών σε πίνακα Excel ενώ διατηρείτε την](/cells/english/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
-- [Φόρτωση αρχείου Excel C# – Πώς να διαγράψετε γραμμές και να αφαιρέσετε συγκεκριμένες γραμμές](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- πώς να διαγράψετε γραμμές σε Excel με C# – προστασία κεφαλίδας πίνακα
+- [Πώς να χρησιμοποιήσετε το Aspose.Cells για διαγραφή γραμμών σε πίνακα Excel ενώ διατηρείτε την](/cells/el/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
+- [Φόρτωση αρχείου Excel C# – Πώς να διαγράψετε γραμμές και να αφαιρέσετε συγκεκριμένες γραμμές](/cells/el/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)

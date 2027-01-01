@@ -226,6 +226,6 @@ Microsoft PowerPoint에서 `Presentation.pptx`를 열면 첫 번째 슬라이드
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방법을 탐색하도록 돕습니다.
 
-- [새 워크북 만들기 – 피벗 테이블이 포함된 워크시트 복사 방법](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [피벗 테이블 복사 및 Excel을 PPTX로 내보내기 (Aspose.Cells 사용)](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
-- [C#에서 새 워크북 만들기 – 피벗 테이블 복사](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [새 워크북 만들기 – 피벗 테이블이 포함된 워크시트 복사 방법](/cells/ko/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [피벗 테이블 복사 및 Excel을 PPTX로 내보내기 (Aspose.Cells 사용)](/cells/ko/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
+- [C#에서 새 워크북 만들기 – 피벗 테이블 복사](/cells/ko/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)

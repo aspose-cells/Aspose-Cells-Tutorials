@@ -266,6 +266,6 @@ Als Nächstes versuchen Sie:
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Set Number Format Excel in Java – Complete Guide](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
-- [Apply Number Format Excel in Java – Complete Aspose.Cells Guide](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
-- [How to create excel workbook with currency format and bold font in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
+- [Set Number Format Excel in Java – Complete Guide](/cells/de/java/formatting/set-number-format-excel-in-java-complete-guide/)
+- [Apply Number Format Excel in Java – Complete Aspose.Cells Guide](/cells/de/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
+- [How to create excel workbook with currency format and bold font in Java](/cells/de/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)

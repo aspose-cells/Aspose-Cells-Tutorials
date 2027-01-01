@@ -274,6 +274,6 @@ public class SafeTableDeletion {
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Excel 中使用 Aspose.Cells for .NET 插入和删除行：综合指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [如何使用 Aspose.Cells .NET 删除 Excel 中的空白行进行数据清理](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [如何在 C# 中使用 Aspose.Cells .NET 删除 Excel 列：综合指南](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
+- [如何在 Excel 中使用 Aspose.Cells for .NET 插入和删除行：综合指南](/cells/zh/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [如何使用 Aspose.Cells .NET 删除 Excel 中的空白行进行数据清理](/cells/zh/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [如何在 C# 中使用 Aspose.Cells .NET 删除 Excel 列：综合指南](/cells/zh/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)

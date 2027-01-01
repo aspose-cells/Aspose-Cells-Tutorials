@@ -240,6 +240,6 @@ Se alguma dessas verificações falhar, verifique novamente se o objeto `Workboo
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Formato de Data Aspose Cells: Como Definir Formato de Data Personalizado em Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
-- [Como Definir Idioma em Arquivos Excel Usando Aspose.Cells .NET para Suporte Multilíngue](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Como definir formato numérico de célula e converter datas japonesas em C# usando Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
+- [Formato de Data Aspose Cells: Como Definir Formato de Data Personalizado em Java](/cells/pt/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
+- [Como Definir Idioma em Arquivos Excel Usando Aspose.Cells .NET para Suporte Multilíngue](/cells/pt/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Como definir formato numérico de célula e converter datas japonesas em C# usando Aspose.Cells](/cells/pt/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: Crea un workbook in C# ed esporta una DataTable in Excel con formattazione
   delle righe, imposta lo sfondo delle righe e automatizza le attività di Excel in
   pochi minuti.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

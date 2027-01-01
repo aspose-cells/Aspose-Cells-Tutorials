@@ -253,6 +253,6 @@ Neváhejte experimentovat s různými JSON payloady, oblastmi buněk a možnostm
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Vytváření dynamických Excel reportů pomocí Aspose.Cells Java a Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-- [Mistrovství v Aspose.Cells Java: implementace Smart Markers a formulářů pro automatizaci Excelu](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: krok za krokem](/cells/cs/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Vytváření dynamických Excel reportů pomocí Aspose.Cells Java a Smart Markers](/cells/cs/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Mistrovství v Aspose.Cells Java: implementace Smart Markers a formulářů pro automatizaci Excelu](/cells/cs/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)

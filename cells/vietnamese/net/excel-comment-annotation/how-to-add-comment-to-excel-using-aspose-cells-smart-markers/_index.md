@@ -215,6 +215,6 @@ Từ đây bạn có thể mở rộng kỹ thuật để xử lý hàng loạt 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, hoạt động với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm Nhận xét Excel – Cách Điền dữ liệu vào mẫu Excel bằng Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Thêm Hình ảnh vào Nhận xét Excel với Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Tự động hoá Nhận xét Smart Markers Excel với Aspose.Cells cho Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Thêm Nhận xét Excel – Cách Điền dữ liệu vào mẫu Excel bằng Smart Markers](/cells/vi/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Thêm Hình ảnh vào Nhận xét Excel với Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/vi/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Tự động hoá Nhận xét Smart Markers Excel với Aspose.Cells cho Java](/cells/vi/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

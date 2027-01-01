@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Habilita la corrección ortográfica mientras exportas JSON de Excel usando
   GridJs. Aprende a convertir xlsx a JSON, configurar la carga diferida y cargar el
   libro de Excel de manera eficiente.
-draft: false
 keywords:
 - enable spell check
 - export excel json
@@ -241,6 +241,6 @@ Ahora tienes una receta sólida, de extremo a extremo, para **habilitar la corre
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Exportar Excel a JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
-- [Importar datos JSON a Excel usando Aspose.Cells Java: Guía completa](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Cómo filtrar datos eficientemente al cargar libros de Excel usando Aspose.Cells en Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Exportar Excel a JSON](/cells/es/java/excel-import-export/export-excel-to-json/)
+- [Importar datos JSON a Excel usando Aspose.Cells Java: Guía completa](/cells/es/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Cómo filtrar datos eficientemente al cargar libros de Excel usando Aspose.Cells en Java](/cells/es/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

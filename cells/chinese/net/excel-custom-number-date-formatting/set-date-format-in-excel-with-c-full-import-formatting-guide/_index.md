@@ -269,6 +269,6 @@ foreach (DataRow row in dataTable.Rows)
 
 以下教程与本指南所示技术紧密相关，帮助你进一步掌握 API 的其他功能，并探索在项目中实现的替代方案。每篇资源都包含完整的可运行代码示例和逐步解释。
 
-- [使用 Aspose.Cells for .NET 设置 Excel 单元格字体颜色](/cells/english/net/formatting/setting-font-color/)
-- [在 .NET Excel 中使用 Aspose.Cells 设置字体颜色](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
-- [使用 Aspose.Cells for .NET 按像素设置 Excel 列宽 | 步骤指南](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 设置 Excel 单元格字体颜色](/cells/zh/net/formatting/setting-font-color/)
+- [在 .NET Excel 中使用 Aspose.Cells 设置字体颜色](/cells/zh/net/formatting/set-font-color-net-excel-aspose-cells/)
+- [使用 Aspose.Cells for .NET 按像素设置 Excel 列宽 | 步骤指南](/cells/zh/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

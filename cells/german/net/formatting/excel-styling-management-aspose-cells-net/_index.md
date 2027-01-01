@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für .NET Formatvorlagen in Excel erstellen und anwenden. Verwalten Sie Dateiverzeichnisse effizient mit dieser ausführlichen Anleitung, die sowohl für Anfänger als auch für Fortgeschrittene konzipiert ist."
 "title": "Excel-Styling und -Verwaltung mit Aspose.Cells für .NET meistern – Ein umfassender Leitfaden"
