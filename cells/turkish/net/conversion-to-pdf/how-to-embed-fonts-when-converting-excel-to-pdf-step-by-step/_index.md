@@ -248,5 +248,5 @@ Bu öğreticiyi faydalı bulduysanız, paylaşın, yorum bırakın ya da PDF man
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir, böylece API özelliklerini daha iyi öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/tr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/tr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/tr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

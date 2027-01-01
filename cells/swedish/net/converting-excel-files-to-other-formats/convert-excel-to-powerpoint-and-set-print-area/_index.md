@@ -241,4 +241,4 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Hur man anger ett utskriftsområde i Excel med Aspose.Cells för .NET](/cells/sv/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Ange utskriftsområde i Excel och exportera till PowerPoint – steg‑för‑steg‑guide](/cells/sv/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Ange utskriftsområde Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Ange utskriftsområde Excel Aspose Cells Net](/cells/sv/net/headers-footers/set-print-area-excel-aspose-cells-net/)

@@ -162,5 +162,5 @@ public class ExportEditableShapesToPptx {
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Aspose.Cells for .NET Kullanarak Excel'de Yazdırma Alanı Nasıl Ayarlanır](/cells/tr/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Excel'de Yazdırma Alanı Ayarlama Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Excel'de Yazdırma Alanı Ayarlama Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Excel'de Yazdırma Alanı Ayarlama Aspose Cells Net](/cells/tr/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Excel'de Yazdırma Alanı Ayarlama Aspose Cells Net](/cells/tr/net/headers-footers/set-print-area-excel-aspose-cells-net/)

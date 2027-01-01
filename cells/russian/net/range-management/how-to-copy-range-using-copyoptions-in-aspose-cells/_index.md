@@ -268,6 +268,6 @@ target.Save("target.xlsx");
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells Dotnet Copy Range Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet Copy Range Data](/cells/ru/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet Copy Range Data](/cells/ru/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet Copy Range Data](/cells/ru/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

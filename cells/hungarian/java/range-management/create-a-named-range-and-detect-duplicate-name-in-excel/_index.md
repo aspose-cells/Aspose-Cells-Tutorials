@@ -214,5 +214,5 @@ Boldog kódolást!
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
 - [Create Style Named Range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Create Style Named Range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Create Style Named Range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Create Style Named Range Excel Aspose Cells Java](/cells/hu/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Create Style Named Range Excel Aspose Cells Java](/cells/hu/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)

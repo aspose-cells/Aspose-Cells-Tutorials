@@ -203,5 +203,5 @@ largeWb.Save(@"C:\Big\huge.csv", SaveFormat.Csv);
 ## ما الذي ينبغي أن تتعلمه بعد ذلك؟
 
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Load Save Excel Csv Aspose Cells Dotnet](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Load Save Excel Csv Aspose Cells Dotnet](/cells/ar/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Load Save Excel Csv Aspose Cells Dotnet](/cells/ar/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

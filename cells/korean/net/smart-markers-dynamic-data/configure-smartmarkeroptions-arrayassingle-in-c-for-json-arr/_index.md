@@ -225,4 +225,4 @@ namespace SmartMarkerDemo
 
 - [JSON에서 Excel 워크북 만들기 – 완전한 Aspose.Cells 가이드](/cells/ko/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Aspose Cells Net으로 Excel 워크북 만들기 및 구성](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose Cells Net으로 Excel 워크북 만들기 및 구성](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose Cells Net으로 Excel 워크북 만들기 및 구성](/cells/ko/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

@@ -207,5 +207,5 @@ class Program
 다음 튜토리얼에서는 이 가이드에서 다룬 기술을 기반으로 더 깊이 있는 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있도록 돕습니다.
 
 - [Excel Aspose Cells Dotnet 범위 데이터 복사](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells Dotnet 범위 데이터 복사](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells Dotnet 범위 데이터 복사](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet 범위 데이터 복사](/cells/ko/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet 범위 데이터 복사](/cells/ko/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

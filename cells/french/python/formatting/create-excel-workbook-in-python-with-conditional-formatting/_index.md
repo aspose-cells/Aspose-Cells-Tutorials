@@ -231,4 +231,4 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Excel Automation : Créer un classeur et ajouter une ListBox avec Aspose.Cells pour .NET](/cells/fr/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Créer un classeur Excel et ajouter des étiquettes avec Aspose.Cells pour Java](/cells/fr/java/advanced-excel-charts/data-labeling/)
-- [Excel Automation Créer un classeur Ajouter Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Automation Créer un classeur Ajouter Listbox Aspose Cells](/cells/fr/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

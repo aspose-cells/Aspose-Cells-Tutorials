@@ -302,4 +302,4 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Ekspor Sel Excel ke Gambar Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/id/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Ekspor Workbook Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/id/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Ekspor Workbook Excel sebagai Gambar Menggunakan Aspose Cells untuk Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Ekspor Workbook Excel sebagai Gambar Menggunakan Aspose Cells untuk Java](/cells/id/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

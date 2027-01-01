@@ -253,6 +253,6 @@ Passen Sie den Code gerne an Ihre eigenen Datenpipelines an, und lassen Sie die 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Arbeitsbuch im Text‑CSV‑Format speichern](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Arbeitsbuch im Text‑CSV‑Format speichern](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Arbeitsbuch im Text‑CSV‑Format speichern](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Arbeitsbuch im Text‑CSV‑Format speichern](/cells/de/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Arbeitsbuch im Text‑CSV‑Format speichern](/cells/de/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Arbeitsbuch im Text‑CSV‑Format speichern](/cells/de/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)

@@ -205,5 +205,5 @@ Hai domande su casi limite o alternative di libreria? Lascia un commento qui sot
 ## Cosa dovresti imparare dopo?
 
 - [Carica Salva Excel Csv Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Carica Salva Excel Csv Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Carica Salva Excel Csv Aspose Cells .NET](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Carica Salva Excel Csv Aspose Cells .NET](/cells/it/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Carica Salva Excel Csv Aspose Cells .NET](/cells/it/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

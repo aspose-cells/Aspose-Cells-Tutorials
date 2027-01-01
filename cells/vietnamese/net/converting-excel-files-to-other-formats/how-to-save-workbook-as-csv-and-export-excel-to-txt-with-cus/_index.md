@@ -252,6 +252,6 @@ Bạn có thể tự do điều chỉnh mã cho các pipeline dữ liệu của 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Save Workbook To Text Csv Format](/cells/vi/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Save Workbook To Text Csv Format](/cells/vi/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Save Workbook To Text Csv Format](/cells/vi/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)

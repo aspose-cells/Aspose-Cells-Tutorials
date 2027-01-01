@@ -252,4 +252,4 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 
 - [Behärska Aspose.Cells Java: Använd smarta markörer för dynamisk data i kalkylblad](/cells/sv/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Skapa dynamiska diagram med smarta markörer i Aspose.Cells för Java | Steg‑för‑steg‑guide](/cells/sv/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Aspose Cells Java Smart Markers Worksheets](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
+- [Aspose Cells Java Smart Markers Worksheets](/cells/sv/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)

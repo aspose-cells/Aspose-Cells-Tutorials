@@ -205,5 +205,5 @@ Van kérdésed a speciális esetekkel vagy könyvtáralternatívákkal kapcsolat
 ## Mit érdemes legközelebb megtanulni?
 
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Load Save Excel Csv Aspose Cells Dotnet](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Load Save Excel Csv Aspose Cells Dotnet](/cells/hu/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Load Save Excel Csv Aspose Cells Dotnet](/cells/hu/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

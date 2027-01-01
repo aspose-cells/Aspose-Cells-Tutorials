@@ -210,5 +210,5 @@ Sẵn sàng mở rộng giải pháp này? Hãy thử thêm biểu đồ vào m�
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước, giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Hướng dẫn toàn diện về Bảng tính Excel động trong Java với Aspose.Cells](/cells/vi/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/vi/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/vi/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)

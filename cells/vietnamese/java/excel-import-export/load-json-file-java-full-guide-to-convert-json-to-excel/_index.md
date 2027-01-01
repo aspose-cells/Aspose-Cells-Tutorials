@@ -228,5 +228,5 @@ Hãy thử với bộ dữ liệu của riêng bạn, tinh chỉnh các mẫu Sm
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/vi/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Import Json Data Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Import Json Data Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Import Json Data Excel Aspose Cells Java](/cells/vi/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Import Json Data Excel Aspose Cells Java](/cells/vi/java/import-export/import-json-data-excel-aspose-cells-java/)

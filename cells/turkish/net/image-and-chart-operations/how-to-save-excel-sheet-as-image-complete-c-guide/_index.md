@@ -288,4 +288,4 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Aspose.Cells for Java kullanarak Trendline ile Excel Grafik Oluşturma ve Görüntü Olarak Dışa Aktarma](/cells/tr/java/advanced-excel-charts/trendline-analysis/)
 - [Aspose.Cells for Java ile Excel Çalışma Kitabını Görüntü Olarak Dışa Aktarma: Adım Adım Kılavuz](/cells/tr/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Aspose Cells For Java ile Excel Çalışma Kitabını Görüntü Olarak Dışa Aktarma](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Aspose Cells For Java ile Excel Çalışma Kitabını Görüntü Olarak Dışa Aktarma](/cells/tr/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

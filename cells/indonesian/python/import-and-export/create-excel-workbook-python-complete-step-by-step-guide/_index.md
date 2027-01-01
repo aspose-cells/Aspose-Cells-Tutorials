@@ -243,4 +243,4 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Automasi Excel: Buat Workbook dan Tambahkan ListBox Menggunakan Aspose.Cells untuk .NET](/cells/id/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java \| Panduan Operasi Workbook](/cells/id/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Automasi Excel Buat Workbook Tambah Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Automasi Excel Buat Workbook Tambah Listbox Aspose Cells](/cells/id/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

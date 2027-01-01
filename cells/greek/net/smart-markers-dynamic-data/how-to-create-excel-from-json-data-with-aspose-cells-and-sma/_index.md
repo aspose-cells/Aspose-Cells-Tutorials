@@ -205,4 +205,4 @@ class SmartMarkerJsonDemo
 
 - [Εισαγωγή δεδομένων JSON σε Excel χρησιμοποιώντας Aspose.Cells Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Εκπαιδευτικό Aspose Cells GridJs – Εξαγωγή δεδομένων Excel σε JSON με lazy loading](/cells/el/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
-- [Δημιουργία Excel από JSON με Smart Marker του Aspose.Cells](/cells/spanish/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [Δημιουργία Excel από JSON με Smart Marker του Aspose.Cells](/cells/el/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

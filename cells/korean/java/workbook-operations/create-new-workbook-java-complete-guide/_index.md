@@ -272,4 +272,4 @@ Workbook saved successfully to C:/temp/ReportWithProps.xlsb
 
 - [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 만들고 저장하는 방법](/cells/ko/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel 워크북 만들기 및 저장 Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Excel 워크북 만들기 및 저장 Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Excel 워크북 만들기 및 저장 Aspose Cells Java](/cells/ko/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

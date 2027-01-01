@@ -283,4 +283,4 @@ class Program
 
 - [Aspose.Cells for Java を使用してトレンドライン付き Excel チャートを作成し画像としてエクスポートする方法](/cells/ja/java/advanced-excel-charts/trendline-analysis/)
 - [Aspose.Cells for Java を使用した Excel ワークブックの画像エクスポート：ステップバイステップガイド](/cells/ja/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Aspose Cells for Java を使用した Excel ワークブックの画像エクスポート](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Aspose Cells for Java を使用した Excel ワークブックの画像エクスポート](/cells/ja/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

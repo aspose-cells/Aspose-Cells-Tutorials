@@ -220,4 +220,4 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 
 - [Hogyan hozzunk létre munkafüzetet és illesszünk be JSON‑t Excelbe](/cells/hu/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
 - [JSON adatok importálása Excelbe Aspose.Cells Java használatával: átfogó útmutató](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [JSON adatok importálása Excelbe Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [JSON adatok importálása Excelbe Aspose Cells Java](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)

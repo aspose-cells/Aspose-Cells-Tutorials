@@ -207,5 +207,5 @@ class Program
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
 - [Excel Aspose Cells Dotnet คัดลอกข้อมูลช่วง](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells Dotnet คัดลอกข้อมูลช่วง](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells Dotnet คัดลอกข้อมูลช่วง](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet คัดลอกข้อมูลช่วง](/cells/th/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet คัดลอกข้อมูลช่วง](/cells/th/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

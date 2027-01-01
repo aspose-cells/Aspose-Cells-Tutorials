@@ -220,4 +220,4 @@ Aspose.Cells を使った **markdown を excel に変換** の全工程を網羅
 
 - [Aspose.Cells for Java を使用して Excel を Markdown にロードおよび保存する方法](/cells/ja/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
 - [Aspose.Cells .NET で Excel を Markdown に変換する包括的ガイド](/cells/ja/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Aspose Cells Java Excel To Markdown](/cells/german/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [Aspose Cells Java Excel To Markdown](/cells/ja/java/workbook-operations/aspose-cells-java-excel-to-markdown/)

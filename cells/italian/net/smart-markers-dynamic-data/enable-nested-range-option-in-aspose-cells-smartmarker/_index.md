@@ -241,4 +241,4 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 
 - [Gestire oggetti annidati con Smart Markers Aspose.Cells](/cells/it/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Popolare Excel con dati annidati usando Aspose.Cells per Java: Guida completa](/cells/it/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Popolare Excel con dati annidati Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Popolare Excel con dati annidati Aspose Cells Java](/cells/it/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

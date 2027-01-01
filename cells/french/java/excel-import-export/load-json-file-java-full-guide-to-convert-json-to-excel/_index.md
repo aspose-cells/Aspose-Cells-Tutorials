@@ -228,5 +228,5 @@ Essayez avec vos propres jeux de données, ajustez les modèles Smart Marker, et
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos projets.
 
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/fr/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Import Json Data Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Import Json Data Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Import Json Data Excel Aspose Cells Java](/cells/fr/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Import Json Data Excel Aspose Cells Java](/cells/fr/java/import-export/import-json-data-excel-aspose-cells-java/)

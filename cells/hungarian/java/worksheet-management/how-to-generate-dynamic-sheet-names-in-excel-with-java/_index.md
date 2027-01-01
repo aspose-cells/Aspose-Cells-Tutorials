@@ -211,5 +211,5 @@ Készen áll a megoldás kibővítésére? Próbáljon meg diagramokat hozzáadn
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Master Dynamic Excel Sheets in Java with Aspose.Cells: A Comprehensive Guide](/cells/hu/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/hu/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/hu/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)

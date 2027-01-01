@@ -174,5 +174,5 @@ Feel free to experiment with other eras, custom formats, or combine this techniq
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Create Save Excel Workbook Aspose Cells Java](/cells/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Create Save Excel Workbook Aspose Cells Java](/cells/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

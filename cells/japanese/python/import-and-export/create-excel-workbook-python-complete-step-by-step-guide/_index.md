@@ -239,4 +239,4 @@ python excel_textjoin.py
 
 - [Excel 自動化: Aspose.Cells for .NET を使用してワークブックを作成し ListBox を追加](/cells/ja/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Aspose.Cells Java を使用して Excel を HTML にエクスポートする方法 | Workbook Operations ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Excel 自動化: ワークブック作成と ListBox 追加 Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel 自動化: ワークブック作成と ListBox 追加 Aspose Cells](/cells/ja/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

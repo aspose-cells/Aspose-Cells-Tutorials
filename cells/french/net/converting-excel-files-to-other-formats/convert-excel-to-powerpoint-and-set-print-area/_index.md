@@ -240,4 +240,4 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Comment définir une zone d'impression dans Excel avec Aspose.Cells pour .NET](/cells/fr/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Définir la zone d'impression dans Excel et exporter vers PowerPoint – Guide étape par étape](/cells/fr/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Définir la zone d'impression Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Définir la zone d'impression Excel Aspose Cells Net](/cells/fr/net/headers-footers/set-print-area-excel-aspose-cells-net/)

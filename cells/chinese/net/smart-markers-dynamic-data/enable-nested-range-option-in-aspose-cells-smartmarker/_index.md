@@ -238,4 +238,4 @@ class Program
 
 - [处理嵌套对象的 Smart Markers Aspose.Cells](/cells/zh/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [使用 Aspose.Cells for Java 填充嵌套数据的 Excel：全面指南](/cells/zh/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Populate Excel Nested Data Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Populate Excel Nested Data Aspose Cells Java](/cells/zh/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

@@ -205,6 +205,6 @@ presentation.Save(pptxPath, SaveFormat.Pptx);
 
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
-- [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/el/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/el/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/el/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

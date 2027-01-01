@@ -241,5 +241,5 @@ Hai domande o vuoi condividere le tue storie di accelerazione? Lascia un comment
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Formule Excel e opzioni di calcolo](/cells/it/net/excel-formulas-and-calculation-options/)
-- [Formule Excel e opzioni di calcolo](/cells/german/net/excel-formulas-and-calculation-options/)
+- [Formule Excel e opzioni di calcolo](/cells/it/net/excel-formulas-and-calculation-options/)
 - [Formule di calcolo diretto in Excel usando Aspose.Cells per .NET: Guida completa](/cells/it/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)

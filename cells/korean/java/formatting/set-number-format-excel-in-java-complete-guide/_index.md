@@ -265,5 +265,5 @@ Java에서 **set number format excel**을 구현하는 모든 과정을 살펴�
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하거나 변형하는 내용으로, 완전한 코드 예제와 단계별 설명을 제공합니다.
 
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/ko/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Aspose Cells Java Set Active Cell Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Aspose Cells Java Set Active Cell Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Aspose Cells Java Set Active Cell Excel](/cells/ko/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Aspose Cells Java Set Active Cell Excel](/cells/ko/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

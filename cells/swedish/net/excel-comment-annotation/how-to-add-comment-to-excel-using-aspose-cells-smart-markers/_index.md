@@ -217,4 +217,4 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 
 - [Lägg till kommentar i Excel – Hur man fyller i en Excel‑mall med Smart Markers i](/cells/sv/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Lägg till bild i Excel‑kommentar med Aspose.Cells för Java: En komplett guide](/cells/sv/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Kommentar automatisera Smart Markers Excel med Aspose.Cells för Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Kommentar automatisera Smart Markers Excel med Aspose.Cells för Java](/cells/sv/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

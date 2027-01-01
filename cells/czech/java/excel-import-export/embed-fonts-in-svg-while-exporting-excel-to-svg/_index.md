@@ -219,5 +219,5 @@ Ovládnutím **embed fonts in SVG**, **export excel to svg**, **set print area**
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/cs/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Set Print Area Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Set Print Area Excel Aspose Cells Net](/cells/cs/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Set Print Area Excel Aspose Cells Net](/cells/cs/net/headers-footers/set-print-area-excel-aspose-cells-net/)

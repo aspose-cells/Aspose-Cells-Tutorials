@@ -271,4 +271,4 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Vytvořit a uložit Excel sešit Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Vytvořit a uložit Excel sešit Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Vytvořit a uložit Excel sešit Aspose Cells Java](/cells/cs/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

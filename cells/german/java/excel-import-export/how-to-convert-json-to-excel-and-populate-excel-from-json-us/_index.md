@@ -192,4 +192,4 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Effizientes Importieren von JSON nach Excel mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/de/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [JSON‑Daten in Excel importieren mit Aspose.Cells Java: Ein umfassender Leitfaden](/cells/de/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Import Json To Excel Aspose Cells Java](/cells/spanish/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Import Json To Excel Aspose Cells Java](/cells/de/java/import-export/import-json-to-excel-aspose-cells-java/)

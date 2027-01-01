@@ -209,5 +209,5 @@ Viel Spaß beim Coden!
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet Copy Range Data](/cells/de/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet Copy Range Data](/cells/de/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

@@ -245,4 +245,4 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Excel‑automatisering: Skapa en arbetsbok och lägg till en ListBox med Aspose.Cells för .NET](/cells/sv/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Workbook Operations Guide](/cells/sv/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Excel‑automatisering Skapa arbetsbok Lägg till Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel‑automatisering Skapa arbetsbok Lägg till Listbox Aspose Cells](/cells/sv/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

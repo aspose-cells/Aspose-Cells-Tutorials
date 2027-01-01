@@ -274,4 +274,4 @@ class Program
 
 - [Сохранить рабочую книгу Excel как PDF с пользовательскими шрифтами, используя Aspose.Cells для .NET](/cells/ru/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Как экспортировать диаграммы Excel в PDF с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/ru/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Сохранить рабочую книгу Excel PDF пользовательские шрифты Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Сохранить рабочую книгу Excel PDF пользовательские шрифты Aspose Cells Net](/cells/ru/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

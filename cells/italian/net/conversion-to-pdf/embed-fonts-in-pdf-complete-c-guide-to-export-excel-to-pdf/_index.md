@@ -238,5 +238,5 @@ Buona programmazione, e che i tuoi PDF rimangano sempre fedeli alla sorgente!
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Salva cartella di lavoro Excel come PDF con font personalizzati usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Salva PDF della cartella di lavoro Excel con font personalizzati Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Salva PDF della cartella di lavoro Excel con font personalizzati Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Salva PDF della cartella di lavoro Excel con font personalizzati Aspose Cells Net](/cells/it/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Salva PDF della cartella di lavoro Excel con font personalizzati Aspose Cells Net](/cells/it/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

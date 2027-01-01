@@ -246,5 +246,5 @@ catch (Exception ex)
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
 - [บันทึก Excel Workbook เป็น PDF ด้วยฟอนต์กำหนดเองโดยใช้ Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [บันทึก Excel Workbook Pdf ฟอนต์กำหนดเอง Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [บันทึก Excel Workbook Pdf ฟอนต์กำหนดเอง Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [บันทึก Excel Workbook Pdf ฟอนต์กำหนดเอง Aspose Cells Net](/cells/th/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [บันทึก Excel Workbook Pdf ฟอนต์กำหนดเอง Aspose Cells Net](/cells/th/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

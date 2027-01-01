@@ -241,5 +241,5 @@ Ada pertanyaan atau ingin berbagi cerita percepatan Anda? Tinggalkan komentar di
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode kerja lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Rumus Excel dan Opsi Perhitungan](/cells/id/net/excel-formulas-and-calculation-options/)
-- [Rumus Excel dan Opsi Perhitungan](/cells/german/net/excel-formulas-and-calculation-options/)
+- [Rumus Excel dan Opsi Perhitungan](/cells/id/net/excel-formulas-and-calculation-options/)
 - [Rumus Perhitungan Langsung di Excel menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/id/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)

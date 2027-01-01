@@ -250,4 +250,4 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man eine Excel‑Arbeitsmappe als SVG erstellt und speichert mit Aspose.Cells für Java](/cells/de/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel‑Arbeitsmappe erstellen und speichern Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Excel‑Arbeitsmappe erstellen und speichern Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Excel‑Arbeitsmappe erstellen und speichern Aspose Cells Java](/cells/de/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

@@ -212,4 +212,4 @@ Microsoft Excel에서 `TableNoAutoFilter.xlsx`를 열면 **MyTable**이라는 �
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/ko/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Create Save Excel Workbook Aspose Cells Java](/cells/ko/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

@@ -200,4 +200,4 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Load Save Excel Csv Aspose Cells Dotnet](/cells/es/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

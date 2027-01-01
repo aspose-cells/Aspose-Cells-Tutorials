@@ -173,5 +173,5 @@ Nyugodtan kísérletezz más erákkal, egyedi formátumokkal, vagy kombináld ez
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Hogyan hozzunk létre és mentsünk el egy Excel munkafüzetet SVG formátumban az Aspose.Cells for Java segítségével](/cells/hu/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/hu/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/hu/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

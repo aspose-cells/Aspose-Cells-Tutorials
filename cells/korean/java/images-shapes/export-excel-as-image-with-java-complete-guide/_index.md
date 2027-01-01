@@ -186,4 +186,4 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Aspose.Cells Java를 사용해 Excel 워크시트를 PNG로 내보내는 방법](/cells/ko/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용해 Excel 워크북을 이미지로 내보내기: 단계별 가이드](/cells/ko/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Aspose Cells for Java를 사용해 Excel 워크북을 이미지로 내보내기](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Aspose Cells for Java를 사용해 Excel 워크북을 이미지로 내보내기](/cells/ko/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

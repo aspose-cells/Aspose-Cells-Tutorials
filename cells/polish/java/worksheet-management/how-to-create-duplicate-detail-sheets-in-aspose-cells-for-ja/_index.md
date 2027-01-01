@@ -203,5 +203,5 @@ Każde z tych rozszerzeń opiera się na tym samym przepływie pracy Smart Marke
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera pełne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Utwórz i uzyskaj dostęp do arkuszy Excel, dodaj zakładki PDF przy użyciu Aspose.Cells dla Java](/cells/pl/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Utwórz i uzyskaj dostęp do arkuszy Excel, dodaj zakładki PDF Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Utwórz i uzyskaj dostęp do arkuszy Excel, dodaj zakładki PDF Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Utwórz i uzyskaj dostęp do arkuszy Excel, dodaj zakładki PDF Aspose Cells Java](/cells/pl/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Utwórz i uzyskaj dostęp do arkuszy Excel, dodaj zakładki PDF Aspose Cells Java](/cells/pl/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)

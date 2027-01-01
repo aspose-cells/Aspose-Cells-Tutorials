@@ -241,4 +241,4 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 
 - [Beágyazott objektumok kezelése Smart Markerekkel Aspose.Cells](/cells/hu/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Excel feltöltése beágyazott adatokkal az Aspose.Cells for Java&#58; Átfogó útmutató](/cells/hu/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Excel beágyazott adatok feltöltése Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Excel beágyazott adatok feltöltése Aspose Cells Java](/cells/hu/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

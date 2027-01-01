@@ -253,6 +253,6 @@ Nyugodtan igazítsa a kódot saját adatcsővezetékéhez, és hagyja, hogy az A
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Save Workbook To Text Csv Format](/cells/hu/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Save Workbook To Text Csv Format](/cells/hu/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Save Workbook To Text Csv Format](/cells/hu/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)

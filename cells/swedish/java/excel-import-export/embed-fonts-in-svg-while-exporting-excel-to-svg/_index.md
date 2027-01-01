@@ -219,5 +219,5 @@ Genom att behärska **embed fonts in SVG**, **export excel to svg**, **set print
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man ställer in ett utskriftsområde i Excel med Aspose.Cells för .NET](/cells/sv/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Ställ in utskriftsområde Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Ställ in utskriftsområde Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Ställ in utskriftsområde Excel Aspose Cells Net](/cells/sv/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Ställ in utskriftsområde Excel Aspose Cells Net](/cells/sv/net/headers-footers/set-print-area-excel-aspose-cells-net/)

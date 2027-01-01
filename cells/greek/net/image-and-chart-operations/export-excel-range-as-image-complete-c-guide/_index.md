@@ -302,4 +302,4 @@ Worksheet exported to: YOUR_DIRECTORY/FullSheet.png
 
 - [Εξαγωγή κελιών Excel ως εικόνα χρησιμοποιώντας Aspose.Cells .NET: Οδηγός βήμα‑βήμα](/cells/el/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/el/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose Cells για Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose Cells για Java](/cells/el/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

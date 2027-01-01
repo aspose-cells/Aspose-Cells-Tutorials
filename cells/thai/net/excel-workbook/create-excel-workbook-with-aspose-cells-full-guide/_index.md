@@ -229,5 +229,5 @@ void CreateWorkbook()
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ ทุกแหล่งข้อมูลมาพร้อมตัวอย่างโค้ดทำงานเต็มรูปแบบและคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/th/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/th/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/th/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

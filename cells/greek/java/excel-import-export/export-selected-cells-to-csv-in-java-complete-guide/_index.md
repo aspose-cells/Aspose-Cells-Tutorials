@@ -189,5 +189,5 @@ public class CsvExportExample {
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Εξαγωγή Excel σε CSV με Κενές Γραμμές Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Εξαγωγή Excel Csv Κενές Γραμμές Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Εξαγωγή Excel Csv Κενές Γραμμές Aspose Cells Net](/cells/el/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Πώς να Εξάγετε Προσαρμοσμένες Ιδιότητες Excel σε PDF Χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

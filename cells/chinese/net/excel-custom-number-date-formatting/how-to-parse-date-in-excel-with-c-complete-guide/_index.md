@@ -252,4 +252,4 @@ class Program
 
 - [Excel 自定义数字和日期格式](/cells/zh/net/excel-custom-number-date-formatting/)
 - [精通 Excel 数据呈现：使用 Aspose.Cells for Java 的数字和自定义日期格式](/cells/zh/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Excel 自定义数字日期格式](/cells/german/net/excel-custom-number-date-formatting/)
+- [Excel 自定义数字日期格式](/cells/zh/net/excel-custom-number-date-formatting/)

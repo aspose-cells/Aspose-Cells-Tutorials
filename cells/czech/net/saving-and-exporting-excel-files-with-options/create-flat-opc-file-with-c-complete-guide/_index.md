@@ -237,6 +237,6 @@ Máte vlastní trik, který jste vyzkoušeli a fungoval (nebo ne)? Podělte se o
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Create Save Excel File Aspose Cells Dotnet](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Create Save Excel File Aspose Cells Dotnet](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Create Save Excel File Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Create Save Excel File Aspose Cells Dotnet](/cells/cs/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Create Save Excel File Aspose Cells Dotnet](/cells/cs/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Create Save Excel File Aspose Cells Dotnet](/cells/cs/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

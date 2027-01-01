@@ -259,5 +259,5 @@ Jeśli napotkasz problem lub chcesz zgłębić bardziej zaawansowane scenariusze
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/pl/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Add Image Excel Comment Aspose Cells Java](/cells/pl/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Add Image Excel Comment Aspose Cells Java](/cells/pl/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

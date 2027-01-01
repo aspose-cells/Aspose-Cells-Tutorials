@@ -265,5 +265,5 @@ Provali e diventerai la persona di riferimento per l'automazione di Excel nel tu
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Come impostare una cella attiva in Excel usando Aspose.Cells per Java: Guida completa](/cells/it/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Aspose Cells Java Imposta Cella Attiva Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Aspose Cells Java Imposta Cella Attiva Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Aspose Cells Java Imposta Cella Attiva Excel](/cells/it/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Aspose Cells Java Imposta Cella Attiva Excel](/cells/it/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

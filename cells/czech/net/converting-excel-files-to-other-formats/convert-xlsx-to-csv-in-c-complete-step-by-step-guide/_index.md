@@ -203,5 +203,5 @@ Máte otázky ohledně okrajových případů nebo alternativ knihoven? Zanechte
 ## Co byste se měli naučit dál?
 
 - [Načíst a uložit Excel CSV Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Načíst a uložit Excel CSV Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Načíst a uložit Excel CSV Aspose Cells .NET](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Načíst a uložit Excel CSV Aspose Cells .NET](/cells/cs/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Načíst a uložit Excel CSV Aspose Cells .NET](/cells/cs/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

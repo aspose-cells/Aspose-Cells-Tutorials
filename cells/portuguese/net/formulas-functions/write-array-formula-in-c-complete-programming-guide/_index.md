@@ -219,4 +219,4 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 
 - [Domine Fórmulas de Matriz Excel com Aspose.Cells Java: Otimize Cálculos e Formatação](/cells/pt/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Criar Objetos de Lista Excel usando Aspose.Cells .NET: Um Guia Passo a Passo](/cells/pt/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Importar Matriz Multidimensional Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
+- [Importar Matriz Multidimensional Excel Aspose Cells Java](/cells/pt/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

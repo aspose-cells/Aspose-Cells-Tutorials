@@ -267,5 +267,5 @@ if __name__ == "__main__":
 Tutorial berikut mencakup topik yang terkait erat yang membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Pertahankan Awalan Kutip Tunggal Nilai Sel atau Rentang di Excel](/cells/id/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Pertahankan Awalan Kutip Tunggal Nilai Sel atau Rentang di Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Pertahankan Awalan Kutip Tunggal Nilai Sel atau Rentang di Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Pertahankan Awalan Kutip Tunggal Nilai Sel atau Rentang di Excel](/cells/id/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Pertahankan Awalan Kutip Tunggal Nilai Sel atau Rentang di Excel](/cells/id/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)

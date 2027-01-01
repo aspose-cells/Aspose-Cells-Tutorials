@@ -321,4 +321,4 @@ A: Практически Excel поддерживает комментарии 
 
 - [Добавить комментарий с изображением в Excel](/cells/ru/net/excel-comment-annotation/add-comment-with-image-excel/)
 - [Добавить изображение в комментарий Excel с Aspose.Cells для Java: Полное руководство](/cells/ru/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Добавить комментарий с изображением в Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
+- [Добавить комментарий с изображением в Excel](/cells/ru/net/excel-comment-annotation/add-comment-with-image-excel/)

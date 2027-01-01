@@ -168,5 +168,5 @@ Jika Anda menemukan karakter tak terduga, periksa kembali pemisah yang Anda pili
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/id/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Save Excel Text Custom Separator Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Save Excel Text Custom Separator Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Save Excel Text Custom Separator Aspose Cells Net](/cells/id/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Save Excel Text Custom Separator Aspose Cells Net](/cells/id/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)

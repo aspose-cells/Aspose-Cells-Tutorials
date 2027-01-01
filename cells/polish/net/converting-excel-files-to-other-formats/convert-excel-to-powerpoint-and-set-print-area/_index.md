@@ -242,4 +242,4 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [Jak ustawić obszar wydruku w Excelu przy użyciu Aspose.Cells dla .NET](/cells/pl/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Ustaw obszar wydruku w Excelu i eksportuj do PowerPoint – przewodnik krok po kroku](/cells/pl/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Ustaw obszar wydruku Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Ustaw obszar wydruku Excel Aspose Cells Net](/cells/pl/net/headers-footers/set-print-area-excel-aspose-cells-net/)

@@ -186,4 +186,4 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Comment exporter une feuille de calcul Excel en PNG avec Aspose.Cells Java](/cells/fr/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Exporter un classeur Excel en image avec Aspose.Cells pour Java : guide étape par étape](/cells/fr/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Exporter un classeur Excel en image avec Aspose Cells pour Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Exporter un classeur Excel en image avec Aspose Cells pour Java](/cells/fr/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

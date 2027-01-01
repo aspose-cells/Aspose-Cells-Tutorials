@@ -201,5 +201,5 @@ Got questions about edge cases or library alternatives? Drop a comment below, an
 ## 다음에 배울 내용은?
 
 - [Excel CSV 로드 및 저장 Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Excel CSV 로드 및 저장 Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Excel CSV 로드 및 저장 Aspose Cells .NET](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Excel CSV 로드 및 저장 Aspose Cells .NET](/cells/ko/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Excel CSV 로드 및 저장 Aspose Cells .NET](/cells/ko/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

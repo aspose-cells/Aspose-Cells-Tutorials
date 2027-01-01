@@ -252,4 +252,4 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Mastering Aspose.Cells Java: Utilize Smart Markers for Dynamic Data in Worksheets](/cells/vi/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Create Dynamic Charts with Smart Markers in Aspose.Cells for Java | Step-by-Step Guide](/cells/vi/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Aspose Cells Java Smart Markers Worksheets](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
+- [Aspose Cells Java Smart Markers Worksheets](/cells/vi/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)

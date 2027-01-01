@@ -249,6 +249,6 @@ Japanese era date formatted: 4/1/2021
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Save Workbook To Text Csv Format](/cells/ar/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Save Workbook To Text Csv Format](/cells/ar/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Save Workbook To Text Csv Format](/cells/ar/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)

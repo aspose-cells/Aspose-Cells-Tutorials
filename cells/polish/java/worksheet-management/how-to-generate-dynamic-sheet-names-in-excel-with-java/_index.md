@@ -211,5 +211,5 @@ Gotowy, aby rozbudować rozwiązanie? Spróbuj dodać wykresy do każdego wygene
 Następujące samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Mistrzowskie dynamiczne arkusze Excel w Javie z Aspose.Cells: Kompletny przewodnik](/cells/pl/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dynamiczne arkusze Excel – przewodnik Aspose Cells Java](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dynamiczne arkusze Excel – przewodnik Aspose Cells Java](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dynamiczne arkusze Excel – przewodnik Aspose Cells Java](/cells/pl/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dynamiczne arkusze Excel – przewodnik Aspose Cells Java](/cells/pl/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)

@@ -227,4 +227,4 @@ Excel을 열지 않고 서식을 확인하려면, 저장 후 셀의 스타일을
 
 - [Excel Automation&#58; Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/ko/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/ko/java/advanced-excel-charts/data-labeling/)
-- [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/ko/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

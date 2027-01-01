@@ -240,4 +240,4 @@ class Program
 
 - [จัดการอ็อบเจ็กต์ซ้อนกันด้วย Smart Markers Aspose.Cells](/cells/th/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [เติมข้อมูล Excel ด้วยข้อมูลซ้อนกันโดยใช้ Aspose.Cells for Java: คู่มือครบวงจร](/cells/th/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [เติมข้อมูล Excel ซ้อนกัน Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [เติมข้อมูล Excel ซ้อนกัน Aspose Cells Java](/cells/th/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

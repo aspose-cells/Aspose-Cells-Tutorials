@@ -288,4 +288,4 @@ class Program
 
 - [تحميل CSV وتصديره إلى JSON باستخدام Aspose.Cells لـ .NET: دليل شامل](/cells/ar/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [تصدير Excel CSV الصفوف الفارغة Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [تصدير Excel CSV الصفوف الفارغة Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [تصدير Excel CSV الصفوف الفارغة Aspose Cells Net](/cells/ar/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

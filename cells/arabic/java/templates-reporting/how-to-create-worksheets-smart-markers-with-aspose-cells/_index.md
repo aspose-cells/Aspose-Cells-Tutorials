@@ -250,4 +250,4 @@ public class DuplicateDetailSheetNames {
 
 - [إتقان Aspose.Cells Java: استخدام العلامات الذكية للبيانات الديناميكية في أوراق العمل](/cells/ar/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [إنشاء مخططات ديناميكية باستخدام العلامات الذكية في Aspose.Cells for Java | دليل خطوة بخطوة](/cells/ar/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Aspose Cells Java Smart Markers Worksheets](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
+- [Aspose Cells Java Smart Markers Worksheets](/cells/ar/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)

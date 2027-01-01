@@ -265,5 +265,5 @@ Prova dem, så blir du go‑to‑personen för Excel‑automation i ditt team. H
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man ställer in en aktiv cell i Excel med Aspose.Cells för Java: En komplett guide](/cells/sv/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Aspose Cells Java Ställ in aktiv cell Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Aspose Cells Java Ställ in aktiv cell Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Aspose Cells Java Ställ in aktiv cell Excel](/cells/sv/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Aspose Cells Java Ställ in aktiv cell Excel](/cells/sv/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

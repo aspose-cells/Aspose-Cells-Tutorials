@@ -233,5 +233,5 @@ java -cp ".:aspose-cells-23.12.jar" ExcelToSvgExporter
 以下教程与本指南紧密相关，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。
 
 - [如何使用 Aspose.Cells Java 将 Excel 图表导出为 SVG（可伸缩矢量图形）](/cells/zh/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [使用 Aspose.Cells Java 导出 Excel 图表为 SVG（德语）](/cells/german/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [使用 Aspose.Cells Java 导出 Excel 图表为 SVG（法语）](/cells/french/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [使用 Aspose.Cells Java 导出 Excel 图表为 SVG（德语）](/cells/zh/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [使用 Aspose.Cells Java 导出 Excel 图表为 SVG（法语）](/cells/zh/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)

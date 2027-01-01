@@ -292,5 +292,5 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
 - [Получить адрес, количество ячеек и смещение для всего диапазона Excel](/cells/ru/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Получить адрес, количество ячеек и смещение для всего диапазона Excel](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Получить адрес, количество ячеек и смещение для всего диапазона Excel](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Получить адрес, количество ячеек и смещение для всего диапазона Excel](/cells/ru/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Получить адрес, количество ячеек и смещение для всего диапазона Excel](/cells/ru/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

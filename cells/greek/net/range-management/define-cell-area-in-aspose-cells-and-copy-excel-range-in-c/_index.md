@@ -209,5 +209,5 @@ class Program
 Οι παρακάτω εκπαιδευτικές οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Excel Aspose Cells Dotnet Αντιγραφή Περιοχής Δεδομένων](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells Dotnet Αντιγραφή Περιοχής Δεδομένων](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells Dotnet Αντιγραφή Περιοχής Δεδομένων](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet Αντιγραφή Περιοχής Δεδομένων](/cells/el/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet Αντιγραφή Περιοχής Δεδομένων](/cells/el/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

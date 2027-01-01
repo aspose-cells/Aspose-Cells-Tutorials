@@ -185,5 +185,5 @@ Spróbuj, dostosuj zakres i niech generowanie CSV stanie się bezproblemową cz�
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/pl/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Export Excel Csv Blank Rows Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Export Excel Csv Blank Rows Aspose Cells Net](/cells/pl/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Export Excel Csv Blank Rows Aspose Cells Net](/cells/pl/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

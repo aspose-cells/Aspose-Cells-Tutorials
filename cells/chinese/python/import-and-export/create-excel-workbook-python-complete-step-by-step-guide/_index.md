@@ -240,4 +240,4 @@ python excel_textjoin.py
 
 - [Excel 自动化：使用 Aspose.Cells for .NET 创建工作簿并添加 ListBox](/cells/zh/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [如何使用 Aspose.Cells Java 将 Excel 导出为 HTML | 工作簿操作指南](/cells/zh/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Excel 自动化 创建工作簿 添加 ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel 自动化 创建工作簿 添加 ListBox Aspose Cells](/cells/zh/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

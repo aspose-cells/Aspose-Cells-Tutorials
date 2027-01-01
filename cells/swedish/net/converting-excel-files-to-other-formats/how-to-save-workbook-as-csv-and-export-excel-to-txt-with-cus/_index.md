@@ -253,6 +253,6 @@ Känn dig fri att anpassa koden till dina egna datapipelines, och låt Aspose.Ce
 
 De följande handledningarna täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Save Workbook To Text Csv Format](/cells/sv/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Save Workbook To Text Csv Format](/cells/sv/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Save Workbook To Text Csv Format](/cells/sv/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)

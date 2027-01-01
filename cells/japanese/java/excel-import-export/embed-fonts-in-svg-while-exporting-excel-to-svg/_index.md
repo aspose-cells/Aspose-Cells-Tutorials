@@ -217,5 +217,5 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 本ガイドで示した手法を基に、以下のチュートリアルで密接に関連するトピックを学べます。各リソースは完全な動作コード例とステップバイステップの解説を含み、追加の API 機能習得や独自プロジェクトでの代替実装アプローチの探索に役立ちます。
 
 - [Aspose.Cells for .NET を使用した Excel の印刷範囲の設定方法](/cells/ja/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Aspose.Cells Net で Excel の印刷範囲を設定する](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Aspose.Cells Net で Excel の印刷範囲を設定する](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Aspose.Cells Net で Excel の印刷範囲を設定する](/cells/ja/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Aspose.Cells Net で Excel の印刷範囲を設定する](/cells/ja/net/headers-footers/set-print-area-excel-aspose-cells-net/)

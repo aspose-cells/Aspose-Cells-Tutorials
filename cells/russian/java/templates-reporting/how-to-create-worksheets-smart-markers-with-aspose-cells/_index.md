@@ -250,4 +250,4 @@ public class DuplicateDetailSheetNames {
 
 - [Освоение Aspose.Cells Java: использование умных маркеров для динамических данных в листах](/cells/ru/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Создание динамических диаграмм с умными маркерами в Aspose.Cells для Java | Пошаговое руководство](/cells/ru/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Aspose Cells Java: умные маркеры листов](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
+- [Aspose Cells Java: умные маркеры листов](/cells/ru/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)

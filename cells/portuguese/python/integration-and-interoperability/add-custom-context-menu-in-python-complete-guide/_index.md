@@ -257,5 +257,5 @@ if __name__ == "__main__":
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Preservar Prefixo de Aspas Simples do Valor da Célula ou Intervalo no Excel](/cells/pt/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Preservar Prefixo de Aspas Simples do Valor da Célula ou Intervalo no Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Preservar Prefixo de Aspas Simples do Valor da Célula ou Intervalo no Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Preservar Prefixo de Aspas Simples do Valor da Célula ou Intervalo no Excel](/cells/pt/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Preservar Prefixo de Aspas Simples do Valor da Célula ou Intervalo no Excel](/cells/pt/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)

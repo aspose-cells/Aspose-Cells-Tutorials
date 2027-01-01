@@ -286,4 +286,4 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Cara Membuat Diagram Excel dengan Garis Tren dan Mengekspor ke Gambar menggunakan Aspose.Cells untuk Java](/cells/id/java/advanced-excel-charts/trendline-analysis/)
 - [Ekspor Workbook Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/id/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Ekspor Workbook Excel sebagai Gambar Menggunakan Aspose Cells untuk Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Ekspor Workbook Excel sebagai Gambar Menggunakan Aspose Cells untuk Java](/cells/id/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

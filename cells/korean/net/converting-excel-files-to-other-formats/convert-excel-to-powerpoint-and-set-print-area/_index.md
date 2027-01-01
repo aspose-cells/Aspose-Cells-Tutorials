@@ -240,4 +240,4 @@ PowerPoint에서 파일을 열어 레이아웃이 정의한 인쇄 영역과 일
 
 - [Aspose.Cells for .NET를 사용하여 Excel에서 인쇄 영역 설정 방법](/cells/ko/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Excel에서 인쇄 영역 설정 및 PowerPoint로 내보내기 – 단계별 가이드](/cells/ko/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Excel 인쇄 영역 설정 Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Excel 인쇄 영역 설정 Aspose Cells Net](/cells/ko/net/headers-footers/set-print-area-excel-aspose-cells-net/)

@@ -226,4 +226,4 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Utwórz skoroszyt Excel z JSON – Kompletny przewodnik Aspose.Cells](/cells/pl/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Utwórz i skonfiguruj skoroszyt Excel Aspose Cells .NET](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Utwórz i skonfiguruj skoroszyt Excel Aspose Cells .NET](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Utwórz i skonfiguruj skoroszyt Excel Aspose Cells .NET](/cells/pl/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

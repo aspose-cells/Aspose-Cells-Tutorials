@@ -301,4 +301,4 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [Eksport komórek Excel do obrazu przy użyciu Aspose.Cells .NET: Przewodnik krok po kroku](/cells/pl/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/pl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/pl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

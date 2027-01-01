@@ -238,4 +238,4 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Smart Markers でネストされたオブジェクトを処理する Aspose.Cells](/cells/ja/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Aspose.Cells for Java を使用したネストされたデータで Excel を埋める：包括的ガイド](/cells/ja/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Excel のネストされたデータを埋める Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Excel のネストされたデータを埋める Aspose Cells Java](/cells/ja/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

@@ -218,4 +218,4 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Megjegyzés hozzáadása Excelhez – Hogyan töltsünk fel egy Excel sablont okos jelölőkkel](/cells/hu/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Kép hozzáadása Excel megjegyzéshez az Aspose.Cells for Java-val: Teljes útmutató](/cells/hu/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Megjegyzés automatizálása az Excel okos jelölőkkel az Aspose.Cells for Java segítségével](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Megjegyzés automatizálása az Excel okos jelölőkkel az Aspose.Cells for Java segítségével](/cells/hu/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

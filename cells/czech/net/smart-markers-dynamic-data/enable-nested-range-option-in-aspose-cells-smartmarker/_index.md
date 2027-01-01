@@ -241,4 +241,4 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Zpracování vnořených objektů pomocí Smart Markers Aspose.Cells](/cells/cs/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Naplnění Excelu vnořenými daty pomocí Aspose.Cells pro Java : Kompletní průvodce](/cells/cs/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Naplnění Excelu vnořenými daty Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Naplnění Excelu vnořenými daty Aspose Cells Java](/cells/cs/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

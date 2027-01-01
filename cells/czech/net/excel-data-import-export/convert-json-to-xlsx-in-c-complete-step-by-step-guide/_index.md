@@ -218,4 +218,4 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak vytvořit sešit a vložit JSON do Excelu](/cells/cs/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
 - [Import JSON dat do Excelu pomocí Aspose.Cells Java: Komplexní průvodce](/cells/cs/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Import Json dat do Excelu Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Import Json dat do Excelu Aspose Cells Java](/cells/cs/java/import-export/import-json-data-excel-aspose-cells-java/)

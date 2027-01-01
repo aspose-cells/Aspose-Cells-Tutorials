@@ -167,5 +167,5 @@ Om du upptäcker oväntade tecken, dubbelkolla separatorn du valde. Vissa tecken
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/sv/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Save Excel Text Custom Separator Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Save Excel Text Custom Separator Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Save Excel Text Custom Separator Aspose Cells Net](/cells/sv/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Save Excel Text Custom Separator Aspose Cells Net](/cells/sv/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)

@@ -240,4 +240,4 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 
 - [Come impostare un'area di stampa in Excel usando Aspose.Cells per .NET](/cells/it/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Imposta l'area di stampa in Excel ed esportala in PowerPoint – Guida passo‑per‑passo](/cells/it/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Set Print Area Excel Aspose Cells Net](/cells/it/net/headers-footers/set-print-area-excel-aspose-cells-net/)

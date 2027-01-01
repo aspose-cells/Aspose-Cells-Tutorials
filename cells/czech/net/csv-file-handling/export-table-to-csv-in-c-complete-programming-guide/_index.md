@@ -290,4 +290,4 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Načíst CSV a exportovat do JSON pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel CSV prázdné řádky Aspose Cells .NET](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Export Excel CSV prázdné řádky Aspose Cells .NET](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Export Excel CSV prázdné řádky Aspose Cells .NET](/cells/cs/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

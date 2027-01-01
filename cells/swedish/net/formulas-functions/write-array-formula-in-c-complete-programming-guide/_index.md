@@ -216,4 +216,4 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Behärska Excel‑array‑formler med Aspose.Cells Java: Förenkla beräkningar och formatering](/cells/sv/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Skapa Excel‑listobjekt med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/sv/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Importera flerdimensionell array till Excel med Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
+- [Importera flerdimensionell array till Excel med Aspose Cells Java](/cells/sv/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

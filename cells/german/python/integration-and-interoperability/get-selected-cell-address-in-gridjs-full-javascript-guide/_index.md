@@ -292,5 +292,5 @@ Below is the full code you can copy‑paste into a single HTML file. Open it in 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Adresse, Zellenanzahl und Offset für den gesamten Excel‑Bereich erhalten](/cells/de/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Adresse, Zellenanzahl und Offset für den gesamten Excel‑Bereich erhalten](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Adresse, Zellenanzahl und Offset für den gesamten Excel‑Bereich erhalten](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Adresse, Zellenanzahl und Offset für den gesamten Excel‑Bereich erhalten](/cells/de/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Adresse, Zellenanzahl und Offset für den gesamten Excel‑Bereich erhalten](/cells/de/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

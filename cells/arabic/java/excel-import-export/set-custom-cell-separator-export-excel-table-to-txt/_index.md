@@ -166,5 +166,5 @@ Banana|5|0.30|1.50
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [حفظ إكسل كملف نصي بفاصل مخصص باستخدام Aspose.Cells](/cells/ar/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [حفظ إكسل نص مخصص الفاصل Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [حفظ إكسل نص مخصص الفاصل Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [حفظ إكسل نص مخصص الفاصل Aspose Cells Net](/cells/ar/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [حفظ إكسل نص مخصص الفاصل Aspose Cells Net](/cells/ar/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)

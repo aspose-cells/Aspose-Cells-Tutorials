@@ -237,5 +237,5 @@ Jeśli napotkasz problemy lub masz pomysły na dalsze ulepszenia, zostaw komenta
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells for Java](/cells/pl/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Utwórz i zapisz skoroszyt Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Utwórz i zapisz skoroszyt Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Utwórz i zapisz skoroszyt Excel Aspose Cells Java](/cells/pl/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Utwórz i zapisz skoroszyt Excel Aspose Cells Java](/cells/pl/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

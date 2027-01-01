@@ -265,5 +265,5 @@ if __name__ == "__main__":
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Excel'de Hücre Değeri veya Aralığının Tek Tırnak Önekini Koru](/cells/tr/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Excel'de Hücre Değeri veya Aralığının Tek Tırnak Önekini Koru](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-- [Excel'de Hücre Değeri veya Aralığının Tek Tırnak Önekini Koru](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Excel'de Hücre Değeri veya Aralığının Tek Tırnak Önekini Koru](/cells/tr/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Excel'de Hücre Değeri veya Aralığının Tek Tırnak Önekini Koru](/cells/tr/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)

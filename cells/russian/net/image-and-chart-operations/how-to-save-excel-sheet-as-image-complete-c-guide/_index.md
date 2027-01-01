@@ -284,4 +284,4 @@ class Program
 
 - [Как создать диаграмму Excel с линией тренда и экспортировать в изображение с помощью Aspose.Cells для Java](/cells/ru/java/advanced-excel-charts/trendline-analysis/)
 - [Экспорт книги Excel в изображение с использованием Aspose.Cells для Java: пошаговое руководство](/cells/ru/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Экспорт книги Excel в изображение с использованием Aspose Cells для Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Экспорт книги Excel в изображение с использованием Aspose Cells для Java](/cells/ru/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

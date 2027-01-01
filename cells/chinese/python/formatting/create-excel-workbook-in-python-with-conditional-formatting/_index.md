@@ -225,4 +225,4 @@ print(f"Workbook saved to {output_path}")
 
 - [Excel 自动化：使用 Aspose.Cells for .NET 创建工作簿并添加 ListBox](/cells/zh/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [使用 Aspose.Cells for Java 创建 Excel 工作簿并添加标签](/cells/zh/java/advanced-excel-charts/data-labeling/)
-- [Excel 自动化 创建工作簿 添加 ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel 自动化 创建工作簿 添加 ListBox Aspose Cells](/cells/zh/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

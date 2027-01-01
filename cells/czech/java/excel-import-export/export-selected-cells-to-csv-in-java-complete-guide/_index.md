@@ -193,5 +193,5 @@ Happy coding, and feel free to adapt the example to fit your own data pipelines!
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením krok za krokem, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/cs/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Export Excel Csv Blank Rows Aspose Cells Net](/cells/cs/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/cs/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

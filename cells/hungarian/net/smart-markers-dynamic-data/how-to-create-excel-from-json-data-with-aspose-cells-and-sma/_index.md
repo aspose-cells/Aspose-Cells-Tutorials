@@ -209,4 +209,4 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [JSON adatok importálása Excelbe Aspose.Cells Java segítségével: Átfogó útmutató](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Aspose Cells GridJs bemutató – Excel adatok exportálása JSON-be lazy loadinggal](/cells/hu/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
-- [Excel létrehozása JSON-ből Aspose.Cells Smart Markerrel](/cells/spanish/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [Excel létrehozása JSON-ből Aspose.Cells Smart Markerrel](/cells/hu/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

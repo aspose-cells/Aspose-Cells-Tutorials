@@ -271,4 +271,4 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Cách Tạo và Lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/vi/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Tạo và Lưu Workbook Excel bằng Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Tạo và Lưu Workbook Excel bằng Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Tạo và Lưu Workbook Excel bằng Aspose Cells Java](/cells/vi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

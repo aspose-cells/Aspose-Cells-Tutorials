@@ -225,4 +225,4 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 
 - [Buat Workbook Excel dari JSON – Panduan Lengkap Aspose.Cells](/cells/id/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Buat dan Konfigurasi Workbook Excel Aspose Cells .NET](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Buat dan Konfigurasi Workbook Excel Aspose Cells .NET](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Buat dan Konfigurasi Workbook Excel Aspose Cells .NET](/cells/id/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

@@ -284,4 +284,4 @@ class Program
 
 - [Πώς να δημιουργήσετε γράφημα Excel με γραμμή τάσης και να το εξάγετε ως εικόνα χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/advanced-excel-charts/trendline-analysis/)
 - [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/el/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose Cells για Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose Cells για Java](/cells/el/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

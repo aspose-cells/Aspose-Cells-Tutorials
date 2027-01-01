@@ -238,5 +238,5 @@ Chúc lập trình vui vẻ, và mong PDF của bạn luôn giữ nguyên nguồ
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Lưu Workbook Excel dưới dạng PDF với Phông chữ Tùy chỉnh bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Lưu Workbook Excel Pdf Phông chữ Tùy chỉnh Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Lưu Workbook Excel Pdf Phông chữ Tùy chỉnh Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Lưu Workbook Excel Pdf Phông chữ Tùy chỉnh Aspose Cells Net](/cells/vi/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Lưu Workbook Excel Pdf Phông chữ Tùy chỉnh Aspose Cells Net](/cells/vi/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

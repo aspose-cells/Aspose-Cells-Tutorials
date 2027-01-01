@@ -252,4 +252,4 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Mistrovství Aspose.Cells Java: Využití Smart Markers pro dynamická data v listech](/cells/cs/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Vytvoření dynamických grafů s Smart Markers v Aspose.Cells pro Java | Průvodce krok za krokem](/cells/cs/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Aspose Cells Java Smart Markers Listy](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
+- [Aspose Cells Java Smart Markers Listy](/cells/cs/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)

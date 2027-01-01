@@ -184,4 +184,4 @@ public class ExcelToImage {
 
 - [如何使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/zh/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图像：分步指南](/cells/zh/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [使用 Aspose Cells for Java 将 Excel 工作簿导出为图像](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [使用 Aspose Cells for Java 将 Excel 工作簿导出为图像](/cells/zh/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

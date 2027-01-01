@@ -255,4 +255,4 @@ class Program
 
 - [Настройка пользовательского числового и датового формата в Excel](/cells/ru/net/excel-custom-number-date-formatting/)
 - [Мастерство представления данных в Excel: числовое и пользовательское датовое форматирование с Aspose.Cells для Java](/cells/ru/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Пользовательское числовое и датовое форматирование в Excel](/cells/german/net/excel-custom-number-date-formatting/)
+- [Пользовательское числовое и датовое форматирование в Excel](/cells/ru/net/excel-custom-number-date-formatting/)

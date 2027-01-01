@@ -225,4 +225,4 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 
 - [Criar pasta de trabalho Excel a partir de JSON – Guia completo do Aspose.Cells](/cells/pt/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Criar e Configurar Pasta de Trabalho Excel Aspose Cells .NET](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Criar e Configurar Pasta de Trabalho Excel Aspose Cells .NET](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Criar e Configurar Pasta de Trabalho Excel Aspose Cells .NET](/cells/pt/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

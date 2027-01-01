@@ -288,4 +288,4 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Cách Tạo Biểu Đồ Excel với Đường Xu hướng và Xuất ra Hình ảnh bằng Aspose.Cells cho Java](/cells/vi/java/advanced-excel-charts/trendline-analysis/)
 - [Xuất Workbook Excel thành Ảnh bằng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/vi/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Xuất Workbook Excel thành Ảnh bằng Aspose Cells cho Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Xuất Workbook Excel thành Ảnh bằng Aspose Cells cho Java](/cells/vi/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

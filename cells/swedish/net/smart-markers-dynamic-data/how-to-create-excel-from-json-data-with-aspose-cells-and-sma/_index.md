@@ -207,4 +207,4 @@ De följande handledningarna behandlar närliggande ämnen som bygger vidare på
 
 - [Importera JSON‑data till Excel med Aspose.Cells Java: En omfattande guide](/cells/sv/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Aspose Cells GridJs‑handledning – Exportera Excel‑data till JSON med lazy loading](/cells/sv/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
-- [Skapa Excel från JSON med Smart Marker i Aspose.Cells](/cells/spanish/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [Skapa Excel från JSON med Smart Marker i Aspose.Cells](/cells/sv/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

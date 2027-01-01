@@ -212,6 +212,6 @@ A: Не обязательно. Aspose.Cells может также записы�
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Создать и сохранить Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Создать и сохранить Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Создать и сохранить Excel Workbook Aspose Cells Java](/cells/spanish/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Создать и сохранить Excel Workbook Aspose Cells Java](/cells/ru/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Создать и сохранить Excel Workbook Aspose Cells Java](/cells/ru/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Создать и сохранить Excel Workbook Aspose Cells Java](/cells/ru/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

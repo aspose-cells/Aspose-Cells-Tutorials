@@ -225,4 +225,4 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 
 - [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/sv/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Create Configure Excel Workbook Aspose Cells Net](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Create Configure Excel Workbook Aspose Cells Net](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Create Configure Excel Workbook Aspose Cells Net](/cells/sv/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

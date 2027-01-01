@@ -301,4 +301,4 @@ Worksheet exported to: YOUR_DIRECTORY/FullSheet.png
 
 - [ส่งออกเซลล์ Excel เป็นภาพโดยใช้ Aspose.Cells .NET: คู่มือขั้นตอนโดยขั้นตอน](/cells/th/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [ส่งออกเวิร์กบุ๊ก Excel เป็นภาพโดยใช้ Aspose.Cells สำหรับ Java: คู่มือขั้นตอนโดยขั้นตอน](/cells/th/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [ส่งออกเวิร์กบุ๊ก Excel เป็นภาพโดยใช้ Aspose Cells สำหรับ Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [ส่งออกเวิร์กบุ๊ก Excel เป็นภาพโดยใช้ Aspose Cells สำหรับ Java](/cells/th/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

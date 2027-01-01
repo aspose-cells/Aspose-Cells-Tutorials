@@ -242,4 +242,4 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Xử lý Đối tượng Lồng nhau với Smart Markers Aspose.Cells](/cells/vi/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Điền dữ liệu lồng nhau vào Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/vi/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Điền dữ liệu lồng nhau vào Excel Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Điền dữ liệu lồng nhau vào Excel Aspose Cells Java](/cells/vi/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

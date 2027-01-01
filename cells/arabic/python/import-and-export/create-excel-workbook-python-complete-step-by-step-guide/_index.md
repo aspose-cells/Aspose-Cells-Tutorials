@@ -242,4 +242,4 @@ python excel_textjoin.py
 
 - [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/ar/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/ar/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose Cells](/cells/ar/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

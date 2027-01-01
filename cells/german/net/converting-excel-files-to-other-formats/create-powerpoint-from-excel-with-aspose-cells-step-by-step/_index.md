@@ -207,6 +207,6 @@ Mit diesem Wissen können Sie die Berichtserstellung automatisieren, Präsentati
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel nach PowerPoint konvertieren Aspose Cells .NET](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Excel nach PowerPoint konvertieren Aspose Cells .NET](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Excel nach PowerPoint konvertieren Aspose Cells .NET](/cells/spanish/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Excel nach PowerPoint konvertieren Aspose Cells .NET](/cells/de/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Excel nach PowerPoint konvertieren Aspose Cells .NET](/cells/de/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Excel nach PowerPoint konvertieren Aspose Cells .NET](/cells/de/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

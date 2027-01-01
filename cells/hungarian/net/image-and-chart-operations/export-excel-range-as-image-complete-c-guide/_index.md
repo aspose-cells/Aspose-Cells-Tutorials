@@ -301,4 +301,4 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Excel cellák exportálása képként Aspose.Cells .NET használatával: Lépésről‑lépésre útmutató](/cells/hu/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Excel munkafüzet exportálása képként Aspose.Cells for Java használatával: Lépésről‑lépésre útmutató](/cells/hu/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Excel munkafüzet exportálása képként Aspose Cells for Java használatával](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Excel munkafüzet exportálása képként Aspose Cells for Java használatával](/cells/hu/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

@@ -212,5 +212,5 @@ Happy coding!
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [Create Style Named Range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Create Style Named Range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Create Style Named Range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Create Style Named Range Excel Aspose Cells Java](/cells/ar/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Create Style Named Range Excel Aspose Cells Java](/cells/ar/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)

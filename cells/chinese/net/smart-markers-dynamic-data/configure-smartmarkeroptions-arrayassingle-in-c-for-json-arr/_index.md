@@ -223,4 +223,4 @@ namespace SmartMarkerDemo
 
 - [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/zh/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Create Configure Excel Workbook Aspose Cells Net](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Create Configure Excel Workbook Aspose Cells Net](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Create Configure Excel Workbook Aspose Cells Net](/cells/zh/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

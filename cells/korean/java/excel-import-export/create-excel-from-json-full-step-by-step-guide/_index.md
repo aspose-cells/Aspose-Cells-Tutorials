@@ -270,5 +270,5 @@ public class JsonToExcelDemo {
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하여, 여러분이 프로젝트에서 다양한 API 기능을 마스터하고 대체 구현 방식을 탐색할 수 있도록 도와줍니다.
 
 - [Aspose.Cells Java를 사용한 JSON 데이터를 Excel에 가져오기: 종합 가이드](/cells/ko/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Aspose.Cells Java를 사용한 JSON 데이터를 Excel에 가져오기 (독일어)](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Aspose.Cells Java를 사용한 JSON 데이터를 Excel에 가져오기 (프랑스어)](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Aspose.Cells Java를 사용한 JSON 데이터를 Excel에 가져오기 (독일어)](/cells/ko/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Aspose.Cells Java를 사용한 JSON 데이터를 Excel에 가져오기 (프랑스어)](/cells/ko/java/import-export/import-json-data-excel-aspose-cells-java/)

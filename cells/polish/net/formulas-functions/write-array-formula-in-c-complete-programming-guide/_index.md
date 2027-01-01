@@ -219,4 +219,4 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Opanuj formuły tablicowe Excel z Aspose.Cells Java: usprawnij obliczenia i formatowanie](/cells/pl/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Utwórz obiekty list w Excelu przy użyciu Aspose.Cells .NET: przewodnik krok po kroku](/cells/pl/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Importuj wielowymiarową tablicę Excel przy użyciu Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
+- [Importuj wielowymiarową tablicę Excel przy użyciu Aspose Cells Java](/cells/pl/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

@@ -213,5 +213,5 @@ Vous avez d’autres scénarios qui vous intriguent — comme ajouter des im
 ## Tutoriels associés
 
 - [Ajouter une image à un commentaire Excel avec Aspose.Cells pour Java : guide complet](/cells/fr/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Ajouter une image à un commentaire Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Ajouter une image à un commentaire Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Ajouter une image à un commentaire Excel Aspose Cells Java](/cells/fr/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Ajouter une image à un commentaire Excel Aspose Cells Java](/cells/fr/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

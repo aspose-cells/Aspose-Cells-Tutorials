@@ -243,4 +243,4 @@ namespace ExcelToPowerPointDemo
 
 - [Как установить область печати в Excel с помощью Aspose.Cells for .NET](/cells/ru/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Установка области печати в Excel и экспорт в PowerPoint – пошаговое руководство](/cells/ru/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Set Print Area Excel Aspose Cells Net](/cells/ru/net/headers-footers/set-print-area-excel-aspose-cells-net/)

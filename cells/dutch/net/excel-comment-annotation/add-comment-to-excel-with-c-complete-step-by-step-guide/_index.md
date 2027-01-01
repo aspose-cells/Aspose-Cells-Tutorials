@@ -303,4 +303,4 @@ We hebben behandeld hoe je **comment toevoegen aan Excel** met C# kunt doen, de 
 
 - [Add a Comment with Image in Excel](/cells/nl/net/excel-comment-annotation/add-comment-with-image-excel/)
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/nl/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Add Comment With Image Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
+- [Add Comment With Image Excel](/cells/nl/net/excel-comment-annotation/add-comment-with-image-excel/)

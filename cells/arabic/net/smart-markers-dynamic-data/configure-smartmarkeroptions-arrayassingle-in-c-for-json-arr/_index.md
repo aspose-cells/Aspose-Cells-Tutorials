@@ -225,4 +225,4 @@ namespace SmartMarkerDemo
 
 - [إنشاء مصنف Excel من JSON – دليل Aspose.Cells الكامل](/cells/ar/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [إنشاء وتكوين مصنف Excel Aspose Cells Net](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [إنشاء وتكوين مصنف Excel Aspose Cells Net](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [إنشاء وتكوين مصنف Excel Aspose Cells Net](/cells/ar/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

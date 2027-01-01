@@ -187,4 +187,4 @@ Készen állsz a következő kihívásra? Próbáld meg kombinálni a **set work
 
 - [Excel munkafüzetek betöltése kultúraspecifikus dátumokkal az Aspose.Cells for .NET használatával](/cells/hu/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
 - [Hogyan állíts be nyelvet Excel fájlokban az Aspose.Cells .NET többnyelvű támogatásához](/cells/hu/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Munkafüzet kultúraspecifikus dátumok betöltése Aspose Cells Net](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
+- [Munkafüzet kultúraspecifikus dátumok betöltése Aspose Cells Net](/cells/hu/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)

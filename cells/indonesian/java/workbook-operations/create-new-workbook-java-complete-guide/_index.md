@@ -273,4 +273,4 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai SVG menggunakan Aspose.Cells untuk Java](/cells/id/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Buat Simpan Workbook Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Buat Simpan Workbook Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Buat Simpan Workbook Excel Aspose Cells Java](/cells/id/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

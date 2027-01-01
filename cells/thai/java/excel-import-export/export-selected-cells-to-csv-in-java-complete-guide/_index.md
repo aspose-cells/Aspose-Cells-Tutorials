@@ -191,5 +191,5 @@ public class CsvExportExample {
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจคของคุณ
 
 - [ส่งออก Excel เป็น CSV พร้อมแถวว่างโดยใช้ Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [ส่งออก Excel Csv แถวว่าง Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [ส่งออก Excel Csv แถวว่าง Aspose Cells Net](/cells/th/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [วิธีส่งออกคุณสมบัติ Excel แบบกำหนดเองเป็น PDF โดยใช้ Aspose.Cells สำหรับ Java](/cells/th/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

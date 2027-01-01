@@ -186,4 +186,4 @@ Java で **export Excel as image** を行い、**add picture to worksheet** し�
 
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/ja/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/ja/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/ja/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

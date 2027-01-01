@@ -185,4 +185,4 @@ Ready for the next challenge? Try combining **set workbook culture** with number
 
 - [Load Excel Workbooks with Culture-Specific Dates using Aspose.Cells for .NET](/cells/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Load Workbook Culture Specific Dates Aspose Cells Net](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
+- [Load Workbook Culture Specific Dates Aspose Cells Net](/cells/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)

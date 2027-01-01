@@ -220,4 +220,4 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/vi/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/vi/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
+- [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/vi/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

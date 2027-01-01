@@ -210,5 +210,5 @@ Ahora sabe cómo **generar nombres de hoja dinámicos** en Excel usando Java, c�
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
 - [Master Dynamic Excel Sheets in Java with Aspose.Cells: A Comprehensive Guide](/cells/es/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/es/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/es/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)

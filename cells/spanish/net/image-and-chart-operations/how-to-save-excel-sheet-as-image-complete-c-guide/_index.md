@@ -286,4 +286,4 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Cómo crear un gráfico de Excel con línea de tendencia y exportarlo a imagen usando Aspose.Cells para Java](/cells/es/java/advanced-excel-charts/trendline-analysis/)
 - [Exportar libro de Excel como imagen usando Aspose.Cells para Java: Guía paso a paso](/cells/es/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Exportar libro de Excel como imagen usando Aspose Cells para Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Exportar libro de Excel como imagen usando Aspose Cells para Java](/cells/es/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

@@ -253,6 +253,6 @@ Japanese era date formatted: 4/1/2021
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Αποθήκευση βιβλίου εργασίας σε μορφή κειμένου Csv](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Αποθήκευση βιβλίου εργασίας σε μορφή κειμένου Csv](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Αποθήκευση βιβλίου εργασίας σε μορφή κειμένου Csv](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Αποθήκευση βιβλίου εργασίας σε μορφή κειμένου Csv](/cells/el/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Αποθήκευση βιβλίου εργασίας σε μορφή κειμένου Csv](/cells/el/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Αποθήκευση βιβλίου εργασίας σε μορφή κειμένου Csv](/cells/el/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)

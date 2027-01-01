@@ -292,5 +292,5 @@ Voici le code complet que vous pouvez copier‑coller dans un fichier HTML uniqu
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Obtenir l’adresse, le nombre de cellules et le décalage pour toute la plage Excel](/cells/fr/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Obtenir l’adresse, le nombre de cellules et le décalage pour toute la plage Excel](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Obtenir l’adresse, le nombre de cellules et le décalage pour toute la plage Excel](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Obtenir l’adresse, le nombre de cellules et le décalage pour toute la plage Excel](/cells/fr/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Obtenir l’adresse, le nombre de cellules et le décalage pour toute la plage Excel](/cells/fr/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

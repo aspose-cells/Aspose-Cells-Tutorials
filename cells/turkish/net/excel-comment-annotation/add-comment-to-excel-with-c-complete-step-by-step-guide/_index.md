@@ -303,4 +303,4 @@ C# kullanarak **add comment to Excel** yapmayı, Smart Marker'larla **write comm
 
 - [Excel'de Görüntülü Yorum Ekle](/cells/tr/net/excel-comment-annotation/add-comment-with-image-excel/)
 - [Aspose.Cells for Java ile Excel Yorumuna Görüntü Ekle: Tam Kılavuz](/cells/tr/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Görüntülü Yorum Ekleyin Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
+- [Görüntülü Yorum Ekleyin Excel](/cells/tr/net/excel-comment-annotation/add-comment-with-image-excel/)

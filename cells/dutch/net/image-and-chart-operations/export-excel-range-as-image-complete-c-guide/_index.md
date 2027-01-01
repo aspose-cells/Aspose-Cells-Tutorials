@@ -301,4 +301,4 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Export Excel-cellen naar afbeelding met Aspose.Cells .NET: Een stapsgewijze gids](/cells/nl/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Export Excel-werkmap als afbeelding met Aspose.Cells voor Java: Een stapsgewijze gids](/cells/nl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Export Excel-werkmap als afbeelding met Aspose Cells voor Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Export Excel-werkmap als afbeelding met Aspose Cells voor Java](/cells/nl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

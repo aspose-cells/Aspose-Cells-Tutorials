@@ -223,4 +223,4 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Chuyển đổi Excel sang PowerPoint với Aspose.Cells trong Java](/cells/vi/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/)
 - [Cách chuyển đổi Excel sang PowerPoint bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ](/cells/vi/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Chuyển đổi Excel sang PowerPoint Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Chuyển đổi Excel sang PowerPoint Aspose Cells Dotnet](/cells/vi/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

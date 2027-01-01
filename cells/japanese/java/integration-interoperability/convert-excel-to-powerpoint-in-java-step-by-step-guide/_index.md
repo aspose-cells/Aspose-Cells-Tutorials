@@ -223,4 +223,4 @@ import com.aspose.slides.*;
 
 - [Convert Excel to PowerPoint with Aspose.Cells in Java](/cells/ja/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

@@ -248,5 +248,5 @@ class Program
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [Export Excel to XPS with Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/th/java/workbook-operations/aspose-cells-java-export-excel-xps/)
-- [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-- [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [Export Excel Xps Aspose Cells Net](/cells/th/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [Export Excel Xps Aspose Cells Net](/cells/th/net/workbook-operations/export-excel-xps-aspose-cells-net/)

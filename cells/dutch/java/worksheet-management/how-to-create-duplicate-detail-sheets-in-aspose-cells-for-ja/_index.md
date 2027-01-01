@@ -203,5 +203,5 @@ Elk van deze uitbreidingen bouwt voort op dezelfde Smart Marker‑workflow die h
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om u te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in uw eigen projecten te verkennen.
 
 - [Maak & Toegang tot Excel-bladen, Voeg PDF-bladwijzers toe met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Maak Toegang tot Excel-bladen Voeg PDF-bladwijzers toe Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Maak Toegang tot Excel-bladen Voeg PDF-bladwijzers toe Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Maak Toegang tot Excel-bladen Voeg PDF-bladwijzers toe Aspose Cells Java](/cells/nl/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Maak Toegang tot Excel-bladen Voeg PDF-bladwijzers toe Aspose Cells Java](/cells/nl/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)

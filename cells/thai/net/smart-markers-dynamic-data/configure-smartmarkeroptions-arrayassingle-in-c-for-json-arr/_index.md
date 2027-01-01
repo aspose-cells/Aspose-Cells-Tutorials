@@ -209,4 +209,4 @@ namespace SmartMarkerDemo
 
 - [สร้าง Excel Workbook จาก JSON – คู่มือ Aspose.Cells ฉบับสมบูรณ์](/cells/th/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [สร้างและกำหนดค่า Excel Workbook Aspose Cells .NET](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [สร้างและกำหนดค่า Excel Workbook Aspose Cells .NET](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [สร้างและกำหนดค่า Excel Workbook Aspose Cells .NET](/cells/th/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

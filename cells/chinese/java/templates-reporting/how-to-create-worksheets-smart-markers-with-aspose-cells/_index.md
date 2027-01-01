@@ -250,4 +250,4 @@ public class DuplicateDetailSheetNames {
 
 - [精通 Aspose.Cells Java：在工作表中使用智能标记进行动态数据处理](/cells/zh/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [使用 Aspose.Cells for Java 的智能标记创建动态图表 | 步骤指南](/cells/zh/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Aspose Cells Java 智能标记工作表](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
+- [Aspose Cells Java 智能标记工作表](/cells/zh/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)

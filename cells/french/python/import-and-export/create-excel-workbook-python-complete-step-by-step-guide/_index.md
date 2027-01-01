@@ -244,4 +244,4 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Automatisation Excel : créer un classeur et ajouter une ListBox avec Aspose.Cells pour .NET](/cells/fr/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Comment créer et exporter Excel en HTML avec Aspose.Cells Java \| Guide des opérations de classeur](/cells/fr/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Automatisation Excel : créer un classeur ajouter ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Automatisation Excel : créer un classeur ajouter ListBox Aspose Cells](/cells/fr/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

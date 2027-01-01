@@ -219,4 +219,4 @@ range.Calculate();
 
 - [Aspose.Cells Java 로 Excel 배열 수식 마스터하기: 계산 및 서식 최적화](/cells/ko/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Aspose.Cells .NET 로 Excel 리스트 객체 만들기: 단계별 가이드](/cells/ko/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Aspose.Cells Java 로 다차원 배열 Excel 가져오기](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
+- [Aspose.Cells Java 로 다차원 배열 Excel 가져오기](/cells/ko/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

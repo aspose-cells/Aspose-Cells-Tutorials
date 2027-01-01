@@ -242,4 +242,4 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man einen Druckbereich in Excel mit Aspose.Cells für .NET festlegt](/cells/de/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Druckbereich in Excel festlegen und nach PowerPoint exportieren – Schritt‑für‑Schritt‑Anleitung](/cells/de/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Druckbereich festlegen Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Druckbereich festlegen Excel Aspose Cells Net](/cells/de/net/headers-footers/set-print-area-excel-aspose-cells-net/)

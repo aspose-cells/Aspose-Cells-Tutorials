@@ -254,4 +254,4 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man ein Excel‑Arbeitsblatt mit Aspose.Cells Java nach PNG exportiert](/cells/de/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Excel nach PNG mit Aspose.Cells für Java konvertieren: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-- [Excel nach PNG exportieren mit Aspose Cells Java](/cells/german/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Excel nach PNG exportieren mit Aspose Cells Java](/cells/de/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

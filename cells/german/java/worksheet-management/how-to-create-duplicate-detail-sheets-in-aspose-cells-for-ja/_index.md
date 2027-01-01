@@ -204,5 +204,5 @@ Jede dieser Erweiterungen baut auf dem hier gezeigten Smart‑Marker‑Workflow 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit schrittweisen Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Excel‑Blätter erstellen & darauf zugreifen, PDF‑Lesezeichen hinzufügen mit Aspose.Cells für Java](/cells/de/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Excel‑Blätter erstellen & darauf zugreifen, PDF‑Lesezeichen hinzufügen Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Excel‑Blätter erstellen & darauf zugreifen, PDF‑Lesezeichen hinzufügen Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Excel‑Blätter erstellen & darauf zugreifen, PDF‑Lesezeichen hinzufügen Aspose Cells Java](/cells/de/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Excel‑Blätter erstellen & darauf zugreifen, PDF‑Lesezeichen hinzufügen Aspose Cells Java](/cells/de/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)

@@ -206,4 +206,4 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Importa dati JSON in Excel usando Aspose.Cells Java: Guida completa](/cells/it/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Tutorial Aspose Cells GridJs – Esporta dati Excel in JSON con caricamento lazy](/cells/it/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
-- [Crea Excel a partire da JSON con Smart Marker di Aspose.Cells](/cells/spanish/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [Crea Excel a partire da JSON con Smart Marker di Aspose.Cells](/cells/it/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

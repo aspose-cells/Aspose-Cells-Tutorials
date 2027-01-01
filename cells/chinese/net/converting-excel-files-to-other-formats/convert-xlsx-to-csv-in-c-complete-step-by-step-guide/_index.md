@@ -203,5 +203,5 @@ largeWb.Save(@"C:\Big\huge.csv", SaveFormat.Csv);
 ## 接下来你可以学习什么？
 
 - [加载 保存 Excel CSV Aspose Cells .NET（印地语）](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [加载 保存 Excel CSV Aspose Cells .NET（西班牙语）](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [加载 保存 Excel CSV Aspose Cells .NET（德语）](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [加载 保存 Excel CSV Aspose Cells .NET（西班牙语）](/cells/zh/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [加载 保存 Excel CSV Aspose Cells .NET（德语）](/cells/zh/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

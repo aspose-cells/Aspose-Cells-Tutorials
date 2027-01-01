@@ -197,4 +197,4 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Načíst a uložit Excel CSV Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Načíst a uložit Excel CSV Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Načíst a uložit Excel CSV Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Načíst a uložit Excel CSV Aspose Cells .NET](/cells/cs/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

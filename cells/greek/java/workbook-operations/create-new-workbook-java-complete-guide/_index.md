@@ -274,4 +274,4 @@ Workbook saved successfully to C:/temp/ReportWithProps.xlsb
 
 - [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Excel Workbook ως SVG χρησιμοποιώντας το Aspose.Cells για Java](/cells/el/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Δημιουργία και Αποθήκευση Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Δημιουργία και Αποθήκευση Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Δημιουργία και Αποθήκευση Excel Workbook Aspose Cells Java](/cells/el/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

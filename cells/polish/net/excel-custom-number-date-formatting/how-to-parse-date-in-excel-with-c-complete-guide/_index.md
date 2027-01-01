@@ -255,4 +255,4 @@ Masz dziwny format daty, którego nie możesz rozgryźć? Dodaj komentarz, a wsp
 
 - [Excel Custom Number and Date Formatting](/cells/pl/net/excel-custom-number-date-formatting/)
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/pl/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Excel Custom Number Date Formatting](/cells/german/net/excel-custom-number-date-formatting/)
+- [Excel Custom Number Date Formatting](/cells/pl/net/excel-custom-number-date-formatting/)

@@ -242,4 +242,4 @@ class Program
 
 - [Διαχείριση Στοιχείων με Ενσωματωμένα Αντικείμενα με Smart Markers Aspose.Cells](/cells/el/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Γέμισμα Excel με Ενσωματωμένα Δεδομένα Χρησιμοποιώντας Aspose.Cells για Java: Ένας Πλήρης Οδηγός](/cells/el/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Γέμισμα Excel Ενσωματωμένων Δεδομένων Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Γέμισμα Excel Ενσωματωμένων Δεδομένων Aspose Cells Java](/cells/el/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

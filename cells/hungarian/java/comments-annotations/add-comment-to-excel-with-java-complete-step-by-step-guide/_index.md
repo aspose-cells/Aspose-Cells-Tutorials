@@ -243,5 +243,5 @@ Kísérletezz nyugodtan, és ha elakadsz, hagyj egy megjegyzést alul. Boldog k�
 ## Mit érdemes legközelebb megtanulni?
 
 - [Kép hozzáadása Excel megjegyzéshez Aspose.Cells for Java‑val: Teljes útmutató](/cells/hu/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/hu/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/hu/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

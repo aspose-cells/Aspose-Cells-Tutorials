@@ -187,5 +187,5 @@ Vyzkoušejte to, upravte oblast a nechte generování CSV stát se bezbolestnou 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Export Excel do CSV s prázdnými řádky pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Export Excel Csv prázdné řádky Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Export Excel Csv prázdné řádky Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Export Excel Csv prázdné řádky Aspose Cells Net](/cells/cs/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Export Excel Csv prázdné řádky Aspose Cells Net](/cells/cs/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

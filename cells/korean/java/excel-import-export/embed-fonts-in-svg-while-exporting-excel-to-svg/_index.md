@@ -217,5 +217,5 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 다음 튜토리얼에서는 이 가이드에서 다룬 기술을 확장하는 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Aspose.Cells for .NET를 사용하여 Excel에서 인쇄 영역 설정 방법](/cells/ko/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET를 사용한 Excel 인쇄 영역 설정 (독일어)](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET를 사용한 Excel 인쇄 영역 설정 (프랑스어)](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET를 사용한 Excel 인쇄 영역 설정 (독일어)](/cells/ko/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET를 사용한 Excel 인쇄 영역 설정 (프랑스어)](/cells/ko/net/headers-footers/set-print-area-excel-aspose-cells-net/)

@@ -288,4 +288,4 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe maak je een Excel‑grafiek met trendlijn en exporteer je deze naar afbeelding met Aspose.Cells voor Java](/cells/nl/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel-werkmap als afbeelding met Aspose.Cells voor Java: Een stap‑voor‑stap‑gids](/cells/nl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Export Excel-werkmap als afbeelding met Aspose Cells voor Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Export Excel-werkmap als afbeelding met Aspose Cells voor Java](/cells/nl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

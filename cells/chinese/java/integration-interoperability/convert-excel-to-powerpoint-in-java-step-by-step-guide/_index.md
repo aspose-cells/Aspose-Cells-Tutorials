@@ -223,4 +223,4 @@ import com.aspose.slides.*;
 
 - [使用 Aspose.Cells 在 Java 中将 Excel 转换为 PowerPoint](/cells/zh/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/)
 - [使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint 的完整指南](/cells/zh/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [将 Excel 转换为 PowerPoint（Aspose Cells .NET）](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [将 Excel 转换为 PowerPoint（Aspose Cells .NET）](/cells/zh/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

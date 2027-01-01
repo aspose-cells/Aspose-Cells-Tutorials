@@ -236,6 +236,6 @@ Har du ett knep du provade och som fungerade (eller inte)? Dela det i kommentare
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Skapa och spara Excel-fil Aspose Cells .NET](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Skapa och spara Excel-fil Aspose Cells .NET](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Skapa och spara Excel-fil Aspose Cells .NET](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Skapa och spara Excel-fil Aspose Cells .NET](/cells/sv/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Skapa och spara Excel-fil Aspose Cells .NET](/cells/sv/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Skapa och spara Excel-fil Aspose Cells .NET](/cells/sv/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

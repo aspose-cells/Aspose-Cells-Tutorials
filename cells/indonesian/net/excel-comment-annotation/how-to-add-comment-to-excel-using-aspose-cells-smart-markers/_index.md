@@ -216,4 +216,4 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/id/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/id/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/id/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

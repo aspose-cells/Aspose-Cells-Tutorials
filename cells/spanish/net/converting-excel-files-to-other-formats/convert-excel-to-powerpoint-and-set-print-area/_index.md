@@ -242,4 +242,4 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/es/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/es/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Set Print Area Excel Aspose Cells Net](/cells/es/net/headers-footers/set-print-area-excel-aspose-cells-net/)

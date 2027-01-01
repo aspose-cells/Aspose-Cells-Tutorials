@@ -168,5 +168,5 @@ Pokud narazíte na neočekávané znaky, zkontrolujte zvolený oddělovač. Něk
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Uložit Excel jako textový soubor s vlastním oddělovačem pomocí Aspose.Cells](/cells/cs/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Uložit Excel Text Vlastní Oddělovač Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Uložit Excel Text Vlastní Oddělovač Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Uložit Excel Text Vlastní Oddělovač Aspose Cells Net](/cells/cs/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Uložit Excel Text Vlastní Oddělovač Aspose Cells Net](/cells/cs/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)

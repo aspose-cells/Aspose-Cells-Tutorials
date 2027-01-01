@@ -214,5 +214,5 @@ public class AddCommentExample {
 以下教程涵盖与本指南技术密切相关的主题，帮助你进一步深化掌握。每个资源都提供完整的可运行代码示例和逐步说明，助你掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [使用 Aspose.Cells for Java 向 Excel 批注添加图片：完整指南](/cells/zh/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [使用 Aspose Cells Java 向 Excel 批注添加图片](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [使用 Aspose Cells Java 向 Excel 批注添加图片](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [使用 Aspose Cells Java 向 Excel 批注添加图片](/cells/zh/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [使用 Aspose Cells Java 向 Excel 批注添加图片](/cells/zh/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

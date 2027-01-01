@@ -226,5 +226,5 @@ Máte otázky nebo narazíte na okrajové případy? Zanechte komentář níže 
 ## Co byste se měli naučit dál?
 
 - [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/cs/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Vykreslit obrázek listu Excelu – Aspose Cells .NET](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-- [Vykreslit obrázek listu Excelu – Aspose Cells .NET](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
+- [Vykreslit obrázek listu Excelu – Aspose Cells .NET](/cells/cs/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
+- [Vykreslit obrázek listu Excelu – Aspose Cells .NET](/cells/cs/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)

@@ -240,4 +240,4 @@ namespace ExcelToPowerPointDemo
 
 - [Πώς να ορίσετε περιοχή εκτύπωσης στο Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Ορισμός περιοχής εκτύπωσης στο Excel και εξαγωγή σε PowerPoint – Οδηγός βήμα‑βήμα](/cells/el/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Ορισμός περιοχής εκτύπωσης Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Ορισμός περιοχής εκτύπωσης Excel Aspose Cells Net](/cells/el/net/headers-footers/set-print-area-excel-aspose-cells-net/)

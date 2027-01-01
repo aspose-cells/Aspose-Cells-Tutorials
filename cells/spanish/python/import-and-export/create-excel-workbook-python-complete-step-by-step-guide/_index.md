@@ -241,4 +241,4 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Automatización de Excel: Crear un Libro y Añadir un ListBox usando Aspose.Cells para .NET](/cells/es/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java \| Guía de Operaciones de Libros](/cells/es/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Automatización de Excel: Crear Libro Añadir Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Automatización de Excel: Crear Libro Añadir Listbox Aspose Cells](/cells/es/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

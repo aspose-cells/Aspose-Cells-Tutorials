@@ -225,4 +225,4 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/vi/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Create Configure Excel Workbook Aspose Cells Net](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Create Configure Excel Workbook Aspose Cells Net](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Create Configure Excel Workbook Aspose Cells Net](/cells/vi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

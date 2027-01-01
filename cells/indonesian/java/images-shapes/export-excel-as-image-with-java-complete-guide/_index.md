@@ -188,4 +188,4 @@ Tutorial berikut mencakup topik yang terkait erat yang dibangun di atas teknik y
 
 - [Cara Mengekspor Worksheet Excel ke PNG Menggunakan Aspose.Cells Java](/cells/id/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Ekspor Workbook Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/id/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Ekspor Workbook Excel Sebagai Gambar Menggunakan Aspose Cells Untuk Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Ekspor Workbook Excel Sebagai Gambar Menggunakan Aspose Cells Untuk Java](/cells/id/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

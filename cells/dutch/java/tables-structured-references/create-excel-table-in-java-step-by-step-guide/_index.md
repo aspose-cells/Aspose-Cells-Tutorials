@@ -213,4 +213,4 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe een Excel-werkmap maken en opslaan als SVG met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel-werkmap maken en opslaan Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Excel-werkmap maken en opslaan Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Excel-werkmap maken en opslaan Aspose Cells Java](/cells/nl/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

@@ -255,4 +255,4 @@ Heb je een eigenzinnig datumformaat dat je niet kunt kraken? Laat een reactie ac
 
 - [Excel aangepaste getal- en datumopmaak](/cells/nl/net/excel-custom-number-date-formatting/)
 - [Meesterschap in gegevenspresentatie in Excel: getal- en aangepaste datumopmaak met Aspose.Cells voor Java](/cells/nl/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Excel aangepaste getal datumopmaak](/cells/german/net/excel-custom-number-date-formatting/)
+- [Excel aangepaste getal datumopmaak](/cells/nl/net/excel-custom-number-date-formatting/)

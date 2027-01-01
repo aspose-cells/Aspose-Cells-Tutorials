@@ -292,5 +292,5 @@ Níže je celý kód, který můžete zkopírovat do jediného HTML souboru. Ote
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Získat adresu, počet buněk a offset pro celý Excel rozsah](/cells/cs/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Získat adresu, počet buněk a offset pro celý Excel rozsah](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Získat adresu, počet buněk a offset pro celý Excel rozsah](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Získat adresu, počet buněk a offset pro celý Excel rozsah](/cells/cs/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Získat adresu, počet buněk a offset pro celý Excel rozsah](/cells/cs/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

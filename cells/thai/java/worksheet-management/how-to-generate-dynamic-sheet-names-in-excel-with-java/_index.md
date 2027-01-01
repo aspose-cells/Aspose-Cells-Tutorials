@@ -210,5 +210,5 @@ public class DynamicSheetNamesExample {
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจคของคุณ
 
 - [ทำความเข้าใจแผ่นงาน Excel แบบไดนามิกใน Java ด้วย Aspose.Cells: คู่มือครบวงจร](/cells/th/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [แผ่นงาน Excel แบบไดนามิก Aspose Cells Java Guide](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [แผ่นงาน Excel แบบไดนามิก Aspose Cells Java Guide](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [แผ่นงาน Excel แบบไดนามิก Aspose Cells Java Guide](/cells/th/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [แผ่นงาน Excel แบบไดนามิก Aspose Cells Java Guide](/cells/th/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)

@@ -216,4 +216,4 @@ Comment in A1: Reviewed on 9/27/2026
 
 - [Excel에 주석 추가 – 스마트 마커로 Excel 템플릿 채우기](/cells/ko/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Aspose.Cells for Java를 사용한 Excel 주석에 이미지 추가: 완전 가이드](/cells/ko/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Aspose.Cells for Java로 Excel 스마트 마커 자동화](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Aspose.Cells for Java로 Excel 스마트 마커 자동화](/cells/ko/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

@@ -241,4 +241,4 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 
 - [Hantera nästlade objekt med Smart Markers Aspose.Cells](/cells/sv/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Fyll i Excel med nästlad data med Aspose.Cells för Java&#58; En omfattande guide](/cells/sv/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Fyll i Excel med nästlad data Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Fyll i Excel med nästlad data Aspose Cells Java](/cells/sv/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

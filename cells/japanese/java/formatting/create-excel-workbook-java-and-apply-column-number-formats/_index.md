@@ -261,4 +261,4 @@ public class CreateExcelWorkbookJava {
 
 - [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成および保存する方法](/cells/ja/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells for Java で Excel ワークブックを作成・保存する（ヒンディー語）](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells for Java で Excel ワークブックを作成・保存する（ドイツ語）](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells for Java で Excel ワークブックを作成・保存する（ドイツ語）](/cells/ja/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

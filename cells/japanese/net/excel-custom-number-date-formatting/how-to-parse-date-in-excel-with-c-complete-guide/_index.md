@@ -252,4 +252,4 @@ C# で Excel の日付文字列を **カスタム数値書式 Excel** を適用�
 
 - [Excel カスタム数値と日付の書式設定](/cells/ja/net/excel-custom-number-date-formatting/)
 - [Excel におけるデータプレゼンテーションのマスタリング: Aspose.Cells for Java を使用した数値とカスタム日付書式設定](/cells/ja/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Excel カスタム数値日付書式設定](/cells/german/net/excel-custom-number-date-formatting/)
+- [Excel カスタム数値日付書式設定](/cells/ja/net/excel-custom-number-date-formatting/)

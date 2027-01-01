@@ -242,4 +242,4 @@ Har du ett knasigt datumformat du inte kan knäcka? Lämna en kommentar så fels
 
 - [Excel Custom Number and Date Formatting](/cells/sv/net/excel-custom-number-date-formatting/)
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/sv/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Excel Custom Number Date Formatting](/cells/german/net/excel-custom-number-date-formatting/)
+- [Excel Custom Number Date Formatting](/cells/sv/net/excel-custom-number-date-formatting/)

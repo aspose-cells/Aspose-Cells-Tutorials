@@ -247,6 +247,6 @@ Japanese era date formatted: 4/1/2021
 
 以下教程涵盖了与本指南技术密切相关的主题，每篇资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [保存工作簿为文本 CSV 格式](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [保存工作簿为文本 CSV 格式](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [保存工作簿为文本 CSV 格式](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [保存工作簿为文本 CSV 格式](/cells/zh/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [保存工作簿为文本 CSV 格式](/cells/zh/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [保存工作簿为文本 CSV 格式](/cells/zh/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)

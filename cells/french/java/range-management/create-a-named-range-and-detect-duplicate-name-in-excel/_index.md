@@ -214,5 +214,5 @@ Bon codage !
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Créer une plage nommée stylisée Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Créer une plage nommée stylisée Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Créer une plage nommée stylisée Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Créer une plage nommée stylisée Excel Aspose Cells Java](/cells/fr/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Créer une plage nommée stylisée Excel Aspose Cells Java](/cells/fr/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)

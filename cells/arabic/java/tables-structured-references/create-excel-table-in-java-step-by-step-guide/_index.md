@@ -212,4 +212,4 @@ public class CreateExcelTable {
 
 - [كيفية إنشاء وحفظ مصنف Excel كملف SVG باستخدام Aspose.Cells للغة Java](/cells/ar/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Create Save Excel Workbook Aspose Cells Java](/cells/ar/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

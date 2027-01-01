@@ -254,4 +254,4 @@ rangeRenderer.ToImage(0, @"C:\Data\range.png");
 
 - [如何使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/zh/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 将 Excel 转换为 PNG：分步指南](/cells/zh/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-- [使用 Aspose.Cells Java 导出 Excel 为 PNG](/cells/german/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [使用 Aspose.Cells Java 导出 Excel 为 PNG](/cells/zh/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

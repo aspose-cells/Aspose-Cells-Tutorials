@@ -228,4 +228,4 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Excel Automation: Tạo Workbook và Thêm ListBox Sử dụng Aspose.Cells cho .NET](/cells/vi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Tạo Excel Workbook và Thêm Nhãn với Aspose.Cells cho Java](/cells/vi/java/advanced-excel-charts/data-labeling/)
-- [Excel Automation Tạo Workbook Thêm Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Automation Tạo Workbook Thêm Listbox Aspose Cells](/cells/vi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

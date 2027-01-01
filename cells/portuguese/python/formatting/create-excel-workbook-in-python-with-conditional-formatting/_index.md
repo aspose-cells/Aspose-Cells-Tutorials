@@ -229,4 +229,4 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 
 - [Automação Excel: Criar uma Pasta de Trabalho e Adicionar um ListBox Usando Aspose.Cells para .NET](/cells/pt/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Criar Pasta de Trabalho Excel e Adicionar Rótulos com Aspose.Cells para Java](/cells/pt/java/advanced-excel-charts/data-labeling/)
-- [Automação Excel Criar Pasta de Trabalho Adicionar ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Automação Excel Criar Pasta de Trabalho Adicionar ListBox Aspose Cells](/cells/pt/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

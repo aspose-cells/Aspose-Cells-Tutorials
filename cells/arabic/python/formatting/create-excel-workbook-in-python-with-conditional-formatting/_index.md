@@ -227,4 +227,4 @@ print(f"Workbook saved to {output_path}")
 
 - [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/ar/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [إنشاء مصنف Excel وإضافة تسميات باستخدام Aspose.Cells للـ Java](/cells/ar/java/advanced-excel-charts/data-labeling/)
-- [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose Cells](/cells/ar/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

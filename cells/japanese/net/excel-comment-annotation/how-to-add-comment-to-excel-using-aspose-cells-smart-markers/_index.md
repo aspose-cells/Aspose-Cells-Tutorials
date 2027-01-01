@@ -215,4 +215,4 @@ Comment in A1: Reviewed on 9/27/2026
 
 - [Excel にコメントを追加 – スマートマーカーで Excel テンプレートにデータを入力する方法](/cells/ja/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Aspose.Cells for Java を使用した Excel コメントへの画像追加 – 完全ガイド](/cells/ja/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Aspose.Cells for Java で Excel のスマートマーカーを自動化する方法](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Aspose.Cells for Java で Excel のスマートマーカーを自動化する方法](/cells/ja/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

@@ -193,4 +193,4 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 
 - [Aspose.Cells for Java ile JSON'u Excel'e Verimli Bir Şekilde Aktarma: Kapsamlı Bir Rehber](/cells/tr/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Aspose.Cells Java ile JSON Verisini Excel'e Aktarma: Kapsamlı Bir Rehber](/cells/tr/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Json'ı Excel'e Aktarma Aspose Cells Java](/cells/spanish/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Json'ı Excel'e Aktarma Aspose Cells Java](/cells/tr/java/import-export/import-json-to-excel-aspose-cells-java/)

@@ -302,4 +302,4 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 
 - [Tải CSV & Xuất sang JSON bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện](/cells/vi/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Xuất Excel Csv Hàng Trống Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Xuất Excel Csv Hàng Trống Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Xuất Excel Csv Hàng Trống Aspose Cells Net](/cells/vi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

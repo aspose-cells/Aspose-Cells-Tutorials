@@ -243,5 +243,5 @@ Van kérdésed, vagy szeretnéd megosztani a saját felgyorsítási történetei
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Excel Formulas and Calculation Options](/cells/hu/net/excel-formulas-and-calculation-options/)
-- [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
+- [Excel Formulas And Calculation Options](/cells/hu/net/excel-formulas-and-calculation-options/)
 - [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/hu/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)

@@ -223,4 +223,4 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 
 - [Come caricare e salvare Excel come Markdown usando Aspose.Cells per Java](/cells/it/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
 - [Convertire Excel in Markdown con Aspose.Cells .NET: Guida completa](/cells/it/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Aspose Cells Java Excel in Markdown](/cells/german/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [Aspose Cells Java Excel in Markdown](/cells/it/java/workbook-operations/aspose-cells-java-excel-to-markdown/)

@@ -258,6 +258,6 @@ target.Save("target.xlsx");
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하여 추가 API 기능을 마스터하고, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Excel Aspose Cells .NET 복사 범위 데이터](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells .NET 복사 범위 데이터](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells .NET 복사 범위 데이터](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells .NET 복사 범위 데이터](/cells/ko/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells .NET 복사 범위 데이터](/cells/ko/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells .NET 복사 범위 데이터](/cells/ko/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

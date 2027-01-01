@@ -225,4 +225,4 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Excel-Arbeitsmappe aus JSON erstellen – Vollständiger Aspose.Cells Leitfaden](/cells/de/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Excel-Arbeitsmappe mit Aspose Cells .NET konfigurieren](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Excel-Arbeitsmappe mit Aspose Cells .NET konfigurieren](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Excel-Arbeitsmappe mit Aspose Cells .NET konfigurieren](/cells/de/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

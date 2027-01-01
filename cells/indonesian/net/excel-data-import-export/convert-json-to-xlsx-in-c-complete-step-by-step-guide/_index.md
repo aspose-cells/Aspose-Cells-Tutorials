@@ -218,4 +218,4 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Cara Membuat Workbook dan Menyisipkan JSON ke Excel](/cells/id/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
 - [Impor Data JSON ke Excel Menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/id/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Impor Data Json ke Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Impor Data Json ke Excel Aspose Cells Java](/cells/id/java/import-export/import-json-data-excel-aspose-cells-java/)

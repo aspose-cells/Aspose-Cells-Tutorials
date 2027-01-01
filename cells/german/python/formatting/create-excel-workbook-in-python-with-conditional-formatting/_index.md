@@ -229,4 +229,4 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Excel Automation&#58; Arbeitsmappe erstellen und ListBox mit Aspose.Cells für .NET hinzufügen](/cells/de/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel‑Arbeitsmappe erstellen und Beschriftungen mit Aspose.Cells für Java hinzufügen](/cells/de/java/advanced-excel-charts/data-labeling/)
-- [Excel Automation Arbeitsmappe erstellen und ListBox Aspose Cells hinzufügen](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Automation Arbeitsmappe erstellen und ListBox Aspose Cells hinzufügen](/cells/de/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

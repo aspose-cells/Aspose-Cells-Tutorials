@@ -270,4 +270,4 @@ Workbook saved successfully to C:/temp/ReportWithProps.xlsb
 
 - [كيفية إنشاء وحفظ دفتر عمل Excel كملف SVG باستخدام Aspose.Cells for Java](/cells/ar/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [إنشاء وحفظ دفتر عمل Excel باستخدام Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [إنشاء وحفظ دفتر عمل Excel باستخدام Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [إنشاء وحفظ دفتر عمل Excel باستخدام Aspose Cells Java](/cells/ar/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

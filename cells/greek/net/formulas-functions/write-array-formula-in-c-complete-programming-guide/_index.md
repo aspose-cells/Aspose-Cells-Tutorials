@@ -221,4 +221,4 @@ range.Calculate();
 
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/el/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/el/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
+- [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/el/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

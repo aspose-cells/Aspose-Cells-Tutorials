@@ -278,5 +278,5 @@ class ExcelExportDemo
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Как конвертировать диаграммы Excel в SVG с помощью Aspose.Cells for .NET (Пошаговое руководство)](/cells/ru/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Конвертировать диаграмму Excel в SVG Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Конвертировать диаграмму Excel в SVG Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Конвертировать диаграмму Excel в SVG Aspose Cells Net](/cells/ru/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Конвертировать диаграмму Excel в SVG Aspose Cells Net](/cells/ru/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)

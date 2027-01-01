@@ -286,4 +286,4 @@ class Program
 
 - [Aspose.Cells for .NET を使用した CSV のロードと JSON へのエクスポート：包括的ガイド](/cells/ja/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Aspose Cells Net で Excel CSV の空白行をエクスポート](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Aspose Cells Net で Excel CSV の空白行をエクスポート](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Aspose Cells Net で Excel CSV の空白行をエクスポート](/cells/ja/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

@@ -261,6 +261,6 @@ N'hésitez pas à expérimenter avec différentes coordonnées source/destinatio
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Copier des données de plage Excel Aspose Cells .NET](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Copier des données de plage Excel Aspose Cells .NET](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Copier des données de plage Excel Aspose Cells .NET](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Copier des données de plage Excel Aspose Cells .NET](/cells/fr/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Copier des données de plage Excel Aspose Cells .NET](/cells/fr/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Copier des données de plage Excel Aspose Cells .NET](/cells/fr/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

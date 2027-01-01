@@ -198,4 +198,4 @@ else
 
 - [โหลดและบันทึก Excel CSV ด้วย Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [โหลดและบันทึก Excel CSV ด้วย Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [โหลดและบันทึก Excel CSV ด้วย Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [โหลดและบันทึก Excel CSV ด้วย Aspose Cells .NET](/cells/th/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

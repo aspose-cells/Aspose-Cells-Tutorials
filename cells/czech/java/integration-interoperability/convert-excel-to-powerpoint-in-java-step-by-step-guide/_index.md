@@ -222,4 +222,4 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Převod Excelu do PowerPointu pomocí Aspose.Cells v Javě](/cells/cs/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/)
 - [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Převod Excelu do PowerPointu Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Převod Excelu do PowerPointu Aspose Cells Dotnet](/cells/cs/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

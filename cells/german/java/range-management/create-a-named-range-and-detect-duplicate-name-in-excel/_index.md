@@ -214,5 +214,5 @@ Viel Spaß beim Coden!
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Erstellen eines stilisierten benannten Bereichs in Excel mit Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Erstellen eines stilisierten benannten Bereichs in Excel mit Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Erstellen eines stilisierten benannten Bereichs in Excel mit Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Erstellen eines stilisierten benannten Bereichs in Excel mit Aspose Cells Java](/cells/de/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Erstellen eines stilisierten benannten Bereichs in Excel mit Aspose Cells Java](/cells/de/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)

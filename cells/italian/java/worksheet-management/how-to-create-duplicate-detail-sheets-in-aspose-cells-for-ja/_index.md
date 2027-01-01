@@ -204,5 +204,5 @@ Ognuna di queste estensioni si basa sullo stesso flusso di lavoro Smart Marker m
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Crea e accedi ai fogli Excel, aggiungi segnalibri PDF usando Aspose.Cells per Java](/cells/it/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Crea e accedi ai fogli Excel, aggiungi segnalibri PDF Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Crea e accedi ai fogli Excel, aggiungi segnalibri PDF Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Crea e accedi ai fogli Excel, aggiungi segnalibri PDF Aspose Cells Java](/cells/it/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Crea e accedi ai fogli Excel, aggiungi segnalibri PDF Aspose Cells Java](/cells/it/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)

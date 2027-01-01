@@ -240,4 +240,4 @@ class Program
 
 - [Smart Markers를 사용한 중첩 객체 처리 Aspose.Cells](/cells/ko/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Aspose.Cells for Java를 사용하여 중첩 데이터로 Excel 채우기: 종합 가이드](/cells/ko/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Excel 중첩 데이터 채우기 Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Excel 중첩 데이터 채우기 Aspose Cells Java](/cells/ko/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

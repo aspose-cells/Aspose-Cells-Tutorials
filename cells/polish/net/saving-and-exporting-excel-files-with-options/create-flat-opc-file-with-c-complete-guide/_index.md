@@ -237,6 +237,6 @@ Masz własny pomysł, który wypróbowałeś i zadziałał (lub nie)? Podziel si
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Utwórz i zapisz plik Excel Aspose Cells .NET](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Utwórz i zapisz plik Excel Aspose Cells .NET](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Utwórz i zapisz plik Excel Aspose Cells .NET](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Utwórz i zapisz plik Excel Aspose Cells .NET](/cells/pl/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Utwórz i zapisz plik Excel Aspose Cells .NET](/cells/pl/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Utwórz i zapisz plik Excel Aspose Cells .NET](/cells/pl/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

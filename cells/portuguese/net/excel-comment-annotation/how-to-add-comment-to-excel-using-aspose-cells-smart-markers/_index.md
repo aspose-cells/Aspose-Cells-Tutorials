@@ -218,4 +218,4 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 
 - [Adicionar Comentário ao Excel – Como Preencher um Modelo do Excel com Smart Markers](/cells/pt/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Adicionar Imagem ao Comentário do Excel com Aspose.Cells para Java: Um Guia Completo](/cells/pt/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/pt/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

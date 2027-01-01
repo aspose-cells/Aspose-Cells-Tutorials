@@ -252,4 +252,4 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Mistrzostwo Aspose.Cells Java: Wykorzystaj Smart Markery do dynamicznych danych w arkuszach](/cells/pl/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Tworzenie dynamicznych wykresów ze Smart Markerami w Aspose.Cells dla Java | Przewodnik krok po kroku](/cells/pl/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Aspose Cells Java Smart Markery w arkuszach](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
+- [Aspose Cells Java Smart Markery w arkuszach](/cells/pl/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)

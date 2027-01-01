@@ -150,5 +150,5 @@ Máte otázky nebo chcete sdílet vlastní varianty? Zanechte komentář níže 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [How to Use Excel IF Function](/cells/cs/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How To Use Excel If Function](/cells/cs/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How To Use Excel If Function](/cells/cs/java/basic-excel-functions/how-to-use-excel-if-function/)

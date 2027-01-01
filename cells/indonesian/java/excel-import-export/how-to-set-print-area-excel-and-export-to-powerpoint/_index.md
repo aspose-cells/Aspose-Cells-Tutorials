@@ -162,5 +162,5 @@ Dengan menguasai **set print area excel**, **export excel to pptx**, **convert w
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Mengatur Area Cetak di Excel Menggunakan Aspose.Cells untuk .NET](/cells/id/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Atur Area Cetak Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Atur Area Cetak Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Atur Area Cetak Excel Aspose Cells Net](/cells/id/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Atur Area Cetak Excel Aspose Cells Net](/cells/id/net/headers-footers/set-print-area-excel-aspose-cells-net/)

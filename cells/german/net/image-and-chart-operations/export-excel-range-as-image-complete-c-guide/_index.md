@@ -300,4 +300,4 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Excel‑Zellen mit Aspose.Cells .NET&#58; Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Excel‑Arbeitsmappe mit Aspose.Cells für Java als Bild exportieren&#58; Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Excel‑Arbeitsmappe als Bild exportieren mit Aspose Cells für Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Excel‑Arbeitsmappe als Bild exportieren mit Aspose Cells für Java](/cells/de/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

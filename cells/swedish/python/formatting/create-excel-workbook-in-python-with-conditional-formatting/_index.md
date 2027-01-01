@@ -228,4 +228,4 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 
 - [Excel Automation&#58; Skapa en arbetsbok och lägg till en ListBox med Aspose.Cells för .NET](/cells/sv/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Skapa Excel-arbetsbok och lägg till etiketter med Aspose.Cells för Java](/cells/sv/java/advanced-excel-charts/data-labeling/)
-- [Excel Automation Skapa arbetsbok Lägg till Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Automation Skapa arbetsbok Lägg till Listbox Aspose Cells](/cells/sv/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

@@ -187,5 +187,5 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Importowanie danych JSON do Excela przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/pl/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Importowanie danych Json do Excela Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Importowanie danych Json do Excela Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Importowanie danych Json do Excela Aspose Cells Java](/cells/pl/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Importowanie danych Json do Excela Aspose Cells Java](/cells/pl/java/import-export/import-json-data-excel-aspose-cells-java/)

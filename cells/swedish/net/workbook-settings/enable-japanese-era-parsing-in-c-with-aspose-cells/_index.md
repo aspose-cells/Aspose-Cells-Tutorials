@@ -187,4 +187,4 @@ Redo för nästa utmaning? Prova att kombinera **set workbook culture** med talf
 
 - [Ladda Excel‑arbetsböcker med kultur‑specifika datum med Aspose.Cells för .NET](/cells/sv/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
 - [Hur man ställer in språk i Excel‑filer med Aspose.Cells .NET för flerspråkigt stöd](/cells/sv/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Ladda arbetsbok med kultur‑specifika datum Aspose Cells Net](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
+- [Ladda arbetsbok med kultur‑specifika datum Aspose Cells Net](/cells/sv/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)

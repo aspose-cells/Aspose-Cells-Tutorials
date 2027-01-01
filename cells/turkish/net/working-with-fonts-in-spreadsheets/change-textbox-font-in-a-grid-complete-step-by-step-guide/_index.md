@@ -289,5 +289,5 @@ Başka bir stil sorununuz mu var? Yorum bırakın, birlikte çözelim. Kodlaman�
 Bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/tr/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-- [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-- [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Change Font Color Aspose Cells Java Tutorial](/cells/tr/java/formatting/change-font-color-aspose-cells-java-tutorial/)
+- [Change Font Color Aspose Cells Java Tutorial](/cells/tr/java/formatting/change-font-color-aspose-cells-java-tutorial/)

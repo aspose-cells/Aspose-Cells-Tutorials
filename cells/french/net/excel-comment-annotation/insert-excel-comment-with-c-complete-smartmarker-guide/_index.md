@@ -256,5 +256,5 @@ Si vous rencontrez un problème ou souhaitez explorer des scénarios plus avanc�
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Ajouter une image à un commentaire Excel avec Aspose.Cells pour Java : Guide complet](/cells/fr/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Ajouter une image à un commentaire Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Ajouter une image à un commentaire Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Ajouter une image à un commentaire Excel Aspose Cells Java](/cells/fr/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Ajouter une image à un commentaire Excel Aspose Cells Java](/cells/fr/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

@@ -242,4 +242,4 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Obsługa zagnieżdżonych obiektów przy użyciu Smart Markers Aspose.Cells](/cells/pl/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Wypełnianie Excela danymi zagnieżdżonymi przy użyciu Aspose.Cells dla Javy: kompleksowy przewodnik](/cells/pl/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Wypełnianie Excela danymi zagnieżdżonymi Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Wypełnianie Excela danymi zagnieżdżonymi Aspose Cells Java](/cells/pl/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

@@ -192,4 +192,4 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [Nhập JSON vào Excel hiệu quả bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/vi/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Nhập dữ liệu JSON vào Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/vi/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Nhập Json vào Excel Aspose Cells Java](/cells/spanish/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Nhập Json vào Excel Aspose Cells Java](/cells/vi/java/import-export/import-json-to-excel-aspose-cells-java/)

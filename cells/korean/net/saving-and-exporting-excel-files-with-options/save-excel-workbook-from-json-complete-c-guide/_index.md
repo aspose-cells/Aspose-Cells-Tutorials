@@ -201,5 +201,5 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Aspose.Cells Java를 사용한 JSON 데이터를 Excel로 가져오기: 종합 가이드](/cells/ko/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Aspose Cells Java를 사용한 JSON 데이터 Excel 가져오기](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Aspose Cells Java를 사용한 JSON 데이터 Excel 가져오기](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Aspose Cells Java를 사용한 JSON 데이터 Excel 가져오기](/cells/ko/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Aspose Cells Java를 사용한 JSON 데이터 Excel 가져오기](/cells/ko/java/import-export/import-json-data-excel-aspose-cells-java/)

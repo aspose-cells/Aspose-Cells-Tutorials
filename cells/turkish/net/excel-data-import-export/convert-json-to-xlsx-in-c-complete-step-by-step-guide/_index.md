@@ -220,4 +220,4 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 
 - [Çalışma Kitabı Oluşturma ve JSON'ı Excel'e Ekleme](/cells/tr/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
 - [Aspose.Cells Java Kullanarak JSON Verisini Excel'e Aktarma: Kapsamlı Kılavuz](/cells/tr/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Json Verisini Excel'e Aktarma Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Json Verisini Excel'e Aktarma Aspose Cells Java](/cells/tr/java/import-export/import-json-data-excel-aspose-cells-java/)

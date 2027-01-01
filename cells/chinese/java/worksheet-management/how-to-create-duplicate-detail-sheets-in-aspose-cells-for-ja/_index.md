@@ -202,5 +202,5 @@ processor.getOptions().setDetailSheetNewName("DetailSheet_{0}");
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方案。每个资源都包含完整的可运行代码示例和逐步解释。
 
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/zh/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/zh/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/zh/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)

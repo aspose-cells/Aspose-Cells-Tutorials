@@ -205,5 +205,5 @@ Haben Sie Fragen zu Randfällen oder Bibliotheksalternativen? Hinterlassen Sie u
 ## Was sollten Sie als Nächstes lernen?
 
 - [Laden & Speichern Excel CSV Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Laden & Speichern Excel CSV Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Laden & Speichern Excel CSV Aspose Cells .NET](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Laden & Speichern Excel CSV Aspose Cells .NET](/cells/de/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Laden & Speichern Excel CSV Aspose Cells .NET](/cells/de/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

@@ -241,4 +241,4 @@ Kırmakta zorlandığınız garip bir tarih formatı mı var? Yorum bırakın, b
 
 - [Excel Özel Sayı ve Tarih Biçimlendirme](/cells/tr/net/excel-custom-number-date-formatting/)
 - [Excel'de Veri Sunumunu Ustalıkla Yönetme: Sayı ve Özel Tarih Biçimlendirme Aspose.Cells for Java ile](/cells/tr/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Excel Özel Sayı Tarih Biçimlendirme](/cells/german/net/excel-custom-number-date-formatting/)
+- [Excel Özel Sayı Tarih Biçimlendirme](/cells/tr/net/excel-custom-number-date-formatting/)

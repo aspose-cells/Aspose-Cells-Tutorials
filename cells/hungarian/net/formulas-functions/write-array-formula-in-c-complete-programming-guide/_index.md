@@ -219,4 +219,4 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Excel tömbképletek mestersége Aspose.Cells Java-val: számítások és formázás optimalizálása](/cells/hu/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Excel listaobjektumok létrehozása Aspose.Cells .NET használatával: lépésről‑lépésre útmutató](/cells/hu/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Többdimenziós tömb importálása Excelbe Aspose Cells Java-val](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
+- [Többdimenziós tömb importálása Excelbe Aspose Cells Java-val](/cells/hu/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

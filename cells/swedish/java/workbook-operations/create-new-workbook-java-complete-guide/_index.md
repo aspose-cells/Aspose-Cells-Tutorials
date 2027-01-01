@@ -273,4 +273,4 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 
 - [Hur man skapar och sparar en Excel‑arbetsbok som SVG med Aspose.Cells för Java](/cells/sv/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Skapa och spara Excel‑arbetsbok Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Skapa och spara Excel‑arbetsbok Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Skapa och spara Excel‑arbetsbok Aspose Cells Java](/cells/sv/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

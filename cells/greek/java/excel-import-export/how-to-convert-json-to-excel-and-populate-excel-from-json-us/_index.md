@@ -191,4 +191,4 @@ workbook.getWorksheets().get(0).autoFitColumns();
 
 - [Αποτελεσματική εισαγωγή JSON σε Excel χρησιμοποιώντας το Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Εισαγωγή δεδομένων JSON σε Excel χρησιμοποιώντας το Aspose.Cells Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Εισαγωγή Json σε Excel Aspose Cells Java](/cells/spanish/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Εισαγωγή Json σε Excel Aspose Cells Java](/cells/el/java/import-export/import-json-to-excel-aspose-cells-java/)

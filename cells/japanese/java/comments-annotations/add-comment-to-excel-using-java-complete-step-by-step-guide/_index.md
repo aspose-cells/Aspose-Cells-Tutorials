@@ -214,5 +214,5 @@ public class AddCommentExample {
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全動作サンプルが含まれており、API の追加機能を習得したり、代替実装アプローチを探求したりするのに最適です。
 
 - [Aspose.Cells for JavaでExcelコメントに画像を追加する完全ガイド](/cells/ja/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Aspose.Cells for JavaでExcelコメントに画像を追加する](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Aspose.Cells for JavaでExcelコメントに画像を追加する](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Aspose.Cells for JavaでExcelコメントに画像を追加する](/cells/ja/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Aspose.Cells for JavaでExcelコメントに画像を追加する](/cells/ja/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

@@ -229,5 +229,5 @@ Tem perguntas ou um caso de uso curioso? Deixe um comentário abaixo, e feliz co
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Como Exportar Gráficos do Excel como SVG Usando Aspose.Cells Java para Gráficos Vetoriais Escaláveis](/cells/pt/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Exportar Gráficos do Excel Svg Aspose Cells Java](/cells/german/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Exportar Gráficos do Excel Svg Aspose Cells Java](/cells/french/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Exportar Gráficos do Excel Svg Aspose Cells Java](/cells/pt/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Exportar Gráficos do Excel Svg Aspose Cells Java](/cells/pt/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)

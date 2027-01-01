@@ -245,5 +245,5 @@ Feel free to experiment, and if you hit a snag, drop a comment below. Happy codi
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Adicionar Imagem ao Comentário do Excel com Aspose.Cells para Java: Guia Completo](/cells/pt/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Adicionar Imagem ao Comentário do Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Adicionar Imagem ao Comentário do Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Adicionar Imagem ao Comentário do Excel Aspose Cells Java](/cells/pt/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Adicionar Imagem ao Comentário do Excel Aspose Cells Java](/cells/pt/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

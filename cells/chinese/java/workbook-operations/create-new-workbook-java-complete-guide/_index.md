@@ -270,4 +270,4 @@ Workbook saved successfully to C:/temp/ReportWithProps.xlsb
 
 - [如何使用 Aspose.Cells for Java 创建并保存 Excel Workbook 为 SVG](/cells/zh/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [创建并保存 Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [创建并保存 Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [创建并保存 Excel Workbook Aspose Cells Java](/cells/zh/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

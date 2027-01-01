@@ -220,4 +220,4 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Cómo crear un libro de trabajo e insertar JSON en Excel](/cells/es/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
 - [Importar datos JSON a Excel usando Aspose.Cells Java: guía completa](/cells/es/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Importar datos Json a Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Importar datos Json a Excel Aspose Cells Java](/cells/es/java/import-export/import-json-data-excel-aspose-cells-java/)

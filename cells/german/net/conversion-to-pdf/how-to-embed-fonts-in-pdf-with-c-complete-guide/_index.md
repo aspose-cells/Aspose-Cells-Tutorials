@@ -273,4 +273,4 @@ Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar oder schau
 
 - [Excel‑Arbeitsbuch als PDF mit benutzerdefinierten Schriftarten speichern mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Wie man Excel‑Diagramme mit Aspose.Cells für .NET als PDF exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Excel‑Arbeitsbuch PDF mit benutzerdefinierten Schriftarten speichern Aspose Cells .NET](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Excel‑Arbeitsbuch PDF mit benutzerdefinierten Schriftarten speichern Aspose Cells .NET](/cells/de/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

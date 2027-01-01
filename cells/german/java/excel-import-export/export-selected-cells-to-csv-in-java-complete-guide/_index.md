@@ -193,5 +193,5 @@ Viel Spaß beim Coden, und passen Sie das Beispiel gern an Ihre eigenen Datenpip
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Exportieren von Excel nach CSV mit leeren Zeilen unter Verwendung von Aspose.Cells für .NET](/cells/de/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Excel CSV mit leeren Zeilen exportieren – Aspose Cells .NET](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Excel CSV mit leeren Zeilen exportieren – Aspose Cells .NET](/cells/de/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Wie man benutzerdefinierte Excel‑Eigenschaften nach PDF exportiert mit Aspose.Cells für Java](/cells/de/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

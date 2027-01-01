@@ -218,4 +218,4 @@ Comment in A1: Reviewed on 9/27/2026
 
 - [Προσθήκη Σχολίου σε Excel – Πώς να Συμπληρώσετε ένα Πρότυπο Excel με Smart Markers](/cells/el/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Προσθήκη Εικόνας σε Σχόλιο Excel με Aspose.Cells για Java: Πλήρης Οδηγός](/cells/el/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Σχόλιο αυτοματοποίηση Smart Markers Excel με Aspose.Cells για Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Σχόλιο αυτοματοποίηση Smart Markers Excel με Aspose.Cells για Java](/cells/el/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

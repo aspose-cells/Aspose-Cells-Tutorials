@@ -243,4 +243,4 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak 
 
 - [Excel Otomasyonu: Aspose.Cells for .NET ile Çalışma Kitabı Oluşturma ve ListBox Ekleme](/cells/tr/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Aspose.Cells Java Kullanarak Excel'i HTML'ye Nasıl Oluşturur ve Dışa Aktarırız | Çalışma Kitabı İşlemleri Rehberi](/cells/tr/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Excel Otomasyonu Çalışma Kitabı Oluşturma ListBox Ekleme Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Otomasyonu Çalışma Kitabı Oluşturma ListBox Ekleme Aspose Cells](/cells/tr/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

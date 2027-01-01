@@ -152,5 +152,5 @@ Des questions ou envie de partager vos propres variantes ? Laissez un commenta
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment utiliser la fonction Excel IF](/cells/fr/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [Comment utiliser la fonction Excel If](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [Comment utiliser la fonction Excel If](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Comment utiliser la fonction Excel If](/cells/fr/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Comment utiliser la fonction Excel If](/cells/fr/java/basic-excel-functions/how-to-use-excel-if-function/)

@@ -232,5 +232,5 @@ namespace SparklineDemo
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Αυτοματοποίηση Excel: Δημιουργία Βιβλίου Εργασίας και Προσθήκη ListBox Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Αυτοματοποίηση Excel: Δημιουργία Βιβλίου Εργασίας και Προσθήκη ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Αυτοματοποίηση Excel: Δημιουργία Βιβλίου Εργασίας και Προσθήκη ListBox Aspose Cells](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Αυτοματοποίηση Excel: Δημιουργία Βιβλίου Εργασίας και Προσθήκη ListBox Aspose Cells](/cells/el/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Αυτοματοποίηση Excel: Δημιουργία Βιβλίου Εργασίας και Προσθήκη ListBox Aspose Cells](/cells/el/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

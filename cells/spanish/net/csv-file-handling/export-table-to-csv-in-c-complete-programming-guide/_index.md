@@ -302,4 +302,4 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 
 - [Cargar CSV y Exportar a JSON usando Aspose.Cells para .NET: Guía completa](/cells/es/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Exportar Excel CSV Filas en blanco Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Exportar Excel CSV Filas en blanco Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Exportar Excel CSV Filas en blanco Aspose Cells Net](/cells/es/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

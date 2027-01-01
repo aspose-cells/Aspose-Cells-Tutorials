@@ -223,4 +223,4 @@ C# で Aspose.Cells の Smart Marker を使用する際に、JSON 配列を単�
 
 - [JSON から Excel ワークブックを作成 – 完全 Aspose.Cells ガイド](/cells/ja/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Aspose Cells Net で Excel ワークブックを作成・構成](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose Cells Net で Excel ワークブックを作成・構成](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose Cells Net で Excel ワークブックを作成・構成](/cells/ja/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

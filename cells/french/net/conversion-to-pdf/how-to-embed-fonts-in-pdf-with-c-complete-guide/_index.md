@@ -269,4 +269,4 @@ Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous ou consul
 
 - [Enregistrer le classeur Excel en PDF avec des polices personnalisées en utilisant Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Comment exporter des graphiques Excel en PDF avec Aspose.Cells pour .NET : guide étape par étape](/cells/fr/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Enregistrer le classeur Excel PDF avec des polices personnalisées Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Enregistrer le classeur Excel PDF avec des polices personnalisées Aspose Cells Net](/cells/fr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

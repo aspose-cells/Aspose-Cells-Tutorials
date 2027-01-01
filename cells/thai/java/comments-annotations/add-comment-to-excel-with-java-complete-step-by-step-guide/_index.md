@@ -244,5 +244,5 @@ System.out.println("Comment text: " + existing.getCommentText());
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
 - [เพิ่มรูปภาพในคอมเมนต์ Excel ด้วย Aspose.Cells for Java: คู่มือเต็ม](/cells/th/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [เพิ่มรูปภาพในคอมเมนต์ Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [เพิ่มรูปภาพในคอมเมนต์ Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [เพิ่มรูปภาพในคอมเมนต์ Excel Aspose Cells Java](/cells/th/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [เพิ่มรูปภาพในคอมเมนต์ Excel Aspose Cells Java](/cells/th/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

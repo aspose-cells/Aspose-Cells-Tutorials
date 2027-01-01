@@ -221,4 +221,4 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Maîtriser les formules de tableau Excel avec Aspose.Cells Java : simplifier les calculs et le formatage](/cells/fr/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Créer des objets de liste Excel avec Aspose.Cells .NET : guide étape par étape](/cells/fr/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Importer un tableau multidimensionnel Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
+- [Importer un tableau multidimensionnel Excel Aspose Cells Java](/cells/fr/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

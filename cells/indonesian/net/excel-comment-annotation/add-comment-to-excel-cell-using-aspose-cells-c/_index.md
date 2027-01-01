@@ -211,5 +211,5 @@ Punya skenario lain yang ingin Anda ketahui—seperti menambahkan gambar ke kome
 ## Tutorial Terkait
 
 - [Tambahkan Gambar ke Komentar Excel dengan Aspose.Cells untuk Java: Panduan Lengkap](/cells/id/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Tambahkan Gambar Komentar Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Tambahkan Gambar Komentar Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Tambahkan Gambar Komentar Excel Aspose Cells Java](/cells/id/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Tambahkan Gambar Komentar Excel Aspose Cells Java](/cells/id/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

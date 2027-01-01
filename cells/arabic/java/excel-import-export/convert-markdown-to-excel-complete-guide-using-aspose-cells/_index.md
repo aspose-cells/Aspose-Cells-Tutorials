@@ -219,4 +219,4 @@ Here’s the company logo:
 
 - [كيفية تحميل وحفظ Excel كـ Markdown باستخدام Aspose.Cells for Java](/cells/ar/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
 - [تحويل Excel إلى Markdown باستخدام Aspose.Cells .NET: دليل شامل](/cells/ar/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Aspose Cells Java Excel To Markdown](/cells/german/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [Aspose Cells Java Excel To Markdown](/cells/ar/java/workbook-operations/aspose-cells-java-excel-to-markdown/)

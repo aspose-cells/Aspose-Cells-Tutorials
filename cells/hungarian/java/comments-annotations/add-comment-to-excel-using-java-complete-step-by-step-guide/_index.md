@@ -222,5 +222,5 @@ Ha hasznosnak találtad ezt az útmutatót, adj egy lájkot, oszd meg a csapatta
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Kép hozzáadása Excel megjegyzéshez Aspose.Cells for Java&#58; Teljes útmutató](/cells/hu/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/hu/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/hu/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

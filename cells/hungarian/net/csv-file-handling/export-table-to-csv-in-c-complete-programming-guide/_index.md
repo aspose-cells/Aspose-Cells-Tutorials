@@ -290,4 +290,4 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [CSV betöltése és JSON exportálása Aspose.Cells for .NET használatával: Átfogó útmutató](/cells/hu/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Excel CSV üres sorok exportálása Aspose Cells .NET](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Excel CSV üres sorok exportálása Aspose Cells .NET](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Excel CSV üres sorok exportálása Aspose Cells .NET](/cells/hu/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

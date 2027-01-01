@@ -209,5 +209,5 @@ Happy coding!
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Excel Aspose Cells Dotnet Sao chép Dữ liệu Phạm vi](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells Dotnet Sao chép Dữ liệu Phạm vi](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [Excel Aspose Cells Dotnet Sao chép Dữ liệu Phạm vi](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet Sao chép Dữ liệu Phạm vi](/cells/vi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet Sao chép Dữ liệu Phạm vi](/cells/vi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

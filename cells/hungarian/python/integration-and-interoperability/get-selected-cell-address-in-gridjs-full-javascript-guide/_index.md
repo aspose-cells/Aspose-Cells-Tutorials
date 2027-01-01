@@ -292,5 +292,5 @@ Az alábbi kódot egyszerűen másold be egy HTML fájlba. Nyisd meg a böngész
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási módok felfedezésében a saját projektjeidben.
 
 - [Get Address, Cell Count, and Offset for Entire Excel Range](/cells/hu/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Get Address Cell Count And Offset For Entire Excel Range](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Get Address Cell Count And Offset For Entire Excel Range](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Get Address Cell Count And Offset For Entire Excel Range](/cells/hu/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Get Address Cell Count And Offset For Entire Excel Range](/cells/hu/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

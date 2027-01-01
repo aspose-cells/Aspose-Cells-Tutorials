@@ -222,5 +222,5 @@ workbook.Save("dynamicComment.xlsx");
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [إضافة صورة إلى تعليق Excel باستخدام Aspose.Cells للـ Java: دليل كامل](/cells/ar/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [إضافة صورة إلى تعليق Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [إضافة صورة إلى تعليق Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [إضافة صورة إلى تعليق Excel Aspose Cells Java](/cells/ar/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [إضافة صورة إلى تعليق Excel Aspose Cells Java](/cells/ar/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

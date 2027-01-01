@@ -250,4 +250,4 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Aspose.Cells Java meistern: Smart Marker für dynamische Daten in Arbeitsblättern verwenden](/cells/de/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Dynamische Diagramme mit Smart Markern in Aspose.Cells für Java erstellen | Schritt‑für‑Schritt‑Anleitung](/cells/de/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Aspose Cells Java Smart Markers Arbeitsblätter](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
+- [Aspose Cells Java Smart Markers Arbeitsblätter](/cells/de/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)

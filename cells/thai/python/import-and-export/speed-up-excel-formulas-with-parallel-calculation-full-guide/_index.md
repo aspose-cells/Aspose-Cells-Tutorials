@@ -231,5 +231,5 @@ if __name__ == "__main__":
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ.
 
 - [ตัวเลือกสูตร Excel และการคำนวณ](/cells/th/net/excel-formulas-and-calculation-options/)
-- [สูตร Excel และตัวเลือกการคำนวณ](/cells/german/net/excel-formulas-and-calculation-options/)
+- [สูตร Excel และตัวเลือกการคำนวณ](/cells/th/net/excel-formulas-and-calculation-options/)
 - [สูตรการคำนวณโดยตรงใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/th/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)

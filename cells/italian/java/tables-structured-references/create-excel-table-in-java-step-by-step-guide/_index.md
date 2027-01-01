@@ -214,4 +214,4 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/it/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Crea e salva una cartella di lavoro Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Crea e salva una cartella di lavoro Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Crea e salva una cartella di lavoro Excel Aspose Cells Java](/cells/it/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

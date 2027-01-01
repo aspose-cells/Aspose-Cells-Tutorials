@@ -226,4 +226,4 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Créer un classeur Excel à partir de JSON – Guide complet Aspose.Cells](/cells/fr/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Créer et configurer un classeur Excel Aspose Cells Net](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Créer et configurer un classeur Excel Aspose Cells Net](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Créer et configurer un classeur Excel Aspose Cells Net](/cells/fr/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

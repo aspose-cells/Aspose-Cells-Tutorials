@@ -225,4 +225,4 @@ Excel を開かずに書式設定を確認したい場合は、保存後にセ�
 
 - [Excel Automation&#58; Aspose.Cells for .NET を使用してワークブックを作成し、リストボックスを追加](/cells/ja/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Aspose.Cells for Java で Excel ワークブックを作成し、ラベルを追加](/cells/ja/java/advanced-excel-charts/data-labeling/)
-- [Excel Automation：ワークブック作成とリストボックス追加（Aspose Cells）](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel Automation：ワークブック作成とリストボックス追加（Aspose Cells）](/cells/ja/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

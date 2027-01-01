@@ -229,4 +229,4 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Automatyzacja Excel: Utwórz skoroszyt i dodaj ListBox przy użyciu Aspose.Cells dla .NET](/cells/pl/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Utwórz skoroszyt Excel i dodaj etykiety przy użyciu Aspose.Cells dla Java](/cells/pl/java/advanced-excel-charts/data-labeling/)
-- [Automatyzacja Excel: Utwórz skoroszyt, dodaj ListBox przy użyciu Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Automatyzacja Excel: Utwórz skoroszyt, dodaj ListBox przy użyciu Aspose Cells](/cells/pl/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

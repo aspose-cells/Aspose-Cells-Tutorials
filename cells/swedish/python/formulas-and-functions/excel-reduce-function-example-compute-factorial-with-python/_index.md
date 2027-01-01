@@ -150,5 +150,5 @@ Har du frågor eller vill dela dina egna variationer? lämna en kommentar nedan,
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man använder Excel IF-funktionen](/cells/sv/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [Hur man använder Excel IF-funktionen](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [Hur man använder Excel IF-funktionen](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Hur man använder Excel IF-funktionen](/cells/sv/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Hur man använder Excel IF-funktionen](/cells/sv/java/basic-excel-functions/how-to-use-excel-if-function/)

@@ -238,5 +238,5 @@ Embedded fonts:
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Αποθήκευση Βιβλίου Εργασίας Excel ως PDF με Προσαρμοσμένες Γραμματοσειρές χρησιμοποιώντας Aspose.Cells for .NET](/cells/el/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Αποθήκευση Βιβλίου Εργασίας Excel PDF Προσαρμοσμένες Γραμματοσειρές Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Αποθήκευση Βιβλίου Εργασίας Excel PDF Προσαρμοσμένες Γραμματοσειρές Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Αποθήκευση Βιβλίου Εργασίας Excel PDF Προσαρμοσμένες Γραμματοσειρές Aspose Cells Net](/cells/el/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Αποθήκευση Βιβλίου Εργασίας Excel PDF Προσαρμοσμένες Γραμματοσειρές Aspose Cells Net](/cells/el/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

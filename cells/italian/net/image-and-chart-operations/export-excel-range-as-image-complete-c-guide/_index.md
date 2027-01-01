@@ -302,4 +302,4 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Esporta Celle Excel in Immagine Usando Aspose.Cells .NET: Guida Passo‑Passo](/cells/it/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Esporta Cartella di Lavoro Excel come Immagine Usando Aspose.Cells per Java: Guida Passo‑Passo](/cells/it/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Esporta Cartella di Lavoro Excel Come Immagine Usando Aspose Cells Per Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Esporta Cartella di Lavoro Excel Come Immagine Usando Aspose Cells Per Java](/cells/it/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

@@ -225,4 +225,4 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvoření Excel sešitu z JSON – Kompletní průvodce Aspose.Cells](/cells/cs/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Vytvoření a konfigurace Excel sešitu Aspose Cells Net](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Vytvoření a konfigurace Excel sešitu Aspose Cells Net](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Vytvoření a konfigurace Excel sešitu Aspose Cells Net](/cells/cs/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

@@ -210,5 +210,5 @@ Table renamed to: MyRange_1
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步提升。每个资源都提供完整的可运行代码示例和逐步解释，助您掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [创建样式命名范围 Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [创建样式命名范围 Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [创建样式命名范围 Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [创建样式命名范围 Excel Aspose Cells Java](/cells/zh/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [创建样式命名范围 Excel Aspose Cells Java](/cells/zh/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)

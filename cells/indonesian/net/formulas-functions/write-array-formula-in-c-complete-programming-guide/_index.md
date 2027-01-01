@@ -219,4 +219,4 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Menguasai Formula Array Excel dengan Aspose.Cells Java: Mempercepat Perhitungan dan Pemformatan](/cells/id/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Membuat Objek Daftar Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/id/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Mengimpor Array Multi Dimensi Excel dengan Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
+- [Mengimpor Array Multi Dimensi Excel dengan Aspose Cells Java](/cells/id/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

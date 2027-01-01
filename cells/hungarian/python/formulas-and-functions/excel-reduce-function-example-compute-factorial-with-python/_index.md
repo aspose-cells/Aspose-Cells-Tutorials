@@ -154,5 +154,5 @@ Van kérdésed, vagy szeretnéd megosztani a saját változataidat? Hagyj egy me
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [How to Use Excel IF Function](/cells/hu/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How To Use Excel If Function](/cells/hu/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How To Use Excel If Function](/cells/hu/java/basic-excel-functions/how-to-use-excel-if-function/)

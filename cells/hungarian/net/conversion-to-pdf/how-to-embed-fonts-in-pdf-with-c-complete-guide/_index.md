@@ -271,4 +271,4 @@ Ha elakadsz, hagyj egy megjegyzést alább, vagy nézd meg az Aspose.Cells dokum
 
 - [Excel munkafüzet mentése PDF-be egyedi betűtípusokkal az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Hogyan exportáljunk Excel diagramokat PDF-be az Aspose.Cells for .NET használatával: lépésről lépésre útmutató](/cells/hu/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Excel munkafüzet mentése PDF-be egyedi betűtípusokkal – Aspose Cells .NET](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Excel munkafüzet mentése PDF-be egyedi betűtípusokkal – Aspose Cells .NET](/cells/hu/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

@@ -301,4 +301,4 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Muat CSV & Ekspor ke JSON Menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/id/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Ekspor Excel Csv Baris Kosong Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Ekspor Excel Csv Baris Kosong Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Ekspor Excel Csv Baris Kosong Aspose Cells Net](/cells/id/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

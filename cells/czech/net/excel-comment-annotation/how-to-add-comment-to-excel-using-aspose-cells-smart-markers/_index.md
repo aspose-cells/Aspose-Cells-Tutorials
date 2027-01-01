@@ -218,4 +218,4 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Přidat komentář do Excelu – Jak naplnit šablonu Excelu pomocí smart markerů](/cells/cs/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Přidat obrázek do komentáře v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Komentář automatizovat Smart Markery Excel s Aspose.Cells pro Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Komentář automatizovat Smart Markery Excel s Aspose.Cells pro Java](/cells/cs/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

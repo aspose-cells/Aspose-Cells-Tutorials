@@ -253,6 +253,6 @@ N’hésitez pas à adapter le code à vos propres pipelines de données, et lai
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Enregistrer le classeur au format texte CSV](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Enregistrer le classeur au format texte CSV](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Enregistrer le classeur au format texte CSV](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Enregistrer le classeur au format texte CSV](/cells/fr/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Enregistrer le classeur au format texte CSV](/cells/fr/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Enregistrer le classeur au format texte CSV](/cells/fr/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)

@@ -205,6 +205,6 @@ Con queste conoscenze puoi automatizzare la generazione di report, creare pipeli
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti Excel in Powerpoint con Aspose Cells .NET](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Converti Excel in Powerpoint con Aspose Cells .NET](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Converti Excel in Powerpoint con Aspose Cells .NET](/cells/spanish/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Converti Excel in Powerpoint con Aspose Cells .NET](/cells/it/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Converti Excel in Powerpoint con Aspose Cells .NET](/cells/it/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Converti Excel in Powerpoint con Aspose Cells .NET](/cells/it/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

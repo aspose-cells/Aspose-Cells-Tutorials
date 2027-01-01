@@ -272,4 +272,4 @@ Nếu bạn gặp bất kỳ khó khăn nào, hãy để lại bình luận bên
 
 - [Lưu Workbook Excel dưới dạng PDF với Phông Chữ Tùy Chỉnh bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Cách Xuất Biểu Đồ Excel sang PDF Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/vi/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Lưu Workbook Excel PDF Phông Chữ Tùy Chỉnh Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Lưu Workbook Excel PDF Phông Chữ Tùy Chỉnh Aspose Cells Net](/cells/vi/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

@@ -168,5 +168,5 @@ Ha bármilyen váratlan karaktert észlelsz, ellenőrizd újra a választott elv
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Excel mentése szövegfájlba egyéni elválasztóval az Aspose.Cells használatával](/cells/hu/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Excel szöveg mentése egyéni elválasztóval – Aspose Cells .NET](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Excel szöveg mentése egyéni elválasztóval – Aspose Cells .NET](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Excel szöveg mentése egyéni elválasztóval – Aspose Cells .NET](/cells/hu/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Excel szöveg mentése egyéni elválasztóval – Aspose Cells .NET](/cells/hu/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)

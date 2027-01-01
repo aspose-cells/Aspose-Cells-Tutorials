@@ -270,4 +270,4 @@ Als je tegen problemen aanloopt, laat dan een reactie achter of raadpleeg de Asp
 
 - [Excel-werkmap opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Hoe Excel‑grafieken exporteren naar PDF met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/nl/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Excel-werkmap opslaan als PDF met aangepaste lettertypen Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Excel-werkmap opslaan als PDF met aangepaste lettertypen Aspose Cells Net](/cells/nl/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

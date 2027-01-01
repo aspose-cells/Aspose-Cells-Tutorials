@@ -152,5 +152,5 @@ print(worksheet.cells["B1"].value)  # → 5040
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبني على التقنيات التي استعرضناها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
 - [How to Use Excel IF Function](/cells/ar/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How To Use Excel If Function](/cells/ar/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How To Use Excel If Function](/cells/ar/java/basic-excel-functions/how-to-use-excel-if-function/)

@@ -221,5 +221,5 @@ Ada pertanyaan atau menemukan kasus khusus? Tinggalkan komentar di bawah, dan se
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 - [Cara Mengekspor Lembar Kerja Excel ke PNG Menggunakan Aspose.Cells Java](/cells/id/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Render Gambar Lembar Kerja Excel Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-- [Render Gambar Lembar Kerja Excel Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
+- [Render Gambar Lembar Kerja Excel Aspose Cells Net](/cells/id/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
+- [Render Gambar Lembar Kerja Excel Aspose Cells Net](/cells/id/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)

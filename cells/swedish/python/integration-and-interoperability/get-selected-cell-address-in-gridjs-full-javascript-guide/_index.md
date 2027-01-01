@@ -292,5 +292,5 @@ Nedan är hela koden som du kan kopiera‑klistra in i en enda HTML‑fil. Öppn
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hämta adress, cellantal och offset för hela Excel‑intervallet](/cells/sv/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Hämta adress, cellantal och offset för hela Excel‑intervallet](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-- [Hämta adress, cellantal och offset för hela Excel‑intervallet](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Hämta adress, cellantal och offset för hela Excel‑intervallet](/cells/sv/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Hämta adress, cellantal och offset för hela Excel‑intervallet](/cells/sv/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

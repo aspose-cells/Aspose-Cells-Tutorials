@@ -252,6 +252,6 @@ Kodu kendi veri akışlarınıza uyarlamaktan çekinmeyin ve Aspose.Cells'in esn
 
 Bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Çalışma Kitabını Metin CSV Formatına Kaydet](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Çalışma Kitabını Metin CSV Formatına Kaydet](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Çalışma Kitabını Metin CSV Formatına Kaydet](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Çalışma Kitabını Metin CSV Formatına Kaydet](/cells/tr/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Çalışma Kitabını Metin CSV Formatına Kaydet](/cells/tr/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Çalışma Kitabını Metin CSV Formatına Kaydet](/cells/tr/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)

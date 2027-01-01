@@ -151,5 +151,5 @@ Masz pytania lub chcesz podzielić się własnymi wariacjami? zostaw komentarz p
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak używać funkcji Excel IF](/cells/pl/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [Jak używać funkcji Excel IF](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [Jak używać funkcji Excel IF](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Jak używać funkcji Excel IF](/cells/pl/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Jak używać funkcji Excel IF](/cells/pl/java/basic-excel-functions/how-to-use-excel-if-function/)

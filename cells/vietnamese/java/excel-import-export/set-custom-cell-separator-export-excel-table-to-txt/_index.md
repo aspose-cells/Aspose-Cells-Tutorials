@@ -167,5 +167,5 @@ Nếu bạn phát hiện ký tự bất thường, hãy kiểm tra lại dấu t
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Lưu Excel dưới Dạng Tệp Văn Bản với Dấu Tách Tùy Chỉnh bằng Aspose.Cells](/cells/vi/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Lưu Văn Bản Excel với Dấu Tách Tùy Chỉnh Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Lưu Văn Bản Excel với Dấu Tách Tùy Chỉnh Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Lưu Văn Bản Excel với Dấu Tách Tùy Chỉnh Aspose Cells Net](/cells/vi/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Lưu Văn Bản Excel với Dấu Tách Tùy Chỉnh Aspose Cells Net](/cells/vi/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)

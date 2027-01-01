@@ -284,4 +284,4 @@ class Program
 
 - [كيفية إنشاء مخطط Excel مع خط الاتجاه وتصديره كصورة باستخدام Aspose.Cells للغة Java](/cells/ar/java/advanced-excel-charts/trendline-analysis/)
 - [تصدير مصنف Excel كصورة باستخدام Aspose.Cells للغة Java: دليل خطوة بخطوة](/cells/ar/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [تصدير مصنف Excel كصورة باستخدام Aspose Cells للغة Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [تصدير مصنف Excel كصورة باستخدام Aspose Cells للغة Java](/cells/ar/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

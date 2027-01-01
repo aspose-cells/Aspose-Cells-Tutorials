@@ -189,4 +189,4 @@ workbook.getWorksheets().get(0).autoFitColumns();
 
 - [นำเข้า JSON ไปยัง Excel อย่างมีประสิทธิภาพด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/th/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [นำเข้าข้อมูล JSON ไปยัง Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/th/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [นำเข้า Json ไปยัง Excel Aspose Cells Java](/cells/spanish/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [นำเข้า Json ไปยัง Excel Aspose Cells Java](/cells/th/java/import-export/import-json-to-excel-aspose-cells-java/)

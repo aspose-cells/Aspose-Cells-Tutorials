@@ -194,5 +194,5 @@ Selamat coding, dan silakan sesuaikan contoh ini agar cocok dengan pipeline data
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Ekspor Excel ke CSV dengan Baris Kosong Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Ekspor Excel CSV Baris Kosong Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Ekspor Excel CSV Baris Kosong Aspose Cells Net](/cells/id/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Cara Mengekspor Properti Excel Kustom ke PDF Menggunakan Aspose.Cells untuk Java](/cells/id/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

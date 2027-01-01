@@ -225,4 +225,4 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 
 - [Mengonversi Excel ke PowerPoint dengan Aspose.Cells di Java](/cells/id/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/)
 - [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/id/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/id/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

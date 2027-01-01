@@ -204,5 +204,5 @@ A continuación, podrías explorar trucos de **cargar un libro de Excel en C#** 
 ## ¿Qué Deberías Aprender Después?
 
 - [Cargar Guardar Excel Csv Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Cargar Guardar Excel Csv Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Cargar Guardar Excel Csv Aspose Cells .NET](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Cargar Guardar Excel Csv Aspose Cells .NET](/cells/es/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Cargar Guardar Excel Csv Aspose Cells .NET](/cells/es/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

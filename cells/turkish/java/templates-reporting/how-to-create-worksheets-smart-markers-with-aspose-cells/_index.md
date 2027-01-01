@@ -251,4 +251,4 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Aspose.Cells Java'yı Ustalaştırma: Çalışma Sayfalarında Dinamik Veri İçin Akıllı İşaretçileri Kullanma](/cells/tr/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Aspose.Cells for Java'da Akıllı İşaretçilerle Dinamik Grafikler Oluşturma | Adım Adım Kılavuz](/cells/tr/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Aspose Cells Java Akıllı İşaretçiler Çalışma Sayfaları](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
+- [Aspose Cells Java Akıllı İşaretçiler Çalışma Sayfaları](/cells/tr/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)

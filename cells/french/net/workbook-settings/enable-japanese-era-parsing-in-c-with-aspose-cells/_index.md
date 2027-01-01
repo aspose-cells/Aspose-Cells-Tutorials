@@ -187,4 +187,4 @@ Prêt pour le prochain défi ? Essayez de combiner **définir la culture du cl
 
 - [Charger des classeurs Excel avec des dates spécifiques à la culture en utilisant Aspose.Cells pour .NET](/cells/fr/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
 - [Comment définir la langue dans les fichiers Excel en utilisant Aspose.Cells .NET pour la prise en charge multilingue](/cells/fr/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Charger des dates spécifiques à la culture du classeur avec Aspose Cells .NET](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
+- [Charger des dates spécifiques à la culture du classeur avec Aspose Cells .NET](/cells/fr/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
