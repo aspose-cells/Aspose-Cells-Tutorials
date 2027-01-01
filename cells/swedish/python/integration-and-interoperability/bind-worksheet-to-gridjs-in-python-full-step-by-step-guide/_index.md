@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Koppla kalkylblad till GridJS i Python och lär dig hur du laddar en Excel-arbetsbok
   i Python‑stil för interaktiva webbtabeller.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

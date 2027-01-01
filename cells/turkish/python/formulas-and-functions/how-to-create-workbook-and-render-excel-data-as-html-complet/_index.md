@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Çalışma kitabı nasıl oluşturulur, Excel HTML'ye nasıl dönüştürülür ve
   Excel verileri web üzerinde nasıl görüntülenir. Çalışma sayfasını veriyle doldurmayı
   ve tembel yüklemeyi öğrenin.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

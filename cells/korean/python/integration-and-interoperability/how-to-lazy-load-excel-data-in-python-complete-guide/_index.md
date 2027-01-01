@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: GridJs를 사용하여 Python에서 Excel 데이터를 지연 로드하는 방법. 워크시트를 바인딩하고, 열을 제한하며, 효율적인
   데이터 처리를 위한 설정을 얻는 방법을 배웁니다.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

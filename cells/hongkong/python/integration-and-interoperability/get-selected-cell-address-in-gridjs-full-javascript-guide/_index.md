@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-30
 description: 學習如何取得選取的儲存格位址、更新格子值以及使用 JavaScript 透過 GridJs 讀取輸入值。一步一步的程式碼與技巧。
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

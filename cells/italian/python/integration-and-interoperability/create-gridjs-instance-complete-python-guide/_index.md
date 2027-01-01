@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Crea un'istanza di GridJs in Python con impostazioni personalizzate del
   modal. Scopri come collegare un foglio di lavoro, configurare il modal e generare
   il JSON client.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

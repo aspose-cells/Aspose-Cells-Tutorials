@@ -6,7 +6,6 @@ description: Δημιουργήστε πίνακα πολλαπλασιασμο�
   Μάθετε πώς να χρησιμοποιείτε λάμβδα, πώς να χρησιμοποιείτε τη συνάρτηση makearray,
   πώς να εμφανίζετε τον πίνακα του Excel και πώς να διαβάζετε τιμές από το Excel με
   Python σε έναν βήμα‑βήμα οδηγό.
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda

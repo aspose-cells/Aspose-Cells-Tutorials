@@ -4,7 +4,6 @@ category: general
 date: 2026-11-19
 description: Ustaw format waluty w Excelu przy użyciu C# – dowiedz się, jak ustawić
   format liczbowy i styl kolumn w Excelu podczas importu arkusza kalkulacyjnego.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

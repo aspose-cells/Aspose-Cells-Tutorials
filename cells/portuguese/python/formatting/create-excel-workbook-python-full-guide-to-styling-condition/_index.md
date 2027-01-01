@@ -5,7 +5,6 @@ date: 2026-07-06
 description: Criar planilha Excel em Python com código para definir a cor de fundo
   da célula, definir o estilo da célula programaticamente e adicionar formatação condicional
   em Python para destacar a data de hoje.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Erfahren Sie, wie Sie Zeilen in Excel mit C# löschen, dabei die Tabellenüberschrift
   schützen und beim Einlesen der Datei die Kopfzeilen überspringen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

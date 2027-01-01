@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Tambahkan menu konteks khusus ke grid Excel Python dan tulis nilai ke
   sel Excel saat menyimpan file yang diperbarui. Pelajari cara membuat menu klik kanan
   dan memperbarui nilai sel dengan gaya Python.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

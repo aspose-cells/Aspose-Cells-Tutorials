@@ -5,7 +5,6 @@ date: 2026-07-06
 description: Python ile hücre arka plan rengini ayarlayan, hücre stilini programlı
   olarak belirleyen ve bugünün tarihini vurgulamak için koşullu biçimlendirme ekleyen
   bir Excel çalışma kitabı oluşturun.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

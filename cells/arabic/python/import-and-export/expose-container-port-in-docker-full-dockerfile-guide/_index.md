@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: افتح منفذ الحاوية في Docker أثناء تعيين دليل العمل ونسخ مصدر تطبيقك.
   تعلم كيفية تحويل واجهة برمجة تطبيقات Python إلى Docker خطوة بخطوة.
-draft: false
 keywords:
 - expose container port
 - set working directory docker

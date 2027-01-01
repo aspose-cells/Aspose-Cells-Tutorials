@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: เปิดการตรวจสอบการสะกดขณะส่งออก Excel JSON ด้วย GridJs. เรียนรู้การแปลง
   xlsx เป็น JSON, การกำหนดค่า lazy loading, และการโหลดเวิร์กบุ๊ก Excel อย่างมีประสิทธิภาพ.
-draft: false
 keywords:
 - enable spell check
 - export excel json

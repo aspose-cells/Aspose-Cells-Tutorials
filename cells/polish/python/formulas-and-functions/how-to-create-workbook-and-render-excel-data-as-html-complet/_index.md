@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: Jak utworzyć skoroszyt, przekonwertować Excel na HTML i wyświetlić dane
   Excel w sieci. Dowiedz się, jak wypełnić arkusz danymi i włączyć leniwe ładowanie.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

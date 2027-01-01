@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Μάθετε πώς να εξυπηρετείτε το Excel σε μια web εφαρμογή χρησιμοποιώντας
   Flask. Αυτός ο οδηγός δείχνει πώς να φορτώνετε ένα βιβλίο εργασίας Excel και να
   εμφανίζετε το Excel στο web με το GridJs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

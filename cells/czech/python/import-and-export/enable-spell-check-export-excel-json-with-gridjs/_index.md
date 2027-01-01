@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Povolte kontrolu pravopisu při exportu Excel JSON pomocí GridJs. Naučte
   se převádět xlsx na JSON, nastavit líné načítání a efektivně načíst Excel sešit.
-draft: false
 keywords:
 - enable spell check
 - export excel json

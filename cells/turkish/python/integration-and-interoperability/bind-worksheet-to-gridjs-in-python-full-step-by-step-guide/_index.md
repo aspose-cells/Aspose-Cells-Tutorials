@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Python'da çalışma sayfasını GridJS'e bağlayın ve etkileşimli web tabloları
   için Excel çalışma kitabını Python tarzında nasıl yükleyeceğinizi öğrenin.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: เพิ่มเมนูคอนเท็กซ์แบบกำหนดเองใน GridJs และส่งออกกริดเป็น CSV พร้อมดาวน์โหลดไฟล์
   CSV เป็น Blob. ทำตามบทแนะนำขั้นตอนต่อไปนี้เพื่อดูตัวอย่างที่ทำงานได้เต็มรูปแบบ.
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

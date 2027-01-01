@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Propojte list s GridJS v Pythonu a naučte se načíst Excel sešit v Python
   stylu pro interaktivní webové tabulky.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

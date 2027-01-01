@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Buat tabel perkalian di Excel menggunakan Python. Pelajari cara menggunakan
   lambda, cara menggunakan makearray, menampilkan array Excel, dan membaca nilai Excel
   dengan Python dalam tutorial langkah demi langkah.
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda

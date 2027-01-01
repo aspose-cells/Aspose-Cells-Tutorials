@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Δημιουργήστε μια παρουσία GridJs στην Python με προσαρμοσμένες ρυθμίσεις
   modal. Μάθετε πώς να συνδέσετε ένα φύλλο εργασίας, να διαμορφώσετε το modal και
   να εξάγετε το JSON του πελάτη.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

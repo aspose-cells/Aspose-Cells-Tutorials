@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-08
 description: GridJsにカスタムコンテキストメニューを追加し、CSVファイルのBlobダウンロードでグリッドをCSVにエクスポートします。完全に動作する例については、このステップバイステップのチュートリアルをご覧ください。
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

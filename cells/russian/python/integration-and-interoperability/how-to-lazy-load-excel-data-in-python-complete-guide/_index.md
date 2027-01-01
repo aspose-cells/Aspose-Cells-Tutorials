@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Как лениво загружать данные Excel в Python с помощью GridJs. Узнайте,
   как привязать лист, ограничить столбцы и получить конфигурацию для эффективной обработки
   данных.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

@@ -5,7 +5,6 @@ date: 2026-03-01
 description: Kopiera pivottabell i Java och bevara pivottabellen, exportera sedan
   Excel till PPTX, inaktivera Excel AutoFilter och använd Smart Marker för JSON‑arrayer
   – fullständig steg‑för‑steg‑guide.
-draft: false
 keywords:
 - copy pivot table
 - preserve pivot table

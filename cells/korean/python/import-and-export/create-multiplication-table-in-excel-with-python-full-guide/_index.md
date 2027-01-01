@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Python을 사용하여 Excel에서 구구표를 만들기. 람다 사용법, makearray 사용법, Excel 배열 표시 및 Python으로
   Excel 값을 읽는 방법을 단계별 튜토리얼로 배워보세요.
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda

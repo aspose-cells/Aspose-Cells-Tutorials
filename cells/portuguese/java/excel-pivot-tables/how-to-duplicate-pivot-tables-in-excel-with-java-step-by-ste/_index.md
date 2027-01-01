@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Aprenda a duplicar tabelas dinâmicas no Excel usando Java e Aspose.Cells.
   Copie uma tabela dinâmica copiando seu intervalo entre pastas de trabalho rapidamente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

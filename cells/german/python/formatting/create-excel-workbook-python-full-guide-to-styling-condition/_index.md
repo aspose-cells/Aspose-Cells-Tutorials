@@ -5,7 +5,6 @@ date: 2026-07-06
 description: Erstelle ein Excel‑Arbeitsbuch in Python mit Code, um die Hintergrundfarbe
   einer Zelle festzulegen, den Zellenstil programmgesteuert zu setzen und eine bedingte
   Formatierung in Python hinzuzufügen, die das heutige Datum hervorhebt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

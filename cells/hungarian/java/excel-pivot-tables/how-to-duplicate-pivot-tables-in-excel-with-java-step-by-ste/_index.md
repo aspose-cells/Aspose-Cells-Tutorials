@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Ismerje meg, hogyan duplikálhatja a pivot táblákat az Excelben Java és
   az Aspose.Cells használatával. Gyorsan másoljon egy pivot táblát a tartományának
   munkafüzetek közötti másolásával.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

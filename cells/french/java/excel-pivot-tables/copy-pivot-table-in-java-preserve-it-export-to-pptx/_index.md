@@ -5,7 +5,6 @@ date: 2026-03-01
 description: Copier un tableau croisé dynamique en Java tout en préservant le pivot,
   puis exporter Excel en PPTX, désactiver le filtre automatique d’Excel et utiliser
   Smart Marker pour les tableaux JSON – guide complet étape par étape.
-draft: false
 keywords:
 - copy pivot table
 - preserve pivot table

@@ -4,7 +4,6 @@ category: general
 date: 2026-11-22
 description: Naučte se, jak naservírovat Excel ve webové aplikaci pomocí Flasku. Tento
   průvodce ukazuje, jak načíst sešit Excel a zobrazit Excel na webu pomocí GridJs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

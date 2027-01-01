@@ -5,7 +5,6 @@ date: 2026-03-01
 description: Skopiuj tabelę przestawną w Javie, zachowując jej strukturę, następnie
   wyeksportuj Excel do PPTX, wyłącz AutoFilter w Excelu i użyj Smart Marker dla tablic
   JSON – pełny przewodnik krok po kroku.
-draft: false
 keywords:
 - copy pivot table
 - preserve pivot table

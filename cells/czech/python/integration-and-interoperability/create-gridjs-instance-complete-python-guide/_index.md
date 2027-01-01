@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Vytvořte instanci GridJs v Pythonu s vlastními nastaveními modálního
   okna. Naučte se, jak připojit list, nakonfigurovat modální okno a vygenerovat JSON
   pro klienta.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

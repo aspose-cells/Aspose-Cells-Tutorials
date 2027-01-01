@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Activez la vérification orthographique dans GridJs et apprenez comment
   activer la vérification de syntaxe, définir la langue d’orthographe et récupérer
   la configuration du client en un seul guide.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check

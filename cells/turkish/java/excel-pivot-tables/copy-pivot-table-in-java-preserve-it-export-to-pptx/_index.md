@@ -5,7 +5,6 @@ date: 2026-03-01
 description: Java’da pivot tablosunu koruyarak kopyalama, ardından Excel’i PPTX’e
   dışa aktarma, Excel Otomatik Filtreyi devre dışı bırakma ve JSON dizileri için Akıllı
   İşaretleyici kullanma – tam adım adım rehber.
-draft: false
 keywords:
 - copy pivot table
 - preserve pivot table

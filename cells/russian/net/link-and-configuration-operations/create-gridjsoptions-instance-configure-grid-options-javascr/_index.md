@@ -4,7 +4,6 @@ category: general
 date: 2026-05-30
 description: Узнайте, как создать экземпляр GridJsOptions и настроить параметры сетки
   JavaScript для динамических таблиц. Пошаговое руководство с полным кодом.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

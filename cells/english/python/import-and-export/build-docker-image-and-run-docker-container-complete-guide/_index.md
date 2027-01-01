@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Learn how to build docker image and run docker container with proper
   port mapping. Includes docker run port mapping and expose port in docker.
-draft: false
 keywords:
 - build docker image
 - run docker container

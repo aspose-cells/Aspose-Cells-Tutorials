@@ -6,7 +6,6 @@ description: Προσθέστε προσαρμοσμένο μενού περιβ
   και γράψτε τιμή σε κελί Excel ενώ αποθηκεύετε το ενημερωμένο αρχείο. Μάθετε πώς
   να δημιουργήσετε μενού δεξί κλικ και να ενημερώσετε την τιμή του κελιού με στυλ
   Python.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

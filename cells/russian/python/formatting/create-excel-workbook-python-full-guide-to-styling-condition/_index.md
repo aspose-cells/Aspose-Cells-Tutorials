@@ -5,7 +5,6 @@ date: 2026-07-06
 description: Создать Excel‑книгу в Python с кодом для установки фонового цвета ячейки,
   программного задания стиля ячейки и добавления условного форматирования в Python
   для выделения сегодняшней даты.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

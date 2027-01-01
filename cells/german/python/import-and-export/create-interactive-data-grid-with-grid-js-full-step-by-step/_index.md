@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Erstellen Sie ein interaktives Datenraster mit Grid.js und lernen Sie,
   wie Sie eine JSON‑Datentabelle mit Sortierung, Paginierung und Suche anzeigen. Perfekt
   für Web‑Dashboards.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

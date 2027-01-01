@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Lernen Sie, wie Sie die Adresse der ausgewählten Zelle ermitteln, den
   Wert einer Grid‑Zelle aktualisieren und den Eingabewert mit JavaScript und GridJs
   auslesen. Schritt‑für‑Schritt‑Code und Tipps.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

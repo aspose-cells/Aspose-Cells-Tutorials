@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Excel mentése DOCX formátumban az Aspose.Cells használatával – néhány
   C# sorral gyorsan konvertálhat egy Excel munkafüzetet vagy diagramot szerkeszthető
   Word dokumentummá (DOCX).
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

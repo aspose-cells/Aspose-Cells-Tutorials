@@ -4,7 +4,6 @@ category: general
 date: 2026-07-13
 description: Excel sablon betöltése C#‑ban adatok kitöltéséhez és több lap generálásához
   Smart Markerekkel. Lépésről‑lépésre útmutató az Excel sablon feltöltéséhez C# fejlesztőknek.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

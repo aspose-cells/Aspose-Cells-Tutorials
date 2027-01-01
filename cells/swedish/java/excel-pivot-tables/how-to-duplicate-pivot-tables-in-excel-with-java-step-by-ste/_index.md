@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Lär dig hur du duplicerar pivottabeller i Excel med Java och Aspose.Cells.
   Kopiera en pivottabell genom att snabbt kopiera dess område mellan arbetsböcker.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

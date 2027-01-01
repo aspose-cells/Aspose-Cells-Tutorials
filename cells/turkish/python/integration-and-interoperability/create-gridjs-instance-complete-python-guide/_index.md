@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Python'da özel modal ayarlarıyla GridJs örneği oluşturun. Bir çalışma
   sayfasını nasıl bağlayacağınızı, modalı nasıl yapılandıracağınızı ve istemci JSON'ını
   nasıl çıktıya alacağınızı öğrenin.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

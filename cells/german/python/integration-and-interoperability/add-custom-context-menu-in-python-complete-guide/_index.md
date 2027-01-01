@@ -6,7 +6,6 @@ description: Fügen Sie ein benutzerdefiniertes Kontextmenü zu einem Python‑E
   hinzu und schreiben Sie einen Wert in eine Excel‑Zelle, während Sie die aktualisierte
   Datei speichern. Lernen Sie, ein Rechtsklick‑Menü zu erstellen und den Zellenwert
   im Python‑Stil zu aktualisieren.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

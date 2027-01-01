@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: สร้างอินสแตนซ์ GridJs ใน Python ด้วยการตั้งค่าโมดัลแบบกำหนดเอง เรียนรู้วิธีผูก
   worksheet, กำหนดค่าโมดัล, และส่งออก JSON ของไคลเอนต์
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

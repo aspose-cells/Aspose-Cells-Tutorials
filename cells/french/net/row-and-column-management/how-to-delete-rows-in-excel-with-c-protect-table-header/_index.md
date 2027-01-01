@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Apprenez à supprimer des lignes dans Excel en utilisant C# tout en protégeant
   l’en‑tête du tableau et en sautant les lignes d’en‑tête lors de la lecture du fichier.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

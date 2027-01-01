@@ -4,7 +4,6 @@ category: general
 date: 2026-11-22
 description: Lär dig hur du serverar Excel i en webbapp med Flask. Den här guiden
   visar hur du laddar en Excel‑arbetsbok och visar Excel på webben med GridJs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

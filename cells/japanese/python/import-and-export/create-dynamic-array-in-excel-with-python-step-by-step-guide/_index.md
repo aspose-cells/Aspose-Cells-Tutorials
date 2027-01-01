@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Python と Excel の SEQUENCE 関数を使用して動的配列を作成します。数式の結果の読み取り、Excel の数式の再計算方法を学び、Excel
   の SEQUENCE の例をご覧ください。
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel

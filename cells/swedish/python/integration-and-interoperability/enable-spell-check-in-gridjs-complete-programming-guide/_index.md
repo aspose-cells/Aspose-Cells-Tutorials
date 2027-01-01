@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Aktivera stavningskontroll i GridJs och lär dig hur du aktiverar syntaxkontroll,
   ställer in stavningsspråk och hämtar klientkonfiguration i en enda genomgång.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check

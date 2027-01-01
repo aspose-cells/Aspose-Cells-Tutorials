@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Create duplicated detail sheets in Excel using C#. Learn how to generate
   multiple worksheets and build a report from tables in a single run.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

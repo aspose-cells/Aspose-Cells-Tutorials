@@ -5,7 +5,6 @@ date: 2026-07-06
 description: Crea un workbook Excel in Python con codice per impostare il colore di
   sfondo delle celle, impostare lo stile delle celle programmaticamente e aggiungere
   la formattazione condizionale in Python per evidenziare la data odierna.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

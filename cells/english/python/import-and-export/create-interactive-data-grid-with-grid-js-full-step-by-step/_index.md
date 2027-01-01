@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Create interactive data grid using Grid.js and learn how to display JSON
   data table with sorting, pagination, and search. Perfect for web dashboards.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

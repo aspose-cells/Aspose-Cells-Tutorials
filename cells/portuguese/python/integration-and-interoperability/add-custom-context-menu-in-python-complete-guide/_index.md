@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Adicione um menu de contexto personalizado a uma grade Excel em Python
   e escreva um valor na célula do Excel ao salvar o arquivo atualizado. Aprenda a
   criar um menu de clique‑direito e atualizar o valor da célula ao estilo Python.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

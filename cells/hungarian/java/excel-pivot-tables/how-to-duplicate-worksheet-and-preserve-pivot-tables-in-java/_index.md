@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Hogyan duplikáljunk munkalapot Java-ban az Aspose.Cells használatával,
   megőrizve a pivot táblát, a pivot másolása egy új munkafüzetbe, és munkafüzet létrehozása
   egy lapból.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

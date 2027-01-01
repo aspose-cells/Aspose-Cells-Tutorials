@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: Cách sao chép trang tính trong Java bằng Aspose.Cells, giữ nguyên bảng
   pivot, sao chép bảng pivot sang workbook mới, và tạo workbook từ một sheet.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: जावा और Aspose.Cells का उपयोग करके एक्सेल में पिवट टेबल को डुप्लिकेट
   करना सीखें। पिवट टेबल को उसके रेंज को वर्कबुक्स के बीच तेज़ी से कॉपी करके कॉपी करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

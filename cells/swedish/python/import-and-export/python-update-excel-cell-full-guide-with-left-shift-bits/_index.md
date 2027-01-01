@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Python uppdaterar Excel‑cell snabbt med openpyxl – lär dig hur du vänsterskiftar
   bitar i Excel‑formler och läser resultatet på bara några rader.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

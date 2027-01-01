@@ -5,7 +5,6 @@ date: 2026-06-30
 description: GridJs kullanarak JavaScript ile seçili hücre adresini nasıl alacağınızı,
   ızgara hücre değerini nasıl güncelleyeceğinizi ve giriş değerini nasıl okuyacağınızı
   öğrenin. Adım adım kod ve ipuçları.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

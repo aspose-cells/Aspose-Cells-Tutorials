@@ -4,7 +4,6 @@ category: general
 date: 2026-11-22
 description: تعلم كيفية تقديم Excel في تطبيق ويب باستخدام Flask. يوضح هذا الدليل كيفية
   تحميل دفتر عمل Excel وعرضه على الويب باستخدام GridJs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

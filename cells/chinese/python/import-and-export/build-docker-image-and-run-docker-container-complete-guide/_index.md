@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-21
 description: 学习如何构建 Docker 镜像并使用适当的端口映射运行 Docker 容器。包括 docker run 端口映射和在 Docker 中暴露端口。
-draft: false
 keywords:
 - build docker image
 - run docker container

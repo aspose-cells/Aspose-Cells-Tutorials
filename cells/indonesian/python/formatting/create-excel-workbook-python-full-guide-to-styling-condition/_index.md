@@ -5,7 +5,6 @@ date: 2026-07-06
 description: Buat workbook Excel dengan Python dengan kode untuk mengatur warna latar
   belakang sel, mengatur gaya sel secara programatis, dan menambahkan pemformatan
   bersyarat Python untuk menyoroti tanggal hari ini.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

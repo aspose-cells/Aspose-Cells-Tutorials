@@ -5,7 +5,6 @@ date: 2026-07-06
 description: Vytvořte Excel sešit v Pythonu s kódem pro nastavení barvy pozadí buňky,
   programové nastavení stylu buňky a přidání podmíněného formátování v Pythonu pro
   zvýraznění dnešního data.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

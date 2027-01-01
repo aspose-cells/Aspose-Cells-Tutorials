@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Cómo duplicar una hoja de cálculo en Java usando Aspose.Cells, preservando
   la tabla dinámica, copiando la tabla dinámica a un nuevo libro de trabajo y creando
   un libro de trabajo a partir de una hoja.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

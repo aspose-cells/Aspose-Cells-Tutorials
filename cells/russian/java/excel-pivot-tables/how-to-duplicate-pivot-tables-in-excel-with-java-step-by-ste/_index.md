@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Узнайте, как дублировать сводные таблицы в Excel с помощью Java и Aspose.Cells.
   Быстро скопируйте сводную таблицу, копируя её диапазон между книгами.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

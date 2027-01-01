@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Añade un menú contextual personalizado a GridJs y exporta la cuadrícula
   a CSV con un blob de archivo CSV descargable. Sigue este tutorial paso a paso para
   un ejemplo completamente funcional.
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

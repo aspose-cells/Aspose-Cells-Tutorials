@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: sla Excel op als docx met Aspose.Cells – converteer snel een Excel-werkmap
   of -grafiek naar een bewerkbaar Word‑document (DOCX) met een paar regels C#‑code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

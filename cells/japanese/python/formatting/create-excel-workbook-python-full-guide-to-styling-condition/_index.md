@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-06
 description: セルの背景色を設定し、プログラムでセルスタイルを指定し、今日の日付をハイライトする条件付き書式を追加するPythonコードでExcelブックを作成する。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

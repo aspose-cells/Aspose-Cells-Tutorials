@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Crea hojas de detalle duplicadas en Excel usando C#. Aprende cómo generar
   múltiples hojas de cálculo y crear un informe a partir de tablas en una sola ejecución.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

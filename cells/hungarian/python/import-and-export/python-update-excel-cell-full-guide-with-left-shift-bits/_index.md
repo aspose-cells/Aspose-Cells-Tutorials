@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Python gyorsan frissíti az Excel cellát az openpyxl használatával – tanulja
   meg, hogyan balra tolja a biteket az Excel képletekben, és olvassa ki az eredményt
   néhány sorban.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

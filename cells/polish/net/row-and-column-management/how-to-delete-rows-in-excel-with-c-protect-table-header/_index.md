@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Dowiedz się, jak usuwać wiersze w Excelu przy użyciu C#, chroniąc nagłówek
   tabeli i pomijając wiersze nagłówka podczas odczytu pliku.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

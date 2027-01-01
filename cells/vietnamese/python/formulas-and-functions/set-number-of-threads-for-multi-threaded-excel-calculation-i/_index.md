@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: Đặt số luồng trong Python để cho phép tính toán đa luồng và tăng tốc
   độ tính toán của Excel. Học cách tải nhanh workbook Excel bằng Python.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Dowiedz się, jak zbudować obraz Dockera i uruchomić kontener Dockera
   z odpowiednim mapowaniem portów. Zawiera mapowanie portów przy użyciu docker run
   oraz expose port w Dockerze.
-draft: false
 keywords:
 - build docker image
 - run docker container

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Python으로 openpyxl을 사용해 엑셀 셀을 빠르게 업데이트하기 – 엑셀 수식에서 비트를 왼쪽으로 시프트하는 방법을
   배우고 몇 줄만으로 결과를 확인하세요.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

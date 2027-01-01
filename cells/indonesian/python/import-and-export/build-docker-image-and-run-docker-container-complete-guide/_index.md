@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Pelajari cara membuat image Docker dan menjalankan container Docker dengan
   pemetaan port yang tepat. Termasuk pemetaan port docker run dan mengekspos port
   di Docker.
-draft: false
 keywords:
 - build docker image
 - run docker container

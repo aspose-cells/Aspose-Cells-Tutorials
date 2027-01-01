@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Python Excel 그리드에 사용자 정의 컨텍스트 메뉴를 추가하고, 업데이트된 파일을 저장하면서 Excel 셀에 값을 기록합니다.
   오른쪽 클릭 메뉴를 만들고 Python 스타일로 셀 값을 업데이트하는 방법을 배워보세요.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

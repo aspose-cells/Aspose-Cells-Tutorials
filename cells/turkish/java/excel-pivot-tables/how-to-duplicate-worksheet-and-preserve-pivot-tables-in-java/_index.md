@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Aspose.Cells kullanarak Java’da çalışma sayfasını nasıl çoğaltılır, pivot
   tablo korunarak, pivot yeni bir çalışma kitabına kopyalanır ve bir sayfadan çalışma
   kitabı oluşturulur.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

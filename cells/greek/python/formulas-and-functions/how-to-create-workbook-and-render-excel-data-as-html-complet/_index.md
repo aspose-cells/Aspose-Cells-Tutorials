@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Πώς να δημιουργήσετε βιβλίο εργασίας, να μετατρέψετε το Excel σε HTML
   και να εμφανίσετε τα δεδομένα του Excel στο web. Μάθετε πώς να γεμίσετε το φύλλο
   εργασίας με δεδομένα και να ενεργοποιήσετε το lazy loading.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

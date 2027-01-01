@@ -4,7 +4,6 @@ category: general
 date: 2026-11-19
 description: تعيين تنسيق العملة في Excel باستخدام C# – تعلّم كيفية تعيين تنسيق الأرقام
   وتنسيق أعمدة Excel أثناء استيراد ورقة عمل Excel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

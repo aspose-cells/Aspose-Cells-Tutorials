@@ -4,7 +4,6 @@ category: general
 date: 2026-05-30
 description: 동적 테이블을 위한 GridJsOptions 인스턴스 생성 및 그리드 옵션 JavaScript 구성 방법을 배웁니다. 전체
   코드와 함께 단계별 가이드.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

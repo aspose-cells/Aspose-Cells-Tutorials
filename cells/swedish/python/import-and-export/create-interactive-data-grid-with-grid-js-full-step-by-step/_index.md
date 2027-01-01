@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Skapa ett interaktivt datagrid med Grid.js och lär dig hur du visar en
   JSON-datatabell med sortering, paginering och sökning. Perfekt för webb‑dashboards.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

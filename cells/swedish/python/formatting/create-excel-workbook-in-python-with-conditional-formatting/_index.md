@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: Skapa en Excel-arbetsbok i Python och lägg till villkorsstyrd formatering
   för att markera gårdagens celler. Lär dig hela koden och varför varje steg är viktigt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

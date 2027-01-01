@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Learn how to duplicate pivot tables in Excel using Java and Aspose.Cells.
   Copy a pivot table by copying its range between workbooks quickly.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

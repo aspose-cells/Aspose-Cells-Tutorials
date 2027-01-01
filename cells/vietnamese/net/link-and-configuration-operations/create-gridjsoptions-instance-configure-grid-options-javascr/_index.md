@@ -4,7 +4,6 @@ category: general
 date: 2026-05-30
 description: Tìm hiểu cách tạo thể hiện GridJsOptions và cấu hình các tùy chọn lưới
   JavaScript cho bảng động. Hướng dẫn từng bước kèm mã đầy đủ.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Aangepaste ExportTableOptions wanneer ExportAsStrin je toestaat Excel‑gegevens
   als strings te exporteren in C#. Volg de stapsgewijze handleiding om de export te
   configureren en uit te voeren.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -6,7 +6,6 @@ description: gridjs başlangıç ​​kullanıcıları için öğretici, formü
   etkinleştireceğinizi, araç ipucu gecikmesini nasıl ayarlayacağınızı ve Python kullanarak
   istemci yapılandırmasını nasıl dışa aktaracağınızı gösterir. Veri uygulamaları için
   hızlı başlangıç rehberi.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration

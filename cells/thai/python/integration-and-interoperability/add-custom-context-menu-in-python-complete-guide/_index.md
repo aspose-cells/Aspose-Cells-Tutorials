@@ -5,7 +5,6 @@ date: 2026-06-30
 description: เพิ่มเมนูบริบทแบบกำหนดเองให้กับกริด Excel ใน Python และเขียนค่าลงในเซลล์
   Excel พร้อมบันทึกไฟล์ที่อัปเดต เรียนรู้การสร้างเมนูคลิกขวาและอัปเดตค่าของเซลล์ในสไตล์
   Python.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

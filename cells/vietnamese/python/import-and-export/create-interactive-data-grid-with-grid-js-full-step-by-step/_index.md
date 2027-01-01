@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Tạo lưới dữ liệu tương tác bằng Grid.js và học cách hiển thị bảng dữ
   liệu JSON với tính năng sắp xếp, phân trang và tìm kiếm. Hoàn hảo cho các bảng điều
   khiển web.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

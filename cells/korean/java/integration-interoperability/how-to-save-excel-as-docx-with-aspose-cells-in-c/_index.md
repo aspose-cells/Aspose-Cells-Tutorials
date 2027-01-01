@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: Aspose.Cells를 사용하여 Excel을 docx로 저장 – 몇 줄의 C# 코드만으로 Excel 워크북이나 차트를 편집
   가능한 Word 문서(DOCX)로 빠르게 변환합니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-11-22
 description: เรียนรู้วิธีให้บริการไฟล์ Excel ในเว็บแอปด้วย Flask คู่มือนี้จะแสดงวิธีโหลดเวิร์กบุ๊ก
   Excel และแสดงผล Excel บนเว็บด้วย GridJs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

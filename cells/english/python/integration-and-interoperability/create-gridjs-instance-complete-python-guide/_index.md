@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Create GridJs instance in Python with custom modal settings. Learn how
   to bind a worksheet, configure the modal, and output client JSON.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

@@ -4,7 +4,6 @@ category: general
 date: 2026-11-22
 description: Aprenda a servir Excel em um aplicativo web usando Flask. Este guia mostra
   como carregar uma planilha Excel e exibir o Excel na web com GridJs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

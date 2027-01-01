@@ -5,7 +5,6 @@ date: 2026-06-30
 description: O tutorial gridjs para iniciantes mostra como habilitar a explicação
   de fórmulas, definir o atraso do tooltip e exportar a configuração do cliente usando
   Python. Guia de início rápido para aplicativos de dados.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration

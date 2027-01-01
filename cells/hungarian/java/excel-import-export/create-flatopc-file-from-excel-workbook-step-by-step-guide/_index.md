@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Készítsen FlatOPC fájlt egy Excel munkafüzetből gyorsan az Aspose.Cells
   segítségével. Tanulja meg, hogyan töltsön be egy Excel munkafüzetet, és mentse el
   FlatOPC formátumban a teljes kóddal.
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

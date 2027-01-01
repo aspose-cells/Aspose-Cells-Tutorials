@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: Jak duplikovat list v Javě pomocí Aspose.Cells, zachovat kontingenční
   tabulku, kopírovat kontingenční tabulku do nového sešitu a vytvořit sešit z listu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

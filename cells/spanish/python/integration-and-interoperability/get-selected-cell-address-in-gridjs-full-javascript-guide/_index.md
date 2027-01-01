@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Aprende cómo obtener la dirección de la celda seleccionada, actualizar
   el valor de una celda de la cuadrícula y leer el valor de entrada con JavaScript
   usando GridJs. Código paso a paso y consejos.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

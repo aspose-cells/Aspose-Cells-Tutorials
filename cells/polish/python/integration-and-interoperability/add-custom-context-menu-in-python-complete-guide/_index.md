@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Dodaj własne menu kontekstowe do siatki Excel w Pythonie i zapisz wartość
   w komórce Excela przy zapisywaniu zaktualizowanego pliku. Naucz się tworzyć menu
   po kliknięciu prawym przyciskiem i aktualizować wartość komórki w stylu Pythona.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

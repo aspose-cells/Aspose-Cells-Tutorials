@@ -4,7 +4,6 @@ category: general
 date: 2026-07-06
 description: สร้างเวิร์กบุ๊ก Excel ด้วย Python พร้อมโค้ดสำหรับตั้งค่าสีพื้นหลังของเซลล์,
   ตั้งสไตล์ของเซลล์โดยโปรแกรม, และเพิ่มการจัดรูปแบบตามเงื่อนไขใน Python เพื่อไฮไลต์วันที่วันนี้
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

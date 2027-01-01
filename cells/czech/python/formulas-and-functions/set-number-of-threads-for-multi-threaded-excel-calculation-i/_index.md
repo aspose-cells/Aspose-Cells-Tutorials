@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: Nastavte počet vláken v Pythonu, abyste umožnili vícevláknové výpočty
   a zvýšili rychlost výpočtů v Excelu. Naučte se rychle načíst sešit Excelu v Pythonu.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

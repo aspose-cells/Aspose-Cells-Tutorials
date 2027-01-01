@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Adj hozzá egy egyéni helyi menüt a GridJs-ben, és tanuld meg, hogyan
   tölts be Excel munkafüzetet, frissítsd a cella értékét, engedélyezd a helyesírás-ellenőrzést,
   és regisztrálj egy egyéni parancsot.
-draft: false
 keywords:
 - add custom context menu
 - update cell value

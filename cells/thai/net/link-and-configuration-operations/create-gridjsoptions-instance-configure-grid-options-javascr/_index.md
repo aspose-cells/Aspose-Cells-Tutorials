@@ -4,7 +4,6 @@ category: general
 date: 2026-05-30
 description: เรียนรู้วิธีสร้างอินสแตนซ์ GridJsOptions และกำหนดค่าตัวเลือกกริดด้วย
   JavaScript สำหรับตารางแบบไดนามิก คู่มือแบบขั้นตอนพร้อมโค้ดเต็ม
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

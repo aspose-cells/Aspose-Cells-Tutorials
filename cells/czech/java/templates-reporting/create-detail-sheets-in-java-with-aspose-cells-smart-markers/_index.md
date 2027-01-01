@@ -5,7 +5,6 @@ date: 2026-08-11
 description: Vytvořte detailní listy v Javě pomocí chytrých značek Aspose.Cells. Naučte
   se, jak v Javě vytvořit listy, nastavit název listu z pole a efektivně zpracovat
   zdroj dat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

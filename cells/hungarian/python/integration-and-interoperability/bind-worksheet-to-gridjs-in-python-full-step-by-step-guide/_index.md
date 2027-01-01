@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Kösd össze a munkalapot a GridJS-szel Pythonban, és tanuld meg, hogyan
   tölts be Excel munkafüzetet Python stílusban interaktív webtáblázatokhoz.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

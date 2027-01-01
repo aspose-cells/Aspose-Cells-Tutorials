@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Enregistrer Excel en DOCX avec Aspose.Cells – convertissez rapidement
   un classeur ou un graphique Excel en document Word modifiable (DOCX) en quelques
   lignes de code C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

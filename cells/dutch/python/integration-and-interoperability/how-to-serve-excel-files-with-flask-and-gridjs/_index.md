@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Leer hoe je Excel kunt serveren in een webapplicatie met Flask. Deze
   gids laat zien hoe je een Excel-werkmap laadt en Excel op het web weergeeft met
   GridJs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

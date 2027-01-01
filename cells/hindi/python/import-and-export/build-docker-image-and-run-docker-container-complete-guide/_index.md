@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: डॉकर इमेज बनाना और उचित पोर्ट मैपिंग के साथ डॉकर कंटेनर चलाना सीखें।
   इसमें डॉकर रन पोर्ट मैपिंग और डॉकर में पोर्ट एक्सपोज़ करना शामिल है।
-draft: false
 keywords:
 - build docker image
 - run docker container

@@ -5,7 +5,6 @@ date: 2026-12-20
 description: Excel'i C#'ta hızlı bir şekilde PowerPoint'e dönüştürün. C#'ta bir Excel
   dosyasını nasıl yükleyeceğinizi ve Aspose.Cells ile PPT olarak nasıl dışa aktaracağınızı
   öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

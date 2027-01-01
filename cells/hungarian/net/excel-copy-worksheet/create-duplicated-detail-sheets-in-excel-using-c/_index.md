@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Készíts duplikált részletes munkalapokat Excelben C#-val. Tanuld meg,
   hogyan generálj több munkalapot, és építs jelentést táblázatokból egyetlen futtatás
   során.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

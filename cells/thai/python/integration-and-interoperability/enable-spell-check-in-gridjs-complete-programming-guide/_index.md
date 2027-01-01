@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: เปิดใช้งานการตรวจสอบการสะกดใน GridJs และเรียนรู้วิธีเปิดใช้งานการตรวจสอบไวยากรณ์
   ตั้งค่าภาษาในการสะกด และดึงการกำหนดค่าฝั่งไคลเอนต์ในขั้นตอนเดียว.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check

@@ -5,7 +5,6 @@ date: 2026-07-13
 description: Laad Excel‑sjabloon in C# om gegevens in te vullen en meerdere bladen
   te genereren met Smart Markers. Stapsgewijze handleiding voor het vullen van een
   Excel‑sjabloon voor C#‑ontwikkelaars.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

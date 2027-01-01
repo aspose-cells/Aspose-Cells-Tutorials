@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Buat instance GridJs di Python dengan pengaturan modal khusus. Pelajari
   cara mengikat lembar kerja, mengonfigurasi modal, dan menghasilkan JSON klien.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

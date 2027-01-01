@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: Crear un libro de Excel en Python y añadir formato condicional para resaltar
   las celdas de ayer. Aprende el código completo y por qué cada paso es importante.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

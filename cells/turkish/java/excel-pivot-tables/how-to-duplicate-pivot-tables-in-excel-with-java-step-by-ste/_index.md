@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Java ve Aspose.Cells kullanarak Excel'de pivot tabloları nasıl çoğaltacağınızı
   öğrenin. Pivot tabloyu, aralığını çalışma kitapları arasında hızlıca kopyalayarak
   kopyalayın.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

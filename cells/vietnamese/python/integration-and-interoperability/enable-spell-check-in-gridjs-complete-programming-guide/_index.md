@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Kích hoạt kiểm tra chính tả trong GridJs và tìm hiểu cách bật kiểm tra
   cú pháp, đặt ngôn ngữ kiểm tra chính tả và lấy cấu hình client trong một hướng dẫn
   duy nhất.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check

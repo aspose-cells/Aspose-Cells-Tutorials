@@ -4,7 +4,6 @@ category: general
 date: 2026-12-20
 description: Convertir Excel en PowerPoint en C# rapidement. Apprenez comment charger
   un fichier Excel en C# et l’exporter en PPT avec Aspose.Cells.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

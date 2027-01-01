@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: حفظ Excel كملف DOCX باستخدام Aspose.Cells – تحويل سريع لدفتر عمل Excel
   أو مخطط إلى مستند Word قابل للتحرير (DOCX) ببضع أسطر من كود C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

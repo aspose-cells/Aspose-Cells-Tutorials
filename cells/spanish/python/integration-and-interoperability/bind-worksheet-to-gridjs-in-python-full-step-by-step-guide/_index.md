@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Vincula la hoja de cálculo a GridJS en Python y aprende cómo cargar un
   libro de Excel al estilo Python para tablas web interactivas.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

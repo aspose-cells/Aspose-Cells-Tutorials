@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: สร้างอาร์เรย์ไดนามิกโดยใช้ Python และฟังก์ชัน SEQUENCE ใน Excel เรียนรู้การอ่านผลลัพธ์ของสูตร,
   การคำนวณสูตร Excel ใหม่, และดูตัวอย่างฟังก์ชัน SEQUENCE ของ Excel.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-21
 description: 在 Docker 中暴露容器端口，同时设置工作目录并复制应用源码。一步步学习如何将 Python API Docker 化。
-draft: false
 keywords:
 - expose container port
 - set working directory docker

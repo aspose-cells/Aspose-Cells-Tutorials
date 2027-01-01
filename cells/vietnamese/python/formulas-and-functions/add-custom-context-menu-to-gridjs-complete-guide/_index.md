@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Thêm menu ngữ cảnh tùy chỉnh vào GridJs và xuất lưới ra CSV dưới dạng
   tệp blob có thể tải xuống. Hãy làm theo hướng dẫn từng bước này để có một ví dụ
   hoạt động đầy đủ.
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

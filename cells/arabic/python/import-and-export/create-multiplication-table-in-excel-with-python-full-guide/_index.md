@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: إنشاء جدول الضرب في إكسل باستخدام بايثون. تعلم كيفية استخدام اللامبدا،
   وكيفية استخدام makearray، وعرض مصفوفة إكسل وقراءة قيم إكسل بايثون في دليل خطوة بخطوة.
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda

@@ -4,7 +4,6 @@ category: general
 date: 2026-11-19
 description: Установить формат валюты в Excel с помощью C# – узнайте, как задать числовой
   формат и стиль столбцов Excel при импорте листа Excel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

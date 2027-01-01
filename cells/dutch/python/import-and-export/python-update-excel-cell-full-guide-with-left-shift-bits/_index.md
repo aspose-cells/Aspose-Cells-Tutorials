@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Python werkt Excel-cel snel bij met openpyxl – leer hoe je bits links
   verschuift in Excel-formules en lees het resultaat in slechts een paar regels.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

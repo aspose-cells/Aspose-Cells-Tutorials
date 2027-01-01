@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Jak ładować dane z Excela w Pythonie przy użyciu GridJs w trybie leniwego
   ładowania. Dowiedz się, jak powiązać arkusz, ograniczyć kolumny i uzyskać konfigurację
   dla efektywnego przetwarzania danych.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

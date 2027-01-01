@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Exponera containerport i Docker samtidigt som du ställer in arbetskatalogen
   och kopierar din appkällkod. Lär dig hur du dockeriserar ett Python‑API steg för
   steg.
-draft: false
 keywords:
 - expose container port
 - set working directory docker

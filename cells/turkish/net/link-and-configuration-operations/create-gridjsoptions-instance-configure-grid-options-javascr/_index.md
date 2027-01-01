@@ -4,7 +4,6 @@ category: general
 date: 2026-05-30
 description: GridJsOptions örneği oluşturmayı ve dinamik tablolar için JavaScript
   ızgara seçeneklerini yapılandırmayı öğrenin. Tam kodlu adım adım rehber.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

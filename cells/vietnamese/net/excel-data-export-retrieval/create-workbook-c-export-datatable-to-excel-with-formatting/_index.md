@@ -4,7 +4,6 @@ category: general
 date: 2026-02-15
 description: Tạo workbook C# và xuất DataTable sang Excel với định dạng hàng, đặt
   nền cho hàng, và tự động hoá các tác vụ Excel trong vài phút.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

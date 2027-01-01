@@ -5,7 +5,6 @@ date: 2026-07-13
 description: Cargar una plantilla de Excel en C# para rellenar datos y generar varias
   hojas con Smart Markers. Guía paso a paso para poblar la plantilla de Excel para
   desarrolladores C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

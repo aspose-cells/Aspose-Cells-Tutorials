@@ -5,7 +5,6 @@ date: 2026-05-30
 description: Aprende cómo crear una instancia de GridJsOptions y configurar las opciones
   de la cuadrícula en JavaScript para tablas dinámicas. Guía paso a paso con el código
   completo.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

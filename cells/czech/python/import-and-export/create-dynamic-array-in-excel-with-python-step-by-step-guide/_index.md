@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Vytvořte dynamické pole pomocí Pythonu a funkce SEQUENCE v Excelu. Naučte
   se číst výsledek vzorce, přepočítávat Excelové vzorce a podívejte se na příklad
   funkce SEQUENCE v Excelu.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel

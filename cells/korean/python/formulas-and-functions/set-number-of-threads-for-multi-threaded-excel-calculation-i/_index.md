@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: Python에서 스레드 수를 설정하여 멀티스레드 계산을 활성화하고 Excel 계산 속도를 높이세요. Python으로 Excel
   워크북을 빠르게 로드하는 방법을 배우세요.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

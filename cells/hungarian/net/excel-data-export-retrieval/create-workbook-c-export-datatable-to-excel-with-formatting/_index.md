@@ -5,7 +5,6 @@ date: 2026-02-15
 description: Hozzon létre munkafüzetet C#-ban, és exportálja a DataTable-t Excelbe
   sorformázással, állítsa be a sor háttérszínét, és automatizálja az Excel feladatokat
   percek alatt.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

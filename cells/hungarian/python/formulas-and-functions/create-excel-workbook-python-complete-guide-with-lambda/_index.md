@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Készítsen egy Python példát Excel munkafüzethez, amely bemutatja, hogyan
   használható a lambda az Excelben, hogyan lehet a BYROW függvénnyel sorokat összegezni,
   és néhány lépésben automatizálni a számításokat.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda

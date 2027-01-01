@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Создайте экземпляр GridJs в Python с пользовательскими настройками модального
   окна. Узнайте, как привязать лист, настроить модальное окно и вывести JSON для клиента.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

@@ -5,7 +5,6 @@ date: 2026-03-01
 description: Copie a tabela dinâmica em Java preservando o pivô, depois exporte o
   Excel para PPTX, desative o AutoFiltro do Excel e use Smart Marker para arrays JSON
   – guia completo passo a passo.
-draft: false
 keywords:
 - copy pivot table
 - preserve pivot table

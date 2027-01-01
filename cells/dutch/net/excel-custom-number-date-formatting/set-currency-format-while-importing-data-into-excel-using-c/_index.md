@@ -4,7 +4,6 @@ category: general
 date: 2026-11-19
 description: Valuta-indeling instellen in Excel met C# – leer hoe je het getalformaat
   en de stijl van Excel‑kolommen instelt tijdens een import van een Excel‑werkblad.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

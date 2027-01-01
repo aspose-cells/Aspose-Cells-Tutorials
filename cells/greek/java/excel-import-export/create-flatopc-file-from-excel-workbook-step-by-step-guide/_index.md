@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Δημιουργήστε αρχείο FlatOPC από ένα βιβλίο εργασίας Excel γρήγορα χρησιμοποιώντας
   το Aspose.Cells. Μάθετε πώς να φορτώσετε ένα βιβλίο εργασίας Excel και να το αποθηκεύσετε
   ως FlatOPC με πλήρη κώδικα.
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

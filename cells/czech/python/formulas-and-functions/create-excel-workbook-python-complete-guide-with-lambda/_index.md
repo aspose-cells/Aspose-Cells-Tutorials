@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Vytvořte příklad v Pythonu pro Excel sešit, který ukazuje, jak používat
   lambda v Excelu, sčítat řádky pomocí BYROW a automatizovat výpočty během několika
   kroků.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda

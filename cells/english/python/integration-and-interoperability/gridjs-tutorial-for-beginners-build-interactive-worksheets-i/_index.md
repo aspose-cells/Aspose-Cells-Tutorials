@@ -5,7 +5,6 @@ date: 2026-06-30
 description: gridjs tutorial for beginners shows how to enable formula explanation,
   set tooltip delay, and export client config using Python. Quick start guide for
   data apps.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration

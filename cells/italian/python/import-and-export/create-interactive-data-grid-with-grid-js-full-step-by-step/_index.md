@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Crea una griglia dati interattiva usando Grid.js e impara a visualizzare
   una tabella di dati JSON con ordinamento, paginazione e ricerca. Perfetta per i
   cruscotti web.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

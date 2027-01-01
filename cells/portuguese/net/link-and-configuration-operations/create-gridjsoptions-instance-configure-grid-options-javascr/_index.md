@@ -4,7 +4,6 @@ category: general
 date: 2026-05-30
 description: Aprenda como criar uma instância de GridJsOptions e configurar as opções
   de grade em JavaScript para tabelas dinâmicas. Guia passo a passo com código completo.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

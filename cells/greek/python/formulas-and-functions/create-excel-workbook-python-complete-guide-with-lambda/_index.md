@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Δημιουργήστε παράδειγμα Python για βιβλίο εργασίας Excel που δείχνει
   πώς να χρησιμοποιήσετε τη συνάρτηση λ (lambda) στο Excel, να αθροίζετε γραμμές με
   τη λειτουργία BYROW και να αυτοματοποιείτε υπολογισμούς σε λίγα βήματα.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda

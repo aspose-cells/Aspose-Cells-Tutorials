@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Készíts interaktív adatgridet a Grid.js használatával, és tanuld meg,
   hogyan jeleníts meg JSON adat táblát rendezéssel, lapozással és kereséssel. Tökéletes
   webes irányítópultokhoz.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

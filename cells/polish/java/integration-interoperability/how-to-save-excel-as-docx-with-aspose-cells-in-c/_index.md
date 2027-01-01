@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Zapisz Excel jako DOCX przy użyciu Aspose.Cells – szybko przekształć
   skoroszyt lub wykres Excel w edytowalny dokument Word (DOCX) za pomocą kilku linii
   kodu C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

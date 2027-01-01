@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-11-22
 description: 學習如何使用 Flask 在網頁應用程式中提供 Excel。本指南展示如何載入 Excel 活頁簿，並使用 GridJs 在網頁上顯示 Excel。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

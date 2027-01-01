@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Vytvořte interaktivní datovou mřížku pomocí Grid.js a naučte se, jak
   zobrazit tabulku JSON dat s řazením, stránkováním a vyhledáváním. Ideální pro webové
   dashboardy.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

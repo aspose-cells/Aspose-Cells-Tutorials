@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Aktivieren Sie die Rechtschreibprüfung, während Sie Excel‑JSON mit GridJs
   exportieren. Lernen Sie, xlsx in JSON zu konvertieren, Lazy Loading zu konfigurieren
   und Excel‑Arbeitsmappen effizient zu laden.
-draft: false
 keywords:
 - enable spell check
 - export excel json

@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Lägg till en anpassad snabbmeny i ett Python‑Excel‑rutnät och skriv ett
   värde till en Excel‑cell samtidigt som du sparar den uppdaterade filen. Lär dig
   att skapa en högerklicksmeny och uppdatera cellvärdet i Python‑stil.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

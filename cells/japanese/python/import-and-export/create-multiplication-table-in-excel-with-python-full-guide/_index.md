@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Pythonを使ってExcelで掛け算表を作成します。lambda の使い方、makearray の使い方、Excel 配列の表示方法、Excel
   の値を Python で読み取る方法をステップバイステップのチュートリアルで学びましょう。
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda

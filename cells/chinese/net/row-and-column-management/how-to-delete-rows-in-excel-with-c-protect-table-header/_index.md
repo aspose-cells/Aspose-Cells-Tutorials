@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-11
 description: 学习如何使用 C# 删除 Excel 中的行，同时保护表头，并在读取文件时跳过表头行。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

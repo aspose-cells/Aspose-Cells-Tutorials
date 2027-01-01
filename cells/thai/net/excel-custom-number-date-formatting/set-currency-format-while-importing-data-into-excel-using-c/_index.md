@@ -4,7 +4,6 @@ category: general
 date: 2026-11-19
 description: ตั้งค่ารูปแบบสกุลเงินใน Excel ด้วย C# – เรียนรู้วิธีตั้งค่ารูปแบบตัวเลขและสไตล์คอลัมน์ใน
   Excel ระหว่างการนำเข้าแผ่นงาน Excel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

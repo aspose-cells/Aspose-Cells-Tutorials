@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: ربط ورقة العمل بـ GridJS في بايثون وتعلم كيفية تحميل دفتر إكسل بأسلوب
   بايثون للجداول التفاعلية على الويب.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

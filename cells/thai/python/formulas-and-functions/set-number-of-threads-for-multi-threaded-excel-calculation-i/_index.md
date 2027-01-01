@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: ตั้งค่าจำนวนเธรดใน Python เพื่อเปิดใช้งานการคำนวณแบบหลายเธรดและเพิ่มความเร็วการคำนวณใน
   Excel เรียนรู้วิธีโหลดไฟล์ Excel ด้วย Python อย่างรวดเร็ว.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

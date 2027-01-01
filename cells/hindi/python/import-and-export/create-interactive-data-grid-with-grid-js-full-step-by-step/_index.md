@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Grid.js का उपयोग करके इंटरैक्टिव डेटा ग्रिड बनाएं और सीखें कि सॉर्टिंग,
   पेजिनेशन और सर्च के साथ JSON डेटा टेबल कैसे प्रदर्शित करें। वेब डैशबोर्ड्स के लिए
   एकदम उपयुक्त।
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

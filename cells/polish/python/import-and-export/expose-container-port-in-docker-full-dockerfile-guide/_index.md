@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Udostępnij port kontenera w Dockerze, jednocześnie ustawiając katalog
   roboczy i kopiując źródła aplikacji. Dowiedz się, jak krok po kroku dockerować API
   w Pythonie.
-draft: false
 keywords:
 - expose container port
 - set working directory docker

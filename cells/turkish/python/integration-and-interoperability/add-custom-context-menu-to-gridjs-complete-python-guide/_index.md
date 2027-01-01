@@ -5,7 +5,6 @@ date: 2026-06-30
 description: GridJs'te özel bağlam menüsü ekleyin ve Excel çalışma kitabını nasıl
   yükleyeceğinizi, hücre değerini nasıl güncelleyeceğinizi, yazım denetimini nasıl
   etkinleştireceğinizi ve özel komutu nasıl kaydedeceğinizi öğrenin.
-draft: false
 keywords:
 - add custom context menu
 - update cell value

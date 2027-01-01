@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Crear una instancia de GridJs en Python con configuraciones personalizadas
   del modal. Aprende cómo vincular una hoja de cálculo, configurar el modal y generar
   JSON para el cliente.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

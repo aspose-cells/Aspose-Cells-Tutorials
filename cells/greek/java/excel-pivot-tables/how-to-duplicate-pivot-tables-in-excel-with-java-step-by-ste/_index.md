@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Μάθετε πώς να αντιγράφετε πίνακες Pivot στο Excel χρησιμοποιώντας Java
   και Aspose.Cells. Αντιγράψτε έναν πίνακα Pivot αντιγράφοντας την περιοχή του μεταξύ
   βιβλίων εργασίας γρήγορα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

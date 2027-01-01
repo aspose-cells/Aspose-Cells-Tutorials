@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Leer hoe u draaitabellen in Excel kunt dupliceren met Java en Aspose.Cells.
   Kopieer een draaitabel door snel het bereik tussen werkmappen te kopiëren.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

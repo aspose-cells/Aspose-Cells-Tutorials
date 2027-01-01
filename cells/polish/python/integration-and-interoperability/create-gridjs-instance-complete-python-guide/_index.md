@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Utwórz instancję GridJs w Pythonie z niestandardowymi ustawieniami okna
   modalnego. Dowiedz się, jak powiązać arkusz, skonfigurować modal i wygenerować JSON
   klienta.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

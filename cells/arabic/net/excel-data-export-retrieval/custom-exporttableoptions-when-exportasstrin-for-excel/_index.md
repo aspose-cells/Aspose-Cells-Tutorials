@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: خيارات ExportTableOptions المخصصة عند ExportAsStrin تتيح لك تصدير بيانات
   Excel كسلاسل نصية في C#. اتبع الدليل خطوة بخطوة لتكوين وتشغيل التصدير.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

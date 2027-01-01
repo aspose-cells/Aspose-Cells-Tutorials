@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Tanulja meg, hogyan szolgálhat ki Excel-t egy webalkalmazásban Flask
   használatával. Ez az útmutató bemutatja, hogyan töltsön be Excel-munkafüzetet, és
   hogyan jelenítse meg az Excelt a weben a GridJs-szel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

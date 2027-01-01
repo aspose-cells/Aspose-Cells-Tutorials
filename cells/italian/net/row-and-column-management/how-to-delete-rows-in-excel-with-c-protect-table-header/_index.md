@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Impara a eliminare le righe in Excel usando C# proteggendo l'intestazione
   della tabella e saltando le righe di intestazione durante la lettura del file.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-26
 description: 在 ExportAsStrin 时，自定义 ExportTableOptions 可让您在 C# 中将 Excel 数据导出为字符串。请按照分步指南配置并运行导出。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

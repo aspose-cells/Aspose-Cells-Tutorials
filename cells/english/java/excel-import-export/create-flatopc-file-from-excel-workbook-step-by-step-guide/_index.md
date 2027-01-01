@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Create FlatOPC file from an Excel workbook quickly using Aspose.Cells.
   Learn how to load Excel workbook and save it as FlatOPC with full code.
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Buat file FlatOPC dari buku kerja Excel dengan cepat menggunakan Aspose.Cells.
   Pelajari cara memuat buku kerja Excel dan menyimpannya sebagai FlatOPC dengan kode
   lengkap.
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Leer hoe je rijen in Excel kunt verwijderen met C# terwijl je de tabelkop
   beschermt en de koprijen overslaat bij het lezen van het bestand.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

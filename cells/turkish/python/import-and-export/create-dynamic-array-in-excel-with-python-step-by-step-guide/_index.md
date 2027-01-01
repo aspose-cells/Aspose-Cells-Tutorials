@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Python ve Excel'deki SEQUENCE işlevini kullanarak dinamik dizi oluşturun.
   Formül sonucunu okumayı, Excel formüllerini yeniden hesaplamayı öğrenin ve bir Excel
   SEQUENCE örneğine bakın.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel

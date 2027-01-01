@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Buat contoh workbook Excel dengan Python yang menunjukkan cara menggunakan
   lambda di Excel, menjumlahkan baris dengan BYROW, dan mengotomatiskan perhitungan
   dalam beberapa langkah.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-08
 description: Excelのワークブックを作成するPython例で、Excelでlambdaを使用する方法、BYROWで行を合計する方法、そして数ステップで計算を自動化する方法を示す。
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda

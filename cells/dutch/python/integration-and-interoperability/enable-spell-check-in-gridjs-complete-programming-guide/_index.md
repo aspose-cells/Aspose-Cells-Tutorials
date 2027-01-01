@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Schakel spellingscontrole in GridJs in en leer hoe je syntaxiscontrole
   inschakelt, de spellings­taal instelt en de clientconfiguratie ophaalt in één stapsgewijze
   handleiding.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check

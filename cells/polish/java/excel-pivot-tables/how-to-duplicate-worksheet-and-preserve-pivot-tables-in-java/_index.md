@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Jak duplikować arkusz w Javie przy użyciu Aspose.Cells, zachowując tabelę
   przestawną, kopiując tabelę przestawną do nowego skoroszytu oraz tworząc skoroszyt
   z arkusza.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

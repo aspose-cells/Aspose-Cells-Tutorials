@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: 使用 Aspose.Cells 快速從 Excel 活頁簿建立 FlatOPC 檔案。了解如何載入 Excel 活頁簿並以完整程式碼將其儲存為
   FlatOPC。
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

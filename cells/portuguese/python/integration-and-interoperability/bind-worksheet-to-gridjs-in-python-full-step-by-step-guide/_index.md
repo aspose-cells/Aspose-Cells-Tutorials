@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Vincule a planilha ao GridJS em Python e aprenda como carregar uma pasta
   de trabalho Excel ao estilo Python para tabelas web interativas.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

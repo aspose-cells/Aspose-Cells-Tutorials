@@ -4,7 +4,6 @@ category: general
 date: 2026-07-13
 description: Load Excel template in C# to fill data and generate multiple sheets with
   Smart Markers. Step‑by‑step guide for populating Excel template C# developers.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

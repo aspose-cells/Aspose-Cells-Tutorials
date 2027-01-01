@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: Tạo workbook Excel trong Python và thêm định dạng có điều kiện để làm
   nổi bật các ô ngày hôm qua. Tìm hiểu toàn bộ mã và lý do mỗi bước quan trọng.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

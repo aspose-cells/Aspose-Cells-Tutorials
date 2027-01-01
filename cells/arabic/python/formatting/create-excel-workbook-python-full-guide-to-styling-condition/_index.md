@@ -4,7 +4,6 @@ category: general
 date: 2026-07-06
 description: إنشاء مصنف إكسل باستخدام بايثون مع كود لتعيين لون خلفية الخلية، وتعيين
   نمط الخلية برمجيًا، وإضافة تنسيق شرطي بايثون لتسليط الضوء على تاريخ اليوم.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

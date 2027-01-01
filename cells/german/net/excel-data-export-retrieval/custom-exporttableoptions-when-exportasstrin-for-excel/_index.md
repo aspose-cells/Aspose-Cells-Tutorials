@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Benutzerdefinierte ExportTableOptions, wenn ExportAsStrin verwendet wird,
   ermöglichen das Exportieren von Excel-Daten als Zeichenketten in C#. Folgen Sie
   der Schritt‑für‑Schritt‑Anleitung, um den Export zu konfigurieren und auszuführen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

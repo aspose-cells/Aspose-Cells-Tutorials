@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Atur jumlah thread di Python untuk mengaktifkan perhitungan multi‑thread
   dan meningkatkan kecepatan perhitungan Excel. Pelajari cara memuat workbook Excel
   dengan Python secara cepat.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

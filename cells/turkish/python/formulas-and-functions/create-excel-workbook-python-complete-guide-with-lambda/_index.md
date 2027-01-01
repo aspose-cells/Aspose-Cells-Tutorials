@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Lambda'yı Excel'de nasıl kullanacağınızı, BYROW ile satırları toplamayı
   ve birkaç adımda hesaplamaları otomatikleştirmeyi gösteren bir Excel çalışma kitabı
   Python örneği oluşturun.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda

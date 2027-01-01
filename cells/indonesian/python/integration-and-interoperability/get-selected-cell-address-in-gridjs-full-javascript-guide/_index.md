@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Pelajari cara mendapatkan alamat sel yang dipilih, memperbarui nilai
   sel grid, dan membaca nilai input dengan JavaScript menggunakan GridJs. Kode dan
   tips langkah demi langkah.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

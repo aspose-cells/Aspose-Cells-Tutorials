@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Erfahren Sie, wie Sie Excel in einer Webanwendung mit Flask bereitstellen.
   Dieser Leitfaden zeigt, wie Sie eine Excel‑Arbeitsmappe laden und Excel im Web mit
   GridJs anzeigen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

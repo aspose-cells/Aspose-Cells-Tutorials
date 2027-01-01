@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Vytvořte soubor FlatOPC z Excel sešitu rychle pomocí Aspose.Cells. Naučte
   se, jak načíst Excel sešit a uložit jej jako FlatOPC s kompletním kódem.
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

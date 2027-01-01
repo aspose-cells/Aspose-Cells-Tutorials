@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: สร้างตัวอย่าง Python สำหรับไฟล์ Excel ที่แสดงวิธีใช้ lambda ใน Excel,
   รวมแถวด้วย BYROW, และทำการคำนวณอัตโนมัติในไม่กี่ขั้นตอน.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda

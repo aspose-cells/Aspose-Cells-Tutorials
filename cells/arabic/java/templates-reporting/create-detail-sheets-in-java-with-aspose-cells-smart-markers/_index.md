@@ -5,7 +5,6 @@ date: 2026-08-11
 description: إنشاء أوراق تفصيلية في Java باستخدام علامات Aspose.Cells الذكية. تعلّم
   كيفية إنشاء أوراق العمل في Java، وتعيين اسم الورقة من حقل، ومعالجة مصدر البيانات
   بكفاءة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

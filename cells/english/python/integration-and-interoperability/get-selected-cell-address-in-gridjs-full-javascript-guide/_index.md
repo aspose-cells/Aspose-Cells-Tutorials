@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Learn how to get selected cell address, update grid cell value and read
   input value with JavaScript using GridJs. Step‑by‑step code and tips.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Come duplicare un foglio di lavoro in Java usando Aspose.Cells, preservando
   la tabella pivot, copiando la pivot in una nuova cartella di lavoro e creando una
   cartella di lavoro da un foglio.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

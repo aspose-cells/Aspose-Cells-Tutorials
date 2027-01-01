@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Přidejte vlastní kontextové menu do Python Excel mřížky a při ukládání
   aktualizovaného souboru zapište hodnotu do buňky Excelu. Naučte se vytvořit menu
   po kliknutí pravým tlačítkem a aktualizovat hodnotu buňky v pythonovém stylu.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

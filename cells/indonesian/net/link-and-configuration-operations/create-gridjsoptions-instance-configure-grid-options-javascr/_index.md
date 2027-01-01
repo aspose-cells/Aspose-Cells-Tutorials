@@ -4,7 +4,6 @@ category: general
 date: 2026-05-30
 description: Pelajari cara membuat instance GridJsOptions dan mengkonfigurasi opsi
   grid JavaScript untuk tabel dinamis. Panduan langkah demi langkah dengan kode lengkap.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

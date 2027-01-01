@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-30
 description: 针对初学者的 gridjs 教程展示了如何启用公式解释、设置工具提示延迟以及使用 Python 导出客户端配置。数据应用的快速入门指南。
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration

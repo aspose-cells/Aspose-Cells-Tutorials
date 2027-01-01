@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: تعلم كيفية حذف الصفوف في Excel باستخدام C# مع حماية رأس الجدول وتجاوز
   صفوف الرأس عند قراءة الملف.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-07
 description: 學習如何使用 Java 與 Aspose.Cells 在 Excel 中複製樞紐分析表。透過在工作簿之間複製其範圍，快速複製樞紐分析表。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

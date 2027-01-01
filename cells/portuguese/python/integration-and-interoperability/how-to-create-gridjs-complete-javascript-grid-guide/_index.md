@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Como criar gridjs facilmente com um exemplo completo em JavaScript, abordando
   a configuração do gridjs, a configuração do contêiner e o processo de renderização.
-draft: false
 keywords:
 - how to create gridjs
 - gridjs configuration

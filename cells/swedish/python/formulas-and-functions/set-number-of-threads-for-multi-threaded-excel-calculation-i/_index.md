@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: Ställ in antal trådar i Python för att möjliggöra flertrådad beräkning
   och öka Excels beräkningshastighet. Lär dig att snabbt ladda Excel‑arbetsbok i Python.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

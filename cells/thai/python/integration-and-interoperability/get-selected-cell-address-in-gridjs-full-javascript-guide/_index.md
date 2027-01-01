@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: เรียนรู้วิธีการรับที่อยู่ของเซลล์ที่เลือก, อัปเดตค่าของเซลล์ในกริดและอ่านค่าจากอินพุตด้วย
   JavaScript โดยใช้ GridJs. โค้ดและเคล็ดลับแบบทีละขั้นตอน.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Tìm hiểu cách đọc ngày trong Excel từ các ô trong Java bằng Aspose.Cells
   và cũng viết lại giá trị vào Excel một cách hiệu quả.
-draft: false
 keywords:
 - how to read excel
 - write value to excel

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Создавайте дублированные листы деталей в Excel с помощью C#. Узнайте,
   как генерировать несколько листов и формировать отчёт из таблиц за один запуск.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

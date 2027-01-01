@@ -5,7 +5,6 @@ date: 2026-09-05
 description: Python'da Excel çalışma kitabı oluşturun ve dün hücrelerini vurgulamak
   için koşullu biçimlendirme ekleyin. Tam kodu ve her adımın neden önemli olduğunu
   öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Crea fogli di dettaglio duplicati in Excel usando C#. Scopri come generare
   più fogli di lavoro e creare un report da tabelle in un'unica esecuzione.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: C# kullanarak Excel'de satırları nasıl sileceğinizi, tablo başlığını
   korurken ve dosyayı okurken başlık satırlarını atlayarak öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

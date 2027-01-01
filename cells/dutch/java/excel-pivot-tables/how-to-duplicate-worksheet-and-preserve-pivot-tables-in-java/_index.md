@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Hoe een werkblad te dupliceren in Java met Aspose.Cells, waarbij de draaitabel
   behouden blijft, de draaitabel naar een nieuw werkboek kopiëren en een werkboek
   maken van een blad.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

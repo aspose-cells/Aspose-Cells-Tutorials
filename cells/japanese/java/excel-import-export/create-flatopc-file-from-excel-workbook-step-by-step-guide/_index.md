@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Aspose.Cells を使用して Excel ワークブックから FlatOPC ファイルを迅速に作成します。Excel ワークブックの読み込み方法と、完全なコードで
   FlatOPC として保存する方法を学びましょう。
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

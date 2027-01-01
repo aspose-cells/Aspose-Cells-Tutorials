@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Ative a verificação ortográfica ao exportar JSON do Excel usando o GridJs.
   Aprenda a converter xlsx para JSON, configurar carregamento preguiçoso e carregar
   a pasta de trabalho do Excel de forma eficiente.
-draft: false
 keywords:
 - enable spell check
 - export excel json

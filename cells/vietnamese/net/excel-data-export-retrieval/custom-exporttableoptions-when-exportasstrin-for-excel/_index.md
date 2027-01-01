@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Tùy chỉnh ExportTableOptions khi ExportAsStrin cho phép bạn xuất dữ liệu
   Excel dưới dạng chuỗi trong C#. Hãy làm theo hướng dẫn từng bước để cấu hình và
   chạy quá trình xuất.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

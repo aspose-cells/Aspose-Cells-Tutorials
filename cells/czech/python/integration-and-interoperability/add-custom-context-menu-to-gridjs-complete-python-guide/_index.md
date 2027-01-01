@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Přidejte vlastní kontextové menu v GridJs a naučte se, jak načíst sešit
   Excel, aktualizovat hodnotu buňky, povolit kontrolu pravopisu a zaregistrovat vlastní
   příkaz.
-draft: false
 keywords:
 - add custom context menu
 - update cell value

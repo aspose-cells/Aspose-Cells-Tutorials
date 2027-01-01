@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Python быстро обновляет ячейку Excel с помощью openpyxl — узнайте, как
   сдвигать биты влево в формулах Excel и получить результат всего за несколько строк.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: สร้างกริดข้อมูลแบบโต้ตอบด้วย Grid.js และเรียนรู้วิธีแสดงตารางข้อมูล JSON
   พร้อมการจัดเรียง การแบ่งหน้า และการค้นหา เหมาะสำหรับแดชบอร์ดเว็บ
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

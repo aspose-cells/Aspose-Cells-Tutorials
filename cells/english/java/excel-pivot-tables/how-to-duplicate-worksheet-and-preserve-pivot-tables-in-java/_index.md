@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: How to duplicate worksheet in Java using Aspose.Cells, preserving the
   pivot table, copying pivot to a new workbook, and creating a workbook from a sheet.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

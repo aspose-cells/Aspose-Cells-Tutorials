@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Lägg till en anpassad snabbmeny i GridJs och lär dig hur du laddar en
   Excel‑arbetsbok, uppdaterar ett cellvärde, aktiverar stavningskontroll och registrerar
   ett anpassat kommando.
-draft: false
 keywords:
 - add custom context menu
 - update cell value

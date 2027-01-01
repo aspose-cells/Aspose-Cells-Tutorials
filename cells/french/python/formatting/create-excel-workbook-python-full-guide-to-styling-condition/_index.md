@@ -6,7 +6,6 @@ description: Créer un classeur Excel en Python avec du code pour définir la co
   d’arrière‑plan d’une cellule, définir le style d’une cellule de façon programmatique,
   et ajouter une mise en forme conditionnelle en Python pour mettre en évidence la
   date du jour.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

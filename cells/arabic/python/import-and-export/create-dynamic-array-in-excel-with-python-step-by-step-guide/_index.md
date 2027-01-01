@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: إنشاء مصفوفة ديناميكية باستخدام بايثون ودالة SEQUENCE في إكسل. تعلم قراءة
   نتيجة الصيغة، وإعادة حساب صيغ إكسل، ورؤية مثال على دالة SEQUENCE في إكسل.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel

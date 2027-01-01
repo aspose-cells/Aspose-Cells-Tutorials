@@ -5,7 +5,6 @@ date: 2026-09-05
 description: Crie uma pasta de trabalho Excel em Python e adicione formatação condicional
   para destacar as células de ontem. Aprenda o código completo e por que cada passo
   importa.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Crea un array dinamico usando Python e la funzione SEQUENCE in Excel.
   Impara a leggere il risultato della formula, a ricalcolare le formule di Excel e
   a vedere un esempio di SEQUENCE in Excel.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Python rychle aktualizuje buňku v Excelu pomocí openpyxl – naučte se,
   jak posouvat bity doleva ve vzorcích Excelu a přečíst výsledek během několika řádků.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Enable spell check in GridJs and learn how to enable syntax check, set
   spell language, and retrieve client config in a single walkthrough.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check

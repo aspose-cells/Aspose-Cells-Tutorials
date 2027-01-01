@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Tanulja meg, hogyan készítsen Docker képet és futtasson Docker konténert
   a megfelelő porttérképezéssel. Tartalmazza a docker run porttérképezést és a port
   exponálását a Dockerben.
-draft: false
 keywords:
 - build docker image
 - run docker container

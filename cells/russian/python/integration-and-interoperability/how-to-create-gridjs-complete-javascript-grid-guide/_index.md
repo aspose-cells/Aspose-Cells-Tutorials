@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Как легко создать Grid.js с полным примером на JavaScript, охватывающим
   конфигурацию Grid.js, настройку контейнера и процесс рендеринга.
-draft: false
 keywords:
 - how to create gridjs
 - gridjs configuration

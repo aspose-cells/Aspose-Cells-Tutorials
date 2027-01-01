@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Aprende a eliminar filas en Excel usando C# mientras proteges el encabezado
   de la tabla y omites las filas de encabezado al leer el archivo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

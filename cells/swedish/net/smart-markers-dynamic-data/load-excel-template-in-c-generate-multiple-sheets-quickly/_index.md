@@ -4,7 +4,6 @@ category: general
 date: 2026-07-13
 description: Läs in Excel‑mall i C# för att fylla i data och generera flera blad med
   Smart Markers. Steg‑för‑steg‑guide för att fylla i Excel‑mall för C#‑utvecklare.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

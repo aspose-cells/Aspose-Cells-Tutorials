@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: Cách tạo workbook, chuyển đổi Excel sang HTML và hiển thị dữ liệu Excel
   trên web. Tìm hiểu cách điền dữ liệu vào worksheet và kích hoạt tải lười.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

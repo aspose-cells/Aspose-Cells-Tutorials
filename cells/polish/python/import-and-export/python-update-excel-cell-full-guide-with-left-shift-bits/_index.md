@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Python szybko aktualizuje komórkę w Excelu przy użyciu openpyxl – dowiedz
   się, jak przesuwać bity w lewo w formułach Excela i odczytać wynik w kilku linijkach.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

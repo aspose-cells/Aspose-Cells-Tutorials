@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Python memperbarui sel Excel dengan cepat menggunakan openpyxl – pelajari
   cara menggeser bit ke kiri dalam rumus Excel dan membaca hasilnya dalam hanya beberapa
   baris.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

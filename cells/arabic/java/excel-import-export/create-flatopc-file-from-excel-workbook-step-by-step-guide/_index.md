@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: إنشاء ملف FlatOPC من مصنف Excel بسرعة باستخدام Aspose.Cells. تعلّم كيفية
   تحميل مصنف Excel وحفظه كملف FlatOPC مع الكود الكامل.
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

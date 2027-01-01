@@ -5,7 +5,6 @@ date: 2026-09-05
 description: Készítsen Excel munkafüzetet Pythonban, és adjon hozzá feltételes formázást
   a tegnapi cellák kiemeléséhez. Ismerje meg a teljes kódot és azt, hogy miért fontos
   minden lépés.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

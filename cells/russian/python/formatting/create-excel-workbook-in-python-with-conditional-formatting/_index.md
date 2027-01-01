@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: Создайте Excel‑книгу в Python и добавьте условное форматирование, чтобы
   выделить ячейки за вчерашний день. Узнайте полный код и почему каждый шаг важен.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

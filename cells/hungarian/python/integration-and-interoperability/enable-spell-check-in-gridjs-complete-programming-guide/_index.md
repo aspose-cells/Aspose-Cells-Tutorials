@@ -5,7 +5,6 @@ date: 2026-06-30
 description: A helyesírás-ellenőrzés engedélyezése a GridJs-ben, és megtanulhatod,
   hogyan engedélyezd a szintaxis-ellenőrzést, állítsd be a helyesírási nyelvet, valamint
   hogyan kérd le az ügyfélkonfigurációt egyetlen útmutatóban.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check

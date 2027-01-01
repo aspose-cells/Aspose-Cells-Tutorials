@@ -4,7 +4,6 @@ category: general
 date: 2026-07-13
 description: تحميل قالب Excel في C# لملء البيانات وإنشاء أوراق متعددة باستخدام Smart
   Markers. دليل خطوة بخطوة لتعبئة قالب Excel لمطوري C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

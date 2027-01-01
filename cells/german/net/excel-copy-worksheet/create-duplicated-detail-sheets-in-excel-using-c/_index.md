@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Erstelle duplizierte Detailblätter in Excel mit C#. Erfahre, wie du mehrere
   Arbeitsblätter generierst und in einem Durchlauf einen Bericht aus Tabellen erstellst.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-13
 description: Tải mẫu Excel trong C# để điền dữ liệu và tạo nhiều sheet bằng Smart
   Markers. Hướng dẫn chi tiết từng bước cho các nhà phát triển C# khi điền mẫu Excel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

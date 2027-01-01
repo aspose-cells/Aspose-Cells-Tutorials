@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Maak snel een FlatOPC‑bestand van een Excel‑werkmap met Aspose.Cells.
   Leer hoe je een Excel‑werkmap laadt en opslaat als FlatOPC met volledige code.
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Cách tải dữ liệu Excel một cách lười biếng trong Python bằng GridJs.
   Tìm hiểu cách gắn worksheet, giới hạn cột và lấy cấu hình để xử lý dữ liệu hiệu
   quả.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

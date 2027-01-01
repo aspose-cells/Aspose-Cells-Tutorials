@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-30
 description: GridJs에서 맞춤법 검사를 활성화하고, 구문 검사를 켜는 방법, 맞춤법 언어 설정 및 클라이언트 구성을 한 번에 확인하세요.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check

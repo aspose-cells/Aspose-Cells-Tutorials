@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-07
 description: 使用 C# 在 Excel 中创建重复的详细工作表。学习如何一次生成多个工作表并从表格构建报告。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

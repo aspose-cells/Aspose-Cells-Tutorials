@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Naučte se, jak vytvořit Docker image a spustit Docker kontejner se správným
   mapováním portů. Zahrnuje mapování portů při docker run a exponování portu v Dockeru.
-draft: false
 keywords:
 - build docker image
 - run docker container

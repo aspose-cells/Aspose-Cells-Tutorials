@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Adj hozzá egy egyéni helyi menüt egy Python Excel rácshoz, és írj értéket
   az Excel cellába, miközben mented a frissített fájlt. Tanulj meg jobb‑kattintásos
   menüt létrehozni és a cella értékét Python‑stílusban frissíteni.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

@@ -5,7 +5,6 @@ date: 2026-06-30
 description: GridJs'te imla denetimini etkinleştirin ve tek bir rehberde sözdizimi
   denetimini nasıl etkinleştireceğinizi, imla dilini nasıl ayarlayacağınızı ve istemci
   yapılandırmasını nasıl alacağınızı öğrenin.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check

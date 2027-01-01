@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Erfahren Sie, wie Sie Pivot‑Tabellen in Excel mit Java und Aspose.Cells
   duplizieren. Kopieren Sie eine Pivot‑Tabelle, indem Sie ihren Bereich schnell zwischen
   Arbeitsmappen kopieren.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

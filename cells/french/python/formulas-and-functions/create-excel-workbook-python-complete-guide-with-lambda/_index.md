@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Créer un exemple de classeur Excel en Python qui montre comment utiliser
   lambda dans Excel, sommer les lignes avec BYROW et automatiser les calculs en quelques
   étapes.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda

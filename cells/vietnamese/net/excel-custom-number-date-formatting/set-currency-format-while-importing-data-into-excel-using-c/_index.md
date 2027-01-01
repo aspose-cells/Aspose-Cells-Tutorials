@@ -4,7 +4,6 @@ category: general
 date: 2026-11-19
 description: Đặt định dạng tiền tệ trong Excel bằng C# – tìm hiểu cách thiết lập định
   dạng số và kiểu cho các cột Excel khi nhập một bảng tính Excel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

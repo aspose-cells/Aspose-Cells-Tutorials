@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: أضف قائمة سياق مخصصة في GridJs وتعلم كيفية تحميل دفتر عمل Excel، وتحديث
   قيمة الخلية، وتمكين التدقيق الإملائي، وتسجيل أمر مخصص.
-draft: false
 keywords:
 - add custom context menu
 - update cell value

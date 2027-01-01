@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Włącz sprawdzanie pisowni w GridJs i dowiedz się, jak włączyć sprawdzanie
   składni, ustawić język pisowni oraz pobrać konfigurację klienta w jednym przewodniku.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check

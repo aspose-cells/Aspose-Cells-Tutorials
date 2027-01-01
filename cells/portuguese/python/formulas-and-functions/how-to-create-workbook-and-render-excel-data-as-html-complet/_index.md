@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Como criar uma pasta de trabalho, converter Excel para HTML e exibir
   dados do Excel na web. Aprenda a preencher a planilha com dados e habilitar o carregamento
   preguiçoso.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

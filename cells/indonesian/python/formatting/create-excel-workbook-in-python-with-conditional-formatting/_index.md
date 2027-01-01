@@ -5,7 +5,6 @@ date: 2026-09-05
 description: Buat workbook Excel dengan Python dan tambahkan pemformatan bersyarat
   untuk menyorot sel kemarin. Pelajari kode lengkapnya serta mengapa setiap langkah
   penting.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

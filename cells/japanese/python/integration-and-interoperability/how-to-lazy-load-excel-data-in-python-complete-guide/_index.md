@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-30
 description: GridJs を使用して Python で Excel データを遅延ロードする方法。ワークシートのバインド、列の制限、効率的なデータ処理のための設定取得を学びましょう。
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

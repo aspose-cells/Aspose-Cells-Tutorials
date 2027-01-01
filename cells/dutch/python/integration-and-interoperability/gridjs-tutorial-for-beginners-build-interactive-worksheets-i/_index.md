@@ -5,7 +5,6 @@ date: 2026-06-30
 description: gridjs‑tutorial voor beginners laat zien hoe je formule‑uitleg inschakelt,
   de tooltip‑vertraging instelt en de clientconfiguratie exporteert met Python. Snelstartgids
   voor data‑apps.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration

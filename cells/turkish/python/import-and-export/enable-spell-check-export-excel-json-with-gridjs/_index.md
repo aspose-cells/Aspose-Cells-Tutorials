@@ -5,7 +5,6 @@ date: 2026-06-21
 description: GridJs kullanarak Excel JSON ihracatı yaparken imla denetimini etkinleştirin.
   xlsx dosyasını JSON'a dönüştürmeyi, tembel yüklemeyi yapılandırmayı ve Excel çalışma
   kitabını verimli bir şekilde yüklemeyi öğrenin.
-draft: false
 keywords:
 - enable spell check
 - export excel json

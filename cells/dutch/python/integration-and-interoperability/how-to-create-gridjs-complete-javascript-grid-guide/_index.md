@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Hoe maak je gridjs eenvoudig met een volledig JavaScript‑voorbeeld, inclusief
   gridjs‑configuratie, containerinstelling en renderproces.
-draft: false
 keywords:
 - how to create gridjs
 - gridjs configuration

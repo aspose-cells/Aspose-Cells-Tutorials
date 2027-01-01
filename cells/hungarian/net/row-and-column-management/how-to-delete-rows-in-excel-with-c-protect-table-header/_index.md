@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Tanulja meg, hogyan törölhet sorokat Excelben C# használatával, miközben
   megvédi a táblázat fejléceit, és kihagyja a fejlécsorokat a fájl olvasásakor.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

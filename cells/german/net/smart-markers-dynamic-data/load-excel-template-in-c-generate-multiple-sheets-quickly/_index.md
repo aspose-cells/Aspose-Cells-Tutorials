@@ -5,7 +5,6 @@ date: 2026-07-13
 description: Excel-Vorlage in C# laden, um Daten zu füllen und mehrere Arbeitsblätter
   mit Smart Markers zu erzeugen. Schritt‑für‑Schritt‑Anleitung zum Befüllen der Excel-Vorlage
   für C#‑Entwickler.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

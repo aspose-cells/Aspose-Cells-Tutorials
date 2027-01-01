@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: 使用 Python 在 Excel 中创建乘法表。学习如何使用 lambda、如何使用 makearray、显示 Excel 数组以及在分步教程中使用
   Python 读取 Excel 值。
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda

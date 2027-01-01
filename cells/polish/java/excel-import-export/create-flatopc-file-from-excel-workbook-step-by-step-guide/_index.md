@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Szybko utwórz plik FlatOPC z skoroszytu Excel przy użyciu Aspose.Cells.
   Dowiedz się, jak wczytać skoroszyt Excel i zapisać go jako FlatOPC, wraz z pełnym
   kodem.
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

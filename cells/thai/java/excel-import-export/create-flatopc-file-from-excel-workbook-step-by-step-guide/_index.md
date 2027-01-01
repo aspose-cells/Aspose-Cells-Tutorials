@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: สร้างไฟล์ FlatOPC จากเวิร์กบุ๊ก Excel อย่างรวดเร็วด้วย Aspose.Cells เรียนรู้วิธีโหลดเวิร์กบุ๊ก
   Excel และบันทึกเป็น FlatOPC พร้อมโค้ดเต็ม.
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

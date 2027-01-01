@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: كيفية تحميل بيانات Excel بشكل كسول في بايثون باستخدام GridJs. تعلّم كيفية
   ربط ورقة العمل، تحديد الأعمدة، والحصول على الإعدادات للتعامل الفعّال مع البيانات.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

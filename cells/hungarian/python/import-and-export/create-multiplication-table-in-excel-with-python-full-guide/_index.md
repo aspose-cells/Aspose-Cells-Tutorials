@@ -6,7 +6,6 @@ description: Készíts szorzótáblát Excelben Python segítségével. Tanuld m
   használj lambda‑kifejezést, hogyan használd a makearray‑t, hogyan jelenítsd meg
   az Excel‑tömböt, és hogyan olvasd be az Excel‑értékeket Pythonban egy lépésről‑lépésre
   útmutatóban.
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda

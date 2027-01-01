@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: تعلم كيفية الحصول على عنوان الخلية المحددة، وتحديث قيمة خلية الشبكة،
   وقراءة قيمة الإدخال باستخدام JavaScript و GridJs. كود خطوة بخطوة ونصائح.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

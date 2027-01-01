@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: كيفية إنشاء دفتر عمل، تحويل Excel إلى HTML، وعرض بيانات Excel على الويب.
   تعلم تعبئة ورقة العمل بالبيانات وتمكين التحميل الكسول.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

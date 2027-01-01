@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Créez rapidement un fichier FlatOPC à partir d’un classeur Excel en utilisant
   Aspose.Cells. Apprenez comment charger un classeur Excel et l’enregistrer au format
   FlatOPC avec le code complet.
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

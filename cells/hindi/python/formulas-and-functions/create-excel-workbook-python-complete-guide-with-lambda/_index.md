@@ -5,7 +5,6 @@ date: 2026-06-08
 description: एक्सेल वर्कबुक पायथन उदाहरण बनाएं जो दिखाता है कि एक्सेल में लैम्ब्डा
   कैसे उपयोग करें, BYROW के साथ पंक्तियों का योग करें, और कुछ चरणों में गणनाओं को
   स्वचालित करें।
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda

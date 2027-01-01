@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Python'da GridJs kullanarak Excel verilerini tembel yükleme. Çalışma
   sayfasını bağlamayı, sütunları sınırlamayı ve verimli veri işleme için yapılandırmayı
   öğrenin.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

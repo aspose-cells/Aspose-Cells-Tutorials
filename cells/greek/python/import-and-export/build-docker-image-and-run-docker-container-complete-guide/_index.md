@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Μάθετε πώς να δημιουργήσετε εικόνα Docker και να εκτελέσετε κοντέινερ
   Docker με σωστή αντιστοίχιση θυρών. Περιλαμβάνει αντιστοίχιση θυρών με την εντολή docker run
   και έκθεση θύρας στο Docker.
-draft: false
 keywords:
 - build docker image
 - run docker container

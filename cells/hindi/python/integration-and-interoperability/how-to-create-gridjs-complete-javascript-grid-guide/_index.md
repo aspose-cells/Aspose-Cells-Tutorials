@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: पूर्ण जावास्क्रिप्ट उदाहरण के साथ आसानी से gridjs बनाने का तरीका, जिसमें
   gridjs कॉन्फ़िगरेशन, कंटेनर सेटअप और रेंडर प्रक्रिया शामिल है।
-draft: false
 keywords:
 - how to create gridjs
 - gridjs configuration

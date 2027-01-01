@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Cách tạo gridjs một cách dễ dàng với ví dụ JavaScript đầy đủ, bao gồm
   cấu hình gridjs, thiết lập container và quá trình render.
-draft: false
 keywords:
 - how to create gridjs
 - gridjs configuration

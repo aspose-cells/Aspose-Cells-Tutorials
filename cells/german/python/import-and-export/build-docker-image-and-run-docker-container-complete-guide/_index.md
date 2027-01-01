@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Lernen Sie, wie Sie ein Docker-Image erstellen und einen Docker-Container
   mit korrekter Portzuordnung ausführen. Enthält Docker‑Run-Portzuordnung und das
   Exponieren von Ports in Docker.
-draft: false
 keywords:
 - build docker image
 - run docker container

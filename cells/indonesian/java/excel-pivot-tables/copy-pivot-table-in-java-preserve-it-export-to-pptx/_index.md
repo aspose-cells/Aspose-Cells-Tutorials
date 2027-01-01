@@ -5,7 +5,6 @@ date: 2026-03-01
 description: Salin tabel pivot di Java sambil mempertahankan pivot, kemudian ekspor
   Excel ke PPTX, nonaktifkan AutoFilter Excel, dan gunakan Smart Marker untuk array
   JSON – panduan langkah demi langkah lengkap.
-draft: false
 keywords:
 - copy pivot table
 - preserve pivot table

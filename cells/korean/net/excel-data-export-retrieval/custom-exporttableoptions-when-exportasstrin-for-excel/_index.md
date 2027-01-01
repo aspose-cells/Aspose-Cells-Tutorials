@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: ExportAsStrin을 사용할 때 Custom ExportTableOptions를 사용하면 C#에서 Excel 데이터를
   문자열로 내보낼 수 있습니다. 내보내기를 구성하고 실행하는 단계별 가이드를 따라보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

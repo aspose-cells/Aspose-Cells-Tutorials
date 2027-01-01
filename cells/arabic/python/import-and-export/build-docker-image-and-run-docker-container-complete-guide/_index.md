@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: تعلم كيفية إنشاء صورة Docker وتشغيل حاوية Docker مع تعيين المنافذ بشكل
   صحيح. يتضمن تعيين منفذ docker run وتعريض المنفذ في Docker.
-draft: false
 keywords:
 - build docker image
 - run docker container

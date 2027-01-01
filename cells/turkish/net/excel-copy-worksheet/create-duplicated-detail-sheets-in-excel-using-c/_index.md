@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: C# kullanarak Excel'de yinelenen detay sayfaları oluşturun. Tek bir çalıştırmada
   birden fazla çalışma sayfası oluşturmayı ve tablolardan rapor oluşturmayı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

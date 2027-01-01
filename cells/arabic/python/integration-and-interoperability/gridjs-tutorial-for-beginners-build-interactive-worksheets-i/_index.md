@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: دليل gridjs للمبتدئين يوضح كيفية تمكين شرح الصيغ، وضبط تأخير الأداة المساعدة،
   وتصدير إعدادات العميل باستخدام بايثون. دليل البدء السريع لتطبيقات البيانات.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration

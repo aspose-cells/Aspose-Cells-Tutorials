@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-30
 description: '전체 JavaScript 예제로 gridjs를 손쉽게 만드는 방법: gridjs 구성, 컨테이너 설정 및 렌더링 과정을 포함합니다.'
-draft: false
 keywords:
 - how to create gridjs
 - gridjs configuration

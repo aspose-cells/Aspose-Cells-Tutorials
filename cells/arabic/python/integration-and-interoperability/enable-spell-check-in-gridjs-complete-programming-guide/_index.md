@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: تفعيل التدقيق الإملائي في GridJs وتعلم كيفية تفعيل التدقيق النحوي، وضبط
   لغة التدقيق، واسترجاع إعدادات العميل في دليل واحد.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check

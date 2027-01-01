@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Dowiedz się, jak uzyskać adres wybranej komórki, zaktualizować wartość
   komórki w siatce i odczytać wartość wejściową przy użyciu JavaScript i GridJs. Krok
   po kroku kod i wskazówki.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

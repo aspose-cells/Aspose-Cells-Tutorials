@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Stwórz interaktywną siatkę danych przy użyciu Grid.js i dowiedz się,
   jak wyświetlić tabelę danych JSON z sortowaniem, paginacją i wyszukiwaniem. Idealne
   dla pulpitów webowych.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

@@ -4,7 +4,6 @@ category: general
 date: 2026-05-30
 description: जानिए कैसे GridJsOptions इंस्टेंस बनाएं और डायनेमिक टेबल्स के लिए ग्रिड
   विकल्प जावास्क्रिप्ट को कॉन्फ़िगर करें। पूर्ण कोड के साथ चरण‑दर‑चरण गाइड।
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

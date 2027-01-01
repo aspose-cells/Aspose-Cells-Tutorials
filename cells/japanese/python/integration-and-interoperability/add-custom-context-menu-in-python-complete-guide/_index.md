@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-30
 description: PythonのExcelグリッドにカスタムコンテキストメニューを追加し、更新されたファイルを保存しながらセルに値を書き込む。右クリックメニューの作成方法とPythonスタイルでセルの値を更新する方法を学びましょう。
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

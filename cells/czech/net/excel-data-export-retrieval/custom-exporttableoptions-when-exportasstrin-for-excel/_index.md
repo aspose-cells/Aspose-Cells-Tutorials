@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Vlastní ExportTableOptions při ExportAsStrin vám umožňuje exportovat
   data z Excelu jako řetězce v C#. Postupujte podle průvodce krok za krokem pro nastavení
   a spuštění exportu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

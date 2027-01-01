@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: Как дублировать рабочий лист в Java с помощью Aspose.Cells, сохраняя
   сводную таблицу, копировать сводную таблицу в новую книгу и создавать книгу из листа.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

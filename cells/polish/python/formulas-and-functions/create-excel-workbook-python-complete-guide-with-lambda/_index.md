@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Utwórz przykład skoroszytu Excel w Pythonie, który pokazuje, jak używać
   funkcji lambda w Excelu, sumować wiersze za pomocą BYROW i automatyzować obliczenia
   w kilku krokach.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda

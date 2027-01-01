@@ -5,7 +5,6 @@ date: 2026-10-26
 description: ExportTableOptions personalizado cuando ExportAsStrin le permite exportar
   datos de Excel como cadenas en C#. Siga la guía paso a paso para configurar y ejecutar
   la exportación.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

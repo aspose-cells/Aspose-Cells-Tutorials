@@ -4,7 +4,6 @@ category: general
 date: 2026-11-19
 description: Währungsformat in Excel mit C# festlegen – lernen Sie, wie Sie das Zahlenformat
   einstellen und Excel‑Spalten beim Import eines Excel‑Arbeitsblatts formatieren.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

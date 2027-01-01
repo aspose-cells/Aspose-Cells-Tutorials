@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: Vytvořte sešit Excel v Pythonu a přidejte podmíněné formátování pro zvýraznění
   buněk ze včerejška. Naučte se celý kód a proč je každý krok důležitý.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

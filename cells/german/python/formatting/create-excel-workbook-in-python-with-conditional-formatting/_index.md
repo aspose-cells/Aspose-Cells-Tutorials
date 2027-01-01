@@ -5,7 +5,6 @@ date: 2026-09-05
 description: Erstelle eine Excel‑Arbeitsmappe in Python und füge eine bedingte Formatierung
   hinzu, um die Zellen von gestern hervorzuheben. Lerne den vollständigen Code und
   warum jeder Schritt wichtig ist.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

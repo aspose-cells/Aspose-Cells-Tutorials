@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Mở cổng container trong Docker đồng thời thiết lập thư mục làm việc và
   sao chép mã nguồn ứng dụng của bạn. Tìm hiểu cách docker hoá một API Python từng
   bước.
-draft: false
 keywords:
 - expose container port
 - set working directory docker

@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Samouczek gridjs dla początkujących pokazuje, jak włączyć wyjaśnianie
   formuł, ustawić opóźnienie podpowiedzi i wyeksportować konfigurację klienta przy
   użyciu Pythona. Szybki przewodnik po aplikacjach danych.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration

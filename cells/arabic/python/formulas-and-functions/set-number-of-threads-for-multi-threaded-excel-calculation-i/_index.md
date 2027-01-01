@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: حدد عدد الخيوط في بايثون لتمكين الحساب متعدد الخيوط وزيادة سرعة حساب
   إكسل. تعلم كيفية تحميل دفتر عمل إكسل في بايثون بسرعة.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

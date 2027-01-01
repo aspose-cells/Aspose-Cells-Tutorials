@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: เพิ่มเมนูบริบทแบบกำหนดเองใน GridJs และเรียนรู้วิธีโหลดเวิร์กบุ๊ก Excel,
   อัปเดตค่าของเซลล์, เปิดใช้งานการตรวจสอบการสะกด, และลงทะเบียนคำสั่งแบบกำหนดเอง.
-draft: false
 keywords:
 - add custom context menu
 - update cell value

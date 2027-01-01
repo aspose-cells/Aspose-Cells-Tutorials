@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-30
 description: 在 GridJs 中新增自訂右鍵功能表，並了解如何載入 Excel 活頁簿、更新儲存格值、啟用拼寫檢查以及註冊自訂指令。
-draft: false
 keywords:
 - add custom context menu
 - update cell value

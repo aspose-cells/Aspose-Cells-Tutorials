@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: تعلم كيفية قراءة تواريخ Excel من الخلايا في Java باستخدام Aspose.Cells
   وكذلك كتابة القيم مرة أخرى إلى Excel بكفاءة.
-draft: false
 keywords:
 - how to read excel
 - write value to excel

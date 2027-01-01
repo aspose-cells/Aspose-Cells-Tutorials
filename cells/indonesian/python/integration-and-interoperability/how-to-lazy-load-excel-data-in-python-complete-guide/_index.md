@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Cara memuat data Excel secara lazy di Python menggunakan GridJs. Pelajari
   cara mengikat worksheet, membatasi kolom, dan mendapatkan konfigurasi untuk penanganan
   data yang efisien.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

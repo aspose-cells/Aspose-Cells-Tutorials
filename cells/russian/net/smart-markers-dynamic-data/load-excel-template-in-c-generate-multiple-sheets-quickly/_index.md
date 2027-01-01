@@ -5,7 +5,6 @@ date: 2026-07-13
 description: Загрузите шаблон Excel в C# для заполнения данными и создания нескольких
   листов с помощью Smart Markers. Пошаговое руководство по заполнению шаблона Excel
   для разработчиков C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

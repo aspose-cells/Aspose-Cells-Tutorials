@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Dodaj własne menu kontekstowe w GridJs i dowiedz się, jak wczytać skoroszyt
   Excel, zaktualizować wartość komórki, włączyć sprawdzanie pisowni oraz zarejestrować
   własne polecenie.
-draft: false
 keywords:
 - add custom context menu
 - update cell value

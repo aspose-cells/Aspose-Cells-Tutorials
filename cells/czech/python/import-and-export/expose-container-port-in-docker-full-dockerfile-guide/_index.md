@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Otevřete port kontejneru v Dockeru při nastavení pracovního adresáře
   a kopírování zdrojového kódu aplikace. Naučte se krok po kroku, jak dockerizovat
   Python API.
-draft: false
 keywords:
 - expose container port
 - set working directory docker

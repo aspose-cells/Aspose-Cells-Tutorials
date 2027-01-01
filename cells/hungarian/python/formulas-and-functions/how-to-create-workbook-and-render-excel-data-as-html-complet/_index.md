@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Hogyan hozzunk létre munkafüzetet, konvertáljuk az Excelt HTML-re, és
   jelenítsük meg az Excel adatokat a weben. Tanulja meg, hogyan töltsünk fel adatokat
   a munkalapra, és engedélyezzük a lusta betöltést.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

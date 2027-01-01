@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Apprenez à dupliquer des tableaux croisés dynamiques dans Excel en utilisant
   Java et Aspose.Cells. Copiez un tableau croisé dynamique en copiant sa plage entre
   les classeurs rapidement.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

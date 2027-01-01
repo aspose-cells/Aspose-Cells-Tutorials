@@ -5,7 +5,6 @@ date: 2026-03-01
 description: Pivot‑Tabelle in Java kopieren und dabei die Pivot beibehalten, dann
   Excel nach PPTX exportieren, den Excel‑AutoFilter deaktivieren und Smart Marker
   für JSON‑Arrays verwenden – vollständige Schritt‑für‑Schritt‑Anleitung.
-draft: false
 keywords:
 - copy pivot table
 - preserve pivot table

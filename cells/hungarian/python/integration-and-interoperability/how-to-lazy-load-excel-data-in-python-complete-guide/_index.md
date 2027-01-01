@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Hogyan töltsünk be lusta módon Excel adatokat Pythonban a GridJs használatával.
   Tanulja meg, hogyan kössön munkalapot, korlátozza az oszlopokat, és szerezze meg
   a konfigurációt a hatékony adatkezeléshez.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

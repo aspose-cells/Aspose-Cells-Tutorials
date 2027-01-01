@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Vytvořte násobící tabulku v Excelu pomocí Pythonu. Naučte se, jak používat
   lambda, jak používat makearray, zobrazit excelovou matici a číst hodnoty z Excelu
   v Pythonu v krok‑za‑krokem tutoriálu.
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda

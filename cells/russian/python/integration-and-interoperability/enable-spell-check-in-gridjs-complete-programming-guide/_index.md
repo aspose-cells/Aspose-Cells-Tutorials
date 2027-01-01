@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Включите проверку орфографии в GridJs и узнайте, как включить проверку
   синтаксиса, установить язык проверки орфографии и получить конфигурацию клиента
   в одном руководстве.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check

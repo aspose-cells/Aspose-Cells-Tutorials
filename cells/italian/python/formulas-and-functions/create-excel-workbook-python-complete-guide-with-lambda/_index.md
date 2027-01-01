@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: Crea un esempio di workbook Excel in Python che mostra come utilizzare
   lambda in Excel, sommare le righe con BYROW e automatizzare i calcoli in pochi passaggi.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda

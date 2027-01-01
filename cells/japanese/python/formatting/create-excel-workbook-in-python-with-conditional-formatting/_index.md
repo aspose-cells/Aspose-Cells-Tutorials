@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-05
 description: PythonでExcelブックを作成し、昨日のセルをハイライトする条件付き書式を追加します。完全なコードと各ステップが重要な理由を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

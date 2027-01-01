@@ -4,7 +4,6 @@ category: general
 date: 2026-11-19
 description: Ställ in valutformat i Excel med C# – lär dig hur du anger talformat
   och formaterar Excel‑kolumner vid en Excel‑arbetsbladsimport.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

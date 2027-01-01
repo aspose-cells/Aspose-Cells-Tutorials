@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Apprenez comment obtenir l'adresse de la cellule sélectionnée, mettre
   à jour la valeur d'une cellule de la grille et lire la valeur d'entrée avec JavaScript
   en utilisant GridJs. Code et astuces étape par étape.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

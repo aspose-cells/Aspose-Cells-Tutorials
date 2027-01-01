@@ -5,7 +5,6 @@ date: 2026-06-08
 description: GridJs में कस्टम कॉन्टेक्स्ट मेनू जोड़ें और ग्रिड को CSV में निर्यात
   करें, साथ ही डाउनलोड CSV फ़ाइल ब्लॉब के साथ। पूरी तरह कार्यशील उदाहरण के लिए इस
   चरण‑दर‑चरण ट्यूटोरियल का पालन करें।
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

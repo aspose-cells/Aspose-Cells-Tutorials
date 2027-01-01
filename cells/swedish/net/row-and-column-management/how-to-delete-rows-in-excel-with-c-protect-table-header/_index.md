@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Lär dig hur du tar bort rader i Excel med C# samtidigt som du skyddar
   tabellrubriken och hoppar över rubrikrader när du läser filen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

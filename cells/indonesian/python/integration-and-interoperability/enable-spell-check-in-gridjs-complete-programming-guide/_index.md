@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Aktifkan pemeriksaan ejaan di GridJs dan pelajari cara mengaktifkan pemeriksaan
   sintaks, mengatur bahasa ejaan, serta mengambil konfigurasi klien dalam satu panduan.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check

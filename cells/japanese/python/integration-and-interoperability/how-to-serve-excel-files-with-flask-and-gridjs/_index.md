@@ -4,7 +4,6 @@ category: general
 date: 2026-11-22
 description: Flask を使用して Web アプリで Excel を提供する方法を学びましょう。このガイドでは、Excel ワークブックの読み込み方法と
   GridJs を使って Web 上に Excel を表示する方法を示します。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

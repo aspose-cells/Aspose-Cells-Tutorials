@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Tambahkan menu konteks khusus di GridJs dan pelajari cara memuat buku
   kerja Excel, memperbarui nilai sel, mengaktifkan pemeriksaan ejaan, serta mendaftarkan
   perintah khusus.
-draft: false
 keywords:
 - add custom context menu
 - update cell value

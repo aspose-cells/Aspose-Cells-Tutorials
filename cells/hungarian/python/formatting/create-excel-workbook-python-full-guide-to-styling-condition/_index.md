@@ -5,7 +5,6 @@ date: 2026-07-06
 description: Excel munkafüzet létrehozása Pythonban kóddal a cella háttérszín beállításához,
   a cella stílus programozott beállításához, valamint feltételes formázás hozzáadásával
   Pythonban a mai dátum kiemeléséhez.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

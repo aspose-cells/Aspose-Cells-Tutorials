@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: Hur man duplicerar kalkylblad i Java med Aspose.Cells, bevarar pivottabellen,
   kopierar pivottabellen till en ny arbetsbok och skapar en arbetsbok från ett blad.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

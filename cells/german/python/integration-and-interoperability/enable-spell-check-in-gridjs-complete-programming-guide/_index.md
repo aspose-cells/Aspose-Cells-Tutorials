@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Aktivieren Sie die Rechtschreibprüfung in GridJs und erfahren Sie, wie
   Sie die Syntaxprüfung aktivieren, die Rechtschreibsprache festlegen und die Client‑Konfiguration
   in einer einzigen Anleitung abrufen.
-draft: false
 keywords:
 - enable spell check
 - how to enable spell check

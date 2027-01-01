@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Simpan Excel sebagai DOCX menggunakan Aspose.Cells – dengan cepat mengonversi
   buku kerja atau diagram Excel menjadi dokumen Word yang dapat diedit (DOCX) dengan
   beberapa baris kode C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Leer hoe je een Docker‑image bouwt en een Docker‑container draait met
   de juiste poortkoppeling. Inclusief Docker‑run poortkoppeling en poort blootleggen
   in Docker.
-draft: false
 keywords:
 - build docker image
 - run docker container

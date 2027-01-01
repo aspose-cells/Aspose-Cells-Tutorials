@@ -5,7 +5,6 @@ date: 2026-11-19
 description: Establecer formato de moneda en Excel con C# – aprende cómo definir el
   formato numérico y el estilo de las columnas de Excel durante la importación de
   una hoja de cálculo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

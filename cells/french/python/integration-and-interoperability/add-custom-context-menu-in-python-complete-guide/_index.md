@@ -6,7 +6,6 @@ description: Ajoutez un menu contextuel personnalisé à une grille Excel en Pyt
   et écrivez une valeur dans une cellule Excel tout en enregistrant le fichier mis
   à jour. Apprenez à créer un menu clic droit et à mettre à jour la valeur d’une cellule
   à la manière de Python.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

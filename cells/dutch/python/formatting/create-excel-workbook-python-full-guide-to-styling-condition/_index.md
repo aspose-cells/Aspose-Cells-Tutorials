@@ -5,7 +5,6 @@ date: 2026-07-06
 description: Maak een Excel-werkboek in Python met code om de achtergrondkleur van
   een cel in te stellen, de celstijl programmatisch in te stellen en voorwaardelijke
   opmaak toe te voegen in Python om de datum van vandaag te markeren.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

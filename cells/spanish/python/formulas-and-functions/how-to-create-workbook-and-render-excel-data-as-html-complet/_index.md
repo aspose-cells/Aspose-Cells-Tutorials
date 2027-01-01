@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Cómo crear un libro de trabajo, convertir Excel a HTML y mostrar datos
   de Excel en la web. Aprende a rellenar la hoja de cálculo con datos y habilitar
   la carga diferida.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Pelajari cara menghapus baris di Excel menggunakan C# sambil melindungi
   header tabel dan melewati baris header saat membaca file.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: كيفية تكرار ورقة العمل في Java باستخدام Aspose.Cells مع الحفاظ على جدول
   المحور، نسخ جدول المحور إلى مصنف جديد، وإنشاء مصنف من ورقة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

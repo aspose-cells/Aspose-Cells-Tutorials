@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Expose de containerpoort in Docker terwijl je de werkdirectory instelt
   en de broncode van je app kopieert. Leer stap voor stap hoe je een Python‑API kunt
   dockerizen.
-draft: false
 keywords:
 - expose container port
 - set working directory docker

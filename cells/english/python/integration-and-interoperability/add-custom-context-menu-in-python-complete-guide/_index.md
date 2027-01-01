@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Add custom context menu to a Python Excel grid and write value to excel
   cell while saving the updated file. Learn to create right‑click menu and update
   cell value python style.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

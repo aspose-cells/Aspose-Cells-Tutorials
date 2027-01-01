@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: Hur man skapar en arbetsbok, konverterar Excel till HTML och visar Excel-data
   på webben. Lär dig att fylla i kalkylbladet med data och aktivera lazy loading.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

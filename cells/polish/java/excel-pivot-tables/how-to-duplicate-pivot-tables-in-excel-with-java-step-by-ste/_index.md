@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Dowiedz się, jak duplikować tabele przestawne w Excelu przy użyciu Javy
   i Aspose.Cells. Szybko skopiuj tabelę przestawną, kopiując jej zakres między skoroszytami.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

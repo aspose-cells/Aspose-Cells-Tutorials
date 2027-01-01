@@ -5,7 +5,6 @@ date: 2026-08-17
 description: salva Excel come DOCX usando Aspose.Cells – converti rapidamente una
   cartella di lavoro o un grafico Excel in un documento Word modificabile (DOCX) con
   poche righe di codice C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

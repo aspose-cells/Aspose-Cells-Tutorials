@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: เปิดพอร์ตคอนเทนเนอร์ใน Docker พร้อมตั้งค่าไดเรกทอรีทำงานและคัดลอกซอร์สโค้ดของแอปของคุณ
   เรียนรู้วิธีทำ Dockerize API ของ Python ทีละขั้นตอน.
-draft: false
 keywords:
 - expose container port
 - set working directory docker

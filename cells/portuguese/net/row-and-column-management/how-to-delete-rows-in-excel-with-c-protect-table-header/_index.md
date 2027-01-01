@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Aprenda a excluir linhas no Excel usando C# enquanto protege o cabeçalho
   da tabela e ignora as linhas de cabeçalho ao ler o arquivo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

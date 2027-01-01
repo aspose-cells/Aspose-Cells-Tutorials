@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-30
 description: 如何在 Python 中使用 GridJs 延遲載入 Excel 資料。了解如何綁定工作表、限制欄位，並取得設定以實現高效資料處理。
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

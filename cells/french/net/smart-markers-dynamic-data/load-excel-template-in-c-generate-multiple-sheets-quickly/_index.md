@@ -5,7 +5,6 @@ date: 2026-07-13
 description: Charger un modèle Excel en C# pour remplir les données et générer plusieurs
   feuilles avec les Smart Markers. Guide étape par étape pour les développeurs C#
   afin de peupler le modèle Excel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

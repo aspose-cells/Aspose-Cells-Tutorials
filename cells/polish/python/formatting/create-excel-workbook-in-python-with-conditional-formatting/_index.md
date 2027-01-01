@@ -5,7 +5,6 @@ date: 2026-09-05
 description: Utwórz skoroszyt Excel w Pythonie i dodaj formatowanie warunkowe, aby
   podświetlić komórki z wczorajszą datą. Poznaj pełny kod i dowiedz się, dlaczego
   każdy krok ma znaczenie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

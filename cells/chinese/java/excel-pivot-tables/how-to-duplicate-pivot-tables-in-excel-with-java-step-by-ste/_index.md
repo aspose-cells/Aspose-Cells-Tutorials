@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-07
 description: 学习如何使用 Java 和 Aspose.Cells 在 Excel 中复制数据透视表。通过在工作簿之间复制其范围快速复制数据透视表。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

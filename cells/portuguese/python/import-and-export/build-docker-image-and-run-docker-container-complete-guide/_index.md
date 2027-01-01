@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Aprenda como criar uma imagem Docker e executar um contêiner Docker com
   o mapeamento de portas adequado. Inclui mapeamento de portas com docker run e exposição
   de porta no Docker.
-draft: false
 keywords:
 - build docker image
 - run docker container

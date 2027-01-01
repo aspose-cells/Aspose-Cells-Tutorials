@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Tìm hiểu cách sao chép bảng tổng hợp trong Excel bằng Java và Aspose.Cells.
   Sao chép một bảng tổng hợp bằng cách sao chép phạm vi của nó giữa các workbook một
   cách nhanh chóng.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

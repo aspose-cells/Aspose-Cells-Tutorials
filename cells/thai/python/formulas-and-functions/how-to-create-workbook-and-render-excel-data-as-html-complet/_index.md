@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: วิธีสร้างเวิร์กบุ๊ก, แปลง Excel เป็น HTML, และแสดงข้อมูล Excel บนเว็บ
   เรียนรู้การเติมข้อมูลลงในแผ่นงานและเปิดใช้งานการโหลดแบบ lazy loading.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

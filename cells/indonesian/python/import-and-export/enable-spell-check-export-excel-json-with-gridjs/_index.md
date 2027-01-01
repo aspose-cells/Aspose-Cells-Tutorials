@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Aktifkan pemeriksaan ejaan saat mengekspor JSON Excel menggunakan GridJs.
   Pelajari cara mengonversi xlsx ke JSON, mengatur lazy loading, dan memuat workbook
   Excel secara efisien.
-draft: false
 keywords:
 - enable spell check
 - export excel json

@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Tutorial gridjs untuk pemula menunjukkan cara mengaktifkan penjelasan
   formula, mengatur penundaan tooltip, dan mengekspor konfigurasi klien menggunakan
   Python. Panduan memulai cepat untuk aplikasi data.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration

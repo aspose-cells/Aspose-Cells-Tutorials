@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Tạo ví dụ Python cho sổ làm việc Excel, minh họa cách sử dụng lambda
   trong Excel, tính tổng các hàng bằng BYROW và tự động hoá các phép tính chỉ trong
   vài bước.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda

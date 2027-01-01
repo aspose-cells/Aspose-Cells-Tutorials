@@ -6,7 +6,6 @@ description: Agregar un menú contextual personalizado a una cuadrícula de Exce
   Python y escribir un valor en la celda de Excel mientras se guarda el archivo actualizado.
   Aprende a crear un menú de clic derecho y actualizar el valor de la celda al estilo
   Python.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

@@ -5,7 +5,6 @@ date: 2026-11-19
 description: Imposta il formato valuta in Excel con C# – scopri come impostare il
   formato numerico e lo stile delle colonne di Excel durante l'importazione di un
   foglio di lavoro Excel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

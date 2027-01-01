@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Niestandardowe ExportTableOptions przy ExportAsStrin pozwala eksportować
   dane Excel jako ciągi znaków w C#. Postępuj zgodnie z przewodnikiem krok po kroku,
   aby skonfigurować i uruchomić eksport.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

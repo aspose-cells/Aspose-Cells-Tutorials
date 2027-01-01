@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Pelajari cara menggandakan tabel pivot di Excel menggunakan Java dan
   Aspose.Cells. Salin tabel pivot dengan menyalin rentangnya antar buku kerja dengan
   cepat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

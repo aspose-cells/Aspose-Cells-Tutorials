@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Buat lembar detail duplikat di Excel menggunakan C#. Pelajari cara menghasilkan
   beberapa lembar kerja dan membangun laporan dari tabel dalam satu kali proses.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

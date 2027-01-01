@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Μάθετε πώς να λαμβάνετε τη διεύθυνση του επιλεγμένου κελιού, να ενημερώνετε
   την τιμή του κελιού του πλέγματος και να διαβάζετε την τιμή εισόδου με JavaScript
   χρησιμοποιώντας το GridJs. Κώδικας βήμα‑βήμα και συμβουλές.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

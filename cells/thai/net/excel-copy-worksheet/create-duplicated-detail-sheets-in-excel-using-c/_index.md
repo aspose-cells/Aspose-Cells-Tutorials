@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-07
 description: สร้างแผ่นรายละเอียดที่ซ้ำกันใน Excel ด้วย C# เรียนรู้วิธีสร้างหลายแผ่นงานและสร้างรายงานจากตารางในครั้งเดียว.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

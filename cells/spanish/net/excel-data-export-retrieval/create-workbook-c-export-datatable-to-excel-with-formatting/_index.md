@@ -4,7 +4,6 @@ category: general
 date: 2026-02-15
 description: Crear un libro de trabajo en C# y exportar un DataTable a Excel con formato
   de filas, establecer el fondo de la fila y automatizar tareas de Excel en minutos.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

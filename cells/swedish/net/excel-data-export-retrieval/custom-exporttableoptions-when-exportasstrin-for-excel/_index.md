@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: Anpassade ExportTableOptions när ExportAsStrin låter dig exportera Excel-data
   som strängar i C#. Följ steg‑för‑steg‑guiden för att konfigurera och köra exporten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

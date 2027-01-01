@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Δημιουργήστε δυναμικό πίνακα χρησιμοποιώντας την Python και τη συνάρτηση
   SEQUENCE στο Excel. Μάθετε να διαβάζετε το αποτέλεσμα του τύπου, να επαναϋπολογίζετε
   τους τύπους του Excel και να δείτε ένα παράδειγμα της συνάρτησης SEQUENCE στο Excel.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel

@@ -5,7 +5,6 @@ date: 2026-05-30
 description: Erfahren Sie, wie Sie eine GridJsOptions‑Instanz erstellen und die Grid‑Optionen
   in JavaScript für dynamische Tabellen konfigurieren. Schritt‑für‑Schritt‑Anleitung
   mit vollständigem Code.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

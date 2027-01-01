@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Créer des feuilles de détail dupliquées dans Excel en utilisant C#. Apprenez
   à générer plusieurs feuilles de calcul et à créer un rapport à partir de tables
   en une seule exécution.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

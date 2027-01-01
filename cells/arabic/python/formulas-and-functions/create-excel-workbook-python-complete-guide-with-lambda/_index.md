@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: إنشاء مثال بيثون لملف عمل إكسل يوضح كيفية استخدام لامدا في إكسل، جمع
   الصفوف باستخدام BYROW، وأتمتة الحسابات في بضع خطوات.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda

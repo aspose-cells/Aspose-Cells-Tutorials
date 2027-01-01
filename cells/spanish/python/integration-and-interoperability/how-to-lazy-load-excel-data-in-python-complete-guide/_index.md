@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Cómo cargar perezosamente datos de Excel en Python usando GridJs. Aprende
   a enlazar la hoja de cálculo, limitar columnas y obtener la configuración para un
   manejo eficiente de los datos.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

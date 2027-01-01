@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Utwórz zduplikowane arkusze szczegółowe w Excelu przy użyciu C#. Dowiedz
   się, jak generować wiele arkuszy i tworzyć raport z tabel w jednym uruchomieniu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

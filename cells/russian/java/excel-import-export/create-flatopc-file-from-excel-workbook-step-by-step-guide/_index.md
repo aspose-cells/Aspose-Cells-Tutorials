@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Создайте файл FlatOPC из книги Excel быстро с помощью Aspose.Cells. Узнайте,
   как загрузить книгу Excel и сохранить её как FlatOPC с полным кодом.
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

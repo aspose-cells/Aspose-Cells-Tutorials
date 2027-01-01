@@ -5,7 +5,6 @@ date: 2026-09-05
 description: Crea una cartella di lavoro Excel in Python e aggiungi una formattazione
   condizionale per evidenziare le celle di ieri. Scopri il codice completo e perché
   ogni passaggio è importante.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

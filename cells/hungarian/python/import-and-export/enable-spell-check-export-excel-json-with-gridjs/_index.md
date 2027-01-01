@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Engedélyezze a helyesírás-ellenőrzést, miközben a GridJs segítségével
   exportálja az Excel JSON-t. Tanulja meg, hogyan konvertálja az xlsx-et JSON-re,
   állítsa be a lusta betöltést, és töltse be hatékonyan az Excel munkafüzetet.
-draft: false
 keywords:
 - enable spell check
 - export excel json

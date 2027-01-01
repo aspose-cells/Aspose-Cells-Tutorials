@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Tạo một thể hiện GridJs trong Python với cài đặt modal tùy chỉnh. Tìm
   hiểu cách liên kết worksheet, cấu hình modal và xuất JSON cho client.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

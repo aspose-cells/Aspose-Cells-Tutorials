@@ -5,7 +5,6 @@ date: 2026-08-11
 description: Tạo các bảng chi tiết trong Java bằng cách sử dụng smart markers của
   Aspose.Cells. Tìm hiểu cách tạo worksheet trong Java, đặt tên sheet từ trường và
   xử lý nguồn dữ liệu một cách hiệu quả.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

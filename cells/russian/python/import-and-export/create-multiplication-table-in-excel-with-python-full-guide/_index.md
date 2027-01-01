@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Создайте таблицу умножения в Excel с помощью Python. Узнайте, как использовать
   lambda, как применять makearray, как отображать массив Excel и считывать значения
   из Excel в Python в пошаговом руководстве.
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda

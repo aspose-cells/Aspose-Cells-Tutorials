@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Создайте динамический массив с помощью Python и функции SEQUENCE в Excel.
   Узнайте, как считывать результат формулы, пересчитывать формулы Excel и посмотреть
   пример использования SEQUENCE в Excel.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel

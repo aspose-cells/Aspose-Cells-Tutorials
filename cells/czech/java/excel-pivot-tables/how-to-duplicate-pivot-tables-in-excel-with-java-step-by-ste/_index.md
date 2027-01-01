@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Naučte se, jak duplikovat kontingenční tabulky v Excelu pomocí Javy a
   Aspose.Cells. Rychle zkopírujte kontingenční tabulku kopírováním jejího rozsahu
   mezi sešity.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

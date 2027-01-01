@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Skapa en FlatOPC‑fil från en Excel‑arbetsbok snabbt med Aspose.Cells.
   Lär dig hur du laddar en Excel‑arbetsbok och sparar den som FlatOPC med fullständig
   kod.
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

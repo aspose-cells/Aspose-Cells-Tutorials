@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: تعلم كيفية تكرار جداول المحور في Excel باستخدام Java و Aspose.Cells.
   قم بنسخ جدول محوري عن طريق نسخ نطاقه بين المصنفات بسرعة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

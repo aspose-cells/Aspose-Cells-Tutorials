@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Tìm hiểu cách tạo image Docker và chạy container Docker với việc ánh
   xạ cổng phù hợp. Bao gồm ánh xạ cổng khi chạy docker và mở cổng trong Docker.
-draft: false
 keywords:
 - build docker image
 - run docker container

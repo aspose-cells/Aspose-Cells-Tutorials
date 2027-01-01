@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Buka port kontainer di Docker sambil mengatur direktori kerja dan menyalin
   sumber aplikasi Anda. Pelajari cara mendockerisasi API Python langkah demi langkah.
-draft: false
 keywords:
 - expose container port
 - set working directory docker

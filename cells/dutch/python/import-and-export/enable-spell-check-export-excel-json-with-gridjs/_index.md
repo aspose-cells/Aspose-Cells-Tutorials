@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Schakel spellingscontrole in terwijl je Excel JSON exporteert met GridJs.
   Leer hoe je xlsx naar JSON converteert, lazy loading configureert en een Excel-werkmap
   efficiënt laadt.
-draft: false
 keywords:
 - enable spell check
 - export excel json

@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Python ενημερώνει γρήγορα ένα κελί του Excel χρησιμοποιώντας το openpyxl
   – μάθετε πώς να μετατοπίζετε αριστερά τα bits σε τύπους Excel και να διαβάζετε το
   αποτέλεσμα σε λίγες μόνο γραμμές.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

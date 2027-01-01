@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Python openpyxl kullanarak Excel hücresini hızlıca güncelle – Excel formüllerinde
   bitleri sola kaydırmayı öğrenin ve sonucu sadece birkaç satırda okuyun.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

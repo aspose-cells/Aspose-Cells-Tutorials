@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Узнайте, как обслуживать Excel в веб‑приложении с помощью Flask. Это
   руководство показывает, как загрузить книгу Excel и отобразить её в вебе с помощью
   GridJs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Jak líně načítat data z Excelu v Pythonu pomocí GridJs. Naučte se, jak
   svázat list, omezit sloupce a získat konfiguraci pro efektivní zpracování dat.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

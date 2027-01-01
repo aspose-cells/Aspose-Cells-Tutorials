@@ -6,7 +6,6 @@ description: Aggiungi un menu contestuale personalizzato a una griglia Excel in 
   e scrivi un valore nella cella Excel durante il salvataggio del file aggiornato.
   Impara a creare un menu con clic destro e aggiornare il valore della cella in stile
   Python.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

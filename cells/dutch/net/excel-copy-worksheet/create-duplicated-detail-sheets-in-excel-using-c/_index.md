@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Maak gedupliceerde detailbladen in Excel met C#. Leer hoe je meerdere
   werkbladen kunt genereren en een rapport kunt bouwen vanuit tabellen in één enkele
   uitvoering.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

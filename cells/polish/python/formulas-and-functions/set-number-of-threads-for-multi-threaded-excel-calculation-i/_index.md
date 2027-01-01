@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Ustaw liczbę wątków w Pythonie, aby umożliwić wielowątkowe obliczenia
   i zwiększyć szybkość obliczeń w Excelu. Dowiedz się, jak szybko wczytać skoroszyt
   Excela w Pythonie.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

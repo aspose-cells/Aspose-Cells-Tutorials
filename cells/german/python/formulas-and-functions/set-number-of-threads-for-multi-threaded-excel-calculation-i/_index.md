@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Stellen Sie die Anzahl der Threads in Python ein, um mehrthreadige Berechnungen
   zu ermöglichen und die Excel‑Berechnungsgeschwindigkeit zu erhöhen. Lernen Sie,
   Excel‑Arbeitsmappen in Python schnell zu laden.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

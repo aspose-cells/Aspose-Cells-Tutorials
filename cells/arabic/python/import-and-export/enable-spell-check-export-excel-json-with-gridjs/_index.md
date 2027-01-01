@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: فعّل تدقيق الإملاء أثناء تصدير JSON من Excel باستخدام GridJs. تعلّم تحويل
   ملفات xlsx إلى JSON، وضبط التحميل الكسول، وتحميل دفتر عمل Excel بكفاءة.
-draft: false
 keywords:
 - enable spell check
 - export excel json

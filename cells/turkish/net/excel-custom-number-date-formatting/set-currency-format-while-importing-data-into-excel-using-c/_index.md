@@ -5,7 +5,6 @@ date: 2026-11-19
 description: C# ile Excel'de para birimi formatını ayarlayın – bir Excel çalışma sayfası
   içe aktarımı sırasında sayı formatını ve Excel sütunlarının stilini nasıl ayarlayacağınızı
   öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

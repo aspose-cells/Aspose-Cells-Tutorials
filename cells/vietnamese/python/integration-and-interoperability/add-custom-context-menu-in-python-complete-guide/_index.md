@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Thêm menu ngữ cảnh tùy chỉnh vào lưới Excel trong Python và ghi giá trị
   vào ô Excel khi lưu tệp đã cập nhật. Học cách tạo menu chuột phải và cập nhật giá
   trị ô theo phong cách Python.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

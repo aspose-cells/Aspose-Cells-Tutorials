@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Δημιουργήστε διαδραστικό πλέγμα δεδομένων χρησιμοποιώντας το Grid.js
   και μάθετε πώς να εμφανίζετε πίνακα δεδομένων JSON με ταξινόμηση, σελιδοποίηση και
   αναζήτηση. Ιδανικό για πίνακες ελέγχου ιστού.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

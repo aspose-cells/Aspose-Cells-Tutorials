@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: GridJs에 사용자 정의 컨텍스트 메뉴를 추가하고 Excel 워크북을 로드하고 셀 값을 업데이트하며 맞춤법 검사를 활성화하고
   사용자 정의 명령을 등록하는 방법을 배웁니다.
-draft: false
 keywords:
 - add custom context menu
 - update cell value

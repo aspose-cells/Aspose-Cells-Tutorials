@@ -5,7 +5,6 @@ date: 2026-05-30
 description: Μάθετε πώς να δημιουργήσετε μια παρουσία GridJsOptions και να διαμορφώσετε
   τις επιλογές πλέγματος JavaScript για δυναμικούς πίνακες. Οδηγός βήμα‑βήμα με πλήρη
   κώδικα.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

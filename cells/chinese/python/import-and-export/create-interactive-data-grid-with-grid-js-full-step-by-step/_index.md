@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-21
 description: 使用 Grid.js 创建交互式数据网格，并学习如何显示带有排序、分页和搜索功能的 JSON 数据表。非常适合网页仪表盘。
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

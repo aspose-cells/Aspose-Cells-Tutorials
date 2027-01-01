@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-21
 description: 學習如何建立 Docker 映像檔並以正確的埠映射執行 Docker 容器。包括 Docker run 的埠映射以及在 Docker 中暴露埠。
-draft: false
 keywords:
 - build docker image
 - run docker container

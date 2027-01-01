@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Expose container port in Docker while setting the working directory and
   copying your app source. Learn how to dockerize a Python API step‑by‑step.
-draft: false
 keywords:
 - expose container port
 - set working directory docker

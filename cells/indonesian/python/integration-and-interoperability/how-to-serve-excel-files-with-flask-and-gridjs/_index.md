@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Pelajari cara menyajikan Excel dalam aplikasi web menggunakan Flask.
   Panduan ini menunjukkan cara memuat workbook Excel dan menampilkan Excel di web
   dengan GridJs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

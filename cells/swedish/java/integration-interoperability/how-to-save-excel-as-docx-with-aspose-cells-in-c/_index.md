@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: spara excel som docx med Aspose.Cells – konvertera snabbt en Excel-arbetsbok
   eller diagram till ett redigerbart Word-dokument (DOCX) med några rader C#‑kod.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

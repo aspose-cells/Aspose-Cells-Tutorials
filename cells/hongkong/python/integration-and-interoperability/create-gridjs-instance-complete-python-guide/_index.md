@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-30
 description: 在 Python 中建立 GridJs 實例，使用自訂模態視窗設定。了解如何綁定工作表、設定模態視窗，以及輸出客戶端 JSON。
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

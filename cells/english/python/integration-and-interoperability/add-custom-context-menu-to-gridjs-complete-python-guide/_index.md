@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Add custom context menu in GridJs and learn how to load Excel workbook,
   update cell value, enable spell checking, and register custom command.
-draft: false
 keywords:
 - add custom context menu
 - update cell value

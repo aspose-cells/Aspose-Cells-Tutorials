@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Połącz arkusz kalkulacyjny z GridJS w Pythonie i dowiedz się, jak wczytać
   skoroszyt Excel w stylu Pythona do interaktywnych tabel internetowych.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

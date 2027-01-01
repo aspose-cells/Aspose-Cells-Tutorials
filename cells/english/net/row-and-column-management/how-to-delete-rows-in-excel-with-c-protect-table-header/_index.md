@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Learn how to delete rows in Excel using C# while protecting the table
   header and skipping header rows when reading the file.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Associa il foglio di lavoro a GridJS in Python e scopri come caricare
   una cartella di lavoro Excel in stile Python per tabelle web interattive.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

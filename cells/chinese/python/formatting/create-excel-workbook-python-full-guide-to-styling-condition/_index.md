@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-06
 description: 使用 Python 创建 Excel 工作簿，包含设置单元格背景颜色、以编程方式设置单元格样式，以及添加条件格式（Python）以突出显示今天的日期。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

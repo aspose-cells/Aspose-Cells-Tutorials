@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Tạo các sheet chi tiết sao chép trong Excel bằng C#. Tìm hiểu cách tạo
   nhiều worksheet và xây dựng báo cáo từ các bảng trong một lần thực thi.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Skapa duplicerade detaljblad i Excel med C#. Lär dig hur du genererar
   flera kalkylblad och bygger en rapport från tabeller i ett enda körning.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

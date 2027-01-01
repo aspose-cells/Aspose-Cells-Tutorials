@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Узнайте, как удалять строки в Excel с помощью C#, защищая заголовок таблицы
   и пропуская строки заголовка при чтении файла.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

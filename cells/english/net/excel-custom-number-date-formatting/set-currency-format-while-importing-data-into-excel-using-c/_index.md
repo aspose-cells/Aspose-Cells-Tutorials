@@ -4,7 +4,6 @@ category: general
 date: 2026-11-19
 description: Set currency format in Excel with C# – learn how to set number format
   and style excel columns during an excel worksheet import.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

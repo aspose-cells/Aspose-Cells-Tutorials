@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Tìm hiểu cách xóa các hàng trong Excel bằng C# đồng thời bảo vệ tiêu
   đề bảng và bỏ qua các hàng tiêu đề khi đọc tệp.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-11-22
 description: Tìm hiểu cách cung cấp Excel trong một ứng dụng web sử dụng Flask. Hướng
   dẫn này chỉ cách tải workbook Excel và hiển thị Excel trên web bằng GridJs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

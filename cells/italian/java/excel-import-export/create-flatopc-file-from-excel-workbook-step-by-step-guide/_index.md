@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Crea rapidamente un file FlatOPC da una cartella di lavoro Excel usando
   Aspose.Cells. Scopri come caricare una cartella di lavoro Excel e salvarla come
   FlatOPC con il codice completo.
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

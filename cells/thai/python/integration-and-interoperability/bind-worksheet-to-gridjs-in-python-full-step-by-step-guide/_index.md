@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: ผูก worksheet กับ GridJS ใน Python และเรียนรู้วิธีโหลดไฟล์ Excel แบบ
   Python สำหรับตารางเว็บเชิงโต้ตอบ.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Wie man eine Arbeitsmappe erstellt, Excel in HTML konvertiert und Excel‑Daten
   im Web anzeigt. Lernen Sie, ein Arbeitsblatt mit Daten zu füllen und Lazy Loading
   zu aktivieren.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

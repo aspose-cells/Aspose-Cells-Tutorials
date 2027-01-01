@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Python के साथ openpyxl का उपयोग करके Excel सेल को जल्दी अपडेट करें –
   Excel फ़ॉर्मूलों में बिट्स को बाएँ शिफ्ट करना सीखें और कुछ ही लाइनों में परिणाम
   पढ़ें।
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

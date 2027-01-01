@@ -5,7 +5,6 @@ date: 2026-08-17
 description: บันทึก Excel เป็น DOCX ด้วย Aspose.Cells – แปลงเวิร์กบุ๊กหรือแผนภูมิ
   Excel ให้เป็นเอกสาร Word (DOCX) ที่แก้ไขได้อย่างรวดเร็วด้วยเพียงไม่กี่บรรทัดของโค้ด
   C#
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

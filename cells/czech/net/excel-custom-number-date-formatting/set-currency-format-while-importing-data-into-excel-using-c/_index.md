@@ -4,7 +4,6 @@ category: general
 date: 2026-11-19
 description: Nastavte formát měny v Excelu pomocí C# – naučte se, jak nastavit číselný
   formát a styl sloupců v Excelu během importu listu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

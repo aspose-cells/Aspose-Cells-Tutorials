@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-30
 description: 如何輕鬆建立 gridjs，並提供完整的 JavaScript 範例，涵蓋 gridjs 設定、容器設定及渲染流程。
-draft: false
 keywords:
 - how to create gridjs
 - gridjs configuration

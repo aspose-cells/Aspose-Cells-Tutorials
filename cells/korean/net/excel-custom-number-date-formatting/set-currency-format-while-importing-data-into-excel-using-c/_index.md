@@ -4,7 +4,6 @@ category: general
 date: 2026-11-19
 description: C#를 사용하여 Excel에서 통화 형식 설정 – Excel 워크시트 가져오기 중에 숫자 형식과 열 스타일을 설정하는 방법을
   배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

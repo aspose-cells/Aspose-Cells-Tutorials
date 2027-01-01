@@ -5,7 +5,6 @@ date: 2026-06-30
 description: gridjs‑handledning för nybörjare visar hur man aktiverar formelförklaring,
   ställer in verktygstipsfördröjning och exporterar klientkonfiguration med Python.
   Snabbstartsguide för dataappar.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Bind worksheet to GridJS in Python and learn how to load Excel workbook
   Python style for interactive web tables.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

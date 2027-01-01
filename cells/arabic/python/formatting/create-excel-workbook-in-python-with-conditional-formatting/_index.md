@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: إنشاء مصنف إكسل في بايثون وإضافة تنسيق شرطي لتظليل خلايا الأمس. تعلّم
   الكود الكامل ولماذا كل خطوة مهمة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

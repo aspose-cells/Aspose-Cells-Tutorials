@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Добавьте пользовательское контекстное меню в сетку Excel на Python и
   запишите значение в ячейку Excel при сохранении обновлённого файла. Узнайте, как
   создать меню правой кнопки мыши и обновить значение ячейки в стиле Python.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

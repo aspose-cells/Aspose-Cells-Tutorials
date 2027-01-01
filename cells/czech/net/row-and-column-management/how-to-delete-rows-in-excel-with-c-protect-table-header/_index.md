@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Naučte se, jak mazat řádky v Excelu pomocí C#, přičemž chráníte záhlaví
   tabulky a při čtení souboru přeskočíte řádky záhlaví.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

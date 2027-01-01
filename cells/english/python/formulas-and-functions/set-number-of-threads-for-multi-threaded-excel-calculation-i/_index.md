@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: Set number of threads in Python to enable multi‑threaded calculation
   and increase Excel calculation speed. Learn to load Excel workbook Python fast.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

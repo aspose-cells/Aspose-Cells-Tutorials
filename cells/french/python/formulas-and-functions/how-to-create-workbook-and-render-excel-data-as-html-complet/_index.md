@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Comment créer un classeur, convertir Excel en HTML et afficher les données
   Excel sur le web. Apprenez à remplir la feuille de calcul avec des données et à
   activer le chargement différé.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

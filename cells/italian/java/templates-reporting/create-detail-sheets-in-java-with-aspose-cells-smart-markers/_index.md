@@ -5,7 +5,6 @@ date: 2026-08-11
 description: Crea fogli di dettaglio in Java usando i smart marker di Aspose.Cells.
   Scopri come creare fogli di lavoro in Java, impostare il nome del foglio da un campo
   e gestire la fonte dati in modo efficiente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

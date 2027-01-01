@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Mise à jour rapide d’une cellule Excel avec Python et openpyxl – apprenez
   à décaler les bits à gauche dans les formules Excel et à lire le résultat en quelques
   lignes seulement.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Naučte se, jak získat adresu vybrané buňky, aktualizovat hodnotu buňky
   v gridu a načíst hodnotu vstupu pomocí JavaScriptu s GridJs. Krok za krokem kód
   a tipy.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

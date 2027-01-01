@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Állítsd be a konténer portját Dockerben, miközben beállítod a munkakönyvtárat
   és átmásolod az alkalmazás forráskódját. Tanulj meg lépésről lépésre Dockerizálni
   egy Python API-t.
-draft: false
 keywords:
 - expose container port
 - set working directory docker

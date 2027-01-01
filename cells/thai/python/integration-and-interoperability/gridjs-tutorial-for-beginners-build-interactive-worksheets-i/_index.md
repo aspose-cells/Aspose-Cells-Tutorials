@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: บทแนะนำ gridjs สำหรับผู้เริ่มต้นแสดงวิธีเปิดใช้งานการอธิบายสูตร ตั้งค่าการหน่วงเวลา
   tooltip และส่งออกการตั้งค่า client ด้วย Python คู่มือเริ่มต้นอย่างรวดเร็วสำหรับแอปข้อมูล
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration

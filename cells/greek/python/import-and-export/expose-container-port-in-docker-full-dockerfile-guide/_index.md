@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Αποκάλυψη θύρας του container στο Docker ενώ ορίζετε τον κατάλογο εργασίας
   και αντιγράφετε την πηγή της εφαρμογής σας. Μάθετε πώς να Dockerize ένα Python API
   βήμα‑βήμα.
-draft: false
 keywords:
 - expose container port
 - set working directory docker

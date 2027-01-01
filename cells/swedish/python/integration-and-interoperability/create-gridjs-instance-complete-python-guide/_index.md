@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Skapa en GridJs‑instans i Python med anpassade modalinställningar. Lär
   dig hur du binder ett kalkylblad, konfigurerar modalen och genererar klient‑JSON.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

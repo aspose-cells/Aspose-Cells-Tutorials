@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Hozzon létre GridJs példányt Pythonban egyedi modal beállításokkal. Ismerje
   meg, hogyan kötheti össze a munkalapot, konfigurálja a modalt, és adja ki az ügyfél
   JSON-t.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

@@ -5,7 +5,6 @@ date: 2026-07-06
 description: Skapa Excel-arbetsbok i Python med kod för att sätta cellbakgrundsfärg,
   sätta cellstil programatiskt och lägga till villkorsstyrd formatering i Python för
   att markera dagens datum.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

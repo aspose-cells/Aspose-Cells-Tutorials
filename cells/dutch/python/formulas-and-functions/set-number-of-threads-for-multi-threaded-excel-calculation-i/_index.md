@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Stel het aantal threads in Python in om multi‑threaded berekeningen mogelijk
   te maken en de berekeningssnelheid van Excel te verhogen. Leer hoe je een Excel‑werkmap
   snel in Python laadt.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

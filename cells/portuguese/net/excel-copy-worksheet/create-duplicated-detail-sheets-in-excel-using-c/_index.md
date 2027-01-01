@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Crie planilhas de detalhes duplicadas no Excel usando C#. Aprenda como
   gerar várias planilhas e construir um relatório a partir de tabelas em uma única
   execução.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

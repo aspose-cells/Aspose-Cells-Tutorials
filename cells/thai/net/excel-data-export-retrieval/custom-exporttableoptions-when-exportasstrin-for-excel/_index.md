@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: ExportTableOptions ที่กำหนดเองเมื่อใช้ ExportAsStrin ช่วยให้คุณส่งออกข้อมูล
   Excel เป็นสตริงใน C# ทำตามคู่มือขั้นตอนต่อขั้นตอนเพื่อกำหนดค่าและรันการส่งออก.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

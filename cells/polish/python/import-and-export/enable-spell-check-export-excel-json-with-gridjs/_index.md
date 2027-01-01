@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Włącz sprawdzanie pisowni podczas eksportowania JSON z Excela przy użyciu
   GridJs. Dowiedz się, jak konwertować pliki xlsx na JSON, konfigurować leniwe ładowanie
   i efektywnie wczytywać skoroszyt Excel.
-draft: false
 keywords:
 - enable spell check
 - export excel json

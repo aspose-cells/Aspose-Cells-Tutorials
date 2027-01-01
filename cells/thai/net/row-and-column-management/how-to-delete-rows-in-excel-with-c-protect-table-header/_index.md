@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-11
 description: เรียนรู้วิธีลบแถวใน Excel ด้วย C# พร้อมปกป้องส่วนหัวของตารางและข้ามแถวหัวข้อเมื่ออ่านไฟล์
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

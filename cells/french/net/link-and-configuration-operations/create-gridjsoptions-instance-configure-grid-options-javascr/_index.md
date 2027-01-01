@@ -5,7 +5,6 @@ date: 2026-05-30
 description: Apprenez à créer une instance de GridJsOptions et à configurer les options
   de grille JavaScript pour les tableaux dynamiques. Guide étape par étape avec le
   code complet.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

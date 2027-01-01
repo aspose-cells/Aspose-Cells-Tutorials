@@ -4,7 +4,6 @@ category: general
 date: 2026-12-20
 description: Rychle převádějte Excel do PowerPointu v C#. Naučte se, jak načíst soubor
   Excel v C# a exportovat jej jako PPT pomocí Aspose.Cells.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

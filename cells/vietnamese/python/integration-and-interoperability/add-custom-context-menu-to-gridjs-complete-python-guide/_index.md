@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Thêm menu ngữ cảnh tùy chỉnh trong GridJs và tìm hiểu cách tải workbook
   Excel, cập nhật giá trị ô, bật kiểm tra chính tả và đăng ký lệnh tùy chỉnh.
-draft: false
 keywords:
 - add custom context menu
 - update cell value

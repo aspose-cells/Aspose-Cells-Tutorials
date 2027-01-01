@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Συνδέστε το φύλλο εργασίας με το GridJS στην Python και μάθετε πώς να
   φορτώνετε βιβλίο εργασίας Excel με στυλ Python για διαδραστικούς πίνακες στο web.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

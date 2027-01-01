@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Aspose.Cells का उपयोग करके Excel वर्कबुक से तेज़ी से FlatOPC फ़ाइल बनाएं।
   पूर्ण कोड के साथ सीखें कि Excel वर्कबुक को कैसे लोड करें और उसे FlatOPC के रूप में
   सहेजें।
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

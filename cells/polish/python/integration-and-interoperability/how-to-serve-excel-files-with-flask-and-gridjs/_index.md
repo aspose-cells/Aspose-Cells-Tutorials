@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Dowiedz się, jak udostępniać pliki Excel w aplikacji internetowej przy
   użyciu Flask. Ten przewodnik pokazuje, jak załadować skoroszyt Excel i wyświetlić
   go w przeglądarce za pomocą GridJs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

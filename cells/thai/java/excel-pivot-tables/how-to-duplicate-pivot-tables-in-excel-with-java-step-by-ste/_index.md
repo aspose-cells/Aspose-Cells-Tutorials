@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: เรียนรู้วิธีทำสำเนาตาราง Pivot ใน Excel ด้วย Java และ Aspose.Cells คัดลอกตาราง
   Pivot โดยการคัดลอกช่วงของมันระหว่างเวิร์กบุ๊กอย่างรวดเร็ว.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

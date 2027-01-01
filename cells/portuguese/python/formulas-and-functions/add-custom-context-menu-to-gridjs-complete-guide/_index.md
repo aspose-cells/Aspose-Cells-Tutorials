@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Adicione um menu de contexto personalizado ao GridJs e exporte a grade
   para CSV com um blob de arquivo CSV para download. Siga este tutorial passo a passo
   para um exemplo totalmente funcional.
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

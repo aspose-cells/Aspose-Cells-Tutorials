@@ -4,7 +4,6 @@ category: general
 date: 2026-07-13
 description: Načtěte šablonu Excel v C# pro vyplnění dat a vytvoření více listů pomocí
   Smart Markerů. Krok za krokem průvodce pro vývojáře C# při naplňování šablony Excel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Hubungkan lembar kerja ke GridJS dalam Python dan pelajari cara memuat
   buku kerja Excel gaya Python untuk tabel web interaktif.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

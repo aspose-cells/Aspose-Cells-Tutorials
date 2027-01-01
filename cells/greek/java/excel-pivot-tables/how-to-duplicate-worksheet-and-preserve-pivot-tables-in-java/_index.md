@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Πώς να αντιγράψετε φύλλο εργασίας σε Java χρησιμοποιώντας το Aspose.Cells,
   διατηρώντας τον πίνακα Pivot, αντιγράφοντας τον Pivot σε νέο βιβλίο εργασίας και
   δημιουργώντας βιβλίο εργασίας από ένα φύλλο.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

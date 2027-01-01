@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Tanulja meg, hogyan lehet lekérni a kiválasztott cella címét, frissíteni
   a rácscella értékét és beolvasni a bemeneti értéket JavaScript segítségével a GridJs
   használatával. Lépésről‑lépésre kód és tippek.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

@@ -5,7 +5,6 @@ date: 2026-11-19
 description: Állíts be pénznemformátumot Excelben C#-val – tanuld meg, hogyan állíthatod
   be a számformátumot és formázhatod az Excel oszlopokat egy munkalap importálása
   során.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

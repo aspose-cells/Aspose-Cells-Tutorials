@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Buat grid data interaktif menggunakan Grid.js dan pelajari cara menampilkan
   tabel data JSON dengan penyortiran, paginasi, dan pencarian. Sempurna untuk dasbor
   web.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

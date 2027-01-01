@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Ορίστε τον αριθμό των νημάτων στην Python για να ενεργοποιήσετε τον πολυνηματικό
   υπολογισμό και να αυξήσετε την ταχύτητα υπολογισμού του Excel. Μάθετε πώς να φορτώνετε
   γρήγορα ένα βιβλίο εργασίας Excel με την Python.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

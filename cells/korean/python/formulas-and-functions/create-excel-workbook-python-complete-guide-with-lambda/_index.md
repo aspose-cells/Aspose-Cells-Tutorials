@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: Excel 워크북을 Python으로 생성하는 예시로, Excel에서 람다를 사용하는 방법, BYROW를 이용한 행 합계, 그리고
   몇 단계만으로 계산을 자동화하는 방법을 보여줍니다.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda

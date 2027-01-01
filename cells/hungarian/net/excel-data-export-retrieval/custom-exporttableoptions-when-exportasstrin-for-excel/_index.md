@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Az ExportAsStrin esetén a testreszabott ExportTableOptions lehetővé teszi,
   hogy az Excel adatokat karakterláncként exportálja C#-ban. Kövesse a lépésről‑lépésre
   útmutatót a beállításhoz és az export futtatásához.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

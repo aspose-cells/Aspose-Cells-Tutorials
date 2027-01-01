@@ -4,7 +4,6 @@ category: general
 date: 2026-02-15
 description: Buat workbook C# dan ekspor DataTable ke Excel dengan pemformatan baris,
   atur latar belakang baris, serta otomatisasi tugas Excel dalam hitungan menit.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

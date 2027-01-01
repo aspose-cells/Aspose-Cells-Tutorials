@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: C#를 사용하여 Excel에서 중복된 상세 시트를 생성합니다. 한 번의 실행으로 여러 워크시트를 만들고 테이블에서 보고서를
   작성하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

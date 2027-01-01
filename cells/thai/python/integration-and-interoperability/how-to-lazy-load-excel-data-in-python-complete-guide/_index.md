@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: วิธีโหลดข้อมูล Excel อย่างช้า ๆ ใน Python ด้วย GridJs เรียนรู้วิธีผูก
   worksheet จำกัดคอลัมน์ และรับการตั้งค่าสำหรับการจัดการข้อมูลที่มีประสิทธิภาพ
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

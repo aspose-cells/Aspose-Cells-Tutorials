@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Állítsa be a szálak számát Pythonban a többmagos számítás engedélyezéséhez
   és az Excel számítási sebességének növeléséhez. Tanulja meg, hogyan töltsön be Excel
   munkafüzetet Pythonban gyorsan.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

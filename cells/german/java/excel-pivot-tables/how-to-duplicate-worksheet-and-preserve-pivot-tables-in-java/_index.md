@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Wie man ein Arbeitsblatt in Java mit Aspose.Cells dupliziert, die Pivot‑Tabelle
   beibehält, die Pivot‑Tabelle in eine neue Arbeitsmappe kopiert und eine Arbeitsmappe
   aus einem Blatt erstellt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

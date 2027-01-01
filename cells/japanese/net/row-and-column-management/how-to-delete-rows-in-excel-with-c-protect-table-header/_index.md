@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-11
 description: C# を使って Excel の行を削除する方法を学び、テーブルのヘッダーを保護しながら、ファイルを読み込む際にヘッダー行をスキップする方法。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

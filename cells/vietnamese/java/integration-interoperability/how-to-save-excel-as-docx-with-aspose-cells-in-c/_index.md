@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Lưu Excel dưới dạng DOCX bằng Aspose.Cells – nhanh chóng chuyển đổi một
   workbook hoặc biểu đồ Excel thành tài liệu Word có thể chỉnh sửa (DOCX) chỉ với
   vài dòng mã C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

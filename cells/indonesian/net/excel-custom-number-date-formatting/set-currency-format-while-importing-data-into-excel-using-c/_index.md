@@ -4,7 +4,6 @@ category: general
 date: 2026-11-19
 description: Atur format mata uang di Excel dengan C# – pelajari cara mengatur format
   angka dan gaya kolom Excel saat mengimpor lembar kerja Excel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

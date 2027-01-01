@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Lär dig hur du bygger en Docker‑avbild och kör en Docker‑container med
   korrekt portmappning. Inkluderar Docker run‑portmappning och exponering av port
   i Docker.
-draft: false
 keywords:
 - build docker image
 - run docker container

@@ -4,7 +4,6 @@ category: general
 date: 2026-11-19
 description: Ορίστε μορφή νομίσματος στο Excel με C# – μάθετε πώς να ορίζετε μορφή
   αριθμού και στυλ των στηλών του Excel κατά την εισαγωγή ενός φύλλου εργασίας.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

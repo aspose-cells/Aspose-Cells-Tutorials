@@ -5,7 +5,6 @@ date: 2026-05-30
 description: Tanulja meg, hogyan hozhat létre GridJsOptions példányt, és konfigurálhatja
   a rács beállításait JavaScriptben dinamikus táblázatokhoz. Lépésről‑lépésre útmutató
   teljes kóddal.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

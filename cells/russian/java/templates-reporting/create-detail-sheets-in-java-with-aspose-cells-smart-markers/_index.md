@@ -5,7 +5,6 @@ date: 2026-08-11
 description: Создавайте листы деталей в Java с использованием умных маркеров Aspose.Cells.
   Узнайте, как в Java создавать листы, задавать имя листа из поля и эффективно обрабатывать
   источник данных.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

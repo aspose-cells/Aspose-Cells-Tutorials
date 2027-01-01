@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-06
 description: 使用 Python 建立 Excel 活頁簿，並撰寫程式碼設定儲存格背景顏色、程式化設定儲存格樣式，以及加入條件格式化（Python）以突顯今天的日期。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

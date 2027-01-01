@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Узнайте, как получить адрес выбранной ячейки, обновить значение ячейки
   сетки и считать введённое значение с помощью JavaScript и GridJs. Пошаговый код
   и советы.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

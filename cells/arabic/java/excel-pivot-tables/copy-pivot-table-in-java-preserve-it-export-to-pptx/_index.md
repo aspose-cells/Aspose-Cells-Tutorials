@@ -5,7 +5,6 @@ date: 2026-03-01
 description: نسخ جدول محوري في جافا مع الحفاظ على المحور، ثم تصدير إكسل إلى PPTX،
   وتعطيل AutoFilter في إكسل، واستخدام Smart Marker لمصفوفات JSON – دليل كامل خطوة
   بخطوة.
-draft: false
 keywords:
 - copy pivot table
 - preserve pivot table

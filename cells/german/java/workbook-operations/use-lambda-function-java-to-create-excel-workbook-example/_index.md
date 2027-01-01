@@ -5,7 +5,6 @@ date: 2026-07-17
 description: Verwenden Sie die Lambda‑Funktion in Java, um eine Excel‑Arbeitsmappe
   zu erstellen, demonstrieren Sie die Funktionen EXPAND und REDUCE und berechnen Sie
   Array‑Funktionen in Excel mit Aspose.Cells.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

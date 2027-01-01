@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Docker'da çalışma dizinini ayarlayıp uygulama kaynak kodunu kopyalarken
   konteyner portunu açın. Python API'sini adım adım dockerize etmeyi öğrenin.
-draft: false
 keywords:
 - expose container port
 - set working directory docker

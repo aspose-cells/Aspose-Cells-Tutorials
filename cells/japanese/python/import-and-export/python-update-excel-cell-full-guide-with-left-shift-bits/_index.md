@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-21
 description: Pythonでopenpyxlを使用してExcelセルを素早く更新 – Excelの数式でビットを左シフトする方法を学び、数行で結果を取得する。
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

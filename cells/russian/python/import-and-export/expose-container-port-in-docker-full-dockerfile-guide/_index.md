@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Откройте порт контейнера в Docker, задав рабочий каталог и скопировав
   исходный код вашего приложения. Узнайте, как пошагово задокеризовать Python‑API.
-draft: false
 keywords:
 - expose container port
 - set working directory docker

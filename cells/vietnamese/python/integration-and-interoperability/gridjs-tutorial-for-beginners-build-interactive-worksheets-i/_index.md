@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Hướng dẫn gridjs cho người mới bắt đầu cho thấy cách bật giải thích công
   thức, thiết lập độ trễ tooltip và xuất cấu hình client bằng Python. Hướng dẫn khởi
   đầu nhanh cho các ứng dụng dữ liệu.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration

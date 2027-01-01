@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Kích hoạt kiểm tra chính tả khi xuất Excel JSON bằng GridJs. Tìm hiểu
   cách chuyển đổi xlsx sang JSON, cấu hình tải lười và tải workbook Excel một cách
   hiệu quả.
-draft: false
 keywords:
 - enable spell check
 - export excel json

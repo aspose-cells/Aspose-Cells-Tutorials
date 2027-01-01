@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Προσαρμοσμένες επιλογές ExportTableOptions όταν το ExportAsStrin σας
   επιτρέπει να εξάγετε δεδομένα Excel ως συμβολοσειρές σε C#. Ακολουθήστε τον οδηγό
   βήμα‑βήμα για να διαμορφώσετε και να εκτελέσετε την εξαγωγή.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

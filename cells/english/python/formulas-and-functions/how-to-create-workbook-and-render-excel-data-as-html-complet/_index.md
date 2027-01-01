@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: How to create workbook, convert Excel to HTML, and display Excel data
   on the web. Learn to populate worksheet with data and enable lazy loading.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

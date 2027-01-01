@@ -5,7 +5,6 @@ date: 2026-07-13
 description: Carregue o modelo Excel em C# para preencher dados e gerar várias planilhas
   com Smart Markers. Guia passo a passo para popular o modelo Excel para desenvolvedores
   C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

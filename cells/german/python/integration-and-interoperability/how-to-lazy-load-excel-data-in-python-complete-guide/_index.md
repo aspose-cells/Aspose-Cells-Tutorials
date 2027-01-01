@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Wie man Excel‑Daten in Python mit GridJs lazy lädt. Lernen Sie, wie man
   ein Arbeitsblatt bindet, Spalten begrenzt und eine Konfiguration für effizientes
   Datenhandling erhält.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

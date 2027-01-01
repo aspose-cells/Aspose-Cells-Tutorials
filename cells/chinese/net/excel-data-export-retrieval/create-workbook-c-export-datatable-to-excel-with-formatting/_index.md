@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-02-15
 description: 使用 C# 创建工作簿并将 DataTable 导出到 Excel，进行行格式设置、设置行背景，并在几分钟内实现 Excel 任务自动化。
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

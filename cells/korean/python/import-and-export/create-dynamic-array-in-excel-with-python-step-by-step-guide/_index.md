@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Python과 Excel의 SEQUENCE 함수를 사용하여 동적 배열을 만들기. 수식 결과를 읽고, Excel 수식을 다시
   계산하는 방법을 배우며, Excel SEQUENCE 예제를 확인하세요.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel

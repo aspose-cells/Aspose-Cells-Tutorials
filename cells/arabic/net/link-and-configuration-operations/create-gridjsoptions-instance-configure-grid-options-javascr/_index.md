@@ -4,7 +4,6 @@ category: general
 date: 2026-05-30
 description: تعلم كيفية إنشاء كائن GridJsOptions وتكوين خيارات الشبكة باستخدام JavaScript
   للجداول الديناميكية. دليل خطوة بخطوة مع الشيفرة الكاملة.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

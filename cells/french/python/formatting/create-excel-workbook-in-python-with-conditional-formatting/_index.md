@@ -5,7 +5,6 @@ date: 2026-09-05
 description: Créer un classeur Excel en Python et ajouter une mise en forme conditionnelle
   pour mettre en évidence les cellules d’hier. Découvrez le code complet et pourquoi
   chaque étape est importante.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-06
 description: Create Excel workbook Python with code to set cell background color,
   set cell style programmatically, and add conditional formatting python for highlighting
   today’s date.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

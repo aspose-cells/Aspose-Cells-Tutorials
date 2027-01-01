@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-08
 description: 为 GridJs 添加自定义右键菜单，并将网格导出为 CSV（使用下载 CSV 文件的 Blob）。请按照此分步教程获取完整可运行的示例。
-draft: false
 keywords:
 - add custom context menu
 - export grid to csv

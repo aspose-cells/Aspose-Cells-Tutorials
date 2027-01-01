@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Tạo tệp FlatOPC từ một workbook Excel nhanh chóng bằng Aspose.Cells.
   Tìm hiểu cách tải workbook Excel và lưu nó dưới dạng FlatOPC với mã đầy đủ.
-draft: false
 keywords:
 - create flatopc file
 - load excel workbook

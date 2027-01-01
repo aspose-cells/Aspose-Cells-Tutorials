@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Tutoriál gridjs pro začátečníky ukazuje, jak povolit vysvětlení vzorce,
   nastavit zpoždění tooltipu a exportovat konfiguraci klienta pomocí Pythonu. Rychlý
   průvodce pro datové aplikace.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration

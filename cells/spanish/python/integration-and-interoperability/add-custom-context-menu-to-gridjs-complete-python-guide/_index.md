@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Agregar menú contextual personalizado en GridJs y aprender cómo cargar
   un libro de Excel, actualizar el valor de una celda, habilitar la corrección ortográfica
   y registrar un comando personalizado.
-draft: false
 keywords:
 - add custom context menu
 - update cell value

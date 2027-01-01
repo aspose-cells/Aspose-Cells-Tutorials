@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Crie uma matriz dinâmica usando Python e a função SEQUENCE no Excel.
   Aprenda a ler o resultado da fórmula, recalcular fórmulas do Excel e veja um exemplo
   da função SEQUENCE no Excel.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel

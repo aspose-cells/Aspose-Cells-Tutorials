@@ -5,7 +5,6 @@ date: 2026-05-30
 description: Naučte se, jak vytvořit instanci GridJsOptions a nakonfigurovat možnosti
   mřížky v JavaScriptu pro dynamické tabulky. Průvodce krok za krokem s kompletním
   kódem.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

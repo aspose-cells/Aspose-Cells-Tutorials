@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Python Excel ızgarasına özel bağlam menüsü ekleyin ve güncellenmiş dosyayı
   kaydederken değeri Excel hücresine yazın. Sağ‑tık menüsü oluşturmayı ve hücre değerini
   Python tarzında güncellemeyi öğrenin.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

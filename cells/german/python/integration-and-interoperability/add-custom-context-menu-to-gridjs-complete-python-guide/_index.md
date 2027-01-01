@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Fügen Sie ein benutzerdefiniertes Kontextmenü in GridJs hinzu und lernen
   Sie, wie Sie eine Excel‑Arbeitsmappe laden, den Zellenwert aktualisieren, die Rechtschreibprüfung
   aktivieren und einen benutzerdefinierten Befehl registrieren.
-draft: false
 keywords:
 - add custom context menu
 - update cell value

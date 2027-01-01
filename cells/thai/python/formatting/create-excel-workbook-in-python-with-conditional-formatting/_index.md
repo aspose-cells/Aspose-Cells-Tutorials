@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: สร้างไฟล์ Excel ใน Python และเพิ่มการจัดรูปแบบตามเงื่อนไขเพื่อไฮไลท์เซลล์ของวันเมื่อวาน
   เรียนรู้โค้ดเต็มและเหตุผลของแต่ละขั้นตอน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

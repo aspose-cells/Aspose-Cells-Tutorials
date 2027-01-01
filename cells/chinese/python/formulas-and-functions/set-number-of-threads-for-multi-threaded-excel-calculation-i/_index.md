@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-08
 description: 在 Python 中设置线程数以实现多线程计算并提升 Excel 计算速度。学习如何快速加载 Excel 工作簿（使用 Python）。
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

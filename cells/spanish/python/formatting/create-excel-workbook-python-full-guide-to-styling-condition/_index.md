@@ -5,7 +5,6 @@ date: 2026-07-06
 description: Crear libro de Excel en Python con código para establecer el color de
   fondo de una celda, aplicar estilo a la celda programáticamente y añadir formato
   condicional en Python para resaltar la fecha de hoy.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

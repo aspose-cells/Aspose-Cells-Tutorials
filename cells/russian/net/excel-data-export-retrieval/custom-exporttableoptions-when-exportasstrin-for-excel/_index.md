@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Пользовательские ExportTableOptions при ExportAsStrin позволяют экспортировать
   данные Excel в виде строк в C#. Следуйте пошаговому руководству, чтобы настроить
   и выполнить экспорт.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

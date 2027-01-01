@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Actualiza celdas de Excel rápidamente con Python usando openpyxl – aprende
   cómo desplazar bits a la izquierda en fórmulas de Excel y leer el resultado en solo
   unas pocas líneas.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Utwórz dynamiczną tablicę przy użyciu Pythona i funkcji SEQUENCE w Excelu.
   Dowiedz się, jak odczytać wynik formuły, przeliczyć formuły w Excelu i zobacz przykład
   funkcji SEQUENCE w Excelu.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel

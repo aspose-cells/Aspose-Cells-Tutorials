@@ -5,7 +5,6 @@ date: 2026-09-05
 description: Maak een Excel-werkmap in Python en voeg voorwaardelijke opmaak toe om
   cellen van gisteren te markeren. Leer de volledige code en waarom elke stap belangrijk
   is.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

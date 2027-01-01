@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Expose le port du conteneur dans Docker tout en définissant le répertoire
   de travail et en copiant le code source de votre application. Apprenez à dockeriser
   une API Python étape par étape.
-draft: false
 keywords:
 - expose container port
 - set working directory docker

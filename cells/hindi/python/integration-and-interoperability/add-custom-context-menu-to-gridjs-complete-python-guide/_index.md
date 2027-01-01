@@ -5,7 +5,6 @@ date: 2026-06-30
 description: GridJs में कस्टम कॉन्टेक्स्ट मेनू जोड़ें और सीखें कि Excel वर्कबुक कैसे
   लोड करें, सेल वैल्यू अपडेट करें, स्पेल‑चेकिंग सक्षम करें, और कस्टम कमांड रजिस्टर
   करें।
-draft: false
 keywords:
 - add custom context menu
 - update cell value

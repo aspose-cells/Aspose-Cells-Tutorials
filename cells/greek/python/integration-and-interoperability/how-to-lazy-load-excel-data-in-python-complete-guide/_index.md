@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Πώς να φορτώνετε αργά δεδομένα Excel σε Python χρησιμοποιώντας GridJs.
   Μάθετε πώς να συνδέετε φύλλο εργασίας, να περιορίζετε στήλες και να λαμβάνετε τη
   διαμόρφωση για αποδοτική διαχείριση δεδομένων.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

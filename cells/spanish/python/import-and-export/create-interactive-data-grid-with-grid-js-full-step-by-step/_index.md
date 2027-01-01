@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Crea una cuadrícula de datos interactiva usando Grid.js y aprende a mostrar
   una tabla de datos JSON con ordenación, paginación y búsqueda. Perfecto para paneles
   web.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

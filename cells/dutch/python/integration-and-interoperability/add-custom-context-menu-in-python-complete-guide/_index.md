@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Voeg een aangepast contextmenu toe aan een Python‑Excel‑rooster en schrijf
   een waarde naar een Excel‑cel terwijl je het bijgewerkte bestand opslaat. Leer hoe
   je een rechtermuisklik‑menu maakt en de celwaarde bijwerkt in Python‑stijl.
-draft: false
 keywords:
 - add custom context menu
 - write value to excel cell

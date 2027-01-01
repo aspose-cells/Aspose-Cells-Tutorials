@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Flask kullanarak bir web uygulamasında Excel'i nasıl sunacağınızı öğrenin.
   Bu kılavuz, Excel çalışma kitabını nasıl yükleyeceğinizi ve GridJs ile web üzerinde
   Excel'i nasıl görüntüleyeceğinizi gösterir.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

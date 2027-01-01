@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Como fazer carregamento preguiçoso de dados do Excel em Python usando
   GridJs. Aprenda a vincular a planilha, limitar colunas e obter a configuração para
   um manuseio eficiente de dados.
-draft: false
 keywords:
 - how to lazy load
 - how to limit columns

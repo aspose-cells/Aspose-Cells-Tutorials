@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Crie uma grade de dados interativa usando o Grid.js e aprenda a exibir
   uma tabela de dados JSON com ordenação, paginação e pesquisa. Perfeito para painéis
   da web.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

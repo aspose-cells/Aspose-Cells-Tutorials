@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Comment dupliquer une feuille de calcul en Java avec Aspose.Cells, en
   préservant le tableau croisé dynamique, copier le tableau croisé dynamique dans
   un nouveau classeur, et créer un classeur à partir d’une feuille.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

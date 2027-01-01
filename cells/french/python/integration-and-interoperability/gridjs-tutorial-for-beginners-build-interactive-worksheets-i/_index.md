@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Tutoriel gridjs pour débutants montre comment activer l'explication de
   formule, définir le délai d'infobulle et exporter la configuration client en utilisant
   Python. Guide de démarrage rapide pour les applications de données.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration

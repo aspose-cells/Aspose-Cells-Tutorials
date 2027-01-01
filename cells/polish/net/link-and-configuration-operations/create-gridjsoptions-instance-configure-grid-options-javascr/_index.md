@@ -4,7 +4,6 @@ category: general
 date: 2026-05-30
 description: Dowiedz się, jak utworzyć instancję GridJsOptions i skonfigurować opcje
   siatki w JavaScript dla dynamicznych tabel. Przewodnik krok po kroku z pełnym kodem.
-draft: false
 keywords:
 - create gridjsoptions instance
 - configure grid options javascript

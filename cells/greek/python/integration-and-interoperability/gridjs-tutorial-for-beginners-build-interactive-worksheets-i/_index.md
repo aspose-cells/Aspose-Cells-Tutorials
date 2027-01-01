@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Το tutorial gridjs για αρχάριους δείχνει πώς να ενεργοποιήσετε την εξήγηση
   τύπων, να ορίσετε την καθυστέρηση του tooltip και να εξάγετε τη διαμόρφωση του πελάτη
   χρησιμοποιώντας Python. Οδηγός γρήγορης εκκίνησης για εφαρμογές δεδομένων.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration

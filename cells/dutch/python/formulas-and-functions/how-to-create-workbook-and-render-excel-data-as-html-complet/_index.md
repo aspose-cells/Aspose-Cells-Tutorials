@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Hoe een werkmap te maken, Excel naar HTML te converteren en Excel‑gegevens
   op het web weer te geven. Leer een werkblad te vullen met gegevens en lazy loading
   in te schakelen.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

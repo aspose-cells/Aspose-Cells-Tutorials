@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Maak een Excel-werkmap Python-voorbeeld dat laat zien hoe je lambda in
   Excel gebruikt, rijen optelt met BYROW en berekeningen automatiseert in een paar
   stappen.
-draft: false
 keywords:
 - create excel workbook python
 - how to use lambda

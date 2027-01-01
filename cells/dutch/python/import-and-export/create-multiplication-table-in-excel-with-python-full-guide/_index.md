@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Maak een vermenigvuldigingstabel in Excel met Python. Leer hoe je lambda
   gebruikt, hoe je makearray gebruikt, een Excel-array weergeeft en Excel‑waarden
   leest met Python in een stapsgewijze tutorial.
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda

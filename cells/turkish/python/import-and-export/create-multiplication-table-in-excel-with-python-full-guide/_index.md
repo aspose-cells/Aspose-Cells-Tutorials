@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Python kullanarak Excel'de çarpım tablosu oluşturun. Lambda kullanımını,
   makearray kullanımını, Excel dizisini görüntülemeyi ve Python’da Excel değerlerini
   okumayı adım adım bir öğreticide öğrenin.
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda

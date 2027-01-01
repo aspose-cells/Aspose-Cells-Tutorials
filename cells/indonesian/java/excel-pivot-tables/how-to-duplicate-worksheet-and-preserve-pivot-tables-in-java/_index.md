@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Cara menduplikasi lembar kerja di Java menggunakan Aspose.Cells, mempertahankan
   tabel pivot, menyalin pivot ke buku kerja baru, dan membuat buku kerja dari sebuah
   lembar.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-11-19
 description: Définir le format monétaire dans Excel avec C# – apprenez comment définir
   le format numérique et le style des colonnes Excel lors de l'importation d'une feuille
   de calcul.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

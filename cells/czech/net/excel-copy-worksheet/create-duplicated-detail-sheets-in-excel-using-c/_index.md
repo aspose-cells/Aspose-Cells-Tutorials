@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Vytvořte duplicitní detailní listy v Excelu pomocí C#. Naučte se, jak
   v jednom běhu generovat více listů a vytvořit zprávu z tabulek.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

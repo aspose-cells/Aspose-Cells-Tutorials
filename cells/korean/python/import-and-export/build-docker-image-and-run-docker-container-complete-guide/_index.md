@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Docker 이미지 빌드와 적절한 포트 매핑으로 Docker 컨테이너를 실행하는 방법을 배웁니다. Docker run 포트
   매핑 및 Docker에서 포트 노출을 포함합니다.
-draft: false
 keywords:
 - build docker image
 - run docker container

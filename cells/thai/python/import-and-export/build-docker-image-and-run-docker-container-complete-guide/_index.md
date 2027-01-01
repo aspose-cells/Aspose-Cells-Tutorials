@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: เรียนรู้วิธีสร้างอิมเมจ Docker และรันคอนเทนเนอร์ Docker ด้วยการแมปพอร์ตที่เหมาะสม
   รวมถึงการแมปพอร์ตด้วยคำสั่ง docker run และการเปิดเผยพอร์ตใน Docker.
-draft: false
 keywords:
 - build docker image
 - run docker container

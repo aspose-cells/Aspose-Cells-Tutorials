@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Como duplicar uma planilha em Java usando Aspose.Cells, preservando a
   tabela dinâmica, copiando a tabela dinâmica para uma nova pasta de trabalho e criando
   uma pasta de trabalho a partir de uma planilha.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

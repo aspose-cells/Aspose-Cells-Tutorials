@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Создайте интерактивную таблицу данных с помощью Grid.js и научитесь отображать
   таблицу JSON с сортировкой, пагинацией и поиском. Идеально подходит для веб‑дашбордов.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

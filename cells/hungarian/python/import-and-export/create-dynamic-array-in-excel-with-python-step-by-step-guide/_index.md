@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Dinamikus tömb létrehozása Python és az Excel SEQUENCE függvényével.
   Tanulja meg a képlet eredményének olvasását, az Excel képletek újraszámítását, és
   tekintse meg az Excel SEQUENCE példát.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel

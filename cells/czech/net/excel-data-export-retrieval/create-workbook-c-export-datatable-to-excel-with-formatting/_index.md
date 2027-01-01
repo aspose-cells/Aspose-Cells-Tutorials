@@ -4,7 +4,6 @@ category: general
 date: 2026-02-15
 description: Vytvořte sešit v C# a exportujte DataTable do Excelu s formátováním řádků,
   nastavte pozadí řádku a automatizujte úkoly v Excelu během několika minut.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Leer hoe je het adres van de geselecteerde cel krijgt, de waarde van
   een rastercel bijwerkt en de invoerwaarde leest met JavaScript en GridJs. Stapsgewijze
   code en tips.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

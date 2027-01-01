@@ -5,7 +5,6 @@ date: 2026-07-13
 description: Wczytaj szablon Excela w C#, aby wypełnić dane i wygenerować wiele arkuszy
   przy użyciu Smart Markers. Przewodnik krok po kroku dla programistów C# dotyczący
   wypełniania szablonu Excela.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

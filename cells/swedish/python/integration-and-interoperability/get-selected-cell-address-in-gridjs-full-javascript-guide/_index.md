@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Lär dig hur du får den valda cellens adress, uppdaterar cellvärdet i
   rutnätet och läser inmatningsvärdet med JavaScript och GridJs. Steg‑för‑steg‑kod
   och tips.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

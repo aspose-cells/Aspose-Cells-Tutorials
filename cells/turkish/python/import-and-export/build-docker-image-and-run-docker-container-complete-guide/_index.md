@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Docker imajı nasıl oluşturulur ve doğru port eşlemesiyle Docker konteyneri
   nasıl çalıştırılır öğrenin. Docker run port eşlemesi ve Docker’da port expose etmeyi
   içerir.
-draft: false
 keywords:
 - build docker image
 - run docker container

@@ -4,7 +4,6 @@ category: general
 date: 2026-02-15
 description: สร้าง workbook ด้วย C# และส่งออก DataTable ไปยัง Excel พร้อมการจัดรูปแบบแถว
   ตั้งค่าพื้นหลังของแถว และทำงานอัตโนมัติใน Excel ภายในไม่กี่นาที.
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

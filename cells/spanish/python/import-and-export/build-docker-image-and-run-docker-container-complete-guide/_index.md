@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Aprende cómo crear una imagen Docker y ejecutar un contenedor Docker
   con el mapeo de puertos adecuado. Incluye el mapeo de puertos con docker run y la
   exposición de puertos en Docker.
-draft: false
 keywords:
 - build docker image
 - run docker container

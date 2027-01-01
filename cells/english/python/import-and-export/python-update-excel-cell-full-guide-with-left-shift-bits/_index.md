@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Python update excel cell quickly using openpyxl – learn how to left shift
   bits in Excel formulas and read the result in just a few lines.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

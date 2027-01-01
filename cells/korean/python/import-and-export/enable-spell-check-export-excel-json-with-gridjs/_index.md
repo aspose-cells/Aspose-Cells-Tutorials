@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: GridJs를 사용해 Excel JSON을 내보낼 때 맞춤법 검사를 활성화하세요. xlsx를 JSON으로 변환하고, 지연 로딩을
   구성하며, Excel 워크북을 효율적으로 로드하는 방법을 배우세요.
-draft: false
 keywords:
 - enable spell check
 - export excel json

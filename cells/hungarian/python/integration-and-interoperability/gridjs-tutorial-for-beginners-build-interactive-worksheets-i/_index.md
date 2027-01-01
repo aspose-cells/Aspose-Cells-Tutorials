@@ -5,7 +5,6 @@ date: 2026-06-30
 description: A kezdőknek szóló gridjs oktató bemutatja, hogyan lehet engedélyezni
   a képletmagyarázatot, beállítani a tooltip késleltetését, és Python segítségével
   exportálni az ügyfélkonfigurációt. Gyors kezdő útmutató adatalkalmazásokhoz.
-draft: false
 keywords:
 - gridjs tutorial for beginners
 - gridjs python integration

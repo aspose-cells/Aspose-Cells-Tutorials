@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Hogyan hozhatunk létre gridjs-t egyszerűen egy teljes JavaScript példával,
   amely lefedi a gridjs konfigurációt, a konténer beállítását és a renderelési folyamatot.
-draft: false
 keywords:
 - how to create gridjs
 - gridjs configuration

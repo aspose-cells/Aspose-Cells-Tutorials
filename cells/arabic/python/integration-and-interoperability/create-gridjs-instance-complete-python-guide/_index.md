@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: إنشاء كائن GridJs في بايثون مع إعدادات مخصصة للنافذة المنبثقة. تعلم كيفية
   ربط ورقة العمل، وتكوين النافذة المنبثقة، وإخراج JSON للعميل.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

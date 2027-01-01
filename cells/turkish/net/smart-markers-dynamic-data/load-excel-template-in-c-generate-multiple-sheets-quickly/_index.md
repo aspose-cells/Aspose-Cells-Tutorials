@@ -4,7 +4,6 @@ category: general
 date: 2026-07-13
 description: C#'ta Excel şablonunu yükleyerek veri doldurun ve Smart Markers ile birden
   fazla sayfa oluşturun. Excel şablonunu doldurmak için adım adım rehber, C# geliştiricileri.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

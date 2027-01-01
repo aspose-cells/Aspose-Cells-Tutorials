@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Maak een GridJs‑instantie in Python met aangepaste modale instellingen.
   Leer hoe je een werkblad bindt, de modal configureert en client‑JSON uitvoert.
-draft: false
 keywords:
 - create gridjs instance
 - gridjs custom modal

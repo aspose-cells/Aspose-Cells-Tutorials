@@ -5,7 +5,6 @@ date: 2026-07-13
 description: Φορτώστε πρότυπο Excel σε C# για να συμπληρώσετε δεδομένα και να δημιουργήσετε
   πολλαπλά φύλλα με Smart Markers. Οδηγός βήμα‑βήμα για τη συμπλήρωση προτύπου Excel
   για προγραμματιστές C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

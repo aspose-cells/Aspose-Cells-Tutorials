@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Liez une feuille de calcul à GridJS en Python et apprenez comment charger
   un classeur Excel à la façon Python pour des tableaux web interactifs.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

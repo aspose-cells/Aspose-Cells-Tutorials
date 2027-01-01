@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Créer un tableau dynamique en utilisant Python et la fonction SEQUENCE
   dans Excel. Apprenez à lire le résultat d’une formule, à recalculer les formules
   Excel et à voir un exemple de SEQUENCE Excel.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel

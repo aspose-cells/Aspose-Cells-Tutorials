@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Tìm hiểu cách lấy địa chỉ ô được chọn, cập nhật giá trị ô trong lưới
   và đọc giá trị nhập vào bằng JavaScript với GridJs. Mã và mẹo từng bước.
-draft: false
 keywords:
 - get selected cell address
 - update grid cell value

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Koppel werkblad aan GridJS in Python en leer hoe je een Excel-werkmap
   laadt in Python-stijl voor interactieve webtabellen.
-draft: false
 keywords:
 - bind worksheet to gridjs
 - load excel workbook python

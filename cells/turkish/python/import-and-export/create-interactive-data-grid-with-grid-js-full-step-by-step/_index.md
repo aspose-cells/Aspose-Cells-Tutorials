@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Grid.js kullanarak etkileşimli veri ızgarası oluşturun ve sıralama, sayfalama
   ve arama özellikleriyle JSON veri tablosunu nasıl görüntüleyeceğinizi öğrenin. Web
   panoları için mükemmel.
-draft: false
 keywords:
 - create interactive data grid
 - display json data table

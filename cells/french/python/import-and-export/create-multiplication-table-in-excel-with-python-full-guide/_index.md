@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Créer une table de multiplication dans Excel en utilisant Python. Apprenez
   comment utiliser lambda, comment utiliser makearray, afficher le tableau Excel et
   lire les valeurs Excel avec Python dans un tutoriel étape par étape.
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda

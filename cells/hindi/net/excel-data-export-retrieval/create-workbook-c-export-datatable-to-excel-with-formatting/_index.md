@@ -5,7 +5,6 @@ date: 2026-02-15
 description: C# में वर्कबुक बनाएं और DataTable को पंक्ति फ़ॉर्मेटिंग के साथ Excel
   में निर्यात करें, पंक्ति की पृष्ठभूमि सेट करें, और मिनटों में Excel कार्यों को स्वचालित
   करें।
-draft: false
 keywords:
 - create workbook c#
 - excel export formatting

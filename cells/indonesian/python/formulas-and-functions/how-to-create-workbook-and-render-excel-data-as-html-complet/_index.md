@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Cara membuat workbook, mengonversi Excel ke HTML, dan menampilkan data
   Excel di web. Pelajari cara mengisi worksheet dengan data dan mengaktifkan lazy
   loading.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

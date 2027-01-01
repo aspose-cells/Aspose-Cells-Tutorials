@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-30
 description: GridJsにカスタムコンテキストメニューを追加し、Excelブックの読み込み、セルの値の更新、スペルチェックの有効化、カスタムコマンドの登録方法を学びます。
-draft: false
 keywords:
 - add custom context menu
 - update cell value

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: Как создать рабочую книгу, преобразовать Excel в HTML и отобразить данные
   Excel в вебе. Узнайте, как заполнить лист данными и включить отложенную загрузку.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

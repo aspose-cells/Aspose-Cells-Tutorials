@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: Uložte Excel jako DOCX pomocí Aspose.Cells – rychle převěďte sešit nebo
   graf Excelu na editovatelný dokument Word (DOCX) pomocí několika řádků kódu C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

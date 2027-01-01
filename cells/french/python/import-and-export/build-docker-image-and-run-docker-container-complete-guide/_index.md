@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Apprenez à créer une image Docker et à exécuter un conteneur Docker avec
   un mappage de ports approprié. Inclut le mappage de ports avec docker run et l’exposition
   de ports dans Docker.
-draft: false
 keywords:
 - build docker image
 - run docker container

@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Aktivera stavningskontroll när du exporterar Excel JSON med GridJs. Lär
   dig konvertera xlsx till JSON, konfigurera lazy loading och ladda Excel‑arbetsboken
   effektivt.
-draft: false
 keywords:
 - enable spell check
 - export excel json

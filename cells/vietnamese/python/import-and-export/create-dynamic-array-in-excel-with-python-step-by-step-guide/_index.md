@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Tạo mảng động bằng Python và hàm SEQUENCE trong Excel. Học cách đọc kết
   quả công thức, tính lại các công thức Excel và xem ví dụ về hàm SEQUENCE trong Excel.
-draft: false
 keywords:
 - create dynamic array
 - sequence function excel

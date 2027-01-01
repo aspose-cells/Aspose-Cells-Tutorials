@@ -4,7 +4,6 @@ category: general
 date: 2026-06-08
 description: Jak vytvořit sešit, převést Excel do HTML a zobrazit data z Excelu na
   webu. Naučte se naplnit list daty a povolit lazy loading.
-draft: false
 keywords:
 - how to create workbook
 - convert excel to html

@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Установите количество потоков в Python, чтобы включить многопоточный
   расчёт и увеличить скорость вычислений в Excel. Узнайте, как быстро загружать рабочую
   книгу Excel в Python.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

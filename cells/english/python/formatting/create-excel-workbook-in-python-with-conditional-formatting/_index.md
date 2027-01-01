@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: Create Excel workbook in Python and add conditional formatting to highlight
   yesterday cells. Learn the full code and why each step matters.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

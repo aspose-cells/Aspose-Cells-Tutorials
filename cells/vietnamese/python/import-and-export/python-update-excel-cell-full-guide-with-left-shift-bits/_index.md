@@ -4,7 +4,6 @@ category: general
 date: 2026-06-21
 description: Python cập nhật ô Excel nhanh chóng bằng openpyxl – học cách dịch trái
   các bit trong công thức Excel và đọc kết quả chỉ trong vài dòng.
-draft: false
 keywords:
 - python update excel cell
 - left shift bits excel

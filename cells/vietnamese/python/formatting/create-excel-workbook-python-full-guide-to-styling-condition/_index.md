@@ -5,7 +5,6 @@ date: 2026-07-06
 description: Tạo workbook Excel bằng Python với mã để đặt màu nền cho ô, thiết lập
   kiểu ô bằng chương trình, và thêm định dạng có điều kiện trong Python để làm nổi
   bật ngày hiện tại.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

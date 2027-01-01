@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Establezca el número de hilos en Python para habilitar cálculos multihilo
   y aumentar la velocidad de cálculo de Excel. Aprenda a cargar rápidamente un libro
   de Excel con Python.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

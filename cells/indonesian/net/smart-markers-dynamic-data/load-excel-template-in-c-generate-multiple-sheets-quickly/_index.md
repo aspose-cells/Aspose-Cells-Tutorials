@@ -5,7 +5,6 @@ date: 2026-07-13
 description: Muat templat Excel di C# untuk mengisi data dan menghasilkan beberapa
   lembar dengan Smart Markers. Panduan langkah demi langkah untuk mengisi templat
   Excel bagi pengembang C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

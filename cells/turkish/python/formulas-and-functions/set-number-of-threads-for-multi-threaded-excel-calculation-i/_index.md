@@ -5,7 +5,6 @@ date: 2026-06-08
 description: Python'da çoklu iş parçacıklı hesaplamayı etkinleştirmek ve Excel hesaplama
   hızını artırmak için iş parçacığı sayısını ayarlayın. Excel çalışma kitabını Python'da
   hızlı bir şekilde yüklemeyi öğrenin.
-draft: false
 keywords:
 - set number of threads
 - enable multi-threaded calculation

@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Сохранить Excel как DOCX с помощью Aspose.Cells — быстро преобразовать
   книгу Excel или диаграмму в редактируемый документ Word (DOCX) с помощью нескольких
   строк кода C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

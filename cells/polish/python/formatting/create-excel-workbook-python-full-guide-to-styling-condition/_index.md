@@ -5,7 +5,6 @@ date: 2026-07-06
 description: Utwórz skoroszyt Excel w Pythonie z kodem, który ustawia kolor tła komórki,
   programowo definiuje styl komórki oraz dodaje formatowanie warunkowe w Pythonie,
   aby podświetlić dzisiejszą datę.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

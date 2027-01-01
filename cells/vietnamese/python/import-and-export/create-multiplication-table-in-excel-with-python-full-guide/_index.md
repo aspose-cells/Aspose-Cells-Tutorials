@@ -5,7 +5,6 @@ date: 2026-06-21
 description: Tạo bảng nhân trong Excel bằng Python. Học cách sử dụng lambda, cách
   sử dụng makearray, hiển thị mảng Excel và đọc giá trị Excel bằng Python trong một
   hướng dẫn từng bước.
-draft: false
 keywords:
 - create multiplication table
 - how to use lambda
