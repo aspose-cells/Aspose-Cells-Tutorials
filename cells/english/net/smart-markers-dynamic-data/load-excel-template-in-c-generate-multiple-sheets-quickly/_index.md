@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Load Excel template in C# to fill data and generate multiple sheets with

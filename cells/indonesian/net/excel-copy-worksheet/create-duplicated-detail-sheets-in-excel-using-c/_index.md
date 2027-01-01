@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Buat lembar detail duplikat di Excel menggunakan C#. Pelajari cara menghasilkan

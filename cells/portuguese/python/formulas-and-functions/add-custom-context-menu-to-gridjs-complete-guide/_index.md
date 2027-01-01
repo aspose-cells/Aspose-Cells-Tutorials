@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Adicione um menu de contexto personalizado ao GridJs e exporte a grade

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Python'da Excel çalışma kitabı oluşturun ve dün hücrelerini vurgulamak

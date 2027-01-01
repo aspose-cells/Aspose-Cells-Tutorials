@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: C# का उपयोग करके Excel में पंक्तियों को कैसे हटाएँ, तालिका हेडर की सुरक्षा

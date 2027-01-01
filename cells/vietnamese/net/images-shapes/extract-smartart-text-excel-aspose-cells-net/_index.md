@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tìm hiểu cách trích xuất văn bản theo chương trình từ các hình dạng SmartArt trong Microsoft Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cách tải tệp, truy cập bảng tính và tối ưu hóa hiệu suất."
 "title": "Cách trích xuất văn bản từ SmartArt trong Excel bằng Aspose.Cells cho .NET"

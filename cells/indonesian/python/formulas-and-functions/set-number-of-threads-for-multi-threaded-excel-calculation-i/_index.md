@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Atur jumlah thread di Python untuk mengaktifkan perhitungan multi‑thread

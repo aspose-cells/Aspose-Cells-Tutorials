@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Koppel werkblad aan GridJS in Python en leer hoe je een Excel-werkmap

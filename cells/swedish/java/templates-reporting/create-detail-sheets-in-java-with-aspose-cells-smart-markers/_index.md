@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Skapa detaljblad i Java med Aspose.Cells smarta markörer. Lär dig hur

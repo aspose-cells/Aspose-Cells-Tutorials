@@ -220,6 +220,6 @@ Chúc bạn lập trình vui vẻ!
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [cách xóa hàng trong Excel bằng C# – bảo vệ tiêu đề bảng](/cells/vi/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- cách xóa hàng trong Excel bằng C# – bảo vệ tiêu đề bảng
 - [Cách sử dụng Aspose.Cells để xóa hàng trong một bảng Excel mà vẫn giữ](/cells/vi/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
 - [Tải file Excel C# – Cách xóa hàng và loại bỏ các hàng cụ thể](/cells/vi/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Povolit kontrolu pravopisu v GridJs a naučte se, jak povolit kontrolu

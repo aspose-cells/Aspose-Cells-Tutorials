@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Rychle převádějte Excel do PowerPointu v C#. Naučte se, jak načíst soubor

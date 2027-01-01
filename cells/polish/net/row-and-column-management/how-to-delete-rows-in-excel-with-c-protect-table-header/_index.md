@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Dowiedz się, jak usuwać wiersze w Excelu przy użyciu C#, chroniąc nagłówek

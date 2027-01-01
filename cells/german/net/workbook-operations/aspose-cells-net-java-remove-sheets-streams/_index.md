@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Ein Code-Tutorial für Aspose.Cells Net"
 "title": "Aspose.Cells .NET beherrschen: Blätter entfernen und Streams verarbeiten"

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Python werkt Excel-cel snel bij met openpyxl – leer hoe je bits links

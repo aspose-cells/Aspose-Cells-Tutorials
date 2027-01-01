@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Charger un modèle Excel en C# pour remplir les données et générer plusieurs

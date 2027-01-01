@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Anpassade ExportTableOptions när ExportAsStrin låter dig exportera Excel-data

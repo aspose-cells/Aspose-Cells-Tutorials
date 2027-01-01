@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: เพิ่มเมนูคอนเท็กซ์แบบกำหนดเองใน GridJs และส่งออกกริดเป็น CSV พร้อมดาวน์โหลดไฟล์

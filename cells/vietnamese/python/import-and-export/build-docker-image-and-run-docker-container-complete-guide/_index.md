@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Tìm hiểu cách tạo image Docker và chạy container Docker với việc ánh

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Le opzioni personalizzate ExportTableOptions quando ExportAsStrin ti

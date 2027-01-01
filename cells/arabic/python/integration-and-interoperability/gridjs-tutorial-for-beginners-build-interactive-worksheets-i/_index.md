@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: دليل gridjs للمبتدئين يوضح كيفية تمكين شرح الصيغ، وضبط تأخير الأداة المساعدة،

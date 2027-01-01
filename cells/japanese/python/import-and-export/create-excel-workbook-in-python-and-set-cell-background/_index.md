@@ -225,4 +225,4 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 
 - [Excelブック作成 Python – 完全ガイド](/cells/ja/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Excelブック作成 Python – 完全ステップバイステップガイド](/cells/ja/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Excelブック作成 Python – Lambda を使用した完全ガイド](/cells/ja/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- Excelブック作成 Python – Lambda を使用した完全ガイド

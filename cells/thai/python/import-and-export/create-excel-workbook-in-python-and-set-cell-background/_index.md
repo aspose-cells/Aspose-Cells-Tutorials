@@ -229,4 +229,4 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 
 - [สร้าง Excel Workbook ด้วย Python – คู่มือเต็ม](/cells/th/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [สร้าง Excel Workbook ด้วย Python – คู่มือขั้นตอนเต็ม](/cells/th/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [สร้าง Excel Workbook ด้วย Python – คู่มือเต็มพร้อม Lambda](/cells/th/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- สร้าง Excel Workbook ด้วย Python – คู่มือเต็มพร้อม Lambda

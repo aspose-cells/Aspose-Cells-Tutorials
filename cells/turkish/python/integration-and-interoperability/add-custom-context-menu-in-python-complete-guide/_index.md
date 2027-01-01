@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Python Excel ızgarasına özel bağlam menüsü ekleyin ve güncellenmiş dosyayı

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: C# ile Excel'de para birimi formatını ayarlayın – bir Excel çalışma sayfası

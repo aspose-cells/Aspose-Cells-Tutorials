@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Hogyan töltsünk be lusta módon Excel adatokat Pythonban a GridJs használatával.

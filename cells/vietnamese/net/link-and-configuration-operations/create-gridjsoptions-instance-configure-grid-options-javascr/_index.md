@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: Tìm hiểu cách tạo thể hiện GridJsOptions và cấu hình các tùy chọn lưới

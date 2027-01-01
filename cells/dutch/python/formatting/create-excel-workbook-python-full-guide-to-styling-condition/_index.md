@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Maak een Excel-werkboek in Python met code om de achtergrondkleur van

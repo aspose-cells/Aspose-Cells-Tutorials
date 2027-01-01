@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Python'da özel modal ayarlarıyla GridJs örneği oluşturun. Bir çalışma

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Buat contoh workbook Excel dengan Python yang menunjukkan cara menggunakan

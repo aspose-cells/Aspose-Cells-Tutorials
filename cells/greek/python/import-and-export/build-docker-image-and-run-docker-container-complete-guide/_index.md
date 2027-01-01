@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Μάθετε πώς να δημιουργήσετε εικόνα Docker και να εκτελέσετε κοντέινερ

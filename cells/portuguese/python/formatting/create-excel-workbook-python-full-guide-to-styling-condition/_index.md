@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Criar planilha Excel em Python com código para definir a cor de fundo

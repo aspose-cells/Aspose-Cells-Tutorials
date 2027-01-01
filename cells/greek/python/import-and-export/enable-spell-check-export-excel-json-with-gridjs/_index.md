@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Ενεργοποιήστε τον ορθογραφικό έλεγχο κατά την εξαγωγή JSON από το Excel

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: สร้างกริดข้อมูลแบบโต้ตอบด้วย Grid.js และเรียนรู้วิธีแสดงตารางข้อมูล JSON

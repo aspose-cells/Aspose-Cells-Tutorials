@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Ismerje meg, hogyan duplikálhatja a pivot táblákat az Excelben Java és

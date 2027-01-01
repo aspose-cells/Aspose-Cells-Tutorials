@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: जावा और Aspose.Cells का उपयोग करके एक्सेल में पिवट टेबल को डुप्लिकेट

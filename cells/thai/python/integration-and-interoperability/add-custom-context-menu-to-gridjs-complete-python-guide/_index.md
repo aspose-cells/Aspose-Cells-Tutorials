@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: เพิ่มเมนูบริบทแบบกำหนดเองใน GridJs และเรียนรู้วิธีโหลดเวิร์กบุ๊ก Excel,

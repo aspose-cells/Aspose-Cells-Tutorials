@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Δημιουργήστε μια παρουσία GridJs στην Python με προσαρμοσμένες ρυθμίσεις

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Aggiungi un menu contestuale personalizzato a GridJs ed esporta la griglia

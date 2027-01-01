@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Μάθετε πώς να διαγράφετε γραμμές στο Excel χρησιμοποιώντας C# ενώ προστατεύετε

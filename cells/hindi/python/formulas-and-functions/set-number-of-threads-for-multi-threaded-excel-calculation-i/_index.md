@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Python में थ्रेड्स की संख्या सेट करें ताकि मल्टी‑थ्रेडेड गणना सक्षम हो

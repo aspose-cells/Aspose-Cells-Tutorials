@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Hoe maak je gridjs eenvoudig met een volledig JavaScript‑voorbeeld, inclusief

@@ -218,6 +218,6 @@ Ahora sabes cómo eliminar filas de una tabla de Excel de forma segura y cómo e
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [cómo eliminar filas en Excel con C# – proteger encabezado de tabla](/cells/es/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- cómo eliminar filas en Excel con C# – proteger encabezado de tabla
 - [Cómo usar Aspose.Cells para eliminar filas en una tabla de Excel manteniendo el](/cells/es/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
 - [Cargar archivo Excel C# – Cómo eliminar filas y eliminar filas específicas](/cells/es/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: 使用 Grid.js 建立互動式資料格，學習如何顯示具排序、分頁與搜尋功能的 JSON 資料表。非常適合網頁儀表板。

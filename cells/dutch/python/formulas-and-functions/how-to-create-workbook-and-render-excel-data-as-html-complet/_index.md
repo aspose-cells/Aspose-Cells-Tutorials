@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Hoe een werkmap te maken, Excel naar HTML te converteren en Excel‑gegevens

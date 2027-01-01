@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Naučte se, jak vytvořit Docker image a spustit Docker kontejner se správným

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: Imposta il formato valuta in Excel con C# – scopri come impostare il

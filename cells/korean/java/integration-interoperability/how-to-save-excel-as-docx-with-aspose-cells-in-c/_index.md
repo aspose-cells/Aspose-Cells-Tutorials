@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Aspose.Cells를 사용하여 Excel을 docx로 저장 – 몇 줄의 C# 코드만으로 Excel 워크북이나 차트를 편집

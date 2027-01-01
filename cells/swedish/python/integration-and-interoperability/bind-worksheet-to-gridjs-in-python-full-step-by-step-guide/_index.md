@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Koppla kalkylblad till GridJS i Python och lär dig hur du laddar en Excel-arbetsbok

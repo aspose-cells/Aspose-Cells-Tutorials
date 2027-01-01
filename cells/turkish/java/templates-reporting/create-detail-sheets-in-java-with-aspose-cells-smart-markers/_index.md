@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Aspose.Cells akıllı işaretçileri kullanarak Java’da detay sayfaları oluşturun.

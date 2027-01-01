@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Add custom context menu to GridJs and export grid to CSV with a download

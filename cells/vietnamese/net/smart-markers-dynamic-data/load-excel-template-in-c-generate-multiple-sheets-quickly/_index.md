@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Tải mẫu Excel trong C# để điền dữ liệu và tạo nhiều sheet bằng Smart

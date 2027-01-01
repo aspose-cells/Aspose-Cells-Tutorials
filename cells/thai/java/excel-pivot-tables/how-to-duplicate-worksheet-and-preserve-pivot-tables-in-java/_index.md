@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: วิธีทำสำเนาแผ่นงานใน Java ด้วย Aspose.Cells โดยคงรักษาตาราง Pivot, คัดลอก

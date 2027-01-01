@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Buat instance GridJs di Python dengan pengaturan modal khusus. Pelajari

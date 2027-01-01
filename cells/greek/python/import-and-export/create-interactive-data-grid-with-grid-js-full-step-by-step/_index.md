@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Δημιουργήστε διαδραστικό πλέγμα δεδομένων χρησιμοποιώντας το Grid.js

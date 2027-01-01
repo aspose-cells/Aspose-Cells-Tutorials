@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Skapa ett interaktivt datagrid med Grid.js och lär dig hur du visar en

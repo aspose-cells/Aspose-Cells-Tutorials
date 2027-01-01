@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Aspose.Cells를 사용하여 Excel 워크북에서 FlatOPC 파일을 빠르게 생성합니다. Excel 워크북을 로드하고

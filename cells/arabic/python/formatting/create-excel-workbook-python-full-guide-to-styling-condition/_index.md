@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: إنشاء مصنف إكسل باستخدام بايثون مع كود لتعيين لون خلفية الخلية، وتعيين

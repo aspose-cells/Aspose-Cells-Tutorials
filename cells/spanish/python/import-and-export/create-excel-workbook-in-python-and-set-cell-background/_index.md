@@ -230,4 +230,4 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Crear libro de Excel Python – Guía completa](/cells/es/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Crear libro de Excel Python – Guía paso a paso completa](/cells/es/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Crear libro de Excel Python – Guía completa con Lambda](/cells/es/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- Crear libro de Excel Python – Guía completa con Lambda

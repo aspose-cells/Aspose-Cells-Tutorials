@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: สร้าง workbook ด้วย C# และส่งออก DataTable ไปยัง Excel พร้อมการจัดรูปแบบแถว

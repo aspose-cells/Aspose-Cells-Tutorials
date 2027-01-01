@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Lär dig hur du får den valda cellens adress, uppdaterar cellvärdet i

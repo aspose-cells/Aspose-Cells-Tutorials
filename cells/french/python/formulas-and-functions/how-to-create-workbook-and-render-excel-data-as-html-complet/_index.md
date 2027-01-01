@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Comment créer un classeur, convertir Excel en HTML et afficher les données

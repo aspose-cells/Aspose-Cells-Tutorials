@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Tìm hiểu cách đọc ngày trong Excel từ các ô trong Java bằng Aspose.Cells

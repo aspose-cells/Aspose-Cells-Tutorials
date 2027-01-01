@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: 学习如何在使用 Flask 的 Web 应用中提供 Excel。本指南展示了如何加载 Excel 工作簿并使用 GridJs 在网页上显示

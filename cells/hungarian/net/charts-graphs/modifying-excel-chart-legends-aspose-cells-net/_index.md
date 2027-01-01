@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Tanulja meg, hogyan módosíthatja könnyedén az Excel-diagramok jelmagyarázatait az Aspose.Cells for .NET segítségével. Ez az útmutató a munkafüzetek betöltését, a jelmagyarázat tulajdonságainak szerkesztését és a változtatások hatékony mentését ismerteti."
 "title": "Excel diagramjelmagyarázatok módosítása az Aspose.Cells for .NET használatával - Átfogó útmutató"

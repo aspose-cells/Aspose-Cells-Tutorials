@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: 如何建立工作簿、將 Excel 轉換為 HTML，並在網頁上顯示 Excel 資料。學習如何向工作表填入資料並啟用懶載入。

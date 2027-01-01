@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Vincula la hoja de cálculo a GridJS en Python y aprende cómo cargar un

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Apprenez comment obtenir l'adresse de la cellule sélectionnée, mettre

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Crie planilhas de detalhes duplicadas no Excel usando C#. Aprenda como

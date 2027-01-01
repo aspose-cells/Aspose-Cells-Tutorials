@@ -230,4 +230,4 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Crea cartella di lavoro Excel Python – Guida completa](/cells/it/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Crea cartella di lavoro Excel Python – Guida completa passo‑passo](/cells/it/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Crea cartella di lavoro Excel Python – Guida completa con Lambda](/cells/it/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- Crea cartella di lavoro Excel Python – Guida completa con Lambda

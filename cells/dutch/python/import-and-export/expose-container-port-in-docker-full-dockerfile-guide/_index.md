@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Expose de containerpoort in Docker terwijl je de werkdirectory instelt

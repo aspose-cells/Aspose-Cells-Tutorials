@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Carica un modello Excel in C# per inserire dati e generare più fogli

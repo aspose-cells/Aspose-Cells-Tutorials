@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: Set currency format in Excel with C# – learn how to set number format

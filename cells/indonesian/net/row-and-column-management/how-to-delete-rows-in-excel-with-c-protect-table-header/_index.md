@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Pelajari cara menghapus baris di Excel menggunakan C# sambil melindungi

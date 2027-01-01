@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: 使用 Aspose.Cells 將 Excel 儲存為 docx – 只需幾行 C# 程式碼，即可快速將 Excel 工作簿或圖表轉換為可編輯的

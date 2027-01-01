@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Aktivera stavningskontroll när du exporterar Excel JSON med GridJs. Lär

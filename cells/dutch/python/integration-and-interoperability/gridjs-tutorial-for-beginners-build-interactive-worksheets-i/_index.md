@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: gridjs‑tutorial voor beginners laat zien hoe je formule‑uitleg inschakelt,

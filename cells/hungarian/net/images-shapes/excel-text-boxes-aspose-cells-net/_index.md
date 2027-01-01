@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan hozhat létre és szabhat testre szövegdobozokat Excelben az Aspose.Cells for .NET használatával, fokozva az interaktivitást és a funkcionalitást."
 "title": "Szövegdobozok mestere Excelben az Aspose.Cells .NET segítségével – Átfogó útmutató"

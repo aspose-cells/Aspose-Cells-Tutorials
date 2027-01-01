@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: C#를 사용하여 Excel에서 테이블 헤더를 보호하면서 행을 삭제하고, 파일을 읽을 때 헤더 행을 건너뛰는 방법을 배웁니다.

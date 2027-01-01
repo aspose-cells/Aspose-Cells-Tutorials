@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Läs in Excel‑mall i C# för att fylla i data och generera flera blad med

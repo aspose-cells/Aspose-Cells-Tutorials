@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: สร้างแผ่นรายละเอียดใน Java ด้วย Smart Markers ของ Aspose.Cells เรียนรู้วิธีสร้าง

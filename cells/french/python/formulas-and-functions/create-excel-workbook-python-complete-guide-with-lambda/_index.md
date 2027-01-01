@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Créer un exemple de classeur Excel en Python qui montre comment utiliser

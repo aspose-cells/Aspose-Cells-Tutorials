@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: كيفية تكرار ورقة العمل في Java باستخدام Aspose.Cells مع الحفاظ على جدول

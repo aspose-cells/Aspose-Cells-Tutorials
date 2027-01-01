@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Tutoriel gridjs pour débutants montre comment activer l'explication de

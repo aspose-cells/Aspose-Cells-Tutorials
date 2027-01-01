@@ -202,4 +202,4 @@ print(f"Workbook saved to {output_path}")
 
 - [Create Excel workbook Python date conditional formatting](/cells/th/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [How to apply time period conditional formatting in Excel using Python](/cells/th/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/th/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting

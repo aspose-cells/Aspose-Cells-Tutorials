@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: जावा में पिवट टेबल को पिवट को बनाए रखते हुए कॉपी करें, फिर एक्सेल को

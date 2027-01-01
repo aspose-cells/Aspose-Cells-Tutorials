@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: สร้างไฟล์ FlatOPC จากเวิร์กบุ๊ก Excel อย่างรวดเร็วด้วย Aspose.Cells เรียนรู้วิธีโหลดเวิร์กบุ๊ก

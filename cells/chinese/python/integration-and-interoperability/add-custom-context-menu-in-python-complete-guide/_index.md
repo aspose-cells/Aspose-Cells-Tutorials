@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: 向 Python Excel 网格添加自定义上下文菜单，并在保存更新的文件时将值写入 Excel 单元格。学习如何创建右键菜单以及以 Python

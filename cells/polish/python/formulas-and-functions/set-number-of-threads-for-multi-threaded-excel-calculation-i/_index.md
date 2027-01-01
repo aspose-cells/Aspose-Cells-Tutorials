@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Ustaw liczbę wątków w Pythonie, aby umożliwić wielowątkowe obliczenia

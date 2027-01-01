@@ -204,4 +204,4 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 
 - [Create Excel workbook Python date conditional formatting](/cells/sv/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [How to apply time period conditional formatting in Excel using Python](/cells/sv/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/sv/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Προσθέστε προσαρμοσμένο μενού περιβάλλοντος στο GridJs και μάθετε πώς

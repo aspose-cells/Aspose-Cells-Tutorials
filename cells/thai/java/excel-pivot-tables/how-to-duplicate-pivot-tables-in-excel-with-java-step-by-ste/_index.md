@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: เรียนรู้วิธีทำสำเนาตาราง Pivot ใน Excel ด้วย Java และ Aspose.Cells คัดลอกตาราง

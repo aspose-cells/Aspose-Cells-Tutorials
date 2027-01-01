@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Crear un libro de Excel en Python y añadir formato condicional para resaltar

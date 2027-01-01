@@ -279,6 +279,6 @@ Smart Markers 支持嵌套重复。如果每个 `Employee` 包含一个 `Project
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中尝试其他实现方式，每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [Create detail sheets in Java with Aspose.Cells smart markers](/cells/zh/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
+- Create detail sheets in Java with Aspose.Cells smart markers
 - [Create Multiple Sheets in Excel with Java – Complete Template‑Based Guide](/cells/zh/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Create Excel Workbook with Smart Markers – Java Guide](/cells/zh/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)

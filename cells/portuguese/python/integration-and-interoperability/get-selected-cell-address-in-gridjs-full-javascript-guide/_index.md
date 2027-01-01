@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Aprenda a obter o endereço da célula selecionada, atualizar o valor da

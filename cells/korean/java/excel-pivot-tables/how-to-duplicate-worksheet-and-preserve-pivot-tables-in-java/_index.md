@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Aspose.Cells를 사용하여 Java에서 워크시트를 복제하고 피벗 테이블을 보존하며, 피벗을 새 워크북으로 복사하고 시트에서

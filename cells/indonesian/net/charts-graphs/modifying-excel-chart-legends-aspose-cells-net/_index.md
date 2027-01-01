@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara mengubah legenda bagan Excel dengan mudah menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pemuatan buku kerja, pengeditan properti legenda, dan penyimpanan perubahan secara efisien."
 "title": "Memodifikasi Legenda Bagan Excel Menggunakan Aspose.Cells untuk .NET - Panduan Lengkap"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Aprenda a crear y personalizar cuadros de texto en Excel utilizando Aspose.Cells para .NET, mejorando la interactividad y la funcionalidad."
 "title": "Cuadros de texto maestros en Excel con Aspose.Cells .NET: una guía completa"

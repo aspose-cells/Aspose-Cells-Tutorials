@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: GridJs में स्पेल चेक सक्षम करें और एक ही walkthrough में सिंटैक्स चेक

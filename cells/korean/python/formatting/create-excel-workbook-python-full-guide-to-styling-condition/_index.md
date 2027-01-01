@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: 셀 배경색을 설정하고, 셀 스타일을 프로그래밍 방식으로 지정하며, 오늘 날짜를 강조 표시하기 위한 조건부 서식을 추가하는 파이썬

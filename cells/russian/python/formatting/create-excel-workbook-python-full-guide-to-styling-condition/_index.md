@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Создать Excel‑книгу в Python с кодом для установки фонового цвета ячейки,

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "تعرف على كيفية إنشاء مربعات النص وتخصيصها في Excel باستخدام Aspose.Cells لـ .NET، مما يعزز التفاعل والوظائف."
 "title": "إتقان مربعات النص في Excel باستخدام Aspose.Cells .NET - دليل شامل"

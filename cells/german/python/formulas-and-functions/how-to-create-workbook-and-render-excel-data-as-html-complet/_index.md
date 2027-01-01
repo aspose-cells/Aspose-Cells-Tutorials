@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Wie man eine Arbeitsmappe erstellt, Excel in HTML konvertiert und Excel‑Daten

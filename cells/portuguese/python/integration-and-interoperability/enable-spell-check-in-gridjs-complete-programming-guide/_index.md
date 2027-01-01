@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Ative a verificação ortográfica no GridJs e aprenda como habilitar a

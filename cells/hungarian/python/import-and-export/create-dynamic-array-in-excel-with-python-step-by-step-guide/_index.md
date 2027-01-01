@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Dinamikus tömb létrehozása Python és az Excel SEQUENCE függvényével.

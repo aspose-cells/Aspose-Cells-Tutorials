@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Binde das Arbeitsblatt an GridJS in Python und lerne, wie man eine Excel‑Arbeitsmappe

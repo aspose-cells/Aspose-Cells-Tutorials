@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Créer un classeur Excel en Python avec du code pour définir la couleur

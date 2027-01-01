@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: สร้างอาร์เรย์ไดนามิกโดยใช้ Python และฟังก์ชัน SEQUENCE ใน Excel เรียนรู้การอ่านผลลัพธ์ของสูตร,

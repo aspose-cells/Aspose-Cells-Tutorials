@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 輕鬆修改 Excel 圖表圖例。本指南涵蓋如何載入工作簿、編輯圖例屬性以及有效地儲存變更。"
 "title": "使用 Aspose.Cells for .NET 修改 Excel 圖表圖例 - 綜合指南"

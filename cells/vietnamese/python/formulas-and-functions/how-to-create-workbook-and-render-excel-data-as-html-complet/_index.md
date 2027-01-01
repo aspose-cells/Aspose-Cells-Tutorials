@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Cách tạo workbook, chuyển đổi Excel sang HTML và hiển thị dữ liệu Excel

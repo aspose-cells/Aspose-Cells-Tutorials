@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Leer hoe u programmatisch tekst uit SmartArt-vormen in Microsoft Excel kunt extraheren met Aspose.Cells voor .NET. Deze handleiding behandelt het laden van bestanden, het openen van werkbladen en het optimaliseren van de prestaties."
 "title": "Tekst uit SmartArt in Excel extraheren met Aspose.Cells voor .NET"

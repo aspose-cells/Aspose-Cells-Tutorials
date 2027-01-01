@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Cara memuat data Excel secara lazy di Python menggunakan GridJs. Pelajari

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Définissez le nombre de threads en Python pour activer le calcul multithread

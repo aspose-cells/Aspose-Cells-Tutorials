@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: Crie uma planilha em C# e exporte um DataTable para o Excel com formatação

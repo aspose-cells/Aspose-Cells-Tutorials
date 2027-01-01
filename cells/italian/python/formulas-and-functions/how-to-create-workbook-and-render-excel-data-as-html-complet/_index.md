@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Come creare una cartella di lavoro, convertire Excel in HTML e visualizzare

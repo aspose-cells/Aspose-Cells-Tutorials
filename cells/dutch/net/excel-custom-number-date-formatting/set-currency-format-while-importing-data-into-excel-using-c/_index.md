@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: Valuta-indeling instellen in Excel met C# – leer hoe je het getalformaat

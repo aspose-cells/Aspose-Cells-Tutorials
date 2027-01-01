@@ -198,5 +198,5 @@ Vous disposez maintenant d'une méthode fiable et programmatique pour **protége
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d'autres fonctionnalités de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
 - [Aspose Cells Supprimer des lignes – Protéger la ligne d'en-tête dans Excel](/cells/fr/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Comment supprimer des lignes dans Excel avec C# – protéger l'en-tête du tableau](/cells/fr/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- Comment supprimer des lignes dans Excel avec C# – protéger l'en-tête du tableau
 - [Comment verrouiller les cellules et protéger les feuilles dans Excel avec Aspose.Cells pour .NET](/cells/fr/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)

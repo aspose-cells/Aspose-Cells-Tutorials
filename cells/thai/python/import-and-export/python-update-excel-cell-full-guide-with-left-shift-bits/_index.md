@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Python อัปเดตเซลล์ Excel อย่างรวดเร็วด้วย openpyxl – เรียนรู้วิธีการเลื่อนบิตไปทางซ้ายในสูตร

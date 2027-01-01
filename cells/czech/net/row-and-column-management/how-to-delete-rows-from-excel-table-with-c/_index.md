@@ -218,6 +218,6 @@ Nyní víte, jak bezpečně odstranit řádky z tabulky Excel a jak odstranit v�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [jak odstranit řádky v Excelu pomocí C# – chránit záhlaví tabulky](/cells/cs/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- jak odstranit řádky v Excelu pomocí C# – chránit záhlaví tabulky
 - [Jak použít Aspose.Cells k odstranění řádků v tabulce Excel při zachování](/cells/cs/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
 - [Načíst soubor Excel C# – Jak odstranit řádky a odstranit konkrétní řádky](/cells/cs/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)

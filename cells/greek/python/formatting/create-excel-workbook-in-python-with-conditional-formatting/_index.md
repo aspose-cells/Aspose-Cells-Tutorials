@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Δημιουργήστε βιβλίο εργασίας Excel σε Python και προσθέστε μορφοποίηση

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Загрузите шаблон Excel в C# для заполнения данными и создания нескольких

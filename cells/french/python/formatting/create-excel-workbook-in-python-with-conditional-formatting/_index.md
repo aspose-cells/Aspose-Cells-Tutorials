@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Créer un classeur Excel en Python et ajouter une mise en forme conditionnelle

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Δημιουργήστε αρχείο FlatOPC από ένα βιβλίο εργασίας Excel γρήγορα χρησιμοποιώντας

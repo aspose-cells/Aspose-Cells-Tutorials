@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: gridjs 初學者教學示範如何啟用公式說明、設定工具提示延遲，並使用 Python 匯出客戶端設定。資料應用程式快速入門指南。

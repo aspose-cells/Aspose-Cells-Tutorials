@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: gridjs を簡単に作成する方法（完全な JavaScript 例で、gridjs の設定、コンテナのセットアップ、レンダリングプロセスを網羅）

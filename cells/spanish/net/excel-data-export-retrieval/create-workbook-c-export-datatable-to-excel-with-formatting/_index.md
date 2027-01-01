@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: Crear un libro de trabajo en C# y exportar un DataTable a Excel con formato

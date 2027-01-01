@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Impara come duplicare le tabelle pivot in Excel usando Java e Aspose.Cells.

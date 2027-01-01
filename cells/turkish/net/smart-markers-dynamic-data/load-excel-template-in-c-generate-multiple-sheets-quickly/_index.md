@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: C#'ta Excel şablonunu yükleyerek veri doldurun ve Smart Markers ile birden

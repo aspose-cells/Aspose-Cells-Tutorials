@@ -230,4 +230,4 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 
 - [Criar Pasta de Trabalho Excel Python – Guia Completo](/cells/pt/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Criar Pasta de Trabalho Excel Python – Guia Completo Passo a Passo](/cells/pt/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Criar Pasta de Trabalho Excel Python – Guia Completo com Lambda](/cells/pt/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- Criar Pasta de Trabalho Excel Python – Guia Completo com Lambda

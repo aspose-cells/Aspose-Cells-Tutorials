@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: أنشئ شبكة بيانات تفاعلية باستخدام Grid.js وتعلم كيفية عرض جدول بيانات

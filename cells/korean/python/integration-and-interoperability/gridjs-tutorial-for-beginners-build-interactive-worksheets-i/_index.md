@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: gridjs 초보자 튜토리얼에서는 파이썬을 사용해 수식 설명을 활성화하고, 툴팁 지연 시간을 설정하며, 클라이언트 구성을 내보내는

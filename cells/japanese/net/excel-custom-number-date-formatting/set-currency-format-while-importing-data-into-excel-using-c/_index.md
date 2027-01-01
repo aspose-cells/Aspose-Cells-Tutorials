@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: C#でExcelの通貨形式を設定 – Excelワークシートのインポート時に、数値形式と列のスタイルを設定する方法を学びましょう。

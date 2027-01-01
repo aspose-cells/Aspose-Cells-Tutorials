@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Tạo mảng động bằng Python và hàm SEQUENCE trong Excel. Học cách đọc kết

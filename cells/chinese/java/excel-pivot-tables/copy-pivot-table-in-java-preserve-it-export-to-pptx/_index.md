@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: 在 Java 中复制透视表并保留透视功能，然后将 Excel 导出为 PPTX，禁用 Excel 自动筛选，并使用 Smart Marker

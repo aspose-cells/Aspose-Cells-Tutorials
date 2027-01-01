@@ -218,6 +218,6 @@ Microsoft.Office.Interop.Excel COM 인터옵을 사용할 수 있지만, 서버�
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [how to delete rows in Excel with C# – protect table header](/cells/ko/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- how to delete rows in Excel with C# – protect table header
 - [How to use Aspose.Cells to delete rows in an Excel table while keeping the](/cells/ko/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
 - [Load Excel File C# – How to Delete Rows and Remove Specific Rows](/cells/ko/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: Impara come creare un'istanza di GridJsOptions e configurare le opzioni

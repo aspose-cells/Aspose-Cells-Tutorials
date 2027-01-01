@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Esporre la porta del contenitore in Docker impostando la directory di

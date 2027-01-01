@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Liên kết worksheet với GridJS trong Python và học cách tải workbook Excel

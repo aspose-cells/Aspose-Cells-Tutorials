@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Python के साथ Excel वर्कबुक बनाएं, जिसमें कोड हो जो सेल की पृष्ठभूमि

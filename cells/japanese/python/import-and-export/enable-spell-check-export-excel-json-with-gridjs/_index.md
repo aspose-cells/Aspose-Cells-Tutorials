@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: GridJs を使用して Excel の JSON をエクスポートする際にスペルチェックを有効にします。xlsx を JSON に変換する方法、遅延ロードの設定方法、そして

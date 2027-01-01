@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Tạo workbook Excel bằng Python với mã để đặt màu nền cho ô, thiết lập

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Python과 Excel의 SEQUENCE 함수를 사용하여 동적 배열을 만들기. 수식 결과를 읽고, Excel 수식을 다시

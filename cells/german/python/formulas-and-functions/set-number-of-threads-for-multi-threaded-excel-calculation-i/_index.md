@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Stellen Sie die Anzahl der Threads in Python ein, um mehrthreadige Berechnungen

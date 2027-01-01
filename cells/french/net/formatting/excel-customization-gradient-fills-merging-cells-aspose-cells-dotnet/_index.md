@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Découvrez comment améliorer vos rapports Excel avec des dégradés et optimiser la présentation des données en fusionnant des cellules avec Aspose.Cells pour .NET. Guide étape par étape."
 "title": "Personnalisation Excel: Comment appliquer des dégradés et fusionner des cellules avec Aspose.Cells pour .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Dockerで作業ディレクトリを設定し、アプリのソースをコピーしながらコンテナのポートを公開します。Python APIをステップバイステップでDocker化する方法を学びましょう。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: 작업 디렉터리를 설정하고 애플리케이션 소스를 복사하면서 Docker에서 컨테이너 포트를 노출합니다. Python API를 단계별로

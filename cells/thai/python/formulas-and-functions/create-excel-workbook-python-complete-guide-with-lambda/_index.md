@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: สร้างตัวอย่าง Python สำหรับไฟล์ Excel ที่แสดงวิธีใช้ lambda ใน Excel,

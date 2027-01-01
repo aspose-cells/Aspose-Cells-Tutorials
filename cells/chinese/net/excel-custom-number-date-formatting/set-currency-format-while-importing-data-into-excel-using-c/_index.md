@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: 使用 C# 在 Excel 中设置货币格式——学习在导入 Excel 工作表时如何设置数字格式并为列应用样式。

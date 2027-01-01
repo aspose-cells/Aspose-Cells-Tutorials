@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: أضف قائمة سياق مخصصة إلى شبكة إكسل في بايثون واكتب قيمةً في خلية إكسل

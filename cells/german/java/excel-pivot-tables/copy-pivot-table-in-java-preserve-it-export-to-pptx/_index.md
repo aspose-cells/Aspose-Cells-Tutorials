@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Pivot‑Tabelle in Java kopieren und dabei die Pivot beibehalten, dann

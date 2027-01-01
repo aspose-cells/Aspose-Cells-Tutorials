@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: 如何在 Java 中使用 Aspose.Cells 复制工作表，保留数据透视表，将数据透视表复制到新工作簿，以及从工作表创建工作簿。

@@ -247,4 +247,4 @@ class Program
 
 - [Set Column Background in Excel with C# – Complete Guide](/cells/ko/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
 - [Add background color excel – Alternating Row Styles in C#](/cells/ko/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
-- [Create Workbook C# – Import DataTable to Excel with Styles](/cells/ko/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
+- Create Workbook C# – Import DataTable to Excel with Styles

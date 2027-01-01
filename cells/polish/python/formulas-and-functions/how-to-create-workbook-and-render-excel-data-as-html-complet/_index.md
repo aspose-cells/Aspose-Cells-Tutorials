@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Jak utworzyć skoroszyt, przekonwertować Excel na HTML i wyświetlić dane

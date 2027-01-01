@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Το tutorial gridjs για αρχάριους δείχνει πώς να ενεργοποιήσετε την εξήγηση

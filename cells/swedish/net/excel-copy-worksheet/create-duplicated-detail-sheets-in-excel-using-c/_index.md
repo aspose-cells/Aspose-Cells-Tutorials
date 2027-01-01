@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Skapa duplicerade detaljblad i Excel med C#. Lär dig hur du genererar

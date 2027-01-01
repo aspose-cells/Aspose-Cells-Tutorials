@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Excel 워크북을 Python으로 생성하는 예시로, Excel에서 람다를 사용하는 방법, BYROW를 이용한 행 합계, 그리고

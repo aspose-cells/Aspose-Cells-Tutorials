@@ -279,6 +279,6 @@ Workbook saved to YOUR_DIRECTORY/TimePeriodDemo.xlsx
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的不同实现方式：
 
-- [Create Excel Workbook Python – Complete Guide with Lambda](/cells/zh/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- Create Excel Workbook Python – Complete Guide with Lambda
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/zh/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

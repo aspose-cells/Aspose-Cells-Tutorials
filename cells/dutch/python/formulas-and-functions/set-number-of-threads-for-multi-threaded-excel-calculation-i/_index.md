@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Stel het aantal threads in Python in om multi‑threaded berekeningen mogelijk

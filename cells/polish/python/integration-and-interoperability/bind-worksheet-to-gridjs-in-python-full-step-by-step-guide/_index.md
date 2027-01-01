@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Połącz arkusz kalkulacyjny z GridJS w Pythonie i dowiedz się, jak wczytać

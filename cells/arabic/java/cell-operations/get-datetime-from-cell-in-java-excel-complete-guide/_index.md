@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: تعلم كيفية قراءة تواريخ Excel من الخلايا في Java باستخدام Aspose.Cells

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Erfahren Sie, wie Sie Pivot‑Tabellen in Excel mit Java und Aspose.Cells

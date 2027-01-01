@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: डॉकर इमेज बनाना और उचित पोर्ट मैपिंग के साथ डॉकर कंटेनर चलाना सीखें।

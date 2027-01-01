@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Készíts duplikált részletes munkalapokat Excelben C#-val. Tanuld meg,

@@ -258,6 +258,6 @@ Các bước tiếp theo bạn có thể khám phá bao gồm:
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Sao chép Bảng Tổng hợp trong Java – Bảo tồn, Xuất ra PPTX](/cells/vi/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
+- Sao chép Bảng Tổng hợp trong Java – Bảo tồn, Xuất ra PPTX
 - [Cách Cập nhật Nguồn Bảng Tổng hợp Excel với Aspose.Cells cho Java: Hướng dẫn Toàn diện](/cells/vi/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Cách Xuất Bảng Tổng hợp dưới dạng Hình ảnh trong C# – Hướng dẫn Từng bước](/cells/vi/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)

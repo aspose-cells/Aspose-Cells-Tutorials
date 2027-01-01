@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Agregar menú contextual personalizado en GridJs y aprender cómo cargar

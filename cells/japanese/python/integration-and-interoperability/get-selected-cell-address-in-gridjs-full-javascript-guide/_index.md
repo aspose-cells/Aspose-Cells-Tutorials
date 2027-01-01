@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: GridJs を使って JavaScript で選択したセルのアドレスを取得し、グリッドセルの値を更新し、入力値を読み取る方法を学びましょう。ステップバイステップのコードとヒント。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: Đặt định dạng tiền tệ trong Excel bằng C# – tìm hiểu cách thiết lập định

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: เพิ่มเมนูบริบทแบบกำหนดเองให้กับกริด Excel ใน Python และเขียนค่าลงในเซลล์

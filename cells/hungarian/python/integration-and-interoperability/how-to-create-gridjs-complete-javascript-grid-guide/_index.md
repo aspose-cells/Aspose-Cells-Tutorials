@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Hogyan hozhatunk létre gridjs-t egyszerűen egy teljes JavaScript példával,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Añade un menú contextual personalizado a GridJs y exporta la cuadrícula

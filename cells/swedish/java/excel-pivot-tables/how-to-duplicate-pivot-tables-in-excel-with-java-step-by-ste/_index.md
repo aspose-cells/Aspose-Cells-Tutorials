@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Lär dig hur du duplicerar pivottabeller i Excel med Java och Aspose.Cells.

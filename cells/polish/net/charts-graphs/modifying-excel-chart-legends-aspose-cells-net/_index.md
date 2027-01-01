@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Dowiedz się, jak łatwo modyfikować legendy wykresów Excela za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje ładowanie skoroszytów, edytowanie właściwości legendy i efektywne zapisywanie zmian."
 "title": "Modyfikowanie legend wykresów programu Excel za pomocą Aspose.Cells dla platformy .NET — kompleksowy przewodnik"

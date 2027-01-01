@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Apprenez à supprimer des lignes dans Excel en utilisant C# tout en protégeant

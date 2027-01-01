@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Tùy chỉnh ExportTableOptions khi ExportAsStrin cho phép bạn xuất dữ liệu

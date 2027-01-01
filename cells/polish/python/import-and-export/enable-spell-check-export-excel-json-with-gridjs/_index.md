@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Włącz sprawdzanie pisowni podczas eksportowania JSON z Excela przy użyciu

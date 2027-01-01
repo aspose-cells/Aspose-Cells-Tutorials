@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Leer hoe je het adres van de geselecteerde cel krijgt, de waarde van

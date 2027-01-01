@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Hur man skapar en arbetsbok, konverterar Excel till HTML och visar Excel-data

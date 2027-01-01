@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Πώς να δημιουργήσετε βιβλίο εργασίας, να μετατρέψετε το Excel σε HTML

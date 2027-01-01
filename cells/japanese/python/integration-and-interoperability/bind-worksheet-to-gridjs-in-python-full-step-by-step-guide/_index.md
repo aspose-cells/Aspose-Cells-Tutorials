@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: PythonでワークシートをGridJSにバインドし、インタラクティブなウェブテーブル用にPythonスタイルでExcelブックを読み込む方法を学びましょう。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Erfahren Sie, wie Sie Excel in einer Webanwendung mit Flask bereitstellen.

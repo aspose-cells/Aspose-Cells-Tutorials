@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Jak duplikować arkusz w Javie przy użyciu Aspose.Cells, zachowując tabelę

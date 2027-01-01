@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: gridjs‑handledning för nybörjare visar hur man aktiverar formelförklaring,

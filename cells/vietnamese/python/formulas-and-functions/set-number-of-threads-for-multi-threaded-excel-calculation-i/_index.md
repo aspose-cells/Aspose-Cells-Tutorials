@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Đặt số luồng trong Python để cho phép tính toán đa luồng và tăng tốc

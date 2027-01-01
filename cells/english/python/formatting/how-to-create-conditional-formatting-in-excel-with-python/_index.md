@@ -203,4 +203,4 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Create Excel workbook Python date conditional formatting](/cells/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [How to apply time period conditional formatting in Excel using Python](/cells/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting

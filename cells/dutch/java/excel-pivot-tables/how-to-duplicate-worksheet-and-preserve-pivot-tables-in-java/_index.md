@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Hoe een werkblad te dupliceren in Java met Aspose.Cells, waarbij de draaitabel

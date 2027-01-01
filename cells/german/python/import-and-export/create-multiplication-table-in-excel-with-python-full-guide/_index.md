@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Erstelle eine Multiplikationstabelle in Excel mit Python. Lerne, wie

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: जानिए कैसे GridJsOptions इंस्टेंस बनाएं और डायनेमिक टेबल्स के लिए ग्रिड

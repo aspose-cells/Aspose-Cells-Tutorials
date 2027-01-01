@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Pythonでカスタムモーダル設定を使用してGridJsインスタンスを作成します。ワークシートのバインド方法、モーダルの設定方法、クライアントJSONの出力方法を学びましょう。

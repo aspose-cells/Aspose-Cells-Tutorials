@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: GridJs kullanarak Excel JSON ihracatı yaparken imla denetimini etkinleştirin.

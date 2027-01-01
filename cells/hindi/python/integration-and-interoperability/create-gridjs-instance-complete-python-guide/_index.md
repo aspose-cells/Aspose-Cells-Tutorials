@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Python में कस्टम मोडल सेटिंग्स के साथ GridJs इंस्टेंस बनाएं। सीखें कि

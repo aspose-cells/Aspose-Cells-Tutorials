@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Maak gedupliceerde detailbladen in Excel met C#. Leer hoe je meerdere

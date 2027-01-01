@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: 在 GridJs 中啟用拼寫檢查，並學習如何啟用語法檢查、設定拼寫語言以及一次性取得客戶端設定。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: Tạo workbook C# và xuất DataTable sang Excel với định dạng hàng, đặt

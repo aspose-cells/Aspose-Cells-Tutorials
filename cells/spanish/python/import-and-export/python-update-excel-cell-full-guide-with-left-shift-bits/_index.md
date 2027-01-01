@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Actualiza celdas de Excel rápidamente con Python usando openpyxl – aprende

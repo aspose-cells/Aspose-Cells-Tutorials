@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Enable spell check while you export Excel JSON using GridJs. Learn to

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Készítsen egy Python példát Excel munkafüzethez, amely bemutatja, hogyan

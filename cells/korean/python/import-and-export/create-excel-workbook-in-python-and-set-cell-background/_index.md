@@ -228,4 +228,4 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 
 - [Python으로 Excel 워크북 만들기 – 전체 가이드](/cells/ko/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Python으로 Excel 워크북 만들기 – 완전 단계별 가이드](/cells/ko/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Python으로 Excel 워크북 만들기 – 람다와 함께하는 완전 가이드](/cells/ko/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- Python으로 Excel 워크북 만들기 – 람다와 함께하는 완전 가이드

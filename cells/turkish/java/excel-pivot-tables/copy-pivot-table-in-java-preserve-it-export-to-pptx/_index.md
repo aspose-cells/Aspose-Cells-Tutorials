@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Java’da pivot tablosunu koruyarak kopyalama, ardından Excel’i PPTX’e

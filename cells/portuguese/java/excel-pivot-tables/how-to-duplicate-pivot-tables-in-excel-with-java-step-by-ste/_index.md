@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Aprenda a duplicar tabelas dinâmicas no Excel usando Java e Aspose.Cells.

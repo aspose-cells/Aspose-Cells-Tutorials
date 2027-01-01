@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: حوّل Excel إلى PowerPoint في C# بسرعة. تعلّم كيفية تحميل ملف Excel في

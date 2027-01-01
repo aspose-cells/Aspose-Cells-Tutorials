@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Imposta il numero di thread in Python per abilitare il calcolo multithread

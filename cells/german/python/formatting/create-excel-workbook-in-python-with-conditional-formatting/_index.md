@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Erstelle eine Excel‑Arbeitsmappe in Python und füge eine bedingte Formatierung

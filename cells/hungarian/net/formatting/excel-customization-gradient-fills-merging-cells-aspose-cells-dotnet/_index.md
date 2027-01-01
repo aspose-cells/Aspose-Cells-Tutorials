@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan javíthatja az Excel-jelentéseket színátmenetes kitöltések segítségével, és hogyan egyszerűsítheti az adatok megjelenítését cellák egyesítésével az Aspose.Cells for .NET segítségével. Lépésről lépésre útmutató."
 "title": "Excel testreszabás - Hogyan alkalmazzunk színátmenetes kitöltéseket és egyesítsük a cellákat az Aspose.Cells for .NET használatával"

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Adj hozzá egyedi helyi menüt a GridJs-hez, és exportáld a rácsot CSV-be

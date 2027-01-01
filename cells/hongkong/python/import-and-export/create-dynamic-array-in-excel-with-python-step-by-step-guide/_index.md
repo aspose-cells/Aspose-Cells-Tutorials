@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: 使用 Python 及 Excel 的 SEQUENCE 函數建立動態陣列。學習讀取公式結果、重新計算 Excel 公式，並查看 Excel

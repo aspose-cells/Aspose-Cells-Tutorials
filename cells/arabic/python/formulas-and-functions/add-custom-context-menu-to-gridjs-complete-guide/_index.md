@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: أضف قائمة سياق مخصصة إلى GridJs وقم بتصدير الشبكة إلى CSV باستخدام ملف

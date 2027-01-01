@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Excel-Vorlage in C# laden, um Daten zu füllen und mehrere Arbeitsblätter

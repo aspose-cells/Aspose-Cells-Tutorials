@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Включите проверку орфографии при экспорте Excel в JSON с помощью GridJs.

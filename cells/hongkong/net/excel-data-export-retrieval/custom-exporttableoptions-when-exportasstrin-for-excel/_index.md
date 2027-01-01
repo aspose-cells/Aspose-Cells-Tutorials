@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: 自訂 ExportTableOptions（當 ExportAsString 時）讓您在 C# 中將 Excel 資料匯出為字串。請跟隨逐步指南設定及執行匯出。

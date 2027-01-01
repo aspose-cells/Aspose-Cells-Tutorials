@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Créez une grille de données interactive avec Grid.js et apprenez à afficher

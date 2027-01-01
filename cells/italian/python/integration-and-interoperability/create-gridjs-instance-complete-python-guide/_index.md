@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Crea un'istanza di GridJs in Python con impostazioni personalizzate del

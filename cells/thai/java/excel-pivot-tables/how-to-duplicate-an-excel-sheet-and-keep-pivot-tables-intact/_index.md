@@ -202,6 +202,6 @@ System.out.println("Pivot cache ID: " + pt.getCacheIndex());
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีทำสำเนาแผ่นงานและคงตาราง Pivot ใน Java](/cells/th/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
+- วิธีทำสำเนาแผ่นงานและคงตาราง Pivot ใน Java
 - [วิธีคัดลอกตาราง Pivot ใน Java – คู่มือ Aspose.Cells ฉบับสมบูรณ์](/cells/th/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [วิธีคัดลอกช่วงและคงตาราง Pivot ใน Java](/cells/th/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: สร้างอินสแตนซ์ GridJs ใน Python ด้วยการตั้งค่าโมดัลแบบกำหนดเอง เรียนรู้วิธีผูก

@@ -207,6 +207,6 @@ Siap menjelajah lebih jauh? Cobalah mengekspor workbook yang diduplikasi ke PDF,
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menduplikasi worksheet dan mempertahankan tabel pivot di Java](/cells/id/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
+- Cara menduplikasi worksheet dan mempertahankan tabel pivot di Java
 - [Cara Menyalin Tabel Pivot di Java – Panduan Lengkap Aspose.Cells](/cells/id/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Cara menyalin rentang dan mempertahankan tabel pivot di Java](/cells/id/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

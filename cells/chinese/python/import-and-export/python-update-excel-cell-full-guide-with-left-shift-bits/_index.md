@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: 使用 openpyxl 快速更新 Excel 单元格的 Python 示例——学习在 Excel 公式中左移位并仅用几行代码读取结果。

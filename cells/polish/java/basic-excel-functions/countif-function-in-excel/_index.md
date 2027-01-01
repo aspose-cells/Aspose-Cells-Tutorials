@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-08-16
 description: Dowiedz się, jak tworzyć plik Excel w Javie i używać funkcji COUNTIF
   z Aspose.Cells for Java, aby liczyć komórki spełniające kryteria oraz efektywnie

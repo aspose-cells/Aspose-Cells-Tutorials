@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 以程式設計方式從 Microsoft Excel 中的 SmartArt 形狀中擷取文字。本指南涵蓋載入文件、存取工作表和優化效能。"
 "title": "如何使用 Aspose.Cells for .NET 從 Excel 中的 SmartArt 提取文本"

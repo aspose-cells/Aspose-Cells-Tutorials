@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: สร้างไฟล์ Excel ใน Python และเพิ่มการจัดรูปแบบตามเงื่อนไขเพื่อไฮไลท์เซลล์ของวันเมื่อวาน

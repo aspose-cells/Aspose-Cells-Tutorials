@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Kösd össze a munkalapot a GridJS-szel Pythonban, és tanuld meg, hogyan

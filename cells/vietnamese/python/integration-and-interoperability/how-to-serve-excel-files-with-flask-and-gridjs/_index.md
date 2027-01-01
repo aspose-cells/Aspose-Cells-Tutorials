@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Tìm hiểu cách cung cấp Excel trong một ứng dụng web sử dụng Flask. Hướng

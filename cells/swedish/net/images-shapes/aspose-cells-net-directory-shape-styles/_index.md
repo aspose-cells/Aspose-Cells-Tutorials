@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Lär dig automatisera skapandet av kataloger och tillämpa olika linjestilar med Aspose.Cells för .NET. Förbättra dina Excel-filer med Java-integration."
 "title": "Bemästra katalogskapande och formstyling i Excel med Aspose.Cells för .NET"

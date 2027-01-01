@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: Lär dig hur du skapar en GridJsOptions‑instans och konfigurerar grid‑alternativ

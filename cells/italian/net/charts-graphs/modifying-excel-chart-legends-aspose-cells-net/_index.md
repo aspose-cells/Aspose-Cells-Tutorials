@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Scopri come modificare facilmente le legende dei grafici di Excel utilizzando Aspose.Cells per .NET. Questa guida illustra come caricare cartelle di lavoro, modificare le proprietà delle legende e salvare le modifiche in modo efficiente."
 "title": "Modificare le legende dei grafici di Excel utilizzando Aspose.Cells per .NET - Una guida completa"

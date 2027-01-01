@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: โหลดเทมเพลต Excel ใน C# เพื่อกรอกข้อมูลและสร้างหลายแผ่นงานด้วย Smart

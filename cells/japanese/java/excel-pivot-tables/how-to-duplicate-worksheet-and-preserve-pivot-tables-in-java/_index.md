@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Aspose.Cells を使用して Java でワークシートを複製し、ピボットテーブルを保持し、ピボットを新しいブックにコピーし、シートからブックを作成する方法。

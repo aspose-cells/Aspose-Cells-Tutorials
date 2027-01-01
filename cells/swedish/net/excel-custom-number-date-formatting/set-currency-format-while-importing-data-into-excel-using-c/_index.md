@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: Ställ in valutformat i Excel med C# – lär dig hur du anger talformat

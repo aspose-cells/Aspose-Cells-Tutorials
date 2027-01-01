@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Tanulja meg, hogyan lehet lekérni a kiválasztott cella címét, frissíteni

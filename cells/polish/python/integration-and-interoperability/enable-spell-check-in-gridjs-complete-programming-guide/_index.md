@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Włącz sprawdzanie pisowni w GridJs i dowiedz się, jak włączyć sprawdzanie

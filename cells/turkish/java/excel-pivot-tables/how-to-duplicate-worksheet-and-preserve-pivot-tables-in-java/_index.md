@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Aspose.Cells kullanarak Java’da çalışma sayfasını nasıl çoğaltılır, pivot

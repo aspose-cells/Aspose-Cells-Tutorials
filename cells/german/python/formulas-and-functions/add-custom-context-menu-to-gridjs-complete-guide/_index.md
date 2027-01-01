@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Fügen Sie ein benutzerdefiniertes Kontextmenü zu GridJs hinzu und exportieren

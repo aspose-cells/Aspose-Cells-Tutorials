@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Utwórz zduplikowane arkusze szczegółowe w Excelu przy użyciu C#. Dowiedz

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Pythonでスレッド数を設定し、マルチスレッド計算を有効にしてExcelの計算速度を向上させましょう。PythonでExcelブックを高速に読み込む方法を学びます。

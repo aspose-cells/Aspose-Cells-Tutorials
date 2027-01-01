@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: 如何在 Python 中使用 GridJs 懒加载 Excel 数据。了解如何绑定工作表、限制列数以及获取配置，以实现高效的数据处理。

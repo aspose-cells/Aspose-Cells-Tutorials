@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Java와 Aspose.Cells를 사용하여 Excel에서 피벗 테이블을 복제하는 방법을 배워보세요. 피벗 테이블을 워크북

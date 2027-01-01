@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: spara excel som docx med Aspose.Cells – konvertera snabbt en Excel-arbetsbok

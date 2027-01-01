@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Načtěte šablonu Excel v C# pro vyplnění dat a vytvoření více listů pomocí

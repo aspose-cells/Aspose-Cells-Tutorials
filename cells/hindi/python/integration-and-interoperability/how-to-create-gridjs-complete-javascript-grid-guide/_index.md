@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: पूर्ण जावास्क्रिप्ट उदाहरण के साथ आसानी से gridjs बनाने का तरीका, जिसमें

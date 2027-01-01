@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Включите проверку орфографии в GridJs и узнайте, как включить проверку

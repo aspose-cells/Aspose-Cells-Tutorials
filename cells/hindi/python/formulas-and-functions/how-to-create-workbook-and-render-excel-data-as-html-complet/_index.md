@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: वर्कबुक कैसे बनाएं, एक्सेल को HTML में बदलें, और वेब पर एक्सेल डेटा प्रदर्शित

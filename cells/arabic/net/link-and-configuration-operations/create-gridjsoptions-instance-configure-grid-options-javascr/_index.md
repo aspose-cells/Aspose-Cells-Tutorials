@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: تعلم كيفية إنشاء كائن GridJsOptions وتكوين خيارات الشبكة باستخدام JavaScript

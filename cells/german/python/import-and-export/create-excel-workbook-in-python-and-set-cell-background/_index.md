@@ -232,4 +232,4 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Excel‑Arbeitsmappe in Python erstellen – Vollständige Anleitung](/cells/de/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Excel‑Arbeitsmappe in Python erstellen – Komplett‑Schritt‑für‑Schritt‑Anleitung](/cells/de/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Excel‑Arbeitsmappe in Python erstellen – Komplett‑Anleitung mit Lambda](/cells/de/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- Excel‑Arbeitsmappe in Python erstellen – Komplett‑Anleitung mit Lambda

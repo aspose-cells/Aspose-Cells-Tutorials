@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: تفعيل التدقيق الإملائي في GridJs وتعلم كيفية تفعيل التدقيق النحوي، وضبط

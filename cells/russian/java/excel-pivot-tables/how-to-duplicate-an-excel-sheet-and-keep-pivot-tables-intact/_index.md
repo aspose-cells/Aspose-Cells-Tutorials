@@ -206,6 +206,6 @@ System.out.println("Pivot cache ID: " + pt.getCacheIndex());
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как дублировать лист и сохранить сводные таблицы в Java](/cells/ru/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
+- Как дублировать лист и сохранить сводные таблицы в Java
 - [Как скопировать сводную таблицу в Java — полное руководство Aspose.Cells](/cells/ru/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Как скопировать диапазон и сохранить сводную таблицу в Java](/cells/ru/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

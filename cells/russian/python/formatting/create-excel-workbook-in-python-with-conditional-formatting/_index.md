@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Создайте Excel‑книгу в Python и добавьте условное форматирование, чтобы

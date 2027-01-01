@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Lambda'yı Excel'de nasıl kullanacağınızı, BYROW ile satırları toplamayı

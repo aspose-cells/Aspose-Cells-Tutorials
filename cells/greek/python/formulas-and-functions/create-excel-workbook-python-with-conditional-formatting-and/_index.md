@@ -284,6 +284,6 @@ Workbook saved to YOUR_DIRECTORY/TimePeriodDemo.xlsx
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Create Excel Workbook Python – Complete Guide with Lambda](/cells/el/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- Create Excel Workbook Python – Complete Guide with Lambda
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/el/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/el/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

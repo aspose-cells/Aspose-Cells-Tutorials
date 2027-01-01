@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für .NET Textfelder in Excel erstellen und anpassen und so Interaktivität und Funktionalität verbessern."
 "title": "Textfelder in Excel mit Aspose.Cells .NET meistern – Ein umfassender Leitfaden"

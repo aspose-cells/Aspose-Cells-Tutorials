@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Wie man Excel‑Daten in Python mit GridJs lazy lädt. Lernen Sie, wie man

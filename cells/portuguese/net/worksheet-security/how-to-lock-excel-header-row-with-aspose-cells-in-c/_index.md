@@ -199,5 +199,5 @@ Agora você tem um método confiável e programático para **proteger o cabeçal
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Aspose Cells Delete Rows – Proteger a linha de cabeçalho no Excel](/cells/pt/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [como excluir linhas no Excel com C# – proteger cabeçalho da tabela](/cells/pt/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- como excluir linhas no Excel com C# – proteger cabeçalho da tabela
 - [Como bloquear células e proteger planilhas no Excel usando Aspose.Cells para .NET](/cells/pt/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)

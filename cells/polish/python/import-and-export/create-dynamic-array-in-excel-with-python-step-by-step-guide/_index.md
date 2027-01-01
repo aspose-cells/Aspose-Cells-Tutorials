@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Utwórz dynamiczną tablicę przy użyciu Pythona i funkcji SEQUENCE w Excelu.

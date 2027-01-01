@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: C#でExcelをPowerPointに素早く変換。C#でExcelファイルを読み込み、Aspose.Cellsを使用してPPTとしてエクスポートする方法を学びましょう。

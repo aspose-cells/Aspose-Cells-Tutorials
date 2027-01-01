@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Créer des feuilles de détail dupliquées dans Excel en utilisant C#. Apprenez

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Utwórz przykład skoroszytu Excel w Pythonie, który pokazuje, jak używać

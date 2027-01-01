@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Fügen Sie ein benutzerdefiniertes Kontextmenü zu einem Python‑Excel‑Raster

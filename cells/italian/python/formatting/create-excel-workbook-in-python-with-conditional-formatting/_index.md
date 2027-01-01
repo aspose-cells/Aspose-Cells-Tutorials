@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Crea una cartella di lavoro Excel in Python e aggiungi una formattazione

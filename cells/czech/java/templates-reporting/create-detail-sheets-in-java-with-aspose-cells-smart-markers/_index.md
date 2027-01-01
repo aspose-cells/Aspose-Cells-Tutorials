@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Vytvořte detailní listy v Javě pomocí chytrých značek Aspose.Cells. Naučte

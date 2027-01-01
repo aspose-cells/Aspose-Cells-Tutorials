@@ -220,6 +220,6 @@ class SheetRowDeletion
 
 Следующие руководства охватывают близкие темы, которые расширяют техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [как удалить строки в Excel с C# — защитить заголовок таблицы](/cells/ru/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- как удалить строки в Excel с C# — защитить заголовок таблицы
 - [Как использовать Aspose.Cells для удаления строк в таблице Excel, сохраняя](/cells/ru/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
 - [Загрузка Excel‑файла C# — как удалить строки и удалить конкретные строки](/cells/ru/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)

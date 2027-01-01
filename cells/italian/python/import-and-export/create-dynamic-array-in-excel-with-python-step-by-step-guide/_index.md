@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Crea un array dinamico usando Python e la funzione SEQUENCE in Excel.

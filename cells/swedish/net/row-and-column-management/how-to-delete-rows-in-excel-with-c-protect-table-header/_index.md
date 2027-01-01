@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Lär dig hur du tar bort rader i Excel med C# samtidigt som du skyddar

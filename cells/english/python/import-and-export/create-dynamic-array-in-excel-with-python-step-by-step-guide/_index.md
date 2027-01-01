@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Create dynamic array using Python and the SEQUENCE function in Excel.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Crie planilhas detalhadas em Java usando marcadores inteligentes do Aspose.Cells.

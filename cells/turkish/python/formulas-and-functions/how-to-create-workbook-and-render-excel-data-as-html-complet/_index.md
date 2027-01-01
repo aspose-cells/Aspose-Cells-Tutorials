@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Çalışma kitabı nasıl oluşturulur, Excel HTML'ye nasıl dönüştürülür ve

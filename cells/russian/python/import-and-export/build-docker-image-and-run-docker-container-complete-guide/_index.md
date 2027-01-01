@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Узнайте, как собрать образ Docker и запустить контейнер Docker с правильным

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: GridJsOptions örneği oluşturmayı ve dinamik tablolar için JavaScript

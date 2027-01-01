@@ -218,6 +218,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [comment supprimer des lignes dans Excel avec C# – protéger l'en‑tête du tableau](/cells/fr/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- comment supprimer des lignes dans Excel avec C# – protéger l'en‑tête du tableau
 - [Comment utiliser Aspose.Cells pour supprimer des lignes d'un tableau Excel tout en conservant l'en‑tête](/cells/fr/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
 - [Charger un fichier Excel C# – Comment supprimer des lignes et enlever des lignes spécifiques](/cells/fr/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)

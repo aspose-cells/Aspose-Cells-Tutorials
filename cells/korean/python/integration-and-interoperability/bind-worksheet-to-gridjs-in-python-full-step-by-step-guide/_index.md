@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Python에서 워크시트를 GridJS에 바인딩하고, 인터랙티브 웹 테이블을 위한 Excel 워크북을 Python 방식으로

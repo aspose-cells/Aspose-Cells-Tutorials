@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Excel Customization: How to Apply Gradient Fills and Merge Cells Using Aspose.Cells for .NET"
 description: "Learn how to enhance Excel reports with gradient fills and streamline data presentation by merging cells using Aspose.Cells for .NET. A step-by-step guide."
 date: "2025-04-05"

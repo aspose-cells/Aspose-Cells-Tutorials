@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Créez rapidement un fichier FlatOPC à partir d’un classeur Excel en utilisant

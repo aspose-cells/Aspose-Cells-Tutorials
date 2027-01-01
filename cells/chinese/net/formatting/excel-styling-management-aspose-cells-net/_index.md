@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "学习如何使用 Aspose.Cells for .NET 在 Excel 中创建和应用样式。本指南详细易懂，适合初学者和高级用户，助您高效管理文件目录。"
 "title": "使用 Aspose.Cells for .NET 掌握 Excel 样式和管理——综合指南"

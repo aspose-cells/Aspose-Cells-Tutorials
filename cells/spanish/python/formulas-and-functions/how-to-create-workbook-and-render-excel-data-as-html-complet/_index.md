@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Cómo crear un libro de trabajo, convertir Excel a HTML y mostrar datos

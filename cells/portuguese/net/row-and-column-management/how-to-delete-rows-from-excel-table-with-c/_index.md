@@ -218,6 +218,6 @@ Feliz codificação!
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [como excluir linhas no Excel com C# – proteger cabeçalho da tabela](/cells/pt/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- como excluir linhas no Excel com C# – proteger cabeçalho da tabela
 - [Como usar Aspose.Cells para excluir linhas em uma tabela do Excel mantendo o](/cells/pt/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
 - [Carregar arquivo Excel C# – Como excluir linhas e remover linhas específicas](/cells/pt/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)

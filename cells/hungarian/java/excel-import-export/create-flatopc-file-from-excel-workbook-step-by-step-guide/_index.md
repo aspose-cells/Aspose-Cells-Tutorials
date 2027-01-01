@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Készítsen FlatOPC fájlt egy Excel munkafüzetből gyorsan az Aspose.Cells

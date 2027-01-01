@@ -212,6 +212,6 @@ Prêt à explorer davantage ? Essayez d’exporter le classeur dupliqué en PD
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to duplicate worksheet and preserve pivot tables in Java](/cells/fr/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
+- How to duplicate worksheet and preserve pivot tables in Java
 - [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/fr/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/fr/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

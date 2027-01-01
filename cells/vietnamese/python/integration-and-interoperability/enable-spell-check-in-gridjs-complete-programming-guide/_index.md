@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Kích hoạt kiểm tra chính tả trong GridJs và tìm hiểu cách bật kiểm tra

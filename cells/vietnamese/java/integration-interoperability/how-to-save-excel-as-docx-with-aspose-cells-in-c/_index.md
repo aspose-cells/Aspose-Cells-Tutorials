@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Lưu Excel dưới dạng DOCX bằng Aspose.Cells – nhanh chóng chuyển đổi một

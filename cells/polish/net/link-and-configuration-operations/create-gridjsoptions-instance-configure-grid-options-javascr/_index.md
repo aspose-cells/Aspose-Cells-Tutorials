@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: Dowiedz się, jak utworzyć instancję GridJsOptions i skonfigurować opcje

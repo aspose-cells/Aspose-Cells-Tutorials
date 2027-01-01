@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Maak snel een FlatOPC‑bestand van een Excel‑werkmap met Aspose.Cells.

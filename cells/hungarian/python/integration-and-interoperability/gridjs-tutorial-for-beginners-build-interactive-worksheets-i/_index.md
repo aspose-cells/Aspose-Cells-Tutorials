@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: A kezdőknek szóló gridjs oktató bemutatja, hogyan lehet engedélyezni

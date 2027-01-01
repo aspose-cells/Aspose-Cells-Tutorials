@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Naucz się tworzyć i stosować style w programie Excel za pomocą Aspose.Cells dla .NET. Zarządzaj katalogami plików wydajnie dzięki temu szczegółowemu przewodnikowi, przeznaczonemu zarówno dla początkujących, jak i zaawansowanych użytkowników."
 "title": "Opanowanie stylizacji i zarządzania programem Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"

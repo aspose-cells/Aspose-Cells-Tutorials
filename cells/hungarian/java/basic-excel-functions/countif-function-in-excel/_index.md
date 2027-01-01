@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-08-16
 description: Ismerje meg, hogyan hozhat létre Excel fájlt Java‑ban, és használhatja
   a COUNTIF function‑t az Aspose.Cells for Java‑val a kritériumoknak megfelelő cellák

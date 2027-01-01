@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Cargar una plantilla de Excel en C# para rellenar datos y generar varias

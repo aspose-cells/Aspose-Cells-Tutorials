@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Dodaj własne menu kontekstowe do GridJs i wyeksportuj siatkę do CSV z

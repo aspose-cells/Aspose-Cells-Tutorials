@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Lernen Sie, wie Sie die Adresse der ausgewählten Zelle ermitteln, den

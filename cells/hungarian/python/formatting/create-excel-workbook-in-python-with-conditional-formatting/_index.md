@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Készítsen Excel munkafüzetet Pythonban, és adjon hozzá feltételes formázást

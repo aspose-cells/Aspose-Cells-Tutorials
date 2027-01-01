@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Αποθήκευση Excel ως DOCX με χρήση Aspose.Cells – γρήγορη μετατροπή ενός

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Wie man ein Arbeitsblatt in Java mit Aspose.Cells dupliziert, die Pivot‑Tabelle

@@ -204,4 +204,4 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Excel-werkmap maken Python datum voorwaardelijke opmaak](/cells/nl/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [Hoe tijdsperiode voorwaardelijke opmaak toe te passen in Excel met Python](/cells/nl/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Excel-werkmap maken Python – Volledige gids voor styling & voorwaardelijke opmaak](/cells/nl/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- Excel-werkmap maken Python – Volledige gids voor styling & voorwaardelijke opmaak

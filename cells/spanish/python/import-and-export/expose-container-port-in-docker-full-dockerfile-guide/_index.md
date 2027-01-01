@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Exponer el puerto del contenedor en Docker mientras se establece el directorio

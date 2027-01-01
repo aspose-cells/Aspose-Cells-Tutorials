@@ -229,4 +229,4 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Create Excel Workbook Python – Full Guide](/cells/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Create Excel Workbook Python – Complete Guide with Lambda](/cells/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- Create Excel Workbook Python – Complete Guide with Lambda

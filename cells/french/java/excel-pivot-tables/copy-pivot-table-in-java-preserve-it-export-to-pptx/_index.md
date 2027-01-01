@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Copier un tableau croisé dynamique en Java tout en préservant le pivot,

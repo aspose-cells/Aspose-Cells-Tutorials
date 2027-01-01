@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: एक्सेल वर्कबुक पायथन उदाहरण बनाएं जो दिखाता है कि एक्सेल में लैम्ब्डा

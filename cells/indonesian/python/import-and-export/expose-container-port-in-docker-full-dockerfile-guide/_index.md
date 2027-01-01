@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Buka port kontainer di Docker sambil mengatur direktori kerja dan menyalin

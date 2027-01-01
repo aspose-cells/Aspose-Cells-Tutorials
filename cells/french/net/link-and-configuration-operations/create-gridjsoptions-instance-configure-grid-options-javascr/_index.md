@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: Apprenez à créer une instance de GridJsOptions et à configurer les options

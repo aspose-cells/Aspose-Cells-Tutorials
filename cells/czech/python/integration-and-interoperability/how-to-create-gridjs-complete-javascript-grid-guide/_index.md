@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Jak snadno vytvořit gridjs s kompletním JavaScriptovým příkladem, zahrnujícím

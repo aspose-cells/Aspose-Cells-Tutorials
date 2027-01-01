@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Lägg till en anpassad snabbmeny i GridJs och lär dig hur du laddar en

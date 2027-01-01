@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: C# ile bir çalışma kitabı oluşturun ve bir DataTable'ı satır biçimlendirmesiyle

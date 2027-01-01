@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Hogyan duplikáljunk munkalapot Java-ban az Aspose.Cells használatával,

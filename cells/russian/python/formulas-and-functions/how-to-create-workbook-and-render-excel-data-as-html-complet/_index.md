@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Как создать рабочую книгу, преобразовать Excel в HTML и отобразить данные

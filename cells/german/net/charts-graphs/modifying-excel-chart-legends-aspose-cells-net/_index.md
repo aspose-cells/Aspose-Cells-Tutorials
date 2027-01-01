@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie Excel-Diagrammlegenden mit Aspose.Cells für .NET mühelos ändern. Diese Anleitung beschreibt das Laden von Arbeitsmappen, das Bearbeiten von Legendeneigenschaften und das effiziente Speichern von Änderungen."
 "title": "Ändern Sie Excel-Diagrammlegenden mit Aspose.Cells für .NET – Ein umfassender Leitfaden"

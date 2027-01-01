@@ -220,6 +220,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [cara menghapus baris di Excel dengan C# – lindungi header tabel](/cells/id/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- cara menghapus baris di Excel dengan C# – lindungi header tabel
 - [Cara menggunakan Aspose.Cells untuk menghapus baris dalam tabel Excel sambil mempertahankan](/cells/id/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
 - [Muat File Excel C# – Cara Menghapus Baris dan Menghapus Baris Tertentu](/cells/id/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)

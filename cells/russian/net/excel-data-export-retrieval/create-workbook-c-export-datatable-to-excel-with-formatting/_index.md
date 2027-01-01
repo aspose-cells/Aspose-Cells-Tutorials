@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: Создайте книгу Excel на C# и экспортируйте DataTable в Excel с форматированием

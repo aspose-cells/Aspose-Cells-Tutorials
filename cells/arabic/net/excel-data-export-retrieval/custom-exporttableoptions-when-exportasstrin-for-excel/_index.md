@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: خيارات ExportTableOptions المخصصة عند ExportAsStrin تتيح لك تصدير بيانات

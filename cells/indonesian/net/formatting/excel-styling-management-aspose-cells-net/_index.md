@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Pelajari cara membuat dan menerapkan gaya di Excel menggunakan Aspose.Cells for .NET. Kelola direktori file secara efisien dengan panduan terperinci ini, yang dirancang untuk pengguna pemula dan tingkat lanjut."
 "title": "Menguasai Gaya dan Manajemen Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap"

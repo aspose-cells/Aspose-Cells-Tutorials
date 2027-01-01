@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Vytvořte sešit Excel v Pythonu a přidejte podmíněné formátování pro zvýraznění

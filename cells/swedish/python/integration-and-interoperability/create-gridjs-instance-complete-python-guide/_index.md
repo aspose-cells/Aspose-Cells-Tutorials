@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Skapa en GridJs‑instans i Python med anpassade modalinställningar. Lär

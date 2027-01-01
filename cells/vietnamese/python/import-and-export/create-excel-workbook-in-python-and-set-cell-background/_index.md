@@ -229,4 +229,4 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Tạo Excel Workbook Python – Hướng dẫn đầy đủ](/cells/vi/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Tạo Excel Workbook Python – Hướng dẫn chi tiết từng bước](/cells/vi/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Tạo Excel Workbook Python – Hướng dẫn đầy đủ với Lambda](/cells/vi/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- Tạo Excel Workbook Python – Hướng dẫn đầy đủ với Lambda

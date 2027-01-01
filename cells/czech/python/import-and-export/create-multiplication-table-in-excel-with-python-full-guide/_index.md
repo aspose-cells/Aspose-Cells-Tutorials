@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Vytvořte násobící tabulku v Excelu pomocí Pythonu. Naučte se, jak používat

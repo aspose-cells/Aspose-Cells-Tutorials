@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Crea hojas de detalle en Java usando marcadores inteligentes de Aspose.Cells.

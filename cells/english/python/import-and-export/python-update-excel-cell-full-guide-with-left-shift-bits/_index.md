@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Python update excel cell quickly using openpyxl – learn how to left shift

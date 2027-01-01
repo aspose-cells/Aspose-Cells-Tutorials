@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: C# के साथ Excel में मुद्रा स्वरूप सेट करें – सीखें कि Excel वर्कशीट आयात

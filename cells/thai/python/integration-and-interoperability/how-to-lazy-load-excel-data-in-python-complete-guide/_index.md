@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: วิธีโหลดข้อมูล Excel อย่างช้า ๆ ใน Python ด้วย GridJs เรียนรู้วิธีผูก

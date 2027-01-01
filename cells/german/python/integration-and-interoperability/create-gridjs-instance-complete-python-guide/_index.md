@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Erstelle eine GridJs‑Instanz in Python mit benutzerdefinierten Modal‑Einstellungen.

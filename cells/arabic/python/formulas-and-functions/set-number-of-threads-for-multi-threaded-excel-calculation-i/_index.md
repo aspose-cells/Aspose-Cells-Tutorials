@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: حدد عدد الخيوط في بايثون لتمكين الحساب متعدد الخيوط وزيادة سرعة حساب

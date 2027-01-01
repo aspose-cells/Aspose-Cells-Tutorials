@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: 在 GridJs 中添加自定义上下文菜单，并学习如何加载 Excel 工作簿、更新单元格值、启用拼写检查以及注册自定义命令。

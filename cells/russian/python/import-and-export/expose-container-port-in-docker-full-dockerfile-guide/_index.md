@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Откройте порт контейнера в Docker, задав рабочий каталог и скопировав

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Thêm menu ngữ cảnh tùy chỉnh vào GridJs và xuất lưới ra CSV dưới dạng

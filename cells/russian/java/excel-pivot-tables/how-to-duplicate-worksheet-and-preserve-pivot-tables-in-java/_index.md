@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Как дублировать рабочий лист в Java с помощью Aspose.Cells, сохраняя

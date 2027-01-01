@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: C# を使用して Excel に重複した詳細シートを作成します。複数のワークシートを生成し、1 回の実行でテーブルからレポートを作成する方法を学びましょう。

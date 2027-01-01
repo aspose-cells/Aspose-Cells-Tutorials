@@ -281,6 +281,6 @@ Membuka file yang dihasilkan menunjukkan latar belakang pink pada sel yang cocok
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Create Excel Workbook Python – Complete Guide with Lambda](/cells/id/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- Create Excel Workbook Python – Complete Guide with Lambda
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/id/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/id/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

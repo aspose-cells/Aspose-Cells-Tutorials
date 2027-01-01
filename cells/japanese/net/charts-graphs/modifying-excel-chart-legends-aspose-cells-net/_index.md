@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET を使って、Excel グラフの凡例を簡単に変更する方法を学びましょう。このガイドでは、ワークブックの読み込み、凡例プロパティの編集、そして変更の効率的な保存について説明します。"
 "title": "Aspose.Cells for .NET を使用して Excel グラフの凡例を変更する - 包括的なガイド"

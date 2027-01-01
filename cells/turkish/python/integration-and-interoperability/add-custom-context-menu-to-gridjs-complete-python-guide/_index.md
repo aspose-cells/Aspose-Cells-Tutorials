@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: GridJs'te özel bağlam menüsü ekleyin ve Excel çalışma kitabını nasıl

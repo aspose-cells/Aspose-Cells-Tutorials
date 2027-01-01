@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-08-16
 description: เรียนรู้วิธีสร้างไฟล์ Excel ด้วย Java และใช้ฟังก์ชัน COUNTIF กับ Aspose.Cells
   for Java เพื่อทำการนับเซลล์ตามเงื่อนไขและสร้างรายงาน Excel ด้วย Java อย่างมีประสิทธิภาพ

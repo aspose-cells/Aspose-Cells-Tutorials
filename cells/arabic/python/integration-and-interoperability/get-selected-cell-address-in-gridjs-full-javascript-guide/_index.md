@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: تعلم كيفية الحصول على عنوان الخلية المحددة، وتحديث قيمة خلية الشبكة،

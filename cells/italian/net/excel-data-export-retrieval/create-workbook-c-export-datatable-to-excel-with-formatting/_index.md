@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: Crea un workbook in C# ed esporta una DataTable in Excel con formattazione

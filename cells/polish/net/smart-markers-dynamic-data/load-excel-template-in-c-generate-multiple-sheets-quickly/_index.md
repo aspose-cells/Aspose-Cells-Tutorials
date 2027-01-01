@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Wczytaj szablon Excela w C#, aby wypełnić dane i wygenerować wiele arkuszy

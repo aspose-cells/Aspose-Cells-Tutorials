@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Naučte se, jak snadno upravovat legendy grafů v Excelu pomocí Aspose.Cells pro .NET. Tato příručka se zabývá načítáním sešitů, úpravou vlastností legend a efektivním ukládáním změn."
 "title": "Úprava legend grafů v Excelu pomocí Aspose.Cells pro .NET - Komplexní průvodce"

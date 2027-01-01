@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Python'da çoklu iş parçacıklı hesaplamayı etkinleştirmek ve Excel hesaplama

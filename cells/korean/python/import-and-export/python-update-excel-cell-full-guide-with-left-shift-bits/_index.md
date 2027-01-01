@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Python으로 openpyxl을 사용해 엑셀 셀을 빠르게 업데이트하기 – 엑셀 수식에서 비트를 왼쪽으로 시프트하는 방법을

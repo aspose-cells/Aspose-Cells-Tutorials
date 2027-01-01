@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Jak vytvořit sešit, převést Excel do HTML a zobrazit data z Excelu na

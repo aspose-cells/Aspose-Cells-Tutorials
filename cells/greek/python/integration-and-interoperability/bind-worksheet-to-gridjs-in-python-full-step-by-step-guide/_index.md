@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Συνδέστε το φύλλο εργασίας με το GridJS στην Python και μάθετε πώς να

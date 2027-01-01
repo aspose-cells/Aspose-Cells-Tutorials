@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Копировать сводную таблицу в Java, сохраняя её структуру, затем экспортировать

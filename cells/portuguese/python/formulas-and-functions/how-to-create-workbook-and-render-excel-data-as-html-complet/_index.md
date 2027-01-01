@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Como criar uma pasta de trabalho, converter Excel para HTML e exibir

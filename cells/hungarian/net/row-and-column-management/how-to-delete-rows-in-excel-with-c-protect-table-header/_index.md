@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Tanulja meg, hogyan törölhet sorokat Excelben C# használatával, miközben

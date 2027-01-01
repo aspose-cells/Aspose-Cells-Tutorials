@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Δημιουργήστε βιβλίο εργασίας Excel με Python, με κώδικα για ορισμό χρώματος

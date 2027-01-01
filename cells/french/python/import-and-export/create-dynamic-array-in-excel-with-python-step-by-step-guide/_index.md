@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Créer un tableau dynamique en utilisant Python et la fonction SEQUENCE

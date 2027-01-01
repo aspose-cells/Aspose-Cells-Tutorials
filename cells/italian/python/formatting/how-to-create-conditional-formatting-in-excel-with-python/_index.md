@@ -204,4 +204,4 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 
 - [Crea workbook Excel Python formattazione condizionale per data](/cells/it/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [Come applicare la formattazione condizionale per periodo di tempo in Excel usando Python](/cells/it/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Crea Excel Workbook Python – Guida completa a Styling & Formattazione Condizionale](/cells/it/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- Crea Excel Workbook Python – Guida completa a Styling & Formattazione Condizionale

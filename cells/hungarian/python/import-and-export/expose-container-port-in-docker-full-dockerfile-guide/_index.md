@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Állítsd be a konténer portját Dockerben, miközben beállítod a munkakönyvtárat

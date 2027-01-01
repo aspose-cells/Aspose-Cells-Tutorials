@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Создавайте листы деталей в Java с использованием умных маркеров Aspose.Cells.

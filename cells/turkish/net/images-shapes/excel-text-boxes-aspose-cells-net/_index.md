@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel'de metin kutuları oluşturmayı ve özelleştirmeyi öğrenin, etkileşimi ve işlevselliği artırın."
 "title": "Aspose.Cells .NET ile Excel'de Ana Metin Kutuları Kapsamlı Bir Kılavuz"

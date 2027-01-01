@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Привяжите лист к GridJS в Python и узнайте, как загрузить книгу Excel

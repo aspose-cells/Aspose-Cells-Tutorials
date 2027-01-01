@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: 使用 Aspose.Cells 快速从 Excel 工作簿创建 FlatOPC 文件。了解如何加载 Excel 工作簿并使用完整代码将其保存为

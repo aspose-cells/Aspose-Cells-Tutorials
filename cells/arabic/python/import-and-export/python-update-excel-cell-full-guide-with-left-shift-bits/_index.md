@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: تحديث خلية إكسل بسرعة باستخدام بايثون و openpyxl – تعلّم كيفية إزاحة

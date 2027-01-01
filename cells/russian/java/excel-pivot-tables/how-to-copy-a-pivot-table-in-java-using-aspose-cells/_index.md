@@ -180,6 +180,6 @@ public class CopyPivotTable {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Копировать сводную таблицу в Java – Сохранить, экспортировать в PPTX](/cells/ru/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
+- Копировать сводную таблицу в Java – Сохранить, экспортировать в PPTX
 - [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells для Java&#58; Полное руководство](/cells/ru/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Манипуляция сводными таблицами Excel с Aspose.Cells Java&#58; Полное руководство](/cells/ru/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

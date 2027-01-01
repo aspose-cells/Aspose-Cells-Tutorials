@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Muat templat Excel di C# untuk mengisi data dan menghasilkan beberapa

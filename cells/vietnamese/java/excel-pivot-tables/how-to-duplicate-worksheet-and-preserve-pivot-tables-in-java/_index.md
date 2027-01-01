@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Cách sao chép trang tính trong Java bằng Aspose.Cells, giữ nguyên bảng

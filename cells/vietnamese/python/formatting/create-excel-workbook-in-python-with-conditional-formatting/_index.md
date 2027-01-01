@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Tạo workbook Excel trong Python và thêm định dạng có điều kiện để làm

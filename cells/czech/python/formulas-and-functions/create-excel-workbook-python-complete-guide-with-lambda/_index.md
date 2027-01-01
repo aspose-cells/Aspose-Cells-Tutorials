@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Vytvořte příklad v Pythonu pro Excel sešit, který ukazuje, jak používat

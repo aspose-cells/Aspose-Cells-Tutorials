@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Leer hoe je rijen in Excel kunt verwijderen met C# terwijl je de tabelkop

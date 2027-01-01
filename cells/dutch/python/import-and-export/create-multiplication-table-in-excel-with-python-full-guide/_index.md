@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Maak een vermenigvuldigingstabel in Excel met Python. Leer hoe je lambda

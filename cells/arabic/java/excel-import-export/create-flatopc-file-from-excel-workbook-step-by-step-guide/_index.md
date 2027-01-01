@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: إنشاء ملف FlatOPC من مصنف Excel بسرعة باستخدام Aspose.Cells. تعلّم كيفية

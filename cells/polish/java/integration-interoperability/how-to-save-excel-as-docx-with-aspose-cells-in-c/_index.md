@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Zapisz Excel jako DOCX przy użyciu Aspose.Cells – szybko przekształć

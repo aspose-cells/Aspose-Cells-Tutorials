@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: Utwórz skoroszyt w C# i wyeksportuj DataTable do Excela z formatowaniem

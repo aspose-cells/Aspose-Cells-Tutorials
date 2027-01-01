@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: जानेँ कैसे JavaScript के साथ GridJs का उपयोग करके चयनित सेल का पता प्राप्त

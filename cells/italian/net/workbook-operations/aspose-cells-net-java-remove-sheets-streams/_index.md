@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "Un tutorial sul codice per Aspose.Cells Net"
 "title": "Padroneggiare Aspose.Cells .NET: rimuovere fogli e gestire flussi"

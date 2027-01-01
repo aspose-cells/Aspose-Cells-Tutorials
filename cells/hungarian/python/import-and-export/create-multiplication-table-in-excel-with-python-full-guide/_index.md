@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Készíts szorzótáblát Excelben Python segítségével. Tanuld meg, hogyan

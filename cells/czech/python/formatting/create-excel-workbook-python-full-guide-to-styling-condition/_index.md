@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Vytvořte Excel sešit v Pythonu s kódem pro nastavení barvy pozadí buňky,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Skapa ett Excel‑arbetsbok Python‑exempel som visar hur man använder lambda

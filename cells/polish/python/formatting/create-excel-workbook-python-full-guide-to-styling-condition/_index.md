@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Utwórz skoroszyt Excel w Pythonie z kodem, który ustawia kolor tła komórki,

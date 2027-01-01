@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Ajoutez un menu contextuel personnalisé à une grille Excel en Python

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Hubungkan lembar kerja ke GridJS dalam Python dan pelajari cara memuat

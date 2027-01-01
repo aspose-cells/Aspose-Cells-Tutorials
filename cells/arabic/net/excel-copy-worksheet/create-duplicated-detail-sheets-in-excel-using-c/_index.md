@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: إنشاء أوراق تفاصيل مكررة في Excel باستخدام C#. تعلّم كيفية إنشاء عدة

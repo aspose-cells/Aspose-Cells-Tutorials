@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Vytvořte dynamické pole pomocí Pythonu a funkce SEQUENCE v Excelu. Naučte

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Carregue o modelo Excel em C# para preencher dados e gerar várias planilhas

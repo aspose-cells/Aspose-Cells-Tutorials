@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: 如何在 Java 中使用 Aspose.Cells 複製工作表，保留樞紐分析表，將樞紐分析表複製到新工作簿，以及從工作表建立工作簿。

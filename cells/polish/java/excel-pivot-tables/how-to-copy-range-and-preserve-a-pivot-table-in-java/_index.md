@@ -257,6 +257,6 @@ Kolejne kroki, które możesz rozważyć, to:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Kopiowanie tabeli przestawnej w Javie – zachowanie, eksport do PPTX](/cells/pl/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
+- Kopiowanie tabeli przestawnej w Javie – zachowanie, eksport do PPTX
 - [Jak zaktualizować źródło tabeli przestawnej w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/pl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Jak wyeksportować tabelę przestawną jako obraz w C# – przewodnik krok po kroku](/cells/pl/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)

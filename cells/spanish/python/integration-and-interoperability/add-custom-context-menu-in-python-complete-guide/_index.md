@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Agregar un menú contextual personalizado a una cuadrícula de Excel en

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Modify Excel Chart Legends Using Aspose.Cells for .NET - A Comprehensive Guide"
 description: "Learn how to modify Excel chart legends with ease using Aspose.Cells for .NET. This guide covers loading workbooks, editing legend properties, and saving changes efficiently."
 date: "2025-04-05"

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Erstellen Sie ein interaktives Datenraster mit Grid.js und lernen Sie,

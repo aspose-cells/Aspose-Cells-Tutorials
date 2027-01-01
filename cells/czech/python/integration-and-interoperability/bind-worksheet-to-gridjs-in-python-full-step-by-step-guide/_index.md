@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Propojte list s GridJS v Pythonu a naučte se načíst Excel sešit v Python

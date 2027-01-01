@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: 使用 Python 和 Excel 中的 SEQUENCE 函数创建动态数组。学习读取公式结果、重新计算 Excel 公式，并查看 Excel

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: C# का उपयोग करके Excel में डुप्लिकेट डिटेल शीट्स बनाएं। जानें कि कैसे

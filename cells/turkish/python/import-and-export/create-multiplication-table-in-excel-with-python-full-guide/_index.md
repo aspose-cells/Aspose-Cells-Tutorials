@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Python kullanarak Excel'de çarpım tablosu oluşturun. Lambda kullanımını,

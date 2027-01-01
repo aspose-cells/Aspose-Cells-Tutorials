@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Erstellen Sie ein Python‑Beispiel für ein Excel‑Arbeitsbuch, das zeigt,

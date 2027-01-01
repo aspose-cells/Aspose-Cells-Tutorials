@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Vytvořte soubor FlatOPC z Excel sešitu rychle pomocí Aspose.Cells. Naučte

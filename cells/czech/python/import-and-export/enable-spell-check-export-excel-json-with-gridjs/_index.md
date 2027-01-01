@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Povolte kontrolu pravopisu při exportu Excel JSON pomocí GridJs. Naučte

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Dowiedz się, jak duplikować tabele przestawne w Excelu przy użyciu Javy

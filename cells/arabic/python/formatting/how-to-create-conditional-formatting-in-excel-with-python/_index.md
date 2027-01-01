@@ -202,4 +202,4 @@ print(f"Workbook saved to {output_path}")
 
 - [إنشاء دفتر عمل Excel Python تنسيق شرطي للتاريخ](/cells/ar/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [كيفية تطبيق تنسيق شرطي لفترة زمنية في Excel باستخدام Python](/cells/ar/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [إنشاء دفتر عمل Excel Python – دليل كامل للتنسيق الشرطي والتصميم](/cells/ar/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- إنشاء دفتر عمل Excel Python – دليل كامل للتنسيق الشرطي والتصميم

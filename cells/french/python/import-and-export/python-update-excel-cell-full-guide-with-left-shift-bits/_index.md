@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Mise à jour rapide d’une cellule Excel avec Python et openpyxl – apprenez

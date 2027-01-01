@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Uložte Excel jako DOCX pomocí Aspose.Cells – rychle převěďte sešit nebo

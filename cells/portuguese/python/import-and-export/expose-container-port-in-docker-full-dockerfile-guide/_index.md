@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Exponha a porta do contêiner no Docker enquanto define o diretório de

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Tìm hiểu cách xóa các hàng trong Excel bằng C# đồng thời bảo vệ tiêu

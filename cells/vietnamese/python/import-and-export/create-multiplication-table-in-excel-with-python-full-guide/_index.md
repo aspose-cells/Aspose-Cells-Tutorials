@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Tạo bảng nhân trong Excel bằng Python. Học cách sử dụng lambda, cách

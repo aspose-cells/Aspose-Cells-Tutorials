@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Konvertera Excel till PowerPoint i C# snabbt. Lär dig hur du laddar en

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Πώς να φορτώνετε αργά δεδομένα Excel σε Python χρησιμοποιώντας GridJs.

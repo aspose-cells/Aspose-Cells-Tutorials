@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Ajoutez un menu contextuel personnalisé à GridJs et exportez la grille

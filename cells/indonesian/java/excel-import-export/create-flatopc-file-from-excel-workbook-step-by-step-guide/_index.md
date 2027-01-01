@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Buat file FlatOPC dari buku kerja Excel dengan cepat menggunakan Aspose.Cells.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Crie uma tabela de multiplicação no Excel usando Python. Aprenda como

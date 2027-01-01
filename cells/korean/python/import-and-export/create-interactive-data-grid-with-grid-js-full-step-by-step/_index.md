@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Grid.js를 사용하여 인터랙티브 데이터 그리드를 만들고, 정렬·페이지네이션·검색 기능이 포함된 JSON 데이터 테이블을

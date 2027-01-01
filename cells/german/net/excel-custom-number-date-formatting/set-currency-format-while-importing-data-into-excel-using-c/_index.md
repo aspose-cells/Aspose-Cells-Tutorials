@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: Währungsformat in Excel mit C# festlegen – lernen Sie, wie Sie das Zahlenformat

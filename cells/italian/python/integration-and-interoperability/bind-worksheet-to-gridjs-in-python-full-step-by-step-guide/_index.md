@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Associa il foglio di lavoro a GridJS in Python e scopri come caricare

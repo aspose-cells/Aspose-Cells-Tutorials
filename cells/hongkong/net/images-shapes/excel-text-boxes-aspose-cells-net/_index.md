@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 中建立和自訂文字框，增強互動性和功能。"
 "title": "使用 Aspose.Cells .NET 掌握 Excel 中的文字方塊:綜合指南"

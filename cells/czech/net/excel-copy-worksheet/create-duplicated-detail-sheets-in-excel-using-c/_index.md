@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Vytvořte duplicitní detailní listy v Excelu pomocí C#. Naučte se, jak

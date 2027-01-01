@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: C# में वर्कबुक बनाएं और DataTable को पंक्ति फ़ॉर्मेटिंग के साथ Excel

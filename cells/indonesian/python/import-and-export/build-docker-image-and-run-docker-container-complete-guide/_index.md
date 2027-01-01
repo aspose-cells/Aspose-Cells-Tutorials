@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Pelajari cara membuat image Docker dan menjalankan container Docker dengan

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Python으로 Excel 워크북을 만들고 어제 셀을 강조하는 조건부 서식을 추가하세요. 전체 코드를 배우고 각 단계가 왜

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Utwórz instancję GridJs w Pythonie z niestandardowymi ustawieniami okna

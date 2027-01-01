@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Expose den Container‑Port in Docker, während du das Arbeitsverzeichnis

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Voeg een aangepast contextmenu toe in GridJs en leer hoe je een Excel-werkmap

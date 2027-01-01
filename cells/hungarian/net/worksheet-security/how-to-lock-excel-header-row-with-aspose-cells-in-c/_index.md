@@ -200,5 +200,5 @@ Most már rendelkezik egy megbízható, programozott módszerrel a **táblázat 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
 - [Aspose Cells sorok törlése – Fejléc sor védelme Excelben](/cells/hu/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Hogyan töröljünk sorokat Excelben C#‑al – táblázat fejléc védelme](/cells/hu/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- Hogyan töröljünk sorokat Excelben C#‑al – táblázat fejléc védelme
 - [Hogyan zároljunk cellákat és védjünk lapokat Excelben az Aspose.Cells for .NET használatával](/cells/hu/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)

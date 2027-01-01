@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Voeg een aangepast contextmenu toe aan een Python‑Excel‑rooster en schrijf

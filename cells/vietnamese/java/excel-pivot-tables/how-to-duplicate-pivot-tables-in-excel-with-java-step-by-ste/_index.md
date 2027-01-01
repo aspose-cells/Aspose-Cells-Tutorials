@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Tìm hiểu cách sao chép bảng tổng hợp trong Excel bằng Java và Aspose.Cells.

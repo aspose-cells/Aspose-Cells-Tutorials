@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Scopri come estrarre testo da forme SmartArt in Microsoft Excel utilizzando Aspose.Cells per .NET. Questa guida illustra come caricare file, accedere ai fogli di lavoro e ottimizzare le prestazioni."
 "title": "Come estrarre testo da SmartArt in Excel utilizzando Aspose.Cells per .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Buat grid data interaktif menggunakan Grid.js dan pelajari cara menampilkan

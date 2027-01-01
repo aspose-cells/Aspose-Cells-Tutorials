@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Copia la tabella pivot in Java preservando il pivot, poi esporta Excel

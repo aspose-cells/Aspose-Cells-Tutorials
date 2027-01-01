@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: Μάθετε πώς να δημιουργήσετε μια παρουσία GridJsOptions και να διαμορφώσετε

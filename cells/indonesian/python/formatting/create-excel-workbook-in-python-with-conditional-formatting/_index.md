@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Buat workbook Excel dengan Python dan tambahkan pemformatan bersyarat

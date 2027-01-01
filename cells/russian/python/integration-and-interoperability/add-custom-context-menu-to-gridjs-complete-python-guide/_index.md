@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Добавьте пользовательское контекстное меню в GridJs и узнайте, как загрузить

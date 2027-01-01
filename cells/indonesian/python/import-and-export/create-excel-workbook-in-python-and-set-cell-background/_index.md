@@ -229,4 +229,4 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 
 - [Buat Workbook Excel Python – Panduan Lengkap](/cells/id/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Buat Workbook Excel Python – Panduan Langkah‑per‑Langkah Lengkap](/cells/id/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Buat Workbook Excel Python – Panduan Lengkap dengan Lambda](/cells/id/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- Buat Workbook Excel Python – Panduan Lengkap dengan Lambda

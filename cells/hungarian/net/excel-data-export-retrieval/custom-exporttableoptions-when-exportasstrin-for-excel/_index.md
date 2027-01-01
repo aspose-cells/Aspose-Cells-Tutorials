@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Az ExportAsStrin esetén a testreszabott ExportTableOptions lehetővé teszi,

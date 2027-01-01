@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: สร้างตารางคูณใน Excel ด้วย Python เรียนรู้วิธีใช้ lambda วิธีใช้ makearray

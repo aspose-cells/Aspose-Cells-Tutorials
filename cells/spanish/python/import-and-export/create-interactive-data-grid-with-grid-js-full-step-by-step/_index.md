@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Crea una cuadrícula de datos interactiva usando Grid.js y aprende a mostrar

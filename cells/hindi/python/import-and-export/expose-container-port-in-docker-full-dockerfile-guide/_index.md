@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Docker में कंटेनर पोर्ट को एक्सपोज़ करें, साथ ही वर्किंग डायरेक्टरी सेट

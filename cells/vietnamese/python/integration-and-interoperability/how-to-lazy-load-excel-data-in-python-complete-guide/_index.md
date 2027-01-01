@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Cách tải dữ liệu Excel một cách lười biếng trong Python bằng GridJs.

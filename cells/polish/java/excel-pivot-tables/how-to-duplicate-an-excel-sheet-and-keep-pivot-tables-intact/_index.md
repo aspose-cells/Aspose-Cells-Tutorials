@@ -209,6 +209,6 @@ Gotowy na dalsze eksperymenty? Spróbuj wyeksportować zduplikowany skoroszyt do
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak zduplikować arkusz i zachować tabele przestawne w Java](/cells/pl/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
+- Jak zduplikować arkusz i zachować tabele przestawne w Java
 - [Jak skopiować tabelę przestawną w Java – kompletny przewodnik Aspose.Cells](/cells/pl/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Jak skopiować zakres i zachować tabelę przestawną w Java](/cells/pl/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

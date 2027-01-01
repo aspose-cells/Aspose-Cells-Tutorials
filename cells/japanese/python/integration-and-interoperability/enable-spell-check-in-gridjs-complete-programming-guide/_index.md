@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: GridJsでスペルチェックを有効にし、構文チェックの有効化、スペル言語の設定、クライアント設定の取得をひとつの手順で学びましょう。

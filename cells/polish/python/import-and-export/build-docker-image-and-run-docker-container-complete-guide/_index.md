@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Dowiedz się, jak zbudować obraz Dockera i uruchomić kontener Dockera

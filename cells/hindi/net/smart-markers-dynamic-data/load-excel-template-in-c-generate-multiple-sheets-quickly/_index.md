@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: C# में Excel टेम्पलेट लोड करें, डेटा भरें और Smart Markers के साथ कई

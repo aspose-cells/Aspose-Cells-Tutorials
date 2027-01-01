@@ -229,4 +229,4 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvoření Excel sešitu v Pythonu – Kompletní průvodce](/cells/cs/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Vytvoření Excel sešitu v Pythonu – Kompletní krok‑za‑krokem průvodce](/cells/cs/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Vytvoření Excel sešitu v Pythonu – Kompletní průvodce s Lambdou](/cells/cs/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- Vytvoření Excel sešitu v Pythonu – Kompletní průvodce s Lambdou

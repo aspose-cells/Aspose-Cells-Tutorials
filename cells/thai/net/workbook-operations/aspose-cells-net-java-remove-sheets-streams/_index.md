@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-06"
 "description": "บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.Cells Net"
 "title": "เรียนรู้ Aspose.Cells .NET: การลบชีตและการจัดการสตรีม"

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: GridJs를 사용하여 Python에서 Excel 데이터를 지연 로드하는 방법. 워크시트를 바인딩하고, 열을 제한하며, 효율적인

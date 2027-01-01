@@ -204,4 +204,4 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Tạo Excel workbook Python định dạng có điều kiện ngày](/cells/vi/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [Cách áp dụng định dạng có điều kiện thời gian trong Excel bằng Python](/cells/vi/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Tạo Excel Workbook Python – Hướng dẫn đầy đủ về Styling & Conditional Formatting](/cells/vi/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- Tạo Excel Workbook Python – Hướng dẫn đầy đủ về Styling & Conditional Formatting

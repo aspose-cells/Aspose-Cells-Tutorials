@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel grafik açıklamalarını kolayca nasıl değiştireceğinizi öğrenin. Bu kılavuz, çalışma kitaplarını yüklemeyi, açıklama özelliklerini düzenlemeyi ve değişiklikleri verimli bir şekilde kaydetmeyi kapsar."
 "title": ".NET için Aspose.Cells Kullanarak Excel Grafik Efsanelerini Değiştirme - Kapsamlı Bir Kılavuz"

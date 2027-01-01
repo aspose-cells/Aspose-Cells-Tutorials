@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-08-16
 description: 了解如何使用 Aspose.Cells for Java 建立 Excel 檔案（Java），並使用 COUNTIF 函數依條件計算儲存格，從而高效產生
   Excel 報告（Java）。

@@ -205,4 +205,4 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Créer un classeur Excel Python mise en forme conditionnelle de date](/cells/fr/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [Comment appliquer une mise en forme conditionnelle de période temporelle dans Excel avec Python](/cells/fr/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Créer un classeur Excel Python – Guide complet du style et de la mise en forme conditionnelle](/cells/fr/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- Créer un classeur Excel Python – Guide complet du style et de la mise en forme conditionnelle

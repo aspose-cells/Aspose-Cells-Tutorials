@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: Maak een werkmap in C# en exporteer een DataTable naar Excel met rijopmaak,

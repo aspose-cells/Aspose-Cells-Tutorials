@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: Establecer formato de moneda en Excel con C# – aprende cómo definir el

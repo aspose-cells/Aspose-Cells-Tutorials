@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Python에서 사용자 정의 모달 설정으로 GridJs 인스턴스를 생성합니다. 워크시트를 바인딩하고, 모달을 구성하며, 클라이언트

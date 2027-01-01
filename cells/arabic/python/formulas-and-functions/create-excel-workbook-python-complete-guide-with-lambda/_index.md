@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: إنشاء مثال بيثون لملف عمل إكسل يوضح كيفية استخدام لامدا في إكسل، جمع

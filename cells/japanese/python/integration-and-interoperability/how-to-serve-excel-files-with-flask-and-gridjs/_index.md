@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Flask を使用して Web アプリで Excel を提供する方法を学びましょう。このガイドでは、Excel ワークブックの読み込み方法と

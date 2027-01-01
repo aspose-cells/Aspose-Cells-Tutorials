@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Tạo lưới dữ liệu tương tác bằng Grid.js và học cách hiển thị bảng dữ

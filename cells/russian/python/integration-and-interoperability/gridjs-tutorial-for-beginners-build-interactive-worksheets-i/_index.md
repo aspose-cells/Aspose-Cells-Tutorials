@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Учебник gridjs для начинающих показывает, как включить объяснение формул,

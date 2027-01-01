@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Skapa en Excel-arbetsbok i Python och lägg till villkorsstyrd formatering

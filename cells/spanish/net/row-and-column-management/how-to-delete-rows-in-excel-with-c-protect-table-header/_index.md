@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Aprende a eliminar filas en Excel usando C# mientras proteges el encabezado

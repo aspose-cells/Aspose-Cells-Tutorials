@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Laad Excel‑sjabloon in C# om gegevens in te vullen en meerdere bladen

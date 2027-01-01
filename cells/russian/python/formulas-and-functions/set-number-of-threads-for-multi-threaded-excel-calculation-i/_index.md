@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Установите количество потоков в Python, чтобы включить многопоточный

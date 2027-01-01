@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Impara a eliminare le righe in Excel usando C# proteggendo l'intestazione

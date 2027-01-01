@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Vytvořte instanci GridJs v Pythonu s vlastními nastaveními modálního

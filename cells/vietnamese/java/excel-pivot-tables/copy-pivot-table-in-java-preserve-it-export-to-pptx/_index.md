@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Sao chép bảng pivot trong Java đồng thời giữ nguyên pivot, sau đó xuất

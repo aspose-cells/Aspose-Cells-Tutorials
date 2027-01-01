@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Tanulja meg, hogyan szolgálhat ki Excel-t egy webalkalmazásban Flask

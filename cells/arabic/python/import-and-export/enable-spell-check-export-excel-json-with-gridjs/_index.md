@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: فعّل تدقيق الإملاء أثناء تصدير JSON من Excel باستخدام GridJs. تعلّم تحويل

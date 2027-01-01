@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Learn how to delete rows in Excel using C# while protecting the table

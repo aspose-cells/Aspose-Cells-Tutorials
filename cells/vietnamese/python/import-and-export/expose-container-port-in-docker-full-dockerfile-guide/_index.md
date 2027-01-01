@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Mở cổng container trong Docker đồng thời thiết lập thư mục làm việc và

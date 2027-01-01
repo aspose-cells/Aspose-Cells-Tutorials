@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Skapa Excel-arbetsbok i Python med kod för att sätta cellbakgrundsfärg,

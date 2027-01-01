@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: 在 Python 中将工作表绑定到 GridJS，并学习如何以 Python 方式加载 Excel 工作簿，以实现交互式网页表格。

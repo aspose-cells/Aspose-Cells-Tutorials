@@ -260,6 +260,6 @@ Next steps you might explore include:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Copy Pivot Table in Java – Preserve It, Export to PPTX](/cells/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
+- Copy Pivot Table in Java – Preserve It, Export to PPTX
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Export Pivot Table as an Image in C# – Step‑by‑Step Guide](/cells/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)

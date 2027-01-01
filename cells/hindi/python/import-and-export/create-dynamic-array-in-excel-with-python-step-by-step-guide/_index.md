@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Python और Excel में SEQUENCE फ़ंक्शन का उपयोग करके डायनेमिक एरे बनाएं।

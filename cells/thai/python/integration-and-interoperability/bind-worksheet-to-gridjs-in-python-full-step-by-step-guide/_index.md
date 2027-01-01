@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: ผูก worksheet กับ GridJS ใน Python และเรียนรู้วิธีโหลดไฟล์ Excel แบบ

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: 學習如何使用 C# 在 Excel 中刪除列，同時保護表格標題，並在讀取檔案時跳過標題列。

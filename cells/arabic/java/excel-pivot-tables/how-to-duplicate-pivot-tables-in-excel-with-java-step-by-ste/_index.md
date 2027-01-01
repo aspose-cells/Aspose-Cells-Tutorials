@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: تعلم كيفية تكرار جداول المحور في Excel باستخدام Java و Aspose.Cells.

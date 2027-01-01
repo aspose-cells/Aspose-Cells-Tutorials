@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Buat workbook Excel dengan Python dengan kode untuk mengatur warna latar

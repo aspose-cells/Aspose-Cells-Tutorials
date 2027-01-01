@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-15
 description: C#로 워크북을 생성하고 DataTable을 행 서식과 행 배경 설정과 함께 Excel로 내보내어 몇 분 안에 Excel 작업을

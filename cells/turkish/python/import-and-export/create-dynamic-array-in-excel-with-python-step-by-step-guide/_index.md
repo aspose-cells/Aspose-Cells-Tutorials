@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Python ve Excel'deki SEQUENCE işlevini kullanarak dinamik dizi oluşturun.

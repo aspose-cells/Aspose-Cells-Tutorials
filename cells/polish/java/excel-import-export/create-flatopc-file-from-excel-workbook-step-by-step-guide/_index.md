@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Szybko utwórz plik FlatOPC z skoroszytu Excel przy użyciu Aspose.Cells.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: كيفية إنشاء GridJS بسهولة مع مثال كامل بلغة JavaScript، يغطي تكوين GridJS،

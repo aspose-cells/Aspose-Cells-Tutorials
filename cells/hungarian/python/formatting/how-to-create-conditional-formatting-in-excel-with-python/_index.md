@@ -205,4 +205,4 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [Create Excel workbook Python date conditional formatting](/cells/hu/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [How to apply time period conditional formatting in Excel using Python](/cells/hu/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/hu/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting

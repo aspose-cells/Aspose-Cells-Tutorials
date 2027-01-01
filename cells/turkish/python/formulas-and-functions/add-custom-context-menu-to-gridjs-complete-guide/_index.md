@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: GridJs'e özel bağlam menüsü ekleyin ve ızgarayı indirme CSV dosyası blob'u

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Utwórz tabelę mnożenia w Excelu przy użyciu Pythona. Dowiedz się, jak

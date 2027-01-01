@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Δημιουργήστε φύλλα λεπτομερειών σε Java χρησιμοποιώντας τα smart markers

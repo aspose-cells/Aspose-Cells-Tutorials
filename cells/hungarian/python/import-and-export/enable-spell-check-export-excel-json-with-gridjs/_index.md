@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Engedélyezze a helyesírás-ellenőrzést, miközben a GridJs segítségével

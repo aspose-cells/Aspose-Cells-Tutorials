@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Excel munkafüzet létrehozása Pythonban kóddal a cella háttérszín beállításához,

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan lehet programozottan kinyerni szöveget SmartArt-alakzatokból a Microsoft Excelben az Aspose.Cells for .NET használatával. Ez az útmutató a fájlok betöltését, a munkalapok elérését és a teljesítmény optimalizálását ismerteti."
 "title": "Hogyan lehet szöveget kinyerni a SmartArt-ból Excelben az Aspose.Cells for .NET használatával"

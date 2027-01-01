@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: 在 C# 中載入 Excel 範本以填寫資料，並使用 Smart Markers 產生多個工作表。為 C# 開發人員提供的 Excel 範本填充逐步指南。

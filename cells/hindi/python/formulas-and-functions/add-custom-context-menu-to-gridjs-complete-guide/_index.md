@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: GridJs में कस्टम कॉन्टेक्स्ट मेनू जोड़ें और ग्रिड को CSV में निर्यात

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: เรียนรู้วิธีสร้างอิมเมจ Docker และรันคอนเทนเนอร์ Docker ด้วยการแมปพอร์ตที่เหมาะสม

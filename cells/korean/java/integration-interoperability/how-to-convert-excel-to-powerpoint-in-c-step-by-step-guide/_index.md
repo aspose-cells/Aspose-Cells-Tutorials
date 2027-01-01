@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: C#에서 Excel을 빠르게 PowerPoint로 변환하세요. C#에서 Excel 파일을 로드하고 Aspose.Cells를

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: Узнайте, как создать экземпляр GridJsOptions и настроить параметры сетки

@@ -278,6 +278,6 @@ wb.getSettings().setMemorySetting(MemorySetting.MEMORY_PREFERENCE);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء أوراق تفصيلية في Java باستخدام Aspose.Cells smart markers](/cells/ar/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
+- إنشاء أوراق تفصيلية في Java باستخدام Aspose.Cells smart markers
 - [إنشاء أوراق متعددة في Excel باستخدام Java – دليل كامل قائم على القالب](/cells/ar/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [إنشاء دفتر Excel باستخدام Smart Markers – دليل Java](/cells/ar/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)

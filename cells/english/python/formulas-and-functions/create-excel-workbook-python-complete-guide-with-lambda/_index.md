@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Create Excel workbook Python example that shows how to use lambda in

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Cara membuat workbook, mengonversi Excel ke HTML, dan menampilkan data

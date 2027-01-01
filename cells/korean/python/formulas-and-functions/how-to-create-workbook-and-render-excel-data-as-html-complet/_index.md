@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: 워크북을 만드는 방법, Excel을 HTML로 변환하고 웹에 Excel 데이터를 표시하는 방법. 워크시트에 데이터를 채우고

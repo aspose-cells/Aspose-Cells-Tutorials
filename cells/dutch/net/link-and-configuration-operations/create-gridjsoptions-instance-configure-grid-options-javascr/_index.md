@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: Leer hoe je een GridJsOptions‑instantie maakt en de grid‑opties in JavaScript

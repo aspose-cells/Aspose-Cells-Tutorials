@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Crear libro de Excel en Python con código para establecer el color de

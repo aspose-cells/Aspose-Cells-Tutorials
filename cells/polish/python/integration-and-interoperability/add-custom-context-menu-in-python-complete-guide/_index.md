@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Dodaj własne menu kontekstowe do siatki Excel w Pythonie i zapisz wartość

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: 创建一个 Excel 工作簿的 Python 示例，展示如何在 Excel 中使用 lambda，使用 BYROW 求行和，并在几步内实现自动计算。

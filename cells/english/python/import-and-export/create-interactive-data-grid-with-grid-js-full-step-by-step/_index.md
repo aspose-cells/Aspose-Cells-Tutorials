@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Create interactive data grid using Grid.js and learn how to display JSON

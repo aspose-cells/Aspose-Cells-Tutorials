@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Crie uma grade de dados interativa usando o Grid.js e aprenda a exibir

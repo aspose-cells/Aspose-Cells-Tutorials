@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Custom ExportTableOptions when ExportAsStrin lets you export Excel data

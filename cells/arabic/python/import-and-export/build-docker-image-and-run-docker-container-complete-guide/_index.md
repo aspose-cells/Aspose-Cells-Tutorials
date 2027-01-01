@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: تعلم كيفية إنشاء صورة Docker وتشغيل حاوية Docker مع تعيين المنافذ بشكل

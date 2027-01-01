@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: C# kullanarak Excel'de satırları nasıl sileceğinizi, tablo başlığını

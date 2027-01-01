@@ -200,4 +200,4 @@ print(f"Workbook saved to {output_path}")
 
 - [Excel ワークブック Python 日付条件付き書式の作成](/cells/ja/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [Python を使用して Excel で時間期間条件付き書式を適用する方法](/cells/ja/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Excel ワークブック Python – スタイリングと条件付き書式の完全ガイド](/cells/ja/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- Excel ワークブック Python – スタイリングと条件付き書式の完全ガイド

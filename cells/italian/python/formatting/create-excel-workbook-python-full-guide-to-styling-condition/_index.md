@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Crea un workbook Excel in Python con codice per impostare il colore di

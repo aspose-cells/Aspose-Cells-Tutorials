@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Aprende cómo obtener la dirección de la celda seleccionada, actualizar

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Học cách tự động tạo thư mục và áp dụng nhiều kiểu dòng khác nhau bằng Aspose.Cells cho .NET. Nâng cao tệp Excel của bạn bằng tích hợp Java."
 "title": "Làm chủ việc tạo thư mục và định dạng hình dạng trong Excel với Aspose.Cells cho .NET"

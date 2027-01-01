@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-17
 description: Verwenden Sie die Lambda‑Funktion in Java, um eine Excel‑Arbeitsmappe

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Adj hozzá egy egyéni helyi menüt a GridJs-ben, és tanuld meg, hogyan

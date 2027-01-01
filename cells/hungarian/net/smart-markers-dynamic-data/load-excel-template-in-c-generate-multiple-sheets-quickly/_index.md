@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Excel sablon betöltése C#‑ban adatok kitöltéséhez és több lap generálásához

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Aggiungi un menu contestuale personalizzato in GridJs e scopri come caricare

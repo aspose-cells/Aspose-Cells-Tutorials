@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Comment charger paresseusement les données Excel en Python avec GridJs.

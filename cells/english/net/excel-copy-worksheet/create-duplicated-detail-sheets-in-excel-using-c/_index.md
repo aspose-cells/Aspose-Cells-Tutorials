@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Create duplicated detail sheets in Excel using C#. Learn how to generate

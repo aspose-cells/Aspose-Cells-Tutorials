@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Aspose.Cells を使用して Excel ワークブックから FlatOPC ファイルを迅速に作成します。Excel ワークブックの読み込み方法と、完全なコードで

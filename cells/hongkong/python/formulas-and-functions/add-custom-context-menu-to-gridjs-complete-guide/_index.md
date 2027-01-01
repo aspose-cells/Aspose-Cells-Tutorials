@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: 為 GridJs 新增自訂右鍵功能表，並將表格匯出為 CSV（下載 CSV 檔案 Blob）。請按照此一步一步的教學，獲得完整可運作的範例。

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Lär dig hur du förbättrar Excel-rapporter med gradientfyllningar och effektiviserar datapresentationen genom att sammanfoga celler med Aspose.Cells för .NET. En steg-för-steg-guide."
 "title": "Excel-anpassning - Så här använder du övertoningsfyllningar och sammanfogar celler med Aspose.Cells för .NET"

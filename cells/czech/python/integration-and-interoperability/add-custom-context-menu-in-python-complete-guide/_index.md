@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Přidejte vlastní kontextové menu do Python Excel mřížky a při ukládání

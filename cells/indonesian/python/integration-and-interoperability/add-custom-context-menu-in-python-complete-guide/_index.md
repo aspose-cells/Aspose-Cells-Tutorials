@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Tambahkan menu konteks khusus ke grid Excel Python dan tulis nilai ke

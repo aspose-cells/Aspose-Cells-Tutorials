@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Leer hoe je een Docker‑image bouwt en een Docker‑container draait met

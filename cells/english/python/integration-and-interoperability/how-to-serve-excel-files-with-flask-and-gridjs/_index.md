@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Learn how to serve Excel in a web app using Flask. This guide shows how

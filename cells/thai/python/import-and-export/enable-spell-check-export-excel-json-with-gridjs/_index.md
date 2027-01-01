@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: เปิดการตรวจสอบการสะกดขณะส่งออก Excel JSON ด้วย GridJs. เรียนรู้การแปลง

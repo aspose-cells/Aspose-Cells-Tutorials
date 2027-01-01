@@ -227,4 +227,4 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 
 - [Create Excel Workbook Python – Full Guide](/cells/zh/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/zh/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Create Excel Workbook Python – Complete Guide with Lambda](/cells/zh/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- Create Excel Workbook Python – Complete Guide with Lambda

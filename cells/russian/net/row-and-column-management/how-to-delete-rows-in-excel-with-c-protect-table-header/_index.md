@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Узнайте, как удалять строки в Excel с помощью C#, защищая заголовок таблицы

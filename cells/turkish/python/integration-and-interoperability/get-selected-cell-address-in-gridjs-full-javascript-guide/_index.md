@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: GridJs kullanarak JavaScript ile seçili hücre adresini nasıl alacağınızı,

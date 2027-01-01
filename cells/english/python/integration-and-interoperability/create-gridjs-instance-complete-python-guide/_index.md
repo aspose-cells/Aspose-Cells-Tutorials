@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Create GridJs instance in Python with custom modal settings. Learn how

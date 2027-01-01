@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: ExportAsStrin のカスタム ExportTableOptions を使用すると、C# で Excel データを文字列としてエクスポートできます。エクスポートの設定と実行手順をステップバイステップでご案内します。

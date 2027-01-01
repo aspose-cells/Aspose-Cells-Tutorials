@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Kopiera pivottabell i Java och bevara pivottabellen, exportera sedan

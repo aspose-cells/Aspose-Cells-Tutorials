@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Naucz się automatyzować tworzenie katalogów i stosować różne style linii za pomocą Aspose.Cells dla .NET. Ulepsz swoje pliki Excel dzięki integracji z Java."
 "title": "Opanowanie tworzenia katalogów i stylów kształtów w programie Excel z Aspose.Cells dla platformy .NET"

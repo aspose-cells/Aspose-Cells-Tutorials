@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Pelajari cara menyajikan Excel dalam aplikasi web menggunakan Flask.

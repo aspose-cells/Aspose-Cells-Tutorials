@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: 在使用 GridJs 导出 Excel JSON 时启用拼写检查。学习将 xlsx 转换为 JSON，配置懒加载，并高效加载 Excel

@@ -260,6 +260,6 @@ Los siguientes pasos que podrías explorar incluyen:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Copiar tabla dinámica en Java – Preservarla, Exportar a PPTX](/cells/es/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
+- Copiar tabla dinámica en Java – Preservarla, Exportar a PPTX
 - [Cómo actualizar la fuente de la tabla dinámica de Excel con Aspose.Cells for Java: Guía completa](/cells/es/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Cómo exportar tabla dinámica como imagen en C# – Guía paso a paso](/cells/es/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)

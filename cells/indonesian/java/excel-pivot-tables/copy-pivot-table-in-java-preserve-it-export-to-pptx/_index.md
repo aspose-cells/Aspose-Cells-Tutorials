@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Salin tabel pivot di Java sambil mempertahankan pivot, kemudian ekspor

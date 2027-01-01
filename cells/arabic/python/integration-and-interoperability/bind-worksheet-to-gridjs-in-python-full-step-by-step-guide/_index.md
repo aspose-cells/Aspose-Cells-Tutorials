@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: ربط ورقة العمل بـ GridJS في بايثون وتعلم كيفية تحميل دفتر إكسل بأسلوب

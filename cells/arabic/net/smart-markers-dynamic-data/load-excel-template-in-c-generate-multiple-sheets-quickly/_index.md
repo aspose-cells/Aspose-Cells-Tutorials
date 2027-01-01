@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: تحميل قالب Excel في C# لملء البيانات وإنشاء أوراق متعددة باستخدام Smart

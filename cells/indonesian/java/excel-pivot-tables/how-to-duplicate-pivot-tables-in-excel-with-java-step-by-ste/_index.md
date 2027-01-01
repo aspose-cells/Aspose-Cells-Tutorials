@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Pelajari cara menggandakan tabel pivot di Excel menggunakan Java dan

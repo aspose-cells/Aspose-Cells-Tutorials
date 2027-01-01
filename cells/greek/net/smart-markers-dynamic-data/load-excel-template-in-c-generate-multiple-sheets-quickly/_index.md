@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: Φορτώστε πρότυπο Excel σε C# για να συμπληρώσετε δεδομένα και να δημιουργήσετε

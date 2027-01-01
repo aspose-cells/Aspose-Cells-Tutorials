@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Python Excel 그리드에 사용자 정의 컨텍스트 메뉴를 추가하고, 업데이트된 파일을 저장하면서 Excel 셀에 값을 기록합니다.

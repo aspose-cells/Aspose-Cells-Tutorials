@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: Ορίστε μορφή νομίσματος στο Excel με C# – μάθετε πώς να ορίζετε μορφή

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Buat tabel perkalian di Excel menggunakan Python. Pelajari cara menggunakan

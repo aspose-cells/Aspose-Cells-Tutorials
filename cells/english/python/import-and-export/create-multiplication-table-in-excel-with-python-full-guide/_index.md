@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Create multiplication table in Excel using Python. Learn how to use lambda,

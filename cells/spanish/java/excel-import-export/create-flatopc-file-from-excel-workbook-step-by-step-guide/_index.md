@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Crea un archivo FlatOPC a partir de un libro de Excel rápidamente usando

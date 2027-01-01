@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Αποκάλυψη θύρας του container στο Docker ενώ ορίζετε τον κατάλογο εργασίας

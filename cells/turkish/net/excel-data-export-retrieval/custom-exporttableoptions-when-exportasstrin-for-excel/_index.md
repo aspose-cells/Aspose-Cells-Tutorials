@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: ExportAsStrin kullanıldığında Özel ExportTableOptions, Excel verilerini

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Python'da GridJs kullanarak Excel verilerini tembel yükleme. Çalışma

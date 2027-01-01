@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-30
 description: GridJsOptions インスタンスの作成方法と、動的テーブル用の grid options JavaScript の設定方法を学びましょう。コード全体を含むステップバイステップガイドです。

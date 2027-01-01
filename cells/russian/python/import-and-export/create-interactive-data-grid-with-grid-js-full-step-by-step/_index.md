@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Создайте интерактивную таблицу данных с помощью Grid.js и научитесь отображать

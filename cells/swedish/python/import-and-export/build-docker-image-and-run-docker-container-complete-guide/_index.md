@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Lär dig hur du bygger en Docker‑avbild och kör en Docker‑container med

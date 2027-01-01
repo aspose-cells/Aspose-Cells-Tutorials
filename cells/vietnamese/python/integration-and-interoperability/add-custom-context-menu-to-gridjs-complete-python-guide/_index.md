@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Thêm menu ngữ cảnh tùy chỉnh trong GridJs và tìm hiểu cách tải workbook

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-13
 description: C#에서 Excel 템플릿을 로드하여 데이터를 채우고 Smart Markers로 여러 시트를 생성합니다. Excel 템플릿을

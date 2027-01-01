@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Tạo các sheet chi tiết sao chép trong Excel bằng C#. Tìm hiểu cách tạo

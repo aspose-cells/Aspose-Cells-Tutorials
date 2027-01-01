@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Erstelle ein dynamisches Array mit Python und der SEQUENCE‑Funktion in

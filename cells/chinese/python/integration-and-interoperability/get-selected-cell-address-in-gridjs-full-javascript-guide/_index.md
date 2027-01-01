@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: 学习如何使用 GridJs 和 JavaScript 获取选中单元格的地址、更新网格单元格的值以及读取输入值。提供一步一步的代码示例和技巧。

@@ -183,6 +183,6 @@ Nyugodtan kísérletezz nagyobb tartományokkal, több pivot táblával, vagy in
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Pivot tábla másolása Java-ban – megőrzés, exportálás PPTX-be](/cells/hu/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
+- Pivot tábla másolása Java-ban – megőrzés, exportálás PPTX-be
 - [Hogyan frissítsük az Excel pivot tábla forrását az Aspose.Cells for Java-val&#58; Átfogó útmutató](/cells/hu/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel pivot tábla manipuláció Aspose.Cells Java-val&#58; Átfogó útmutató](/cells/hu/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

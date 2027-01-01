@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: สร้างเวิร์กบุ๊ก Excel ด้วย Python พร้อมโค้ดสำหรับตั้งค่าสีพื้นหลังของเซลล์,

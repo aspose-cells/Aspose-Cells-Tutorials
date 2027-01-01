@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-19
 description: تعيين تنسيق العملة في Excel باستخدام C# – تعلّم كيفية تعيين تنسيق الأرقام

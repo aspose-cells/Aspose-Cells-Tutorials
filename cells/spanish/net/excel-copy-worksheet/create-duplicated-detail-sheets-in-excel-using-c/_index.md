@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Crea hojas de detalle duplicadas en Excel usando C#. Aprende cómo generar

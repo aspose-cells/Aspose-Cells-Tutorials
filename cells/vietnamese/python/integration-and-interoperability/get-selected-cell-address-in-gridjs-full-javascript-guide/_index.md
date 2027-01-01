@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Tìm hiểu cách lấy địa chỉ ô được chọn, cập nhật giá trị ô trong lưới

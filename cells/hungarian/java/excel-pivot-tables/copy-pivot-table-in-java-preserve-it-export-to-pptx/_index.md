@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Pivot tábla másolása Java-ban a pivot megőrzésével, majd az Excel exportálása

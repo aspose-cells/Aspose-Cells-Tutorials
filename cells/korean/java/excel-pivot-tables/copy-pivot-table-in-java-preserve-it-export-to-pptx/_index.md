@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: 피벗을 유지하면서 Java에서 피벗 테이블을 복사하고, Excel을 PPTX로 내보내며, Excel 자동 필터를 비활성화하고,

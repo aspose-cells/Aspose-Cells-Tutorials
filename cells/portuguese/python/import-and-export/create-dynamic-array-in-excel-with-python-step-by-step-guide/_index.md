@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Crie uma matriz dinâmica usando Python e a função SEQUENCE no Excel.

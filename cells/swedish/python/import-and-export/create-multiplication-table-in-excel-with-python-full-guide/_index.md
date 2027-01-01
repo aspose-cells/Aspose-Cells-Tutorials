@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Skapa multiplikationstabell i Excel med Python. Lär dig hur du använder

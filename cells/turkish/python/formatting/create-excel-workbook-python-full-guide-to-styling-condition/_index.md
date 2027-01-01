@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Python ile hücre arka plan rengini ayarlayan, hücre stilini programlı

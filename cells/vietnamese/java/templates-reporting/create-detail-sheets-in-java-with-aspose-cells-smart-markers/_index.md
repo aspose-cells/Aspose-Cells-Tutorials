@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Tạo các bảng chi tiết trong Java bằng cách sử dụng smart markers của

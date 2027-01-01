@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Узнайте, как дублировать сводные таблицы в Excel с помощью Java и Aspose.Cells.

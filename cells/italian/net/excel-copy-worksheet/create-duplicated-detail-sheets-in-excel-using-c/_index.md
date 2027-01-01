@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Crea fogli di dettaglio duplicati in Excel usando C#. Scopri come generare

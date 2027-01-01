@@ -281,6 +281,6 @@ L'apertura del file generato mostra lo sfondo rosa sulla cella che corrisponde a
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea cartella di lavoro Excel Python – Guida completa con Lambda](/cells/it/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- Crea cartella di lavoro Excel Python – Guida completa con Lambda
 - [Crea e salva cartella di lavoro Excel come PDF in ASP.NET usando Aspose.Cells](/cells/it/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

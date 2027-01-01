@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Crie uma pasta de trabalho Excel em Python e adicione formatação condicional

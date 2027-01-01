@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Créez des feuilles de détail en Java en utilisant les smart markers d’Aspose.Cells.

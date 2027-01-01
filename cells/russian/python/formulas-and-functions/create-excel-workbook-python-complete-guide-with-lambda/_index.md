@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Создайте пример книги Excel на Python, показывающий, как использовать

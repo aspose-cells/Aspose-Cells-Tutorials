@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Adicione um menu de contexto personalizado a uma grade Excel em Python

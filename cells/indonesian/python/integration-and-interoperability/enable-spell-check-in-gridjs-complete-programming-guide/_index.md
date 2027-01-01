@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Aktifkan pemeriksaan ejaan di GridJs dan pelajari cara mengaktifkan pemeriksaan

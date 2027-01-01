@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Python'da çalışma sayfasını GridJS'e bağlayın ve etkileşimli web tabloları

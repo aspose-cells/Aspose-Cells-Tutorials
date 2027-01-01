@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Aprende cómo crear una imagen Docker y ejecutar un contenedor Docker

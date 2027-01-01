@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Crie uma instância do GridJs em Python com configurações personalizadas

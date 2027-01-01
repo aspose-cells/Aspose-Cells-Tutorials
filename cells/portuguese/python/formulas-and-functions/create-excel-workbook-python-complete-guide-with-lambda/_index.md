@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Criar exemplo de planilha Excel em Python que mostre como usar lambda

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-06
 description: Erstelle ein Excel‑Arbeitsbuch in Python mit Code, um die Hintergrundfarbe

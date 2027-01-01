@@ -199,5 +199,5 @@ Sie haben nun eine zuverlässige, programmgesteuerte Methode, um **Tabellen‑Ko
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/de/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [how to delete rows in Excel with C# – protect table header](/cells/de/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- how to delete rows in Excel with C# – protect table header
 - [How to Lock Cells and Protect Sheets in Excel using Aspose.Cells for .NET](/cells/de/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)

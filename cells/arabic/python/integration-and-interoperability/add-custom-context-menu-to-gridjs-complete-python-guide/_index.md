@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: أضف قائمة سياق مخصصة في GridJs وتعلم كيفية تحميل دفتر عمل Excel، وتحديث

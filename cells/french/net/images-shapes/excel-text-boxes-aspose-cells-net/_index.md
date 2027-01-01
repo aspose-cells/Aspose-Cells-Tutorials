@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "Apprenez à créer et personnaliser des zones de texte dans Excel à l’aide d’Aspose.Cells pour .NET, améliorant ainsi l’interactivité et les fonctionnalités."
 "title": "Maîtrisez les zones de texte dans Excel avec Aspose.Cells .NET - Un guide complet"

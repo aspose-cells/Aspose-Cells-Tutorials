@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Hướng dẫn gridjs cho người mới bắt đầu cho thấy cách bật giải thích công

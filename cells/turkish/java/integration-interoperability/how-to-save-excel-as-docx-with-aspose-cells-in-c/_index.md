@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Aspose.Cells kullanarak Excel'i docx olarak kaydet – birkaç C# kod satırıyla

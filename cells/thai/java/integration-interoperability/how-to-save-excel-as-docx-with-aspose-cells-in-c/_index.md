@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: บันทึก Excel เป็น DOCX ด้วย Aspose.Cells – แปลงเวิร์กบุ๊กหรือแผนภูมิ

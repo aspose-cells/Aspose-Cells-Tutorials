@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-05"
 "description": "学习使用 Aspose.Cells for .NET 自动创建目录并应用各种线条样式。通过 Java 集成增强您的 Excel 文件。"
 "title": "使用 Aspose.Cells for .NET 掌握 Excel 中的目录创建和形状样式"

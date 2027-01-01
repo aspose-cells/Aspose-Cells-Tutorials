@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Naučte se, jak získat adresu vybrané buňky, aktualizovat hodnotu buňky

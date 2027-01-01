@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Lernen Sie, wie Sie ein Docker-Image erstellen und einen Docker-Container

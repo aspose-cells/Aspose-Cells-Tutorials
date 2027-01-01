@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Vincule a planilha ao GridJS em Python e aprenda como carregar uma pasta

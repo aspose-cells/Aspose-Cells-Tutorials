@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-21
 description: Dockerイメージの作成方法と、適切なポートマッピングでDockerコンテナを実行する方法を学びます。Dockerのrunコマンドでのポートマッピングと、Dockerでのポート公開が含まれます。

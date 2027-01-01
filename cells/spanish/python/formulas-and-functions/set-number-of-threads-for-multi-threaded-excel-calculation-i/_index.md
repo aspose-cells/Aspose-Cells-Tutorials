@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-08
 description: Establezca el número de hilos en Python para habilitar cálculos multihilo
